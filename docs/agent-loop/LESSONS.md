@@ -100,7 +100,7 @@ Lỗi, đã sửa trong skill:
 
 ## 8. `forest-3d` tới cổng duyệt (2026-11-20)
 
-Đường đi: P → K0 ∥ R1 ∥ R2 → D (opus) → U1 (2 vòng) → U2 (2 vòng + V) → U3a (2 vòng) → U3b → V 6,5 → vòng 2 pilot → V 8,0 → ⏸ cổng. Sổ `docs/agent-loop/forest-3d/STATE.md`; commit `e8589f7d` (U1), `88a8481c` (U2), `d054330c` (U3a), `e52a23c5` (U3b v1), commit pilot v2.
+Đường đi: P → K0 ∥ R1 ∥ R2 → D (opus) → U1 (2 vòng) → U2 (2 vòng + V) → U3a (2 vòng) → U3b → V 6,5 → vòng 2 pilot → V 8,0 → ⏸ cổng. Sổ `docs/agent-loop/forest-3d/STATE.md`; commit `e8589f7d` (U1), `88a8481c` (U2), `d054330c` (U3a), `e52a23c5` (U3b v1), commit pilot v2 3ec1fedf.
 
 | Bước | Agent · model | Token | Thời gian |
 |---|---|---|---|

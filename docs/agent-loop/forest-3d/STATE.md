@@ -1,5 +1,5 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
-Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: e52a23c5 (U3b v1, review 6,5)
+Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: 3ec1fedf (pilot v2, review 8,0)
 Mốc hiện tại: G1 — ⏸ CỔNG DUYỆT (pilot đạt 8,0)   Vòng: —   Model coder: —
 Đang làm: — (DỪNG Ở CỔNG G1, chờ chủ dự án; KHÔNG tự sang kit đầy đủ / map đầy đủ)
 Brief đang chạy: —
@@ -16,7 +16,7 @@ FPS: RTX 2060 Đẹp ≥ 60 (ANIM_GPU=high), iGPU Nhẹ ≥ 30 (ANIM_GPU=low), b
 | U1 | Nền: script ảnh→đặc tả cảnh (bảng màu), shader toon+viền, sửa viền sprite (G), một nguồn ô chặn + test 2 chiều + phím debug, guard | ✅ | 2 | (không chấm ảnh) | e8589f7d |
 | U2 | Bộ sinh vật thể pilot (cây, bụi, nấm, đá, cỏ/hoa, gốc, khúc gỗ) + bảng xoay 8 góc × 3 hướng nắng | ✅ | 2 | Khối 1,75 · dáng 1,5 · đọc 1,5 | 88a8481c |
 | U3a | PILOT phần 1: dựng cảnh khung A bằng kit (placeRules trần chiều cao, dressGeo, nền cọ thủ tục, sen), bỏ see:true ở geo, test 2 chiều + placement + che khuất, sửa sót U2, sprite ngày | ✅ | 2 | (chấm cùng U3b) | d054330c |
-| U3b | PILOT phần 2: vùng ẩn 3D 2 biến thể + gợi ý lối vào, rương 3D, đủ bằng chứng §A lệnh 1–9, FPS 2 máy → K + V (chấm cả pilot) | ✅ | 2 | v1 6,5 ✗ → v2 8,0 ✓ (Khối 1,75) | (commit pilot v2) |
+| U3b | PILOT phần 2: vùng ẩn 3D 2 biến thể + gợi ý lối vào, rương 3D, đủ bằng chứng §A lệnh 1–9, FPS 2 máy → K + V (chấm cả pilot) | ✅ | 2 | v1 6,5 ✗ → v2 8,0 ✓ (Khối 1,75) | 3ec1fedf |
 | G1 | ⏸ CỔNG DUYỆT chủ dự án: pilot + decision 065 + chọn biến thể vùng ẩn | ⏸ chờ | — | — | — |
 Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa Rừng hoàn chỉnh (chơi thử, FPS, test che khuất) → 5 map còn lại (deep, heart, hollow, falls, marsh) → chế độ Nhẹ trên iGPU được duyệt → mới lưu trữ asset cũ (H).
 
@@ -60,7 +60,7 @@ Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa R�
 - 17:51 Chỉ đạo: checker K pilot v2 ∥ reviewer V pilot v2 (SendMessage cùng reviewer)
 - 17:54 reviewer pilot v2: ĐẠT 8,0 (1,5/1,5/1,5/1,5/2), Khối 1,75; A tốt hơn B; còn yếu: vật mốc nhỏ + không lay, K4 chưa đo số, mái cover còn đồng đều (65k)
 - 17:54 checker K pilot v2: XANH 2476/2476
-- 17:54 Chỉ đạo: kiểm máy tham chiếu design (cover_f1_a, chest_f1_hidden (55,27), g_f1_d/e/f, khung A) khớp content/; content/ + src/core/ + logic/ không đổi từ 375bad7f; SCORES, PROGRESS, LESSONS §8; commit pilot v2; ⏸ CỔNG G1
+- 17:54 Chỉ đạo: kiểm máy tham chiếu design (cover_f1_a, chest_f1_hidden (55,27), g_f1_d/e/f, khung A) khớp content/; content/ + src/core/ + logic/ không đổi từ 375bad7f; SCORES, PROGRESS, LESSONS §8; commit pilot v2 3ec1fedf; ⏸ CỔNG G1
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
