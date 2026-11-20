@@ -11,7 +11,7 @@ import { CONTRACTS, CONTRACT_IDS } from '../../src/areas/adventure/scene/diorama
 import { gridOf } from '../../src/areas/adventure/scene/diorama/field';
 import { geoPlaces } from '../../src/areas/adventure/scene/diorama/geo/dressGeo';
 import { KINDS, LOD_KINDS, VARIANTS, kindGeo } from '../../src/areas/adventure/scene/diorama/geo/kit/variants';
-import { CEILING, DECOR_TOP, LEAN, REACH, SHAPE, SPACING, ceilingAt, clearanceAt, openOf, type GeoKind } from '../../src/areas/adventure/scene/diorama/geo/placeRules';
+import { CEILING, DECOR_TOP, LANDMARK_OVERHANG, LEAN, REACH, SHAPE, SPACING, ceilingAt, clearanceAt, openOf, type GeoKind } from '../../src/areas/adventure/scene/diorama/geo/placeRules';
 
 const TREES: readonly GeoKind[] = ['oak', 'pine', 'canopy'];
 const EPS = 1e-9;
@@ -73,9 +73,9 @@ describe.each(CONTRACT_IDS)('geo placement on %s', (id) => {
     }
   });
 
-  it('reaches no more than 1.2 tiles from the foot where walkable ground is nearer', () => {
+  it('reaches no more than 1.2 tiles from the foot where walkable ground is nearer (a landmark canopy: LANDMARK_OVERHANG past it)', () => {
     for (const p of woods) {
-      const max = Math.max(REACH, clearanceAt(open, p.x, p.z));
+      const max = Math.max(REACH, clearanceAt(open, p.x, p.z)) + (p.landmark ? LANDMARK_OVERHANG : 0);
       expect(p.reach, `${p.kind} at ${p.x.toFixed(2)},${p.z.toFixed(2)}`).toBeLessThanOrEqual(max + EPS);
     }
   });
@@ -133,6 +133,9 @@ describe('geo placement on map_forest_edge', () => {
     expect(big.length).toBe(4);
     for (const p of big) {
       expect(p.kind).toBe('canopy');
+      // Big enough to read as the picture's group (STATE U3b: size 1.2–1.4).
+      expect(p.size, `${p.x},${p.z}`).toBeGreaterThanOrEqual(1.2);
+      expect(p.size).toBeLessThanOrEqual(1.4);
       expect(p.x >= 42 && p.x < 49 && p.z >= 24 && p.z < 31, `${p.x},${p.z}`).toBe(true);
     }
   });

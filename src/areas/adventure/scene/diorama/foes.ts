@@ -3,8 +3,11 @@
 // not a pop), and leans in when the party is close. A sleeping group only breathes slowly; a defeated one is gone; a golden one stands
 // in a ring of gold; a mimic shows as a closed chest. Chests glint and pulse when the party is near, and show their open picture once
 // opened. Soft contact shadows ground them all. The host says each one's state (`setFoe`, `setChest`) from the scene state.
+// With the code-built geometry a chest is the kit's 3D chest (geo/instances.ts `chestObject`): a real box casting its own shadow,
+// opened by turning its lid, no picture.
 import * as THREE from 'three';
 import { cardSprite, setSprite, type CardUniforms } from './cards';
+import { setChestOpen } from './geo/instances';
 import { AO_OPACITY, AO_RADIUS, litSprite } from './spriteLight';
 import type { Card } from './textures';
 
@@ -35,9 +38,11 @@ export interface Foe {
 
 interface Chest {
   id: string;
-  shut: THREE.Mesh;
+  shut: THREE.Object3D;
   open: THREE.Mesh | null;
   card: Card;
+  /** The 3D chest (the shut object, its lid turning open), null for the pictures. */
+  model: THREE.Object3D | null;
   glint: THREE.Sprite;
   x: number;
   z: number;
@@ -64,7 +69,12 @@ export interface ChestSpec {
   x: number;
   z: number;
   phase: number;
+  /** The kit's 3D chest instead of the pictures (its foot at its origin, front toward +z). */
+  model?: THREE.Object3D;
 }
+
+/** Size of the kit's 3D chest (its box is 0.8 wide at size 1): about as wide as the chest picture reads. */
+const MODEL_SIZE = 1.15;
 
 const NOTICE = 6.5;
 const CHEST_H = 1.05;
@@ -120,14 +130,20 @@ export class Foes {
   }
 
   addChest(s: ChestSpec) {
-    const shut = this.stand(s.card, s.x, s.z, CHEST_H);
-    const open = s.openCard ? this.stand(s.openCard, s.x, s.z, CHEST_H) : null;
+    const model = s.model ?? null;
+    if (model) {
+      model.position.set(s.x, this.ground(s.x, s.z) - 0.03, s.z);
+      model.scale.setScalar(MODEL_SIZE);
+      this.group.add(model);
+    }
+    const shut = model ?? this.stand(s.card, s.x, s.z, CHEST_H);
+    const open = !model && s.openCard ? this.stand(s.openCard, s.x, s.z, CHEST_H) : null;
     if (open) open.visible = false;
     const glint = new THREE.Sprite(new THREE.SpriteMaterial({ map: this.blob, color: new THREE.Color(2.2, 1.9, 1.1), blending: THREE.AdditiveBlending, depthWrite: false, transparent: true }));
     glint.position.set(s.x, this.ground(s.x, s.z) + 1.15, s.z);
     this.group.add(glint);
-    this.shadow(s.x, s.z, CHEST_H * s.card.aspect * 0.9);
-    this.chests.push({ id: s.id, shut, open, card: s.card, glint, x: s.x, z: s.z, phase: s.phase, opened: false, hint: 0 });
+    this.shadow(s.x, s.z, model ? 0.8 * MODEL_SIZE : CHEST_H * s.card.aspect * 0.9);
+    this.chests.push({ id: s.id, shut, open, card: s.card, model, glint, x: s.x, z: s.z, phase: s.phase, opened: false, hint: 0 });
   }
 
   /** Sets what a group looks like now (asleep, defeated, golden, a mimic still disguised). */
@@ -146,6 +162,13 @@ export class Foes {
   setChest(id: string, opened: boolean) {
     const c = this.chests.find((x) => x.id === id);
     if (!c) return;
+    if (c.model) {
+      c.opened = opened;
+      setChestOpen(c.model, opened);
+      c.model.scale.setScalar(MODEL_SIZE);
+      c.glint.visible = !opened;
+      return;
+    }
     c.opened = opened && !!c.open;
     c.shut.visible = !c.opened;
     if (c.open) c.open.visible = c.opened;
@@ -194,8 +217,9 @@ export class Foes {
       c.glint.scale.setScalar(0.25 + p * 0.35 + near * 0.3);
       c.glint.material.opacity = 0.2 + p * 0.7 + near * 0.3;
       if (c.opened) continue;
-      const s = CHEST_H * (1 + near * 0.06 * (0.5 + 0.5 * Math.sin(t * 6)));
-      c.shut.scale.set(s * c.card.aspect, s, 1);
+      const pulse = 1 + near * 0.06 * (0.5 + 0.5 * Math.sin(t * 6));
+      if (c.model) c.model.scale.setScalar(MODEL_SIZE * pulse);
+      else c.shut.scale.set(CHEST_H * pulse * c.card.aspect, CHEST_H * pulse, 1);
     }
   }
 }

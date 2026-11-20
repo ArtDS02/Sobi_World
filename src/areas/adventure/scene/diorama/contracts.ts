@@ -71,11 +71,13 @@ export const CONTRACTS: Readonly<Record<string, SceneContract>> = {
     // The picture's frame A (docs/maps/diorama/spec/map_forest_edge_A.md): round oaks and broad canopies only, no fir.
     geoTrees: [0.55, 0, 0.45, 0],
     // The picture's group of four big round crowns in the middle of the wood (x42–48, y24–30).
+    // Their crowns (size 1.2, reach ~3.8) stand deep enough that none hangs over the paths north and west of the wood (the
+    // occlusion test, design §C.3).
     geoLandmark: [
-      { x: 45, y: 25.5 },
-      { x: 43.5, y: 27.5 },
-      { x: 47, y: 27 },
-      { x: 45.5, y: 29.5 },
+      { x: 46, y: 26.9 },
+      { x: 48.5, y: 27.6 },
+      { x: 45.9, y: 29.6 },
+      { x: 48.4, y: 30.1 },
     ],
     light: { sat: 0, warm: 0.02, fog: 0.1, fogTint: TINT_SKY },
     accent: 'lotus',

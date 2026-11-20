@@ -9,6 +9,7 @@ import { CONTRACT_IDS, reviewSpots } from '../../../src/areas/adventure/scene/di
 import { DioramaView, type ViewOpts } from '../../../src/areas/adventure/scene/diorama/dioramaView';
 import { loadArt } from './artResolver';
 import { LabDriver } from './labDriver';
+import { landmarkBox } from './landmarkBox';
 import { LAB_TEAM, labState } from './labState';
 import '../rigLab.css';
 import './diorama.css';
@@ -20,12 +21,21 @@ export interface LabHandle {
   readonly mapId: string;
   setOpts(o: ViewOpts): void;
   /** Draw calls, triangles and live objects of the last frame (for the FPS profile). */
-  stats(): { calls: number; triangles: number; meshes: number };
+  stats(): { calls: number; triangles: number; meshes: number; cover: number };
   goto(x: number, y: number): void;
   /** Shows or hides the grid of what blocks (key G); returns whether it shows. */
   grid(on: boolean): boolean;
   /** The graphics card's name. */
   gpu(): string;
+  /** Shifts the camera `dx` tiles sideways (the parallax shot; 0 back). */
+  pan(dx: number): void;
+  /** Stops the clock (frames still draw, dt 0) or lets it run; `advance` runs it `s` seconds on in 1/60 s steps while stopped. */
+  freeze(on: boolean): void;
+  advance(s: number): void;
+  /** Seconds still to run of an `advance`. */
+  readonly pending: number;
+  /** The landmark crowns' screen box and its share of the stage (landmarkBox.ts). */
+  landmark(): ReturnType<typeof landmarkBox>;
   /** The leader's feet, tiles. */
   pos(): { x: number; y: number };
   /** Share of the leader's pixels the scene lets the camera see (0–1, -1 none) and their mean luma, the see-through ghost off; `control` adds a known blocker. */
@@ -149,6 +159,8 @@ function mount(stage: HTMLElement) {
   const win = { n: 0, t0: 0 };
   let built = false;
   let snap = true;
+  let frozen = false;
+  let pending = 0;
   const handle: LabHandle = {
     get ready() {
       return built && !!view?.ready;
@@ -158,7 +170,14 @@ function mount(stage: HTMLElement) {
     },
     mapId: ui.map,
     setOpts: (o) => view?.setOpts(o),
-    stats: () => view?.stats() ?? { calls: 0, triangles: 0, meshes: 0 },
+    stats: () => view?.stats() ?? { calls: 0, triangles: 0, meshes: 0, cover: -1 },
+    pan: (dx) => view?.pan(dx),
+    freeze: (on) => void ((frozen = on), (pending = 0)),
+    advance: (sec) => void (pending += sec * 1000),
+    get pending() {
+      return pending / 1000;
+    },
+    landmark: () => (view ? landmarkBox(view, map, closed, stage.clientWidth, stage.clientHeight) : null),
     goto: (x, y) => {
       driver?.goto(x, y);
       snap = true;
@@ -171,8 +190,13 @@ function mount(stage: HTMLElement) {
   const fit = new ResizeObserver(() => view?.setSize(stage.clientWidth, stage.clientHeight));
   const frame = (now: number) => {
     raf = requestAnimationFrame(frame);
-    const dtMs = Math.min(50, now - last);
+    let dtMs = Math.min(50, now - last);
     last = now;
+    // Stopped: no time passes but what `advance` asks for, a fixed 1/60 s a frame.
+    if (frozen) {
+      dtMs = Math.min(1000 / 60, pending);
+      pending -= dtMs;
+    }
     if (!view?.ready || !driver) return;
     // Frames counted over real time (a frame-weighted average would hide a slow renderer behind the 50 ms step clamp).
     win.n += 1;

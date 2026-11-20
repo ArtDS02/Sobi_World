@@ -18,6 +18,9 @@ export class FollowCam {
   /** Where the camera leads the party (it looks a little ahead of where it walks). */
   private readonly lead = new THREE.Vector3();
   private readonly v = new THREE.Vector3();
+  /** Lab only: a fixed shift of the camera and its look-at point (tiles), the parallax shot (design §A command 6 `--pan`). */
+  readonly nudge = new THREE.Vector3();
+  private readonly at = new THREE.Vector3();
 
   constructor(private readonly camera: THREE.PerspectiveCamera) {}
 
@@ -49,8 +52,9 @@ export class FollowCam {
   }
 
   private place() {
-    this.camera.position.set(this.target.x, this.target.y + Math.sin(PITCH) * DIST, this.target.z + Math.cos(PITCH) * DIST);
-    this.camera.lookAt(this.target);
+    const t = this.at.copy(this.target).add(this.nudge);
+    this.camera.position.set(t.x, t.y + Math.sin(PITCH) * DIST, t.z + Math.cos(PITCH) * DIST);
+    this.camera.lookAt(t);
     this.camera.updateMatrixWorld();
   }
 }

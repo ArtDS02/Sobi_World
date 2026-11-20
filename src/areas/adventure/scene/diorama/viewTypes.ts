@@ -11,7 +11,7 @@ export interface ViewOpts {
   particles?: number;
   /** The code-built geometry instead of the painted cards (docs/agent-loop/forest-3d/design.md; lab `?geo=1`, default off); read when the area is built. */
   geo?: boolean;
-  /** Which fade of the hidden nook's 3D canopy the lab shows (design §A "Vùng ẩn", variants A / B; used once the canopy is built in geometry). */
+  /** Which fade of the hidden nook's 3D canopy the geometry builds (design §A "Vùng ẩn": A gone, B a 15 % veil; default A); read when the area is built. */
   cover?: 'A' | 'B';
 }
 

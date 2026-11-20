@@ -7,6 +7,7 @@ import { ENEMIES, PROPS, type AreaMap } from '../../logic/config/content';
 import { thingsOf } from '../../logic/maps';
 import { decorOf } from '../../logic/scenery';
 import { chestArt, exitArt, MIMIC_ART } from '../mapKit';
+import { chestObject } from './geo/instances';
 import { thingArt, zoneOfMapId } from '../mapView';
 import type { AdventureSceneState } from '../sceneState';
 import { SPRITE, cardOf, type ArtFn } from './artKit';
@@ -253,7 +254,9 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
   for (const c of map.chests) {
     const [card, openCard] = await Promise.all([cardOf(art, chestArt(c.type, false), true, undefined, SPRITE), cardOf(art, chestArt(c.type, true), true, undefined, SPRITE)]);
     if (!card) continue;
-    foes.addChest({ id: c.id, card, openCard, x: c.x + 0.5, z: c.y + 0.9, phase: hash2(c.x, c.y, 23) * 6 });
+    // The geometry's chest: the kit's 3D box in the middle of its tile (the picture stands at the tile's front edge).
+    const model = geo ? chestObject(u, Math.floor(hash2(c.x, c.y, 24) * 2 ** 31)) : undefined;
+    foes.addChest({ id: c.id, card, openCard, x: c.x + 0.5, z: c.y + (model ? 0.55 : 0.9), phase: hash2(c.x, c.y, 23) * 6, model });
     foes.setChest(c.id, s.openedChests.includes(c.id));
   }
   const glow = (t: number) => {

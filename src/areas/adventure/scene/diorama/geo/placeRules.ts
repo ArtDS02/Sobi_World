@@ -132,8 +132,13 @@ export interface PlaceOpts {
   landmark?: readonly { x: number; y: number }[];
 }
 
-/** Size of a landmark canopy (still under its tile's limits). */
-export const LANDMARK_SIZE = 1.3;
+/** Size of a landmark canopy (still under its tile's height limit). */
+export const LANDMARK_SIZE = 1.2;
+/** How far a landmark canopy's crown may hang past the nearest walkable ground (tiles): the one exception to REACH (STATE U3b
+ *  "vật mốc"), so the group of four big crowns reads over the wood; the occlusion test still holds every walkable tile ≥ 85 %. */
+export const LANDMARK_OVERHANG = 2.2;
+/** Share of a landmark's reach within which the other trees become undergrowth (its crown's middle; the rim keeps its trees). */
+const UNDER_LANDMARK = 0.45;
 
 /** The kind and size of one foot under its limits (`under`: undergrowth asked for, even in the deep wood). */
 export function placeFoot(f: Foot, open: Open, o: PlaceOpts = {}, under = false): GeoPlace {
@@ -199,8 +204,9 @@ export function placeFeetGeo(feet: readonly Foot[], plan: BlockerPlan, o: PlaceO
   return placed;
 }
 
-/** The landmark canopies: the deep tree nearest each point grows to LANDMARK_SIZE (within its limits); the other trees whose foot
- *  stands under 0.7 of a landmark's reach become undergrowth, so the few big crowns read as one group. */
+/** The landmark canopies: the deep tree nearest each point grows to LANDMARK_SIZE (its crown may hang LANDMARK_OVERHANG past the
+ *  walkable ground, its height still under its tile's limit); the other trees whose foot
+ *  stands under UNDER_LANDMARK of a landmark's reach become undergrowth, so the few big crowns read as one group. */
 function landmarks(placed: GeoPlace[], points: readonly { x: number; y: number }[], undergrowth: (i: number) => void) {
   const big: number[] = [];
   for (const pt of points) {
@@ -213,14 +219,15 @@ function landmarks(placed: GeoPlace[], points: readonly { x: number; y: number }
     if (best < 0) continue;
     const p = placed[best]!;
     const unit = extentOf('canopy', 1);
-    const size = Math.min(LANDMARK_SIZE, p.ceiling / unit.top, p.reachMax / unit.reach);
+    const size = Math.min(LANDMARK_SIZE, p.ceiling / unit.top, (p.reachMax + LANDMARK_OVERHANG) / unit.reach);
     const e = extentOf('canopy', size);
-    placed[best] = { ...p, kind: 'canopy', size, top: e.top, reach: e.reach, demoted: false, landmark: true };
+    // Turned square to the camera: the crown's narrower depth runs north–south, its width along the wood.
+    placed[best] = { ...p, kind: 'canopy', size, top: e.top, reach: e.reach, demoted: false, landmark: true, yaw: 0 };
     big.push(best);
   }
   placed.forEach((p, i) => {
     if (!TREES.includes(p.kind) || big.includes(i)) return;
-    if (big.some((b) => Math.hypot(placed[b]!.x - p.x, placed[b]!.z - p.z) < placed[b]!.reach * 0.7)) undergrowth(i);
+    if (big.some((b) => Math.hypot(placed[b]!.x - p.x, placed[b]!.z - p.z) < placed[b]!.reach * UNDER_LANDMARK)) undergrowth(i);
   });
 }
 

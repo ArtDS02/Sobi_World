@@ -8,14 +8,13 @@ import { AB, type AreaMap } from '../../logic/config/content';
 import type { AdventureSceneState } from '../sceneState';
 import { cardOf, forestKit, type ArtFn } from './artKit';
 import { Birds } from './birds';
-import type { CanopyCover } from './canopyCover';
 import { Bursts } from './bursts';
 import { BurstDriver } from './burstDriver';
 import { newCardUniforms, type CardUniforms } from './cards';
 import { CONTRACTS, type SceneContract } from './contracts';
 import { decksOf, standAt, type Deck } from './decks';
 import { buildCliffs, buildStairs } from './details';
-import { blockGridOf, buildDressing } from './dressing';
+import { blockGridOf, buildDressing, type CoverLayer } from './dressing';
 import type { Things } from './dressThings';
 import { disposeTree } from './disposeTree';
 import { gpuNameOf } from './gpuProbe';
@@ -62,7 +61,7 @@ export class DioramaView {
   private bursts: Bursts | null = null;
   private birds: Birds | null = null;
   private shafts: SunShafts | null = null;
-  private cover: CanopyCover | null = null;
+  private cover: CoverLayer | null = null;
   private fall: Waterfall | null = null;
   private mist: Mist | null = null;
   private tile = 40;
@@ -102,10 +101,9 @@ export class DioramaView {
 
   /** What the last frame cost the GPU, all passes together (`info` is reset by hand once per frame). */
   stats() {
-    const i = this.renderer.info.render;
     let meshes = 0;
     this.root?.traverse(() => (meshes += 1));
-    return { calls: i.calls, triangles: i.triangles, meshes };
+    return { calls: this.renderer.info.render.calls, triangles: this.renderer.info.render.triangles, meshes, cover: this.cover?.fadeNow ?? -1 };
   }
 
   /** Sets the size of the picture in CSS px. */
@@ -147,7 +145,7 @@ export class DioramaView {
     this.groundU.uChill.value = contract.chill ?? 0;
     const decks = decksOf(g);
     const root = new THREE.Group();
-    const dress = await buildDressing(this.art, map, g, s, { u: this.cardU, contract, quality, light: this.opts.quality === 'light', blob, particles: this.opts.particles ?? 1, opened, closed, geo: this.geo });
+    const dress = await buildDressing(this.art, map, g, s, { u: this.cardU, contract, quality, light: this.opts.quality === 'light', blob, particles: this.opts.particles ?? 1, opened, closed, geo: this.geo, cover: this.opts.cover });
     root.add(buildGround(this.renderer, g, this.geo ? null : grass, this.opts.quality, this.groundU, contract.pathTone), buildCliffs(g, { strip: cliff, endL, endR }, (contract.rise ?? 1) > 1), ...(stone ? [buildStairs(g.stairs, stone, (contract.rise ?? 1) <= 1)] : []), buildBridges(decks, contract.deckLift), buildWater(g, this.waterU, site ? footOf(site) : undefined, this.geo ? GEO_POOL : contract.pool), ...dress.lilies);
     root.add(dress.trees);
     const things = dress.things;
@@ -231,6 +229,7 @@ export class DioramaView {
 
   /** Lab / dev only (key G): shows or hides the grid of what blocks over the scene (geo/blockGrid.ts); returns whether it shows. */
   setGrid = (on: boolean): boolean => this.grid.set(on);
+  /** Lab only: shifts the camera `dx` tiles sideways (the parallax shot). */ pan = (dx: number) => void this.cam.nudge.set(dx, 0, 0);
 
   /** Lab only: the leader's seen share and brightness now (occlusionProbe.ts, ghost off). */ occlusion = (control = false) => leaderVisibility(this.renderer, this.scene, this.camera, this.party?.leaderMesh ?? null, control, () => this.look.composer.render());
   /** The graphics card's name ('' when the browser hides it). */
