@@ -36,7 +36,7 @@ export function setGroundMood(u: GroundUniforms, time: 'day' | 'golden' | 'night
   u.uSeeTint.value.set(time === 'golden' ? 0xffc890 : 0xffffff);
 }
 
-export function buildGround(renderer: THREE.WebGLRenderer, g: Grid, grass: THREE.Texture, quality: 'full' | 'light', uniforms: GroundUniforms, pathTone = 0): THREE.Group {
+export function buildGround(renderer: THREE.WebGLRenderer, g: Grid, grass: THREE.Texture | null, quality: 'full' | 'light', uniforms: GroundUniforms, pathTone = 0): THREE.Group {
   const w = g.W * RES;
   const h = g.H * RES;
   const geo = new THREE.PlaneGeometry(g.W, g.H, w, h);

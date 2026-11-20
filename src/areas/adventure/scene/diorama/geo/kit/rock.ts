@@ -26,10 +26,10 @@ function stone(r: Rng, floor: number): THREE.BufferGeometry {
   return g;
 }
 
-// The palette's cooler light grey leads on the lit top and the sides, with a breath of moss (the palette's grass, 20 %) so the warm
+// The palette's mid grey (a third of the way to its light grey, U3a: the light one read as white in the scene) leads on the lit top and the sides, with a breath of moss (the palette's grass, 20 %) so the warm
 // day sun keeps the stone's grey-green hue instead of turning it tan (U2 v2: day hue within 20° of the palette's rock).
 const stonePaint = (_p: THREE.Vector3, n: THREE.Vector3) => {
-  const top = mix(lin(PALETTE.rock[2]), lin(PALETTE.grass[1]), 0.2);
+  const top = mix(mix(lin(PALETTE.rock[0]), lin(PALETTE.rock[2]), 0.35), lin(PALETTE.grass[1]), 0.2);
   const side = top.clone().multiplyScalar(0.86);
   return n.y > 0.55 ? mix(side, top, (n.y - 0.55) * 2.2) : mix(lin(PALETTE.rock[1]), side, 0.55 + n.y * 0.45);
 };

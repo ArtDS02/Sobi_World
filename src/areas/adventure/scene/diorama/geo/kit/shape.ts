@@ -34,9 +34,12 @@ export interface Part {
   smooth: boolean;
   /** Number of a crown lump (1, 2, …), 0 for the rest: written as the `lump` attribute (the turntable counts the lumps seen). */
   id?: number;
+  /** Normals straight out of the part's own centre (an ellipsoid's), not from its faces: a low-poly lump then shades as a round
+   *  cel blob, its facets hidden. */
+  radial?: boolean;
 }
 
-export const part = (geo: THREE.BufferGeometry, paint: Paint, smooth = true, id = 0): Part => ({ geo, paint, smooth, id });
+export const part = (geo: THREE.BufferGeometry, paint: Paint, smooth = true, id = 0, radial = false): Part => ({ geo, paint, smooth, id, radial });
 
 /** Bounds of the parts' positions. */
 export function boundsOf(parts: readonly Part[] | readonly THREE.BufferGeometry[]): THREE.Box3 {
@@ -78,6 +81,11 @@ function bare(g: THREE.BufferGeometry): THREE.BufferGeometry {
 /** Normals of a part: smooth (shared corners welded first) or flat, then non-indexed. */
 function normalsOf(p: Part): THREE.BufferGeometry {
   let g = bare(p.geo);
+  if (p.radial) {
+    g = g.index ? g.toNonIndexed() : g;
+    radialNormals(g);
+    return g;
+  }
   if (p.smooth) {
     g = mergeVertices(g, 1e-4);
     g.computeVertexNormals();
@@ -86,6 +94,24 @@ function normalsOf(p: Part): THREE.BufferGeometry {
   g = g.index ? g.toNonIndexed() : g;
   g.computeVertexNormals();
   return g;
+}
+
+/** Normals of an ellipsoid fitted to the part's bounds: (p − centre) / half-size², normalised. */
+function radialNormals(g: THREE.BufferGeometry) {
+  g.computeBoundingBox();
+  const b = g.boundingBox!;
+  const c = b.getCenter(new THREE.Vector3());
+  const h = b.getSize(new THREE.Vector3()).multiplyScalar(0.5).max(new THREE.Vector3(1e-4, 1e-4, 1e-4));
+  const pos = g.getAttribute('position');
+  const nor = new Float32Array(pos.count * 3);
+  const v = new THREE.Vector3();
+  for (let i = 0; i < pos.count; i += 1) {
+    v.fromBufferAttribute(pos, i).sub(c).divide(h).divide(h);
+    if (v.lengthSq() < 1e-12) v.set(0, 1, 0);
+    v.normalize();
+    nor.set([v.x, v.y, v.z], i * 3);
+  }
+  g.setAttribute('normal', new THREE.BufferAttribute(nor, 3));
 }
 
 export interface FinishOpts {
@@ -163,11 +189,11 @@ export function dent(g: THREE.BufferGeometry, r: Rng, amp: number, floor = -Infi
 }
 
 /**
- * A lump of a crown: a low sphere (7 × 5, 56 triangles) dented ±8 % by the seed, so the outline is knobbly and no two lumps match,
- * the part below `floor` (share of its radius) pressed flat.
+ * A lump of a crown: a low sphere (7 × 5, 56 triangles; `seg` [5, 4] 30) dented ±8 % by the seed, so the outline is knobbly and no
+ * two lumps match, the part below `floor` (share of its radius) pressed flat.
  */
-export function blob(r: Rng, rad: number, floor = -1): THREE.BufferGeometry {
-  return dent(new THREE.SphereGeometry(1, 7, 5), r, 0.08, floor).scale(rad, rad, rad);
+export function blob(r: Rng, rad: number, floor = -1, seg: readonly [number, number] = [7, 5]): THREE.BufferGeometry {
+  return dent(new THREE.SphereGeometry(1, seg[0], seg[1]), r, 0.08, floor).scale(rad, rad, rad);
 }
 
 /** A tapering cylinder from `a` to `b` (radii ra at a, rb at b), open ended. */

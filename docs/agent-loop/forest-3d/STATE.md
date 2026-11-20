@@ -1,8 +1,8 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
-Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: e8589f7d (U1)
-Mốc hiện tại: U3a — pilot phần 1 (dựng cảnh khung A)   Vòng: 1/3   Model coder: opus
-Đang làm: coder opus U3a v1 (bắt đầu 12:43)
-Brief đang chạy: Brief U3a (cuối file)
+Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: 88a8481c (U2)
+Mốc hiện tại: U3b — pilot phần 2 (vùng ẩn, rương, vật mốc, bằng chứng)   Vòng: 1/3   Model coder: opus
+Đang làm: coder opus U3b v1 (bắt đầu 16:20)
+Brief đang chạy: Brief U3b (cuối file)
 Ngưỡng: MAP_SCENE_STANDARD §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (ảnh dán = loại) (design.md đầu file + §C)   Pilot: U3 —
 
 ## Yêu cầu chủ dự án (tóm tắt, nguyên văn ở tin nhắn mở việc 2026-11-20)
@@ -14,9 +14,9 @@ FPS: RTX 2060 Đẹp ≥ 60 (ANIM_GPU=high), iGPU Nhẹ ≥ 30 (ANIM_GPU=low), b
 | # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
 |---|---|---|---|---|---|
 | U1 | Nền: script ảnh→đặc tả cảnh (bảng màu), shader toon+viền, sửa viền sprite (G), một nguồn ô chặn + test 2 chiều + phím debug, guard | ✅ | 2 | (không chấm ảnh) | e8589f7d |
-| U2 | Bộ sinh vật thể pilot (cây, bụi, nấm, đá, cỏ/hoa, gốc, khúc gỗ) + bảng xoay 8 góc × 3 hướng nắng | ✅ | 2 | Khối 1,75 · dáng 1,5 · đọc 1,5 | (commit U2) |
-| U3a | PILOT phần 1: dựng cảnh khung A bằng kit (placeRules trần chiều cao, dressGeo, nền cọ thủ tục, sen), bỏ see:true ở geo, test 2 chiều + placement + che khuất, sửa sót U2, sprite ngày | 🔧 | 1 | — | — |
-| U3b | PILOT phần 2: vùng ẩn 3D 2 biến thể + gợi ý lối vào, rương 3D, đủ bằng chứng §A lệnh 1–9, FPS 2 máy → K + V (chấm cả pilot) | ⏳ | 0 | — | — |
+| U2 | Bộ sinh vật thể pilot (cây, bụi, nấm, đá, cỏ/hoa, gốc, khúc gỗ) + bảng xoay 8 góc × 3 hướng nắng | ✅ | 2 | Khối 1,75 · dáng 1,5 · đọc 1,5 | 88a8481c |
+| U3a | PILOT phần 1: dựng cảnh khung A bằng kit (placeRules trần chiều cao, dressGeo, nền cọ thủ tục, sen), bỏ see:true ở geo, test 2 chiều + placement + che khuất, sửa sót U2, sprite ngày | ✅ | 2 | (chấm cùng U3b) | (commit U3a) |
+| U3b | PILOT phần 2: vùng ẩn 3D 2 biến thể + gợi ý lối vào, rương 3D, đủ bằng chứng §A lệnh 1–9, FPS 2 máy → K + V (chấm cả pilot) | 🔧 | 1 | — | — |
 | G1 | ⏸ CỔNG DUYỆT chủ dự án: pilot + decision 065 + chọn biến thể vùng ẩn | ⏳ | — | — | — |
 Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa Rừng hoàn chỉnh (chơi thử, FPS, test che khuất) → 5 map còn lại (deep, heart, hollow, falls, marsh) → chế độ Nhẹ trên iGPU được duyệt → mới lưu trữ asset cũ (H).
 
@@ -43,7 +43,14 @@ Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa R�
 - 12:40 Chỉ đạo: checker K U2 v2 ∥ reviewer V U2 v2 (SendMessage cùng reviewer)
 - 12:41 reviewer U2 v2: ĐẠT sát ngưỡng — Khối 1,75 · hình dáng 1,5 · đọc được 1,5; còn (không chặn): dương xỉ răng lược thưa, vệt sáng mảnh dưới đá/bụi (số đo 0 px không khớp mắt, K3 0,25), viền tán còn mỏng hơn ref → chuyển vào U3a
 - 12:43 checker K U2 v2: XANH 2388/2388 (≈13k, ~2′)
-- 12:43 Chỉ đạo M: commit U2; giao coder opus MỚI U3a
+- 12:43 Chỉ đạo M: commit U2 88a8481c; giao coder opus MỚI U3a
+- 15:36 coder U3a v1 dừng giữa chừng do giới hạn 5 giờ API (đang viết lilies.ts; đã có dressGeo, placeRules, occlusion, geoPlacement…); chủ dự án bảo tiếp tục → SendMessage cùng coder
+- 15:48 coder U3a v1: cảnh dựng, PHẢI THẤY ✅, che khuất min 96 %, geoPlacement 34 test; NHƯNG chỉ 9 cây trong khung A (tỉa tán tách nhau) → không giống tranh, chưa có cụm 4 tán lớn; nước ΔE 24,2; ~1M tam giác; tán sồi giác phẳng ở cỡ cảnh (292k)
+- 15:48 Chỉ đạo: design C.7 draw call → ≤ 1,2× geo=0; vòng 2 U3a giao coder opus MỚI (coder cũ 292k ngữ cảnh)
+- 16:18 coder U3a v2: khối rừng dày (52 thân, phủ tán 87 %), không thông, pháp tuyến cục, nước ΔE 11,1, mọi lớp ≤ 12; Đẹp 543–654k tam giác, draw call 0,65–0,79× geo=0, Nhẹ 208–289k; che khuất min 96 %; còn: 4 cây vật mốc không nổi (luật tầm vươn), cây lõi không viền; MÁY KHÔNG CÓ iGPU (low = RTX 3050); báo cáo Chỉ đạo dán
+- 16:18 Chỉ đạo: vật mốc → nới tầm vươn ở U3b; giao checker K U3a
+- 16:20 checker K U3a v2: XANH 2454/2454 (~2′)
+- 16:20 Chỉ đạo M: commit U3a (chưa chấm ảnh — pilot chấm sau U3b); giao coder opus MỚI U3b
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở: sprite tối hơn ban ngày khi geo=1 (đèn từ sau, pháp tuyến cố định về camera) → U3 đo C.8 và sửa
@@ -106,7 +113,7 @@ Vòng 2/3 U2. Reviewer v1: Khối 1,75 ✓, hình dáng 1,25 ✗ (cần ≥ 1,5)
 Chụp lại toàn bộ vào art_inbox/agent-loop/forest-3d/U2/v2/turntable (thư mục mới). Tự kiểm như brief U2. Báo như brief U2 (bảng hợp đồng + bảng loại + số đo mục 1–6); nếu không ghi được report.md thì trả nguyên văn.
 
 ## Brief U3a (coder opus MỚI)
-Đơn vị U3a (pilot phần 1) của forest-3d (repo D:\Local\Sobi_World, nhánh map-forest-3d; U1 e8589f7d, U2 đã commit). Làm theo docs/agent-loop/forest-3d/design.md §A + §B U3 + §C + §D + §F' — PHẦN: dựng cảnh khung A (x34..58, y17..31) khi geo=1: geo/placeRules.ts (THUẦN, trần chiều cao theo d như §A "Đường thường"), geo/dressGeo.ts (thay dressTrees + phần môi trường dressThings/mushrooms/buildLilies khi geo=1, nối qua dressing.ts; blockerPlan là nguồn vị trí duy nhất; placeFeet thêm fern/log/mushroom qua roll seed chỉ khi geo=1 — game geo=0 không đổi), geo/lilies.ts (sen 3D), nền: khi geo=1 thay nét cọ tGrass của groundPaint bằng nhiễu thủ tục + màu palette đo (§F' 5), bỏ mọi `see: true`/vòng xuyên ở đường geo (giữ xrayMaterial cho đội). Chưa làm: lớp phủ vùng ẩn, rương 3D, bộ bằng chứng đầy đủ (U3b) — cover cứ để trống/tán cũ.
+Đơn vị U3a (pilot phần 1) của forest-3d (repo D:\Local\Sobi_World, nhánh map-forest-3d; U1 e8589f7d, U2 88a8481c). Làm theo docs/agent-loop/forest-3d/design.md §A + §B U3 + §C + §D + §F' — PHẦN: dựng cảnh khung A (x34..58, y17..31) khi geo=1: geo/placeRules.ts (THUẦN, trần chiều cao theo d như §A "Đường thường"), geo/dressGeo.ts (thay dressTrees + phần môi trường dressThings/mushrooms/buildLilies khi geo=1, nối qua dressing.ts; blockerPlan là nguồn vị trí duy nhất; placeFeet thêm fern/log/mushroom qua roll seed chỉ khi geo=1 — game geo=0 không đổi), geo/lilies.ts (sen 3D), nền: khi geo=1 thay nét cọ tGrass của groundPaint bằng nhiễu thủ tục + màu palette đo (§F' 5), bỏ mọi `see: true`/vòng xuyên ở đường geo (giữ xrayMaterial cho đội). Chưa làm: lớp phủ vùng ẩn, rương 3D, bộ bằng chứng đầy đủ (U3b) — cover cứ để trống/tán cũ.
 Sửa sót từ U2 (review art_inbox/agent-loop/forest-3d/U2/v2/review.md): (a) dương xỉ thùy rộng, rậm hơn, bỏ dáng răng lược (≤ 260 tam giác); (b) vệt sáng mảnh giữa đáy đá/bụi và bóng (số đo 0 px của turntable không khớp mắt) — sửa trong cảnh game (lún theo §A "gốc bám đất" min heightAt − 0,05 / bias), đo crop 4× trên ảnh game; (c) viền tán dày gần ref_A. Sprite: khi geo=1 đội/quái tối hơn ban ngày do đèn từ sau (pháp tuyến cố định về camera) — sửa để độ sáng sprite ngày ≈ geo=0 (±10 %) và đêm/ngày 0,35–0,7 (§C.8).
 Test: tests/unit/geoPlacement.test.ts (6 map Rừng, mọi vật tuân trần theo d, tán ≤ 1,2); mở rộng geoBlockers.test.ts thành hợp đồng 2 chiều trên vật geo thật (§A "Một nguồn ô chặn" a+b); scripts/maps/dioramaOcclusion.ts (lệnh 8 §A, ghi occlusion.json: % pixel trưởng nhóm thấy được ở mọi ô đi được khung A ngoài cover nới 1 ô, xray tắt khi đo; ngưỡng ≥ 85 %).
 Đọc thêm: research.md; src/areas/adventure/scene/diorama/{dressing,dressTrees,dressThings,mushrooms,blockers,groundPaint,ground,party,foes,spriteLight}.ts; geo/** (U1+U2); docs/maps/diorama/spec/map_forest_edge_A.{json,md}; ảnh mẫu được mở: art_inbox/agent-loop/forest-3d/D/ref_A.png.
@@ -117,4 +124,23 @@ Báo cáo ≤ 20 dòng VÀ ghi <R>/report.md (Write rồi ls; bị chặn thì t
 Không commit, không đổi nhánh, không junction / symlink node_modules, không commit package-lock.json / studio/. Tắt vite mình mở.
 
 ## Brief U3b (coder opus MỚI) — giao sau khi U3a commit
-Đơn vị U3b (pilot phần 2). design.md §A "Vùng ẩn (E)" + §B U3 #4,#6 (rương) + §C + §F' 4: geo/canopyGeo.ts + geo/coverFade.ts (THUẦN) 2 biến thể A/B qua lab `cover=A|B`, vòm lối vào + 3 đá dẫn; rương 3D (kit/chest.ts) thay thẻ khi geo=1, trạng thái mở theo game; tests/unit/geoCoverFade.test.ts. Rồi chụp ĐỦ bộ bằng chứng §A lệnh 1–9 vào art_inbox/agent-loop/forest-3d/U3b/v1 (spots 3 giờ, compare.jpg, turntable lại, coverA/coverB 3 khung, walk ≥ 20 s --from 34,20 --to 54,26, mask, pan 4 ô, dense, occlusion, FPS ANIM_GPU=high Đẹp + ANIM_GPU=low Nhẹ in tên adapter). (Điền chi tiết khi giao.)
+Đơn vị U3b (pilot phần 2, đơn vị cuối trước cổng) của forest-3d (repo D:\Local\Sobi_World, nhánh map-forest-3d; U3a đã commit). Làm theo docs/agent-loop/forest-3d/design.md §A "Vùng ẩn (E)" + §B U3 (#4, #6 phần rương, vật mốc) + §C + §D + §F'. Đọc thêm: báo cáo art_inbox/agent-loop/forest-3d/U3a/v2/report.md; src/areas/adventure/scene/diorama/{dressing,dioramaView,canopyCover,foes,party,contracts}.ts; geo/{dressGeo,placeRules,instances}.ts, geo/kit/{tree,chest}.ts; src/areas/adventure/logic/maps.ts:269 (coverAt — KHÔNG sửa); tools/admin/diorama/{dioramaLab,labDriver}.ts; scripts/maps/{dioramaShots,dioramaWalk,dioramaProfile,denseSpots,dioramaOcclusion,geoTurntable}.ts; ảnh được mở: art_inbox/agent-loop/forest-3d/D/ref_A.png, art_inbox/agent-loop/forest-3d/U3a/v2/compare.jpg.
+Việc:
+1. Vùng ẩn: geo/canopyGeo.ts (tán 3D đặc phủ 100 % chữ nhật cover_f1_a, cục súp lơ cùng kit, đáy ≥ 2,2, trên đầu đội 1,9; thân chỉ ở ô chặn) + geo/coverFade.ts (THUẦN: đích theo ô chân TRƯỞNG NHÓM ∈ cover nới 1 ô; chuyển 0,5 s ease) — biến thể A (về 0 rồi visible=false, thôi bóng) và B (về 0,15, depthWrite tắt khi < 1, vẫn đổ bóng → bóng lá loang trên đất), chọn bằng lab `cover=A|B` (mặc định A). Gợi ý lối vào: ô đi được trong cover kề ô đi được ngoài → vòm đáy 3,0 sâu 1 ô thấy đất ≥ 0,6 ô + 3 đá nhỏ dẫn vào (không phát sáng). findCover/coverAt/foundSecrets không đụng. Test tests/unit/geoCoverFade.test.ts.
+2. Rương 3D: kit/chest.ts thay thẻ rương khi geo=1 (đóng/mở theo trạng thái game, có bóng); geo=0 không đổi.
+3. Vật mốc (Chỉ đạo quyết sau U3a v2): 4 cây tán lớn geoLandmark được nới tầm vươn tới 2,2 và cỡ 1,2–1,4 (vượt luật "tán ≤ max(1,2; khoảng cách tới ô đi được)"), miễn che khuất vẫn ≥ 85 % mọi ô; đo bbox cụm ≥ 1/8 khung ở điểm (46,24) góc camera game.
+4. Bằng chứng ĐỦ (§A lệnh 1–9) vào R = art_inbox/agent-loop/forest-3d/U3b/v1 (lab `npm run admin` cổng 5175 chạy nền, mỗi lệnh ≤ 10 phút, ANIM_GPU=high trừ khi ghi): (1) spots 6 điểm × day,golden,night; (2) compare.jpg cạnh ref_A; (3) turntable lại; (4) coverA + coverB 3 khung (đứng (53,21) 1 s · bước (53,22) +0,25 s · đứng (54,26) 1 s); (5) walk --from 34,20 --to 54,26 ≥ 20 s (+ chọn 8 khung cách đều thành walk_strip.jpg); (6) mask + pan 4 ô; (7) denseSpots khung A → spots; (8) occlusion.json; (9) profile Đẹp ANIM_GPU=high + Nhẹ ANIM_GPU=low (máy này không có iGPU: vẫn chạy, ghi đúng tên adapter); thêm palette_delta.txt. Thêm (10) ảnh xám của spots/day_3 (đọc lối đi) và (11) cặp khung gió cách 0,5 s ở (46,24) đo px dịch tán.
+Được sửa: src/areas/adventure/scene/diorama/**, tools/admin/diorama/**, scripts/maps/**, scripts/art/forest3d/**, tests/unit/geo*.test.ts. Không đổi: content/, save, src/core/, logic/, asset; game geo=0 không đổi.
+Tự kiểm: npx tsc --noEmit; npx eslint <file đã sửa>; npm run guard; npx vitest run tests/unit/geoCoverFade.test.ts tests/unit/geoPlacement.test.ts tests/unit/geoBlockers.test.ts tests/unit/geoKit.test.ts tests/unit/dioramaBlockers.test.ts tests/unit/dioramaQuality.test.ts (≤ 5 phút).
+Báo cáo ≤ 25 dòng (Write rồi ls <R>/report.md; bị chặn thì trả nguyên văn, Chỉ đạo dán): file + lý do; tự kiểm; bảng PHẢI THẤY U3 #1–#6 + C.1–C.9 tự đo ✅/⏳; số: độ mờ khung +0,25 s (A, B), % tán còn ở khung trong (B), occlusion min, ΔE, FPS/tam giác/draw call 2 chế độ + tên adapter, bbox vật mốc %. Mọi mục PHẢI THẤY phải ✅ (đã chạy/đã thấy) trước khi báo xong.
+Không commit, không đổi nhánh, không junction / symlink node_modules, không commit package-lock.json / studio/. Tắt vite mình mở.
+
+## Brief F U3a v2 (coder opus MỚI — coder v1 đã đầy ngữ cảnh)
+Vòng 2/3 U3a của forest-3d (repo D:\Local\Sobi_World, nhánh map-forest-3d). Phần dở của v1 đã có trên đĩa (chưa commit) — KHÔNG làm lại, chỉ sửa. Đọc: brief gốc "## Brief U3a" ở trên trong file này; báo cáo v1 art_inbox/agent-loop/forest-3d/U3a/v1/report.md; design.md §A, §B U3, §C (C.7 đã sửa), §F'; git diff hiện tại của src/areas/adventure/scene/diorama/ (geo/placeRules.ts, geo/dressGeo.ts, geo/lilies.ts, geo/instances.ts, geo/kit/*, groundPaint.ts, look.ts, water.ts); ảnh được mở: art_inbox/agent-loop/forest-3d/D/ref_A.png và art_inbox/agent-loop/forest-3d/U3a/v1/compare.jpg. Sửa theo thứ tự, không làm thêm:
+1. Rừng phải là KHỐI RỪNG như tranh, không phải 9 cây lẻ. Bỏ luật "tỉa cho tán đứng tách nhau" ở lõi rừng: ô `#` có d ≥ 4 (xa ô đi được theo luật trần) là cây tán lớn/sồi DÀY, tán chồng nhau thành mảng tán liên tục; luật trần chỉ áp cho hàng gần lối (d ≤ 3) như §A. Đo: trên ảnh/projection nhìn từ trên, ≥ 85 % ô `#` có d ≥ 2 trong khung A được tán che; số cây (gốc thân) trong khung A ≥ 45. Vật mốc: cụm 4 cây tán lớn quanh (42–48, 24–30) chiếm ≥ 1/8 khung ở điểm (46,24) (đo bbox % khung).
+2. Loại cây theo tranh (B: ảnh thắng hình ảnh): khung A không có thông nếu ref_A không có; dùng sồi + tán lớn + bụi + dương xỉ theo tỉ lệ đọc từ ref_A; ghi tỉ lệ vào docs/maps/diorama/spec/map_forest_edge_A.md.
+3. Tán sồi/tán lớn "giác phẳng" ở cỡ cảnh: pháp tuyến mượt theo từng cục (hướng từ tâm cục) để bậc toon thành mảng cel tròn, không lộ mặt tam giác; giữ ngân sách tam giác.
+4. Nước khi geo=1: màu theo palette đo (water/waterDeep), ΔE nước ≤ 12 (palette_delta.py); geo=0 không đổi.
+5. Hiệu năng với rừng dày: Đẹp ≤ 700k tam giác, draw call ≤ 1,2 × geo=0 cùng điểm (C.7 mới), 60 fps RTX — dùng LOD cho cây lõi rừng (ít cục, không vỏ viền cho cây bị cây khác che kín), chỉ bóng trong hộp khung, giới hạn mật độ cỏ; Nhẹ ≤ 300k (đo ANIM_GPU=low --quality light, in adapter).
+6. Đo lại sau sửa: occlusion (vẫn ≥ 85 % mọi ô), palette_delta mọi lớp ≤ 12, compare.jpg, mask, profile Đẹp + Nhẹ.
+Chụp vào art_inbox/agent-loop/forest-3d/U3a/v2/ (thư mục mới): lệnh §A 1 (--times day), 2, 6, 8, 9 + ảnh trên xuống đếm phủ tán. Tự kiểm như brief U3a. Báo cáo ≤ 20 dòng (Write rồi ls <R>/report.md; bị chặn thì trả nguyên văn): file + lý do; tự kiểm; số mục 1–6; PHẢI THẤY còn ✅. Không commit, không đổi nhánh, không junction node_modules. Tắt vite mình mở.

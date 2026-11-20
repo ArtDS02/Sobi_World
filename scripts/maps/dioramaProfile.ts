@@ -1,5 +1,5 @@
 // Draw-call / triangle / FPS profile of the diorama on each review spot of a map (Admin "Diorama map"). Tooling only.
-// Usage: npx tsx scripts/maps/dioramaProfile.ts --base http://localhost:5193 [--map map_forest_edge] [--quality full|light] [--stage <px wide, default 1600>] [--gpu]
+// Usage: npx tsx scripts/maps/dioramaProfile.ts --base http://localhost:5193 [--map map_forest_edge] [--quality full|light] [--stage <px wide, default 1600>] [--gpu] [--geo]
 import { openBrowser } from '../anim-review/lib/session';
 
 const arg = (name: string, fallback: string) => {
@@ -12,7 +12,7 @@ const page = await browser.newPage({
   viewport: { width: 1900, height: 1200 },
   deviceScaleFactor: 1,
 });
-await page.goto(`${arg('base', 'http://localhost:5175')}/admin.html#/diorama-lab`);
+await page.goto(`${arg('base', 'http://localhost:5175')}/admin.html#/diorama-lab${process.argv.includes('--geo') ? '?geo=1' : ''}`);
 const sw = Number(arg('stage', '1600'));
 await page.addStyleTag({
   content: `.dio__stage{width:${sw}px!important;height:${Math.round((sw * 9) / 16)}px!important;aspect-ratio:auto!important;flex:none}`,

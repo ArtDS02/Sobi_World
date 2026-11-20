@@ -54,7 +54,7 @@ Nguồn: research.md (R1, R2), decision 064/046/045 (covers), nháp 065, STATE "
 4. Vùng ẩn: khung ngoài — cover đục (0 pixel đất dưới cover ngoài vòm lối vào); khung +0,25 s — độ mờ 0,3–0,7; khung trong — A: 0 pixel tán, B: tán 10–20 % + bóng lá trên đất; vòm lối vào thấy đất ≥ 0,6 ô.
 5. Mặt nạ: ảnh mask không có ô đỏ trống vật, không chấm chân trên ô không đỏ; mép lệch ≤ 0,25 ô.
 6. Màu: trung bình màu từng lớp (cỏ, đất, nước, tán) ở ảnh ngày (46,24) cách màu đo trong JSON ≤ 12 ΔE (CIE76), đo `python scripts/art/forest3d/palette_delta.py --shot … --spec …`.
-7. FPS: RTX 2060 Đẹp ≥ 60 trung bình, khung chậm nhất ≤ 25 ms, ≤ 700 k tam giác, ≤ 180 draw call; iGPU Nhẹ ≥ 30 trung bình, ≤ 300 k tam giác; báo cáo in tên adapter cả hai.
+7. FPS: RTX 2060 Đẹp ≥ 60 trung bình, khung chậm nhất ≤ 25 ms, ≤ 700 k tam giác, draw call ≤ 1,2 × geo=0 cùng điểm (ngưỡng 180 cũ bỏ: số đếm gồm lượt bóng + hậu kỳ, geo=0 đã ~1 000 — Chỉ đạo sửa sau U3a v1); iGPU Nhẹ ≥ 30 trung bình, ≤ 300 k tam giác; báo cáo in tên adapter cả hai.
 8. Sprite: halo ≤ 2 % (U1.5); độ sáng trung bình sprite đêm/ngày 0,35–0,7.
 9. `npm run check` xanh; game (geo tắt) chụp lại điểm (46,24) trùng ảnh trước việc (khác ≤ 1 % pixel ngoài sprite).
 

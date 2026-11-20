@@ -32,9 +32,10 @@ import { setOutlineRes } from './geo/outline';
 import { setSunRim } from './spriteLight';
 import { GEO_SUN } from './geo/light';
 import { DebugGrid } from './devGridKey';
+import { leaderVisibility } from './occlusionProbe';
 import type { ViewFrame, ViewOpts } from './viewTypes';
 import { blobTexture, loadCrop, loadTiling } from './textures';
-import { buildWater, type WaterUniforms } from './water';
+import { GEO_POOL, buildWater, type WaterUniforms } from './water';
 import { disposeAccentTextures } from './disposeTextures';
 import { Waterfall, fallSite, footOf } from './waterfall';
 
@@ -147,7 +148,7 @@ export class DioramaView {
     const decks = decksOf(g);
     const root = new THREE.Group();
     const dress = await buildDressing(this.art, map, g, s, { u: this.cardU, contract, quality, light: this.opts.quality === 'light', blob, particles: this.opts.particles ?? 1, opened, closed, geo: this.geo });
-    root.add(buildGround(this.renderer, g, grass, this.opts.quality, this.groundU, contract.pathTone), buildCliffs(g, { strip: cliff, endL, endR }, (contract.rise ?? 1) > 1), ...(stone ? [buildStairs(g.stairs, stone, (contract.rise ?? 1) <= 1)] : []), buildBridges(decks, contract.deckLift), buildWater(g, this.waterU, site ? footOf(site) : undefined, contract.pool), ...dress.lilies);
+    root.add(buildGround(this.renderer, g, this.geo ? null : grass, this.opts.quality, this.groundU, contract.pathTone), buildCliffs(g, { strip: cliff, endL, endR }, (contract.rise ?? 1) > 1), ...(stone ? [buildStairs(g.stairs, stone, (contract.rise ?? 1) <= 1)] : []), buildBridges(decks, contract.deckLift), buildWater(g, this.waterU, site ? footOf(site) : undefined, this.geo ? GEO_POOL : contract.pool), ...dress.lilies);
     root.add(dress.trees);
     const things = dress.things;
     root.add(things.group);
@@ -166,7 +167,6 @@ export class DioramaView {
     if (mist) root.add(mist.group);
     const cover = dress.cover;
     if (cover) root.add(cover.group);
-    if (dress.probe) root.add(dress.probe);
     if (gen !== this.gen) return disposeTree(root);
     this.g = g;
     this.decks = decks;
@@ -201,7 +201,7 @@ export class DioramaView {
     this.waterU.uGlint.value = p.glint;
     setGroundMood(this.groundU, o.time, o.wind, this.contract.nightLift ?? 0);
     this.cardU.uWind.value = o.wind ? (this.contract.wind ?? 1) : 0;
-    setSunRim(this.cardU, this.look.sunDir ?? p.sunDir, p.sun, p.sunI);
+    setSunRim(this.cardU, this.look.sunDir ?? p.sunDir, p.sun, p.sunI, p.sunDir, this.geo ? o.time : null);
     this.life?.setMood(p.fireflies, o.time === 'day' ? 1 : o.time === 'golden' ? 0.6 : 0);
     this.birds?.setSky(p.sunDir, o.time === 'night' ? 0 : 1);
     this.fall?.setMood(o.time, p.water);
@@ -232,13 +232,13 @@ export class DioramaView {
   /** Lab / dev only (key G): shows or hides the grid of what blocks over the scene (geo/blockGrid.ts); returns whether it shows. */
   setGrid = (on: boolean): boolean => this.grid.set(on);
 
+  /** Lab only: the leader's seen share and brightness now (occlusionProbe.ts, ghost off). */ occlusion = (control = false) => leaderVisibility(this.renderer, this.scene, this.camera, this.party?.leaderMesh ?? null, control, () => this.look.composer.render());
   /** The graphics card's name ('' when the browser hides it). */
   gpuName(): string {
     return gpuNameOf(this.renderer);
   }
 
   hide = () => void (this.visible = false); show = () => void (this.visible = true);
-
   private ground = (x: number, z: number) => (this.g ? standAt(this.g, this.decks, x, z) : 0);
 
   /** True where the party may stand (a tile the game does not block): what a drawn-only offset must never leave. */
@@ -283,7 +283,7 @@ export class DioramaView {
     this.camera.updateMatrixWorld();
     this.v.set(at.x, at.y + 1, at.z).project(this.camera);
     const pr = this.renderer.getPixelRatio();
-    this.cardU.uSee.value.set((this.v.x * 0.5 + 0.5) * this.w * pr, (this.v.y * 0.5 + 0.5) * this.h * pr, this.h * pr * 0.2);
+    this.cardU.uSee.value.set((this.v.x * 0.5 + 0.5) * this.w * pr, (this.v.y * 0.5 + 0.5) * this.h * pr, this.geo ? 0 : this.h * pr * 0.2);
   }
 
   private url = (id: string): string => this.art(id) ?? '';

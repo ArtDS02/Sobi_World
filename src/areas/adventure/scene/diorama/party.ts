@@ -79,6 +79,11 @@ export class Party {
     this.group.add(...bodies, ...this.shadows);
   }
 
+  /** The leader's picture (null before the team is set): what the occlusion probe measures. */
+  get leaderMesh(): THREE.Mesh | null {
+    return this.leader;
+  }
+
   /** Greys the companions that are knocked out (same order as `setTeam`'s list; a picture that did not load keeps its place). */
   setDown(down: readonly boolean[]) {
     this.followers.forEach((m, i) => (m.material as THREE.MeshLambertMaterial).color.setHex(down[i] ? 0x6a6a6a : 0xffffff));

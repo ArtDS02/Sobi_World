@@ -4,6 +4,7 @@
 import * as THREE from 'three';
 import { GLSL_NOISE } from './noise';
 import { waterDistance, type Grid } from './field';
+import { PALETTE } from './geo/palette';
 
 const RES = 6;
 
@@ -21,6 +22,10 @@ export interface PoolLook {
   ramp: number;
   stretch: number;
 }
+
+/** The code-built geometry's water (lab `?geo=1`): the measured turquoise of the area's picture (geo/palette.ts), shallow to deep
+ *  over a long ramp, so the pool reads as the picture's light jade, not the cards' deep blue. */
+export const GEO_POOL: PoolLook = { shallow: PALETTE.water[0], deep: PALETTE.waterDeep[1], ramp: 3, stretch: 1 };
 
 export function buildWater(g: Grid, u: WaterUniforms, foot?: { x: number; z: number; r: number }, pool?: PoolLook): THREE.Mesh {
   const dist = waterDistance(g, RES);

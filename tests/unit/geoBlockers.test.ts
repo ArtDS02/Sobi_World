@@ -1,12 +1,17 @@
 // One source of what blocks (docs/agent-loop/forest-3d/design.md §A "Một nguồn ô chặn", §D), at the plan level the geometry will be
 // placed from: on all six Forest maps, with the gates shut (a fresh save: locked exits closed) and opened, (a) every tile the game
 // blocks has a blocker kind AND something that shows it in that tile (a standing foot, water, a cliff, a prop / thing / decor / gate
-// rectangle), and no walkable tile has a kind; (b) no standing foot (centre ± radius) touches a walkable tile.
+// rectangle), and no walkable tile has a kind; (b) no standing foot (centre ± radius) touches a walkable tile. The same contract on
+// the geometry's own objects (geo/dressGeo.ts: its ferns, logs and mushroom stumps, after the placement rules): (a) every wooded tile
+// shows a blocking object standing in it, (b) no blocking object's foot ring (a log's two ends too) touches a walkable tile, and
+// only decoration ≤ 0.3 tall stands on a walkable one.
 import { describe, expect, it } from 'vitest';
 import { MAPS, PROPS, type AreaMap } from '../../src/areas/adventure/logic/config/content';
 import { blockedTiles, thingsOf } from '../../src/areas/adventure/logic/maps';
 import { sceneryBlocks } from '../../src/areas/adventure/logic/scenery';
 import { FOOT_KINDS, blockerPlan, marginTrees, placeFeet } from '../../src/areas/adventure/scene/diorama/blockers';
+import { geoPlaces } from '../../src/areas/adventure/scene/diorama/geo/dressGeo';
+import { DECOR_TOP } from '../../src/areas/adventure/scene/diorama/geo/placeRules';
 import { CONTRACTS, CONTRACT_IDS } from '../../src/areas/adventure/scene/diorama/contracts';
 import { K, MARGIN, gridOf } from '../../src/areas/adventure/scene/diorama/field';
 
@@ -66,8 +71,31 @@ describe.each(CONTRACT_IDS)('geo blockers on %s', (id) => {
       });
     });
 
+    const geo = geoPlaces(plan, map, g, CONTRACTS[id]!);
+    const isBlocked = (x: number, y: number) => x < 0 || y < 0 || x >= map.cols || y >= map.rows || blocked[Math.floor(y) * map.cols + Math.floor(x)]!;
+
+    it('geo: shows a blocking object in every wooded tile, and only there', () => {
+      const shown = new Set(geo.placed.filter((p) => p.r > 0 && p.tile >= 0 && p.size > 0).map((p) => p.tile));
+      plan.kind.forEach((k, i) => {
+        if (k && FOOT_KINDS.includes(k)) expect(shown.has(i), `tile ${i % map.cols},${Math.floor(i / map.cols)} (${k})`).toBe(true);
+      });
+      for (const t of shown) expect(blocked[t], `tile ${t % map.cols},${Math.floor(t / map.cols)}`).toBe(true);
+    });
+
+    it('geo: stands no blocking foot on a walkable tile, and nothing but low decoration', () => {
+      const byFoot = new Map(geo.feet.map((f) => [`${f.x},${f.z}`, f]));
+      for (const p of geo.placed) {
+        if (p.r === 0) {
+          expect(p.top, `${p.kind} at ${p.x.toFixed(2)},${p.z.toFixed(2)}`).toBeLessThanOrEqual(DECOR_TOP + 1e-9);
+          continue;
+        }
+        const long = (byFoot.get(`${p.x},${p.z}`)?.long ?? 0) * p.size;
+        const ring = [...Array.from({ length: 17 }, (_, k) => (k === 16 ? [p.x, p.z] : [p.x + Math.cos((k / 16) * Math.PI * 2) * p.r, p.z + Math.sin((k / 16) * Math.PI * 2) * p.r])), [p.x - long, p.z], [p.x + long, p.z]];
+        for (const [x, y] of ring) expect(isBlocked(x!, y!), `${p.kind} at ${p.x.toFixed(2)},${p.z.toFixed(2)}`).toBe(true);
+      }
+    });
+
     it('stands no foot on a walkable tile (centre and ring)', () => {
-      const isBlocked = (x: number, y: number) => x < 0 || y < 0 || x >= map.cols || y >= map.rows || blocked[Math.floor(y) * map.cols + Math.floor(x)]!;
       for (const f of [...feet, ...marginTrees(map, opts)])
         for (let k = -1; k < 16; k += 1) {
           const a = (k / 16) * Math.PI * 2;

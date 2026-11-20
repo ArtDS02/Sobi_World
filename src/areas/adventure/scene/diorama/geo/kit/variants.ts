@@ -11,7 +11,7 @@ import { chest } from './chest';
 import { rock, log, stump } from './rock';
 import { lerp, rngOf } from './shape';
 import { flower, grass, lily, mushroom } from './small';
-import { canopy, oak, pine } from './tree';
+import { canopy, oak, pine, type Lod } from './tree';
 
 export const KINDS = ['oak', 'pine', 'canopy', 'bush', 'fern', 'mushroom', 'rock', 'grass', 'flower', 'stump', 'log', 'lily', 'chest'] as const;
 export type Kind = (typeof KINDS)[number];
@@ -42,15 +42,16 @@ export interface KindSpec {
   underside?: number;
 }
 
-/** The heavy ink of trees and bushes, px at 1600 wide (U2 v2: 2.2–2.6; a bush a hair less, its round lumps widen it); the rest keep OUTLINE_PX. */
-const HEAVY = 2.6;
+/** The heavy ink of trees and bushes, px at 1600 wide (U2 v2 2.6 read thinner than the picture's ink; U3a: 3.4, a bush a little
+ *  less, its round lumps widen it); the rest keep OUTLINE_PX. */
+const HEAVY = 3.4;
 const THIN = OUTLINE_PX;
 
 export const SPEC: Readonly<Record<Kind, KindSpec>> = {
   oak: { budget: 1100, bend: BEND.crown, shell: true, twoSided: false, ink: PALETTE.crownMid[0], height: [3.6, 4.6], aspect: [0.7, 0.78], bigShadow: true, inkPx: HEAVY },
   pine: { budget: 500, bend: BEND.crown, shell: true, twoSided: false, ink: PALETTE.crownDark[0], height: [4, 5.5], aspect: [0.42, 0.48], bigShadow: true, inkPx: HEAVY },
   canopy: { budget: 1400, bend: BEND.crown, shell: true, twoSided: false, ink: PALETTE.crownMid[0], height: [2.7, 3.2], aspect: [1.62, 1.8], bigShadow: true, inkPx: HEAVY },
-  bush: { budget: 300, bend: BEND.bush, shell: true, twoSided: false, ink: PALETTE.crownLight[0], height: [0.5, 0.7], aspect: [1.82, 1.98], bigShadow: true, inkPx: HEAVY - 0.1 },
+  bush: { budget: 300, bend: BEND.bush, shell: true, twoSided: false, ink: PALETTE.crownLight[0], height: [0.5, 0.7], aspect: [1.82, 1.98], bigShadow: true, inkPx: HEAVY - 0.4 },
   fern: { budget: 260, bend: BEND.fern, shell: false, twoSided: true, ink: PALETTE.fern[0], height: [0.4, 0.9], aspect: [2.05, 2.25], bigShadow: false, inkPx: THIN, underside: 0.7 },
   mushroom: { budget: 120, bend: BEND.mushroom, shell: false, twoSided: false, ink: PALETTE.trunk[0], height: [0.15, 0.3], aspect: [0.6, 0.67], bigShadow: false, inkPx: THIN },
   rock: { budget: 160, bend: BEND.rock, shell: true, twoSided: false, ink: PALETTE.rock[0], height: [0.3, 0.6], aspect: [2.35, 2.6], bigShadow: true, inkPx: THIN },
@@ -69,8 +70,11 @@ export function seedOf(kind: Kind, v: number): number {
   return h >>> 0;
 }
 
-/** Builds a kind's variant from its seed (uncached; the same seed gives the same geometry). */
-export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v)): THREE.BufferGeometry {
+/** Kinds with a plain copy for a tree inside the packed wood (`lod`). */
+export const LOD_KINDS: readonly Kind[] = ['oak', 'canopy'];
+
+/** Builds a kind's variant from its seed (uncached; the same seed gives the same geometry); `lod` the plain copy of an oak or canopy. */
+export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v), lod: Lod = 0): THREE.BufferGeometry {
   const r = rngOf(seed);
   // Size spread over the variants (each its quarter of the range), the proportion inside the band, clear of its edges.
   const t = (v % VARIANTS + r()) / VARIANTS;
@@ -78,11 +82,11 @@ export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v)): THREE.
   const aspect = lerp(lo, hi, 0.15 + 0.7 * r());
   switch (kind) {
     case 'oak':
-      return oak(r, t, aspect);
+      return oak(r, t, aspect, lod);
     case 'pine':
       return pine(r, t, aspect);
     case 'canopy':
-      return canopy(r, t, aspect);
+      return canopy(r, t, aspect, lod);
     case 'bush':
       return bush(r, t, aspect);
     case 'fern':
@@ -108,12 +112,13 @@ export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v)): THREE.
 
 const cache = new Map<string, THREE.BufferGeometry>();
 
-/** The cached geometry of a kind's variant (0 … VARIANTS − 1). */
-export function kindGeo(kind: Kind, v: number): THREE.BufferGeometry {
-  const key = `${kind}:${v % VARIANTS}`;
+/** The cached geometry of a kind's variant (0 … VARIANTS − 1); `lod` its plain copy (LOD_KINDS only, else the same). */
+export function kindGeo(kind: Kind, v: number, lod: Lod = 0): THREE.BufferGeometry {
+  const plain = LOD_KINDS.includes(kind) ? lod : 0;
+  const key = `${kind}:${v % VARIANTS}${plain ? `:lod${plain}` : ''}`;
   let g = cache.get(key);
   if (!g) {
-    g = buildKind(kind, v % VARIANTS);
+    g = buildKind(kind, v % VARIANTS, undefined, plain);
     cache.set(key, g);
   }
   return g;

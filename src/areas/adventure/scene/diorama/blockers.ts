@@ -63,7 +63,8 @@ function woodKind(g: Grid, x: number, y: number, open: (x: number, y: number) =>
 }
 
 export interface Foot {
-  kind: 'tree' | 'bush' | 'rock' | 'stump';
+  /** fern, log and mushroom (a stump with mushrooms) only with the code-built geometry (`FeetOpts.geo`). */
+  kind: 'tree' | 'bush' | 'rock' | 'stump' | 'fern' | 'log' | 'mushroom';
   /** Where it stands, area tile coords (1 = one tile), and the radius of its foot ring. */
   x: number;
   z: number;
@@ -76,6 +77,8 @@ export interface Foot {
   flip: boolean;
   /** Made of the area's corruption (a `corrupt_*` picture). */
   bad: boolean;
+  /** A log lies along x: how far it reaches each way from (x, z), tiles (its neighbours east and west block too). */
+  long?: number;
 }
 
 export interface FeetOpts {
@@ -83,9 +86,13 @@ export interface FeetOpts {
   mix: readonly number[];
   /** Corruption's reach: tiles within `r` of (x, y) are corrupt with this chance (centre) falling off to 0 at the rim. */
   corrupt?: { x: number; y: number; r: number; share: number; /** Toward the rim of the ellipse (half-width `r`, 16:9 tall) instead of the centre. */ rim?: boolean };
+  /** The code-built geometry: some bushes become ferns, some stumps carry mushrooms, a log lies between two wooded tiles. */
+  geo?: boolean;
 }
 
-const RADIUS = { tree: 0.22, bush: 0.3, rock: 0.3, stump: 0.25 } as const;
+const RADIUS = { tree: 0.22, bush: 0.3, rock: 0.3, stump: 0.25, fern: 0.3, log: 0.22, mushroom: 0.25 } as const;
+/** Half the length of a log (its size is kept ≤ 1 by geo/placeRules.ts). */
+export const LOG_REACH = 0.9;
 
 const pick = (shares: readonly number[], roll: number): number => {
   const total = shares.reduce((a, b) => a + b, 0);
@@ -103,14 +110,28 @@ export function placeFeet(plan: BlockerPlan, opts: FeetOpts): Foot[] {
     const x = i % plan.cols;
     const y = Math.floor(i / plan.cols);
     const roll = hash2(x, y, 42);
-    const kind = k === 'bush' && roll < 0.12 ? 'stump' : k;
+    const plain = k === 'bush' && roll < 0.12 ? 'stump' : k;
+    const kind = opts.geo ? geoKind(plan, x, y, plain) : plain;
     const r = RADIUS[kind];
     const slack = 0.5 - r - 0.03;
-    const cx = x + 0.5 + (hash2(x, y, 43) - 0.5) * 2 * slack;
+    const cx = kind === 'log' ? x + 0.5 : x + 0.5 + (hash2(x, y, 43) - 0.5) * 2 * slack;
     const cz = y + 0.5 + (hash2(x, y, 44) - 0.5) * 2 * slack;
-    out.push({ kind, x: cx, z: cz, r, tile: i, variant: pick(opts.mix, hash2(x, y, 45)), roll: hash2(x, y, 46), flip: hash2(x, y, 47) < 0.5, bad: isBad(opts, cx, cz, x, y) });
+    out.push({ kind, x: cx, z: cz, r, tile: i, variant: pick(opts.mix, hash2(x, y, 45)), roll: hash2(x, y, 46), flip: hash2(x, y, 47) < 0.5, bad: isBad(opts, cx, cz, x, y), ...(kind === 'log' ? { long: LOG_REACH } : {}) });
   }
   return out;
+}
+
+/** The geometry's extra kinds, rolled by tile: a third of the bushes are ferns, some stumps carry mushrooms, and a log lies where
+ *  the tiles east and west of a bush or rock are wooded too. */
+function geoKind(plan: BlockerPlan, x: number, y: number, k: Foot['kind']): Foot['kind'] {
+  const roll = hash2(x, y, 49);
+  const wood = (tx: number) => tx >= 0 && tx < plan.cols && FOOT_KINDS.includes(plan.kind[y * plan.cols + tx] as BlockerKind);
+  if ((k === 'bush' || k === 'rock') && roll < 0.1 && wood(x - 1) && wood(x + 1)) return 'log';
+  // Bushes deep in the wood (no open side) are mostly ferns: the light, round bush is the edge's.
+  const inner = [plan.kind[y * plan.cols + x - 1], plan.kind[y * plan.cols + x + 1], plan.kind[(y - 1) * plan.cols + x], plan.kind[(y + 1) * plan.cols + x]].every((n) => n !== null);
+  if (k === 'bush' && roll > (inner ? 0.3 : 0.62)) return 'fern';
+  if (k === 'stump' && roll < 0.5) return 'mushroom';
+  return k;
 }
 
 function isBad(opts: FeetOpts, x: number, z: number, tx: number, ty: number): boolean {

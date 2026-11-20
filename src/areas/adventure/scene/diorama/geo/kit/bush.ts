@@ -1,7 +1,7 @@
 // Bushes and ferns of the object kit (docs/agent-loop/forest-3d/design.md §B U2):
 // - bush: 4–5 dented lumps with flat bottoms in a low, wide mound (width ≥ 1.8 × height), in the palette's lighter crown greens;
-// - fern: 6 pinnate fronds arching out of one crown and down to their tips, each a folded midrib with 7 lobes a side, shorter toward
-//   the tip; drawn from both sides, no ink shell (a thin leaf has no back to push out).
+// - fern: 6 pinnate fronds arching out of one crown and down to their tips, each a flat midrib with 7 broad, overlapping leaflets a
+//   side, shorter toward the tip; drawn from both sides, no ink shell (a thin leaf has no back to push out).
 import * as THREE from 'three';
 import { PALETTE } from '../palette';
 import { between, blob, fitTo, finish, lerp, lin, meshOf, mix, part, type Part, type Rng } from './shape';
@@ -33,8 +33,9 @@ export function bush(r: Rng, t: number, aspect: number): THREE.BufferGeometry {
 const SEG = 7;
 
 /**
- * One pinnate frond: from the crown out along `a` (radians), rising then arching down to its tip. A narrow folded midrib (a ridge
- * with two hanging halves) and on each side one lobe per segment, pointing toward the tip, shorter toward it and drooping: 7 lobes
+ * One pinnate frond: from the crown out along `a` (radians), rising then arching down to its tip. A flat midrib ribbon and on each
+ * side one broad leaflet per segment — a rounded blade from the midrib's edge out past a shoulder to a tip leaning toward the frond's
+ * tip, its base reaching back over the previous leaflet so the leaflets overlap like a real frond (no comb of thin teeth). 7 leaflets
  * a side, 42 triangles. Every face is wound with its front up, so the underside can be told apart.
  */
 function frond(r: Rng, a: number, len: number, rise: number): THREE.BufferGeometry {
@@ -42,35 +43,42 @@ function frond(r: Rng, a: number, len: number, rise: number): THREE.BufferGeomet
   const side = V(-dir.z, 0, dir.x);
   const pos: number[] = [];
   const idx: number[] = [];
-  const wMax = len * between(r, 0.23, 0.26);
-  const node = (i: number) => {
-    const s = i / SEG;
-    return dir.clone().multiplyScalar(len * s).setY(len * rise * (1.3 * s - 1.25 * s * s) + len * 0.04);
+  const wMax = len * between(r, 0.3, 0.34);
+  const seg = len / SEG;
+  const node = (s: number) => dir.clone().multiplyScalar(len * s).setY(len * rise * (1.3 * s - 1.25 * s * s) + len * 0.04);
+  const put = (p: THREE.Vector3) => pos.push(p.x, p.y, p.z) / 3 - 1;
+  // Front up: a face whose normal points down is wound the other way.
+  const tri = (i: number, j: number, k: number) => {
+    const p = (n: number) => V(pos[n * 3]!, pos[n * 3 + 1]!, pos[n * 3 + 2]!);
+    const up = new THREE.Vector3().subVectors(p(j), p(i)).cross(new THREE.Vector3().subVectors(p(k), p(i))).y >= 0;
+    idx.push(...(up ? [i, j, k] : [i, k, j]));
   };
+  const edges: [number, number][] = [];
   for (let i = 0; i <= SEG; i += 1) {
-    const m = node(i);
-    const w = i === SEG ? 0 : wMax * 0.22 * (1 - i / SEG);
-    const l = m.clone().addScaledVector(side, w).setY(m.y - w * 0.5);
-    const rr = m.clone().addScaledVector(side, -w).setY(m.y - w * 0.5);
-    pos.push(m.x, m.y, m.z, l.x, l.y, l.z, rr.x, rr.y, rr.z);
+    const m = node(i / SEG);
+    const w = i === SEG ? 0.002 : wMax * 0.12 * (1 - i / SEG);
+    edges.push([put(m.clone().addScaledVector(side, w)), put(m.clone().addScaledVector(side, -w))]);
   }
   for (let i = 0; i < SEG; i += 1) {
-    const m0 = i * 3;
-    const m1 = m0 + 3;
-    idx.push(m0, m0 + 1, m1 + 1, m0, m1 + 1, m1);
-    idx.push(m0, m1, m1 + 2, m0, m1 + 2, m0 + 2);
-    // The two lobes of this segment: from the midrib's edges out to a tip ahead of the segment's middle.
+    const [l0, r0] = edges[i]!;
+    const [l1, r1] = edges[i + 1]!;
+    tri(l0, r0, r1);
+    tri(l0, r1, l1);
     const s = (i + 0.5) / SEG;
-    const lobe = wMax * (1 - 0.7 * s);
-    const mid = node(i).add(node(i + 1)).multiplyScalar(0.5).addScaledVector(dir, len / SEG / 2);
+    const lobe = wMax * (1 - 0.62 * s);
+    const mid = node(s);
     for (const sign of [1, -1]) {
-      const tip = mid.clone().addScaledVector(side, sign * lobe);
-      tip.y -= lobe * 0.3;
-      const at = pos.length / 3;
-      pos.push(tip.x, tip.y, tip.z);
-      // Wound so every face's front is the frond's upper side (the material shades the underside).
-      if (sign > 0) idx.push(m0 + 1, at, m1 + 1);
-      else idx.push(m1 + 2, at, m0 + 2);
+      const base = sign > 0 ? l0 : r0;
+      const end = sign > 0 ? l1 : r1;
+      // The shoulder: the leaflet's widest point, out 60 % and back over the previous leaflet; the tip forward of the segment.
+      const shoulder = mid.clone().addScaledVector(side, sign * lobe * 0.62).addScaledVector(dir, -seg * 0.35);
+      shoulder.y -= lobe * 0.12;
+      const tip = mid.clone().addScaledVector(side, sign * lobe).addScaledVector(dir, seg * 0.7);
+      tip.y -= lobe * 0.32;
+      const sh = put(shoulder);
+      const tp = put(tip);
+      tri(base, sh, tp);
+      tri(base, tp, end);
     }
   }
   return meshOf(pos, idx);

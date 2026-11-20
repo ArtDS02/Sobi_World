@@ -28,6 +28,8 @@ export interface LabHandle {
   gpu(): string;
   /** The leader's feet, tiles. */
   pos(): { x: number; y: number };
+  /** Share of the leader's pixels the scene lets the camera see (0–1, -1 none) and their mean luma, the see-through ghost off; `control` adds a known blocker. */
+  occlusion(control?: boolean): { seen: number; luma: number };
 }
 
 /** The lab's switches read from the route's query (`?geo=1&cover=A|B`). */
@@ -164,6 +166,7 @@ function mount(stage: HTMLElement) {
     grid: (on) => (gridOn = view?.setGrid(on) ?? false),
     pos: () => driver?.at ?? { x: 0, y: 0 },
     gpu: () => view?.gpuName() ?? '',
+    occlusion: (control) => view?.occlusion(control) ?? { seen: -1, luma: -1 },
   };
   const fit = new ResizeObserver(() => view?.setSize(stage.clientWidth, stage.clientHeight));
   const frame = (now: number) => {

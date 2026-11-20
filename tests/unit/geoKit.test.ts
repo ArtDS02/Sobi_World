@@ -57,7 +57,7 @@ describe('geo kit: proportions', () => {
       expect(lumpsOf(kindGeo('oak', v))).toBeLessThanOrEqual(20);
       expect(lumpsOf(kindGeo('canopy', v))).toBeGreaterThanOrEqual(14);
       expect(lumpsOf(kindGeo('canopy', v))).toBeLessThanOrEqual(20);
-      // 6 fronds × 7 segments × (4 midrib + 2 lobe) triangles: 7 lobes a side.
+      // 6 fronds × 7 segments × (2 midrib + 4 leaflet) triangles: 7 broad leaflets a side.
       expect(trianglesOf(kindGeo('fern', v))).toBe(6 * 7 * 6);
     }
   });

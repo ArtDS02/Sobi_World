@@ -16,6 +16,7 @@ export interface CardUniforms {
   uSee: { value: THREE.Vector3 };
   /** The sprites' sun rim (spriteLight.ts): the sun's way on screen (x right, y up) and the rim's colour. */
   uRimDir: { value: THREE.Vector2 }; uRimCol: { value: THREE.Color };
+  /** The normal a card is lit by and its light's share (spriteLight.ts: kept as with the presets under the geometry's sun). */ uLitN: { value: THREE.Vector3 }; uLitK: { value: number };
 }
 
 export const newCardUniforms = (): CardUniforms => ({
@@ -24,6 +25,7 @@ export const newCardUniforms = (): CardUniforms => ({
   uPlayer: { value: new THREE.Vector3() },
   uSee: { value: new THREE.Vector3(-1e4, -1e4, 0) },
   uRimDir: { value: new THREE.Vector2(-0.5, 0.85) }, uRimCol: { value: new THREE.Color(0, 0, 0) },
+  uLitN: { value: new THREE.Vector3(0, 0.78, 0.62) }, uLitK: { value: 1 },
 });
 
 export interface CardLook {
@@ -110,7 +112,7 @@ export function cardMaterial(card: Card, u: CardUniforms, look: CardLook, tint =
   }
   mat.onBeforeCompile = (sh) => {
     patchVertex(sh, u, look, true);
-    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>\nuniform vec3 uSee; uniform float uSeeOn; uniform vec3 uPlayer; uniform float uSick; uniform float uFade; uniform float uTime;\nvarying float vFootZ; varying vec2 vFl;\n${DITHER}`).replace(
+    sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>\nuniform vec3 uSee; uniform float uSeeOn; uniform vec3 uPlayer; uniform float uSick; uniform float uFade; uniform float uTime; uniform float uLitK;\nvarying float vFootZ; varying vec2 vFl;\n${DITHER}`).replace(
       '#include <map_fragment>',
       // The leaves of a crown flutter on the spot: the picture is sampled a pixel or two off, in slow waves about a leaf clump wide, so
       // the crown shimmers between frames 0.1 s apart without its outline wobbling like jelly.
@@ -118,7 +120,7 @@ export function cardMaterial(card: Card, u: CardUniforms, look: CardLook, tint =
 vec2 fuv = vMapUv + vec2(sin(uTime * 4.4 + vMapUv.y * 38. + vFl.y), cos(uTime * 3.7 + vMapUv.x * 31. + vFl.y * 1.7) * .7) * vFl.x;
 diffuseColor *= texture2D(map, fuv);
 #endif
-diffuseColor.rgb = mix(diffuseColor.rgb, vec3(dot(diffuseColor.rgb, vec3(.2126, .7152, .0722))) * vec3(.92, .84, 1.08), uSick);`,
+diffuseColor.rgb = mix(diffuseColor.rgb, vec3(dot(diffuseColor.rgb, vec3(.2126, .7152, .0722))) * vec3(.92, .84, 1.08), uSick) * uLitK;`,
     ).replace(
       '#include <clipping_planes_fragment>',
       // A card standing level with the party or in front of it (judged by its foot, not by the depth of each pixel: a tree right
@@ -158,7 +160,7 @@ export function patchVertex(sh: THREE.WebGLProgramParametersWithUniforms, u: Car
       // Same place on screen, nearer depth: the projected depth of the point pulled `uNear` toward the camera.
       '#include <project_vertex>\nif (uNear > 0.) { vec4 nearP = projectionMatrix * vec4(mvPosition.xyz + vec3(0., 0., uNear), 1.); gl_Position.z = nearP.z / nearP.w * gl_Position.w; }',
     );
-  if (lit) sh.vertexShader = sh.vertexShader.replace('#include <beginnormal_vertex>', 'vec3 objectNormal = normalize(vec3(0., .78, .62));');
+  if (lit) sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nuniform vec3 uLitN;').replace('#include <beginnormal_vertex>', 'vec3 objectNormal = normalize(uLitN);');
 }
 
 /**

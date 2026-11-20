@@ -4,6 +4,7 @@
 // contact shade (AO). Browser only.
 import * as THREE from 'three';
 import { patchVertex, type CardUniforms } from './cards';
+import type { TimeOfDay } from './look';
 
 /** Strength of the sun rim at the day sun's intensity. */
 const RIM = 0; // off: at 0.15 the rim read as a pale fringe on the party by day (halo 2.1 % → 5.9 %, forest-3d U1 v2)
@@ -16,10 +17,46 @@ const SELF_CLEAR = 0.01;
 export const AO_OPACITY = 0.35;
 export const AO_RADIUS = 0.35;
 
-/** Points the sprites' rim at the sun of a preset (`sunDir` from the ground toward the sun) in its colour and strength. */
-export function setSunRim(u: CardUniforms, sunDir: readonly [number, number, number], color: number, intensity: number) {
+/** The normal a card is lit by under the preset's own sun (up and toward the camera, cards.ts). */
+export const CARD_NORMAL: readonly [number, number, number] = [0, 0.78, 0.62];
+
+/**
+ * The normal a card is lit by under the sun `sunDir` so that it catches as much of it as under the preset's sun `presetDir`: the
+ * card normal turned toward the sun until the cosines match (forest-3d U3a: the geometry's sun shines from behind, where the fixed
+ * normal left the party and the foes a third darker by day). The same sun as the preset's gives the card normal back.
+ */
+export function litNormal(sunDir: readonly [number, number, number], presetDir: readonly [number, number, number]): THREE.Vector3 {
+  const n0 = new THREE.Vector3(...CARD_NORMAL).normalize();
+  const s = new THREE.Vector3(...sunDir).normalize();
+  const want = n0.dot(new THREE.Vector3(...presetDir).normalize());
+  const at = (t: number) => n0.clone().addScaledVector(s, t).normalize();
+  if (at(0).dot(s) >= want) return at(0);
+  let [lo, hi] = [0, 8];
+  for (let i = 0; i < 40; i += 1) {
+    const mid = (lo + hi) / 2;
+    if (at(mid).dot(s) < want) lo = mid;
+    else hi = mid;
+  }
+  return at(hi);
+}
+
+/**
+ * Share of their light the cards keep under the code-built geometry, by time of day (forest-3d U3a, measured with
+ * scripts/maps/dioramaOcclusion.ts on the leader): the geometry's finish lifts the darks (look.ts, the tone mapping's toe undone),
+ * which left the party a third brighter by day than with the presets; by night the cards darken to about half their day light (§C.8).
+ */
+export const GEO_CARD_LIGHT: Readonly<Record<TimeOfDay, number>> = { day: 0.62, golden: 0.62, night: 0.45 };
+
+/**
+ * Points the sprites' rim at the sun of a preset (`sunDir` from the ground toward the sun) in its colour and strength, and turns the
+ * cards' lit normal so a sun other than the preset's own (`presetDir`) lights them as much; `geo` (the time of day under the
+ * code-built geometry) sets the share of light they keep (GEO_CARD_LIGHT), null keeps it whole.
+ */
+export function setSunRim(u: CardUniforms, sunDir: readonly [number, number, number], color: number, intensity: number, presetDir: readonly [number, number, number] = sunDir, geo: TimeOfDay | null = null) {
   u.uRimDir.value.set(sunDir[0], Math.max(0.25, sunDir[1])).normalize();
   u.uRimCol.value.set(color).multiplyScalar((RIM * intensity) / DAY_SUN);
+  u.uLitN.value.copy(litNormal(sunDir, presetDir));
+  u.uLitK.value = geo ? GEO_CARD_LIGHT[geo] : 1;
 }
 
 /** Makes a sprite card (cards.ts `cardSprite`) cast its silhouette's shadow and catch the sun rim; returns it. */

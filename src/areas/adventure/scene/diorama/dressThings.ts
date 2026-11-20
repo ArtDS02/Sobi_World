@@ -52,8 +52,9 @@ function contactShadow(blob: THREE.Texture, x: number, y: number, z: number, w: 
   return m;
 }
 
-export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUniforms, quality: number, blob: THREE.Texture, s: AdventureSceneState, opts: { /** Multiple of the reeds' density, drawn pale (default 1 = plain green). */ reeds?: number; /** Drawn size of an element device as a multiple of its default. */ deviceScale?: number; inkPools?: boolean; /** Share of the landmark's spores (default 1). */ spore?: number; /** Height of a shut barrier as a multiple of the default (a taller wall with a soft shadow at its foot). */ barrier?: number; /** Flowers and grass streaks on the high ground (a plateau of tall cliffs). */ plateau?: boolean } = {}): Promise<Things> {
-  const { inkPools = false, spore = 1, barrier = 1, plateau = false, reeds: reedK = 1, deviceScale = 1 } = opts;
+export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUniforms, quality: number, blob: THREE.Texture, s: AdventureSceneState, opts: { /** Multiple of the reeds' density, drawn pale (default 1 = plain green). */ reeds?: number; /** Drawn size of an element device as a multiple of its default. */ deviceScale?: number; inkPools?: boolean; /** Share of the landmark's spores (default 1). */ spore?: number; /** Height of a shut barrier as a multiple of the default (a taller wall with a soft shadow at its foot). */ barrier?: number; /** Flowers and grass streaks on the high ground (a plateau of tall cliffs). */ plateau?: boolean; /** The code-built geometry draws the grass, flowers and reeds (geo/dressGeo.ts) and no card is see-through. */ geo?: boolean } = {}): Promise<Things> {
+  const { inkPools = false, spore = 1, barrier = 1, plateau = false, reeds: reedK = 1, deviceScale = 1, geo = false } = opts;
+  const see = !geo;
   const group = new THREE.Group();
   const ground = (x: number, z: number) => heightAt(g, x, z);
   const r = (x: number, y: number, k: number) => hash2(Math.round(x * 97), Math.round(y * 89), k);
@@ -62,6 +63,11 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
     if (!card || !items.length) return;
     group.add(cardBatch(card, items, u, look));
     if (shadow) group.add(shadowStandIns(items, card.aspect, shadow[0], shadow[1]));
+  };
+
+  /** The grass, flowers and reeds of the open ground: the geometry draws its own (geo/dressGeo.ts). */
+  const plant = (card: Card, items: Placed[], look: CardLook) => {
+    if (!geo) add(card, items, look);
   };
 
   /** Things that move on their own each frame (a landmark's glow). */
@@ -79,7 +85,7 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
       const v = noise2(jx * 0.45, jz * 0.45, 8) > 0.6 && r(x, z, 17) < 0.55 ? 2 : r(x, z, 18) < 0.5 ? 0 : 1;
       tufts[v]!.push({ x: jx, z: jz, y: ground(jx, jz), h: 0.3 + r(x, z, 19) * 0.2, flip: r(x, z, 20) < 0.5 });
     }
-  tufts.forEach((items, i) => add(tuftCard(100 + i, i === 2), items, { sway: 1.6, tilt: TILT, push: 0.28 }));
+  tufts.forEach((items, i) => plant(tuftCard(100 + i, i === 2), items, { sway: 1.6, tilt: TILT, push: 0.28 }));
 
   // The high ground of a map of tall cliffs: patches of flowers and darker grass streaks, so the plateau is no flat green sheet.
   if (plateau) {
@@ -95,8 +101,8 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
         if (patch > 0.6 && r(x, z, 45) < 0.5) flowers.push(at);
         else if (patch < 0.38 && r(x, z, 46) < 0.3) streaks.push({ ...at, h: 0.4 + r(x, z, 47) * 0.1 });
       }
-    add(tuftCard(300, true), flowers, { sway: 1.6, tilt: TILT, push: 0.28 });
-    add(tuftCard(400, false), streaks, { sway: 1.4, tilt: TILT, push: 0.25 });
+    plant(tuftCard(300, true), flowers, { sway: 1.6, tilt: TILT, push: 0.28 });
+    plant(tuftCard(400, false), streaks, { sway: 1.4, tilt: TILT, push: 0.25 });
   }
 
   // A dense border of grass along every path and reeds on the banks (never on a bridge deck).
@@ -116,8 +122,8 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
         reeds.push({ ...at, h: walkable(jx, jz) ? Math.min(0.5, tall) : tall });
       }
     }
-  add(tuftCard(200, false), edge, { sway: 1.4, tilt: TILT, push: 0.25 });
-  add(reedCard(7, reedK > 1), reeds, { sway: 1.2, tilt: TILT, push: 0.2 });
+  plant(tuftCard(200, false), edge, { sway: 1.4, tilt: TILT, push: 0.25 });
+  plant(reedCard(7, reedK > 1), reeds, { sway: 1.2, tilt: TILT, push: 0.2 });
 
   // The landmark props: they stand on the back half of their footprint, their picture overhangs the front.
   for (const p of map.props) {
@@ -131,7 +137,7 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
     // A landmark is the biggest thing in the area: drawn well above the ordinary trees (about 1/6 of the frame wide).
     if (!card) continue;
     const h = (def.w / card.aspect) * (card.aspect < 1 ? LANDMARK : 1.45) * (look?.scale ?? 1);
-    add(card, [{ x, z, y: ground(x, z), h }], { sway: 0.35, tilt: TILT, see: true }, look?.soft ? undefined : [[0.7, 0.4, 0.26], 0.14]);
+    add(card, [{ x, z, y: ground(x, z), h }], { sway: 0.35, tilt: TILT, see }, look?.soft ? undefined : [[0.7, 0.4, 0.26], 0.14]);
     if (look?.soft) group.add(contactShadow(blob, x, ground(x, z), z - 0.2, def.w * 1.5, 2.6));
     if (look?.glow) {
       const lg = new LandmarkGlow(new THREE.Vector3(x, ground(x, z), z), h * card.aspect, h, blob);
@@ -222,8 +228,8 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
     // The cracks of a stone that has a crack (drawn in code), in front of its picture.
     if (boulder && bh && t.kind === 'gate' && !s.openedGates.includes(t.id)) cracks.push({ x: t.x + t.w / 2, z: t.y + t.h - 0.04, y: ground(t.x + t.w / 2, t.y + t.h - 0.04) + bh * 0.2, h: bh * 0.62, flip: false });
   }
-  for (const { card, items } of pictures.values()) add(card, items, { sway: 0, tilt: TILT, see: true }, [[0.5, 0.4, 0.4], 0]);
-  add(crackCard(), cracks, { sway: 0, tilt: TILT, see: true });
+  for (const { card, items } of pictures.values()) add(card, items, { sway: 0, tilt: TILT, see }, [[0.5, 0.4, 0.4], 0]);
+  add(crackCard(), cracks, { sway: 0, tilt: TILT, see });
 
   // The waterfall is drawn by waterfall.ts (the view builds it from the `w` tiles).
 

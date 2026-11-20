@@ -10,6 +10,10 @@ export type Accent = 'lotus' | 'sunShafts' | 'corruptionInk' | 'spores' | 'water
 export interface SceneContract {
   /** Shares of the standing trees: oak, fir, big canopy, blossom (they need not sum to 1). */
   trees: readonly [number, number, number, number];
+  /** The same shares for the code-built geometry (geo/), read off the area's picture (default `trees`). */
+  geoTrees?: readonly [number, number, number, number];
+  /** The code-built geometry's landmark: a big canopy at each of these tiles (geo/placeRules.ts `landmark`). */
+  geoLandmark?: readonly { x: number; y: number }[];
   /** Offsets from the day / golden / night presets: saturation, warmth (+ warm / - cool), far fog 0–0.6 and its tint. */
   light: { sat: number; warm: number; fog: number; fogTint: number; /** Overall brightness, 1 = the preset's (default). */ dim?: number; /** Extra moon fill at night (hemisphere light), 0 = the preset's. */ moon?: number };
   /** What drifts through the air (default: everything on): butterflies, blossom petals, a multiple of the falling leaves. */
@@ -64,6 +68,15 @@ export const CONTRACTS: Readonly<Record<string, SceneContract>> = {
   // Bìa Rừng: the opening morning. Must stay as the approved G0 look.
   map_forest_edge: {
     trees: [0.45, 0.2, 0.15, 0.2],
+    // The picture's frame A (docs/maps/diorama/spec/map_forest_edge_A.md): round oaks and broad canopies only, no fir.
+    geoTrees: [0.55, 0, 0.45, 0],
+    // The picture's group of four big round crowns in the middle of the wood (x42–48, y24–30).
+    geoLandmark: [
+      { x: 45, y: 25.5 },
+      { x: 43.5, y: 27.5 },
+      { x: 47, y: 27 },
+      { x: 45.5, y: 29.5 },
+    ],
     light: { sat: 0, warm: 0.02, fog: 0.1, fogTint: TINT_SKY },
     accent: 'lotus',
     // The plateau and its steps (the giant oak must stand clear above them), and the way to the east exit.

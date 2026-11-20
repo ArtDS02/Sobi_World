@@ -91,10 +91,11 @@ const FINAL = {
     uFog: { value: 0 },
     uFogCol: { value: new THREE.Color(0xbcd2e0) },
     uDim: { value: 1 },
+    uToe: { value: 0 },
   },
   vertexShader: 'varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
   fragmentShader: /* glsl */ `
-    uniform sampler2D tDiffuse; uniform vec2 uRes; uniform float uTilt; uniform float uSat; uniform float uWarm; uniform float uFog; uniform vec3 uFogCol; uniform float uDim;
+    uniform sampler2D tDiffuse; uniform vec2 uRes; uniform float uTilt; uniform float uSat; uniform float uWarm; uniform float uFog; uniform vec3 uFogCol; uniform float uDim; uniform float uToe;
     varying vec2 vUv;
     void main(){
       float b = smoothstep(.24, .52, abs(vUv.y - .46)) * uTilt * 2.4;
@@ -116,6 +117,10 @@ const FINAL = {
       c *= vec3(1. + uWarm, 1., 1. - uWarm) * uDim;
       vec2 q = vUv - .5;
       c *= 1. - .32 * smoothstep(.25, .75, dot(q, q) * 2.2);
+      // The code-built geometry (uToe 1): undo the neutral tone mapping's toe (it takes up to .04 off every channel by the lowest
+      // one), so the measured colours of the picture (a yellow-green with little blue) come out as measured instead of crushed.
+      float m = max(0., min(c.r, min(c.g, c.b)));
+      c += uToe * ((m >= .04 ? m + .04 : sqrt(m / 6.25)) - m);
       gl_FragColor = vec4(c, 1.);
     }`,
 };
@@ -208,15 +213,24 @@ export class Look {
     this.final.uniforms.uFog!.value = tweak.fog * (p === PRESETS.night ? 0.6 : 1);
     (this.final.uniforms.uFogCol!.value as THREE.Color).set(tweak.fogTint);
     this.final.uniforms.uDim!.value = p === PRESETS.night ? 1 : (tweak.dim ?? 1);
+    this.final.uniforms.uToe!.value = this.sunDir ? 1 : 0;
     this.scene.traverse((o) => {
       const m = (o as THREE.Mesh).material as THREE.Material | undefined;
       if (m) m.needsUpdate = true;
     });
   }
 
-  /** Keeps the sun and its shadow box over what the camera looks at, and the lantern over the party. */
+  /** Keeps the sun and its shadow box over what the camera looks at, and the lantern over the party. The code-built geometry's
+   *  box (its own sun, `sunDir`) is cut to the frame and the shadow a tall tree throws into it, so its shadow pass draws only the
+   *  woods near the frame. */
   follow(target: THREE.Vector3, party: THREE.Vector3) {
     const d = this.sunDir ?? this.preset.sunDir;
+    const [bx, by] = this.sunDir ? [24, 21] : [31, 26];
+    const sc = this.sun.shadow.camera;
+    if (sc.right !== bx || sc.top !== by) {
+      [sc.left, sc.right, sc.top, sc.bottom] = [-bx, bx, by, -by];
+      sc.updateProjectionMatrix();
+    }
     this.sun.position.set(target.x + d[0] * 30, target.y + d[1] * 30, target.z + d[2] * 30);
     this.sun.target.position.copy(target);
     this.lantern.position.set(party.x, party.y + 2.2, party.z + 0.6);

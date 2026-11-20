@@ -6,6 +6,7 @@ import * as THREE from 'three';
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { CHEST_OPEN, chestParts } from './kit/chest';
 import { rngOf } from './kit/shape';
+import type { Lod } from './kit/tree';
 import { SPEC, VARIANTS, heightOf, kindGeo, seedOf, type Kind } from './kit/variants';
 import { outlineMaterial } from './outline';
 import { toonMaterial } from './toon';
@@ -24,6 +25,12 @@ export interface GeoItem {
   seed: number;
   /** A fixed turn instead of the seeded one (radians). */
   yaw?: number;
+  /** A fixed size instead of the seeded one (the scene's placement rules, geo/placeRules.ts). */
+  size?: number;
+  /** A plain copy (kit/variants.ts `LOD_KINDS`, 0 full): a tree of the packed wood or the margin woods. */
+  lod?: Lod;
+  /** No ink shell (a tree whose outline its neighbours hide). */
+  bare?: boolean;
 }
 
 const bodies = new Map<string, THREE.Material>();
@@ -75,7 +82,8 @@ export function placement(it: GeoItem, m: THREE.Matrix4, c: THREE.Color) {
   const yaw = it.yaw ?? r() * Math.PI * 2;
   const lean = ((r() * 2 - 1) * 4 * Math.PI) / 180;
   const leanDir = r() * Math.PI * 2;
-  const size = 0.85 + r() * 0.3;
+  const seeded = 0.85 + r() * 0.3;
+  const size = it.size ?? seeded;
   const k = 1 + (r() * 2 - 1) * 0.06;
   const q = new THREE.Quaternion()
     .setFromAxisAngle(new THREE.Vector3(Math.cos(leanDir), 0, Math.sin(leanDir)), lean)
@@ -90,7 +98,7 @@ export function geoBatch(items: readonly GeoItem[], u: WindUniforms, light = fal
   group.name = 'geo-batch';
   const by = new Map<string, GeoItem[]>();
   for (const it of items) {
-    const key = `${it.kind}|${it.v % VARIANTS}|${Math.floor(it.x / CHUNK)},${Math.floor(it.z / CHUNK)}`;
+    const key = `${it.kind}|${it.v % VARIANTS}|${it.lod ?? 0}${it.bare ? 1 : 0}|${Math.floor(it.x / CHUNK)},${Math.floor(it.z / CHUNK)}`;
     const list = by.get(key);
     if (list) list.push(it);
     else by.set(key, [it]);
@@ -98,20 +106,23 @@ export function geoBatch(items: readonly GeoItem[], u: WindUniforms, light = fal
   const m = new THREE.Matrix4();
   const c = new THREE.Color();
   for (const list of by.values()) {
-    const { kind, v } = list[0]!;
-    const geo = kindGeo(kind, v);
+    const { kind, v, lod, bare } = list[0]!;
+    const geo = kindGeo(kind, v, lod);
     const body = new THREE.InstancedMesh(geo, kindMaterial(u, kind, v), list.length);
     list.forEach((it, i) => {
       placement(it, m, c);
       body.setMatrixAt(i, m);
       body.setColorAt(i, c);
     });
-    body.castShadow = !light || SPEC[kind].bigShadow;
+    // Tufts, flowers, mushrooms and ferns cast no shadow (too small to read, or under the trees' own). A bare plain crown (inside
+    // the packed wood) throws its shadow only onto its neighbours' crowns: it casts none, the wood's edge trees do.
+    // Light quality: a plain crown casts none either.
+    body.castShadow = SPEC[kind].bigShadow && !bare && !(light && lod);
     body.receiveShadow = true;
     body.computeBoundingSphere();
     if (body.boundingSphere) body.boundingSphere.radius += 0.5;
     group.add(body);
-    if (SPEC[kind].shell) group.add(shellOf(body, shellGeo(geo), shellMaterial(u, kind, v)));
+    if (SPEC[kind].shell && !bare) group.add(shellOf(body, shellGeo(geo), shellMaterial(u, kind, v)));
   }
   return group;
 }

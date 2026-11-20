@@ -3,6 +3,9 @@
 //   lumps each in its own tone with a lit fleck, the crown a little wider than tall, deeper one way than the other, leaning off the trunk;
 // - pine: 3–4 stacked cones with a saw-toothed rim (10 teeth), much taller than wide, the tiers shifted off one axis;
 // - canopy: a spreading tree, a thick trunk (10 sides) and 16–20 small lumps with flat bottoms making one wide, low roof.
+// Each lump shades from its own centre (radial normals), a round cel blob. The `lod` copy of an oak or a canopy (a tree inside the
+// packed wood, its sides hidden by its neighbours; geo/placeRules.ts `inner`) keeps the crown's box but has 6–7 bigger, coarser
+// lumps on a bare trunk stub, about a fifth of the triangles; `lod` 2 (the far margin woods) only 4–5 lumps.
 // Colours come only from the measured palette (geo/palette.ts): darker lumps low, lighter on top, the trunk's bark.
 import * as THREE from 'three';
 import { PALETTE } from '../palette';
@@ -53,49 +56,60 @@ function crownPaint(r: Rng, share: number): (p: THREE.Vector3, n: THREE.Vector3)
 }
 
 /** Lumps of a round crown (unit space): a hidden core and the rest spread over its shell by the golden angle, top down. */
-function roundLumps(r: Rng, n: number): Lump[] {
+function roundLumps(r: Rng, n: number, grow = 1): Lump[] {
   const out: Lump[] = [{ at: V(0, 0, 0), r: 0.55 }];
   const turn = r() * Math.PI * 2;
   for (let k = 1; k < n; k += 1) {
     const y = 1 - ((k - 0.5) / (n - 1)) * 1.55;
     const ring = Math.sqrt(Math.max(0, 1 - y * y));
     const a = turn + k * 2.39996 + between(r, -0.2, 0.2);
-    out.push({ at: V(Math.cos(a) * ring * 0.62, y * 0.5, Math.sin(a) * ring * 0.62), r: between(r, 0.28, 0.36) });
+    out.push({ at: V(Math.cos(a) * ring * 0.62, y * 0.5, Math.sin(a) * ring * 0.62), r: between(r, 0.28, 0.36) * grow });
   }
   return out;
 }
 
 /** Lumps of a wide, low roof (unit space): a sunflower spread over a disc, higher and bigger in the middle. */
-function flatLumps(r: Rng, n: number): Lump[] {
+function flatLumps(r: Rng, n: number, grow = 1): Lump[] {
   const out: Lump[] = [];
   const turn = r() * Math.PI * 2;
   for (let k = 0; k < n; k += 1) {
     const d = Math.sqrt((k + 0.5) / n) * 0.95;
     const a = turn + k * 2.39996 + between(r, -0.15, 0.15);
-    out.push({ at: V(Math.cos(a) * d, 0.28 * (1 - d * d) + between(r, -0.04, 0.04), Math.sin(a) * d), r: between(r, 0.26, 0.34) * (1.15 - d * 0.3) });
+    out.push({ at: V(Math.cos(a) * d, 0.28 * (1 - d * d) + between(r, -0.04, 0.04), Math.sin(a) * d), r: between(r, 0.26, 0.34) * (1.15 - d * 0.3) * grow });
   }
   return out;
 }
 
+/** How plain a tree is drawn: 0 full, 1 plain (inside the packed wood), 2 plainest (the far margin woods). */
+export type Lod = 0 | 1 | 2;
+/** Sphere segments of a lump by Lod (the radial normals round the facets off). */
+const SEG = [[7, 4], [7, 3], [6, 3]] as const;
+
 /** The crown parts from lumps (each its own number), fitted into `size` with its bottom centre at `at`. */
-function crown(r: Rng, ls: readonly Lump[], floor: number, size: THREE.Vector3, at: THREE.Vector3): Part[] {
+function crown(r: Rng, ls: readonly Lump[], floor: number, size: THREE.Vector3, at: THREE.Vector3, lod: Lod = 0): Part[] {
   const ys = ls.map((l) => l.at.y + l.r);
   const lo = Math.min(...ys);
   const hi = Math.max(...ys);
-  const parts = ls.map((l, k) => part(blob(r, l.r, floor).translate(l.at.x, l.at.y, l.at.z), crownPaint(r, (l.at.y + l.r - lo) / Math.max(1e-6, hi - lo)), true, k + 1));
+  const parts = ls.map((l, k) => part(blob(r, l.r, floor, SEG[lod]).translate(l.at.x, l.at.y, l.at.z), crownPaint(r, (l.at.y + l.r - lo) / Math.max(1e-6, hi - lo)), true, k + 1, true));
   fitTo(parts, size, at);
   return parts;
 }
 
-/** Oak: `t` 0–1 picks the size in the kind's range, `aspect` = overall width / height at yaw 0. */
-export function oak(r: Rng, t: number, aspect: number): THREE.BufferGeometry {
+/** A plain trunk stub (5 sides, no roots) for a tree whose foot is hidden by its neighbours. */
+function stub(top: number, rad: number): Part[] {
+  return [part(new THREE.CylinderGeometry(rad * 0.7, rad, top, 5, 1, true).translate(0, top / 2, 0), barkPaint)];
+}
+
+/** Oak: `t` 0–1 picks the size in the kind's range, `aspect` = overall width / height at yaw 0; `lod` the plain copy. */
+export function oak(r: Rng, t: number, aspect: number, lod: Lod = 0): THREE.BufferGeometry {
   const h = lerp(3.6, 4.6, t);
   const ch = h * 0.6; // crown height (the flared trunk shows below it); crown width / height = aspect / 0.6 (1.17–1.28)
   const cw = aspect * h;
   const lean = between(r, 0.05, 0.1) * cw * (r() < 0.5 ? -1 : 1);
-  const n = 14 + Math.floor(r() * 4);
+  const n = lod ? 8 - lod * 2 : 14 + Math.floor(r() * 4);
   const rFoot = 0.22 * (h / 4);
-  const parts = [...trunkWithRoots(r, h - ch * 0.55, rFoot, rFoot * 0.55, 8), ...crown(r, roundLumps(r, n), -1, V(cw, ch, cw * between(r, 0.7, 0.76)), V(lean, h - ch, 0))];
+  const trunk = lod ? stub(h - ch * 0.55, rFoot) : trunkWithRoots(r, h - ch * 0.55, rFoot, rFoot * 0.55, 8);
+  const parts = [...trunk, ...crown(r, roundLumps(r, n, [1, 1.45, 1.75][lod]), -1, V(cw, ch, cw * between(r, 0.7, 0.76)), V(lean, h - ch, 0), lod)];
   return finish(parts);
 }
 
@@ -147,13 +161,14 @@ export function pine(r: Rng, t: number, aspect: number): THREE.BufferGeometry {
   return finish([...parts, ...tiers]);
 }
 
-/** Canopy: a wide low roof of 16–20 flat-bottomed lumps on a thick trunk; `aspect` = width / height (≥ 1.6). */
-export function canopy(r: Rng, t: number, aspect: number): THREE.BufferGeometry {
+/** Canopy: a wide low roof of 16–20 flat-bottomed lumps on a thick trunk; `aspect` = width / height (≥ 1.6); `lod` the plain copy. */
+export function canopy(r: Rng, t: number, aspect: number, lod: Lod = 0): THREE.BufferGeometry {
   const h = lerp(2.7, 3.2, t);
   const w = aspect * h;
   const ch = h * 0.5;
-  const n = 16 + Math.floor(r() * 5);
+  const n = lod ? 9 - lod * 2 : 16 + Math.floor(r() * 5);
   const rFoot = 0.3 * (h / 3);
-  const parts = [...trunkWithRoots(r, h - ch * 0.5, rFoot, rFoot * 0.62, 10), ...crown(r, flatLumps(r, n), -0.25, V(w, ch, w * between(r, 0.7, 0.76)), V(between(r, -0.05, 0.05) * w, h - ch, 0))];
+  const trunk = lod ? stub(h - ch * 0.5, rFoot) : trunkWithRoots(r, h - ch * 0.5, rFoot, rFoot * 0.62, 10);
+  const parts = [...trunk, ...crown(r, flatLumps(r, n, [1, 1.5, 1.8][lod]), -0.25, V(w, ch, w * between(r, 0.7, 0.76)), V(between(r, -0.05, 0.05) * w, h - ch, 0), lod)];
   return finish(parts);
 }
