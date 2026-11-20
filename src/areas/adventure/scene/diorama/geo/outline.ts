@@ -31,21 +31,24 @@ const PUSH = /* glsl */ `
 }
 `;
 
-/** The shell material of a body of colour `color` (sRGB hex); `bend` / `height` as the body's toon material, so both sway alike. */
-export function outlineMaterial(u: WindUniforms, color: number, bend = 0, height = 1): THREE.MeshBasicMaterial {
+/**
+ * The shell material of a body of colour `color` (sRGB hex); `bend` / `height` as the body's toon material, so both sway alike;
+ * `px` the width (device px, default OUTLINE_PX; the kit's trees and bushes take a heavier ink).
+ */
+export function outlineMaterial(u: WindUniforms, color: number, bend = 0, height = 1, px = OUTLINE_PX): THREE.MeshBasicMaterial {
   const ink = new THREE.Color(PALETTE.ink[0] ?? 0x1e2a16);
   const c = new THREE.Color(color).multiplyScalar(0.3).lerp(ink, 0.5);
   const mat = new THREE.MeshBasicMaterial({ color: c, side: THREE.BackSide });
   mat.onBeforeCompile = (sh) => {
     windPatch(sh, u, bend, height);
-    Object.assign(sh.uniforms, { uOutlinePx: { value: OUTLINE_PX }, uOutlineRes: res });
+    Object.assign(sh.uniforms, { uOutlinePx: { value: px }, uOutlineRes: res });
     sh.vertexShader = sh.vertexShader
       .replace('#include <common>', '#include <common>\nuniform float uOutlinePx; uniform vec2 uOutlineRes;')
       // The basic material skips normals: read the raw one here.
       .replace('#include <begin_vertex>', 'vec3 objectNormal = vec3( normal );\n#include <begin_vertex>')
       .replace('#include <project_vertex>', `#include <project_vertex>\n${PUSH}`);
   };
-  mat.customProgramCacheKey = () => `geo-outline-${bend}-${height}`;
+  mat.customProgramCacheKey = () => `geo-outline-${bend}-${height}-${px}`;
   return mat;
 }
 

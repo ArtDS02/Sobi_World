@@ -41,6 +41,8 @@ export interface ToonOpts {
   height?: number;
   /** The geometry carries vertex colours. */
   vertexColors?: boolean;
+  /** A two-sided leaf wound front-up: its underside (back faces) darkened to this share, 1 = as the top. */
+  underside?: number;
 }
 
 // Patches of three's shader chunks: the sun's shadow is kept aside (not multiplied in), a shadowed point takes the dark step; the
@@ -55,14 +57,17 @@ const FLAT_HEMI = 'getHemisphereLightIrradiance( hemisphereLights[ i ], vec3( 0.
 export function toonMaterial(u: WindUniforms, o: ToonOpts): THREE.MeshToonMaterial {
   const mat = new THREE.MeshToonMaterial({ color: o.color, gradientMap: toonRamp(), vertexColors: !!o.vertexColors });
   const bend = o.bend ?? 0;
+  const under = o.underside ?? 1;
   mat.onBeforeCompile = (sh) => {
     windPatch(sh, u, bend, o.height ?? 1);
+    if (under < 1) sh.fragmentShader = sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
+if (!gl_FrontFacing) diffuseColor.rgb *= ${under.toFixed(3)};`);
     sh.fragmentShader = sh.fragmentShader
       .replace('#include <common>', '#include <common>\nfloat toonShadow = 1.;')
       .replace('#include <lights_toon_pars_fragment>', THREE.ShaderChunk.lights_toon_pars_fragment.replace(TOON_IRRADIANCE, DARK_OR_RAMP))
       .replace('#include <lights_fragment_begin>', THREE.ShaderChunk.lights_fragment_begin.replace(SUN_SHADOW, 'toonShadow = ( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap').replace(HEMI, FLAT_HEMI));
   };
-  mat.customProgramCacheKey = () => `geo-toon-${bend}-${o.height ?? 1}`;
+  mat.customProgramCacheKey = () => `geo-toon-${bend}-${o.height ?? 1}-${under}`;
   return mat;
 }
 
