@@ -4,7 +4,8 @@
 // Usage: npx tsx scripts/maps/dioramaOcclusion.ts --base http://localhost:5175 --map map_forest_edge [--geo] [--gpu]
 //        --frame x,y,w,h --out <file.json>  [--wait <ms per tile, default 450>]
 //        [--tiles "x,y;x,y"  (only these tiles, nooks included)] [--control  (a known blocker in front of the leader: the probe must
-//        report it hidden, a check of the probe itself)] [--time day|golden|night  (default day)]
+//        report it hidden, a check of the probe itself)] [--time day|golden|night  (default day)] [--cover A|B  (the hidden nook's
+//        canopy fade variant, lab `cover=`; with --tiles inside a nook: the leader's luma under the veil)]
 // Each tile also records the mean luma of the leader's seen pixels in the finished picture (sprite light, §C.8).
 // Tooling only (Playwright, the admin dev server); the report names the graphics adapter.
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -38,7 +39,8 @@ else for (let y = fy; y < fy + fh; y += 1) for (let x = fx; x < fx + fw; x += 1)
 type Win = { diorama?: { ready: boolean; mapId: string; goto: (x: number, y: number) => void; pos: () => { x: number; y: number }; occlusion: (control?: boolean) => { seen: number; luma: number }; gpu: () => string } };
 const { browser, gpu } = await openBrowser(process.argv.includes('--gpu'));
 const page = await browser.newPage({ viewport: { width: 1900, height: 1200 }, deviceScaleFactor: 1 });
-await page.goto(`${base}/admin.html#/diorama-lab${geo ? '?geo=1' : ''}`);
+const cover = arg('cover', '');
+await page.goto(`${base}/admin.html#/diorama-lab${geo ? `?geo=1${cover ? `&cover=${cover}` : ''}` : ''}`);
 await page.addStyleTag({ content: '.dio__stage{width:1600px!important;height:900px!important;aspect-ratio:auto!important;flex:none}' });
 await page.waitForSelector('[data-map]');
 await page.selectOption('[data-map]', mapId);

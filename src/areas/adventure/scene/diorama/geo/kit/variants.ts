@@ -11,9 +11,9 @@ import { chest } from './chest';
 import { rock, log, stump } from './rock';
 import { lerp, rngOf } from './shape';
 import { flower, grass, lily, mushroom } from './small';
-import { canopy, oak, pine, type Lod } from './tree';
+import { canopy, grove, oak, pine, type Lod } from './tree';
 
-export const KINDS = ['oak', 'pine', 'canopy', 'bush', 'fern', 'mushroom', 'rock', 'grass', 'flower', 'stump', 'log', 'lily', 'chest'] as const;
+export const KINDS = ['oak', 'pine', 'canopy', 'bush', 'fern', 'mushroom', 'rock', 'grass', 'flower', 'stump', 'log', 'lily', 'chest', 'grove'] as const;
 export type Kind = (typeof KINDS)[number];
 
 /** Seeded variants per kind. */
@@ -60,6 +60,8 @@ export const SPEC: Readonly<Record<Kind, KindSpec>> = {
   stump: { budget: 150, bend: BEND.stump, shell: true, twoSided: false, ink: PALETTE.trunk[1], height: [0.35, 0.5], aspect: [1.1, 1.18], bigShadow: true, inkPx: THIN },
   log: { budget: 200, bend: BEND.log, shell: true, twoSided: false, ink: PALETTE.trunk[1], height: [0.28, 0.38], aspect: [3, 6.6], bigShadow: true, inkPx: THIN },
   lily: { budget: 16, bend: 0, shell: false, twoSided: false, ink: PALETTE.crownMid[0], height: [0.015, 0.025], aspect: [12, 50], bigShadow: false, inkPx: THIN },
+  // The landmark (the picture's four big round trees): a crown high on a tall trunk, a little narrower per tall than an oak.
+  grove: { budget: 1300, bend: BEND.crown, shell: true, twoSided: false, ink: PALETTE.crownMid[0], height: [4.3, 4.7], aspect: [0.672, 0.698], bigShadow: true, inkPx: HEAVY },
   chest: { budget: 200, bend: 0, shell: true, twoSided: false, ink: PALETTE.trunk[1], height: [0.6, 0.66], aspect: [1.22, 1.3], bigShadow: true, inkPx: THIN },
 };
 
@@ -70,8 +72,8 @@ export function seedOf(kind: Kind, v: number): number {
   return h >>> 0;
 }
 
-/** Kinds with a plain copy for a tree inside the packed wood (`lod`). */
-export const LOD_KINDS: readonly Kind[] = ['oak', 'canopy'];
+/** Kinds with a plain copy (`lod`): a tree inside the packed wood, a fern in light quality or the margin woods. */
+export const LOD_KINDS: readonly Kind[] = ['oak', 'canopy', 'fern'];
 
 /** Builds a kind's variant from its seed (uncached; the same seed gives the same geometry); `lod` the plain copy of an oak or canopy. */
 export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v), lod: Lod = 0): THREE.BufferGeometry {
@@ -90,7 +92,7 @@ export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v), lod: Lo
     case 'bush':
       return bush(r, t, aspect);
     case 'fern':
-      return fern(r, t, aspect);
+      return fern(r, t, aspect, lod);
     case 'mushroom':
       return mushroom(r, t, aspect);
     case 'rock':
@@ -107,6 +109,8 @@ export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v), lod: Lo
       return lily(r, t);
     case 'chest':
       return chest(r);
+    case 'grove':
+      return grove(r, t, aspect);
   }
 }
 

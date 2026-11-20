@@ -41,7 +41,7 @@ export function geoFeet(plan: BlockerPlan, area: AreaMap, c: SceneContract): Foo
 /** Everything placed on an area: the woods under their limits and the open ground's decoration. */
 export function geoPlaces(plan: BlockerPlan, area: AreaMap, g: Grid, c: SceneContract, density = 1): { feet: Foot[]; placed: GeoPlace[] } {
   const feet = geoFeet(plan, area, c);
-  const woods = placeFeetGeo(feet, plan, { keepLow: c.keepLow, landmark: c.geoLandmark });
+  const woods = placeFeetGeo(feet, plan, { keepLow: c.keepLow, landmark: c.geoLandmark, grove: c.geoGrove });
   return { feet, placed: [...woods, ...scatterOpen(g, woods, density)] };
 }
 
@@ -51,11 +51,12 @@ export const MARGIN_INK = 1;
 /**
  * How a tree is drawn: the full crown with ink (the area's woods along paths and clearings), the plain crown (kit/variants.ts
  * `LOD_KINDS`) with ink (the margin woods' first row), or the plain crown alone (inside the packed wood, the margin farther out).
- * `light` quality: every deep-wood tree takes the plain crown with ink. The far margin takes the plainest crown (Lod 2).
+ * `light` quality: every deep-wood tree takes the plainest crown with ink, every fern its four-frond copy (the cheap path's
+ * budget, design §C.7, pilot v2: ≤ 270k triangles). The far margin takes the plainest crown (Lod 2).
  */
 export function drawOf(p: GeoPlace, g: Grid, light = false): { lod: Lod; bare: boolean } {
-  if (p.inner) return { lod: 1, bare: true };
-  if (p.tile !== -1) return { lod: light && p.deep ? 1 : 0, bare: false };
+  if (p.inner) return { lod: light ? 2 : 1, bare: true };
+  if (p.tile !== -1) return { lod: light && (p.deep || p.kind === 'fern') ? (p.kind === 'fern' ? 1 : 2) : 0, bare: false };
   const far = p.x < -MARGIN_INK || p.z < -MARGIN_INK || p.x > g.cols + MARGIN_INK || p.z > g.rows + MARGIN_INK;
   return far ? { lod: 2, bare: true } : { lod: 1, bare: !!light };
 }
@@ -63,7 +64,7 @@ export function drawOf(p: GeoPlace, g: Grid, light = false): { lod: Lod; bare: b
 /** The kit items of the placed objects (a variant by the seed, the foot on the ground). */
 export function itemsOf(placed: readonly GeoPlace[], g: Grid, light = false): GeoItem[] {
   // Decoration (grass, flowers, mushrooms) in two variants: hundreds of tiny copies, half the draw calls.
-  return placed.map((p) => ({ kind: p.kind, v: p.seed % (p.r === 0 ? 2 : VARIANTS), x: p.x, y: footY(g, p.x, p.z, p.r), z: p.z, seed: p.seed, size: p.size, yaw: p.yaw, ...drawOf(p, g, light) }));
+  return placed.map((p) => ({ kind: p.kind, v: p.seed % (p.r === 0 ? 2 : VARIANTS), x: p.x, y: footY(g, p.x, p.z, p.r), z: p.z, seed: p.seed, size: p.size, yaw: p.yaw, still: p.still, ...drawOf(p, g, light) }));
 }
 
 /** The woods and open-ground decoration of an area in the object kit (`light`: the light quality's density and shadows). */

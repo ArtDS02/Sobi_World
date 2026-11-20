@@ -44,7 +44,7 @@ const custom = arg('spots', '')
   .filter(Boolean)
   .map((p) => p.split(',').map(Number) as [number, number]);
 
-type Win = { diorama?: { ready: boolean; fps: number; mapId: string; goto: (x: number, y: number) => void; gpu: () => string; pan: (dx: number) => void; stats: () => { cover: number }; freeze: (on: boolean) => void; advance: (s: number) => void; pending: number; landmark: () => { share: number; box: number[]; sizes: number[] } | null } };
+type Win = { diorama?: { ready: boolean; fps: number; mapId: string; goto: (x: number, y: number) => void; gpu: () => string; pan: (dx: number) => void; stats: () => { cover: number }; freeze: (on: boolean) => void; advance: (s: number) => void; pending: number; landmark: () => { share: number; box: number[]; sizes: number[]; boxes: number[][]; gaps: { a: number; b: number; px: number }[]; minGap: number } | null } };
 const { browser, gpu } = await openBrowser(process.argv.includes('--gpu'));
 const page = await browser.newPage({ viewport: { width: 1900, height: 1200 }, deviceScaleFactor: 1 });
 const errors: string[] = [];
@@ -124,7 +124,7 @@ for (const mapId of maps) {
       const file = join(dir, `${time}_${i + 1}.png`);
       writeFileSync(file, png);
       const lm = geo ? await page.evaluate(() => (window as unknown as Win).diorama!.landmark()) : null;
-      report.push(`${time} · ${spots[i]} · ${Math.round(fps)} fps · ${file}${lm ? ` · landmark box ${lm.box.join(',')} = ${(lm.share * 100).toFixed(1)} % of the frame (sizes ${lm.sizes.join('/')})` : ''}`);
+      report.push(`${time} · ${spots[i]} · ${Math.round(fps)} fps · ${file}${lm ? ` · landmark box ${lm.box.join(',')} = ${(lm.share * 100).toFixed(1)} % of the frame (sizes ${lm.sizes.join('/')}) · crowns ${lm.boxes.map((b) => b.join(',')).join(' | ')} · gaps px ${lm.gaps.map((x) => `${x.a}-${x.b} ${x.px}`).join(', ')} · min ${lm.minGap}` : ''}`);
       if (windPair) {
         const t0 = Date.now();
         await page.waitForTimeout(500 - 40);

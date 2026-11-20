@@ -85,9 +85,10 @@ function frond(r: Rng, a: number, len: number, rise: number): THREE.BufferGeomet
 }
 
 /** Fern: `t` 0–1 picks the height (0.4–0.9), `aspect` = width / height at yaw 0. */
-export function fern(r: Rng, t: number, aspect: number): THREE.BufferGeometry {
+export function fern(r: Rng, t: number, aspect: number, lod = 0): THREE.BufferGeometry {
   const h = lerp(0.4, 0.9, t);
-  const n = 6;
+  // The plain copy (light quality, the margin woods): four fronds instead of six.
+  const n = lod ? 4 : 6;
   const turn = r() * Math.PI * 2;
   const parts: Part[] = [];
   const dark = lin(PALETTE.fern[1]);

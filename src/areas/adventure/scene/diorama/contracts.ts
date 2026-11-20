@@ -12,8 +12,10 @@ export interface SceneContract {
   trees: readonly [number, number, number, number];
   /** The same shares for the code-built geometry (geo/), read off the area's picture (default `trees`). */
   geoTrees?: readonly [number, number, number, number];
-  /** The code-built geometry's landmark: a big canopy at each of these tiles (geo/placeRules.ts `landmark`). */
-  geoLandmark?: readonly { x: number; y: number }[];
+  /** The code-built geometry's landmark: a grove tree standing on each of these points, `size` its scale (geo/placeRules.ts `landmark`). */
+  geoLandmark?: readonly { x: number; y: number; size?: number }[];
+  /** Where the landmark stands alone: the other trees with their foot in it are undergrowth (geo/placeRules.ts `grove`). */
+  geoGrove?: { x: number; y: number; w: number; h: number };
   /** Offsets from the day / golden / night presets: saturation, warmth (+ warm / - cool), far fog 0–0.6 and its tint. */
   light: { sat: number; warm: number; fog: number; fogTint: number; /** Overall brightness, 1 = the preset's (default). */ dim?: number; /** Extra moon fill at night (hemisphere light), 0 = the preset's. */ moon?: number };
   /** What drifts through the air (default: everything on): butterflies, blossom petals, a multiple of the falling leaves. */
@@ -70,15 +72,18 @@ export const CONTRACTS: Readonly<Record<string, SceneContract>> = {
     trees: [0.45, 0.2, 0.15, 0.2],
     // The picture's frame A (docs/maps/diorama/spec/map_forest_edge_A.md): round oaks and broad canopies only, no fir.
     geoTrees: [0.55, 0, 0.45, 0],
-    // The picture's group of four big round crowns in the middle of the wood (x42–48, y24–30).
-    // Their crowns (size 1.2, reach ~3.8) stand deep enough that none hangs over the paths north and west of the wood (the
-    // occlusion test, design §C.3).
+    // The picture's group of four big round trees in the middle of the wood (x42–48, y24–31), each its own crown on a trunk that
+    // shows: a back one (T1), a right and a left one a little south (T2, T3), a front one (T4). Crowns ~2.8 wide, ~2.5 rows tall on
+    // screen: T1 above T2 and T3 above T4 by more than a crown's screen height, T2 and T3 (T3 and T4) apart sideways, so every two
+    // crowns keep a light gap (tools/admin/diorama/landmarkBox.ts measures it). T1's crown clears the path at y21 (the occlusion
+    // test, design §C.3), T2's the nook x47..50 y22..24, T3's the grass west of x42; T2 and T4 keep clear of the hidden nook's roof (x ≥ 48.6).
     geoLandmark: [
-      { x: 46, y: 26.9 },
-      { x: 48.5, y: 27.6 },
-      { x: 45.9, y: 29.6 },
-      { x: 48.4, y: 30.1 },
+      { x: 44.2, y: 25.3, size: 1.05 },
+      { x: 46.6, y: 28.3, size: 0.9 },
+      { x: 43.25, y: 28.7, size: 0.95 },
+      { x: 46.5, y: 31.9, size: 0.95 },
     ],
+    geoGrove: { x: 41, y: 22, w: 7.9, h: 14 },
     light: { sat: 0, warm: 0.02, fog: 0.1, fogTint: TINT_SKY },
     accent: 'lotus',
     // The plateau and its steps (the giant oak must stand clear above them), and the way to the east exit.

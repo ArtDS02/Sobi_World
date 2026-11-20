@@ -7,7 +7,9 @@
 //        point and wanders; `all` writes to <out>/<mapId>/walk)]
 //        (--from: start on that tile and wander around it in the woods instead of the fixed route)
 //        [--to x,y  (walk from the start (--from, else the spawn) to that tile along the shortest open path, instead of wandering)]
-//        [--geo  (the code-built geometry, lab `?geo=1`)]
+//        [--geo  (the code-built geometry, lab `?geo=1`)] [--back  (with --to: after the still segment, walk the route back to the
+//        start by day too, a longer continuous walk)]
+// The report gives the frames grabbed and the seconds they span.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { CONTRACT_IDS, reviewSpots } from '../../src/areas/adventure/scene/diorama/contracts';
@@ -24,6 +26,7 @@ const out = arg('out', 'art_inbox/diorama_shots/g0');
 const from = arg('from', '');
 const which = arg('map', 'map_forest_edge');
 const to = arg('to', '');
+const back = process.argv.includes('--back');
 const maps = which === 'all' ? CONTRACT_IDS : [which];
 
 type Win = {
@@ -124,12 +127,13 @@ for (const mapId of maps) {
   await page.waitForTimeout(1200);
   let grabbing = true;
   let n = 0;
+  const t0 = Date.now();
   const grabber = (async () => {
     while (grabbing) {
       const jpg = await page.screenshot({ type: 'jpeg', quality: 82 });
       writeFileSync(join(dir, `${String(n).padStart(4, '0')}.jpg`), jpg);
       n += 1;
-      await page.waitForTimeout(60);
+      await page.waitForTimeout(20);
     }
   })();
   const start = from
@@ -140,11 +144,12 @@ for (const mapId of maps) {
           const s = reviewSpots(MAPS[mapId]!)[1];
           return s ? ([s.x, s.y] as [number, number]) : null;
         })();
+  let home: { x: number; y: number } | null = null;
   if (to) {
     if (start) await page.evaluate(([tx, ty]) => (window as unknown as Win).diorama!.goto(tx!, ty!), start);
     await page.waitForTimeout(800);
-    const here = await page.evaluate(() => (window as unknown as Win).diorama!.pos());
-    const points = route(mapId, here, to.split(',').map(Number) as [number, number]);
+    home = await page.evaluate(() => (window as unknown as Win).diorama!.pos());
+    const points = route(mapId, home, to.split(',').map(Number) as [number, number]);
     console.log(`${mapId}: walking ${points.length} legs to ${to}`);
     await walk(points);
   } else if (start) {
@@ -176,6 +181,12 @@ for (const mapId of maps) {
   const still0 = n;
   await page.waitForTimeout(3600);
   console.log(`${mapId}: still frames ${String(still0).padStart(4, '0')}–${String(n - 1).padStart(4, '0')}`);
+  if (back && home) {
+    const here = await page.evaluate(() => (window as unknown as Win).diorama!.pos());
+    const points = route(mapId, here, [Math.floor(home.x), Math.floor(home.y)]);
+    console.log(`${mapId}: walking ${points.length} legs back from frame ${String(n).padStart(4, '0')}`);
+    await walk(points);
+  }
   await set('golden');
   await hold('w', 1200);
   await hold('d', 1800);
@@ -186,7 +197,7 @@ for (const mapId of maps) {
   await page.waitForTimeout(2500);
   grabbing = false;
   await grabber;
-  console.log(`${mapId}: ${n} frames in ${dir}`);
+  console.log(`${mapId}: ${n} frames over ${((Date.now() - t0) / 1000).toFixed(1)} s in ${dir}`);
 }
 await context.close();
 await browser.close();

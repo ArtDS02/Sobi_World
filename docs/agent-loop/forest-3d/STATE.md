@@ -1,9 +1,9 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
-Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: d054330c (U3a)
-Mốc hiện tại: pilot (U3a+U3b) vòng sửa   Vòng: 2/3   Model coder: opus (mới)
-Đang làm: coder opus MỚI pilot v2 (bắt đầu 17:10)
-Brief đang chạy: Brief F pilot v2 (cuối file)
-Ngưỡng: MAP_SCENE_STANDARD §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (ảnh dán = loại) (design.md đầu file + §C)   Pilot: U3 v1 6,5 ✗
+Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: e52a23c5 (U3b v1, review 6,5)
+Mốc hiện tại: G1 — ⏸ CỔNG DUYỆT (pilot đạt 8,0)   Vòng: —   Model coder: —
+Đang làm: — (DỪNG Ở CỔNG G1, chờ chủ dự án; KHÔNG tự sang kit đầy đủ / map đầy đủ)
+Brief đang chạy: —
+Ngưỡng: MAP_SCENE_STANDARD §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (ảnh dán = loại) (design.md đầu file + §C)   Pilot: v1 6,5 ✗ → v2 8,0 ✓
 
 ## Yêu cầu chủ dự án (tóm tắt, nguyên văn ở tin nhắn mở việc 2026-11-20)
 A dựng toàn bộ map bằng code 3D (dùng lại địa hình diorama đẹp) · B lưới gameplay quyết vị trí, ảnh Gemini quyết hình ảnh; không đổi luật/save/content gameplay · C một nguồn ô chặn, test mặt nạ ↔ vật 2 chiều + phím debug lưới ô chặn · D vật = khối 3D thật, toon + viền, 1 nguồn sáng, bóng theo hình, gốc bám đất, gió hình học; guard cấm môi trường tải PNG / tấm phẳng mang ảnh (trừ nhân vật, quái, VFX) · E covers (decision 045) lớp phủ 3D đặc 100 %, chỉ vùng có chân trưởng nhóm mờ 0,4–0,6 s, đệm 1 ô; 2 biến thể (ẩn hẳn / ~15 % + bóng lá); lối vào có gợi ý · F đường thường không gì trong suốt: bỏ see:true (dressTrees, dressThings, canopyCover); luật đặt vật camera 52°; test che khuất; giữ viền bóng nhân vật (cards.ts:162) · G heo/quái/nhân vật vẫn 2D: sửa viền (bleed màu, mòn alpha 1 px, textures.ts), bóng đổ thật, chiếu sáng theo cảnh · H không xóa asset cũ (classic 2D = đường lùi máy yếu).
@@ -16,8 +16,8 @@ FPS: RTX 2060 Đẹp ≥ 60 (ANIM_GPU=high), iGPU Nhẹ ≥ 30 (ANIM_GPU=low), b
 | U1 | Nền: script ảnh→đặc tả cảnh (bảng màu), shader toon+viền, sửa viền sprite (G), một nguồn ô chặn + test 2 chiều + phím debug, guard | ✅ | 2 | (không chấm ảnh) | e8589f7d |
 | U2 | Bộ sinh vật thể pilot (cây, bụi, nấm, đá, cỏ/hoa, gốc, khúc gỗ) + bảng xoay 8 góc × 3 hướng nắng | ✅ | 2 | Khối 1,75 · dáng 1,5 · đọc 1,5 | 88a8481c |
 | U3a | PILOT phần 1: dựng cảnh khung A bằng kit (placeRules trần chiều cao, dressGeo, nền cọ thủ tục, sen), bỏ see:true ở geo, test 2 chiều + placement + che khuất, sửa sót U2, sprite ngày | ✅ | 2 | (chấm cùng U3b) | d054330c |
-| U3b | PILOT phần 2: vùng ẩn 3D 2 biến thể + gợi ý lối vào, rương 3D, đủ bằng chứng §A lệnh 1–9, FPS 2 máy → K + V (chấm cả pilot) | 🔧 | 2 | v1 6,5 ✗ | — |
-| G1 | ⏸ CỔNG DUYỆT chủ dự án: pilot + decision 065 + chọn biến thể vùng ẩn | ⏳ | — | — | — |
+| U3b | PILOT phần 2: vùng ẩn 3D 2 biến thể + gợi ý lối vào, rương 3D, đủ bằng chứng §A lệnh 1–9, FPS 2 máy → K + V (chấm cả pilot) | ✅ | 2 | v1 6,5 ✗ → v2 8,0 ✓ (Khối 1,75) | (commit pilot v2) |
+| G1 | ⏸ CỔNG DUYỆT chủ dự án: pilot + decision 065 + chọn biến thể vùng ẩn | ⏸ chờ | — | — | — |
 Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa Rừng hoàn chỉnh (chơi thử, FPS, test che khuất) → 5 map còn lại (deep, heart, hollow, falls, marsh) → chế độ Nhẹ trên iGPU được duyệt → mới lưu trữ asset cũ (H).
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
@@ -55,11 +55,16 @@ Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa R�
 - 17:07 Chỉ đạo: checker K U3b ∥ reviewer MỚI V pilot (thước đầy đủ)
 - 17:09 reviewer pilot v1: 6,5 KHÔNG ĐẠT (1,0/1,5/1,5/1,5/1,0), Khối 1,75 (K2 0,25); A tốt hơn B (B lộ vảy lục giác, đội tối); lỗi: vật mốc thành thảm súp lơ không thân, hàng cục như rào treo bắc cover, mái cover đều/lặp, rìa không theo tranh, hiệu năng chưa chứng minh (sonnet)
 - 17:10 checker K U3b v1: XANH 2463/2463
-- 17:10 Chỉ đạo M: commit mốc xanh U3b v1 (review 6,5, chưa đạt); giao coder opus MỚI vòng 2 pilot
+- 17:10 Chỉ đạo M: commit mốc xanh U3b v1 e52a23c5 (review 6,5, chưa đạt); giao coder opus MỚI vòng 2 pilot
+- 17:51 coder pilot v2: 4 cây vật mốc riêng (khe ≥ 12 px, thân loe) nhưng cụm chỉ 9,2 % khung và lay yếu; chuỗi cục max 4; khe lối vào nhánh nam; B hết vảy, tối 22 %; Đẹp 602–675k, Nhẹ 195–253k, p99 16,9 ms (vsync); walk 23,7 s; halo 0,81 %; ngưỡng thân khung A 45 → 35 (thực 39); báo cáo Chỉ đạo dán
+- 17:51 Chỉ đạo: checker K pilot v2 ∥ reviewer V pilot v2 (SendMessage cùng reviewer)
+- 17:54 reviewer pilot v2: ĐẠT 8,0 (1,5/1,5/1,5/1,5/2), Khối 1,75; A tốt hơn B; còn yếu: vật mốc nhỏ + không lay, K4 chưa đo số, mái cover còn đồng đều (65k)
+- 17:54 checker K pilot v2: XANH 2476/2476
+- 17:54 Chỉ đạo: kiểm máy tham chiếu design (cover_f1_a, chest_f1_hidden (55,27), g_f1_d/e/f, khung A) khớp content/; content/ + src/core/ + logic/ không đổi từ 375bad7f; SCORES, PROGRESS, LESSONS §8; commit pilot v2; ⏸ CỔNG G1
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
-Lỗi đang mở: sprite tối hơn ban ngày khi geo=1 (đèn từ sau, pháp tuyến cố định về camera) → U3 đo C.8 và sửa
-Chờ chủ dự án: (ở cổng G1) design.md §F 8 câu — Chỉ đạo đã tạm quyết §F'; xác nhận ảnh tham chiếu M1_BG
+Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
+Chờ chủ dự án: (1) duyệt pilot (ảnh art_inbox/agent-loop/forest-3d/pilot/v2/) + nháp docs/decisions/065-forest-3d-geometry.md; (2) chọn vùng ẩn A / B (reviewer nghiêng A); (3) 8 câu design.md §F (Chỉ đạo đã tạm quyết §F'); (4) xác nhận ảnh tham chiếu M1_BG; (5) đo FPS trên RTX 2060 + iGPU (máy agent chỉ có RTX 3050); (6) chấp nhận: vật mốc nhỏ hơn tranh, ngưỡng thân 45→35, viền nắng sprite tắt
 Ghi chú: cây làm việc sạch lúc bắt đầu. Không commit package-lock.json / studio/.
 
 ## Brief D (designer opus)

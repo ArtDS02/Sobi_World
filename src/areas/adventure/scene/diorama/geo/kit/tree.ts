@@ -2,7 +2,9 @@
 // - oak: a flared trunk (8 sides, the lower 40 % of the height in view) with 3 roots, a "cauliflower" crown of 14–17 small dented
 //   lumps each in its own tone with a lit fleck, the crown a little wider than tall, deeper one way than the other, leaning off the trunk;
 // - pine: 3–4 stacked cones with a saw-toothed rim (10 teeth), much taller than wide, the tiers shifted off one axis;
-// - canopy: a spreading tree, a thick trunk (10 sides) and 16–20 small lumps with flat bottoms making one wide, low roof.
+// - canopy: a spreading tree, a thick trunk (10 sides) and 16–20 small lumps with flat bottoms making one wide, low roof;
+// - grove: the area picture's landmark tree, a round cauliflower crown of 16–19 lumps held high on a tall flared trunk with roots,
+//   its crown's underside round and half the height up, so the camera (pitch 52°) sees the trunk and its roots under it.
 // Each lump shades from its own centre (radial normals), a round cel blob. The `lod` copy of an oak or a canopy (a tree inside the
 // packed wood, its sides hidden by its neighbours; geo/placeRules.ts `inner`) keeps the crown's box but has 6–7 bigger, coarser
 // lumps on a bare trunk stub, about a fifth of the triangles; `lod` 2 (the far margin woods) only 4–5 lumps.
@@ -20,7 +22,7 @@ const barkLight = () => lin(PALETTE.trunk[0]);
 const barkPaint = (_p: THREE.Vector3, n: THREE.Vector3) => mix(bark(), barkLight(), 0.5 + 0.5 * n.y + 0.25 * -n.x);
 
 /** A trunk from the ground to `top` (radius `rTop`), its foot flared to `rFoot`, with 3 roots reaching 1.3 × the foot's radius. */
-function trunkWithRoots(r: Rng, top: number, rFoot: number, rTop: number, sides: number): Part[] {
+export function trunkWithRoots(r: Rng, top: number, rFoot: number, rTop: number, sides: number): Part[] {
   const rMid = lerp(rFoot, rTop, 0.45);
   const g = new THREE.CylinderGeometry(1, 1, 1, sides, 3, true);
   const pos = g.getAttribute('position');
@@ -170,5 +172,18 @@ export function canopy(r: Rng, t: number, aspect: number, lod: Lod = 0): THREE.B
   const rFoot = 0.3 * (h / 3);
   const trunk = lod ? stub(h - ch * 0.5, rFoot) : trunkWithRoots(r, h - ch * 0.5, rFoot, rFoot * 0.62, 10);
   const parts = [...trunk, ...crown(r, flatLumps(r, n, [1, 1.5, 1.8][lod]), -0.25, V(w, ch, w * between(r, 0.7, 0.76)), V(between(r, -0.05, 0.05) * w, h - ch, 0), lod)];
+  return finish(parts);
+}
+
+/** Grove (the landmark): `aspect` = overall width / height; a round crown on the upper half, a bare flared trunk below, no lean. */
+export function grove(r: Rng, t: number, aspect: number): THREE.BufferGeometry {
+  const h = lerp(4.3, 4.7, t);
+  const ch = h * 0.5;
+  const cw = aspect * h;
+  const n = 16 + Math.floor(r() * 4);
+  const rFoot = 0.27 * (h / 4);
+  const trunk = trunkWithRoots(r, h - ch * 0.5, rFoot, rFoot * 0.5, 8);
+  // Narrower front to back (the camera reads the trunk under it), its lumps a little bigger than an oak's (a bigger crown).
+  const parts = [...trunk, ...crown(r, roundLumps(r, n, 1.1), -1, V(cw, ch, cw * between(r, 0.7, 0.74)), V(0, h - ch, 0))];
   return finish(parts);
 }

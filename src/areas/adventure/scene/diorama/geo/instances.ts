@@ -27,6 +27,8 @@ export interface GeoItem {
   yaw?: number;
   /** A fixed size instead of the seeded one (the scene's placement rules, geo/placeRules.ts). */
   size?: number;
+  /** Standing straight, without the seeded lean (a landmark tree). */
+  still?: boolean;
   /** A plain copy (kit/variants.ts `LOD_KINDS`, 0 full): a tree of the packed wood or the margin woods. */
   lod?: Lod;
   /** No ink shell (a tree whose outline its neighbours hide). */
@@ -80,7 +82,8 @@ export function shellGeo(g: THREE.BufferGeometry): THREE.BufferGeometry {
 export function placement(it: GeoItem, m: THREE.Matrix4, c: THREE.Color) {
   const r = rngOf(it.seed);
   const yaw = it.yaw ?? r() * Math.PI * 2;
-  const lean = ((r() * 2 - 1) * 4 * Math.PI) / 180;
+  const seededLean = ((r() * 2 - 1) * 4 * Math.PI) / 180;
+  const lean = it.still ? 0 : seededLean;
   const leanDir = r() * Math.PI * 2;
   const seeded = 0.85 + r() * 0.3;
   const size = it.size ?? seeded;

@@ -1,12 +1,14 @@
 // Draw-call / triangle / FPS profile of the diorama on each review spot of a map (Admin "Diorama map"). Tooling only.
 // Usage: npx tsx scripts/maps/dioramaProfile.ts --base http://localhost:5193 [--map map_forest_edge] [--quality full|light] [--stage <px wide, default 1600>] [--gpu] [--geo]
+//        [--hold <ms per spot, default 3000>]
+// Per spot: the mean FPS, and over the spot's hold (after it settled) the frame times: mean, 99th percentile and the slowest frame.
 import { openBrowser } from '../anim-review/lib/session';
 
 const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
   return i > 0 ? process.argv[i + 1]! : fallback;
 };
-type Win = { diorama?: { ready: boolean; fps: number; mapId: string; stats: () => unknown } };
+type Win = { diorama?: { ready: boolean; fps: number; mapId: string; stats: () => unknown; frameTimes: () => { n: number; mean: number; p99: number; max: number } } };
 const { browser, gpu } = await openBrowser(process.argv.includes('--gpu'));
 const page = await browser.newPage({
   viewport: { width: 1900, height: 1200 },
@@ -39,11 +41,14 @@ for (let i = 0; i < n; i += 1) {
   await page.click(`[data-spot="${i}"]`);
   await page.waitForTimeout(500);
   await built();
-  await page.waitForTimeout(3000);
+  await page.waitForTimeout(800);
+  await page.evaluate(() => (window as unknown as Win).diorama!.frameTimes());
+  await page.waitForTimeout(Number(arg('hold', '3000')));
   const r = await page.evaluate(() => ({
     fps: (window as unknown as Win).diorama!.fps,
     s: (window as unknown as Win).diorama!.stats(),
+    t: (window as unknown as Win).diorama!.frameTimes(),
   }));
-  console.log(`spot ${i + 1}: ${Math.round(r.fps)} fps ${JSON.stringify(r.s)}`);
+  console.log(`spot ${i + 1}: ${Math.round(r.fps)} fps · frames ${r.t.n} mean ${r.t.mean.toFixed(1)} ms p99 ${r.t.p99.toFixed(1)} ms slowest ${r.t.max.toFixed(1)} ms ${JSON.stringify(r.s)}`);
 }
 await browser.close();

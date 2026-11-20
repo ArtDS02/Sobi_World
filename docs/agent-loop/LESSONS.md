@@ -97,3 +97,32 @@ Lỗi, đã sửa trong skill:
 1. **Explore ghi file hỏng lần 2**: heredoc lỗi, agent chuyển sang PowerShell và **bỏ hết dấu tiếng Việt** (R1). → Bước R: Explore chỉ trả lời, Chỉ đạo ghi file bằng Write (`briefs.md` mẫu R, SKILL bảng bước).
 2. **Chỉ đạo vẫn đoán giờ** ngay sau khi viết luật 12 (ghi 01:20–01:23, thật 01:16–01:17). → Luật 12: `t=$(date +%H:%M)` trong cùng lệnh ghi STATE.
 3. Thêm luật 13: kiểm tham chiếu của design bằng máy trước cổng duyệt (design nêu nhiều id thật, sai một id là chủ dự án duyệt trên dữ liệu sai).
+
+## 8. `forest-3d` tới cổng duyệt (2026-11-20)
+
+Đường đi: P → K0 ∥ R1 ∥ R2 → D (opus) → U1 (2 vòng) → U2 (2 vòng + V) → U3a (2 vòng) → U3b → V 6,5 → vòng 2 pilot → V 8,0 → ⏸ cổng. Sổ `docs/agent-loop/forest-3d/STATE.md`; commit `e8589f7d` (U1), `88a8481c` (U2), `d054330c` (U3a), `e52a23c5` (U3b v1), commit pilot v2.
+
+| Bước | Agent · model | Token | Thời gian |
+|---|---|---|---|
+| R1 / R2 | Explore · sonnet | 88k / 99k | ~2′ mỗi bên |
+| D | designer · opus | 101k | 5,9′ |
+| U1 / U2 (tổng 2 vòng) | coder · opus | 314k / 303k | 34′ / 34′ |
+| U3a v1 / v2 (coder mới) | coder · opus | 292k / 232k | dừng 1 lần do giới hạn API; 29′ |
+| U3b v1 / pilot v2 (coder mới) | coder · opus | 283k / 308k | 46′ / 41′ |
+| reviewer U2 / pilot | sonnet | 49k + 66k / 48k + 65k | < 1′ mỗi lượt |
+| checker | haiku | 11–20k | 2–4′ |
+
+Hiệu quả:
+1. **Tách pilot lớn thành U3a + U3b trước khi giao** (Chỉ đạo thấy U3 > 1 lượt): mỗi lượt opus vẫn 230–310k, sát trần — không tách thì chắc chắn vỡ.
+2. **Vòng sửa bằng coder opus MỚI khi coder cũ > 280k** (U3a v2, pilot v2): coder mới đọc báo cáo + diff, sửa đúng danh sách; rẻ hơn ép coder cũ phình > 400k.
+3. **Reviewer chấm đơn vị trung gian (U2 bảng xoay) bằng thước riêng** (Khối / hình dáng / đọc được) bắt lỗi hình dáng trước khi dựng cảnh — rẻ (49k).
+4. **Số đo bắt lỗi thật hơn mắt coder**: occlusion có lượt `--control` (1–2 %) chứng minh thước bắt được vật che; thước halo phải chứng minh "trước > sau" trên prop thật (U1 v2) — thước đầu tiên đo 0 % cả trước lẫn sau.
+
+Lỗi / tốn:
+1. **Agent con KHÔNG ghi được file báo cáo `.md`** (công cụ chặn) ở mọi lượt coder / checker / reviewer phần lớn — Chỉ đạo phải tự dán 7 lần. → Brief nên ghi thẳng "trả nguyên văn, Chỉ đạo dán vào <R>/report.md", không bắt agent thử ghi.
+2. **Designer không chạy được script** (không Bash) nên bảng màu trong design là "ước"; U1 phải đo lại. → Việc đo ảnh cho designer: Chỉ đạo hoặc Explore chạy script trước, đưa số vào brief D.
+3. **Luật đặt vật làm cảnh xa tranh** (U3a v1: luật trần + tỉa chỉ để 9 cây) — hợp đồng đo được (≥ 85 % che khuất) đạt nhưng mục tiêu hình ảnh hỏng. → Hợp đồng cảnh cần cả **số đo giống tranh** (phủ tán %, số thân, bbox vật mốc), không chỉ số đo an toàn.
+4. **Nắng từ phía camera** (preset cũ) làm khối phẳng và giấu bóng — phát hiện ở U1 qua bóng sprite. → Map 3D khối thật cần đèn chéo/ngược ngay từ design.
+5. **Ngưỡng design không thực tế** (≤ 180 draw call trong khi bản cũ ~1 000, vì số đếm gồm lượt bóng + hậu kỳ). → Ngưỡng hiệu năng ghi tương đối so với bản hiện có cùng điểm đo.
+6. **Máy đo không có RTX 2060 / iGPU** (`ANIM_GPU=low` cũng ra RTX 3050) — FPS hai máy theo yêu cầu không đo được; báo chủ dự án.
+7. **Giới hạn 5 giờ API giữa lượt coder**: STATE + SendMessage tiếp tục đúng agent (phần dở trên đĩa) — không mất việc.

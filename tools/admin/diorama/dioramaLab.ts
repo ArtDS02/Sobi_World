@@ -18,6 +18,8 @@ import './diorama.css';
 export interface LabHandle {
   readonly ready: boolean;
   readonly fps: number;
+  /** Real frame times (ms) since the last call: count, mean, 99th percentile and slowest; the record starts over. */
+  frameTimes(): { n: number; mean: number; p99: number; max: number };
   readonly mapId: string;
   setOpts(o: ViewOpts): void;
   /** Draw calls, triangles and live objects of the last frame (for the FPS profile). */
@@ -157,6 +159,7 @@ function mount(stage: HTMLElement) {
   let fps = 0;
   let last = 0;
   const win = { n: 0, t0: 0 };
+  let times: number[] = [];
   let built = false;
   let snap = true;
   let frozen = false;
@@ -167,6 +170,12 @@ function mount(stage: HTMLElement) {
     },
     get fps() {
       return fps;
+    },
+    frameTimes: () => {
+      const t = times.slice().sort((a, b) => a - b);
+      times = [];
+      if (!t.length) return { n: 0, mean: 0, p99: 0, max: 0 };
+      return { n: t.length, mean: t.reduce((a, b) => a + b, 0) / t.length, p99: t[Math.min(t.length - 1, Math.floor(t.length * 0.99))]!, max: t[t.length - 1]! };
     },
     mapId: ui.map,
     setOpts: (o) => view?.setOpts(o),
@@ -190,6 +199,7 @@ function mount(stage: HTMLElement) {
   const fit = new ResizeObserver(() => view?.setSize(stage.clientWidth, stage.clientHeight));
   const frame = (now: number) => {
     raf = requestAnimationFrame(frame);
+    if (view?.ready && last > 0 && times.length < 20000) times.push(now - last);
     let dtMs = Math.min(50, now - last);
     last = now;
     // Stopped: no time passes but what `advance` asks for, a fixed 1/60 s a frame.

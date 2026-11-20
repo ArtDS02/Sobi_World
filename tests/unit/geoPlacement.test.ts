@@ -13,7 +13,7 @@ import { geoPlaces } from '../../src/areas/adventure/scene/diorama/geo/dressGeo'
 import { KINDS, LOD_KINDS, VARIANTS, kindGeo } from '../../src/areas/adventure/scene/diorama/geo/kit/variants';
 import { CEILING, DECOR_TOP, LANDMARK_OVERHANG, LEAN, REACH, SHAPE, SPACING, ceilingAt, clearanceAt, openOf, type GeoKind } from '../../src/areas/adventure/scene/diorama/geo/placeRules';
 
-const TREES: readonly GeoKind[] = ['oak', 'pine', 'canopy'];
+const TREES: readonly GeoKind[] = ['oak', 'pine', 'canopy', 'grove'];
 const EPS = 1e-9;
 
 describe('geo placement: the rules', () => {
@@ -120,23 +120,30 @@ describe('geo placement on map_forest_edge', () => {
   const g = gridOf(map, new Set(), []);
   const plan = blockerPlan(map, new Set(), [], g);
   const { placed } = geoPlaces(plan, map, g, CONTRACTS.map_forest_edge!);
+  const open = openOf(plan);
   const inA = (x: number, z: number) => x >= 34 && x < 59 && z >= 17 && z < 32;
   const treesA = placed.filter((p) => TREES.includes(p.kind) && inA(p.x, p.z));
 
-  it('stands at least 45 trunks in frame A, none a fir (the picture has none)', () => {
-    expect(treesA.length).toBeGreaterThanOrEqual(45);
+  it('stands at least 35 trunks in frame A, none a fir (the picture has none)', () => {
+    // Pilot v2: the landmark's grove (x41..49, y22..36) is undergrowth round its four trees, as the picture's open grass is.
+    expect(treesA.length).toBeGreaterThanOrEqual(35);
     expect(placed.filter((p) => p.kind === 'pine' && inA(p.x, p.z))).toEqual([]);
   });
 
-  it('grows the landmark: four big canopies round x42..48, y24..30', () => {
+  it('stands the landmark: four grove trees round x42..48, y24..32, alone in their grove, on blocked tiles', () => {
     const big = placed.filter((p) => p.landmark);
     expect(big.length).toBe(4);
+    const grove = CONTRACTS.map_forest_edge!.geoGrove!;
+    const inGrove = (p: { x: number; z: number }) => p.x >= grove.x && p.x < grove.x + grove.w && p.z >= grove.y && p.z < grove.y + grove.h;
     for (const p of big) {
-      expect(p.kind).toBe('canopy');
-      // Big enough to read as the picture's group (STATE U3b: size 1.2–1.4).
-      expect(p.size, `${p.x},${p.z}`).toBeGreaterThanOrEqual(1.2);
-      expect(p.size).toBeLessThanOrEqual(1.4);
-      expect(p.x >= 42 && p.x < 49 && p.z >= 24 && p.z < 31, `${p.x},${p.z}`).toBe(true);
+      expect(p.kind).toBe('grove');
+      expect(p.still).toBe(true);
+      expect(p.x >= 42 && p.x < 48.5 && p.z >= 24 && p.z < 33, `${p.x},${p.z}`).toBe(true);
+      expect(inGrove(p)).toBe(true);
+      expect(open(Math.floor(p.x), Math.floor(p.z))).toBe(false);
     }
+    // Pilot v2 1: four trees of their own, no other tree among them (their crowns keep a light gap, measured in the lab).
+    expect(placed.filter((p) => TREES.includes(p.kind) && !p.landmark && inGrove(p))).toEqual([]);
+    for (let i = 0; i < big.length; i += 1) for (let j = i + 1; j < big.length; j += 1) expect(Math.hypot(big[i]!.x - big[j]!.x, big[i]!.z - big[j]!.z)).toBeGreaterThan(2.8);
   });
 });
