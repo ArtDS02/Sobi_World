@@ -9,6 +9,10 @@ export interface ViewOpts {
   wind: boolean;
   /** Share of the ambient particles (fireflies, leaves, motes, butterflies) drawn, 0–1 (default 1); read when the area is built. */
   particles?: number;
+  /** The code-built geometry instead of the painted cards (docs/agent-loop/forest-3d/design.md; lab `?geo=1`, default off); read when the area is built. */
+  geo?: boolean;
+  /** Which fade of the hidden nook's 3D canopy the lab shows (design §A "Vùng ẩn", variants A / B; used once the canopy is built in geometry). */
+  cover?: 'A' | 'B';
 }
 
 /** One tick of the host: seconds since the last one, the party's pose (game px) and whether the camera jumps there. */

@@ -9,7 +9,7 @@ import { decorOf } from '../../logic/scenery';
 import { chestArt, exitArt, MIMIC_ART } from '../mapKit';
 import { thingArt, zoneOfMapId } from '../mapView';
 import type { AdventureSceneState } from '../sceneState';
-import { cardOf, type ArtFn } from './artKit';
+import { SPRITE, cardOf, type ArtFn } from './artKit';
 import { buildBarrier } from './barriers';
 import { TILT, cardBatch, shadowStandIns, type CardLook, type CardUniforms, type Placed } from './cards';
 import { decksOf, deckAt } from './decks';
@@ -230,7 +230,7 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
   // Enemy groups and chests (a boss of the corruption stands in a pool of its ink).
   const foes = new Foes(u, blob, ground);
   group.add(foes.group);
-  const mimic = await cardOf(art, MIMIC_ART, true);
+  const mimic = await cardOf(art, MIMIC_ART, true, undefined, SPRITE);
   for (const gr of map.groups) {
     if (inkPools && gr.kind === 'boss') {
       const pool = new InkPool(blob, gr.x + 0.5, ground(gr.x + 0.5, gr.y + 0.9), gr.y + 0.9);
@@ -239,13 +239,13 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
     }
     const view = s.groups.find((x) => x.id === gr.id);
     const id = view?.art ?? ENEMIES[gr.pool[0]?.enemies[0] ?? '']?.art;
-    const card = id ? await cardOf(art, id, true) : null;
+    const card = id ? await cardOf(art, id, true, undefined, SPRITE) : null;
     if (!card) continue;
     foes.addFoe({ id: gr.id, card, mimic, x: gr.x + 0.5, z: gr.y + 0.9, h: view?.size || FOE_H[gr.kind ?? 'normal'] || 1.7, phase: hash2(gr.x, gr.y, 22) * 6 });
     if (view) foes.setFoe(gr.id, { asleep: view.asleep, defeated: view.defeated, golden: !!view.affix?.golden, disguised: view.disguised });
   }
   for (const c of map.chests) {
-    const [card, openCard] = await Promise.all([cardOf(art, chestArt(c.type, false), true), cardOf(art, chestArt(c.type, true), true)]);
+    const [card, openCard] = await Promise.all([cardOf(art, chestArt(c.type, false), true, undefined, SPRITE), cardOf(art, chestArt(c.type, true), true, undefined, SPRITE)]);
     if (!card) continue;
     foes.addChest({ id: c.id, card, openCard, x: c.x + 0.5, z: c.y + 0.9, phase: hash2(c.x, c.y, 23) * 6 });
     foes.setChest(c.id, s.openedChests.includes(c.id));

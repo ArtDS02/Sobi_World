@@ -2,8 +2,9 @@
 // contact shadow. It never walks by itself: the host (the game's Walker, or the lab's driver) says where everyone stands, which way the
 // leader faces and whether it moves; this only poses the pictures. World units: one tile = 1 (game px / tile).
 import * as THREE from 'three';
-import { cardOf, type ArtFn } from './artKit';
+import { SPRITE, cardOf, type ArtFn } from './artKit';
 import { TILT, cardSprite, setSprite, withXray, type CardUniforms } from './cards';
+import { AO_OPACITY, AO_RADIUS, litSprite } from './spriteLight';
 import type { Card } from './textures';
 
 export type Face = 'up' | 'down' | 'left' | 'right';
@@ -43,7 +44,7 @@ export class Party {
     blob: THREE.Texture,
     private readonly tile = 40,
   ) {
-    this.shadowMat = new THREE.MeshBasicMaterial({ map: blob, color: 0x000000, transparent: true, opacity: 0.38, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
+    this.shadowMat = new THREE.MeshBasicMaterial({ map: blob, color: 0x000000, transparent: true, opacity: AO_OPACITY, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
   }
 
   /** Loads the leader (`chr_so` / `chr_bi`, by state `<face>_<frame>`) and the companions by art id; replaces what was there. */
@@ -51,7 +52,7 @@ export class Party {
     this.group.clear();
     this.leaderCards.clear();
     const jobs = FACES.flatMap((f) => FRAMES.map(async (fr) => {
-      const c = await cardOf(art, leaderId, true, `${f}_${fr}`);
+      const c = await cardOf(art, leaderId, true, `${f}_${fr}`, SPRITE);
       if (c) this.leaderCards.set(`${f}_${fr}`, c);
     }));
     await Promise.all(jobs);
@@ -62,10 +63,11 @@ export class Party {
       if (idle && walk && (idle.tex.image as HTMLCanvasElement).width > (walk.tex.image as HTMLCanvasElement).width * 2) this.leaderCards.set(`${f}_idle`, walk);
     }
     const first = this.leaderCards.get('down_idle');
-    this.followerCards = (await Promise.all(followerArts.map((id) => cardOf(art, id, true)))).filter((c): c is Card => !!c);
+    this.followerCards = (await Promise.all(followerArts.map((id) => cardOf(art, id, true, undefined, SPRITE)))).filter((c): c is Card => !!c);
     this.leader = first ? withXray(cardSprite(first, this.u, { sway: 0, tilt: TILT, near: LEADER_NEAR }), first, this.u, LEADER_NEAR) : null;
     this.followers = this.followerCards.map((c) => withXray(cardSprite(c, this.u, { sway: 0, tilt: TILT, near: FOLLOWER_NEAR }), c, this.u, FOLLOWER_NEAR));
     const bodies = [...(this.leader ? [this.leader] : []), ...this.followers];
+    for (const b of bodies) litSprite(b, this.u);
     // The party marks its pixels in the stencil and the see-through ghosts skip them: a companion hidden behind the leader must not
     // paint its warm ghost over the leader's face (only what hides it in the scene shows the ghost).
     for (const b of bodies) {
@@ -97,7 +99,7 @@ export class Party {
     const card = this.leaderCards.get(`${leader.face}_${frame}`);
     if (card) setSprite(this.leader, card, LEADER_H);
     const lift = leader.moving ? Math.abs(Math.sin(this.frames * Math.PI * 0.5)) * 0.08 : 0;
-    this.stand(this.leader, this.shadows[0]!, leader.x / this.tile, leader.y / this.tile, ground, lift, leader.moving ? 1 : 1 + Math.sin(t * 2.4) * 0.012, 0.9);
+    this.stand(this.leader, this.shadows[0]!, leader.x / this.tile, leader.y / this.tile, ground, lift, leader.moving ? 1 : 1 + Math.sin(t * 2.4) * 0.012);
     this.followers.forEach((m, i) => {
       const at = pose.followers[i];
       if (!at) return;
@@ -107,7 +109,7 @@ export class Party {
       const side = this.sideOf(i, x, z, pose, free);
       this.spread[i] = (this.spread[i] ?? 0) + (side - (this.spread[i] ?? 0)) * (1 - Math.exp(-dtMs / 260));
       const sx = x + this.spread[i]!;
-      this.stand(m, this.shadows[i + 1]!, free(sx, z) ? sx : x, z, ground, hop, 1 + Math.sin(t * 2.2 + i) * 0.015, 0.75);
+      this.stand(m, this.shadows[i + 1]!, free(sx, z) ? sx : x, z, ground, hop, 1 + Math.sin(t * 2.2 + i) * 0.015);
     });
   }
 
@@ -130,11 +132,12 @@ export class Party {
     return [want, -want, 0].find((o) => free(x + o, z)) ?? 0;
   }
 
-  private stand(m: THREE.Mesh, sh: THREE.Mesh, x: number, z: number, ground: (x: number, z: number) => number, lift: number, sy: number, shadowW: number) {
+  /** Poses a body and its contact shade (a round soft AO of radius AO_RADIUS; the real shadow is the card's own, spriteLight.ts). */
+  private stand(m: THREE.Mesh, sh: THREE.Mesh, x: number, z: number, ground: (x: number, z: number) => number, lift: number, sy: number) {
     const y = ground(x, z);
     m.position.set(x, y + lift - 0.03, z);
     m.scale.y *= sy;
     sh.position.set(x, y + 0.03, z - 0.05);
-    sh.scale.set(shadowW * (1 - lift), 1, shadowW * 0.42 * (1 - lift));
+    sh.scale.setScalar(AO_RADIUS * 2 * (1 - lift));
   }
 }

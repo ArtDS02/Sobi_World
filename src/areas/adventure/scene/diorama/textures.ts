@@ -3,6 +3,7 @@
 // (grass tufts, planks, a soft blob, a glow). Browser only.
 import * as THREE from 'three';
 import { rng } from './noise';
+import { cleanSpriteEdge } from './spriteEdge';
 
 export interface Card {
   tex: THREE.Texture;
@@ -48,13 +49,18 @@ export function texture(canvas: HTMLCanvasElement, srgb = true): THREE.CanvasTex
   return t;
 }
 
+/** How a picture is cut: `sprite` (a character, foe or chest) also gets a clean edge (spriteEdge.ts: colour bled out, outer ring softened). */
+export interface CardCut {
+  sprite?: boolean;
+}
+
 /**
  * A kit picture as a card: painted shadow taken out, cropped to its drawn pixels. `keepShadow` true leaves the picture whole (a grey
  * stone is not mistaken for a shadow); a number (share of the height, 0–1) leaves it whole above that line and drops what lies below
  * (a boulder's painted ground shadow, which the scene replaces with a soft one).
  */
-export function loadCard(url: string, keepShadow: boolean | number = false): Promise<Card> {
-  const key = `${url}|${keepShadow}`;
+export function loadCard(url: string, keepShadow: boolean | number = false, cut: CardCut = {}): Promise<Card> {
+  const key = `${url}|${keepShadow}|${cut.sprite ? 1 : 0}`;
   let p = loaded.get(key);
   if (!p) {
     p = img(url).then((i) => {
@@ -87,7 +93,13 @@ export function loadCard(url: string, keepShadow: boolean | number = false): Pro
       const out = document.createElement('canvas');
       out.width = w;
       out.height = h;
-      out.getContext('2d')!.drawImage(c, x0, y0, w, h, 0, 0, w, h);
+      const octx = out.getContext('2d', { willReadFrequently: !!cut.sprite })!;
+      octx.drawImage(c, x0, y0, w, h, 0, 0, w, h);
+      if (cut.sprite) {
+        const edge = octx.getImageData(0, 0, w, h);
+        cleanSpriteEdge(edge.data, w, h);
+        octx.putImageData(edge, 0, 0);
+      }
       const t = texture(out);
       t.generateMipmaps = true;
       return { tex: t, aspect: w / h, normal: puffyNormals(out) };

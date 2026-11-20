@@ -28,6 +28,12 @@ export default {
     // An Area's logic is pure like core: simulate() serves online, background and offline alike.
     { match: /^src\/areas\/[^/]+\/logic\//, patterns: PURE },
     { dir: 'src', patterns: [/from 'electron'/, /from 'node:/, /require\(/] },
+    // The diorama's code-built geometry (docs/agent-loop/forest-3d/design.md §A): no picture of any kind, no flat card, no card kit.
+    // Characters, foes and VFX stay pictures outside geo/. After the gate: the same rule for dressing.ts once the card path goes.
+    {
+      dir: 'src/areas/adventure/scene/diorama/geo',
+      patterns: [/loadCard\(/, /loadTiling\(/, /loadCrop\(/, /cardOf\(/, /forestKit\(/, /registryArt\(/, /TextureLoader/, /new Image\(/, /\.png['"]/, /PlaneGeometry/, /\bmap\s*[:=]/, /alphaMap/, /from '\.\.\/(cards|textures|artKit)'/],
+    },
   ],
   barrels: [{ index: 'src/styles/features/_index.scss', glob: 'src/styles/features/_*.scss' }],
   bannedFileNames: ['utils', 'helpers', 'misc', 'common', 'shared'],

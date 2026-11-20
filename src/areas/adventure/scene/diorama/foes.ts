@@ -5,6 +5,7 @@
 // opened. Soft contact shadows ground them all. The host says each one's state (`setFoe`, `setChest`) from the scene state.
 import * as THREE from 'three';
 import { cardSprite, setSprite, type CardUniforms } from './cards';
+import { AO_OPACITY, AO_RADIUS, litSprite } from './spriteLight';
 import type { Card } from './textures';
 
 /** The state of an enemy group, from the scene state (decision 045). */
@@ -71,6 +72,8 @@ const smooth = (a: number, b: number, x: number) => {
   const k = Math.min(1, Math.max(0, (x - a) / (b - a)));
   return k * k * (3 - 2 * k);
 };
+/** Diameter of the contact shade under a body `w` tiles wide (radius AO_RADIUS up to a body 0.9 wide, then growing with it, at most 2.2×). */
+const aoSize = (w: number) => AO_RADIUS * 2 * Math.min(2.2, Math.max(1, w / 0.9));
 const CALM: FoeState = { asleep: false, defeated: false, golden: false, disguised: false };
 
 export class Foes {
@@ -84,19 +87,20 @@ export class Foes {
     private readonly blob: THREE.Texture,
     private readonly ground: (x: number, z: number) => number,
   ) {
-    this.shadowMat = new THREE.MeshBasicMaterial({ map: blob, color: 0x000000, transparent: true, opacity: 0.42, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
+    this.shadowMat = new THREE.MeshBasicMaterial({ map: blob, color: 0x000000, transparent: true, opacity: AO_OPACITY, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });
   }
 
+  /** The contact shade (AO) under a body `w` tiles wide: round, radius AO_RADIUS for a party-sized body, wider for a big one. */
   private shadow(x: number, z: number, w: number): THREE.Mesh {
     const s = new THREE.Mesh(new THREE.PlaneGeometry(1, 1).rotateX(-Math.PI / 2), this.shadowMat);
     s.position.set(x, this.ground(x, z) + 0.03, z - 0.05);
-    s.scale.set(w, 1, w * 0.42);
+    s.scale.setScalar(aoSize(w));
     this.group.add(s);
     return s;
   }
 
   private stand(card: Card, x: number, z: number, h: number): THREE.Mesh {
-    const mesh = cardSprite(card, this.u);
+    const mesh = litSprite(cardSprite(card, this.u), this.u);
     setSprite(mesh, card, h);
     mesh.position.set(x, this.ground(x, z) - 0.03, z);
     this.group.add(mesh);
@@ -181,7 +185,7 @@ export class Foes {
       f.mesh.position.set(f.x, this.ground(f.x, zd) - 0.03 + hop, zd);
       f.shadow.position.set(f.x, this.ground(f.x, zd) + 0.03, zd - 0.05);
       f.mesh.rotation.z = Math.sin(t * 1.3 + f.phase) * 0.03 + near * 0.06 * Math.sign(party.x - f.x);
-      f.shadow.scale.set(f.h * f.card.aspect * 0.85 * (1 - hop * 0.8), 1, f.h * f.card.aspect * 0.36 * (1 - hop * 0.8));
+      f.shadow.scale.setScalar(aoSize(f.h * f.card.aspect * 0.85) * (1 - hop * 0.8));
       if (f.ring.visible) f.ring.material.opacity = 0.4 + 0.2 * Math.sin(t * 2.2 + f.phase);
     }
     for (const c of this.chests) {

@@ -63,6 +63,11 @@ export class LabDriver {
         }
   }
 
+  /** The leader's feet, tiles. */
+  get at(): { x: number; y: number } {
+    return { x: this.pos.x / this.map.tile, y: this.pos.y / this.map.tile };
+  }
+
   /** One tick: walks, and returns where everyone stands. */
   step(dtMs: number): PartyPose {
     const k = this.keys;

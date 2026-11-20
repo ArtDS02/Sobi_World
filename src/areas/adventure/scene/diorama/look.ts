@@ -141,6 +141,8 @@ export class Look {
   private readonly final: ShaderPass;
   private readonly fxaa: ShaderPass;
   preset: Preset = PRESETS.day;
+  /** A sun direction that replaces the preset's (the code-built geometry's light, geo/light.ts); null = the preset's. */
+  sunDir: readonly [number, number, number] | null = null;
 
   constructor(
     private readonly renderer: THREE.WebGLRenderer,
@@ -214,7 +216,7 @@ export class Look {
 
   /** Keeps the sun and its shadow box over what the camera looks at, and the lantern over the party. */
   follow(target: THREE.Vector3, party: THREE.Vector3) {
-    const d = this.preset.sunDir;
+    const d = this.sunDir ?? this.preset.sunDir;
     this.sun.position.set(target.x + d[0] * 30, target.y + d[1] * 30, target.z + d[2] * 30);
     this.sun.target.position.copy(target);
     this.lantern.position.set(party.x, party.y + 2.2, party.z + 0.6);

@@ -2,6 +2,7 @@
 // is in the game. Walk with WASD / arrows (the game's own `walkableOf` + `stepCharacter`, labDriver.ts); map, time of day, quality and
 // wind switch live; the review points of the map's contract put the party where the comparison shots are taken; the simulation buttons
 // put the groups to sleep, defeat them, make them golden, open the chests; exits and gates start shut (a fresh save) and open on a switch. Reads the game's content; writes nothing.
+// `#/diorama-lab?geo=1&cover=A|B` builds the code-built geometry (docs/agent-loop/forest-3d/design.md); key G shows the grid of what blocks.
 import { MAPS } from '../../../src/areas/adventure/logic/config/content';
 import { CONTRACT_IDS, reviewSpots } from '../../../src/areas/adventure/scene/diorama/contracts';
 import { DioramaView, type ViewOpts } from '../../../src/areas/adventure/scene/diorama/dioramaView';
@@ -20,6 +21,19 @@ export interface LabHandle {
   /** Draw calls, triangles and live objects of the last frame (for the FPS profile). */
   stats(): { calls: number; triangles: number; meshes: number };
   goto(x: number, y: number): void;
+  /** Shows or hides the grid of what blocks (key G); returns whether it shows. */
+  grid(on: boolean): boolean;
+  /** The graphics card's name. */
+  gpu(): string;
+  /** The leader's feet, tiles. */
+  pos(): { x: number; y: number };
+}
+
+/** The lab's switches read from the route's query (`?geo=1&cover=A|B`). */
+function routeOpts(): Pick<ViewOpts, 'geo' | 'cover'> {
+  const q = new URLSearchParams(location.hash.split('?')[1] ?? '');
+  const cover = q.get('cover');
+  return { geo: q.get('geo') === '1', cover: cover === 'A' || cover === 'B' ? cover : undefined };
 }
 
 const ui = {
@@ -34,6 +48,7 @@ const ui = {
 };
 const sim = { asleep: false, defeated: false, golden: false, chests: false };
 let live: { dispose(): void } | null = null;
+let gridOn = false;
 let guard = 0;
 
 const chip = (on: boolean, attrs: string, label: string) => `<button class="rl-chip${on ? ' is-on' : ''}" ${attrs}>${label}</button>`;
@@ -103,7 +118,7 @@ export function renderDioramaLab(content: HTMLElement) {
       renderDioramaLab(content);
       return;
     }
-    h?.setOpts({ time: ui.time, quality: ui.quality, wind: ui.wind });
+    h?.setOpts({ time: ui.time, quality: ui.quality, wind: ui.wind, ...routeOpts() });
     content.querySelectorAll<HTMLElement>('[data-time]').forEach((x) => x.classList.toggle('is-on', x.dataset.time === ui.time));
     content.querySelector('[data-wind]')?.classList.toggle('is-on', ui.wind);
   });
@@ -138,6 +153,9 @@ function mount(stage: HTMLElement) {
       driver?.goto(x, y);
       snap = true;
     },
+    grid: (on) => (gridOn = view?.setGrid(on) ?? false),
+    pos: () => driver?.at ?? { x: 0, y: 0 },
+    gpu: () => view?.gpuName() ?? '',
   };
   const fit = new ResizeObserver(() => view?.setSize(stage.clientWidth, stage.clientHeight));
   const frame = (now: number) => {
@@ -167,12 +185,13 @@ function mount(stage: HTMLElement) {
   (window as unknown as { diorama?: LabHandle }).diorama = handle;
   void loadArt()
     .then(async (art) => {
-      view = new DioramaView(art, { time: ui.time, quality: ui.quality, wind: ui.wind }, window.devicePixelRatio);
+      view = new DioramaView(art, { time: ui.time, quality: ui.quality, wind: ui.wind, ...routeOpts() }, window.devicePixelRatio);
       stage.appendChild(view.canvas);
       view.setSize(stage.clientWidth, stage.clientHeight);
       fit.observe(stage);
       driver = new LabDriver(map, LAB_TEAM.length);
       await view.enter(map, state, closed);
+      gridOn = view.setGrid(gridOn);
       stage.querySelector('.dio__loading')?.remove();
       last = performance.now();
       win.t0 = last;
@@ -184,6 +203,8 @@ function mount(stage: HTMLElement) {
   const me = {
     dispose() {
       cancelAnimationFrame(raf);
+      // Key G is the view's own (dev builds): keep what it was set to for the next map.
+      gridOn = view?.grid.on ?? gridOn;
       fit.disconnect();
       driver?.dispose();
       view?.dispose();

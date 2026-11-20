@@ -14,6 +14,8 @@ export interface CardUniforms {
   uPlayer: { value: THREE.Vector3 };
   /** The party on screen: x, y (device px, from the bottom) and the radius of the see-through circle. */
   uSee: { value: THREE.Vector3 };
+  /** The sprites' sun rim (spriteLight.ts): the sun's way on screen (x right, y up) and the rim's colour. */
+  uRimDir: { value: THREE.Vector2 }; uRimCol: { value: THREE.Color };
 }
 
 export const newCardUniforms = (): CardUniforms => ({
@@ -21,6 +23,7 @@ export const newCardUniforms = (): CardUniforms => ({
   uWind: { value: 1 },
   uPlayer: { value: new THREE.Vector3() },
   uSee: { value: new THREE.Vector3(-1e4, -1e4, 0) },
+  uRimDir: { value: new THREE.Vector2(-0.5, 0.85) }, uRimCol: { value: new THREE.Color(0, 0, 0) },
 });
 
 export interface CardLook {
@@ -133,7 +136,7 @@ if (uSeeOn > .5 && vFootZ > uPlayer.z - .2) {
 }
 
 /** Puts the card's motion (sway, bend, lean) and its real foot into a material's vertex shader. */
-function patchVertex(sh: THREE.WebGLProgramParametersWithUniforms, u: CardUniforms, look: CardLook, lit: boolean) {
+export function patchVertex(sh: THREE.WebGLProgramParametersWithUniforms, u: CardUniforms, look: CardLook, lit: boolean) {
   Object.assign(sh.uniforms, u, {
     uSway: { value: look.sway },
     uTilt: { value: look.tilt },
@@ -277,6 +280,8 @@ export function cardSprite(card: Card, u: CardUniforms, look: CardLook = { sway:
 export function setSprite(mesh: THREE.Mesh, card: Card, h: number, flip = false) {
   const mat = mesh.material as THREE.MeshLambertMaterial;
   if (mat.map !== card.tex) mat.map = card.tex;
+  const depth = mesh.customDepthMaterial as THREE.MeshDepthMaterial | undefined;
+  if (depth && depth.map !== card.tex) depth.map = card.tex;
   const xray = mesh.userData.xray as THREE.Mesh | undefined;
   if (xray) (xray.material as THREE.MeshBasicMaterial).map = card.tex;
   mesh.scale.set(h * card.aspect * (flip ? -1 : 1), h, 1);
