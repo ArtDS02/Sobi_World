@@ -1,0 +1,26 @@
+{
+ "note": "Picture crops of the kit sheets (design4.md §A4 command 2): name -> picture (under art_inbox/agent-loop/forest-3d/) and box x,y,w,h in px of the picture (64 px per tile). The ten D3 tree crops are kept as they were; edge_moss is the coder's box (C1a). sheets.<id>.<kind> lists the crops left of that kind's row; a kind without crops shows '—'.",
+ "ppt": 64,
+ "crops": {
+  "A_T1": { "picture": "D/ref_A.png", "box": [995, 455, 265, 285] },
+  "A_T2": { "picture": "D/ref_A.png", "box": [595, 640, 285, 320], "split": true },
+  "A_cluster": { "picture": "D/ref_A.png", "box": [405, 265, 630, 695] },
+  "edge_solo": { "picture": "D2/ref_edge_full.png", "box": [715, 397, 366, 398] },
+  "edge_small": { "picture": "D2/ref_edge_full.png", "box": [1185, 1542, 262, 278] },
+  "edge_north": { "picture": "D2/ref_edge_full.png", "box": [1463, 0, 652, 445] },
+  "deep_pine": { "picture": "D2/ref_deep_full.png", "box": [2957, 1185, 342, 508] },
+  "deep_roots": { "picture": "D2/ref_deep_full.png", "box": [3307, 350, 334, 143] },
+  "deep_broad": { "picture": "D2/ref_deep_full.png", "box": [2647, 612, 294, 501] },
+  "hollow": { "picture": "D2/ref_hollow_full.png", "box": [572, 787, 398, 421] },
+  "edge_moss": { "picture": "D2/ref_edge_full.png", "box": [3115, 735, 305, 205] }
+ },
+ "sheets": {
+  "C1": {
+   "oak": ["A_T1", "edge_solo"],
+   "grove": ["A_T2"],
+   "canopy": ["A_cluster"],
+   "pine": ["deep_pine"],
+   "bush": ["edge_moss"]
+  }
+ }
+}

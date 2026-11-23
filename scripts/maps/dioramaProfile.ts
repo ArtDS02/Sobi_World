@@ -1,5 +1,6 @@
 // Draw-call / triangle / FPS profile of the diorama on each review spot of a map (Admin "Diorama map"). Tooling only.
 // Usage: npx tsx scripts/maps/dioramaProfile.ts --base http://localhost:5193 [--map map_forest_edge] [--quality full|light] [--stage <px wide, default 1600>] [--gpu] [--geo]
+//        [--spots x,y;x,y…  (tiles; instead of the map's review points, design4 §A4 command 7: frame A = 46,24)]
 //        [--hold <ms per spot, default 3000>] [--ledger  (per spot the triangles by object name, camera pass + shadow pass, top 12)]
 // Per spot: the mean FPS, and over the spot's hold (after it settled) the frame times: mean, 99th percentile and the slowest frame.
 import { openBrowser } from '../anim-review/lib/session';
@@ -8,7 +9,7 @@ const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
   return i > 0 ? process.argv[i + 1]! : fallback;
 };
-type Win = { diorama?: { ready: boolean; fps: number; mapId: string; stats: () => unknown; frameTimes: () => { n: number; mean: number; p99: number; max: number }; breakdown: () => Promise<Record<string, { main: number; shadow: number }>> } };
+type Win = { diorama?: { goto: (x: number, y: number) => void; ready: boolean; fps: number; mapId: string; stats: () => unknown; frameTimes: () => { n: number; mean: number; p99: number; max: number }; breakdown: () => Promise<Record<string, { main: number; shadow: number }>> } };
 const { browser, gpu } = await openBrowser(process.argv.includes('--gpu'));
 const page = await browser.newPage({
   viewport: { width: 1900, height: 1200 },
@@ -35,10 +36,15 @@ if (arg('quality', 'full') === 'light') {
   await page.click('[data-quality="light"]');
   await built();
 }
-const n = await page.evaluate(() => document.querySelectorAll('[data-spot]').length);
+const custom = arg('spots', '')
+  .split(';')
+  .filter(Boolean)
+  .map((p) => p.split(',').map(Number) as [number, number]);
+const n = custom.length || (await page.evaluate(() => document.querySelectorAll('[data-spot]').length));
 console.log(`gpu: ${gpu}`);
 for (let i = 0; i < n; i += 1) {
-  await page.click(`[data-spot="${i}"]`);
+  if (custom.length) await page.evaluate(([x, y]) => (window as unknown as Win).diorama!.goto(x!, y!), custom[i]!);
+  else await page.click(`[data-spot="${i}"]`);
   await page.waitForTimeout(500);
   await built();
   await page.waitForTimeout(800);
@@ -49,7 +55,7 @@ for (let i = 0; i < n; i += 1) {
     s: (window as unknown as Win).diorama!.stats(),
     t: (window as unknown as Win).diorama!.frameTimes(),
   }));
-  console.log(`spot ${i + 1}: ${Math.round(r.fps)} fps · frames ${r.t.n} mean ${r.t.mean.toFixed(1)} ms p99 ${r.t.p99.toFixed(1)} ms slowest ${r.t.max.toFixed(1)} ms ${JSON.stringify(r.s)}`);
+  console.log(`spot ${custom.length ? custom[i]!.join(',') : i + 1}: ${Math.round(r.fps)} fps · frames ${r.t.n} mean ${r.t.mean.toFixed(1)} ms p99 ${r.t.p99.toFixed(1)} ms slowest ${r.t.max.toFixed(1)} ms ${JSON.stringify(r.s)}`);
   if (process.argv.includes('--ledger')) {
     const b = await page.evaluate(() => (window as unknown as Win).diorama!.breakdown());
     const rows = Object.entries(b).sort((x, y) => y[1].main + y[1].shadow - (x[1].main + x[1].shadow));

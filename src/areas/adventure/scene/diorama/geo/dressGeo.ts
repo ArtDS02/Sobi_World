@@ -12,6 +12,7 @@ import { heightAt, type Grid } from '../field';
 import { geoBatch, type GeoItem } from './instances';
 import type { Lod } from './kit/tree';
 import { VARIANTS } from './kit/variants';
+import { aoOf, contactDiscs } from './overlap';
 import { placeFeetGeo, scatterOpen, type GeoPlace } from './placeRules';
 import type { WindUniforms } from './wind';
 
@@ -90,10 +91,15 @@ export function itemsOf(placed: readonly GeoPlace[], g: Grid, light = false): Ge
   return placed.map((p) => ({ kind: p.kind, v: p.seed % (p.r === 0 ? 2 : VARIANTS), x: p.x, y: footY(g, p.x, p.z, p.r), z: p.z, seed: p.seed, size: p.size, yaw: p.yaw, still: p.still, ...drawOf(p, g, light) }));
 }
 
-/** The woods and open-ground decoration of an area in the object kit (`light`: the light quality's density and shadows). */
+/** The woods and open-ground decoration of an area in the object kit (`light`: the light quality's density and shadows), with the
+ *  overlap shading of design4 §A3: each copy's contact shade by its neighbours (O2) and a contact disc under each (O1). */
 export function dressGeo(plan: BlockerPlan, area: AreaMap, g: Grid, u: WindUniforms, c: SceneContract, light: boolean): GeoDressing {
   const { feet, placed } = geoPlaces(plan, area, g, c, light ? 0.4 : 0.7);
-  const group = geoBatch(itemsOf(placed, g, light), u, light);
+  const items = itemsOf(placed, g, light);
+  const ao = aoOf(items);
+  items.forEach((it, i) => (it.ao = ao[i]));
+  const group = geoBatch(items, u, light);
+  group.add(contactDiscs(items, (x, z) => heightAt(g, x, z)));
   group.name = 'geo-woods';
   return { group, feet, placed };
 }

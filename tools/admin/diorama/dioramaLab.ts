@@ -4,6 +4,7 @@
 // put the groups to sleep, defeat them, make them golden, open the chests; exits and gates start shut (a fresh save) and open on a switch. Reads the game's content; writes nothing.
 // `#/diorama-lab?geo=1&cover=A|B` builds the code-built geometry (docs/agent-loop/forest-3d/design.md); key G shows the grid of what blocks.
 // `#/diorama-lab?turntable=1` shows the turntable of the code-built object kit instead (turntableLab.ts, loaded only then).
+// `#/diorama-lab?kitsheet=1` shows the kit sheets (kitSheet.ts, design4.md §A4).
 import { MAPS } from '../../../src/areas/adventure/logic/config/content';
 import { CONTRACT_IDS, reviewSpots } from '../../../src/areas/adventure/scene/diorama/contracts';
 import { DioramaView, type ViewOpts } from '../../../src/areas/adventure/scene/diorama/dioramaView';
@@ -80,6 +81,13 @@ export function renderDioramaLab(content: HTMLElement) {
     live = null;
     content.innerHTML = '<p class="dio__loading">Đang dựng bảng xoay…</p>';
     void import('./turntableLab').then((m) => m.renderTurntable(content));
+    return;
+  }
+  if (new URLSearchParams(location.hash.split('?')[1] ?? '').get('kitsheet') === '1') {
+    live?.dispose();
+    live = null;
+    content.innerHTML = '<p class="dio__loading">Đang dựng tờ danh mục…</p>';
+    void import('./kitSheet').then((m) => m.renderKitSheet(content));
     return;
   }
   const map = MAPS[ui.map]!;

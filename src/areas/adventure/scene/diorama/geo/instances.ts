@@ -9,6 +9,7 @@ import { rngOf } from './kit/shape';
 import type { Lod } from './kit/tree';
 import { LOD_KINDS, SPEC, VARIANTS, heightOf, kindGeo, seedOf, type Kind } from './kit/variants';
 import { TRUNK_INK_PX, outlineMaterial, trunkInk } from './outline';
+import { castsShadow } from './overlap';
 import { PALETTE } from './palette';
 import { toonMaterial } from './toon';
 import type { WindUniforms } from './wind';
@@ -34,6 +35,8 @@ export interface GeoItem {
   lod?: Lod;
   /** No ink shell (a tree whose outline its neighbours hide). */
   bare?: boolean;
+  /** O2 (overlap.ts `aoOf`): the extra contact shade of the lowest 30 %, 0 = none. */
+  ao?: number;
 }
 
 /** Materials per wind clock (a rebuilt view brings its own uniforms: a material cached for an older view would read a clock that
@@ -47,14 +50,15 @@ const cacheOf = (w: WeakMap<WindUniforms, Map<string, THREE.Material>>, u: WindU
 };
 const welded = new WeakMap<THREE.BufferGeometry, THREE.BufferGeometry>();
 
-/** The lit toon material of a kind's variant (white base, the colour is in the vertices). */
-export function kindMaterial(u: WindUniforms, kind: Kind, v: number): THREE.Material {
-  const key = `${kind}:${v % VARIANTS}`;
+/** The lit toon material of a kind's variant (white base, the colour is in the vertices); `ao` reads the copies' `aoLow`; `rim`
+ *  off for a plain copy (Lod ≥ 1). */
+export function kindMaterial(u: WindUniforms, kind: Kind, v: number, ao = false, rim = true): THREE.Material {
+  const key = `${kind}:${v % VARIANTS}${ao ? ':ao' : ''}${rim ? '' : ':plain'}`;
   const bodies = cacheOf(bodiesOf, u);
   let m = bodies.get(key);
   if (!m) {
     const s = SPEC[kind];
-    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(kindGeo(kind, v)), underside: s.underside, soft: !!s.tree });
+    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(kindGeo(kind, v)), underside: s.underside, soft: !!s.tree, ao, rim });
     if (s.twoSided) {
       // A thin leaf drawn from both sides would shade itself in its own shadow map: it casts from its front faces only.
       mat.side = THREE.DoubleSide;
@@ -140,30 +144,42 @@ export function geoBatch(items: readonly GeoItem[], u: WindUniforms, light = fal
   for (const list of by.values()) {
     const { kind, v, lod, bare } = list[0]!;
     const geo = kindGeo(kind, v, lod);
-    const body = new THREE.InstancedMesh(geo, kindMaterial(u, kind, v), list.length);
+    const ao = list.some((it) => (it.ao ?? 0) > 0);
+    const body = new THREE.InstancedMesh(ao ? withAo(geo, list) : geo, kindMaterial(u, kind, v, ao, !lod), list.length);
     body.name = `${kind}|lod${lod ?? 0}${bare ? '|bare' : ''}`;
     list.forEach((it, i) => {
       placement(it, m, c);
       body.setMatrixAt(i, m);
       body.setColorAt(i, c);
     });
-    // Tufts, flowers, mushrooms and ferns cast no shadow (too small to read, or under the trees' own). A bare plain crown (inside
-    // the packed wood) throws its shadow only onto its neighbours' crowns: it casts none, the wood's edge trees do.
-    // Light quality: a plain crown casts none either.
-    body.castShadow = SPEC[kind].bigShadow && !bare && !(light && lod);
+    // design4 O3: in full quality every kind casts (light: the trees, bushes and rocks). A bare plain crown (inside the packed wood)
+    // throws its shadow only onto its neighbours' crowns: it casts none, the wood's edge trees do. Light: a plain crown none either.
+    body.castShadow = castsShadow(kind, light) && !bare && !(light && lod);
     body.receiveShadow = true;
     body.computeBoundingSphere();
     if (body.boundingSphere) body.boundingSphere.radius += 0.5;
     group.add(body);
-    // A crown's shadow is cast by its next plainer copy (Lod + 1): a soft shadow shows no knobs, the crown's own triangles drawn a
+    // A crown's (or a fern's) shadow is cast by its next plainer copy (Lod + 1): a soft shadow shows no knobs, the crown's own triangles drawn a
     // second time for the sun would cost a third of the frame (U3c v2 Chỉ đạo 1).
-    if (body.castShadow && (lod ?? 0) < 2 && LOD_KINDS.includes(kind) && kind !== 'fern') {
+    if (body.castShadow && (lod ?? 0) < 2 && LOD_KINDS.includes(kind)) {
       body.castShadow = false;
-      group.add(shadowProxy(body, kindGeo(kind, v, ((lod ?? 0) + 1) as Lod)));
+      // A fern's shadow (design4 O3: every kind casts in full quality) from its one-frond copy: within the frame's budget.
+      group.add(shadowProxy(body, kindGeo(kind, v, kind === 'fern' ? 2 : (((lod ?? 0) + 1) as Lod))));
     }
     if (SPEC[kind].shell && !bare) group.add(Object.assign(shellOf(body, shellGeo(geo), shellMaterial(u, kind, v)), { name: `${body.name}|shell` }));
   }
   return group;
+}
+
+/** The body's geometry with the copies' O2 shade (`aoLow`, one per copy): the kit's buffers shared, only the wrapper is new. */
+function withAo(geo: THREE.BufferGeometry, list: readonly GeoItem[]): THREE.BufferGeometry {
+  const g = new THREE.BufferGeometry();
+  for (const [name, attr] of Object.entries(geo.attributes)) g.setAttribute(name, attr);
+  g.setIndex(geo.index);
+  g.boundingBox = geo.boundingBox;
+  g.boundingSphere = geo.boundingSphere;
+  g.setAttribute('aoLow', new THREE.InstancedBufferAttribute(Float32Array.from(list, (it) => it.ao ?? 0), 1));
+  return g;
 }
 
 const proxyGeos = new Map<THREE.BufferGeometry, THREE.BufferGeometry>();

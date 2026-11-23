@@ -4,6 +4,7 @@
 // light read as one flat ambient (the hemisphere light by the normal would smear the three steps into a gradient). The steps are
 // spread evenly over the cosine to the sun (the geometry's sun shines from behind-left, geo/light.ts, so a volume shows all three),
 // and a shadowed point takes the dark step instead of a fourth, darker tone.
+// O6 (design4 §A3): a thin rim on the sunward upper edge; O2: the per-instance contact shade of the lowest 30 % (`ao`).
 import * as THREE from 'three';
 import { windPatch, type WindUniforms } from './wind';
 
@@ -85,14 +86,45 @@ export interface ToonOpts {
   underside?: number;
   /** The trees' soft ramp (toonRamp('soft')) and soft shadow; the rest keep the crisp steps. */
   soft?: boolean;
+  /** The copies carry the per-instance `aoLow` (overlap.ts O2): their lowest 30 % darkened by that share. */
+  ao?: boolean;
+  /** O6 rim, default on; off for the plain crowns (their few flat facets near grazing would each light up, not just the rim). */
+  rim?: boolean;
 }
+
+/** O6 (design4 §A3): the sunward rim, `RIM · (1 − |n·v|)³ · max(0, n.y)` on the side facing the sun, a share of the sunlit colour. */
+export const RIM = 0.25;
+/** O6: the rim is added as a share of the sun's light (not of the surface colour), so it reads on a dark crown too. */
+export const RIM_GAIN = 2.5;
+/** O3 / O5: a point in the sun's shadow loses this share of all its light (the ramp's dark step alone left a shaded face in
+ *  shadow as bright as out of it: a receiver read only 10–12 % darker, design4 §A3 asks ≥ 18 %). */
+export const SHADE_DIM = 0.22;
+/** O2: the extra contact shade is full below this share of the height and gone above AO_TOP. */
+export const AO_FULL = 0.25;
+export const AO_TOP = 0.35;
+
+const RIM_FRAG = /* glsl */ `
+#if NUM_DIR_LIGHTS > 0
+{
+  vec3 rimN = normalize( ( vec4( normal, 0. ) * viewMatrix ).xyz );
+  float rimSun = smoothstep( -.05, .25, dot( normal, directionalLights[ 0 ].direction ) );
+  float rim = ${RIM.toFixed(2)} * pow( 1. - abs( dot( normal, geometryViewDir ) ), 3. ) * max( 0., rimN.y ) * rimSun;
+  outgoingLight += ${RIM_GAIN.toFixed(2)} * rim * directionalLights[ 0 ].color;
+}
+#endif
+outgoingLight *= 1. - ${SHADE_DIM.toFixed(2)} * ( 1. - geoShade );
+#include <opaque_fragment>`;
+/** The same without the rim (the shadow's dimming only). */
+const SHADE_FRAG = /* glsl */ `
+outgoingLight *= 1. - ${SHADE_DIM.toFixed(2)} * ( 1. - geoShade );
+#include <opaque_fragment>`;
 
 // Patches of three's shader chunks: the sun's shadow is kept aside (not multiplied in), a shadowed point takes the dark step; the
 // sky light is read straight up (flat ambient, a little under its full strength since it no longer falls off on the sides).
 const SUN_SHADOW = 'directLight.color *= ( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap';
 const TOON_IRRADIANCE = 'vec3 irradiance = getGradientIrradiance( geometryNormal, directLight.direction ) * directLight.color;';
-const DARK_OR_RAMP = `vec3 irradiance = ( toonShadow < .5 ? vec3( ${TOON_STEPS[0].toFixed(2)} ) : getGradientIrradiance( geometryNormal, directLight.direction ) ) * directLight.color; toonShadow = 1.;`;
-const SOFT_OR_RAMP = `vec3 irradiance = mix( texture2D( gradientMap, vec2( dot( geometryNormal, directLight.direction ) * .5 + .5, .5 ) ).rgb, vec3( ${SOFT_DARK.map((v) => v.toFixed(2)).join(', ')} ), ${SOFT_SHADOW.toFixed(2)} * ( 1. - toonShadow ) ) * directLight.color; toonShadow = 1.;`;
+const DARK_OR_RAMP = `vec3 irradiance = ( toonShadow < .5 ? vec3( ${TOON_STEPS[0].toFixed(2)} ) : getGradientIrradiance( geometryNormal, directLight.direction ) ) * directLight.color; geoShade = min( geoShade, toonShadow ); toonShadow = 1.;`;
+const SOFT_OR_RAMP = `vec3 irradiance = mix( texture2D( gradientMap, vec2( dot( geometryNormal, directLight.direction ) * .5 + .5, .5 ) ).rgb, vec3( ${SOFT_DARK.map((v) => v.toFixed(2)).join(', ')} ), ${SOFT_SHADOW.toFixed(2)} * ( 1. - toonShadow ) ) * directLight.color; geoShade = min( geoShade, toonShadow ); toonShadow = 1.;`;
 const HEMI = 'getHemisphereLightIrradiance( hemisphereLights[ i ], geometryNormal )';
 const FLAT_HEMI = 'getHemisphereLightIrradiance( hemisphereLights[ i ], vec3( 0., 1., 0. ) ) * .8';
 
@@ -102,16 +134,27 @@ export function toonMaterial(u: WindUniforms, o: ToonOpts): THREE.MeshToonMateri
   const mat = new THREE.MeshToonMaterial({ color: o.color, gradientMap: toonRamp(soft ? 'soft' : 'hard'), vertexColors: !!o.vertexColors });
   const bend = o.bend ?? 0;
   const under = o.underside ?? 1;
+  const ao = !!o.ao;
+  const rim = o.rim ?? true;
   mat.onBeforeCompile = (sh) => {
+    if (ao) {
+      sh.vertexShader = sh.vertexShader
+        .replace('#include <common>', '#include <common>\nattribute float aoLow;\nvarying float vAo;')
+        .replace('#include <begin_vertex>', `#include <begin_vertex>\nvAo = aoLow * ( 1. - smoothstep( ${AO_FULL.toFixed(2)}, ${AO_TOP.toFixed(2)}, position.y / ${Math.max(1e-3, o.height ?? 1).toFixed(4)} ) );`);
+      sh.fragmentShader = sh.fragmentShader
+        .replace('#include <common>', '#include <common>\nvarying float vAo;')
+        .replace('#include <color_fragment>', '#include <color_fragment>\ndiffuseColor.rgb *= 1. - vAo;');
+    }
     windPatch(sh, u, bend, o.height ?? 1);
     if (under < 1) sh.fragmentShader = sh.fragmentShader.replace('#include <color_fragment>', `#include <color_fragment>
 if (!gl_FrontFacing) diffuseColor.rgb *= ${under.toFixed(3)};`);
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', '#include <common>\nfloat toonShadow = 1.;')
+      .replace('#include <common>', '#include <common>\nfloat toonShadow = 1.;\nfloat geoShade = 1.;')
       .replace('#include <lights_toon_pars_fragment>', THREE.ShaderChunk.lights_toon_pars_fragment.replace(TOON_IRRADIANCE, soft ? SOFT_OR_RAMP : DARK_OR_RAMP))
-      .replace('#include <lights_fragment_begin>', THREE.ShaderChunk.lights_fragment_begin.replace(SUN_SHADOW, 'toonShadow = ( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap').replace(HEMI, FLAT_HEMI));
+      .replace('#include <lights_fragment_begin>', THREE.ShaderChunk.lights_fragment_begin.replace(SUN_SHADOW, 'toonShadow = ( directLight.visible && receiveShadow ) ? getShadow( directionalShadowMap').replace(HEMI, FLAT_HEMI))
+      .replace('#include <opaque_fragment>', rim ? RIM_FRAG : SHADE_FRAG);
   };
-  mat.customProgramCacheKey = () => `geo-toon-${bend}-${o.height ?? 1}-${under}-${soft ? 1 : 0}`;
+  mat.customProgramCacheKey = () => `geo-toon-${bend}-${o.height ?? 1}-${under}-${soft ? 1 : 0}-${ao ? 1 : 0}-${rim ? 1 : 0}`;
   return mat;
 }
 
