@@ -1,8 +1,8 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
 Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: f6f17e77 (docs giai đoạn 2)
-Mốc hiện tại: G2/D4 — đổi kỹ thuật tán + danh mục vật + bóng chồng + bố cục thoáng   Vòng: —   Model coder: opus
-Đang làm: ⏸ chờ chủ dự án quyết design4 §E1, E2, F3/F5/F6 (15:24)
-Brief đang chạy: —
+Mốc hiện tại: G2/C1a — công cụ tờ danh mục + bóng chồng   Vòng: 1/3   Model coder: opus
+Đang làm: C1a vòng 1 — coder opus MỚI (giao 15:26)
+Brief đang chạy: Brief C1a (cuối file) — đã giao 15:26
 Ngưỡng: MAP_SCENE_STANDARD v1.1 §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (design2.md §C); U6–U10 không thấp hơn U5   Pilot G1: v2 8,0 ✓
 
 ## Yêu cầu chủ dự án (tóm tắt, nguyên văn ở tin nhắn mở việc 2026-11-20)
@@ -103,6 +103,7 @@ Ghi chú G2: FPS RTX 2060 / iGPU vẫn chưa đo (máy agent chỉ RTX 3050) —
 - 15:19 Chỉ đạo: commit U3c v3 làm NỀN (review không đạt; giữ ngân sách tam giác, sửa gió, màu theo loài, viền mảnh, công cụ đo); lập giai đoạn 2b: D4 → tờ danh mục C1–C4 (mỗi tờ một cổng) → bố cục thoáng ở U5; EBF3 chỉ lấy NGUYÊN TẮC bố cục (048). Giao designer opus D4
 - 15:24 designer D4: design4.md 114 dòng — tán "ô lá" Worley 3D (kit/cells.ts TS+GLSL: gợn mép + pháp tuyến vòm cụm + khe tối + đốm sáng; 12–22 cụm/tán, cụm 0,15–0,28 rộng tán, ≤ 0,5 ms; Nhẹ nướng vào màu đỉnh), thân 12 cạnh rễ loe, bushL + sapling; bóng chồng O1–O6 (overlap.ts); tờ danh mục kitSheet; bố cục thoáng U5 kiểm 1–8 + thước Bố cục B1–B4; đơn vị C1a → C1b → GC1 → C2 → GC2 → C3 → GC3 → C4a → C4b → C4c → GC4 → U5 → G2 (122k, 4,6′)
 - 15:24 Chỉ đạo: kiểm máy design4 — id map_forest_edge có trong content, không nhắc tên game tham khảo; tự quyết E3 (bushL, sapling chỉ-cảnh) + F1, F2, F4 (designer ghi tự quyết được); hỏi chủ dự án E1 (chuẩn v1.2 lòng khối chặn), E2 (trần % tán), F3/F5/F6
+- 15:26 chủ dự án: E1 đồng ý v1.2 (lòng khối chặn tối, vật ở ranh) · E2 theo đề xuất (40 / 50 / 35 %, giữa ≤ 20 %) · chọn làm F3 tiền cảnh mờ, F5 bóng mây, F6 vệt nắng → làm cả F1–F6 ở đơn vị mới U5d trước G2; ghi design4 "Chủ dự án quyết". Giao coder opus MỚI C1a
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
@@ -274,7 +275,7 @@ Chụp lại ĐỦ bộ như Brief U3c vào R = art_inbox/agent-loop/forest-3d/U
 ### Giai đoạn 2b (chủ dự án 2026-11-23 sau review U3c: đổi kỹ thuật tán, DANH MỤC vật duyệt trước, bố cục thoáng, bóng chồng)
 | # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
 |---|---|---|---|---|---|
-| D4 | Designer opus: design4.md — kỹ thuật tán mới, danh mục vật (mẫu tờ, các tờ C1–C4), hợp đồng bóng chồng (trước/sau, trên/dưới), luật bố cục thoáng đo được, đề xuất | ✅ design4.md (chờ E1, E2, F3/5/6) | — | — | (commit docs) |
+| D4 | Designer opus: design4.md — kỹ thuật tán mới, danh mục vật (mẫu tờ, các tờ C1–C4), hợp đồng bóng chồng (trước/sau, trên/dưới), luật bố cục thoáng đo được, đề xuất | ✅ design4.md + quyết E1 E2 F1–F6 | — | — | (commit docs) |
 | C1a | Công cụ tờ danh mục + bóng chồng chung O1–O6 (design4 §B C1a) | ⏳ | 0 | — | — |
 | C1b | Tán "ô lá" Worley + thân rễ loe + bushL/sapling — tờ C1 cây + bụi (design4 §B C1b) | ⏳ | 0 | — | — |
 | GC1 | ⏸ CỔNG chủ dự án duyệt tờ C1 | ⏳ | — | — | — |
@@ -283,6 +284,7 @@ Chụp lại ĐỦ bộ như Brief U3c vào R = art_inbox/agent-loop/forest-3d/U
 | C4 | Cổng, lối ra, rào gai, vinewall, vật mốc, nấm to, sậy, tha hóa, vật tương tác (= U4b–d cũ) | ⏳ | 0 | — | — |
 | GC2–4 | ⏸ cổng chủ dự án sau mỗi tờ C2, C3, C4 (có thể gộp nếu chủ dự án muốn) | ⏳ | — | — | — |
 | U5 | Bìa Rừng hoàn chỉnh với luật bố cục thoáng mới (thay "rừng dày" của pilot) → G2 | ⏳ | 0 | — | — |
+| U5d | Trang trí cảnh F1–F6 (sâu không khí, mảng đất + lối mòn đá, tiền cảnh mờ, hoa nhấn, bóng mây, vệt nắng) — design4 "Chủ dự án quyết" | ⏳ | 0 | — | — |
 U4a–U4d của bảng giai đoạn 2 được gộp vào C3–C4. U6–U11 giữ nguyên, sau G2.
 
 ## Brief D4 (designer opus)
@@ -298,3 +300,12 @@ D. Bố cục thoáng (thay "rừng dày" ở placeRules/dressGeo cho U5 trở �
 E. Đơn vị + thứ tự: C1 (công cụ tờ + tán mới + bóng chồng chung) → cổng GC1 → C2 → C3 → C4 (cổng sau mỗi tờ) → U5 bố cục thoáng; mỗi đơn vị ≤ 1 lượt coder opus ~250k, quá thì tách. Mỗi đơn vị: file được sửa, PHẢI THẤY đánh số, lệnh chụp, test (đỏ khi bỏ phần sửa). Thước reviewer cho tờ danh mục (đề xuất: Khối ≥ 1,5 + "giống vật tranh" ≥ 1,5/2 + bóng chồng ≥ 1,5/2) và cho U5 (MAP_SCENE_STANDARD §8 > 7,5 + tiêu chí bố cục mới).
 F. Đề xuất (mạnh dạn, ≤ 6, mỗi cái 1–2 dòng + chi phí ước): những gì làm map đẹp hơn (vd lớp sương / độ sâu không khí, vệt nắng xuyên tán, đất có mảng màu / lối mòn viền đá, vật tiền cảnh mờ ở mép khung, điểm màu hoa nhấn…). Ghi cái nào cần chủ dự án quyết.
 Ngoài phạm vi: đổi luật / save / content gameplay (vị trí ô chặn, covers, things do lưới quyết), xóa asset cũ, NPC / quái / đội / VFX (giữ sprite theo 065). Cần đổi gameplay / save / content hoặc art ảnh mới → "Cần chủ dự án quyết". Thiết kế gốc (048). Báo ≤ 20 dòng; không ghi được file → trả nguyên văn design4.md, Chỉ đạo dán.
+
+## Brief C1a (coder opus MỚI) — mẫu cho C1b, C2, C3, C4a–c (đổi đơn vị, R)
+Đơn vị C1a của forest-3d giai đoạn 2b (repo D:\Local\Sobi_World, nhánh map-forest-3d): công cụ tờ danh mục + bóng chồng chung, chạy trên cây U3c v3 hiện có. Làm đúng docs/agent-loop/forest-3d/design4.md §A3, §A4 (lệnh 1–5), §A5, §B C1a, §C và mục "Chủ dự án quyết" (không làm C1b: không đổi kỹ thuật tán). Đọc thêm: design3-trees.md §A4 (lệnh đo cây cũ), code geo/ hiện có (geo/{toon,instances,dressGeo,light,outline}.ts, geo/kit/{shape,variants,crown,crownTones}.ts), tools/admin/diorama/{turntableLab,turntableScale,turntableStage}.ts, scripts/maps/{geoTurntable,shotDiff}.ts, scripts/art/forest3d/{tree_crops,tree_metrics,tree_side_by_side}.py; ảnh được mở: art_inbox/agent-loop/forest-3d/D/ref_A.png, D2/ref_<edge|deep|hollow>_full.png, U3c/v3/trees_compare.jpg.
+Được sửa: src/areas/adventure/scene/diorama/geo/**, tools/admin/diorama/**, scripts/maps/**, scripts/art/forest3d/**, tests/unit/geo*.test.ts, docs/agent-loop/forest-3d/kit_refs.json (mới). Không đổi: content/, save, src/core/, logic/, asset; game geo=0 không đổi; vùng ẩn biến thể A; che khuất khung A ≥ 85 %; tam giác Đẹp ≤ 700k / Nhẹ ≤ 270k.
+Tự kiểm: npx tsc --noEmit; npx eslint <file đã sửa>; npm run guard; npx vitest run tests/unit/geo*.test.ts tests/unit/dioramaBlockers.test.ts (≤ 5 phút).
+Chụp sau lần sửa cuối theo design4 §A4 lệnh 1–5 + §B C1a (sheet C1 day,golden,night; junction; shotDiff geo=0) + che khuất + profile Đẹp/Nhẹ (lab `npm run admin` cổng 5175 — có thể đang chạy, dùng lại; mỗi lệnh ≤ 10 phút chạy nền; ANIM_GPU=high; in adapter) vào R = art_inbox/agent-loop/forest-3d/C1a/v1.
+Báo cáo ≤ 20 dòng, TRẢ NGUYÊN VĂN (Chỉ đạo dán vào <R>/report.md): file + lý do; tự kiểm; PHẢI THẤY 1–5 ✅ (đã chạy / đã thấy) | ⏳; số O1–O6; tam giác; adapter.
+Không commit, không đổi nhánh, không junction / symlink node_modules, không commit package-lock.json / studio/. Tắt vite mình mở. Không đọc PROGRESS.md, docs/archive/, asset/. Ngữ cảnh tới ~250k: dừng sửa, chụp và báo với những gì có.
+Sau C1a: checker → (không chấm riêng; chấm cùng C1b) → commit → C1b (coder opus MỚI) → checker → reviewer MỚI (thước tờ: Khối, Giống vật tranh, Bóng chồng ≥ 1,5) → cổng GC1 chủ dự án.

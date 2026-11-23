@@ -112,3 +112,9 @@ design2 §A7 1–8 · design3 A4 9–12 · (13) tán đọc thành ≤ 5 mảng 
 4. Điểm màu hoa nhấn: mỗi map 1 màu nhấn riêng, cụm 5–12 hoa ở điểm nhấn phụ — 0,3 lượt; tự quyết.
 5. Bóng mây trôi trên đất (tối 10 %, 0,05 ô/s, tắt khi giảm chuyển động) — 0,3 lượt; **cần chủ dự án** (thêm chuyển động toàn cảnh).
 6. Vệt nắng xiên qua tán (khối sáng thể tích ở 2–3 khoảng trống) — 0,5 lượt; **cần chủ dự án** (đang là VFX ngoài phạm vi, §3 "Sáng").
+
+### Chủ dự án quyết (2026-11-23)
+- E1 ĐỒNG Ý: MAP_SCENE_STANDARD §1.2 lên v1.2 — vật chặn dày ở RANH ô chặn / đi được (U5 kiểm 6), lòng khối chặn ≥ 2 ô từ ranh là nền rừng tối; không đổi content / ô. Sửa chuẩn + changelog trong đơn vị U5.
+- E2 ĐỒNG Ý theo đề xuất: tranh quyết HÌNH + MÀU từng vật, luật thoáng quyết MẬT ĐỘ; trần tán 40 % chung, deep/heart/falls 50 %, marsh 35 %, giữa khung ≤ 20 %, đất thấy ≥ 45 %.
+- E3 (Chỉ đạo quyết, chỉ-cảnh): thêm `bushL`, `sapling`.
+- F: làm CẢ 6 (F1, F2, F4 Chỉ đạo cho làm; F3 tiền cảnh mờ mép khung, F5 bóng mây trôi, F6 vệt nắng xiên qua tán chủ dự án chọn làm). Gom vào đơn vị U5d "trang trí cảnh" ngay sau U5, trước G2 (≤ 1 lượt coder; quá thì tách U5d1 F1/F2/F4 + U5d2 F3/F5/F6). F3 không được che đội / quái / vật tương tác (kiểm: mặt nạ tiền cảnh ∩ hộp đội = 0 ở mọi điểm duyệt); F5 tắt khi bật giảm chuyển động; F6 hình học thủ tục, không ảnh.
