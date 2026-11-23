@@ -1,9 +1,9 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
 Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: 3ec1fedf (pilot v2, review 8,0)
-Mốc hiện tại: G1 — ⏸ CỔNG DUYỆT (pilot đạt 8,0)   Vòng: —   Model coder: —
-Đang làm: — (DỪNG Ở CỔNG G1, chờ chủ dự án; KHÔNG tự sang kit đầy đủ / map đầy đủ)
-Brief đang chạy: —
-Ngưỡng: MAP_SCENE_STANDARD §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (ảnh dán = loại) (design.md đầu file + §C)   Pilot: v1 6,5 ✗ → v2 8,0 ✓
+Mốc hiện tại: G2/U4a — sẵn sàng giao coder opus U4a   Vòng: 0/3   Model coder: opus
+Đang làm: — (chờ phiên mới; việc kế: giao coder opus MỚI U4a theo Brief U4a)
+Brief đang chạy: Brief U4a (cuối file) — CHƯA giao
+Ngưỡng: MAP_SCENE_STANDARD v1.1 §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (design2.md §C); U6–U10 không thấp hơn U5   Pilot G1: v2 8,0 ✓
 
 ## Yêu cầu chủ dự án (tóm tắt, nguyên văn ở tin nhắn mở việc 2026-11-20)
 A dựng toàn bộ map bằng code 3D (dùng lại địa hình diorama đẹp) · B lưới gameplay quyết vị trí, ảnh Gemini quyết hình ảnh; không đổi luật/save/content gameplay · C một nguồn ô chặn, test mặt nạ ↔ vật 2 chiều + phím debug lưới ô chặn · D vật = khối 3D thật, toon + viền, 1 nguồn sáng, bóng theo hình, gốc bám đất, gió hình học; guard cấm môi trường tải PNG / tấm phẳng mang ảnh (trừ nhân vật, quái, VFX) · E covers (decision 045) lớp phủ 3D đặc 100 %, chỉ vùng có chân trưởng nhóm mờ 0,4–0,6 s, đệm 1 ô; 2 biến thể (ẩn hẳn / ~15 % + bóng lá); lối vào có gợi ý · F đường thường không gì trong suốt: bỏ see:true (dressTrees, dressThings, canopyCover); luật đặt vật camera 52°; test che khuất; giữ viền bóng nhân vật (cards.ts:162) · G heo/quái/nhân vật vẫn 2D: sửa viền (bleed màu, mòn alpha 1 px, textures.ts), bóng đổ thật, chiếu sáng theo cảnh · H không xóa asset cũ (classic 2D = đường lùi máy yếu).
@@ -17,8 +17,23 @@ FPS: RTX 2060 Đẹp ≥ 60 (ANIM_GPU=high), iGPU Nhẹ ≥ 30 (ANIM_GPU=low), b
 | U2 | Bộ sinh vật thể pilot (cây, bụi, nấm, đá, cỏ/hoa, gốc, khúc gỗ) + bảng xoay 8 góc × 3 hướng nắng | ✅ | 2 | Khối 1,75 · dáng 1,5 · đọc 1,5 | 88a8481c |
 | U3a | PILOT phần 1: dựng cảnh khung A bằng kit (placeRules trần chiều cao, dressGeo, nền cọ thủ tục, sen), bỏ see:true ở geo, test 2 chiều + placement + che khuất, sửa sót U2, sprite ngày | ✅ | 2 | (chấm cùng U3b) | d054330c |
 | U3b | PILOT phần 2: vùng ẩn 3D 2 biến thể + gợi ý lối vào, rương 3D, đủ bằng chứng §A lệnh 1–9, FPS 2 máy → K + V (chấm cả pilot) | ✅ | 2 | v1 6,5 ✗ → v2 8,0 ✓ (Khối 1,75) | 3ec1fedf |
-| G1 | ⏸ CỔNG DUYỆT chủ dự án: pilot + decision 065 + chọn biến thể vùng ẩn | ⏸ chờ | — | — | — |
-Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa Rừng hoàn chỉnh (chơi thử, FPS, test che khuất) → 5 map còn lại (deep, heart, hollow, falls, marsh) → chế độ Nhẹ trên iGPU được duyệt → mới lưu trữ asset cũ (H).
+| G1 | ⏸ CỔNG DUYỆT chủ dự án: pilot + decision 065 + chọn biến thể vùng ẩn | ✅ duyệt 2026-11-23 (A) | — | — | — |
+Giai đoạn 2 (sau G1, đang làm — xem bảng dưới). Kế hoạch cũ: bộ kit Rừng đầy đủ + bảng xoay → Bìa Rừng hoàn chỉnh (chơi thử, FPS, test che khuất) → 5 map còn lại (deep, heart, hollow, falls, marsh) → chế độ Nhẹ trên iGPU được duyệt → mới lưu trữ asset cũ (H).
+
+### Giai đoạn 2 (chủ dự án "Duyệt, làm tiếp" 2026-11-23 08:44)
+| # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
+|---|---|---|---|---|---|
+| R3 | Research: mọi vật môi trường dạng thẻ / ảnh cuộn của 6 map Rừng + vật mốc + cổng + lối ra | ✅ research2.md | — | — | (commit docs G2) |
+| D2 | Designer opus: design2.md + MAP_SCENE_STANDARD v1.1 | ✅ | — | — | (commit docs G2) |
+| U4a | Bảng màu theo map (palettes.ts) + vách/bậc/thác không ảnh + bảng xoay (design2 §B U4a) | ⏳ | 0 | — | — |
+| U4b | Cổng, lối ra, rào gai, cổng nứt/vinewall (§B U4b) | ⏳ | 0 | — | — |
+| U4c | 5 vật mốc + nấm to (§B U4c) | ⏳ | 0 | — | — |
+| U4d | Sậy, tha hóa, vật tương tác — hết thẻ môi trường (§B U4d) | ⏳ | 0 | — | — |
+| U5 | Bìa Rừng hoàn chỉnh 64×36 + chơi thử geo trong game (§B U5) = mốc chuẩn | ⏳ | 0 | — | — |
+| G2 | ⏸ CỔNG chủ dự án: chơi thử Bìa Rừng hoàn chỉnh trước 5 map còn lại | ⏳ | — | — | — |
+| U6–U10 | deep, heart, hollow, falls, marsh (§B U6–U10), mỗi map "không thấp hơn U5" | ⏳ | 0 | — | — |
+| U11 | Bật geo mặc định Rừng, gỡ biến thể B, guard dressing.ts, kiểm tổng (§B U11) | ⏳ | 0 | — | — |
+Ghi chú G2: FPS RTX 2060 / iGPU vẫn chưa đo (máy agent chỉ RTX 3050) — chủ dự án đo khi có máy; Nhẹ giữ trần 270k để có lề.
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 11:13 Chỉ đạo P: tạo nhánh map-forest-3d, STATE, chọn ảnh tham chiếu.
@@ -62,10 +77,15 @@ Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa R�
 - 17:54 checker K pilot v2: XANH 2476/2476
 - 17:54 Chỉ đạo: kiểm máy tham chiếu design (cover_f1_a, chest_f1_hidden (55,27), g_f1_d/e/f, khung A) khớp content/; content/ + src/core/ + logic/ không đổi từ 375bad7f; SCORES, PROGRESS, LESSONS §8; commit pilot v2 3ec1fedf; ⏸ CỔNG G1
 - 2026-11-23 08:36 chủ dự án: chọn biến thể vùng ẩn A (ẩn hẳn). Ghi vào 065 §5, design §F' 3. Các mục cổng còn lại vẫn chờ.
+- 2026-11-23 08:44 chủ dự án: "Duyệt, làm tiếp" → G1 ✅ (pilot 8,0, 065 đã duyệt, §F' được duyệt). Chỉ đạo lập giai đoạn 2 (R3 → D2 → U4 → U5 → U6–U10 → U11); giao Explore R3.
+- 08:47 Explore R3: bảng vật còn thẻ (vách, bậc, thác ảnh cuộn 50 %, rào gai, lối ra, cổng nứt, 5 vật mốc, tha hóa không đọc ở geo, sậy mất, things); geo chỉ bật được ở lab (optsOf không đặt geo) (136k, 2,2′)
+- 08:47 Chỉ đạo: đo bảng màu toàn map 6 map (scene_spec.py → spec/map_forest_*_full.json), ghi research2.md; giao designer opus D2
+- 08:55 designer D2: design2.md 150 dòng (U4a–d, U5, U6–U10, U11; palettes.ts theo map; nghiệm thu C 1–9; 7 test) + MAP_SCENE_STANDARD v1.1 (§3 bảng đo, §6.1 trần + che khuất, Khối) (167k, 7,7′)
+- 08:55 Chỉ đạo: kiểm máy id trong design2 (5/5 có trong content); quyết 6 câu F → design2 §F' (giữ vật mốc 3D, thêm cổng G2 sau U5); commit docs; ngữ cảnh Chỉ đạo đầy → đề nghị chủ dự án mở phiên mới `/agent-loop tiếp tục`
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
-Chờ chủ dự án: (1) duyệt pilot (ảnh art_inbox/agent-loop/forest-3d/pilot/v2/) + nháp docs/decisions/065-forest-3d-geometry.md; (2) ✅ vùng ẩn: chủ dự án chọn A (2026-11-23 08:36); (3) 8 câu design.md §F (Chỉ đạo đã tạm quyết §F'); (4) xác nhận ảnh tham chiếu M1_BG; (5) đo FPS trên RTX 2060 + iGPU (máy agent chỉ có RTX 3050); (6) chấp nhận: vật mốc nhỏ hơn tranh, ngưỡng thân 45→35, viền nắng sprite tắt
+Chờ chủ dự án: — (G1 xong; FPS RTX 2060 / iGPU khi chủ dự án có máy)
 Ghi chú: cây làm việc sạch lúc bắt đầu. Không commit package-lock.json / studio/.
 
 ## Brief D (designer opus)
@@ -164,3 +184,30 @@ Vòng 2/3 PILOT (U3a+U3b) của forest-3d (repo D:\Local\Sobi_World, nhánh map-
 4. Biến thể B: bỏ hoa văn vảy lục giác trên đất (bóng lá loang mềm theo nhiễu mượt), đội trong vùng B không tối hơn ngoài quá 25 % độ sáng.
 5. Hiệu năng/bằng chứng: dioramaProfile thêm khung chậm nhất (p99 ms) + chạy Đẹp/Nhẹ; Nhẹ ≤ 270k tam giác (có lề); đo lại halo sprite (halo_meter, U1 #5) trong cảnh geo; walk ≥ 20 s liên tục (≥ 200 khung) + walk_strip.jpg 8 khung. (Máy chỉ có RTX 3050: ghi đúng tên adapter; không giả lập 2060/iGPU.)
 Chụp lại ĐỦ bộ bằng chứng như Brief U3b mục 4 (1)–(11) vào art_inbox/agent-loop/forest-3d/pilot/v2/ (thư mục mới). Tự kiểm như Brief U3b. Báo ≤ 25 dòng (Write rồi ls <R>/report.md; bị chặn thì trả nguyên văn): file + lý do; tự kiểm; số mục 1–5; PHẢI THẤY #1–#6 vẫn ✅. Không commit, không đổi nhánh, không junction node_modules. Tắt vite mình mở.
+
+## Brief R3 (Explore sonnet)
+Tìm cái có sẵn để giai đoạn 2 của forest-3d dùng lại, KHÔNG thiết kế. Repo D:\Local\Sobi_World, nhánh map-forest-3d. Giai đoạn 2: dựng đủ 6 map Rừng (map_forest_edge, _deep, _heart, _hollow, _falls, _marsh) bằng hình học 3D trong src/areas/adventure/scene/diorama/geo/ (đã có kit 14 vật: sồi, thông, tán lớn, cây mốc grove, bụi, dương xỉ, nấm, đá, cỏ, hoa, gốc, khúc gỗ, sen, rương), thay MỌI vật môi trường còn là thẻ ảnh / ảnh cuộn.
+Đọc: src/areas/adventure/scene/diorama/{dressing,dressThings,details,plateau,waterfall,barriers,cracks,extraArt,mushrooms,canopyCover,foes,contracts,blockers,dioramaView}.ts, geo/{dressGeo,placeRules,canopyGeo,instances}.ts + geo/kit/variants.ts, content/adventure/maps.json (6 map Rừng: kích thước, mã terrain dùng, elevation, props, things/gates/exits/landmark, decor, covers), content/schemas/adventure/maps.ts, src/areas/adventure/logic/maps.ts (blockedTiles quanh dòng 44, PROPS), docs/maps/MAP_SCENE_STANDARD.md (§3, §6), docs/agent-loop/forest-diorama/design.md (hợp đồng 6 map, chỉ ghi số mục). Ảnh Gemini (KHÔNG mở ảnh, chỉ kiểm tồn tại + kích thước): art_inbox/.batch/adventure-16-forest-3q/bg_adv_v3_forest_<edge|falls|heart|hollow|marsh>_master.png, art_inbox/.batch/adventure-15-m2-3q/bg_adv_v3_forest_deep_master.png.
+KHÔNG ghi file (Chỉ đạo ghi research2.md). Trả lời ≤ 70 dòng, tiếng Việt có dấu:
+1. Bảng: mọi loại vật môi trường còn dựng bằng thẻ ảnh / ảnh cuộn khi geo=1 (tên, file:dòng tạo ra nó, id ảnh, map nào dùng, số lượng ước trong mỗi map) — gồm vách/mép cao nguyên, bậc, thác, cổng (gate_*), lối ra (exit), vật mốc (prop_adv_lm_*), rào, sậy, nấm lớn, cây khô/tha hóa, vết nứt, decor, hut, landmark glow… Ghi rõ cái nào là VFX (được giữ sprite theo 065).
+2. Mỗi map: kích thước, mã terrain có mặt (đặc biệt ^ F s w c =), elevation có hay không, số covers (id, look), vật mốc (id, ô, cỡ), cổng + lối ra (id, ô), tha hóa %, ảnh Gemini master có không + kích thước (px/ô).
+3. Cái kit geo hiện có đã phủ được loại nào; hợp đồng contracts.ts có trường geo nào (geoTrees, geoLandmark, geoGrove) cho map nào.
+4. Chỗ game chọn renderer / bật geo (rendererSwitch, quality, ViewOpts.geo đi từ đâu) — để bật geo cho từng map trong game.
+5. Khoảng trống: loại vật chưa có trong kit, chưa có ảnh Gemini, mâu thuẫn tiềm ẩn (ví dụ thác dùng ảnh cuộn, vách dùng thẻ).
+Không đọc PROGRESS.md, docs/archive/, asset/, ảnh.
+
+## Brief D2 (designer opus)
+Viết docs/agent-loop/forest-3d/design2.md theo mẫu .claude/skills/agent-loop/references/design.md (≤ ~220 dòng; ≤ 25 dòng mỗi đơn vị) VÀ sửa docs/maps/MAP_SCENE_STANDARD.md lên v1.1 theo decision 065 đã duyệt (§3 bảng màu: số đo từ ảnh Gemini từng map thắng bảng cũ; §6.1 vòng nhìn xuyên → luật trần chiều cao + test che khuất ≥ 85 % cho map geo; thêm tiêu chí "Khối" K1–K4 như design.md dòng 3–5; giữ phần còn đúng). Ghi changelog v1.1 trong file chuẩn.
+Mục tiêu: giai đoạn 2 của forest-3d — dựng đủ 6 map Rừng bằng hình học 3D (decision 065 ĐÃ DUYỆT, vùng ẩn biến thể A), mỗi map giống ảnh Gemini của nó, rồi bật geo trong game cho Rừng.
+Đơn vị (đề xuất, được chỉnh; mỗi đơn vị ≤ 1 lượt coder opus ~250k; nếu lớn hơn thì TÁCH): U4 kit đầy đủ (tách U4a địa hình: vách/mép cao nguyên 3D, bậc đá, thác không ảnh; U4b cổng/lối ra/rào gai/cổng nứt/vinewall + vết nứt; U4c 5 vật mốc + sậy + biến thể tha hóa + nốt/suối/bia/bàn thờ/cổng về/brazier/guồng), mỗi phần có bảng xoay · U5 Bìa Rừng hoàn chỉnh (cả 64×36, palette theo map, chơi thử trong game có geo, che khuất cả map, FPS) = mốc chuẩn · U6 deep · U7 heart · U8 hollow · U9 falls · U10 marsh (mỗi map "không thấp hơn U5") · U11 bật geo mặc định cho Rừng trong game (optsOf + cờ contract/cài đặt; đường lùi thẻ/2D giữ theo quality.ts), gỡ biến thể B, guard cho dressing.ts, kiểm tổng.
+Đọc: docs/agent-loop/forest-3d/research2.md (R3 + bảng màu đo), docs/agent-loop/forest-3d/design.md (giai đoạn 1: §A kiến trúc/lệnh chụp, §C nghiệm thu, §F'), docs/decisions/065-forest-3d-geometry.md, docs/maps/MAP_SCENE_STANDARD.md, docs/agent-loop/forest-diorama/design.md (hợp đồng 6 map cũ — giữ vật mốc/điểm nhấn/ý cảm giác, sửa theo bố cục v3 thật), src/areas/adventure/scene/diorama/{contracts,dressThings,details,waterfall,barriers}.ts, geo/{placeRules,dressGeo,canopyGeo}.ts, geo/kit/variants.ts, content/schemas/adventure/maps.ts; review pilot art_inbox/agent-loop/forest-3d/pilot/v2/review.md (cái còn yếu). Ảnh được mở: art_inbox/agent-loop/forest-3d/D2/ref_<edge|deep|heart|hollow|falls|marsh>_full.png (ảnh Gemini toàn map, 64 px/ô), art_inbox/agent-loop/forest-3d/pilot/v2/compare.jpg (mốc pilot đã duyệt).
+Phải có trong design2.md: (1) palette theo map (geo/palette.ts thành bảng theo map id, sinh từ spec/map_forest_*_full.json; cách dùng crop khung vs toàn map); (2) hợp đồng từng vật kit mới: hình, tam giác tối đa, LOD, gió, bảng xoay, đo được; (3) hợp đồng cảnh từng map: vật mốc (cỡ % khung ở điểm duyệt nào), tỉ lệ loại cây đọc từ ảnh, mật độ, điểm nhấn, 6 điểm duyệt (ô cụ thể), KHÔNG ĐƯỢC riêng — mỗi kiểm đo được; (4) lệnh chụp/đo nguyên văn dùng lại (dioramaShots/Walk/Profile/Occlusion/geoTurntable, --map <id>, ANIM_GPU=high/low, in adapter) + chơi thử trong game (lệnh/script có sẵn ở scripts/maps hoặc scripts/capture, kiểm đến/đi/đánh/rương/thoát/nạp lại); (5) thước: MAP_SCENE_STANDARD v1.1 §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5; (6) cách bật geo trong game an toàn (setting, không đụng save; lỗi dựng → lùi thẻ/2D); (7) ngân sách FPS/tam giác cho map lớn (marsh 80×45, falls 72×40): Đẹp ≤ 700k, Nhẹ ≤ 270k, draw call ≤ 1,2× geo=0; (8) test mới (đỏ khi bỏ phần sửa).
+Ngoài phạm vi: đổi luật/save/content gameplay (vị trí do lưới quyết), xóa asset cũ (H — chỉ sau Nhẹ iGPU được duyệt), vùng Núi/Tàn tích. NPC, quái, đội, VFX (glow, bào tử, bụi nước, vầng lối ra) giữ sprite theo 065. Cần đổi gameplay/save/content hoặc art mới → "Cần chủ dự án quyết", không tự quyết. Thiết kế gốc (decision 048). Báo ≤ 20 dòng; không ghi được file → trả nguyên văn design2.md, Chỉ đạo dán.
+
+## Brief U4a (coder opus MỚI) — mẫu cho U4b/U4c/U4d (đổi <đơn vị>, R)
+Đơn vị U4a của forest-3d giai đoạn 2 (repo D:\Local\Sobi_World, nhánh map-forest-3d). Làm đúng docs/agent-loop/forest-3d/design2.md §A + §B U4a + §C + §D + §F' (không đọc mục đơn vị khác ngoài phần giao diện cần). Đọc thêm: docs/agent-loop/forest-3d/research2.md; docs/maps/MAP_SCENE_STANDARD.md v1.1; code geo/ hiện có (geo/**, dressing.ts, details.ts, plateau.ts, waterfall.ts, contracts.ts); scripts/art/forest3d/scene_spec.py; ảnh được mở: art_inbox/agent-loop/forest-3d/D2/ref_<map>_full.png.
+Được sửa: src/areas/adventure/scene/diorama/** , tools/admin/diorama/**, scripts/maps/**, scripts/art/forest3d/**, tests/unit/geo*.test.ts, docs/maps/diorama/spec/**. Không đổi: content/, save, src/core/, logic/, asset; game geo=0 không đổi; pilot khung A không thấp hơn art_inbox/agent-loop/forest-3d/pilot/v2 (chụp lại compare nếu đụng code chung).
+Tự kiểm: npx tsc --noEmit; npx eslint <file đã sửa>; npm run guard; npx vitest run tests/unit/geo*.test.ts tests/unit/dioramaBlockers.test.ts tests/unit/dioramaQuality.test.ts (≤ 5 phút).
+Chụp sau lần sửa cuối theo design2 §A4 (lab `npm run admin` cổng 5175 chạy nền, mỗi lệnh ≤ 10 phút, ANIM_GPU=high, in adapter) vào R = art_inbox/agent-loop/forest-3d/U4a/v1.
+Báo cáo ≤ 20 dòng, TRẢ NGUYÊN VĂN (agent con không ghi được file .md; Chỉ đạo dán vào <R>/report.md): file + lý do; tự kiểm; bảng PHẢI THẤY §B U4a ✅ (đã chạy/đã thấy) | ⏳; số đo; tên adapter.
+Không commit, không đổi nhánh, không junction / symlink node_modules, không commit package-lock.json / studio/. Tắt vite mình mở.

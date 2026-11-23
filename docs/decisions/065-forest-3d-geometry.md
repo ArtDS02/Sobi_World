@@ -1,6 +1,6 @@
 # 065 — Map Rừng dựng bằng hình học 3D code (thay vật dạng thẻ của diorama)
 
-Ngày: 2026-11-20 · Trạng thái: **Nháp — chờ chủ dự án duyệt** (cổng G1 của việc `forest-3d`, sau pilot khung A Bìa Rừng).
+Ngày: 2026-11-20 · Trạng thái: **Đã duyệt** — chủ dự án duyệt pilot khung A Bìa Rừng (review 8,0) và decision này ở cổng G1, 2026-11-23; các tạm quyết `design.md` §F' coi như được duyệt; vùng ẩn biến thể A.
 Thiết kế: `docs/agent-loop/forest-3d/design.md`. Nghiên cứu: `docs/agent-loop/forest-3d/research.md`.
 
 ## Bối cảnh
