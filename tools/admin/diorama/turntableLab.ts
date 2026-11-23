@@ -13,6 +13,7 @@ import { windPatch } from '../../../src/areas/adventure/scene/diorama/geo/wind';
 import { gpuNameOf } from '../../../src/areas/adventure/scene/diorama/gpuProbe';
 import type { TimeOfDay } from '../../../src/areas/adventure/scene/diorama/look';
 import { footGap, inkWidth, lumpsAndTrunk, rockHue } from './turntableChecks';
+import { scaleShot, type ScaleShot } from './turntableScale';
 import { S, SINK, lightFor, sinkOf, maskOf, pitchCam, renderer, scene, size, sweep, u, white } from './turntableStage';
 
 const CELL = 256;
@@ -29,6 +30,8 @@ export interface TurntableHandle {
   wind(kind: string): WindMeasure;
   /** All kinds at true size round a 3 × 3 tile patch under the game camera (1600 × 900), day; and its middle cropped 2×. */
   cluster(): { full: string; crop: string };
+  /** A kind's variant at true scale (turntableScale.ts). */
+  scale(kind: string, v: number, yaw: number, time: string, ppt: number, cell: number): ScaleShot;
   gpu(): string;
 }
 
@@ -144,12 +147,15 @@ function silhouette(g: THREE.BufferGeometry): { iou: number; aspect: number } {
   return { iou: or ? and / or : 0, aspect: (x1 - x0 + 1) / Math.max(1, y1 - y0 + 1) };
 }
 
+// Faces toward / away from the sun. What lies below the ground (y < 0: the standing volumes sit SINK deep) is cut, as the shot's
+// ground hides it: on a low bush the faces away from the sun are mostly the underside's rim, and the uncut mask counted the grass
+// over the sunk rim as shade (U3c v3: bush v1 read 0.81).
 const FACING = new THREE.ShaderMaterial({
   uniforms: { uSun: { value: new THREE.Vector3() } },
   side: THREE.DoubleSide,
-  vertexShader: 'varying vec3 vN; void main(){ vN = mat3(modelMatrix) * normal; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+  vertexShader: 'varying vec3 vN; varying float vY; void main(){ vN = mat3(modelMatrix) * normal; vY = (modelMatrix * vec4(position, 1.)).y; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
   fragmentShader:
-    'uniform vec3 uSun; varying vec3 vN; void main(){ float c = dot(normalize(vN) * (gl_FrontFacing ? 1. : -1.), uSun); gl_FragColor = vec4(c > .3334 ? 1. : 0., c < -.3334 ? 1. : 0., 1., 1.); }',
+    'uniform vec3 uSun; varying vec3 vN; varying float vY; void main(){ if (vY < 0.) discard; float c = dot(normalize(vN) * (gl_FrontFacing ? 1. : -1.), uSun); gl_FragColor = vec4(c > .3334 ? 1. : 0., c < -.3334 ? 1. : 0., 1., 1.); }',
 });
 
 /** Mean brightness (sRGB luma) of the visible faces toward the sun over those away from it, day, game pitch, yaw 0. */
@@ -330,6 +336,7 @@ export function renderTurntable(content: HTMLElement) {
     measure,
     wind,
     cluster,
+    scale: (kind, v, yaw, time, ppt, cell) => scaleShot(kind as Kind, v, yaw, time as TimeOfDay, ppt, cell),
     gpu: () => gpuNameOf(renderer),
   };
   (window as unknown as { geoTurntable?: TurntableHandle }).geoTurntable = handle;

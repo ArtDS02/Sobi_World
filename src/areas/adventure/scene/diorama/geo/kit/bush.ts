@@ -1,32 +1,21 @@
 // Bushes and ferns of the object kit (docs/agent-loop/forest-3d/design.md §B U2):
-// - bush: 4–5 dented lumps with flat bottoms in a low, wide mound (width ≥ 1.8 × height), in the palette's lighter crown greens;
+// - bush: one crown mass (kit/crown.ts, 2–3 lobes, a rim of small bumps) in a low, wide mound (width ≥ 1.8 × height), in the
+//   palette's lighter crown greens (design3-trees.md §B U3c);
 // - fern: 6 pinnate fronds arching out of one crown and down to their tips, each a flat midrib with 7 broad, overlapping leaflets a
 //   side, shorter toward the tip; drawn from both sides, no ink shell (a thin leaf has no back to push out).
 import * as THREE from 'three';
 import { PALETTE } from '../palette';
-import { between, blob, fitTo, finish, lerp, lin, meshOf, mix, part, type Part, type Rng } from './shape';
+import { between, fitTo, finish, lerp, lin, meshOf, mix, part, type Part, type Rng } from './shape';
+import { bushCrown, styleOf, type Lod } from './tree';
 
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 
-/** Bush: `t` 0–1 picks the height (0.5–0.7), `aspect` = width / height at yaw 0 (a low, wide mound, ≥ 1.8). */
-export function bush(r: Rng, t: number, aspect: number): THREE.BufferGeometry {
-  const h = lerp(0.5, 0.7, t);
-  const n = 4 + Math.floor(r() * 2);
-  const parts: Part[] = [];
-  // Lighter, yellower greens than the trees' crowns, so a bush never reads as a small tree.
-  const base = lin(PALETTE.crownLight[0]);
-  const mid = lin(PALETTE.crownLight[1]);
-  const fleck = lin(PALETTE.crownLight[2]);
-  for (let k = 0; k < n; k += 1) {
-    const x = (k / (n - 1) - 0.5) * 0.95 + between(r, -0.04, 0.04);
-    const rad = between(r, 0.34, 0.4) * (1 - Math.abs(x) * 0.35);
-    const y = 0.22 * (1 - Math.abs(x) * 1.8) + (k % 2 ? 0.05 : 0);
-    const tone = k % 2 ? mid : base;
-    // Each lump's lower half darker, so the lumps part from each other.
-    parts.push(part(blob(r, rad, -0.2).translate(x, y, (k % 2 ? 1 : -1) * between(r, 0.04, 0.12)), (_p, nn) => (nn.y < -0.3 ? base.clone().multiplyScalar(0.62) : nn.y < 0.1 ? tone.clone().multiplyScalar(0.82) : nn.y > 0.6 ? mix(tone, fleck, 0.45) : tone)));
-  }
-  fitTo(parts, V(aspect * h, h, aspect * h * between(r, 0.62, 0.68)), V(0, 0, 0));
-  return finish(parts, { foot: 0.7 });
+/** Bush: `t` 0–1 picks the height (0.34–0.42 tall, 0.5–0.7 on screen at the game's pitch), `aspect` = width / height at yaw 0 (a low, wide mound, ≥ 1.8); one crown mass of 2–3
+ *  lobes (kit/crown.ts) in the bushes' lighter, yellower greens, so a bush never reads as a small tree. */
+export function bush(r: Rng, t: number, aspect: number, lod: Lod = 0): THREE.BufferGeometry {
+  const h = lerp(0.34, 0.42, t);
+  const w = aspect * h;
+  return finish([bushCrown(r, V(w, h, w * between(r, 0.5, 0.56)), styleOf(t), lod)], { foot: 0.7 });
 }
 
 /** Segments along a frond. */

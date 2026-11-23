@@ -11,8 +11,9 @@ export interface WindUniforms {
   uWind: { value: number };
 }
 
-/** How far the top of each kind bends, tiles (design §A). */
-export const BEND = { crown: 0.06, bush: 0.05, fern: 0.09, grass: 0.12, flower: 0.1, mushroom: 0.01, rock: 0, stump: 0, log: 0 } as const;
+/** How far the top of each kind bends, tiles (design §A; the tree crowns 0.1: at 0.06 the landmark's crowns moved p90 1.7 px
+ *  between the wind pair at 1600 wide, scripts/maps/windProbe.ts — U3c v2 Chỉ đạo 3 asks ≥ 2). */
+export const BEND = { crown: 0.1, bush: 0.05, fern: 0.09, grass: 0.12, flower: 0.1, mushroom: 0.01, rock: 0, stump: 0, log: 0 } as const;
 export type BendKind = keyof typeof BEND;
 
 /** Share of the height that never moves (the trunk's lower part). */

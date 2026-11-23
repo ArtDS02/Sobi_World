@@ -55,10 +55,33 @@ export const MARGIN_INK = 1;
  * budget, design §C.7, pilot v2: ≤ 270k triangles). The far margin takes the plainest crown (Lod 2).
  */
 export function drawOf(p: GeoPlace, g: Grid, light = false): { lod: Lod; bare: boolean } {
-  if (p.inner) return { lod: light ? 2 : 1, bare: true };
-  if (p.tile !== -1) return { lod: light && (p.deep || p.kind === 'fern') ? (p.kind === 'fern' ? 1 : 2) : 0, bare: false };
+  // Inside the packed wood (no ink, the sides hidden): the plainest crown (U3c v2 Chỉ đạo 1: inner ≤ Lod 1's 320).
+  if (p.inner) return { lod: 2, bare: true };
+  if (p.tile !== -1) {
+    if (light && (p.deep || p.kind === 'fern')) return { lod: p.kind === 'fern' ? 1 : 2, bare: false };
+    // The full (toothed) crown only by the walkable ground, where the camera is nearest; the deep wood's edge farther in takes the
+    // plain crown with its ink (U3c v2 Chỉ đạo 1: the frame's triangle budget).
+    const plain = (p.kind === 'oak' || p.kind === 'canopy') && !p.landmark && !nearWalk(g, p.x, p.z);
+    return { lod: plain ? 1 : 0, bare: false };
+  }
   const far = p.x < -MARGIN_INK || p.z < -MARGIN_INK || p.x > g.cols + MARGIN_INK || p.z > g.rows + MARGIN_INK;
   return far ? { lod: 2, bare: true } : { lod: 1, bare: !!light };
+}
+
+/** How near (tiles, Chebyshev) a tree's foot must be to walkable ground to take the full crown. */
+export const NEAR_TILES = 2;
+
+/** Whether any walkable tile of the area lies within NEAR_TILES of (x, z). */
+export function nearWalk(g: Grid, x: number, z: number): boolean {
+  const tx = Math.floor(x);
+  const tz = Math.floor(z);
+  for (let dz = -NEAR_TILES; dz <= NEAR_TILES; dz += 1)
+    for (let dx = -NEAR_TILES; dx <= NEAR_TILES; dx += 1) {
+      const cx = tx + dx;
+      const cz = tz + dz;
+      if (cx >= 0 && cz >= 0 && cx < g.cols && cz < g.rows && !g.blocked[cz * g.cols + cx]) return true;
+    }
+  return false;
 }
 
 /** The kit items of the placed objects (a variant by the seed, the foot on the ground). */

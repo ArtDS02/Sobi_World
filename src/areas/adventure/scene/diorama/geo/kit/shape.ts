@@ -37,6 +37,8 @@ export interface Part {
   /** Normals straight out of the part's own centre (an ellipsoid's), not from its faces: a low-poly lump then shades as a round
    *  cel blob, its facets hidden. */
   radial?: boolean;
+  /** The geometry already carries its normals and colours (a one-mass crown, kit/crown.ts): kept as they are, `paint` unused. */
+  keep?: boolean;
 }
 
 export const part = (geo: THREE.BufferGeometry, paint: Paint, smooth = true, id = 0, radial = false): Part => ({ geo, paint, smooth, id, radial });
@@ -127,6 +129,12 @@ export function finish(parts: readonly Part[], o: FinishOpts = {}): THREE.Buffer
   const p = new THREE.Vector3();
   const n = new THREE.Vector3();
   for (const it of parts) {
+    if (it.keep) {
+      const g = it.geo.index ? it.geo.toNonIndexed() : it.geo;
+      g.setAttribute('lump', new THREE.BufferAttribute(new Float32Array(g.getAttribute('position').count).fill(it.id ?? 0), 1));
+      done.push(g);
+      continue;
+    }
     const g = normalsOf(it);
     const pos = g.getAttribute('position');
     const nor = g.getAttribute('normal');

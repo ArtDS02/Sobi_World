@@ -9,6 +9,8 @@ import { CONTRACT_IDS, reviewSpots } from '../../../src/areas/adventure/scene/di
 import { DioramaView, type ViewOpts } from '../../../src/areas/adventure/scene/diorama/dioramaView';
 import { loadArt } from './artResolver';
 import { LabDriver } from './labDriver';
+import * as THREE from 'three';
+import { crownBoxes } from './crownBoxes';
 import { landmarkBox } from './landmarkBox';
 import { LAB_TEAM, labState } from './labState';
 import '../rigLab.css';
@@ -42,6 +44,10 @@ export interface LabHandle {
   pos(): { x: number; y: number };
   /** Share of the leader's pixels the scene lets the camera see (0–1, -1 none) and their mean luma, the see-through ghost off; `control` adds a known blocker. */
   occlusion(control?: boolean): { seen: number; luma: number };
+  /** The tree crowns' screen boxes inside the stage (crownBoxes.ts). */
+  crowns(): ReturnType<typeof crownBoxes>;
+  /** Triangles drawn in the next frame by object name (the camera's pass and the sun's shadow pass apart; U3c v2 budget ledger). */
+  breakdown(): Promise<Record<string, { main: number; shadow: number }>>;
 }
 
 /** The lab's switches read from the route's query (`?geo=1&cover=A|B`). */
@@ -187,6 +193,8 @@ function mount(stage: HTMLElement) {
       return pending / 1000;
     },
     landmark: () => (view ? landmarkBox(view, map, closed, stage.clientWidth, stage.clientHeight) : null),
+    crowns: () => (view ? crownBoxes(view, map, closed, stage.clientWidth, stage.clientHeight) : []),
+    breakdown: () => (view ? triangleLedger((view as unknown as { scene: THREE.Scene }).scene) : Promise.resolve({})),
     goto: (x, y) => {
       driver?.goto(x, y);
       snap = true;
@@ -264,4 +272,42 @@ function mount(stage: HTMLElement) {
     me.dispose();
     if (live === me) live = null;
   }, 500);
+}
+
+/** Counts the triangles each mesh draws over the next two frames (the first may be mid-update), by name, then unhooks. */
+function triangleLedger(scene: THREE.Scene): Promise<Record<string, { main: number; shadow: number }>> {
+  const out: Record<string, { main: number; shadow: number }> = {};
+  const hooked: { o: THREE.Mesh; r: THREE.Mesh['onBeforeRender']; s: THREE.Mesh['onBeforeShadow'] }[] = [];
+  let frame = 0;
+  const tris = (o: THREE.Mesh, g: THREE.BufferGeometry, group: { count: number } | null) => {
+    const n = group ? group.count : Math.min(g.drawRange.count, g.index ? g.index.count : g.getAttribute('position')?.count ?? 0);
+    return (n / 3) * ((o as THREE.InstancedMesh).isInstancedMesh ? (o as THREE.InstancedMesh).count : 1);
+  };
+  scene.traverse((x) => {
+    const o = x as THREE.Mesh;
+    if (!o.isMesh) return;
+    const key = o.name || o.geometry.type;
+    hooked.push({ o, r: o.onBeforeRender, s: o.onBeforeShadow });
+    const r0 = o.onBeforeRender;
+    const s0 = o.onBeforeShadow;
+    o.onBeforeRender = function (...a) {
+      r0.apply(this, a);
+      if (frame === 1) (out[key] ??= { main: 0, shadow: 0 }).main += tris(o, a[3], a[5] as unknown as { count: number } | null);
+    };
+    o.onBeforeShadow = function (...a) {
+      s0.apply(this, a);
+      if (frame === 1) (out[key] ??= { main: 0, shadow: 0 }).shadow += tris(o, a[4], a[6] as unknown as { count: number } | null);
+    };
+  });
+  return new Promise((done) => {
+    const tick = () => {
+      frame += 1;
+      if (frame < 3) requestAnimationFrame(tick);
+      else {
+        for (const h of hooked) Object.assign(h.o, { onBeforeRender: h.r, onBeforeShadow: h.s });
+        done(out);
+      }
+    };
+    requestAnimationFrame(tick);
+  });
 }

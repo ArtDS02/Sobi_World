@@ -17,10 +17,10 @@ import { archColumns, canopyLayout, type Lump, type Rect, type Trunk } from './c
 import { fadeTarget, floorOf, newFade, stepFade, type CoverVariant } from './coverFade';
 import { footY } from './dressGeo';
 import { geoBatch, shellGeo, type GeoItem } from './instances';
-import { blob, finish, lin, mix, part, rngOf, type Part } from './kit/shape';
+import { blob, finish, mix, part, rngOf, type Part } from './kit/shape';
+import { crownTones } from './kit/crown';
 import { trunkWithRoots } from './kit/tree';
-import { outlineMaterial } from './outline';
-import { PALETTE } from './palette';
+import { outlineMaterial, treeInk } from './outline';
 import { toonMaterial } from './toon';
 import { BEND, windPatch, type WindUniforms } from './wind';
 
@@ -31,13 +31,16 @@ const SWAY_H = 4;
 const LEAF_SCALE = 0.9;
 const LEAF_GAP = 0.5;
 const LEAF_OPEN = 0.15;
-/** The heavy ink of the woods' crowns (kit/variants.ts HEAVY). */
-const INK_PX = 3.4;
+/** The roof's ink: the trees' fine green ink (outline.ts treeInk, 1.2–1.5 px; the old heavy 3.4 px drew the roof's lumps in thick
+ *  black, U3c v3 Chỉ đạo 4: the ink material only, the roof's shape unchanged). */
+const INK_PX = 1.3;
 
 /** A lump's colour: its tone step in its crown (rim low and dark, core, top light) times its crown's brightness, a lit fleck on
- *  top (the next lighter tone), a darker underside. */
+ *  top (the next lighter tone), a darker underside. The tones are the woods' crowns' (kit/crown.ts `crownTones`, U3c v2 Chỉ đạo 6:
+ *  colour only, the roof's shape unchanged). */
 function lumpPaint(l: Lump) {
-  const tones = [lin(PALETTE.crownDark[0]), lin(PALETTE.crownMid[0]), lin(PALETTE.crownLight[0]), lin(PALETTE.crownLight[1])];
+  const t = crownTones('tree');
+  const tones = [t.dark.clone().lerp(t.mid, 0.4), t.mid, t.light, t.top];
   const base = tones[l.step]!.clone().multiplyScalar(l.tone);
   const fleck = tones[l.step + 1]!.clone().multiplyScalar(l.tone);
   return (_p: THREE.Vector3, n: THREE.Vector3) => (n.y > 0.6 ? mix(base, fleck, 0.55) : base.clone().multiplyScalar(n.y < -0.35 ? 0.7 : n.y < 0 ? 0.86 : 1));
@@ -143,8 +146,9 @@ export class CanopyGeo {
     const rects: Rect[] = area.covers.map((c) => ({ x: c.x, y: c.y, w: c.w, h: c.h }));
     if (!rects.length) return null;
     const walk = (x: number, y: number) => x >= 0 && y >= 0 && x < g.cols && y < g.rows && !g.blocked[y * g.cols + x];
-    const body = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: BEND.crown, height: SWAY_H });
-    const ink = outlineMaterial(u, PALETTE.crownMid[0], BEND.crown, SWAY_H, INK_PX);
+    // The woods' crowns' soft toon and green ink colour (U3c v2 Chỉ đạo 6); the ink's width as it was.
+    const body = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: BEND.crown, height: SWAY_H, soft: true });
+    const ink = outlineMaterial(u, treeInk(), BEND.crown, SWAY_H, INK_PX, { exact: true });
     const open = { value: 0 };
     const depth = dappledDepth(u, open);
     const preMat = depthOnly(u);

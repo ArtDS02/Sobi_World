@@ -15,13 +15,14 @@ import { hash2, noise2 } from '../noise';
 /** The kit's kinds this places (the same names as geo/kit/variants.ts `KINDS`). */
 export type GeoKind = 'oak' | 'pine' | 'canopy' | 'grove' | 'bush' | 'fern' | 'mushroom' | 'rock' | 'grass' | 'flower' | 'stump' | 'log';
 
-/** Highest point and farthest reach from the foot (tiles) of each kind at size 1, over its variants (checked by the test). */
-export const SHAPE: Readonly<Record<GeoKind, { top: number; reach: number }>> = {
-  oak: { top: 4.6, reach: 1.95 },
-  pine: { top: 5.3, reach: 1.25 },
-  canopy: { top: 3.2, reach: 2.95 },
-  grove: { top: 4.7, reach: 1.62 },
-  bush: { top: 0.7, reach: 0.68 },
+/** Highest point and farthest reach from the foot (tiles) of each kind at size 1, over its variants (checked by the test); the
+ *  grove's `half` is its crown's half width at yaw 0 (design3-trees.md: the trees of the area's picture, one-mass crowns). */
+export const SHAPE: Readonly<Record<GeoKind, { top: number; reach: number; half?: number }>> = {
+  oak: { top: 5.15, reach: 2.45 },
+  pine: { top: 10.2, reach: 2.05 },
+  canopy: { top: 2.7, reach: 3.4 },
+  grove: { top: 6.45, reach: 2.72, half: 2.25 },
+  bush: { top: 0.42, reach: 0.7 },
   fern: { top: 0.9, reach: 1.0 },
   mushroom: { top: 0.3, reach: 0.1 },
   rock: { top: 0.6, reach: 0.72 },
@@ -37,6 +38,9 @@ export const LEAN = 0.07;
 export const CEILING = [Infinity, 0.7, 1.9, 3.2] as const;
 /** Farthest a crown may reach from its foot where walkable ground is nearer than that. */
 export const REACH = 1.2;
+/** The same in the deep wood (d ≥ 4, no height limit) and for the landmark's crowns: the picture's big crowns (design3-trees.md
+ *  §A3, Chỉ đạo (a) 2026-11-23); the occlusion check of every walkable tile (≥ 85 %) still holds. */
+export const DEEP_REACH = 2;
 /** Smallest size a kind is shrunk to before it is swapped for a lower one (trees, low things). */
 export const MIN_SIZE = { tree: 0.5, low: 0.55 } as const;
 /** Decoration allowed on a walkable tile: at most this tall. */
@@ -145,13 +149,14 @@ export const LANDMARK_SIZE = 0.9;
 export const LANDMARK_OVERHANG = 2.2;
 /** Foot ring of a landmark's trunk (tiles). */
 export const LANDMARK_FOOT = 0.3;
+export const LANDMARK_SLACK = 0.4; // the landmark's height allowance past its north clearance (landmarkTop), tiles
 
 /** The kind and size of one foot under its limits (`under`: undergrowth asked for, even in the deep wood). */
 export function placeFoot(f: Foot, open: Open, o: PlaceOpts = {}, under = false): GeoPlace {
   const tx = Math.floor(f.x);
   const ty = Math.floor(f.z);
   const ceiling = ceilingAt(open, tx, ty);
-  const reachMax = Math.max(REACH, clearanceAt(open, f.x, f.z));
+  const reachMax = Math.max(ceiling === Infinity ? DEEP_REACH : REACH, clearanceAt(open, f.x, f.z));
   const low = (o.keepLow ?? []).some((r) => f.x >= r.x && f.x < r.x + r.w && f.z >= r.y && f.z < r.y + r.h);
   // The deep wood: whatever the foot (a bush, a fern, a stump, a log, not a stone) is a tree there.
   const deep = !under && ceiling === Infinity && !low && f.kind !== 'rock';
@@ -193,7 +198,7 @@ export function placeFeetGeo(feet: readonly Foot[], plan: BlockerPlan, o: PlaceO
     const kind = UNDER[Math.floor(hash2(Math.round(f.x * 71), Math.round(f.z * 73), 74) * UNDER.length)]!;
     placed[i] = { ...placeFoot({ ...f, kind }, open, o, true), thinned: true };
   };
-  landmarks(placed, o, plan.cols, undergrowth);
+  landmarks(placed, o, plan.cols, undergrowth, open);
   const rank = (i: number) => hash2(Math.round(feet[i]!.x * 61), Math.round(feet[i]!.z * 67), 73);
   const trees = placed.map((_, i) => i).filter((i) => TREES.includes(placed[i]!.kind));
   const kept: GeoPlace[] = trees.filter((i) => placed[i]!.deep).map((i) => placed[i]!);
@@ -212,19 +217,27 @@ export function placeFeetGeo(feet: readonly Foot[], plan: BlockerPlan, o: PlaceO
 
 /** The landmark: every tree with its foot in the grove becomes undergrowth, then one grove tree is added on each point (its own
  *  foot, a blocked tile: the plan's foot there stays as undergrowth), turned square to the camera and drawn without lean. */
-function landmarks(placed: GeoPlace[], o: PlaceOpts, cols: number, undergrowth: (i: number) => void) {
+function landmarks(placed: GeoPlace[], o: PlaceOpts, cols: number, undergrowth: (i: number) => void, open: Open) {
   const g = o.grove;
   if (g)
     placed.forEach((p, i) => {
       if (TREES.includes(p.kind) && p.x >= g.x && p.x < g.x + g.w && p.z >= g.y && p.z < g.y + g.h) undergrowth(i);
     });
   for (const pt of o.landmark ?? []) {
-    const size = pt.size ?? LANDMARK_SIZE;
+    // The landmark's crown is at most DEEP_REACH in radius, whatever size the contract asks, and its top hides no walkable tile to
+    // the north (the camera's 52°: a point h tall hides 0.78·h tiles behind it; U3c occlusion ≥ 85 %).
+    const size = Math.min(pt.size ?? LANDMARK_SIZE, DEEP_REACH / SHAPE.grove.half!, landmarkTop(open, pt.x, pt.y) / SHAPE.grove.top);
     const e = extentOf('grove', size);
     // The deep wood's height limit does not apply (it is deep); its reach is the overhang's (LANDMARK_OVERHANG).
     const seed = Math.floor(hash2(Math.round(pt.x * 53), Math.round(pt.y * 59), 75) * 2 ** 31);
     placed.push({ kind: 'grove', x: pt.x, z: pt.y, size, r: LANDMARK_FOOT, seed, yaw: 0, tile: Math.floor(pt.y) * cols + Math.floor(pt.x), top: e.top, reach: e.reach, ceiling: Infinity, reachMax: e.reach, demoted: false, landmark: true, still: true, deep: true });
   }
+}
+
+/** Highest a landmark at (x, y) may reach: rows to the nearest walkable tile north (x±1, ≤ 10) / 0.78 + LANDMARK_SLACK (U3c occlusion). */
+export function landmarkTop(open: Open, x: number, y: number): number {
+  for (let d = 1; d <= 10; d += 1) for (let dx = -1; dx <= 1; dx += 1) if (open(Math.floor(x) + dx, Math.floor(y) - d)) return (y - (Math.floor(y) - d + 0.5)) / 0.78 + LANDMARK_SLACK;
+  return Infinity;
 }
 
 /** Marks the deep trees of the area whose eight neighbour tiles hold deep trees too. */

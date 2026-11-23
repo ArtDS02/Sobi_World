@@ -7,8 +7,9 @@ import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { CHEST_OPEN, chestParts } from './kit/chest';
 import { rngOf } from './kit/shape';
 import type { Lod } from './kit/tree';
-import { SPEC, VARIANTS, heightOf, kindGeo, seedOf, type Kind } from './kit/variants';
-import { outlineMaterial } from './outline';
+import { LOD_KINDS, SPEC, VARIANTS, heightOf, kindGeo, seedOf, type Kind } from './kit/variants';
+import { TRUNK_INK_PX, outlineMaterial, trunkInk } from './outline';
+import { PALETTE } from './palette';
 import { toonMaterial } from './toon';
 import type { WindUniforms } from './wind';
 
@@ -35,17 +36,25 @@ export interface GeoItem {
   bare?: boolean;
 }
 
-const bodies = new Map<string, THREE.Material>();
-const shells = new Map<string, THREE.Material>();
+/** Materials per wind clock (a rebuilt view brings its own uniforms: a material cached for an older view would read a clock that
+ *  no longer runs, and the woods would stand still — U3c v2 found the crowns frozen after the lab's rebuild), then kind × variant. */
+const bodiesOf = new WeakMap<WindUniforms, Map<string, THREE.Material>>();
+const shellsOf = new WeakMap<WindUniforms, Map<string, THREE.Material>>();
+const cacheOf = (w: WeakMap<WindUniforms, Map<string, THREE.Material>>, u: WindUniforms) => {
+  let m = w.get(u);
+  if (!m) w.set(u, (m = new Map()));
+  return m;
+};
 const welded = new WeakMap<THREE.BufferGeometry, THREE.BufferGeometry>();
 
 /** The lit toon material of a kind's variant (white base, the colour is in the vertices). */
 export function kindMaterial(u: WindUniforms, kind: Kind, v: number): THREE.Material {
   const key = `${kind}:${v % VARIANTS}`;
+  const bodies = cacheOf(bodiesOf, u);
   let m = bodies.get(key);
   if (!m) {
     const s = SPEC[kind];
-    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(kindGeo(kind, v)), underside: s.underside });
+    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(kindGeo(kind, v)), underside: s.underside, soft: !!s.tree });
     if (s.twoSided) {
       // A thin leaf drawn from both sides would shade itself in its own shadow map: it casts from its front faces only.
       mat.side = THREE.DoubleSide;
@@ -59,8 +68,13 @@ export function kindMaterial(u: WindUniforms, kind: Kind, v: number): THREE.Mate
 /** The ink shell's material of a kind's variant. */
 export function shellMaterial(u: WindUniforms, kind: Kind, v: number): THREE.Material {
   const key = `${kind}:${v % VARIANTS}`;
+  const shells = cacheOf(shellsOf, u);
   let m = shells.get(key);
-  if (!m) shells.set(key, (m = outlineMaterial(u, SPEC[kind].ink, SPEC[kind].bend, heightOf(kindGeo(kind, v)), SPEC[kind].inkPx)));
+  if (!m) {
+    const s = SPEC[kind];
+    const ink = s.tree ? { exact: true, trunk: s.tree.trunk ? { color: trunkInk(), px: TRUNK_INK_PX } : undefined } : {};
+    shells.set(key, (m = outlineMaterial(u, s.ink, s.bend, heightOf(kindGeo(kind, v)), s.inkPx, ink)));
+  }
   return m;
 }
 
@@ -70,6 +84,9 @@ export function shellGeo(g: THREE.BufferGeometry): THREE.BufferGeometry {
   if (!w) {
     const bare = new THREE.BufferGeometry();
     bare.setAttribute('position', g.getAttribute('position').clone());
+    // The crown / trunk mark (a tree's two-tone ink, outline.ts): a crown and its trunk never weld into one shell.
+    const lump = g.getAttribute('lump');
+    if (lump) bare.setAttribute('lump', lump.clone());
     w = mergeVertices(bare, 1e-4);
     w.computeVertexNormals();
     w.boundingSphere = g.boundingSphere;
@@ -78,7 +95,17 @@ export function shellGeo(g: THREE.BufferGeometry): THREE.BufferGeometry {
   return w;
 }
 
-/** The seeded placement of a copy: turn, lean ±4°, size 0.85–1.15, and its colour factor (±6 %). */
+/** A crown's hue turn (degrees) as a colour factor: the palette's mid crown green turned by `deg` over the same green. */
+function hueFactor(deg: number): THREE.Color {
+  const base = new THREE.Color(PALETTE.crownMid[0]);
+  const hsl = { h: 0, s: 0, l: 0 };
+  base.getHSL(hsl);
+  const turned = new THREE.Color().setHSL((hsl.h + deg / 360 + 1) % 1, hsl.s, hsl.l);
+  return new THREE.Color(turned.r / base.r, turned.g / base.g, turned.b / base.b);
+}
+
+/** The seeded placement of a copy: turn, lean ±4°, size 0.85–1.15, and its colour factor (±6 %; a tree's crown ±8 % and its hue
+ *  ±6° between yellow-green and blue-green, design3-trees.md §A2.6). */
 export function placement(it: GeoItem, m: THREE.Matrix4, c: THREE.Color) {
   const r = rngOf(it.seed);
   const yaw = it.yaw ?? r() * Math.PI * 2;
@@ -87,12 +114,14 @@ export function placement(it: GeoItem, m: THREE.Matrix4, c: THREE.Color) {
   const leanDir = r() * Math.PI * 2;
   const seeded = 0.85 + r() * 0.3;
   const size = it.size ?? seeded;
-  const k = 1 + (r() * 2 - 1) * 0.06;
+  const tree = !!SPEC[it.kind].tree;
+  const k = 1 + (r() * 2 - 1) * (tree ? 0.08 : 0.06);
   const q = new THREE.Quaternion()
     .setFromAxisAngle(new THREE.Vector3(Math.cos(leanDir), 0, Math.sin(leanDir)), lean)
     .multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), yaw));
   m.compose(new THREE.Vector3(it.x, it.y, it.z), q, new THREE.Vector3(size, size, size));
   c.setRGB(k * (1 + (r() - 0.5) * 0.03), k, k * (1 + (r() - 0.5) * 0.03));
+  if (tree) c.multiply(hueFactor((r() * 2 - 1) * 6));
 }
 
 /** Copies in culling chunks, by kind × variant; `light` drops the small kinds' shadows. */
@@ -112,6 +141,7 @@ export function geoBatch(items: readonly GeoItem[], u: WindUniforms, light = fal
     const { kind, v, lod, bare } = list[0]!;
     const geo = kindGeo(kind, v, lod);
     const body = new THREE.InstancedMesh(geo, kindMaterial(u, kind, v), list.length);
+    body.name = `${kind}|lod${lod ?? 0}${bare ? '|bare' : ''}`;
     list.forEach((it, i) => {
       placement(it, m, c);
       body.setMatrixAt(i, m);
@@ -125,9 +155,43 @@ export function geoBatch(items: readonly GeoItem[], u: WindUniforms, light = fal
     body.computeBoundingSphere();
     if (body.boundingSphere) body.boundingSphere.radius += 0.5;
     group.add(body);
-    if (SPEC[kind].shell && !bare) group.add(shellOf(body, shellGeo(geo), shellMaterial(u, kind, v)));
+    // A crown's shadow is cast by its next plainer copy (Lod + 1): a soft shadow shows no knobs, the crown's own triangles drawn a
+    // second time for the sun would cost a third of the frame (U3c v2 Chỉ đạo 1).
+    if (body.castShadow && (lod ?? 0) < 2 && LOD_KINDS.includes(kind) && kind !== 'fern') {
+      body.castShadow = false;
+      group.add(shadowProxy(body, kindGeo(kind, v, ((lod ?? 0) + 1) as Lod)));
+    }
+    if (SPEC[kind].shell && !bare) group.add(Object.assign(shellOf(body, shellGeo(geo), shellMaterial(u, kind, v)), { name: `${body.name}|shell` }));
   }
   return group;
+}
+
+const proxyGeos = new Map<THREE.BufferGeometry, THREE.BufferGeometry>();
+const proxyMat = new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false });
+
+/**
+ * A copy drawn only into the sun's shadow map: the plain geometry with the body's matrices. Its draw range is empty except while the
+ * shadow pass draws it (three's onBeforeShadow / onAfterShadow), so the camera's pass skips it (no triangles).
+ */
+function shadowProxy(body: THREE.InstancedMesh, plain: THREE.BufferGeometry): THREE.InstancedMesh {
+  let geo = proxyGeos.get(plain);
+  if (!geo) {
+    geo = new THREE.BufferGeometry();
+    geo.setAttribute('position', plain.getAttribute('position'));
+    if (plain.index) geo.setIndex(plain.index);
+    geo.setDrawRange(0, 0);
+    proxyGeos.set(plain, geo);
+  }
+  const g = geo;
+  const proxy = new THREE.InstancedMesh(g, proxyMat, body.count);
+  proxy.instanceMatrix = body.instanceMatrix;
+  proxy.boundingSphere = body.boundingSphere;
+  proxy.castShadow = true;
+  proxy.receiveShadow = false;
+  proxy.name = `${body.name}|shadow`;
+  proxy.onBeforeShadow = () => g.setDrawRange(0, Infinity);
+  proxy.onAfterShadow = () => g.setDrawRange(0, 0);
+  return proxy;
 }
 
 /** The shell of an instanced body: the welded geometry, the body's matrices, no shadow. */

@@ -1,6 +1,6 @@
 // The placement rules of the code-built geometry (docs/agent-loop/forest-3d/design.md §A "Đường thường (F)", §D): on all six Forest
 // maps every object keeps under the height limit of its tile (by the rows to the nearest walkable tile to the north: 0.7 / 1.9 /
-// 3.2), no crown reaches more than 1.2 tiles from its foot where walkable ground is nearer, the decoration on open ground stays
+// 3.2), no crown reaches more than 1.2 tiles from its foot where walkable ground is nearer (2.0 in the deep wood, design3-trees.md), the decoration on open ground stays
 // ≤ 0.3 tall, the trees near a path stand apart while the deep wood is one packed mass of crowns (frame A of the Forest's Edge: its
 // trunks, no fir, the landmark's big canopies; its crown cover is measured by scripts/maps/geoCoverage.ts), and the rules' table of heights and reaches covers
 // the kit's real geometry, its plain (lod) copies too.
@@ -11,7 +11,7 @@ import { CONTRACTS, CONTRACT_IDS } from '../../src/areas/adventure/scene/diorama
 import { gridOf } from '../../src/areas/adventure/scene/diorama/field';
 import { geoPlaces } from '../../src/areas/adventure/scene/diorama/geo/dressGeo';
 import { KINDS, LOD_KINDS, VARIANTS, kindGeo } from '../../src/areas/adventure/scene/diorama/geo/kit/variants';
-import { CEILING, DECOR_TOP, LANDMARK_OVERHANG, LEAN, REACH, SHAPE, SPACING, ceilingAt, clearanceAt, openOf, type GeoKind } from '../../src/areas/adventure/scene/diorama/geo/placeRules';
+import { CEILING, DECOR_TOP, DEEP_REACH, LANDMARK_OVERHANG, LEAN, REACH, SHAPE, SPACING, ceilingAt, clearanceAt, openOf, type GeoKind } from '../../src/areas/adventure/scene/diorama/geo/placeRules';
 
 const TREES: readonly GeoKind[] = ['oak', 'pine', 'canopy', 'grove'];
 const EPS = 1e-9;
@@ -73,9 +73,10 @@ describe.each(CONTRACT_IDS)('geo placement on %s', (id) => {
     }
   });
 
-  it('reaches no more than 1.2 tiles from the foot where walkable ground is nearer (a landmark canopy: LANDMARK_OVERHANG past it)', () => {
+  it('reaches no more than 1.2 tiles from the foot where walkable ground is nearer, 2.0 in the deep wood (a landmark canopy: LANDMARK_OVERHANG past it)', () => {
     for (const p of woods) {
-      const max = Math.max(REACH, clearanceAt(open, p.x, p.z)) + (p.landmark ? LANDMARK_OVERHANG : 0);
+      const near = ceilingAt(open, Math.floor(p.x), Math.floor(p.z)) === Infinity ? DEEP_REACH : REACH;
+      const max = Math.max(near, clearanceAt(open, p.x, p.z)) + (p.landmark ? LANDMARK_OVERHANG : 0);
       expect(p.reach, `${p.kind} at ${p.x.toFixed(2)},${p.z.toFixed(2)}`).toBeLessThanOrEqual(max + EPS);
     }
   });
