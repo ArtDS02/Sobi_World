@@ -1,8 +1,8 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
 Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: f6f17e77 (docs giai đoạn 2)
 Mốc hiện tại: G2/D4 — đổi kỹ thuật tán + danh mục vật + bóng chồng + bố cục thoáng   Vòng: —   Model coder: opus
-Đang làm: D4 designer opus (giao 15:19)
-Brief đang chạy: Brief D4 (cuối file) — đã giao 15:19
+Đang làm: ⏸ chờ chủ dự án quyết design4 §E1, E2, F3/F5/F6 (15:24)
+Brief đang chạy: —
 Ngưỡng: MAP_SCENE_STANDARD v1.1 §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (design2.md §C); U6–U10 không thấp hơn U5   Pilot G1: v2 8,0 ✓
 
 ## Yêu cầu chủ dự án (tóm tắt, nguyên văn ở tin nhắn mở việc 2026-11-20)
@@ -101,6 +101,8 @@ Ghi chú G2: FPS RTX 2060 / iGPU vẫn chưa đo (máy agent chỉ RTX 3050) —
 - 14:37 Chỉ đạo: 3 vòng + review không đạt → dừng U3c, không commit cây; gửi chủ dự án trees_compare + compare v3 + pilot v2; nhận định: kỹ thuật tán (icosphere + vài thùy smoothmax) chạm trần — cần đổi kỹ thuật (designer opus D3b), không phải chỉnh số
 - 15:19 chủ dự án (nguyên ý): (1) đổi kỹ thuật tán; dựng TỪNG thành phần của map (cây, đá, bụi, nấm, hồ nước… mọi vật sẽ đặt lên map) thành MỘT DANH MỤC để duyệt TRƯỚC khi đặt lên map · (2) đừng lạm dụng nhiều cây / vật thành cụm lộn xộn; bố trí hợp lý, có điểm nhấn nhưng không lạm dụng, khám phá mà vẫn thoáng (tham khảo bố cục Epic Battle Fantasy 3) · (3) vật chồng nhau phải có vùng tối / sáng để đọc trước/sau, trên/dưới; nhiều kiểu phối hợp · (4) mạnh dạn đề xuất
 - 15:19 Chỉ đạo: commit U3c v3 làm NỀN (review không đạt; giữ ngân sách tam giác, sửa gió, màu theo loài, viền mảnh, công cụ đo); lập giai đoạn 2b: D4 → tờ danh mục C1–C4 (mỗi tờ một cổng) → bố cục thoáng ở U5; EBF3 chỉ lấy NGUYÊN TẮC bố cục (048). Giao designer opus D4
+- 15:24 designer D4: design4.md 114 dòng — tán "ô lá" Worley 3D (kit/cells.ts TS+GLSL: gợn mép + pháp tuyến vòm cụm + khe tối + đốm sáng; 12–22 cụm/tán, cụm 0,15–0,28 rộng tán, ≤ 0,5 ms; Nhẹ nướng vào màu đỉnh), thân 12 cạnh rễ loe, bushL + sapling; bóng chồng O1–O6 (overlap.ts); tờ danh mục kitSheet; bố cục thoáng U5 kiểm 1–8 + thước Bố cục B1–B4; đơn vị C1a → C1b → GC1 → C2 → GC2 → C3 → GC3 → C4a → C4b → C4c → GC4 → U5 → G2 (122k, 4,6′)
+- 15:24 Chỉ đạo: kiểm máy design4 — id map_forest_edge có trong content, không nhắc tên game tham khảo; tự quyết E3 (bushL, sapling chỉ-cảnh) + F1, F2, F4 (designer ghi tự quyết được); hỏi chủ dự án E1 (chuẩn v1.2 lòng khối chặn), E2 (trần % tán), F3/F5/F6
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
@@ -272,8 +274,9 @@ Chụp lại ĐỦ bộ như Brief U3c vào R = art_inbox/agent-loop/forest-3d/U
 ### Giai đoạn 2b (chủ dự án 2026-11-23 sau review U3c: đổi kỹ thuật tán, DANH MỤC vật duyệt trước, bố cục thoáng, bóng chồng)
 | # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
 |---|---|---|---|---|---|
-| D4 | Designer opus: design4.md — kỹ thuật tán mới, danh mục vật (mẫu tờ, các tờ C1–C4), hợp đồng bóng chồng (trước/sau, trên/dưới), luật bố cục thoáng đo được, đề xuất | ⏳ | — | — | — |
-| C1 | Công cụ tờ danh mục + kỹ thuật tán mới + bóng chồng chung: cây (oak, grove, canopy, pine) + bụi | ⏳ | 0 | — | — |
+| D4 | Designer opus: design4.md — kỹ thuật tán mới, danh mục vật (mẫu tờ, các tờ C1–C4), hợp đồng bóng chồng (trước/sau, trên/dưới), luật bố cục thoáng đo được, đề xuất | ✅ design4.md (chờ E1, E2, F3/5/6) | — | — | (commit docs) |
+| C1a | Công cụ tờ danh mục + bóng chồng chung O1–O6 (design4 §B C1a) | ⏳ | 0 | — | — |
+| C1b | Tán "ô lá" Worley + thân rễ loe + bushL/sapling — tờ C1 cây + bụi (design4 §B C1b) | ⏳ | 0 | — | — |
 | GC1 | ⏸ CỔNG chủ dự án duyệt tờ C1 | ⏳ | — | — | — |
 | C2 | Đá, nấm, dương xỉ, cỏ, hoa, gốc, khúc gỗ, sen, rương, mặt nước / bờ hồ | ⏳ | 0 | — | — |
 | C3 | Địa hình: vách / mép cao nguyên, bậc, thác (= U4a cũ, bảng màu theo map) | ⏳ | 0 | — | — |
