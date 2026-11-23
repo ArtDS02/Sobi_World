@@ -1,5 +1,5 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
-Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: 3ec1fedf (pilot v2, review 8,0)
+Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: f6f17e77 (docs giai đoạn 2)
 Mốc hiện tại: G2/U4a — sẵn sàng giao coder opus U4a   Vòng: 0/3   Model coder: opus
 Đang làm: — (chờ phiên mới; việc kế: giao coder opus MỚI U4a theo Brief U4a)
 Brief đang chạy: Brief U4a (cuối file) — CHƯA giao
@@ -23,8 +23,8 @@ Giai đoạn 2 (sau G1, đang làm — xem bảng dưới). Kế hoạch cũ: b�
 ### Giai đoạn 2 (chủ dự án "Duyệt, làm tiếp" 2026-11-23 08:44)
 | # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
 |---|---|---|---|---|---|
-| R3 | Research: mọi vật môi trường dạng thẻ / ảnh cuộn của 6 map Rừng + vật mốc + cổng + lối ra | ✅ research2.md | — | — | (commit docs G2) |
-| D2 | Designer opus: design2.md + MAP_SCENE_STANDARD v1.1 | ✅ | — | — | (commit docs G2) |
+| R3 | Research: mọi vật môi trường dạng thẻ / ảnh cuộn của 6 map Rừng + vật mốc + cổng + lối ra | ✅ research2.md | — | — | f6f17e77 |
+| D2 | Designer opus: design2.md + MAP_SCENE_STANDARD v1.1 | ✅ | — | — | f6f17e77 |
 | U4a | Bảng màu theo map (palettes.ts) + vách/bậc/thác không ảnh + bảng xoay (design2 §B U4a) | ⏳ | 0 | — | — |
 | U4b | Cổng, lối ra, rào gai, cổng nứt/vinewall (§B U4b) | ⏳ | 0 | — | — |
 | U4c | 5 vật mốc + nấm to (§B U4c) | ⏳ | 0 | — | — |
