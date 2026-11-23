@@ -1,8 +1,8 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
 Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: f6f17e77 (docs giai đoạn 2)
-Mốc hiện tại: G2/U4a — sẵn sàng giao coder opus U4a   Vòng: 0/3   Model coder: opus
-Đang làm: — (chờ phiên mới; việc kế: giao coder opus MỚI U4a theo Brief U4a)
-Brief đang chạy: Brief U4a (cuối file) — CHƯA giao
+Mốc hiện tại: G2/D3 — làm lại hình cây theo góp ý chủ dự án (trước U4a)   Vòng: 0/3   Model coder: opus
+Đang làm: — (chờ phiên mới; việc kế: designer opus D3 theo Brief D3, rồi coder opus U3c)
+Brief đang chạy: Brief D3 (cuối file) — CHƯA giao
 Ngưỡng: MAP_SCENE_STANDARD v1.1 §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (design2.md §C); U6–U10 không thấp hơn U5   Pilot G1: v2 8,0 ✓
 
 ## Yêu cầu chủ dự án (tóm tắt, nguyên văn ở tin nhắn mở việc 2026-11-20)
@@ -25,6 +25,8 @@ Giai đoạn 2 (sau G1, đang làm — xem bảng dưới). Kế hoạch cũ: b�
 |---|---|---|---|---|---|
 | R3 | Research: mọi vật môi trường dạng thẻ / ảnh cuộn của 6 map Rừng + vật mốc + cổng + lối ra | ✅ research2.md | — | — | f6f17e77 |
 | D2 | Designer opus: design2.md + MAP_SCENE_STANDARD v1.1 | ✅ | — | — | f6f17e77 |
+| D3 | Designer opus: hợp đồng NHÌN CỦA CÂY làm lại (chủ dự án chê 4 điểm, xem Brief D3) | ⏳ | — | — | — |
+| U3c | Làm lại cây (sồi, tán lớn, grove, bụi, thông) theo D3 + bảng xoay + chụp lại khung A; reviewer MỚI so crop cây Gemini | ⏳ | 0 | — | — |
 | U4a | Bảng màu theo map (palettes.ts) + vách/bậc/thác không ảnh + bảng xoay (design2 §B U4a) | ⏳ | 0 | — | — |
 | U4b | Cổng, lối ra, rào gai, cổng nứt/vinewall (§B U4b) | ⏳ | 0 | — | — |
 | U4c | 5 vật mốc + nấm to (§B U4c) | ⏳ | 0 | — | — |
@@ -82,6 +84,7 @@ Ghi chú G2: FPS RTX 2060 / iGPU vẫn chưa đo (máy agent chỉ RTX 3050) —
 - 08:47 Chỉ đạo: đo bảng màu toàn map 6 map (scene_spec.py → spec/map_forest_*_full.json), ghi research2.md; giao designer opus D2
 - 08:55 designer D2: design2.md 150 dòng (U4a–d, U5, U6–U10, U11; palettes.ts theo map; nghiệm thu C 1–9; 7 test) + MAP_SCENE_STANDARD v1.1 (§3 bảng đo, §6.1 trần + che khuất, Khối) (167k, 7,7′)
 - 08:55 Chỉ đạo: kiểm máy id trong design2 (5/5 có trong content); quyết 6 câu F → design2 §F' (giữ vật mốc 3D, thêm cổng G2 sau U5); commit docs; ngữ cảnh Chỉ đạo đầy → đề nghị chủ dự án mở phiên mới `/agent-loop tiếp tục`
+- 2026-11-23 09:05 chủ dự án: "những cái cây được tạo nhìn hơi xấu" — chọn CẢ 4: tán như chùm bóng bay (cục tròn rời, không ra khối lá liền như tranh) · viền mực / toon thô (viền đen dày góc cạnh, bậc sáng tối cứng như nhựa) · màu phẳng, tối, đục (thiếu đốm sáng, chuyển lục vàng) · thân, rễ, tỉ lệ lạ (cây nhỏ so tranh, giống nhau). → chèn D3 + U3c TRƯỚC U4a (cây dùng cho cả 6 map).
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
@@ -211,3 +214,9 @@ Tự kiểm: npx tsc --noEmit; npx eslint <file đã sửa>; npm run guard; npx 
 Chụp sau lần sửa cuối theo design2 §A4 (lab `npm run admin` cổng 5175 chạy nền, mỗi lệnh ≤ 10 phút, ANIM_GPU=high, in adapter) vào R = art_inbox/agent-loop/forest-3d/U4a/v1.
 Báo cáo ≤ 20 dòng, TRẢ NGUYÊN VĂN (agent con không ghi được file .md; Chỉ đạo dán vào <R>/report.md): file + lý do; tự kiểm; bảng PHẢI THẤY §B U4a ✅ (đã chạy/đã thấy) | ⏳; số đo; tên adapter.
 Không commit, không đổi nhánh, không junction / symlink node_modules, không commit package-lock.json / studio/. Tắt vite mình mở.
+
+## Brief D3 (designer opus) — hợp đồng nhìn của cây, làm lại
+Chủ dự án (2026-11-23) chê cây 3D của pilot "hơi xấu", chọn cả 4 lỗi: (1) tán như chùm bóng bay — cục tròn trơn rời rạc, không ra khối lá súp lơ liền như tranh Gemini; (2) viền mực / toon thô — viền đen dày góc cạnh, bậc sáng tối cứng như nhựa; (3) màu phẳng, tối, đục — thiếu đốm sáng, thiếu chuyển lục → vàng như tranh, khối rừng tối; (4) thân, rễ, tỉ lệ lạ — thân/rễ loe kỳ, cây nhỏ so tranh, cây nào cũng giống nhau.
+Viết docs/agent-loop/forest-3d/design3-trees.md (≤ 90 dòng, mẫu .claude/skills/agent-loop/references/design.md) — chỉ cho đơn vị U3c (làm lại sồi, tán lớn, grove, bụi, thông + vỏ viền + toon cho cây). Đọc: design.md §A (toon/viền/gió), design2.md §A3 (bảng vật kit) + §F', geo/{toon,outline,wind,light}.ts, geo/kit/{shape,tree,bush,variants}.ts, review art_inbox/agent-loop/forest-3d/pilot/v2/review.md và U2/v2/review.md. Ảnh được mở: art_inbox/agent-loop/forest-3d/D/ref_A.png, art_inbox/agent-loop/forest-3d/D2/ref_<edge|deep|hollow>_full.png (cắt crop 4× vài cây trong tranh bằng python PIL ra art_inbox/agent-loop/forest-3d/D3/ để mô tả), art_inbox/agent-loop/forest-3d/pilot/v2/{compare.jpg,landmark_2x.png}, U2/v2/turntable/{oak,canopy,bush}.png.
+Phải có, mỗi mục đo được: kỹ thuật tán thành MỘT khối lá liền (vd vỏ lưới hợp nhất / nhiễu dịch đỉnh trên khối, pháp tuyến pha về pháp tuyến cầu bao tán để bóng toon mềm thành mảng lớn, mép tán có răng cưa cục nhỏ như tranh) — số cục nhìn thấy, tỉ lệ mép lồi; toon: số bậc, độ mềm chuyển bậc (smoothstep rộng), màu bậc tối là lục ấm chứ không đen; viền: màu lục sẫm theo bảng đo (không đen), độ dày ≤ 1,5 px, chỉ đường bao ngoài (không viền cục trong); màu: dải gradient đáy tối → đỉnh lục vàng sáng + đốm sáng đỉnh, đo ΔE với crop tán tranh (sáng / giữa / tối) ≤ 10; thân/rễ/tỉ lệ: số đo từ tranh (chiều cao cây / rộng tán theo ô, thân dày / rộng tán, rễ), ≥ 3 dáng khác hẳn mỗi loài; ngân sách tam giác giữ design2 §A6. Lệnh chụp nguyên văn: bảng xoay (geoTurntable --kinds oak,canopy,grove,bush,pine), khung A (dioramaShots spots + compare), và ảnh "crop cây game cạnh crop cây tranh" cùng cỡ (script mới side_by_side). Thước reviewer: Khối ≥ 1,5, "giống cây tranh" ≥ 1,5/2, và chủ dự án xem ảnh so sánh. Ngoài phạm vi: map khác, vật khác. Không ghi được file → trả nguyên văn, Chỉ đạo dán. Báo ≤ 15 dòng.
+Sau D3: coder opus MỚI U3c (mẫu Brief U4a, đổi đơn vị = U3c, đọc design3-trees.md, R = art_inbox/agent-loop/forest-3d/U3c/v1) → checker → reviewer MỚI (so crop cây Gemini) → commit → báo chủ dự án ảnh so sánh cây (cổng nhỏ) → U4a.
