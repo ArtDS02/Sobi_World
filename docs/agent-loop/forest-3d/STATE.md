@@ -61,10 +61,11 @@ Sau cổng (CHƯA làm): bộ kit Rừng đầy đủ + bảng xoay → Bìa R�
 - 17:54 reviewer pilot v2: ĐẠT 8,0 (1,5/1,5/1,5/1,5/2), Khối 1,75; A tốt hơn B; còn yếu: vật mốc nhỏ + không lay, K4 chưa đo số, mái cover còn đồng đều (65k)
 - 17:54 checker K pilot v2: XANH 2476/2476
 - 17:54 Chỉ đạo: kiểm máy tham chiếu design (cover_f1_a, chest_f1_hidden (55,27), g_f1_d/e/f, khung A) khớp content/; content/ + src/core/ + logic/ không đổi từ 375bad7f; SCORES, PROGRESS, LESSONS §8; commit pilot v2 3ec1fedf; ⏸ CỔNG G1
+- 2026-11-23 08:36 chủ dự án: chọn biến thể vùng ẩn A (ẩn hẳn). Ghi vào 065 §5, design §F' 3. Các mục cổng còn lại vẫn chờ.
 
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
-Chờ chủ dự án: (1) duyệt pilot (ảnh art_inbox/agent-loop/forest-3d/pilot/v2/) + nháp docs/decisions/065-forest-3d-geometry.md; (2) chọn vùng ẩn A / B (reviewer nghiêng A); (3) 8 câu design.md §F (Chỉ đạo đã tạm quyết §F'); (4) xác nhận ảnh tham chiếu M1_BG; (5) đo FPS trên RTX 2060 + iGPU (máy agent chỉ có RTX 3050); (6) chấp nhận: vật mốc nhỏ hơn tranh, ngưỡng thân 45→35, viền nắng sprite tắt
+Chờ chủ dự án: (1) duyệt pilot (ảnh art_inbox/agent-loop/forest-3d/pilot/v2/) + nháp docs/decisions/065-forest-3d-geometry.md; (2) ✅ vùng ẩn: chủ dự án chọn A (2026-11-23 08:36); (3) 8 câu design.md §F (Chỉ đạo đã tạm quyết §F'); (4) xác nhận ảnh tham chiếu M1_BG; (5) đo FPS trên RTX 2060 + iGPU (máy agent chỉ có RTX 3050); (6) chấp nhận: vật mốc nhỏ hơn tranh, ngưỡng thân 45→35, viền nắng sprite tắt
 Ghi chú: cây làm việc sạch lúc bắt đầu. Không commit package-lock.json / studio/.
 
 ## Brief D (designer opus)

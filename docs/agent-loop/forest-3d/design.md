@@ -82,7 +82,7 @@ Map ngoài khung A (vẫn dựng bằng geo khi bật cờ nhưng không chấm)
 ### F'. Chỉ đạo tạm quyết cho pilot (theo yêu cầu A–H của chủ dự án; chủ dự án duyệt lại ở cổng G1)
 1. Theo F của chủ dự án: pilot áp luật trần + test che khuất, không vòng xuyên; sửa văn bản §6.1 chỉ sau khi 065 được duyệt.
 2. Theo B ("ảnh thắng hình ảnh"): dùng số ĐO từ tranh (U1) cho mọi màu geo; sửa §3 sau cổng.
-3. Pilot làm cả A và B; chủ dự án chọn ở cổng.
+3. Pilot làm cả A và B; **chủ dự án chọn A (2026-11-23)**.
 4. Theo A (rương có trong danh sách 3D): rương ẩn trong khung A làm **khối 3D** ở U3 (hộp + nắp + đai kim loại, mở = nắp xoay), thay thẻ chỉ khi geo=1. Cổng, vật mốc, thác: ngoài khung A → sau cổng.
 5. Theo A/D (nền là môi trường, không PNG): khi geo=1, nét cọ cỏ của nền (`tGrass` trong groundPaint) thay bằng nhiễu thủ tục + màu bảng đo; hình địa hình (gò/vách/nước) giữ nguyên. Làm ở U3; guard geo/ giữ như A.
 6. Chấp nhận cho pilot (luật F của chủ dự án); báo ở cổng kèm ảnh so tranh.

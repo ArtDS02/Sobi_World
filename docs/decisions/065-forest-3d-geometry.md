@@ -22,7 +22,7 @@ Thiết kế: `docs/agent-loop/forest-3d/design.md`. Nghiên cứu: `docs/agent-
 2. Vị trí vật chỉ từ `blockerPlan` / `placeFeet` / `marginTrees` (một nguồn); geo luôn dựng được nên không còn ô chặn trống vật.
 3. Màu lấy từ đặc tả cảnh đo trên tranh Gemini bằng script (`scripts/art/forest3d/scene_spec.py` → `geo/palette.ts`), không chép tranh vào cảnh.
 4. Thấy đội bằng **luật trần chiều cao theo hàng** (vật trước ô đi được 1/2/3 hàng: ≤ 0,7 / 1,9 / 3,2) + test che khuất (≥ 85 % pixel trưởng nhóm) + bóng viền xray; bỏ vòng nhìn xuyên.
-5. Lớp che 3D đặc, mờ theo ô chân trưởng nhóm (đệm 1 ô, 0,5 s); biến thể chọn ở cổng. Luật khu ẩn (`findCover`, `coverAt`, `foundSecrets`) giữ nguyên.
+5. Lớp che 3D đặc, mờ theo ô chân trưởng nhóm (đệm 1 ô, 0,5 s); **biến thể A (ẩn hẳn, thôi đổ bóng) — chủ dự án chọn 2026-11-23**; biến thể B (~15 % + bóng lá) không dùng. Luật khu ẩn (`findCover`, `coverAt`, `foundSecrets`) giữ nguyên.
 6. Sprite đội / quái / rương giữ 2D, sửa viền và đổ bóng theo hình.
 7. Đi sau cờ `ViewOpts.geo` (lab trước); bật trong game chỉ sau khi Bìa Rừng hoàn chỉnh được duyệt.
 
