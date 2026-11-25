@@ -1,5 +1,5 @@
 {
- "note": "Picture crops of the kit sheets (design4.md §A4 command 2): name -> picture (under art_inbox/agent-loop/forest-3d/) and box x,y,w,h in px of the picture (64 px per tile). The ten D3 tree crops are kept as they were; edge_moss is the coder's box (C1a). sheets.<id>.<kind> lists the crops left of that kind's row; a kind without crops shows '—'. C1b: no real bush is drawn in ref_A / ref_*_full (the low round masses are moss mounds by the cliff or small trees), so bush and bushL keep edge_moss; sapling takes edge_small (the picture's small tree).",
+ "note": "Picture crops of the kit sheets (design4.md §A4 command 2): name -> picture (under art_inbox/agent-loop/forest-3d/) and box x,y,w,h in px of the picture (64 px per tile). The ten D3 tree crops are kept as they were; edge_moss is the coder's box (C1a). sheets.<id>.<kind> lists the crops left of that kind's row; a kind without crops shows '—'. C1b: no real bush is drawn in ref_A / ref_*_full (the low round masses are moss mounds by the cliff or small trees), so bush and bushL keep edge_moss; sapling takes edge_small (the picture's small tree). C1b-3a (design5 §A7): the main references are the lookdev crops L<n>_… (boxes fitted by the coder round each tree, crown + trunk; L1–L4, L7 1672×941, L5 1448×1086); they carry no 64 px tile grid, so kit_compare.py scales them to the game cell's crown width (\"fit\": \"width\"). The D3/D4 crops stay in the file but left sheets.C1.",
  "ppt": 64,
  "crops": {
   "A_T1": {
@@ -101,31 +101,334 @@
     305,
     205
    ]
+  },
+  "L2_render": {
+   "picture": "lookdev/L2_oak_breakdown.png",
+   "box": [
+    19,
+    118,
+    319,
+    395
+   ],
+   "fit": "width"
+  },
+  "L2_clay": {
+   "picture": "lookdev/L2_oak_breakdown.png",
+   "box": [
+    375,
+    115,
+    345,
+    415
+   ],
+   "fit": "width"
+  },
+  "L2_map": {
+   "picture": "lookdev/L2_oak_breakdown.png",
+   "box": [
+    695,
+    118,
+    305,
+    397
+   ],
+   "fit": "width"
+  },
+  "L2_tones": {
+   "picture": "lookdev/L2_oak_breakdown.png",
+   "box": [
+    1024,
+    118,
+    310,
+    397
+   ],
+   "fit": "width"
+  },
+  "L2_shadow": {
+   "picture": "lookdev/L2_oak_breakdown.png",
+   "box": [
+    1400,
+    405,
+    255,
+    125
+   ],
+   "fit": "width"
+  },
+  "L1_v0": {
+   "picture": "lookdev/L1_oak.png",
+   "box": [
+    22,
+    224,
+    356,
+    422
+   ],
+   "fit": "width"
+  },
+  "L1_v1": {
+   "picture": "lookdev/L1_oak.png",
+   "box": [
+    425,
+    202,
+    339,
+    449
+   ],
+   "fit": "width"
+  },
+  "L1_v2": {
+   "picture": "lookdev/L1_oak.png",
+   "box": [
+    810,
+    211,
+    389,
+    438
+   ],
+   "fit": "width"
+  },
+  "L1_v3": {
+   "picture": "lookdev/L1_oak.png",
+   "box": [
+    1241,
+    210,
+    402,
+    442
+   ],
+   "fit": "width"
+  },
+  "L3_canopy": {
+   "picture": "lookdev/L3.png",
+   "box": [
+    49,
+    250,
+    710,
+    439
+   ],
+   "fit": "width"
+  },
+  "L3_grove": {
+   "picture": "lookdev/L3.png",
+   "box": [
+    833,
+    100,
+    807,
+    673
+   ],
+   "fit": "width"
+  },
+  "L4_v0": {
+   "picture": "lookdev/L4.png",
+   "box": [
+    53,
+    180,
+    345,
+    521
+   ],
+   "fit": "width"
+  },
+  "L4_v1": {
+   "picture": "lookdev/L4.png",
+   "box": [
+    462,
+    145,
+    323,
+    558
+   ],
+   "fit": "width"
+  },
+  "L4_v2": {
+   "picture": "lookdev/L4.png",
+   "box": [
+    853,
+    162,
+    335,
+    539
+   ],
+   "fit": "width"
+  },
+  "L4_v3": {
+   "picture": "lookdev/L4.png",
+   "box": [
+    1258,
+    100,
+    357,
+    536
+   ],
+   "fit": "width"
+  },
+  "L5_sap0": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    116,
+    128,
+    211,
+    362
+   ],
+   "fit": "width"
+  },
+  "L5_sap1": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    429,
+    116,
+    235,
+    374
+   ],
+   "fit": "width"
+  },
+  "L5_sap2": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    764,
+    135,
+    229,
+    357
+   ],
+   "fit": "width"
+  },
+  "L5_sap3": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    1100,
+    128,
+    250,
+    364
+   ],
+   "fit": "width"
+  },
+  "L5_bush0": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    53,
+    744,
+    149,
+    102
+   ],
+   "fit": "width"
+  },
+  "L5_bush1": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    270,
+    736,
+    171,
+    126
+   ],
+   "fit": "width"
+  },
+  "L5_bush2": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    500,
+    732,
+    175,
+    135
+   ],
+   "fit": "width"
+  },
+  "L5_bush3": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    736,
+    728,
+    157,
+    135
+   ],
+   "fit": "width"
+  },
+  "L5_bushL0": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    961,
+    651,
+    186,
+    202
+   ],
+   "fit": "width"
+  },
+  "L5_bushL1": {
+   "picture": "lookdev/L5.png",
+   "box": [
+    1209,
+    661,
+    165,
+    186
+   ],
+   "fit": "width"
+  },
+  "L7_gold": {
+   "picture": "lookdev/L7.png",
+   "box": [
+    245,
+    20,
+    150,
+    215
+   ],
+   "fit": "width"
+  },
+  "L7_night": {
+   "picture": "lookdev/L7.png",
+   "box": [
+    245,
+    490,
+    150,
+    215
+   ],
+   "fit": "width"
+  },
+  "L7_gold_grp": {
+   "picture": "lookdev/L7.png",
+   "box": [
+    610,
+    10,
+    390,
+    280
+   ],
+   "fit": "width"
+  },
+  "L7_night_grp": {
+   "picture": "lookdev/L7.png",
+   "box": [
+    610,
+    480,
+    390,
+    280
+   ],
+   "fit": "width"
   }
  },
  "sheets": {
   "C1": {
    "oak": [
-    "A_T1",
-    "edge_solo"
+    "L2_render",
+    "L1_v0",
+    "L1_v1",
+    "L1_v2",
+    "L1_v3"
    ],
    "grove": [
-    "A_T2"
+    "L3_grove"
    ],
    "canopy": [
-    "A_cluster"
+    "L3_canopy"
    ],
    "pine": [
-    "deep_pine"
+    "L4_v0",
+    "L4_v1",
+    "L4_v2",
+    "L4_v3"
    ],
    "sapling": [
-    "edge_small"
+    "L5_sap0",
+    "L5_sap1",
+    "L5_sap2",
+    "L5_sap3"
    ],
    "bush": [
-    "edge_moss"
+    "L5_bush0",
+    "L5_bush1",
+    "L5_bush2",
+    "L5_bush3"
    ],
    "bushL": [
-    "edge_moss"
+    "L5_bushL0",
+    "L5_bushL1"
    ]
   }
  }

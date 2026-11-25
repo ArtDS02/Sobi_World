@@ -158,8 +158,14 @@ export function finish(parts: readonly Part[], o: FinishOpts = {}): THREE.Buffer
     all.computeBoundingSphere();
     return all;
   }
-  all.translate(0, -box.min.y, 0);
-  const h = Math.max(1e-6, box.max.y - box.min.y);
+  // Read before the move: `translate` recomputes the bounding box in place (C1b-3a v3: the puff centres were left behind by a sunk
+  // root's depth, so every ball's holder showed its flat faces past the cut rim — the polygon puffs).
+  const minY = box.min.y;
+  const h = Math.max(1e-6, box.max.y - minY);
+  all.translate(0, -minY, 0);
+  // A puff crown's centres move with it (the shader cuts each ball round its centre, kit/crown.ts).
+  const pc = all.getAttribute('puffC') as THREE.BufferAttribute | undefined;
+  if (pc) for (let i = 0; i < pc.count; i += 1) pc.setY(i, pc.getY(i) - minY);
   const foot = o.foot ?? 0.62;
   const pos = all.getAttribute('position');
   const col = all.getAttribute('color') as THREE.BufferAttribute;
@@ -173,9 +179,9 @@ export function finish(parts: readonly Part[], o: FinishOpts = {}): THREE.Buffer
   return all;
 }
 
-/** The value a part without an extra attribute takes: a crown's leaf cells (kit/crown.ts) — none on a trunk (w = 0), no baked gap
- *  (× 1) and no fleck. */
-const PAD: Readonly<Record<string, readonly number[]>> = { cellP: [0, 0, 0, 0], cellBake: [1, 0] };
+/** The value a part without an extra attribute takes: a crown's puff data (kit/crown.ts) — not a puff (`puffInfo.x` = −1) on a
+ *  trunk or a branch. */
+const PAD: Readonly<Record<string, readonly number[]>> = { puffN: [0, 1, 0], puffC: [0, 0, 0, 0], puffInfo: [-1, 0, 0, 0] };
 
 /** Gives every part the attributes some part carries (merging needs one set), filled with PAD's value. */
 function padAttributes(gs: THREE.BufferGeometry[]) {

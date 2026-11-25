@@ -1,90 +1,26 @@
-# A kit sheet beside the area pictures (docs/agent-loop/forest-3d/design4.md §A4 command 4): per kind one row — its picture crops
-# (kit_crops.py, 64 px per tile) then every variant's sheet cell (scripts/maps/kitSheet.ts, day) — as one JPEG, and a JSON with
-# the same numbers for picture and game: leaf clusters (connected lighter areas of the crown parted by its dark gaps), cluster size
-# over the crown width, gap share, fleck share, the three crown tones and their CIEDE2000 to the picture's, the cell size in tiles,
-# the silhouette IoU between the variants and the p99 L* step between neighbouring crown pixels. The game's crown is its id mask
-# (the object's exact silhouette) where the colour is leaf green. Tooling only (PIL, numpy, OpenCV).
-# Usage: python scripts/art/forest3d/kit_compare.py --sheet <R>/sheet/sheet_<id>.json --refs art_inbox/agent-loop/forest-3d/D4
+# A kit sheet beside its reference crops (docs/agent-loop/forest-3d/design5-lookdev.md §A7, after design4.md §A4 command 4): per
+# kind one row — its crops (kit_crops.py) then every variant's sheet cell (scripts/maps/kitSheet.ts) — as one JPEG, and a JSON
+# with the same numbers for crop and game. The lookdev crops carry no 64 px tile grid: each is scaled to the game cells' median
+# crown width ("fit": "width") before it is measured, so both are measured at the same size. Numbers (puff_metrics.py): visible
+# puffs, puff size over the crown width, inner ink, rim ripples, five k-means tones (ΔE2000 and area share against the lookdev
+# table), largest one-tone patch, brightest L*, bare trunk share, ground shadow ratio and sun spots; plus tree_metrics.py's crown
+# size, trunk foot and ink. The game's crown is its id mask (the exact silhouette) less the bark. Tooling only (PIL, numpy, OpenCV).
+# Usage: python scripts/art/forest3d/kit_compare.py --sheet <R>/sheet/sheet_<id>.json --refs art_inbox/agent-loop/forest-3d/lookdev/crops
 #        --out <R>/compare_<id>.jpg --json <R>/compare_<id>.json [--time day]
 import argparse
 import itertools
 import json
-import math
 import sys
 from pathlib import Path
 
-import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).parent))
-from tree_metrics import de2000, iou, lab_of, measure, silhouette  # noqa: E402
+from puff_metrics import LOOKDEV, fit_width, game_crown, ground_shadow, hex_lab, lookdev_masks, puff_metrics  # noqa: E402
+from tree_metrics import iou, measure, silhouette  # noqa: E402
 
-
-
-# Leaf clusters are counted as the crown's light tops: local maxima of the L* blurred by PEAK_SIGMA of the crown's width, standing
-# PEAK_PROM L* over the darkest point within PEAK_WIN of the width (C1b: tuned on the picture crops first — A_T1 18, A_T2 13,
-# A_cluster 15, edge_small 12 —, the old gap-parted areas read only 3–7 clusters on the picture).
-PEAK_SIGMA = 0.025
-PEAK_WIN = 0.10
-PEAK_PROM = 3.0
-
-
-def cluster_peaks(lum, crown, w):
-    lb = cv2.GaussianBlur(lum.astype(np.float32), (0, 0), max(1.0, PEAK_SIGMA * w))
-    k = int(max(3, round(PEAK_WIN * w))) | 1
-    ker = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (k, k))
-    inner = cv2.erode(crown.astype(np.uint8), np.ones((5, 5), np.uint8)) > 0
-    pk = (lb >= cv2.dilate(lb, ker) - 1e-3) & (lb - cv2.erode(lb, ker) >= PEAK_PROM) & inner
-    n, lab, stats, cents = cv2.connectedComponentsWithStats(pk.astype(np.uint8), 8)
-    return [tuple(cents[i]) for i in range(1, n)]
-
-
-# C1b v2 (Chỉ đạo): the picture draws no bush, so the bushes' colour is held to the small tree's crop (edge_moss left out of ΔE).
-TONES_FROM = {"bush": "edge_small", "bushL": "edge_small"}
-
-
-def leaf_cells(rgb, crown):
-    """Clusters (light tops), cluster size / crown width, gap share, the largest one-tone patch, the clusters on the rim and the
-    p99 L* step of a crown."""
-    ys, xs = np.nonzero(crown)
-    if len(xs) < 50:
-        return {}
-    w = xs.max() - xs.min() + 1
-    lum = lab_of(rgb)[..., 0]
-    k = int(max(5, min(31, (0.12 * w) // 2 * 2 + 1)))
-    med = cv2.medianBlur(np.clip(lum * 2.55, 0, 255).astype(np.uint8), k).astype(float) / 2.55
-    gap = crown & (lum < med - 6)
-    peaks = cluster_peaks(lum, crown, w)
-    # Cluster size: the crown's area per cluster, as a diameter.
-    size = 2 * math.sqrt(crown.sum() / max(1, len(peaks)) / math.pi) / w
-    # One-tone patches (design4 check 3, "no balloon"): the crown's L* in three equal-count bands, the largest connected patch of one band.
-    q = np.percentile(lum[crown], [33.3, 66.6])
-    band = np.digitize(lum, q)
-    big = 0
-    for b in range(3):
-        m = (crown & (band == b)).astype(np.uint8)
-        n, _, st, _ = cv2.connectedComponentsWithStats(m, 4)
-        if n > 1:
-            big = max(big, int(st[1:, cv2.CC_STAT_AREA].max()))
-    dist = cv2.distanceTransform(crown.astype(np.uint8), cv2.DIST_L2, 3)
-    on_rim = sum(1 for (x, y) in peaks if dist[int(round(y)), int(round(x))] <= 0.12 * w)
-    inside = crown[:, 1:] & crown[:, :-1]
-    step = np.abs(np.diff(lum, axis=1))[inside]
-    return {
-        "clusters": len(peaks),
-        "clusterPerWidth": round(size, 3),
-        "gapShare": round(float(gap.sum() / crown.sum()), 3),
-        "bigPatch": round(big / float(crown.sum()), 3),
-        "rimClusters": on_rim,
-        "stepL99": round(float(np.percentile(step, 99)), 1) if step.size else 0,
-    }
-
-
-def leafy(rgb, whole):
-    hsv = cv2.cvtColor(rgb, cv2.COLOR_RGB2HSV_FULL).astype(float)
-    hue = hsv[..., 0] * 360 / 256
-    return whole & (hue >= 60) & (hue <= 170) & (hsv[..., 1] / 255 > 0.25)
+KEYS = ("puffs", "puffPerWidth", "innerInk", "ripples", "maxL", "bigPatch", "bareShare", "toneShare", "dE", "shadowRatio", "spots", "spotDia")
 
 
 def label(im, text):
@@ -92,6 +28,11 @@ def label(im, text):
     d.rectangle([0, 0, 8 + 6 * len(text), 16], fill=(0, 0, 0))
     d.text((4, 2), text, fill=(255, 255, 255))
     return im
+
+
+def mean_of(rs, key):
+    xs = [r[key] for r in rs if r.get(key) is not None]
+    return float(np.mean(xs)) if xs else None
 
 
 def main():
@@ -110,76 +51,70 @@ def main():
     for c in sj["cells"]:
         if c["time"] == a.time and c["kind"] not in kinds:
             kinds.append(c["kind"])
-    result = {"sheet": sj["sheet"], "time": a.time, "adapter": sj.get("adapter"), "ppt": ppt, "kinds": {}}
+    result = {"sheet": sj["sheet"], "time": a.time, "pitch": sj.get("pitch"), "adapter": sj.get("adapter"), "ppt": ppt, "kinds": {}}
     rows = []
     for kind in kinds:
         cells = [c for c in sj["cells"] if c["time"] == a.time and c["kind"] == kind]
-        ref_out, row = {}, []
-        first_tones = None
-        for name in cells[0].get("refs", []):
-            f = refs / f"{name}.png"
-            if not f.exists():
-                continue
-            rgb = np.asarray(Image.open(f).convert("RGB"))
-            m, crown, _ = measure(rgb, ppt)
-            nums = {k: m.get(k) for k in ("crownW", "crownH", "fleck", "darkBand", "meanL", "teeth", "darkHue", "inkPx", "inkL", "inkChroma")}
-            nums["tones"] = m.get("tones")
-            nums.update(leaf_cells(rgb, crown) if crown is not None else {})
-            ref_out[name] = nums
-            first_tones = first_tones or m.get("tones")
-            row.append(label(Image.fromarray(rgb), f"tranh {name}"))
-        if kind in TONES_FROM and (refs / f"{TONES_FROM[kind]}.png").exists():
-            first_tones = measure(np.asarray(Image.open(refs / f"{TONES_FROM[kind]}.png").convert("RGB")), ppt)[0].get("tones")
-        games, sil = [], []
+        games, sil, row_g, widths = [], [], [], []
         for c in cells:
             rgb = np.asarray(Image.open(base / c["files"]["png"]).convert("RGB")).copy()
             idm = np.asarray(Image.open(base / c["files"]["mask"]).convert("RGB")).astype(int)
             whole = (idm[..., 0] > 127) & (idm[..., 1] < 128) & (idm[..., 2] < 128)
-            crown = leafy(rgb, whole)
-            m, crown_m, _ = measure(rgb, ppt, crown, whole)
+            crown = game_crown(rgb, whole)
+            trunk = whole & ~crown
+            m, _, _ = measure(rgb, ppt, crown, whole)
             g = {"v": c["v"], "sizeTiles": c["size"], "tris": c["tris"]}
-            g.update({k: m.get(k) for k in ("crownW", "crownH", "fleck", "darkBand", "meanL", "teeth", "footTrunk", "trunkThick", "darkHue", "shadeHueMed", "inkPx", "inkL", "inkChroma", "midJump")})
-            g["tones"] = m.get("tones")
-            g.update(leaf_cells(rgb, crown_m if crown_m is not None else crown))
-            if first_tones and m.get("tones"):
-                g["dE"] = [round(de2000(x["lab"], y["lab"]), 1) for x, y in zip(m["tones"], first_tones)]
+            g.update({k: m.get(k) for k in ("crownW", "crownH", "footTrunk", "trunkThick", "inkPx", "inkL", "inkChroma")})
+            g.update(puff_metrics(rgb, crown, kind, trunk, whole))
+            g.update(ground_shadow(rgb, whole, ppt))
+            xs = np.nonzero(crown)[1]
+            if len(xs):
+                widths.append(int(xs.max() - xs.min() + 1))
             games.append(g)
             sil.append(silhouette(whole))
-            row.append(label(Image.fromarray(rgb), f"{kind} v{c['v']} cụm {g.get('clusters')} khe {g.get('gapShare')} dE {'/'.join(map(str, g.get('dE', [])))}"))
+            row_g.append(label(Image.fromarray(rgb), f"{kind} v{c['v']} cục {g.get('puffs')} mực {g.get('innerInk')} dE {'/'.join(map(str, g.get('dE', [])))}"))
+        fit = int(np.median(widths)) if widths else 200
+        ref_out, row = {}, []
+        for name in cells[0].get("refs", []):
+            f = refs / f"{name}.png"
+            if not f.exists():
+                continue
+            rgb, k = fit_width(np.asarray(Image.open(f).convert("RGB")), fit)
+            crown, trunk = lookdev_masks(rgb)
+            nums = {"scale": round(k, 3), "fitWidth": fit}
+            nums.update(puff_metrics(rgb, crown, kind, trunk))
+            nums.update(ground_shadow(rgb, crown | trunk, ppt))
+            ref_out[name] = nums
+            row.append(label(Image.fromarray(rgb), f"mẫu {name} cục {nums.get('puffs')}"))
         pairs = {f"{i}-{j}": round(iou(sil[i], sil[j]), 3) for i, j in itertools.combinations(range(len(sil)), 2)}
-        # design4 C1b checks 1–2: the game within ± 30 % of the picture measured by the same script (the picture wins).
-        pc = [r["clusters"] for r in ref_out.values() if r.get("clusters")]
-        ps = [r["clusterPerWidth"] for r in ref_out.values() if r.get("clusterPerWidth")]
+        rs = list(ref_out.values())
         check = {}
-        if pc:
-            pm = float(np.mean(pc))
-            check["pictureClusters"] = round(pm, 1)
-            check["clustersBand"] = [round(pm * 0.7, 1), round(pm * 1.3, 1)]
-            check["clustersPass"] = sum(1 for g in games if pm * 0.7 <= g.get("clusters", 0) <= pm * 1.3)
-        if ps:
-            sm = float(np.mean(ps))
-            check["pictureSize"] = round(sm, 3)
-            check["sizePass"] = sum(1 for g in games if sm * 0.7 <= g.get("clusterPerWidth", 0) <= sm * 1.3)
-        # C1b v2 check 3: largest one-tone patch ≤ picture + 5 points, gaps and flecks = picture ± 5 points; check 5: shade hue =
-        # picture's ± 15° (pine: deep_pine's dark tone).
-        def mean_of(key):
-            xs = [r[key] for r in ref_out.values() if r.get(key) is not None]
-            return float(np.mean(xs)) if xs else None
-        for key, lo, hi in (("bigPatch", None, 0.05), ("gapShare", -0.05, 0.05), ("fleck", -0.05, 0.05), ("darkHue", -15, 15)):
-            pm = mean_of(key)
+        # design5 C1b-3a checks (on the p38 row): 1 puffs ± 30 %, 2 puff size ± 30 %, 4 inner ink ± 40 % (oak: L2_render),
+        # 5 maxL ≤ L*(T1) + 5 and bigPatch ≤ 1.3 × crop, 6 ripples ± 30 %, 3 every tone ΔE ≤ 8 and its share ± 8 points.
+        key_ref = [ref_out["L2_render"]] if kind == "oak" and "L2_render" in ref_out else rs
+        for key, band, src in (("puffs", 0.3, rs), ("puffPerWidth", 0.3, rs), ("innerInk", 0.4, key_ref), ("ripples", 0.3, rs)):
+            pm = mean_of(src, key)
             if pm is None:
                 continue
-            check[f"picture_{key}"] = round(pm, 3)
-            check[f"{key}Pass"] = sum(1 for g in games if g.get(key) is not None and (lo is None or g[key] >= pm + lo) and g[key] <= pm + hi)
-        if kind in TONES_FROM:
-            check["tonesFrom"] = TONES_FROM[kind]
-        result["kinds"][kind] = {"refs": ref_out, "game": games, "iouVariants": pairs, "vsPicture": check}
-        print("  vs picture", check)
-        rows.append(row)
-        print(kind, "refs", {n: {k: r.get(k) for k in ("clusters", "clusterPerWidth", "gapShare", "fleck", "bigPatch")} for n, r in ref_out.items()})
+            check[f"ref_{key}"] = round(pm, 4)
+            check[f"{key}Pass"] = sum(1 for g in games if g.get(key) is not None and pm * (1 - band) <= g[key] <= pm * (1 + band))
+        pb = mean_of(rs, "bigPatch")
+        if pb is not None:
+            check["ref_bigPatch"] = round(pb, 3)
+            check["bigPatchPass"] = sum(1 for g in games if g.get("bigPatch", 1) <= 1.3 * pb)
+        if kind in LOOKDEV:
+            t1 = float(hex_lab(LOOKDEV[kind][0][0])[0])
+            check["maxL_cap"] = round(t1 + 5, 1)
+            check["maxLPass"] = sum(1 for g in games if g.get("maxL", 999) <= t1 + 5)
+            check["dEPass"] = sum(1 for g in games if g.get("dE") and max(g["dE"]) <= 8)
+            check["sharePass"] = sum(1 for g in games if g.get("shareDiff") and max(abs(x) for x in g["shareDiff"]) <= 8)
+        result["kinds"][kind] = {"refs": ref_out, "game": games, "iouVariants": pairs, "vsRef": check}
+        print(kind, "fit", fit, "refs", {n: {k: r.get(k) for k in ("puffs", "puffPerWidth", "innerInk", "ripples", "bigPatch")} for n, r in ref_out.items()})
         for g in games:
-            print("  v", g["v"], {k: g.get(k) for k in ("sizeTiles", "tris", "clusters", "clusterPerWidth", "gapShare", "fleck", "bigPatch", "rimClusters", "teeth", "footTrunk", "darkHue", "inkPx", "inkL", "inkChroma", "stepL99", "dE")})
+            print("  v", g["v"], {k: g.get(k) for k in ("tris",) + KEYS + ("shareDiff", "footTrunk", "inkPx", "inkL")})
+        print("  check", check)
         print("  IoU", pairs)
+        rows.append(row + row_g)
     gap = 8
     width = max(sum(c.width for c in r) + gap * (len(r) - 1) for r in rows)
     height = sum(max(c.height for c in r) for r in rows) + gap * (len(rows) - 1)

@@ -1,254 +1,259 @@
-// One-mass leaf crown of the object kit (docs/agent-loop/forest-3d/design4.md §A2, after design3-trees.md §A2): the picture's
-// trees read as ONE cauliflower mass whose surface is 12–22 middling leaf clusters, each with its own sunlit top and shaded side,
-// parted by thin dark gaps, the silhouette rippling with those same clusters. A crown is one welded icosphere (by Lod), never a heap
-// of separate balls:
-// - envelope: 3–6 seeded ellipsoid "lobes"; the radius toward a direction is the smooth maximum (k = 0.35 R) of the lobes' far ray
-//   hits, so the big lobes only set the outline's overall shape;
-// - leaf cells (kit/cells.ts): a 3D Worley field in the fitted crown's space, cells `cell` × the crown's width, offset by the crown's
-//   seed; each vertex keeps its cell-space point (`cellP`, xyz, w = 1 on a crown) for the shader (toon.ts `cells`), and the radius
-//   swells r(u) = env(u)·(1 + a·dome(F1)) round each feature point, so the rim ripples with the clusters (the ink shell follows);
-// - normals: the mesh's own mixed 0.35 / 0.65 with the envelope's; the shader then tips each cluster into its own dome;
-// - colour: by height in the crown (dark → mid → light → lighter), the grooves between big lobes a little darker; the plain path
-//   (Lod ≥ 1, light quality) reads the gaps and sunlit flecks baked from the same cells (`cellBake`: gap factor, fleck share).
-// Pure geometry (no material, no picture); the same seed gives the same vertices.
+// Stacked-puff leaf crown of the object kit (docs/agent-loop/forest-3d/design5-lookdev.md §A2, replacing design4's Worley cells):
+// as the lookdev pictures' clay view, a crown is MANY small leaf puffs overlapping each other on two levels — 3–6 seeded ellipsoid
+// lobes (`seededLobes` / `styled`, so the four variants keep their own silhouettes), each carrying 3–6 puffs on its upper / outer
+// cap (kit/puffs.ts `layPuffs`), plus a dark core ellipsoid inside so the gaps between puffs show dark leaves, never the ground.
+// Each puff is a real 3D ball (decision 065) drawn on a plain icosahedron (20 triangles) that just holds it (its faces touch the
+// ball): the shader (toon.ts `puff`) cuts the exact ball's cauliflower rim out of it by discard (kit/puffs.ts `puffRim`), shades
+// the ball's exact normal and writes the ball's depth, so no facet shows at any Lod (C1b-3a v2: the 80-triangle rippled balls read
+// as low-poly gems). Per vertex: `puffN` (the corner's radial direction), `puffC` (centre and radius; radius 0 on the core, which
+// is drawn as its mesh), `puffInfo` (x base tone 0–2 — the core 4 —, y the sun spot flag, z / w the rim's arches and phase) and a
+// normal mixed 0.75 / 0.25 from the ball's and its lobe's. Lod 1 keeps the same centres (at most `lodMax`); Lod 2 only the 5
+// biggest top / rim puffs, no core. Pure geometry (no material, no picture); the same seed gives the same vertices.
 import * as THREE from 'three';
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { GEO_SUN } from '../light';
-import { FLECK_R, FLECK_SHARE, FLECK_SUN, GAP_DARK, GAP_W, cellsAt, dome, pickOf, shareOf } from './cells';
-import { toneAt, type CrownTones } from './crownTones';
+import { OUTER_PHASE, TOP_S, layPuffs, mix32, rimOf, touches, type Ell, type Puff } from './puffs';
 import { between, type Rng } from './shape';
 
-export { crownTones, leafTint, type CrownTones, type ToneSet } from './crownTones';
+export { crownTones, leafTint, lookdevTones, type CrownTones, type ToneSet } from './crownTones';
 
-/** How plain a crown is drawn: 0 full, 1 plain (inside the packed wood), 2 plainest (the far margin woods). */
+/** How plain a crown is drawn: 0 full, 1 plain (inside the packed wood, light quality), 2 plainest (the far margin woods). */
 export type Lod = 0 | 1 | 2;
 
-/** Icosahedron detail (three's linear subdivision: 20·(d+1)² faces) by Lod: 1280 / 320 / 80 triangles (a crown may ask its own,
- *  `CrownOpts.detail`, so that a cluster's diameter spans ≥ 4 vertices). */
-const DETAIL = [7, 3, 1] as const;
-/** Triangles of a crown by Lod (the default detail). */
-export const CROWN_TRIS = [1280, 320, 80] as const;
-/** Triangles of an icosphere of a detail. */
-export const trisOf = (detail: number) => 20 * (detail + 1) ** 2;
-
-/** Normal mix toward the envelope's. */
-const ENV_MIX = 0.65;
-/** Darkening at the bottom of a groove between two big lobes (soft: the lobes are only the outline now). */
-const GROOVE = 0.08;
-/** Smooth-maximum width, share of the crown's unit radius (design4 §A2.2: k = 0.35 R). */
-const SMOOTH = 0.35;
-/** Default cell size (share of the crown's width) and rim swell (share of the radius), design4 §A2.1–2. */
-export const CELL = 0.22;
-export const SWELL = 0.08;
-/** The fleck's spot sits this far (cells) from the cluster's middle toward the sun (its sunlit top). */
-export const FLECK_SHIFT = 0.2;
-/** The baked path's gap is wider than the shader's (a vertex rarely lands right on a border), by Lod. */
-const BAKE_GAP = [1.6, 2.4, 2.4] as const;
+/** Triangles of a puff's holder (an icosahedron) at every Lod. */
+export const PUFF_TRIS = 20;
+/** A puff's normal's lean toward its lobe's (design5 §A2.5). */
+export const LOBE_MIX = 0.25;
+/** The core: this share of the lobes' extent, base tone 4 (T5). */
+export const CORE = 0.55;
+const CORE_TONE = 4;
+/** The fraction a puff's base tone is moved by (its brightness, puffShader.ts BRIGHT_JIT per unit), never a whole tone. */
+export const TONE_JIT = 0.3;
+/** A puff is on the crown's silhouette (OUTER_PHASE) when it reaches OUTER_SIDE of the crown's widest reach from its axis, or
+ *  within OUTER_TOP of the crown's height from its top or its bottom. */
+export const OUTER_SIDE = 0.8;
+export const OUTER_TOP = 0.25;
+/** Puffs a Lod-2 crown keeps. */
+export const FAR_PUFFS = 5;
 
 /** One big lobe: centre and radii in unit crown space (the crown spans about −1 … 1). */
-export interface Lobe {
-  c: THREE.Vector3;
-  r: THREE.Vector3;
-}
+export interface Lobe { c: THREE.Vector3; r: THREE.Vector3; }
 
-export interface CrownOpts {
+export interface PuffCrownOpts {
   lod: Lod;
   lobes: readonly Lobe[];
-  /** Underside pressed flat below this (unit space, e.g. −0.7). */
-  floor: number;
   /** Size of the fitted crown (x width, y height, z depth) and its bottom centre. */
   size: THREE.Vector3;
   at: THREE.Vector3;
-  tones: CrownTones;
-  /** Sunlit flecks baked for the plain path (default on). */
-  flecks?: boolean;
-  /** Icosphere detail of the mesh (default by Lod). */
-  detail?: number;
-  /** Cell size, share of the crown's width (default CELL), and the rim's swell (default SWELL). */
-  cell?: number;
-  swell?: number;
+  /** Puffs per lobe and puff diameter / crown width (design5 §A2.2). */
+  perLobe: readonly [number, number];
+  puff: readonly [number, number];
+  /** Most puffs at Lod 0 (the triangle budget). */
+  max: number;
+  /** Cap of a lobe's puffs (radians) and its outward lean (kit/puffs.ts). */
+  cap?: number;
+  out?: number;
+  /** Each lobe its own small core (a sapling's separate clumps) instead of one core for the crown. */
+  clumps?: boolean;
+  /** The core on the plainest ball (20 triangles) at every Lod: a bush's or a sapling's budget. */
+  coreLow?: boolean;
+  /** Base tone height bands (kit/puffs.ts). */
+  bands?: readonly [number, number];
+  /** Most puffs a Lod-1 copy keeps (its budget): the biggest top / rim ones, at the same centres. */
+  lodMax?: number;
 }
 
-export interface Crown {
-  /** Indexed, welded: position, normal (mixed), color, cellP (vec4), cellBake (vec2). */
+export interface PuffCrown {
+  /** Non-indexed: position, normal, color (white), puffN, puffC (vec4: centre, radius), puffInfo (vec4). */
   geo: THREE.BufferGeometry;
-  /** The envelope's normal per vertex (the test checks the mixed normal stays near it). */
-  envNormal: Float32Array;
-  /** Cell size (world units of the fitted crown) and the cell-space offset (cellP = position before the swell / size + offset). */
-  cellSize: number;
-  offset: THREE.Vector3;
-  /** Distinct cells whose rim dome shows on the surface (F1 < 0.5 at some vertex). */
-  cells: number;
-  /** The swell each vertex took (1 + a·dome), for the test. */
-  swell: Float32Array;
+  puffs: Puff[];
+  /** The fitted lobes and cores. */
+  lobes: Ell[];
+  cores: Ell[];
 }
 
-/** Far hit of the ray from the origin along unit `u` with a lobe (a miss reads the ray's closest approach, so it stays continuous). */
-function hit(u: THREE.Vector3, l: Lobe): number {
-  const ux = u.x / l.r.x;
-  const uy = u.y / l.r.y;
-  const uz = u.z / l.r.z;
-  const cx = l.c.x / l.r.x;
-  const cy = l.c.y / l.r.y;
-  const cz = l.c.z / l.r.z;
-  const a = ux * ux + uy * uy + uz * uz;
-  const b = ux * cx + uy * cy + uz * cz;
-  const c = cx * cx + cy * cy + cz * cz - 1;
-  return (b + Math.sqrt(Math.max(0, b * b - a * c))) / a;
+/** The day sun (toward the sun): the spotted top puffs face it. */
+export const PUFF_SUN = new THREE.Vector3(...GEO_SUN.day).normalize();
+
+const balls = new Map<number, THREE.BufferGeometry>();
+/** The welded unit icosahedron of a detail. */
+function ball(detail: number): THREE.BufferGeometry {
+  let g = balls.get(detail);
+  if (!g) {
+    const ico = new THREE.IcosahedronGeometry(1, detail);
+    // A face up and one down: the holder of a puff then reaches no higher or lower than its ball (the kit's heights hold).
+    const p = ico.getAttribute('position') as THREE.BufferAttribute;
+    const n = new THREE.Vector3(0, 0, 0);
+    for (let i = 0; i < 3; i += 1) n.add(new THREE.Vector3().fromBufferAttribute(p, i));
+    ico.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(n.normalize(), new THREE.Vector3(0, 1, 0)));
+    balls.set(detail, (g = mergeVertices(new THREE.BufferGeometry().setAttribute('position', ico.getAttribute('position')), 1e-5)));
+  }
+  return g;
 }
 
-const smoothstep = (a: number, b: number, x: number) => ((t) => t * t * (3 - 2 * t))(Math.min(1, Math.max(0, (x - a) / (b - a))));
+/** The unit icosahedron's inradius (its faces' distance from the centre): a holder is scaled by 1 / HOLD so its faces touch the
+ *  ball, and its outline on screen always covers the ball's disc. */
+export const HOLD = (() => {
+  const g = ball(0);
+  const p = g.getAttribute('position') as THREE.BufferAttribute;
+  const idx = g.index!;
+  const [a, b, c] = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()];
+  let m = 1;
+  for (let t = 0; t < idx.count; t += 3) {
+    a.fromBufferAttribute(p, idx.getX(t));
+    b.fromBufferAttribute(p, idx.getX(t + 1)).sub(a);
+    c.fromBufferAttribute(p, idx.getX(t + 2)).sub(a);
+    m = Math.min(m, Math.abs(b.cross(c).normalize().dot(a)));
+  }
+  return m;
+})();
 
-/** Polynomial smooth maximum of width k. */
-function smax(a: number, b: number, k: number): number {
-  const h = Math.min(1, Math.max(0, 0.5 + (0.5 * (b - a)) / k));
-  return a + (b - a) * h + k * h * (1 - h);
-}
+/** How far a holder reaches sideways (x, z), share of its ball's radius (its height is the ball's: a face up and down). */
+export const HOLD_SIDE = (() => { const p = ball(0).getAttribute('position') as THREE.BufferAttribute; let m = 0; for (let i = 0; i < p.count; i += 1) m = Math.max(m, Math.abs(p.getX(i)), Math.abs(p.getZ(i))); return m / HOLD; })();
 
-/** Envelope radius toward `u`, and the ratio of the two strongest lobe hits (≈ 1 on a groove between lobes). */
-function envelope(u: THREE.Vector3, lobes: readonly Lobe[]): { r: number; seam: number } {
-  let r = 0;
-  let best = 0;
-  let next = 0;
-  lobes.forEach((l, i) => {
-    const t = Math.max(0.05, hit(u, l));
-    r = i === 0 ? t : smax(r, t, SMOOTH);
-    if (t > best) {
-      next = best;
-      best = t;
-    } else if (t > next) next = t;
-  });
-  return { r, seam: best > 0 ? next / best : 0 };
-}
-
-/** The sun's direction the baked flecks face (the day sun, as the crowns were always lit). */
-export const CELL_SUN = new THREE.Vector3(...GEO_SUN.day).normalize();
+type V3 = [number, number, number];
 
 /** Builds a crown (see the header). */
-export function crownMesh(r: Rng, o: CrownOpts): Crown {
-  const cellShare = o.cell ?? CELL;
-  const swell = o.swell ?? SWELL;
-  const offset = new THREE.Vector3(between(r, 0, 64), between(r, 0, 64), between(r, 0, 64)).floor().addScalar(0.37);
-  const bare = new THREE.BufferGeometry().setAttribute('position', new THREE.IcosahedronGeometry(1, o.detail ?? DETAIL[o.lod]).getAttribute('position'));
-  const geo = mergeVertices(bare, 1e-5);
-  const pos = geo.getAttribute('position') as THREE.BufferAttribute;
-  const n = pos.count;
-  const flat = (p: THREE.Vector3) => p.setY(Math.max(o.floor, p.y));
-  // Unit space: the flattened envelope; then fitted to the size, its bottom at `at` (the cells live in this fitted space).
-  const raw = new Float32Array(n * 3);
-  const seams = new Float32Array(n);
+export function puffCrown(r: Rng, o: PuffCrownOpts): PuffCrown {
+  const W = o.size.x;
+  const meanR = ((o.puff[0] + o.puff[1]) / 2) * W * 0.5;
+  // The lobes fitted into the crown's box less the puffs' reach out of them.
   const lo = new THREE.Vector3(Infinity, Infinity, Infinity);
   const hi = new THREE.Vector3(-Infinity, -Infinity, -Infinity);
-  const u = new THREE.Vector3();
-  for (let i = 0; i < n; i += 1) {
-    u.fromBufferAttribute(pos, i).normalize();
-    const env = envelope(u, o.lobes);
-    const p = flat(u.clone().multiplyScalar(env.r));
-    raw.set([p.x, p.y, p.z], i * 3);
-    lo.min(p);
-    hi.max(p);
-    seams[i] = env.seam;
-  }
-  const fit = fitter(lo, hi, o.size, o.at);
-  const s = Math.max(1e-6, cellShare * o.size.x);
-  const mid = new THREE.Vector3(o.at.x, o.at.y + o.size.y / 2, o.at.z);
-  const cellP = new Float32Array(n * 4);
-  const bake = new Float32Array(n * 2);
-  const envN = new Float32Array(n * 3);
-  const shown = new Set<number>();
-  const p = new THREE.Vector3();
-  const q = new THREE.Vector3();
-  const t = new THREE.Vector3();
-  const sunT = new THREE.Vector3();
-  const gapW = GAP_W * BAKE_GAP[o.lod];
-  const swelled = new Float32Array(n);
-  const lo2 = new THREE.Vector3(Infinity, Infinity, Infinity);
-  const hi2 = new THREE.Vector3(-Infinity, -Infinity, -Infinity);
-  for (let i = 0; i < n; i += 1) {
-    const en = envNormalAt(u.fromBufferAttribute(pos, i).normalize(), o.lobes, flat, fit);
-    envN.set([en.x, en.y, en.z], i * 3);
-    fit(p.fromArray(raw, i * 3));
-    q.copy(p).divideScalar(s).add(offset);
-    const c = cellsAt(q.x, q.y, q.z, 0);
-    cellP.set([q.x, q.y, q.z, 1], i * 4);
-    const d = dome(c.f1);
-    if (d > 0) shown.add(c.id);
-    // The rim's swell: outward from the crown's middle, so the silhouette bulges with each cluster.
-    swelled[i] = 1 + swell * d;
-    p.sub(mid).multiplyScalar(swelled[i]!).add(mid);
-    pos.setXYZ(i, p.x, p.y, p.z);
-    lo2.min(p);
-    hi2.max(p);
-    // Baked gap and fleck (the plain path): the shader's rules (toon.ts), sampled on the vertices.
-    const gap = GAP_DARK + (1 - GAP_DARK) * smoothstep(0, gapW, c.f2 - c.f1);
-    let fl = 0;
-    if ((o.flecks ?? true) && en.dot(CELL_SUN) > FLECK_SUN && pickOf(c.id) < FLECK_SHARE) {
-      t.set(q.x - c.centre[0], q.y - c.centre[1], q.z - c.centre[2]);
-      t.addScaledVector(en, -t.dot(en));
-      sunT.copy(CELL_SUN).addScaledVector(en, -CELL_SUN.dot(en)).multiplyScalar(FLECK_SHIFT);
-      const rad = FLECK_R[0] + (FLECK_R[1] - FLECK_R[0]) * shareOf(c.id);
-      // A vertex samples the spot coarsely: the baked spot is read 1.6 × wider so it lands on a corner.
-      fl = 0.85 * (1 - smoothstep(rad, rad * 1.6, t.sub(sunT).length()));
+  for (const l of o.lobes) { lo.min(l.c.clone().sub(l.r)); hi.max(l.c.clone().add(l.r)); }
+  const reach = 1.3 * Math.min(meanR, 0.45 * o.size.y);
+  const inner = [o.size.x, o.size.y, o.size.z].map((s) => Math.max(s * 0.45, s - reach));
+  const k = [inner[0]! / (hi.x - lo.x), inner[1]! / (hi.y - lo.y), inner[2]! / (hi.z - lo.z)];
+  const c0 = lo.clone().add(hi).multiplyScalar(0.5);
+  let lobes: Ell[] = o.lobes.map((l) => ({ c: [(l.c.x - c0.x) * k[0]! + o.at.x, (l.c.y - lo.y) * k[1]! + o.at.y + reach / 2, (l.c.z - c0.z) * k[2]! + o.at.z], r: [l.r.x * k[0]!, l.r.y * k[1]!, l.r.z * k[2]!] }));
+  const mid: V3 = [o.at.x, o.at.y + o.size.y / 2, o.at.z];
+  const seed = Math.floor(r() * 0xffffffff) >>> 0;
+  let puffs = layPuffs(r, {
+    lobes,
+    perLobe: o.perLobe,
+    size: o.puff,
+    width: W,
+    bottom: o.at.y,
+    top: o.at.y + o.size.y,
+    mid,
+    cap: o.cap,
+    out: o.out,
+    max: o.max,
+    maxR: 0.45 * o.size.y,
+    bands: o.bands,
+    sun: [PUFF_SUN.x, PUFF_SUN.y, PUFF_SUN.z],
+  });
+  // A puff touching no other is dropped (design5 A6 (10')).
+  puffs = puffs.filter((p) => puffs.some((q) => q !== p && touches(p, q)));
+  // Refit so the balls' bounds are the crown's size (centres scaled about their middle, radii kept), its bottom centre at `at`.
+  // Each puff's own rim seed (kit/puffs.ts `rimOf`); the drawn rim never passes the ball's radius.
+  const seedOf = new Map(puffs.map((p, i) => [p, (seed + Math.imul(i + 1, 0x9e3779b1)) >>> 0]));
+  const sideOf = (a: number) => (a === 1 ? 1 : 0.5 + 0.5 * HOLD_SIDE);
+  const ext = (a: number) => [Math.min(...puffs.map((p) => p.c[a]! - p.r * sideOf(a))), Math.max(...puffs.map((p) => p.c[a]! + p.r * sideOf(a))), Math.min(...puffs.map((p) => p.c[a]!)), Math.max(...puffs.map((p) => p.c[a]!))] as const;
+  const want = [o.size.x, o.size.y, o.size.z];
+  // Twice: balls too big for an axis (a low bush) are shrunk first, then the centres spread or drawn in to the size. The whole
+  // twice more after the parted puffs are drawn back (C1b-3a v3: with fewer puffs a lobe's lone puff pulled in left a narrow crown).
+  for (let round = 0; round < 2; round += 1) {
+    for (let pass = 0; pass < 2; pass += 1) {
+      const q = Math.min(1, ...[0, 1, 2].map((a) => { const [mn, mx] = ext(a); return (want[a]! * 0.98) / Math.max(1e-6, mx - mn); }));
+      if (q < 1) for (const p of puffs) p.r *= q;
+      const axes = [0, 1, 2].map((a) => { const [mn, mx, cmn, cmx] = ext(a); const f = cmx - cmn > 1e-6 ? Math.max(0.3, (want[a]! - (mx - mn - (cmx - cmn))) / (cmx - cmn)) : 1; return { f, mid: (cmn + cmx) / 2 }; });
+      const move = (c: readonly number[]) => c.map((v, a) => (v - axes[a]!.mid) * axes[a]!.f + axes[a]!.mid) as V3;
+      for (const p of puffs) p.c = move(p.c);
+      lobes = lobes.map((l) => ({ c: move(l.c), r: l.r.map((v, a) => v * axes[a]!.f) as V3 }));
     }
-    bake.set([gap, fl], i * 2);
+    // The spread can part a puff from all others: it moves toward its nearest one until they overlap (design5 A6 (10')).
+    for (const p of puffs) {
+      if (puffs.some((q) => q !== p && touches(p, q))) continue;
+      const near = puffs.filter((q) => q !== p).sort((a, b) => Math.hypot(a.c[0] - p.c[0], a.c[1] - p.c[1], a.c[2] - p.c[2]) - Math.hypot(b.c[0] - p.c[0], b.c[1] - p.c[1], b.c[2] - p.c[2]))[0];
+      if (!near) continue;
+      const d = Math.hypot(near.c[0] - p.c[0], near.c[1] - p.c[1], near.c[2] - p.c[2]);
+      const t = 1 - (0.9 * (p.r + near.r)) / Math.max(1e-6, d);
+      p.c = p.c.map((v, a) => v + (near.c[a]! - v) * t) as V3;
+    }
   }
-  // Fitted once more so the swollen crown keeps its exact size (the cell points stay with their vertices).
-  const refit = fitter(lo2, hi2, o.size, o.at);
-  for (let i = 0; i < n; i += 1) {
-    refit(p.fromBufferAttribute(pos, i));
-    pos.setXYZ(i, p.x, p.y, p.z);
+  const ex = [ext(0), ext(1), ext(2)];
+  const shift = [o.at.x - (ex[0]![0] + ex[0]![1]) / 2, o.at.y - ex[1]![0], o.at.z - (ex[2]![0] + ex[2]![1]) / 2];
+  const add = (c: readonly number[]) => [c[0]! + shift[0]!, c[1]! + shift[1]!, c[2]! + shift[2]!] as V3;
+  for (const p of puffs) p.c = add(p.c);
+  lobes = lobes.map((l) => ({ c: add(l.c), r: l.r }));
+  // After the refit: the sun spot kept only on the final top puffs.
+  const topS = (o.bands ?? [TOP_S])[0]!;
+  for (const p of puffs) if ((p.c[1] - o.at.y) / o.size.y < topS) p.spot = 0;
+  // The core inside the balls' bounds (CORE of their half size less a ball's reach), so it never shows past the crown.
+  const bx = [0, 1, 2].map((a) => ext(a));
+  const lo2 = bx.map((e) => e[0] + (e[1] - e[0]) * (1 - CORE) * 0.5);
+  const hi2 = bx.map((e) => e[1] - (e[1] - e[0]) * (1 - CORE) * 0.5);
+  const cores: Ell[] = o.clumps
+    ? lobes.map((l) => ({ c: l.c, r: [0, 1, 2].map(() => Math.min(...l.r) * CORE) as V3 }))
+    : [
+        { c: lo2.map((v, a) => (v + hi2[a]!) / 2) as V3, r: lo2.map((v, a) => ((hi2[a]! - v) / 2) * CORE) as V3 },
+      ];
+  const most = o.lod === 2 ? FAR_PUFFS : o.lod === 1 ? (o.lodMax ?? Infinity) : Infinity;
+  if (puffs.length > most) {
+    const yTop = o.at.y + o.size.y;
+    const score = (p: Puff) => p.r * (1 + (p.c[1] + p.r > yTop - 0.25 * o.size.y ? 0.5 : 0) + (Math.abs(p.c[0] - o.at.x) + p.r > W * 0.4 ? 0.5 : 0) - 0.5 * p.depth);
+    const keep = new Set([...puffs].sort((a, b) => score(b) - score(a)).slice(0, most));
+    puffs = puffs.filter((p) => keep.has(p));
   }
-  geo.computeVertexNormals();
-  const nor = geo.getAttribute('normal') as THREE.BufferAttribute;
-  const col = new Float32Array(n * 3);
-  const m = new THREE.Vector3();
-  const e = new THREE.Vector3();
-  const h = Math.max(1e-6, o.size.y);
-  for (let i = 0; i < n; i += 1) {
-    e.fromArray(envN, i * 3);
-    m.fromBufferAttribute(nor, i).lerp(e, ENV_MIX).normalize();
-    nor.setXYZ(i, m.x, m.y, m.z);
-    const sh = Math.min(1, Math.max(0, (pos.getY(i) - o.at.y) / h));
-    const c = toneAt(o.tones, sh);
-    // The groove between two big lobes: darker by up to GROOVE, fading in over the lobes' hits within 20 % of each other.
-    c.multiplyScalar(1 - GROOVE * smoothstep(0.8, 0.99, seams[i]!));
-    col.set([c.r, c.g, c.b], i * 3);
-  }
-  geo.setAttribute('color', new THREE.BufferAttribute(col, 3));
-  geo.setAttribute('cellP', new THREE.BufferAttribute(cellP, 4));
-  geo.setAttribute('cellBake', new THREE.BufferAttribute(bake, 2));
-  return { geo, envNormal: envN, cellSize: s, offset, cells: shown.size, swell: swelled };
+  const pos: number[] = [];
+  const nor: number[] = [];
+  const pn: number[] = [];
+  const pc: number[] = [];
+  const info: number[] = [];
+  const v = new THREE.Vector3();
+  const dir = new THREE.Vector3();
+  const ln = new THREE.Vector3();
+  // `rad` > 0: a puff of that radius on its holder (scaled 1 / HOLD) with its rim; 0: the core, drawn as its mesh.
+  const hd = (p: Puff) => Math.hypot(p.c[0] - o.at.x, p.c[2] - o.at.z) + p.r;
+  const reachMax = Math.max(...puffs.map(hd));
+  const topMax = Math.max(...puffs.map((p) => p.c[1] + p.r));
+  const lowMin = Math.min(...puffs.map((p) => p.c[1] - p.r));
+  const outer = (p: Puff) => hd(p) >= OUTER_SIDE * reachMax || p.c[1] + p.r >= topMax - OUTER_TOP * o.size.y || p.c[1] - p.r <= lowMin + OUTER_TOP * o.size.y;
+  const emit = (unit: THREE.BufferGeometry, centre: readonly number[], radii: readonly number[], lobe: Ell, tone: number, spot: number, rad: number, s: number, edge = false) => {
+    const up = unit.getAttribute('position') as THREE.BufferAttribute;
+    const idx = unit.index!;
+    const kk = rad > 0 ? 1 / HOLD : 1;
+    const rim = rimOf(s);
+    // Each puff a little lighter or darker than its tone (the fraction round the tone, toon.ts `puff`: ± BRIGHT_JIT), so no two match.
+    const jit = rad > 0 ? ((mix32((s ^ 0x51ed2705) >>> 0) >>> 8) / 16777216 - 0.5) * 2 * TONE_JIT : 0;
+    for (let t = 0; t < idx.count; t += 1) {
+      v.fromBufferAttribute(up, idx.getX(t)).normalize();
+      const p = [centre[0]! + v.x * radii[0]! * kk, centre[1]! + v.y * radii[1]! * kk, centre[2]! + v.z * radii[2]! * kk];
+      dir.set(v.x / radii[0]!, v.y / radii[1]!, v.z / radii[2]!).normalize();
+      ln.set((p[0]! - lobe.c[0]) / lobe.r[0] ** 2, (p[1]! - lobe.c[1]) / lobe.r[1] ** 2, (p[2]! - lobe.c[2]) / lobe.r[2] ** 2).normalize();
+      const n = dir
+        .clone()
+        .multiplyScalar(1 - LOBE_MIX)
+        .addScaledVector(ln, LOBE_MIX)
+        .normalize();
+      pos.push(p[0]!, p[1]!, p[2]!);
+      nor.push(n.x, n.y, n.z);
+      pn.push(v.x, v.y, v.z);
+      pc.push(centre[0]!, centre[1]!, centre[2]!, rad);
+      info.push(tone + jit, spot, rim.n, rim.phase + (edge ? OUTER_PHASE : 0));
+    }
+  };
+  // Lod 2 (the far margin, light quality's deep wood) draws no core: within light quality's 270k frame (C1b-3a v2).
+  if (o.lod < 2) for (const c of cores) emit(ball(o.lod === 0 && !o.coreLow && !o.clumps ? 1 : 0), c.c, c.r, c, CORE_TONE, 0, 0, seed);
+  for (const p of puffs) emit(ball(0), p.c, [p.r, p.r, p.r], lobes[p.lobe]!, p.tone, p.spot, p.r, seedOf.get(p)!, outer(p));
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  geo.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3));
+  geo.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(pos.length).fill(1), 3));
+  geo.setAttribute('puffN', new THREE.Float32BufferAttribute(pn, 3));
+  geo.setAttribute('puffC', new THREE.Float32BufferAttribute(pc, 4));
+  geo.setAttribute('puffInfo', new THREE.Float32BufferAttribute(info, 4));
+  return { geo, puffs, lobes, cores };
 }
 
 /** The fit from unit space to the crown's size, its bottom centre at `at`. */
-function fitter(lo: THREE.Vector3, hi: THREE.Vector3, size: THREE.Vector3, at: THREE.Vector3) {
+export function fitter(lo: THREE.Vector3, hi: THREE.Vector3, size: THREE.Vector3, at: THREE.Vector3) {
   const c0 = lo.clone().add(hi).multiplyScalar(0.5);
   const sx = size.x / Math.max(1e-6, hi.x - lo.x);
   const sy = size.y / Math.max(1e-6, hi.y - lo.y);
   const sz = size.z / Math.max(1e-6, hi.z - lo.z);
   return (p: THREE.Vector3) => p.set((p.x - c0.x) * sx + at.x, (p.y - lo.y) * sy + at.y, (p.z - c0.z) * sz + at.z);
-}
-
-/** The fitted envelope's normal toward unit direction `u` (finite differences on the surface u ↦ fit(flat(env(u)·u))). */
-function envNormalAt(u: THREE.Vector3, lobes: readonly Lobe[], flat: (p: THREE.Vector3) => THREE.Vector3, fit: (p: THREE.Vector3) => THREE.Vector3): THREE.Vector3 {
-  const a = Math.abs(u.y) < 0.9 ? new THREE.Vector3(0, 1, 0) : new THREE.Vector3(1, 0, 0);
-  const t1 = new THREE.Vector3().crossVectors(u, a).normalize();
-  const t2 = new THREE.Vector3().crossVectors(u, t1).normalize();
-  const eps = 0.02;
-  const at = (d: THREE.Vector3) => {
-    const w = d.clone().normalize();
-    return fit(flat(w.multiplyScalar(envelope(w, lobes).r)));
-  };
-  const p1 = at(u.clone().addScaledVector(t1, eps)).sub(at(u.clone().addScaledVector(t1, -eps)));
-  const p2 = at(u.clone().addScaledVector(t2, eps)).sub(at(u.clone().addScaledVector(t2, -eps)));
-  const nn = new THREE.Vector3().crossVectors(p1, p2);
-  if (nn.lengthSq() < 1e-14) return u.clone();
-  nn.normalize();
-  // Outward: the same side as the direction itself (the flat underside's normal points down).
-  const out = at(u.clone());
-  const c = fit(new THREE.Vector3(0, 0, 0));
-  if (nn.dot(out.sub(c)) < 0) nn.negate();
-  return nn;
 }
 
 /**
@@ -260,10 +265,7 @@ export function seededLobes(r: Rng, n: number, o: { top?: boolean; wide?: boolea
   const turn = r() * Math.PI * 2;
   const spread = o.spread ?? 0.42;
   const ring = o.top ? n - 1 : n;
-  if (o.top) {
-    const rad = between(r, 0.5, 0.62);
-    out.push({ c: new THREE.Vector3(between(r, -0.1, 0.1), between(r, 0.3, 0.42), between(r, -0.1, 0.1)), r: new THREE.Vector3(rad, rad * between(r, 0.85, 1), rad) });
-  }
+  if (o.top) { const rad = between(r, 0.5, 0.62); out.push({ c: new THREE.Vector3(between(r, -0.1, 0.1), between(r, 0.3, 0.42), between(r, -0.1, 0.1)), r: new THREE.Vector3(rad, rad * between(r, 0.85, 1), rad) }); }
   for (let k = 0; k < ring; k += 1) {
     const a = turn + (k / ring) * Math.PI * 2 + between(r, -0.35, 0.35);
     const d = spread * between(r, 0.8, 1.15);
@@ -281,11 +283,9 @@ export function seededLobes(r: Rng, n: number, o: { top?: boolean; wide?: boolea
  */
 function styled(ls: Lobe[], style: number, wide: boolean): Lobe[] {
   const v = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
-  if (style === 1) {
-    for (const l of ls) l.c.set(l.c.x * 0.7, l.c.y - 0.12, l.c.z * 0.7);
-    return [...ls, { c: v(0, wide ? 0.15 : 0.5, 0), r: v(0.58, wide ? 0.4 : 0.6, 0.58) }];
-  }
-  if (style === 2) return [...ls.map((l) => ({ c: l.c.clone().multiplyScalar(0.6), r: l.r.clone().multiplyScalar(0.85) })), { c: v(0.58, 0.08, 0), r: v(0.5, wide ? 0.38 : 0.55, 0.5) }, { c: v(-0.58, 0.08, 0), r: v(0.5, wide ? 0.38 : 0.55, 0.5) }];
+  if (style === 1) { for (const l of ls) l.c.set(l.c.x * 0.7, l.c.y - 0.12, l.c.z * 0.7); return [...ls, { c: v(0, wide ? 0.15 : 0.5, 0), r: v(0.58, wide ? 0.4 : 0.6, 0.58) }]; }
+  if (style === 2)
+    return [...ls.map((l) => ({ c: l.c.clone().multiplyScalar(0.6), r: l.r.clone().multiplyScalar(0.85) })), { c: v(0.58, 0.08, 0), r: v(0.5, wide ? 0.38 : 0.55, 0.5) }, { c: v(-0.58, 0.08, 0), r: v(0.5, wide ? 0.38 : 0.55, 0.5) }];
   if (style === 3) return [...ls.map((l) => ({ c: l.c.clone().add(v(0.22, 0.08, 0)), r: l.r })), { c: v(-0.5, -0.22, 0.05), r: v(0.45, wide ? 0.3 : 0.45, 0.45) }];
   return ls;
 }

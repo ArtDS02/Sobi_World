@@ -1,15 +1,12 @@
-// The one-mass trees of the object kit (docs/agent-loop/forest-3d/design3-trees.md §D): every crown (oak, grove, canopy, bush) is
-// one connected mesh, its normals stay near the envelope's (≤ 25° on average) and it is the same for the same seed (its leaf cells:
-// geoCrownCells.test.ts); the triangle budgets by kind × Lod; the tree group's silhouette bands never overlap; the pine is slender on screen;
+// The trees of the object kit (docs/agent-loop/forest-3d/design3-trees.md §D, design5-lookdev.md §D): the stacked-puff crowns'
+// layout, budgets and tones are in geoCrownPuffs.test.ts; here the tree group's silhouette bands never overlap; the pine is slender on screen;
 // the soft toon ramp (dark step ≥ 0.6, smooth changes) leaves the crisp ramp as it was; the trees' ink is fine and green; and the
 // variants of each kind differ in silhouette (game-pitch raster, same height, bottom centres aligned).
 import * as THREE from 'three';
-import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { describe, expect, it } from 'vitest';
 import { PITCH } from '../../src/areas/adventure/scene/diorama/followCam';
-import { crownMesh, crownTones, seededLobes } from '../../src/areas/adventure/scene/diorama/geo/kit/crown';
-import { rngOf, trianglesOf } from '../../src/areas/adventure/scene/diorama/geo/kit/shape';
-import { SPEC, TREE_KINDS, VARIANTS, kindGeo, type Kind } from '../../src/areas/adventure/scene/diorama/geo/kit/variants';
+import { trianglesOf } from '../../src/areas/adventure/scene/diorama/geo/kit/shape';
+import { SPEC, TREE_KINDS, VARIANTS, kindGeo } from '../../src/areas/adventure/scene/diorama/geo/kit/variants';
 import { TREE_INK_PX, outlineMaterial, treeInk, trunkInk } from '../../src/areas/adventure/scene/diorama/geo/outline';
 import { SOFT_DARK, TOON_STEPS, toonRamp } from '../../src/areas/adventure/scene/diorama/geo/toon';
 import { drawOf, NEAR_TILES } from '../../src/areas/adventure/scene/diorama/geo/dressGeo';
@@ -19,52 +16,7 @@ import type { Grid } from '../../src/areas/adventure/scene/diorama/field';
 
 const u = { uTime: { value: 0 }, uWind: { value: 0 } };
 
-/** Connected pieces of the crown's triangles (lump > 0), welded by position. */
-function crownPieces(g: THREE.BufferGeometry): number {
-  const pos = g.getAttribute('position');
-  const lump = g.getAttribute('lump');
-  const keep: number[] = [];
-  for (let t = 0; t < pos.count / 3; t += 1) if (lump.getX(t * 3) > 0) for (let k = 0; k < 3; k += 1) keep.push(pos.getX(t * 3 + k), pos.getY(t * 3 + k), pos.getZ(t * 3 + k));
-  const bare = new THREE.BufferGeometry().setAttribute('position', new THREE.Float32BufferAttribute(keep, 3));
-  const w = mergeVertices(bare, 1e-4);
-  const idx = w.index!;
-  const parent = Array.from({ length: w.getAttribute('position').count }, (_, i) => i);
-  const find = (i: number): number => (parent[i] === i ? i : (parent[i] = find(parent[i]!)));
-  for (let i = 0; i < idx.count; i += 3) {
-    const a = find(idx.getX(i));
-    parent[find(idx.getX(i + 1))] = a;
-    parent[find(idx.getX(i + 2))] = a;
-  }
-  return new Set(parent.map((_, i) => find(i))).size;
-}
-
-describe('geo trees: one-mass crowns', () => {
-  it.each(['oak', 'grove', 'canopy', 'bush', 'bushL', 'sapling'] as const)('%s: the crown is one connected piece', (kind) => {
-    for (let v = 0; v < VARIANTS; v += 1) expect(crownPieces(kindGeo(kind, v)), `${kind} ${v}`).toBe(1);
-  });
-
-  it('keeps the normals near the envelope, the same for the same seed', () => {
-    for (let s = 1; s <= 6; s += 1) {
-      const build = () => crownMesh(rngOf(s), { lod: 0, lobes: seededLobes(rngOf(s * 7), 3 + (s % 3), { top: s % 2 === 0 }), floor: -0.7, size: new THREE.Vector3(4, 4, 3.6), at: new THREE.Vector3(0, 1, 0), tones: crownTones() });
-      const c = build();
-      const nor = c.geo.getAttribute('normal');
-      let sum = 0;
-      for (let i = 0; i < nor.count; i += 1) {
-        const d = nor.getX(i) * c.envNormal[i * 3]! + nor.getY(i) * c.envNormal[i * 3 + 1]! + nor.getZ(i) * c.envNormal[i * 3 + 2]!;
-        sum += Math.acos(Math.min(1, Math.max(-1, d)));
-      }
-      expect((sum / nor.count) * (180 / Math.PI)).toBeLessThanOrEqual(25);
-      expect(Array.from(build().geo.getAttribute('position').array)).toEqual(Array.from(c.geo.getAttribute('position').array));
-    }
-  });
-
-  it('keeps the budgets by kind and Lod', () => {
-    // design4 §A2: the full crowns carry the leaf cells (1 620 + trunk), the plain copies stay as they were.
-    const max: Partial<Record<Kind, readonly number[]>> = { oak: [2100, 420, 140], canopy: [2200, 420, 140], grove: [2100], pine: [1000], bush: [750, 420, 140], bushL: [1000, 420, 140], sapling: [1300] };
-    for (const [kind, caps] of Object.entries(max) as [Kind, number[]][])
-      for (let v = 0; v < VARIANTS; v += 1) caps.forEach((cap, lod) => expect(trianglesOf(kindGeo(kind, v, lod as 0 | 1 | 2)), `${kind} ${v} lod ${lod}`).toBeLessThanOrEqual(cap));
-  });
-
+describe('geo trees: budgets and bands', () => {
   it('keeps the tree group in bands of their own, the pine slender on screen', () => {
     const bands = TREE_KINDS.map((k) => SPEC[k].aspect).sort((a, b) => a[0] - b[0]);
     for (let i = 1; i < bands.length; i += 1) expect(bands[i]![0]).toBeGreaterThan(bands[i - 1]![1]);
@@ -73,6 +25,10 @@ describe('geo trees: one-mass crowns', () => {
       expect(b.w / b.h, `pine ${v}`).toBeGreaterThanOrEqual(0.52);
       expect(b.w / b.h, `pine ${v}`).toBeLessThanOrEqual(0.65);
     }
+  });
+
+  it('keeps the pine in its budget (the stacked-puff kinds: geoCrownPuffs.test.ts)', () => {
+    for (let v = 0; v < VARIANTS; v += 1) expect(trianglesOf(kindGeo('pine', v))).toBeLessThanOrEqual(1000);
   });
 });
 

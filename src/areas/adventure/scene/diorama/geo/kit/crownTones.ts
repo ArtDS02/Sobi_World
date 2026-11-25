@@ -1,5 +1,7 @@
-// The crown tones of the object kit's one-mass crowns (kit/crown.ts; design3-trees.md §A2 point 5, U3c v2 Chỉ đạo 4): the measured
-// palette's greens by height in the crown (a dark underside band, mid, light, a lighter top) and the sunlit fleck, per tone set.
+// The crown tones of the object kit. The stacked-puff crowns (kit/crown.ts, design5-lookdev.md §A4) take the LOOKDEV tables: five
+// tones T1 … T5 per kind and their area shares, measured by k-means on the lookdev pictures' leaf points (lookdev/measure/
+// colors.txt), which the `puff` toon material picks by band (toon.ts). The older height ramp (`crownTones`) stays for the hidden
+// nook's roof (geo/canopyGeo.ts, unchanged) and the pine (C1b-3b).
 import * as THREE from 'three';
 import { PALETTE } from '../palette';
 import { lin } from './shape';
@@ -70,4 +72,38 @@ export function toneAt(t: CrownTones, s: number): THREE.Color {
   if (s < band) return t.dark.clone().lerp(t.mid, smoothstep(0, band, s));
   if (s < lit) return t.mid.clone().lerp(t.light, (s - band) / (lit - band));
   return t.light.clone().lerp(t.top, (s - lit) / (1 - lit));
+}
+
+/** Kinds with a lookdev table (design5 §A4). */
+export type LookKind = 'oak' | 'grove' | 'canopy' | 'pine' | 'sapling' | 'bush' | 'bushL';
+
+/** T1 … T5 (sRGB hex) and their area shares (%) per lookdev picture: L2 (oak), L3 (grove, canopy), L4 (pine), L5 (sapling, bushes). */
+export const LOOKDEV: Readonly<Record<'L2' | 'L3' | 'L4' | 'L5', { hex: readonly number[]; share: readonly number[] }>> = {
+  L2: { hex: [0xb6cb4b, 0x89af46, 0x699644, 0x4c7943, 0x375c42], share: [19, 21, 16, 20, 25] },
+  L3: { hex: [0xb3c950, 0x8cb149, 0x679047, 0x4f7646, 0x3b5e42], share: [10, 17, 22, 28, 23] },
+  L4: { hex: [0xa2be5f, 0x79a459, 0x608e58, 0x447951, 0x35634c], share: [8, 13, 19, 26, 34] },
+  L5: { hex: [0xacbd47, 0x8aa742, 0x698b3e, 0x4c6b38, 0x314a2d], share: [18, 21, 23, 24, 14] },
+};
+/** Which picture's table a kind takes. */
+export const LOOK_OF: Readonly<Record<LookKind, keyof typeof LOOKDEV>> = { oak: 'L2', grove: 'L3', canopy: 'L3', pine: 'L4', sapling: 'L5', bush: 'L5', bushL: 'L5' };
+/** The inner ink (design5 §A2.6, ≈ L* 24) and the bark's two tones (k-means 2 on the L1 / L2 trunks, C1b/v3a/puffs.json). */
+export const PUFF_INK = 0x263429;
+export const BARK_LOOK: readonly [number, number] = [0xa2794c, 0x664f40];
+
+/**
+ * A table colour (sRGB hex) as the linear colour the `puff` material writes: the neutral tone mapping's toe taken back in (it
+ * takes up to 0.04 off every channel by the lowest one; the kit sheet draws without the game's toe undo, look.ts uToe), so the
+ * sheet shot lands on the table. The game's frame undoes the toe itself, a little lighter there (≤ 0.04 a channel).
+ */
+export function preGraded(hex: number): THREE.Color {
+  const c = lin(hex);
+  const m = Math.min(c.r, c.g, c.b);
+  const x = m >= 0.04 ? m + 0.04 : Math.sqrt(Math.max(0, m) / 6.25);
+  const off = x - m;
+  return c.setRGB(c.r + off, c.g + off, c.b + off);
+}
+
+/** The five tones (linear, pre-graded) and the ink of a kind's lookdev table. */
+export function lookdevTones(kind: LookKind): { tones: THREE.Color[]; ink: THREE.Color } {
+  return { tones: LOOKDEV[LOOK_OF[kind]].hex.map(preGraded), ink: preGraded(PUFF_INK) };
 }

@@ -11,8 +11,9 @@ import { chest } from './chest';
 import { rock, log, stump } from './rock';
 import { lerp, rngOf } from './shape';
 import { flower, grass, lily, mushroom } from './small';
-import type { ToneSet } from './crown';
-import { canopy, grove, oak, pine, sapling, type Lod } from './tree';
+import type { LookKind } from './crownTones';
+import { canopy, grove, oak, pine, type Lod } from './tree';
+import { sapling } from './young';
 
 /** The tree group (≥ 2.5 tall): their silhouette bands never overlap (design3-trees.md §A3; the low kinds are told apart by size). */
 export const TREE_KINDS = ['oak', 'pine', 'canopy', 'grove'] as const;
@@ -46,8 +47,8 @@ export interface KindSpec {
   underside?: number;
   /** A tree or bush (design3-trees.md §A3): the soft toon ramp, the fine green ink taken as is (`ink`), the trunk its own ink. */
   tree?: { trunk: boolean };
-  /** A leaf-cell crown (kit/crown.ts, design4 §A2) and the tone set of its sunlit fleck. */
-  leaf?: ToneSet;
+  /** A stacked-puff crown (kit/crown.ts, design5 §A2) and its lookdev tone table (crownTones.ts LOOKDEV). */
+  look?: LookKind;
 }
 
 /** The trees' and bushes' fine green ink (design3-trees.md §A3: 1.2 px at 1600 wide, crownDark × 0.55, no black); the rest keep
@@ -56,14 +57,15 @@ const FINE = TREE_INK_PX;
 const THIN = OUTLINE_PX;
 const INK = treeInk();
 
-// The full crowns (oak, canopy, grove 1 620 + trunk, bush 720) carry the leaf cells (tree.ts LEAF, design4 §A2); the frame stays in
-// budget (Đẹp ≤ 700k at frame A) because only the trees by the walkable ground take them (dressGeo.ts `drawOf`), the inner wood the
-// plainest crown and every crown's shadow its plainer copy (instances.ts shadowProxy). Plain copies: Lod 1 ≤ 420, Lod 2 ≤ 140.
+// The stacked-puff crowns (design5 §A2.10, bodies without the shell, Lod 0 / 1 / 2): oak 2 100 / 520 / 200, grove 2 300, canopy
+// 2 600 / 700 / 220, sapling 1 600, bush 750 / 240, bushL 1 100 / 320 (tree.ts BUILD caps the puffs); the frame stays in budget
+// (Đẹp ≤ 700k, Nhẹ ≤ 270k at frame A) because only the trees by the walkable ground take the full crown (dressGeo.ts `drawOf`)
+// and every crown's shadow is its plainer copy (instances.ts shadowProxy).
 export const SPEC: Readonly<Record<Kind, KindSpec>> = {
-  oak: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [4.4, 5.3], aspect: [0.8, 0.88], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'tree' },
+  oak: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [4.4, 5.3], aspect: [0.8, 0.88], bigShadow: true, inkPx: FINE, tree: { trunk: true }, look: 'oak' },
   pine: { budget: 1000, bend: BEND.crown, shell: true, twoSided: false, ink: pineInk(), height: [8.8, 10.4], aspect: [0.37, 0.44], bigShadow: true, inkPx: FINE, tree: { trunk: true } },
-  canopy: { budget: 2200, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [2.2, 2.8], aspect: [2.05, 2.3], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'canopy' },
-  bush: { budget: 750, bend: BEND.bush, shell: true, twoSided: false, ink: INK, height: [0.55, 0.7], aspect: [2.0, 2.6], bigShadow: true, inkPx: FINE, tree: { trunk: false }, leaf: 'bush' },
+  canopy: { budget: 2600, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [2.2, 2.8], aspect: [2.05, 2.3], bigShadow: true, inkPx: FINE, tree: { trunk: true }, look: 'canopy' },
+  bush: { budget: 750, bend: BEND.bush, shell: true, twoSided: false, ink: INK, height: [0.55, 0.7], aspect: [2.0, 2.6], bigShadow: true, inkPx: FINE, tree: { trunk: false }, look: 'bush' },
   fern: { budget: 260, bend: BEND.fern, shell: false, twoSided: true, ink: PALETTE.fern[0], height: [0.4, 0.9], aspect: [2.05, 2.25], bigShadow: false, inkPx: THIN, underside: 0.7 },
   mushroom: { budget: 120, bend: BEND.mushroom, shell: false, twoSided: false, ink: PALETTE.trunk[0], height: [0.15, 0.3], aspect: [0.6, 0.67], bigShadow: false, inkPx: THIN },
   rock: { budget: 160, bend: BEND.rock, shell: true, twoSided: false, ink: PALETTE.rock[0], height: [0.3, 0.6], aspect: [2.35, 2.6], bigShadow: true, inkPx: THIN },
@@ -73,10 +75,10 @@ export const SPEC: Readonly<Record<Kind, KindSpec>> = {
   log: { budget: 200, bend: BEND.log, shell: true, twoSided: false, ink: PALETTE.trunk[1], height: [0.28, 0.38], aspect: [3, 6.6], bigShadow: true, inkPx: THIN },
   lily: { budget: 16, bend: 0, shell: false, twoSided: false, ink: PALETTE.crownMid[0], height: [0.015, 0.025], aspect: [12, 50], bigShadow: false, inkPx: THIN },
   // The landmark (the picture's four big round trees): a crown high on a tall trunk, a little narrower per tall than an oak.
-  grove: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [5.7, 6.6], aspect: [0.69, 0.75], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'tree' },
+  grove: { budget: 2300, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [5.7, 6.6], aspect: [0.69, 0.75], bigShadow: true, inkPx: FINE, tree: { trunk: true }, look: 'grove' },
   // Scene only (design4 E3): the tall bush (d ≥ 2 from a path) and the sapling, the size ladder's "small" tree.
-  bushL: { budget: 1000, bend: BEND.bush, shell: true, twoSided: false, ink: INK, height: [0.9, 1.3], aspect: [1.5, 1.8], bigShadow: true, inkPx: FINE, tree: { trunk: false }, leaf: 'bush' },
-  sapling: { budget: 1300, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [2.2, 3.0], aspect: [0.72, 0.8], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'bush' },
+  bushL: { budget: 1100, bend: BEND.bush, shell: true, twoSided: false, ink: INK, height: [0.9, 1.3], aspect: [1.5, 1.8], bigShadow: true, inkPx: FINE, tree: { trunk: false }, look: 'bushL' },
+  sapling: { budget: 1600, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [2.2, 3.0], aspect: [0.72, 0.8], bigShadow: true, inkPx: FINE, tree: { trunk: true }, look: 'sapling' },
   chest: { budget: 200, bend: 0, shell: true, twoSided: false, ink: PALETTE.trunk[1], height: [0.6, 0.66], aspect: [1.22, 1.3], bigShadow: true, inkPx: THIN },
 };
 

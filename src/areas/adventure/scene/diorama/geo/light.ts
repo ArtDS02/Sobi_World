@@ -17,3 +17,8 @@ export const GEO_SUN: Readonly<Record<TimeOfDay, readonly [number, number, numbe
   golden: fromNorthWest(40),
   night: fromNorthWest(50),
 };
+
+/** How much of the sun a shadow takes away (three's `shadow.intensity`): the ground in a crown's shadow ≈ #7E8467, 0.62–0.74 of the
+ *  open ground's L* (design5-lookdev.md §A4 / §A5, C1b-3a v3; full strength left it at 0.48). A shaded toon face still takes its
+ *  dark step (toon.ts: the shadow test stays below one half). */
+export const GEO_SHADOW = 0.77;

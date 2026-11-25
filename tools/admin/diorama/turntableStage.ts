@@ -3,7 +3,7 @@
 // pitch, and a flat mask target for silhouettes and id passes. Standing volumes sit SINK into the ground, as the game places them.
 import * as THREE from 'three';
 import { PITCH } from '../../../src/areas/adventure/scene/diorama/followCam';
-import { GEO_SUN } from '../../../src/areas/adventure/scene/diorama/geo/light';
+import { GEO_SHADOW, GEO_SUN } from '../../../src/areas/adventure/scene/diorama/geo/light';
 import { setOutlineRes } from '../../../src/areas/adventure/scene/diorama/geo/outline';
 import { SPEC, type Kind } from '../../../src/areas/adventure/scene/diorama/geo/kit/variants';
 import { PALETTE } from '../../../src/areas/adventure/scene/diorama/geo/palette';
@@ -31,6 +31,7 @@ sun.shadow.mapSize.set(2048, 2048);
 sun.shadow.bias = -0.0006;
 sun.shadow.normalBias = 0.03;
 sun.shadow.radius = 3;
+sun.shadow.intensity = GEO_SHADOW;
 const groundMat = new THREE.MeshLambertMaterial({ color: PALETTE.grass[0] });
 export const ground = new THREE.Mesh(new THREE.PlaneGeometry(80, 80).rotateX(-Math.PI / 2), groundMat);
 ground.receiveShadow = true;

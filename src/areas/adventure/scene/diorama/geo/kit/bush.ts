@@ -6,7 +6,8 @@
 import * as THREE from 'three';
 import { PALETTE } from '../palette';
 import { between, fitTo, finish, lerp, lin, meshOf, mix, part, type Part, type Rng } from './shape';
-import { bushCrown, styleOf, tallBushCrown, type Lod } from './tree';
+import { styleOf, type Lod } from './tree';
+import { bushCrown, tallBushCrown } from './young';
 
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 

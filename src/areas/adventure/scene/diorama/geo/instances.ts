@@ -5,14 +5,15 @@
 import * as THREE from 'three';
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { CHEST_OPEN, chestParts } from './kit/chest';
-import { crownTones } from './kit/crown';
+import { lookdevTones } from './kit/crown';
 import { rngOf } from './kit/shape';
 import type { Lod } from './kit/tree';
 import { LOD_KINDS, SPEC, VARIANTS, heightOf, kindGeo, seedOf, type Kind } from './kit/variants';
 import { TRUNK_INK_PX, outlineMaterial, trunkInk } from './outline';
 import { AO_LOW_UNDER, castsShadow } from './overlap';
 import { PALETTE } from './palette';
-import { cellDepthMaterial, toonMaterial } from './toon';
+import { puffShell } from './puffShader';
+import { puffDepthMaterial, toonMaterial } from './toon';
 import type { WindUniforms } from './wind';
 
 /** Side of a culling chunk, tiles. */
@@ -53,17 +54,23 @@ const cacheOf = (w: WeakMap<WindUniforms, Map<string, THREE.Material>>, u: WindU
 };
 const welded = new WeakMap<THREE.BufferGeometry, THREE.BufferGeometry>();
 
+/** The inner ink's strength per lookdev kind: the L5 pictures' small saplings and bushes draw it fainter (innerInk measured ≈ 0). */
+const PUFF_INK_K: Partial<Record<string, number>> = { sapling: 0.22, bush: 0.2, bushL: 0.2 };
+
 /** The lit toon material of a kind's variant (white base, the colour is in the vertices); `ao` reads the copies' `aoLow`; `rim`
- *  off for a plain copy (Lod ≥ 1); `baked` a leaf-cell crown reads its cells from the vertices (Lod ≥ 1, light quality) instead of
- *  the shader (design4 §A2.4). */
-export function kindMaterial(u: WindUniforms, kind: Kind, v: number, ao = false, rim = true, baked = false): THREE.Material {
-  const leaf = SPEC[kind].leaf;
-  const key = `${kind}:${v % VARIANTS}${ao ? ':ao' : ''}${rim ? '' : ':plain'}${leaf && baked ? ':baked' : ''}`;
+ *  off for a plain copy (Lod ≥ 1); a stacked-puff crown (design5 §A2) takes its lookdev tones, `plain` without the band noise
+ *  (Lod ≥ 1, light quality). */
+export function kindMaterial(u: WindUniforms, kind: Kind, v: number, ao = false, rim = true, plain = false): THREE.Material {
+  const look = SPEC[kind].look;
+  const key = `${kind}:${v % VARIANTS}${ao ? ':ao' : ''}${rim ? '' : ':plain'}${look && plain ? ':smooth' : ''}`;
   const bodies = cacheOf(bodiesOf, u);
   let m = bodies.get(key);
   if (!m) {
     const s = SPEC[kind];
-    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(kindGeo(kind, v)), underside: s.underside, soft: !!s.tree, ao, rim, cells: leaf ? (baked ? 'baked' : 'shader') : undefined, fleck: leaf ? crownTones(leaf).fleck : undefined });
+    const g = kindGeo(kind, v);
+    if (!g.boundingBox) g.computeBoundingBox();
+    const puff = look ? { ...lookdevTones(look), width: g.boundingBox!.max.x - g.boundingBox!.min.x, plain, inkK: PUFF_INK_K[look] ?? 1 } : undefined;
+    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(g), underside: s.underside, soft: !!s.tree, ao, rim, puff });
     if (s.twoSided) {
       // A thin leaf drawn from both sides would shade itself in its own shadow map: it casts from its front faces only.
       mat.side = THREE.DoubleSide;
@@ -82,7 +89,10 @@ export function shellMaterial(u: WindUniforms, kind: Kind, v: number): THREE.Mat
   if (!m) {
     const s = SPEC[kind];
     const ink = s.tree ? { exact: true, trunk: s.tree.trunk ? { color: trunkInk(), px: TRUNK_INK_PX } : undefined } : {};
-    shells.set(key, (m = outlineMaterial(u, s.ink, s.bend, heightOf(kindGeo(kind, v)), s.inkPx, ink)));
+    const mat = outlineMaterial(u, s.ink, s.bend, heightOf(kindGeo(kind, v)), s.inkPx, ink);
+    // A stacked-puff crown's shell keeps only a band of its ink width outside each ball's cut rim (puffShader.ts).
+    if (s.look) puffShell(mat, s.inkPx);
+    shells.set(key, (m = mat));
   }
   return m;
 }
@@ -96,6 +106,11 @@ export function shellGeo(g: THREE.BufferGeometry): THREE.BufferGeometry {
     // The crown / trunk mark (a tree's two-tone ink, outline.ts): a crown and its trunk never weld into one shell.
     const lump = g.getAttribute('lump');
     if (lump) bare.setAttribute('lump', lump.clone());
+    // A puff crown's centres and rims: the shell is cut like the body (one ball's corners still weld, they share them).
+    for (const name of ['puffC', 'puffInfo']) {
+      const a = g.getAttribute(name);
+      if (a) bare.setAttribute(name, a.clone());
+    }
     w = mergeVertices(bare, 1e-4);
     w.computeVertexNormals();
     w.boundingSphere = g.boundingSphere;
@@ -113,8 +128,8 @@ function hueFactor(deg: number): THREE.Color {
   return new THREE.Color(turned.r / base.r, turned.g / base.g, turned.b / base.b);
 }
 
-/** The seeded placement of a copy: turn, lean ±4°, size 0.85–1.15, and its colour factor (±6 %; a tree's crown ±8 % and its hue
- *  ±6° between yellow-green and blue-green, design3-trees.md §A2.6). */
+/** The seeded placement of a copy: turn, lean ±4°, size 0.85–1.15, and its colour factor (±6 %; a tree's ±5 % and its hue ±4°
+ *  between yellow-green and blue-green, design5 §A4: the lookdev tones' ΔE kept). */
 export function placement(it: GeoItem, m: THREE.Matrix4, c: THREE.Color) {
   const r = rngOf(it.seed);
   const yaw = it.yaw ?? r() * Math.PI * 2;
@@ -124,13 +139,13 @@ export function placement(it: GeoItem, m: THREE.Matrix4, c: THREE.Color) {
   const seeded = 0.85 + r() * 0.3;
   const size = it.size ?? seeded;
   const tree = !!SPEC[it.kind].tree;
-  const k = 1 + (r() * 2 - 1) * (tree ? 0.08 : 0.06);
+  const k = 1 + (r() * 2 - 1) * (tree ? 0.05 : 0.06);
   const q = new THREE.Quaternion()
     .setFromAxisAngle(new THREE.Vector3(Math.cos(leanDir), 0, Math.sin(leanDir)), lean)
     .multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), yaw));
   m.compose(new THREE.Vector3(it.x, it.y, it.z), q, new THREE.Vector3(size, size, size));
   c.setRGB(k * (1 + (r() - 0.5) * 0.03), k, k * (1 + (r() - 0.5) * 0.03));
-  if (tree) c.multiply(hueFactor((r() * 2 - 1) * 6));
+  if (tree) c.multiply(hueFactor((r() * 2 - 1) * 4));
 }
 
 /** Copies in culling chunks, by kind × variant; `light` drops the small kinds' shadows. */
@@ -151,7 +166,7 @@ export function geoBatch(items: readonly GeoItem[], u: WindUniforms, light = fal
     const geo = kindGeo(kind, v, lod);
     const ao = list.some((it) => (it.ao ?? 0) > 0 || (it.under ?? 0) > 0);
     const body = new THREE.InstancedMesh(ao ? withAo(geo, list) : geo, kindMaterial(u, kind, v, ao, !lod, !!lod || light), list.length);
-    if (SPEC[kind].leaf) body.customDepthMaterial = cellDepthMaterial();
+    if (SPEC[kind].look) body.customDepthMaterial = puffDepthMaterial();
     body.name = `${kind}|lod${lod ?? 0}${bare ? '|bare' : ''}`;
     list.forEach((it, i) => {
       placement(it, m, c);
@@ -202,9 +217,12 @@ function shadowProxy(body: THREE.InstancedMesh, plain: THREE.BufferGeometry): TH
   if (!geo) {
     geo = new THREE.BufferGeometry();
     geo.setAttribute('position', plain.getAttribute('position'));
-    // A leaf-cell crown's shadow lets the sun through a share of its gaps (design4 §A2.5, toon.ts cellDepthMaterial).
-    const cells = plain.getAttribute('cellP');
-    if (cells) geo.setAttribute('cellP', cells);
+    // A puff crown's shadow lets round sun spots through (design5 §A5, toon.ts puffDepthMaterial).
+    // and is cut ball by ball like the body (puffC).
+    for (const name of ['puffInfo', 'puffC']) {
+      const a = plain.getAttribute(name);
+      if (a) geo.setAttribute(name, a);
+    }
     if (plain.index) geo.setIndex(plain.index);
     geo.setDrawRange(0, 0);
     proxyGeos.set(plain, geo);
@@ -215,7 +233,7 @@ function shadowProxy(body: THREE.InstancedMesh, plain: THREE.BufferGeometry): TH
   proxy.boundingSphere = body.boundingSphere;
   proxy.castShadow = true;
   proxy.receiveShadow = false;
-  if (g.getAttribute('cellP')) proxy.customDepthMaterial = cellDepthMaterial();
+  if (g.getAttribute('puffInfo')) proxy.customDepthMaterial = puffDepthMaterial();
   proxy.name = `${body.name}|shadow`;
   proxy.onBeforeShadow = () => g.setDrawRange(0, Infinity);
   proxy.onAfterShadow = () => g.setDrawRange(0, 0);
@@ -239,7 +257,7 @@ export function kindObject(u: WindUniforms, kind: Kind, v: number): THREE.Group 
   const body = new THREE.Mesh(geo, kindMaterial(u, kind, v));
   body.castShadow = true;
   body.receiveShadow = true;
-  if (SPEC[kind].leaf) body.customDepthMaterial = cellDepthMaterial();
+  if (SPEC[kind].look) body.customDepthMaterial = puffDepthMaterial();
   body.name = 'body';
   g.add(body);
   if (SPEC[kind].shell) {

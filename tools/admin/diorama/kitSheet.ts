@@ -10,7 +10,8 @@ import * as THREE from 'three';
 import { PITCH } from '../../../src/areas/adventure/scene/diorama/followCam';
 import { geoBatch, placement, type GeoItem } from '../../../src/areas/adventure/scene/diorama/geo/instances';
 import { trianglesOf } from '../../../src/areas/adventure/scene/diorama/geo/kit/shape';
-import { kindGeo, seedOf, type Kind } from '../../../src/areas/adventure/scene/diorama/geo/kit/variants';
+import { SPEC, kindGeo, seedOf, type Kind } from '../../../src/areas/adventure/scene/diorama/geo/kit/variants';
+import { puffCutPatch } from '../../../src/areas/adventure/scene/diorama/geo/puffShader';
 import { aoOf, contactDiscs, discDark, discRadius, reachOf, underOf } from '../../../src/areas/adventure/scene/diorama/geo/overlap';
 import { gpuNameOf } from '../../../src/areas/adventure/scene/diorama/gpuProbe';
 import type { TimeOfDay } from '../../../src/areas/adventure/scene/diorama/look';
@@ -67,10 +68,14 @@ const MIN_W = 250;
 
 const itemOf = (kind: Kind, v: number, x: number, z: number, i: number): GeoItem => ({ kind, v, x, y: -sinkOf(kind), z, seed: seedOf(kind, 200 + v + i * 7), yaw: 0, still: true, size: 1 });
 
+/** The sheet camera's pitch (radians): the game's, or a flatter one for the comparison row against the lookdev pictures
+ *  (design5 §A7: `--pitch 38`, comparison only). */
+let pitchRad = PITCH;
+
 /** An orthographic camera at the game's pitch framing the items (their reach and disc), `ppt` px per tile. */
 function frame(items: readonly GeoItem[], ppt: number): { cam: THREE.OrthographicCamera; w: number; h: number; feet: [number, number][] } {
-  const s = Math.sin(PITCH);
-  const c = Math.cos(PITCH);
+  const s = Math.sin(pitchRad);
+  const c = Math.cos(pitchRad);
   let x0 = Infinity;
   let x1 = -Infinity;
   let top = -Infinity;
@@ -98,6 +103,14 @@ function frame(items: readonly GeoItem[], ppt: number): { cam: THREE.Orthographi
 }
 
 const flat = ID_COLORS.map((col) => new THREE.MeshBasicMaterial({ color: col, side: THREE.DoubleSide }));
+/** The same for a stacked-puff crown: each ball cut to its drawn rim (puffShader.ts), not its holder's outline. */
+const flatPuff = ID_COLORS.map((col) => {
+  const m = new THREE.MeshBasicMaterial({ color: col, side: THREE.DoubleSide });
+  // Each ball's own depth too, as drawn (the masks of overlapping crowns part where the picture's do).
+  m.onBeforeCompile = (sh) => puffCutPatch(sh, 0, false, true);
+  m.customProgramCacheKey = () => 'kit-id-puffcut-depth';
+  return m;
+});
 
 /** The id pass: each item its flat colour, no shell, no ground, black behind. */
 function idPass(items: readonly GeoItem[], cam: THREE.Camera): string {
@@ -105,7 +118,7 @@ function idPass(items: readonly GeoItem[], cam: THREE.Camera): string {
   const m = new THREE.Matrix4();
   const col = new THREE.Color();
   items.forEach((it, i) => {
-    const mesh = new THREE.Mesh(kindGeo(it.kind, it.v), flat[i % flat.length]);
+    const mesh = new THREE.Mesh(kindGeo(it.kind, it.v), (SPEC[it.kind].look ? flatPuff : flat)[i % flat.length]);
     placement(it, m, col);
     mesh.matrixAutoUpdate = false;
     mesh.matrix.copy(m);
@@ -314,6 +327,8 @@ export interface KitSheetHandle {
   gpu(): string;
   /** The camera's pitch, degrees (a ground circle reads as an ellipse sin(pitch) as tall as wide). */
   pitch(): number;
+  /** Sets the camera's pitch, degrees (0 or less: back to the game's). */
+  setPitch(deg: number): void;
 }
 
 export function renderKitSheet(content: HTMLElement) {
@@ -328,7 +343,10 @@ export function renderKitSheet(content: HTMLElement) {
     combo: (s, name, time, ppt) => combo(SHEETS[s]!.combos.find((c) => c.name === name)!, time as TimeOfDay, ppt),
     compose,
     gpu: () => gpuNameOf(renderer),
-    pitch: () => (PITCH * 180) / Math.PI,
+    pitch: () => (pitchRad * 180) / Math.PI,
+    setPitch: (deg) => {
+      pitchRad = deg > 0 ? (deg * Math.PI) / 180 : PITCH;
+    },
   };
   (window as unknown as { geoKitSheet?: KitSheetHandle }).geoKitSheet = handle;
 }

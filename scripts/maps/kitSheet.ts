@@ -8,7 +8,8 @@
 // kinds' crop names from docs/agent-loop/forest-3d/kit_refs.json (`sheets.<id>.<kind>`). Tooling only (Playwright, the admin dev
 // server); the report names the graphics adapter.
 // Usage: npx tsx scripts/maps/kitSheet.ts --base http://localhost:5175 --gpu --sheet C1 --times day,golden,night --ppt 64
-//        --palette edge --out <R>/sheet [--refs docs/agent-loop/forest-3d/kit_refs.json] [--refs-dir art_inbox/agent-loop/forest-3d/D4]
+//        --palette edge --out <R>/sheet [--refs docs/agent-loop/forest-3d/kit_refs.json] [--refs-dir art_inbox/agent-loop/forest-3d/lookdev/crops]
+//        [--pitch 38] (design5 §A7: a flatter camera for the comparison row against the lookdev pictures; the cells only, no combinations)
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { openBrowser } from '../anim-review/lib/session';
@@ -23,8 +24,9 @@ const sheet = arg('sheet', 'C1');
 const times = arg('times', 'day,golden').split(',');
 const ppt = Number(arg('ppt', '64'));
 const palette = arg('palette', 'edge');
+const pitchArg = Number(arg('pitch', '0'));
 const refsFile = arg('refs', 'docs/agent-loop/forest-3d/kit_refs.json');
-const refsDir = arg('refs-dir', 'art_inbox/agent-loop/forest-3d/D4');
+const refsDir = arg('refs-dir', 'art_inbox/agent-loop/forest-3d/lookdev/crops');
 for (const d of ['', 'cells', 'combos']) mkdirSync(join(out, d), { recursive: true });
 
 type Cell = { kind: string; v: number; png: string; w: number; h: number; feet: [number, number][]; size: [number, number]; tris: number; mask: string; disc: string; discR: number; discDark: number; footReach: number };
@@ -40,6 +42,7 @@ type Win = {
     compose(title: string, rows: Row[]): Promise<{ png: string; boxes: [number, number, number, number][][] }>;
     gpu(): string;
     pitch(): number;
+    setPitch(deg: number): void;
   };
 };
 
@@ -52,6 +55,9 @@ const { browser, gpu } = await openBrowser(process.argv.includes('--gpu'));
 const page = await browser.newPage({ viewport: { width: 1600, height: 1000 }, deviceScaleFactor: 1 });
 const errors: string[] = [];
 page.on('pageerror', (e) => errors.push(e.message));
+page.on('console', (m) => {
+  if (m.type() === 'error') void Promise.all(m.args().map((x) => x.jsonValue().catch(() => ''))).then((v) => errors.push(v.map(String).join(' ').slice(0, 4000)));
+});
 await page.goto(`${base}/admin.html#/diorama-lab?kitsheet=1`);
 await page.waitForFunction(() => (window as unknown as Win).geoKitSheet?.ready === true, undefined, { timeout: 120_000 });
 const adapter = await page.evaluate(() => (window as unknown as Win).geoKitSheet!.gpu());
@@ -59,6 +65,7 @@ const kinds = await page.evaluate((s) => (window as unknown as Win).geoKitSheet!
 const comboNames = await page.evaluate((s) => (window as unknown as Win).geoKitSheet!.combos(s), sheet);
 const report: string[] = [`gpu: ${gpu}`, `adapter: ${adapter}`, `sheet ${sheet} · palette ${palette} · ${ppt} px / tile`];
 const VARIANTS = 4;
+if (pitchArg > 0) await page.evaluate((d) => (window as unknown as Win).geoKitSheet!.setPitch(d), pitchArg);
 const pitch = await page.evaluate(() => (window as unknown as Win).geoKitSheet!.pitch());
 const json: Record<string, unknown> = { adapter, gpu, sheet, palette, ppt, pitch, times, idColors: ['#ff0000', '#00ff00', '#0000ff', '#ffff00'], cells: [], combos: [] };
 const cellsOut: Record<string, unknown>[] = [];
@@ -87,7 +94,7 @@ for (const time of times) {
   }
   const cm: Record<string, unknown>[] = [];
   const comboRow: Row = { refs: [], cells: [] };
-  for (const name of comboNames) {
+  for (const name of pitchArg > 0 ? [] : comboNames) {
     const c = await page.evaluate(([s, n, t, p]) => (window as unknown as Win).geoKitSheet!.combo(s as string, n as string, t as string, p as number), [sheet, name, time, ppt] as const);
     const stem = `combos/${name.replace(/\+/g, '_')}_${time}`;
     const files = { png: write(`${stem}.png`, c.png), id: write(`${stem}_id.png`, c.id), nocast: write(`${stem}_nocast.png`, c.nocast), alone: write(`${stem}_alone.png`, c.alone), aloneNoAo: write(`${stem}_alone_noao.png`, c.aloneNoAo) };
