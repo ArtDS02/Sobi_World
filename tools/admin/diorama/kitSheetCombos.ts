@@ -28,16 +28,20 @@ export interface SheetDef {
 const pair = (name: string, a: ComboItem, b: ComboItem): Combo => ({ name, items: [a, b], caster: 0, receiver: 1 });
 
 export const SHEETS: Readonly<Record<string, SheetDef>> = {
+  // design4 C1b: two oaks front / back · a bush at a tree's foot · a canopy over a bush · a pine behind an oak · a grove with a fern
+  // and a rock at its foot · a tree before a big rock; and grove + oak (the C1a pair whose O2 / O6 fell short).
   C1: {
-    kinds: ['oak', 'grove', 'canopy', 'pine', 'bush'],
+    kinds: ['oak', 'grove', 'canopy', 'pine', 'sapling', 'bush', 'bushL'],
     combos: [
+      // The taller oak behind, toward the sun (north-west): the shorter front one stands in its shadow and under its crown (O3, O5),
+      // its lit top against the back one's shaded lower crown (O6, junction).
+      pair('oak+oak', { kind: 'oak', v: 3, x: 0, z: 0 }, { kind: 'oak', v: 0, x: 0.9, z: 1.9 }),
       pair('oak+bush', { kind: 'oak', v: 0, x: 0, z: 0 }, { kind: 'bush', v: 1, x: 0.9, z: 1.2 }),
-      pair('grove+oak', { kind: 'grove', v: 0, x: 0, z: 0 }, { kind: 'oak', v: 1, x: 1.3, z: 1.5 }),
-      pair('pine+bush', { kind: 'pine', v: 1, x: 0, z: 0 }, { kind: 'bush', v: 0, x: 0.8, z: 1.1 }),
       pair('canopy+bush', { kind: 'canopy', v: 0, x: 0, z: 0 }, { kind: 'bush', v: 2, x: 0.7, z: 1.0 }),
-      pair('oak+oak', { kind: 'oak', v: 2, x: 0, z: 0 }, { kind: 'oak', v: 3, x: 1.2, z: 1.4 }),
-      pair('grove+bush', { kind: 'grove', v: 1, x: 0, z: 0 }, { kind: 'bush', v: 3, x: 0.8, z: 1.0 }),
-      pair('grove+canopy', { kind: 'grove', v: 2, x: 0, z: 0 }, { kind: 'canopy', v: 1, x: 1.0, z: 1.2 }),
+      pair('pine+oak', { kind: 'pine', v: 1, x: 0, z: 0 }, { kind: 'oak', v: 1, x: 1.0, z: 1.3 }),
+      { name: 'grove+fern+rock', items: [{ kind: 'grove', v: 1, x: 0, z: 0 }, { kind: 'rock', v: 3, x: 0.75, z: 0.8 }, { kind: 'fern', v: 2, x: -0.7, z: 0.7 }], caster: 0, receiver: 1 },
+      pair('oak+rock', { kind: 'oak', v: 1, x: 0, z: 0 }, { kind: 'rock', v: 3, x: 1.4, z: 0.5 }), // the rock on the tree's shadow side
+      pair('grove+oak', { kind: 'grove', v: 0, x: 0, z: 0 }, { kind: 'oak', v: 1, x: 1.3, z: 1.5 }),
     ],
   },
 };

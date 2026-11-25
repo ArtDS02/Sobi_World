@@ -6,17 +6,18 @@ import type * as THREE from 'three';
 import { PALETTE } from '../palette';
 import { OUTLINE_PX, TREE_INK_PX, pineInk, treeInk } from '../outline';
 import { BEND } from '../wind';
-import { bush, fern } from './bush';
+import { bush, bushL, fern } from './bush';
 import { chest } from './chest';
 import { rock, log, stump } from './rock';
 import { lerp, rngOf } from './shape';
 import { flower, grass, lily, mushroom } from './small';
-import { canopy, grove, oak, pine, type Lod } from './tree';
+import type { ToneSet } from './crown';
+import { canopy, grove, oak, pine, sapling, type Lod } from './tree';
 
 /** The tree group (≥ 2.5 tall): their silhouette bands never overlap (design3-trees.md §A3; the low kinds are told apart by size). */
 export const TREE_KINDS = ['oak', 'pine', 'canopy', 'grove'] as const;
 
-export const KINDS = ['oak', 'pine', 'canopy', 'bush', 'fern', 'mushroom', 'rock', 'grass', 'flower', 'stump', 'log', 'lily', 'chest', 'grove'] as const;
+export const KINDS = ['oak', 'pine', 'canopy', 'bush', 'fern', 'mushroom', 'rock', 'grass', 'flower', 'stump', 'log', 'lily', 'chest', 'grove', 'bushL', 'sapling'] as const;
 export type Kind = (typeof KINDS)[number];
 
 /** Seeded variants per kind. */
@@ -45,6 +46,8 @@ export interface KindSpec {
   underside?: number;
   /** A tree or bush (design3-trees.md §A3): the soft toon ramp, the fine green ink taken as is (`ink`), the trunk its own ink. */
   tree?: { trunk: boolean };
+  /** A leaf-cell crown (kit/crown.ts, design4 §A2) and the tone set of its sunlit fleck. */
+  leaf?: ToneSet;
 }
 
 /** The trees' and bushes' fine green ink (design3-trees.md §A3: 1.2 px at 1600 wide, crownDark × 0.55, no black); the rest keep
@@ -53,14 +56,14 @@ const FINE = TREE_INK_PX;
 const THIN = OUTLINE_PX;
 const INK = treeInk();
 
-// The full crowns (oak, canopy, grove 2 064, bush 720) carry the toothed rim (tree.ts NEAR, U3c v2 Chỉ đạo 2); the frame stays in
+// The full crowns (oak, canopy, grove 1 620 + trunk, bush 720) carry the leaf cells (tree.ts LEAF, design4 §A2); the frame stays in
 // budget (Đẹp ≤ 700k at frame A) because only the trees by the walkable ground take them (dressGeo.ts `drawOf`), the inner wood the
 // plainest crown and every crown's shadow its plainer copy (instances.ts shadowProxy). Plain copies: Lod 1 ≤ 420, Lod 2 ≤ 140.
 export const SPEC: Readonly<Record<Kind, KindSpec>> = {
-  oak: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [4.4, 5.3], aspect: [0.8, 0.88], bigShadow: true, inkPx: FINE, tree: { trunk: true } },
-  pine: { budget: 900, bend: BEND.crown, shell: true, twoSided: false, ink: pineInk(), height: [8.8, 10.4], aspect: [0.37, 0.44], bigShadow: true, inkPx: FINE, tree: { trunk: true } },
-  canopy: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [2.2, 2.8], aspect: [2.05, 2.3], bigShadow: true, inkPx: FINE, tree: { trunk: true } },
-  bush: { budget: 750, bend: BEND.bush, shell: true, twoSided: false, ink: INK, height: [0.34, 0.42], aspect: [3.1, 3.4], bigShadow: true, inkPx: FINE, tree: { trunk: false } },
+  oak: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [4.4, 5.3], aspect: [0.8, 0.88], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'tree' },
+  pine: { budget: 1000, bend: BEND.crown, shell: true, twoSided: false, ink: pineInk(), height: [8.8, 10.4], aspect: [0.37, 0.44], bigShadow: true, inkPx: FINE, tree: { trunk: true } },
+  canopy: { budget: 2200, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [2.2, 2.8], aspect: [2.05, 2.3], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'canopy' },
+  bush: { budget: 750, bend: BEND.bush, shell: true, twoSided: false, ink: INK, height: [0.55, 0.7], aspect: [2.0, 2.6], bigShadow: true, inkPx: FINE, tree: { trunk: false }, leaf: 'bush' },
   fern: { budget: 260, bend: BEND.fern, shell: false, twoSided: true, ink: PALETTE.fern[0], height: [0.4, 0.9], aspect: [2.05, 2.25], bigShadow: false, inkPx: THIN, underside: 0.7 },
   mushroom: { budget: 120, bend: BEND.mushroom, shell: false, twoSided: false, ink: PALETTE.trunk[0], height: [0.15, 0.3], aspect: [0.6, 0.67], bigShadow: false, inkPx: THIN },
   rock: { budget: 160, bend: BEND.rock, shell: true, twoSided: false, ink: PALETTE.rock[0], height: [0.3, 0.6], aspect: [2.35, 2.6], bigShadow: true, inkPx: THIN },
@@ -70,7 +73,10 @@ export const SPEC: Readonly<Record<Kind, KindSpec>> = {
   log: { budget: 200, bend: BEND.log, shell: true, twoSided: false, ink: PALETTE.trunk[1], height: [0.28, 0.38], aspect: [3, 6.6], bigShadow: true, inkPx: THIN },
   lily: { budget: 16, bend: 0, shell: false, twoSided: false, ink: PALETTE.crownMid[0], height: [0.015, 0.025], aspect: [12, 50], bigShadow: false, inkPx: THIN },
   // The landmark (the picture's four big round trees): a crown high on a tall trunk, a little narrower per tall than an oak.
-  grove: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [5.7, 6.6], aspect: [0.69, 0.75], bigShadow: true, inkPx: FINE, tree: { trunk: true } },
+  grove: { budget: 2100, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [5.7, 6.6], aspect: [0.69, 0.75], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'tree' },
+  // Scene only (design4 E3): the tall bush (d ≥ 2 from a path) and the sapling, the size ladder's "small" tree.
+  bushL: { budget: 1000, bend: BEND.bush, shell: true, twoSided: false, ink: INK, height: [0.9, 1.3], aspect: [1.5, 1.8], bigShadow: true, inkPx: FINE, tree: { trunk: false }, leaf: 'bush' },
+  sapling: { budget: 1300, bend: BEND.crown, shell: true, twoSided: false, ink: INK, height: [2.2, 3.0], aspect: [0.72, 0.8], bigShadow: true, inkPx: FINE, tree: { trunk: true }, leaf: 'bush' },
   chest: { budget: 200, bend: 0, shell: true, twoSided: false, ink: PALETTE.trunk[1], height: [0.6, 0.66], aspect: [1.22, 1.3], bigShadow: true, inkPx: THIN },
 };
 
@@ -83,7 +89,7 @@ export function seedOf(kind: Kind, v: number): number {
 
 /** Kinds with a plain copy (`lod`): a tree inside the packed wood, a fern in light quality or the margin woods; a bush's plain
  *  copy casts its shadow (instances.ts shadowProxy). */
-export const LOD_KINDS: readonly Kind[] = ['oak', 'canopy', 'fern', 'bush'];
+export const LOD_KINDS: readonly Kind[] = ['oak', 'canopy', 'fern', 'bush', 'bushL'];
 
 /** Builds a kind's variant from its seed (uncached; the same seed gives the same geometry); `lod` the plain copy of an oak or canopy. */
 export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v), lod: Lod = 0): THREE.BufferGeometry {
@@ -121,6 +127,10 @@ export function buildKind(kind: Kind, v: number, seed = seedOf(kind, v), lod: Lo
       return chest(r);
     case 'grove':
       return grove(r, t, aspect);
+    case 'bushL':
+      return bushL(r, t, aspect, lod);
+    case 'sapling':
+      return sapling(r, t, aspect);
   }
 }
 

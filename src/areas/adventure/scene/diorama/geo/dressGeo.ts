@@ -12,7 +12,7 @@ import { heightAt, type Grid } from '../field';
 import { geoBatch, type GeoItem } from './instances';
 import type { Lod } from './kit/tree';
 import { VARIANTS } from './kit/variants';
-import { aoOf, contactDiscs } from './overlap';
+import { aoOf, contactDiscs, underOf } from './overlap';
 import { placeFeetGeo, scatterOpen, type GeoPlace } from './placeRules';
 import type { WindUniforms } from './wind';
 
@@ -97,7 +97,11 @@ export function dressGeo(plan: BlockerPlan, area: AreaMap, g: Grid, u: WindUnifo
   const { feet, placed } = geoPlaces(plan, area, g, c, light ? 0.4 : 0.7);
   const items = itemsOf(placed, g, light);
   const ao = aoOf(items);
-  items.forEach((it, i) => (it.ao = ao[i]));
+  const under = underOf(items);
+  items.forEach((it, i) => {
+    it.ao = ao[i];
+    it.under = under[i];
+  });
   const group = geoBatch(items, u, light);
   group.add(contactDiscs(items, (x, z) => heightAt(g, x, z)));
   group.name = 'geo-woods';

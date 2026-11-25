@@ -1,21 +1,28 @@
 // Bushes and ferns of the object kit (docs/agent-loop/forest-3d/design.md §B U2):
-// - bush: one crown mass (kit/crown.ts, 2–3 lobes, a rim of small bumps) in a low, wide mound (width ≥ 1.8 × height), in the
-//   palette's lighter crown greens (design3-trees.md §B U3c);
+// - bush: one crown mass (kit/crown.ts, 2–3 lobes, 4–8 leaf clusters) in a low, wide mound (width 1.8–2.6 × height), in the
+//   palette's lighter crown greens (design3-trees.md §B U3c); bushL the taller one (design4 §A2.6);
 // - fern: 6 pinnate fronds arching out of one crown and down to their tips, each a flat midrib with 7 broad, overlapping leaflets a
 //   side, shorter toward the tip; drawn from both sides, no ink shell (a thin leaf has no back to push out).
 import * as THREE from 'three';
 import { PALETTE } from '../palette';
 import { between, fitTo, finish, lerp, lin, meshOf, mix, part, type Part, type Rng } from './shape';
-import { bushCrown, styleOf, type Lod } from './tree';
+import { bushCrown, styleOf, tallBushCrown, type Lod } from './tree';
 
 const V = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
 
-/** Bush: `t` 0–1 picks the height (0.34–0.42 tall, 0.5–0.7 on screen at the game's pitch), `aspect` = width / height at yaw 0 (a low, wide mound, ≥ 1.8); one crown mass of 2–3
- *  lobes (kit/crown.ts) in the bushes' lighter, yellower greens, so a bush never reads as a small tree. */
+/** Bush (design4 §A2.6): `t` 0–1 picks the height (0.55–0.7), `aspect` = width / height at yaw 0 (1.0–1.8 wide); one crown mass of
+ *  2–3 lobes and 4–8 leaf clusters (kit/crown.ts) in the bushes' lighter, yellower greens, so a bush never reads as a small tree. */
 export function bush(r: Rng, t: number, aspect: number, lod: Lod = 0): THREE.BufferGeometry {
-  const h = lerp(0.34, 0.42, t);
+  const h = lerp(0.55, 0.7, t);
   const w = aspect * h;
   return finish([bushCrown(r, V(w, h, w * between(r, 0.5, 0.56)), styleOf(t), lod)], { foot: 0.7 });
+}
+
+/** Tall bush (`bushL`, scene only, d ≥ 2 from a path): 0.9–1.3 tall, a rounder mound of 6–10 leaf clusters. */
+export function bushL(r: Rng, t: number, aspect: number, lod: Lod = 0): THREE.BufferGeometry {
+  const h = lerp(0.9, 1.3, t);
+  const w = aspect * h;
+  return finish([tallBushCrown(r, V(w, h, w * between(r, 0.7, 0.8)), styleOf(t), lod)], { foot: 0.7 });
 }
 
 /** Segments along a frond. */

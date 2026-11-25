@@ -11,7 +11,7 @@ import { PITCH } from '../../../src/areas/adventure/scene/diorama/followCam';
 import { geoBatch, placement, type GeoItem } from '../../../src/areas/adventure/scene/diorama/geo/instances';
 import { trianglesOf } from '../../../src/areas/adventure/scene/diorama/geo/kit/shape';
 import { kindGeo, seedOf, type Kind } from '../../../src/areas/adventure/scene/diorama/geo/kit/variants';
-import { aoOf, contactDiscs, discDark, discRadius, reachOf } from '../../../src/areas/adventure/scene/diorama/geo/overlap';
+import { aoOf, contactDiscs, discDark, discRadius, reachOf, underOf } from '../../../src/areas/adventure/scene/diorama/geo/overlap';
 import { gpuNameOf } from '../../../src/areas/adventure/scene/diorama/gpuProbe';
 import type { TimeOfDay } from '../../../src/areas/adventure/scene/diorama/look';
 import { SHEETS, type Combo } from './kitSheetCombos';
@@ -46,7 +46,7 @@ export interface CellShot extends Shot {
 
 export interface ComboShot extends Shot {
   name: string;
-  items: { kind: Kind; v: number; x: number; z: number; ao: number; tris: number }[];
+  items: { kind: Kind; v: number; x: number; z: number; ao: number; under: number; tris: number }[];
   caster: number;
   receiver: number;
   /** Which item stands in front on screen (the larger z) and which behind. */
@@ -180,7 +180,11 @@ export function combo(c: Combo, time: TimeOfDay, ppt: number): ComboShot {
     const mz = c.items.reduce((a, it) => a + it.z, 0) / c.items.length;
     const items = c.items.map((it, i) => itemOf(it.kind, it.v, it.x - mx, it.z - mz, i));
     const ao = aoOf(items);
-    items.forEach((it, i) => (it.ao = ao[i]));
+    const under = underOf(items);
+    items.forEach((it, i) => {
+      it.ao = ao[i];
+      it.under = under[i];
+    });
     const { cam, w, h, feet } = frame(items, ppt);
     size(w, h);
     const reach = Math.max(...items.map((it) => reachOf(it.kind, it.v).height)) * 1.6 + 6;
@@ -200,8 +204,8 @@ export function combo(c: Combo, time: TimeOfDay, ppt: number): ComboShot {
     scene.remove(...batches, discs);
     // The receiver alone: with the contact shade it takes in the pair, then in the open (no shade).
     const rItem = items[c.receiver]!;
-    const alone = (shade: number) => {
-      const it = { ...rItem, ao: shade };
+    const alone = (shade: number, body: number) => {
+      const it = { ...rItem, ao: shade, under: body };
       const b = geoBatch([it], u);
       const d = contactDiscs([it]);
       scene.add(b, d);
@@ -209,20 +213,21 @@ export function combo(c: Combo, time: TimeOfDay, ppt: number): ComboShot {
       scene.remove(b, d);
       return p;
     };
-    const aloneAo = alone(rItem.ao ?? 0);
-    const aloneNoAo = alone(0);
-    const front = items[0]!.z >= items[1]!.z ? 0 : 1;
+    const aloneAo = alone(rItem.ao ?? 0, rItem.under ?? 0);
+    const aloneNoAo = alone(0, 0);
+    // Front / back between the caster and the receiver (a third object, e.g. a fern, only dresses the scene).
+    const front = items[c.caster]!.z >= items[c.receiver]!.z ? c.caster : c.receiver;
     return {
       name: c.name,
       png,
       w,
       h,
       feet,
-      items: items.map((it, i) => ({ kind: it.kind, v: it.v, x: +it.x.toFixed(2), z: +it.z.toFixed(2), ao: ao[i]!, tris: trianglesOf(kindGeo(it.kind, it.v)) })),
+      items: items.map((it, i) => ({ kind: it.kind, v: it.v, x: +it.x.toFixed(2), z: +it.z.toFixed(2), ao: ao[i]!, under: under[i]!, tris: trianglesOf(kindGeo(it.kind, it.v)) })),
       caster: c.caster,
       receiver: c.receiver,
       front,
-      back: 1 - front,
+      back: front === c.caster ? c.receiver : c.caster,
       id,
       nocast,
       alone: aloneAo,

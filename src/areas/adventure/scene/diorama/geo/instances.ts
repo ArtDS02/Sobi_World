@@ -5,13 +5,14 @@
 import * as THREE from 'three';
 import { mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import { CHEST_OPEN, chestParts } from './kit/chest';
+import { crownTones } from './kit/crown';
 import { rngOf } from './kit/shape';
 import type { Lod } from './kit/tree';
 import { LOD_KINDS, SPEC, VARIANTS, heightOf, kindGeo, seedOf, type Kind } from './kit/variants';
 import { TRUNK_INK_PX, outlineMaterial, trunkInk } from './outline';
-import { castsShadow } from './overlap';
+import { AO_LOW_UNDER, castsShadow } from './overlap';
 import { PALETTE } from './palette';
-import { toonMaterial } from './toon';
+import { cellDepthMaterial, toonMaterial } from './toon';
 import type { WindUniforms } from './wind';
 
 /** Side of a culling chunk, tiles. */
@@ -37,6 +38,8 @@ export interface GeoItem {
   bare?: boolean;
   /** O2 (overlap.ts `aoOf`): the extra contact shade of the lowest 30 %, 0 = none. */
   ao?: number;
+  /** O5 (overlap.ts `underOf`): the whole-body shade under a taller tree's crown, 0 = none. */
+  under?: number;
 }
 
 /** Materials per wind clock (a rebuilt view brings its own uniforms: a material cached for an older view would read a clock that
@@ -51,14 +54,16 @@ const cacheOf = (w: WeakMap<WindUniforms, Map<string, THREE.Material>>, u: WindU
 const welded = new WeakMap<THREE.BufferGeometry, THREE.BufferGeometry>();
 
 /** The lit toon material of a kind's variant (white base, the colour is in the vertices); `ao` reads the copies' `aoLow`; `rim`
- *  off for a plain copy (Lod ≥ 1). */
-export function kindMaterial(u: WindUniforms, kind: Kind, v: number, ao = false, rim = true): THREE.Material {
-  const key = `${kind}:${v % VARIANTS}${ao ? ':ao' : ''}${rim ? '' : ':plain'}`;
+ *  off for a plain copy (Lod ≥ 1); `baked` a leaf-cell crown reads its cells from the vertices (Lod ≥ 1, light quality) instead of
+ *  the shader (design4 §A2.4). */
+export function kindMaterial(u: WindUniforms, kind: Kind, v: number, ao = false, rim = true, baked = false): THREE.Material {
+  const leaf = SPEC[kind].leaf;
+  const key = `${kind}:${v % VARIANTS}${ao ? ':ao' : ''}${rim ? '' : ':plain'}${leaf && baked ? ':baked' : ''}`;
   const bodies = cacheOf(bodiesOf, u);
   let m = bodies.get(key);
   if (!m) {
     const s = SPEC[kind];
-    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(kindGeo(kind, v)), underside: s.underside, soft: !!s.tree, ao, rim });
+    const mat = toonMaterial(u, { color: 0xffffff, vertexColors: true, bend: s.bend, height: heightOf(kindGeo(kind, v)), underside: s.underside, soft: !!s.tree, ao, rim, cells: leaf ? (baked ? 'baked' : 'shader') : undefined, fleck: leaf ? crownTones(leaf).fleck : undefined });
     if (s.twoSided) {
       // A thin leaf drawn from both sides would shade itself in its own shadow map: it casts from its front faces only.
       mat.side = THREE.DoubleSide;
@@ -144,8 +149,9 @@ export function geoBatch(items: readonly GeoItem[], u: WindUniforms, light = fal
   for (const list of by.values()) {
     const { kind, v, lod, bare } = list[0]!;
     const geo = kindGeo(kind, v, lod);
-    const ao = list.some((it) => (it.ao ?? 0) > 0);
-    const body = new THREE.InstancedMesh(ao ? withAo(geo, list) : geo, kindMaterial(u, kind, v, ao, !lod), list.length);
+    const ao = list.some((it) => (it.ao ?? 0) > 0 || (it.under ?? 0) > 0);
+    const body = new THREE.InstancedMesh(ao ? withAo(geo, list) : geo, kindMaterial(u, kind, v, ao, !lod, !!lod || light), list.length);
+    if (SPEC[kind].leaf) body.customDepthMaterial = cellDepthMaterial();
     body.name = `${kind}|lod${lod ?? 0}${bare ? '|bare' : ''}`;
     list.forEach((it, i) => {
       placement(it, m, c);
@@ -178,7 +184,9 @@ function withAo(geo: THREE.BufferGeometry, list: readonly GeoItem[]): THREE.Buff
   g.setIndex(geo.index);
   g.boundingBox = geo.boundingBox;
   g.boundingSphere = geo.boundingSphere;
-  g.setAttribute('aoLow', new THREE.InstancedBufferAttribute(Float32Array.from(list, (it) => it.ao ?? 0), 1));
+  // Under a crown the lowest 30 % takes AO_LOW_UNDER on top of the whole-body shade (overlap.ts O5), else its O2 shade.
+  g.setAttribute('aoLow', new THREE.InstancedBufferAttribute(Float32Array.from(list, (it) => ((it.under ?? 0) > 0 && (it.ao ?? 0) > 0 ? AO_LOW_UNDER : (it.ao ?? 0))), 1));
+  g.setAttribute('aoBody', new THREE.InstancedBufferAttribute(Float32Array.from(list, (it) => it.under ?? 0), 1));
   return g;
 }
 
@@ -194,6 +202,9 @@ function shadowProxy(body: THREE.InstancedMesh, plain: THREE.BufferGeometry): TH
   if (!geo) {
     geo = new THREE.BufferGeometry();
     geo.setAttribute('position', plain.getAttribute('position'));
+    // A leaf-cell crown's shadow lets the sun through a share of its gaps (design4 §A2.5, toon.ts cellDepthMaterial).
+    const cells = plain.getAttribute('cellP');
+    if (cells) geo.setAttribute('cellP', cells);
     if (plain.index) geo.setIndex(plain.index);
     geo.setDrawRange(0, 0);
     proxyGeos.set(plain, geo);
@@ -204,6 +215,7 @@ function shadowProxy(body: THREE.InstancedMesh, plain: THREE.BufferGeometry): TH
   proxy.boundingSphere = body.boundingSphere;
   proxy.castShadow = true;
   proxy.receiveShadow = false;
+  if (g.getAttribute('cellP')) proxy.customDepthMaterial = cellDepthMaterial();
   proxy.name = `${body.name}|shadow`;
   proxy.onBeforeShadow = () => g.setDrawRange(0, Infinity);
   proxy.onAfterShadow = () => g.setDrawRange(0, 0);
@@ -227,6 +239,7 @@ export function kindObject(u: WindUniforms, kind: Kind, v: number): THREE.Group 
   const body = new THREE.Mesh(geo, kindMaterial(u, kind, v));
   body.castShadow = true;
   body.receiveShadow = true;
+  if (SPEC[kind].leaf) body.customDepthMaterial = cellDepthMaterial();
   body.name = 'body';
   g.add(body);
   if (SPEC[kind].shell) {

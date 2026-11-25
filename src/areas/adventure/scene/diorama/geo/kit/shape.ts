@@ -149,6 +149,7 @@ export function finish(parts: readonly Part[], o: FinishOpts = {}): THREE.Buffer
     g.setAttribute('lump', new THREE.BufferAttribute(new Float32Array(pos.count).fill(it.id ?? 0), 1));
     done.push(g);
   }
+  padAttributes(done);
   const all = mergeGeometries(done, false);
   if (!all) throw new Error('geo kit: parts do not merge');
   all.computeBoundingBox();
@@ -170,6 +171,26 @@ export function finish(parts: readonly Part[], o: FinishOpts = {}): THREE.Buffer
   all.computeBoundingBox();
   all.computeBoundingSphere();
   return all;
+}
+
+/** The value a part without an extra attribute takes: a crown's leaf cells (kit/crown.ts) — none on a trunk (w = 0), no baked gap
+ *  (× 1) and no fleck. */
+const PAD: Readonly<Record<string, readonly number[]>> = { cellP: [0, 0, 0, 0], cellBake: [1, 0] };
+
+/** Gives every part the attributes some part carries (merging needs one set), filled with PAD's value. */
+function padAttributes(gs: THREE.BufferGeometry[]) {
+  const names = new Map<string, number>();
+  for (const g of gs) for (const [k, a] of Object.entries(g.attributes)) names.set(k, a.itemSize);
+  for (const g of gs) {
+    const count = g.getAttribute('position').count;
+    for (const [k, size] of names) {
+      if (g.getAttribute(k)) continue;
+      const fill = PAD[k] ?? new Array<number>(size).fill(0);
+      const arr = new Float32Array(count * size);
+      for (let i = 0; i < count; i += 1) arr.set(fill, i * size);
+      g.setAttribute(k, new THREE.BufferAttribute(arr, size));
+    }
+  }
 }
 
 /** Triangles of a finished (non-indexed) or indexed geometry. */

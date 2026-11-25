@@ -6,23 +6,21 @@
 // farther than that. A kind over its limit is first drawn a little smaller (down to MIN_SIZE), else swapped for the next lower kind
 // of its list; the tile never changes. The deep wood (d ≥ 4, no height limit) is one mass of crowns as in the area's picture: every
 // foot there is a tree, packed, crowns overlapping; only the trees of the rows near a path (d ≤ 3) are thinned to stand apart.
-// Also the open ground's grass and flowers (≤ 0.3 tall, decoration on walkable tiles).
-// Pure: no Three, no DOM; the same plan always gives the same items (tests/unit/geoPlacement.test.ts reads this).
+// Also the open ground's grass and flowers (≤ 0.3 tall). Pure, deterministic (tests/unit/geoPlacement.test.ts reads this).
 import type { BlockerPlan, Foot } from '../blockers';
 import { weightsAt, type Grid } from '../field';
 import { hash2, noise2 } from '../noise';
 
 /** The kit's kinds this places (the same names as geo/kit/variants.ts `KINDS`). */
-export type GeoKind = 'oak' | 'pine' | 'canopy' | 'grove' | 'bush' | 'fern' | 'mushroom' | 'rock' | 'grass' | 'flower' | 'stump' | 'log';
+export type GeoKind = 'oak' | 'pine' | 'canopy' | 'grove' | 'bush' | 'fern' | 'mushroom' | 'rock' | 'grass' | 'flower' | 'stump' | 'log' | 'bushL' | 'sapling';
 
-/** Highest point and farthest reach from the foot (tiles) of each kind at size 1, over its variants (checked by the test); the
- *  grove's `half` is its crown's half width at yaw 0 (design3-trees.md: the trees of the area's picture, one-mass crowns). */
+/** Highest point and farthest reach from the foot (tiles) of each kind at size 1 over its variants (test-checked); grove `half`: crown half width at yaw 0. */
 export const SHAPE: Readonly<Record<GeoKind, { top: number; reach: number; half?: number }>> = {
-  oak: { top: 5.15, reach: 2.45 },
+  oak: { top: 5.15, reach: 2.66 },
   pine: { top: 10.2, reach: 2.05 },
   canopy: { top: 2.7, reach: 3.4 },
   grove: { top: 6.45, reach: 2.72, half: 2.25 },
-  bush: { top: 0.42, reach: 0.7 },
+  bush: { top: 0.7, reach: 0.8 },
   fern: { top: 0.9, reach: 1.0 },
   mushroom: { top: 0.3, reach: 0.1 },
   rock: { top: 0.6, reach: 0.72 },
@@ -30,6 +28,8 @@ export const SHAPE: Readonly<Record<GeoKind, { top: number; reach: number; half?
   flower: { top: 0.3, reach: 0.09 },
   stump: { top: 0.5, reach: 0.36 },
   log: { top: 0.38, reach: 0.86 },
+  bushL: { top: 1.3, reach: 1.32 }, // scene only (design4 E3, placed from U5 on), as the sapling
+  sapling: { top: 3.0, reach: 1.36 },
 };
 
 /** The seeded lean (±4°) moves the top sideways by up to this share of the height. */
@@ -234,9 +234,9 @@ function landmarks(placed: GeoPlace[], o: PlaceOpts, cols: number, undergrowth: 
   }
 }
 
-/** Highest a landmark at (x, y) may reach: rows to the nearest walkable tile north (x±1, ≤ 10) / 0.78 + LANDMARK_SLACK (U3c occlusion). */
+/** Highest a landmark at (x, y) may reach: rows to the nearest walkable tile north (x±2: under the crown's sides, C1b; ≤ 10) / 0.78 + LANDMARK_SLACK. */
 export function landmarkTop(open: Open, x: number, y: number): number {
-  for (let d = 1; d <= 10; d += 1) for (let dx = -1; dx <= 1; dx += 1) if (open(Math.floor(x) + dx, Math.floor(y) - d)) return (y - (Math.floor(y) - d + 0.5)) / 0.78 + LANDMARK_SLACK;
+  for (let d = 1; d <= 10; d += 1) for (let dx = -2; dx <= 2; dx += 1) if (open(Math.floor(x) + dx, Math.floor(y) - d)) return (y - (Math.floor(y) - d + 0.5)) / 0.78 + LANDMARK_SLACK;
   return Infinity;
 }
 

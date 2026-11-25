@@ -19,6 +19,11 @@ const DISC_FULL_AT = 0.6;
 export const AO_NEAR = 0.8;
 /** O2: the extra shade of the lowest 30 % (full to 25 %, gone at 35 % of the height, toon.ts; share of the lit colour, linear; ≈ 15–25 % L* on screen). */
 export const AO_EXTRA = 0.46;
+/** O5 (design4 §A3: under a canopy L* ≤ 0.85 × in the open): an object whose foot stands under a taller tree's crown loses this
+ *  share of its whole colour (≈ 12 % L*; the tree pairs read 0.94–0.99 with O2 + O3 alone, C1a: the crown's cast shadow falls on
+ *  the receiver's sun-facing back, unseen from the camera), and its lowest 30 % then only AO_LOW_UNDER more (O2 stays 15–25 %). */
+export const AO_UNDER = 0.3;
+export const AO_LOW_UNDER = 0.1;
 /** Kinds without a contact disc: a leaf lying flat on water, and the grass tufts and flowers (a disc under a 0.2-tile tuft does not
  *  read, and hundreds of them cost the frame's triangle budget, design2 §A6). */
 const NO_DISC: ReadonlySet<Kind> = new Set<Kind>(['lily', 'grass', 'flower']);
@@ -100,6 +105,35 @@ export function aoOf(items: readonly GeoItem[]): number[] {
           if (o.height <= me.height) continue;
           const d = Math.hypot(items[j]!.x - it.x, items[j]!.z - it.z);
           if (d - o.foot <= AO_NEAR || d < o.crown) return AO_EXTRA;
+        }
+    return 0;
+  });
+}
+
+/** O5: the whole-body shade of each item (AO_UNDER under a taller tree's crown, else 0). */
+export function underOf(items: readonly GeoItem[]): number[] {
+  const cell = 4;
+  const hash = new Map<string, number[]>();
+  const info = items.map((it) => {
+    const m = reachOf(it.kind, it.v % VARIANTS);
+    const s = sizeOf(it);
+    return { crown: SPEC[it.kind].tree?.trunk ? m.crown * s : 0, height: m.height * s };
+  });
+  items.forEach((it, i) => {
+    const k = `${Math.floor(it.x / cell)},${Math.floor(it.z / cell)}`;
+    const l = hash.get(k);
+    if (l) l.push(i);
+    else hash.set(k, [i]);
+  });
+  return items.map((it, i) => {
+    const cx = Math.floor(it.x / cell);
+    const cz = Math.floor(it.z / cell);
+    for (let dz = -1; dz <= 1; dz += 1)
+      for (let dx = -1; dx <= 1; dx += 1)
+        for (const j of hash.get(`${cx + dx},${cz + dz}`) ?? []) {
+          const o = info[j]!;
+          if (j === i || o.height <= info[i]!.height || !o.crown) continue;
+          if (Math.hypot(items[j]!.x - it.x, items[j]!.z - it.z) < o.crown) return AO_UNDER;
         }
     return 0;
   });
