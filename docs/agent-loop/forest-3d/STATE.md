@@ -1,7 +1,7 @@
 # STATE — forest-3d (dựng lại 6 map Rừng bằng code 3D; lần này: PILOT một góc Bìa Rừng rồi dừng ở cổng duyệt)
 Nhánh: map-forest-3d (tách từ map-diorama-forest @ 375bad7f)   Commit xanh gần nhất: f6f17e77 (docs giai đoạn 2)
 Mốc hiện tại: G2/C1b — tán ô lá Worley, tờ C1 cây + bụi   Vòng: 3/3   Model coder: opus
-Đang làm: ⏸ chờ chủ dự án chọn hướng sau C1b-3a (3 vòng, nghiệm thu không đạt) (12:12)
+Đang làm: ⏸ TẠM DỪNG forest-3d — chủ dự án sang tính năng khác; cây đang tắt (dressTrees.ts TREES_HIDDEN), bộ thử AI khác ở art_inbox/tree-3d-html/ (12:12)
 Brief đang chạy: Brief F C1b-3a v3 (coder opus MỚI, vòng cuối)
 Ngưỡng: MAP_SCENE_STANDARD v1.1 §8 > 7,5, tiêu chí 2 ≥ 1,5, Khối ≥ 1,5 (design2.md §C); U6–U10 không thấp hơn U5   Pilot G1: v2 8,0 ✓
 
@@ -26,7 +26,7 @@ Giai đoạn 2 (sau G1, đang làm — xem bảng dưới). Kế hoạch cũ: b�
 | R3 | Research: mọi vật môi trường dạng thẻ / ảnh cuộn của 6 map Rừng + vật mốc + cổng + lối ra | ✅ research2.md | — | — | f6f17e77 |
 | D2 | Designer opus: design2.md + MAP_SCENE_STANDARD v1.1 | ✅ | — | — | f6f17e77 |
 | D3 | Designer opus: hợp đồng NHÌN CỦA CÂY làm lại (chủ dự án chê 4 điểm, xem Brief D3) | ✅ design3-trees.md | — | — | — |
-| C1b | Tán ô lá Worley (design4) → v2 làm nền; vòng 3 theo ảnh mẫu lookdev (design5): C1b-3a pilot tán lá rộng + bụi → C1b-3b thông/đêm/phối hợp | ✗ 3a dừng sau 3 vòng, commit làm nền; ⏸ chủ dự án chọn hướng | 3 | 3a v3 1,25/1,0/1,25 | e39a4605 + (commit 3a nền) |
+| C1b | Tán ô lá Worley (design4) → v2 làm nền; vòng 3 theo ảnh mẫu lookdev (design5): C1b-3a pilot tán lá rộng + bụi → C1b-3b thông/đêm/phối hợp | ✗ 3a dừng sau 3 vòng, commit làm nền; ⏸ chủ dự án chọn hướng | 3 | 3a v3 1,25/1,0/1,25 | e39a4605 → 7e6aa6e0 (3a nền) |
 | U3c | Làm lại cây (sồi, tán lớn, grove, bụi, thông) theo D3 + bảng xoay + chụp lại khung A; reviewer MỚI so crop cây Gemini | ✗ dừng, commit làm nền (chủ dự án: đổi kỹ thuật → D4) | 3 | Khối 1,5 · giống tranh 1,0 · khung A ≈ 6,5 | (commit nền) |
 | U4a | Bảng màu theo map (palettes.ts) + vách/bậc/thác không ảnh + bảng xoay (design2 §B U4a) | ⏳ | 0 | — | — |
 | U4b | Cổng, lối ra, rào gai, cổng nứt/vinewall (§B U4b) | ⏳ | 0 | — | — |
@@ -141,6 +141,12 @@ Ghi chú G2: FPS RTX 2060 / iGPU vẫn chưa đo (máy agent chỉ RTX 3050) —
 - 12:10 reviewer MỚI nghiệm thu C1b-3a v3: KHÔNG ĐẠT — Khối 1,25 · Giống mẫu 1,0 · Bóng chồng 1,25 (lùi so hướng v2 1,5/1,25/1,25); gem HẾT, nhựa HẾT; bóng bay / vảy (cục = đĩa phẳng viền như đồng xu) / thân cụt CÒN MỘT PHẦN; khung A biển cục + cụm bóng đá xám; top: tán thưa rời (mẫu mái vòm kín), đĩa phẳng viền dày, thân lộ cao rễ gai, màu L5, gợn mép + O6 (v3a3/review.md)
 - 12:12 checker C1b-3a v3: XANH — npm run check exit 0, 2534/2534 (giảm do xóa geoCrownCells.test.ts), không file ngoài vùng, content/ + src/core/ không đổi
 - 12:12 Chỉ đạo: HẾT 3 vòng + nghiệm thu không đạt → dừng C1b-3a, commit làm NỀN (gem + cục đa giác đã sửa, O4 7/7, bóng đất, ngân sách giữ). 3 kỹ thuật tán (U3c icosphere, C1b ô lá Worley, C1b-3 cục chồng) đều trượt 'giống mẫu' ~1,0 → ⏸ chờ chủ dự án chọn hướng; lưu ý reviewer lần này chỉ xem 2 ảnh tổng (36k, 0,5′)
+- 12:12 Chỉ đạo M: commit 7e6aa6e0 (C1b-3a v3 làm nền); ⏸ báo chủ dự án chọn hướng
+- 13:34 chủ dự án xem ảnh v3a3: cây "quá tệ, quá xấu", chấm 3/10; tán và thân quá giả; sẽ mang sang AI khác thử
+- 13:34 Chỉ đạo: viết docs/agent-loop/forest-3d/TREE_BRIEF_FOR_OTHER_AI.md (bối cảnh, ràng buộc, 3 kỹ thuật đã trượt, file, lệnh chụp, câu hỏi); loop ⏸ chờ kết quả AI khác / chủ dự án quyết
+- 13:40 Chỉ đạo: theo yêu cầu chủ dự án tạo art_inbox/tree-3d-html/ (PROMPT.md tiếng Anh, template.html Three.js r170 camera 52°/FOV 22° + bảng màu + ngân sách + 5 chế độ xem + xuất GLB, đã chạy thử; hints/01–10; README.md); thêm cấu hình tree-lab (cổng 5194) vào .claude/launch.json
+- 14:19 chủ dự án: thử AI khác "hiệu quả quá tệ" → TẠM XÓA hết cây trong map, giữ nền + địa hình 2.5D hiện tại; chuyển sang tính năng khác, quay lại sau
+- 14:19 Chỉ đạo: dressTrees.ts `TREES_HIDDEN = true` (đường game geo=0, 6 map Rừng): ô chặn có cây → vẽ bụi thấp (vẫn chặn, vẫn đọc được), bỏ cây viền ngoài map; nền, địa hình, nước, vật, mái vùng ẩn, nấm không đổi; content/ không đổi. Đường geo=1 (lab) giữ nguyên. Bật lại: đặt false.
 Đỏ sẵn (baseline): rỗng (K0 xanh 2190/2190)
 Lỗi đang mở (không chặn, làm sau cổng): vật mốc nhỏ (~2,3 ô vs ~4,7 ô tranh) và gần như không lay; K4 thị sai chưa đo số ở v2; mái cover còn khối đồng đều; B làm đội tối 22 % + vòng mờ ở +0,25 s; spec map_forest_edge_A.md dòng vật mốc chưa sửa; geo/probe.ts không còn dùng
 Chờ chủ dự án: (FPS RTX 2060 / iGPU khi có máy)

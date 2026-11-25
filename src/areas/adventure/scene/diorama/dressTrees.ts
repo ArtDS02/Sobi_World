@@ -27,6 +27,11 @@ const TREES: TreeKind[] = [
   { art: 'cover_canopy_big', h: [3.6, 4.6], crown: [0.55, 0.45, 0.36], trunk: 0.05 },
   { art: 'prop_tree_blossom', h: [3.8, 4.6], crown: [0.62, 0.42, 0.3], trunk: 0.06 },
 ];
+/** Temporary (owner, 2026-11-25): no trees in the diorama until the tree look is redone. A blocked tile that would hold a tree is
+ *  drawn as a bush instead (it still blocks and still reads as blocked) and the forest margin outside the area is left bare. The
+ *  ground, terrain, water, things and hidden-nook canopy are unchanged. Set back to false to bring the trees back. */
+export const TREES_HIDDEN = true;
+
 /** Up and back (toward the camera) per unit along the view: the camera looks down 52°. */
 const VIEW_UP = Math.sin((52 * Math.PI) / 180);
 const VIEW_BACK = Math.cos((52 * Math.PI) / 180);
@@ -64,7 +69,8 @@ export async function dressTrees(art: ArtFn, plan: BlockerPlan, map: AreaMap, g:
   // Where the contract keeps the woods low, a tall tree is drawn as a bush (the tile still blocks, its foot is unchanged).
   const low = c.keepLow ?? [];
   const kept = (f: Foot) => low.some((r) => f.x >= r.x && f.x < r.x + r.w && f.z >= r.y && f.z < r.y + r.h);
-  const feet = [...placeFeet(plan, opts), ...marginTrees(map, opts)].map((f): Foot => (f.kind === 'tree' && kept(f) ? { ...f, kind: 'bush' } : f));
+  const all = TREES_HIDDEN ? placeFeet(plan, opts) : [...placeFeet(plan, opts), ...marginTrees(map, opts)];
+  const feet = all.map((f): Foot => (f.kind === 'tree' && (TREES_HIDDEN || kept(f)) ? { ...f, kind: 'bush' } : f));
   const at = (f: Foot, h: number): Placed => ({
     x: f.x,
     z: f.z,

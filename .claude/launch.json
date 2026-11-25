@@ -146,6 +146,20 @@
         "SOBIWORLD_SANDBOX": "C:\\Users\\ToraTech\\AppData\\Local\\Temp\\sobiworld-popups",
         "PORT": "5193"
       }
+    },
+    {
+      "name": "tree-lab",
+      "runtimeExecutable": "python",
+      "runtimeArgs": [
+        "-m",
+        "http.server",
+        "5194",
+        "--bind",
+        "127.0.0.1",
+        "--directory",
+        "art_inbox/tree-3d-html"
+      ],
+      "port": 5194
     }
   ]
 }

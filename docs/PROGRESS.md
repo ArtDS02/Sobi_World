@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-25 — Map Adventure forest-3d: cây 3D trượt, TẠM TẮT cây trong 6 map Rừng — ⏸ tạm dừng
+⚠️ Ba kỹ thuật tán cây dựng bằng code (icosphere ghép thùy, ô lá Worley, cục chồng theo ảnh lookdev ChatGPT) đều không đạt; C1b-3a v3 nghiệm thu 1,25/1,0/1,25, chủ dự án chấm 3/10 ("quá giả"). Commit làm nền `7e6aa6e0` (đường geo=1 chỉ ở lab).
+✅ Theo chủ dự án: `TREES_HIDDEN = true` trong `src/areas/adventure/scene/diorama/dressTrees.ts`. Ô chặn có cây vẽ thành bụi thấp (vẫn chặn), cây viền ngoài map bỏ; nền, địa hình 2.5D, nước, vật, mái vùng ẩn giữ nguyên; content/ và save không đổi. Bật lại: đặt `false`.
+👉 Bộ thử AI khác: `art_inbox/tree-3d-html/` (PROMPT.md, template.html Three.js camera 52°, 13 loài + ảnh tham khảo, 6 tranh map). Quay lại: `/agent-loop tiếp tục` (STATE `docs/agent-loop/forest-3d/STATE.md`).
+
 ### 2026-11-20 — Map Adventure: PILOT Rừng dựng bằng hình học 3D (forest-3d, nháp decision 065) — ⏸ chờ duyệt
 ✅ Nhánh `map-forest-3d` (tách từ `map-diorama-forest`). Góc Bìa Rừng khung A (x34..58, y17..31) dựng hoàn toàn bằng khối 3D code sau cờ `ViewOpts.geo` (lab `#/diorama-lab?geo=1&cover=A|B`; game chưa bật): bảng màu đo từ ảnh Gemini (`scripts/art/forest3d/scene_spec.py`), toon 3 bậc + viền vỏ đảo mặt, nắng geo từ Tây Bắc, bộ 14 vật (sồi, tán lớn, cây mốc, bụi, dương xỉ, nấm, đá, cỏ, hoa, gốc, khúc gỗ, sen, rương), luật trần chiều cao thay vòng nhìn xuyên, vùng ẩn 3D 2 biến thể, sprite sạch viền + bóng thật, phím G lưới ô chặn (dev), guard cấm PNG/tấm ảnh trong `geo/`. Reviewer pilot: v1 6,5 → **v2 8,0** (Khối 1,75); bảng xoay U2 đạt (Khối 1,75). Sổ: `docs/agent-loop/forest-3d/STATE.md`.
 🧪 `npm run check` xanh (2463+ test); che khuất min 91 % (≥ 85 %); ΔE mọi lớp ≤ 10,8; Đẹp 602–675k tam giác 60 fps, Nhẹ 195–253k — đo trên RTX 3050 (máy không có RTX 2060 / iGPU).
