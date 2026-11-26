@@ -6,6 +6,8 @@ import { BentPlant } from '../../../ui/world/bentPlant';
 import { canHarvest } from '../../../ui/world/harvestCursor';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { opaqueSize } from '../../../ui/world/opaqueSize';
+import { followContactShadow } from '../../../ui/world/contactShadow';
+import { plantFoot } from '../../../ui/world/plantFoot';
 import { makePlotShadow } from '../../../ui/world/plotShadow';
 import { CROP_STAGES, cropArtId, PLOT_ART, type CropStage } from '../logic/art';
 import { skinArtId } from '../../../core/config/plotSkins';
@@ -17,10 +19,11 @@ type Img = Phaser.GameObjects.Image;
 
 interface Slot {
   shadow: Img;
+  /** The small shadow where the crop meets the soil. */
+  base: Img;
   soil: Img;
   crop: Img;
   stage: CropStage | null;
-  ripe: boolean;
   /** The crop's drawing scale: the shared crop scale, smaller for a drawing too big for its bed. */
   scale: number;
   /** The crop's bending drawing (null without WebGL: the crop tilts whole instead). */
@@ -36,10 +39,10 @@ export interface FieldDeps {
 const FERTILIZED_TINT = 0xf4ffd8;
 
 /** The crop scale for texture `art` at `stage`: the shared scale, smaller when the drawing is bigger than the stage allows. */
-function cropScaleFor(scene: Phaser.Scene, art: string, stage: CropStage): number {
+function cropScaleFor(scene: Phaser.Scene, art: string, cropArt: string, stage: CropStage): number {
   const { cropScale, cropFit } = GARDEN_VIEW;
   const drawn = opaqueSize(scene, art);
-  return cropScale * Math.min(1, cropFit.width / drawn.width, cropFit.height[stage] / drawn.height);
+  return cropScale * Math.min(1, (cropFit.narrow[cropArt] ?? cropFit.width) / drawn.width, cropFit.height[stage] / drawn.height);
 }
 
 export class GardenField {
@@ -58,10 +61,7 @@ export class GardenField {
     this.container = scene.add.container(0, 0).setDepth(v.depth.plot);
     const key = (id: string) => (scene.textures.exists(textureKey(id)) ? textureKey(id) : FALLBACK_PROP_KEY);
     // Shadows, then beds, then every crop above every bed (row order keeps a lower row's crops in front).
-    const shadows = Array.from({ length: PLOTS_PER_ZONE }, (_, slot) => {
-      const { x, y } = plotCentre(slot);
-      return makePlotShadow(scene, x, y, v.plotScale, v.shadow);
-    });
+    const shadows = Array.from({ length: PLOTS_PER_ZONE }, () => scene.add.image(0, 0, FALLBACK_PROP_KEY).setVisible(false));
     this.container.add(shadows);
     const soils = Array.from({ length: PLOTS_PER_ZONE }, (_, slot) => {
       const { x, y } = plotCentre(slot);
@@ -72,12 +72,14 @@ export class GardenField {
     this.container.add(soils);
     soils.forEach((soil, slot) => {
       const { x, y } = plotCentre(slot);
-      const crop = scene.add.image(x, y + v.cropBaseY * v.plotScale, FALLBACK_PROP_KEY).setOrigin(0.5, 1).setScale(v.cropScale).setVisible(false);
-      this.container.add(crop);
+      const look = { color: v.cropShadow.color, alpha: v.cropShadow.alpha, width: v.cropShadow.minWidth, height: v.cropShadow.minWidth * v.cropShadow.flat, dy: 0 };
+      const base = makePlotShadow(scene, x, y, 1, look).setVisible(false);
+      const crop = scene.add.image(x, y, FALLBACK_PROP_KEY).setOrigin(0.5, 1).setScale(v.cropScale).setVisible(false);
+      this.container.add([base, crop]);
       // The bending drawing sits right over its crop, so the rows of the field still overlap in order.
       const bent = BentPlant.canBend(scene) ? new BentPlant(scene, crop, v.bend.rows) : null;
       if (bent) this.container.add(bent.rope);
-      this.slots.push({ shadow: shadows[slot]!, soil, crop, stage: null, ripe: false, scale: v.cropScale, bent });
+      this.slots.push({ shadow: shadows[slot]!, base, soil, crop, stage: null, scale: v.cropScale, bent });
     });
   }
 
@@ -129,27 +131,46 @@ export class GardenField {
     this.slots.forEach((s, slot) => {
       const view = plots[plotIndex(zone, slot)];
       s.stage = null;
-      s.ripe = false;
       s.soil.setVisible(slot < drawn);
-      s.shadow.setVisible(slot < drawn);
+      s.base.setVisible(false);
       if (slot >= drawn || !view) {
         s.soil.setTexture(key(PLOT_ART.locked)).setTint(0xffffff);
+        followContactShadow(s.shadow, s.soil, GARDEN_VIEW.bedShadowReach);
         return void s.crop.setVisible(false);
       }
       // A skin has one bed: watered shows as a slightly darker tint of it, so every bed of the zone keeps the same shape.
       if (skin) s.soil.setTexture(key(skinArtId(skin, 'soil'))).setTint(view.watered ? GARDEN_VIEW.skinWetTint : 0xffffff);
       else s.soil.setTexture(key(view.watered ? PLOT_ART.wet : PLOT_ART.soil)).setTint(0xffffff);
+      followContactShadow(s.shadow, s.soil, GARDEN_VIEW.bedShadowReach);
       const crop = view.cropId ? CROPS[view.cropId] : undefined;
       if (!crop) return void s.crop.setVisible(false);
       const stage = cropStageOf(view);
       if (!CROP_STAGES.includes(stage)) return void s.crop.setVisible(false);
       s.stage = stage;
-      s.ripe = view.stage === 'ripe';
       const art = key(cropArtId(crop, stage));
-      s.scale = cropScaleFor(this.scene, art, stage);
+      s.scale = cropScaleFor(this.scene, art, crop.art, stage);
       s.crop.setTexture(art).setVisible(true).setScale(s.scale);
+      this.plant(s, slot, crop.art, stage);
       s.crop.setTint(view.fertilized && !this.waiting.has(slot) ? FERTILIZED_TINT : 0xffffff);
     });
+  }
+
+  /** Stands the crop of slot `slot` by its foot on the middle of the soil, with its small shadow under it. */
+  private plant(s: Slot, slot: number, cropArt: string, stage: CropStage) {
+    const v = GARDEN_VIEW;
+    const sprawls = stage !== 'sprout' && (v.sprawlingCrops as readonly string[]).includes(cropArt);
+    const at = plantFoot(this.scene, s.crop.texture.key, sprawls);
+    const foot = at.foot * s.scale;
+    const centre = plotCentre(slot);
+    const x = centre.x + v.soilCentre.x;
+    const y = centre.y + v.soilCentre.y;
+    const ground = y + Math.round(Phaser.Math.Clamp(foot * v.cropDrop.perFoot, v.cropDrop.min, v.cropDrop.max));
+    // The crop keeps its bottom-middle origin (the bend needs it): shift the canvas so the foot lands on the spot.
+    s.crop.setPosition(x + (s.crop.width / 2 - at.x) * s.scale, ground + (s.crop.height - at.bottom) * s.scale);
+    const c = v.cropShadow;
+    const crown = opaqueSize(this.scene, s.crop.texture.key).width * s.scale;
+    const width = Phaser.Math.Clamp(crown * c.perCrown, c.minWidth, c.maxWidth);
+    s.base.setVisible(true).setPosition(x, y).setDisplaySize(width, width * c.flat);
   }
 
   /** The fertiliser look of these slots waits for the drone. */
@@ -174,19 +195,16 @@ export class GardenField {
   }
 
   /**
-   * Crops bend on their stem in the breeze (`GARDEN_VIEW.bend`); a ripe crop also breathes. While a hop or a bounce tween plays on a
-   * crop it keeps that tween's scale (the bend follows it). Without WebGL a crop tilts whole instead.
+   * Crops bend on their stem in the breeze (`GARDEN_VIEW.bend`) and keep their size: no breathing, ripe or not (owner,
+   * 2026-11-26). Without WebGL a crop tilts whole instead.
    */
   sway(time: number) {
     const b = GARDEN_VIEW.bend;
-    const r = GARDEN_VIEW.ripePulse;
     this.slots.forEach((p, k) => {
       if (!p.stage) return void p.bent?.off();
-      const busy = this.scene.tweens.isTweening(p.crop);
       const { phase, gust } = breezeAt(time, k, GARDEN_VIEW.sway);
-      if (p.ripe && !busy) p.crop.setScale(p.scale * (1 + Math.sin((time / r.periodMs) * Math.PI * 2 + k) * r.scale));
       if (p.bent) p.bent.draw(Phaser.Math.DegToRad(b[p.stage]) * gust, phase, b);
-      else if (!busy) p.crop.setAngle(Math.sin(phase) * GARDEN_VIEW.sway[p.stage] * gust);
+      else if (!this.scene.tweens.isTweening(p.crop)) p.crop.setAngle(Math.sin(phase) * GARDEN_VIEW.sway[p.stage] * gust);
     });
   }
 
