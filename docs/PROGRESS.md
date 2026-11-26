@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Cloud: icon hoa và túi hạt
+
+✅ Dẫn xuất 14 icon hoa và 8 hình in túi từ bông chín. Giữ sáu túi có màu giấy và hình in riêng.
+🧪 Sandbox 1600×900, xem khay hoa, bấm ô từng loài và xem thẻ túi trong Tiệm Mây. Cách dẫn xuất và đối chiếu có trong decision 070 và `art_inbox/.codex/redo/cloud-08-icon/`.
+
 ### 2026-11-26 — Cloud: biển, nút, chim, sâu và drone
 
 ✅ Vẽ lại 11 sprite, giữ khung, tỉ lệ hiển thị và tương tác. Biển và banner giữ khoảng trống cho tên; chim, cú, sâu và drone có viền mềm hơn.

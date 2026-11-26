@@ -33,14 +33,23 @@ const CROPS: Record<string, Box> = {
 };
 /** The blooms of each ripe flower (152×132 canvas). */
 const FLOWERS: Record<string, Box> = {
-  sun_tulip: [26, 2, 126, 112],
-  rain_hydrangea: [16, 12, 136, 100],
-  comet_lavender: [16, 2, 132, 102],
-  sunset_hibiscus: [22, 12, 132, 104],
-  thunder_iris: [24, 2, 126, 76],
-  snow_camellia: [18, 10, 134, 106],
-  crystal_peony: [30, 8, 116, 80],
-  sky_lotus: [24, 8, 128, 76],
+  sun_tulip: [25, 18, 126, 91],
+  rain_hydrangea: [14, 18, 136, 91],
+  comet_lavender: [9, 17, 143, 111],
+  sunset_hibiscus: [12, 19, 140, 96],
+  thunder_iris: [21, 18, 131, 88],
+  snow_camellia: [9, 16, 145, 113],
+  crystal_peony: [22, 19, 129, 89],
+  sky_lotus: [31, 18, 121, 86],
+};
+/** Established seed packet illustrations stay in place for these six flowers. */
+const FLOWERS_WITH_PAINTED_PACKETS: Record<string, Box> = {
+  cloud_daisy: [16, 19, 135, 88],
+  dandelion: [25, 19, 126, 98],
+  rainbow_rose: [16, 19, 135, 104],
+  star_orchid: [22, 19, 130, 90],
+  moon_lily: [10, 19, 142, 108],
+  dream_bell: [22, 19, 130, 89],
 };
 /** The packet each Area's seeds come in, and where its round label sits. */
 const PACKETS = {
@@ -121,21 +130,26 @@ for (const f of FISH.filter((name) => selected('fish', name))) {
   save(`ui_item_fish_${f}`, icon);
   done.push(`ui_item_fish_${f}`);
 }
-const plant = (area: keyof typeof PACKETS, stem: string, produceId: string, seedId: string, box: Box) => {
+const plant = (area: keyof typeof PACKETS, stem: string, produceId: string, seedId: string | null, box: Box) => {
   const ripe = load(`public/assets/props/${stem}_ripe.png`);
   const crop = trim(ripe, box);
   const produce = blank();
   blitFit(produce, ripe, crop, SIZE / 2, SIZE / 2, SIZE * 0.86);
   save(produceId, produce);
+  done.push(produceId);
+  if (seedId === null) return;
   const k = PACKETS[area];
   const seed = load(`public/assets/ui/${k.file}.png`);
   label(seed, k.cx, k.cy, k.r, k.fill);
   blitFit(seed, ripe, crop, k.cx, k.cy, k.r * 1.5, k.r - 3);
   save(seedId, seed);
-  done.push(produceId, seedId);
+  done.push(seedId);
 };
 for (const [s, box] of Object.entries(CROPS).filter(([name]) => selected('garden', name))) plant('garden', `crop_${s}`, `ui_item_${s}`, `ui_item_seed_${s}`, box);
 for (const [s, box] of Object.entries(FLOWERS).filter(([name]) => selected('cloud', name))) plant('cloud', `flower_${s}`, `ui_item_flower_${s}`, `ui_item_seed_${s}`, box);
+for (const [s, box] of Object.entries(FLOWERS_WITH_PAINTED_PACKETS).filter(([name]) => selected('cloud', name))) {
+  plant('cloud', `flower_${s}`, `ui_item_flower_${s}`, null, box);
+}
 
 if (!previewDir) {
   const original = readFileSync(MANIFEST, 'utf8');
