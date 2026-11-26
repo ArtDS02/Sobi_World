@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Aquarium: icon điều khiển và thức ăn
+
+✅ Đồng bộ bảy biểu tượng ở khay nuôi, menu và cửa hàng. Chọn thử trên bốn icon, ghi decision 073.
+🧪 Sandbox 1600×900, kiểm trạng thái sáng/khóa, mở Túi cá, Bể cá, Sinh sản và Tiệm cá. So ở cỡ hiển thị và phóng gần trong `art_inbox/.codex/redo/aquarium-07-icon/`.
+
 ### 2026-11-26 — Aquarium: cần câu, ngọc và máy chăm bể
 
 ✅ Cập nhật chín ảnh gồm cần và phao liền ảnh, trứng, vảy, hai cụm ngọc, hai icon vật phẩm và hai tàu ngầm. Giữ điểm cắt chuyển động của phao 150×172 trên canvas 200×300. Bỏ đế cỏ của cụm ngọc.
