@@ -9,6 +9,7 @@ The new frame is plain CSS and works without art. Wanted later (original designs
 - **Title plaque:** painted wooden board, stretchable (9-slice), with an end cap.
 - **Corner decorations:** 2-3 small leaf / flower clusters and a spark mark; at most 2 per popup.
 - **Row icons for the sell breakdown:** quality ribbon and scale weight (today: the happiness and growth HUD icons).
+- **Empty bag (group 07):** a small "nothing here" picture for the bag's empty state (today: the dock's backpack icon).
 
 ## Diorama vùng Rừng (decision 064)
 The 6 forest maps render as a Three.js diorama (`src/areas/adventure/scene/diorama/`); things below are still drawn in code or reuse a kit picture that does not fit. Real art wanted (original designs only, decision 048; transparent PNG, painted style like the kit):

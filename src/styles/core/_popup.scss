@@ -1,101 +1,6 @@
 // Cozy popup frame (docs/UI_POPUP_STANDARD.md). Opt-in with `.c-dialog__panel--cozy` while the groups move over one by one.
-@use 'sass:color';
 @use 'tokens' as *;
-
-// Standard §2 palette. Warnings go through the easy-to-see variables so that mode keeps working.
-$pu-paper: #fff2d9;
-$pu-ivory: #fff9ec;
-$pu-line: #f7d9a6;
-$pu-honey: #d99a55;
-$pu-wood: #b87943;
-$pu-wood-deep: #a96b38;
-$pu-chestnut: #75452d;
-$pu-ink: #68432e;
-$pu-ink-soft: #83604a;
-$pu-action: #e04468;
-$pu-action-deep: #b82e52;
-$pu-bad: var(--c-danger, #b93232);
-$pu-bad-soft: var(--c-danger-soft, #ffe3e0);
-$pu-reward: #ffe7a8;
-$pu-close: #e8586f;
-$pu-off: #eee1c9;
-$pu-go: #4f7f14;
-$pu-go-deep: #38600b;
-$pu-good: var(--c-success, #227535);
-
-$pu-size-s: 32rem;
-$pu-size-m: 40rem;
-$pu-size-l: 64rem;
-$pu-radius: 1.75rem;
-$pu-plaque-lift: 1.5rem;
-$pu-shadow: 0 18px 40px rgba(59, 42, 38, 0.28);
-
-@mixin cozy-frame {
-  max-width: $pu-size-s;
-  max-height: calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2}));
-  margin-top: $pu-plaque-lift; // room for the plaque that stands above the frame
-  color: $pu-ink;
-  background: $pu-paper;
-  border: 3px solid $pu-honey;
-  border-radius: $pu-radius;
-  box-shadow: inset 0 0 0 3px $pu-line, $pu-shadow;
-
-  // Stitched line just inside the frame.
-  &::after {
-    position: absolute;
-    inset: 0.45rem;
-    pointer-events: none;
-    content: '';
-    border: 2px dashed rgba($pu-honey, 0.45);
-    border-radius: calc(#{$pu-radius} - 0.45rem);
-  }
-
-}
-
-// The wooden title plaque; `$badge` is its picture slot.
-@mixin cozy-plaque($badge) {
-  position: relative;
-  z-index: 1;
-  justify-content: center;
-  gap: $sp-3;
-  min-height: 4.25rem;
-  margin: (-$pu-plaque-lift) 0.6rem 0;
-  padding: $sp-2 $sp-4;
-  font-size: 1.5rem;
-  font-weight: 800;
-  line-height: 1.2;
-  text-align: center;
-  text-shadow: 0 2px 0 $pu-chestnut, 0 0 3px rgba($pu-chestnut, 0.6);
-  text-wrap: balance;
-  // Two soft grain lines over the wood gradient: CSS only, until the plaque art exists (standard §9).
-  background:
-    linear-gradient(transparent 31%, rgba($pu-chestnut, 0.12) 32%, transparent 35%, transparent 70%, rgba(#fff, 0.1) 71%, transparent 74%),
-    linear-gradient(color.adjust($pu-wood, $lightness: 4%), $pu-wood-deep);
-  border: 3px solid $pu-chestnut;
-  border-radius: 1.4rem;
-  box-shadow: inset 0 2px 0 rgba(#fff, 0.3), 0 4px 0 rgba($pu-chestnut, 0.3);
-
-  #{$badge} {
-    width: 3rem;
-    height: 3rem;
-    text-shadow: none;
-    background: $pu-ivory;
-    border: 3px solid $pu-line;
-
-    .c-icon {
-      width: 2.1rem;
-      height: 2.1rem;
-    }
-
-    &--alert {
-      font-size: 1.8rem;
-      font-weight: 800;
-      line-height: 1;
-      color: $pu-bad;
-      text-shadow: none;
-    }
-  }
-}
+@use 'popupKit' as *; // palette, frame, plaque and the shared pieces
 
 .c-dialog__panel.c-dialog__panel--cozy {
   @include cozy-frame;
@@ -671,7 +576,8 @@ $pu-shadow: 0 18px 40px rgba(59, 42, 38, 0.28);
 .c-window[data-panel='well'],
 .c-window[data-panel='tech'],
 .c-window[data-panel='shop'],
-.c-window[data-panel='merchant'] {
+.c-window[data-panel='merchant'],
+.c-window[data-panel='inventory'] {
   .c-window__panel {
     @include cozy-frame;
     color: $pu-ink;
@@ -997,8 +903,8 @@ $pu-shadow: 0 18px 40px rgba(59, 42, 38, 0.28);
 
     &:not(:disabled) {
       color: #fff;
-      background: #c9365a;
-      box-shadow: 0 3px 0 #9c2a46;
+      background: $pu-action-small;
+      box-shadow: 0 3px 0 $pu-action-small-deep;
     }
 
     &:disabled {
@@ -1324,8 +1230,8 @@ $pu-shadow: 0 18px 40px rgba(59, 42, 38, 0.28);
     font-size: $fs-md;
 
     &:not(:disabled) {
-      background: #c9365a;
-      box-shadow: 0 3px 0 #9c2a46;
+      background: $pu-action-small;
+      box-shadow: 0 3px 0 $pu-action-small-deep;
     }
 
     &.c-button--ghost:not(:disabled) {
@@ -1337,3 +1243,26 @@ $pu-shadow: 0 18px 40px rgba(59, 42, 38, 0.28);
   }
 }
 
+// ---- Cozy frame (group 07) -------------------------------------------------------------------------------------
+// The bag: a large window of a fixed height, so the tabs never jump while a filter shrinks the list.
+.c-window[data-panel='inventory'] {
+  .c-window__panel {
+    max-width: min(#{$pu-size-l}, calc(100vw - 2.5rem)); // the corner close button stays on screen
+    height: min(86vh, calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2})));
+    margin-top: $pu-plaque-lift;
+  }
+
+  .c-window__body {
+    @include pu-scrollbar;
+
+    flex: 1;
+    margin-bottom: $sp-3; // the cards scroll above the stitched line, never under it
+    padding-bottom: $sp-1;
+    text-align: left;
+
+    // The bar runs beside the cards only, not beside the two rows that stay on top.
+    &::-webkit-scrollbar-track {
+      margin-top: 8.25rem; // the head's height
+    }
+  }
+}

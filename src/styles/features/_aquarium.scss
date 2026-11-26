@@ -2,6 +2,7 @@
 // the tank, breeding). The layer ignores clicks, its pieces take them (same idea as the Garden's layer).
 @use '../core/tokens' as *;
 @use '../core/mixins' as *;
+@use '../core/popupKit' as *;
 
 // Both Areas' layers live in one overlay of the shell.
 .area-overlays {
@@ -119,7 +120,7 @@
   &__stage { display: grid; gap: $sp-2; justify-items: start; }
   &__result { margin: 0; font-weight: $fw-bold; &.is-good { color: $c-leaf; } }
 
-  &__odds, &__bag {
+  &__odds {
     display: grid;
     gap: $sp-2;
     margin: 0;
@@ -130,8 +131,79 @@
     li.is-unknown { opacity: 0.65; }
     small { color: $c-text-muted; }
   }
-  &__odds-icon, &__bag-icon { width: 2.4rem; height: 1.6rem; object-fit: contain; image-rendering: pixelated; }
-  &__bag-icon { width: 3rem; height: 3rem; }
+  &__odds-icon { width: 2.4rem; height: 1.6rem; object-fit: contain; image-rendering: pixelated; }
+}
+
+// ---- Cozy frame (group 07) -------------------------------------------------------------------------------------
+// The bag of caught fish: ivory rows two abreast; picture and name with count, then the buttons across the row (the
+// longest words, English at the largest text, still fit on one line).
+.c-dialog__panel.c-dialog__panel--cozy .aquarium-dialog__bag {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(26rem, 1fr));
+  gap: $sp-3;
+  padding: 0 0 $sp-1;
+  margin: 0;
+  list-style: none;
+
+  li {
+    @include pu-card;
+
+    display: grid;
+    grid-template-columns: 3rem minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: $sp-2 $sp-3;
+    align-items: center;
+    padding: $sp-3;
+  }
+
+  b {
+    font-size: 1rem;
+    font-weight: $fw-bold;
+  }
+
+  .aquarium-dialog__bag-icon {
+    width: 3rem;
+    height: 3rem;
+    object-fit: contain;
+    image-rendering: pixelated;
+  }
+
+  .aquarium-dialog__actions {
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+
+  .c-action {
+    display: flex;
+    flex: 1 1 auto;
+  }
+
+  .c-action__reason {
+    font-size: 0.8rem;
+  }
+}
+
+// "Release" is the row's small main button (a row with nothing to release: selling one); the rest are secondary.
+.c-dialog__panel.c-dialog__panel--cozy > .c-dialog__body .aquarium-dialog__bag .c-action > .c-button:not(.c-choice) {
+  min-height: max(#{$sp-touch-min}, 2.75rem);
+  padding: $sp-1 $sp-2;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  white-space: nowrap;
+
+  // Quieter than the buttons that can be pressed (easy colours ring every button in its text colour).
+  &:disabled {
+    border: 2px solid $pu-off;
+  }
+
+  &:not(:disabled) {
+    @include pu-btn-small;
+  }
+
+  &.c-button--ghost:not(:disabled) {
+    @include pu-btn-ghost($pu-paper);
+  }
 }
 
 // The rod's mini-game (decision 035, ui/fishingDialog.ts): the three beats as steps, one water scene (sky, the far isle,

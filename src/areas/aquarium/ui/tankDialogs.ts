@@ -8,6 +8,7 @@ import { breedFish } from '../logic/actions/breed';
 import { cleanTank } from '../logic/actions/care';
 import { releaseFish } from '../logic/actions/fishing';
 import { collectScales, sellCatch, upgradeTank } from '../logic/actions/trade';
+import { BAR_ART } from '../logic/art';
 import { AB } from '../logic/config/content';
 import { aquariumOf } from '../logic/save/lens';
 import { progressBar, upgradeCard } from '../../../ui/components/popupParts';
@@ -41,14 +42,15 @@ export function tankDialogs(k: DialogKit) {
                 'div',
                 { class: 'aquarium-dialog__actions' },
                 r.release ? actionButton(r.release, () => k.run((s, c) => releaseFish(s, { itemId: r.itemId }, c))) : null,
-                actionButton(r.sellOne, () => k.run((s, c) => sellCatch(s, { itemId: r.itemId, quantity: 1 }, c)), 'c-button--ghost'),
+                // One main button a row: releasing; with nothing to release (shellfish, finds), selling one.
+                actionButton(r.sellOne, () => k.run((s, c) => sellCatch(s, { itemId: r.itemId, quantity: 1 }, c)), r.release ? 'c-button--ghost' : ''),
                 r.count > 1 ? actionButton(r.sellAll, () => k.run((s, c) => sellCatch(s, { itemId: r.itemId, quantity: r.count }, c)), 'c-button--ghost') : null,
               ),
             ),
           ),
         ),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true, size: 'l', picture: BAR_ART.bag }));
   }
 
   function openTank() {

@@ -1,29 +1,33 @@
 // Inventory screen (decision 038): Area tabs, tools, category chips and item cards. Owns `.inventory*` inside
-// [data-screen="inventory"].
+// [data-screen="inventory"]. The window's frame and plaque come from core/_popup.scss.
 @use '../core' as *;
 
+// ---- Cozy frame (group 07) -------------------------------------------------------------------------------------
 [data-screen='inventory'] {
   display: grid;
   gap: $sp-3;
+  align-content: start;
+  text-align: left;
 
-  // The tabs, the tools and the chips stick to the top of the window while the cards scroll.
+  // Two rows that stay on top while the cards scroll: the Area tabs; the category chips, the search and the sort.
   .inventory__head {
     position: sticky;
-    top: -$sp-4;
+    top: -$sp-3; // the window body's own top padding
     z-index: 1;
     display: grid;
-    gap: $sp-2;
-    padding: $sp-2 0 $sp-3;
-    margin-top: -$sp-2;
-    background: $c-cream;
-    border-bottom: 2px dashed $c-border;
-    box-shadow: 0 (-$sp-4) 0 $c-cream; // covers the cards scrolling by above it
+    grid-template-columns: minmax(0, 1fr);
+    gap: $sp-1;
+    padding: $sp-3 0 $sp-1;
+    margin-top: -$sp-3;
+    background: $pu-paper;
+    border-bottom: 2px dashed $pu-line;
+  }
 
-    @include mq-short {
-      top: -$sp-2;
-      gap: $sp-1;
-      padding-bottom: $sp-2;
-    }
+  .inventory__bar {
+    display: flex;
+    gap: $sp-3;
+    align-items: center;
+    min-width: 0;
   }
 
   .inventory__count {
@@ -32,66 +36,23 @@
     min-width: 1.5rem;
     height: 1.5rem;
     padding: 0 0.35rem;
-    font-size: $fs-xs;
+    font-size: 0.8rem;
     font-weight: $fw-bold;
     line-height: 1;
-    color: $c-wood-dark;
-    background: $c-cream;
+    color: $pu-ink;
+    background: $pu-paper;
     border-radius: 9999px;
   }
 
-  // Area tabs: one row of big pills, scrolling sideways on narrow windows.
   .inventory__areas {
-    display: flex;
-    gap: $sp-2;
-    padding: $sp-1;
-    overflow-x: auto;
-    scrollbar-width: thin;
-    background: #fff;
-    border: 2px solid $c-border;
-    border-radius: 9999px;
-  }
+    @include pu-tabs('.inventory__area', '&.is-active');
+    @include pu-scrollbar(0.375rem);
 
-  .inventory__area {
-    display: inline-flex;
-    flex: 1 0 auto;
-    gap: $sp-2;
-    align-items: center;
-    justify-content: center;
-    min-height: $sp-touch-min;
-    padding: $sp-1 $sp-3 $sp-1 $sp-1;
-    font-weight: $fw-bold;
-    color: $c-wood-dark;
-    white-space: nowrap;
-    cursor: pointer;
-    background: none;
-    border: 0;
-    border-radius: 9999px;
-    transition:
-      background-color $dur-fast ease-out,
-      color $dur-fast ease-out;
+    .inventory__area {
+      padding-left: $sp-1;
 
-    &:hover {
-      background: $c-surface-alt;
-    }
-
-    &:focus-visible {
-      outline: $focus-ring solid $c-primary;
-      outline-offset: 1px;
-    }
-
-    &.is-empty:not(.is-active) {
-      opacity: 0.55;
-    }
-
-    &.is-active {
-      color: #fff;
-      background: $c-primary;
-      box-shadow: inset 0 -3px 0 $c-primary-strong;
-
-      .inventory__count {
-        color: $c-primary-strong;
-        background: #fff;
+      &.is-empty:not(.is-active) {
+        opacity: 0.6;
       }
     }
   }
@@ -100,21 +61,59 @@
     display: grid;
     flex: none;
     place-items: center;
-    width: 2.25rem;
-    height: 2.25rem;
-    background: $c-cream;
+    width: 2rem;
+    height: 2rem;
+    background: $pu-paper;
     border-radius: 50%;
 
     .c-icon {
-      width: 1.7rem;
-      height: 1.7rem;
+      width: 1.6rem;
+      height: 1.6rem;
       object-fit: contain;
     }
   }
 
-  // Search + sort.
+  // Category chips: smaller capsules in a row that scrolls sideways by itself. The chosen one is ringed and ticked, so
+  // the action colour stays with the tabs and the buttons.
+  .inventory__cats {
+    @include pu-tabs('.inventory__cat', '&.is-picked');
+
+    @include pu-scrollbar(0.375rem);
+    @include pu-edge-fade;
+
+    flex: 1 1 0;
+    gap: $sp-1;
+    min-width: 0;
+
+    .inventory__cat {
+      gap: $sp-1;
+      padding-inline: $sp-2;
+      font-size: 0.875rem;
+
+      .c-icon {
+        width: 1.35rem;
+        height: 1.35rem;
+        object-fit: contain;
+      }
+
+      &.is-active {
+        background: $pu-reward;
+        border-color: $pu-action;
+        box-shadow: 0 0 0 1px $pu-action;
+
+        &::before {
+          font-weight: 800;
+          color: $pu-action-deep;
+          content: '✓';
+        }
+      }
+    }
+  }
+
+  // Search + sort, pushed to the right.
   .inventory__tools {
     display: flex;
+    flex: none;
     gap: $sp-2;
     align-items: center;
   }
@@ -122,9 +121,8 @@
   .inventory__search {
     position: relative;
     display: flex;
-    flex: 1 1 auto;
-    min-width: 0;
     align-items: center;
+    width: 13rem;
   }
 
   // A magnifying glass drawn in CSS (no art needed).
@@ -134,7 +132,7 @@
     width: 0.85rem;
     height: 0.85rem;
     pointer-events: none;
-    border: 2px solid $c-text-muted;
+    border: 2px solid $pu-ink-soft;
     border-radius: 50%;
 
     &::after {
@@ -144,7 +142,7 @@
       width: 0.45rem;
       height: 2px;
       content: '';
-      background: $c-text-muted;
+      background: $pu-ink-soft;
       border-radius: 2px;
       transform: rotate(45deg);
     }
@@ -152,24 +150,26 @@
 
   .inventory__search-input {
     width: 100%;
-    min-height: $sp-touch-min;
-    padding: 0 2.6rem 0 2.5rem;
+    min-height: max(#{$sp-touch-min}, 2.75rem);
+    padding: 0 2.9rem 0 2.5rem;
     font: inherit;
-    color: $c-text;
-    background: #fff;
-    border: 2px solid $c-border;
+    color: $pu-ink;
+    background: $pu-ivory;
+    border: 2px solid $pu-honey;
     border-radius: 9999px;
     outline: none;
-    transition: border-color $dur-fast ease-out;
 
     &::placeholder {
-      color: $c-text-muted;
+      color: $pu-ink-soft;
     }
 
-    &:focus-visible,
     &:focus {
-      border-color: $c-primary;
-      box-shadow: 0 0 0 $focus-ring rgba(232, 112, 138, 0.25);
+      border-color: $pu-action;
+    }
+
+    &:focus-visible {
+      outline: $focus-ring solid $pu-chestnut;
+      outline-offset: 1px;
     }
 
     // The browser's own clear cross: we draw ours.
@@ -180,24 +180,19 @@
 
   .inventory__search-clear {
     position: absolute;
-    right: 0.4rem;
+    right: 0;
     display: grid;
     place-items: center;
-    width: 2rem;
-    height: 2rem;
+    width: max(#{$sp-touch-min}, 2.75rem);
+    height: max(#{$sp-touch-min}, 2.75rem);
     font-size: $fs-lg;
     font-weight: $fw-bold;
     line-height: 1;
-    color: $c-text-muted;
+    color: $pu-ink;
     cursor: pointer;
-    background: $c-surface-alt;
-    border: 0;
+    background: $pu-line;
+    border: 2px solid $pu-ivory;
     border-radius: 50%;
-
-    &:hover {
-      color: #fff;
-      background: $c-primary;
-    }
   }
 
   .inventory__sort {
@@ -205,153 +200,76 @@
     flex: none;
     gap: $sp-2;
     align-items: center;
-    font-size: $fs-sm;
+    font-size: 0.875rem;
     font-weight: $fw-bold;
-    color: $c-wood-dark;
 
-    // The select names itself on phones; the label shows from sm up.
+    // The select names itself on narrow windows; the label shows when there is room beside the chips.
     > span {
       display: none;
 
-      @include mq(sm) {
+      @include mq(lg) {
         display: inline;
       }
     }
   }
 
   .inventory__sort-select {
-    min-height: $sp-touch-min;
-    padding: 0 $sp-3;
+    min-height: max(#{$sp-touch-min}, 2.75rem);
+    padding: 0 $sp-2;
     font: inherit;
     font-weight: $fw-bold;
-    color: $c-wood-dark;
+    color: $pu-ink;
     cursor: pointer;
-    background: #fff;
-    border: 2px solid $c-border;
+    background: $pu-ivory;
+    border: 2px solid $pu-honey;
     border-radius: 9999px;
 
     &:focus-visible {
-      outline: $focus-ring solid $c-primary;
+      outline: $focus-ring solid $pu-chestnut;
     }
   }
 
-  // Category chips: one row scrolling sideways on phones, wrapped from md up.
-  .inventory__cats {
-    display: flex;
-    gap: $sp-2;
-    padding-bottom: 0.15rem;
-    overflow-x: auto;
-    scrollbar-width: thin;
-
-    @include mq(md) {
-      flex-wrap: wrap;
-      overflow-x: visible;
-    }
-  }
-
-  .inventory__cat {
-    display: inline-flex;
-    flex: none;
-    gap: 0.35rem;
-    align-items: center;
-    min-height: 2.25rem;
-    padding: 0.15rem $sp-2 0.15rem $sp-3;
-    font-size: $fs-sm;
-    font-weight: $fw-bold;
-    color: $c-wood-dark;
-    cursor: pointer;
-    background: #fff;
-    border: 2px solid $c-border;
-    border-radius: 9999px;
-    transition:
-      border-color $dur-fast ease-out,
-      background-color $dur-fast ease-out;
-
-    .c-icon {
-      width: 1.35rem;
-      height: 1.35rem;
-      margin-left: -$sp-1;
-      object-fit: contain;
-    }
-
-    &:hover {
-      border-color: $c-honey;
-    }
-
-    &:focus-visible {
-      outline: $focus-ring solid $c-primary;
-      outline-offset: 1px;
-    }
-
-    &.is-active {
-      background: #fff4cc;
-      border-color: $c-honey;
-      box-shadow: 0 2px 0 #e9c46a;
-
-      .inventory__count {
-        color: #fff;
-        background: $c-wood;
-      }
-    }
-  }
-
+  // One small chip.
   .inventory__summary {
-    display: flex;
+    @include pu-chip($pu-ivory);
+
     flex-wrap: wrap;
     gap: $sp-2;
-    align-items: center;
-    justify-content: space-between;
-    font-size: $fs-sm;
-    font-weight: $fw-bold;
-    color: $c-text-muted;
-  }
-
-  .inventory__unlimited {
+    justify-self: start;
     padding: 0 $sp-3;
-    font-size: $fs-xs;
-    color: #fff;
-    background: $c-leaf;
-    border-radius: 9999px;
-
-    &::before {
-      margin-right: $sp-1;
-      content: '\221E'; // infinity
-    }
   }
 
-  // Item cards, tinted by rarity.
+  .inventory__unlimited::before {
+    margin-right: $sp-1;
+    color: $pu-good;
+    content: '\221E'; // infinity
+  }
+
+  // Item cards: cards of one row are equally tall and their buttons sit at the foot.
   .inventory__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
     gap: $sp-3;
+    padding: 0 0 $sp-1;
+    margin: 0;
+    list-style: none;
   }
 
   .inventory__card {
-    --rar: #8a8f87;
+    @include pu-card;
+
+    --rar: var(--c-rarity-common, #{map-get($c-rarity, common)});
 
     display: grid;
-    grid-template-columns: 4.5rem 1fr;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    grid-template-rows: auto 1fr auto; // picture + name; the description; the buttons at the foot
     gap: $sp-2 $sp-3;
-    align-content: start;
     padding: $sp-3;
-    background: #fff;
-    border: 2px solid $c-border;
-    border-top: 4px solid var(--rar);
-    border-radius: $radius-card;
-    box-shadow: 0 3px 0 $c-border;
-    transition:
-      transform $dur-fast ease-out,
-      box-shadow $dur-fast ease-out;
 
     @each $name, $color in $c-rarity {
       &.is-#{$name} {
         --rar: var(--c-rarity-#{$name}, #{$color});
       }
-    }
-
-    &:hover {
-      box-shadow: 0 6px 0 $c-border, 0 10px 18px rgba(59, 42, 38, 0.08);
-      transform: translateY(-2px);
     }
 
     &.is-out .inventory__pic > .c-icon {
@@ -364,49 +282,45 @@
     position: relative;
     display: grid;
     place-items: center;
-    width: 4.5rem;
-    height: 4.5rem;
-    background: radial-gradient(circle at 50% 40%, #fff 0%, color-mix(in srgb, var(--rar) 16%, $c-cream) 70%);
-    border: 2px solid color-mix(in srgb, var(--rar) 45%, #fff);
+    width: 3.5rem;
+    height: 3.5rem;
+    background: $pu-paper;
+    border: 2px solid var(--rar);
     border-radius: $radius-md;
 
     > .c-icon {
-      width: 3.2rem;
-      height: 3.2rem;
+      width: 2.75rem;
+      height: 2.75rem;
       object-fit: contain;
     }
   }
 
+  // "x 99", a chip hanging under the picture.
   .inventory__qty {
+    @include pu-chip($pu-reward);
+
     position: absolute;
-    right: -0.45rem;
-    bottom: -0.45rem;
-    min-width: 1.9rem;
-    padding: 0 0.4rem;
-    font-size: $fs-sm;
-    font-weight: $fw-bold;
-    line-height: 1.5;
-    color: #fff;
-    text-align: center;
-    background: $c-wood-dark;
-    border: 2px solid #fff;
-    border-radius: 9999px;
+    top: calc(100% - 0.6rem);
+    left: 50%;
+    padding: 0 $sp-2;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    translate: -50% 0;
   }
 
   .inventory__text {
     display: grid;
-    gap: 0.2rem;
+    gap: $sp-1;
     align-content: start;
     min-width: 0;
+    min-height: 4.25rem; // keeps clear of the count chip under the picture
   }
 
   .inventory__name {
-    overflow: hidden;
+    font-size: 1rem;
     font-weight: $fw-bold;
     line-height: 1.25;
-    color: $c-wood-dark;
-    text-overflow: ellipsis;
-    white-space: nowrap;
+    overflow-wrap: anywhere;
   }
 
   .inventory__tags {
@@ -414,96 +328,109 @@
     flex-wrap: wrap;
     gap: $sp-1;
     align-items: center;
+
+    .c-badge {
+      font-size: 0.8rem;
+    }
   }
 
   .inventory__tag {
-    padding: 0 $sp-2;
-    font-size: $fs-xs;
-    font-weight: $fw-bold;
-    line-height: $lh-base;
-    color: $c-wood-dark;
-    background: $c-cream;
-    border-radius: 9999px;
+    @include pu-chip;
   }
 
+  // Never clipped: what an item does is worth a third line.
   .inventory__desc {
-    display: -webkit-box;
-    overflow: hidden;
-    font-size: $fs-xs;
-    color: $c-text-muted;
-    -webkit-line-clamp: 2;
-    -webkit-box-orient: vertical;
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    line-height: 1.45; // room for the font's descenders inside the box
+    color: $pu-ink-soft;
+  }
+
+  .inventory__card > .inventory__desc {
+    grid-column: 1 / -1;
+    align-self: start;
   }
 
   .inventory__actions {
     display: flex;
     flex-wrap: wrap;
+    grid-row: 3;
     grid-column: 1 / -1;
     gap: $sp-2;
+    align-self: end;
   }
 
+  // One small primary button a card (the first action); the rest are secondary.
   .inventory__act {
     display: inline-flex;
     flex: 1 1 auto;
     gap: $sp-1;
     align-items: center;
     justify-content: center;
-    min-height: 2.5rem;
+    min-height: max(#{$sp-touch-min}, 2.75rem);
     padding: $sp-1 $sp-3;
-    font-size: $fs-sm;
+    font-size: 0.95rem;
+    font-weight: 800;
 
     .c-icon {
       width: 1.25rem;
       height: 1.25rem;
     }
 
-    &--sell {
-      color: $c-wood-dark;
-      background: #fff4cc;
-      box-shadow: 0 3px 0 #e9c46a;
+    &:not(.c-button--ghost):not(:disabled) {
+      @include pu-btn-small;
+    }
+
+    &.c-button--ghost:not(:disabled) {
+      @include pu-btn-ghost($pu-paper);
     }
   }
 
+  // Nothing to show: a picture, one sentence and (after a filter) the way back.
   .inventory__empty {
+    @include pu-card;
+
     padding: $sp-6 $sp-4;
-    background: #fff;
-    border: 2px dashed $c-border;
-    border-radius: $radius-card;
+    color: $pu-ink-soft;
+    font-weight: $fw-bold;
 
     p {
       max-width: 24rem;
       margin: 0;
     }
+
+    .c-button:not(:disabled) {
+      @include pu-btn-primary;
+
+      min-height: 3rem;
+      padding-inline: $sp-6;
+      font-size: 1.2rem;
+      font-weight: 800;
+    }
   }
 
   .inventory__empty-pic {
-    width: 4rem;
-    height: 4rem;
+    width: 6rem;
+    height: 6rem;
     object-fit: contain;
-    opacity: 0.6;
-  }
-
-  @include mq-short {
-    .inventory__area-pic {
-      width: 1.8rem;
-      height: 1.8rem;
-    }
-
-    .inventory__area {
-      min-height: 2.25rem;
-    }
+    opacity: 0.7;
   }
 
   // BR-1: newborns waiting in the nursery.
   .inventory__heading {
     margin: 0;
-    font-size: $fs-lg;
-    color: $c-wood-dark;
+    font-size: 1.1rem;
+    font-weight: 800;
   }
 
   .inventory__nursery {
     display: grid;
     gap: $sp-2;
+
+    > .inventory__desc {
+      margin: 0;
+    }
   }
 
   .inventory__babies {
@@ -513,17 +440,17 @@
   }
 
   .inventory__baby {
+    @include pu-card;
+
     display: grid;
     grid-template-columns: 4rem 1fr auto;
     gap: $sp-3;
     align-items: center;
     padding: $sp-3;
+    font: inherit;
+    color: $pu-ink;
     text-align: left;
     cursor: pointer;
-    background: #fff;
-    border: 2px solid $c-border;
-    border-radius: $radius-card;
-    box-shadow: 0 3px 0 $c-border;
 
     .c-thumb {
       width: 4rem;
@@ -531,13 +458,30 @@
       object-fit: contain;
     }
 
-    &:hover,
+    .c-badge {
+      font-size: 0.8rem;
+    }
+
+    &:hover {
+      border-color: $pu-action;
+    }
+
     &:focus-visible {
-      border-color: $c-pig-line;
+      outline: $focus-ring solid $pu-chestnut;
+      outline-offset: 2px;
+    }
+  }
+
+  // Short windows (landscape phones): a lower head.
+  @include mq-short {
+    .inventory__area-pic {
+      width: 1.8rem;
+      height: 1.8rem;
     }
   }
 }
 
-.is-reduced-motion [data-screen='inventory'] .inventory__card:hover {
-  transform: none;
+// The fade says "more chips this way": it is not motion, so "reduce motion" keeps it.
+.is-reduced-motion [data-screen='inventory'] .inventory__cats {
+  @include pu-edge-fade($force: true);
 }

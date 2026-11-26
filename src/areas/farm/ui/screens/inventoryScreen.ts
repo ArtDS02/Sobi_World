@@ -135,21 +135,24 @@ function categoryChips(vm: ReturnType<typeof inventoryVm>, on: InventoryHandlers
 function card(save: FarmGame, id: ItemId, on: InventoryHandlers, now: number | undefined) {
   const def = ITEMS[id];
   const qty = save.inventory[id];
+  const act = (cls: string, run: () => void, ...label: (HTMLElement | string | null)[]) => (variant: string) =>
+    el('button', { class: `c-button ${cls}${variant}`, attrs: { type: 'button' }, on: { click: run } }, ...label);
   const actions = [
     // Medicine is used from the sick pig's panel (it needs a target).
-    id === 'FOOD_BASIC' && qty > 0
-      ? el('button', { class: 'c-button inventory__act', attrs: { type: 'button' }, on: { click: on.fillTrough } }, icon('fillTrough'), vi.action.fillTrough)
-      : null,
-    def.hatchRarity && qty > 0 ? el('button', { class: 'c-button inventory__act', attrs: { type: 'button' }, on: { click: () => on.hatch(id) } }, vi.inventory.hatch) : null,
+    id === 'FOOD_BASIC' && qty > 0 ? act('inventory__act', on.fillTrough, icon('fillTrough'), vi.action.fillTrough) : null,
+    def.hatchRarity && qty > 0 ? act('inventory__act', () => on.hatch(id), vi.inventory.hatch) : null,
     def.sellGold !== undefined && qty > 0
-      ? el(
-          'button',
-          { class: 'c-button inventory__act inventory__act--sell', attrs: { type: 'button' }, on: { click: () => on.sellItem(id, qty) } },
+      ? act(
+          'inventory__act inventory__act--sell',
+          () => on.sellItem(id, qty),
           icon('coin'),
           t(vi.inventory.sellAll, { gold: formatInt(now === undefined ? def.sellGold * qty : itemSalePrice(def, qty, now, localOffsetMs(now))) }),
         )
       : null,
-  ].filter((b) => b !== null);
+  ]
+    .filter((b) => b !== null)
+    // One main button a card (the standard's rule for grids): the first action; the rest are secondary.
+    .map((make, i) => make(i === 0 ? '' : ' c-button--ghost'));
   return el(
     'li',
     { class: `inventory__card is-${def.rarity.toLowerCase()}${qty === 0 ? ' is-out' : ''}`, data: { item: id } },
@@ -159,8 +162,9 @@ function card(save: FarmGame, id: ItemId, on: InventoryHandlers, now: number | u
       { class: 'inventory__text' },
       el('span', { class: 'inventory__name', text: vi.shop[id] }),
       el('span', { class: 'inventory__tags' }, rarityBadge(def.rarity), el('span', { class: 'inventory__tag', text: vi.inventory.categories[def.category] })),
-      el('span', { class: 'inventory__desc', text: vi.shop[`${id}_desc`], attrs: { title: vi.shop[`${id}_desc`] } }),
     ),
+    // Across the whole card, under the picture and the name: always shown in full.
+    el('span', { class: 'inventory__desc', text: vi.shop[`${id}_desc`], attrs: { title: vi.shop[`${id}_desc`] } }),
     actions.length > 0 ? el('span', { class: 'inventory__actions' }, ...actions) : null,
   );
 }
@@ -179,13 +183,12 @@ export function renderInventoryScreen(
   return el(
     'section',
     { class: 'inventory', data: { screen: 'inventory' } },
-    // The tabs, the tools and the chips stay on top while the cards scroll.
+    // Two rows that stay on top while the cards scroll: the Area tabs; the category chips, the search and the sort.
     el(
       'div',
       { class: 'inventory__head' },
       areaTabs(vm, on),
-      tools(view, on),
-      categoryChips(vm, on),
+      el('div', { class: 'inventory__bar' }, categoryChips(vm, on), tools(view, on)),
     ),
     el(
       'div',

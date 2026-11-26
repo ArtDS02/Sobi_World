@@ -1,0 +1,276 @@
+// The cozy popup kit (docs/UI_POPUP_STANDARD.md): palette, frame, title plaque and the shared pieces. `_popup.scss` and
+// each group's "Cozy frame" block include from it; its only own output is what the edge fade needs (end of file).
+@use 'sass:color';
+@use 'tokens' as *;
+
+// Standard §2 palette. Warnings go through the easy-to-see variables so that mode keeps working.
+$pu-white: #fff;
+$pu-paper: #fff2d9;
+$pu-ivory: #fff9ec;
+$pu-line: #f7d9a6;
+$pu-honey: #d99a55;
+$pu-wood: #b87943;
+$pu-wood-deep: #a96b38;
+$pu-chestnut: #75452d;
+$pu-ink: #68432e;
+$pu-ink-soft: #83604a;
+$pu-action: #e04468;
+$pu-action-deep: #b82e52;
+$pu-action-small: #c9365a;
+$pu-action-small-deep: #9c2a46;
+$pu-bad: var(--c-danger, #b93232);
+$pu-bad-soft: var(--c-danger-soft, #ffe3e0);
+$pu-reward: #ffe7a8;
+$pu-close: #e8586f;
+$pu-off: #eee1c9;
+$pu-go: #4f7f14;
+$pu-go-deep: #38600b;
+$pu-good: var(--c-success, #227535);
+
+$pu-size-s: 32rem;
+$pu-size-m: 40rem;
+$pu-size-l: 64rem;
+$pu-radius: 1.75rem;
+$pu-plaque-lift: 1.5rem;
+$pu-shadow: 0 18px 40px rgba(59, 42, 38, 0.28);
+
+@mixin cozy-frame {
+  max-width: $pu-size-s;
+  max-height: calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2}));
+  margin-top: $pu-plaque-lift; // room for the plaque that stands above the frame
+  color: $pu-ink;
+  background: $pu-paper;
+  border: 3px solid $pu-honey;
+  border-radius: $pu-radius;
+  box-shadow: inset 0 0 0 3px $pu-line, $pu-shadow;
+
+  // Stitched line just inside the frame.
+  &::after {
+    position: absolute;
+    inset: 0.45rem;
+    pointer-events: none;
+    content: '';
+    border: 2px dashed rgba($pu-honey, 0.45);
+    border-radius: calc(#{$pu-radius} - 0.45rem);
+  }
+
+}
+
+// The wooden title plaque; `$badge` is its picture slot.
+@mixin cozy-plaque($badge) {
+  position: relative;
+  z-index: 1;
+  justify-content: center;
+  gap: $sp-3;
+  min-height: 4.25rem;
+  margin: (-$pu-plaque-lift) 0.6rem 0;
+  padding: $sp-2 $sp-4;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  text-shadow: 0 2px 0 $pu-chestnut, 0 0 3px rgba($pu-chestnut, 0.6);
+  text-wrap: balance;
+  // Two soft grain lines over the wood gradient: CSS only, until the plaque art exists (standard §9).
+  background:
+    linear-gradient(transparent 31%, rgba($pu-chestnut, 0.12) 32%, transparent 35%, transparent 70%, rgba(#fff, 0.1) 71%, transparent 74%),
+    linear-gradient(color.adjust($pu-wood, $lightness: 4%), $pu-wood-deep);
+  border: 3px solid $pu-chestnut;
+  border-radius: 1.4rem;
+  box-shadow: inset 0 2px 0 rgba(#fff, 0.3), 0 4px 0 rgba($pu-chestnut, 0.3);
+
+  #{$badge} {
+    width: 3rem;
+    height: 3rem;
+    text-shadow: none;
+    background: $pu-ivory;
+    border: 3px solid $pu-line;
+
+    .c-icon {
+      width: 2.1rem;
+      height: 2.1rem;
+    }
+
+    &--alert {
+      font-size: 1.8rem;
+      font-weight: 800;
+      line-height: 1;
+      color: $pu-bad;
+      text-shadow: none;
+    }
+  }
+}
+
+// ---- Buttons (standard §6) ------------------------------------------------------------------------------------
+// Colour and shadow only: size and spacing belong to the place that uses them.
+
+// The popup's one main button.
+@mixin pu-btn-primary {
+  color: $pu-white;
+  background: $pu-action;
+  box-shadow: inset 0 2px 0 rgba($pu-white, 0.28), 0 4px 0 $pu-action-deep;
+}
+
+// The main button of one card or row in a grid.
+@mixin pu-btn-small {
+  color: $pu-white;
+  background: $pu-action-small;
+  box-shadow: 0 3px 0 $pu-action-small-deep;
+}
+
+// Secondary; pass `$pu-paper` when it stands on an ivory card.
+@mixin pu-btn-ghost($background: $pu-ivory) {
+  color: $pu-ink;
+  background: $background;
+  border: 2px solid $pu-honey;
+  box-shadow: 0 3px 0 $pu-line;
+}
+
+// Taking what is ready: the only green button.
+@mixin pu-btn-go {
+  color: $pu-white;
+  background: $pu-go;
+  box-shadow: inset 0 2px 0 rgba($pu-white, 0.25), 0 4px 0 $pu-go-deep;
+}
+
+// Locked: always paired with its reason under it.
+@mixin pu-btn-off {
+  color: $pu-ink-soft;
+  background: $pu-off;
+  box-shadow: none;
+}
+
+// ---- Pieces ----------------------------------------------------------------------------------------------------
+
+@mixin pu-chip($background: $pu-paper) {
+  display: inline-flex;
+  gap: $sp-1;
+  align-items: center;
+  padding: 0 $sp-2;
+  font-size: 0.8rem;
+  font-weight: $fw-bold;
+  line-height: 1.6;
+  color: $pu-ink;
+  background: $background;
+  border: 2px solid $pu-line;
+  border-radius: 9999px;
+}
+
+@mixin pu-card {
+  background: $pu-ivory;
+  border: 2px solid $pu-line;
+  border-radius: $radius-card;
+  box-shadow: 0 3px 0 $pu-line;
+}
+
+// A slim honey scrollbar without the system's arrow buttons. The standard scrollbar properties are reset on purpose:
+// Chromium ignores the pseudo-elements while either of them is set.
+@mixin pu-scrollbar($size: 0.5rem) {
+  scrollbar-color: auto;
+  scrollbar-width: auto;
+
+  &::-webkit-scrollbar {
+    width: $size;
+    height: $size;
+  }
+
+  &::-webkit-scrollbar-button {
+    display: none;
+  }
+
+  &::-webkit-scrollbar-track,
+  &::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $pu-honey;
+    border-radius: 9999px;
+  }
+}
+
+// A sideways row fades at an edge that has more beyond it. It follows the row's own scroll position (CSS only); a row
+// with nothing to scroll has no timeline and stays whole. `$force`: also under "reduce motion", which stops animations.
+@mixin pu-edge-fade($force: false) {
+  mask-image: linear-gradient(to right, transparent, black var(--pu-fade-left), black calc(100% - var(--pu-fade-right)), transparent);
+
+  // Longhands only: the build's CSS minifier folds `animation` + `animation-timeline` into one shorthand that Chromium
+  // rejects.
+  $important: if($force, !important, null);
+
+  animation-name: pu-edge-fade #{$important};
+  animation-timing-function: linear #{$important};
+  animation-fill-mode: both #{$important};
+  animation-timeline: scroll(self inline) #{$important};
+}
+
+// Capsule tabs in one row that scrolls sideways by itself (standard §7). `$item` selects a tab, `$on` the open one.
+@mixin pu-tabs($item: '> button', $on: '&.is-active, &.is-on') {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: $sp-2;
+  padding: 2px 2px $sp-1; // room for the tabs' shadow and focus ring inside the scroll box
+  overflow-x: auto;
+  scrollbar-color: $pu-honey transparent;
+  scrollbar-width: thin;
+
+  #{$item} {
+    @include pu-btn-ghost;
+
+    display: inline-flex;
+    flex: 0 0 auto;
+    gap: $sp-2;
+    align-items: center;
+    justify-content: center;
+    min-height: $sp-touch-min;
+    padding: $sp-1 $sp-3;
+    font: inherit;
+    font-weight: $fw-bold;
+    white-space: nowrap;
+    cursor: pointer;
+    border-radius: 9999px;
+
+    #{$on} {
+      color: $pu-white;
+      background: $pu-action;
+      border-color: $pu-action-deep;
+      box-shadow: 0 3px 0 $pu-action-deep;
+    }
+
+    &:focus-visible {
+      outline: $focus-ring solid $pu-chestnut;
+      outline-offset: -1px;
+    }
+  }
+}
+
+// ---- What `pu-edge-fade` needs ----------------------------------------------------------------------------------
+@property --pu-fade-left {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@property --pu-fade-right {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+@keyframes pu-edge-fade {
+  0% {
+    --pu-fade-left: 0px;
+    --pu-fade-right: 3.5rem;
+  }
+
+  8%,
+  92% {
+    --pu-fade-left: 3.5rem;
+    --pu-fade-right: 3.5rem;
+  }
+
+  100% {
+    --pu-fade-left: 3.5rem;
+    --pu-fade-right: 0px;
+  }
+}

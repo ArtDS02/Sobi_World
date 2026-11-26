@@ -33,12 +33,26 @@ export const PLACE_BAG_TAB: Record<Place, InventoryArea> = {
   adventure: 'sobi_adventure',
 };
 
-/** The shell's handler for a view change: keep it, redraw, and put the caret back at the end of the new search box. */
+/** The rows of the bag's head that scroll sideways by themselves. */
+const SIDE_ROWS = ['.inventory__areas', '.inventory__cats'];
+
+/**
+ * The shell's handler for a view change: keep it, redraw (the sideways rows stay where they were, so the chip just
+ * picked does not jump out of view), and put the caret back at the end of the new search box.
+ */
 export const bagViewHandler =
   (ui: { inventory: InventoryView }, rerender: () => void, host: ParentNode) =>
   (next: Partial<InventoryView>, focusSearch = false) => {
     ui.inventory = { ...ui.inventory, ...next };
+    const lefts = SIDE_ROWS.map((row) => host.querySelector(row)?.scrollLeft ?? 0);
     rerender();
+    SIDE_ROWS.forEach((row, i) => {
+      const node = host.querySelector(row);
+      if (!node) return;
+      node.scrollLeft = lefts[i]!;
+      // The picked one grows by its tick: bring all of it into view.
+      node.querySelector('.is-active')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
     if (!focusSearch) return;
     const input = host.querySelector<HTMLInputElement>('[data-inventory-search]');
     input?.focus();
