@@ -173,6 +173,9 @@ describe('preload list (spec §11)', () => {
     // Battle-only art (key poses, battle VFX, status badges) is loaded by the battle scene, not up front.
     expect(keys.some((k) => /^(cb|fxp|fxs|st)_/.test(k))).toBe(false);
     expect(list.sheets.some((s) => s.key === 'fx_boom')).toBe(false);
+    // Puppet parts of rigged fighters (~800 files) too: the battle loads them per fighter.
+    expect(createAssetRegistry(m).entries().some((e) => e.id.startsWith('rig_'))).toBe(true);
+    expect([...list.images, ...list.sheets].some((i) => i.url.includes('/props/rig/'))).toBe(false);
   });
 
   it('art list carries the anchors json when the row has one', () => {
