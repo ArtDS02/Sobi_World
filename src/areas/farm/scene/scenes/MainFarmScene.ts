@@ -11,6 +11,8 @@ import { SCENE_KEYS } from '../config/phaser';
 import type { FarmBridge, FarmDeps } from '../farmView';
 import { noEffects } from '../feedback/effects';
 import { fxScale } from '../../../../ui/world/fxLevel';
+import { localOffsetMs } from '../../../../ui/localDay';
+import { weatherNow } from '../../../../systems/weather/live';
 import { Ambient } from '../fx/ambient';
 import { DayNightDirector } from '../fx/DayNightDirector';
 import { SeasonDirector } from '../fx/SeasonDirector';
@@ -85,7 +87,13 @@ export class MainFarmScene extends Phaser.Scene {
     const backdrop = Backdrop.follow(this, this.layout, (rect) => this.dayNight.setView(rect));
     const seasonPreview = () => this.bridge.seasonPreview;
     const phase = () => this.dayClock?.phase() ?? 'day';
-    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase, () => this.deps.store.getSnapshot().save?.settings.effects ?? 'full');
+    const effects = () => this.deps.store.getSnapshot().save?.settings.effects ?? 'full';
+    const weather = () => {
+      const world = this.deps.store.worldSave();
+      const now = this.deps.now();
+      return world ? weatherNow(world, now, localOffsetMs(now)) : null;
+    };
+    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase, effects, weather);
     this.drawPlacements();
     this.season.update();
     const preview = () => this.bridge.phasePreview;

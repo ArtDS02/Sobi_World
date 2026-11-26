@@ -1,6 +1,7 @@
 // What a world scene (the plaza) needs from the app, and nothing more: the hint over the world and where to go. The
 // app implements it (src/app/start.ts); scenes never reach the store or the DOM themselves, so a scene stays a drawing.
 import type { Control } from '../../core/settings/keys';
+import type { SkyScope } from '../live/skyLook';
 
 /** The key hint shown near an object: the key (a control) and what it does or why it does not. */
 export interface WorldPrompt {
@@ -28,4 +29,10 @@ export interface WorldHost {
   paused(): boolean;
   /** An interaction that did nothing (a closed door): the error feedback. */
   denied(): void;
+  /**
+   * Where the weather overlay shows over Area `place` while it is on screen (fx-polish U2b): `clipBottom` = a line in px of the
+   * game canvas, nothing of the weather below it (soft edge above); `suppressed` = no weather at all, tint included; null =
+   * everywhere (the default). Call again when the line moves; leaving the Area resets it.
+   */
+  weatherScope(place: string, scope: SkyScope | null): void;
 }

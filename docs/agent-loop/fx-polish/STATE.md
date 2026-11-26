@@ -1,7 +1,7 @@
 # STATE — fx-polish (nâng thẩm mỹ hiệu ứng môi trường, không khí khu, phản hồi thao tác; KHÔNG đụng skill trận)
 Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: a28c5eb7 (merge fx-polish U0–U3, check 2588/2588)
-Mốc hiện tại: chờ chủ dự án duyệt ảnh U1–U3; U4 + U5 dở (chưa commit, trong cây làm việc)
-Đang làm: Chỉ đạo — ghép ảnh trước/sau U1–U3 (bắt đầu 00:31)
+Mốc hiện tại: U2b — thời tiết nhẹ + vùng thời tiết (phản hồi chủ dự án, design §G)
+Đang làm: coder opus U2b (bắt đầu 01:05)
 Brief đang chạy: Sau duyệt: U4 coder opus hoàn thiện (danh sách lỗi U4/v1 reviewer; phần dở v2 đã có), U5 nối effects (AquariumScene.ts + start.ts) + chụp W5, rồi U6, U7 — tuần tự, cổng 5191, sandbox %TEMP%/sobiworld-fx; ảnh + report ở art_inbox/fx_polish, art_inbox/agent-loop/fx-polish.
 Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2   Pilot: U1 8/10 (after-U1v3)
 
@@ -12,6 +12,7 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 | U1 | Farm hiệu ứng mùa (pilot) | ✅ | 3 | 8 (trước 5) | 36445858 |
 | U2 | Ngày đêm + hình ảnh thời tiết (Farm, Aquarium) | ✅ | 2 | 8 (trước 4) | bb044cbe, 255e83cd |
 | U3 | Phản hồi thao tác Farm (fx_* qua FeedbackDirector) | ✅ | 2 | 9 (trước 5) | 649c004d, 88e9bf50 |
+| U2b | Thời tiết nhẹ + vùng thời tiết (phản hồi chủ dự án) | ✅ | 4 | 7 (U2 cũ bị chê dày ~4) | (commit này) |
 | U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | 🔧 | 3 | v1 6,5 (trước 4) | — |
 | U5 | Aquarium chăm sóc + không khí nước | 🔧 | 1 | tự chấm ~6,5 (trước ~3) | — |
 | U6 | Plaza không khí | ⏳ | 0 | — | — |
@@ -58,6 +59,16 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 00:04 Chỉ đạo: coder U4 v2 kẹt (sửa cloudFx/worldBursts sau lần chụp, G2 thiếu) → dừng nó, giao vòng 3 coder opus MỚI hoàn thiện phần dở, tag after-U4v3.
 - 00:05 Chỉ đạo: chủ dự án yêu cầu tạm dừng — dừng coder U4 v3 và U5 v2 (phần sửa dở vẫn nằm trong cây làm việc fxb / fx).
 - 00:31 Chỉ đạo: commit hộ 2 phiên song song (a9715f74, check xanh 2559); merge fx-polish vào ui-popup-standard (a28c5eb7, check xanh 2588); áp phần dở U4/U5 vào cây làm việc (sửa xung đột fxShots.ts); chép ảnh 1,3G + report sang art_inbox; xóa worktree fx/fxb + nhánh fx-polish, fx-polish-b.
+- 01:05 Chủ dự án duyệt U1–U3 'tạm ổn' + phản hồi: mưa dày quá, Aquarium thời tiết theo cấp bể (trên mặt nước / đáy vực không có), mọi hiệu ứng nhẹ nhàng; cho tự quyết, làm tới hết không dừng. Ghi design §G, thêm U2b. Thứ tự: U2b → U5 → U4 → U6 → U7.
+- 01:34 coder opus U2b v1: thời tiết thưa/nhạt theo §G.1, API host.weatherScope, tuyết mùa ½ khi trời tuyết; ⚠ mưa/sương mờ ở 800 px. Giao K + V mới.
+- 01:35 reviewer U2b v1: 6 — hết dày (tốt) nhưng quá mờ: mưa W1/W4 khó nhận ở 800 px, sương W3 mất, tuyết mờ. Gửi vòng 2 (vệt dài + alpha sát trần, giữ số vệt; 1 dải sương rõ; tuyết +25 %).
+- 01:37 checker U2b v1: XANH 2612/2612 (gồm cả WIP U4/U5 trong cây).
+- 01:44 coder opus U2b v2: vệt dài/đậm hơn giữ số vệt, sương 1 dải rõ, tuyết +25 %. Giao V (reviewer cũ) — ưu tiên NHẸ NHÀNG (chủ dự án), đọc ở cỡ đầy đủ là chính.
+- 01:45 reviewer U2b v2: 6,5 — mưa ✅ tuyết ✅, chỉ còn sương W3 không thấy. Vòng 3 giao cùng coder opus (lỗi nhỏ một chỗ, giữ ngữ cảnh — lệch quy tắc 'coder mới vòng 3', có chủ ý).
+- 01:51 coder U2b v3: sương 2 dải xám xanh trải ngang, đo 0,14/0,09, có mặt 4 khung. Giao K + V.
+- 01:52 reviewer U2b v3: 6,5 — sương vẫn không đọc ra. Chỉ đạo đo: dải sương chỉ sáng thêm 10–15/255 (màu gần nền). Giao coder opus mới: sương bằng giảm tương phản/bão hòa (backdrop-filter) + màu nhẹ, tag after-U2b4.
+- 02:04 coder U2b v4: sương backdrop-filter, dải gần tương phản −20 %, bão hòa .42→.25, sáng +13–18. Giao V (reviewer cũ).
+- 02:05 reviewer U2b v4: 7 ĐẠT (sương nhẹ đọc ra, tuyết ✅, mưa nhẹ hơi mờ — chấp nhận theo tiêu chí nhẹ nhàng). Commit U2b; tiếp U5.
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
 Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc.

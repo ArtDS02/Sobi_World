@@ -17,6 +17,11 @@
     overflow: hidden;
     opacity: 0;
     transition: opacity 1.2s ease-out;
+
+    // The Area on screen has no weather here (skyLook.ts skyClip): not even the tint.
+    &[hidden] {
+      display: none;
+    }
   }
 
   // One compact row under the pills (decision 031): it covers less of the scene than a column did.

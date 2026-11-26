@@ -113,3 +113,22 @@ Skill trận (134 skill, `scene/battle/**`, `battle_fx.json`); art mới bằng 
 
 ## F. Cần chủ dự án quyết
 - Không có mục chặn. Nếu muốn trời vẽ tay (`SKY_ART`) hoặc texture hạt vẽ tay thay hình code → cần art mới, quyết sau khi xem bộ SAU.
+
+## G. Phản hồi chủ dự án 2026-11-27 (thắng mọi mục trên khi mâu thuẫn)
+Chủ dự án xem U1–U3: "về cơ bản tạm ổn", nhưng:
+1. **Mưa quá dày, cảm giác mưa lớn, lộn xộn khó nhìn → mưa nhẹ nhàng.**
+2. **Aquarium: thời tiết phải theo cấp bể.** Nơi cảnh thiên nhiên có mặt nước (`place.surface`): mưa / tuyết / sương / cầu vồng **chỉ ở phần trời trên mặt nước** (không rơi xuống dưới nước); dưới nước chỉ có phản ứng mặt nước (gợn khi mưa). Nơi đáy vực / biển sâu (không có mặt nước): **không có hiệu ứng thời tiết nào** (kể cả tông màu thời tiết).
+3. **Mọi hiệu ứng thời tiết phải nhẹ nhàng**; cân nhắc lại cả tuyết, sương, cầu vồng, tông màu. Tiêu chí chung cho mọi đơn vị còn lại: **nhẹ nhàng, cozy, không lộn xộn**.
+
+**G.1 Trần "nhẹ nhàng" (đo được)** — áp cho U2b và mọi đơn vị sau:
+- Mưa: ở ảnh 1600×900 đếm được ≤ ~40 vệt nhìn rõ cùng lúc (cả 3 lớp, mức full); alpha vệt lớp gần ≤ 0,28, lớp xa ≤ 0,15; light ≈ ½ số vệt. Vẫn phải nhận ra là mưa ở ảnh 800 px (ít mà rõ, không dày mà mờ).
+- Tuyết thời tiết: ≤ ~45 bông thấy rõ cùng lúc; alpha ≤ 0,6. Mùa đông + trời tuyết **không chồng hai lớp tuyết dày**: khi thời tiết đang tuyết, tuyết mùa Farm giảm còn ≤ ½.
+- Sương: ≤ 2 dải, độ phủ ≤ 0,18; không làm mờ heo/cá/HUD.
+- Tông màu thời tiết làm tối/đổi màu khung ≤ 6 %.
+- Hạt môi trường / không khí khu (U4–U7): không quá dày; một khung không có hơn ~30 hạt chuyển động thấy rõ ở mức full (trừ hiệu ứng một lần trong ≤ 1,2 s).
+- Hiệu ứng một lần (U4, U7): ngắn gọn, ≤ 1 lóe, không phủ quá ~15 % khung.
+
+**G.2 Đơn vị bổ sung**
+- **U2b Thời tiết nhẹ + vùng thời tiết** (trước U5): làm nhẹ lớp thời tiết DOM theo G.1; thêm API cho lớp thời tiết nhận **vùng hiển thị** (cắt dưới theo một đường y trên màn hình) và **tắt hẳn** theo cảnh; Farm giảm tuyết mùa khi trời tuyết. Mốc chụp: W1–W4 + W2 với F5 (đông + tuyết).
+- **U5** thêm: Aquarium báo cho lớp thời tiết đường mặt nước (cắt dưới) ở nơi có mặt nước, tắt thời tiết ở nơi sâu; gợn mưa chỉ ở nơi có mặt nước. Mốc chụp thêm: W5 ở một nơi có mặt nước và một nơi sâu.
+- Reviewer từ đây chấm thêm tiêu chí "nhẹ nhàng" trong tiêu chí 2 (đọc được & không che): dày / lộn xộn ⇒ tối đa 1.

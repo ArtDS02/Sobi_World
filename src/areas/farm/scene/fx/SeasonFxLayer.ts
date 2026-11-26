@@ -93,9 +93,10 @@ export class SeasonFxLayer {
     if (this.live.length === 0) this.prewarm = true;
   }
 
-  /** The player's effects level: fewer particles at light, none at off, no twinkle below full. */
-  setLevel(mode: EffectsMode) {
-    const next = fxScale(mode, false);
+  /** The player's effects level: fewer particles at light, none at off, no twinkle below full; `damp` thins them further (0..1). */
+  setLevel(mode: EffectsMode, damp = 1) {
+    const base = fxScale(mode, false);
+    const next = { ...base, particles: base.particles * damp };
     if (next.particles === this.level.particles && next.twinkle === this.level.twinkle) return;
     this.level = next;
     if (next.particles <= 0) while (this.live.length) this.release(this.live.pop()!);

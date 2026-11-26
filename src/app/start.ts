@@ -37,7 +37,7 @@ import { farmStore } from '../areas/farm/store';
 import { GardenScene, GARDEN_SCENE_KEY } from '../areas/garden/scene/GardenScene';
 import { bindGardenStage } from '../areas/garden/stage';
 import { createAreaOverlays } from './areaOverlays';
-import { createSkyLayer } from '../ui/live/skyLayer';
+import { createWorldSky } from './worldSky';
 import { vi } from '../i18n/vi';
 import { t } from '../i18n/format';
 import { goalsPresentation } from '../ui/goals/feedback';
@@ -130,8 +130,7 @@ export async function start(root: HTMLElement) {
   let plazaUp = false; let launched = false; // launched: store.init() done, a later catch-up is the window returning
   // The sky of the day over the world, and the chips that open its panels (GĐ12).
   let place: string = PLAZA_ID;
-  const sky = createSkyLayer({ save: () => world.getSnapshot().save, now: () => clock.now(), open: (panel) => app?.openPanel(panel) });
-  const showSky = () => sky.update(place, world.getSnapshot().save?.settings.reduceMotion ?? false, world.getSnapshot().save?.settings.effects ?? 'full');
+  const sky = createWorldSky({ save: () => world.getSnapshot().save, now: () => clock.now(), open: (panel) => app?.openPanel(panel), place: () => place });
   // The Areas' DOM layers live in one overlay the shell places over the world; each HUD shows only in its own Area.
   const overlays = createAreaOverlays({
     world,
@@ -154,6 +153,7 @@ export async function start(root: HTMLElement) {
     reduceMotion: () => store.getSnapshot().save?.settings.reduceMotion ?? false, effects: () => store.getSnapshot().save?.settings.effects ?? 'full',
     paused: () => app?.isModalOpen() ?? false,
     denied: () => director?.denied(),
+    weatherScope: sky.weatherScope,
   };
   const flow = createAreaFlow({
     plaza: {
@@ -166,7 +166,7 @@ export async function start(root: HTMLElement) {
       showPrompt();
       place = overlays.enter(to);
       app?.setPlace(place as Place);
-      showSky();
+      sky.show();
     },
   });
   // §12: the desktop shell allows autoplay; the browser build waits for the first gesture.
@@ -177,7 +177,7 @@ export async function start(root: HTMLElement) {
     ...(import.meta.env.DEV ? { warn: (m: string) => console.warn(m) } : {}),
   });
   store.subscribe(() => {
-    showSky();
+    sky.show();
     audio.sync();
     showDevFps?.();
   });
