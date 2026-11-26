@@ -149,17 +149,17 @@
     {
       "id": "prop_windmill",
       "layer": 4,
-      "x": 0.12,
-      "y": 0.55,
-      "width": 170,
+      "x": 0.269,
+      "y": 0.279,
+      "width": 141,
       "decor": "DECOR_WINDMILL",
       "spot": 1
     },
     {
       "id": "prop_windmill",
       "layer": 4,
-      "x": 0.9,
-      "y": 0.52,
+      "x": 0.846,
+      "y": 0.787,
       "width": 170,
       "decor": "DECOR_WINDMILL",
       "spot": 2
