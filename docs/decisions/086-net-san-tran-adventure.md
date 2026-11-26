@@ -1,0 +1,7 @@
+# 086 — Nét nền sân trận Adventure
+
+Ngày 2026-11-27. Codex tự chọn, chủ dự án chưa duyệt.
+
+Đã thử ba sân Núi, Tàn Tích và Bờ Biển trong trận. Chọn nét mảnh theo màu vật liệu, mảng sáng mềm và màu nền dịu sau nhân vật. Giữ góc máy, đường chân và khoảng trống của từng sân. Giữ rào, thác và núi lửa, cột vòm và sân đá, bờ, cầu gỗ và thuyền theo từng tranh gốc. Ảnh vẫn 1600×900 và dùng trên thẻ khu. Dùng nền Rừng và Trại hiện tại vì các mảng cây, đường và ánh sáng đã phù hợp.
+
+Ảnh thử và đối chiếu ở art_inbox/.codex/redo/adventure-22-san-tran/bao-cao/.
