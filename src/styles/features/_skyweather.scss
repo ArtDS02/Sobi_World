@@ -1,0 +1,213 @@
+// The weather over every Area (fx-polish U2), split from _sky.scss: a tint on `.sky__fx` and up to three repeating layers
+// (`.sky__band--far|mid|near`, picked by skyLook.ts from the effects level). Rain = tapered streaks leaning 13–17°, snow = six-arm
+// flakes with a cool rim, fog = soft bands drifting sideways. Far : near size 1 : 2, speed 1 : 2.5; streak alpha ≤ 0.4.
+// The tiles are generated SVG (seeded, drawn from basic shapes); each band moves by exactly one tile so the loop has no seam.
+
+// Rain streaks: a deep blue-grey body (paint, reads on light grass), a pale core and a white head (light, reads on dark).
+// Generated tiles (rain W×H: 120×448, 180×672, 240×896 — H × tan 15° = W, so a loop of (−W, H) follows the lean).
+$rain-far: "<svg xmlns='http://www.w3.org/2000/svg' width='120' height='448'><g transform='translate(82.2 21) rotate(15)'><path d='M0,-12.7 L1.5,9.7 Q0,14.5 -1.5,9.7 Z' fill='rgb(44,72,120)' fill-opacity='0.3'/><path d='M0,-7 L0.7,9.7 Q0,13.3 -0.7,9.7 Z' fill='rgb(228,240,255)' fill-opacity='0.22'/><path d='M0,5.6 L0.9,9.7 Q0,13.6 -0.9,9.7 Z' fill='rgb(255,255,255)' fill-opacity='0.32'/></g><g transform='translate(84.3 77.8) rotate(13.1)'><path d='M0,-14.4 L1.4,11.5 Q0,16.1 -1.4,11.5 Z' fill='rgb(44,72,120)' fill-opacity='0.3'/><path d='M0,-7.9 L0.7,11.5 Q0,14.9 -0.7,11.5 Z' fill='rgb(228,240,255)' fill-opacity='0.22'/><path d='M0,7.6 L0.9,11.5 Q0,15.2 -0.9,11.5 Z' fill='rgb(255,255,255)' fill-opacity='0.32'/></g><g transform='translate(82 137.7) rotate(14.8)'><path d='M0,-16.4 L1.3,13.7 Q0,18 -1.3,13.7 Z' fill='rgb(44,72,120)' fill-opacity='0.3'/><path d='M0,-9 L0.6,13.7 Q0,16.9 -0.6,13.7 Z' fill='rgb(228,240,255)' fill-opacity='0.22'/><path d='M0,9.9 L0.8,13.7 Q0,17.2 -0.8,13.7 Z' fill='rgb(255,255,255)' fill-opacity='0.32'/></g><g transform='translate(97.4 242) rotate(13.1)'><path d='M0,-15.8 L1.3,13.2 Q0,17.3 -1.3,13.2 Z' fill='rgb(44,72,120)' fill-opacity='0.3'/><path d='M0,-8.7 L0.6,13.2 Q0,16.3 -0.6,13.2 Z' fill='rgb(228,240,255)' fill-opacity='0.22'/><path d='M0,9.7 L0.8,13.2 Q0,16.6 -0.8,13.2 Z' fill='rgb(255,255,255)' fill-opacity='0.32'/></g><g transform='translate(96.9 282.7) rotate(13.9)'><path d='M0,-12.1 L1.4,9.4 Q0,13.8 -1.4,9.4 Z' fill='rgb(44,72,120)' fill-opacity='0.3'/><path d='M0,-6.7 L0.7,9.4 Q0,12.7 -0.7,9.4 Z' fill='rgb(228,240,255)' fill-opacity='0.22'/><path d='M0,5.5 L0.8,9.4 Q0,13 -0.8,9.4 Z' fill='rgb(255,255,255)' fill-opacity='0.32'/></g><g transform='translate(36.6 349.2) rotate(15)'><path d='M0,-14.2 L1.2,11.8 Q0,15.7 -1.2,11.8 Z' fill='rgb(44,72,120)' fill-opacity='0.3'/><path d='M0,-7.8 L0.6,11.8 Q0,14.7 -0.6,11.8 Z' fill='rgb(228,240,255)' fill-opacity='0.22'/><path d='M0,8.5 L0.7,11.8 Q0,14.9 -0.7,11.8 Z' fill='rgb(255,255,255)' fill-opacity='0.32'/></g><g transform='translate(36.4 414.2) rotate(14.2)'><path d='M0,-13.2 L1.3,10.7 Q0,14.7 -1.3,10.7 Z' fill='rgb(44,72,120)' fill-opacity='0.3'/><path d='M0,-7.3 L0.6,10.7 Q0,13.7 -0.6,10.7 Z' fill='rgb(228,240,255)' fill-opacity='0.22'/><path d='M0,7.1 L0.8,10.7 Q0,14 -0.8,10.7 Z' fill='rgb(255,255,255)' fill-opacity='0.32'/></g></svg>";
+$rain-mid: "<svg xmlns='http://www.w3.org/2000/svg' width='180' height='672'><g transform='translate(34.1 28.2) rotate(16.3)'><path d='M0,-23.8 L2.2,19.5 Q0,26.4 -2.2,19.5 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-13.1 L1,19.5 Q0,24.7 -1,19.5 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,13.4 L1.3,19.5 Q0,25.1 -1.3,19.5 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g><g transform='translate(65.8 132.2) rotate(15.4)'><path d='M0,-22.2 L2,18.1 Q0,24.7 -2,18.1 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-12.2 L1,18.1 Q0,23 -1,18.1 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,12.4 L1.2,18.1 Q0,23.4 -1.2,18.1 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g><g transform='translate(81.3 203.7) rotate(15.9)'><path d='M0,-21.1 L1.8,17.5 Q0,23.2 -1.8,17.5 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-11.6 L0.9,17.5 Q0,21.8 -0.9,17.5 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,12.5 L1.1,17.5 Q0,22.1 -1.1,17.5 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g><g transform='translate(95.6 290.8) rotate(14.1)'><path d='M0,-24.1 L2.2,19.8 Q0,26.7 -2.2,19.8 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-13.3 L1,19.8 Q0,25 -1,19.8 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,13.7 L1.3,19.8 Q0,25.4 -1.3,19.8 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g><g transform='translate(85.6 367.3) rotate(14.5)'><path d='M0,-17.1 L1.7,13.6 Q0,19.1 -1.7,13.6 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-9.4 L0.8,13.6 Q0,17.7 -0.8,13.6 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,8.8 L1,13.6 Q0,18.1 -1,13.6 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g><g transform='translate(97.6 446.5) rotate(13.1)'><path d='M0,-23.4 L2,19.4 Q0,25.7 -2,19.4 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-12.8 L0.9,19.4 Q0,24.1 -0.9,19.4 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,13.9 L1.2,19.4 Q0,24.5 -1.2,19.4 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g><g transform='translate(91.3 575.3) rotate(15.7)'><path d='M0,-19.2 L1.8,15.7 Q0,21.3 -1.8,15.7 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-10.6 L0.8,15.7 Q0,19.9 -0.8,15.7 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,10.7 L1.1,15.7 Q0,20.3 -1.1,15.7 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g><g transform='translate(127.4 643.8) rotate(16.6)'><path d='M0,-18.1 L2.1,13.8 Q0,20.7 -2.1,13.8 Z' fill='rgb(44,72,120)' fill-opacity='0.36'/><path d='M0,-10 L1,13.8 Q0,19 -1,13.8 Z' fill='rgb(228,240,255)' fill-opacity='0.27'/><path d='M0,7.8 L1.3,13.8 Q0,19.4 -1.3,13.8 Z' fill='rgb(255,255,255)' fill-opacity='0.38'/></g></svg>";
+$rain-near: "<svg xmlns='http://www.w3.org/2000/svg' width='240' height='896'><g transform='translate(49.1 102.6) rotate(15.5)'><path d='M0,-30.9 L3.2,24.5 Q0,34.8 -3.2,24.5 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-17 L1.5,24.5 Q0,32.2 -1.5,24.5 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,15.5 L1.9,24.5 Q0,32.8 -1.9,24.5 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(208.3 59.4) rotate(13.9)'><path d='M0,-28.8 L2.8,23.3 Q0,32.1 -2.8,23.3 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-15.8 L1.3,23.3 Q0,29.9 -1.3,23.3 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,15.5 L1.7,23.3 Q0,30.5 -1.7,23.3 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(88.3 265.8) rotate(15.6)'><path d='M0,-40.2 L3.1,33.9 Q0,44 -3.1,33.9 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-22.1 L1.5,33.9 Q0,41.5 -1.5,33.9 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,25.1 L1.9,33.9 Q0,42.1 -1.9,33.9 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(210.9 271.7) rotate(16)'><path d='M0,-29.8 L3.3,23.3 Q0,33.8 -3.3,23.3 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-16.4 L1.6,23.3 Q0,31.2 -1.6,23.3 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,14.1 L2,23.3 Q0,31.8 -2,23.3 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(81.7 459.4) rotate(14.2)'><path d='M0,-36.2 L2.8,30.6 Q0,39.6 -2.8,30.6 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-19.9 L1.4,30.6 Q0,37.4 -1.4,30.6 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,22.7 L1.7,30.6 Q0,37.9 -1.7,30.6 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(177.7 475.4) rotate(16.5)'><path d='M0,-28.4 L3.5,21.4 Q0,32.5 -3.5,21.4 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-15.6 L1.7,21.4 Q0,29.8 -1.7,21.4 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,11.7 L2.1,21.4 Q0,30.5 -2.1,21.4 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(51.2 664.9) rotate(14.8)'><path d='M0,-36.7 L3.5,29.7 Q0,41 -3.5,29.7 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-20.2 L1.7,29.7 Q0,38.2 -1.7,29.7 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,19.9 L2.1,29.7 Q0,38.9 -2.1,29.7 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(146.2 581.5) rotate(13.9)'><path d='M0,-39.5 L3.5,32.5 Q0,43.6 -3.5,32.5 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-21.7 L1.7,32.5 Q0,40.9 -1.7,32.5 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,22.8 L2.1,32.5 Q0,41.5 -2.1,32.5 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(70.6 781.4) rotate(15)'><path d='M0,-39.8 L3.1,33.6 Q0,43.6 -3.1,33.6 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-21.9 L1.5,33.6 Q0,41.1 -1.5,33.6 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,24.9 L1.9,33.6 Q0,41.7 -1.9,33.6 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g><g transform='translate(187.1 817) rotate(16.6)'><path d='M0,-32.7 L3,26.6 Q0,36.4 -3,26.6 Z' fill='rgb(44,72,120)' fill-opacity='0.38'/><path d='M0,-18 L1.5,26.6 Q0,33.9 -1.5,26.6 Z' fill='rgb(228,240,255)' fill-opacity='0.28'/><path d='M0,18.1 L1.8,26.6 Q0,34.6 -1.8,26.6 Z' fill='rgb(255,255,255)' fill-opacity='0.4'/></g></svg>";
+$snow-far: "<svg xmlns='http://www.w3.org/2000/svg' width='150' height='150' opacity='0.8'><path d='M16.7,32 L19.9,32.6 M18.5,32.3 L19.5,31.7 M18.5,32.3 L19.2,33.3 M16.7,32 L17.8,35.1 M17.3,33.7 L18.4,34.3 M17.3,33.7 L16.9,34.9 M16.7,32 L14.6,34.6 M15.5,33.5 L15.6,34.6 M15.5,33.5 L14.3,33.6 M16.7,32 L13.4,31.5 M14.9,31.7 L13.9,32.4 M14.9,31.7 L14.1,30.8 M16.7,32 L15.5,28.9 M16,30.3 L15,29.8 M16,30.3 L16.5,29.2 M16.7,32 L18.8,29.5 M17.8,30.6 L17.8,29.4 M17.8,30.6 L19,30.5' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='1.7' stroke-linecap='round' fill='none'/><path d='M16.7,32 L19.9,32.6 M18.5,32.3 L19.5,31.7 M18.5,32.3 L19.2,33.3 M16.7,32 L17.8,35.1 M17.3,33.7 L18.4,34.3 M17.3,33.7 L16.9,34.9 M16.7,32 L14.6,34.6 M15.5,33.5 L15.6,34.6 M15.5,33.5 L14.3,33.6 M16.7,32 L13.4,31.5 M14.9,31.7 L13.9,32.4 M14.9,31.7 L14.1,30.8 M16.7,32 L15.5,28.9 M16,30.3 L15,29.8 M16,30.3 L16.5,29.2 M16.7,32 L18.8,29.5 M17.8,30.6 L17.8,29.4 M17.8,30.6 L19,30.5' stroke='rgb(255,255,255)' stroke-width='0.9' stroke-linecap='round' fill='none'/><circle cx='16.7' cy='32' r='0.8' fill='rgb(255,255,255)'/><path d='M107.3,59.4 L109.4,61.8 M108.5,60.7 L109.6,60.8 M108.5,60.7 L108.5,61.9 M107.3,59.4 L106.4,62.4 M106.8,61.1 L107.3,62.1 M106.8,61.1 L105.8,61.6 M107.3,59.4 L104.3,60.1 M105.6,59.8 L105,60.7 M105.6,59.8 L104.7,59.2 M107.3,59.4 L105.2,57.1 M106.2,58.2 L105.1,58 M106.2,58.2 L106.2,57 M107.3,59.4 L108.3,56.5 M107.9,57.8 L107.4,56.8 M107.9,57.8 L108.8,57.2 M107.3,59.4 L110.4,58.8 M109,59.1 L109.7,58.2 M109,59.1 L110,59.6' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='1.7' stroke-linecap='round' fill='none'/><path d='M107.3,59.4 L109.4,61.8 M108.5,60.7 L109.6,60.8 M108.5,60.7 L108.5,61.9 M107.3,59.4 L106.4,62.4 M106.8,61.1 L107.3,62.1 M106.8,61.1 L105.8,61.6 M107.3,59.4 L104.3,60.1 M105.6,59.8 L105,60.7 M105.6,59.8 L104.7,59.2 M107.3,59.4 L105.2,57.1 M106.2,58.2 L105.1,58 M106.2,58.2 L106.2,57 M107.3,59.4 L108.3,56.5 M107.9,57.8 L107.4,56.8 M107.9,57.8 L108.8,57.2 M107.3,59.4 L110.4,58.8 M109,59.1 L109.7,58.2 M109,59.1 L110,59.6' stroke='rgb(255,255,255)' stroke-width='0.9' stroke-linecap='round' fill='none'/><circle cx='107.3' cy='59.4' r='0.8' fill='rgb(255,255,255)'/><path d='M22.9,114.4 L26.6,115.5 M24.9,115 L26.2,114.4 M24.9,115 L25.7,116.2 M22.9,114.4 L23.8,118.2 M23.4,116.5 L24.5,117.3 M23.4,116.5 L22.7,117.7 M22.9,114.4 L20.1,117.1 M21.3,115.9 L21.2,117.3 M21.3,115.9 L19.9,115.9 M22.9,114.4 L19.2,113.3 M20.9,113.8 L19.6,114.4 M20.9,113.8 L20.1,112.6 M22.9,114.4 L22,110.6 M22.4,112.3 L21.3,111.6 M22.4,112.3 L23.1,111.1 M22.9,114.4 L25.7,111.8 M24.5,113 L24.6,111.6 M24.5,113 L25.9,112.9' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='1.7' stroke-linecap='round' fill='none'/><path d='M22.9,114.4 L26.6,115.5 M24.9,115 L26.2,114.4 M24.9,115 L25.7,116.2 M22.9,114.4 L23.8,118.2 M23.4,116.5 L24.5,117.3 M23.4,116.5 L22.7,117.7 M22.9,114.4 L20.1,117.1 M21.3,115.9 L21.2,117.3 M21.3,115.9 L19.9,115.9 M22.9,114.4 L19.2,113.3 M20.9,113.8 L19.6,114.4 M20.9,113.8 L20.1,112.6 M22.9,114.4 L22,110.6 M22.4,112.3 L21.3,111.6 M22.4,112.3 L23.1,111.1 M22.9,114.4 L25.7,111.8 M24.5,113 L24.6,111.6 M24.5,113 L25.9,112.9' stroke='rgb(255,255,255)' stroke-width='0.9' stroke-linecap='round' fill='none'/><circle cx='22.9' cy='114.4' r='0.8' fill='rgb(255,255,255)'/><path d='M91.8,97.5 L93.7,100.2 M92.8,99 L94,99.3 M92.8,99 L92.7,100.1 M91.8,97.5 L90.4,100.4 M91.1,99.1 L91.4,100.2 M91.1,99.1 L90,99.6 M91.8,97.5 L88.6,97.8 M90,97.6 L89.2,98.5 M90,97.6 L89.1,96.9 M91.8,97.5 L90,94.8 M90.8,96 L89.7,95.8 M90.8,96 L91,94.9 M91.8,97.5 L93.2,94.6 M92.6,95.9 L92.3,94.8 M92.6,95.9 L93.7,95.5 M91.8,97.5 L95.1,97.3 M93.6,97.4 L94.4,96.5 M93.6,97.4 L94.5,98.1' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='1.7' stroke-linecap='round' fill='none'/><path d='M91.8,97.5 L93.7,100.2 M92.8,99 L94,99.3 M92.8,99 L92.7,100.1 M91.8,97.5 L90.4,100.4 M91.1,99.1 L91.4,100.2 M91.1,99.1 L90,99.6 M91.8,97.5 L88.6,97.8 M90,97.6 L89.2,98.5 M90,97.6 L89.1,96.9 M91.8,97.5 L90,94.8 M90.8,96 L89.7,95.8 M90.8,96 L91,94.9 M91.8,97.5 L93.2,94.6 M92.6,95.9 L92.3,94.8 M92.6,95.9 L93.7,95.5 M91.8,97.5 L95.1,97.3 M93.6,97.4 L94.4,96.5 M93.6,97.4 L94.5,98.1' stroke='rgb(255,255,255)' stroke-width='0.9' stroke-linecap='round' fill='none'/><circle cx='91.8' cy='97.5' r='0.8' fill='rgb(255,255,255)'/></svg>";
+$snow-mid: "<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220' opacity='0.9'><path d='M73.6,77.7 L76.6,82.2 M75.3,80.2 L77.1,80.7 M75.3,80.2 L75,82.1 M73.6,77.7 L71.2,82.6 M72.3,80.4 L72.8,82.3 M72.3,80.4 L70.5,81.1 M73.6,77.7 L68.2,78.1 M70.7,77.9 L69.3,79.3 M70.7,77.9 L69.1,76.7 M73.6,77.7 L70.6,73.2 M72,75.3 L70.1,74.8 M72,75.3 L72.3,73.3 M73.6,77.7 L76,72.9 M74.9,75.1 L74.4,73.2 M74.9,75.1 L76.7,74.4 M73.6,77.7 L79,77.4 M76.6,77.6 L77.9,76.2 M76.6,77.6 L78.1,78.8' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='2.3' stroke-linecap='round' fill='none'/><path d='M73.6,77.7 L76.6,82.2 M75.3,80.2 L77.1,80.7 M75.3,80.2 L75,82.1 M73.6,77.7 L71.2,82.6 M72.3,80.4 L72.8,82.3 M72.3,80.4 L70.5,81.1 M73.6,77.7 L68.2,78.1 M70.7,77.9 L69.3,79.3 M70.7,77.9 L69.1,76.7 M73.6,77.7 L70.6,73.2 M72,75.3 L70.1,74.8 M72,75.3 L72.3,73.3 M73.6,77.7 L76,72.9 M74.9,75.1 L74.4,73.2 M74.9,75.1 L76.7,74.4 M73.6,77.7 L79,77.4 M76.6,77.6 L77.9,76.2 M76.6,77.6 L78.1,78.8' stroke='rgb(255,255,255)' stroke-width='1.2' stroke-linecap='round' fill='none'/><circle cx='73.6' cy='77.7' r='1.1' fill='rgb(255,255,255)'/><path d='M197.5,18.7 L202.4,21.3 M200.2,20.2 L202.2,19.7 M200.2,20.2 L200.9,22.1 M197.5,18.7 L197.7,24.3 M197.6,21.8 L199,23.2 M197.6,21.8 L196.3,23.3 M197.5,18.7 L192.8,21.7 M194.9,20.4 L194.4,22.3 M194.9,20.4 L192.9,20 M197.5,18.7 L192.6,16.1 M194.8,17.3 L192.9,17.8 M194.8,17.3 L194.1,15.4 M197.5,18.7 L197.3,13.2 M197.4,15.7 L196,14.2 M197.4,15.7 L198.7,14.1 M197.5,18.7 L202.2,15.8 M200.1,17.1 L200.7,15.2 M200.1,17.1 L202.1,17.5' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='2.3' stroke-linecap='round' fill='none'/><path d='M197.5,18.7 L202.4,21.3 M200.2,20.2 L202.2,19.7 M200.2,20.2 L200.9,22.1 M197.5,18.7 L197.7,24.3 M197.6,21.8 L199,23.2 M197.6,21.8 L196.3,23.3 M197.5,18.7 L192.8,21.7 M194.9,20.4 L194.4,22.3 M194.9,20.4 L192.9,20 M197.5,18.7 L192.6,16.1 M194.8,17.3 L192.9,17.8 M194.8,17.3 L194.1,15.4 M197.5,18.7 L197.3,13.2 M197.4,15.7 L196,14.2 M197.4,15.7 L198.7,14.1 M197.5,18.7 L202.2,15.8 M200.1,17.1 L200.7,15.2 M200.1,17.1 L202.1,17.5' stroke='rgb(255,255,255)' stroke-width='1.2' stroke-linecap='round' fill='none'/><circle cx='197.5' cy='18.7' r='1.1' fill='rgb(255,255,255)'/><path d='M66.5,195.9 L72.3,196.6 M69.7,196.3 L71.4,195 M69.7,196.3 L71.1,197.8 M66.5,195.9 L68.8,201.3 M67.7,198.8 L69.7,199.7 M67.7,198.8 L67.1,200.9 M66.5,195.9 L62.9,200.6 M64.5,198.5 L64.7,200.6 M64.5,198.5 L62.4,198.9 M66.5,195.9 L60.6,195.2 M63.3,195.5 L61.5,196.7 M63.3,195.5 L61.9,193.9 M66.5,195.9 L64.1,190.5 M65.2,192.9 L63.3,192 M65.2,192.9 L65.9,190.9 M66.5,195.9 L70,191.2 M68.4,193.3 L68.2,191.2 M68.4,193.3 L70.5,192.9' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='2.3' stroke-linecap='round' fill='none'/><path d='M66.5,195.9 L72.3,196.6 M69.7,196.3 L71.4,195 M69.7,196.3 L71.1,197.8 M66.5,195.9 L68.8,201.3 M67.7,198.8 L69.7,199.7 M67.7,198.8 L67.1,200.9 M66.5,195.9 L62.9,200.6 M64.5,198.5 L64.7,200.6 M64.5,198.5 L62.4,198.9 M66.5,195.9 L60.6,195.2 M63.3,195.5 L61.5,196.7 M63.3,195.5 L61.9,193.9 M66.5,195.9 L64.1,190.5 M65.2,192.9 L63.3,192 M65.2,192.9 L65.9,190.9 M66.5,195.9 L70,191.2 M68.4,193.3 L68.2,191.2 M68.4,193.3 L70.5,192.9' stroke='rgb(255,255,255)' stroke-width='1.2' stroke-linecap='round' fill='none'/><circle cx='66.5' cy='195.9' r='1.1' fill='rgb(255,255,255)'/><path d='M145.5,168.4 L149.7,171.3 M147.8,170 L149.7,169.7 M147.8,170 L148.3,171.8 M145.5,168.4 L145.1,173.5 M145.3,171.2 L146.4,172.7 M145.3,171.2 L143.9,172.5 M145.5,168.4 L140.8,170.6 M142.9,169.6 L142.2,171.3 M142.9,169.6 L141.2,169.1 M145.5,168.4 L141.2,165.5 M143.1,166.8 L141.3,167 M143.1,166.8 L142.7,165 M145.5,168.4 L145.9,163.2 M145.7,165.5 L144.6,164.1 M145.7,165.5 L147,164.3 M145.5,168.4 L150.1,166.1 M148,167.1 L148.8,165.4 M148,167.1 L149.8,167.7' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='2.3' stroke-linecap='round' fill='none'/><path d='M145.5,168.4 L149.7,171.3 M147.8,170 L149.7,169.7 M147.8,170 L148.3,171.8 M145.5,168.4 L145.1,173.5 M145.3,171.2 L146.4,172.7 M145.3,171.2 L143.9,172.5 M145.5,168.4 L140.8,170.6 M142.9,169.6 L142.2,171.3 M142.9,169.6 L141.2,169.1 M145.5,168.4 L141.2,165.5 M143.1,166.8 L141.3,167 M143.1,166.8 L142.7,165 M145.5,168.4 L145.9,163.2 M145.7,165.5 L144.6,164.1 M145.7,165.5 L147,164.3 M145.5,168.4 L150.1,166.1 M148,167.1 L148.8,165.4 M148,167.1 L149.8,167.7' stroke='rgb(255,255,255)' stroke-width='1.2' stroke-linecap='round' fill='none'/><circle cx='145.5' cy='168.4' r='1.1' fill='rgb(255,255,255)'/></svg>";
+$snow-near: "<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300' opacity='1'><path d='M108.8,73.4 L116.7,75.6 M113.1,74.6 L115.8,73.3 M113.1,74.6 L114.7,77.1 M108.8,73.4 L110.8,81.3 M109.9,77.8 L112.4,79.4 M109.9,77.8 L108.5,80.4 M108.8,73.4 L103,79.1 M105.6,76.6 L105.4,79.5 M105.6,76.6 L102.7,76.7 M108.8,73.4 L100.9,71.2 M104.5,72.2 L101.9,73.5 M104.5,72.2 L102.9,69.7 M108.8,73.4 L106.8,65.5 M107.7,69.1 L105.3,67.4 M107.7,69.1 L109.1,66.5 M108.8,73.4 L114.6,67.7 M112,70.3 L112.2,67.4 M112,70.3 L115,70.2' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M108.8,73.4 L116.7,75.6 M113.1,74.6 L115.8,73.3 M113.1,74.6 L114.7,77.1 M108.8,73.4 L110.8,81.3 M109.9,77.8 L112.4,79.4 M109.9,77.8 L108.5,80.4 M108.8,73.4 L103,79.1 M105.6,76.6 L105.4,79.5 M105.6,76.6 L102.7,76.7 M108.8,73.4 L100.9,71.2 M104.5,72.2 L101.9,73.5 M104.5,72.2 L102.9,69.7 M108.8,73.4 L106.8,65.5 M107.7,69.1 L105.3,67.4 M107.7,69.1 L109.1,66.5 M108.8,73.4 L114.6,67.7 M112,70.3 L112.2,67.4 M112,70.3 L115,70.2' stroke='rgb(255,255,255)' stroke-width='1.6' stroke-linecap='round' fill='none'/><circle cx='108.8' cy='73.4' r='1.4' fill='rgb(255,255,255)'/><path d='M242.1,71.9 L246.6,76.4 M244.6,74.4 L246.8,74.5 M244.6,74.4 L244.6,76.7 M242.1,71.9 L240.4,78 M241.2,75.3 L242.2,77.3 M241.2,75.3 L239.2,76.5 M242.1,71.9 L235.9,73.5 M238.7,72.7 L237.4,74.7 M238.7,72.7 L236.7,71.7 M242.1,71.9 L237.6,67.3 M239.6,69.4 L237.4,69.2 M239.6,69.4 L239.5,67.1 M242.1,71.9 L243.8,65.7 M243,68.5 L242,66.4 M243,68.5 L245,67.3 M242.1,71.9 L248.3,70.3 M245.5,71 L246.8,69.1 M245.5,71 L247.5,72.1' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M242.1,71.9 L246.6,76.4 M244.6,74.4 L246.8,74.5 M244.6,74.4 L244.6,76.7 M242.1,71.9 L240.4,78 M241.2,75.3 L242.2,77.3 M241.2,75.3 L239.2,76.5 M242.1,71.9 L235.9,73.5 M238.7,72.7 L237.4,74.7 M238.7,72.7 L236.7,71.7 M242.1,71.9 L237.6,67.3 M239.6,69.4 L237.4,69.2 M239.6,69.4 L239.5,67.1 M242.1,71.9 L243.8,65.7 M243,68.5 L242,66.4 M243,68.5 L245,67.3 M242.1,71.9 L248.3,70.3 M245.5,71 L246.8,69.1 M245.5,71 L247.5,72.1' stroke='rgb(255,255,255)' stroke-width='1.6' stroke-linecap='round' fill='none'/><circle cx='242.1' cy='71.9' r='1.4' fill='rgb(255,255,255)'/><path d='M103.4,201.1 L108.2,206.5 M106,204.1 L108.6,204.4 M106,204.1 L106,206.7 M103.4,201.1 L101.1,208 M102.1,204.9 L103.2,207.3 M102.1,204.9 L99.9,206.2 M103.4,201.1 L96.3,202.6 M99.5,202 L98,204 M99.5,202 L97.2,200.6 M103.4,201.1 L98.5,195.8 M100.7,198.2 L98.1,197.9 M100.7,198.2 L100.7,195.6 M103.4,201.1 L105.6,194.3 M104.6,197.4 L103.5,195 M104.6,197.4 L106.9,196.1 M103.4,201.1 L110.4,199.6 M107.2,200.3 L108.8,198.2 M107.2,200.3 L109.5,201.6' stroke='rgb(150,178,215)' stroke-opacity='0.75' stroke-width='3' stroke-linecap='round' fill='none'/><path d='M103.4,201.1 L108.2,206.5 M106,204.1 L108.6,204.4 M106,204.1 L106,206.7 M103.4,201.1 L101.1,208 M102.1,204.9 L103.2,207.3 M102.1,204.9 L99.9,206.2 M103.4,201.1 L96.3,202.6 M99.5,202 L98,204 M99.5,202 L97.2,200.6 M103.4,201.1 L98.5,195.8 M100.7,198.2 L98.1,197.9 M100.7,198.2 L100.7,195.6 M103.4,201.1 L105.6,194.3 M104.6,197.4 L103.5,195 M104.6,197.4 L106.9,196.1 M103.4,201.1 L110.4,199.6 M107.2,200.3 L108.8,198.2 M107.2,200.3 L109.5,201.6' stroke='rgb(255,255,255)' stroke-width='1.6' stroke-linecap='round' fill='none'/><circle cx='103.4' cy='201.1' r='1.4' fill='rgb(255,255,255)'/></svg>";
+
+@function svg-tile($svg) {
+  @return url('data:image/svg+xml,#{$svg}');
+}
+
+.sky__band {
+  position: absolute;
+  top: calc(-1 * var(--h, 0px));
+  right: calc(-1 * var(--w, 0px));
+  bottom: 0;
+  left: 0;
+  background-repeat: repeat;
+  will-change: transform;
+}
+
+.sky[data-weather='rainy'] {
+  .sky__fx {
+    background: linear-gradient(rgba(96, 116, 138, 0.1), rgba(96, 116, 138, 0.04));
+    opacity: 1;
+  }
+
+  .sky__band {
+    animation: sky-drift var(--t) linear infinite;
+  }
+
+  .sky__band--far {
+    --w: 120px;
+    --h: 448px;
+    --t: 1.6s;
+
+    background-image: svg-tile($rain-far);
+  }
+
+  .sky__band--mid {
+    --w: 180px;
+    --h: 672px;
+    --t: 1.45s;
+
+    background-image: svg-tile($rain-mid);
+    background-position: 37px 210px;
+  }
+
+  .sky__band--near {
+    --w: 240px;
+    --h: 896px;
+    --t: 1.28s;
+
+    background-image: svg-tile($rain-near);
+    background-position: 91px 400px;
+  }
+}
+
+.sky[data-weather='snowy'] {
+  .sky__fx {
+    background: linear-gradient(rgba(205, 222, 245, 0.16), rgba(225, 235, 248, 0.08));
+    opacity: 1;
+  }
+
+  .sky__band {
+    left: -24px;
+    right: -24px;
+    animation: sky-fall var(--t) linear infinite;
+  }
+
+  .sky__band--far {
+    --h: 150px;
+    --t: 5s;
+    --sway: 6px;
+
+    background-image: svg-tile($snow-far);
+  }
+
+  .sky__band--mid {
+    --h: 220px;
+    --t: 4.4s;
+    --sway: 10px;
+
+    background-image: svg-tile($snow-mid);
+    background-position: 70px 40px;
+    animation-delay: -1.3s;
+  }
+
+  .sky__band--near {
+    --h: 300px;
+    --t: 4s;
+    --sway: 16px;
+
+    background-image: svg-tile($snow-near);
+    background-position: 120px 90px;
+    animation-delay: -2.1s;
+  }
+}
+
+// Fog: puffy soft bands (a long core and two lobes, so the top edge ripples), lower, bigger and faster when near; they drift
+// left by one tile width. Peak alpha ≤ 0.45 and no band above the top fifth, so the HUD and the pigs stay readable through it.
+.sky[data-weather='foggy'] {
+  .sky__fx {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.16), rgba(235, 240, 245, 0.08) 60%, rgba(255, 255, 255, 0.16));
+    opacity: 1;
+  }
+
+  .sky__band {
+    animation: sky-drift var(--t) linear infinite;
+    background-repeat: repeat-x;
+  }
+
+  .sky__band--far {
+    --w: 1400px;
+    --t: 70s;
+
+    background-image:
+      radial-gradient(ellipse 24.0% 7.5% at 22.0% 36.0%, rgba(250, 252, 255, 0.38), rgba(250, 252, 255, 0.27) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 10.8% 3.4% at 13.6% 32.7%, rgba(250, 252, 255, 0.32), rgba(250, 252, 255, 0.23) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 12.0% 3.8% at 29.2% 33.3%, rgba(250, 252, 255, 0.30), rgba(250, 252, 255, 0.21) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 18.0% 6.2% at 68.0% 30.0%, rgba(250, 252, 255, 0.32), rgba(250, 252, 255, 0.22) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 8.1% 2.8% at 61.7% 27.2%, rgba(250, 252, 255, 0.27), rgba(250, 252, 255, 0.19) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 9.0% 3.1% at 73.4% 27.8%, rgba(250, 252, 255, 0.26), rgba(250, 252, 255, 0.18) 40%, rgba(250, 252, 255, 0) 100%);
+    background-size: 1400px 100%;
+  }
+
+  .sky__band--mid {
+    --w: 1600px;
+    --t: 46s;
+
+    background-image:
+      radial-gradient(ellipse 26.0% 8.8% at 30.0% 55.0%, rgba(250, 252, 255, 0.40), rgba(250, 252, 255, 0.28) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 11.7% 3.9% at 20.9% 51.1%, rgba(250, 252, 255, 0.34), rgba(250, 252, 255, 0.24) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 13.0% 4.4% at 37.8% 51.9%, rgba(250, 252, 255, 0.32), rgba(250, 252, 255, 0.22) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 22.0% 7.5% at 78.0% 60.0%, rgba(250, 252, 255, 0.36), rgba(250, 252, 255, 0.25) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 9.9% 3.4% at 70.3% 56.7%, rgba(250, 252, 255, 0.31), rgba(250, 252, 255, 0.21) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 11.0% 3.8% at 84.6% 57.3%, rgba(250, 252, 255, 0.29), rgba(250, 252, 255, 0.20) 40%, rgba(250, 252, 255, 0) 100%);
+    background-size: 1600px 100%;
+  }
+
+  .sky__band--near {
+    --w: 1800px;
+    --t: 36s;
+
+    background-image:
+      radial-gradient(ellipse 28.0% 11.2% at 18.0% 78.0%, rgba(250, 252, 255, 0.44), rgba(250, 252, 255, 0.31) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 12.6% 5.1% at 8.2% 73.0%, rgba(250, 252, 255, 0.37), rgba(250, 252, 255, 0.26) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 14.0% 5.6% at 26.4% 74.0%, rgba(250, 252, 255, 0.35), rgba(250, 252, 255, 0.25) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 24.0% 10.0% at 64.0% 72.0%, rgba(250, 252, 255, 0.40), rgba(250, 252, 255, 0.28) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 10.8% 4.5% at 55.6% 67.6%, rgba(250, 252, 255, 0.34), rgba(250, 252, 255, 0.24) 40%, rgba(250, 252, 255, 0) 100%),
+      radial-gradient(ellipse 12.0% 5.0% at 71.2% 68.4%, rgba(250, 252, 255, 0.32), rgba(250, 252, 255, 0.22) 40%, rgba(250, 252, 255, 0) 100%);
+    background-size: 1800px 100%;
+  }
+}
+
+// A soft-edged arc (each colour fades into the next, alpha ≤ 0.28) with a faint pale inner glow.
+.sky[data-weather='rainbow'] .sky__fx {
+  background:
+    radial-gradient(
+      ellipse 70% 90% at 82% 112%,
+      transparent 56.5%,
+      rgba(255, 130, 130, 0.2) 59.5%,
+      rgba(255, 190, 100, 0.26) 62%,
+      rgba(250, 232, 120, 0.27) 64%,
+      rgba(130, 205, 125, 0.26) 66%,
+      rgba(110, 175, 240, 0.24) 68%,
+      rgba(165, 125, 225, 0.2) 70.5%,
+      transparent 74%
+    ),
+    radial-gradient(ellipse 70% 90% at 82% 112%, transparent 48%, rgba(255, 255, 255, 0.1) 55%, transparent 58%);
+  opacity: 1;
+}
+
+.sky.is-still .sky__band {
+  animation: none;
+}
+
+@keyframes sky-drift {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  to {
+    transform: translate3d(calc(-1 * var(--w, 0px)), var(--h, 0px), 0);
+  }
+}
+
+@keyframes sky-fall {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+
+  50% {
+    transform: translate3d(calc(-1 * var(--sway)), calc(var(--h) / 2), 0);
+  }
+
+  to {
+    transform: translate3d(0, var(--h), 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sky__band {
+    animation: none !important;
+  }
+}

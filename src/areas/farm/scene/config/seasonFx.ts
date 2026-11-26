@@ -77,6 +77,20 @@ export interface FxEmitter {
   /** Anchored spawn radius around the placement's centre, as a share of its display size. */
   anchorSpread?: number;
   layer: 'ground' | 'air' | 'glow';
+  /** Ambient depth bands far / mid / near (size, speed, opacity scale; fx/seasonFxDepth.ts). */
+  depth?: boolean;
+  /** Petal / leaf turning over: the width swings with |cos| (min 0.25) at a rate drawn in this range (Hz). */
+  flip?: Range;
+  /** Drawn with this code-made shared shape (ui/world/fxTextures) instead of the art strip; it is white, `tint` colours it. */
+  code?: 'fxt_spark4' | 'fxt_leaf' | 'fxt_flake' | 'fxt_sunbeam';
+  /** A soft additive halo under each particle (firefly glow, sun-dust core): its colour, size (× particle, kept in `px` when given) and peak alpha (≤ 0.35). */
+  halo?: { tint: number; size: number; alpha: number; px?: Range };
+  /** The wind gusts push it sideways (autumn leaves, winter snow). */
+  gust?: boolean;
+  /** Extra tilt (deg) at the peak of a gust: the fall leans with the wind. */
+  gustTilt?: number;
+  /** Particles spawned at once when a gust begins (wind streaks), on top of the interval spawns. */
+  gustBurst?: Range;
   /** Day / night phases it may appear in (absent = always). */
   phases?: readonly DayPhase[];
 }

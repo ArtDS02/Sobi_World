@@ -66,6 +66,8 @@ export interface FarmView {
   setVisible(visible: boolean): void;
   /** Measured frames per second of the farm loop (dev tools), null before it runs. */
   fps(): number | null;
+  /** The Phaser game itself, for the dev-only fx hook (src/app/devFx.ts). */
+  game(): Phaser.Game;
   destroy(): void;
 }
 
@@ -153,6 +155,7 @@ export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: P
     },
     effects: () => bridge.effects,
     fps: () => (running ? game.loop.actualFps : null),
+    game: () => game,
     destroy: () => {
       bindFarmStage(null);
       resize.disconnect();

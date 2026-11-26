@@ -10,6 +10,7 @@ import type { FarmSnapshot } from '../../store';
 import { SCENE_KEYS } from '../config/phaser';
 import type { FarmBridge, FarmDeps } from '../farmView';
 import { noEffects } from '../feedback/effects';
+import { fxScale } from '../../../../ui/world/fxLevel';
 import { Ambient } from '../fx/ambient';
 import { DayNightDirector } from '../fx/DayNightDirector';
 import { SeasonDirector } from '../fx/SeasonDirector';
@@ -79,11 +80,12 @@ export class MainFarmScene extends Phaser.Scene {
     this.ambient = new Ambient(this, this.pigEnv.reduceMotion);
     this.plates = new Nameplates(this);
     this.gifts = new GiftBoxes(this, this.pigEnv.reduceMotion);
-    this.dayNight = new DayNightLayer(this);
+    const settings = () => this.deps.store.getSnapshot().save?.settings;
+    this.dayNight = new DayNightLayer(this, () => ({ mode: settings()?.effects ?? 'full', still: settings()?.reduceMotion ?? false }));
     const backdrop = Backdrop.follow(this, this.layout, (rect) => this.dayNight.setView(rect));
     const seasonPreview = () => this.bridge.seasonPreview;
     const phase = () => this.dayClock?.phase() ?? 'day';
-    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase);
+    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase, () => this.deps.store.getSnapshot().save?.settings.effects ?? 'full');
     this.drawPlacements();
     this.season.update();
     const preview = () => this.bridge.phasePreview;
@@ -115,6 +117,7 @@ export class MainFarmScene extends Phaser.Scene {
       board: () => this.board,
       gifts: () => this.gifts,
       life: (e) => this.life.onEvent(e),
+      level: () => ({ scale: fxScale(this.deps.store.getSnapshot().save?.settings.effects ?? 'full', false), still: this.pigEnv.reduceMotion() }),
     });
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       off();
@@ -204,6 +207,11 @@ export class MainFarmScene extends Phaser.Scene {
     }
     if (p.badge === 'orders') this.ordersBadge = new Badge(this, img, this.pigEnv.reduceMotion);
     return seasonTag ? tag : null;
+  }
+
+  /** Dev / capture hook (`__sobiFx.play('call:farm@forceGust')`): a wind gust now. */
+  forceGust() {
+    this.season.forceGust();
   }
 
   override update(time: number, delta: number) {
