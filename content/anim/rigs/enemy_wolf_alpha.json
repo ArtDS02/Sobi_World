@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_wolf_alpha_skin", "box": [-187, -353, 373.5, 356] },
+    "skin": { "img": "rig_enemy_wolf_alpha_skin", "box": [-187, -350, 373.5, 353] },
     "skin_attack": { "img": "rig_enemy_wolf_alpha_skin_attack", "box": [-248, -310.5, 496, 313.5] },
-    "skin_cast": { "img": "rig_enemy_wolf_alpha_skin_cast", "box": [-184, -396.5, 368, 399.5] },
-    "skin_hurt": { "img": "rig_enemy_wolf_alpha_skin_hurt", "box": [-224, -325, 447, 328] },
-    "skin_ko": { "img": "rig_enemy_wolf_alpha_skin_ko", "box": [-206, -357, 412, 360] },
-    "skin_victory": { "img": "rig_enemy_wolf_alpha_skin_victory", "box": [-212, -355, 424, 358] }
+    "skin_cast": { "img": "rig_enemy_wolf_alpha_skin_cast", "box": [-183.5, -392.5, 367, 395.5] },
+    "skin_hurt": { "img": "rig_enemy_wolf_alpha_skin_hurt", "box": [-223.5, -323, 446.5, 326] },
+    "skin_ko": { "img": "rig_enemy_wolf_alpha_skin_ko", "box": [-206, -354, 411.5, 357] },
+    "skin_victory": { "img": "rig_enemy_wolf_alpha_skin_victory", "box": [-212, -350.5, 424, 353.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

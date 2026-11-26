@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_shadow_priest_skin", "box": [-133, -411, 266, 414] },
-    "skin_attack": { "img": "rig_enemy_shadow_priest_skin_attack", "box": [-186, -351, 372, 354] },
+    "skin": { "img": "rig_enemy_shadow_priest_skin", "box": [-132, -410.5, 264.5, 413.5] },
+    "skin_attack": { "img": "rig_enemy_shadow_priest_skin_attack", "box": [-184, -351, 369, 354] },
     "skin_cast": { "img": "rig_enemy_shadow_priest_skin_cast", "box": [-175, -420, 350, 423] },
-    "skin_hurt": { "img": "rig_enemy_shadow_priest_skin_hurt", "box": [-175, -328, 350, 331] },
-    "skin_ko": { "img": "rig_enemy_shadow_priest_skin_ko", "box": [-211, -246, 421, 249] },
-    "skin_victory": { "img": "rig_enemy_shadow_priest_skin_victory", "box": [-148, -385, 295, 388] }
+    "skin_hurt": { "img": "rig_enemy_shadow_priest_skin_hurt", "box": [-174.5, -328, 349, 331] },
+    "skin_ko": { "img": "rig_enemy_shadow_priest_skin_ko", "box": [-210, -245.5, 419.5, 248] },
+    "skin_victory": { "img": "rig_enemy_shadow_priest_skin_victory", "box": [-148, -380.5, 295, 383.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
