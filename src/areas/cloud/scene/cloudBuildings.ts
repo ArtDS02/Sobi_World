@@ -9,6 +9,7 @@ import { vi } from '../../../i18n/vi';
 import { CLOUD_BUILDING_ART, CLOUD_DRESSING_ART } from '../logic/art';
 import type { SceneState } from '../logic/derived';
 import { bubbles, drawBadge, splash, type Badge } from './cloudFx';
+import type { EffectsScale } from '../../../systems/animation/rankAtmosphere';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { followContactShadow } from '../../../ui/world/contactShadow';
 import { skinBuildingArt } from '../../../core/config/plotSkins';
@@ -23,6 +24,8 @@ export interface BuildingsDeps {
   press: (img: Img) => void;
   paused: () => boolean;
   reduceMotion: () => boolean;
+  /** The effects intensity (how many drops / bubbles a hover throws). */
+  effects?: () => EffectsScale;
   onPick: (building: BuildingId) => void;
 }
 
@@ -124,8 +127,8 @@ export class CloudBuildings {
     const b = this.list.get(id);
     if (!b) return;
     const top = b.img.y - b.img.displayHeight;
-    if (id === 'spring') return void splash(this.scene, b.img.x, top + b.img.displayHeight * 0.55);
-    if (id === 'cauldron') bubbles(this.scene, b.img.x + b.img.displayWidth * 0.04, top + b.img.displayHeight * 0.3);
+    if (id === 'spring') return void splash(this.scene, b.img.x, top + b.img.displayHeight * 0.75, this.d.effects?.());
+    if (id === 'cauldron') bubbles(this.scene, b.img.x + b.img.displayWidth * 0.04, top + b.img.displayHeight * 0.3, this.d.effects?.());
     this.scene.tweens.add({ targets: b.img, y: b.img.y - 6, duration: 130, yoyo: true, ease: 'Quad.easeOut' });
   }
 

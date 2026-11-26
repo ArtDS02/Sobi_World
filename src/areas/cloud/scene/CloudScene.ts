@@ -22,6 +22,7 @@ import { CloudTierBar } from './cloudTierBar';
 import { canHarvest, watchHarvestCursor } from '../../../ui/world/harvestCursor';
 import { RankLook } from '../../../ui/world/rankLook';
 import { playUpgradeVfx } from '../../../ui/world/upgradeBurst';
+import { fxScale } from '../../../ui/world/fxLevel';
 import type { AreaVfx } from '../../../core/events';
 import { bedArt, paintBackdrop, skinBackdropArt, skinTheme, topOwnedTier, CLOUD_BACKDROP_REST, CLOUD_DESIGN, CLOUD_SAFE, CLOUD_FRAME, CLOUD_SCENERY, CLOUD_VIEW, flowerStageOf, plotCentre, plotIndex, viewableTiers, type CloudPick } from './cloudView';
 
@@ -88,6 +89,7 @@ export class CloudScene extends Phaser.Scene {
       press: (img) => this.press(img),
       paused: () => this.deps.paused(),
       reduceMotion: () => this.deps.reduceMotion(),
+      effects: () => fxScale(this.deps.effects(), false),
       onPick: (building) => this.deps.onPick({ kind: 'building', building }),
     });
     this.bar = new CloudTierBar(this, this.field, {

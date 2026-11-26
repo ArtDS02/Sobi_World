@@ -1,56 +1,48 @@
-// Small moving touches of the Garden scene (GĐ14): the sprinkler's spray and its mist over watered plots, and the name
-// bubble over a hovered building. Drawn in code (no art files); nothing here runs when motion is reduced.
+// Small moving touches of the Garden scene (GĐ14, fx-polish U4): the sprinkler's spray and its mist over watered plots, the harvest
+// flight, the ripening stars, and the name bubble over a hovered building. Shared code-drawn shapes (ui/world/fxTextures.ts), posed
+// on the frame loop (ui/world/piecePlayer.ts); nothing here runs when motion is reduced.
 import * as Phaser from 'phaser';
 import { textureKey } from '../../../ui/world/keys';
 import { SPRINKLER_ART } from '../logic/art';
 import { GARDEN_VIEW } from './gardenView';
+import { hashSeed } from '../../../core/rng';
+import { fxCount, fxRng, fxScale } from '../../../ui/world/fxLevel';
+import type { EffectsMode } from '../../../systems/animation/rankAtmosphere';
+import { ensureFxTextures } from '../../../ui/world/fxTextures';
+import { playPieces, runFor } from '../../../ui/world/piecePlayer';
+import { planDropFan, planHarvest, planMist, planRipen } from '../../../ui/world/worldBursts';
 
-const DROP = 'fx_garden_drop';
+let shot = 0;
+/** A fresh seed per effect (the same order of effects after a load draws the same pictures). */
+const nextRng = (salt: number) => fxRng(hashSeed('garden-fx', salt, (shot += 1)));
 
-function ensureDrop(scene: Phaser.Scene) {
-  if (scene.textures.exists(DROP)) return;
-  const g = scene.make.graphics({ x: 0, y: 0 }, false);
-  g.fillStyle(0x8fd3f4, 1).fillCircle(6, 8, 5).fillTriangle(2, 7, 10, 7, 6, 0);
-  g.fillStyle(0xffffff, 0.9).fillCircle(4.5, 7, 1.6);
-  g.generateTexture(DROP, 12, 14);
-  g.destroy();
-}
-
-/** A burst of drops thrown from the sprinkler's head in a turning fan, falling back in arcs. */
-export function sprayBurst(img: Phaser.GameObjects.Image, level: number, turn: number) {
+/**
+ * A burst of drops thrown from the sprinkler's head in a fan that turns with `turn`: each drop leans along its arc, and lands in a
+ * flat ring with two or three droplets; a pale mist puffs at the head.
+ */
+export function sprayBurst(img: Phaser.GameObjects.Image, level: number, turn: number, mode: EffectsMode = 'full') {
+  const scale = fxScale(mode, false);
   const scene = img.scene;
-  ensureDrop(scene);
   const s = GARDEN_VIEW.spray;
+  const drops = fxCount(s.drops - 1, scale);
+  if (drops === 0) return;
+  ensureFxTextures(scene);
   const nozzle = img.texture.key === textureKey(`${SPRINKLER_ART}_l${level}`) ? GARDEN_VIEW.sprinklerTierNozzles[level] : undefined;
   const x = img.x + img.displayWidth * ((nozzle?.x ?? 0.5) - img.originX);
   const y = img.y + img.displayHeight * ((nozzle?.y ?? 1 - s.headY) - img.originY);
-  for (let k = 0; k < s.drops; k += 1) {
-    const side = k % 2 === 0 ? -1 : 1;
-    const reach = Phaser.Math.Between(s.reach[0], s.reach[1]) * side * (0.6 + 0.4 * Math.abs(Math.sin(turn + k)));
-    const d = scene.add.image(x, y, DROP).setDepth(GARDEN_VIEW.depth.fx).setScale(Phaser.Math.FloatBetween(0.55, 0.85)).setAlpha(0.95);
-    scene.tweens.add({ targets: d, x: x + reach, duration: 760, delay: k * 40, ease: 'Linear' });
-    scene.tweens.add({
-      targets: d,
-      y: y - Phaser.Math.Between(26, 52),
-      duration: 300,
-      delay: k * 40,
-      ease: 'Quad.easeOut',
-      onComplete: () => scene.tweens.add({ targets: d, y: y + Phaser.Math.Between(50, 90), alpha: 0, duration: 460, ease: 'Quad.easeIn', onComplete: () => d.destroy() }),
-    });
-  }
+  const rng = nextRng(level);
+  const pieces = [
+    ...planDropFan({ count: drops, reach: [s.reach[0] + 10, s.reach[1] + 20], rise: [30, 64], ground: [150, 190], spreadMs: 560, sizePx: [24, 30], lean: Math.sin(turn) }, rng),
+    ...planMist(rng, 14, fxCount(2, scale), 0),
+  ];
+  playPieces({ scene, at: { x, y }, pieces, depth: GARDEN_VIEW.depth.fx });
 }
 
-/** A light mist of drops settles on a plot the sprinkler waters. */
-export function mist(scene: Phaser.Scene, x: number, y: number) {
-  ensureDrop(scene);
-  for (let k = 0; k < 5; k += 1) {
-    const d = scene.add
-      .image(x + Phaser.Math.Between(-36, 36), y - Phaser.Math.Between(40, 70), DROP)
-      .setDepth(GARDEN_VIEW.depth.fx)
-      .setScale(0.45)
-      .setAlpha(0);
-    scene.tweens.add({ targets: d, y: d.y + Phaser.Math.Between(34, 50), alpha: { from: 0.85, to: 0 }, duration: 620, delay: k * 70, ease: 'Quad.easeIn', onComplete: () => d.destroy() });
-  }
+/** A light mist settles on a plot the sprinkler waters: pale puffs and a few fine drops. */
+export function mist(scene: Phaser.Scene, x: number, y: number, mode: EffectsMode = 'full') {
+  const scale = fxScale(mode, false);
+  ensureFxTextures(scene);
+  playPieces({ scene, at: { x, y: y - 10 }, pieces: planMist(nextRng(Math.round(x + y)), 34, fxCount(3, scale), fxCount(4, scale)), depth: GARDEN_VIEW.depth.fx });
 }
 
 /** The name bubble over a hovered building. */
@@ -89,55 +81,43 @@ export class NameTip {
   }
 }
 
-const STAR = 'fx_garden_star';
+let harvestFrame = -1;
+let harvestOrder = 0;
+let harvestDelay = 0;
 
-function ensureStar(scene: Phaser.Scene) {
-  if (scene.textures.exists(STAR)) return;
-  const g = scene.make.graphics({ x: 0, y: 0 }, false);
-  g.fillStyle(0xfff3a8, 1).fillPoints(
-    Array.from({ length: 8 }, (_, k) => {
-      const r = k % 2 === 0 ? 8 : 3;
-      const a = (k / 8) * Math.PI * 2 - Math.PI / 2;
-      return new Phaser.Geom.Point(8 + Math.cos(a) * r, 8 + Math.sin(a) * r);
-    }),
-    true,
-  );
-  g.generateTexture(STAR, 16, 16);
-  g.destroy();
-}
-
-/** A harvest: the crop's icon flies from the plot to the bag (top right) while "+n" rises over the plot. */
-export function harvestFly(scene: Phaser.Scene, from: { x: number; y: number }, iconKey: string, amount: number) {
+/** A harvest: the crop's icon arcs from the plot to the bag (top right) and bounces there, a trail of stars fading behind it, while "+n" rises over the plot. */
+export function harvestFly(scene: Phaser.Scene, from: { x: number; y: number }, iconKey: string, amount: number, mode: EffectsMode = 'full', still = false) {
+  const scale = fxScale(mode, still);
+  ensureFxTextures(scene);
   const f = GARDEN_VIEW.harvestFly;
-  const icon = scene.add.image(from.x, from.y - 30, iconKey).setDepth(GARDEN_VIEW.depth.badge - 3);
-  icon.setScale(f.icon / (icon.width || f.icon));
-  const end = icon.scale * 0.5;
-  scene.tweens.add({ targets: icon, y: from.y - 80, duration: 240, ease: 'Quad.easeOut' });
-  scene.tweens.add({ targets: icon, x: f.to.x, y: f.to.y, scale: end, alpha: 0.6, duration: f.ms, delay: 240, ease: 'Cubic.easeIn', onComplete: () => icon.destroy() });
+  // The plots of one harvest (called in the same frame) leave one after another, 60-120 ms apart.
+  const frame = scene.game.loop.frame;
+  harvestOrder = frame === harvestFrame ? harvestOrder + 1 : 0;
+  harvestFrame = frame;
+  harvestDelay = harvestOrder === 0 ? 0 : harvestDelay + 60 + Math.round(nextRng(harvestOrder).next() * 60);
+  const pieces = planHarvest(nextRng(amount), iconKey, f.icon, { x: f.to.x - from.x, y: f.to.y - from.y }, harvestDelay, fxCount(5, scale));
+  playPieces({ scene, at: from, pieces, depth: GARDEN_VIEW.depth.badge - 3 });
   const text = scene.add
     .text(from.x, from.y - 40, `+${amount}`, { fontFamily: GARDEN_VIEW.label.fontFamily, fontSize: `${f.textPx}px`, fontStyle: 'bold', color: f.color, stroke: f.stroke, strokeThickness: 5 })
     .setOrigin(0.5)
-    .setDepth(GARDEN_VIEW.depth.badge - 2);
-  scene.tweens.add({ targets: text, y: from.y - 110, alpha: 0, duration: 1100, ease: 'Quad.easeOut', onComplete: () => text.destroy() });
+    .setDepth(GARDEN_VIEW.depth.badge - 2)
+    .setAlpha(0);
+  const total = 1100;
+  runFor(
+    scene,
+    total,
+    (ms) => {
+      const u = ms / total;
+      text.setY(from.y - 40 - 70 * (1 - (1 - u) * (1 - u))).setAlpha(u < 0.55 ? 1 : (1 - u) / 0.45).setScale(ms < 120 ? 0.7 + 0.4 * (ms / 120) : 1.1 - 0.1 * Math.min(1, (ms - 120) / 120));
+    },
+    () => text.destroy(),
+    harvestDelay,
+  );
+  scene.events.once(Phaser.Scenes.Events.SHUTDOWN, () => text.destroy());
 }
 
-/** Sparkles burst around a crop that just ripened. */
+/** A crop that just ripened: two or three four-point stars pop one after another over it, a few motes rise. */
 export function ripenSparkle(scene: Phaser.Scene, x: number, y: number) {
-  ensureStar(scene);
-  const n = GARDEN_VIEW.ripen.sparkles;
-  for (let k = 0; k < n; k += 1) {
-    const a = (k / n) * Math.PI * 2;
-    const s = scene.add.image(x, y, STAR).setDepth(GARDEN_VIEW.depth.fx).setScale(0.4);
-    scene.tweens.add({
-      targets: s,
-      x: x + Math.cos(a) * Phaser.Math.Between(34, 52),
-      y: y + Math.sin(a) * Phaser.Math.Between(24, 40),
-      scale: { from: 0.9, to: 0.2 },
-      alpha: { from: 1, to: 0 },
-      angle: 120,
-      duration: 700,
-      ease: 'Quad.easeOut',
-      onComplete: () => s.destroy(),
-    });
-  }
+  ensureFxTextures(scene);
+  playPieces({ scene, at: { x, y }, pieces: planRipen(nextRng(Math.round(x))), depth: GARDEN_VIEW.depth.fx });
 }

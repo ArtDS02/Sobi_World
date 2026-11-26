@@ -213,7 +213,7 @@ export class GardenScene extends Phaser.Scene {
     const s = this.workshops.get('sprinkler');
     if (!state || !s || state.sprinkler <= 0 || this.deps.reduceMotion() || !this.sys.isActive()) return;
     this.turn += 0.9;
-    sprayBurst(s.img, state.sprinkler, this.turn);
+    sprayBurst(s.img, state.sprinkler, this.turn, this.deps.effects());
   }
 
   /** A light mist on a few plots of the zone on screen that the sprinkler keeps watered. */
@@ -225,7 +225,7 @@ export class GardenScene extends Phaser.Scene {
     for (let k = 0; k < GARDEN_VIEW.spray.mistPlots && covered.length > 0; k += 1) {
       const slot = covered.splice(Phaser.Math.Between(0, covered.length - 1), 1)[0]!;
       const c = this.field.centre(slot);
-      mist(this, c.x, c.y);
+      mist(this, c.x, c.y, this.deps.effects());
     }
   }
 
@@ -266,7 +266,7 @@ export class GardenScene extends Phaser.Scene {
   private celebrate(harvested: { slot: number; cropId: string; amount: number }[], ripened: number[]) {
     for (const h of harvested) {
       const produce = CROPS[h.cropId]?.produceItem;
-      if (produce) harvestFly(this, this.field.centre(h.slot), KEY(itemArtId(produce), this.textures), h.amount);
+      if (produce) harvestFly(this, this.field.centre(h.slot), KEY(itemArtId(produce), this.textures), h.amount, this.deps.effects(), this.deps.reduceMotion());
     }
     for (const slot of ripened) {
       this.field.hop(slot);
