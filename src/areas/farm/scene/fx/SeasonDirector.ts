@@ -20,6 +20,7 @@ interface Tracked {
   /** Text tag shown only while the art drawn has no painted sign (seasonal art of a signed object). */
   tag: Phaser.GameObjects.Text | null;
   unsignedSeasonal: boolean;
+  refreshShadow?: () => void;
 }
 
 export class SeasonDirector {
@@ -59,8 +60,13 @@ export class SeasonDirector {
    * Draws placement `id` with the current season's art. `tag` (optional) is the name tag of a
    * signed object whose seasonal art lacks the painted sign: it shows only while that art is drawn.
    */
-  track(id: string, img: Phaser.GameObjects.Image, tag: Phaser.GameObjects.Text | null = null) {
-    const t = { id, img, tag, unsignedSeasonal: tag !== null };
+  track(
+    id: string,
+    img: Phaser.GameObjects.Image,
+    tag: Phaser.GameObjects.Text | null = null,
+    refreshShadow?: () => void,
+  ) {
+    const t = { id, img, tag, unsignedSeasonal: tag !== null, refreshShadow };
     this.tracked.push(t);
     if (this.season) this.apply(t, this.season);
   }
@@ -105,6 +111,7 @@ export class SeasonDirector {
     const key = this.scene.textures.exists(seasonal) ? seasonal : textureKey(t.id);
     const next = this.scene.textures.exists(key) ? key : FALLBACK_PROP_KEY;
     if (t.img.texture.key !== next) t.img.setTexture(next);
+    t.refreshShadow?.();
     t.tag?.setVisible(t.unsignedSeasonal && next !== textureKey(t.id));
   }
 }

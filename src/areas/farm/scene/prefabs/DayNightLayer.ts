@@ -18,6 +18,10 @@ const GLOW_PX = 128;
 /** Registry key read by FeetShadow (pig shadows follow the light too). */
 export const SHADOW_LIGHT_KEY = 'dn_shadow';
 
+interface Shadow {
+  setAlpha(alpha: number): unknown;
+}
+
 export class DayNightLayer {
   private sky: Phaser.GameObjects.Image | null = null;
   private readonly art: Phaser.GameObjects.Image[] = [];
@@ -25,7 +29,7 @@ export class DayNightLayer {
   private readonly moon: Phaser.GameObjects.Graphics;
   private readonly ambient: Phaser.GameObjects.Rectangle;
   private readonly glows: Phaser.GameObjects.Image[] = [];
-  private readonly shadows: Phaser.GameObjects.Shape[] = [];
+  private readonly shadows: Shadow[] = [];
   private rect: WorldRect | null = null;
   private look: PhaseLook | null = null;
   /** The look being shown or tweened to. */
@@ -81,9 +85,9 @@ export class DayNightLayer {
   }
 
   /** A static soft shadow whose strength follows the light. */
-  addShadow(shape: Phaser.GameObjects.Shape) {
-    this.shadows.push(shape);
-    if (this.look) shape.setAlpha(Math.min(1, this.look.shadow));
+  addShadow(shadow: Shadow) {
+    this.shadows.push(shadow);
+    if (this.look) shadow.setAlpha(Math.min(1, this.look.shadow));
   }
 
   /** Painted sky art for the blended phases, when the manifest has it (SKY_ART, empty today). */

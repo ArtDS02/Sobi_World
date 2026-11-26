@@ -3,6 +3,7 @@
 // Feedback (§11.3) arrives through bridge.effects (SceneEffects), never from diffing snapshots.
 import * as Phaser from 'phaser';
 import { SEASON_UNSIGNED_IDS, TROUGH_PROP_ID, type AnchorName, type FxId } from '../../../../core/config/assetIds';
+import { followContactShadow } from '../../../../ui/world/contactShadow';
 import { FARM_LAYOUT } from '../config/layout';
 import { FARM_VIEW } from '../config/farmView';
 import { readyOrderCount } from '../../logic/actions/fulfillOrder';
@@ -31,6 +32,11 @@ import { placementTransform, placementView, visibleLayout } from '../view/sceneL
 import { FALLBACK_PROP_KEY, textureKey, troughTextureKey } from '../view/textureKeys';
 import { makeClickable, pickOf } from './farmPick';
 import { warnLoadErrors } from './PreloadScene';
+
+const CONTACT_SHADOW_IDS = new Set([
+  'prop_pig_house', 'prop_hay_shed', 'prop_water_well', 'prop_shop_stall',
+  'prop_order_board', 'prop_windmill',
+]);
 
 export class MainFarmScene extends Phaser.Scene {
   private readonly pigs = new Map<string, PigSprite>();
@@ -157,7 +163,13 @@ export class MainFarmScene extends Phaser.Scene {
         return;
       }
       if (p.role === 'orderBoard') this.board = img;
-      this.season.track(p.id, img, this.dress(img, p));
+      const contact = p.layer > 2 && CONTACT_SHADOW_IDS.has(p.id)
+        ? this.add.image(img.x, img.y, img.texture.key).setDepth(img.depth - 0.5).setVisible(false)
+        : null;
+      this.season.track(
+        p.id, img, this.dress(img, p, contact),
+        contact ? () => followContactShadow(contact, img, 0.23) : undefined,
+      );
     });
   }
 
@@ -168,10 +180,11 @@ export class MainFarmScene extends Phaser.Scene {
   private dress(
     img: Phaser.GameObjects.Image,
     p: FarmLayout['placements'][number],
+    contact: Phaser.GameObjects.Image | null = null,
   ): Phaser.GameObjects.Text | null {
     const t = placementTransform(p, img.width, img.height); // layout editor fields (AD-1)
     img.setScale(t.scaleX, t.scaleY).setAngle(t.angle).setFlipX(t.flipX);
-    const shadow = p.layer > 2 ? addShadow(this, img) : null;
+    const shadow = contact ?? (p.layer > 2 ? addShadow(this, img) : null);
     if (shadow) this.dayNight.addShadow(shadow);
     if (p.decor) {
       this.props.addDecor(p.decor, p.spot ?? 0, img, shadow); // no click, light or obstacle
