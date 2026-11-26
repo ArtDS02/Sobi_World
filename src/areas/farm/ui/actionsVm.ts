@@ -15,6 +15,8 @@ import { feedPig } from '../logic/actions/feedPig';
 import { petPig } from '../logic/actions/petPig';
 import { pigFavorite } from '../logic/bond';
 import { fillTrough } from '../logic/actions/fillTrough';
+import { coinCost, type UpgradeInfo } from '../../../ui/components/popupParts';
+import { itemPicture } from '../../../ui/components/popupParts';
 import { sellPig } from '../logic/actions/sellPig';
 import { sickPigs, treatAll, treatPig } from '../logic/actions/treatPig';
 import { usePotion } from '../logic/actions/usePotion';
@@ -23,7 +25,7 @@ import { BREEDS } from '../logic/config/breeds';
 import type { ErrorCode } from '../../../core/config/errors';
 import { BALANCE } from '../logic/config/balance';
 import { BREED_IDS } from '../logic/config/breeds';
-import type { Gender } from '../../../core/config/ids';
+import type { Gender, ItemId } from '../../../core/config/ids';
 import type { BreedId } from '../logic/config/ids';
 import { levelFromXp, slotUnlock } from '../logic/config/levels';
 import { rarityRank } from '../../../core/config/rarity';
@@ -261,8 +263,16 @@ export function troughUpgrade(save: FarmGame, now: number) {
   const next = nextTroughLevel(save.trough);
   return {
     level: t(vi.trough.level, { level: troughLevel(save.trough), capacity: save.trough.capacity }),
-    upgrade: next
-      ? vm(save, now, t(vi.trough.upgrade, { level: next.level, capacity: next.capacity, cost: costText(next.cost, next.materials) }), (s, c) => upgradeTrough(s, c))
+    upgrade: next ? vm(save, now, vi.popup.upgrade, (s, c) => upgradeTrough(s, c)) : null,
+    info: next
+      ? ({
+          title: t(vi.popup.troughTitle, { level: next.level }),
+          gain: t(vi.popup.troughGain, { capacity: next.capacity }),
+          costs: [
+            coinCost(save.player.gold, next.cost),
+            ...Object.entries(next.materials ?? {}).map(([id, n]) => ({ art: itemPicture(id), name: vi.shop[id as ItemId] ?? id, have: save.inventory[id as ItemId] ?? 0, need: n ?? 0 })),
+          ],
+        } satisfies UpgradeInfo)
       : null,
   };
 }

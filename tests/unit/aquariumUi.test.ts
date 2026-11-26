@@ -102,7 +102,8 @@ describe('a fish card', () => {
     expect(c.pet.reason).toBeNull();
     expect(c.sell.reason).toBeNull();
     expect(c.sell.label).toContain(String(c.quote.price).slice(0, 1));
-    expect(c.quote.lines.at(-1)).toContain('Nhận được');
+    expect(c.quote.rows.map((r) => r.label)).toContain('Giá gốc loài');
+    expect(c.quote.rows.every((r) => r.value !== '')).toBe(true);
     expect(c.purposes.map((p) => p.id)).toEqual(['SHIP', 'BREED', 'PET']);
     expect(fishCardVm(w, 'nope', NOON, 0)).toBeNull();
   });
@@ -134,7 +135,8 @@ describe('the tank, the dock, the bag, breeding', () => {
     expect(v.levelText).toBe('Bể cấp 1: chứa 5 cá (1/5)');
     expect(v.waterState).toBe('Nước trong veo');
     expect(v.upgrade?.reason).toBeNull();
-    expect(v.upgrade?.label).toContain('cấp 2');
+    expect(v.upgradeInfo?.title).toContain('cấp 2');
+    expect(v.upgradeInfo?.costs[0]).toMatchObject({ have: 100_000 });
     expect(v.maxText).toBeNull();
     const poor = tankVm(base([fish()], {}, 0), NOON, 0);
     expect(poor.upgrade?.reason).toBe('Thiếu Sobi Coin');

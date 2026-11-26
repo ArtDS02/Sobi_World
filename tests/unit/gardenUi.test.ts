@@ -130,7 +130,7 @@ describe('workshop card', () => {
     expect(idle.job).toBeNull();
     expect(idle.recipes.map((r) => r.recipe.id)).toEqual(['recipe_pig_feed', 'recipe_premium_feed', 'recipe_fish_feed', 'recipe_ration_hearty', 'recipe_ration_spicy', 'recipe_ration_swift']);
     expect(idle.recipes[0]).toMatchObject({ maxBatches: 2, name: 'Thức ăn heo' });
-    expect(idle.recipes[0]!.inputs).toEqual([{ name: 'Bắp', have: 4, need: 2 }, { name: 'Lúa mì', have: 2, need: 1 }]);
+    expect(idle.recipes[0]!.inputs).toMatchObject([{ name: 'Bắp', have: 4, need: 2 }, { name: 'Lúa mì', have: 2, need: 1 }]);
     expect(idle.recipes[1]!.maxBatches).toBe(0); // no carrot
     w = ok(startCraft(w, { building: 'mill', recipeId: 'recipe_pig_feed', batches: 2 }, ctxAt(T0)));
     const running = workshopVm(w, 'mill', T0 + 15 * 60_000);

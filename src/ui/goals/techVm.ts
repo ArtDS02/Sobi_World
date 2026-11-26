@@ -10,6 +10,8 @@ import { formatInt, t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
 
 export interface TechCostVm {
+  /** Item id (its picture). */
+  id: string;
   name: string;
   have: number;
   need: number;
@@ -20,6 +22,8 @@ export interface TechCardVm {
   name: string;
   desc: string;
   level: string;
+  /** 0..100: levels bought out of all there are. */
+  levelPercent: number;
   now: string;
   next: string | null;
   coins: { have: number; need: number } | null;
@@ -43,10 +47,11 @@ export function techCards(world: WorldSave, now: number, techs: readonly TechDef
       name: def.nameVi,
       desc: def.descVi,
       level: t(vi.tech.level, { level, max: def.levels.length }),
+      levelPercent: (level / def.levels.length) * 100,
       now: level > 0 ? effectText(def.effect, def.levels[level - 1]!.value) : vi.tech.none,
       next: next ? effectText(def.effect, next.value) : null,
       coins: next ? { have: world.wallet.coins, need: next.coins } : null,
-      items: next ? Object.entries(next.items).map(([id, need]) => ({ name: vi.shop[id as ItemId] ?? id, have: world.inventory.items[id] ?? 0, need: need ?? 0 })) : [],
+      items: next ? Object.entries(next.items).map(([id, need]) => ({ id, name: vi.shop[id as ItemId] ?? id, have: world.inventory.items[id] ?? 0, need: need ?? 0 })) : [],
       buy: { label: next ? `${vi.tech.buy} ${formatInt(next.level)}` : vi.tech.max, reason: probe ? vi.error[probe] : null },
     };
   });

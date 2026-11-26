@@ -4,6 +4,12 @@
 
 > **Chính sách (decision 017, gameplay trước, art sau):** danh sách này là backlog của **GĐ14** (art, animation, VFX, âm thanh). Các giai đoạn gameplay GĐ10–GĐ13 chỉ **thêm dòng** vào đây và dùng placeholder; không làm art, và không quay lại phase đã nghiệm thu để làm art hay polish UI. Ảnh tham khảo: `asset/reference/<area>/` (README ở đó). Kế hoạch batch GĐ14 (decision 022): `asset/batches/README.md`.
 
+## Khung popup mới (docs/UI_POPUP_STANDARD.md)
+The new frame is plain CSS and works without art. Wanted later (original designs, transparent PNG, through the manifest):
+- **Title plaque:** painted wooden board, stretchable (9-slice), with an end cap.
+- **Corner decorations:** 2-3 small leaf / flower clusters and a spark mark; at most 2 per popup.
+- **Row icons for the sell breakdown:** quality ribbon and scale weight (today: the happiness and growth HUD icons).
+
 ## Diorama vùng Rừng (decision 064)
 The 6 forest maps render as a Three.js diorama (`src/areas/adventure/scene/diorama/`); things below are still drawn in code or reuse a kit picture that does not fit. Real art wanted (original designs only, decision 048; transparent PNG, painted style like the kit):
 - **Water gate picture:** kit `adv_gate_water.png` is actually a fire gate (hue-shifted in code). Needs a real water gate (arch of wet stone with a water curtain), same size as the other gates.

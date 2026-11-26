@@ -2,14 +2,31 @@
 export const partD = {
   sell: {
     title: "Ship out {name}?",
-    base: "Breed base price: {gold}",
-    quality: "Quality {quality} → x{mult}",
-    weight: "Weight {kg} kg → x{mult}",
-    health: "Sick → x{mult}",
-    market: "Today's market → x{mult}",
-    trait: "Trait → x{mult}",
-    final: "You get: {gold} Sobi Coin",
+    base: "Breed base price",
+    quality: "Quality: {quality}",
+    weight: "Weight: {kg} kg",
+    health: "Sick",
+    market: "Today's market",
+    trait: "Trait",
+    mult: "×{mult}",
+    final: "You get:",
+    finalUnit: "Sobi Coin",
     warning: "A precious pig! Once shipped out it cannot be taken back.",
+  },
+
+  popup: {
+    coin: "Sobi Coin",
+    upgrade: "Upgrade",
+    buy: "Buy",
+    troughTitle: "Upgrade the trough to level {level}",
+    troughGain: "Holds {capacity} portions",
+    springTitle: "Upgrade the spring to level {level}",
+    springGain: "A drop every {interval}, holds {capacity}",
+    sprinklerBuyTitle: "Buy a sprinkler",
+    sprinklerTitle: "Upgrade the sprinkler to level {level}",
+    sprinklerGain: "Waters the first {plots} plots",
+    tankTitle: "Upgrade the tank to level {level}",
+    tankGain: "Holds {capacity} fish",
   },
 
   order: {

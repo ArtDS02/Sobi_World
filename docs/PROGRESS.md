@@ -14,6 +14,46 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Giao diện popup: nhóm 06 (lai giống) đã chuyển khung — ⏸ chờ duyệt
+✅ Vườn lai giống (Vườn, Mây), Chọn bạn phối (Heo), Cho cá đẻ: khung cozy cỡ M, bỏ "Đóng" trùng ✕. Nút lai màu hồng chung; ô / cây đang chọn viền hồng; bảng chọn cây mở ngay dưới bàn lai. Phối heo: chân chỉ còn Hủy / Phối giống; dải hoa và "Hỏi Nhà lai giống" chuyển vào thân; lưới bạn phối cao cố định, cuộn riêng; bạn đang chọn có viền + ✓. Cho cá đẻ: mỗi cặp một thẻ, nút bên phải; hoa tăng đột biến là lưới chip có hình (dùng chung với heo); tiêu đề dùng icon lai giống thay mặt heo. Giá, tỉ lệ, luật, save không đổi.
+🐞 Đã sửa trong lần này: popup phối heo cũ khi túi có nhiều hoa thì dải chip ở chân đè gần hết popup (thân còn 49px).
+🧪 `npm run check` xanh 2535 / 2535. Chụp trong game (sandbox riêng, mục launch tạm đã gỡ), 0 lỗi trang, không lai / phối / đẻ. Chọn hoa: vị trí cuộn giữ nguyên, tỉ lệ đột biến đổi 2% → 12%. Thiếu xu (vườn lai) và thiếu thức ăn (cá) hiện lý do; chụp bằng save thử sửa tạm, đã trả lại bản gốc. Chữ Rất lớn 1280×720 xem vườn lai và phối heo: không tràn ngang, thân cuộn. Chưa xem: thẻ kết quả sau khi lai, popup heo không có bạn phối, tiếng Anh, Electron; chưa chạy e2e.
+📁 `docs/ui-popups/_thu/06-nhom-06-moi.jpg`.
+👉 Chủ dự án: duyệt nhóm 06; sau đó nhóm 07 (kho đồ).
+
+### 2026-11-25 — Giao diện popup: nhóm 05 (chế tạo & đúc khuôn) đã chuyển khung — ⏸ chờ duyệt
+✅ Chủ dự án duyệt nhóm 04. Xưởng đúc khuôn (Vườn, Mây): hai dải "Mẫu cho khu" / "Tự đổi mẫu" lên đầu (trước đây nằm dưới 9 thẻ), chip chọn có viền + ✓; thẻ đã đúc chỉ còn "✓ Đã đúc", thẻ khóa ghi giá và điều kiện một lần, không còn nút chết; thẻ đúc được hiện vật liệu bằng chip có / cần, "Trả xu" nút chính, "Trả Gems" nút phụ. Lò Rèn: nguyên liệu thành chip, "Rèn" chính, "Rèn ×10" phụ, nút ở chân thẻ. `ShopLineVm.skin` (trạng thái + vật liệu), `ForgeVm.inputs` có `have` / `need`; style cũ rời `_cloud.scss`, `_adventure.scss`. Giá, công thức, logic, save không đổi.
+🧪 Chụp trong game (sandbox riêng, mục launch tạm đã gỡ), 0 lỗi trang, không đúc / rèn; trạng thái thiếu chụp bằng save sửa tạm. Bấm chuột thật "Xưởng đúc khuông" ở Vườn và Mây mở đúng xưởng. Chữ Rất lớn 1280×720: không tràn ngang, thân cuộn. Chưa xem: tiếng Anh, Electron; chưa chạy e2e.
+🐞 Có sẵn, chưa sửa: xưởng ở Vườn hiện hình khuôn mây (`skinCardsVm` luôn lấy `skinArtId(id, 'cloud')`).
+📁 `docs/ui-popups/_thu/05-nhom-05-moi.jpg`.
+👉 Chủ dự án: duyệt nhóm 05; sau đó nhóm 06 (lai giống).
+
+### 2026-11-25 — Giao diện popup: nhóm 04 (cửa hàng) đã chuyển khung — ⏸ chờ duyệt
+✅ Chủ dự án duyệt nhóm 03. Đã chuyển: cửa hàng Vườn / Mây / Thủy cung (`dressShopDialog` giờ dùng khung chung cỡ L, ô hình tiêu đề là NPC của khu), Cửa hàng & Lò Rèn (khung + tab), Cửa hàng nông trại 4 tab và Thương nhân (`c-window`). Nút mua một màu hồng ở mọi khu (bỏ màu riêng xanh lá / tím / xanh dương), "Tối đa" thành nút phụ, chữ nhỏ nhất 0,8rem, nút mua một dòng "×1 (xu) 2". Lý do khóa trùng nhau của hai giới tính ghi một lần; tab Chuồng trống có hình; đơn Thương nhân dùng chip "đang có / cần", ba đơn nằm ngang. Xưởng đúc khuôn dùng chung thẻ nên cũng đổi khung (cả thân cuộn, hai cách trả đứng cạnh nhau); phần thẻ Lò Rèn và hai dải chọn mẫu của xưởng đúc sẽ làm ở nhóm 05. Giá, logic mua, save không đổi.
+🧪 Chụp trong game bằng sandbox riêng `%TEMP%\sobiworld-popups-g3` (mục launch tạm, đã gỡ), 0 lỗi trang, không mua gì; Thương nhân có mặt chụp bằng save sửa tạm; nút ở bảng tiện ích bấm không qua con trỏ (lỗi bấm lọt). Chữ Rất lớn 1280×720 xem Vườn và Heo giống: không thẻ nào tràn ngang. Chưa xem: thiếu tiền ở cửa hàng, đồ trang trí đã mua, chuồng còn mua được, tiếng Anh, Electron; chưa chạy e2e (`.shop__tab`, `.shop__actions button` đã giữ).
+📁 `docs/ui-popups/_thu/04-nhom-04-moi.jpg`.
+👉 Chủ dự án: duyệt nhóm 04; sau đó nhóm 05 (chế tạo & đúc khuôn).
+
+### 2026-11-25 — Giao diện popup: nhóm 03 (nâng cấp) đã chuyển khung — ⏸ chờ duyệt
+✅ Chủ dự án duyệt nhóm 02. Đã chuyển: nâng bậc khu vườn, nâng bậc tầng mây (`tierUpgradeDialog.ts`: hai thẻ trước → sau, chip "đang có / cần", ô thiếu ghi chỗ kiếm; bỏ "Đóng"; cỡ M qua `useCozyFrame(body, { wide: true })`), cửa sổ Công nghệ (`c-window`, 2 cột, thanh cấp, chip chi phí, mục đã tối đa không còn nút khóa). Quy tắc cửa sổ của giếng thành quy tắc chung cho mọi `c-window` cozy. Style cũ `.tier-dialog`, `.tech` rời `_cloud.scss`, `_adventure.scss` sang `_popup.scss`. Chuỗi `plotTier.needItems` đổi "dòng ✗" → "ô có dấu !". Logic, giá, save không đổi.
+🧪 `npm run check` xanh 2535 / 2535 (gồm test mới của phiên sửa bấm lọt); sửa 1 test theo câu chữ mới. Chụp trong game bằng sandbox riêng `%TEMP%\sobiworld-popups-g3` (mục launch tạm, đã gỡ), 0 lỗi trang, không mua gì; trạng thái thiếu xu / vật liệu chụp bằng save sửa tạm. Nâng bậc khu và tầng ở chữ Rất lớn 1280×720 không phải cuộn, Công nghệ chỉ cuộn thân. Chưa xem: đã ở bậc cao nhất, tiếng Anh, Electron; e2e (`adventure.spec` dùng `data-tech`, đã giữ) chưa chạy.
+🐞 Lỗi bấm lọt cũng có ở Vườn: bấm chuột "Nâng cấp khu vực" mở Vòi tưới. Đã báo phiên đang sửa (tách riêng, cùng thư mục: `phaser.ts`, `aquarium.spec.ts`, `canvasInput.test.ts` là của phiên đó).
+📁 `docs/ui-popups/_thu/03-nhom-03-moi.jpg`.
+👉 Chủ dự án: duyệt nhóm 03; sau đó nhóm 04 (cửa hàng).
+
+### 2026-11-25 — Giao diện popup: nhóm 02 (công trình & ô trồng) đã chuyển khung — ⏸ chờ duyệt
+✅ Chủ dự án duyệt nhóm 01. Đã chuyển: đổ máng ăn, giếng nước (`c-window`, dùng chung mixin khung), máy xay, thùng ủ, vòi tưới, suối mây, vạc nấu, ô đất, ô hoa, bể cá (cả màn chọn công thức và chưa xây). Thêm `src/ui/components/popupParts.ts` (thanh tiến độ, chip chi phí, thẻ nâng cấp, `itemPicture`); chi phí nâng cấp ra khỏi nút, nút chỉ ghi "Nâng cấp" / "Mua"; nút nhận màu xanh. View model thêm dữ liệu hiển thị (`info`, `upgradeInfo`, `art`, `percent`); tách `cloudSpringVm.ts`, `gardenSprinklerVm.ts` (guard 300 dòng); bỏ 5 chuỗi nâng cấp cũ, thêm nhóm `popup.*` (vi + en); sửa 2 test theo dữ liệu mới. Logic game, giá và save không đổi.
+🧪 `npm run check` xanh. Chụp trong game (sandbox `sandbox-popups`), 0 lỗi trang, không cuộn ngang, không bấm nút trong popup; bấm ô ruộng để mở thẻ có hái / gieo trong save thử (đã khôi phục). Máng còn nâng cấp và máy xay rảnh chụp bằng bản save thử sửa tạm; chữ Rất lớn + màu dễ nhìn 1280×720: chỉ thân cuộn. Chưa xem: công trình chưa xây, ô héo, trứng đang ấp trong popup bể, bể còn nâng cấp, tiếng Anh, Electron; chưa chạy e2e.
+🐞 Lỗi có sẵn, chưa sửa: ở Thủy cung, bấm chuột "Mở rộng ô" trong bảng tiện ích mở Bến câu cá thay vì Bể cá (gọi nút không qua con trỏ thì đúng Bể cá: nghi cú bấm lọt xuống cảnh, trúng bến câu). Chưa thử các khu khác.
+📁 `docs/ui-popups/_thu/02-nhom-02-moi.jpg`.
+👉 Chủ dự án: duyệt nhóm 02; sau đó nhóm 03 (nâng cấp).
+
+### 2026-11-25 — Giao diện popup: chuẩn được duyệt, nhóm 01 (hộp thoại nhỏ) đã chuyển khung — ⏸ chờ duyệt
+✅ Nhánh `ui-popup-standard` (tách từ `map-forest-3d`, chưa commit). Chủ dự án duyệt khung của `docs/UI_POPUP_STANDARD.md` (bỏ "Đóng" trùng ✕; mua dùng hồng, xanh chỉ cho nhận / thu hoạch; mascot chỉ NPC đúng khu; chưa thêm −/+; màu đã làm đậm). Khung bật riêng từng popup bằng `useCozyFrame(body, { closeOnly })`. Đã chuyển: xuất chuồng, đổi tên, mua vật phẩm, chọn heo giao đơn (thêm hình heo), nhận heo con, hộp xác nhận ghi đè dữ liệu (nhập file, khôi phục, chơi lại, bắt đầu mới: nút đỏ, dấu "!"), kết quả kiểm tra file lưu, mở khu vườn, mở tầng mây (thêm chip xu có / cần), bán cá (bảng dòng giá), cổng dịch chuyển (danh sách chọn). Logic game và save không đổi; chuỗi `sell.*`, `aquarium.quote.*` tách nhãn / giá trị (vi + en); `quoteLines` → `quoteRows` (sửa 1 test).
+🧪 `npm run check` xanh (2534 / 2534). Chụp trong game (sandbox `sandbox-popups`, 1600×900): 11 popup của nhóm 01, 0 lỗi trang, không cuộn ngang, không bấm nút xác nhận nào. Cỡ chữ Rất lớn + màu dễ nhìn ở 1280×720: Xuất chuồng không phải cuộn, cổng dịch chuyển chỉ cuộn thân. Chưa xem: nhận heo con (save thử không có), nhập file / bắt đầu mới (cùng khung với khôi phục), tiếng Anh, bản Electron; chưa chạy e2e.
+📁 `docs/ui-popups/_thu/01-nhom-01-moi.jpg` (11 popup mới), `01-so-sanh.jpg`.
+👉 Chủ dự án: duyệt nhóm 01; sau đó nhóm 02 (công trình & ô trồng).
+
 ### 2026-11-25 — Map Adventure forest-3d: cây 3D trượt, TẠM TẮT cây trong 6 map Rừng — ⏸ tạm dừng
 ⚠️ Ba kỹ thuật tán cây dựng bằng code (icosphere ghép thùy, ô lá Worley, cục chồng theo ảnh lookdev ChatGPT) đều không đạt; C1b-3a v3 nghiệm thu 1,25/1,0/1,25, chủ dự án chấm 3/10 ("quá giả"). Commit làm nền `7e6aa6e0` (đường geo=1 chỉ ở lab).
 ✅ Theo chủ dự án: `TREES_HIDDEN = true` trong `src/areas/adventure/scene/diorama/dressTrees.ts`. Ô chặn có cây vẽ thành bụi thấp (vẫn chặn), cây viền ngoài map bỏ; nền, địa hình 2.5D, nước, vật, mái vùng ẩn giữ nguyên; content/ và save không đổi. Bật lại: đặt `false`.

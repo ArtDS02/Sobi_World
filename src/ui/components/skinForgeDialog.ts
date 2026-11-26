@@ -1,5 +1,5 @@
 // The plot skin forge dialog (decision 056), shared by the Cloud and the Garden: the shop grid of skins (owned, forgeable,
-// locked with its hint) over the strip that dresses the cloud tier / garden zone on screen. Plain DOM; the Area runs the actions.
+// locked with its hint) under the strips that dress the cloud tier / garden zone on screen. Plain DOM; the Area runs the actions.
 import { formatInt, t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
 import { el } from '../dom';
@@ -45,10 +45,9 @@ export function skinForgeBody(v: SkinForgeView, h: SkinForgeHandlers): HTMLEleme
       on: { click: () => h.onAuto(c.mode) },
     }),
   );
-  return el(
+  const strips = el(
     'div',
-    { class: 'skin-forge' },
-    shopGrid(`${vi.plotSkin.intro} · ${formatInt(v.gems)} Gems`, v.cards, h.onForge, { label: vi.plotSkin.balanceCoins, value: formatInt(v.coins) }),
+    { class: 'skin-strips' },
     el('div', { class: 'skin-strip' }, el('b', { text: t(vi.plotSkin.stripTitle, { group: v.groupName }) }), el('div', { class: 'skin-strip__chips' }, ...chips), el('small', { text: vi.plotSkin.stripHint })),
     el(
       'div',
@@ -57,5 +56,10 @@ export function skinForgeBody(v: SkinForgeView, h: SkinForgeHandlers): HTMLEleme
       el('div', { class: 'skin-strip__chips', attrs: { role: 'group', 'aria-label': vi.plotSkin.auto.title } }, ...autoChips),
       el('small', { text: v.auto.showing ? `${v.auto.showing} · ${vi.plotSkin.auto.hint}` : vi.plotSkin.auto.hint }),
     ),
+  );
+  return el(
+    'div',
+    { class: 'skin-forge' },
+    shopGrid(`${vi.plotSkin.intro} · ${formatInt(v.gems)} Gems`, v.cards, h.onForge, { label: vi.plotSkin.balanceCoins, value: formatInt(v.coins) }, [strips]),
   );
 }

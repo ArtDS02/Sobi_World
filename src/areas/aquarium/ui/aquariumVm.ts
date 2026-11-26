@@ -7,6 +7,8 @@ import { ITEMS } from '../../../core/config/items';
 import { WORLD_LEVELS } from '../../../core/config/progression';
 import { levelProgress, worldXp } from '../../../core/progression/levels';
 import type { WorldSave } from '../../../core/save/world';
+import { coinCost, type UpgradeInfo } from '../../../ui/components/popupParts';
+import { itemPicture } from '../../../ui/components/popupParts';
 import { formatDuration, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { TRAITS } from '../../../systems/breeding';
@@ -114,6 +116,10 @@ export interface TankVm {
   scalesText: string;
   eggs: string[];
   upgrade: ButtonVm | null;
+  /** What the next level gives and takes (null at the top). */
+  upgradeInfo: UpgradeInfo | null;
+  /** 0..100: the waiting fish scales against what the tank can keep. */
+  scalesPercent: number;
   upgradeNeeds: { name: string; have: number; need: number }[];
   maxText: string | null;
 }
@@ -127,7 +133,6 @@ export function tankVm(world: WorldSave, now: number, dayOffsetMs: number): Tank
         .filter(([, n]) => (n ?? 0) > 0)
         .map(([id, n]) => ({ name: nameOfItem(id), have: world.inventory.items[id] ?? 0, need: n ?? 0 }))
     : [];
-  const matText = needs.map((m) => ` + ${m.need} ${m.name}`).join('');
   const error = next ? probe(world, (w, c) => upgradeTank(w, {}, c), now, dayOffsetMs) : null;
   const lack = needs.find((m) => m.have < m.need);
   return {
@@ -143,10 +148,23 @@ export function tankVm(world: WorldSave, now: number, dayOffsetMs: number): Tank
     ),
     upgrade: next
       ? {
-          label: t(vi.aquarium.upgrade, { level: next.level, capacity: next.capacity, price: `${gold(next.price)}${matText}` }),
+          label: vi.popup.upgrade,
           reason: error === 'INSUFFICIENT_GOLD' ? vi.aquarium.noGold : lack ? t(vi.aquarium.noMaterial, { name: lack.name }) : error ? reasonFor(error) : null,
         }
       : null,
+    upgradeInfo: next
+      ? {
+          title: t(vi.popup.tankTitle, { level: next.level }),
+          gain: t(vi.popup.tankGain, { capacity: next.capacity }),
+          costs: [
+            coinCost(world.wallet.coins, next.price),
+            ...Object.entries(next.materials)
+              .filter(([, n]) => (n ?? 0) > 0)
+              .map(([id, n]) => ({ art: itemPicture(id), name: nameOfItem(id), have: world.inventory.items[id] ?? 0, need: n ?? 0 })),
+          ],
+        }
+      : null,
+    scalesPercent: (a.tank.scales / Math.max(1, scalesCap(a.tank.level))) * 100,
     upgradeNeeds: needs,
     maxText: next ? null : vi.aquarium.upgradeMax,
   };

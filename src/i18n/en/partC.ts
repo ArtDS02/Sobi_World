@@ -97,7 +97,7 @@ export const partC = {
     needPlots: "Needs all {plots} plots",
     needLevel: "Needs level {level}",
     needCoins: "Short {n} Sobi Coin",
-    needItems: "Missing items (see the ✗ rows)",
+    needItems: "Missing items (see the ones marked !)",
     plotLine: "{name}",
     from: { sobi_farm: "From the Farm", sobi_garden: "From the Garden", sobi_aquarium: "From the Aquarium (scales, pearls)", sobi_cloud: "From the Cloud (picked flowers)", sobi_adventure: "From Adventure (loot)" },
   },
@@ -937,7 +937,6 @@ export const partC = {
     hint: "Pigs eat from the trough by themselves even while the game is closed. Fill it up before you leave.",
     fill: "Pour {n} portions",
     level: "Trough level {level} (holds {capacity} portions)",
-    upgrade: "Upgrade to level {level}: holds {capacity} portions ({cost})",
     maxLevel: "The trough is at its highest level.",
   },
 

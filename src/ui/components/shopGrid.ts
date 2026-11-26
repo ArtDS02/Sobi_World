@@ -2,13 +2,15 @@
 // intro and the Sobi Coin balance, then a grid of cards — the item's picture, a tag (seed, fertilizer…), its name, what
 // it does, the price of one, what the bag holds — each with a quantity field, a "Max" button and one buy button that shows
 // the total (decision 057, B2: any quantity; a skin card keeps its fixed buttons). Only the grid scrolls. Every button says why it is off, and the card writes it out too. Plain DOM from view data; the Area
-// decides what is sold and runs the purchase. `theme` picks the Area's colours.
+// decides what is sold and runs the purchase. `theme` picks the Area's shopkeeper; buttons look the same everywhere.
 import { AREA_HUD_ART } from '../../core/config/assetIds';
 import { clampQty, PURCHASE_QTY_MAX } from '../../core/inventory/quantity';
 import { t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
 import { el } from '../dom';
+import { useCozyFrame } from './dialog';
 import { art } from './icon';
+import { costList, type CostVm } from './popupParts';
 
 export interface ShopBuyVm {
   count: number;
@@ -40,6 +42,8 @@ export interface ShopLineVm {
   buys: ShopBuyVm[];
   /** Any-quantity purchase: the most the balance pays for (0 = none) and a dry-run of the real purchase for a count. */
   qty?: ShopQtyVm;
+  /** A skin's card: owned and locked ones show one mark and no dead buttons; a forgeable one shows what it takes. */
+  skin?: { state: 'owned' | 'locked' | 'ready'; materials: CostVm[] };
 }
 
 export interface ShopQtyVm {
@@ -149,8 +153,25 @@ function fixedBuys(l: ShopLineVm, onBuy: (itemId: string, count: number) => void
     );
 }
 
+/** Owned: nothing left to do. Locked: the price and how to open it, once. */
+function settledSkin(l: ShopLineVm, state: 'owned' | 'locked'): HTMLElement[] {
+  if (state === 'owned') return [el('p', { class: 'c-shop__mark c-shop__mark--owned', text: `✓ ${l.line}` })];
+  return [el('p', { class: 'c-shop__each' }, coin(), el('b', { text: l.each })), el('p', { class: 'c-shop__mark c-shop__mark--locked', text: l.line, attrs: { role: 'note' } })];
+}
+
 function card(l: ShopLineVm, onBuy: (itemId: string, count: number) => void): HTMLElement {
   const off = offLines(l.buys);
+  const skin = l.skin;
+  if (skin && skin.state !== 'ready') {
+    return el(
+      'article',
+      { class: `c-shop__card c-shop__card--${l.kind} is-${skin.state}`, data: { item: l.itemId } },
+      el('span', { class: 'c-shop__tag', text: tagOf(l.kind) }),
+      el('div', { class: 'c-shop__pic' }, art(l.art, 'c-shop__art')),
+      el('h3', { class: 'c-shop__name', text: l.name, attrs: { title: l.name } }),
+      ...settledSkin(l, skin.state),
+    );
+  }
   return el(
     'article',
     { class: `c-shop__card c-shop__card--${l.kind}`, data: { item: l.itemId } },
@@ -158,14 +179,16 @@ function card(l: ShopLineVm, onBuy: (itemId: string, count: number) => void): HT
     el('span', { class: 'c-shop__owned', text: l.owned }),
     el('div', { class: 'c-shop__pic' }, art(l.art, 'c-shop__art')),
     el('h3', { class: 'c-shop__name', text: l.name, attrs: { title: l.name } }),
-    el('p', { class: 'c-shop__line', text: l.line, attrs: { title: l.line } }),
-    el('p', { class: 'c-shop__each' }, coin(), el('b', { text: l.each })),
+    // A forgeable skin: its materials as have / need; the two prices are on the buttons.
+    skin ? costList(skin.materials) : el('p', { class: 'c-shop__line', text: l.line, attrs: { title: l.line } }),
+    skin ? null : el('p', { class: 'c-shop__each' }, coin(), el('b', { text: l.each })),
     ...(l.qty ? qtyBuy(l, l.qty, onBuy) : [fixedBuys(l, onBuy)]),
     off.length ? el('p', { class: 'c-shop__off', attrs: { role: 'note' } }, ...off.map((text) => el('span', { text }))) : null,
   );
 }
 
-export function shopGrid(intro: string, lines: readonly ShopLineVm[], onBuy: (itemId: string, count: number) => void, balance?: ShopBalance): HTMLElement {
+/** `between` sits between the head and the cards (the skin forge's dressing strips). */
+export function shopGrid(intro: string, lines: readonly ShopLineVm[], onBuy: (itemId: string, count: number) => void, balance?: ShopBalance, between: readonly HTMLElement[] = []): HTMLElement {
   return el(
     'div',
     { class: 'c-shop' },
@@ -175,6 +198,7 @@ export function shopGrid(intro: string, lines: readonly ShopLineVm[], onBuy: (it
       el('p', { class: 'c-shop__intro', text: intro }),
       balance ? el('span', { class: 'c-shop__balance', attrs: { title: balance.label } }, coin(), el('small', { text: balance.label }), el('b', { text: balance.value })) : null,
     ),
+    ...between,
     el('div', { class: 'c-shop__grid' }, ...lines.map((l) => card(l, onBuy))),
   );
 }
@@ -193,18 +217,11 @@ export function guardBuy(onBuy: (itemId: string, count: number) => void, clock: 
   };
 }
 
-/** Dresses an open dialog as a wide shop panel in the Area's colours, with a small close button in its corner. */
-export function dressShopDialog(body: HTMLElement, theme: 'garden' | 'cloud' | 'aquarium') {
-  const panel = body.closest('.c-dialog__panel');
-  if (!panel) return;
-  panel.classList.add('c-dialog__panel--shop', `c-shop--${theme}`);
-  const closer = panel.querySelector<HTMLButtonElement>('.c-dialog__bar button');
-  const x = el('button', {
-    class: 'c-shop__close',
-    text: '×',
-    attrs: { type: 'button', 'aria-label': vi.areaHud.close, title: vi.areaHud.close },
-    on: { click: () => closer?.click() },
-  });
-  panel.prepend(x);
-  x.focus(); // the bar's button, focused by openDialog, is hidden in a shop
+/** The Area's own shopkeeper stands in the title's picture slot (standard §8: only characters the game already has). */
+const KEEPERS = { garden: 'prop_animal_duck', cloud: 'prop_npc_alchemist', aquarium: 'prop_animal_hen_cream' } as const;
+
+/** Dresses an open dialog as a large shop panel: the shared frame, the shopkeeper, only the grid scrolls. */
+export function dressShopDialog(body: HTMLElement, theme: keyof typeof KEEPERS) {
+  body.closest('.c-dialog__panel')?.classList.add('c-dialog__panel--store', `c-shop--${theme}`);
+  useCozyFrame(body, { closeOnly: true, size: 'l', picture: KEEPERS[theme] });
 }

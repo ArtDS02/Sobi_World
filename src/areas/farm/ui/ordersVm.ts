@@ -21,8 +21,8 @@ export interface OrderCardVm {
   fulfilled: boolean;
   /** The "Giao đơn" button; disabled with a reason when no pig fits. */
   button: Pick<ActionVm, 'label' | 'reason'>;
-  /** Pigs that meet the order, each with the bound fulfillOrder action. */
-  choices: ActionVm[];
+  /** Pigs that meet the order, each with its picture (manifest id) and the bound fulfillOrder action. */
+  choices: (ActionVm & { artId: string })[];
 }
 
 export function ordersVm(save: FarmGame, now: number): OrderCardVm[] {
@@ -31,12 +31,13 @@ export function ordersVm(save: FarmGame, now: number): OrderCardVm[] {
     .filter((o) => o.expiresAt > now)
     .sort((a, b) => a.createdAt - b.createdAt || a.id.localeCompare(b.id))
     .map((o) => {
-      const choices: ActionVm[] =
+      const choices: OrderCardVm['choices'] =
         o.fulfilledAt !== null
           ? []
           : save.pigs
               .filter((p) => pigMeetsOrder(p, o, bonus))
               .map((p) => ({
+                artId: BREEDS[p.breed].artId,
                 label: t(vi.order.pigChoice, { name: p.name, happiness: happiness(p, bonus) }),
                 reason: null,
                 run: (s, c) => fulfillOrder(s, { orderId: o.id, pigId: p.id }, c),

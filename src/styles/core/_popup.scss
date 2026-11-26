@@ -1,0 +1,1339 @@
+// Cozy popup frame (docs/UI_POPUP_STANDARD.md). Opt-in with `.c-dialog__panel--cozy` while the groups move over one by one.
+@use 'sass:color';
+@use 'tokens' as *;
+
+// Standard §2 palette. Warnings go through the easy-to-see variables so that mode keeps working.
+$pu-paper: #fff2d9;
+$pu-ivory: #fff9ec;
+$pu-line: #f7d9a6;
+$pu-honey: #d99a55;
+$pu-wood: #b87943;
+$pu-wood-deep: #a96b38;
+$pu-chestnut: #75452d;
+$pu-ink: #68432e;
+$pu-ink-soft: #83604a;
+$pu-action: #e04468;
+$pu-action-deep: #b82e52;
+$pu-bad: var(--c-danger, #b93232);
+$pu-bad-soft: var(--c-danger-soft, #ffe3e0);
+$pu-reward: #ffe7a8;
+$pu-close: #e8586f;
+$pu-off: #eee1c9;
+$pu-go: #4f7f14;
+$pu-go-deep: #38600b;
+$pu-good: var(--c-success, #227535);
+
+$pu-size-s: 32rem;
+$pu-size-m: 40rem;
+$pu-size-l: 64rem;
+$pu-radius: 1.75rem;
+$pu-plaque-lift: 1.5rem;
+$pu-shadow: 0 18px 40px rgba(59, 42, 38, 0.28);
+
+@mixin cozy-frame {
+  max-width: $pu-size-s;
+  max-height: calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2}));
+  margin-top: $pu-plaque-lift; // room for the plaque that stands above the frame
+  color: $pu-ink;
+  background: $pu-paper;
+  border: 3px solid $pu-honey;
+  border-radius: $pu-radius;
+  box-shadow: inset 0 0 0 3px $pu-line, $pu-shadow;
+
+  // Stitched line just inside the frame.
+  &::after {
+    position: absolute;
+    inset: 0.45rem;
+    pointer-events: none;
+    content: '';
+    border: 2px dashed rgba($pu-honey, 0.45);
+    border-radius: calc(#{$pu-radius} - 0.45rem);
+  }
+
+}
+
+// The wooden title plaque; `$badge` is its picture slot.
+@mixin cozy-plaque($badge) {
+  position: relative;
+  z-index: 1;
+  justify-content: center;
+  gap: $sp-3;
+  min-height: 4.25rem;
+  margin: (-$pu-plaque-lift) 0.6rem 0;
+  padding: $sp-2 $sp-4;
+  font-size: 1.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  text-shadow: 0 2px 0 $pu-chestnut, 0 0 3px rgba($pu-chestnut, 0.6);
+  text-wrap: balance;
+  // Two soft grain lines over the wood gradient: CSS only, until the plaque art exists (standard §9).
+  background:
+    linear-gradient(transparent 31%, rgba($pu-chestnut, 0.12) 32%, transparent 35%, transparent 70%, rgba(#fff, 0.1) 71%, transparent 74%),
+    linear-gradient(color.adjust($pu-wood, $lightness: 4%), $pu-wood-deep);
+  border: 3px solid $pu-chestnut;
+  border-radius: 1.4rem;
+  box-shadow: inset 0 2px 0 rgba(#fff, 0.3), 0 4px 0 rgba($pu-chestnut, 0.3);
+
+  #{$badge} {
+    width: 3rem;
+    height: 3rem;
+    text-shadow: none;
+    background: $pu-ivory;
+    border: 3px solid $pu-line;
+
+    .c-icon {
+      width: 2.1rem;
+      height: 2.1rem;
+    }
+
+    &--alert {
+      font-size: 1.8rem;
+      font-weight: 800;
+      line-height: 1;
+      color: $pu-bad;
+      text-shadow: none;
+    }
+  }
+}
+
+.c-dialog__panel.c-dialog__panel--cozy {
+  @include cozy-frame;
+
+  > .c-dialog__title {
+    @include cozy-plaque('.c-dialog__badge');
+  }
+
+  > .c-dialog__body {
+    padding: $sp-3 1.25rem;
+    scrollbar-color: $pu-honey transparent;
+    scrollbar-width: thin;
+    scrollbar-gutter: auto;
+  }
+
+  > .c-dialog__bar {
+    gap: $sp-3;
+    padding: $sp-1 1.25rem 1.25rem;
+    background: none;
+    border: 0;
+
+    // Nothing left to show once the repeated closing button is gone.
+    &:has(> .c-dialog__footer:empty:only-child) {
+      padding: 0 0 $sp-3;
+    }
+  }
+
+  // The popup's own actions: in the bar, or in the body when the dialog redraws itself.
+  > .c-dialog__bar .c-button,
+  > .c-dialog__body .c-action > .c-button:not(.c-choice) {
+    width: 100%;
+    min-height: 3rem;
+    font-size: 1.25rem; // large bold text: white on the action colour passes 3:1
+    font-weight: 800;
+
+    &:not(:disabled) {
+      color: #fff;
+      background: $pu-action;
+      box-shadow: inset 0 2px 0 rgba(#fff, 0.28), 0 4px 0 $pu-action-deep;
+    }
+
+    &:disabled {
+      color: $pu-ink-soft;
+      background: $pu-off;
+    }
+
+    &.c-button--ghost:not(:disabled) {
+      color: $pu-ink;
+      background: $pu-ivory;
+      border: 2px solid $pu-honey;
+      box-shadow: 0 4px 0 $pu-line;
+    }
+
+    // Taking what is ready (standard §6): the only green button.
+    &.c-button--go:not(:disabled) {
+      color: #fff;
+      background: $pu-go;
+      box-shadow: inset 0 2px 0 rgba(#fff, 0.25), 0 4px 0 $pu-go-deep;
+    }
+
+    // Overwrites saved data.
+    &.c-button--danger:not(:disabled) {
+      color: #fff;
+      background: $pu-bad;
+      box-shadow: inset 0 2px 0 rgba(#fff, 0.2), 0 4px 0 var(--c-danger-shadow, #7f2222);
+    }
+  }
+
+  .c-button:not(:disabled):hover {
+    filter: brightness($hover-bright);
+  }
+
+  .c-button:not(:disabled):active {
+    translate: 0 2px;
+  }
+
+  .c-button:focus-visible {
+    outline: $focus-ring solid $pu-chestnut;
+    outline-offset: 3px;
+  }
+
+  .c-action__reason {
+    color: $pu-ink-soft;
+  }
+
+  .c-input {
+    min-height: 3rem;
+    padding-inline: $sp-4;
+    font-size: 1.15rem;
+    font-weight: $fw-bold;
+    color: $pu-ink;
+    background: $pu-ivory;
+    border: 2px solid $pu-honey;
+    border-radius: 9999px;
+
+    &:focus-visible {
+      outline: $focus-ring solid $pu-chestnut;
+      outline-offset: 2px;
+    }
+  }
+
+  // The small button beside a field ("Max").
+  .c-dialog__row > .c-button {
+    flex: none;
+    min-height: 3rem;
+    white-space: nowrap;
+    color: $pu-ink;
+    background: $pu-ivory;
+    border: 2px solid $pu-honey;
+    box-shadow: 0 3px 0 $pu-line;
+  }
+
+  // One-of-many rows: each shows a picture; none of them is "the" primary button.
+  .c-dialog__choices,
+  .adventure-portal {
+    padding-bottom: $sp-1;
+  }
+
+  .c-dialog__choices {
+    display: grid;
+    gap: $sp-2;
+  }
+
+  .c-choice {
+    display: flex;
+    gap: $sp-3;
+    align-items: center;
+    width: 100%;
+    min-height: 3rem;
+    padding: $sp-1 $sp-4;
+    font-size: 1rem;
+    color: $pu-ink;
+    text-align: left;
+    background: $pu-ivory;
+    border: 2px solid $pu-line;
+    border-radius: $radius-card;
+    box-shadow: 0 3px 0 $pu-line;
+
+    &:not(:disabled):hover {
+      border-color: $pu-action;
+    }
+
+    &::after {
+      margin-left: auto;
+      font-size: 1.4rem;
+      color: $pu-honey;
+      content: '›';
+    }
+
+    .c-choice__art {
+      flex: none;
+      width: 3.25rem;
+      height: 3.25rem;
+      object-fit: contain;
+    }
+
+    .c-icon {
+      flex: none;
+      width: 1.9rem;
+      height: 1.9rem;
+    }
+
+    &--home {
+      background: $pu-reward;
+
+      // The house picture has wide empty margins inside its file.
+      .c-icon {
+        scale: 1.6;
+      }
+    }
+  }
+
+  > .c-dialog__close {
+    top: calc(-#{$pu-plaque-lift} - 0.5rem);
+    right: -0.8rem;
+    z-index: 3;
+    width: 2.9rem;
+    height: 2.9rem;
+    background: $pu-close;
+  }
+
+  .c-dialog__warn {
+    margin: 0;
+    padding: $sp-3;
+    font-weight: $fw-bold;
+    color: $pu-bad;
+    text-align: center;
+    background: $pu-bad-soft;
+    border-radius: $radius-md;
+  }
+
+  .c-dialog__hint {
+    color: $pu-ink-soft;
+    text-align: center;
+  }
+
+  .c-dialog__ask {
+    font-size: 1.15rem;
+    font-weight: 800;
+    text-align: center;
+  }
+
+  .c-dialog__body p {
+    margin: 0;
+  }
+
+  // The body, and the wrapper a self-redrawing dialog puts inside it, space their parts the same way.
+  > .c-dialog__body,
+  > .c-dialog__body > [class$='-dialog'],
+  > .c-dialog__body > .adventure-portal {
+    display: grid;
+    gap: $sp-3;
+    align-content: start;
+  }
+
+  > .c-dialog__body > .adventure-portal {
+    gap: $sp-2;
+  }
+}
+
+// A short explanation on its own card.
+.c-note {
+  padding: $sp-3 $sp-4;
+  text-align: center;
+  background: $pu-ivory;
+  border: 2px solid $pu-line;
+  border-radius: $radius-card;
+}
+
+.c-costs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $sp-2;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.c-cost {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  grid-template-areas: 'art name name' 'art numbers mark';
+  column-gap: $sp-2;
+  align-items: center;
+  padding: $sp-1 $sp-3;
+  line-height: 1.2;
+  background: $pu-ivory;
+  border: 2px solid $pu-line;
+  border-radius: $radius-card;
+
+  &__art {
+    grid-area: art;
+    width: 2.25rem;
+    height: 2.25rem;
+    object-fit: contain;
+  }
+
+  &__name {
+    grid-area: name;
+    font-size: 0.8rem;
+    font-weight: $fw-bold;
+  }
+
+  &__numbers {
+    grid-area: numbers;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+  }
+
+  &__mark {
+    grid-area: mark;
+    font-weight: 800;
+    color: $pu-good;
+  }
+
+  &--short {
+    color: $pu-bad;
+    background: $pu-bad-soft;
+
+    .c-cost__mark {
+      color: $pu-bad;
+    }
+  }
+}
+
+.c-progress {
+  display: grid;
+  gap: $sp-1;
+  justify-items: stretch;
+
+  &__track {
+    display: block;
+    height: 1rem;
+    overflow: hidden;
+    background: $pu-ivory;
+    border: 2px solid $pu-honey;
+    border-radius: 9999px;
+  }
+
+  &__fill {
+    display: block;
+    height: 100%;
+    background: linear-gradient(#9ccf4a, #6ea824);
+    border-radius: inherit;
+  }
+
+  &__caption {
+    font-weight: 800;
+    text-align: center;
+  }
+
+  &--low &__fill {
+    background: $pu-bad;
+  }
+
+  &--ready &__fill {
+    background: linear-gradient(#ffd766, #f0ad2e);
+  }
+}
+
+.c-upgrade {
+  display: grid;
+  gap: $sp-2;
+  justify-items: stretch;
+  padding: $sp-3;
+  text-align: center;
+  background: rgba($pu-reward, 0.45);
+  border: 2px dashed $pu-honey;
+  border-radius: $radius-card;
+
+  &__title {
+    margin: 0;
+    font-size: 1.05rem;
+    font-weight: 800;
+  }
+
+  &__gain {
+    margin: 0;
+    font-size: $fs-sm;
+  }
+}
+
+// Short facts about a plot, an egg: one line each.
+.c-facts {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  list-style: none;
+}
+
+// Result of a check: one verdict, then a line per part, each with its mark.
+.c-verdict {
+  padding: $sp-3;
+  font-weight: 800;
+  color: $pu-good;
+  text-align: center;
+  background: $pu-ivory;
+  border: 2px solid $pu-line;
+  border-radius: $radius-card;
+
+  &--bad {
+    color: $pu-bad;
+    background: $pu-bad-soft;
+  }
+}
+
+.c-checklist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    padding: $sp-1 $sp-2;
+    font-weight: $fw-bold;
+
+    &::before {
+      margin-right: $sp-3;
+      font-weight: 800;
+      color: $pu-good;
+      content: '✓';
+    }
+
+    & + li {
+      border-top: 2px dashed $pu-line;
+    }
+
+    &.is-bad {
+      color: $pu-bad;
+
+      &::before {
+        color: $pu-bad;
+        content: '!';
+      }
+    }
+  }
+}
+
+.c-breakdown {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__row {
+    display: grid;
+    grid-template-columns: 2rem 1fr auto;
+    gap: $sp-3;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: $sp-1 $sp-2;
+    font-size: 1.1rem;
+    font-weight: $fw-bold;
+
+    & + & {
+      border-top: 2px dashed $pu-line;
+    }
+
+    &--bad {
+      color: $pu-bad;
+    }
+  }
+
+  &__icon {
+    display: grid;
+    place-items: center;
+
+    .c-icon {
+      width: 2rem;
+      height: 2rem;
+    }
+  }
+
+  &__value {
+    font-size: 1.25rem;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+}
+
+.c-total {
+  margin: 0;
+  padding: $sp-2 $sp-3;
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-align: center;
+  background: $pu-reward;
+  border: 2px solid $pu-line;
+  border-radius: 9999px;
+  box-shadow: 0 3px 0 $pu-line;
+
+  &__value {
+    margin: 0 $sp-1;
+    font-size: 1.75rem;
+    font-variant-numeric: tabular-nums;
+    color: $pu-action-deep;
+  }
+}
+
+.c-dialog__badge-art {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: contain;
+}
+
+.c-plot__art {
+  justify-self: center;
+  width: 5rem;
+  height: 5rem;
+  object-fit: contain;
+}
+
+.c-dialog__panel.c-dialog__panel--cozy {
+  // Care buttons side by side, all the same height; the collect button takes a line of its own.
+  .c-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $sp-2;
+    align-items: stretch;
+
+    > .c-action {
+      display: flex;
+      flex: 1 1 9rem;
+      flex-direction: column;
+    }
+
+    > .c-action > .c-button:not(.c-choice) {
+      flex: 1;
+      font-size: 1.1rem;
+      line-height: 1.2;
+    }
+
+    > .c-action:has(> .c-button--go) {
+      flex-basis: 100%;
+    }
+  }
+
+  // A bar that opens the body keeps clear of the plaque.
+  > .c-dialog__body > .c-progress:first-child,
+  > .c-dialog__body > [class$='-dialog'] > .c-progress:first-child {
+    margin-top: $sp-2;
+  }
+
+  // Quick amounts (the trough).
+  .c-dialog__presets {
+    justify-content: center;
+
+    .c-button:not(:disabled) {
+      color: $pu-ink;
+      background: $pu-ivory;
+      border: 2px solid $pu-honey;
+      box-shadow: 0 3px 0 $pu-line;
+    }
+  }
+
+  // Recipes: one row each, with the picture of what it gives; the chosen one is ringed and ticked.
+  .garden-dialog__recipe,
+  .cloud-dialog__recipe {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: 'art name tick' 'art line tick';
+    column-gap: $sp-3;
+    align-items: center;
+    text-align: left;
+    color: $pu-ink;
+    background: $pu-ivory;
+    border: 2px solid $pu-line;
+    border-radius: $radius-card;
+
+    .c-recipe__art {
+      grid-area: art;
+      width: 2.75rem;
+      height: 2.75rem;
+      object-fit: contain;
+    }
+
+    b { grid-area: name; }
+    small { grid-area: line; color: $pu-ink-soft; }
+
+    &.is-selected {
+      border-color: $pu-action;
+      box-shadow: 0 0 0 2px $pu-action;
+
+      &::after {
+        grid-area: tick;
+        font-weight: 800;
+        color: $pu-action;
+        content: '✓';
+      }
+    }
+  }
+
+  .garden-dialog__stepper,
+  .cloud-dialog__stepper {
+    display: flex;
+    gap: $sp-3;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+
+    .c-button {
+      min-width: 3rem;
+      min-height: $sp-touch-min;
+      font-size: 1.4rem;
+      color: $pu-ink;
+      background: $pu-ivory;
+      border: 2px solid $pu-honey;
+      box-shadow: 0 3px 0 $pu-line;
+    }
+  }
+}
+
+// Some popups are farm windows, not dialogs: same frame and plaque.
+.c-window[data-panel='well'],
+.c-window[data-panel='tech'],
+.c-window[data-panel='shop'],
+.c-window[data-panel='merchant'] {
+  .c-window__panel {
+    @include cozy-frame;
+    color: $pu-ink;
+  }
+
+  .c-action__reason {
+    color: $pu-ink-soft;
+  }
+
+  .c-window__head {
+    @include cozy-plaque('.c-window__badge');
+  }
+
+  .c-window__body {
+    padding: $sp-3 1.25rem 1.25rem;
+    text-align: center;
+  }
+
+  .c-window__close {
+    top: calc(-#{$pu-plaque-lift} - 0.5rem);
+    right: -0.8rem;
+    z-index: 3;
+    background: $pu-close;
+  }
+
+  .farm__toolbar {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $sp-2;
+    justify-self: stretch;
+    width: 100%;
+
+    .c-action {
+      display: flex;
+      width: 100%;
+    }
+  }
+
+  .farm__toolbar .c-button {
+    width: 100%;
+    min-height: 3rem;
+    font-size: 1.2rem;
+    font-weight: 800;
+
+    &:not(:disabled) {
+      color: #fff;
+      background: $pu-action;
+      box-shadow: inset 0 2px 0 rgba(#fff, 0.28), 0 4px 0 $pu-action-deep;
+    }
+
+    &:disabled {
+      color: $pu-ink-soft;
+      background: $pu-off;
+    }
+  }
+
+  // One primary button: feeding; washing and cleaning are secondary.
+  .farm__toolbar .c-action ~ .c-action .c-button:not(:disabled) {
+    color: $pu-ink;
+    background: $pu-ivory;
+    border: 2px solid $pu-honey;
+    box-shadow: 0 4px 0 $pu-line;
+  }
+}
+
+.c-dialog__panel.c-dialog__panel--cozy.c-dialog__panel--cozy-m {
+  max-width: $pu-size-m;
+}
+
+.c-cost__source {
+  grid-column: 1 / -1;
+  max-width: 14rem;
+  font-size: 0.8rem;
+}
+
+// The rank upgrade of a cloud tier / garden zone (decision 056): before and after, side by side.
+.tier-dialog {
+  &__ranks {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: $sp-2;
+    align-items: stretch;
+  }
+
+  &__arrow {
+    align-self: center;
+    font-size: 1.6rem;
+    color: $pu-honey;
+  }
+
+  &__rank {
+    display: grid;
+    gap: $sp-2;
+    align-content: start;
+    justify-items: center;
+    padding: $sp-3;
+    text-align: center;
+    background: $pu-ivory;
+    border: 2px solid $pu-line;
+    border-radius: $radius-card;
+
+    small {
+      padding: 0 $sp-3;
+      font-size: 0.8rem;
+      font-weight: $fw-bold;
+      background: $pu-line;
+      border-radius: 9999px;
+    }
+
+    b {
+      font-size: 1.1rem;
+    }
+
+    span {
+      font-size: $fs-sm;
+    }
+
+    // What the upgrade gives.
+    &.is-next {
+      border-color: $pu-action;
+
+      small {
+        color: #fff;
+        background: $pu-action-deep;
+      }
+
+      span {
+        font-weight: $fw-bold;
+        color: $pu-good;
+      }
+    }
+
+    &.is-empty {
+      opacity: 0.7;
+    }
+  }
+}
+
+// The technology window (GĐ11): one card per technology, two abreast when there is room.
+.c-window[data-panel='tech'] {
+  .c-window__panel {
+    max-width: 52rem;
+    max-height: calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2}));
+    margin-top: $pu-plaque-lift;
+  }
+
+  .tech {
+    display: grid;
+    gap: $sp-3;
+
+    > p {
+      margin: 0;
+      text-align: center;
+    }
+
+    &__list {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr));
+      gap: $sp-3;
+      padding: 0;
+      margin: 0;
+      list-style: none;
+    }
+
+    &__card {
+      display: flex;
+      flex-direction: column;
+      gap: $sp-2;
+      padding: $sp-3;
+      text-align: center;
+      background: $pu-ivory;
+      border: 2px solid $pu-line;
+      border-radius: $radius-card;
+      box-shadow: 0 3px 0 $pu-line;
+
+      > p {
+        margin: 0;
+      }
+
+      // The button sits at the foot, so two cards in a row line up.
+      > .c-action,
+      > .tech__done {
+        margin-top: auto;
+      }
+
+      &.is-max {
+        background: rgba($pu-reward, 0.45);
+      }
+    }
+
+    &__name {
+      font-size: 1.15rem;
+    }
+
+    &__effects p {
+      margin: 0;
+    }
+
+    &__next {
+      font-weight: $fw-bold;
+      color: $pu-good;
+    }
+
+    &__done {
+      font-weight: 800;
+      color: $pu-good;
+    }
+
+    &__card .c-button {
+      width: 100%;
+      min-height: $sp-touch-min;
+      font-size: 1.15rem;
+      font-weight: 800;
+
+      &:not(:disabled) {
+        color: #fff;
+        background: $pu-action;
+        box-shadow: inset 0 2px 0 rgba(#fff, 0.28), 0 4px 0 $pu-action-deep;
+      }
+
+      &:disabled {
+        color: $pu-ink-soft;
+        background: $pu-off;
+      }
+    }
+  }
+}
+
+.c-dialog__panel.c-dialog__panel--cozy.c-dialog__panel--cozy-l {
+  max-width: $pu-size-l;
+}
+
+// Shops inside a dialog: the head stays, the grid alone scrolls.
+.c-dialog__panel.c-dialog__panel--cozy.c-dialog__panel--store {
+  height: min(calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2})), 46rem);
+
+  > .c-dialog__body {
+    display: flex;
+    flex-direction: column;
+    gap: $sp-2;
+    overflow: hidden;
+  }
+
+  .c-shop__balance b {
+    font-variant-numeric: tabular-nums;
+  }
+
+  // The skin forge scrolls as one piece: its two dressing strips, then the cards.
+  .skin-forge {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+    overflow-y: auto;
+
+    > * {
+      flex: none;
+    }
+
+    .c-shop__grid {
+      overflow: visible;
+    }
+  }
+
+  // A skin's two ways to pay stand side by side, each wide enough for its words.
+  .c-shop__buys:not(.c-shop__buys--qty) {
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+
+    .c-shop__buy {
+      flex-direction: column;
+      border-radius: $radius-card;
+    }
+  }
+
+  .c-shop__owned:empty {
+    display: none;
+  }
+
+  .adventure-workshop {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: $sp-2;
+    min-height: 0;
+  }
+
+  .adventure-sheet__tabs {
+    display: flex;
+    gap: $sp-2;
+    justify-content: center;
+
+    .c-button {
+      min-height: $sp-touch-min;
+      padding-inline: $sp-6;
+      color: $pu-ink;
+      background: $pu-ivory;
+      border: 2px solid $pu-honey;
+      box-shadow: 0 3px 0 $pu-line;
+
+      &.is-on {
+        color: #fff;
+        background: $pu-action;
+        border-color: $pu-action-deep;
+        box-shadow: 0 3px 0 $pu-action-deep;
+      }
+    }
+  }
+
+
+}
+
+// The farm shop and the merchant are farm windows.
+.c-window[data-panel='shop'],
+.c-window[data-panel='merchant'] {
+  .c-window__panel {
+    max-height: calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2}));
+    margin-top: $pu-plaque-lift;
+  }
+
+  // Their own buttons: one look for buying, a quiet one for a second action.
+  .c-window__body .c-button:not(.shop__tab) {
+    font-weight: 800;
+
+    &:not(:disabled) {
+      color: #fff;
+      background: #c9365a;
+      box-shadow: 0 3px 0 #9c2a46;
+    }
+
+    &:disabled {
+      color: $pu-ink-soft;
+      background: $pu-off;
+    }
+  }
+}
+
+.c-window[data-panel='shop'] {
+  .c-window__panel {
+    max-width: $pu-size-l;
+    height: min(calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2})), 46rem); // the tabs stay put whatever a tab holds
+  }
+
+  [data-screen='shop'] {
+    align-content: start;
+
+    .shop__head {
+      top: -$sp-3;
+      background: $pu-paper;
+      box-shadow: 0 (-$sp-3) 0 $pu-paper;
+    }
+
+    .shop__balance {
+      color: $pu-ink;
+      background: $pu-reward;
+      border-color: $pu-line;
+    }
+
+    .shop__tabs {
+      background: $pu-ivory;
+      border-color: $pu-honey;
+    }
+
+    .shop__tab {
+      color: $pu-ink;
+
+      &.is-active {
+        color: #fff;
+        background: $pu-action;
+      }
+    }
+
+    .shop__list {
+      grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    }
+
+    .shop__card {
+      text-align: left;
+      background: $pu-ivory;
+      border-color: $pu-line;
+      box-shadow: 0 3px 0 $pu-line;
+
+      &.is-owned {
+        border-color: $pu-good;
+      }
+    }
+
+    .shop__name {
+      color: $pu-ink;
+    }
+
+    .shop__desc,
+    .shop__owned,
+    .shop__group--note,
+    .c-action__reason {
+      font-size: 0.8rem;
+      color: $pu-ink-soft;
+    }
+
+    .shop__price {
+      color: $pu-ink;
+      background: $pu-reward;
+    }
+
+    // Storing and moving a decoration that is already bought: secondary.
+    .shop__arrange .c-button:not(:disabled) {
+      color: $pu-ink;
+      background: $pu-paper;
+      border: 2px solid $pu-honey;
+      box-shadow: 0 3px 0 $pu-line;
+    }
+
+    .shop__why {
+      flex-basis: 100%;
+      margin: 0;
+    }
+
+    .shop__empty-art {
+      width: 8rem;
+      height: 8rem;
+      object-fit: contain;
+    }
+
+    // Nothing left to buy in this tab.
+    .c-empty {
+      grid-column: 1 / -1;
+      padding: $sp-6;
+      font-size: 1.1rem;
+      font-weight: $fw-bold;
+      color: $pu-ink-soft;
+    }
+  }
+}
+
+.c-window[data-panel='merchant'] {
+  .live {
+    display: grid;
+    gap: $sp-3;
+    text-align: center;
+
+    p,
+    h3,
+    h4 {
+      margin: 0;
+    }
+  }
+
+  .live__offers {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+    gap: $sp-3;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  .live__offer {
+    display: flex;
+    flex-direction: column;
+    gap: $sp-2;
+    padding: $sp-3;
+    background: $pu-ivory;
+    border: 2px solid $pu-line;
+    border-radius: $radius-card;
+    box-shadow: 0 3px 0 $pu-line;
+
+    > .c-action {
+      margin-top: auto;
+    }
+
+    .c-button {
+      width: 100%;
+    }
+  }
+}
+
+// While he is in town his three orders stand side by side; the "away" note stays a small popup.
+.c-window[data-panel='merchant'] .c-window__panel:has(.live__offers) {
+  max-width: 60rem;
+}
+
+// ---- Group 05: the skin forge and the Adventure's Forge -------------------------------------------------------
+.c-dialog__panel.c-dialog__panel--cozy.c-dialog__panel--store {
+  .skin-strips {
+    display: grid;
+    gap: $sp-2;
+  }
+
+  // One row each: the name, then the chips; the hint under them.
+  .skin-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $sp-1 $sp-3;
+    align-items: center;
+    padding: $sp-2 $sp-3;
+    background: $pu-ivory;
+    border: 2px solid $pu-line;
+    border-radius: $radius-card;
+
+    b {
+      min-width: 12rem;
+    }
+
+    small {
+      flex-basis: 100%;
+      font-size: 0.8rem;
+      color: $pu-ink-soft;
+    }
+
+    &__chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: $sp-2;
+    }
+
+    &__chip {
+      min-height: $sp-touch-min;
+      padding: $sp-1 $sp-3;
+      font: inherit;
+      font-weight: $fw-bold;
+      color: $pu-ink;
+      cursor: pointer;
+      background: $pu-paper;
+      border: 2px solid $pu-honey;
+      border-radius: 9999px;
+
+      // Chosen: ringed and ticked, so colour is not the only sign.
+      &.is-active {
+        background: #fff;
+        border-color: $pu-action;
+        box-shadow: 0 0 0 2px $pu-action;
+
+        &::before {
+          margin-right: $sp-1;
+          color: $pu-action-deep;
+          content: '✓';
+        }
+      }
+
+      &:focus-visible {
+        outline: $focus-ring solid $pu-chestnut;
+        outline-offset: 2px;
+      }
+    }
+  }
+
+  // A skin card: room for its materials; paying coins is the main button, Gems the quiet one.
+  .c-shop__card--skin {
+    gap: $sp-2;
+
+    &.is-owned {
+      border-color: $pu-good;
+    }
+
+    .c-costs {
+      gap: $sp-1;
+    }
+
+    .c-cost {
+      font-size: $fs-sm;
+    }
+
+    .c-shop__buy:nth-child(2):not(:disabled) {
+      color: $pu-ink;
+      background: $pu-paper;
+      border: 2px solid $pu-honey;
+      box-shadow: 0 3px 0 $pu-line;
+    }
+  }
+
+  .c-shop__mark {
+    margin: auto 0 0;
+    padding: $sp-1 $sp-3;
+    font-size: $fs-sm;
+    font-weight: 800;
+    border-radius: $radius-md;
+
+    &--owned {
+      color: $pu-good;
+    }
+
+    &--locked {
+      color: $pu-ink-soft;
+      background: $pu-off;
+    }
+  }
+
+  .adventure-forge {
+    display: grid;
+    flex: 1;
+    grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+    grid-auto-rows: min-content;
+    gap: $sp-3;
+    min-height: 0;
+    padding: 0.3rem 0.3rem $sp-2;
+    overflow-y: auto;
+    scrollbar-color: $pu-honey transparent;
+    scrollbar-width: thin;
+
+    &__card {
+      display: flex;
+      flex-direction: column;
+      gap: $sp-2;
+      padding: $sp-3;
+      background: $pu-ivory;
+      border: 2px solid $pu-line;
+      border-radius: $radius-card;
+      box-shadow: 0 3px 0 $pu-line;
+    }
+
+    &__out {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      column-gap: $sp-3;
+      align-items: center;
+
+      small {
+        grid-column: 2;
+        color: $pu-ink-soft;
+      }
+    }
+
+    &__art {
+      grid-row: 1 / 3;
+      width: 3.25rem;
+      height: 3.25rem;
+      object-fit: contain;
+    }
+
+    .c-costs {
+      justify-content: flex-start;
+    }
+
+    // The two buttons sit at the foot, so cards in a row line up.
+    &__go {
+      display: flex;
+      gap: $sp-2;
+      align-items: flex-start;
+      margin-top: auto;
+
+      > .c-action {
+        flex: 1;
+      }
+    }
+  }
+
+  // Forge once is the card's main button; ten at once the quiet one.
+  > .c-dialog__body .adventure-forge__go .c-action > .c-button {
+    width: 100%;
+    min-height: $sp-touch-min;
+    font-size: $fs-md;
+
+    &:not(:disabled) {
+      background: #c9365a;
+      box-shadow: 0 3px 0 #9c2a46;
+    }
+
+    &.c-button--ghost:not(:disabled) {
+      color: $pu-ink;
+      background: $pu-paper;
+      border: 2px solid $pu-honey;
+      box-shadow: 0 3px 0 $pu-line;
+    }
+  }
+}
+

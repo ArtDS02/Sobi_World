@@ -9,6 +9,7 @@ import { maxAffordable } from '../../../core/inventory/quantity';
 import type { WorldSave } from '../../../core/save/world';
 import { formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
+import { itemPicture } from '../../../ui/components/popupParts';
 import type { ShopLineVm } from '../../../ui/components/shopGrid';
 import { buyWorkshopItem, forge, missingFor, useTome } from '../logic/actions/workshop';
 import { BATTLE_ITEMS, TOMES, WORKSHOP } from '../logic/config/content';
@@ -53,7 +54,7 @@ export interface ForgeVm {
   name: string;
   art: string;
   makes: string;
-  inputs: { itemId: string; name: string; art: string; text: string; short: boolean }[];
+  inputs: { itemId: string; name: string; art: string; have: number; need: number; short: boolean }[];
   make: ButtonVm;
   /** Make it as many times as the bag allows (up to 10), when that is more than one. */
   makeMany: (ButtonVm & { times: number }) | null;
@@ -75,9 +76,9 @@ export function forgeVm(world: WorldSave, now: number): ForgeVm[] {
     return {
       id: r.id,
       name: nameOfItem(firstId ?? ''),
-      art: itemArtId((firstId ?? '') as ItemId),
+      art: itemPicture(firstId ?? ''),
       makes: t(W().makes, { items: makes }),
-      inputs: Object.entries(r.inputs).map(([id, n]) => ({ itemId: id, name: nameOfItem(id), art: itemArtId(id as ItemId), text: t(W().have, { have: formatInt(have(world, id)), need: n ?? 0 }), short: have(world, id) < (n ?? 0) })),
+      inputs: Object.entries(r.inputs).map(([id, n]) => ({ itemId: id, name: nameOfItem(id), art: itemPicture(id), have: have(world, id), need: n ?? 0, short: have(world, id) < (n ?? 0) })),
       make: { label: W().make, reason },
       makeMany: times > 1 ? { label: t(W().makeN, { times }), reason: null, times } : null,
     };

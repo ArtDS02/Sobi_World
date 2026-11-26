@@ -1,12 +1,14 @@
 // The dialog of one fish (needs, hearts, traits, purpose, care) and the sale quote.
+import { breakdown, breakdownRow, totalPill } from '../../../ui/components/breakdown';
+import { useCozyFrame } from '../../../ui/components/dialog';
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
-import { t } from '../../../i18n/format';
+import { formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { feedFish, petFish, treatFish, useFishPotion } from '../logic/actions/care';
 import { sellFish } from '../logic/actions/trade';
 import { aquariumOf } from '../logic/save/lens';
-import { fishCardVm, quoteLines, type FishCardVm } from './fishCardVm';
+import { fishCardVm, type FishCardVm } from './fishCardVm';
 import { actionButton, needBar, type DialogKit } from './dialogKit';
 
 const traitList = (card: FishCardVm): HTMLElement =>
@@ -42,14 +44,15 @@ export function fishDialogs(k: DialogKit) {
       return el(
         'div',
         { class: 'aquarium-dialog' },
-        el('p', { class: 'c-dialog__strong', text: t(vi.aquarium.quote.title, { name: fish.name }) }),
-        el('ul', { class: 'aquarium-dialog__quote' }, ...quoteLines(fish, k.now()).map((line) => el('li', { text: line }))),
+        el('p', { class: 'c-dialog__ask', text: t(vi.aquarium.quote.title, { name: fish.name }) }),
+        breakdown(...card.quote.rows.map((row) => breakdownRow(row.icon, row.label, row.value, row.tone))),
+        totalPill(vi.aquarium.quote.final, formatInt(card.quote.price), vi.aquarium.quote.finalUnit),
         actionButton(card.sell, () => {
           k.run((s, c) => sellFish(s, { fishId }, c));
           close();
         }),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true }), 'coin');
   }
 
   function openFish(fishId: string) {

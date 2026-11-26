@@ -42,7 +42,7 @@ describe('the upgrade dialog data', () => {
     expect(tierRankVm(cloudWorld(12, 60, 1e6, bag), 0).button.reason).toBe('Cần đủ 15 ô');
     expect(tierRankVm(cloudWorld(15, 11, 1e6, bag), 0).button.reason).toBe('Cần cấp 12');
     expect(tierRankVm(cloudWorld(15, 12, 2500, bag), 0).button.reason).toBe('Thiếu 500 Sobi Coin');
-    expect(tierRankVm(cloudWorld(15, 12, 3000, { item_flower_cloud_daisy: 29 }), 0).button.reason).toBe('Thiếu vật phẩm (xem dòng ✗)');
+    expect(tierRankVm(cloudWorld(15, 12, 3000, { item_flower_cloud_daisy: 29 }), 0).button.reason).toBe('Thiếu vật phẩm (xem ô có dấu !)');
     expect(tierRankVm(cloudWorld(15, 12, 3000, bag), 0).button.reason).toBeNull();
   });
   it('shows before / after, the cost as have / need, and where a missing item comes from', () => {

@@ -7,11 +7,6 @@ $lab-leaf: #5fae4a;
 $lab-gold: #f2b53b;
 $lab-ink: #4a2e1c;
 
-.c-dialog__panel--lab {
-  max-width: 44rem;
-  max-height: min(calc(100vh - 2rem), 48rem);
-}
-
 .c-lab {
   display: grid;
   gap: $sp-3;
@@ -170,12 +165,23 @@ $lab-ink: #4a2e1c;
     gap: 2px;
   }
 
+  // The one primary button; pink like every other "spend" button (standard §6).
   &__cross {
-    min-width: 14rem;
-    min-height: $sp-touch-min;
-    font-size: $fs-md;
-    background: linear-gradient(180deg, #7cc95a, $lab-leaf);
-    border-color: #3f8a2f;
+    min-width: 16rem;
+    min-height: 3rem;
+    font-size: 1.25rem;
+    font-weight: 800;
+
+    &:not(:disabled) {
+      color: #fff;
+      background: #e04468;
+      box-shadow: inset 0 2px 0 rgba(#fff, 0.28), 0 4px 0 #b82e52;
+    }
+
+    &:disabled {
+      color: #83604a;
+      background: #eee1c9;
+    }
 
     &.is-busy { animation: lab-shake 0.35s ease-in-out infinite; }
   }
@@ -359,10 +365,98 @@ $lab-ink: #4a2e1c;
   }
 }
 
-// The Cloud dresses the lab in lilac.
-.c-dialog__panel--lab-cloud .c-lab {
-  &__bench { background: linear-gradient(180deg, #f6f0ff, #e9dcff); }
-  &__cross { background: linear-gradient(180deg, #a98be6, #8a6bd1); border-color: #6a4fb0; }
+// The Cloud dresses the bench in lilac; buttons keep the shared colours.
+.c-dialog__panel--lab-cloud .c-lab__bench {
+  background: linear-gradient(180deg, #f6f0ff, #e9dcff);
+}
+
+// Cozy frame: nothing smaller than 0.8rem (standard §3).
+.c-dialog__panel--cozy .c-lab {
+  &__progress small,
+  &__slot-have,
+  &__chance,
+  &__pity,
+  &__hint,
+  &__pick,
+  &__book-title small,
+  &__row-text small,
+  &__status,
+  .c-action__reason {
+    font-size: 0.8rem;
+  }
+
+  &__progress-bar { height: 0.75rem; }
+
+  // Choosing is ringed in the action colour, like every other pick-one list.
+  &__slot:hover,
+  &__pick:hover,
+  &__slot.is-picking { border-color: #e04468; }
+  &__slot.is-picking { box-shadow: 0 0 0 3px rgba(#e04468, 0.3); }
+  &__slot-plus { color: #b82e52; }
+  &__picker { border-color: #d99a55; }
+
+  &__row {
+    border-color: #f7d9a6;
+    box-shadow: 0 3px 0 #f7d9a6;
+    background: #fff9ec;
+
+    &:hover { border-color: #e04468; }
+    &.is-found { background: #f6fbef; }
+  }
+
+  &__book { gap: $sp-2; }
+}
+
+// The fish pairing (group 06): one card per pair that can lay eggs now.
+.c-pairs {
+  display: grid;
+  gap: $sp-2;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.c-pair {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: $sp-3;
+  align-items: center;
+  padding: $sp-2 $sp-3;
+  background: #fff9ec;
+  border: 2px solid #f7d9a6;
+  border-radius: 1.1rem;
+  box-shadow: 0 3px 0 #f7d9a6;
+
+  &__art { width: 3.5rem; height: 3.5rem; object-fit: contain; }
+
+  &__text {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+    line-height: 1.25;
+
+    small { font-size: 0.8rem; }
+  }
+}
+
+// Small primary button, one per card.
+.c-dialog__panel.c-dialog__panel--cozy > .c-dialog__body .c-pair > .c-action {
+  display: grid;
+  justify-items: center;
+  max-width: 11rem;
+  text-align: center;
+
+  > .c-button:not(.c-choice) {
+    width: auto;
+    min-width: 7rem;
+    min-height: $sp-touch-min;
+    font-size: $fs-md;
+
+    &:not(:disabled) {
+      background: #c9365a;
+      box-shadow: 0 3px 0 #9c2a46;
+    }
+  }
 }
 
 // The Aquarium's breed dialog: the crossing line under a pair and the fish crossing book (decision 035).
@@ -371,7 +465,17 @@ $lab-ink: #4a2e1c;
 .aquarium-dialog__book {
   margin-top: $sp-2;
 
-  summary { cursor: pointer; font-weight: $fw-bold; }
+  summary {
+    min-height: $sp-touch-min;
+    padding: $sp-2 $sp-4;
+    font-weight: 800;
+    cursor: pointer;
+    background: #fff9ec;
+    border: 2px solid #d99a55;
+    border-radius: 9999px;
+  }
+
+  > :not(summary) { margin-top: $sp-2; }
   .c-lab__row { cursor: default; grid-template-columns: auto auto auto auto auto 1fr auto; }
   .c-lab__row:hover { transform: none; }
 }

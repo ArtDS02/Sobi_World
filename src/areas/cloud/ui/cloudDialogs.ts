@@ -1,6 +1,8 @@
 // The Cloud's dialogs (plot, spring, cauldron, more plots): each body is rebuilt from the world while the dialog is open,
 // so its numbers (time left, what the bag holds) stay true without being closed and reopened.
-import { openDialog } from '../../../ui/components/dialog';
+import { openDialog, useCozyFrame } from '../../../ui/components/dialog';
+import { art } from '../../../ui/components/icon';
+import { coinCost, costList, progressBar, upgradeCard } from '../../../ui/components/popupParts';
 import { openRhythmDialog } from '../../../ui/components/rhythmDialog';
 import { CONTENT } from '../../../core/config/content';
 import { dressShopDialog, guardBuy, shopGrid } from '../../../ui/components/shopGrid';
@@ -97,13 +99,14 @@ export function createCloudDialogs(d: CloudDialogsDeps) {
       return el(
         'div',
         { class: 'cloud-dialog' },
-        el('p', { text: body }),
+        el('p', { class: 'c-note', text: body }),
+        costList([coinCost(w.wallet.coins, next.price)]),
         actionButton(vm, () => {
           run((s, c) => buyPlots(s, c));
           close();
         }),
       );
-    });
+    }, (dialogBody) => useCozyFrame(dialogBody, { closeOnly: true }), 'map');
   }
 
   function openSpring() {
@@ -112,18 +115,17 @@ export function createCloudDialogs(d: CloudDialogsDeps) {
       return el(
         'div',
         { class: 'cloud-dialog' },
-        el('p', { class: 'c-dialog__strong', text: vm.stock }),
-        el('p', { text: vm.levelText }),
-        el('p', { text: vm.flow }),
-        actionButton(vm.collect, () => run((s, c) => collectWater(s, c))),
-        vm.next ? actionButton(vm.next, () => run((s, c) => upgradeSpring(s, c))) : el('p', { class: 'c-dialog__hint', text: vi.cloud.springMax }),
+        progressBar(vm.percent, vm.stock, vm.percent >= 100 ? 'ready' : undefined),
+        el('div', { class: 'c-note' }, el('p', { text: vm.levelText }), el('p', { text: vm.flow })),
+        actionButton(vm.collect, () => run((s, c) => collectWater(s, c)), 'c-button--go'),
+        vm.next ? upgradeCard(vm.next.info, actionButton(vm.next, () => run((s, c) => upgradeSpring(s, c)), 'c-button--ghost')) : el('p', { class: 'c-dialog__hint', text: vi.cloud.springMax }),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true, picture: 'bld_cloud_spring' }));
   }
 
   /** The rank upgrade of cloud tier `group` (decision 056): before / after, the cost as have / need, and why the button is off. */
   function openRank(group: number) {
-    openLive(vi.plotTier.upgradeTitle, (w, close) => tierUpgradeBody(tierRankVm(w, group), () => (run((s, c) => upgradeTier(s, { group }, c)), close()))); // closes so the upgrade effect is seen (decision 057, B6)
+    openLive(vi.plotTier.upgradeTitle, (w, close) => tierUpgradeBody(tierRankVm(w, group), () => (run((s, c) => upgradeTier(s, { group }, c)), close())), (body) => useCozyFrame(body, { closeOnly: true, size: 'm', picture: 'ui_btn_tier_up' })); // closes so the upgrade effect is seen (decision 057, B6)
   }
 
   /** The plot skin forge (decision 056): forge for coins or Gems, then dress the cloud tier `group` on screen. */
@@ -144,25 +146,27 @@ export function createCloudDialogs(d: CloudDialogsDeps) {
       return el(
         'div',
         { class: 'cloud-dialog' },
-        el('p', { class: 'c-dialog__strong', text: `${card.flowerName ?? ''} · ${card.stageText}` }),
+        card.art ? art(card.art, 'c-plot__art') : null,
+        el('p', { class: 'c-dialog__ask', text: `${card.flowerName ?? ''} · ${card.stageText}` }),
         el('p', { class: 'c-dialog__hint', text: plotRankLine(cloudOf(w), index) }),
-        ...card.lines.map((line) => el('p', { text: line })),
+        card.percent === null ? null : progressBar(card.percent, card.lines[0] ?? ''),
+        el('ul', { class: 'c-facts' }, ...card.lines.slice(card.percent === null ? 0 : 1).map((line) => el('li', { text: line }))),
         el(
           'div',
-          { class: 'cloud-dialog__actions' },
+          { class: 'cloud-dialog__actions c-actions' },
           card.water ? actionButton({ ...card.water, label: vi.rhythm.quick }, () => run((s, c) => waterPlots(s, only, c))) : null,
           // D8: the optional timing mini-game; its score becomes a tip, the quick button pays none.
-          card.water ? actionButton({ ...card.water, label: vi.rhythm.open }, () => openRhythmDialog(d.host, vi.rhythm.title, { rules: CONTENT.minigame.rhythm, onDone: (score) => run((s, c) => waterPlots(s, { ...only, score }, c)) })) : null,
-          card.fertilize ? actionButton(card.fertilize, () => run((s, c) => fertilizePlots(s, only, c))) : null,
+          card.water ? actionButton({ ...card.water, label: vi.rhythm.open }, () => openRhythmDialog(d.host, vi.rhythm.title, { rules: CONTENT.minigame.rhythm, onDone: (score) => run((s, c) => waterPlots(s, { ...only, score }, c)) }), 'c-button--ghost') : null,
+          card.fertilize ? actionButton(card.fertilize, () => run((s, c) => fertilizePlots(s, only, c)), 'c-button--ghost') : null,
           card.harvest
             ? actionButton(card.harvest, () => {
                 run((s, c) => harvestFlowers(s, only, c));
                 close();
-              })
+              }, 'c-button--go')
             : null,
         ),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true }), 'growth');
   }
 
   function openCauldron() {
@@ -186,7 +190,8 @@ export function createCloudDialogs(d: CloudDialogsDeps) {
         return el(
           'div',
           { class: 'cloud-dialog' },
-          el('p', { text: vm.priceText }),
+          el('p', { class: 'c-note', text: vm.priceText }),
+          costList([coinCost(w.wallet.coins, CB.cauldron.price)]),
           actionButton({ label: t(vi.cloud.build, { gold: formatInt(CB.cauldron.price) }), reason: vm.buildReason }, () => run((s, c) => buildCauldron(s, c))),
         );
       }
@@ -196,15 +201,12 @@ export function createCloudDialogs(d: CloudDialogsDeps) {
         return el(
           'div',
           { class: 'cloud-dialog' },
-          el(
-            'div',
-            { class: 'cloud-dialog__job' },
-            el('p', { class: 'c-dialog__strong', text: t(vi.cloud.running, { name: job.name }) }),
-            el('p', { text: t(vi.cloud.batchesDone, { done: job.done, total: job.total }) }),
-            el('p', { text: job.nextIn === null ? vi.cloud.allDone : t(vi.cloud.nextBatch, { time: job.nextIn }) }),
-            el('p', { class: 'c-dialog__hint', text: vi.cloud.busyHint }),
-          ),
-          actionButton(collect, () => run((s, c) => collectBrew(s, c))),
+          art(job.art, 'c-plot__art'),
+          el('p', { class: 'c-dialog__ask', text: t(vi.cloud.running, { name: job.name }) }),
+          progressBar((job.done / Math.max(1, job.total)) * 100, t(vi.cloud.batchesDone, { done: job.done, total: job.total }), job.nextIn === null ? 'ready' : undefined),
+          el('p', { class: 'c-note', text: job.nextIn === null ? vi.cloud.allDone : t(vi.cloud.nextBatch, { time: job.nextIn }) }),
+          el('p', { class: 'c-dialog__hint', text: vi.cloud.busyHint }),
+          actionButton(collect, () => run((s, c) => collectBrew(s, c)), 'c-button--go'),
         );
       }
       const chosen: RecipeVm = vm.recipes.find((r) => r.recipe.id === recipeId) ?? vm.recipes[0]!;
@@ -232,17 +234,18 @@ export function createCloudDialogs(d: CloudDialogsDeps) {
                   },
                 },
               },
+              art(r.art, 'c-recipe__art'),
               el('b', { text: r.name }),
               el('small', { text: `${vi.cloud.outputs}: ${r.outputs} · ${r.duration}` }),
             ),
           ),
         ),
         el('p', { class: 'c-dialog__hint', text: vi.cloud.inputs }),
-        el('ul', { class: 'cloud-dialog__inputs' }, ...chosen.inputs.map((i) => el('li', { class: i.have >= i.need * batches ? '' : 'is-short', text: `${i.name}: ${i.have}/${i.need * batches}` }))),
+        costList(chosen.inputs.map((i) => ({ ...i, need: i.need * batches }))),
         el('div', { class: 'cloud-dialog__stepper' }, el('span', { text: vi.cloud.batches }), stepper('−', -1, most), el('b', { text: String(batches) }), stepper('+', 1, most)),
         actionButton(start, () => run((s, c) => startBrew(s, { recipeId: chosen.recipe.id, batches }, c))),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true, picture: 'bld_cauldron' }));
   }
 
   /** The crossing lab (decision 035); `start` pre-fills the two parents. */
@@ -255,7 +258,7 @@ export function createCloudDialogs(d: CloudDialogsDeps) {
       },
       start,
     );
-    openLive(vi.lab.cloudTitle, (w) => lab.render(cloudLabInput(w, d.now())), (body) => body.closest('.c-dialog__panel')?.classList.add('c-dialog__panel--lab', 'c-dialog__panel--lab-cloud'), 'breed');
+    openLive(vi.lab.cloudTitle, (w) => lab.render(cloudLabInput(w, d.now())), (body) => (useCozyFrame(body, { closeOnly: true, size: 'm' }), body.parentElement?.classList.add('c-dialog__panel--lab-cloud')), 'breed');
   }
 
   return {

@@ -3,15 +3,15 @@
 // temple), the portal's destinations, and the Shop & Forge (adventure-big-update-1 §16–§17). The body is rebuilt from the world while
 // the dialog is open, so it stays true after each change. A button always says why it is off.
 import type { RosterEntry } from '../../../core/area-registry/registry';
-import { itemArtId } from '../../../core/config/assetIds';
+import { itemArtId, type UiIcon } from '../../../core/config/assetIds';
 import type { ItemId } from '../../../core/config/ids';
 import { ITEM_IDS } from '../../../core/config/items';
 import type { WorldSave } from '../../../core/save/world';
 import { formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { EQUIPMENT_SLOTS, type EquipmentSlot } from '../../../systems/equipment';
-import { openDialog } from '../../../ui/components/dialog';
-import { art } from '../../../ui/components/icon';
+import { openDialog, useCozyFrame } from '../../../ui/components/dialog';
+import { art, icon } from '../../../ui/components/icon';
 import { el, patch } from '../../../ui/dom';
 import { equipItem, unequipSlotOf } from '../logic/actions/camp';
 import { changeClass, resetTree, setLoadout, stepNode, useScroll } from '../logic/actions/growth';
@@ -67,10 +67,11 @@ export function createAdventureDialogs(d: AdventureDialogsDeps) {
   let picked: string | null = null;
   let shopTab: 'shop' | 'forge' = 'shop';
 
-  function openLive(title: string, render: (w: WorldSave) => HTMLElement | null) {
+  function openLive(title: string, render: (w: WorldSave) => HTMLElement | null, dress?: (body: HTMLElement) => void, iconName?: UiIcon) {
     const w = d.world();
     if (!w) return;
-    const handle = openDialog(d.host, title, vi.adventure.close);
+    const handle = openDialog(d.host, title, vi.adventure.close, iconName);
+    dress?.(handle.body);
     live = { body: handle.body, render };
     patch(handle.body, render(w));
   }
@@ -205,8 +206,11 @@ export function createAdventureDialogs(d: AdventureDialogsDeps) {
   /** The Adventure Shop (books, battle potions) and the Forge (recipes from every Area's materials). */
   function openWorkshop() {
     const buy = guardBuy((itemId, count) => d.dispatch((s, c) => buyWorkshopItem(s, { itemId, count }, c)));
-    openLive(vi.adventure.workshop.title, (w) => workshopBody(w, d.now(), shopTab, (x) => ((shopTab = x), rerender()), buy, d.dispatch));
-    d.host.querySelector('.c-dialog__panel')?.classList.add('adventure-dialog--wide');
+    const dress = (body: HTMLElement) => {
+      body.parentElement?.classList.add('c-dialog__panel--store');
+      useCozyFrame(body, { closeOnly: true, size: 'l', picture: 'prop_animal_pig_a' });
+    };
+    openLive(vi.adventure.workshop.title, (w) => workshopBody(w, d.now(), shopTab, (x) => ((shopTab = x), rerender()), buy, d.dispatch), dress, 'shop');
   }
 
   function openSheet(key: string) {
@@ -233,21 +237,25 @@ export function createAdventureDialogs(d: AdventureDialogsDeps) {
         'div',
         { class: 'adventure-dialog adventure-portal' },
         ...v.portal.destinations.map((dest) =>
-          el('button', {
-            class: `c-button${dest.mapId === 'camp' ? ' c-button--ghost' : ''}`,
-            text: dest.label,
-            attrs: { type: 'button' },
-            on: {
-              click: () => {
-                const pos = d.position() ?? { x: run.x, y: run.y };
-                d.dispatch((ww, c) => travel(ww, { ...pos, to: dest.mapId }, c));
-                close();
+          el(
+            'button',
+            {
+              class: `c-button c-choice c-choice--go${dest.mapId === 'camp' ? ' c-choice--home' : ''}`,
+              attrs: { type: 'button' },
+              on: {
+                click: () => {
+                  const pos = d.position() ?? { x: run.x, y: run.y };
+                  d.dispatch((ww, c) => travel(ww, { ...pos, to: dest.mapId }, c));
+                  close();
+                },
               },
             },
-          }),
+            icon(dest.mapId === 'camp' ? 'hub' : 'map'),
+            dest.label,
+          ),
         ),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true }), 'map');
   }
 
   function close() {

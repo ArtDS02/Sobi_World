@@ -23,8 +23,11 @@ export function saveCheckText(found: SaveInspection): string[] {
 
 export function saveCheckLines(found: SaveInspection): HTMLElement[] {
   const [verdict, ...rest] = saveCheckText(found);
+  const version = rest.slice(0, rest.length - found.areas.length);
+  const areas = rest.slice(version.length);
   return [
-    el('p', { class: found.state === 'healthy' ? 'settings__hint' : 'c-banner', attrs: { role: 'status' }, text: verdict ?? '' }),
-    el('ul', { class: 'settings__credits' }, ...rest.map((line) => el('li', { text: line }))),
+    el('p', { class: found.state === 'healthy' ? 'c-verdict' : 'c-verdict c-verdict--bad', attrs: { role: 'status' }, text: verdict ?? '' }),
+    ...version.map((line) => el('p', { class: 'c-dialog__hint', text: line })),
+    el('ul', { class: 'c-checklist' }, ...areas.map((line, i) => el('li', { class: found.areas[i]?.ok ? '' : 'is-bad', text: line }))),
   ];
 }

@@ -36,6 +36,16 @@ const card = (pic: HTMLElement | null, title: string, ...rest: (HTMLElement | nu
 const line = (cls: string, text: string) => el('p', { class: `shop__${cls}`, text });
 const price = (text: string) => el('p', { class: 'shop__price' }, icon('gold'), text);
 
+/** The two ways to buy a species; when both are off for the same reason it is written once, under the pair. */
+function genderButtons(male: HTMLElement, female: HTMLElement): HTMLElement {
+  const reasons = [male, female].map((b) => b.querySelector('.c-action__reason'));
+  const [first, second] = reasons;
+  if (!first || !second || first.textContent !== second.textContent) return el('div', { class: 'shop__actions' }, male, female);
+  second.remove();
+  first.classList.add('shop__why');
+  return el('div', { class: 'shop__actions' }, male, female, first);
+}
+
 /** Species cards, one heading row per rarity (U04). */
 function pigsTab(save: FarmGame, now: number, on: ShopHandlers, assets: AssetRegistry | null) {
   const rows: HTMLElement[] = [];
@@ -56,13 +66,9 @@ function pigsTab(save: FarmGame, now: number, on: ShopHandlers, assets: AssetReg
           el('h3', { class: 'shop__name', text: p.name }),
           price(p.price),
           line('desc', p.sell),
-          el(
-            'div',
-            { class: 'shop__actions' },
+          genderButtons(
             actionButton({ ...p.male, label: `♂ ${p.male.label}` }, () => on.act(p.male.run)),
-            actionButton({ ...p.female, label: `♀ ${p.female.label}` }, () =>
-              on.act(p.female.run),
-            ),
+            actionButton({ ...p.female, label: `♀ ${p.female.label}` }, () => on.act(p.female.run)),
           ),
         ),
       ),
@@ -91,7 +97,7 @@ function itemsTab(save: FarmGame, on: ShopHandlers) {
 
 function slotsTab(save: FarmGame, now: number, on: ShopHandlers) {
   const slot = shopSlot(save, now);
-  if (!slot) return [el('li', { class: 'c-empty', text: vi.error.MAX_SLOTS_REACHED })];
+  if (!slot) return [el('li', { class: 'c-empty' }, art('prop_pig_house', 'shop__empty-art'), el('p', { text: vi.error.MAX_SLOTS_REACHED }))];
   return [
     card(
       art('prop_pig_house', 'shop__art'),

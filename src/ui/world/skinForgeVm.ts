@@ -10,6 +10,7 @@ import { skinStatus, type SkinDef } from '../../core/plots/skins';
 import type { WorldSave } from '../../core/save/world';
 import { formatInt, t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
+import { itemPicture } from '../components/popupParts';
 import type { ShopLineVm } from '../components/shopGrid';
 
 const nameOf = (id: string): string => vi.plotSkin.names[id as keyof typeof vi.plotSkin.names] ?? id;
@@ -49,6 +50,12 @@ export function skinCardsVm(world: WorldSave, probe: ForgeProbe): ShopLineVm[] {
       art: skinArtId(skin.id, 'cloud'),
       each: t(vi.plotSkin.each, { coins: formatInt(skin.coins), gems: formatInt(skin.gems) }),
       owned: status === 'owned' ? vi.plotSkin.ownedTag : '',
+      skin: {
+        state: status === 'owned' ? 'owned' : status === 'locked' ? 'locked' : 'ready',
+        materials: Object.entries(skin.materials)
+          .filter(([, n]) => (n ?? 0) > 0)
+          .map(([id, n]) => ({ art: itemPicture(id), name: itemName(id), have: world.inventory.items[id] ?? 0, need: n ?? 0 })),
+      },
       buys: [
         { count: 1, label: vi.plotSkin.payCoins, price: formatInt(skin.coins), reason: reasonOf(world, skin, 'coins', answers.coins, status) },
         { count: 2, label: vi.plotSkin.payGems, price: formatInt(skin.gems), reason: reasonOf(world, skin, 'gems', answers.gems, status), icon: 'gem' },

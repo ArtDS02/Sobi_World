@@ -370,7 +370,6 @@ export const partA = {
     springFull: "The spring is full and has stopped flowing. Go collect it!",
     collectWater: "Collect water ({count})",
     noWaterYet: "The spring has no water yet",
-    springUp: "Upgrade the spring to level {level}: a drop every {interval}, holds {capacity} ({gold})",
     springMax: "The spring is at its highest level.",
     cauldronNotBuilt: "Not built yet. Costs {gold} Sobi Coin. The Cauldron brews potions from flowers and Pure Water.",
     build: "Build ({gold})",

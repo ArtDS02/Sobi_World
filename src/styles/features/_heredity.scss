@@ -158,6 +158,53 @@
   &__chips { display: flex; flex-wrap: wrap; gap: $sp-2; }
 }
 
+.c-chip__art { width: 1.75rem; height: 1.75rem; object-fit: contain; }
+
+// Cozy frame (group 06): the flowers form an even grid, the chosen one ringed and ticked.
+.c-dialog__panel--cozy .c-boost {
+  padding: $sp-3;
+  background: #fff9ec;
+  border: 2px solid #f7d9a6;
+  border-radius: 1.1rem;
+
+  &__chips {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr));
+  }
+
+  .c-chip {
+    display: flex;
+    gap: $sp-2;
+    align-items: center;
+    min-width: 0;
+    padding: $sp-1 $sp-2;
+    font-size: 0.8rem;
+    font-weight: $fw-bold;
+    line-height: 1.2;
+    color: #68432e;
+    text-align: left;
+    background: #fff2d9;
+    border: 2px solid #d99a55;
+    border-radius: 1rem;
+
+    > span { flex: 1; }
+
+    .c-chip__art { flex: none; }
+
+    &.is-active {
+      background: #fff;
+      border-color: #e04468;
+      box-shadow: 0 0 0 2px #e04468;
+
+      &::after {
+        font-weight: 800;
+        color: #b82e52;
+        content: '✓';
+      }
+    }
+  }
+}
+
 .c-chip {
   min-height: $sp-touch-min;
   padding: 0 $sp-3;

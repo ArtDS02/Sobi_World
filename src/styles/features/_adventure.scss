@@ -1458,16 +1458,6 @@ $adv-pink: #ef5a78;
   &__pieces { display: grid; gap: $sp-1; padding: 0; margin: 0; list-style: none; li { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: center; } }
 }
 
-// The technology popup (GĐ11).
-.tech {
-  display: grid;
-  gap: $sp-3;
-
-  &__list { display: grid; gap: $sp-3; padding: 0; margin: 0; list-style: none; }
-  &__card { display: grid; gap: $sp-1; padding: $sp-3; border: 2px solid $c-border; border-radius: $radius-card; }
-  &__cost { display: flex; flex-wrap: wrap; gap: $sp-3; padding: 0; margin: $sp-1 0; list-style: none; .is-short { color: $c-danger; } }
-}
-
 .adventure-mini {
   display: grid;
   width: 100%;
@@ -1967,27 +1957,3 @@ $adv-pink: #ef5a78;
 
 .adventure-workshop { display: grid; gap: $sp-2; }
 
-.adventure-forge {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
-  gap: $sp-2;
-  max-height: 60vh;
-  overflow-y: auto;
-
-  &__card {
-    display: grid;
-    gap: $sp-2;
-    padding: $sp-2 $sp-3;
-    background: #fff;
-    border: 2px solid #e5cf9f;
-    border-radius: 1rem;
-    box-shadow: 0 3px 0 #e6cdb8;
-    &.is-short { background: #fffaf3; }
-  }
-
-  &__out { display: grid; grid-template-columns: auto 1fr; gap: 0 $sp-2; align-items: center; b { font-size: $fs-sm; } small { grid-column: 2; font-size: $fs-xs; color: $c-text-muted; } }
-  &__art { grid-row: 1 / 3; width: 3rem; height: 3rem; object-fit: contain; }
-  &__in { display: grid; gap: 3px; padding: 0; margin: 0; list-style: none; li { display: flex; gap: $sp-1; align-items: center; font-size: $fs-xs; span { flex: 1; } b { color: #2c8a3e; } &.is-short b { color: $c-danger; } } }
-  &__icon { width: 1.6rem; height: 1.6rem; object-fit: contain; }
-  &__go { display: flex; flex-wrap: wrap; gap: $sp-1; }
-}

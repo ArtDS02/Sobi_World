@@ -1,6 +1,8 @@
 // The Garden's dialogs (plot, workshop, sprinkler, more plots): each body is rebuilt from the world while the dialog
 // is open, so its numbers (time left, what the bag holds) stay true without being closed and reopened.
-import { openDialog } from '../../../ui/components/dialog';
+import { openDialog, useCozyFrame } from '../../../ui/components/dialog';
+import { art } from '../../../ui/components/icon';
+import { coinCost, costList, progressBar, upgradeCard } from '../../../ui/components/popupParts';
 import { openRhythmDialog } from '../../../ui/components/rhythmDialog';
 import { CONTENT } from '../../../core/config/content';
 import { dressShopDialog, guardBuy, shopGrid } from '../../../ui/components/shopGrid';
@@ -96,13 +98,14 @@ export function createGardenDialogs(d: GardenDialogsDeps) {
       return el(
         'div',
         { class: 'garden-dialog' },
-        el('p', { text: body }),
+        el('p', { class: 'c-note', text: body }),
+        costList([coinCost(w.wallet.coins, next.price)]),
         actionButton(vm, () => {
           run((s, c) => buyPlots(s, c));
           close();
         }),
       );
-    });
+    }, (dialogBody) => useCozyFrame(dialogBody, { closeOnly: true }), 'map');
   }
 
   function openSprinkler() {
@@ -111,15 +114,15 @@ export function createGardenDialogs(d: GardenDialogsDeps) {
       return el(
         'div',
         { class: 'garden-dialog' },
-        el('p', { text: vm.text }),
-        vm.next ? actionButton(vm.next, () => run((s, c) => upgradeSprinkler(s, c))) : el('p', { class: 'c-dialog__hint', text: vi.garden.sprinklerMax }),
+        el('p', { class: 'c-note', text: vm.text }),
+        vm.next ? upgradeCard(vm.next.info, actionButton(vm.next, () => run((s, c) => upgradeSprinkler(s, c)))) : el('p', { class: 'c-dialog__hint', text: vi.garden.sprinklerMax }),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true, picture: 'bld_sprinkler' }));
   }
 
   /** The rank upgrade of garden zone `group` (decision 056): before / after, the cost as have / need, and why the button is off. */
   function openRank(group: number) {
-    openLive(vi.plotTier.upgradeTitle, (w, close) => tierUpgradeBody(zoneRankVm(w, group), () => (run((s, c) => upgradeZone(s, { group }, c)), close()))); // closes so the upgrade effect is seen (decision 057, B6)
+    openLive(vi.plotTier.upgradeTitle, (w, close) => tierUpgradeBody(zoneRankVm(w, group), () => (run((s, c) => upgradeZone(s, { group }, c)), close())), (body) => useCozyFrame(body, { closeOnly: true, size: 'm', picture: 'ui_btn_tier_up' })); // closes so the upgrade effect is seen (decision 057, B6)
   }
 
   /** The plot skin forge (decision 056): forge for coins or Gems, then dress the garden zone `group` on screen. */
@@ -141,25 +144,27 @@ export function createGardenDialogs(d: GardenDialogsDeps) {
       return el(
         'div',
         { class: 'garden-dialog' },
-        el('p', { class: 'c-dialog__strong', text: `${card.cropName ?? ''} · ${card.stageText}` }),
+        card.art ? art(card.art, 'c-plot__art') : null,
+        el('p', { class: 'c-dialog__ask', text: `${card.cropName ?? ''} · ${card.stageText}` }),
         el('p', { class: 'c-dialog__hint', text: card.rankLine }),
-        ...card.lines.map((line) => el('p', { text: line })),
+        card.percent === null ? null : progressBar(card.percent, card.lines[0] ?? ''),
+        el('ul', { class: 'c-facts' }, ...card.lines.slice(card.percent === null ? 0 : 1).map((line) => el('li', { text: line }))),
         el(
           'div',
-          { class: 'garden-dialog__actions' },
+          { class: 'garden-dialog__actions c-actions' },
           card.water ? actionButton({ ...card.water, label: vi.rhythm.quick }, () => run((s, c) => waterPlots(s, only, c))) : null,
           // D8: the optional timing mini-game; its score becomes a tip, the quick button pays none.
-          card.water ? actionButton({ ...card.water, label: vi.rhythm.open }, () => openRhythmDialog(d.host, vi.rhythm.title, { rules: CONTENT.minigame.rhythm, onDone: (score) => run((s, c) => waterPlots(s, { ...only, score }, c)) })) : null,
-          card.fertilize ? actionButton(card.fertilize, () => run((s, c) => fertilizePlots(s, only, c))) : null,
+          card.water ? actionButton({ ...card.water, label: vi.rhythm.open }, () => openRhythmDialog(d.host, vi.rhythm.title, { rules: CONTENT.minigame.rhythm, onDone: (score) => run((s, c) => waterPlots(s, { ...only, score }, c)) }), 'c-button--ghost') : null,
+          card.fertilize ? actionButton(card.fertilize, () => run((s, c) => fertilizePlots(s, only, c)), 'c-button--ghost') : null,
           card.harvest
             ? actionButton(card.harvest, () => {
                 run((s, c) => harvestPlots(s, only, c));
                 close();
-              })
+              }, 'c-button--go')
             : null,
         ),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true }), 'growth');
   }
 
   function openWorkshop(building: BuildingId) {
@@ -183,7 +188,8 @@ export function createGardenDialogs(d: GardenDialogsDeps) {
         return el(
           'div',
           { class: 'garden-dialog' },
-          el('p', { text: vm.priceText }),
+          el('p', { class: 'c-note', text: vm.priceText }),
+          costList([coinCost(w.wallet.coins, GB.buildings[building].price)]),
           actionButton({ label: t(vi.garden.build, { gold: formatInt(GB.buildings[building].price) }), reason: vm.buildReason }, () => run((s, c) => buildWorkshop(s, { building }, c))),
         );
       }
@@ -193,15 +199,12 @@ export function createGardenDialogs(d: GardenDialogsDeps) {
         return el(
           'div',
           { class: 'garden-dialog' },
-          el(
-            'div',
-            { class: 'garden-dialog__job' },
-            el('p', { class: 'c-dialog__strong', text: t(vi.garden.running, { name: job.name }) }),
-            el('p', { text: t(vi.garden.batchesDone, { done: job.done, total: job.total }) }),
-            el('p', { text: job.nextIn === null ? vi.garden.allDone : t(vi.garden.nextBatch, { time: job.nextIn }) }),
-            el('p', { class: 'c-dialog__hint', text: vi.garden.busyHint }),
-          ),
-          actionButton(collect, () => run((s, c) => collectCraft(s, { building }, c))),
+          art(job.art, 'c-plot__art'),
+          el('p', { class: 'c-dialog__ask', text: t(vi.garden.running, { name: job.name }) }),
+          progressBar((job.done / Math.max(1, job.total)) * 100, t(vi.garden.batchesDone, { done: job.done, total: job.total }), job.nextIn === null ? 'ready' : undefined),
+          el('p', { class: 'c-note', text: job.nextIn === null ? vi.garden.allDone : t(vi.garden.nextBatch, { time: job.nextIn }) }),
+          el('p', { class: 'c-dialog__hint', text: vi.garden.busyHint }),
+          actionButton(collect, () => run((s, c) => collectCraft(s, { building }, c)), 'c-button--go'),
         );
       }
       const chosen: RecipeVm = vm.recipes.find((r) => r.recipe.id === recipeId) ?? vm.recipes[0]!;
@@ -229,17 +232,18 @@ export function createGardenDialogs(d: GardenDialogsDeps) {
                   },
                 },
               },
+              art(r.art, 'c-recipe__art'),
               el('b', { text: r.name }),
               el('small', { text: `${vi.garden.outputs}: ${r.outputs} · ${r.duration}` }),
             ),
           ),
         ),
         el('p', { class: 'c-dialog__hint', text: vi.garden.inputs }),
-        el('ul', { class: 'garden-dialog__inputs' }, ...chosen.inputs.map((i) => el('li', { class: i.have >= i.need * batches ? '' : 'is-short', text: `${i.name}: ${i.have}/${i.need * batches}` }))),
+        costList(chosen.inputs.map((i) => ({ ...i, need: i.need * batches }))),
         el('div', { class: 'garden-dialog__stepper' }, el('span', { text: vi.garden.batches }), stepper('−', -1, most), el('b', { text: String(batches) }), stepper('+', 1, most)),
         actionButton(start, () => run((s, c) => startCraft(s, { building, recipeId: chosen.recipe.id, batches }, c))),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true, picture: building === 'mill' ? 'bld_feed_mill' : 'bld_composter' }));
   }
 
   /** The crossing lab (decision 035); `start` pre-fills the two parents. */
@@ -252,7 +256,7 @@ export function createGardenDialogs(d: GardenDialogsDeps) {
       },
       start,
     );
-    openLive(vi.lab.gardenTitle, (w) => lab.render(gardenLabInput(w, d.now())), (body) => body.closest('.c-dialog__panel')?.classList.add('c-dialog__panel--lab'), 'breed');
+    openLive(vi.lab.gardenTitle, (w) => lab.render(gardenLabInput(w, d.now())), (body) => useCozyFrame(body, { closeOnly: true, size: 'm' }), 'breed');
   }
 
   return {

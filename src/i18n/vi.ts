@@ -385,7 +385,6 @@ export const vi = {
     springFull: "Suối đầy, nước ngừng chảy. Hứng đi nhé!",
     collectWater: "Hứng nước ({count})",
     noWaterYet: "Suối chưa có nước",
-    springUp: "Nâng suối lên cấp {level}: một giọt mỗi {interval}, chứa {capacity} ({gold})",
     springMax: "Suối đã ở cấp cao nhất.",
     // Cauldron.
     cauldronNotBuilt: "Chưa xây. Giá {gold} Sobi Coin. Vạc nấu potion từ hoa và Nước tinh khiết.",
@@ -493,7 +492,6 @@ export const vi = {
     eggsLine: "Trứng: {count}",
     eggLine: "{name}: nở sau {time}",
     eggWaits: "{name}: chờ chỗ trống trong bể",
-    upgrade: "Nâng lên cấp {level}: chứa {capacity} cá ({price})",
     upgradeMax: "Bể đã ở cấp cao nhất.",
     upgradeHint: "Bể lớn hơn chứa nhiều cá hơn và nước lâu đục hơn.",
     // The shop (decision 032).
@@ -540,12 +538,13 @@ export const vi = {
     // Selling a fish.
     quote: {
       title: "Bán {name}?",
-      base: "Giá gốc loài: {gold}",
-      growth: "Kích cỡ {percent}% → x{mult}",
-      quality: "Chất lượng {quality} → x{mult}",
-      health: "Đang bệnh → x{mult}",
-      trait: "Tính trạng → x{mult}",
-      final: "Nhận được: {gold} Sobi Coin",
+      base: "Giá gốc loài",
+      growth: "Kích cỡ {percent}%",
+      quality: "Chất lượng: {quality}",
+      health: "Đang bệnh",
+      trait: "Tính trạng",
+      final: "Nhận được:",
+      finalUnit: "Sobi Coin",
     },
     // Fishing.
     fishing: {
@@ -728,8 +727,6 @@ export const vi = {
     sprinklerTitle: "Vòi tưới tự động",
     sprinklerNone: "Chưa có vòi tưới. Vòi tưới giữ cho các ô đầu tiên luôn đủ nước.",
     sprinklerLevel: "Cấp {level}: tưới {plots} ô đầu tiên.",
-    sprinklerBuy: "Mua vòi tưới ({gold})",
-    sprinklerUp: "Nâng lên cấp {level}: {plots} ô ({gold})",
     sprinklerMax: "Vòi tưới đã ở cấp cao nhất.",
     // Workshops.
     workshopNotBuilt: "Chưa xây. Giá {gold} Sobi Coin.",
@@ -1178,7 +1175,7 @@ export const vi = {
     needPlots: "Cần đủ {plots} ô",
     needLevel: "Cần cấp {level}",
     needCoins: "Thiếu {n} Sobi Coin",
-    needItems: "Thiếu vật phẩm (xem dòng ✗)",
+    needItems: "Thiếu vật phẩm (xem ô có dấu !)",
     plotLine: "{name}",
     from: { sobi_farm: "Có ở Nông trại", sobi_garden: "Có ở Vườn", sobi_aquarium: "Có ở Thủy cung (vảy, ngọc trai)", sobi_cloud: "Có ở Mây (hái hoa)", sobi_adventure: "Có ở Phiêu lưu (loot)" },
   },
@@ -2015,6 +2012,22 @@ export const vi = {
     sellUpTo: "Xuất chuồng tới {gold} Sobi Coin",
   },
 
+  // Shared words of the popup frame (docs/UI_POPUP_STANDARD.md): upgrade cards and cost chips.
+  popup: {
+    coin: "Sobi Coin",
+    upgrade: "Nâng cấp",
+    buy: "Mua",
+    troughTitle: "Nâng máng lên cấp {level}",
+    troughGain: "Chứa được {capacity} phần",
+    springTitle: "Nâng suối lên cấp {level}",
+    springGain: "Một giọt mỗi {interval}, chứa {capacity}",
+    sprinklerBuyTitle: "Mua vòi tưới",
+    sprinklerTitle: "Nâng vòi tưới lên cấp {level}",
+    sprinklerGain: "Tưới {plots} ô đầu tiên",
+    tankTitle: "Nâng bể lên cấp {level}",
+    tankGain: "Chứa {capacity} cá",
+  },
+
   trough: {
     title: "Đổ máng ăn",
     current: "Hiện có {food}/{capacity}",
@@ -2023,7 +2036,6 @@ export const vi = {
     hint: "Heo tự ăn từ máng kể cả khi bạn tắt game. Đổ đầy trước khi nghỉ.",
     fill: "Đổ {n} phần",
     level: "Máng ăn cấp {level} (chứa {capacity} phần)",
-    upgrade: "Nâng lên cấp {level}: chứa {capacity} phần ({cost})",
     maxLevel: "Máng ăn đã ở cấp cao nhất.",
   },
 
@@ -2052,13 +2064,16 @@ export const vi = {
 
   sell: {
     title: "Xuất chuồng {name}?",
-    base: "Giá gốc giống: {gold}",
-    quality: "Chất lượng {quality} → x{mult}",
-    weight: "Cân nặng {kg} kg → x{mult}",
-    health: "Đang bệnh → x{mult}",
-    market: "Chợ hôm nay → x{mult}",
-    trait: "Tính trạng → x{mult}",
-    final: "Nhận được: {gold} Sobi Coin",
+    // Sell breakdown rows: label on the left, value (price or multiplier) on the right.
+    base: "Giá gốc giống",
+    quality: "Chất lượng: {quality}",
+    weight: "Cân nặng: {kg} kg",
+    health: "Đang bệnh",
+    market: "Chợ hôm nay",
+    trait: "Tính trạng",
+    mult: "×{mult}",
+    final: "Nhận được:",
+    finalUnit: "Sobi Coin",
     warning: "Heo quý! Xuất chuồng rồi không lấy lại được.",
   },
 

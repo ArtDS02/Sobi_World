@@ -6,7 +6,7 @@ import type { FileDialogs } from '../../../core/save/port';
 import type { BoundAction, FarmStore } from '../store';
 import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
-import { openConfirmDialog, openDialog } from '../../../ui/components/dialog';
+import { openConfirmDialog, openDialog, useCozyFrame } from '../../../ui/components/dialog';
 import { saveCheckLines } from './saveCheckVm';
 import { pageCanvases, photoFileName, shootStage } from '../../../ui/photo';
 import { openImportDialog } from './dialogs';
@@ -51,7 +51,8 @@ export function settingsHandlers(d: SettingsDeps): SettingsHandlers {
     checkSave: () => {
       const found = d.store.inspectSave();
       if (!found) return;
-      const dialog = openDialog(d.dialogHost, vi.settings.checkTitle, vi.action.close);
+      const dialog = openDialog(d.dialogHost, vi.settings.checkTitle, vi.action.close, 'collection');
+      useCozyFrame(dialog.body, { closeOnly: true });
       dialog.body.append(...saveCheckLines(found));
     },
     openSaveFolder: d.saveFolder && files ? () => void files.openSaveFolder() : null,

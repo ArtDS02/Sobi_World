@@ -14,6 +14,8 @@ import { affordableBatches, batchesDone, batchesReady, nextBatchAt, jobEndsAt, t
 import type { WorldSave } from '../../../core/save/world';
 import { mulberry32 } from '../../../core/rng';
 import type { ActionContext, ActionResultOf } from '../../../core/types';
+import type { CostVm } from '../../../ui/components/popupParts';
+import { itemPicture } from '../../../ui/components/popupParts';
 import { formatDuration, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { msToRipe, plotStage } from '../../../systems/plants/plot';
@@ -26,7 +28,7 @@ import {
   zoneOf,
   type BuildingId,
 } from '../logic/config/content';
-import { gardenZoneLevel, isCovered, nextExpansion, nextSprinkler, plotViews, seedUnlocked, sprinklerCoverage, type Expansion } from '../logic/derived';
+import { gardenZoneLevel, isCovered, nextExpansion, plotViews, seedUnlocked, type Expansion } from '../logic/derived';
 import { emptyIn, gardenRankName, unfertilizedIn } from './gardenZoneVm';
 import { rankLine, rankOfGroup } from '../../../ui/world/tierUpgradeVm';
 import { gardenOf } from '../logic/save/lens';
@@ -159,6 +161,10 @@ export interface PlotCardVm {
   cropName: string | null;
   /** Lines under the title: progress, time to ripe, water, fertiliser. */
   lines: string[];
+  /** Picture of what grows there (manifest id). */
+  art: string | null;
+  /** 0..100 while growing (its words are the first line), else null. */
+  percent: number | null;
   water: ButtonVm | null;
   fertilize: ButtonVm | null;
   harvest: ButtonVm | null;
@@ -194,6 +200,8 @@ export function plotCardVm(world: WorldSave, index: number, now: number, run: { 
     stageText: vi.garden.stage[stage],
     cropName: crop?.nameVi ?? null,
     lines,
+    art: crop ? itemArtId(crop.produceItem) : null,
+    percent: growing ? Math.round(view.share * 100) : null,
     water: growing ? { label: vi.garden.giveWater, reason: waterE ? (covered ? vi.garden.sprinklerState : vi.garden.wetState) : null } : null,
     fertilize: growing
       ? { label: t(vi.garden.giveFertilizer, { count: fertilizers }), reason: plot.fertilized ? vi.garden.fertilizedState : fertilizers === 0 ? vi.garden.noFertilizer : null }
@@ -206,7 +214,9 @@ export function plotCardVm(world: WorldSave, index: number, now: number, run: { 
 export interface RecipeVm {
   recipe: Recipe;
   name: string;
-  inputs: { name: string; have: number; need: number }[];
+  inputs: CostVm[];
+  /** Picture of what a batch gives (manifest id). */
+  art: string;
   outputs: string;
   duration: string;
   /** Most batches the bag allows (capped at the workshop's limit). */
@@ -223,7 +233,7 @@ export interface WorkshopVm {
   buildReason: string | null;
   recipes: RecipeVm[];
   /** The running or waiting job, null when idle. */
-  job: null | { name: string; done: number; total: number; ready: number; nextIn: string | null; endsIn: string | null };
+  job: null | { art: string; name: string; done: number; total: number; ready: number; nextIn: string | null; endsIn: string | null };
 }
 
 export function workshopVm(world: WorldSave, building: BuildingId, now: number): WorkshopVm {
@@ -241,7 +251,8 @@ export function workshopVm(world: WorldSave, building: BuildingId, now: number):
     recipes: recipesOf(building).map((recipe) => ({
       recipe,
       name: recipe.name,
-      inputs: Object.entries(recipe.inputs).map(([id, need]) => ({ name: nameOfItem(id), have: world.inventory.items[id] ?? 0, need })),
+      inputs: Object.entries(recipe.inputs).map(([id, need]) => ({ art: itemPicture(id), name: nameOfItem(id), have: world.inventory.items[id] ?? 0, need })),
+      art: itemPicture(Object.keys(recipe.outputs)[0]!),
       outputs: Object.entries(recipe.outputs).map(([id, n]) => `${n} ${nameOfItem(id)}`).join(', '),
       duration: t(vi.garden.perBatch, { time: formatDuration(sped(recipe, techBonus(world, 'productionSpeed'))) }),
       maxBatches: Math.min(GB.maxBatches + techBonus(world, 'maxBatches'), affordableBatches(recipe, world.inventory.items)),
@@ -250,6 +261,7 @@ export function workshopVm(world: WorldSave, building: BuildingId, now: number):
     job:
       j && jr
         ? {
+            art: itemPicture(Object.keys(jr.outputs)[0]!),
             name: jr.name,
             done: batchesDone(j, jr, now),
             total: j.batches,
@@ -261,37 +273,4 @@ export function workshopVm(world: WorldSave, building: BuildingId, now: number):
   };
 }
 
-export interface SprinklerVm {
-  level: number;
-  text: string;
-  /** The next level's button, null at the top. */
-  next: (ButtonVm & { level: number }) | null;
-}
-
-/** " + 8 Vảy cá" for the materials a level takes (empty when none). */
-const materialsText = (materials: Readonly<Record<string, number | undefined>>): string => {
-  const parts = Object.entries(materials).filter(([, n]) => (n ?? 0) > 0).map(([id, n]) => `${n} ${nameOfItem(id)}`);
-  return parts.length === 0 ? '' : ` + ${parts.join(', ')}`;
-};
-
-const missingMaterial = (world: WorldSave, materials: Readonly<Record<string, number | undefined>>): string | null => {
-  const lack = Object.entries(materials).find(([id, n]) => (world.inventory.items[id] ?? 0) < (n ?? 0));
-  return lack ? t(vi.garden.noMaterial, { name: nameOfItem(lack[0]) }) : null;
-};
-
-export function sprinklerVm(world: WorldSave): SprinklerVm {
-  const g = gardenOf(world);
-  const next = nextSprinkler(g);
-  const covered = sprinklerCoverage(g.sprinkler);
-  return {
-    level: g.sprinkler,
-    text: g.sprinkler === 0 ? vi.garden.sprinklerNone : t(vi.garden.sprinklerLevel, { level: g.sprinkler, plots: covered }),
-    next: next
-      ? {
-          level: next.level,
-          label: (g.sprinkler === 0 ? t(vi.garden.sprinklerBuy, { gold: gold(next.price) }) : t(vi.garden.sprinklerUp, { level: next.level, plots: next.plots, gold: gold(next.price) })) + materialsText(next.materials),
-          reason: world.wallet.coins < next.price ? vi.garden.noGold : missingMaterial(world, next.materials),
-        }
-      : null,
-  };
-}
+export { sprinklerVm, type SprinklerVm } from './gardenSprinklerVm';

@@ -4,6 +4,8 @@ import { ITEMS, MUTATION_BOOST_IDS } from '../../core/config/items';
 import { t } from '../../i18n/format';
 import { vi } from '../../i18n/vi';
 import { el } from '../dom';
+import { art } from './icon';
+import { itemPicture } from './popupParts';
 
 export interface BoostOption {
   itemId: string;
@@ -20,12 +22,16 @@ export const boostOptions = (items: Readonly<Record<string, number | undefined>>
 export function boostPicker(options: readonly BoostOption[], selected: string | undefined, onSelect: (itemId: string | undefined) => void): HTMLElement | null {
   if (options.length === 0) return null;
   const chip = (label: string, active: boolean, value: string | undefined) =>
-    el('button', {
-      class: `c-chip${active ? ' is-active' : ''}`,
-      text: label,
-      attrs: { type: 'button', role: 'radio', 'aria-checked': String(active) },
-      on: { click: () => onSelect(value) },
-    });
+    el(
+      'button',
+      {
+        class: `c-chip${active ? ' is-active' : ''}`,
+        attrs: { type: 'button', role: 'radio', 'aria-checked': String(active) },
+        on: { click: () => onSelect(value) },
+      },
+      value === undefined ? null : art(itemPicture(value), 'c-chip__art'),
+      el('span', { text: label }),
+    );
   return el(
     'div',
     { class: 'c-boost', attrs: { role: 'radiogroup', 'aria-label': vi.breed.boostTitle } },

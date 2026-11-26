@@ -1,67 +1,28 @@
-// An Area's shop (decision 029, laid out again by decision 031): a wide dialog with a fixed head (title, intro, the
-// Sobi Coin balance, a corner close button) over a grid of item cards that alone scrolls. Garden in leafy greens and
-// wood, Cloud in lilac and white. Built by ui/components/shopGrid.ts.
+// An Area's shop (decision 029, laid out again by decision 031): a fixed head (intro, the Sobi Coin balance) over a grid
+// of item cards that alone scrolls. The frame around it is the popup standard's (core/_popup.scss). Built by
+// ui/components/shopGrid.ts.
 @use '../core/tokens' as *;
 @use '../core/mixins' as *;
 
-.c-dialog__panel--shop {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  max-width: 60rem;
-  max-height: min(calc(100vh - 2rem), 46rem);
-  overflow: hidden;
-  padding: $sp-4 $sp-4 $sp-3;
-
-  .c-dialog__title { padding-right: 2.6rem; }
-  .c-dialog__body { display: flex; flex: 1; flex-direction: column; min-height: 0; }
-  // The corner button and Esc close the shop; the bar's button stays as the one they press.
-  .c-dialog__bar { display: none; }
-}
-
 .c-shop {
-  --shop-rim: #eadcc4;
-  --shop-card: #fffaf0;
-  --shop-ink: #5a3a1c;
-  --shop-muted: #8a7462;
-  --shop-btn: #7fbf5e;
+  // The popup standard's palette (§2): every Area's shop looks the same, only its keeper differs.
+  --shop-rim: #f7d9a6;
+  --shop-card: #fff9ec;
+  --shop-ink: #68432e;
+  --shop-muted: #83604a;
+  --shop-btn: #c9365a; // small buttons in a card: white on it passes 4.5:1
   --shop-btn-ink: #ffffff;
-  --shop-btn-edge: #5e9a44;
-  --shop-tag: #e9f5dc;
-  --shop-tag-ink: #4f7a34;
-  --shop-head: #fff3dc;
+  --shop-btn-edge: #9c2a46;
+  --shop-field: #d99a55;
+  --shop-tag: #f7e6c4;
+  --shop-tag-ink: #68432e;
+  --shop-head: #ffe7a8;
 
   display: flex;
   flex: 1;
   flex-direction: column;
   gap: $sp-3;
   min-height: 0;
-
-  &__close {
-    position: absolute;
-    top: $sp-3;
-    right: $sp-3;
-    z-index: 1;
-    display: grid;
-    place-items: center;
-    width: 2.2rem;
-    height: 2.2rem;
-    font: inherit;
-    font-size: 1.4rem;
-    font-weight: $fw-bold;
-    line-height: 1;
-    color: var(--shop-ink);
-    cursor: pointer;
-    background: #ffffff;
-    border: 2px solid var(--shop-rim);
-    border-radius: 50%;
-    box-shadow: 0 2px 0 var(--shop-rim);
-    transition: transform $dur-fast ease-out, background $dur-fast ease-out;
-
-    &:hover { background: #fff1ec; transform: rotate(90deg); }
-    &:active { transform: rotate(90deg) scale(0.9); }
-    &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
-  }
 
   &__head {
     display: flex;
@@ -127,7 +88,7 @@
     position: absolute;
     top: $sp-2;
     padding: 0 $sp-2;
-    font-size: 0.68rem;
+    font-size: 0.8rem;
     font-weight: $fw-bold;
     line-height: 1.5;
     border-radius: 999px;
@@ -156,7 +117,7 @@
     min-height: 2.3em;
     margin: 0;
     overflow: hidden;
-    font-size: $fs-xs;
+    font-size: $fs-sm;
     line-height: 1.15;
     color: var(--shop-muted);
     -webkit-line-clamp: 2;
@@ -194,8 +155,8 @@
     color: inherit;
     text-align: center;
     background: rgb(255 255 255 / 85%);
-    border: 2px solid var(--shop-btn-edge);
-    border-radius: 0.6rem;
+    border: 2px solid var(--shop-field);
+    border-radius: 9999px;
 
     &:focus-visible { outline: 3px solid var(--shop-btn); outline-offset: 1px; }
   }
@@ -204,14 +165,15 @@
     min-height: 2rem;
     padding: 0.1rem 0.55rem;
     font: inherit;
-    font-size: 0.8em;
+    font-size: $fs-sm;
     font-weight: 700;
-    color: var(--shop-btn-ink);
+    color: var(--shop-ink);
+    white-space: nowrap;
     cursor: pointer;
-    background: var(--shop-btn);
-    border: 0;
-    border-radius: 0.6rem;
-    box-shadow: 0 2px 0 var(--shop-btn-edge);
+    background: var(--shop-card);
+    border: 2px solid var(--shop-field);
+    border-radius: 9999px;
+    box-shadow: 0 2px 0 var(--shop-rim);
 
     &:disabled { cursor: not-allowed; filter: grayscale(0.7); opacity: 0.6; }
   }
@@ -219,9 +181,12 @@
   &__buy--wide { grid-column: 1 / -1; }
 
   &__buy {
-    display: grid;
-    place-items: center;
-    min-height: 2.7rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 $sp-2;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
     padding: 0.15rem 0.1rem;
     font: inherit;
     line-height: 1.1;
@@ -229,7 +194,7 @@
     cursor: pointer;
     background: var(--shop-btn);
     border: 0;
-    border-radius: 0.7rem;
+    border-radius: 9999px;
     box-shadow: 0 3px 0 var(--shop-btn-edge);
     transition: transform $dur-fast ease-out, filter $dur-fast ease-out, box-shadow $dur-fast ease-out;
 
@@ -239,26 +204,25 @@
 
     // Off: flat and greyed; the card writes out why below the buttons.
     &:disabled {
-      color: #9a8f86;
+      color: var(--shop-muted);
       cursor: not-allowed;
-      background: #efe9e2;
+      background: #eee1c9;
       box-shadow: none;
     }
 
     // Pressed and waiting for the world to answer: no second press.
     &.is-busy { pointer-events: none; filter: brightness(0.92); }
 
-    b { font-size: $fs-sm; font-weight: $fw-bold; }
+    b { font-size: $fs-md; font-weight: 800; }
 
     small {
       display: inline-flex;
       gap: 0.1rem;
       align-items: center;
-      font-size: 0.68rem;
-      font-weight: $fw-bold;
-      opacity: 0.95;
+      font-size: $fs-md;
+      font-weight: 800;
 
-      .c-icon { width: 0.75rem; height: 0.75rem; }
+      .c-icon { width: 1.1rem; height: 1.1rem; }
     }
   }
 
@@ -266,38 +230,14 @@
     display: grid;
     width: 100%;
     margin: 0.15rem 0 0;
-    font-size: 0.68rem;
+    font-size: 0.8rem;
     line-height: 1.2;
-    color: #a0543a;
+    color: var(--c-danger, #b93232);
 
     span::before { content: '⚠ '; }
   }
 }
 
-.c-shop--cloud .c-shop {
-  --shop-rim: #e2d8f6;
-  --shop-card: #ffffff;
-  --shop-ink: #4a3a7a;
-  --shop-muted: #7f73a0;
-  --shop-btn: #a98bdf;
-  --shop-btn-edge: #7f63b8;
-  --shop-tag: #efe9ff;
-  --shop-tag-ink: #5a4a8a;
-  --shop-head: #f6f2ff;
-}
-
-.c-shop--aquarium .c-shop {
-  --shop-rim: #cfe4f6;
-  --shop-card: #ffffff;
-  --shop-ink: #2f4f7a;
-  --shop-muted: #6a86a8;
-  --shop-btn: #5aa6dc;
-  --shop-btn-edge: #3a7fb4;
-  --shop-tag: #e4f2fd;
-  --shop-tag-ink: #2f5f8a;
-  --shop-head: #f0f8ff;
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .c-shop__card, .c-shop__buy, .c-shop__close { transition: none; }
+  .c-shop__card, .c-shop__buy { transition: none; }
 }

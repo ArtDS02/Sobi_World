@@ -118,17 +118,6 @@ export function labView(vm: LabVm, h: LabHandlers): HTMLElement {
       resultCard(vm.result, vm.note),
       h.reveal ? revealCard(h.reveal, h) : null,
     ),
-    el(
-      'div',
-      { class: 'c-lab__go' },
-      el('button', {
-        class: `c-button c-lab__cross${h.busy ? ' is-busy' : ''}`,
-        text: h.busy ? vi.lab.crossing : vm.cross.label,
-        attrs: { type: 'button', ...(off ? { disabled: '', 'aria-disabled': 'true' } : {}) },
-        on: { click: () => !off && h.onCross() },
-      }),
-      vm.cross.reason ? el('small', { class: 'c-action__reason', text: vm.cross.reason }) : el('small', { class: 'c-lab__hint', text: vi.lab.unlockHint }),
-    ),
     h.picking !== null
       ? el(
           'div',
@@ -144,6 +133,17 @@ export function labView(vm: LabVm, h: LabHandlers): HTMLElement {
           ),
         )
       : null,
+    el(
+      'div',
+      { class: 'c-lab__go' },
+      el('button', {
+        class: `c-button c-lab__cross${h.busy ? ' is-busy' : ''}`,
+        text: h.busy ? vi.lab.crossing : vm.cross.label,
+        attrs: { type: 'button', ...(off ? { disabled: '', 'aria-disabled': 'true' } : {}) },
+        on: { click: () => !off && h.onCross() },
+      }),
+      vm.cross.reason ? el('small', { class: 'c-action__reason', text: vm.cross.reason }) : el('small', { class: 'c-lab__hint', text: vi.lab.unlockHint }),
+    ),
     el('h3', { class: 'c-lab__book-title', text: vi.lab.book }, el('small', { text: vi.lab.bookHint })),
     el('div', { class: 'c-lab__book' }, ...vm.book.map((e) => bookRow(e, h))),
   );

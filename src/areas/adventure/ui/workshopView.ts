@@ -5,6 +5,7 @@ import type { WorldSave } from '../../../core/save/world';
 import { formatInt } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
+import { costList } from '../../../ui/components/popupParts';
 import { shopGrid } from '../../../ui/components/shopGrid';
 import { el } from '../../../ui/dom';
 import { forge, useTome } from '../logic/actions/workshop';
@@ -74,7 +75,7 @@ export function workshopBody(w: WorldSave, now: number, tab: 'shop' | 'forge', s
           'article',
           { class: `adventure-forge__card${r.make.reason ? ' is-short' : ''}` },
           el('div', { class: 'adventure-forge__out' }, art(r.art, 'adventure-forge__art', r.name), el('b', { text: r.name }), el('small', { text: r.makes })),
-          el('ul', { class: 'adventure-forge__in' }, ...r.inputs.map((i) => el('li', { class: i.short ? 'is-short' : '', attrs: { title: i.name } }, art(i.art, 'adventure-forge__icon', i.name), el('span', { text: i.name }), el('b', { text: i.text })))),
+          costList(r.inputs),
           el(
             'div',
             { class: 'adventure-forge__go' },
