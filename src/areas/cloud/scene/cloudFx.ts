@@ -3,9 +3,7 @@
 // what a click does.
 import * as Phaser from 'phaser';
 import type { WorldRect } from '../../../systems/layout/camera';
-import { breezeAt } from '../../../systems/animation';
-import { BentPlant } from '../../../ui/world/bentPlant';
-import { CLOUD_PLOT_ART, type FlowerStage } from '../logic/art';
+import { CLOUD_PLOT_ART } from '../logic/art';
 import { textureKey } from '../../../ui/world/keys';
 import { followContactShadow } from '../../../ui/world/contactShadow';
 import { makePlotShadow } from '../../../ui/world/plotShadow';
@@ -149,47 +147,6 @@ export function bubbles(scene: Phaser.Scene, x: number, y: number) {
     scene.tweens.add({ targets: b, y: y - Phaser.Math.Between(60, 110), alpha: 0, duration: Phaser.Math.Between(700, 1100), delay: k * 90, ease: 'Sine.easeOut', onComplete: () => b.destroy() });
     scene.tweens.add({ targets: b, x: b.x + Phaser.Math.Between(-8, 8), duration: 260, yoyo: true, repeat: 2, delay: k * 90, ease: 'Sine.easeInOut' });
   }
-}
-
-/** What one plot of the tier on screen draws. */
-export interface PlotSprites {
-  bed: Img;
-  flower: Img;
-  bright: Phaser.FX.ColorMatrix | null;
-  /** The picture on the plot (null: no flower), for the sway and the caterpillars. */
-  stage: FlowerStage | null;
-  ripe: boolean;
-  /** The flower's bending drawing (null without WebGL: the flower tilts whole instead). */
-  bent: BentPlant | null;
-}
-
-/** The bending drawing of a flower (null without WebGL), right over it so the rows of the field still overlap in order. */
-export function bentFlower(scene: Phaser.Scene, field: Phaser.GameObjects.Container, flower: Img): BentPlant | null {
-  if (!BentPlant.canBend(scene)) return null;
-  const bent = new BentPlant(scene, flower, CLOUD_VIEW.bend.rows);
-  field.add(bent.rope);
-  return bent;
-}
-
-/** Motion reduced: every flower back to its plain, still picture. */
-export function restFlowers(plots: readonly PlotSprites[]) {
-  for (const p of plots) p.bent?.off();
-}
-
-/**
- * Flowers bend on their stem in a light breeze (`CLOUD_VIEW.bend`): each plant its own period and phase, all of them stirred
- * together by a slow gust; a ripe flower also breathes (a small scale swing). Without WebGL a flower tilts whole instead.
- */
-export function swayFlowers(plots: readonly PlotSprites[], time: number) {
-  const b = CLOUD_VIEW.bend;
-  const r = CLOUD_VIEW.ripePulse;
-  plots.forEach((p, k) => {
-    if (!p.stage) return void p.bent?.off();
-    const { phase, gust } = breezeAt(time, k, CLOUD_VIEW.sway);
-    if (p.ripe) p.flower.setScale(CLOUD_VIEW.flowerScale * (1 + Math.sin((time / r.periodMs) * Math.PI * 2 + k) * r.scale));
-    if (p.bent) p.bent.draw(Phaser.Math.DegToRad(b[p.stage]) * gust, phase, b);
-    else p.flower.setAngle(Math.sin(phase) * CLOUD_VIEW.sway[p.stage] * gust);
-  });
 }
 
 /** A slow up-and-down float; `n` picks its own period and phase. */

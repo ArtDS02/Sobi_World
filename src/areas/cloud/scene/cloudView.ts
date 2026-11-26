@@ -31,12 +31,21 @@ export const CLOUD_VIEW = {
   shadow: { color: 0x6a6a9a, alpha: 0.26, width: 150, height: 46, dy: 30 },
   /** Flowers are drawn a little smaller than their canvas so a bloom does not hide the plot above it. */
   flowerScale: 0.88,
-  /**
-   * Where a flower's canvas bottom sits, from the plot's centre. Measured: the sunken centre of plot_cloud (cloud-11-plot,
-   * like the skin beds) is about 9 px above the plot's centre, the flower art's base is 6 px above its canvas bottom; +1 puts
-   * the base in the middle of the hollow.
-   */
-  flowerOffsetY: 1,
+  /** Soil centre in source pixels, measured on the plain bed and each existing skin bed. */
+  soil: { x: 76, y: 47 },
+  skinSoil: {
+    verdant: { x: 77, y: 44 },
+    pearl_sea: { x: 76, y: 49 },
+    crystal: { x: 75, y: 45 },
+    starry: { x: 76, y: 50 },
+    blossom: { x: 76, y: 45 },
+    dew: { x: 75, y: 49 },
+    amber: { x: 76, y: 46 },
+    moonlit: { x: 77, y: 45 },
+    sunset: { x: 77, y: 46 },
+  } as Partial<Record<string, { x: number; y: number }>>,
+  flowerFit: { width: 91, height: { sprout: 39, grow: 60, ripe: 68, wilt: 55 } satisfies Record<FlowerStage, number> },
+  flowerShadow: { color: 0x534d76, alpha: 0.37, width: 24, height: 12, dy: 0 },
   /**
    * Flowers sway in a breeze: each plant its own period and phase, all stirred by one slow gust. Degrees by stage are the whole
    * picture's tilt around its base, used only without WebGL (where flowers cannot bend).
@@ -114,8 +123,6 @@ export const CLOUD_VIEW = {
   titleText: { fontPx: 32, color: '#7a4a24', stroke: '#fff4d6', strokePx: 6 },
   lockedText: { fontPx: 28, color: '#5a4a8a', background: '#fdf4ffe6' },
   badge: { fontPx: 26, color: '#ffffff', background: 0xe0654f, readyBackground: 0x7a62d8, border: 0xffffff, height: 40, minWidth: 44 },
-  /** A ripe flower breathes: scale swing and period. */
-  ripePulse: { scale: 0.05, periodMs: 1400 },
   /** The night wash over the scene. */
   nightAlpha: 0.35,
 } as const;

@@ -13,7 +13,8 @@ import { CLOUD_BACKDROP_ART, CLOUD_PLOT_ART, FLOWER_STAGES, flowerArtId } from '
 import { FLOWERS, PLOTS_PER_TIER, TIER_COUNT } from '../logic/config/content';
 import type { SceneState } from '../logic/derived';
 import { CloudBird } from './cloudBird';
-import { bentFlower, brightOf, coverBackdrop, ensureFxTextures, paintSky, floatIdle, makeCloudBed, makeDrifts, makeVeil, moveDrifts, paintCloudBed, playTierMove, pressable, restFlowers, setBright, swayFlowers, type Drift, type PlotSprites } from './cloudFx';
+import { coverBackdrop, ensureFxTextures, paintSky, floatIdle, makeCloudBed, makeDrifts, makeVeil, moveDrifts, paintCloudBed, playTierMove, pressable, setBright, type Drift } from './cloudFx';
+import { liftCloudFlower, makeCloudFlower, paintCloudFlower, restFlowers, swayFlowers, type PlotSprites } from './cloudFlowers';
 import { setViewedTier } from '../viewedTier';
 import { CloudBuildings } from './cloudBuildings';
 import { CloudDrone } from './cloudDrone';
@@ -164,16 +165,8 @@ export class CloudScene extends Phaser.Scene {
 
   private makeFlower(bed: Phaser.GameObjects.Image, slot: number): PlotSprites {
     const v = CLOUD_VIEW;
-    const { x, y } = plotCentre(slot);
-    const flowerY = y + v.flowerOffsetY;
-    const flower = this.add.image(x, flowerY, FALLBACK_PROP_KEY).setOrigin(0.5, 1).setVisible(false);
-    this.field.add(flower);
-    const sprites: PlotSprites = { bed, flower, bright: brightOf(bed), stage: null, ripe: false, bent: bentFlower(this, this.field, flower) };
-    const lift = (dy: number) => {
-      if (this.deps.reduceMotion()) return;
-      this.tweens.add({ targets: bed, y: y - dy, duration: v.hover.ms, ease: 'Sine.easeOut' });
-      this.tweens.add({ targets: flower, y: flowerY - dy, duration: v.hover.ms, ease: 'Sine.easeOut' });
-    };
+    const sprites = makeCloudFlower(this, this.field, bed, FALLBACK_PROP_KEY);
+    const lift = (dy: number) => { if (!this.deps.reduceMotion()) liftCloudFlower(sprites, dy); };
     bed.on(Phaser.Input.Events.POINTER_OVER, () => {
       if (this.deps.paused() || this.moving) return;
       setBright(sprites.bright, true);
@@ -264,7 +257,7 @@ export class CloudScene extends Phaser.Scene {
     this.plots.forEach((sprites, slot) => {
       const view = state.plots[plotIndex(this.tier, slot)];
       sprites.stage = null;
-      sprites.ripe = false;
+      sprites.footprint.setVisible(false);
       if (!view) {
         paintCloudBed(sprites.bed, KEY(CLOUD_PLOT_ART, this.textures), CLOUD_VIEW.unbuilt.tint, CLOUD_VIEW.unbuilt.alpha);
         sprites.flower.setVisible(false);
@@ -272,12 +265,11 @@ export class CloudScene extends Phaser.Scene {
       }
       paintCloudBed(sprites.bed, KEY(bedArt(state.skins[this.tier]), this.textures), view.watered ? 0xdcecff : 0xffffff, 1);
       const flower = view.flowerId ? FLOWERS[view.flowerId] : undefined;
-      sprites.ripe = view.stage === 'ripe';
       if (!flower) return void sprites.flower.setVisible(false);
       const stage = flowerStageOf(view);
       if (!FLOWER_STAGES.includes(stage)) return;
       sprites.stage = stage;
-      sprites.flower.setTexture(KEY(flowerArtId(flower, stage), this.textures)).setVisible(true).setScale(CLOUD_VIEW.flowerScale);
+      paintCloudFlower(sprites, KEY(flowerArtId(flower, stage), this.textures), stage, state.skins[this.tier]);
       sprites.flower.setTint(view.fertilized && !this.drone.holding(slot) ? 0xf4ffd8 : 0xffffff);
     });
     this.buildings.draw(state, state.skins[this.tier]);

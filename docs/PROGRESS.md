@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Cloud: 14 loài hoa theo chuẩn Garden
+
+✅ Vẽ lại 56 sprite qua bốn giai đoạn, bỏ mô đất và chân mây. Căn gốc theo tâm hốc của từng khuôn và giữ bóng nhỏ ở tâm. Giới hạn tán theo cỡ trong cảnh, bỏ nhịp phóng thu liên tục của hoa chín, giữ đung đưa.
+🧪 Sandbox 1600×900, kiểm đủ 14 loài, bốn giai đoạn, khô/ướt, năm tầng và chín mẫu khuôn đang dùng. Bấm ô và chụp dải khung để xem gốc trong lúc đung đưa. Ảnh ở `art_inbox/.codex/redo/cloud-02-hoa/`.
+
 ### 2026-11-26 — Cloud: suối, vạc và khuôn mặc định theo decision 066
 
 ✅ Suối và vạc bỏ đĩa mây, bóng bám theo chân trên cỏ. Khuôn mây giữ hốc rộng, viền bồng, bóng mát theo hình. Dời bảng vạc từ (340, 624) về (238, 700) để thấy đủ cả chân và bảng, cập nhật test bố cục theo thay đổi này.
