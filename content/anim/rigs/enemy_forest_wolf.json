@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_forest_wolf_skin", "box": [-172, -322, 344, 325] },
-    "skin_attack": { "img": "rig_enemy_forest_wolf_skin_attack", "box": [-248, -280, 496, 282.5] },
-    "skin_cast": { "img": "rig_enemy_forest_wolf_skin_cast", "box": [-191, -369.5, 381, 372.5] },
-    "skin_hurt": { "img": "rig_enemy_forest_wolf_skin_hurt", "box": [-198, -363, 395, 366] },
-    "skin_ko": { "img": "rig_enemy_forest_wolf_skin_ko", "box": [-171, -312, 340.5, 315] },
-    "skin_victory": { "img": "rig_enemy_forest_wolf_skin_victory", "box": [-175, -366, 350, 369] }
+    "skin": { "img": "rig_enemy_forest_wolf_skin", "box": [-171.5, -311.5, 343.5, 314] },
+    "skin_attack": { "img": "rig_enemy_forest_wolf_skin_attack", "box": [-248, -278, 496, 281] },
+    "skin_cast": { "img": "rig_enemy_forest_wolf_skin_cast", "box": [-190, -369.5, 378.5, 372.5] },
+    "skin_hurt": { "img": "rig_enemy_forest_wolf_skin_hurt", "box": [-197.5, -359.5, 394.5, 362.5] },
+    "skin_ko": { "img": "rig_enemy_forest_wolf_skin_ko", "box": [-171, -311.5, 340.5, 314.5] },
+    "skin_victory": { "img": "rig_enemy_forest_wolf_skin_victory", "box": [-175, -365, 349.5, 367.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
