@@ -711,7 +711,7 @@
     },
     {
       "id": "pig_mushroom",
-      "status": "placeholder",
+      "status": "production",
       "nameVi": "Heo Nấm",
       "collection": "species",
       "asset": "pigs/base/pig_mushroom.png",
@@ -721,7 +721,7 @@
     },
     {
       "id": "pig_firefly",
-      "status": "placeholder",
+      "status": "production",
       "nameVi": "Heo Đom Đóm",
       "collection": "species",
       "asset": "pigs/base/pig_firefly.png",
@@ -731,7 +731,7 @@
     },
     {
       "id": "pig_cloud",
-      "status": "placeholder",
+      "status": "production",
       "nameVi": "Heo Mây",
       "collection": "species",
       "asset": "pigs/base/pig_cloud.png",
@@ -741,7 +741,7 @@
     },
     {
       "id": "pig_coral",
-      "status": "placeholder",
+      "status": "production",
       "nameVi": "Heo San Hô",
       "collection": "species",
       "asset": "pigs/base/pig_coral.png",
@@ -761,7 +761,7 @@
     },
     {
       "id": "pig_aurora",
-      "status": "placeholder",
+      "status": "production",
       "nameVi": "Heo Cực Quang",
       "collection": "species",
       "asset": "pigs/base/pig_aurora.png",
