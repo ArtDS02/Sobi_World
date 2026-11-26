@@ -11565,107 +11565,107 @@
     },
     {
       "id": "ui_item_equip_wood_sword",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_wood_sword.png"
     },
     {
       "id": "ui_item_equip_iron_sword",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_iron_sword.png"
     },
     {
       "id": "ui_item_equip_flame_blade",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_flame_blade.png"
     },
     {
       "id": "ui_item_equip_leaf_vest",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_leaf_vest.png"
     },
     {
       "id": "ui_item_equip_bark_armor",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_bark_armor.png"
     },
     {
       "id": "ui_item_equip_moss_plate",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_moss_plate.png"
     },
     {
       "id": "ui_item_equip_lucky_clover",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_lucky_clover.png"
     },
     {
       "id": "ui_item_equip_wind_feather",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_wind_feather.png"
     },
     {
       "id": "ui_item_equip_sun_amulet",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_sun_amulet.png"
     },
     {
       "id": "ui_item_forest_herb",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_forest_herb.png"
     },
     {
       "id": "ui_item_beast_fang",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_beast_fang.png"
     },
     {
       "id": "ui_item_mountain_ore",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_mountain_ore.png"
     },
     {
       "id": "ui_item_ancient_cog",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_ancient_cog.png"
     },
     {
       "id": "ui_item_ancient_rune",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_ancient_rune.png"
     },
     {
       "id": "ui_item_ration_hearty",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_ration_hearty.png"
     },
     {
       "id": "ui_item_ration_spicy",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_ration_spicy.png"
     },
     {
       "id": "ui_item_ration_swift",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_ration_swift.png"
     },
     {
       "id": "ui_item_pig_egg_wild",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_pig_egg_wild.png"
     },
     {
       "id": "ui_item_equip_rune_blade",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_rune_blade.png"
     },
     {
       "id": "ui_item_equip_golem_plate",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_golem_plate.png"
     },
     {
       "id": "ui_item_equip_rune_charm",
-      "status": "placeholder",
+      "status": "production",
       "asset": "ui/ui_item_equip_rune_charm.png"
     },
     {
