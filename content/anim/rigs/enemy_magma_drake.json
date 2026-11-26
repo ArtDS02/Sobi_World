@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_magma_drake_skin", "box": [-208, -410, 416, 413] },
-    "skin_attack": { "img": "rig_enemy_magma_drake_skin_attack", "box": [-248, -366, 496, 369] },
-    "skin_cast": { "img": "rig_enemy_magma_drake_skin_cast", "box": [-218, -444, 436, 447] },
-    "skin_hurt": { "img": "rig_enemy_magma_drake_skin_hurt", "box": [-213, -402.5, 426, 405] },
-    "skin_ko": { "img": "rig_enemy_magma_drake_skin_ko", "box": [-208, -375, 415, 378] },
-    "skin_victory": { "img": "rig_enemy_magma_drake_skin_victory", "box": [-209, -443, 420, 446] }
+    "skin": { "img": "rig_enemy_magma_drake_skin", "box": [-207.5, -409, 415, 412] },
+    "skin_attack": { "img": "rig_enemy_magma_drake_skin_attack", "box": [-247.5, -361, 495, 364] },
+    "skin_cast": { "img": "rig_enemy_magma_drake_skin_cast", "box": [-218, -445, 434.5, 448] },
+    "skin_hurt": { "img": "rig_enemy_magma_drake_skin_hurt", "box": [-212.5, -402, 425, 405] },
+    "skin_ko": { "img": "rig_enemy_magma_drake_skin_ko", "box": [-206, -375, 409.5, 377.5] },
+    "skin_victory": { "img": "rig_enemy_magma_drake_skin_victory", "box": [-209.5, -442.5, 419, 445] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
