@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Garden: ô đất khóa theo decision 066
+
+✅ Ô khóa có cùng kích thước khuôn khô và ướt, lòng đất xanh be với đá và cỏ dại, bỏ đĩa cỏ và giữ bóng bám chân.
+🧪 Sandbox 1600×900 có đủ ba trạng thái ô cạnh nhau. Bấm ô khóa mở đúng bảng Mở thêm ô đất. Bằng chứng ở `art_inbox/.codex/redo/garden-02-o-khoa/`.
+
 ### 2026-11-26 — Garden: vòi tưới cấp 2–5 theo decision 066
 
 ✅ Vẽ lại đủ bốn cấp, bỏ đĩa cỏ, giữ màu và cấu trúc đầu tưới theo cấp. Bóng bám chân dùng chung. Dịch vòi từ cấp 2 vào 40 px để rõ cả vòi lẫn nút Garden, đo điểm phun trên từng ảnh.
