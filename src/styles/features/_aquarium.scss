@@ -743,3 +743,206 @@ $rod-waterline: 46%;
 @media (prefers-reduced-motion: reduce) {
   .aquarium-rod *, .aquarium-rod *::before, .aquarium-rod *::after, .aquarium-rod__scene::after { animation: none !important; }
 }
+
+// ---- Cozy frame (group 08) -------------------------------------------------------------------------------------
+// One fish: the same two columns as the pig card.
+.c-dialog__panel.c-dialog__panel--cozy .fish-card {
+  display: grid;
+  gap: $sp-3;
+  padding-top: $sp-1;
+
+  @include mq(md) {
+    grid-template-columns: 18rem minmax(0, 1fr);
+    align-items: start;
+  }
+
+  &__portrait {
+    display: grid;
+    gap: $sp-2;
+    justify-items: center;
+    align-content: start;
+    text-align: center;
+  }
+
+  &__stage {
+    @include pu-card;
+
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 13rem;
+  }
+
+  .aquarium-dialog__portrait {
+    width: 15rem;
+    height: 10rem;
+  }
+
+  &__name {
+    font-size: 1.25rem;
+    font-weight: 800;
+    line-height: 1.25;
+  }
+
+  &__chip {
+    @include pu-chip($pu-ivory);
+
+    justify-content: center;
+    padding: $sp-1 $sp-3;
+    line-height: 1.3;
+  }
+
+  &__health {
+    color: $pu-good;
+
+    &::before {
+      content: '✓';
+    }
+
+    &.aquarium-dialog__ill {
+      color: $pu-bad;
+      background: $pu-bad-soft;
+      border-color: $pu-bad;
+
+      &::before {
+        content: '!';
+      }
+    }
+  }
+
+  // A flex column, not a grid: its foot sticks against the whole column.
+  &__care {
+    display: flex;
+    flex-direction: column;
+    gap: $sp-2;
+    align-self: stretch;
+    min-width: 0;
+  }
+
+  .c-dialog__warn {
+    @include pu-warning;
+  }
+
+  // A need, as on the pig card: icon and words, the value on the right, the bar under them.
+  &__need {
+    @include pu-card;
+
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 0.2rem $sp-3;
+    align-items: center;
+    padding: $sp-1 $sp-3;
+    line-height: 1.25;
+
+    .c-bar {
+      grid-column: 1 / -1;
+      height: 0.75rem;
+      background: $pu-line;
+    }
+
+    .c-bar__fill {
+      background: $pu-good;
+
+      &.is-low {
+        background: $pu-bad;
+      }
+    }
+  }
+
+  &__label {
+    display: inline-flex;
+    gap: $sp-2;
+    align-items: center;
+    font-weight: $fw-bold;
+
+    .c-icon {
+      width: 1.4rem;
+      height: 1.4rem;
+    }
+  }
+
+  &__value {
+    font-size: 1.05rem;
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+  }
+
+  &__bond,
+  .aquarium-dialog__traits,
+  &__purpose {
+    @include pu-card;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: $sp-1 $sp-3;
+    align-items: center;
+    padding: $sp-1 $sp-3;
+  }
+
+  &__bond {
+    justify-content: space-between;
+  }
+
+  .aquarium-dialog__hearts {
+    font-size: 1.25rem;
+    color: $pu-action-deep;
+  }
+
+  .aquarium-dialog__traits .c-dialog__hint {
+    font-size: $fs-sm;
+  }
+
+  .aquarium-dialog__chip {
+    @include pu-chip;
+
+    flex-direction: column;
+    gap: 0;
+    align-items: flex-start;
+    padding: 0 $sp-3;
+    border-radius: $radius-md;
+
+    small {
+      font-size: 0.8rem;
+      color: $pu-ink-soft;
+    }
+
+    &.is-rare {
+      border-color: var(--c-rarity-rare, #{map-get($c-rarity, rare)});
+    }
+
+    &.is-epic {
+      border-color: var(--c-rarity-epic, #{map-get($c-rarity, epic)});
+    }
+
+    &.is-locked {
+      opacity: 1;
+      border-style: dashed;
+    }
+  }
+
+  .aquarium-dialog__purposes {
+    @include pu-segments;
+
+    flex: 1 1 18rem;
+    gap: 0;
+  }
+
+  .fish-card__actions {
+    @include pu-care-grid;
+    @include pu-sticky-foot($sp-3);
+
+    // The dialog frame dresses every button of a redrawn body as its main one; these keep the card's sizes.
+    .c-action > .c-button {
+      @include pu-care-button;
+    }
+  }
+}
+
+.c-dialog__panel.c-dialog__panel--cozy:has(.fish-card) {
+  max-height: min(86vh, calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2})));
+
+  > .c-dialog__body {
+    scroll-padding-bottom: 11rem; // a focused control never hides under the pinned foot
+  }
+}

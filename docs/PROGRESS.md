@@ -21,6 +21,12 @@ Sau duyệt: bỏ nhịp phóng to / thu nhỏ của cây chín ở Garden, ch�
 ⚠️ Còn ảnh cũ: vòi tưới cấp 2–5, công trình và ô của các mẫu, nền theo mẫu, hoa Cloud. Chưa có decision đổi chuẩn style (đang là decision 022).
 👉 Chủ dự án: duyệt cảnh Garden trong game.
 
+### 2026-11-26 — Giao diện popup: nhóm 07–19 theo vòng agent — ⏸ TẠM DỪNG ở nhóm 08
+✅ Nhóm 01–06 đã duyệt và commit (ad7359a5). Nhóm 07 (kho đồ, cá trong túi) đạt chấm ảnh + kiểm, commit e926c525.
+🧪 Nhóm 08 (thẻ heo, phả hệ, thẻ cá): bản vòng 2 đã dựng và chụp, `npm run check` xanh 2544 / 2544. CHƯA chấm ảnh lại, chưa chạy lại e2e.
+⚠️ Nhóm 09–19 chưa làm. e2e đỏ sẵn, không do popup: `aquarium.spec.ts:19`, `species.spec.ts:103` (test đòi save v11, game là v13).
+👉 Làm tiếp: "tiếp tục việc còn đang dang dở" → đọc `docs/agent-loop/popups-rest/STATE.md`. Chuẩn kiểm từng nhóm: `design.md` cùng thư mục.
+
 ### 2026-11-26 — Giao diện popup: nhóm 06 (lai giống) đã chuyển khung — ⏸ chờ duyệt
 ✅ Vườn lai giống (Vườn, Mây), Chọn bạn phối (Heo), Cho cá đẻ: khung cozy cỡ M, bỏ "Đóng" trùng ✕. Nút lai màu hồng chung; ô / cây đang chọn viền hồng; bảng chọn cây mở ngay dưới bàn lai. Phối heo: chân chỉ còn Hủy / Phối giống; dải hoa và "Hỏi Nhà lai giống" chuyển vào thân; lưới bạn phối cao cố định, cuộn riêng; bạn đang chọn có viền + ✓. Cho cá đẻ: mỗi cặp một thẻ, nút bên phải; hoa tăng đột biến là lưới chip có hình (dùng chung với heo); tiêu đề dùng icon lai giống thay mặt heo. Giá, tỉ lệ, luật, save không đổi.
 🐞 Đã sửa trong lần này: popup phối heo cũ khi túi có nhiều hoa thì dải chip ở chân đè gần hết popup (thân còn 49px).

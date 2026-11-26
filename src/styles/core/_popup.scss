@@ -577,7 +577,8 @@
 .c-window[data-panel='tech'],
 .c-window[data-panel='shop'],
 .c-window[data-panel='merchant'],
-.c-window[data-panel='inventory'] {
+.c-window[data-panel='inventory'],
+.c-window[data-panel='pig'] {
   .c-window__panel {
     @include cozy-frame;
     color: $pu-ink;

@@ -1,7 +1,7 @@
 // DOM of GĐ7: trait chips, the family-tree dialog and the Breeder's panel. Data: heredityVm.ts; style: features/_heredity.scss.
 import { npcAt } from '../../../core/config/goals';
 import { vi } from '../../../i18n/vi';
-import { openDialog } from '../../../ui/components/dialog';
+import { openDialog, useCozyFrame } from '../../../ui/components/dialog';
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
 import type { FarmGame, Pig } from '../logic/types';
@@ -51,6 +51,7 @@ export function pedigreeEl(vm: PedigreeVm): HTMLElement {
 export function openPedigreeDialog(host: HTMLElement, pig: Pig): void {
   const vm = pedigreeVm(pig);
   const d = openDialog(host, vm.title, vi.action.close);
+  useCozyFrame(d.body, { closeOnly: true, size: 'm', picture: vm.self.artId }); // the closing button only repeated the corner ✕
   d.body.append(pedigreeEl(vm));
 }
 

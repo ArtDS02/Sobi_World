@@ -1,7 +1,9 @@
 // The dialog of one fish (needs, hearts, traits, purpose, care) and the sale quote.
 import { breakdown, breakdownRow, totalPill } from '../../../ui/components/breakdown';
 import { useCozyFrame } from '../../../ui/components/dialog';
-import { art } from '../../../ui/components/icon';
+import { art, icon } from '../../../ui/components/icon';
+import { careColumns } from '../../../ui/components/popupParts';
+import type { UiIcon } from '../../../core/config/assetIds';
 import { el } from '../../../ui/dom';
 import { formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
@@ -9,7 +11,20 @@ import { feedFish, petFish, treatFish, useFishPotion } from '../logic/actions/ca
 import { sellFish } from '../logic/actions/trade';
 import { aquariumOf } from '../logic/save/lens';
 import { fishCardVm, type FishCardVm } from './fishCardVm';
-import { actionButton, needBar, type DialogKit } from './dialogKit';
+import { actionButton, type DialogKit } from './dialogKit';
+
+/** A need on the fish card: icon and words on the left, the value on the right, the bar under them. */
+function fishNeed(text: string, percent: number, iconName: UiIcon, tone = ''): HTMLElement {
+  const value = `${percent}%`;
+  const cut = text.lastIndexOf(value);
+  return el(
+    'div',
+    { class: 'fish-card__need' },
+    el('span', { class: 'fish-card__label' }, icon(iconName), cut < 0 ? text : text.slice(0, cut).trim()),
+    cut < 0 ? null : el('span', { class: 'fish-card__value', text: text.slice(cut) }),
+    el('span', { class: 'c-bar', attrs: { role: 'progressbar', 'aria-valuenow': String(percent) } }, el('span', { class: `c-bar__fill ${tone}`.trim(), attrs: { style: `width: ${percent}%` } })),
+  );
+}
 
 const traitList = (card: FishCardVm): HTMLElement =>
   el(
@@ -63,54 +78,64 @@ export function fishDialogs(k: DialogKit) {
         close();
         return null;
       }
+      const care = (vm: Parameters<typeof actionButton>[0], run: () => void) => actionButton(vm, run, 'c-button--ghost');
+      // Feeding is the one main button; the rest, and the sale at the end, are secondary.
+      const buttons = [
+        actionButton(card.feed, () => k.run((s, c) => feedFish(s, { fishIds: [fishId] }, c))),
+        care(card.feedFavorite, () => k.run((s, c) => feedFish(s, { fishIds: [fishId], itemId: card.favorite.itemId }, c))),
+        care(card.pet, () => k.run((s, c) => petFish(s, { fishId }, c))),
+        care(card.treat, () => k.run((s, c) => treatFish(s, { fishId }, c))),
+        ...card.potions.map((potion) => care(potion, () => k.run((s, c) => useFishPotion(s, { fishId, itemId: potion.itemId }, c)))),
+        care(card.sell, () => openSell(fishId)),
+      ];
+      // Two columns: who the fish is on the left; how it is and what to do for it on the right.
       return el(
         'div',
-        { class: 'aquarium-dialog' },
+        { class: 'aquarium-dialog fish-card' },
         el(
           'div',
-          { class: 'aquarium-dialog__head' },
-          art(card.art, 'aquarium-dialog__portrait', card.speciesName),
+          { class: 'fish-card__portrait' },
+          el('div', { class: 'fish-card__stage' }, art(card.art, 'aquarium-dialog__portrait', card.speciesName)),
+          el('p', { class: 'c-dialog__strong fish-card__name', text: `${card.name} · ${card.speciesName}` }),
+          el('p', { class: 'fish-card__chip', text: `${card.stageText} · ${card.genderText} · ${card.generation}` }),
+          el('p', { class: `fish-card__chip fish-card__health${card.health.state === 'healthy' ? '' : ' aquarium-dialog__ill'}`, text: card.health.text }),
+          card.parents ? el('p', { class: 'c-dialog__hint', text: card.parents }) : null,
+        ),
+        el(
+          'div',
+          { class: 'fish-card__care' },
+          card.health.warning ? el('p', { class: 'c-dialog__warn', text: card.health.warning, attrs: { role: 'alert' } }) : null,
+          fishNeed(card.needText.hunger, card.needs.hunger, 'hunger'),
+          fishNeed(card.needText.clean, card.needs.clean, 'cleanliness'),
+          fishNeed(card.needText.growth, card.needs.growth, 'growth', 'is-growth'),
           el(
             'div',
-            {},
-            el('p', { class: 'c-dialog__strong', text: `${card.name} · ${card.speciesName}` }),
-            el('p', { text: `${card.stageText} · ${card.genderText} · ${card.generation}` }),
-            el('p', { class: card.health.state === 'healthy' ? '' : 'aquarium-dialog__ill', text: card.health.text }),
+            { class: 'fish-card__bond' },
+            el('p', {}, el('span', { class: 'aquarium-dialog__hearts', text: card.heartsText }), ` ${card.heartsSummary} · ${card.quality}`),
+            el('p', {}, t(vi.aquarium.favorite, { item: card.favorite.item })),
           ),
-        ),
-        card.health.warning ? el('p', { class: 'c-dialog__warn', text: card.health.warning }) : null,
-        needBar(card.needText.hunger, card.needs.hunger),
-        needBar(card.needText.clean, card.needs.clean),
-        needBar(card.needText.growth, card.needs.growth, 'is-growth'),
-        el('p', {}, el('span', { class: 'aquarium-dialog__hearts', text: card.heartsText }), ` ${card.heartsSummary} · ${card.quality}`),
-        el('p', {}, t(vi.aquarium.favorite, { item: card.favorite.item })),
-        card.parents ? el('p', { class: 'c-dialog__hint', text: card.parents }) : null,
-        traitList(card),
-        el('b', { text: vi.aquarium.purpose }),
-        el(
-          'div',
-          { class: 'aquarium-dialog__purposes', attrs: { role: 'radiogroup', 'aria-label': vi.aquarium.purpose } },
-          ...card.purposes.map((p) =>
-            el('button', {
-              class: `aquarium-dialog__purpose${p.active ? ' is-selected' : ''}`,
-              text: p.label,
-              attrs: { type: 'button', role: 'radio', 'aria-checked': String(p.active), title: p.reason ?? p.title, ...(p.reason ? { disabled: '' } : {}) },
-              on: { click: () => k.run(p.run) },
-            }),
+          traitList(card),
+          el(
+            'div',
+            { class: 'fish-card__purpose' },
+            el('b', { text: vi.aquarium.purpose }),
+            el(
+              'div',
+              { class: 'aquarium-dialog__purposes', attrs: { role: 'radiogroup', 'aria-label': vi.aquarium.purpose } },
+              ...card.purposes.map((p) =>
+                el('button', {
+                  class: `aquarium-dialog__purpose${p.active ? ' is-selected' : ''}`,
+                  text: p.label,
+                  attrs: { type: 'button', role: 'radio', 'aria-checked': String(p.active), title: p.reason ?? p.title, ...(p.reason ? { disabled: '' } : {}) },
+                  on: { click: () => k.run(p.run) },
+                }),
+              ),
+            ),
           ),
-        ),
-        el(
-          'div',
-          { class: 'aquarium-dialog__actions' },
-          actionButton(card.feed, () => k.run((s, c) => feedFish(s, { fishIds: [fishId] }, c))),
-          actionButton(card.feedFavorite, () => k.run((s, c) => feedFish(s, { fishIds: [fishId], itemId: card.favorite.itemId }, c))),
-          actionButton(card.pet, () => k.run((s, c) => petFish(s, { fishId }, c))),
-          actionButton(card.treat, () => k.run((s, c) => treatFish(s, { fishId }, c))),
-          ...card.potions.map((potion) => actionButton(potion, () => k.run((s, c) => useFishPotion(s, { fishId, itemId: potion.itemId }, c)))),
-          actionButton(card.sell, () => openSell(fishId), 'c-button--ghost'),
+          el('div', { class: 'aquarium-dialog__actions fish-card__actions', attrs: { style: `--care-cols: ${careColumns(buttons.length)}` } }, ...buttons),
         ),
       );
-    });
+    }, (body) => useCozyFrame(body, { closeOnly: true, size: 'l', ...(first ? { picture: first.art } : {}) })); // the fish itself in the title's picture slot
   }
 
   return { openFish, openSell };

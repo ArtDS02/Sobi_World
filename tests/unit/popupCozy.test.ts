@@ -4,7 +4,11 @@ import { afterAll, beforeAll, describe, expect, it, vi as spy } from 'vitest';
 import { renderInventoryScreen } from '../../src/areas/farm/ui/screens/inventoryScreen';
 import { defaultInventoryView } from '../../src/areas/farm/ui/screens/inventoryVm';
 import { renderMenuScreen } from '../../src/areas/farm/ui/screens/menuScreen';
+import { renderPigPanel } from '../../src/areas/farm/ui/components/pigPanel';
+import { vi } from '../../src/i18n/vi';
 import type { FarmGame } from '../../src/areas/farm/logic/types';
+import { makePig } from './pigFactory';
+import { makeState } from './stateFactory';
 
 class FakeEl {
   children: (FakeEl | string)[] = [];
@@ -56,6 +60,30 @@ describe('group 07: the bag', () => {
     expect(rows).toEqual(['inventory__areas', 'inventory__bar']);
     const bar = fake(head.children[1]);
     expect(bar.children.map((c) => fake(c).className)).toEqual(['inventory__cats', 'inventory__tools']);
+  });
+});
+
+describe('group 08: the creature cards', () => {
+  const pig = makePig({ id: 'a', growthProgress: 100, hunger: 40 });
+  const handlers = { act: () => {}, sell: () => {}, rename: () => {}, breed: () => {}, pedigree: () => {} };
+  const card = () => fake(renderPigPanel(makeState([pig], 1000), pig, 0, handlers));
+
+  it('the pig card has one main button (feeding); every other action is secondary, the sale last', () => {
+    const buttons = card().all('pig-panel__actions')[0]!.buttons();
+    expect(buttons.length).toBeGreaterThan(5);
+    const main = buttons.filter((b) => !isSecondary(b));
+    expect(main).toHaveLength(1);
+    expect(main[0]!.children).toContain(vi.action.feed);
+    expect(buttons.at(-1)!.children).toContain(vi.action.sell);
+  });
+
+  it('the actions are the foot of the card, and the purposes one joined group', () => {
+    const panel = card();
+    expect(panel.children.map((c) => fake(c).classes[0])).toEqual(['pig-panel__top', 'pig-panel__actions']);
+    expect(fake(panel.children[0]).children.map((c) => fake(c).classes[0])).toEqual(['pig-panel__portrait', 'pig-panel__care']);
+    const foot = fake(panel.children[1]);
+    expect(foot.attrs.style).toBe(`--care-cols: ${Math.ceil(foot.children.length / 2)}`);
+    expect(panel.all('pig-panel__segments')[0]!.buttons()).toHaveLength(4);
   });
 });
 

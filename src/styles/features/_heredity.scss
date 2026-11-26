@@ -220,3 +220,47 @@
   &:focus-visible { outline: $focus-ring solid $c-primary; outline-offset: 2px; }
   &.is-active { background: #efe6ff; border-color: #8a6cd6; font-weight: $fw-bold; }
 }
+
+// ---- Cozy frame (group 08) -------------------------------------------------------------------------------------
+// The family tree: ivory cards, the pig itself ringed in honey, one labelled row per generation back.
+.c-dialog__panel.c-dialog__panel--cozy .pedigree {
+  gap: $sp-3;
+  padding: $sp-1 0 $sp-2;
+
+  .pedigree__card {
+    @include pu-card;
+
+    align-content: start;
+    min-width: 7.5rem;
+    max-width: 10rem;
+    line-height: 1.25;
+  }
+
+  .pedigree__level--self .pedigree__card {
+    border-color: $pu-honey;
+    box-shadow: 0 3px 0 $pu-honey;
+  }
+
+  .pedigree__title {
+    @include pu-chip($pu-reward);
+
+    justify-self: center;
+    padding: 0 $sp-4;
+  }
+
+  .pedigree__empty,
+  .pedigree__breed,
+  .pedigree__gen {
+    color: $pu-ink-soft;
+  }
+
+  .pedigree__traits {
+    font-size: 0.8rem;
+    font-weight: $fw-bold;
+    color: $pu-action-deep;
+  }
+}
+
+.c-dialog__panel.c-dialog__panel--cozy:has(.pedigree) {
+  max-height: min(86vh, calc(100vh - 2 * (#{$pu-plaque-lift} + #{$sp-2})));
+}

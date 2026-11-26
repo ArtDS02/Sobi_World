@@ -72,3 +72,6 @@ export function upgradeCard(info: UpgradeInfo, button: HTMLElement): HTMLElement
     button,
   );
 }
+
+/** A creature card's care buttons stand in two even rows: its column count, so no button is left alone on a third. */
+export const careColumns = (count: number): number => Math.ceil(count / 2);
