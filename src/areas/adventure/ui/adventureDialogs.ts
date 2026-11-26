@@ -19,13 +19,15 @@ import { buyWorkshopItem } from '../logic/actions/workshop';
 import { guardBuy } from '../../../ui/components/shopGrid';
 import { treeGraph } from './sheetTree';
 import { growSection, workshopBody } from './workshopView';
+import { emptySkillBook, skillBookBody } from './skillBookView';
+import { skillProgress } from './skillDiscovery';
 import { travel } from '../logic/actions/explore';
 import { EQUIPMENT_DEFS, NODES } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
 import { exploreVm } from './exploreVm';
 import { equipmentText, sheetVm, type NodeVm, type SheetVm, type SkillVm } from './fighterVm';
 import { actionButton, classIcon, skillIcon } from './viewKit';
-import { className, errorText, nameOfItem, probe, type AdventureRun } from './vmKit';
+import { ACTION_ART, className, errorText, nameOfItem, probe, type AdventureRun } from './vmKit';
 
 export interface AdventureDialogsDeps {
   /** Where dialogs open (one at a time). */
@@ -66,6 +68,7 @@ export function createAdventureDialogs(d: AdventureDialogsDeps) {
   /** The node picked in the tree tab, and the tab of the Shop & Forge. */
   let picked: string | null = null;
   let shopTab: 'shop' | 'forge' = 'shop';
+  let skillBook = emptySkillBook();
 
   function openLive(title: string, render: (w: WorldSave) => HTMLElement | null, dress?: (body: HTMLElement) => void, iconName?: UiIcon) {
     const w = d.world();
@@ -213,6 +216,13 @@ export function createAdventureDialogs(d: AdventureDialogsDeps) {
     openLive(vi.adventure.workshop.title, (w) => workshopBody(w, d.now(), shopTab, (x) => ((shopTab = x), rerender()), buy, d.dispatch), dress, 'shop');
   }
 
+  /** The skill book: the skill trees, filtered by element, class and rank; a node shows its details. A new filter starts from the top. */
+  function openSkillBook() {
+    const set = (next: typeof skillBook, top = false) => ((skillBook = next), rerender(), top && d.host.querySelector('.skill-book__trees')?.scrollTo({ top: 0 }));
+    const dress = (body: HTMLElement) => (body.parentElement?.classList.add('c-dialog__panel--skillbook'), useCozyFrame(body, { closeOnly: true, size: 'l', picture: ACTION_ART.skill }));
+    openLive(vi.adventure.skillBook.title, (w) => skillBookBody(skillBook, set, skillProgress(w, d.roster(w))), dress, 'collection');
+  }
+
   function openSheet(key: string) {
     const w0 = d.world();
     if (!w0) return;
@@ -267,6 +277,7 @@ export function createAdventureDialogs(d: AdventureDialogsDeps) {
     openSheet,
     openPortal,
     openWorkshop,
+    openSkillBook,
     /** The world changed: the open dialog follows it (and is forgotten once the player closed it). */
     follow(w: WorldSave) {
       if (!live) return;

@@ -25,6 +25,9 @@ export function phaserConfig(
     render: { preserveDrawingBuffer: true },
     // The stage size comes from CSS; Phaser must not rewrite the host's width / height.
     scale: { mode: Phaser.Scale.NONE, expandParent: false },
+    // By default Phaser also takes mouse / touch presses from `window` whose target is not the canvas, so a press on a DOM
+    // button also picked whatever Area object lay under it. Only presses on the canvas itself may reach the scenes.
+    input: { windowEvents: false },
     scene,
   };
 }

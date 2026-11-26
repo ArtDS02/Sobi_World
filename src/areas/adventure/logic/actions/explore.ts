@@ -17,7 +17,7 @@ import { autoBattle, groupAffix, quickWinnable, teamLevel, withAffix } from '../
 import { credit, put, runAdventure, type AdventureResult } from './kit';
 import { settleBattle } from './battle';
 import { findCover, lightPuzzle, seeGround } from './secrets';
-import { commit, exitOpen, finish, homeResult, giveExp, groupEnemies, groupKey, placeAt, portalLit, recordFeats, shortcutsBack, speak, stepOf, type Step } from './trip';
+import { commit, exitOpen, meetFoes, finish, homeResult, giveExp, groupEnemies, groupKey, placeAt, portalLit, recordFeats, shortcutsBack, speak, stepOf, type Step } from './trip';
 
 export type Position = Vec & { facing?: Run['facing'] | undefined };
 
@@ -75,6 +75,7 @@ export function engage(world: WorldSave, args: Position & { groupId: string; qui
     if (groupDistance(map, g, here(st)) > AB.explore.touch * (g.sleep ? AB.foes.sleepTouch : 1) + map.tile) return fail('TOO_FAR');
     const ids = groupEnemies(run.seed, map.id, g);
     const affix = groupAffix(run.seed, map.id, g);
+    meetFoes(st, ids);
     run.encounters += 1;
     const seed = hashSeed('battle', run.seed, key, run.encounters);
     const fighters = [...run.team.map((m) => allyInit(m, run.blessings)), ...withAffix(withClass(enemyInits(ids), g), affix)];

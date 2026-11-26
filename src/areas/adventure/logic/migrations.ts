@@ -89,6 +89,20 @@ export function migrateAdventure7to8(slice: Raw): Raw {
   return { ...slice, version: 8, rift: { ...rift, board: [] } };
 }
 
+/**
+ * v8 → v9 (skill book): the monsters met so far. A save before v9 never wrote them, so every monster that can stand on an area the
+ * party has walked (its seen ground), lit or cleared counts as met — the book of an old save opens where its player has been.
+ */
+export function migrateAdventure8to9(slice: Raw, ctx: { foesOf: (mapId: string) => string[]; mapsOf: (zoneId: string) => string[] }): Raw {
+  const maps = new Set([
+    ...Object.keys((slice.explored ?? {}) as Record<string, string>),
+    ...((slice.activePortals ?? []) as string[]),
+    ...Object.keys((slice.cleared ?? {}) as Record<string, number>).flatMap((z) => ctx.mapsOf(z)),
+  ]);
+  const metFoes = [...new Set([...maps].flatMap((m) => ctx.foesOf(m)))].sort();
+  return { ...slice, version: 9, metFoes };
+}
+
 // The guardians and bosses of v3 (decision 045's other classes did not exist then and stay out).
 const guardiansOf = (mapId: string): string[] => (MAPS[mapId]?.groups ?? []).filter((g) => g.kind === 'elite' || g.kind === 'boss').map((g) => `${mapId}/${g.id}`);
 
@@ -100,4 +114,5 @@ export const ADVENTURE_MIGRATIONS: Record<number, (slice: Raw) => Raw> = {
   5: migrateAdventure5to6,
   6: migrateAdventure6to7,
   7: migrateAdventure7to8,
+  8: (slice) => migrateAdventure8to9(slice, { foesOf: (mapId) => (MAPS[mapId]?.groups ?? []).flatMap((g) => g.pool.flatMap((p) => p.enemies)), mapsOf: (zoneId) => ZONES[zoneId]?.maps ?? [] }),
 };

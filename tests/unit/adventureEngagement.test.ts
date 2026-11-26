@@ -279,10 +279,13 @@ describe('the save (v4, adventure-big-update-1)', () => {
     const fixture = JSON.parse(readFileSync(join(import.meta.dirname, '..', 'fixtures', 'adventure-slice-v2-real.json'), 'utf8')) as { slice: Raw };
     const v3 = ADVENTURE_MIGRATIONS[2]!(fixture.slice);
     const v4 = adventureStateSchema.parse(migrateOn(3, v3));
-    expect(v4.version).toBe(8); // v4 → … → v8 (v8: the Rift's local scoreboard, D4)
+    expect(v4.version).toBe(9); // v4 → … → v9 (v8: the Rift's local scoreboard, D4; v9: monsters met, skill book)
     expect(v4.openedExits).toEqual([]);
     expect(v4.foundSecrets).toEqual([]);
     const lit = (v3.activePortals ?? []) as string[];
+    // v9: every monster of an area whose portal is lit counts as met.
+    expect(lit.length).toBeGreaterThan(0);
+    for (const mapId of lit) for (const g of MAPS[mapId]?.groups ?? []) for (const p of g.pool) for (const id of p.enemies) expect(v4.metFoes).toContain(id);
     for (const mapId of lit) {
       const g = MAPS[mapId]?.groups.find((x) => x.kind !== 'normal');
       if (g) expect(v4.beaten).toContain(`${mapId}/${g.id}`);

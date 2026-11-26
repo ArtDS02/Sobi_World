@@ -40,6 +40,17 @@ test('the aquarium: it opens, feed the fish, leave it for a day, collect the sca
     await expect(page.locator('.aquarium-ui__dock')).toBeVisible();
     await page.getByRole('button', { name: 'Cho ăn cả bể' }).click();
     await expect(page.locator('.aquarium-ui__dock')).toBeVisible();
+    // A real press on the side menu stays in the DOM: the fishing pier painted behind it must not take it.
+    // At 16:9 the pier lies behind the menu's first entry (the default window size leaves it clear).
+    await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0]!.setContentSize(1600, 900));
+    await page.waitForFunction(() => window.innerWidth === 1600);
+    await page.locator('.aquarium-ui__side .c-sidemenu__toggle').click();
+    const expand = page.locator('.aquarium-ui__side [data-item="expand"]');
+    const box = (await expand.boundingBox())!;
+    await expand.click({ position: { x: box.width * 0.85, y: box.height / 2 } }); // the end that lies over the pier
+    const opened = page.locator('.aquarium-ui .c-dialog');
+    await expect(opened.getByRole('heading', { name: 'Bể cá', exact: true })).toBeVisible();
+    await expect(opened).not.toContainText('Bến câu cá');
     await app.close();
 
     const fed = read(dir);

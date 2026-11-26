@@ -137,6 +137,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     openSheet: (key) => dialogs.openSheet(key),
     openPortal: () => dialogs.openPortal(),
     openWorkshop: () => dialogs.openWorkshop(),
+    openSkillBook: () => dialogs.openSkillBook(),
     interactKey: () => d.interactKey?.() ?? 'Space',
     dayOffsetMs: -new Date(d.now()).getTimezoneOffset() * 60_000,
   });

@@ -63,6 +63,12 @@ export function freshRun(fields: Pick<Run, 'zoneId' | 'mapId' | 'x' | 'y' | 'see
   };
 }
 
+/** The monsters of a battle are met for good (the skill book opens their skills). `ids`: enemy ids (`<id>#<n>` fighter ids work too). */
+export function meetFoes(st: Step, ids: readonly string[]) {
+  const fresh = [...new Set(ids.map((id) => id.split('#')[0]!))].filter((id) => !st.a.metFoes.includes(id));
+  if (fresh.length > 0) st.a = { ...st.a, metFoes: [...st.a.metFoes, ...fresh] };
+}
+
 export function commit(st: Step): Body {
   return { ok: true, world: put(st.w, { ...st.a, run: st.run }), events: st.events, xp: st.xp };
 }

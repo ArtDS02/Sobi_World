@@ -11,7 +11,7 @@ import { addCount, playEnemies, randInt, rollTable } from '../encounter';
 import { floorReward, nightmareAt, riftAlly, riftDay, riftDaySeed, riftEnemies, riftOpen, ruleOfDay } from '../rift';
 import { credit, put, runAdventure, type AdventureResult } from './kit';
 import { chargeParty, type PartyArgs } from './start';
-import { carryOver, cheer, commit, finish, freshRun, giveExp, levelMarks, lootSince, makeReport, recordFeats, stepOf, updateFeats, type Step } from './trip';
+import { carryOver, cheer, commit, finish, freshRun, giveExp, levelMarks, lootSince, makeReport, meetFoes, recordFeats, stepOf, updateFeats, type Step } from './trip';
 
 /** Into the Rift with the fighters `keys`, under the rule of today. */
 export function startRift(world: WorldSave, args: PartyArgs, ctx: ActionContext): AdventureResult {
@@ -49,7 +49,9 @@ export function riftNext(world: WorldSave, ctx: ActionContext): AdventureResult 
     const floor = run.rift.floor + 1;
     const rule = RIFT_RULES[run.rift.ruleId] ?? ruleOfDay(riftDay(ctx.now, ctx.dayOffsetMs));
     run.encounters += 1;
-    const started = startBattle(hashSeed('rift-battle', run.seed, floor), [...run.team.map((m) => riftAlly(m, rule)), ...riftEnemies(run.seed, floor, rule)], COMBAT_CONTEXT);
+    const foes = riftEnemies(run.seed, floor, rule);
+    meetFoes(st, foes.map((f) => f.id));
+    const started = startBattle(hashSeed('rift-battle', run.seed, floor), [...run.team.map((m) => riftAlly(m, rule)), ...foes], COMBAT_CONTEXT);
     const events = [...started.events];
     const battle = playEnemies(started.state, events);
     run.log = events;

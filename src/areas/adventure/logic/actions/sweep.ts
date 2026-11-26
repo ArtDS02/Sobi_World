@@ -9,7 +9,7 @@ import { addCount } from '../encounter';
 import { credit, runAdventure, type AdventureResult } from './kit';
 import { foeReward, groupNow, staysBeaten, zonePurified } from '../foes';
 import { chargeParty, type PartyArgs } from './start';
-import { commit, freshRun, giveExp, groupEnemies, type Step } from './trip';
+import { commit, freshRun, giveExp, groupEnemies, meetFoes, type Step } from './trip';
 
 export function sweepZone(world: WorldSave, args: PartyArgs & { zoneId: string }, ctx: ActionContext): AdventureResult {
   return runAdventure(world, ctx, (w, a) => {
@@ -33,6 +33,7 @@ export function sweepZone(world: WorldSave, args: PartyArgs & { zoneId: string }
         // Groups beaten for good (adventure-big-update-1 §12, decision 045) are not met again: a sweep meets the ones that come back.
         if (staysBeaten(g)) continue;
         const cls = foeReward(groupNow(g, zonePurified(st.a, zone.id)));
+        meetFoes(st, groupEnemies(seed, mapId, g));
         for (const id of groupEnemies(seed, mapId, g)) {
           const e = ENEMIES[id]!;
           exp += e.exp * share * cls.reward;

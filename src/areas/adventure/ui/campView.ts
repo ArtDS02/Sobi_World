@@ -215,6 +215,7 @@ export function renderCamp(ctx: ViewCtx): HTMLElement {
             toggle(vi.adventure.camp.bi, camp.leader === 'bi', () => ctx.dispatch((ww, c) => setLeader(ww, { leader: 'bi' }, c))),
           ),
           el('button', { class: 'c-button c-button--ghost adventure-ui__workshop-btn', text: vi.adventure.workshop.open, attrs: { type: 'button' }, on: { click: () => ctx.openWorkshop() } }),
+          el('button', { class: 'c-button c-button--ghost adventure-ui__workshop-btn adventure-ui__skillbook-btn', attrs: { type: 'button' }, on: { click: () => ctx.openSkillBook() } }, iconOf(ACTION_ART.skill, ''), el('span', { text: vi.adventure.skillBook.open })),
           toggle(vi.adventure.camp.legend, state.legend, () => ((state.legend = !state.legend), ctx.rerender())),
         ),
       ),

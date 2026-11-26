@@ -11,14 +11,12 @@ import { CLASS_ID_VALUES } from '../../../../content/schemas/adventure/classes';
 import { LINEAGE_ID_VALUES } from '../../../../content/schemas/adventure/lineages';
 import { FOE_CLASSES } from '../../../../content/schemas/adventure/maps';
 
-export const ADVENTURE_STATE_VERSION = 8;
-
+export const ADVENTURE_STATE_VERSION = 9;
 const time = z.number().finite();
 const nonNeg = z.number().finite().min(0);
 const counts = z.record(z.string(), z.number().int().min(0));
 const element = z.enum(ELEMENT_VALUES);
 const share = z.record(z.string(), z.number().finite());
-
 const loadoutSchema = z.strictObject(Object.fromEntries(EQUIPMENT_SLOTS.map((s) => [s, z.string().optional()])) as Record<(typeof EQUIPMENT_SLOTS)[number], z.ZodOptional<z.ZodString>>);
 
 const fighterSchema = z.strictObject({
@@ -236,6 +234,7 @@ export const adventureStateSchema = z.strictObject({
   /** The ground seen on each area, by map id: a hex bitmask of 4 × 4-tile chunks, row by row (decision 045, v7; `logic/fog.ts`). */
   explored: z.record(z.string(), z.string()),
   loreFound: z.array(z.string()),
+  metFoes: z.array(z.string()), // monsters met in a battle (enemy ids, v9): the skill book opens their skills
   formations: z.array(formationSchema),
   /** Who leads the party on the map. */
   leader: z.enum(['so', 'bi']),
@@ -288,6 +287,7 @@ export const initialAdventure = (now: number): AdventureState => ({
   litPuzzles: [],
   explored: {},
   loreFound: [],
+  metFoes: [],
   formations: [],
   leader: 'so',
   tipsSeen: [],

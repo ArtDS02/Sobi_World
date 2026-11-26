@@ -1,4 +1,4 @@
-// Admin "Dữ liệu chiến đấu" (#/combat-db[/animals|monsters|skills|report]): browse every combat animal, monster and skill of Sobi
+// Admin "Dữ liệu chiến đấu" (#/combat-db[/animals|monsters|skills|tree|report]): browse every combat animal, monster and skill of Sobi
 // Adventure with their pictures, stats, classes, elements, skills (Unique / Common), combat properties and animation links. Read-only:
 // the data comes from combatDbModel.ts (the game's own tables and functions), never a copy. One detail panel at a time on the right;
 // a skill opened from an entity replaces the panel's content with a "back" link (no modal over a modal).
@@ -39,6 +39,7 @@ import {
   type SkillUse,
 } from './combatDbModel';
 import { presetBattleLab } from './battleLab';
+import { applyTreeChip, emptyTreeFilter, skillTreeTab, type TreeArt } from './skillTree';
 import { presetRigLab } from './rigLab';
 import { RARITY_LABEL, esc } from './labels';
 import type { Visual } from './richSelect';
@@ -47,7 +48,7 @@ import { facetOptions, type Facet } from './worldFilters';
 import { emptyState, errorState, facetSelect, filterBar, filterCell, loadingState, pageIntro, searchBox, statusBadge, type Tone } from './worldUi';
 import './combatDb.css';
 
-type Tab = 'animals' | 'monsters' | 'skills' | 'report';
+type Tab = 'animals' | 'monsters' | 'skills' | 'tree' | 'report';
 type DetailTab = 'overview' | 'skills' | 'props' | 'anim' | 'more';
 type Panel = { kind: 'entity'; key: string; tab: DetailTab; level: number; classId: string } | { kind: 'skill'; id: string; back: Panel | null };
 
@@ -55,6 +56,7 @@ const TABS: readonly (readonly [Tab, string, string])[] = [
   ['animals', '🐾', 'Chiến binh'],
   ['monsters', '👹', 'Quái vật'],
   ['skills', '✨', 'Kỹ năng'],
+  ['tree', '🌳', 'Cây kỹ năng'],
   ['report', '📋', 'Báo cáo dữ liệu'],
 ];
 
@@ -67,6 +69,7 @@ const page = {
   animals: emptyEntityQuery(),
   monsters: emptyEntityQuery(),
   skills: emptySkillQuery(),
+  tree: emptyTreeFilter(),
   panel: null as Panel | null,
   root: null as HTMLElement | null,
   wired: false,
@@ -186,7 +189,7 @@ export function renderCombatDb(root: HTMLElement, tabId: string | null) {
     ${tile('🌐', s.elements, 'Elements', `${s.statuses} trạng thái`)}
     ${tile('⚠️', s.incomplete, 'Thiếu dữ liệu', `${s.placeholder} placeholder · ${s.missingArt} thiếu ảnh`, s.incomplete ? 'warn' : 'ok')}
   </section>`;
-  const counts: Record<Tab, number> = { animals: db.animals.length, monsters: db.monsters.length, skills: db.skills.length, report: db.inconsistencies.length + s.incomplete };
+  const counts: Record<Tab, number> = { animals: db.animals.length, monsters: db.monsters.length, skills: db.skills.length, tree: db.skills.length, report: db.inconsistencies.length + s.incomplete };
   const tabs = `<nav class="cdb-tabs" role="tablist">${TABS.map(([t, i, l]) => `<a role="tab" href="#/combat-db/${t}" class="cdb-tab${t === tab ? ' is-on' : ''}" aria-selected="${t === tab}"><span aria-hidden="true">${i}</span>${esc(l)}<span class="cdb-tab__n">${counts[t]}</span></a>`).join('')}</nav>`;
   root.innerHTML = `${pageIntro('Tra cứu toàn bộ dữ liệu combat của Sobi Adventure: chiến binh, quái vật, kỹ năng, chỉ số, nguyên tố, class, animation. Chỉ đọc — mọi số lấy trực tiếp từ <code>content/adventure/*.json</code> và hàm tính của game; sửa nội dung ở trang <a href="#/content">Nội dung game</a>.')}
     ${stats}${tabs}<div class="cdb-body" data-cdb-body></div><div data-cdb-panel></div>`;
@@ -197,7 +200,7 @@ export function renderCombatDb(root: HTMLElement, tabId: string | null) {
 function renderBody(tab: Tab) {
   const host = page.root?.querySelector<HTMLElement>('[data-cdb-body]');
   if (!host || !page.db) return;
-  host.innerHTML = tab === 'animals' ? entityTab('animals') : tab === 'monsters' ? entityTab('monsters') : tab === 'skills' ? skillsTab() : reportTab();
+  host.innerHTML = tab === 'animals' ? entityTab('animals') : tab === 'monsters' ? entityTab('monsters') : tab === 'skills' ? skillsTab() : tab === 'tree' ? treeTab() : reportTab();
 }
 
 /** Only the result list and count are redrawn while typing in the search box (the box keeps focus and caret). */
@@ -209,7 +212,7 @@ function renderResults(tab: Tab) {
     const shown = querySkills(page.db.skills, page.skills);
     host.innerHTML = skillList(shown);
     if (count) count.innerHTML = resultLine(shown.length, page.db.skills.length, 'kỹ năng');
-  } else if (tab !== 'report') {
+  } else if (tab === 'animals' || tab === 'monsters') {
     const list: Entity[] = tab === 'animals' ? page.db.animals : page.db.monsters;
     const shown = queryEntities(list, page[tab]);
     host.innerHTML = entityList(shown, tab);
@@ -381,6 +384,16 @@ function skillList(list: readonly SkillEntry[]): string {
     })
     .join('');
   return `<div class="cdb-tablewrap"><table class="cdb-table cdb-table--skills"><thead><tr><th></th><th>Kỹ năng</th><th>Loại</th><th>Nguyên tố</th><th>Kiểu</th><th>Mục tiêu</th><th>Sát thương</th><th>Chi phí</th><th>Hồi chiêu</th><th>Hiệu ứng</th><th>Entity</th><th>Dùng chung</th><th>Animation</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+// ---- Skill tree tab ------------------------------------------------------------------------------------------------------------
+
+const TREE_ART: TreeArt = { url: (id) => artOf(id).url, elementName, className, elementColor };
+
+function treeTab(): string {
+  // Species-only skills: the names of the species that carry them (from the database's own users list).
+  const owners = new Map(page.db!.skills.map((s) => [s.id, s.users.filter((u) => u.role === 'own' || u.role === 'ultimate-own').map((u) => u.name).join(', ')] as const).filter(([, n]) => n));
+  return skillTreeTab(page.tree, TREE_ART, owners);
 }
 
 // ---- Report tab ------------------------------------------------------------------------------------------------------------------
@@ -720,6 +733,15 @@ function wire() {
       renderPanel();
       return;
     }
+    const st = t.closest<HTMLElement>('[data-st]');
+    if (st && tab === 'tree') {
+      page.tree = applyTreeChip(page.tree, st.dataset.st!);
+      return renderBody(tab);
+    }
+    if (t.closest('[data-st-clear]') && tab === 'tree') {
+      page.tree = emptyTreeFilter();
+      return renderBody(tab);
+    }
     const skill = t.closest<HTMLElement>('[data-skill]');
     if (skill) return openSkill(skill.dataset.skill!);
     const open = t.closest<HTMLElement>('[data-open]');
@@ -738,12 +760,12 @@ function wire() {
     }
     if (t.closest('[data-desc]')) {
       if (tab === 'skills') page.skills.desc = !page.skills.desc;
-      else if (tab !== 'report') page[tab].desc = !page[tab].desc;
+      else if (tab === 'animals' || tab === 'monsters') page[tab].desc = !page[tab].desc;
       return renderBody(tab);
     }
     if (t.closest('[data-clear]')) {
       if (tab === 'skills') page.skills = { ...emptySkillQuery(), sort: page.skills.sort, desc: page.skills.desc };
-      else if (tab !== 'report') page[tab] = { ...emptyEntityQuery(), sort: page[tab].sort, desc: page[tab].desc };
+      else if (tab === 'animals' || tab === 'monsters') page[tab] = { ...emptyEntityQuery(), sort: page[tab].sort, desc: page[tab].desc };
       return renderBody(tab);
     }
   });
@@ -765,10 +787,10 @@ function wire() {
     const tab = currentTab();
     if (t.matches('[data-q]')) {
       if (tab === 'skills') page.skills.q = t.value;
-      else if (tab !== 'report') page[tab].q = t.value;
+      else if (tab === 'animals' || tab === 'monsters') page[tab].q = t.value;
       renderResults(tab);
       const clear = page.root?.querySelector<HTMLButtonElement>('.cdb-tools [data-clear]');
-      const q: object = tab === 'skills' ? page.skills : tab !== 'report' ? page[tab] : {};
+      const q: object = tab === 'skills' ? page.skills : tab === 'animals' || tab === 'monsters' ? page[tab] : {};
       if (clear) clear.disabled = !Object.entries(q).some(([k, v]) => k !== 'sort' && k !== 'desc' && !!v);
       t.closest('.wf')?.classList.toggle('is-set', !!t.value);
       return;
