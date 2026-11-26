@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Cloud: biển, nút, chim, sâu và drone
+
+✅ Vẽ lại 11 sprite, giữ khung, tỉ lệ hiển thị và tương tác. Biển và banner giữ khoảng trống cho tên; chim, cú, sâu và drone có viền mềm hơn.
+🧪 Sandbox 1600×900, thử mở Suối mây và Vạc nấu, chuyển tầng hai chiều, mở Tiệm Mây, chụp đường bay drone khi bón phân và bốn khung sâu lúc chim bắt. Đối chiếu ở `art_inbox/.codex/redo/cloud-04-07/`, decision 069.
+
 ### 2026-11-26 — Cloud: suối, vạc và khuôn theo chín mẫu
 
 ✅ Vẽ lại 27 ảnh theo nét mềm, bỏ bệ mây của 18 công trình, đo lại lòng chín khuôn. Bóng bám theo chân dùng tông của từng mẫu. Giữ chín nền đã đối chiếu cùng công trình và hoa.
