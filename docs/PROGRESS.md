@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Sảnh và Cloud: mây trôi
+
+✅ Vẽ lại bảy đám mây theo hình cũ, làm mép mịn và hạ độ tương phản để hòa nền. Năm ảnh dùng chung ở Cloud qua mây nền và màn đổi tầng.
+🧪 Sandbox 1600×900, chụp dải mây trôi trên Sảnh, Cloud và khi chuyển tầng Cloud. Ảnh đối chiếu ở `art_inbox/.codex/redo/sanh-03-may/`.
+
 ### 2026-11-26 — Sảnh: nhà, đài phun và đạo cụ
 
 ✅ Sơn lại 11 ảnh ở Sảnh theo nét mềm. Bỏ đế cỏ và bóng vẽ sẵn khỏi nhà, đài phun, bảng đơn hàng, cây, ghế và chậu. Nét chân, vị trí tia nước và đèn giữ cùng bố cục.

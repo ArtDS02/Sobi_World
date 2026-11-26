@@ -25,6 +25,6 @@ decision 022 cho nhóm này). Heo, cá, nhân vật, quái, icon, UI, hiệu ứ
 - Vòi tưới cấp 2–5 đã theo chuẩn này. Vị trí lùi 40 px so với tâm cũ để tránh nút Garden và điểm phun lấy theo đầu vòi riêng của mỗi cấp.
 - Ô khóa đã cùng kích thước khuôn thường, dùng màu đất xanh be và cỏ dại để nhận ra.
 - Garden đã đồng bộ chín khuôn và tám bộ công trình theo mẫu. Tâm lòng đất đo riêng trên từng khuôn. Tinh Tú dùng công trình thường với tint đêm.
-- Còn cảnh Garden theo bậc (sprite đang tắt) và gà vịt.
-- Các khu khác: làm từng khu và duyệt từng khu (Cloud cần thử ô mây và hoa trước). Chưa khu nào ngoài Garden được đổi.
+- Cảnh Garden theo bậc đang tắt. Gà kem và vịt đã vào cảnh, hai ID gà nâu/trắng cần xác định cảnh dùng.
+- Cloud, Aquarium và Sảnh đã có các đợt áp dụng trong nhật ký `docs/PROGRESS.md`. Các bộ mới cần chủ dự án duyệt.
 - Cập nhật `asset/GAME_ART_DIRECTION.md` và các prompt batch cũ còn yêu cầu viền đậm / đế.
