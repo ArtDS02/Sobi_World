@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Farm: giống cơ bản, động vật và thu hoạch
+
+✅ Vẽ lại ảnh đứng cho 18 giống và dẫn xuất khung ngủ, thức. Điều chỉnh vùng mí của Heo Cánh Cụt, Heo Hổ, Heo Gấu Trúc, Heo Ngư Dân và Heo Dâu để giữ chi tiết khuôn mặt.
+🧪 Sandbox 1600×900, đủ ba trạng thái tại từng nhóm sáu giống. Ảnh đối chiếu ở `art_inbox/.codex/redo/farm-07-heo/`.
+
 ### 2026-11-26 — Farm: bốn giống heo mẫu
 
 ✅ Vẽ ảnh đứng mới cho Hồng Đất, Heo Đen, Hiệp Sĩ và Sọc Dưa. Dẫn xuất khung ngủ và thức từ ảnh đứng. Chọn mẫu thử ở decision 076.

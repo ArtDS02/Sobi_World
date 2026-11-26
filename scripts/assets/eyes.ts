@@ -16,7 +16,6 @@ export interface EyeOverride {
 
 const mask = (...box: Box): EyeSpec => ({ box, mode: 'mask' });
 const oval = (...box: Box): EyeSpec => ({ box, mode: 'oval' });
-const patch = (...box: Box): EyeSpec => ({ box, mode: 'patch' });
 
 export const EYE_OVERRIDES: Record<string, EyeOverride> = {
   // The pale lower iris on the repainted near eyes falls outside the dark-pupil detector.
@@ -24,7 +23,8 @@ export const EYE_OVERRIDES: Record<string, EyeOverride> = {
   pig_watermelon: { eyes: [oval(307, 188, 365, 247), mask(406, 181, 428, 218)] },
   pig_pumpkin: { closedInIdle: true },
   pig_ong_dia: { closedInIdle: true },
-  pig_strawberry: { extra: [oval(410, 148, 436, 192)] },
+  // A shadow on the fishing vest can read as a third eye beside the two on the face.
+  pig_fisherman: { drop: [[175, 261, 228, 320]] },
   pig_coffee: { drop: [[300, 280, 400, 360]] },
   pig_snowman: { drop: [[300, 280, 400, 360]] },
   pig_crybaby: { closedInIdle: true },
@@ -46,12 +46,21 @@ export const EYE_OVERRIDES: Record<string, EyeOverride> = {
   pig_warbot: { eyes: [oval(272, 228, 308, 264), oval(340, 212, 360, 234)] },
   pig_ufo: { eyes: [mask(258, 214, 276, 238), mask(298, 196, 314, 218)] },
   pig_sleepy: { closedInIdle: true },
-  pig_tiger: { eyes: [mask(300, 184, 350, 242), oval(395, 179, 413, 215)] },
   pig_angry: { extra: [mask(342, 222, 364, 250)] },
   pig_astronaut: { extra: [mask(336, 162, 354, 186)] },
   pig_oni: { extra: [mask(300, 196, 338, 238)] },
   pig_pegasus: { drop: [[80, 230, 140, 280]], extra: [mask(384, 196, 404, 232)] },
   pig_bee: { drop: [[140, 180, 220, 270]] },
-  pig_penguin: { drop: [[380, 160, 420, 200]], extra: [oval(395, 176, 417, 216)] },
-  pig_panda: { eyes: [patch(300, 185, 347, 235), patch(395, 172, 417, 210)] },
+  pig_penguin: { eyes: [
+    mask(294, 186, 349, 244),
+    { ...oval(389, 172, 420, 220), grow: 1, skinAt: [382, 181] },
+  ] },
+  pig_tiger: { eyes: [
+    { ...oval(298, 188, 353, 250), grow: 1, skinAt: [362, 192] },
+    { ...oval(393, 174, 420, 220), grow: 1 },
+  ] },
+  pig_panda: { eyes: [
+    { ...oval(297, 187, 356, 250), grow: 1, skinAt: [358, 229], lightInk: true },
+    mask(397, 175, 423, 218),
+  ] },
 };
