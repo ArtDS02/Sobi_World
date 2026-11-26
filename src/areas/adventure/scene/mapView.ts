@@ -4,6 +4,7 @@
 // ones), the things (chests, gates, springs, travellers, stones, shrine, portal) and the enemy groups with their element icons. Phaser
 // only; the numbers come from the content and the scene state.
 import * as Phaser from 'phaser';
+import { followContactShadow } from '../../../ui/world/contactShadow';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { PROPS, type AreaMap } from '../logic/config/content';
 import { thingsOf, type Thing } from '../logic/maps';
@@ -169,6 +170,11 @@ export function buildMap(scene: Phaser.Scene, map: AreaMap, s: AdventureSceneSta
     const tallest = th.kind === 'puzzle' ? 1.8 : th.kind === 'chest' ? 1.2 : Infinity;
     if (img.displayHeight > tallest * t) img.setScale(img.scaleX * ((tallest * t) / img.displayHeight));
     things.set(th.id, img);
+    if (a.id === 'adv_npc_traveler' && img.texture.key !== FALLBACK_PROP_KEY) {
+      const shadow = scene.add.image(img.x, img.y, img.texture.key).setDepth(img.depth - 0.01);
+      followContactShadow(shadow, img, 0.09);
+      layer.add(shadow);
+    }
     layer.add(img);
     if (th.kind === 'gate' && a.id.startsWith('adv_tile_')) {
       // Laid exactly over its tiles like the wall around it, with a crack across.
