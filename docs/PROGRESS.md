@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Garden: tái sinh icon từ tranh cây chín (decision 068)
+
+✅ Tám icon nông sản và tám túi hạt cùng nguồn tranh Garden đã duyệt. Chọn vùng đủ chùm cà chua và hoa hướng dương. Thêm nhóm và chế độ xuất thử vào script đã có. Codex tự chọn, chủ dự án chưa duyệt.
+🧪 Chụp tám cặp trước và sau trong thanh hạt và bảng từng ô, lưu ở `art_inbox/.codex/redo/garden-06-icon/`.
+
 ### 2026-11-26 — Garden: gà kem và vịt cổ xanh nét mềm (decision 067)
 
 ✅ Thay hai sprite pixel đang dùng ở Garden. Giữ dáng và màu nhận diện, đặt bóng nhỏ trên đường, sửa hướng lật của vịt và hướng cúi khi mổ. Codex tự chọn, chủ dự án chưa duyệt.

@@ -1,8 +1,10 @@
 // Item icons derived from accepted sprites (K-derive, decision 035): the fish icon is the whole fish, a produce / flower
 // icon is a crop of the ripe plant, a seed icon is the Area's seed packet with a round label showing the produce.
 // Writes public/assets/ui/ui_item_*.png (128²) and marks the manifest rows production.
-// Usage: npx tsx scripts/art/derive-icons.ts
-import { readFileSync, writeFileSync } from 'node:fs';
+// Usage: npx tsx scripts/art/derive-icons.ts [all|garden|cloud|fish] [previewDir] [names...]
+// A preview directory receives only images; production rows and files are untouched.
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { PNG } from 'pngjs';
 import { patchRowText } from '../assets/manifestText';
 
@@ -10,20 +12,24 @@ type Box = readonly [number, number, number, number]; // x0, y0, x1, y1 on the s
 
 const SIZE = 128;
 const MANIFEST = 'public/assets/manifest/assets.json';
+const [group = 'all', previewDir, ...names] = process.argv.slice(2);
+if (!['all', 'garden', 'cloud', 'fish'].includes(group)) throw new Error(`Unknown icon group: ${group}`);
+if (previewDir) mkdirSync(previewDir, { recursive: true });
+const selected = (area: string, name: string) => (group === 'all' || group === area) && (!names.length || names.includes(name));
 const OUTLINE: Rgb = [74, 46, 28]; // the warm dark-brown line of the style (GAME_ART_DIRECTION §1)
 type Rgb = readonly [number, number, number];
 
 const FISH = ['guppy', 'neon_tetra', 'catfish', 'loach', 'gourami', 'molly', 'butterflyfish', 'boxfish', 'blue_tang', 'discus', 'lionfish', 'parrotfish', 'jellyfish', 'octopus', 'sea_turtle', 'manta', 'arowana', 'dolphin'];
 /** The part of each ripe crop that reads as the produce (152×132 canvas): the whole plant, or the head of the sunflower. */
 const CROPS: Record<string, Box> = {
-  tomato: [0, 0, 152, 106],
+  tomato: [0, 0, 152, 132],
   cabbage: [0, 0, 152, 132],
   sweet_potato: [0, 0, 152, 132],
   pumpkin: [0, 0, 152, 132],
   strawberry: [0, 0, 152, 132],
   sugarcane: [0, 0, 152, 132],
   watermelon: [0, 0, 152, 132],
-  sunflower: [46, 14, 104, 70],
+  sunflower: [44, 20, 108, 80],
 };
 /** The blooms of each ripe flower (152×132 canvas). */
 const FLOWERS: Record<string, Box> = {
@@ -105,10 +111,10 @@ const blank = () => {
   p.data.fill(0);
   return p;
 };
-const save = (id: string, p: PNG) => writeFileSync(`public/assets/ui/${id}.png`, PNG.sync.write(p));
+const save = (id: string, p: PNG) => writeFileSync(join(previewDir ?? 'public/assets/ui', `${id}.png`), PNG.sync.write(p));
 
 const done: string[] = [];
-for (const f of FISH) {
+for (const f of FISH.filter((name) => selected('fish', name))) {
   const src = load(`public/assets/props/fish_${f}.png`);
   const icon = blank();
   blitFit(icon, src, trim(src), SIZE / 2, SIZE / 2, SIZE * 0.86);
@@ -128,10 +134,13 @@ const plant = (area: keyof typeof PACKETS, stem: string, produceId: string, seed
   save(seedId, seed);
   done.push(produceId, seedId);
 };
-for (const [s, box] of Object.entries(CROPS)) plant('garden', `crop_${s}`, `ui_item_${s}`, `ui_item_seed_${s}`, box);
-for (const [s, box] of Object.entries(FLOWERS)) plant('cloud', `flower_${s}`, `ui_item_flower_${s}`, `ui_item_seed_${s}`, box);
+for (const [s, box] of Object.entries(CROPS).filter(([name]) => selected('garden', name))) plant('garden', `crop_${s}`, `ui_item_${s}`, `ui_item_seed_${s}`, box);
+for (const [s, box] of Object.entries(FLOWERS).filter(([name]) => selected('cloud', name))) plant('cloud', `flower_${s}`, `ui_item_flower_${s}`, `ui_item_seed_${s}`, box);
 
-let text = readFileSync(MANIFEST, 'utf8');
-for (const id of done) text = patchRowText(text, id, { status: 'production' });
-writeFileSync(MANIFEST, text);
+if (!previewDir) {
+  const original = readFileSync(MANIFEST, 'utf8');
+  let text = original;
+  for (const id of done) text = patchRowText(text, id, { status: 'production' });
+  if (text !== original) writeFileSync(MANIFEST, text);
+}
 console.log(`${done.length} icons`);
