@@ -80,7 +80,8 @@ export class MainFarmScene extends Phaser.Scene {
     this.ambient = new Ambient(this, this.pigEnv.reduceMotion);
     this.plates = new Nameplates(this);
     this.gifts = new GiftBoxes(this, this.pigEnv.reduceMotion);
-    this.dayNight = new DayNightLayer(this);
+    const settings = () => this.deps.store.getSnapshot().save?.settings;
+    this.dayNight = new DayNightLayer(this, () => ({ mode: settings()?.effects ?? 'full', still: settings()?.reduceMotion ?? false }));
     const backdrop = Backdrop.follow(this, this.layout, (rect) => this.dayNight.setView(rect));
     const seasonPreview = () => this.bridge.seasonPreview;
     const phase = () => this.dayClock?.phase() ?? 'day';
