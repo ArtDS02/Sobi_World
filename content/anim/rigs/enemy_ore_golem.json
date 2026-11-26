@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_ore_golem_skin", "box": [-194, -404, 388, 407] },
-    "skin_attack": { "img": "rig_enemy_ore_golem_skin_attack", "box": [-247.5, -373, 495.5, 376] },
-    "skin_cast": { "img": "rig_enemy_ore_golem_skin_cast", "box": [-215, -433, 429, 436] },
-    "skin_hurt": { "img": "rig_enemy_ore_golem_skin_hurt", "box": [-224, -400, 448, 403] },
-    "skin_ko": { "img": "rig_enemy_ore_golem_skin_ko", "box": [-207, -387, 414, 390] },
-    "skin_victory": { "img": "rig_enemy_ore_golem_skin_victory", "box": [-221, -432, 441, 435] }
+    "skin": { "img": "rig_enemy_ore_golem_skin", "box": [-193.5, -401, 387, 403.5] },
+    "skin_attack": { "img": "rig_enemy_ore_golem_skin_attack", "box": [-246, -372.5, 491.5, 375.5] },
+    "skin_cast": { "img": "rig_enemy_ore_golem_skin_cast", "box": [-214.5, -429.5, 428.5, 432] },
+    "skin_hurt": { "img": "rig_enemy_ore_golem_skin_hurt", "box": [-224, -399.5, 448, 402.5] },
+    "skin_ko": { "img": "rig_enemy_ore_golem_skin_ko", "box": [-206.5, -382.5, 412.5, 385] },
+    "skin_victory": { "img": "rig_enemy_ore_golem_skin_victory", "box": [-220.5, -430.5, 440, 433.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

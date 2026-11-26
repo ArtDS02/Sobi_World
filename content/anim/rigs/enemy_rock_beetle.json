@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_rock_beetle_skin", "box": [-214.5, -324, 429.5, 327] },
-    "skin_attack": { "img": "rig_enemy_rock_beetle_skin_attack", "box": [-232, -321, 463, 324] },
-    "skin_cast": { "img": "rig_enemy_rock_beetle_skin_cast", "box": [-190, -447, 379, 450] },
-    "skin_hurt": { "img": "rig_enemy_rock_beetle_skin_hurt", "box": [-234, -355, 468, 358] },
-    "skin_ko": { "img": "rig_enemy_rock_beetle_skin_ko", "box": [-248, -293, 496, 296] },
-    "skin_victory": { "img": "rig_enemy_rock_beetle_skin_victory", "box": [-201, -341, 402, 344] }
+    "skin": { "img": "rig_enemy_rock_beetle_skin", "box": [-213, -323.5, 426, 326.5] },
+    "skin_attack": { "img": "rig_enemy_rock_beetle_skin_attack", "box": [-231.5, -320, 462.5, 323] },
+    "skin_cast": { "img": "rig_enemy_rock_beetle_skin_cast", "box": [-189.5, -443.5, 378.5, 446.5] },
+    "skin_hurt": { "img": "rig_enemy_rock_beetle_skin_hurt", "box": [-234, -353.5, 467.5, 356] },
+    "skin_ko": { "img": "rig_enemy_rock_beetle_skin_ko", "box": [-245.5, -292.5, 491, 295.5] },
+    "skin_victory": { "img": "rig_enemy_rock_beetle_skin_victory", "box": [-201, -333, 401.5, 336] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

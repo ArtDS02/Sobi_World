@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_lava_newt_skin", "box": [-219, -211, 437, 214] },
-    "skin_attack": { "img": "rig_enemy_lava_newt_skin_attack", "box": [-248, -209, 496, 212] },
-    "skin_cast": { "img": "rig_enemy_lava_newt_skin_cast", "box": [-195, -345, 389, 347.5] },
-    "skin_hurt": { "img": "rig_enemy_lava_newt_skin_hurt", "box": [-208, -291, 416, 294] },
-    "skin_ko": { "img": "rig_enemy_lava_newt_skin_ko", "box": [-214, -207, 427, 210] },
-    "skin_victory": { "img": "rig_enemy_lava_newt_skin_victory", "box": [-223, -307, 445, 310] }
+    "skin": { "img": "rig_enemy_lava_newt_skin", "box": [-218.5, -209, 436.5, 212] },
+    "skin_attack": { "img": "rig_enemy_lava_newt_skin_attack", "box": [-246, -209, 492, 211.5] },
+    "skin_cast": { "img": "rig_enemy_lava_newt_skin_cast", "box": [-194.5, -341, 388.5, 344] },
+    "skin_hurt": { "img": "rig_enemy_lava_newt_skin_hurt", "box": [-207.5, -290.5, 414, 293.5] },
+    "skin_ko": { "img": "rig_enemy_lava_newt_skin_ko", "box": [-212, -206.5, 424, 209] },
+    "skin_victory": { "img": "rig_enemy_lava_newt_skin_victory", "box": [-222, -307, 443, 310] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

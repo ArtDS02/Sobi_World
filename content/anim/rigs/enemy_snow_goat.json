@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_snow_goat_skin", "box": [-184, -411, 368, 414] },
-    "skin_attack": { "img": "rig_enemy_snow_goat_skin_attack", "box": [-221, -364, 441, 367] },
-    "skin_cast": { "img": "rig_enemy_snow_goat_skin_cast", "box": [-179, -460, 358, 463] },
-    "skin_hurt": { "img": "rig_enemy_snow_goat_skin_hurt", "box": [-200, -381, 399, 384] },
-    "skin_ko": { "img": "rig_enemy_snow_goat_skin_ko", "box": [-189, -355, 377.5, 358] },
-    "skin_victory": { "img": "rig_enemy_snow_goat_skin_victory", "box": [-186, -406, 371, 409] }
+    "skin": { "img": "rig_enemy_snow_goat_skin", "box": [-184, -406.5, 368, 410] },
+    "skin_attack": { "img": "rig_enemy_snow_goat_skin_attack", "box": [-221, -359.5, 441, 363] },
+    "skin_cast": { "img": "rig_enemy_snow_goat_skin_cast", "box": [-179, -452, 358, 455.5] },
+    "skin_hurt": { "img": "rig_enemy_snow_goat_skin_hurt", "box": [-200, -379.5, 398.5, 383] },
+    "skin_ko": { "img": "rig_enemy_snow_goat_skin_ko", "box": [-189, -343.5, 377.5, 347] },
+    "skin_victory": { "img": "rig_enemy_snow_goat_skin_victory", "box": [-186, -400, 371, 404] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
