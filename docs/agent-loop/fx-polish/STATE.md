@@ -1,8 +1,8 @@
 # STATE — fx-polish (nâng thẩm mỹ hiệu ứng môi trường, không khí khu, phản hồi thao tác; KHÔNG đụng skill trận)
-Nhánh: fx-polish (worktree D:/Local/Sobi_World-fx, tách từ ui-popup-standard @888d54d2)   Commit xanh gần nhất: 36445858 (U1)
-Mốc hiện tại: U2 (worktree fx) + U3 (worktree fxb, nhánh fx-polish-b) song song   Model coder: opus (bài học U1)
-Đang làm: coder opus U2 v2 (fx) + coder opus U4 (fxb, bắt đầu 21:30)
-Brief đang chạy: C U2 — design §A + §B2, port 5191, tag after-U2v1; C U3 — §B3, worktree D:/Local/Sobi_World-fxb, port 5192, sandbox %TEMP%/sobiworld-fxb, tag after-U3v1
+Nhánh: fx-polish (worktree D:/Local/Sobi_World-fx, tách từ ui-popup-standard @888d54d2)   Commit xanh gần nhất: 9e8fc729 (merge U3 vào fx-polish, tsc sạch)
+Mốc hiện tại: U4 v2 (fxb, chờ báo cáo) + U5 v2 (fx)
+Đang làm: coder opus U5 v2 nối effects + chụp W5 (bắt đầu 00:03); hỏi lại báo cáo U4 v2
+Brief đang chạy: Tiếp tục: (1) fxb: git status — nếu có thay đổi U4 v2 thì K rồi V (reviewer mới, ảnh after-U4v2), chưa có ảnh thì coder opus mới với danh sách lỗi U4 v1 trong U4/v1/report.md; (2) fx: coder nối effects cho Aquarium (AquariumScene.ts + start.ts) + chụp W5 (--only U2 tag after-U5v1-w5), rồi K + V U5; (3) U6 Plaza, U7 Adventure (B1 nền trận chưa chụp được — tự vào trận hoặc Battle Lab); (4) gộp fx-polish-b → fx-polish, retro, PROGRESS.
 Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2   Pilot: U1 8/10 (after-U1v3)
 
 ## Đơn vị
@@ -12,8 +12,8 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 | U1 | Farm hiệu ứng mùa (pilot) | ✅ | 3 | 8 (trước 5) | (commit này) |
 | U2 | Ngày đêm + hình ảnh thời tiết (Farm, Aquarium) | ✅ | 2 | 8 (trước 4) | bb044cbe + (commit này) |
 | U3 | Phản hồi thao tác Farm (fx_* qua FeedbackDirector) | ✅ | 2 | 9 (trước 5) | 649c004d, 88e9bf50 (b) |
-| U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | 🔧 | 0 | — | — |
-| U5 | Aquarium chăm sóc + không khí nước | ⏳ | 0 | — | — |
+| U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | 🔧 | 2 | v1 6,5 (trước 4) | — |
+| U5 | Aquarium chăm sóc + không khí nước | 🔧 | 1 | tự chấm ~6,5 (trước ~3) | — |
 | U6 | Plaza không khí | ⏳ | 0 | — | — |
 | U7 | Adventure nền trận + fx bản đồ | ⏳ | 0 | — | — |
 
@@ -49,6 +49,12 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 21:36 coder opus U2 v2: mưa đậm 2 cỡ, tint 0,04, D1_light 0 %, trăng sáng hơn. Giao K + V (reviewer cũ).
 - 21:36 reviewer U2 v2: TRƯỚC 4 → SAU 8 (1,5/2/1,5/1,5/1,5) ĐẠT; còn: vệt W4 to (giảm ~15 %), ô FPS dev hiện 33 ở W4 (rAF coder đo 60 — đo lại ở bước hiệu năng cuối), D2 thiếu dải đổi pha.
 - 21:39 checker U2 v2: XANH 2569/2569. Commit U2 v2; merge fx-polish-b (U3) vào fx-polish. Giao C U5 (opus) ở fx.
+- 22:02 coder opus U4 v1: fxPiece + piecePlayer + worldBursts + upgradeSequence; tự chấm ~6–7, C3 yếu; effects chưa nối cho tưới/splash. Giao K + V mới.
+- 22:03 reviewer U4 v1: TRƯỚC 4, SAU 6,5 KHÔNG ĐẠT — G2 bay thẳng đồng loạt, C3 không có hiệu ứng, C1/C2 giọt nhỏ không bong bóng, UP1 tụ yếu, UP2 vầng rộng. Gửi F vòng 2 (cho nối effects ở GardenScene/CloudScene).
+- 22:04 checker U4 v1: XANH 2584/2584 (chưa commit vì V < 7).
+- 22:22 coder opus U5 v1: tách 6 file, gợn 3 vòng, bọt 2 cỡ, cột trăng; CHƯA nối effects (AquariumScene.ts + start.ts), W5 chưa chụp. Chưa K/V.
+- 22:22 Chỉ đạo: HẾT HẠN MỨC SỬ DỤNG — dừng. U4 v2 coder còn chạy nền ở fxb (báo cáo có thể mất); U5 v1 chưa commit ở fx.
+- 00:03 Chỉ đạo: tiếp tục (đĩa D: còn 34G). U4 v2 có ảnh after-U4v2 (22:14) — hỏi lại báo cáo. Gửi U5 vòng 2 (cho sửa AquariumScene.ts + start.ts để nối effects).
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
 Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc.
