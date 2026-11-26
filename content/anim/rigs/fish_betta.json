@@ -10,15 +10,15 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_fish_betta_skin", "box": [-211, -349, 421, 352] },
-    "skin_attack": { "img": "rig_fish_betta_skin_attack", "box": [-248, -299, 496, 302] },
-    "skin_cast": { "img": "rig_fish_betta_skin_cast", "box": [-203, -422, 406, 425] },
-    "skin_hurt": { "img": "rig_fish_betta_skin_hurt", "box": [-226, -367, 450.5, 370] },
-    "skin_ko": { "img": "rig_fish_betta_skin_ko", "box": [-229, -333, 458, 336] },
-    "skin_move1": { "img": "rig_fish_betta_skin_move1", "box": [-231, -370, 440, 359] },
-    "skin_move2": { "img": "rig_fish_betta_skin_move2", "box": [-256, -351, 466, 360] },
-    "skin_move3": { "img": "rig_fish_betta_skin_move3", "box": [-241, -351, 450, 368] },
-    "skin_victory": { "img": "rig_fish_betta_skin_victory", "box": [-218, -424, 436, 426.5] }
+    "skin": { "img": "rig_fish_betta_skin", "box": [-210.5, -338, 420, 341.5] },
+    "skin_attack": { "img": "rig_fish_betta_skin_attack", "box": [-248, -292, 495.5, 296] },
+    "skin_cast": { "img": "rig_fish_betta_skin_cast", "box": [-202.5, -410.5, 405, 414] },
+    "skin_hurt": { "img": "rig_fish_betta_skin_hurt", "box": [-226, -354, 451, 358] },
+    "skin_ko": { "img": "rig_fish_betta_skin_ko", "box": [-228.5, -330, 457.5, 334] },
+    "skin_move1": { "img": "rig_fish_betta_skin_move1", "box": [-233.5, -370, 445, 360] },
+    "skin_move2": { "img": "rig_fish_betta_skin_move2", "box": [-255.5, -343, 465.5, 353] },
+    "skin_move3": { "img": "rig_fish_betta_skin_move3", "box": [-242.5, -350, 453, 367.5] },
+    "skin_victory": { "img": "rig_fish_betta_skin_victory", "box": [-218, -422, 436, 425.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
