@@ -150,20 +150,21 @@ export class GardenField {
       const art = key(cropArtId(crop, stage));
       s.scale = cropScaleFor(this.scene, art, crop.art, stage);
       s.crop.setTexture(art).setVisible(true).setScale(s.scale);
-      this.plant(s, slot, crop.art, stage);
+      this.plant(s, slot, crop.art, stage, skin);
       s.crop.setTint(view.fertilized && !this.waiting.has(slot) ? FERTILIZED_TINT : 0xffffff);
     });
   }
 
   /** Stands the crop of slot `slot` by its foot on the middle of the soil, with its small shadow under it. */
-  private plant(s: Slot, slot: number, cropArt: string, stage: CropStage) {
+  private plant(s: Slot, slot: number, cropArt: string, stage: CropStage, skin: string | null) {
     const v = GARDEN_VIEW;
     const sprawls = stage !== 'sprout' && (v.sprawlingCrops as readonly string[]).includes(cropArt);
     const at = plantFoot(this.scene, s.crop.texture.key, sprawls);
     const foot = at.foot * s.scale;
     const centre = plotCentre(slot);
-    const x = centre.x + v.soilCentre.x;
-    const y = centre.y + v.soilCentre.y;
+    const soil = (skin ? v.skinSoilCentres[skin] : undefined) ?? v.soilCentre;
+    const x = centre.x + soil.x;
+    const y = centre.y + soil.y;
     const ground = y + Math.round(Phaser.Math.Clamp(foot * v.cropDrop.perFoot, v.cropDrop.min, v.cropDrop.max));
     // The crop keeps its bottom-middle origin (the bend needs it): shift the canvas so the foot lands on the spot.
     s.crop.setPosition(x + (s.crop.width / 2 - at.x) * s.scale, ground + (s.crop.height - at.bottom) * s.scale);

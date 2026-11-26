@@ -43,6 +43,18 @@ export const GARDEN_VIEW = {
    * Everything on a bed is laid out from this point.
    */
   soilCentre: { x: -1, y: 0 },
+  // Soil centres measured on the 152 × 108 sprites, relative to the middle of the canvas.
+  skinSoilCentres: {
+    verdant: { x: -2, y: -5 },
+    pearl_sea: { x: -1, y: -6 },
+    crystal: { x: 0, y: -6 },
+    starry: { x: -1, y: -3 },
+    blossom: { x: -1, y: -6 },
+    dew: { x: -2, y: -2 },
+    amber: { x: -1, y: -4 },
+    moonlit: { x: -1, y: -7 },
+    sunset: { x: -1, y: -5 },
+  } as Partial<Record<string, { x: number; y: number }>>,
   /**
    * How far below the soil's middle a crop's lowest point stands, by the width of its foot: a single stem stands in the
    * middle, a broad plant reaches a little to the front so that its footprint is centred.
@@ -90,6 +102,8 @@ export const GARDEN_VIEW = {
   sprinklerGrow: 0.07,
   // Tier 2–5 sprites stand inside the right-hand fence, clear of the Garden menu button.
   sprinklerTierInset: 40,
+  // The weathered skins put the stake on the grass below the fence and the upper bushes.
+  sprinklerSkinDrop: 45,
   // Nozzle centres in the tier sprite canvases, measured from the top left.
   sprinklerTierNozzles: {
     2: { x: 97 / 140, y: 58 / 220 },

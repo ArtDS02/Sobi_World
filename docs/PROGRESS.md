@@ -14,6 +14,12 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Garden: chín mẫu khuôn và công trình theo decision 066
+
+✅ Vẽ lại 24 ảnh máy xay, thùng ủ và vòi tưới của tám mẫu cùng chín khuôn. Đo riêng tâm lòng đất trên từng mẫu, đặt bóng cây tại tâm. Dời vòi theo mẫu ra khỏi nút Garden và xuống vùng đất trống. Tinh Tú dùng công trình thường nhuộm lam dịu theo ánh sáng đêm.
+🧪 Chín mẫu so trong sandbox 1600×900 ở ba khu và bậc 1–3, có đủ mầm, đang lớn, chín và héo. Kiểm bố cục, khô/ướt, bấm ô và dải chuyển động. Giữ chín tranh nền sau khi đối chiếu cùng sprite. Ảnh và bảng chấm nằm ở `art_inbox/.codex/redo/garden-03-mau/`.
+⚠️ Sprite cảnh bổ sung theo bậc vẫn tắt ở `RANK_SPRITES_ON`. Phần màu cảnh theo bậc đang hoạt động được kiểm cùng các mẫu.
+
 ### 2026-11-26 — Garden: ô đất khóa theo decision 066
 
 ✅ Ô khóa có cùng kích thước khuôn khô và ướt, lòng đất xanh be với đá và cỏ dại, bỏ đĩa cỏ và giữ bóng bám chân.
