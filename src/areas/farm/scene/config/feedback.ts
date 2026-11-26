@@ -36,6 +36,6 @@ export const FEEDBACK = {
     /** Reward text rising from the box. */
     float: { fontPx: 30, risePx: 70, ms: 1100, lineGapPx: 34, color: '#b8860b', stroke: '#fff7f3' },
   },
-  /** Where `top` bursts appear (normalised), e.g. LEVEL_UP near the top bar. */
-  TOP_POINT: { x: 0.5, y: 0.08 },
+  /** Where `top` bursts appear (normalised), e.g. LEVEL_UP just under the top bar (its stars and ring stay off the HUD). */
+  TOP_POINT: { x: 0.5, y: 0.2 },
 } as const;

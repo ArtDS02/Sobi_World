@@ -8,6 +8,7 @@ import { fxCount } from '../../../../ui/world/fxLevel';
 import type { EffectsScale } from '../../../../systems/animation/rankAtmosphere';
 import { FX_PUFF, FX_RING, FX_SPARK4 } from '../../../../ui/world/fxTextures';
 import { SOFT_GLOW } from '../../../../ui/world/softTextures';
+import { FX_CRUMB_KEYS } from './burstTextures';
 
 type Range = readonly [number, number];
 /** How a piece's size moves over its life (a multiplier of its size). */
@@ -31,6 +32,9 @@ export interface BurstLayer {
   /** `art` = the fx id's own picture (the main shape); otherwise a shared fx texture key. */
   texture: 'art' | string;
   tint?: number;
+  /** Pieces take these textures / tints in turn instead (mixed shards, puffs of slightly different greys). */
+  textures?: readonly string[];
+  tints?: readonly number[];
   /** Additive blend: only for things that really shine (a flash core, a glint). */
   add?: boolean;
   /** Pieces at full effects. */
@@ -49,6 +53,7 @@ export interface BurstLayer {
   sides?: boolean;
   /** Angles evenly over the range (a ring of pieces) instead of at random. */
   even?: boolean;
+  /** Start offset; with `sides` the x offset goes to the side the piece flies to. */
   offsetX?: Range;
   offsetY?: Range;
   /** Design px / s². Negative = rises faster (buoyant). */
@@ -112,15 +117,17 @@ const generic: BurstLayer = { texture: ART, count: [2, 3], delayMs: [0, 200], li
 export const BURST_RECIPES: Record<FxId, readonly BurstLayer[]> = {
   // Feeding: crumbs hop out to both sides, fall, settle beside the pig and fade; a little dust puff where they land.
   fx_crumb: [
-    { texture: ART, count: [6, 9], delayMs: [0, 90], lifeMs: [430, 520], restMs: 450, sizePx: [30, 44], speed: [200, 330], angleDeg: [205, 235], sides: true, gravity: 1400, spin: [180, 420], curve: 'flat', alpha: 1, fadeFrom: 1 },
-    { texture: FX_PUFF, tint: 0xd8c49a, count: [1, 1], delayMs: [260, 320], lifeMs: [800, 800], sizePx: [80, 96], speed: [20, 40], angleDeg: [260, 280], offsetX: [-70, 70], offsetY: [55, 70], gravity: 0, drag: 2, curve: 'grow', alpha: 0.6, fadeFrom: 0.3 },
+    // They spill from in front of the pig's snout (not from above its head), so they show over the grass at once.
+    { texture: 'shard', textures: FX_CRUMB_KEYS, count: [6, 8], delayMs: [0, 70], lifeMs: [360, 450], restMs: 700, sizePx: [22, 32], speed: [170, 270], angleDeg: [200, 240], sides: true, offsetX: [22, 40], offsetY: [40, 54], gravity: 1500, spin: [240, 520], curve: 'flat', alpha: 1, fadeFrom: 1 },
+    { texture: ART, count: [2, 3], delayMs: [20, 80], lifeMs: [380, 460], restMs: 650, sizePx: [30, 38], speed: [150, 230], angleDeg: [215, 245], sides: true, offsetX: [18, 34], offsetY: [40, 52], gravity: 1500, spin: [150, 300], curve: 'flat', alpha: 1, fadeFrom: 1 },
+    { texture: FX_PUFF, tint: 0xd8c49a, count: [1, 1], delayMs: [220, 260], lifeMs: [900, 900], sizePx: [80, 96], speed: [20, 40], angleDeg: [260, 280], offsetX: [-70, 70], offsetY: [105, 120], gravity: 0, drag: 2, curve: 'grow', alpha: 0.6, fadeFrom: 0.3 },
   ],
   // Washing: bubbles of mixed sizes rise one after another, wobbling, and each pops into a thin ring.
   fx_bubble: [
     {
       texture: ART, count: [5, 8], delayMs: [0, 260], lifeMs: [700, 1100], sizePx: [29, 62], speed: [80, 150], angleDeg: [230, 310], offsetX: [-40, 40], offsetY: [0, 24], gravity: -60,
       sway: { px: [8, 16], hz: [1.6, 2.4] }, curve: 'popSwell', alpha: 1, fadeFrom: 0.88,
-      end: { texture: FX_RING, tint: 0xd6f1ff, sizeMul: 1.1, lifeMs: 260, curve: 'ring', alpha: 0.9 },
+      end: { texture: FX_RING, tint: 0xa9dcf7, sizeMul: 1.25, lifeMs: 470, curve: 'ring', alpha: 0.8 },
     },
   ],
   // Selling: coins jump up in arcs to both sides, flip as they fly and drop back; two of them glint at the top.
@@ -144,7 +151,9 @@ export const BURST_RECIPES: Record<FxId, readonly BurstLayer[]> = {
   ],
   // A box appears: puffs of smoke swell, turn a little and drift up as they thin out.
   fx_smoke: [
-    { texture: ART, count: [4, 6], delayMs: [0, 160], lifeMs: [950, 1300], sizePx: [56, 80], speed: [40, 90], angleDeg: [225, 315], offsetX: [-22, 22], offsetY: [-6, 10], gravity: -50, drag: 1.2, spin: [15, 40], curve: 'grow', alpha: 0.9, fadeFrom: 0.35 },
+  // Separate puffs of warm grey-white (different sizes and ages) thrown apart, so they never merge into one yellow cloud.
+    { texture: FX_PUFF, tints: [0xf6f3ee, 0xd9d3cb, 0xe9e4dd], count: [4, 6], delayMs: [0, 260], lifeMs: [900, 1300], sizePx: [50, 72], speed: [130, 200], angleDeg: [190, 350], even: true, offsetY: [-4, 8], gravity: -45, drag: 1.8, spin: [15, 40], curve: 'grow', alpha: 1, fadeFrom: 0.45 },
+    { texture: ART, count: [1, 1], delayMs: [0, 0], lifeMs: [520, 520], sizePx: [52, 52], speed: [20, 30], angleDeg: [265, 275], gravity: -30, curve: 'grow', alpha: 0.75, fadeFrom: 0.3 },
   ],
   fx_sick: [generic],
   fx_pregnant: [generic],
@@ -178,10 +187,11 @@ export function planBurst(fx: FxId, rng: Rng, scale: EffectsScale): BurstPiece[]
       const angle = layer.sides && i % 2 === 1 ? 540 - raw : raw;
       const speed = within(rng, layer.speed);
       const piece: BurstPiece = {
-        texture: layer.texture, tint: layer.tint ?? null, add: !!layer.add,
+        texture: layer.textures ? layer.textures[i % layer.textures.length]! : layer.texture,
+        tint: layer.tints ? layer.tints[i % layer.tints.length]! : (layer.tint ?? null), add: !!layer.add,
         delayMs: Math.round(layer.delayMs[0] + (layer.delayMs[1] - layer.delayMs[0]) * slot),
         lifeMs: Math.round(within(rng, layer.lifeMs)), restMs: layer.restMs ?? 0, sizePx: within(rng, layer.sizePx),
-        x0: layer.offsetX ? within(rng, layer.offsetX) : 0, y0: layer.offsetY ? within(rng, layer.offsetY) : 0,
+        x0: layer.offsetX ? within(rng, layer.offsetX) * (layer.sides && Math.cos(angle * DEG) < 0 ? -1 : 1) : 0, y0: layer.offsetY ? within(rng, layer.offsetY) : 0,
         vx: Math.cos(angle * DEG) * speed, vy: Math.sin(angle * DEG) * speed, gravity: layer.gravity, drag: layer.drag ?? 0,
         spin: layer.spin ? within(rng, layer.spin) * sign(rng) : 0, angle0: layer.spin ? rng.next() * 360 : 0,
         swayPx: layer.sway ? within(rng, layer.sway.px) : 0, swayHz: layer.sway ? within(rng, layer.sway.hz) : 0, swayPhase: rng.next() * Math.PI * 2,
@@ -235,7 +245,8 @@ export function piecePose(p: BurstPiece, ms: number): PiecePose | null {
   let flip = p.flipHz ? Math.cos(2 * Math.PI * p.flipHz * t) : 1;
   if (Math.abs(flip) < 0.12) flip = flip < 0 ? -0.12 : 0.12;
   let alpha: number;
-  if (ms > p.lifeMs) alpha = p.alpha * (1 - (ms - p.lifeMs) / Math.max(1, p.restMs));
+  // Settled pieces hold for 40 % of the rest, then fade (a readable afterglow).
+  if (ms > p.lifeMs) alpha = p.alpha * Math.min(1, (1 - (ms - p.lifeMs) / Math.max(1, p.restMs)) / 0.6);
   else if (p.curve === 'flash') alpha = p.alpha * (1 - u) ** 1.5;
   else alpha = u <= p.fadeFrom ? p.alpha : p.alpha * ((1 - u) / Math.max(0.001, 1 - p.fadeFrom));
   return { x, y, scaleX: s * flip, scaleY: s, angle: p.angle0 + (p.spin * t), alpha: Math.max(0, Math.min(1, alpha)) };

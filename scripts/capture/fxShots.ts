@@ -103,6 +103,7 @@ const SCENES: Scene[] = [
   burst('R4', 'fx_sparkle', { watch: /fx_sparkle/ }),
   burst('R5', 'fx_heart', { watch: /fx_heart/ }),
   burst('R6', 'fx_smoke', { watch: /fx_smoke/ }),
+  burst('R7', 'fx_sparkle', { act: play('burst:fx_sparkle', -1), watch: /fx_sparkle/ }), // LEVEL_UP: the burst at the top of the scene
   { id: 'G1', unit: 'U4', area: 'garden', query: '', once: true, act: play('call:garden@spray'), watch: /garden_drop/ },
   { id: 'G2', unit: 'U4', area: 'garden', query: '', once: true, act: click(/Thu hoạch hết/), watch: /text:/ },
   { id: 'G3', unit: 'U4', area: 'garden', query: '', once: true, act: play('ripen'), watch: /star/ },

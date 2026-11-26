@@ -19,6 +19,7 @@ import { ensureFxTextures } from '../../../../ui/world/fxTextures';
 import { ensureSoftTextures } from '../../../../ui/world/softTextures';
 import { planBurst } from './burstRecipes';
 import { playBurst } from './burstPlayer';
+import { ensureBurstTextures } from './burstTextures';
 
 export interface EffectTargets {
   pig(pigId: string): PigSprite | undefined;
@@ -107,6 +108,7 @@ export class SceneEffects implements FarmEffects {
     if (!at) return;
     ensureFxTextures(this.scene);
     ensureSoftTextures(this.scene);
+    ensureBurstTextures(this.scene);
     const art = this.scene.textures.exists(fx) ? fx : FALLBACK_FX_KEY;
     const pieces = planBurst(fx, fxRng(hashSeed('farm-burst', fx, this.bursts++)), level.scale);
     playBurst({ scene: this.scene, at, pieces, art, delayMs, depth: FARM_VIEW.OVERLAY_DEPTH * 2 });

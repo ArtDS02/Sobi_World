@@ -34,8 +34,10 @@ describe('burstRecipes (fx-polish U3)', () => {
   it('keeps the designed counts of the main shapes at full', () => {
     const art = (fx: (typeof used)[number], seed: number) => planBurst(fx, fxRng(seed), full).filter((p) => p.texture === 'art').length;
     for (let s = 1; s <= 20; s++) {
-      expect(art('fx_crumb', s)).toBeGreaterThanOrEqual(6);
-      expect(art('fx_crumb', s)).toBeLessThanOrEqual(9);
+      const crumbs = planBurst('fx_crumb', fxRng(s), full).filter((p) => p.texture === 'art' || p.texture.startsWith('fxt_crumb')).length;
+      expect(crumbs).toBeGreaterThanOrEqual(8);
+      expect(crumbs).toBeLessThanOrEqual(11);
+      expect(planBurst('fx_smoke', fxRng(s), full).filter((p) => p.texture === 'fxt_puff').length).toBeGreaterThanOrEqual(4);
       expect(art('fx_bubble', s)).toBeGreaterThanOrEqual(5);
       expect(art('fx_coin', s)).toBeLessThanOrEqual(7);
       expect(art('fx_heart', s)).toBeLessThanOrEqual(5);
@@ -59,7 +61,7 @@ describe('burstRecipes (fx-polish U3)', () => {
       const ps = planBurst(fx, fxRng(7), full);
       const alive = ps.filter((p) => (piecePose(p, 900 - p.delayMs)?.alpha ?? 0) > 0.05).length;
       expect(alive, fx).toBeGreaterThanOrEqual(2);
-      expect(burstMs(ps)).toBeLessThan(1700);
+      expect(burstMs(ps)).toBeLessThan(2000);
     }
   });
 
