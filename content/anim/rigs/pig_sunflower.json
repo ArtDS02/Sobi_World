@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_pig_sunflower_skin", "box": [-203, -411, 405, 413.5] },
-    "skin_attack": { "img": "rig_pig_sunflower_skin_attack", "box": [-226, -405, 451, 408] },
-    "skin_cast": { "img": "rig_pig_sunflower_skin_cast", "box": [-198, -458, 396, 461] },
-    "skin_hurt": { "img": "rig_pig_sunflower_skin_hurt", "box": [-225, -388, 450, 391] },
-    "skin_ko": { "img": "rig_pig_sunflower_skin_ko", "box": [-203.5, -380, 407.5, 383] },
-    "skin_victory": { "img": "rig_pig_sunflower_skin_victory", "box": [-201.5, -411, 405, 414] }
+    "skin": { "img": "rig_pig_sunflower_skin", "box": [-202.5, -407.5, 404.5, 410.5] },
+    "skin_attack": { "img": "rig_pig_sunflower_skin_attack", "box": [-225.5, -403, 450.5, 405.5] },
+    "skin_cast": { "img": "rig_pig_sunflower_skin_cast", "box": [-198, -456, 395.5, 458.5] },
+    "skin_hurt": { "img": "rig_pig_sunflower_skin_hurt", "box": [-223.5, -387.5, 447, 390] },
+    "skin_ko": { "img": "rig_pig_sunflower_skin_ko", "box": [-201, -379.5, 402, 382] },
+    "skin_victory": { "img": "rig_pig_sunflower_skin_victory", "box": [-204, -404, 408, 407] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
