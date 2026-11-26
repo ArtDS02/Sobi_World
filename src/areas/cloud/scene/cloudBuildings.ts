@@ -60,9 +60,8 @@ export class CloudBuildings {
     for (const [id, b] of this.list) {
       const key = textureKey(skinBuildingArt(this.plain.get(id) ?? '', skin, 'cloud'));
       if (b.img.texture.key !== key && this.scene.textures.exists(key)) b.img.setTexture(key);
-      const plain = this.plain.get(id);
-      if (plain && b.img.texture.key === textureKey(plain)) followContactShadow(b.shadow, b.img, 0.34);
-      else b.shadow.setVisible(false);
+      if (b.img.texture.key === FALLBACK_PROP_KEY) b.shadow.setVisible(false);
+      else followContactShadow(b.shadow, b.img, 0.34, skin ? CLOUD_VIEW.skinBuildingShadowTint[skin] : undefined);
     }
   }
 

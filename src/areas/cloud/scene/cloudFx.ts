@@ -3,38 +3,32 @@
 // what a click does.
 import * as Phaser from 'phaser';
 import type { WorldRect } from '../../../systems/layout/camera';
-import { CLOUD_PLOT_ART } from '../logic/art';
-import { textureKey } from '../../../ui/world/keys';
 import { followContactShadow } from '../../../ui/world/contactShadow';
-import { makePlotShadow } from '../../../ui/world/plotShadow';
 import { PLOTS_PER_TIER } from '../logic/config/content';
 import { CLOUD_DESIGN, CLOUD_VIEW, plotCentre } from './cloudView';
 
 type Img = Phaser.GameObjects.Image;
 
-const bedShadows = new WeakMap<Img, { legacy: Img; contact: Img }>();
+const bedShadows = new WeakMap<Img, Img>();
 
 /** Adds the shadow before its own bed so both slide with the same field container. */
 export function makeCloudBed(scene: Phaser.Scene, field: Phaser.GameObjects.Container, slot: number, key: string): Img {
   const { x, y } = plotCentre(slot);
   const scale = CLOUD_VIEW.plotScale;
-  const legacy = makePlotShadow(scene, x, y, scale, CLOUD_VIEW.shadow);
   const contact = scene.add.image(x, y, key).setVisible(false);
   const bed = scene.add.image(x, y, key).setScale(scale).setInteractive({ useHandCursor: true });
-  bedShadows.set(bed, { legacy, contact });
-  field.add([legacy, contact, bed]);
+  bedShadows.set(bed, contact);
+  field.add([contact, bed]);
   return bed;
 }
 
-export function paintCloudBed(bed: Img, key: string, tint: number, alpha: number) {
+export function paintCloudBed(bed: Img, key: string, tint: number, alpha: number, skin?: string | null) {
   bed.setTexture(key).setTint(tint).setAlpha(alpha);
-  const shadows = bedShadows.get(bed);
-  if (!shadows) return;
-  const plain = key === textureKey(CLOUD_PLOT_ART);
-  shadows.legacy.setVisible(!plain);
-  if (plain) followContactShadow(shadows.contact, bed, 0.52, CLOUD_VIEW.shadow.color);
-  else shadows.contact.setVisible(false);
-  shadows.contact.setAlpha(alpha * 0.8);
+  const contact = bedShadows.get(bed);
+  if (!contact) return;
+  const shadowTint = (skin ? CLOUD_VIEW.skinBedShadowTint[skin] : undefined) ?? CLOUD_VIEW.bedShadowTint;
+  followContactShadow(contact, bed, 0.52, shadowTint);
+  contact.setAlpha(alpha * 0.8);
 }
 
 /** A small cloud drifting across the sky behind the island. */

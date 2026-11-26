@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Cloud: suối, vạc và khuôn theo chín mẫu
+
+✅ Vẽ lại 27 ảnh theo nét mềm, bỏ bệ mây của 18 công trình, đo lại lòng chín khuôn. Bóng bám theo chân dùng tông của từng mẫu. Giữ chín nền đã đối chiếu cùng công trình và hoa.
+🧪 Sandbox 1600×900, chín mẫu ở năm tầng, có khô, ướt và bốn giai đoạn hoa. Thử đổi tầng, bấm ô và chụp khung. Tài liệu và ảnh ở `art_inbox/.codex/redo/cloud-03-mau/`.
+
 ### 2026-11-26 — Cloud: 14 loài hoa theo chuẩn Garden
 
 ✅ Vẽ lại 56 sprite qua bốn giai đoạn, bỏ mô đất và chân mây. Căn gốc theo tâm hốc của từng khuôn và giữ bóng nhỏ ở tâm. Giới hạn tán theo cỡ trong cảnh, bỏ nhịp phóng thu liên tục của hoa chín, giữ đung đưa.

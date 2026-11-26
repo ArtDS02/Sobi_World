@@ -27,22 +27,26 @@ export const CLOUD_VIEW = {
    * the grid is centred on the cream field: every backdrop keeps them off the fences and the grass (owner review 2026-11-16).
    */
   plotScale: 0.88,
-  /** Soft shadow under each bed (ui/world/plotShadow.ts), plot-art px: a cool shade on the cream cloud. */
+  /** Contact shadows on the cloud field and the two grass shelves. */
+  bedShadowTint: 0x6a6a9a,
+  /** Neutral shadow preview under the bed in the plot lab. */
   shadow: { color: 0x6a6a9a, alpha: 0.26, width: 150, height: 46, dy: 30 },
+  skinBedShadowTint: { verdant: 0x586d42, amber: 0x876342, blossom: 0x855d8f, sunset: 0x824e60 } as Partial<Record<string, number>>,
+  skinBuildingShadowTint: { crystal: 0x635988, starry: 0x373e6f, moonlit: 0x3d536e, pearl_sea: 0x518985 } as Partial<Record<string, number>>,
   /** Flowers are drawn a little smaller than their canvas so a bloom does not hide the plot above it. */
   flowerScale: 0.88,
   /** Soil centre in source pixels, measured on the plain bed and each existing skin bed. */
   soil: { x: 76, y: 47 },
   skinSoil: {
-    verdant: { x: 77, y: 44 },
-    pearl_sea: { x: 76, y: 49 },
-    crystal: { x: 75, y: 45 },
-    starry: { x: 76, y: 50 },
-    blossom: { x: 76, y: 45 },
-    dew: { x: 75, y: 49 },
-    amber: { x: 76, y: 46 },
-    moonlit: { x: 77, y: 45 },
-    sunset: { x: 77, y: 46 },
+    verdant: { x: 76, y: 48 },
+    pearl_sea: { x: 76, y: 48 },
+    crystal: { x: 75, y: 48 },
+    starry: { x: 76, y: 48 },
+    blossom: { x: 75, y: 51 },
+    dew: { x: 76, y: 47 },
+    amber: { x: 76, y: 48 },
+    moonlit: { x: 76, y: 47 },
+    sunset: { x: 77, y: 48 },
   } as Partial<Record<string, { x: number; y: number }>>,
   flowerFit: { width: 91, height: { sprout: 39, grow: 60, ripe: 68, wilt: 55 } satisfies Record<FlowerStage, number> },
   flowerShadow: { color: 0x534d76, alpha: 0.37, width: 24, height: 12, dy: 0 },

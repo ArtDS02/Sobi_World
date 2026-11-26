@@ -263,7 +263,7 @@ export class CloudScene extends Phaser.Scene {
         sprites.flower.setVisible(false);
         return;
       }
-      paintCloudBed(sprites.bed, KEY(bedArt(state.skins[this.tier]), this.textures), view.watered ? 0xdcecff : 0xffffff, 1);
+      paintCloudBed(sprites.bed, KEY(bedArt(state.skins[this.tier]), this.textures), view.watered ? 0xdcecff : 0xffffff, 1, state.skins[this.tier]);
       const flower = view.flowerId ? FLOWERS[view.flowerId] : undefined;
       if (!flower) return void sprites.flower.setVisible(false);
       const stage = flowerStageOf(view);
