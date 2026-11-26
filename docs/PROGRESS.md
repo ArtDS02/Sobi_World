@@ -1,6 +1,8 @@
 # PROGRESS — Sobi World
 
 ## Trạng thái hiện tại
+**Đợt đồng bộ nét Garden (decision 066, nhánh `ui-popup-standard`):** đã kiểm Garden và Cloud theo sandbox, còn nhóm cảnh theo bậc đang tắt. Đang đồng bộ Aquarium qua năm cấp. Các decision 067–071 ghi những mẫu Codex tạm chọn để chủ dự án xem. Tiến độ từng đợt và ảnh đối chiếu ở `art_inbox/.codex/redo/TIEN-DO.md`.
+
 **Giai đoạn:** GĐ14 đang làm — art, animation, VFX, âm thanh. Chuỗi nhánh: `phase-14-art` (tách từ `main`) → `phase-14-unity-studio` → `overnight-hardening` (đang làm, decision 052). **Toàn bộ GĐ14 chưa merge `main`** (`main` dừng ở GĐ13, 2026-10-11; `overnight-hardening` hơn `main` 205 commit, 2026-11-09). GĐ13 đã merge `main` (gameplay freeze, decision 021); phiên bản 0.13.0.
 **Chiến lược (decision 017, 022):** gameplay trước, art sau; phong cách chuẩn Sobi Farm, chủ dự án tạo ảnh Gemini theo batch (`asset/batches/`), agent cắt và nối vào game. GĐ15 phát hành.
 **Tiến độ GĐ14:** 28 dòng manifest còn `placeholder`. Xong (chờ duyệt): **Cloud** (cloud-01..04, 10 tầng mây: decision 023), **Sảnh** (world-01-scene, bỏ nhân vật ở Sảnh: decision 024, 025), **Garden** (garden-01..03 + cảnh theo ảnh mẫu: decision 027; 4 khu trồng, drone bón phân: decision 028). **Aquarium** (12 cá, icon, vật phẩm; cảnh 5 nơi theo cấp bể, HUD theo ảnh mẫu: decision 030). **Adventure** (giao diện theo ảnh mẫu, 212 asset batch adventure-03..10, 2026-10-23, chờ duyệt; còn tạo lại sheet K5, CP2; animation trận bằng code + pipeline / prompt AI: decision 040, 2026-10-24, chờ duyệt). Còn lại: Aquarium (ảnh Gà Mái; cấp bể 5: decision 026 chờ duyệt số), Farm (6 giống heo), `ui_icon_lock`; ngoài manifest: NPC, icon thời tiết / công nghệ / tính trạng, lễ hội, VFX, nhạc nền từng Area + Sảnh, SFX, icon app; cuối cùng `assets:release`, e2e, build.
@@ -13,6 +15,11 @@
 **Bước tiếp theo:** bản đồ v2 (decision 045): code và art đã vào game (2026-11-01: batch 15, bộ ghép vẽ lại đủ 36 sheet + CE + I1, 151 asset kit đang dùng). Còn: kit chưa có chỗ dùng (đạo cụ nhỏ, cầu, lớp che dạng dải: cần bố cục đặt đạo cụ), mép chuyển tiếp mềm bằng code, key pose quái biển / rương giả (`docs/ASSET_TODO.md`). Trước đó: chủ dự án chơi thử trận mới (Phaser, decision 042) và tạo ảnh key pose theo `docs/animation/COMBAT_ART_GUIDE.md`; tạo lại 2 sheet K5, CP2; sau đó Farm (6 giống heo), `ui_icon_lock`, VFX / âm thanh.
 
 ## Nhật ký
+
+### 2026-11-26 — Aquarium: hai quầy và biển tên bể
+
+✅ Sơn lại quầy trên bến, quầy vỏ sò và biển tên qua năm cấp bể. Bỏ đế cát dưới quầy vỏ sò, thêm bóng chân theo màu gỗ hoặc đáy bể. Bóng bám theo cả lúc rê chuột. Giữ năm nền, đã so cùng quầy và biển.
+🧪 Sandbox 1600×900, xem năm cấp nước, mở bảng bể, tiệm, bến câu, chụp khung cho ăn và thay nước. Ảnh ở `art_inbox/.codex/redo/aquarium-01-boi-canh/`.
 
 ### 2026-11-26 — Cloud: nước tinh khiết và bình thuốc
 

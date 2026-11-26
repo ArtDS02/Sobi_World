@@ -144,7 +144,11 @@ export const AQUARIUM_VIEW = {
   /** The name goes between the nails (shares of the 420 × 114 art, decision 035). */
   plaque: { art: 'prop_aqua_plaque', width: 330, height: 90, face: { from: 0.21, to: 0.79, height: 0.5 }, px: [16, 26] as const },
   /** The shop stall (art per place): its picture when painted, else the code stall (ui/world/codeStall.ts). */
-  shop: { width: 230, colours: { stripe: 0x5aa6dc, stripe2: 0xfff6e2, goods: [0xe8774a, 0xf2c14e, 0x7fc6e8, 0xd98a3d] } },
+  shop: {
+    width: 230,
+    colours: { stripe: 0x5aa6dc, stripe2: 0xfff6e2, goods: [0xe8774a, 0xf2c14e, 0x7fc6e8, 0xd98a3d] },
+    shadow: { deck: 0x77553f, seabed: 0x426865, reach: 0.16 },
+  },
   rod: { art: 'bld_fish_dock' },
   egg: { art: 'prop_fish_egg', width: 44, step: 50 },
   scalePile: { art: 'prop_scale_pile', width: 92 },

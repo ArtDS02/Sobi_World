@@ -5,6 +5,7 @@
 // the look. Positions come from the place.
 import * as Phaser from 'phaser';
 import { stallKey } from '../../../ui/world/codeStall';
+import { followContactShadow } from '../../../ui/world/contactShadow';
 import { setSignText } from '../../../ui/world/signText';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import type { SceneState } from '../logic/derived';
@@ -21,6 +22,7 @@ export interface AquariumPropsDeps {
 export class AquariumProps {
   private plaque: Img;
   private shop: Img;
+  private shopShadow: Img;
   private plaqueText: Phaser.GameObjects.Text;
   /** The rod's picture in three cuts of the same texture: the rod and line above the float, the handle beside it,
    *  and the float, which can move on its own. All three share position, origin, scale and rotation. */
@@ -44,6 +46,7 @@ export class AquariumProps {
     const t = v.text;
     this.plaque = this.image(v.plaque.art, v.plaque.width).setDepth(v.depth.sign);
     this.shop = scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, 1).setDepth(v.depth.sign);
+    this.shopShadow = scene.add.image(0, 0, FALLBACK_PROP_KEY).setDepth(v.depth.sign - 0.001).setVisible(false);
     this.plaqueText = scene.add
       .text(0, 0, '', { fontFamily: t.fontFamily, fontSize: `${t.plaquePx}px`, fontStyle: 'bold', color: t.color })
       .setOrigin(0.5)
@@ -157,7 +160,7 @@ export class AquariumProps {
       img.setScale((img.getData('scale') as number | undefined) ?? 1);
     }
     this.cutRod();
-    this.dressShop();
+    if (this.place && key === textureKey(this.place.shop.art)) this.dressShop();
   }
 
   /** The stall: the painted one when loaded, else the code stall, drawn `shop.width` wide. */
@@ -165,9 +168,19 @@ export class AquariumProps {
     const v = AQUARIUM_VIEW.shop;
     const art = this.place?.shop.art;
     if (!art) return;
-    this.shop.setTexture(this.scene.textures.exists(textureKey(art)) ? textureKey(art) : stallKey(this.scene, art, v.colours));
+    const key = textureKey(art);
+    const loaded = this.scene.textures.exists(key);
+    this.shop.setTexture(loaded ? key : stallKey(this.scene, art, v.colours));
     const s = v.width / this.shop.width;
     this.shop.setData('scale', s).setScale(s);
+    if (loaded) this.updateShopShadow();
+    else this.shopShadow.setVisible(false);
+  }
+
+  private updateShopShadow() {
+    if (!this.place || this.shop.texture.key !== textureKey(this.place.shop.art)) return;
+    const { deck, seabed, reach } = AQUARIUM_VIEW.shop.shadow;
+    followContactShadow(this.shopShadow, this.shop, reach, this.place.shop.art === 'bld_shop_aquarium' ? deck : seabed);
   }
 
   /** An image of `id` drawn `width` wide (0 = its own size, or the scale set later). */
@@ -190,7 +203,8 @@ export class AquariumProps {
       if (this.deps.reduceMotion()) return;
       const k = on ? AQUARIUM_VIEW.hoverScale : 1;
       const s = ((img.getData('scale') as number | undefined) ?? 1) * k;
-      this.scene.tweens.add({ targets: [img, ...also], scaleX: s, scaleY: s, duration: 120 });
+      const onUpdate = img === this.shop ? () => this.updateShopShadow() : undefined;
+      this.scene.tweens.add({ targets: [img, ...also], scaleX: s, scaleY: s, duration: 120, ...(onUpdate ? { onUpdate } : {}) });
       if (label) this.scene.tweens.add({ targets: label, scale: k, duration: 120 });
     };
     for (const target of label ? [img, label] : [img, ...also]) {
