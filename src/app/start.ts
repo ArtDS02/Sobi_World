@@ -83,20 +83,20 @@ export async function start(root: HTMLElement) {
       store.tick();
     };
   }
+  const fxDev = import.meta.env.DEV && new URLSearchParams(location.search).has('dev') ? await import('./devFx') : null; const fxParams = fxDev?.readFxParams(location.search) ?? null; // dev-only hook, never saved (devFx.ts)
   const platform = createPlatform(parseWorldSave);
-  const world = createGameStore({
+  const realWorld = createGameStore({
     clock,
     storage: platform.storage,
     instanceGuard: platform.instanceGuard,
     backups: platform.backups,
     reportError: platform.logError,
   });
-  // The farm's screens and scene see the world through the farm facade (areas/farm/store.ts).
+  const world = fxDev && fxParams ? fxDev.wrapStore(realWorld, fxParams) : realWorld; // The farm's screens and scene see the world through the farm facade (areas/farm/store.ts).
   const store = farmStore(world);
   platform.onFlushRequest(() => store.persistNow());
   // Player settings (keys, display, language) live in their own file, apart from the save (spec §4).
-  const settings = createSettingsStore(platform.settings);
-  await settings.init();
+  const settings = createSettingsStore(platform.settings); await settings.init();
   const keys = () => settings.getSnapshot().settings.keys;
   const displayChoice = createDisplay(settings, () => store.persistNow(), () => location.reload(), dioramaFellBack);
   const input = createControlInput(document, keys);
@@ -150,7 +150,7 @@ export async function start(root: HTMLElement) {
     },
     // A station leads to a panel (`panel:orders`), a door to a place.
     go: (place) => (place.startsWith('panel:') ? app?.openPanel(place.slice(6) as PanelId) : void flow.go(place)),
-    now: () => clock.now(),
+    now: () => (fxDev && fxParams ? fxDev.shiftNow(clock.now(), fxParams) : clock.now()),
     reduceMotion: () => store.getSnapshot().save?.settings.reduceMotion ?? false, effects: () => store.getSnapshot().save?.settings.effects ?? 'full',
     paused: () => app?.isModalOpen() ?? false,
     denied: () => director?.denied(),
@@ -272,8 +272,7 @@ export async function start(root: HTMLElement) {
     },
   });
   app = mounted;
-  mounted.setPlace('plaza');
-  root.append(promptHost);
+  mounted.setPlace('plaza'); root.append(promptHost);
   // §11.3: every event and rejection becomes presentation here, and only here.
   director = createFeedbackDirector({
     store,
@@ -295,5 +294,6 @@ export async function start(root: HTMLElement) {
   root.addEventListener('click', (e) => {
     if (e.target instanceof Element && e.target.closest('button:not(:disabled)')) director?.uiClick();
   });
+  if (fxDev && fxParams && farmView) fxDev.attach(farmView, fxParams, () => store.getSnapshot().save?.pigs.map((p) => p.id) ?? [], (vfx, still) => vfxScenes.forEach((s) => s.playVfx(vfx, still)));
   launched = (await store.init(), true);
 }
