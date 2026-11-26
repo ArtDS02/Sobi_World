@@ -8,11 +8,17 @@ import { FALLBACK_PROP_KEY, troughTextureKey } from '../view/textureKeys';
 type Visible = Phaser.GameObjects.Components.Visible;
 
 export class FarmProps {
-  private readonly decor: { id: string; spot: number; parts: Visible[] }[] = [];
+  private readonly decor: {
+    id: string;
+    spot: number;
+    art: Visible;
+    shadow: Visible | null;
+    refreshShadow?: () => void;
+  }[] = [];
 
   /** A decoration placement: its art (and shadow) show only while the save owns `id` and stands it on this `spot`. */
-  addDecor(id: string, spot: number, ...parts: (Visible | null)[]) {
-    this.decor.push({ id, spot, parts: parts.filter((p): p is Visible => p !== null) });
+  addDecor(id: string, spot: number, art: Visible, shadow: Visible | null, refreshShadow?: () => void) {
+    this.decor.push({ id, spot, art, shadow, refreshShadow });
   }
 
   sync(
@@ -24,7 +30,9 @@ export class FarmProps {
     for (const d of this.decor) {
       const plan = save?.decorPlan?.[d.id as DecorId] ?? { spot: 0, stored: false };
       const shown = owned.has(d.id) && !plan.stored && plan.spot === d.spot;
-      for (const part of d.parts) part.setVisible(shown);
+      d.art.setVisible(shown);
+      d.shadow?.setVisible(shown);
+      if (shown) d.refreshShadow?.();
     }
     if (!trough || !save) return;
     const key = troughTextureKey(save.trough.food, save.trough.capacity);

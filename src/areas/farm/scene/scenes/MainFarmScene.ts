@@ -3,7 +3,6 @@
 // Feedback (§11.3) arrives through bridge.effects (SceneEffects), never from diffing snapshots.
 import * as Phaser from 'phaser';
 import { SEASON_UNSIGNED_IDS, TROUGH_PROP_ID, type AnchorName, type FxId } from '../../../../core/config/assetIds';
-import { followContactShadow } from '../../../../ui/world/contactShadow';
 import { FARM_LAYOUT } from '../config/layout';
 import { FARM_VIEW } from '../config/farmView';
 import { readyOrderCount } from '../../logic/actions/fulfillOrder';
@@ -36,6 +35,8 @@ import { warnLoadErrors } from './PreloadScene';
 const CONTACT_SHADOW_IDS = new Set([
   'prop_pig_house', 'prop_hay_shed', 'prop_water_well', 'prop_shop_stall',
   'prop_order_board', 'prop_windmill',
+  'prop_water_bowl', 'prop_food_sack', 'prop_apple_crate', 'prop_wheelbarrow',
+  'prop_hay_bale', 'prop_fence_section', 'prop_bush', 'prop_rock', 'prop_sunflower', 'prop_mushroom',
 ]);
 
 export class MainFarmScene extends Phaser.Scene {
@@ -44,7 +45,7 @@ export class MainFarmScene extends Phaser.Scene {
   private readonly leaving = new Map<string, PigSprite>();
   private art!: PigArt; // pig art loaded after preload, anchors, freeing (R12A)
   private trough: Phaser.GameObjects.Image | null = null;
-  private troughShadow: Phaser.GameObjects.Image | null = null;
+  private refreshTroughShadow: (() => void) | null = null;
   private board: Phaser.GameObjects.Image | null = null;
   private ordersBadge: Badge | null = null;
   private layout!: FarmLayout;
@@ -138,8 +139,9 @@ export class MainFarmScene extends Phaser.Scene {
           .image(v.x, v.y, this.textures.exists(first) ? first : FALLBACK_PROP_KEY)
           .setOrigin(v.originX, v.originY)
           .setDepth(v.depth);
-        this.troughShadow = addContactShadow(this, this.trough);
-        this.dress(this.trough, p, this.troughShadow);
+        const contact = addContactShadow(this, this.trough, 0.33);
+        this.refreshTroughShadow = contact.refresh;
+        this.dress(this.trough, p, contact);
         return;
       }
       const key = textureKey(p.id);
@@ -166,11 +168,11 @@ export class MainFarmScene extends Phaser.Scene {
       }
       if (p.role === 'orderBoard') this.board = img;
       const contact = p.layer > 2 && CONTACT_SHADOW_IDS.has(p.id)
-        ? addContactShadow(this, img)
+        ? addContactShadow(this, img, 0.23)
         : null;
       this.season.track(
         p.id, img, this.dress(img, p, contact),
-        contact ? () => followContactShadow(contact, img, 0.23) : undefined,
+        contact?.refresh,
       );
     });
   }
@@ -182,14 +184,14 @@ export class MainFarmScene extends Phaser.Scene {
   private dress(
     img: Phaser.GameObjects.Image,
     p: FarmLayout['placements'][number],
-    contact: Phaser.GameObjects.Image | null = null,
+    contact: ReturnType<typeof addContactShadow> | null = null,
   ): Phaser.GameObjects.Text | null {
     const t = placementTransform(p, img.width, img.height); // layout editor fields (AD-1)
     img.setScale(t.scaleX, t.scaleY).setAngle(t.angle).setFlipX(t.flipX);
-    const shadow = contact ?? (p.layer > 2 ? addShadow(this, img) : null);
+    const shadow = contact?.image ?? (p.layer > 2 ? addShadow(this, img) : null);
     if (shadow) this.dayNight.addShadow(shadow);
     if (p.decor) {
-      this.props.addDecor(p.decor, p.spot ?? 0, img, shadow); // no click, light or obstacle
+      this.props.addDecor(p.decor, p.spot ?? 0, img, shadow, contact?.refresh); // no click, light or obstacle
       return null;
     }
     this.dayNight.addLight(img, p.action);
@@ -220,7 +222,7 @@ export class MainFarmScene extends Phaser.Scene {
     this.season.update();
     this.season.setReduceMotion(this.pigEnv.reduceMotion());
     this.props.sync(this.textures, this.trough, save);
-    if (this.trough && this.troughShadow) followContactShadow(this.troughShadow, this.trough, 0.33);
+    this.refreshTroughShadow?.();
     const now = this.deps.now();
     this.ordersBadge?.set(save ? readyOrderCount(save, now) : 0);
     const seen = new Set<string>();

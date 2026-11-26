@@ -1,6 +1,7 @@
 // World object dressing (farm layout rework): a soft shadow at the feet, the hover "boing" on
 // clickable objects and the pulsing notification badge. Visual only.
 import * as Phaser from 'phaser';
+import { followContactShadow } from '../../../../ui/world/contactShadow';
 import { FARM_VIEW } from '../config/farmView';
 import { SHADOW_LIGHT_KEY } from './DayNightLayer';
 
@@ -16,9 +17,10 @@ export function addShadow(
     .setDepth(img.depth - 0.5);
 }
 
-/** Placeholder image for a foot-line shadow, filled once the placement is sized. */
-export function addContactShadow(scene: Phaser.Scene, img: Phaser.GameObjects.Image) {
-  return scene.add.image(img.x, img.y, img.texture.key).setDepth(img.depth - 0.5).setVisible(false);
+/** A foot-line shadow refreshed after the placement is sized or its texture changes. */
+export function addContactShadow(scene: Phaser.Scene, img: Phaser.GameObjects.Image, reach: number) {
+  const image = scene.add.image(img.x, img.y, img.texture.key).setDepth(img.depth - 0.5).setVisible(false);
+  return { image, refresh: () => followContactShadow(image, img, reach) };
 }
 
 /** The same soft shadow under a moving pig: follows its feet every layout. */
