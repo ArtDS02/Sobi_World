@@ -131,6 +131,18 @@ export const CLOUD_VIEW = {
   nightAlpha: 0.35,
 } as const;
 
+/** The backdrop's rect at scale 1 (design px): as tall as the design frame, centred on it. */
+export const CLOUD_BACKDROP_REST = (() => {
+  const width = (CLOUD_VIEW.backdrop.width * CLOUD_DESIGN.height) / CLOUD_VIEW.backdrop.height;
+  return { x: (CLOUD_DESIGN.width - width) / 2, y: 0, width, height: CLOUD_DESIGN.height };
+})();
+
+/**
+ * What stays on screen when the camera zooms in so the backdrop fills a window taller than 16:9 (so the picture is not
+ * stretched under the beds): the spring, the cauldron and their signs on the left, the same margin on the right, full height.
+ */
+export const CLOUD_SAFE = { x: 100, y: 0, width: 1400, height: CLOUD_DESIGN.height } as const;
+
 /** Where the plot at `slot` (0..14 of the tier shown) stands (its centre) in design px. */
 export function plotCentre(slot: number): { x: number; y: number } {
   const { field, columns } = CLOUD_VIEW;

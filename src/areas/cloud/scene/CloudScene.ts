@@ -23,7 +23,7 @@ import { canHarvest, watchHarvestCursor } from '../../../ui/world/harvestCursor'
 import { RankLook } from '../../../ui/world/rankLook';
 import { playUpgradeVfx } from '../../../ui/world/upgradeBurst';
 import type { AreaVfx } from '../../../core/events';
-import { bedArt, paintBackdrop, skinBackdropArt, skinTheme, topOwnedTier, CLOUD_DESIGN, CLOUD_FRAME, CLOUD_SCENERY, CLOUD_VIEW, flowerStageOf, plotCentre, plotIndex, viewableTiers, type CloudPick } from './cloudView';
+import { bedArt, paintBackdrop, skinBackdropArt, skinTheme, topOwnedTier, CLOUD_BACKDROP_REST, CLOUD_DESIGN, CLOUD_SAFE, CLOUD_FRAME, CLOUD_SCENERY, CLOUD_VIEW, flowerStageOf, plotCentre, plotIndex, viewableTiers, type CloudPick } from './cloudView';
 
 export const CLOUD_SCENE_KEY = 'cloud';
 
@@ -74,7 +74,7 @@ export class CloudScene extends Phaser.Scene {
     this.sky = this.add.graphics().setDepth(v.depth.sky);
     this.backdrop = this.fixed(CLOUD_DESIGN.width / 2, CLOUD_DESIGN.height / 2, CLOUD_BACKDROP_ART).setDepth(v.depth.ground);
     this.drifts = makeDrifts((x, y, art) => this.fixed(x, y, art));
-    fitCamera(this, CLOUD_DESIGN, (view) => this.coverView(view));
+    fitCamera(this, CLOUD_DESIGN, (view) => this.coverView(view), { safe: CLOUD_SAFE, art: CLOUD_BACKDROP_REST });
     this.nightWash = this.add
       .rectangle(CLOUD_DESIGN.width / 2, CLOUD_DESIGN.height / 2, CLOUD_DESIGN.width * 3, CLOUD_DESIGN.height * 3, 0x1a1a40, v.nightAlpha)
       .setDepth(v.depth.night)
