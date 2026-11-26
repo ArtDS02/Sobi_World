@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Farm: 60 giống còn lại
+
+✅ Vẽ lại 60 ảnh đứng và dẫn xuất 120 khung ngủ/thức. Giữ chi tiết trên kính, mặt nạ và mắt máy. Đã đồng bộ 87 giống đang có cảnh sử dụng, gồm năm giống lai. Hai ảnh biến thể v3 còn lưu riêng trong manifest.
+🧪 Sandbox 1600×900, kiểm từng nhóm mặt, chân và chuyển trạng thái, đủ số giống tại mỗi cảnh. Ảnh ở `art_inbox/.codex/redo/farm-07-heo/`.
+
 ### 2026-11-26 — Farm: năm giống lai
 
 ✅ Thay ảnh giữ chỗ của Heo Nấm, Đom Đóm, Mây, San Hô và Cực Quang. Dẫn xuất khung ngủ và thức, chuyển năm dòng manifest sang production. Decision 077 ghi các thiết kế để chủ dự án xem.
