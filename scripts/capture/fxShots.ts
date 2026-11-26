@@ -84,12 +84,12 @@ async function toBattle(page: Page) {
 }
 
 const SCENES: Scene[] = [
-  farm('F1', 'season=spring&phase=day', { variants: VAR }),
-  farm('F2', 'season=summer&phase=day'),
-  farm('F3', 'season=summer&phase=night'),
-  farm('F4', 'season=autumn&phase=afternoon'),
-  farm('F5', 'season=winter&phase=day'),
-  farm('F5_gust', 'season=winter&phase=day', { act: async (p) => void (await p.evaluate('window.__sobiFx.step(3500)')) }),
+  farm('F1', 'season=spring&phase=day&weather=sunny', { variants: VAR }),
+  farm('F2', 'season=summer&phase=day&weather=sunny'),
+  farm('F3', 'season=summer&phase=night&weather=sunny'),
+  farm('F4', 'season=autumn&phase=afternoon&weather=sunny'),
+  farm('F5', 'season=winter&phase=day&weather=sunny'),
+  farm('F5_gust', 'season=winter&phase=day&weather=sunny', { act: async (p) => void (await p.evaluate("window.__sobiFx.play('call:farm@forceGust')")) }),
   { id: 'D1', unit: 'U2', area: 'farm', query: 'season=spring&phase=night&weather=sunny' },
   { id: 'D2', unit: 'U2', area: 'farm', query: 'season=spring&phase=dawn&weather=sunny' },
   { id: 'W1', unit: 'U2', area: 'farm', query: 'season=spring&phase=day&weather=rainy', variants: VAR },

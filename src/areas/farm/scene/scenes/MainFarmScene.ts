@@ -83,7 +83,7 @@ export class MainFarmScene extends Phaser.Scene {
     const backdrop = Backdrop.follow(this, this.layout, (rect) => this.dayNight.setView(rect));
     const seasonPreview = () => this.bridge.seasonPreview;
     const phase = () => this.dayClock?.phase() ?? 'day';
-    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase);
+    this.season = new SeasonDirector(this, this.deps.assets, backdrop, this.deps.now, seasonPreview, phase, () => this.deps.store.getSnapshot().save?.settings.effects ?? 'full');
     this.drawPlacements();
     this.season.update();
     const preview = () => this.bridge.phasePreview;
@@ -204,6 +204,11 @@ export class MainFarmScene extends Phaser.Scene {
     }
     if (p.badge === 'orders') this.ordersBadge = new Badge(this, img, this.pigEnv.reduceMotion);
     return seasonTag ? tag : null;
+  }
+
+  /** Dev / capture hook (`__sobiFx.play('call:farm@forceGust')`): a wind gust now. */
+  forceGust() {
+    this.season.forceGust();
   }
 
   override update(time: number, delta: number) {
