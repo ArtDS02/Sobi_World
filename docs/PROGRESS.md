@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Aquarium: 25 loài cá và icon Túi cá
+
+✅ Vẽ lại 25 dáng theo quyết định 072, giữ hướng phải, khung 192×120 và nhịp bơi hiện hành. Dẫn xuất 25 icon Túi cá từ dáng mới. Bộ tranh bơi Betta lấy từ ba khung rig, chuyển sang đợt xử lý rig Adventure cùng tranh nghỉ và icon Betta.
+🧪 Sandbox 1600×900, xem bơi, thẻ cá, cá non, trưởng thành và icon trong Túi cá ở cấp 2–5, có đối chiếu trước/sau. Ảnh ở `art_inbox/.codex/redo/aquarium-03-ca-con-lai/`.
+
 ### 2026-11-26 — Aquarium: thử nét mới trên bốn loài cá
 
 ✅ Sơn lại Cá Vàng, Cá Đuối Ó, Bạch Tuộc Con và Cá Đèn Lồng. Giữ cơ chế bơi và hướng, dẫn xuất bốn icon từ tranh thật. Ghi chuẩn thử trong decision 072.
