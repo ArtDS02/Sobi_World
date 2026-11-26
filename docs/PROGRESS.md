@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Aquarium: cần câu, ngọc và máy chăm bể
+
+✅ Cập nhật chín ảnh gồm cần và phao liền ảnh, trứng, vảy, hai cụm ngọc, hai icon vật phẩm và hai tàu ngầm. Giữ điểm cắt chuyển động của phao 150×172 trên canvas 200×300. Bỏ đế cỏ của cụm ngọc.
+🧪 Sandbox 1600×900, có ảnh các khung phao, tàu cho ăn và thay nước, trứng, vảy và Túi đồ. Ảnh ở `art_inbox/.codex/redo/aquarium-04-06/`.
+
 ### 2026-11-26 — Aquarium: 25 loài cá và icon Túi cá
 
 ✅ Vẽ lại 25 dáng theo quyết định 072, giữ hướng phải, khung 192×120 và nhịp bơi hiện hành. Dẫn xuất 25 icon Túi cá từ dáng mới. Bộ tranh bơi Betta lấy từ ba khung rig, chuyển sang đợt xử lý rig Adventure cùng tranh nghỉ và icon Betta.
