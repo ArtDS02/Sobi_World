@@ -64,6 +64,7 @@ export class PlazaScene extends Phaser.Scene {
         iconOf: (portal) => this.areaIcon(portal),
         painted: this.painted,
         calm: () => this.deps.host.reduceMotion(),
+        effects: () => this.deps.host.effects(),
       },
       this.drawnAll,
     );

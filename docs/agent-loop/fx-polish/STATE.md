@@ -1,7 +1,7 @@
 # STATE — fx-polish (nâng thẩm mỹ hiệu ứng môi trường, không khí khu, phản hồi thao tác; KHÔNG đụng skill trận)
-Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: 49b91e48 (U5; assets:check đỏ do ảnh Codex chưa commit)
-Mốc hiện tại: U4 — Garden + Cloud + nâng bậc (hoàn thiện)
-Đang làm: coder opus U4 đánh bóng (5191) + coder opus U6 Plaza (5193, sandbox sobiworld-fx6, bắt đầu 02:44)
+Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: 2be8f80c (U4)
+Mốc hiện tại: U6 Plaza + U7 Adventure song song
+Đang làm: coder opus U6 (5193) + coder opus U7 (5194, sandbox sobiworld-fx7, bắt đầu 03:02)
 Brief đang chạy: Sau duyệt: U4 coder opus hoàn thiện (danh sách lỗi U4/v1 reviewer; phần dở v2 đã có), U5 nối effects (AquariumScene.ts + start.ts) + chụp W5, rồi U6, U7 — tuần tự, cổng 5191, sandbox %TEMP%/sobiworld-fx; ảnh + report ở art_inbox/fx_polish, art_inbox/agent-loop/fx-polish.
 Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2   Pilot: U1 8/10 (after-U1v3)
 
@@ -15,8 +15,8 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 | U2b | Thời tiết nhẹ + vùng thời tiết (phản hồi chủ dự án) | ✅ | 4 | 7 (U2 cũ bị chê dày ~4) | (commit này) |
 | U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | ✅ | 4 | 7,5 (trước 4) | (commit này) |
 | U5 | Aquarium chăm sóc + không khí nước | ✅ | 3 | 7 (trước 3) | (commit này) |
-| U6 | Plaza không khí | 🔧 | 0 | — | — |
-| U7 | Adventure nền trận + fx bản đồ | ⏳ | 0 | — | — |
+| U6 | Plaza không khí | ✅ | 3 | 7 (trước 3) | (commit này) |
+| U7 | Adventure nền trận + fx bản đồ | 🔧 | 2 | v1 tự chấm 6 | — |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 17:46 Chỉ đạo P: tạo worktree fx-polish, lập 7 đơn vị; chủ dự án cho tự quyết, không cổng duyệt giữa chừng.
@@ -79,6 +79,16 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 02:44 Chỉ đạo: chạy song song U6 Plaza (cùng thư mục, file khác; cổng 5193 + sandbox riêng; fxShots chỉ sửa mục P* ở cuối).
 - 02:59 coder U4 v4: C1/C3/G1/UP1 light sửa xong; FPS G1 49,6 vs TRƯỚC 60,1 — nghi máy bận, ĐO LẠI CÔ LẬP trước khi kết thúc (lỗi mở). Giao K.
 - 03:02 checker U4 v4: XANH 2623/2623 (assets Codex đã xanh). Commit U4 (fxShots.ts để lại, commit cùng U6 vì đang có mục P* của U6).
+- 03:02 Chỉ đạo: commit U4 2be8f80c. Giao U7 coder opus song song U6 (chỉ battleAmbient.ts + mapVfx.ts; cấm scene/battle/**).
+- 03:15 coder U6 v1: bỏ hết hạt vuông, sao cổng/cửa, mây 3 dải; bụi và vòng nước gần vô hình; tự chấm ~6. Giao V mới.
+- 03:16 reviewer U6 v1: TRƯỚC 3, SAU 5,5 KHÔNG ĐẠT — nhẹ nhàng ✅ nhưng vô hình (đài phun, bụi, đèn đêm, sao hover); off còn 1 hạt; FPS overlay 34–42 (nghi máy bận). Gửi vòng 2.
+- 03:30 coder U7 v1: hình fxt + 2 dải + secretFx 4 pha; hạt nền quá mờ, ảnh bí mật đè mặt ~1 s; tự chấm 6. Chỉ đạo đồng ý AdventureScene.ts:90 + devFx ambient:<style>; gửi vòng 2 thẳng (hạt rõ hơn mà ít, chậm; dời ảnh bí mật).
+- 03:30 coder U6 v2: đèn đêm, sao cổng, mây 1:2,5, off 0 ✅; bụi/sao hover kem còn mờ ở 800 px; FPS overlay là actualFps lúc freeze — rAF thật 60. Giao V (reviewer cũ).
+- 05:02 Chỉ đạo: hết hạn mức 5 giờ giữa chừng (U7 v2 coder + reviewer U6 v2 dừng); hồi lại — nhắn cả hai tiếp tục.
+- 05:02 reviewer U6 v2: 6,5 — còn giọt đài đè mascot, P1 ngày tĩnh, P2out chưa đo. Vòng 3 cùng coder opus (3 lỗi nhỏ, giữ ngữ cảnh).
+- 05:08 coder U6 v3: giọt đài vào bể, đốm cỏ viền rõ, P2out 10→1 so le; tự chấm ~7. Giao V (reviewer cũ).
+- 05:09 reviewer U6 v3: TRƯỚC 3 → SAU 7 ĐẠT (giọt đài nhạt, bụi mờ 800 px — không chặn). Giao K.
+- 05:11 checker U6 v3: XANH 2627/2627. Commit U6 (fxShots.ts để commit cùng U7).
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
 Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc. · FPS Garden G1/UP1 ~49,5 (TRƯỚC 60) — đo lại cô lập, so effects off/full.
