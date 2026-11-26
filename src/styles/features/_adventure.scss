@@ -312,11 +312,11 @@ $adv-pink: #ef5a78;
   &__leaves {
     position: absolute;
     z-index: 2;
-    width: 5.2rem;
+    width: 3.2rem;
     pointer-events: none;
 
-    &.is-left { top: 5.2rem; left: -1.2rem; margin-top: -1.6rem; transform: rotate(-90deg); }
-    &.is-right { top: 5.2rem; right: -1.2rem; margin-top: -1.6rem; transform: scaleX(-1) rotate(-90deg); }
+    &.is-left { top: 5.2rem; left: -1.9rem; margin-top: -1.6rem; transform: rotate(-90deg); }
+    &.is-right { top: 5.2rem; right: -1.9rem; margin-top: -1.6rem; transform: scaleX(-1) rotate(-90deg); }
   }
 
   &__board-head {
@@ -363,7 +363,7 @@ $adv-pink: #ef5a78;
 
   &__leader { display: inline-flex; gap: $sp-1; align-items: center; }
 
-  &__legend { display: block; width: 100%; max-height: 13rem; object-fit: cover; object-position: center 40%; border-radius: $radius-md; }
+  &__legend { display: block; align-self: center; width: min(100%, 38rem); height: auto; border-radius: $radius-md; }
 
   // Zone cards: a slice of the zone's painting, its words, discovery and the elements met there.
   &__zones {
