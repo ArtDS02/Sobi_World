@@ -17,7 +17,7 @@ export const PLAZA_VIEW = {
   baseScaleData: 'plazaBaseScale',
   /** Hover over a door: it swells this much from its foot. */
   hover: { swell: 1.04, ms: 140 },
-  /** Ground contact for the base-less painted entrances and name signs. */
+  /** Ground contact for the base-less painted entrances and scenery. */
   contact: {
     tint: 0x586d39,
     reach: {
@@ -27,6 +27,17 @@ export const PLAZA_VIEW = {
       prop_sky_tree: 0.25,
       prop_farm_yard: 0.38,
       prop_plaza_sign: 0.1,
+      prop_main_house: 0.24,
+      prop_fountain: 0.19,
+      prop_order_board: 0.16,
+      prop_plaza_lamp: 0.13,
+      prop_plaza_bench: 0.39,
+      prop_plaza_planter: 0.33,
+      prop_plaza_rock: 0.3,
+      prop_plaza_tree_round: 0.11,
+      prop_plaza_tree_pine: 0.1,
+      prop_plaza_bush: 0.14,
+      prop_plaza_flowerbed: 0.2,
     } as Partial<Record<string, number>>,
   },
   closedTint: 0xaeb2bf,

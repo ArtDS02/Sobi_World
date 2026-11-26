@@ -1,7 +1,7 @@
 # PROGRESS — Sobi World
 
 ## Trạng thái hiện tại
-**Đợt đồng bộ nét Garden (decision 066, nhánh `ui-popup-standard`):** đã kiểm Garden và Cloud theo sandbox, còn nhóm cảnh theo bậc đang tắt. Đang đồng bộ Aquarium qua năm cấp. Các decision 067–071 ghi những mẫu Codex tạm chọn để chủ dự án xem. Tiến độ từng đợt và ảnh đối chiếu ở `art_inbox/.codex/redo/TIEN-DO.md`.
+**Đợt đồng bộ nét Garden (decision 066, nhánh `ui-popup-standard`):** đã kiểm Garden và Cloud theo sandbox, còn nhóm cảnh theo bậc đang tắt. Đã kiểm Aquarium qua năm cấp và năm cổng Sảnh, đang tiếp tục đạo cụ Sảnh. Các decision 067–073 ghi những mẫu Codex tạm chọn để chủ dự án xem. Tiến độ từng đợt và ảnh đối chiếu ở `art_inbox/.codex/redo/TIEN-DO.md`.
 
 **Giai đoạn:** GĐ14 đang làm — art, animation, VFX, âm thanh. Chuỗi nhánh: `phase-14-art` (tách từ `main`) → `phase-14-unity-studio` → `overnight-hardening` (đang làm, decision 052). **Toàn bộ GĐ14 chưa merge `main`** (`main` dừng ở GĐ13, 2026-10-11; `overnight-hardening` hơn `main` 205 commit, 2026-11-09). GĐ13 đã merge `main` (gameplay freeze, decision 021); phiên bản 0.13.0.
 **Chiến lược (decision 017, 022):** gameplay trước, art sau; phong cách chuẩn Sobi Farm, chủ dự án tạo ảnh Gemini theo batch (`asset/batches/`), agent cắt và nối vào game. GĐ15 phát hành.
@@ -15,6 +15,11 @@
 **Bước tiếp theo:** bản đồ v2 (decision 045): code và art đã vào game (2026-11-01: batch 15, bộ ghép vẽ lại đủ 36 sheet + CE + I1, 151 asset kit đang dùng). Còn: kit chưa có chỗ dùng (đạo cụ nhỏ, cầu, lớp che dạng dải: cần bố cục đặt đạo cụ), mép chuyển tiếp mềm bằng code, key pose quái biển / rương giả (`docs/ASSET_TODO.md`). Trước đó: chủ dự án chơi thử trận mới (Phaser, decision 042) và tạo ảnh key pose theo `docs/animation/COMBAT_ART_GUIDE.md`; tạo lại 2 sheet K5, CP2; sau đó Farm (6 giống heo), `ui_icon_lock`, VFX / âm thanh.
 
 ## Nhật ký
+
+### 2026-11-26 — Sảnh: nhà, đài phun và đạo cụ
+
+✅ Sơn lại 11 ảnh ở Sảnh theo nét mềm. Bỏ đế cỏ và bóng vẽ sẵn khỏi nhà, đài phun, bảng đơn hàng, cây, ghế và chậu. Nét chân, vị trí tia nước và đèn giữ cùng bố cục.
+🧪 Sandbox 1600×900, đối chiếu ngày và tối, mở bảng đơn hàng và xem chuyển động nước, ánh đèn. Ảnh ở `art_inbox/.codex/redo/sanh-02-dao-cu/`.
 
 ### 2026-11-26 — Sảnh: năm cổng và biển tên
 
