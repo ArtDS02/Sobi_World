@@ -2,6 +2,7 @@
 // with the tier's tint or the skin's mood, the plots on the plain or skinned bed, the rank frame and every scenery layer of the
 // chosen rank (src/systems/animation/rankScenery.ts, drawn by ui/world/rankScenery.ts). Reads `PlotLabState` each frame.
 import * as Phaser from 'phaser';
+import { followContactShadow } from '../../src/ui/world/contactShadow';
 import { makePlotShadow, type PlotShadowLook } from '../../src/ui/world/plotShadow';
 import { CLOUD_BACKDROP_ART, CLOUD_PLOT_ART } from '../../src/areas/cloud/logic/art';
 import { CLOUD_DESIGN, CLOUD_FRAME, CLOUD_SCENERY, CLOUD_VIEW, plotCentre as cloudCentre } from '../../src/areas/cloud/scene/cloudView';
@@ -41,7 +42,8 @@ interface Geometry {
   /** Centres of the plots and the scale of a bed. */
   slots: { x: number; y: number }[];
   scale: number;
-  shadow: PlotShadowLook;
+  /** An oval under each bed; an Area without one shades along the bed's foot instead. */
+  shadow?: PlotShadowLook;
   tint: (group: number) => number;
   bed: (skin: string | null) => string;
 }
@@ -65,14 +67,13 @@ const GEOMETRY: Record<PlotLabArea, Geometry> = {
     frame: GARDEN_FRAME,
     slots: Array.from({ length: 24 }, (_, i) => ({ x: GARDEN_VIEW.field.x + (i % GARDEN_VIEW.columns) * GARDEN_VIEW.field.stepX, y: GARDEN_VIEW.field.y + Math.floor(i / GARDEN_VIEW.columns) * GARDEN_VIEW.field.stepY })),
     scale: GARDEN_VIEW.plotScale,
-    shadow: GARDEN_VIEW.shadow,
     tint: (g) => GARDEN_VIEW.zoneTints[g] ?? 0xffffff,
     bed: (skin) => (skin ? skinArtId(skin, 'soil') : PLOT_ART.soil),
   },
 };
 
 export class PlotLabScene extends Phaser.Scene {
-  private built: { area: PlotLabArea; scenery: RankScenery; look: RankLook; backdrop: Phaser.GameObjects.Image; beds: Phaser.GameObjects.Image[] } | null = null;
+  private built: { area: PlotLabArea; scenery: RankScenery; look: RankLook; backdrop: Phaser.GameObjects.Image; beds: Phaser.GameObjects.Image[]; feet: Phaser.GameObjects.Image[] } | null = null;
   private fixedArt: [Phaser.GameObjects.Image, string][] = [];
   private asked = new Set<string>();
   private drawnKey = '';
@@ -99,7 +100,8 @@ export class PlotLabScene extends Phaser.Scene {
     this.fixedArt = [];
     const g = GEOMETRY[area];
     const backdrop = this.add.image(g.design.width / 2, g.design.height / 2, '__WHITE').setDepth(-1000);
-    for (const p of g.slots) makePlotShadow(this, p.x, p.y, g.scale, g.shadow).setDepth(9);
+    if (g.shadow) for (const p of g.slots) makePlotShadow(this, p.x, p.y, g.scale, g.shadow).setDepth(9);
+    const feet = g.shadow ? [] : g.slots.map(() => this.add.image(0, 0, '__WHITE').setDepth(9).setVisible(false));
     const beds = g.slots.map((p) => this.add.image(p.x, p.y, '__WHITE').setScale(g.scale).setDepth(10));
     const scenery = new RankScenery(this, g.scenery, (x, y, id) => {
       const img = this.add.image(x, y, '__WHITE');
@@ -107,7 +109,7 @@ export class PlotLabScene extends Phaser.Scene {
       return img;
     }, g.frame);
     const look = new RankLook(this, [], () => this.add.image(0, 0, '__WHITE'), { design: g.design, field: g.frame, depth: 3200, area });
-    this.built = { area, scenery, look, backdrop, beds };
+    this.built = { area, scenery, look, backdrop, beds, feet };
     this.drawnKey = '';
   }
 
@@ -136,6 +138,8 @@ export class PlotLabScene extends Phaser.Scene {
       const id = watered && !s.skin ? PLOT_ART.wet : bedId;
       if (this.want(id)) bed.setTexture(id);
       bed.setTint(watered && s.skin ? GARDEN_VIEW.skinWetTint : 0xffffff);
+      const foot = b.feet[i];
+      if (foot && bed.texture.key !== '__WHITE') followContactShadow(foot, bed, GARDEN_VIEW.bedShadowReach);
     });
     const key = `${s.area}|${s.group}|${s.rank}|${s.skin}|${s.sprites}`;
     if (key !== this.drawnKey) {

@@ -28,11 +28,11 @@ describe('the positions the game shipped with did not move', () => {
   });
 
   it('Garden', () => {
-    expect(GARDEN_VIEW.field).toEqual({ x: 450, y: 296, stepX: 170, stepY: 86 }); // centred on the lawn, owner review 2026-11-16
+    expect(GARDEN_VIEW.field).toEqual({ x: 446, y: 274, stepX: 174, stepY: 88 }); // bigger beds, clear of the sign (Garden style trial)
     expect(GARDEN_VIEW.mill).toEqual({ x: 185, y: 364, scale: 1 });
     expect(GARDEN_VIEW.composter).toEqual({ x: 165, y: 615, scale: 1 });
     expect(GARDEN_VIEW.sprinkler).toEqual({ x: 1530, y: 380, scale: 1.2 });
-    expect(GARDEN_FRAME).toEqual({ x: 350, y: 236, width: 1050, height: 378, depth: 7 });
+    expect(GARDEN_FRAME).toEqual({ x: 346, y: 214, width: 1070, height: 384, depth: 7 });
   });
 
   it('Aquarium: five places, each with its props', () => {

@@ -25,28 +25,42 @@ export const GARDEN_VIEW = {
   /** Centre of the first plot and the step between two plots: four rows of six fill the lawn inside the path. */
   field: FIELD,
   /**
-   * Plot art canvas and the scale it is drawn at. Four rows of six stay inside the lawn of every backdrop, plain and per skin,
-   * with a margin to the path and the fences (owner review 2026-11-16: the grid is centred on the lawn, x 350-1400, y 245-610).
+   * Plot art canvas and the scale it is drawn at. Four rows of six stay inside the lawn, the last row clear of the
+   * wooden sign at the bottom left (Garden style trial: beds a quarter bigger than before, owner's choice).
    */
   plotSize: { width: 152, height: 108 },
-  plotScale: 0.8,
-  /** Soft shadow under each bed (ui/world/plotShadow.ts), plot-art px. */
-  shadow: { color: 0x3b2a14, alpha: 0.34, width: 156, height: 52, dy: 30 },
+  plotScale: 1,
+  /** How much of a bed's height may touch the ground, for the shadow along its foot (ui/world/contactShadow.ts). */
+  bedShadowReach: 0.5,
+  /** The same for the workshops and the sprinkler. */
+  buildingShadowReach: 0.34,
   /** A watered bed of a skin: the same bed as the dry one, a little darker (one skin = one bed shape, owner review 2026-11-16). */
   skinWetTint: 0xc8bcb2,
-  /**
-   * Crops share the plot's scale. Where a crop's canvas bottom sits below the plot's centre, in plot-art px: measured, the
-   * soil of plot_soil is centred on the art's centre and a crop's soil mound ends at its canvas bottom; +16 puts the mound
-   * in the middle of the soil (the old +32 put it on the front frame).
-   */
+  /** The shared crop drawing scale. Crop art has no soil: the bed supplies it. */
   cropScale: 0.86,
-  cropBaseY: 16,
   /**
-   * The largest a crop's painted part may be, in plot-art px, by stage. Crop art shares one canvas but the drawing on it
-   * varies (a cabbage sprout fills it, a carrot sprout is a third of it): a drawing bigger than this is scaled down so
-   * every crop sits on its bed and a sprout stays small.
+   * The middle of a bed's soil, design px from the bed's centre (measured on plot_soil: the soil is a 100 × 50 diamond).
+   * Everything on a bed is laid out from this point.
    */
-  cropFit: { width: 112, height: { sprout: 58, grow: 92, ripe: 118, wilt: 88 } satisfies Record<CropStage, number> },
+  soilCentre: { x: -1, y: 0 },
+  /**
+   * How far below the soil's middle a crop's lowest point stands, by the width of its foot: a single stem stands in the
+   * middle, a broad plant reaches a little to the front so that its footprint is centred.
+   */
+  cropDrop: { perFoot: 0.13, min: 2, max: 9 },
+  /** These sprawl or sit round on the ground in every stage but the sprout: centred by their whole width. */
+  sprawlingCrops: ['crop_cabbage', 'crop_pumpkin', 'crop_watermelon', 'crop_sweet_potato'],
+  /**
+   * The soft shadow of a crop (ui/world/plotShadow.ts), so it does not look pasted on the soil. It always lies on the
+   * middle of the bed's soil, shaped like the soil (2:1); only its width grows with the plant (a share of the painted
+   * width), and `maxWidth` keeps it inside the frame. Design px.
+   */
+  cropShadow: { color: 0x241206, alpha: 0.5, perCrown: 0.75, minWidth: 26, maxWidth: 60, flat: 0.5 },
+  /**
+   * The largest a crop's painted part may be, in its art px (width, and height by stage), so the bed's front frame stays
+   * visible around it. `narrow` caps the plants that would still cover their bed.
+   */
+  cropFit: { width: 94, narrow: { crop_cabbage: 76, crop_pumpkin: 84, crop_watermelon: 84, crop_sweet_potato: 84 } as Readonly<Record<string, number>>, height: { sprout: 52, grow: 88, ripe: 112, wilt: 82 } satisfies Record<CropStage, number> },
   /** Feet of the workshops and the sprinkler on the empty grass spots of the backdrop, and their drawing scale. */
   mill: scaled(need(SPOTS, 'mill')),
   composter: scaled(need(SPOTS, 'composter')),
@@ -62,7 +76,7 @@ export const GARDEN_VIEW = {
    * `lag` radians. Degrees are the top's lean by stage (the Cloud's, scaled to the Garden's calmer sway). Tuned in the admin's
    * "Cây đung đưa" page.
    */
-  bend: { rows: 14, root: 0.1, stiff: 0.62, lag: 0.7, sprout: 2.1, grow: 3.3, ripe: 4.2, wilt: 1.2 },
+  bend: { rows: 14, root: 0.04, stiff: 0.62, lag: 0.7, sprout: 2.1, grow: 3.3, ripe: 4.2, wilt: 1.2 },
   /** Changing zone (decision 028): the field slides out sideways and the next one slides in. */
   zoneMove: { px: 420, outMs: 260, inMs: 380 },
   /** The building's name in a small bubble over it while hovered (no signs: owner's ask). */
@@ -115,8 +129,6 @@ export const GARDEN_VIEW = {
   badge: { fontPx: 28, color: '#ffffff', background: '#e0654f', readyBackground: '#4aa86b' },
   /** Hover: buildings swell a touch (plots do not: owner's ask). */
   hover: { swell: 1.04, ms: 140 },
-  /** A ripe crop breathes: scale swing and period. */
-  ripePulse: { scale: 0.05, periodMs: 1400 },
 } as const;
 
 /** Where slot `slot` of a zone stands (its centre) in design px. */

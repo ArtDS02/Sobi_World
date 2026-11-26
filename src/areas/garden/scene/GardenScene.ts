@@ -20,7 +20,7 @@ import { GardenLife } from './gardenLife';
 import { watchHarvestCursor } from '../../../ui/world/harvestCursor';
 import { RankLook } from '../../../ui/world/rankLook';
 import { skinBackdropArt, skinBuildingArt, skinTheme } from '../../../core/config/plotSkins';
-import { themeBuildings } from './gardenSkin';
+import { shadeBuildings, themeBuildings } from './gardenSkin';
 import { paintBackdrop } from '../../../ui/world/skinBackdrop';
 import { playUpgradeVfx } from '../../../ui/world/upgradeBurst';
 import type { AreaVfx } from '../../../core/events';
@@ -260,6 +260,7 @@ export class GardenScene extends Phaser.Scene {
     this.drawSprinkler(state.sprinkler);
     this.setWorkshop('mill', state.mill);
     this.setWorkshop('composter', state.composter);
+    shadeBuildings(this.workshops.values());
   }
 
   /** Harvested crops fly to the bag; crops that just ripened hop and sparkle. */

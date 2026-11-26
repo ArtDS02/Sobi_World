@@ -14,6 +14,13 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Thử style mới cho Garden (nhánh garden-style-trial) — ✅ chủ dự án duyệt style (decision 066)
+Sau duyệt: bỏ nhịp phóng to / thu nhỏ của cây chín ở Garden, chỉ còn đung đưa.
+✅ Ảnh Codex (sửa từ ảnh cũ): máy xay, thùng ủ, vòi tưới cấp gốc, ô đất khô / ướt, 52 ảnh cây không còn cụm đất. Ô lớn hơn 25% (chủ dự án chọn), lưới đẩy lên để không đè bảng gỗ, cây căn theo gốc (`plantFoot.ts`), bóng bám chân (`contactShadow.ts`).
+🧪 `npm run check` xanh 2538 / 2538. Playwright + Chrome, 1600×900, save thử sửa tạm: 3 khu đủ 13 cây × 4 giai đoạn, bấm 1 ô hàng 2 mở đúng ô. Chưa xem: chuyển động đung đưa, 9 mẫu ô khác, cửa sổ cỡ khác, Electron, e2e.
+⚠️ Còn ảnh cũ: vòi tưới cấp 2–5, công trình và ô của các mẫu, nền theo mẫu, hoa Cloud. Chưa có decision đổi chuẩn style (đang là decision 022).
+👉 Chủ dự án: duyệt cảnh Garden trong game.
+
 ### 2026-11-26 — Giao diện popup: nhóm 06 (lai giống) đã chuyển khung — ⏸ chờ duyệt
 ✅ Vườn lai giống (Vườn, Mây), Chọn bạn phối (Heo), Cho cá đẻ: khung cozy cỡ M, bỏ "Đóng" trùng ✕. Nút lai màu hồng chung; ô / cây đang chọn viền hồng; bảng chọn cây mở ngay dưới bàn lai. Phối heo: chân chỉ còn Hủy / Phối giống; dải hoa và "Hỏi Nhà lai giống" chuyển vào thân; lưới bạn phối cao cố định, cuộn riêng; bạn đang chọn có viền + ✓. Cho cá đẻ: mỗi cặp một thẻ, nút bên phải; hoa tăng đột biến là lưới chip có hình (dùng chung với heo); tiêu đề dùng icon lai giống thay mặt heo. Giá, tỉ lệ, luật, save không đổi.
 🐞 Đã sửa trong lần này: popup phối heo cũ khi túi có nhiều hoa thì dải chip ở chân đè gần hết popup (thân còn 49px).

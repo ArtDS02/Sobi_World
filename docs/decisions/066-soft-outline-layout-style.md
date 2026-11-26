@@ -1,0 +1,24 @@
+# 066 — Style layout mềm, không đế (duyệt ở Garden)
+
+Ngày: 2026-11-26. Chủ dự án duyệt trên bản chạy thử Garden (nhánh `garden-style-trial`).
+
+## Bối cảnh
+Công trình và đồ trong cảnh trông cắt ghép trên nền: viền nâu đậm, đế cỏ / đất vẽ liền, gỗ sẫm hơn nền, bóng bầu dục
+không khớp hình.
+
+## Quyết định
+Áp dụng cho công trình, môi trường và các thành phần trong layout (thay phần "viền nâu đậm theo Sobi Farm" của
+decision 022 cho nhóm này). Heo, cá, nhân vật, quái, icon, UI, hiệu ứng chưa đổi.
+
+- Viền mảnh, mềm, bằng bản sẫm của màu vật thể; màu sáng, ấm, ánh sáng từ trên bên trái, khớp nền.
+- Không đế cỏ / đất / mây vẽ liền dưới vật.
+- Bóng làm bằng code, bám theo đường chân của vật (`src/ui/world/contactShadow.ts`).
+- Cây trồng: ảnh chỉ có cây, đất do ô cung cấp; đặt theo điểm gốc (`src/ui/world/plantFoot.ts`). Giữ màu rõ để đọc được
+  trạng thái.
+- Garden: ô lớn hơn 25% (`plotScale` 1), lưới `x 446, y 274, bước 174 × 88`. Cây chỉ đung đưa, không phóng to thu nhỏ.
+- Cách làm ảnh: Codex **sửa từ ảnh đã duyệt**, lưu ở `art_inbox/.codex/`; brief mẫu trong `style-pilot/`.
+
+## Còn phải làm
+- Garden: vòi tưới cấp 2–5, ô / công trình / nền của các mẫu, cảnh theo bậc.
+- Các khu khác: làm từng khu và duyệt từng khu (Cloud cần thử ô mây và hoa trước). Chưa khu nào ngoài Garden được đổi.
+- Cập nhật `asset/GAME_ART_DIRECTION.md` và các prompt batch cũ còn yêu cầu viền đậm / đế.
