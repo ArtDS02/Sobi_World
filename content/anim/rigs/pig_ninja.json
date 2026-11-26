@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_pig_ninja_skin", "box": [-234, -402, 468, 405] },
-    "skin_attack": { "img": "rig_pig_ninja_skin_attack", "box": [-247, -381, 493, 384] },
-    "skin_cast": { "img": "rig_pig_ninja_skin_cast", "box": [-212, -470, 424, 473] },
-    "skin_hurt": { "img": "rig_pig_ninja_skin_hurt", "box": [-245, -437.5, 489, 440.5] },
-    "skin_ko": { "img": "rig_pig_ninja_skin_ko", "box": [-215, -391, 429, 394] },
-    "skin_victory": { "img": "rig_pig_ninja_skin_victory", "box": [-231, -459, 461, 462] }
+    "skin": { "img": "rig_pig_ninja_skin", "box": [-233.5, -401, 467, 404] },
+    "skin_attack": { "img": "rig_pig_ninja_skin_attack", "box": [-247, -378, 493, 380.5] },
+    "skin_cast": { "img": "rig_pig_ninja_skin_cast", "box": [-212, -470, 424, 472.5] },
+    "skin_hurt": { "img": "rig_pig_ninja_skin_hurt", "box": [-212.5, -440, 424, 443] },
+    "skin_ko": { "img": "rig_pig_ninja_skin_ko", "box": [-210.5, -390.5, 420.5, 393.5] },
+    "skin_victory": { "img": "rig_pig_ninja_skin_victory", "box": [-231, -455, 461, 457.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
