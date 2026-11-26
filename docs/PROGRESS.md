@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Garden: drone bón phân theo nét mới
+
+✅ Vẽ lại drone gỗ bốn cánh và bao phân, tách nền trong khe dây, giữ canvas và đường bay. So hình qua hai lượt, dùng ảnh có viền mềm và bốn đĩa quay tách rõ.
+🧪 Sandbox 1600×900, bấm Bón phân tất cả và chụp dải khung bay qua các ô. Ảnh và bảng chấm ở `art_inbox/.codex/redo/garden-07-drone/`. Bổ sung ảnh kiểm màu cảnh hoạt động đến bậc 5 ở `garden-03-mau/verdant/bao-cao/sau-bac-345/`.
+
 ### 2026-11-26 — Garden: tái sinh icon từ tranh cây chín (decision 068)
 
 ✅ Tám icon nông sản và tám túi hạt cùng nguồn tranh Garden đã duyệt. Chọn vùng đủ chùm cà chua và hoa hướng dương. Thêm nhóm và chế độ xuất thử vào script đã có. Codex tự chọn, chủ dự án chưa duyệt.
