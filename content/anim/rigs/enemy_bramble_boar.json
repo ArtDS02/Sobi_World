@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_bramble_boar_skin", "box": [-232, -373, 463, 376] },
-    "skin_attack": { "img": "rig_enemy_bramble_boar_skin_attack", "box": [-233, -357.5, 465, 360] },
-    "skin_cast": { "img": "rig_enemy_bramble_boar_skin_cast", "box": [-212, -435, 424, 437.5] },
-    "skin_hurt": { "img": "rig_enemy_bramble_boar_skin_hurt", "box": [-247.5, -373.5, 495, 376.5] },
-    "skin_ko": { "img": "rig_enemy_bramble_boar_skin_ko", "box": [-219, -356, 438, 359] },
-    "skin_victory": { "img": "rig_enemy_bramble_boar_skin_victory", "box": [-212, -399.5, 424, 402.5] }
+    "skin": { "img": "rig_enemy_bramble_boar_skin", "box": [-228, -372.5, 455.5, 375.5] },
+    "skin_attack": { "img": "rig_enemy_bramble_boar_skin_attack", "box": [-232, -357.5, 463, 360] },
+    "skin_cast": { "img": "rig_enemy_bramble_boar_skin_cast", "box": [-211.5, -430, 423, 433] },
+    "skin_hurt": { "img": "rig_enemy_bramble_boar_skin_hurt", "box": [-246, -373.5, 491, 376] },
+    "skin_ko": { "img": "rig_enemy_bramble_boar_skin_ko", "box": [-217.5, -355.5, 435, 358.5] },
+    "skin_victory": { "img": "rig_enemy_bramble_boar_skin_victory", "box": [-212, -398, 424, 401] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

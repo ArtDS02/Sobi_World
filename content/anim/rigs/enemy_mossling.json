@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_mossling_skin", "box": [-164, -411, 327, 414] },
-    "skin_attack": { "img": "rig_enemy_mossling_skin_attack", "box": [-204.5, -357, 411.5, 360] },
-    "skin_cast": { "img": "rig_enemy_mossling_skin_cast", "box": [-181, -450, 361, 452.5] },
-    "skin_hurt": { "img": "rig_enemy_mossling_skin_hurt", "box": [-201, -353, 401, 356] },
-    "skin_ko": { "img": "rig_enemy_mossling_skin_ko", "box": [-170, -323, 338.5, 326] },
-    "skin_victory": { "img": "rig_enemy_mossling_skin_victory", "box": [-168.5, -413, 339.5, 416] }
+    "skin": { "img": "rig_enemy_mossling_skin", "box": [-161.5, -411, 321.5, 413.5] },
+    "skin_attack": { "img": "rig_enemy_mossling_skin_attack", "box": [-207, -345, 414, 348] },
+    "skin_cast": { "img": "rig_enemy_mossling_skin_cast", "box": [-178, -450, 356, 453] },
+    "skin_hurt": { "img": "rig_enemy_mossling_skin_hurt", "box": [-190, -353, 378.5, 356] },
+    "skin_ko": { "img": "rig_enemy_mossling_skin_ko", "box": [-170, -319, 339, 322] },
+    "skin_victory": { "img": "rig_enemy_mossling_skin_victory", "box": [-170, -412.5, 339, 415] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_dew_frog_skin", "box": [-185, -410.5, 369, 413.5] },
-    "skin_attack": { "img": "rig_enemy_dew_frog_skin_attack", "box": [-241, -379, 482, 382] },
-    "skin_cast": { "img": "rig_enemy_dew_frog_skin_cast", "box": [-183.5, -439, 379.5, 442] },
-    "skin_hurt": { "img": "rig_enemy_dew_frog_skin_hurt", "box": [-215, -387, 430, 390] },
-    "skin_ko": { "img": "rig_enemy_dew_frog_skin_ko", "box": [-226, -376.5, 451, 379.5] },
-    "skin_victory": { "img": "rig_enemy_dew_frog_skin_victory", "box": [-209, -389, 417, 392] }
+    "skin": { "img": "rig_enemy_dew_frog_skin", "box": [-184.5, -397, 368, 399.5] },
+    "skin_attack": { "img": "rig_enemy_dew_frog_skin_attack", "box": [-241, -371, 481.5, 374] },
+    "skin_cast": { "img": "rig_enemy_dew_frog_skin_cast", "box": [-181, -438.5, 372.5, 441.5] },
+    "skin_hurt": { "img": "rig_enemy_dew_frog_skin_hurt", "box": [-214.5, -384, 429, 386.5] },
+    "skin_ko": { "img": "rig_enemy_dew_frog_skin_ko", "box": [-178, -377, 353.5, 380] },
+    "skin_victory": { "img": "rig_enemy_dew_frog_skin_victory", "box": [-208, -389, 415, 391.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
