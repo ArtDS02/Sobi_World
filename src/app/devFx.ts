@@ -89,7 +89,7 @@ interface FxContext {
 
 /** start.ts entry: wires the hook to the farm view (game, effects), the pig ids and the Areas' one-shot effects. */
 export function attach(view: FarmView, params: FxParams, pigIds: () => string[], areaVfx: FxContext['areaVfx']) {
-  attachHook({ game: view.game(), params, areaVfx, burst: (fx, i) => view.effects().burst(fx as never, { kind: 'pig', pigId: pigIds()[i] ?? '' }, 0) });
+  attachHook({ game: view.game(), params, areaVfx, burst: (fx, i) => view.effects().burst(fx as never, i < 0 ? { kind: 'top' } : { kind: 'pig', pigId: pigIds()[i] ?? '' }, 0) });
 }
 
 /** Paints the nine shared textures on a grey and a dark ground, large, over the page (a look-at sheet; call again to hide it). */
@@ -152,7 +152,7 @@ function attachHook(c: FxContext) {
     },
     stats: () => fxStats(game),
     textures: () => textureSheet(game),
-    /** `burst:<fxId>` on pig #i, `vfx:<fxId>[@at]`, `upgrade:garden|cloud` (tier i), `secret`: through the same entry points the director uses. */
+    /** `burst:<fxId>` on pig #i (i < 0: the top of the scene, as LEVEL_UP), `vfx:<fxId>[@at]`, `upgrade:garden|cloud` (tier i), `secret`: through the same entry points the director uses. */
     play(kind: string, i = 0) {
       const [what, arg = ''] = kind.split(':');
       const scene = (key: string) => game.scene.getScene(key) as Phaser.Scene & Record<string, unknown>;
