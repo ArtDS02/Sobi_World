@@ -10,6 +10,7 @@ import type { FarmSnapshot } from '../../store';
 import { SCENE_KEYS } from '../config/phaser';
 import type { FarmBridge, FarmDeps } from '../farmView';
 import { noEffects } from '../feedback/effects';
+import { fxScale } from '../../../../ui/world/fxLevel';
 import { Ambient } from '../fx/ambient';
 import { DayNightDirector } from '../fx/DayNightDirector';
 import { SeasonDirector } from '../fx/SeasonDirector';
@@ -115,6 +116,7 @@ export class MainFarmScene extends Phaser.Scene {
       board: () => this.board,
       gifts: () => this.gifts,
       life: (e) => this.life.onEvent(e),
+      level: () => ({ scale: fxScale(this.deps.store.getSnapshot().save?.settings.effects ?? 'full', false), still: this.pigEnv.reduceMotion() }),
     });
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
       off();

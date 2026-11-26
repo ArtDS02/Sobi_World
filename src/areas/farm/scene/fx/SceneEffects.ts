@@ -12,6 +12,13 @@ import type { GiftBoxes } from '../prefabs/GiftBoxes';
 import type { PigSprite } from '../prefabs/PigSprite';
 import { FALLBACK_FX_KEY } from '../view/textureKeys';
 import { playSyringe } from '../../../../ui/world/syringe';
+import { hashSeed } from '../../../../core/rng';
+import type { EffectsScale } from '../../../../systems/animation/rankAtmosphere';
+import { fxRng, fxScale } from '../../../../ui/world/fxLevel';
+import { ensureFxTextures } from '../../../../ui/world/fxTextures';
+import { ensureSoftTextures } from '../../../../ui/world/softTextures';
+import { planBurst } from './burstRecipes';
+import { playBurst } from './burstPlayer';
 
 export interface EffectTargets {
   pig(pigId: string): PigSprite | undefined;
@@ -20,9 +27,16 @@ export interface EffectTargets {
   gifts(): GiftBoxes;
   /** The life simulation (PL-1). */
   life(event: GameEvent): void;
+  /** The player's effects level and reduce motion (absent = full, moving). */
+  level?(): { scale: EffectsScale; still: boolean };
 }
 
+const FULL_LEVEL = { scale: fxScale('full', false), still: false };
+
 export class SceneEffects implements FarmEffects {
+  /** Bursts played so far: each one seeds its own rng (the same order draws the same pictures). */
+  private bursts = 0;
+
   constructor(
     private readonly scene: Phaser.Scene,
     private readonly targets: EffectTargets,
@@ -85,25 +99,17 @@ export class SceneEffects implements FarmEffects {
     return obj ? obj.getTopCenter(undefined, true) : null;
   }
 
+  /** A one-shot burst by the fx id's recipe (burstRecipes.ts): its own motion per kind, as many pieces as the effects level allows. */
   burst(fx: FxId, target: FeedbackTarget, delayMs: number) {
+    const level = this.targets.level?.() ?? FULL_LEVEL;
+    if (level.still || level.scale.particles <= 0) return; // reduced motion / effects off: the object's own tween only
     const at = this.point(target);
     if (!at) return;
-    const key = this.scene.textures.exists(fx) ? fx : FALLBACK_FX_KEY;
-    const P = FEEDBACK.PARTICLE;
-    const scale = P.sizePx / this.scene.textures.getFrame(key).width;
-    const emitter = this.scene.add
-      .particles(at.x, at.y, key, {
-        speed: { min: P.speedMin, max: P.speedMax },
-        angle: { min: P.angleMin, max: P.angleMax },
-        lifespan: P.lifespanMs,
-        gravityY: P.gravityY,
-        scale: { start: scale, end: 0 },
-        alpha: { start: 1, end: 0 },
-        emitting: false,
-      })
-      .setDepth(FARM_VIEW.OVERLAY_DEPTH * 2);
-    this.scene.time.delayedCall(delayMs, () => emitter.explode(P.count));
-    this.scene.time.delayedCall(delayMs + P.lifespanMs + 100, () => emitter.destroy());
+    ensureFxTextures(this.scene);
+    ensureSoftTextures(this.scene);
+    const art = this.scene.textures.exists(fx) ? fx : FALLBACK_FX_KEY;
+    const pieces = planBurst(fx, fxRng(hashSeed('farm-burst', fx, this.bursts++)), level.scale);
+    playBurst({ scene: this.scene, at, pieces, art, delayMs, depth: FARM_VIEW.OVERLAY_DEPTH * 2 });
   }
 
   /** The shot goes into the pig's back (its art anchor), above the pigs. */

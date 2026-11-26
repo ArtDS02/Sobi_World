@@ -21,18 +21,7 @@ export const FEEDBACK = {
     squash: { x: 1.04, y: 0.95, ms: 170 },
     turnMs: 120,
   },
-  PARTICLE: {
-    count: 8,
-    speedMin: 80,
-    speedMax: 220,
-    lifespanMs: 800,
-    /** On-screen particle size in design px, whatever the fx texture size (256 or 64). */
-    sizePx: 48,
-    /** Emission cone, degrees (Phaser: 270 = straight up). */
-    angleMin: 220,
-    angleMax: 320,
-    gravityY: 260,
-  },
+  // One-shot particle bursts: per fx id in fx/burstRecipes.ts (fx-polish U3).
   /** Pig tap sound thresholds (spec §12): hunger < 30 → hungry oink, happiness >= 50 → happy. */
   TAP_SOUND: { hungryBelow: 30, happyFrom: 50 },
   /** Gift boxes (U06): smoke → short wait → pop 0 → 1.15 → 0.95 → 1 → idle float; open: 1.1 → pop. */
