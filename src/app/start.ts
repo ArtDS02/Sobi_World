@@ -27,7 +27,8 @@ import { AREAS } from './areas';
 import { createAreaFlow } from './areaFlow';
 import { createGameStore } from './gameStore';
 import { parseWorldSave } from './saveCodec';
-import { AquariumScene, AQUARIUM_SCENE_KEY } from '../areas/aquarium/scene/AquariumScene';
+import { AQUARIUM_SCENE_KEY } from '../areas/aquarium/scene/AquariumScene';
+import { createAquariumScene } from './aquariumScene';
 import { bindAquariumStage } from '../areas/aquarium/stage';
 import { AdventureScene, ADVENTURE_SCENE_KEY, BattleScene, dioramaFellBack, manifestImages, registryArt } from '../areas/adventure/scene/AdventureScene';
 import { bindAdventureStage } from '../areas/adventure/stage';
@@ -236,13 +237,7 @@ export async function start(root: HTMLElement) {
         reduceMotion: () => host.reduceMotion(), effects: () => host.effects(),
         paused: () => host.paused(),
       });
-      const aquarium = new AquariumScene({
-        read: () => overlays.aquariumUi.sceneState(),
-        onPick: (pick) => overlays.aquariumUi.pick(pick),
-        catches: () => overlays.aquariumUi.takeCatches(),
-        reduceMotion: () => host.reduceMotion(),
-        paused: () => host.paused(),
-      });
+      const aquarium = createAquariumScene(overlays.aquariumUi, host);
       const adventure = new AdventureScene({ read: () => overlays.adventureUi.sceneState(), report: overlays.adventureUi.scene, input, reduceMotion: () => host.reduceMotion(), paused: () => host.paused(), image: manifestImages(assets.registry), art: registryArt(assets.registry), mapLook: mapLookOf(settings, () => host.effects()) });
       const cloud = new CloudScene({
         read: () => overlays.cloudUi.sceneState(),

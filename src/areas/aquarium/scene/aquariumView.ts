@@ -233,8 +233,8 @@ export const AQUARIUM_VIEW = {
     sub: { feed: { art: 'prop_sub_feed', stand: 'prop_drone_garden' }, water: { art: 'prop_sub_water', stand: 'prop_drone_cloud' }, diveY: 40 },
   },
   /** Rain and snow on the surface (one ring every so often), fireflies over the water at night (or glowing specks in
-   *  the deep), the moon glinting on the surface. */
-  ambience: { rainMs: 140, snowMs: 420, fireflies: 12, fireflyBand: 160, glints: 4 },
+   *  the deep), the moon glinting on the surface, a few bubbles drifting up (fx-polish §G.1: gentle, few). */
+  ambience: { rainMs: 300, snowMs: 600, fireflies: 10, fireflyBand: 160, glints: 4, bubbles: 7 },
   /** Moments: a caught fish leaps (size, height, times), hearts for a fond fish, a hungry fish nibbling at the surface. */
   moments: {
     leap: { px: 110, height: 170, arcMs: 700, flyMs: 520 },

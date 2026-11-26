@@ -1,7 +1,7 @@
 # STATE — fx-polish (nâng thẩm mỹ hiệu ứng môi trường, không khí khu, phản hồi thao tác; KHÔNG đụng skill trận)
-Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: a28c5eb7 (merge fx-polish U0–U3, check 2588/2588)
-Mốc hiện tại: U2b — thời tiết nhẹ + vùng thời tiết (phản hồi chủ dự án, design §G)
-Đang làm: coder opus U2b (bắt đầu 01:05)
+Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: 7ef39f8f (U2b)
+Mốc hiện tại: U5 — Aquarium hoàn thiện + thời tiết theo cấp bể
+Đang làm: coder opus U5 v3 (bắt đầu 02:05)
 Brief đang chạy: Sau duyệt: U4 coder opus hoàn thiện (danh sách lỗi U4/v1 reviewer; phần dở v2 đã có), U5 nối effects (AquariumScene.ts + start.ts) + chụp W5, rồi U6, U7 — tuần tự, cổng 5191, sandbox %TEMP%/sobiworld-fx; ảnh + report ở art_inbox/fx_polish, art_inbox/agent-loop/fx-polish.
 Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2   Pilot: U1 8/10 (after-U1v3)
 
@@ -14,7 +14,7 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 | U3 | Phản hồi thao tác Farm (fx_* qua FeedbackDirector) | ✅ | 2 | 9 (trước 5) | 649c004d, 88e9bf50 |
 | U2b | Thời tiết nhẹ + vùng thời tiết (phản hồi chủ dự án) | ✅ | 4 | 7 (U2 cũ bị chê dày ~4) | (commit này) |
 | U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | 🔧 | 3 | v1 6,5 (trước 4) | — |
-| U5 | Aquarium chăm sóc + không khí nước | 🔧 | 1 | tự chấm ~6,5 (trước ~3) | — |
+| U5 | Aquarium chăm sóc + không khí nước | ✅ | 3 | 7 (trước 3) | (commit này) |
 | U6 | Plaza không khí | ⏳ | 0 | — | — |
 | U7 | Adventure nền trận + fx bản đồ | ⏳ | 0 | — | — |
 
@@ -69,8 +69,12 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 01:52 reviewer U2b v3: 6,5 — sương vẫn không đọc ra. Chỉ đạo đo: dải sương chỉ sáng thêm 10–15/255 (màu gần nền). Giao coder opus mới: sương bằng giảm tương phản/bão hòa (backdrop-filter) + màu nhẹ, tag after-U2b4.
 - 02:04 coder U2b v4: sương backdrop-filter, dải gần tương phản −20 %, bão hòa .42→.25, sáng +13–18. Giao V (reviewer cũ).
 - 02:05 reviewer U2b v4: 7 ĐẠT (sương nhẹ đọc ra, tuyết ✅, mưa nhẹ hơi mờ — chấp nhận theo tiêu chí nhẹ nhàng). Commit U2b; tiếp U5.
+- 02:05 Chỉ đạo: commit U2b 7ef39f8f (chỉ file U2b; Codex đang thay ảnh song song — public/assets, _adventure.scss, decision 085 — không đụng). Giao U5 coder opus mới (hoàn thiện + weatherScope theo place.surface + effects).
+- 02:17 coder U5 v3: mưa chỉ trên mặt nước, nơi sâu không thời tiết, effects nối; tự chấm ~6,5. Giao K + V mới.
+- 02:18 reviewer U5 v3: TRƯỚC 3 → SAU 7 ĐẠT (mưa không dưới nước ✅, nơi sâu không thời tiết ✅); yếu: gợn mưa nhỏ mờ, cột trăng A3 yếu, mưa W5 ít ở dải trời hẹp. Commit khi K xanh rồi 1 vòng đánh bóng.
+- 02:20 checker U5 v3: đỏ chỉ ở assets:check (3 ảnh nền Adventure Codex đang thay, public/assets) — vitest 2615/2616, lỗi duy nhất assetsCheck. Commit U5 (fxShots.ts kèm mục cảnh U4 — chỉ cấu hình chụp).
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
 Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc.
 Chờ chủ dự án: —
-Ghi chú: Làm trực tiếp trong Sobi_World (hai phiên song song đã xong, commit a9715f74). Có thể còn phiên Codex thay ảnh — chỉ commit đúng file của loop. Phạm vi cấm: 134 skill VFX trận (src/areas/adventure/scene/battle/**, content/adventure/battle_fx.json), gameplay, save, content số liệu. Chụp: build electron nếu thiếu dist-electron; server SOBIWORLD_SANDBOX=%TEMP%/sobiworld-fx PORT=5191 node scripts/dev/sandbox.mjs; save %TEMP%/sobiworld-fx/saves/save.json. B1 nền trận chưa chụp được.
+Ghi chú: Codex ĐANG chạy song song (thay ảnh). Làm trực tiếp trong Sobi_World (hai phiên song song đã xong, commit a9715f74). Có thể còn phiên Codex thay ảnh — chỉ commit đúng file của loop. Phạm vi cấm: 134 skill VFX trận (src/areas/adventure/scene/battle/**, content/adventure/battle_fx.json), gameplay, save, content số liệu. Chụp: build electron nếu thiếu dist-electron; server SOBIWORLD_SANDBOX=%TEMP%/sobiworld-fx PORT=5191 node scripts/dev/sandbox.mjs; save %TEMP%/sobiworld-fx/saves/save.json. B1 nền trận chưa chụp được.

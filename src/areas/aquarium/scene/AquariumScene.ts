@@ -8,7 +8,10 @@ import * as Phaser from 'phaser';
 import type { WorldRect } from '../../../systems/layout/camera';
 import { vi } from '../../../i18n/vi';
 import { hashSeed, mulberry32, type Rng } from '../../../core/rng';
+import type { EffectsMode } from '../../../systems/animation/rankAtmosphere';
+import type { SkyScope } from '../../../ui/live/skyLook';
 import { fitCamera } from '../../../ui/world/fitCamera';
+import { fxScale } from '../../../ui/world/fxLevel';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { FISH } from '../logic/config/content';
 import type { SceneState } from '../logic/derived';
@@ -17,6 +20,7 @@ import { AquariumCare } from './aquariumCare';
 import { AquariumFx } from './aquariumFx';
 import { AquariumMoments } from './aquariumMoments';
 import { AquariumProps } from './aquariumProps';
+import { AquariumSky } from './aquariumWeather';
 import { FishBody } from './fishBody';
 import { nextLeg, scatterFrom, Swimmer, type Mood } from './fishSwim';
 import { AQUARIUM_DESIGN, AQUARIUM_VIEW, aquariumPlace, eggSpot, fishIcon, fishScale, murkAlpha, type AquariumPlace } from './aquariumView';
@@ -35,6 +39,10 @@ export interface AquariumSceneDeps {
   paused: () => boolean;
   /** Art of what the rod just brought up (each leaps into the bag once the dialogs are closed). */
   catches?: () => string[];
+  /** The effects level the player chose (decision 057): how many particles show. */
+  effects?: () => EffectsMode;
+  /** Where the weather overlay shows over the Aquarium (fx-polish U5): above the surface, or nowhere in the deep sea. */
+  weatherScope?: (scope: SkyScope | null) => void;
 }
 
 const KEY = (id: string, textures: Phaser.Textures.TextureManager) => (textures.exists(textureKey(id)) ? textureKey(id) : FALLBACK_PROP_KEY);
@@ -45,11 +53,13 @@ export class AquariumScene extends Phaser.Scene {
   private props!: AquariumProps;
   private murk!: Phaser.GameObjects.Rectangle;
   private night!: Phaser.GameObjects.Rectangle;
-  private bubbles: { dot: Phaser.GameObjects.Arc; speed: number }[] = [];
   private fx!: AquariumFx;
   private care!: AquariumCare;
   private moments!: AquariumMoments;
   private ambience!: AquariumAmbience;
+  private readonly sky = new AquariumSky((scope) => this.deps.weatherScope?.(scope));
+  /** The particles' scale: the effects level, with reduce motion (no twinkle). */
+  private readonly fxLevel = () => fxScale(this.deps.effects?.() ?? 'full', this.deps.reduceMotion());
   private weather = 'sunny';
   /** Eggs drawn at the last look (-1 before the first): fewer now, with new fish, is a hatching. */
   private eggsShown = -1;
@@ -83,7 +93,7 @@ export class AquariumScene extends Phaser.Scene {
     const pick = (p: AquariumPick) => !this.deps.paused() && this.deps.onPick(p);
     this.props = new AquariumProps(this, { onPick: pick, reduceMotion: () => this.deps.reduceMotion() });
     this.murk = this.add.rectangle(0, 0, 1, 1, v.murk).setOrigin(0, 0).setAlpha(0).setDepth(v.depth.murk);
-    this.fx = new AquariumFx(this, mulberry32(hashSeed('aquarium-fx')));
+    this.fx = new AquariumFx(this, mulberry32(hashSeed('aquarium-fx')), this.fxLevel);
     this.care = new AquariumCare(this, {
       fx: this.fx,
       murk: this.murk,
@@ -94,14 +104,8 @@ export class AquariumScene extends Phaser.Scene {
       reduceMotion: () => this.deps.reduceMotion(),
     });
     this.moments = new AquariumMoments(this);
-    this.ambience = new AquariumAmbience(this, mulberry32(hashSeed('aquarium-ambience')), (x, y, px) => this.fx.ripple(x, y, px));
+    this.ambience = new AquariumAmbience(this, mulberry32(hashSeed('aquarium-ambience')), (x, y, px, alpha) => this.fx.ripple(x, y, px, alpha), this.fxLevel);
     this.night = this.add.rectangle(width / 2, height / 2, width * 3, height * 3, v.night).setAlpha(0).setDepth(v.depth.night);
-    const rng = mulberry32(hashSeed('bubbles'));
-    for (let i = 0; i < 9; i += 1) {
-      const dot = this.add.circle(0, rng.next() * 1000, 4 + rng.next() * 5, 0xffffff, 0.45).setDepth(v.depth.bubble);
-      dot.setData('u', rng.next()).setData('v', rng.next());
-      this.bubbles.push({ dot, speed: 18 + rng.next() * 26 });
-    }
     this.input.on(Phaser.Input.Events.POINTER_DOWN, (p: Phaser.Input.Pointer, over: Phaser.GameObjects.GameObject[]) => {
       if (this.deps.paused() || over.length > 0) return;
       // Empty water: the poke rings out and the fish nearby dart off, teased.
@@ -126,7 +130,10 @@ export class AquariumScene extends Phaser.Scene {
     this.textures.on(Phaser.Textures.Events.ADD, onTexture);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.textures.off(Phaser.Textures.Events.ADD, onTexture));
     this.events.on(Phaser.Scenes.Events.WAKE, () => this.sync(true));
-    this.events.on(Phaser.Scenes.Events.SLEEP, () => this.care.calmDown());
+    this.events.on(Phaser.Scenes.Events.SLEEP, () => {
+      this.care.calmDown();
+      this.sky.reset();
+    });
     this.sync(true);
   }
 
@@ -138,7 +145,7 @@ export class AquariumScene extends Phaser.Scene {
     }
     const w = this.place.water;
     this.fx.update(time, delta, w);
-    this.ambience.update(time, this.weather);
+    this.ambience.update(time, delta, this.weather);
     if (!this.deps.paused()) for (const art of this.deps.catches?.() ?? []) this.leap(art);
     if (this.castReady && time >= this.biteAt) {
       const [lo, hi] = AQUARIUM_VIEW.bite.everyMs;
@@ -164,10 +171,6 @@ export class AquariumScene extends Phaser.Scene {
         this.fx.ripple(s.m.x + s.facing * s.img.displayWidth * 0.4, w.top + 4, 44);
       }
     }
-    for (const b of this.bubbles) {
-      b.dot.y -= (b.speed * delta) / 1000;
-      if (b.dot.y < w.top) b.dot.y = w.bottom;
-    }
   }
 
   /** The backdrop covers whatever part of the world the screen shows (wide screens see more of its sides). */
@@ -187,10 +190,6 @@ export class AquariumScene extends Phaser.Scene {
     this.coverView();
     this.props.layout(p, vi.aquarium.scene.places[Math.min(level, vi.aquarium.scene.places.length) - 1] ?? '');
     this.murk.setPosition(p.murk.left, p.murk.top).setSize(p.murk.right - p.murk.left, p.murk.bottom - p.murk.top);
-    for (const b of this.bubbles) {
-      b.dot.x = p.water.left + (b.dot.getData('u') as number) * (p.water.right - p.water.left);
-      b.dot.y = p.water.top + (b.dot.getData('v') as number) * (p.water.bottom - p.water.top);
-    }
     this.care.calmDown();
     this.eggsShown = -1;
     for (const s of this.swimmers.values()) {
@@ -213,6 +212,7 @@ export class AquariumScene extends Phaser.Scene {
     this.castReady = state.castReady;
     this.weather = state.weather;
     this.ambience.set(this.place, state.night);
+    this.sky.update(this.place, this.view, this.scale.height);
     const key = JSON.stringify([
       state.fish.map((f) => [f.id, f.species, Math.round(f.growth / 5), f.sick, f.hunger < 30]),
       Math.round(state.water / 5),

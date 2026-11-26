@@ -39,7 +39,13 @@ interface Scene {
   win?: number;
   /** Run again with these extra queries as `<id>_<name>` (the safe variants). */
   variants?: Record<string, string>;
+  /** `pre` moves the dev clock (the store ticks and saves): the prepared copy of the save is put back after the scene. */
+  dirty?: boolean;
+  /** Changes the save copy for this scene only (another tank level); the prepared copy is put back after it. */
+  tweak?: (save: { areas?: Record<string, { tank?: { level?: number } }> }) => void;
 }
+/** The prepared save copy (path, text), written back after a `dirty` scene. */
+let pristine: { path: string; text: string } | null = null;
 const play = (kind: string, i = 0) => (page: Page) => page.evaluate(`window.__sobiFx.play(${JSON.stringify(kind)}, ${i})`).then(() => undefined);
 /** A real button of the Area's HUD, clicked while the loop is frozen (the store acts at once, the scene reads it on the next steps). */
 const click = (name: RegExp) => async (page: Page) => {
@@ -48,6 +54,34 @@ const click = (name: RegExp) => async (page: Page) => {
   await page.waitForTimeout(500); // the store's action settles in real time; the scene reads it on the next steps
 };
 const VAR = { light: 'effects=light', off: 'effects=off', still: 'still=1' };
+/**
+ * Clicks a HUD button, then steps the frozen loop one frame at a time (real time passes between steps: the Aquarium's drone flies
+ * on tweens, which follow the wall clock) until a texture of `watch` shows, then `leadMs` more. Frame 0 is then a fixed time
+ * after the effect began (the effect itself runs on the frame delta), whatever the drone's flight took.
+ */
+const clickUntil = (name: RegExp, watch: RegExp, leadMs: number) => async (page: Page) => {
+  await click(name)(page);
+  for (let i = 0; i < 600; i++) {
+    await page.evaluate('window.__sobiFx.step(17)');
+    const st = (await page.evaluate('window.__sobiFx.stats()')) as { live: Record<string, { far: number; mid: number; near: number }> };
+    if (Object.entries(st.live).some(([k, b]) => watch.test(k) && b.far + b.mid + b.near > 0)) break;
+    await page.waitForTimeout(15);
+  }
+  if (leadMs > 0) await page.evaluate(`window.__sobiFx.step(${leadMs})`);
+};
+/** The Aquarium's night follows the dev clock (not ?phase=): the dev bar's +6h / +1h move it to about 22:00. */
+async function toNight(page: Page) {
+  const hour = (await page.evaluate('new Date().getHours()')) as number;
+  let k = (22 - hour + 24) % 24;
+  while (k > 0) {
+    const six = k >= 6;
+    await page.getByRole('button', { name: six ? '+6h' : '+1h', exact: true }).first().click();
+    k -= six ? 6 : 1;
+    await page.waitForTimeout(150);
+  }
+  await page.waitForTimeout(1500);
+  await closePopups(page);
+}
 const farm = (id: string, query: string, extra: Partial<Scene> = {}): Scene => ({ id, unit: 'U1', area: 'farm', query, ...extra });
 const burst = (id: string, fx: string, extra: Partial<Scene> = {}): Scene => ({ id, unit: 'U3', area: 'farm', query: 'season=spring&phase=day', once: true, act: play(`burst:${fx}`), ...extra });
 
@@ -96,7 +130,9 @@ const SCENES: Scene[] = [
   { id: 'W2', unit: 'U2', area: 'farm', query: 'season=winter&phase=day&weather=snowy' },
   { id: 'W3', unit: 'U2', area: 'farm', query: 'season=spring&phase=day&weather=foggy' },
   { id: 'W4', unit: 'U2', area: 'plaza', query: 'phase=day&weather=rainy' }, // day like P1, so the darkness reads against P1
-  { id: 'W5', unit: 'U2', area: 'aquarium', query: 'weather=rainy' },
+  { id: 'W5', unit: 'U2', area: 'aquarium', query: 'weather=rainy' }, // the rich save's tank (level 4): a place with a surface
+  // The deep sea (tank level 5, no surface): no weather at all over it (design §G.2).
+  { id: 'W5deep', unit: 'U5', area: 'aquarium', query: 'weather=rainy', tweak: (sv) => void (sv.areas?.sobi_aquarium?.tank && (sv.areas.sobi_aquarium.tank.level = 5)) },
   burst('R1', 'fx_crumb', { variants: VAR, watch: /fx_crumb/ }),
   burst('R2', 'fx_bubble', { watch: /fx_bubble/ }),
   burst('R3', 'fx_coin', { watch: /fx_coin/ }),
@@ -104,17 +140,18 @@ const SCENES: Scene[] = [
   burst('R5', 'fx_heart', { watch: /fx_heart/ }),
   burst('R6', 'fx_smoke', { watch: /fx_smoke/ }),
   burst('R7', 'fx_sparkle', { act: play('burst:fx_sparkle', -1), watch: /fx_sparkle/ }), // LEVEL_UP: the burst at the top of the scene
-  { id: 'G1', unit: 'U4', area: 'garden', query: '', once: true, act: play('call:garden@spray'), watch: /garden_drop/ },
-  { id: 'G2', unit: 'U4', area: 'garden', query: '', once: true, act: click(/Thu hoạch hết/), watch: /text:/ },
-  { id: 'G3', unit: 'U4', area: 'garden', query: '', once: true, act: play('ripen'), watch: /star/ },
-  { id: 'C1', unit: 'U4', area: 'cloud', query: '', once: true, act: play('splash'), watch: /cloud_fx_drop/ },
-  { id: 'C2', unit: 'U4', area: 'cloud', query: '', once: true, act: play('bubbles'), watch: /cloud_fx_bubble/ },
-  { id: 'C3', unit: 'U4', area: 'cloud', query: '', once: true, act: play('call:cloud@changeTier', 1), watch: /cloud/ },
-  { id: 'UP1', unit: 'U4', area: 'garden', query: '', once: true, act: play('upgrade:garden'), watch: /fx_upgrade_ring/, variants: VAR },
-  { id: 'UP2', unit: 'U4', area: 'cloud', query: '', once: true, act: play('upgrade:cloud'), watch: /fx_upgrade_ring/, variants: VAR },
-  { id: 'A1', unit: 'U5', area: 'aquarium', query: '', once: true, act: click(/Cho ăn cả bể/), watch: /pellet/, win: 1200 },
-  { id: 'A2', unit: 'U5', area: 'aquarium', query: '', once: true, act: click(/^Thay nước/), watch: /pour|sweep/, win: 1200 },
-  { id: 'A3', unit: 'U5', area: 'aquarium', query: 'phase=night', variants: VAR },
+  { id: 'G1', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: play('call:garden@spray'), watch: /fxt_drop/ },
+  { id: 'G3', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: play('ripen'), watch: /fxt_spark4/ },
+  { id: 'C1', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('splash'), watch: /fxt_drop/ },
+  { id: 'C2', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('bubbles'), watch: /fxt_bubble/ },
+  { id: 'C3', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('call:cloud@changeTier', 1), watch: /fxt_puff/ },
+  { id: 'UP1', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: play('upgrade:garden'), watch: /fxt_ring|fxt_spark4/, variants: VAR },
+  { id: 'UP2', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('upgrade:cloud'), watch: /fxt_ring|fxt_spark4/, variants: VAR },
+  { id: 'G2', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: click(/Thu hoạch hết/), watch: /text:/ }, // last of U4: the harvest is kept in the save copy
+  // Frame 0 = 200 ms after the pellets leave the drone (in the air); they splash in from about 100 ms.
+  { id: 'A1', unit: 'U5', area: 'aquarium', query: '', once: true, act: clickUntil(/Cho ăn cả bể/, /pellet/, 200), watch: /pellet/, win: 1200 },
+  { id: 'A2', unit: 'U5', area: 'aquarium', query: '', once: true, act: clickUntil(/^Thay nước/, /pour|sweep/, 80), watch: /pour|sweep/, win: 1200 },
+  { id: 'A3', unit: 'U5', area: 'aquarium', query: 'phase=night&weather=sunny', pre: toNight, dirty: true, variants: VAR },
   { id: 'P1', unit: 'U6', area: 'plaza', query: 'phase=day', variants: VAR },
   {
     id: 'P2',
@@ -233,6 +270,12 @@ async function measureFps(page: Page) {
 
 async function runScene(page: Page, s: Scene, id: string, query: string) {
   try {
+    if (s.tweak && pristine) {
+      await page.goto('about:blank').catch(() => {});
+      const sv = JSON.parse(pristine.text) as Parameters<NonNullable<Scene['tweak']>>[0];
+      s.tweak(sv);
+      writeFileSync(pristine.path, JSON.stringify(sv));
+    }
     await open(page, s, query);
     const hasHook = await call<boolean>(page, 'typeof window.__sobiFx === "object"');
     if (!hasHook) throw new Error('no __sobiFx hook (is ?dev=1 on a dev server?)');
@@ -258,6 +301,11 @@ async function runScene(page: Page, s: Scene, id: string, query: string) {
     const note = (e instanceof Error ? e.message : String(e)).split('\n')[0]!.slice(0, 200);
     results[id] = { status: 'blocked', unit: s.unit, note, frames: [], stats: null, fps: null };
     console.log(`  --  ${id}: ${note}`);
+  } finally {
+    if ((s.dirty || s.tweak) && pristine) {
+      await page.goto('about:blank').catch(() => {});
+      writeFileSync(pristine.path, pristine.text);
+    }
   }
 }
 
@@ -296,6 +344,7 @@ async function main() {
   const save = JSON.parse(readFileSync(SAVE, 'utf8')) as { settings?: { lastExportAt?: number | null } };
   if (save.settings) save.settings.lastExportAt = Date.now();
   writeFileSync(join(data, 'saves', 'save.json'), JSON.stringify(save));
+  pristine = { path: join(data, 'saves', 'save.json'), text: JSON.stringify(save) };
   console.log(`Capture -> ${DIR}\n  save copy: ${data}\n  dev url: ${URL}`);
   const app = await electron.launch({ args: [root], cwd: root, env: { ...(process.env as Record<string, string>), UNIN_DEV_URL: URL, UNIN_USER_DATA: data } });
   try {
