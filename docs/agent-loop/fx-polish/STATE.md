@@ -1,7 +1,7 @@
 # STATE — fx-polish (nâng thẩm mỹ hiệu ứng môi trường, không khí khu, phản hồi thao tác; KHÔNG đụng skill trận)
 Nhánh: fx-polish (worktree D:/Local/Sobi_World-fx, tách từ ui-popup-standard @888d54d2)   Commit xanh gần nhất: 36445858 (U1)
 Mốc hiện tại: U2 (worktree fx) + U3 (worktree fxb, nhánh fx-polish-b) song song   Model coder: opus (bài học U1)
-Đang làm: coder opus U2 (fx) + coder opus U3 (fxb, bắt đầu 20:36)
+Đang làm: coder opus U2 v2 (fx) + coder opus U4 (fxb, bắt đầu 21:30)
 Brief đang chạy: C U2 — design §A + §B2, port 5191, tag after-U2v1; C U3 — §B3, worktree D:/Local/Sobi_World-fxb, port 5192, sandbox %TEMP%/sobiworld-fxb, tag after-U3v1
 Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2   Pilot: U1 8/10 (after-U1v3)
 
@@ -10,9 +10,9 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 |---|---|---|---|---|---|
 | U0 | Nền: công cụ chụp fxShots + bộ ảnh TRƯỚC + fxTextures dùng chung | ✅ | 2 | — (không đổi hình) | (commit này) |
 | U1 | Farm hiệu ứng mùa (pilot) | ✅ | 3 | 8 (trước 5) | (commit này) |
-| U2 | Ngày đêm + hình ảnh thời tiết (Farm, Aquarium) | 🔧 | 2 | 7 (trước 4) | (commit này) |
-| U3 | Phản hồi thao tác Farm (fx_* qua FeedbackDirector) | 🔧 | 2 | 8 (trước 5) | 649c004d (b) |
-| U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | ⏳ | 0 | — | — |
+| U2 | Ngày đêm + hình ảnh thời tiết (Farm, Aquarium) | ✅ | 2 | 8 (trước 4) | bb044cbe + (commit này) |
+| U3 | Phản hồi thao tác Farm (fx_* qua FeedbackDirector) | ✅ | 2 | 9 (trước 5) | 649c004d, 88e9bf50 (b) |
+| U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | 🔧 | 0 | — | — |
 | U5 | Aquarium chăm sóc + không khí nước | ⏳ | 0 | — | — |
 | U6 | Plaza không khí | ⏳ | 0 | — | — |
 | U7 | Adventure nền trận + fx bản đồ | ⏳ | 0 | — | — |
@@ -43,8 +43,14 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 21:16 coder opus U2 v1: lớp thời tiết CSS 3 lớp + NightSky sao/trăng; tự chấm ~3–4 → 6–7. Giao K + V mới.
 - 21:16 reviewer U2 v1: TRƯỚC 4 → SAU 7 ĐẠT sát; yếu: W1/W4 mưa mờ trên cỏ sáng, W4 tint tím bạc màu, D1 light chưa chụp. Commit khi K xanh, rồi vòng 2.
 - 21:20 checker U2 v1: XANH 2569/2569. Commit U2 v1; gửi vòng 2 (mưa rõ trên cỏ, bớt tint Plaza, chụp D1 light).
+- 21:25 coder opus U3 v2: vụn mảnh gãy, R7 lên cấp, vòng bọt rõ; khói R6 tách puff nhưng mờ trên mái. Giao K + V (reviewer cũ).
+- 21:26 reviewer U3 v2: TRƯỚC 5 → SAU 9 (2/1/2/2/2) ĐẠT; còn: khói R6 nhạt trên mái vàng, vụn R1 đậu tai heo bên cạnh (không che mặt).
+- 21:30 checker U3 v2: XANH 2573/2573. Commit 88e9bf50 (b); merge fx-polish vào fx-polish-b (856bf6d0, tsc sạch). Giao C U4 (opus) ở fxb.
+- 21:36 coder opus U2 v2: mưa đậm 2 cỡ, tint 0,04, D1_light 0 %, trăng sáng hơn. Giao K + V (reviewer cũ).
+- 21:36 reviewer U2 v2: TRƯỚC 4 → SAU 8 (1,5/2/1,5/1,5/1,5) ĐẠT; còn: vệt W4 to (giảm ~15 %), ô FPS dev hiện 33 ở W4 (rAF coder đo 60 — đo lại ở bước hiệu năng cuối), D2 thiếu dải đổi pha.
+- 21:39 checker U2 v2: XANH 2569/2569. Commit U2 v2; merge fx-polish-b (U3) vào fx-polish. Giao C U5 (opus) ở fx.
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
-Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ.
+Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc.
 Chờ chủ dự án: —
 Ghi chú: thư mục chính D:/Local/Sobi_World có phiên khác đang sửa (adventure logic, skillBook, i18n, admin) — KHÔNG đụng, KHÔNG commit ở đó. Phạm vi cấm: 134 skill VFX trận (src/areas/adventure/scene/battle/**, content/adventure/battle_fx.json), gameplay, save, content số liệu. Chụp: build electron trước (npx vite build --config vite.electron.config.ts); server SOBIWORLD_SANDBOX=%TEMP%/sobiworld-fx PORT=5191 node scripts/dev/sandbox.mjs; save %TEMP%/sobiworld-fx/saves/save.json; B1 nền trận chưa chụp được (U7 tự vào trận).

@@ -18,8 +18,8 @@ export interface NightLevel {
 /** Star sizes (display px) by tier: small soft motes, medium and big sparks (with a soft glow behind). Share: 50 / 32 / 18 %. */
 const TIERS = [
   { key: FX_MOTE, px: 10, alpha: 1, glow: 0, upTo: 0.5 },
-  { key: FX_SPARK4, px: 17, alpha: 1, glow: 0.4, upTo: 0.82 },
-  { key: FX_SPARK4, px: 26, alpha: 1, glow: 0.5, upTo: 1 },
+  { key: FX_SPARK4, px: 17, alpha: 1, glow: 0.55, upTo: 0.82 },
+  { key: FX_SPARK4, px: 26, alpha: 1, glow: 0.65, upTo: 1 },
 ] as const;
 const GLOW_SIZE = 1.5;
 const STAR_TINTS = [0xfffbe8, 0xfff1c8, 0xe6eeff] as const;
@@ -27,7 +27,7 @@ const STAR_TINTS = [0xfffbe8, 0xfff1c8, 0xe6eeff] as const;
 const TWINKLE = { share: 0.7, hz: [0.2, 0.6], low: 0.25 } as const;
 const REVEAL = { staggerMs: 40, ms: 360 } as const;
 /** Moon tones: shaded rim, body, crater, light spot; the halo breathes over 6 s. */
-const MOON = { rim: 0xc8a96a, body: 0xfff4cc, crater: 0xd9bf80, craterLip: 0xfffbea, light: 0xfffdf3, breathMs: 3000, breathScale: 1.08 } as const;
+const MOON = { rim: 0xc8a96a, body: 0xfff4cc, crater: 0xd9bf80, craterLip: 0xfffbea, light: 0xfffdf3, sheen: 0xffe9b0, sheenAlpha: 0.32, breathMs: 3000, breathScale: 1.08 } as const;
 
 export class NightSky {
   private readonly stars: Phaser.GameObjects.Container;
@@ -53,12 +53,14 @@ export class NightSky {
     const m = V.moon;
     this.halo = scene.add
       .image(0, 0, glowKey)
-      .setDisplaySize(m.haloR * 2.4, m.haloR * 2.4)
+      .setDisplaySize(m.haloR * 2.8, m.haloR * 2.8)
       .setTint(m.halo)
-      .setAlpha(Math.min(1, m.haloAlpha * 2.2))
+      .setAlpha(Math.min(1, m.haloAlpha * 3))
       .setBlendMode(Phaser.BlendModes.ADD);
     this.haloScale = this.halo.scaleX;
-    this.moon = scene.add.container(m.x, m.y, [this.halo, paintMoon(scene, m.r)]).setDepth(V.skyDepth + 3);
+    // A warm additive sheen over the disc: the night tint (MULTIPLY) greys the paint, this gives the moon its own light back.
+    const sheen = scene.add.image(0, 0, glowKey).setDisplaySize(m.r * 2.6, m.r * 2.6).setTint(MOON.sheen).setAlpha(MOON.sheenAlpha).setBlendMode(Phaser.BlendModes.ADD);
+    this.moon = scene.add.container(m.x, m.y, [this.halo, paintMoon(scene, m.r), sheen]).setDepth(V.skyDepth + 3);
   }
 
   /** The painted view changed (resize): scatter the stars again. */
