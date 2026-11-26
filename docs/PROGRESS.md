@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Aquarium: thử nét mới trên bốn loài cá
+
+✅ Sơn lại Cá Vàng, Cá Đuối Ó, Bạch Tuộc Con và Cá Đèn Lồng. Giữ cơ chế bơi và hướng, dẫn xuất bốn icon từ tranh thật. Ghi chuẩn thử trong decision 072.
+🧪 Sandbox 1600×900, bể cấp 5 có cá non và trưởng thành, mở từng thẻ cá và Túi cá, xem dải khung bơi. Ảnh ở `art_inbox/.codex/redo/aquarium-02-ca-thu/`.
+
 ### 2026-11-26 — Aquarium: hai quầy và biển tên bể
 
 ✅ Sơn lại quầy trên bến, quầy vỏ sò và biển tên qua năm cấp bể. Bỏ đế cát dưới quầy vỏ sò, thêm bóng chân theo màu gỗ hoặc đáy bể. Bóng bám theo cả lúc rê chuột. Giữ năm nền, đã so cùng quầy và biển.

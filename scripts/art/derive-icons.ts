@@ -3,6 +3,7 @@
 // Writes public/assets/ui/ui_item_*.png (128²) and marks the manifest rows production.
 // Usage: npx tsx scripts/art/derive-icons.ts [all|garden|cloud|fish] [previewDir] [names...]
 // A preview directory receives only images; production rows and files are untouched.
+// SOBI_FISH_PREVIEW_SOURCE can point a fish preview at replacement source sprite files.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { PNG } from 'pngjs';
@@ -14,12 +15,14 @@ const SIZE = 128;
 const MANIFEST = 'public/assets/manifest/assets.json';
 const [group = 'all', previewDir, ...names] = process.argv.slice(2);
 if (!['all', 'garden', 'cloud', 'fish'].includes(group)) throw new Error(`Unknown icon group: ${group}`);
+const fishPreviewSource = process.env.SOBI_FISH_PREVIEW_SOURCE;
+if (fishPreviewSource && (group !== 'fish' || !previewDir)) throw new Error('A fish source override requires a fish preview directory');
 if (previewDir) mkdirSync(previewDir, { recursive: true });
 const selected = (area: string, name: string) => (group === 'all' || group === area) && (!names.length || names.includes(name));
 const OUTLINE: Rgb = [74, 46, 28]; // the warm dark-brown line of the style (GAME_ART_DIRECTION §1)
 type Rgb = readonly [number, number, number];
 
-const FISH = ['guppy', 'neon_tetra', 'catfish', 'loach', 'gourami', 'molly', 'butterflyfish', 'boxfish', 'blue_tang', 'discus', 'lionfish', 'parrotfish', 'jellyfish', 'octopus', 'sea_turtle', 'manta', 'arowana', 'dolphin'];
+const { fish: fishArt } = JSON.parse(readFileSync('content/aquarium/fish.json', 'utf8')) as { fish: { art: string }[] };
 /** The part of each ripe crop that reads as the produce (152×132 canvas): the whole plant, or the head of the sunflower. */
 const CROPS: Record<string, Box> = {
   tomato: [0, 0, 152, 132],
@@ -123,12 +126,12 @@ const blank = () => {
 const save = (id: string, p: PNG) => writeFileSync(join(previewDir ?? 'public/assets/ui', `${id}.png`), PNG.sync.write(p));
 
 const done: string[] = [];
-for (const f of FISH.filter((name) => selected('fish', name))) {
-  const src = load(`public/assets/props/fish_${f}.png`);
+for (const { art } of fishArt.filter(({ art }) => selected('fish', art.replace(/^fish_/, '')))) {
+  const src = load(join(fishPreviewSource ?? 'public/assets/props', `${art}.png`));
   const icon = blank();
   blitFit(icon, src, trim(src), SIZE / 2, SIZE / 2, SIZE * 0.86);
-  save(`ui_item_fish_${f}`, icon);
-  done.push(`ui_item_fish_${f}`);
+  save(`ui_item_${art}`, icon);
+  done.push(`ui_item_${art}`);
 }
 const plant = (area: keyof typeof PACKETS, stem: string, produceId: string, seedId: string | null, box: Box) => {
   const ripe = load(`public/assets/props/${stem}_ripe.png`);
