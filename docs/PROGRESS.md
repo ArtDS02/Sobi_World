@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Sảnh: bướm, cừu và linh vật
+
+✅ Vẽ lại sáu màu bướm, cừu và hình đại diện Sobi. Dời cừu từ sau biển Farm ra khoảng cỏ bên trên biển. Giữ nhịp bay, cỡ HUD và hình mây gắn với linh vật.
+🧪 Sandbox 1600×900, dải bướm và cừu, phóng phần avatar và logo. Dùng decision 074. Ảnh ở `art_inbox/.codex/redo/sanh-04-sinh-vat/`.
+
 ### 2026-11-26 — Sảnh và Cloud: mây trôi
 
 ✅ Vẽ lại bảy đám mây theo hình cũ, làm mép mịn và hạ độ tương phản để hòa nền. Năm ảnh dùng chung ở Cloud qua mây nền và màn đổi tầng.

@@ -38,6 +38,7 @@ export const PLAZA_VIEW = {
       prop_plaza_tree_pine: 0.1,
       prop_plaza_bush: 0.14,
       prop_plaza_flowerbed: 0.2,
+      prop_animal_sheep: 0.08,
     } as Partial<Record<string, number>>,
   },
   closedTint: 0xaeb2bf,

@@ -295,7 +295,7 @@
       "fallback": "prop_flowers_tiny"
     },
     { "id": "prop_plaza_rock", "layer": 4, "x": 0.761, "y": 0.672, "width": 55, "fallback": "prop_rock" },
-    { "id": "prop_animal_sheep", "layer": 4, "x": 0.647, "y": 0.667, "width": 46, "idle": "breathe" },
+    { "id": "prop_animal_sheep", "layer": 4, "x": 0.675, "y": 0.579, "width": 46, "idle": "breathe" },
     { "id": "prop_boat", "layer": 4, "x": 0.127, "y": 0.817, "width": 150, "paintedGround": true },
     { "id": "prop_coral_purple", "layer": 4, "x": 0.305, "y": 0.861, "width": 44, "paintedGround": true },
     { "id": "prop_star_orange", "layer": 4, "x": 0.331, "y": 0.85, "width": 36, "paintedGround": true },
