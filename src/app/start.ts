@@ -131,7 +131,7 @@ export async function start(root: HTMLElement) {
   // The sky of the day over the world, and the chips that open its panels (GĐ12).
   let place: string = PLAZA_ID;
   const sky = createSkyLayer({ save: () => world.getSnapshot().save, now: () => clock.now(), open: (panel) => app?.openPanel(panel) });
-  const showSky = () => sky.update(place, world.getSnapshot().save?.settings.reduceMotion ?? false);
+  const showSky = () => sky.update(place, world.getSnapshot().save?.settings.reduceMotion ?? false, world.getSnapshot().save?.settings.effects ?? 'full');
   // The Areas' DOM layers live in one overlay the shell places over the world; each HUD shows only in its own Area.
   const overlays = createAreaOverlays({
     world,

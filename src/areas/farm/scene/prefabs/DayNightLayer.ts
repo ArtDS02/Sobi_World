@@ -1,5 +1,5 @@
-// Day / night presentation on the farm (DN): the sky under the backdrop (gradient, stars, moon,
-// optional painted sky art), one multiply-tinted rectangle over the world (ambient light), a warm
+// Day / night presentation on the farm (DN): the sky under the backdrop (gradient, the night sky of
+// NightSky.ts — stars and moon —, optional painted sky art), one multiply-tinted rectangle over the world (ambient light), a warm
 // additive glow over clickable buildings and the shadow strength. Draws only; the phase comes from
 // DayNightDirector. No per-frame work: a look is applied once, or per frame only while it tweens.
 import * as Phaser from 'phaser';
@@ -9,8 +9,9 @@ import type { DayBlend } from '../../../../core/engine/dayNight';
 import { mixLook, sameLook } from '../../../../core/engine/dayNight';
 import { SKY_BOTTOM_Y } from '../view/backdropPaint';
 import type { WorldRect } from '../view/farmCamera';
-import { paintSkyGradient, starPoints } from '../view/skyPaint';
+import { paintSkyGradient } from '../view/skyPaint';
 import { textureKey } from '../view/textureKeys';
+import { NightSky, type NightLevel } from './NightSky';
 
 const SKY_KEY = 'dn_sky';
 const GLOW_KEY = 'dn_glow';
@@ -25,8 +26,7 @@ interface Shadow {
 export class DayNightLayer {
   private sky: Phaser.GameObjects.Image | null = null;
   private readonly art: Phaser.GameObjects.Image[] = [];
-  private readonly stars: Phaser.GameObjects.Graphics;
-  private readonly moon: Phaser.GameObjects.Graphics;
+  private readonly night: NightSky;
   private readonly ambient: Phaser.GameObjects.Rectangle;
   private readonly glows: Phaser.GameObjects.Image[] = [];
   private readonly shadows: Shadow[] = [];
@@ -36,28 +36,30 @@ export class DayNightLayer {
   private target: PhaseLook | null = null;
   private tween: Phaser.Tweens.Tween | null = null;
 
-  constructor(private readonly scene: Phaser.Scene) {
+  /** True while a phase change tweens (the stars then appear one by one). */
+  private fading = false;
+
+  constructor(
+    private readonly scene: Phaser.Scene,
+    /** The player's effects level and reduce motion (star count, twinkle, halo breath). */
+    level: () => NightLevel = () => ({ mode: 'full', still: false }),
+  ) {
     const V = DAY_NIGHT_VIEW;
-    this.stars = scene.add.graphics().setDepth(V.skyDepth + 2);
-    this.moon = scene.add.graphics().setDepth(V.skyDepth + 3);
-    const m = V.moon;
-    this.moon.fillStyle(m.halo, m.haloAlpha).fillCircle(m.x, m.y, m.haloR);
-    this.moon.fillStyle(m.color, 1).fillCircle(m.x, m.y, m.r);
+    makeGlowTexture(scene);
+    this.night = new NightSky(scene, GLOW_KEY, level);
     this.ambient = scene.add
       .rectangle(0, 0, 1, 1, 0xffffff)
       .setOrigin(0)
       .setBlendMode(Phaser.BlendModes.MULTIPLY)
       .setDepth(FARM_VIEW.OVERLAY_DEPTH - V.ambientDepthBelowOverlay)
       .setVisible(false);
-    makeGlowTexture(scene);
   }
 
   /** The painted view rect changed (resize): resize the sky, re-scatter the stars. */
   setView(rect: WorldRect) {
     this.rect = rect;
     this.ambient.setPosition(rect.x, rect.y).setSize(rect.width, rect.height);
-    this.stars.clear().fillStyle(DAY_NIGHT_VIEW.starColor, 1);
-    for (const s of starPoints(rect)) this.stars.fillCircle(s.x, s.y, s.r);
+    this.night.setView(rect);
     for (const img of this.art)
       img.setPosition(rect.x, rect.y).setDisplaySize(rect.width, SKY_BOTTOM_Y - rect.y);
     this.sky?.destroy();
@@ -112,6 +114,7 @@ export class DayNightLayer {
 
   /** Shows `look`, tweened over `ms` from the one on screen (instant when ms = 0 or first). */
   show(look: PhaseLook, ms: number) {
+    this.night.refresh();
     if (this.target && sameLook(this.target, look)) return;
     this.target = look;
     const from = this.look;
@@ -127,7 +130,11 @@ export class DayNightLayer {
       t: 1,
       duration: ms,
       ease: 'Sine.easeInOut',
-      onUpdate: () => this.paint(mixLook(from, look, counter.t)),
+      onUpdate: () => {
+        this.fading = true;
+        this.paint(mixLook(from, look, counter.t));
+        this.fading = false;
+      },
       onComplete: () => {
         this.tween = null;
         this.paint(look);
@@ -138,8 +145,7 @@ export class DayNightLayer {
   private paint(look: PhaseLook) {
     this.look = look;
     this.paintSky(look);
-    this.stars.setAlpha(look.stars).setVisible(look.stars > 0.01);
-    this.moon.setAlpha(look.moon).setVisible(look.moon > 0.01);
+    this.night.setAlpha(look.stars, look.moon, this.fading);
     this.ambient.setFillStyle(look.ambient).setVisible(look.ambient !== 0xffffff);
     const glowAlpha = look.lights * DAY_NIGHT_VIEW.glow.alpha;
     for (const g of this.glows) g.setAlpha(glowAlpha).setVisible(glowAlpha > 0.01);
@@ -173,6 +179,7 @@ export class DayNightLayer {
 
   destroy() {
     this.tween?.remove();
+    this.night.destroy();
     if (this.scene.textures.exists(SKY_KEY)) this.scene.textures.remove(SKY_KEY);
   }
 }
