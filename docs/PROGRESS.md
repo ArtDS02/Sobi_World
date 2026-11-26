@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Cloud: nước tinh khiết và bình thuốc
+
+✅ Vẽ lại sáu icon kính, giữ dáng lọ, nút, màu phân biệt và canvas.
+🧪 Sandbox 1600×900, chọn từng công thức ở Vạc nấu, xem cả sáu icon trong Túi đồ và đối chiếu cỡ thật. Ảnh ở `art_inbox/.codex/redo/cloud-09-vat-pham/`, decision 071. Bình dùng trong trận còn cần thử ở Adventure.
+
 ### 2026-11-26 — Cloud: icon hoa và túi hạt
 
 ✅ Dẫn xuất 14 icon hoa và 8 hình in túi từ bông chín. Giữ sáu túi có màu giấy và hình in riêng.
