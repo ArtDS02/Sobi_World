@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_gale_sparrow_skin", "box": [-187, -411, 374, 414] },
-    "skin_attack": { "img": "rig_enemy_gale_sparrow_skin_attack", "box": [-209, -316, 417, 319] },
-    "skin_cast": { "img": "rig_enemy_gale_sparrow_skin_cast", "box": [-237, -409, 473, 412] },
-    "skin_hurt": { "img": "rig_enemy_gale_sparrow_skin_hurt", "box": [-197, -364, 393.5, 367] },
-    "skin_ko": { "img": "rig_enemy_gale_sparrow_skin_ko", "box": [-210, -390.5, 418.5, 393.5] },
-    "skin_victory": { "img": "rig_enemy_gale_sparrow_skin_victory", "box": [-215, -421, 429, 424] }
+    "skin": { "img": "rig_enemy_gale_sparrow_skin", "box": [-186.5, -399, 373, 401.5] },
+    "skin_attack": { "img": "rig_enemy_gale_sparrow_skin_attack", "box": [-209, -308, 417, 310.5] },
+    "skin_cast": { "img": "rig_enemy_gale_sparrow_skin_cast", "box": [-237, -401.5, 473, 404] },
+    "skin_hurt": { "img": "rig_enemy_gale_sparrow_skin_hurt", "box": [-196.5, -363.5, 393, 366.5] },
+    "skin_ko": { "img": "rig_enemy_gale_sparrow_skin_ko", "box": [-210, -389.5, 418.5, 392] },
+    "skin_victory": { "img": "rig_enemy_gale_sparrow_skin_victory", "box": [-215, -417, 429, 419.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_thorn_sprout_skin", "box": [-143, -411, 285, 414] },
-    "skin_attack": { "img": "rig_enemy_thorn_sprout_skin_attack", "box": [-180, -419.5, 360, 422.5] },
-    "skin_cast": { "img": "rig_enemy_thorn_sprout_skin_cast", "box": [-174, -470, 348, 473] },
-    "skin_hurt": { "img": "rig_enemy_thorn_sprout_skin_hurt", "box": [-169, -363, 337, 366] },
-    "skin_ko": { "img": "rig_enemy_thorn_sprout_skin_ko", "box": [-237.5, -261, 476.5, 263.5] },
-    "skin_victory": { "img": "rig_enemy_thorn_sprout_skin_victory", "box": [-158, -430, 316, 432.5] }
+    "skin": { "img": "rig_enemy_thorn_sprout_skin", "box": [-141.5, -411, 281.5, 413.5] },
+    "skin_attack": { "img": "rig_enemy_thorn_sprout_skin_attack", "box": [-180, -409, 360, 411.5] },
+    "skin_cast": { "img": "rig_enemy_thorn_sprout_skin_cast", "box": [-174, -462, 348, 465] },
+    "skin_hurt": { "img": "rig_enemy_thorn_sprout_skin_hurt", "box": [-167.5, -362.5, 334, 365.5] },
+    "skin_ko": { "img": "rig_enemy_thorn_sprout_skin_ko", "box": [-237.5, -260.5, 475.5, 263] },
+    "skin_victory": { "img": "rig_enemy_thorn_sprout_skin_victory", "box": [-158, -426.5, 316, 429.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
