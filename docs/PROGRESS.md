@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Sảnh: năm cổng và biển tên
+
+✅ Vẽ lại năm cổng và biển. Bỏ đế giả của cổng, thêm bóng ngắn theo chân. Dời biển Aquarium từ (x 0,243 và y 0,767) tới (x 0,335 và y 0,741) theo kích thước thiết kế để trên bờ và tách khỏi bể.
+🧪 Sandbox 1600×900, thử năm cổng ở trạng thái mở, khóa, rê chuột và ánh sáng tối. Ảnh ở `art_inbox/.codex/redo/sanh-01-cong/`.
+
 ### 2026-11-26 — Aquarium: icon điều khiển và thức ăn
 
 ✅ Đồng bộ bảy biểu tượng ở khay nuôi, menu và cửa hàng. Chọn thử trên bốn icon, ghi decision 073.

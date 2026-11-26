@@ -17,6 +17,18 @@ export const PLAZA_VIEW = {
   baseScaleData: 'plazaBaseScale',
   /** Hover over a door: it swells this much from its foot. */
   hover: { swell: 1.04, ms: 140 },
+  /** Ground contact for the base-less painted entrances and name signs. */
+  contact: {
+    tint: 0x586d39,
+    reach: {
+      prop_portal_gate: 0.31,
+      prop_garden_gate: 0.37,
+      prop_sea_dock: 0.25,
+      prop_sky_tree: 0.25,
+      prop_farm_yard: 0.38,
+      prop_plaza_sign: 0.1,
+    } as Partial<Record<string, number>>,
+  },
   closedTint: 0xaeb2bf,
   /** A fallback art of another shape is drawn this much smaller than the placement's width (the square old signboard vs the wide plank). */
   fallbackScale: { prop_signboard: 0.72 } as Record<string, number>,

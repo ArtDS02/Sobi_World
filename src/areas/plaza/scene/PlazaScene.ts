@@ -5,6 +5,7 @@
 import * as Phaser from 'phaser';
 import type { PlazaLayout, PlazaPlacement } from '../../../../content/schemas/plaza/layout';
 import type { AssetRegistry } from '../../../core/assets/registry';
+import { followContactShadow } from '../../../ui/world/contactShadow';
 import { fitCamera } from '../../../ui/world/fitCamera';
 import type { WorldHost } from '../../../ui/world/host';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
@@ -36,6 +37,7 @@ export class PlazaScene extends Phaser.Scene {
   private light!: PlazaLight;
   private readonly drawnAll: DrawnPlacement[] = [];
   private readonly doorArt = new Map<string, Phaser.GameObjects.Image>();
+  private readonly doorShadows = new Map<string, { image: Phaser.GameObjects.Image; reach: number }>();
   private readonly doorBadges = new Map<string, Phaser.GameObjects.Image>();
   private shownPortals: ReadonlyMap<string, PortalView> | null = null;
   /** The door under the pointer, or null. */
@@ -147,6 +149,12 @@ export class PlazaScene extends Phaser.Scene {
     if (art !== p.id) img.setScale(img.scaleX * (PLAZA_VIEW.fallbackScale[art] ?? 1), img.scaleY * (PLAZA_VIEW.fallbackScale[art] ?? 1));
     img.setFlipX(p.flipX ?? false).setAngle(p.rotation ?? 0);
     img.setDepth(p.y * height);
+    const reach = PLAZA_VIEW.contact.reach[art];
+    if (reach !== undefined && this.hasArt(art)) {
+      const shadow = this.add.image(img.x, img.y, FALLBACK_PROP_KEY).setDepth(img.depth - 0.01).setFlipX(img.flipX).setAngle(img.angle);
+      followContactShadow(shadow, img, reach, PLAZA_VIEW.contact.tint);
+      if (p.portal) this.doorShadows.set(p.portal, { image: shadow, reach });
+    }
     const bounds = img.getBounds();
     this.drawnAll.push({ p, art, img, bounds });
     // A door's name plank leads in too.
@@ -202,8 +210,18 @@ export class PlazaScene extends Phaser.Scene {
     if (!img) return;
     const base = img.getData(PLAZA_VIEW.baseScaleData) as { x: number; y: number };
     const k = on ? PLAZA_VIEW.hover.swell : 1;
+    const shadow = door ? this.doorShadows.get(door) : undefined;
     this.tweens.killTweensOf(img);
-    this.tweens.add({ targets: img, scaleX: base.x * k, scaleY: base.y * k, duration: PLAZA_VIEW.hover.ms, ease: 'Sine.easeOut' });
+    this.tweens.add({
+      targets: img,
+      scaleX: base.x * k,
+      scaleY: base.y * k,
+      duration: PLAZA_VIEW.hover.ms,
+      ease: 'Sine.easeOut',
+      onUpdate: () => {
+        if (shadow) followContactShadow(shadow.image, img, shadow.reach, PLAZA_VIEW.contact.tint);
+      },
+    });
   }
 
   private showPrompt(door: string) {

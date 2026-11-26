@@ -124,8 +124,8 @@
     {
       "id": "prop_plaza_sign",
       "layer": 4,
-      "x": 0.243,
-      "y": 0.767,
+      "x": 0.335,
+      "y": 0.741,
       "width": 160,
       "fallback": "prop_signboard",
       "sign": "sea_dock"
