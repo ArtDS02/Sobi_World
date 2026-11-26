@@ -18,7 +18,7 @@ describe('the positions the game shipped with did not move', () => {
     expect(CLOUD_VIEW.spring).toEqual({ x: 286, y: 372, scale: 0.9 });
     expect(CLOUD_VIEW.cauldron).toEqual({ x: 222, y: 662, scale: 0.82 });
     expect(CLOUD_VIEW.springLabel).toEqual({ x: 284, y: 440 });
-    expect(CLOUD_VIEW.cauldronLabel).toEqual({ x: 340, y: 624 });
+    expect(CLOUD_VIEW.cauldronLabel).toEqual({ x: 238, y: 700 });
     expect(CLOUD_VIEW.title).toEqual({ x: 800, y: 680, width: 480, height: 183 });
     expect(CLOUD_VIEW.tierUp).toEqual({ x: 1074, y: 686 });
     expect(CLOUD_VIEW.tierDown).toEqual({ x: 526, y: 686 });

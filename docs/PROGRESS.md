@@ -14,6 +14,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Cloud: suối, vạc và khuôn mặc định theo decision 066
+
+✅ Suối và vạc bỏ đĩa mây, bóng bám theo chân trên cỏ. Khuôn mây giữ hốc rộng, viền bồng, bóng mát theo hình. Dời bảng vạc từ (340, 624) về (238, 700) để thấy đủ cả chân và bảng, cập nhật test bố cục theo thay đổi này.
+🧪 Sandbox 1600×900, kiểm ba tầng đầu và một tầng khóa, bấm ô và xem tác động hover của vạc. Đối chiếu ảnh ở `art_inbox/.codex/redo/cloud-01-canh-goc/`. Các loài hoa và mẫu riêng được kiểm theo đợt riêng.
+
 ### 2026-11-26 — Garden: drone bón phân theo nét mới
 
 ✅ Vẽ lại drone gỗ bốn cánh và bao phân, tách nền trong khe dây, giữ canvas và đường bay. So hình qua hai lượt, dùng ảnh có viền mềm và bốn đĩa quay tách rõ.

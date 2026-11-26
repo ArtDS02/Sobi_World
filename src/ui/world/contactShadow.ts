@@ -15,7 +15,7 @@ const LEAN = [
 ] as const;
 const BLUR = 2;
 const STRENGTH = 0.42;
-const TINT = [0x4e, 0x62, 0x1c] as const;
+const GRASS_TINT = 0x4e621c;
 
 /**
  * The shadow's coverage (0-1) for a `width` × `height` sprite, on a canvas `CONTACT_PAD` larger on every side. Only
@@ -60,8 +60,8 @@ export function contactMask(width: number, height: number, alpha: (x: number, y:
 }
 
 /** The texture key of the contact shadow of texture `key`, baking it the first time; null if the art cannot be read. */
-export function contactShadowKey(scene: Phaser.Scene, key: string, reach: number): string | null {
-  const made = `fx_contact_${key}_${reach}`;
+export function contactShadowKey(scene: Phaser.Scene, key: string, reach: number, tint = GRASS_TINT): string | null {
+  const made = `fx_contact_${key}_${reach}_${tint.toString(16)}`;
   if (scene.textures.exists(made)) return made;
   const frame = scene.textures.getFrame(key);
   const source = frame?.source.image as CanvasImageSource | undefined;
@@ -78,15 +78,16 @@ export function contactShadowKey(scene: Phaser.Scene, key: string, reach: number
   if (!tex) return null;
   const c = tex.getContext();
   const out = c.createImageData(tex.width, tex.height);
-  mask.forEach((a, i) => out.data.set([TINT[0], TINT[1], TINT[2], Math.round(a * 255)], i * 4));
+  const rgb = [(tint >> 16) & 0xff, (tint >> 8) & 0xff, tint & 0xff];
+  mask.forEach((a, i) => out.data.set([...rgb, Math.round(a * 255)], i * 4));
   c.putImageData(out, 0, 0);
   tex.refresh();
   return made;
 }
 
 /** Puts `shadow` under `img`: same place, scale and origin point, hidden while the art cannot be read. */
-export function followContactShadow(shadow: Phaser.GameObjects.Image, img: Phaser.GameObjects.Image, reach: number) {
-  const key = img.visible ? contactShadowKey(img.scene, img.texture.key, reach) : null;
+export function followContactShadow(shadow: Phaser.GameObjects.Image, img: Phaser.GameObjects.Image, reach: number, tint = GRASS_TINT) {
+  const key = img.visible ? contactShadowKey(img.scene, img.texture.key, reach, tint) : null;
   if (!key) return void shadow.setVisible(false);
   if (shadow.texture.key !== key) shadow.setTexture(key);
   const w = img.frame.width + CONTACT_PAD * 2;

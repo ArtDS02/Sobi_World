@@ -13,14 +13,13 @@ import { CLOUD_BACKDROP_ART, CLOUD_PLOT_ART, FLOWER_STAGES, flowerArtId } from '
 import { FLOWERS, PLOTS_PER_TIER, TIER_COUNT } from '../logic/config/content';
 import type { SceneState } from '../logic/derived';
 import { CloudBird } from './cloudBird';
-import { bentFlower, brightOf, coverBackdrop, ensureFxTextures, paintSky, floatIdle, makeDrifts, makeVeil, moveDrifts, playTierMove, pressable, restFlowers, setBright, swayFlowers, type Drift, type PlotSprites } from './cloudFx';
+import { bentFlower, brightOf, coverBackdrop, ensureFxTextures, paintSky, floatIdle, makeCloudBed, makeDrifts, makeVeil, moveDrifts, paintCloudBed, playTierMove, pressable, restFlowers, setBright, swayFlowers, type Drift, type PlotSprites } from './cloudFx';
 import { setViewedTier } from '../viewedTier';
 import { CloudBuildings } from './cloudBuildings';
 import { CloudDrone } from './cloudDrone';
 import { CloudTierBar } from './cloudTierBar';
 import { canHarvest, watchHarvestCursor } from '../../../ui/world/harvestCursor';
 import { RankLook } from '../../../ui/world/rankLook';
-import { makePlotShadow } from '../../../ui/world/plotShadow';
 import { playUpgradeVfx } from '../../../ui/world/upgradeBurst';
 import type { AreaVfx } from '../../../core/events';
 import { bedArt, paintBackdrop, skinBackdropArt, skinTheme, topOwnedTier, CLOUD_DESIGN, CLOUD_FRAME, CLOUD_SCENERY, CLOUD_VIEW, flowerStageOf, plotCentre, plotIndex, viewableTiers, type CloudPick } from './cloudView';
@@ -160,10 +159,7 @@ export class CloudScene extends Phaser.Scene {
   }
 
   private makeBed(slot: number): Phaser.GameObjects.Image {
-    const { x, y } = plotCentre(slot);
-    const bed = this.add.image(x, y, KEY(CLOUD_PLOT_ART, this.textures)).setScale(CLOUD_VIEW.plotScale).setInteractive({ useHandCursor: true });
-    this.field.add([makePlotShadow(this, x, y, CLOUD_VIEW.plotScale, CLOUD_VIEW.shadow), bed]);
-    return bed;
+    return makeCloudBed(this, this.field, slot, KEY(CLOUD_PLOT_ART, this.textures));
   }
 
   private makeFlower(bed: Phaser.GameObjects.Image, slot: number): PlotSprites {
@@ -270,11 +266,11 @@ export class CloudScene extends Phaser.Scene {
       sprites.stage = null;
       sprites.ripe = false;
       if (!view) {
-        sprites.bed.setTexture(KEY(CLOUD_PLOT_ART, this.textures)).setTint(CLOUD_VIEW.unbuilt.tint).setAlpha(CLOUD_VIEW.unbuilt.alpha);
+        paintCloudBed(sprites.bed, KEY(CLOUD_PLOT_ART, this.textures), CLOUD_VIEW.unbuilt.tint, CLOUD_VIEW.unbuilt.alpha);
         sprites.flower.setVisible(false);
         return;
       }
-      sprites.bed.setTexture(KEY(bedArt(state.skins[this.tier]), this.textures)).setTint(view.watered ? 0xdcecff : 0xffffff).setAlpha(1);
+      paintCloudBed(sprites.bed, KEY(bedArt(state.skins[this.tier]), this.textures), view.watered ? 0xdcecff : 0xffffff, 1);
       const flower = view.flowerId ? FLOWERS[view.flowerId] : undefined;
       sprites.ripe = view.stage === 'ripe';
       if (!flower) return void sprites.flower.setVisible(false);

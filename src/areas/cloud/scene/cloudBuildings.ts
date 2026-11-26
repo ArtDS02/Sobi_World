@@ -9,7 +9,8 @@ import { vi } from '../../../i18n/vi';
 import { CLOUD_BUILDING_ART, CLOUD_DRESSING_ART } from '../logic/art';
 import type { SceneState } from '../logic/derived';
 import { bubbles, drawBadge, splash, type Badge } from './cloudFx';
-import { textureKey } from '../../../ui/world/keys';
+import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import { followContactShadow } from '../../../ui/world/contactShadow';
 import { skinBuildingArt } from '../../../core/config/plotSkins';
 import { CLOUD_VIEW } from './cloudView';
 
@@ -27,6 +28,7 @@ export interface BuildingsDeps {
 
 interface Building {
   img: Img;
+  shadow: Img;
   badge: Badge;
   scale: number;
 }
@@ -58,6 +60,9 @@ export class CloudBuildings {
     for (const [id, b] of this.list) {
       const key = textureKey(skinBuildingArt(this.plain.get(id) ?? '', skin, 'cloud'));
       if (b.img.texture.key !== key && this.scene.textures.exists(key)) b.img.setTexture(key);
+      const plain = this.plain.get(id);
+      if (plain && b.img.texture.key === textureKey(plain)) followContactShadow(b.shadow, b.img, 0.34);
+      else b.shadow.setVisible(false);
     }
   }
 
@@ -85,7 +90,8 @@ export class CloudBuildings {
       .text(box.x, box.y, '', { fontFamily: v.label.fontFamily, fontSize: `${v.badge.fontPx}px`, fontStyle: 'bold', color: v.badge.color })
       .setOrigin(0.5)
       .setDepth(v.depth.badge + 1);
-    this.list.set(id, { img, badge: { box, text }, scale: at.scale });
+    const shadow = this.scene.add.image(at.x, at.y, FALLBACK_PROP_KEY).setDepth(img.depth - 0.001).setVisible(false);
+    this.list.set(id, { img, shadow, badge: { box, text }, scale: at.scale });
   }
 
   /** A wooden plank with the building's name; clicking it is clicking the building. */

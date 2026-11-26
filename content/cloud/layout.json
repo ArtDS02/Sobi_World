@@ -9,7 +9,7 @@
         "spring": { "x": 286, "y": 372, "scale": 0.9 },
         "cauldron": { "x": 222, "y": 662, "scale": 0.82 },
         "springLabel": { "x": 284, "y": 440 },
-        "cauldronLabel": { "x": 340, "y": 624 },
+        "cauldronLabel": { "x": 238, "y": 700 },
         "title": { "x": 800, "y": 680 },
         "tierUp": { "x": 1074, "y": 686 },
         "tierDown": { "x": 526, "y": 686 },
