@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_fish_pufferfish_skin", "box": [-226, -305, 452, 307.5] },
-    "skin_attack": { "img": "rig_fish_pufferfish_skin_attack", "box": [-248, -302, 496, 305] },
-    "skin_cast": { "img": "rig_fish_pufferfish_skin_cast", "box": [-226, -438, 452, 441] },
-    "skin_hurt": { "img": "rig_fish_pufferfish_skin_hurt", "box": [-238, -330, 476, 333] },
-    "skin_ko": { "img": "rig_fish_pufferfish_skin_ko", "box": [-232, -290, 464, 293] },
-    "skin_victory": { "img": "rig_fish_pufferfish_skin_victory", "box": [-230, -403, 459, 406] }
+    "skin": { "img": "rig_fish_pufferfish_skin", "box": [-226, -303, 452, 305.5] },
+    "skin_attack": { "img": "rig_fish_pufferfish_skin_attack", "box": [-241.5, -302, 483, 305] },
+    "skin_cast": { "img": "rig_fish_pufferfish_skin_cast", "box": [-226, -434.5, 451.5, 437] },
+    "skin_hurt": { "img": "rig_fish_pufferfish_skin_hurt", "box": [-238, -327, 475.5, 330] },
+    "skin_ko": { "img": "rig_fish_pufferfish_skin_ko", "box": [-232, -286.5, 464, 289.5] },
+    "skin_victory": { "img": "rig_fish_pufferfish_skin_victory", "box": [-230, -399.5, 459, 402.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
