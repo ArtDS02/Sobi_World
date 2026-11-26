@@ -42,7 +42,7 @@ interface Scene {
   /** `pre` moves the dev clock (the store ticks and saves): the prepared copy of the save is put back after the scene. */
   dirty?: boolean;
   /** Changes the save copy for this scene only (another tank level); the prepared copy is put back after it. */
-  tweak?: (save: { areas?: Record<string, { tank?: { level?: number } }> }) => void;
+  tweak?: (save: { areas?: Record<string, { tank?: { level?: number }; cleared?: Record<string, number> }> }) => void;
 }
 /** The prepared save copy (path, text), written back after a `dirty` scene. */
 let pristine: { path: string; text: string } | null = null;
@@ -69,6 +69,30 @@ const clickUntil = (name: RegExp, watch: RegExp, leadMs: number) => async (page:
   }
   if (leadMs > 0) await page.evaluate(`window.__sobiFx.step(${leadMs})`);
 };
+/** Hovers a point of the Area (a Cloud building: its real hover answer), then steps the frozen loop until `watch` shows. */
+const hoverUntil = (x: number, y: number, watch: RegExp) => async (page: Page) => {
+  await page.mouse.move(800, 600);
+  await page.evaluate('window.__sobiFx.step(50)');
+  await page.mouse.move(x, y, { steps: 4 });
+  for (let i = 0; i < 120; i++) {
+    await page.evaluate('window.__sobiFx.step(17)');
+    const st = (await page.evaluate('window.__sobiFx.stats()')) as { live: Record<string, { far: number; mid: number; near: number }> };
+    if (Object.entries(st.live).some(([k, b]) => watch.test(k) && b.far + b.mid + b.near > 0)) break;
+  }
+};
+/** The Cloud's day and night follow the dev clock (not ?phase=): the dev bar's +6h / +1h move it to about noon, like the TRƯỚC set. */
+async function toNoon(page: Page) {
+  const hour = (await page.evaluate('new Date().getHours()')) as number;
+  let k = (12 - hour + 24) % 24;
+  while (k > 0) {
+    const six = k >= 6;
+    await page.getByRole('button', { name: six ? '+6h' : '+1h', exact: true }).first().click();
+    k -= six ? 6 : 1;
+    await page.waitForTimeout(150);
+  }
+  await page.waitForTimeout(1500);
+  await closePopups(page);
+}
 /** The Aquarium's night follows the dev clock (not ?phase=): the dev bar's +6h / +1h move it to about 22:00. */
 async function toNight(page: Page) {
   const hour = (await page.evaluate('new Date().getHours()')) as number;
@@ -103,19 +127,59 @@ async function toMap(page: Page) {
   const tip = page.locator('.adventure-ui__tip button, .adventure-explore button', { hasText: /Đã hiểu|OK|Hiểu rồi/ }).first();
   if (await tip.isVisible().catch(() => false)) await tip.click();
 }
-/** Camp -> the map -> walk the forest-edge path of adventureShots until a monster group touches the party (a battle). */
-async function toBattle(page: Page) {
-  await toMap(page);
-  await page.locator('canvas').first().click({ position: { x: 800, y: 450 } }).catch(() => {});
-  for (const [key, ms] of [['KeyD', 1600], ['KeyS', 900], ['KeyD', 1600], ['KeyA', 1700], ['KeyW', 500], ['KeyA', 700], ['KeyW', 600], ['KeyD', 700]] as const) {
-    await page.keyboard.down(key);
-    await wait(page, ms);
-    await page.keyboard.up(key);
-    await wait(page, 700);
-    if (await page.locator('.adventure-ui__battle').isVisible()) return wait(page, 1500);
-  }
-  throw new Error('no battle reached by walking the forest-edge path (monsters wander)');
+/** Camp -> the last zone card -> "Vào Vết Nứt": a real Rift battle (as anim-review's battleUi does), waiting for the first turn. */
+async function toRift(page: Page) {
+  await page.locator('.adventure-ui__hub').waitFor({ timeout: 15_000 });
+  await page.locator('.adventure-ui__zone').last().click();
+  await wait(page, 300);
+  await pickTeam(page);
+  await page.getByRole('button', { name: 'Vào Vết Nứt' }).first().click();
+  await wait(page, 1200);
+  if (!(await page.locator('.adventure-ui__battle').isVisible())) await page.getByRole('button', { name: /^Lên tầng/ }).first().click();
+  await page.locator('.adventure-ui__battle').waitFor({ timeout: 20_000 });
+  await page.getByRole('button', { name: /^Đánh thường/ }).first().waitFor({ timeout: 40_000 });
+  await wait(page, 800);
 }
+/**
+ * The prepared save was written a while ago: the game would catch the farm up to now on load and the fighters fall ill. Every clock
+ * stamp of the copy (`...At`, `...Until`) moves forward by the same amount, so the copy reads as saved just now.
+ */
+function freshen(sv: object) {
+  const stamps: number[] = [];
+  const walk = (o: unknown, fn: (rec: Record<string, unknown>, k: string, v: number) => void) => {
+    if (!o || typeof o !== 'object') return;
+    for (const [k, v] of Object.entries(o)) {
+      if (typeof v === 'number' && v > 1.6e12 && /(At|Until)$/.test(k)) fn(o as Record<string, unknown>, k, v);
+      else walk(v, fn);
+    }
+  };
+  walk(sv, (_r, k, v) => void (k === 'lastTickedAt' && stamps.push(v)));
+  const shift = stamps.length ? Date.now() - Math.max(...stamps) : 0;
+  if (shift > 0) walk(sv, (r, k, v) => void (r[k] = v + shift));
+}
+/** The Rift opens once the three zones are cleared; the fighters are fresh (the save copy only). */
+const riftOpen: Scene['tweak'] = (sv) => {
+  freshen(sv);
+  const adv = sv.areas?.sobi_adventure as { cleared?: Record<string, number>; fighters?: Record<string, { energy?: number; energyAt?: number }> } | undefined;
+  if (!adv) return;
+  adv.cleared = { zone_forest: 38, zone_mountain: 30, zone_ruins: 34, zone_coast: 30 };
+  for (const f of Object.values(adv.fighters ?? {})) Object.assign(f, { energy: 100, energyAt: Date.now() });
+};
+/** A real Rift battle with the air of `style` laid over it (dev hook `ambient:<style>`; the Rift itself paints the ruins). */
+const battleAir = (id: string, style: string, extra: Partial<Scene> = {}): Scene => ({
+  id,
+  unit: 'U7',
+  area: 'adventure',
+  query: '',
+  pre: toRift,
+  tweak: riftOpen,
+  act: async (page) => {
+    await play(`ambient:${style}`)(page);
+    await page.waitForTimeout(1500); // the zone's painting may be fetched first (real time)
+    await page.evaluate('window.__sobiFx.step(3000)');
+  },
+  ...extra,
+});
 
 const SCENES: Scene[] = [
   farm('F1', 'season=spring&phase=day&weather=sunny', { variants: VAR }),
@@ -142,22 +206,22 @@ const SCENES: Scene[] = [
   burst('R7', 'fx_sparkle', { act: play('burst:fx_sparkle', -1), watch: /fx_sparkle/ }), // LEVEL_UP: the burst at the top of the scene
   { id: 'G1', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: play('call:garden@spray'), watch: /fxt_drop/ },
   { id: 'G3', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: play('ripen'), watch: /fxt_spark4/ },
-  { id: 'C1', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('splash'), watch: /fxt_drop/ },
-  { id: 'C2', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('bubbles'), watch: /fxt_bubble/ },
-  { id: 'C3', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('call:cloud@changeTier', 1), watch: /fxt_puff/ },
+  { id: 'C1', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, pre: toNoon, dirty: true, act: hoverUntil(315, 320, /fxt_drop/), watch: /fxt_drop/ }, // the spring's real hover answer
+  { id: 'C2', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, pre: toNoon, dirty: true, act: hoverUntil(250, 585, /fxt_bubble/), watch: /fxt_bubble/ }, // the cauldron's real hover answer
+  { id: 'C3', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, pre: toNoon, dirty: true, act: play('call:cloud@changeTier', -1), watch: /fxt_puff/ },
   { id: 'UP1', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: play('upgrade:garden'), watch: /fxt_ring|fxt_spark4/, variants: VAR },
-  { id: 'UP2', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, act: play('upgrade:cloud'), watch: /fxt_ring|fxt_spark4/, variants: VAR },
+  { id: 'UP2', unit: 'U4', area: 'cloud', query: 'phase=day&weather=sunny', once: true, pre: toNoon, dirty: true, act: play('upgrade:cloud'), watch: /fxt_ring|fxt_spark4/, variants: VAR },
   { id: 'G2', unit: 'U4', area: 'garden', query: 'phase=day&weather=sunny', once: true, act: click(/Thu hoạch hết/), watch: /text:/ }, // last of U4: the harvest is kept in the save copy
   // Frame 0 = 200 ms after the pellets leave the drone (in the air); they splash in from about 100 ms.
   { id: 'A1', unit: 'U5', area: 'aquarium', query: '', once: true, act: clickUntil(/Cho ăn cả bể/, /pellet/, 200), watch: /pellet/, win: 1200 },
   { id: 'A2', unit: 'U5', area: 'aquarium', query: '', once: true, act: clickUntil(/^Thay nước/, /pour|sweep/, 80), watch: /pour|sweep/, win: 1200 },
   { id: 'A3', unit: 'U5', area: 'aquarium', query: 'phase=night&weather=sunny', pre: toNight, dirty: true, variants: VAR },
-  { id: 'P1', unit: 'U6', area: 'plaza', query: 'phase=day', variants: VAR },
+  { id: 'P1', unit: 'U6', area: 'plaza', query: 'phase=day&weather=sunny', variants: VAR },
   {
     id: 'P2',
     unit: 'U6',
     area: 'plaza',
-    query: 'phase=day',
+    query: 'phase=day&weather=sunny',
     act: async (page) => {
       const box = (await page.locator('.app__stage canvas').boundingBox())!;
       const zoom = Math.min(box.width / 1932, box.height / 900);
@@ -165,9 +229,44 @@ const SCENES: Scene[] = [
       await page.evaluate('window.__sobiFx.step(600)');
     },
   },
-  { id: 'P3', unit: 'U6', area: 'plaza', query: 'phase=night' },
-  { id: 'B1', unit: 'U7', area: 'adventure', query: '', pre: toBattle },
-  { id: 'M1', unit: 'U7', area: 'adventure', query: '', once: true, pre: toMap, act: play('secret'), watch: /fx_secret_found/ },
+  { id: 'P3', unit: 'U6', area: 'plaza', query: 'phase=night&weather=sunny' },
+  // The Adventure gate hovered (its swirl speeds up), and the farm left after a hover (its stars fade out one by one).
+  {
+    id: 'P2gate',
+    unit: 'U6',
+    area: 'plaza',
+    query: 'phase=day&weather=sunny',
+    act: async (page) => {
+      const box = (await page.locator('.app__stage canvas').boundingBox())!;
+      const zoom = Math.min(box.width / 1932, box.height / 900);
+      await page.mouse.move(box.x + box.width / 2 + (300 - 966) * zoom, box.y + box.height / 2 + (390 - 450) * zoom);
+      await page.evaluate('window.__sobiFx.step(900)');
+    },
+  },
+  {
+    id: 'P2out',
+    unit: 'U6',
+    area: 'plaza',
+    query: 'phase=day&weather=sunny',
+    // A one-shot strip after leaving: the series counts the door's own stars (they fade out one by one).
+    once: true,
+    watch: /plaza_door_spark/,
+    win: 1200,
+    act: async (page) => {
+      const box = (await page.locator('.app__stage canvas').boundingBox())!;
+      const zoom = Math.min(box.width / 1932, box.height / 900);
+      const at = (x: number, y: number) => page.mouse.move(box.x + box.width / 2 + (x - 966) * zoom, box.y + box.height / 2 + (y - 450) * zoom);
+      await at(1625, 560);
+      await page.evaluate('window.__sobiFx.step(1500)');
+      await at(1000, 640);
+      await page.evaluate('window.__sobiFx.step(50)');
+    },
+  },
+  battleAir('B1', 'forest', { variants: VAR }),
+  battleAir('B2', 'mountain'),
+  battleAir('B3', 'ruins'),
+  battleAir('B4', 'coast'),
+  { id: 'M1', unit: 'U7', area: 'adventure', query: '', once: true, pre: toMap, tweak: riftOpen, act: play('secret'), watch: /fxt_spark4|fxt_ring|fx_secret_found/, variants: { still: VAR.still } },
 ];
 
 interface Result {

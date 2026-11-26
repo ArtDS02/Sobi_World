@@ -118,6 +118,34 @@ function textureSheet(game: Phaser.Game) {
   document.body.append(canvas);
 }
 
+/**
+ * `ambient:<style>` (forest|mountain|ruins|coast|motes): the Adventure scene draws that battle air (and the zone's painting when it is
+ * loaded) whatever the save's mode, so the air of each zone can be pictured without reaching a fight. Patches the scene instance only.
+ */
+function forceAmbient(adv: Phaser.Scene & Record<string, unknown>, style: string) {
+  type Amb = { update(s: string | null, d: number, r: boolean, v: unknown): void; __orig?: Amb['update'] };
+  const amb = adv.ambient as Amb;
+  const orig = (amb.__orig ??= amb.update.bind(amb));
+  amb.update = (_s, d, r, v) => orig(style, d, r, v);
+  const backdrop = adv.backdrop as Phaser.GameObjects.Image;
+  const key = `bg_adventure_${style}`;
+  const paint = () => {
+    const w = backdrop.displayWidth;
+    backdrop.setTexture(key);
+    backdrop.setDisplaySize(w, (w * backdrop.height) / Math.max(1, backdrop.width));
+  };
+  if (adv.textures.exists(key)) return paint();
+  // The zone paintings load when needed: fetch this one by the scene's own manifest lookup and paint it once it is in.
+  const url = (adv.deps as { image?: (id: string) => { url: string } | null }).image?.(key)?.url;
+  if (!url) return;
+  const img = new Image();
+  img.onload = () => {
+    if (!adv.textures.exists(key)) adv.textures.addImage(key, img);
+    paint();
+  };
+  img.src = url;
+}
+
 function attachHook(c: FxContext) {
   const { game } = c;
   if (c.params.seed !== null) {
@@ -161,6 +189,7 @@ function attachHook(c: FxContext) {
       // The group of an upgrade is the zone / tier on screen (the scenes only play the effect for that one).
       else if (what === 'upgrade' && (arg === 'garden' || arg === 'cloud')) c.areaVfx(upgradeVfx({ area: arg, group: Number(scene(arg === 'garden' ? 'garden' : 'cloud')[arg === 'garden' ? 'zone' : 'tier'] ?? 0), rank: 1, opened: false }), c.params.still);
       else if (what === 'secret') c.areaVfx({ fx: 'fx_secret_found', at: null }, c.params.still);
+      else if (what === 'ambient') forceAmbient(scene('adventure'), arg);
       else if (what === 'vfx') c.areaVfx({ fx: arg.split('@')[0]!, at: arg.split('@')[1] ?? null }, c.params.still);
       // The real effect functions of an Area, for what a hover or a state change triggers (not stable to click).
       else if (what === 'ripen') ripenSparkle(scene('garden'), mid('garden').x, mid('garden').y);

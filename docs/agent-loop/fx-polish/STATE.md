@@ -16,7 +16,7 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 | U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | ✅ | 4 | 7,5 (trước 4) | (commit này) |
 | U5 | Aquarium chăm sóc + không khí nước | ✅ | 3 | 7 (trước 3) | (commit này) |
 | U6 | Plaza không khí | ✅ | 3 | 7 (trước 3) | (commit này) |
-| U7 | Adventure nền trận + fx bản đồ | 🔧 | 2 | v1 tự chấm 6 | — |
+| U7 | Adventure nền trận + fx bản đồ | ✅ | 2 | 7 (trước ~4) | (commit này) |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 17:46 Chỉ đạo P: tạo worktree fx-polish, lập 7 đơn vị; chủ dự án cho tự quyết, không cổng duyệt giữa chừng.
@@ -89,6 +89,9 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 05:08 coder U6 v3: giọt đài vào bể, đốm cỏ viền rõ, P2out 10→1 so le; tự chấm ~7. Giao V (reviewer cũ).
 - 05:09 reviewer U6 v3: TRƯỚC 3 → SAU 7 ĐẠT (giọt đài nhạt, bụi mờ 800 px — không chặn). Giao K.
 - 05:11 checker U6 v3: XANH 2627/2627. Commit U6 (fxShots.ts để commit cùng U7).
+- 05:15 coder U7 v2: hạt viền tối 24–36 px, bí mật không che mặt, M1_still ✅; #1 phân biệt 800 px chỉ bằng hạt chưa đạt. Chỉ đạo nới #1 (có tranh nền khu; hạt đúng chất + đọc ở cỡ đầy đủ). Giao V mới.
+- 05:16 reviewer U7 v2: TRƯỚC ~4 → SAU 7 ĐẠT; còn: B3 có lá nâu lạc chất, B1/B4 mờ ở 800 px, B2 chụp nhầm tranh, lóe B4 lạc nhịp. Giao K, commit, rồi 1 vòng đánh bóng nhỏ.
+- 05:20 checker U7 v2: XANH 2627/2627. Commit U7 (+ fxShots.ts gồm mục chụp U4/U6/U7).
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
 Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc. · FPS Garden G1/UP1 ~49,5 (TRƯỚC 60) — đo lại cô lập, so effects off/full.

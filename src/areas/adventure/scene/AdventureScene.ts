@@ -87,7 +87,7 @@ export class AdventureScene extends Phaser.Scene {
   create() {
     this.backdrop = this.add.image(ADVENTURE_DESIGN.width / 2, ADVENTURE_DESIGN.height / 2, FALLBACK_PROP_KEY).setDepth(-1000);
     this.walker = new Walker(this);
-    this.ambient = new BattleAmbient(this);
+    this.ambient = new BattleAmbient(this, () => this.deps.mapLook?.().effects ?? 'full');
     this.mapRenderer = createRenderer(this, this.walker, this.deps);
     const onTexture = () => (this.texturesChanged = true);
     this.textures.on(Phaser.Textures.Events.ADD, onTexture);
