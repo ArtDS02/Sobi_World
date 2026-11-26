@@ -14,6 +14,12 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Garden: vòi tưới cấp 2–5 theo decision 066
+
+✅ Vẽ lại đủ bốn cấp, bỏ đĩa cỏ, giữ màu và cấu trúc đầu tưới theo cấp. Bóng bám chân dùng chung. Dịch vòi từ cấp 2 vào 40 px để rõ cả vòi lẫn nút Garden, đo điểm phun trên từng ảnh.
+🧪 Sandbox 1600×900: kiểm hình và bấm mở đúng bảng của từng cấp, so với cấp 1 và phóng gần, chụp dải khung phun ở cấp 2 và 5. Ảnh gốc, sheet và đối chiếu ở `art_inbox/.codex/redo/garden-01-voi-tuoi/`.
+➡️ Các mẫu Garden dùng vòi riêng. Kiểm chúng trong đợt công trình, khuôn và nền theo mẫu.
+
 ### 2026-11-26 — Thử style mới cho Garden (nhánh garden-style-trial) — ✅ chủ dự án duyệt style (decision 066)
 Sau duyệt: bỏ nhịp phóng to / thu nhỏ của cây chín ở Garden, chỉ còn đung đưa; bóng cây đặt cố định ở tâm lòng đất (chủ dự án chốt). Đã commit trên `ui-popup-standard`. `npm run check` ở thư mục chính 2544 / 2544; ESLint bỏ qua `art_inbox/`.
 ✅ Ảnh Codex (sửa từ ảnh cũ): máy xay, thùng ủ, vòi tưới cấp gốc, ô đất khô / ướt, 52 ảnh cây không còn cụm đất. Ô lớn hơn 25% (chủ dự án chọn), lưới đẩy lên để không đè bảng gỗ, cây căn theo gốc (`plantFoot.ts`), bóng bám chân (`contactShadow.ts`).

@@ -88,6 +88,15 @@ export const GARDEN_VIEW = {
   spray: { everyMs: 1500, drops: 7, reach: [60, 120], headY: 0.93, mistEveryMs: 3200, mistPlots: 2 },
   /** The sprinkler grows with its level: its art per level when painted, else the base art drawn a little bigger. */
   sprinklerGrow: 0.07,
+  // Tier 2–5 sprites stand inside the right-hand fence, clear of the Garden menu button.
+  sprinklerTierInset: 40,
+  // Nozzle centres in the tier sprite canvases, measured from the top left.
+  sprinklerTierNozzles: {
+    2: { x: 97 / 140, y: 58 / 220 },
+    3: { x: 70 / 140, y: 39 / 220 },
+    4: { x: 70 / 140, y: 36 / 220 },
+    5: { x: 70 / 140, y: 104 / 220 },
+  } as Partial<Record<number, { x: number; y: number }>>,
   /** A soft colour over the backdrop per zone, so each zone feels its own (index = zone). */
   zoneTints: [0xffffff, 0xfff1d2, 0xffe6d2, 0xe4f5e0],
   /** Garden life (decision 029): Farm animals strolling the path around the field. */

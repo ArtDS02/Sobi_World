@@ -1,6 +1,8 @@
 // Small moving touches of the Garden scene (GĐ14): the sprinkler's spray and its mist over watered plots, and the name
 // bubble over a hovered building. Drawn in code (no art files); nothing here runs when motion is reduced.
 import * as Phaser from 'phaser';
+import { textureKey } from '../../../ui/world/keys';
+import { SPRINKLER_ART } from '../logic/art';
 import { GARDEN_VIEW } from './gardenView';
 
 const DROP = 'fx_garden_drop';
@@ -15,9 +17,13 @@ function ensureDrop(scene: Phaser.Scene) {
 }
 
 /** A burst of drops thrown from the sprinkler's head in a turning fan, falling back in arcs. */
-export function sprayBurst(scene: Phaser.Scene, x: number, y: number, turn: number) {
+export function sprayBurst(img: Phaser.GameObjects.Image, level: number, turn: number) {
+  const scene = img.scene;
   ensureDrop(scene);
   const s = GARDEN_VIEW.spray;
+  const nozzle = img.texture.key === textureKey(`${SPRINKLER_ART}_l${level}`) ? GARDEN_VIEW.sprinklerTierNozzles[level] : undefined;
+  const x = img.x + img.displayWidth * ((nozzle?.x ?? 0.5) - img.originX);
+  const y = img.y + img.displayHeight * ((nozzle?.y ?? 1 - s.headY) - img.originY);
   for (let k = 0; k < s.drops; k += 1) {
     const side = k % 2 === 0 ? -1 : 1;
     const reach = Phaser.Math.Between(s.reach[0], s.reach[1]) * side * (0.6 + 0.4 * Math.abs(Math.sin(turn + k)));

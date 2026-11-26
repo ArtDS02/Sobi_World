@@ -22,6 +22,7 @@ decision 022 cho nhóm này). Heo, cá, nhân vật, quái, icon, UI, hiệu ứ
   cây đứng trên tâm bóng. Không đặt bóng chạy theo chân cây.
 
 ## Còn phải làm
-- Garden: vòi tưới cấp 2–5, ô / công trình / nền của các mẫu, cảnh theo bậc.
+- Vòi tưới cấp 2–5 đã theo chuẩn này. Vị trí lùi 40 px so với tâm cũ để tránh nút Garden và điểm phun lấy theo đầu vòi riêng của mỗi cấp.
+- Garden: ô khóa, ô / công trình / nền của các mẫu, cảnh theo bậc và gà vịt.
 - Các khu khác: làm từng khu và duyệt từng khu (Cloud cần thử ô mây và hoa trước). Chưa khu nào ngoài Garden được đổi.
 - Cập nhật `asset/GAME_ART_DIRECTION.md` và các prompt batch cũ còn yêu cầu viền đậm / đế.

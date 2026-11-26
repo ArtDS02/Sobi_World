@@ -41,7 +41,6 @@ export interface GardenSceneDeps {
 
 type Img = Phaser.GameObjects.Image;
 type Place = BuildingId | 'sprinkler';
-
 const KEY = (id: string, textures: Phaser.Textures.TextureManager) => (textures.exists(textureKey(id)) ? textureKey(id) : FALLBACK_PROP_KEY);
 
 export class GardenScene extends Phaser.Scene {
@@ -168,7 +167,7 @@ export class GardenScene extends Phaser.Scene {
     img.on(Phaser.Input.Events.POINTER_OVER, () => {
       if (this.deps.paused()) return;
       swell(true);
-      this.tip.show(name, at.x, at.y - img.displayHeight);
+      this.tip.show(name, img.x, img.y - img.displayHeight);
     });
     img.on(Phaser.Input.Events.POINTER_OUT, () => {
       swell(false);
@@ -214,7 +213,7 @@ export class GardenScene extends Phaser.Scene {
     const s = this.workshops.get('sprinkler');
     if (!state || !s || state.sprinkler <= 0 || this.deps.reduceMotion() || !this.sys.isActive()) return;
     this.turn += 0.9;
-    sprayBurst(this, s.img.x, s.img.y - s.img.displayHeight * GARDEN_VIEW.spray.headY, this.turn);
+    sprayBurst(s.img, state.sprinkler, this.turn);
   }
 
   /** A light mist on a few plots of the zone on screen that the sprinkler keeps watered. */
@@ -284,7 +283,8 @@ export class GardenScene extends Phaser.Scene {
     const own = `${SPRINKLER_ART}_l${level}`;
     const themed = skinBuildingArt(SPRINKLER_ART, this.zoneSkin, 'garden');
     const painted = themed === SPRINKLER_ART && level >= 2 && this.textures.exists(textureKey(own));
-    s.img.setTexture(KEY(painted ? own : themed, this.textures)).setTint(level > 0 ? 0xffffff : v.unbuiltTint);
+    s.img.setTexture(KEY(painted ? own : themed, this.textures));
+    s.img.setPosition(painted ? v.sprinkler.x - v.sprinklerTierInset : v.sprinkler.x, v.sprinkler.y).setTint(level > 0 ? 0xffffff : v.unbuiltTint);
     s.scale = v.sprinkler.scale * (painted ? 1 : 1 + Math.max(0, level - 1) * v.sprinklerGrow);
     if (!this.tweens.isTweening(s.img)) s.img.setScale(s.scale);
   }
