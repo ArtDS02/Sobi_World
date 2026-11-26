@@ -1,7 +1,7 @@
 # PROGRESS — Sobi World
 
 ## Trạng thái hiện tại
-**Đợt đồng bộ nét Garden (decision 066, nhánh `ui-popup-standard`):** đã kiểm Garden và Cloud theo sandbox, còn nhóm cảnh theo bậc đang tắt. Đã kiểm Aquarium qua năm cấp và năm cổng Sảnh, đã đồng bộ đạo cụ và giao diện Sảnh. Ở Farm đã dời hai vị trí cối xay, đồng bộ công trình, máng, đạo cụ và cảnh vườn qua bốn mùa. Các decision 067–075 ghi những mẫu Codex tạm chọn để chủ dự án xem. Tiến độ từng đợt và ảnh đối chiếu ở `art_inbox/.codex/redo/TIEN-DO.md`.
+**Đợt đồng bộ nét Garden (decision 066, nhánh `ui-popup-standard`):** đã kiểm Garden và Cloud theo sandbox, còn nhóm cảnh theo bậc đang tắt. Đã kiểm Aquarium qua năm cấp và năm cổng Sảnh, đã đồng bộ đạo cụ và giao diện Sảnh. Ở Farm đã chuyển hai vị trí cối xay, đồng bộ công trình và đạo cụ qua bốn mùa, kiểm bốn giống heo mẫu. Các decision 067–076 ghi những mẫu Codex tạm chọn để chủ dự án xem. Tiến độ từng đợt và ảnh đối chiếu ở `art_inbox/.codex/redo/TIEN-DO.md`.
 
 **Giai đoạn:** GĐ14 đang làm — art, animation, VFX, âm thanh. Chuỗi nhánh: `phase-14-art` (tách từ `main`) → `phase-14-unity-studio` → `overnight-hardening` (đang làm, decision 052). **Toàn bộ GĐ14 chưa merge `main`** (`main` dừng ở GĐ13, 2026-10-11; `overnight-hardening` hơn `main` 205 commit, 2026-11-09). GĐ13 đã merge `main` (gameplay freeze, decision 021); phiên bản 0.13.0.
 **Chiến lược (decision 017, 022):** gameplay trước, art sau; phong cách chuẩn Sobi Farm, chủ dự án tạo ảnh Gemini theo batch (`asset/batches/`), agent cắt và nối vào game. GĐ15 phát hành.
@@ -15,6 +15,11 @@
 **Bước tiếp theo:** bản đồ v2 (decision 045): code và art đã vào game (2026-11-01: batch 15, bộ ghép vẽ lại đủ 36 sheet + CE + I1, 151 asset kit đang dùng). Còn: kit chưa có chỗ dùng (đạo cụ nhỏ, cầu, lớp che dạng dải: cần bố cục đặt đạo cụ), mép chuyển tiếp mềm bằng code, key pose quái biển / rương giả (`docs/ASSET_TODO.md`). Trước đó: chủ dự án chơi thử trận mới (Phaser, decision 042) và tạo ảnh key pose theo `docs/animation/COMBAT_ART_GUIDE.md`; tạo lại 2 sheet K5, CP2; sau đó Farm (6 giống heo), `ui_icon_lock`, VFX / âm thanh.
 
 ## Nhật ký
+
+### 2026-11-26 — Farm: bốn giống heo mẫu
+
+✅ Vẽ ảnh đứng mới cho Hồng Đất, Heo Đen, Hiệp Sĩ và Sọc Dưa. Dẫn xuất khung ngủ và thức từ ảnh đứng. Chọn mẫu thử ở decision 076.
+🧪 Sandbox 1600×900, xem mặt và chân ở cảnh đêm và ngày, chụp lúc thức dậy và bấm heo mở bảng chi tiết. Ảnh ở `art_inbox/.codex/redo/farm-06-heo-thu/bao-cao/`.
 
 ### 2026-11-26 — Farm: đạo cụ và cảnh vườn
 

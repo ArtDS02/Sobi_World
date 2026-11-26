@@ -19,6 +19,9 @@ const oval = (...box: Box): EyeSpec => ({ box, mode: 'oval' });
 const patch = (...box: Box): EyeSpec => ({ box, mode: 'patch' });
 
 export const EYE_OVERRIDES: Record<string, EyeOverride> = {
+  // The pale lower iris on the repainted near eyes falls outside the dark-pupil detector.
+  pig_knight: { eyes: [oval(289, 218, 332, 264), mask(363, 211, 381, 239)] },
+  pig_watermelon: { eyes: [oval(307, 188, 365, 247), mask(406, 181, 428, 218)] },
   pig_pumpkin: { closedInIdle: true },
   pig_ong_dia: { closedInIdle: true },
   pig_strawberry: { extra: [oval(410, 148, 436, 192)] },
