@@ -1,17 +1,17 @@
 # STATE — fx-polish (nâng thẩm mỹ hiệu ứng môi trường, không khí khu, phản hồi thao tác; KHÔNG đụng skill trận)
-Nhánh: fx-polish (worktree D:/Local/Sobi_World-fx, tách từ ui-popup-standard @888d54d2)   Commit xanh gần nhất: 9e8fc729 (merge U3 vào fx-polish, tsc sạch)
-Mốc hiện tại: TẠM DỪNG theo chủ dự án (00:05) — U4 v3 (fxb) + U5 v2 (fx) dở, chưa commit
-Đang làm: — (chủ dự án yêu cầu tạm dừng 00:05; cả hai coder đã dừng)
-Brief đang chạy: Tiếp tục: (1) fxb: git status — nếu có thay đổi U4 v2 thì K rồi V (reviewer mới, ảnh after-U4v2), chưa có ảnh thì coder opus mới với danh sách lỗi U4 v1 trong U4/v1/report.md; (2) fx: coder nối effects cho Aquarium (AquariumScene.ts + start.ts) + chụp W5 (--only U2 tag after-U5v1-w5), rồi K + V U5; (3) U6 Plaza, U7 Adventure (B1 nền trận chưa chụp được — tự vào trận hoặc Battle Lab); (4) gộp fx-polish-b → fx-polish, retro, PROGRESS.
+Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: a28c5eb7 (merge fx-polish U0–U3, check 2588/2588)
+Mốc hiện tại: chờ chủ dự án duyệt ảnh U1–U3; U4 + U5 dở (chưa commit, trong cây làm việc)
+Đang làm: Chỉ đạo — ghép ảnh trước/sau U1–U3 (bắt đầu 00:31)
+Brief đang chạy: Sau duyệt: U4 coder opus hoàn thiện (danh sách lỗi U4/v1 reviewer; phần dở v2 đã có), U5 nối effects (AquariumScene.ts + start.ts) + chụp W5, rồi U6, U7 — tuần tự, cổng 5191, sandbox %TEMP%/sobiworld-fx; ảnh + report ở art_inbox/fx_polish, art_inbox/agent-loop/fx-polish.
 Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2   Pilot: U1 8/10 (after-U1v3)
 
 ## Đơn vị
 | # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
 |---|---|---|---|---|---|
-| U0 | Nền: công cụ chụp fxShots + bộ ảnh TRƯỚC + fxTextures dùng chung | ✅ | 2 | — (không đổi hình) | (commit này) |
-| U1 | Farm hiệu ứng mùa (pilot) | ✅ | 3 | 8 (trước 5) | (commit này) |
-| U2 | Ngày đêm + hình ảnh thời tiết (Farm, Aquarium) | ✅ | 2 | 8 (trước 4) | bb044cbe + (commit này) |
-| U3 | Phản hồi thao tác Farm (fx_* qua FeedbackDirector) | ✅ | 2 | 9 (trước 5) | 649c004d, 88e9bf50 (b) |
+| U0 | Nền: công cụ chụp fxShots + bộ ảnh TRƯỚC + fxTextures dùng chung | ✅ | 2 | — (không đổi hình) | 7436522b |
+| U1 | Farm hiệu ứng mùa (pilot) | ✅ | 3 | 8 (trước 5) | 36445858 |
+| U2 | Ngày đêm + hình ảnh thời tiết (Farm, Aquarium) | ✅ | 2 | 8 (trước 4) | bb044cbe, 255e83cd |
+| U3 | Phản hồi thao tác Farm (fx_* qua FeedbackDirector) | ✅ | 2 | 9 (trước 5) | 649c004d, 88e9bf50 |
 | U4 | Garden + Cloud fx + hiệu ứng nâng cấp bậc | 🔧 | 3 | v1 6,5 (trước 4) | — |
 | U5 | Aquarium chăm sóc + không khí nước | 🔧 | 1 | tự chấm ~6,5 (trước ~3) | — |
 | U6 | Plaza không khí | ⏳ | 0 | — | — |
@@ -57,8 +57,9 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 00:03 Chỉ đạo: tiếp tục (đĩa D: còn 34G). U4 v2 có ảnh after-U4v2 (22:14) — hỏi lại báo cáo. Gửi U5 vòng 2 (cho sửa AquariumScene.ts + start.ts để nối effects).
 - 00:04 Chỉ đạo: coder U4 v2 kẹt (sửa cloudFx/worldBursts sau lần chụp, G2 thiếu) → dừng nó, giao vòng 3 coder opus MỚI hoàn thiện phần dở, tag after-U4v3.
 - 00:05 Chỉ đạo: chủ dự án yêu cầu tạm dừng — dừng coder U4 v3 và U5 v2 (phần sửa dở vẫn nằm trong cây làm việc fxb / fx).
+- 00:31 Chỉ đạo: commit hộ 2 phiên song song (a9715f74, check xanh 2559); merge fx-polish vào ui-popup-standard (a28c5eb7, check xanh 2588); áp phần dở U4/U5 vào cây làm việc (sửa xung đột fxShots.ts); chép ảnh 1,3G + report sang art_inbox; xóa worktree fx/fxb + nhánh fx-polish, fx-polish-b.
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
 Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc.
 Chờ chủ dự án: —
-Ghi chú: thư mục chính D:/Local/Sobi_World có phiên khác đang sửa (adventure logic, skillBook, i18n, admin) — KHÔNG đụng, KHÔNG commit ở đó. Phạm vi cấm: 134 skill VFX trận (src/areas/adventure/scene/battle/**, content/adventure/battle_fx.json), gameplay, save, content số liệu. Chụp: build electron trước (npx vite build --config vite.electron.config.ts); server SOBIWORLD_SANDBOX=%TEMP%/sobiworld-fx PORT=5191 node scripts/dev/sandbox.mjs; save %TEMP%/sobiworld-fx/saves/save.json; B1 nền trận chưa chụp được (U7 tự vào trận).
+Ghi chú: Làm trực tiếp trong Sobi_World (hai phiên song song đã xong, commit a9715f74). Có thể còn phiên Codex thay ảnh — chỉ commit đúng file của loop. Phạm vi cấm: 134 skill VFX trận (src/areas/adventure/scene/battle/**, content/adventure/battle_fx.json), gameplay, save, content số liệu. Chụp: build electron nếu thiếu dist-electron; server SOBIWORLD_SANDBOX=%TEMP%/sobiworld-fx PORT=5191 node scripts/dev/sandbox.mjs; save %TEMP%/sobiworld-fx/saves/save.json. B1 nền trận chưa chụp được.
