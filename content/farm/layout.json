@@ -70,7 +70,7 @@
     },
     { "id": "prop_apple_crate", "layer": 4, "x": 0.7938, "y": 0.5333, "width": 150 },
     { "id": "prop_sunflower", "layer": 1, "x": 0.9813, "y": 0.8889, "width": 120 },
-    { "id": "prop_rock", "layer": 5, "x": 0.1, "y": 0.9778, "width": 90 },
+    { "id": "prop_rock", "layer": 5, "x": 0.036, "y": 0.809, "width": 90 },
     { "id": "prop_bush", "layer": 4, "x": 0.2813, "y": 0.9667, "width": 160 },
     {
       "id": "prop_windmill",

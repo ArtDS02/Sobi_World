@@ -16,6 +16,11 @@ export function addShadow(
     .setDepth(img.depth - 0.5);
 }
 
+/** Placeholder image for a foot-line shadow, filled once the placement is sized. */
+export function addContactShadow(scene: Phaser.Scene, img: Phaser.GameObjects.Image) {
+  return scene.add.image(img.x, img.y, img.texture.key).setDepth(img.depth - 0.5).setVisible(false);
+}
+
 /** The same soft shadow under a moving pig: follows its feet every layout. */
 export class FeetShadow {
   private readonly shape: Phaser.GameObjects.Ellipse;

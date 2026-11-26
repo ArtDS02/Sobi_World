@@ -23,7 +23,7 @@ import { PigArt } from '../prefabs/PigArt';
 import { spreadCrowd } from '../prefabs/crowd';
 import { GiftBoxes } from '../prefabs/GiftBoxes';
 import { Nameplates } from '../prefabs/Nameplates';
-import { addHover, addShadow, Badge } from '../prefabs/ObjectDecor';
+import { addContactShadow, addHover, addShadow, Badge } from '../prefabs/ObjectDecor';
 import type { PigEnv } from '../prefabs/pigEnv';
 import { PigSprite } from '../prefabs/PigSprite';
 import { giftSpot, type Rect } from '../view/giftPlacement';
@@ -44,6 +44,7 @@ export class MainFarmScene extends Phaser.Scene {
   private readonly leaving = new Map<string, PigSprite>();
   private art!: PigArt; // pig art loaded after preload, anchors, freeing (R12A)
   private trough: Phaser.GameObjects.Image | null = null;
+  private troughShadow: Phaser.GameObjects.Image | null = null;
   private board: Phaser.GameObjects.Image | null = null;
   private ordersBadge: Badge | null = null;
   private layout!: FarmLayout;
@@ -137,7 +138,8 @@ export class MainFarmScene extends Phaser.Scene {
           .image(v.x, v.y, this.textures.exists(first) ? first : FALLBACK_PROP_KEY)
           .setOrigin(v.originX, v.originY)
           .setDepth(v.depth);
-        this.dress(this.trough, p);
+        this.troughShadow = addContactShadow(this, this.trough);
+        this.dress(this.trough, p, this.troughShadow);
         return;
       }
       const key = textureKey(p.id);
@@ -164,7 +166,7 @@ export class MainFarmScene extends Phaser.Scene {
       }
       if (p.role === 'orderBoard') this.board = img;
       const contact = p.layer > 2 && CONTACT_SHADOW_IDS.has(p.id)
-        ? this.add.image(img.x, img.y, img.texture.key).setDepth(img.depth - 0.5).setVisible(false)
+        ? addContactShadow(this, img)
         : null;
       this.season.track(
         p.id, img, this.dress(img, p, contact),
@@ -218,6 +220,7 @@ export class MainFarmScene extends Phaser.Scene {
     this.season.update();
     this.season.setReduceMotion(this.pigEnv.reduceMotion());
     this.props.sync(this.textures, this.trough, save);
+    if (this.trough && this.troughShadow) followContactShadow(this.troughShadow, this.trough, 0.33);
     const now = this.deps.now();
     this.ordersBadge?.set(save ? readyOrderCount(save, now) : 0);
     const seen = new Set<string>();

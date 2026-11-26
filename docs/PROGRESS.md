@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Farm: máng ăn và vũng bùn
+
+✅ Thay ba ảnh máng chung dáng và đổi mức bắp, làm nhẹ viền vũng bùn. Máng có bóng theo chân và cập nhật khi đổi mức. Dời cụm đá ra khỏi chân máng và biển giếng.
+🧪 Sandbox 1600×900, kiểm ba mức và bấm trực tiếp để đổ từ cạn lên đầy. Ảnh ở `art_inbox/.codex/redo/farm-03-mang/bao-cao/`.
+
 ### 2026-11-26 — Farm: công trình qua bốn mùa
 
 ✅ Vẽ lại 25 ảnh gồm công trình gốc, cối xay và các biến thể mùa. Giữ bảng đơn gốc dùng chung với Sảnh. Bóng tiếp đất bám theo chân và cập nhật khi công trình đổi ảnh theo mùa.
