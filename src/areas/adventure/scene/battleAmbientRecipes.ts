@@ -23,6 +23,10 @@ export interface AmbientRecipe {
   lean?: boolean;
   /** Drawn with a thin rim one tone darker (battleAmbientTextures.ts), so it reads on a pale painting. */
   rim?: boolean;
+  /** A glint: it shows in short soft pulses (at most about one a second, staggered), only at "full"; steady and faint below it. */
+  pulse?: boolean;
+  /** Where it starts, as shares of the view height (glints sit on the sea); absent: anywhere. */
+  rows?: readonly [number, number];
   /** Additive blend: only for things that give light (pollen, sparks, glints). */
   add: boolean;
 }
@@ -37,7 +41,7 @@ export const BANDS = {
 // read at a glance (light means few and slow, not invisible); additive light is kept for the coast's few sun glints on the sea.
 export const RECIPES: Record<AmbientStyle, readonly AmbientRecipe[]> = {
   forest: [
-    { tex: FX_LEAF, tints: [0x5fa834, 0x86c040, 0xd9a032, 0xc96a2a], count: 12, size: [26, 32], vx: [8, 22], vy: [18, 34], sway: [14, 30], alpha: [0.8, 0.9], spin: 80, rim: true, add: false },
+    { tex: FX_LEAF, tints: [0x4f9a2c, 0x76b436, 0xd0952a, 0xbf6024], count: 12, size: [30, 38], vx: [8, 22], vy: [18, 34], sway: [14, 30], alpha: [0.8, 0.9], spin: 80, rim: true, add: false },
     { tex: FX_SPARK4, tints: [0xf0bc2a, 0xf5cc40], count: 8, size: [24, 30], vx: [-5, 6], vy: [-12, -4], sway: [8, 20], alpha: [0.8, 0.9], spin: 20, rim: true, add: false },
   ],
   mountain: [
@@ -45,13 +49,13 @@ export const RECIPES: Record<AmbientStyle, readonly AmbientRecipe[]> = {
     { tex: FX_STREAK, tints: [0xf6f9fc, 0xe4ecf3], count: 5, size: [90, 130], vx: [120, 170], vy: [4, 12], sway: [2, 6], alpha: [0.3, 0.42], spin: 0, lean: true, add: false },
   ],
   ruins: [
-    { tex: FX_SPARK4, tints: [0x9468e0, 0x4fb0e0, 0xb48cff, 0x6cc8f0], count: 13, size: [28, 36], vx: [-6, 6], vy: [-24, -10], sway: [8, 22], alpha: [0.8, 0.9], spin: 25, rim: true, add: false },
-    { tex: FX_LEAF, tints: [0x8a6e4f, 0xa38a62], count: 7, size: [24, 30], vx: [6, 16], vy: [8, 18], sway: [10, 20], alpha: [0.8, 0.9], spin: 60, rim: true, add: false },
+    { tex: FX_SPARK4, tints: [0x9468e0, 0x4fb0e0, 0xb48cff, 0x6cc8f0], count: 15, size: [32, 42], vx: [-6, 6], vy: [-24, -10], sway: [8, 22], alpha: [0.8, 0.9], spin: 25, rim: true, add: false },
+    { tex: FX_MOTE, tints: [0xa784f0, 0x7cc4ec], count: 6, size: [26, 34], vx: [-4, 4], vy: [-16, -6], sway: [6, 16], alpha: [0.3, 0.4], spin: 0, add: false },
   ],
   coast: [
-    { tex: FX_BUBBLE, tints: [0x7cc4ea, 0x5fb2e0, 0x9ad4f2], count: 12, size: [26, 32], vx: [-5, 8], vy: [-24, -10], sway: [8, 18], alpha: [0.85, 0.95], spin: 0, add: false },
+    { tex: FX_BUBBLE, tints: [0x5fb2e0, 0x4aa2d6, 0x7cc4ea], count: 13, size: [30, 38], vx: [-5, 8], vy: [-24, -10], sway: [8, 18], alpha: [0.85, 0.95], spin: 0, add: false },
     { tex: FX_STREAK, tints: [0xffffff, 0xe6f6ff], count: 5, size: [70, 100], vx: [70, 120], vy: [-6, 3], sway: [3, 8], alpha: [0.45, 0.6], spin: 0, lean: true, add: false },
-    { tex: FX_SPARK4, tints: [0xfff3c4], count: 4, size: [22, 28], vx: [-3, 3], vy: [-3, 3], sway: [4, 10], alpha: [0.7, 0.9], spin: 15, add: true },
+    { tex: FX_SPARK4, tints: [0xfff3c4], count: 5, size: [18, 24], vx: [-3, 3], vy: [-1, 1], sway: [3, 8], alpha: [0.75, 0.9], spin: 10, pulse: true, rows: [0.46, 0.62], add: true },
   ],
   motes: [
     { tex: FX_SPARK4, tints: [0xf2c64a, 0xf5d870], count: 10, size: [14, 20], vx: [-6, 8], vy: [-10, 6], sway: [8, 20], alpha: [0.8, 0.9], spin: 20, rim: true, add: false },

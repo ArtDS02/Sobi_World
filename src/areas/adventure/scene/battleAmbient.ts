@@ -23,6 +23,7 @@ interface Fleck {
   phase: number;
   spin: number;
   alpha: number;
+  pulse: boolean;
 }
 
 /** The world rectangle the camera shows. */
@@ -39,6 +40,7 @@ export class BattleAmbient {
   private flecks: Fleck[] = [];
   private built: string | null = null;
   private time = 0;
+  private twinkle = true;
   // Its own seeded generator: the air is decoration and must not draw from anything that is replayed.
   private readonly rng = fxRng(12345);
 
@@ -73,7 +75,7 @@ export class BattleAmbient {
     this.flecks.push({
       img,
       x: view.x + this.rng.next() * view.w,
-      y: view.y + this.rng.next() * view.h,
+      y: view.y + view.h * (recipe.rows ? recipe.rows[0] + (recipe.rows[1] - recipe.rows[0]) * this.rng.next() : this.rng.next()),
       vx,
       vy,
       amp: this.between(recipe.sway) * band.size,
@@ -81,6 +83,7 @@ export class BattleAmbient {
       phase: this.rng.next() * Math.PI * 2,
       spin: (this.rng.next() - 0.5) * 2 * recipe.spin,
       alpha,
+      pulse: !!recipe.pulse,
     });
   }
 
@@ -88,6 +91,7 @@ export class BattleAmbient {
     this.clear();
     this.built = `${style}:${mode}`;
     const scale = fxScale(mode, false);
+    this.twinkle = scale.twinkle;
     for (const recipe of RECIPES[style]) {
       const n = fxCount(recipe.count, scale);
       const far = Math.round(n * BANDS.far.share);
@@ -121,7 +125,10 @@ export class BattleAmbient {
       f.img.setPosition(f.x + Math.sin(this.time * f.rate + f.phase) * f.amp * 0.5, f.y + Math.cos(this.time * f.rate * 0.7 + f.phase) * f.amp * 0.15);
       if (f.spin !== 0) f.img.angle += f.spin * dt;
       // A slow breath (periods of seconds, never a flash): the fleck moves between 85 % and all of its own alpha.
-      f.img.setAlpha(f.alpha * (0.85 + 0.15 * Math.sin(this.time * f.rate * 1.3 + f.phase)));
+      if (f.pulse) {
+        // A glint on the water: a soft rise and fall about once every 1.5-4 s, each on its own phase (well under 3 a second).
+        f.img.setAlpha(this.twinkle ? f.alpha * Math.max(0, Math.sin(this.time * f.rate * 2.2 + f.phase)) ** 3 : f.alpha * 0.4);
+      } else f.img.setAlpha(f.alpha * (0.85 + 0.15 * Math.sin(this.time * f.rate * 1.3 + f.phase)));
     }
   }
 
