@@ -16,6 +16,14 @@
 
 ## Nhật ký
 
+### 2026-11-27 — Hiệu ứng môi trường, thời tiết, phản hồi và không khí khu (fx-polish)
+
+✅ Nâng thẩm mỹ mọi hiệu ứng không phải skill trận theo nguyên tắc của chuẩn VFX skill, rồi làm nhẹ lại theo phản hồi chủ dự án. Điểm reviewer (TRƯỚC → SAU, thước ambient 5×2): mùa Farm 5 → 8 (3 lớp sâu, cánh/lá lật, gió); thời tiết + trời đêm 4 → 8 rồi U2b nhẹ nhàng 7 (mưa thưa, tuyết nhẹ, sương mù nhạt bằng giảm tương phản; tuyết mùa giảm ½ khi trời tuyết; API `host.weatherScope`); phản hồi thao tác Farm 5 → 9 (công thức riêng từng loại); Garden/Cloud/nâng bậc 4 → 7,5; Aquarium 3 → 7 (mưa chỉ trên mặt nước, nơi sâu không thời tiết, gợn nhiều vòng, cột trăng); Sảnh 3 → 7 (bỏ hạt vuông, đài phun, sao cổng, đèn thở, mây 3 dải); Adventure 4 → 7 (nền trận hạt có hình 2 dải, tìm chỗ bí mật 4 pha không che mặt). Mọi hiệu ứng theo Mức hiệu ứng (off 0, light ≈ ½) và Giảm chuyển động. Không đụng 134 skill trận, gameplay, save, content.
+📁 `src/ui/world/fxTextures.ts`, `fxLevel.ts`, `piecePlayer.ts`, `worldBursts.ts`, `upgradeSequence.ts`; `src/areas/farm/scene/fx/` (season*, burst*), `prefabs/NightSky.ts`; `src/ui/live/skyLayer.ts`, `skyLook.ts`, `src/styles/features/_skyweather.scss`; `src/areas/{garden,cloud,aquarium,plaza}/scene/*Fx*`; `src/areas/adventure/scene/battleAmbient*.ts`, `mapVfx.ts`, `secretFx.ts`; công cụ chụp `scripts/capture/fxShots.ts` + hook dev `src/app/devFx.ts`. Sổ vòng lặp `docs/agent-loop/fx-polish/` (design §G = phản hồi chủ dự án).
+🧪 `npm run check` xanh (206 file, 2627 test). FPS rAF khi máy rảnh ~60, p95 16,8 ms mọi cảnh đo. Ảnh trước/sau `art_inbox/fx_polish/compare/` (U1–U7), toàn bộ ảnh + báo cáo từng vòng ở `art_inbox/fx_polish/`, `art_inbox/agent-loop/fx-polish/`.
+⚠️ Tự quyết: thời tiết giữ một lớp DOM chung cho mọi khu (không vẽ trùng lớp Phaser); trần "nhẹ nhàng" §G.1 do Chỉ đạo đặt; nới tiêu chí nền trận (có tranh nền khu nên hạt chỉ cần đúng chất, đọc ở cỡ đầy đủ). Còn yếu: mưa và sương rất nhẹ (khó thấy ở ảnh thu nhỏ), giọt đài phun Sảnh nhạt, gợn mưa Aquarium nhỏ, cột trăng Aquarium mảnh. Lặp seed của công cụ chụp chưa đạt. Hook chụp nền trận hiện nhầm tranh nền (B1/B2) — chỉ ảnh hưởng công cụ.
+👉 Chủ dự án xem các tấm `art_inbox/fx_polish/compare/*.jpg` và chơi thử: Farm bốn mùa + mưa/tuyết/sương, Aquarium nơi có mặt nước và đáy vực khi mưa, Sảnh ngày/đêm, nâng bậc Cloud/Garden, trận Adventure.
+
 ### 2026-11-26 — Adventure: Sổ tay khám phá (bảng kỹ năng)
 
 ✅ Skill quái chỉ mở khi đã gặp một quái dùng nó trong trận (danh sách skill hoặc pha trùm); chưa gặp thì node "???" (hình mờ + dấu ?), bấm vào hiện gợi ý vùng có quái đó. Skill bạn đồng hành đang dùng được (ô dòng đã mở theo cấp, tuyệt kỹ, nút cây class đã mở) có dấu ✓ "Đội đã có". Cột lọc thêm mục "Sưu tập": thanh "Đã khám phá x/44 kỹ năng quái", lọc "Đội đã có" / "Chưa gặp"; số đếm mọi lựa chọn theo tab đang mở.

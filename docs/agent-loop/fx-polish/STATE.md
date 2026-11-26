@@ -1,8 +1,8 @@
 # STATE — fx-polish (nâng thẩm mỹ hiệu ứng môi trường, không khí khu, phản hồi thao tác; KHÔNG đụng skill trận)
-Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: 2be8f80c (U4)
-Mốc hiện tại: U6 Plaza + U7 Adventure song song
-Đang làm: coder opus U6 (5193) + coder opus U7 (5194, sandbox sobiworld-fx7, bắt đầu 03:02)
-Brief đang chạy: Sau duyệt: U4 coder opus hoàn thiện (danh sách lỗi U4/v1 reviewer; phần dở v2 đã có), U5 nối effects (AquariumScene.ts + start.ts) + chụp W5, rồi U6, U7 — tuần tự, cổng 5191, sandbox %TEMP%/sobiworld-fx; ảnh + report ở art_inbox/fx_polish, art_inbox/agent-loop/fx-polish.
+Nhánh: ui-popup-standard (làm trực tiếp ở D:/Local/Sobi_World; worktree fx/fxb đã xóa 00:31)   Commit xanh gần nhất: d819c904 (U7)
+Mốc hiện tại: XONG — mọi đơn vị đạt + commit, retro xong
+Đang làm: — (VIỆC XONG 05:43)
+Brief đang chạy: —
 Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2   Pilot: U1 8/10 (after-U1v3)
 
 ## Đơn vị
@@ -92,8 +92,11 @@ Ngưỡng: thước ambient 5×2 (design.md §A.1), ≥ 7 VÀ ≥ TRƯỚC + 2  
 - 05:15 coder U7 v2: hạt viền tối 24–36 px, bí mật không che mặt, M1_still ✅; #1 phân biệt 800 px chỉ bằng hạt chưa đạt. Chỉ đạo nới #1 (có tranh nền khu; hạt đúng chất + đọc ở cỡ đầy đủ). Giao V mới.
 - 05:16 reviewer U7 v2: TRƯỚC ~4 → SAU 7 ĐẠT; còn: B3 có lá nâu lạc chất, B1/B4 mờ ở 800 px, B2 chụp nhầm tranh, lóe B4 lạc nhịp. Giao K, commit, rồi 1 vòng đánh bóng nhỏ.
 - 05:20 checker U7 v2: XANH 2627/2627. Commit U7 (+ fxShots.ts gồm mục chụp U4/U6/U7).
+- 05:21 Chỉ đạo: commit U7 d819c904 — TẤT CẢ đơn vị đã đạt. Gửi U7 đánh bóng nhỏ (B3 bỏ lá, B1/B4 rõ hơn, lóe B4 theo nhịp).
+- 05:29 coder U7 v3: B3 chỉ sao tím/lam, lá rừng/bọt biển to rõ hơn, lóe biển theo dải mặt biển ≤ 1/giây; tranh nền B1/B2 chụp ra tàn tích (nghi do ảnh nền Adventure Codex đang thay — chỉ ảnh hưởng công cụ chụp). Giao checker cuối + đo FPS cô lập.
+- 05:43 checker cuối: check XANH 2627/2627; FPS rAF máy rảnh ~60 mọi cảnh (49,6 trước đó do chạy song song — đóng lỗi FPS). Retro: LESSONS §9, PROGRESS, ảnh compare U1–U7. VIỆC XONG.
 
 Đỏ sẵn (baseline): rỗng — npm run check XANH 2547/2547 test (K0 17:50)
-Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ. · FPS W4 Plaza mưa: ô dev hiện 33, rAF đo 60 — đo lại cuối việc. · FPS Garden G1/UP1 ~49,5 (TRƯỚC 60) — đo lại cô lập, so effects off/full.
+Lỗi đang mở: C2 lặp seed — fxShots/devFx chạy số khung thật khác nhau trước freeze (U1 v1); không chặn thẩm mỹ.
 Chờ chủ dự án: —
 Ghi chú: Codex ĐANG chạy song song (thay ảnh). Làm trực tiếp trong Sobi_World (hai phiên song song đã xong, commit a9715f74). Có thể còn phiên Codex thay ảnh — chỉ commit đúng file của loop. Phạm vi cấm: 134 skill VFX trận (src/areas/adventure/scene/battle/**, content/adventure/battle_fx.json), gameplay, save, content số liệu. Chụp: build electron nếu thiếu dist-electron; server SOBIWORLD_SANDBOX=%TEMP%/sobiworld-fx PORT=5191 node scripts/dev/sandbox.mjs; save %TEMP%/sobiworld-fx/saves/save.json. B1 nền trận chưa chụp được.

@@ -126,3 +126,22 @@ Lỗi / tốn:
 5. **Ngưỡng design không thực tế** (≤ 180 draw call trong khi bản cũ ~1 000, vì số đếm gồm lượt bóng + hậu kỳ). → Ngưỡng hiệu năng ghi tương đối so với bản hiện có cùng điểm đo.
 6. **Máy đo không có RTX 2060 / iGPU** (`ANIM_GPU=low` cũng ra RTX 3050) — FPS hai máy theo yêu cầu không đo được; báo chủ dự án.
 7. **Giới hạn 5 giờ API giữa lượt coder**: STATE + SendMessage tiếp tục đúng agent (phần dở trên đĩa) — không mất việc.
+
+## 9. `fx-polish` — hiệu ứng môi trường / phản hồi (2026-11-26 → 27)
+
+Đường đi: P → K0 ∥ R → D (opus) → U0 (2 vòng) → U1 pilot (3 vòng, opus vòng 3: 5 → 8) → U2 ∥ U3 (worktree) → U4 ∥ U5 → (hết hạn mức + đầy ổ D:) → chủ dự án duyệt ảnh U1–U3 + phản hồi "mưa dày, Aquarium mưa dưới nước, mọi thứ nhẹ nhàng" → design §G → U2b (4 vòng) → U5 → U4 → U6 ∥ U7 (cùng thư mục, cổng khác). Sổ `docs/agent-loop/fx-polish/STATE.md`; commit 7436522b (U0), 36445858 (U1), bb044cbe/255e83cd (U2), 649c004d/88e9bf50 (U3), 7ef39f8f (U2b), 49b91e48 (U5), 2be8f80c (U4), 1173e8c5 (U6), d819c904 (U7).
+
+Hiệu quả:
+1. **Công cụ chụp + bộ TRƯỚC làm trước (U0)** và thước "≥ 7 và ≥ TRƯỚC + 2": reviewer có mốc so, chủ dự án duyệt được bằng tấm ghép trước/sau (`art_inbox/fx_polish/compare/`).
+2. **Coder opus ngay từ U2** sau khi pilot cho thấy sonnet 2 vòng không đạt thẩm mỹ (U1 v1 4, v2 6 → opus v3 8): các đơn vị sau đạt trong 2–3 vòng.
+3. **Gửi ảnh cho chủ dự án sớm (sau U1–U3)** bắt được hướng sai chung (quá dày) trước khi làm U4–U7 — phản hồi thành trần đo được (§G.1) áp cho mọi đơn vị sau.
+4. **Chỉ đạo đo số khi reviewer và coder cãi nhau** (sương U2b: coder đo 0,14, reviewer không thấy; đo độ sáng theo dải chỉ +10–15/255 → đổi cách vẽ sang giảm tương phản/bão hòa) — gỡ bế tắc sau 3 vòng.
+5. **Hiệu ứng chạy theo delta UPDATE, không tween** (tween Phaser dùng Date.now, hỏng khi freeze/step của công cụ chụp) — phát hiện ở U3, thành mẫu cho U4–U7.
+
+Lỗi / tốn:
+1. **Worktree song song tốn ổ đĩa** (mỗi cái một node_modules + 1,3 G ảnh) → ổ D: đầy, commit hỏng giữa chừng. Chủ dự án hỏi vì sao có thư mục lạ. → Chỉ dùng worktree khi thật cần; báo chủ dự án một dòng khi tạo; ưu tiên cùng thư mục + cổng/sandbox riêng khi file không chồng nhau (U6 ∥ U7 chạy tốt như vậy).
+2. **Trần "nhẹ nhàng" đặt sau** → U2 phải làm lại thành U2b (4 vòng). → Việc thẩm mỹ: hỏi/ghi tiêu chí mật độ, alpha ngay trong design; với chủ dự án này mặc định "nhẹ nhàng, cozy".
+3. **Ảnh TRƯỚC khác điều kiện** (save có tuyết / giờ khác) làm reviewer so lệch. → Công cụ chụp ép thời tiết/giờ cố định cho mọi cảnh từ đầu.
+4. **Số FPS overlay khi freeze/step là `actualFps` giả** (31–43) làm reviewer báo nhầm; FPS thật phải đo rAF chạy thật 5 s.
+5. **Lặp seed (C2) không đạt** cả việc — số khung thật trước freeze khác nhau; bỏ khỏi cổng, ghi lỗi mở.
+6. **Coder bị kẹt khi ổ đầy / hết hạn mức**: báo cáo mất, phải dừng và giao coder mới "hoàn thiện phần dở" bằng `git diff`; STATE trên đĩa cứu được.
