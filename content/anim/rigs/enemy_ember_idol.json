@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_ember_idol_skin", "box": [-120, -377, 240, 380] },
-    "skin_attack": { "img": "rig_enemy_ember_idol_skin_attack", "box": [-248, -376, 496, 379] },
-    "skin_cast": { "img": "rig_enemy_ember_idol_skin_cast", "box": [-178, -395, 355, 398] },
-    "skin_hurt": { "img": "rig_enemy_ember_idol_skin_hurt", "box": [-143, -330, 285, 333] },
-    "skin_ko": { "img": "rig_enemy_ember_idol_skin_ko", "box": [-143, -262, 285, 265] },
-    "skin_victory": { "img": "rig_enemy_ember_idol_skin_victory", "box": [-176, -404, 351, 407] }
+    "skin": { "img": "rig_enemy_ember_idol_skin", "box": [-120, -375.5, 240, 378] },
+    "skin_attack": { "img": "rig_enemy_ember_idol_skin_attack", "box": [-246, -376, 492.5, 379] },
+    "skin_cast": { "img": "rig_enemy_ember_idol_skin_cast", "box": [-178, -389, 354.5, 391.5] },
+    "skin_hurt": { "img": "rig_enemy_ember_idol_skin_hurt", "box": [-142.5, -326, 284, 328.5] },
+    "skin_ko": { "img": "rig_enemy_ember_idol_skin_ko", "box": [-143, -259.5, 284.5, 262] },
+    "skin_victory": { "img": "rig_enemy_ember_idol_skin_victory", "box": [-176, -398, 350.5, 400.5] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

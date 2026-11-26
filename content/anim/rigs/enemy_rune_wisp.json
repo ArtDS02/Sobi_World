@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_rune_wisp_skin", "box": [-161, -363, 321, 366] },
-    "skin_attack": { "img": "rig_enemy_rune_wisp_skin_attack", "box": [-245, -335, 490, 338] },
-    "skin_cast": { "img": "rig_enemy_rune_wisp_skin_cast", "box": [-201, -442, 401, 445] },
-    "skin_hurt": { "img": "rig_enemy_rune_wisp_skin_hurt", "box": [-247, -295, 494, 298] },
-    "skin_ko": { "img": "rig_enemy_rune_wisp_skin_ko", "box": [-248, -221, 496, 224] },
-    "skin_victory": { "img": "rig_enemy_rune_wisp_skin_victory", "box": [-204, -403, 408, 406] }
+    "skin": { "img": "rig_enemy_rune_wisp_skin", "box": [-160, -363, 319, 366] },
+    "skin_attack": { "img": "rig_enemy_rune_wisp_skin_attack", "box": [-245, -333, 490, 336] },
+    "skin_cast": { "img": "rig_enemy_rune_wisp_skin_cast", "box": [-201, -440, 401, 443] },
+    "skin_hurt": { "img": "rig_enemy_rune_wisp_skin_hurt", "box": [-247, -290, 494, 292.5] },
+    "skin_ko": { "img": "rig_enemy_rune_wisp_skin_ko", "box": [-246, -221, 492.5, 223.5] },
+    "skin_victory": { "img": "rig_enemy_rune_wisp_skin_victory", "box": [-202, -403, 405, 406] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },

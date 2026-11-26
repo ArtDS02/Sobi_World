@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_tide_wraith_skin", "box": [-181, -411, 362, 413.5] },
-    "skin_attack": { "img": "rig_enemy_tide_wraith_skin_attack", "box": [-230, -386, 460, 389] },
-    "skin_cast": { "img": "rig_enemy_tide_wraith_skin_cast", "box": [-188.5, -445.5, 377.5, 448.5] },
-    "skin_hurt": { "img": "rig_enemy_tide_wraith_skin_hurt", "box": [-186, -400, 371, 403] },
-    "skin_ko": { "img": "rig_enemy_tide_wraith_skin_ko", "box": [-220, -278, 440, 281] },
-    "skin_victory": { "img": "rig_enemy_tide_wraith_skin_victory", "box": [-195, -459, 389, 462] }
+    "skin": { "img": "rig_enemy_tide_wraith_skin", "box": [-179, -411, 358, 414] },
+    "skin_attack": { "img": "rig_enemy_tide_wraith_skin_attack", "box": [-230, -385, 459.5, 387.5] },
+    "skin_cast": { "img": "rig_enemy_tide_wraith_skin_cast", "box": [-188, -446, 377, 448.5] },
+    "skin_hurt": { "img": "rig_enemy_tide_wraith_skin_hurt", "box": [-186, -397.5, 371, 400] },
+    "skin_ko": { "img": "rig_enemy_tide_wraith_skin_ko", "box": [-220, -274, 440, 276.5] },
+    "skin_victory": { "img": "rig_enemy_tide_wraith_skin_victory", "box": [-195, -456, 388.5, 459] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
