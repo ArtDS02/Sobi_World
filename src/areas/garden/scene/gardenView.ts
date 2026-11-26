@@ -124,7 +124,7 @@ export const GARDEN_VIEW = {
     behindBelowY: 250,
     critters: [
       { art: 'prop_animal_hen_cream', faceRight: true, height: 54, speed: 42, start: 0.1 },
-      { art: 'prop_animal_duck', faceRight: false, height: 58, speed: 34, start: 0.55 },
+      { art: 'prop_animal_duck', faceRight: true, height: 58, speed: 34, start: 0.55 },
     ],
     stretch: [0.04, 0.12],
     restMs: [1800, 5200],

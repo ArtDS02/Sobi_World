@@ -9,6 +9,7 @@ type Point = { x: number; y: number };
 
 interface Critter {
   img: Phaser.GameObjects.Image;
+  groundShadow: Phaser.GameObjects.Ellipse;
   faceRight: boolean;
   speed: number;
   /** Where on the loop it is (0..1). */
@@ -45,16 +46,19 @@ export class GardenLife {
       const key = scene.textures.exists(textureKey(c.art)) ? textureKey(c.art) : FALLBACK_PROP_KEY;
       const img = scene.add.image(p.x, p.y, key).setOrigin(0.5, 1);
       img.setScale(c.height / (img.height || c.height));
-      this.critters.push({ img, faceRight: c.faceRight, speed: c.speed, at });
+      const groundShadow = scene.add.ellipse(p.x, p.y, c.height * 0.35, c.height * 0.1, 0x655023, 0.22);
+      this.critters.push({ img, groundShadow, faceRight: c.faceRight, speed: c.speed, at });
       this.place(this.critters[k]!);
       scene.time.delayedCall(Phaser.Math.Between(400, 2400), () => this.next(this.critters[k]!));
     });
   }
 
   /** Behind the field on the top path, in front of it elsewhere. */
-  private place(c: Critter) {
+  private place(c: Critter, groundY = c.img.y) {
     const v = GARDEN_VIEW;
-    c.img.setDepth(c.img.y < v.life.behindBelowY ? v.depth.plot - 1 : v.depth.building + c.img.y * 0.01);
+    const depth = groundY < v.life.behindBelowY ? v.depth.plot - 1 : v.depth.building + groundY * 0.01;
+    c.img.setDepth(depth);
+    c.groundShadow.setPosition(c.img.x, groundY).setDepth(depth - 0.001);
   }
 
   /** Walk a stretch of the path (either way), then peck or rest, then go on. */
@@ -77,11 +81,11 @@ export class GardenLife {
         const p = along(v.path, state.t);
         c.img.setPosition(p.x, p.y + Math.abs(Math.sin(state.t * 400)) * -2);
         if (Math.abs(p.x - prev.x) > 0.2) c.img.setFlipX(p.x > prev.x !== c.faceRight);
-        this.place(c);
+        this.place(c, p.y);
       },
       onComplete: () => {
         c.at = ((target % 1) + 1) % 1;
-        if (Math.random() < v.peckChance) this.scene.tweens.add({ targets: c.img, angle: c.img.flipX ? 14 : -14, duration: 160, yoyo: true, repeat: 2 });
+        if (Math.random() < v.peckChance) this.scene.tweens.add({ targets: c.img, angle: c.img.flipX === c.faceRight ? -14 : 14, duration: 160, yoyo: true, repeat: 2 });
         this.scene.time.delayedCall(Phaser.Math.Between(v.restMs[0], v.restMs[1]), () => this.next(c));
       },
     });

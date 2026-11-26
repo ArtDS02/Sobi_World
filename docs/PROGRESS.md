@@ -14,6 +14,12 @@
 
 ## Nhật ký
 
+### 2026-11-26 — Garden: gà kem và vịt cổ xanh nét mềm (decision 067)
+
+✅ Thay hai sprite pixel đang dùng ở Garden. Giữ dáng và màu nhận diện, đặt bóng nhỏ trên đường, sửa hướng lật của vịt và hướng cúi khi mổ. Codex tự chọn, chủ dự án chưa duyệt.
+🧪 Sandbox 1600×900, kiểm dải khung di chuyển và bấm Bác Vịt Cần. Cửa hàng Aquarium cũng hiện đúng chân dung gà kem. Ảnh ở `art_inbox/.codex/redo/garden-05-ga-vit/`.
+⚠️ Hai biến thể gà nâu và trắng đã có ứng viên nhưng chưa thấy cảnh dùng, giữ ở thư mục làm việc.
+
 ### 2026-11-26 — Garden: chín mẫu khuôn và công trình theo decision 066
 
 ✅ Vẽ lại 24 ảnh máy xay, thùng ủ và vòi tưới của tám mẫu cùng chín khuôn. Đo riêng tâm lòng đất trên từng mẫu, đặt bóng cây tại tâm. Dời vòi theo mẫu ra khỏi nút Garden và xuống vùng đất trống. Tinh Tú dùng công trình thường nhuộm lam dịu theo ánh sáng đêm.
