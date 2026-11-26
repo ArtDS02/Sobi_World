@@ -7,6 +7,7 @@ import { FEEDBACK } from '../config/feedback';
 import type { GiftBox } from '../../logic/types';
 import type { Point } from '../view/giftPlacement';
 import { FALLBACK_PROP_KEY, textureKey } from '../view/textureKeys';
+import { addContactShadow } from './ObjectDecor';
 
 export const GIFT_ID_DATA = 'giftId';
 const G = FEEDBACK.GIFT;
@@ -50,6 +51,11 @@ export class GiftBoxes {
         .setInteractive({ useHandCursor: true });
       img.setScale(G.displayPx / img.height);
       img.setData('baseScale', img.scaleX).setData('baseY', at.y);
+      const ground = addContactShadow(this.scene, img, 0.22);
+      ground.refresh();
+      ground.image.setAlpha(0.64);
+      img.setData('groundShadow', ground.image);
+      img.once(Phaser.GameObjects.Events.DESTROY, () => ground.image.destroy());
       this.boxes.set(box.id, img);
       this.idle(img);
     }
@@ -72,6 +78,8 @@ export class GiftBoxes {
   spawn(id: string, delayMs: number) {
     const img = this.boxes.get(id);
     if (!img) return;
+    const ground = img.getData('groundShadow') as Phaser.GameObjects.Image;
+    ground.setVisible(false);
     const base = img.getData('baseScale') as number;
     this.scene.tweens.killTweensOf(img);
     img
@@ -88,6 +96,7 @@ export class GiftBoxes {
       targets: img,
       delay: delayMs + G.anticipationMs,
       tweens: steps,
+      onStart: () => ground.setVisible(true),
       onComplete: () => this.idle(img),
     });
   }
@@ -112,6 +121,7 @@ export class GiftBoxes {
   /** Removed from the save: wait for the open animation, or vanish (reduceMotion / no event). */
   private leave(id: string, img: Phaser.GameObjects.Image) {
     img.disableInteractive();
+    (img.getData('groundShadow') as Phaser.GameObjects.Image).setVisible(false);
     this.leaving.set(id, img);
     if (this.reduceMotion()) return this.drop(id);
     const total = G.open.squeezeMs + G.open.popMs;

@@ -62,6 +62,7 @@ export class Ambient {
     if (this.paused) return;
     // Clouds wrap across the visible world (the camera may show more than the design frame).
     const view = this.scene.cameras.main.worldView;
+    if (view.width <= 0) return; // The camera has not rendered its first view yet.
     for (const c of this.drifting) c.x = driftX(c.x, c.displayWidth / 2, view.right, dtMs, view.x);
   }
 }
