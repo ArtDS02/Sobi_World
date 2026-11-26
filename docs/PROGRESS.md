@@ -15,7 +15,7 @@
 ## Nhật ký
 
 ### 2026-11-26 — Thử style mới cho Garden (nhánh garden-style-trial) — ✅ chủ dự án duyệt style (decision 066)
-Sau duyệt: bỏ nhịp phóng to / thu nhỏ của cây chín ở Garden, chỉ còn đung đưa.
+Sau duyệt: bỏ nhịp phóng to / thu nhỏ của cây chín ở Garden, chỉ còn đung đưa; bóng cây đặt cố định ở tâm lòng đất (chủ dự án chốt). Đã commit trên `ui-popup-standard`. `npm run check` ở thư mục chính 2544 / 2544; ESLint bỏ qua `art_inbox/`.
 ✅ Ảnh Codex (sửa từ ảnh cũ): máy xay, thùng ủ, vòi tưới cấp gốc, ô đất khô / ướt, 52 ảnh cây không còn cụm đất. Ô lớn hơn 25% (chủ dự án chọn), lưới đẩy lên để không đè bảng gỗ, cây căn theo gốc (`plantFoot.ts`), bóng bám chân (`contactShadow.ts`).
 🧪 `npm run check` xanh 2538 / 2538. Playwright + Chrome, 1600×900, save thử sửa tạm: 3 khu đủ 13 cây × 4 giai đoạn, bấm 1 ô hàng 2 mở đúng ô. Chưa xem: chuyển động đung đưa, 9 mẫu ô khác, cửa sổ cỡ khác, Electron, e2e.
 ⚠️ Còn ảnh cũ: vòi tưới cấp 2–5, công trình và ô của các mẫu, nền theo mẫu, hoa Cloud. Chưa có decision đổi chuẩn style (đang là decision 022).

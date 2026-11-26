@@ -18,6 +18,9 @@ decision 022 cho nhóm này). Heo, cá, nhân vật, quái, icon, UI, hiệu ứ
 - Garden: ô lớn hơn 25% (`plotScale` 1), lưới `x 446, y 274, bước 174 × 88`. Cây chỉ đung đưa, không phóng to thu nhỏ.
 - Cách làm ảnh: Codex **sửa từ ảnh đã duyệt**, lưu ở `art_inbox/.codex/`; brief mẫu trong `style-pilot/`.
 
+- Bóng của cây (chủ dự án chốt): luôn nằm ở **tâm lòng đất** của ô, dẹt 2:1, chỉ đổi bề rộng theo cây và không chạm viền;
+  cây đứng trên tâm bóng. Không đặt bóng chạy theo chân cây.
+
 ## Còn phải làm
 - Garden: vòi tưới cấp 2–5, ô / công trình / nền của các mẫu, cảnh theo bậc.
 - Các khu khác: làm từng khu và duyệt từng khu (Cloud cần thử ô mây và hoa trước). Chưa khu nào ngoài Garden được đổi.
