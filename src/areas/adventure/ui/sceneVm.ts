@@ -4,6 +4,7 @@ import { HOUR_MS, isNight } from '../../../core/clock';
 import { TIME } from '../../../core/config/time';
 import type { WorldSave } from '../../../core/save/world';
 import { exitLock, groupEnemies, groupKey, portalLit } from '../logic/actions/trip';
+import { arenaOf } from '../logic/arena';
 import { CAMP_ART } from '../logic/art';
 import { ENEMIES, MAPS, RIFT, ZONES, ZONE_LIST } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
@@ -23,6 +24,9 @@ export function sceneVm(world: WorldSave | null, now: number, paused: boolean, z
   const a = adventureOf(world);
   const run = a.run;
   const zone = ZONES[run?.zoneId ?? zoneId] ?? ZONE_LIST[0]!;
+  // A battle, and the board of the one just won, stand on the zone's arena; the walk and the summary keep the card's picture.
+  const fought = run?.report ? run.report.kind === 'boss' : run?.phase === 'battle' ? MAPS[run.mapId]?.groups.find((g) => `${run.mapId}/${g.id}` === run.fighting)?.kind === 'boss' : null;
+  const picture = run && fought !== null ? arenaOf(zone, run.mapId, fought === true) : zone.backdrop;
   const base = {
     leader: a.leader,
     followers: (run?.team ?? []).map((m) => ({ art: m.art, down: m.hp <= 0 })),
@@ -30,7 +34,7 @@ export function sceneVm(world: WorldSave | null, now: number, paused: boolean, z
     openedChests: a.openedChests,
     foundSecrets: a.foundSecrets,
     litPuzzles: a.litPuzzles,
-    backdrop: run?.rift ? RIFT.backdrop : run ? zone.backdrop : CAMP_ART.backdrop,
+    backdrop: run?.rift ? RIFT.backdrop : run ? picture : CAMP_ART.backdrop,
     now,
     sky: skyOf(now, localOffsetMs(now)),
     paused,

@@ -174,6 +174,8 @@ export const battleFxFileSchema = z
     creatures: z.record(assetId, z.strictObject({ facing: z.enum(FACING_VALUES).optional(), body: z.enum(BODY_VALUES).optional(),
       /** A boss that towers over the field: a bigger box, its escorts stand aside. */
       giant: z.boolean().optional(),
+      /** How much bigger than the plain box of its rank it stands in a battle (its picture leaves room in the box, or it should look mightier). */
+      battleScale: z.number().min(0.5).max(2).optional(),
       /** How much bigger than its kind it stands on the world map. */
       mapScale: z.number().min(0.5).max(3).optional(),
       /** The art of its later phases, in order (phase 2 first); each is drawn like this one. */

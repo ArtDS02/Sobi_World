@@ -27,6 +27,8 @@
   "creatures": {
     "enemy_mossling": { "body": "sprout" },
     "enemy_thorn_sprout": { "body": "sprout" },
+    "enemy_forest_wolf": { "battleScale": 1.45 },
+    "enemy_wolf_alpha": { "battleScale": 1.45 },
     "enemy_gale_sparrow": { "body": "flyer" },
     "enemy_old_treant": { "body": "heavy", "giant": true, "mapScale": 1.6, "phases": ["enemy_old_treant_p2"] },
     "enemy_cliff_hawk": { "body": "flyer" },

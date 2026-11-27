@@ -884,15 +884,17 @@ $adv-pink: #ef5a78;
   &__body.is-hurt &__unit-hurt { opacity: 1; }
   &__body.is-hurt &__face:has(&__unit-hurt) > &__unit-art:not(&__unit-hurt) { opacity: 0; }
   // Every creature is drawn looking right (motionProfiles.ART_FACING): a unit is mirrored only when its picture looks the wrong way.
+  // A scaled box leaves more air over the picture: the name plate comes down by the extra.
+  &__unit[style*='--unit-scale'] &__plate { margin-bottom: calc((1 - var(--unit-scale, 1)) * 4.4rem); }
   &__unit.is-mirrored &__face { transform: scaleX(-1); }
   // The Phaser battle stage draws the fighters (decision 042): the DOM keeps their boxes (the layout, the markers) but not their pictures.
   .adventure-host.has-stage &__face { visibility: hidden; }
 
-  &__unit-art { display: block; width: 10rem; height: 10rem; object-fit: contain; object-position: bottom; }
-  &__unit.is-elite &__unit-art { width: 12rem; height: 12rem; }
-  &__unit.is-boss &__unit-art { width: 15.5rem; height: 15.5rem; }
+  &__unit-art { display: block; width: calc(10rem * var(--unit-scale, 1)); height: calc(10rem * var(--unit-scale, 1)); object-fit: contain; object-position: bottom; }
+  &__unit.is-elite &__unit-art { width: calc(12rem * var(--unit-scale, 1)); height: calc(12rem * var(--unit-scale, 1)); }
+  &__unit.is-boss &__unit-art { width: calc(15.5rem * var(--unit-scale, 1)); height: calc(15.5rem * var(--unit-scale, 1)); }
   // A boss that towers over the party (`creatures.<art>.giant`).
-  &__unit.is-boss.is-giant &__unit-art { width: 24rem; height: 24rem; }
+  &__unit.is-boss.is-giant &__unit-art { width: calc(24rem * var(--unit-scale, 1)); height: calc(24rem * var(--unit-scale, 1)); }
 
   // ---- nameplate over the head
   &__plate {
@@ -1286,10 +1288,10 @@ $adv-pink: #ef5a78;
 .adv-reticle--side.is-ally .adv-reticle__x::after { box-shadow: 0 0 0 2px #2e9d6a, 0 0 8px rgba(80, 220, 150, 0.9); }
 
 @include mq-short {
-  .adventure-ui__unit-art { width: 6.5rem; height: 6.5rem; }
-  .adventure-ui__unit.is-elite .adventure-ui__unit-art { width: 7.5rem; height: 7.5rem; }
-  .adventure-ui__unit.is-boss .adventure-ui__unit-art { width: 9.5rem; height: 9.5rem; }
-  .adventure-ui__unit.is-boss.is-giant .adventure-ui__unit-art { width: 15rem; height: 15rem; }
+  .adventure-ui__unit-art { width: calc(6.5rem * var(--unit-scale, 1)); height: calc(6.5rem * var(--unit-scale, 1)); }
+  .adventure-ui__unit.is-elite .adventure-ui__unit-art { width: calc(7.5rem * var(--unit-scale, 1)); height: calc(7.5rem * var(--unit-scale, 1)); }
+  .adventure-ui__unit.is-boss .adventure-ui__unit-art { width: calc(9.5rem * var(--unit-scale, 1)); height: calc(9.5rem * var(--unit-scale, 1)); }
+  .adventure-ui__unit.is-boss.is-giant .adventure-ui__unit-art { width: calc(15rem * var(--unit-scale, 1)); height: calc(15rem * var(--unit-scale, 1)); }
   .adventure-ui__field { bottom: 7.4rem; }
   .adventure-ui__dock { grid-template-columns: 19rem minmax(0, 1fr) 6.5rem; }
   .adventure-ui__attack { width: 6.5rem; height: 6.5rem; .adv-icon { width: 2.2rem; height: 2.2rem; } }

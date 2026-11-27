@@ -16,6 +16,12 @@
 
 ## Nhật ký
 
+### 2026-11-27 — Adventure: nền trận Rừng (đợt 1A của `docs/ADVENTURE_UPDATE_PLAN.md`)
+✅ Hai nền Codex gói A vào game: `bg_battle_forest` (trận thường), `bg_battle_forest_boss` (trận trùm vùng). `zones.json` thêm `arena {normal, boss, maps?}`; chọn sân ở `logic/arena.ts`. Bảng thưởng sau trận giữ sân; đi map, thẻ khu, tổng kết vẫn dùng `backdrop`. Khu chưa khai `arena` và Vết Nứt giữ như cũ. Không đổi save, id cũ, gameplay.
+🧪 `npm run check` xanh trên riêng phần được commit (2659 test); chơi trên save tạm 1600×900: trận sói và trận Cổ Thụ (hai pha, bảng thưởng), 0 lỗi trang. Ảnh: `art_inbox/.codex/monsters/nen/bao-cao/trong-game/`.
+➕ Chủ dự án thấy Sói Đêm nhỏ hơn heo: thêm `creatures.<art>.battleScale` (`battle_fx.json`), Sói Đêm 1,45; thanh tên hạ theo. Sói Đầu Đàn 1,45 (tạm, art cũ; căn lại khi có ảnh mới) để lớn hơn sói thường đi cùng.
+⚠️ Lá bay và đốm vàng của không khí Rừng chưa chỉnh theo nền u tối. Chưa chụp màn thấp, chưa đo FPS, chưa thử desktop. Biến thể `thuong-2` chưa làm. Chưa có decision thay 086.
+
 ### 2026-11-27 — Adventure: thử art quái tha hóa trong game (Sói Đêm, Cổ Thụ)
 ✅ Bộ prompt vẽ lại 81 quái (`art_inbox/.codex/monsters/`, ngoài git); Codex vẽ gói 00, chủ dự án duyệt Sói Đêm + Cổ Thụ. Thử vào game, giữ nguyên id: ảnh map, 6 `cb_*`, 6 ảnh skin rig, 2 rig JSON, cỡ riêng Cổ Thụ trong `_adventure.scss` (đánh dấu `TRIAL`).
 ↩️ Hoàn tác: `python art_inbox/.codex/monsters/trial/apply.py --restore`.

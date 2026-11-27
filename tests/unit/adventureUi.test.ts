@@ -6,7 +6,8 @@ import { adventureArea } from '../../src/areas/adventure';
 import { claimStarter, collectLoot, starterGift } from '../../src/areas/adventure/logic/actions/camp';
 import { battleAct, engage, startRun } from '../../src/areas/adventure/logic/actions/run';
 import { simulateRuns, GEAR_TIERS } from '../../src/areas/adventure/logic/battleSim';
-import { MAPS } from '../../src/areas/adventure/logic/config/content';
+import { arenaOf } from '../../src/areas/adventure/logic/arena';
+import { MAPS, ZONES } from '../../src/areas/adventure/logic/config/content';
 import { tileCenter } from '../../src/areas/adventure/logic/maps';
 import { adventureOf } from '../../src/areas/adventure/logic/save/lens';
 import { battleVm, effectOn, logLine } from '../../src/areas/adventure/ui/battleVm';
@@ -180,6 +181,22 @@ describe('view-models', () => {
     const next = adventureOf(after).run!;
     expect(next.phase === 'battle' ? battleVm(after, next)!.log.length : 1).toBeGreaterThan(0);
     expect(logLine({ type: 'damage', actor: 'a', target: 'b', amount: 7, crit: true, mult: 1.5, skillId: null, absorbed: 0, element: 'FIRE' }, (id) => id)).toContain('chí mạng');
+  });
+
+  it('a battle stands on the arena of its zone: the lair for the boss, the open ground for the rest; the walk keeps the card picture', () => {
+    const start = ok(startRun(world(), { zoneId: 'zone_forest', keys: [entry.key], roster: [entry] }, ctxAt(T0)));
+    expect(sceneVm(start, T0, false, 'zone_forest')!.backdrop).toBe('bg_adventure_forest');
+    const F1 = MAPS.map_forest_edge!;
+    const g = F1.groups.find((x) => x.kind === 'normal')!;
+    const fight = ok(engage(start, { ...tileCenter(F1, g.x, g.y), groupId: g.id }, ctxAt(T0)));
+    expect(sceneVm(fight, T0, false, 'zone_forest')!.backdrop).toBe('bg_battle_forest');
+
+    const zone = ZONES.zone_forest!;
+    expect(arenaOf(zone, 'map_forest_heart', true)).toBe('bg_battle_forest_boss');
+    const own = { ...zone, arena: { ...zone.arena!, maps: { map_forest_marsh: 'bg_adventure_coast' } } };
+    expect(arenaOf(own, 'map_forest_marsh', false)).toBe('bg_adventure_coast');
+    expect(arenaOf(own, 'map_forest_marsh', true)).toBe('bg_battle_forest_boss');
+    expect(arenaOf(ZONES.zone_mountain!, 'map_mountain_foot', true)).toBe('bg_adventure_mountain');
   });
 
   it('the summary lists experience, SP, coins, level-ups and the loot', () => {

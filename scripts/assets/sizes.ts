@@ -138,6 +138,9 @@ for (const enemy of ['mossling', 'thorn_sprout', 'gale_sparrow', 'ember_fox', 'd
 CATALOGUE_SIZES.enemy_old_treant = { width: 320, height: 360 };
 CATALOGUE_SIZES.enemy_old_treant_p2 = { width: 320, height: 360 };
 CATALOGUE_SIZES.bg_adventure_forest = { width: 1600, height: 900 };
+// Battle arenas (zones.json → arena), apart from the zone card's picture.
+CATALOGUE_SIZES.bg_battle_forest = { width: 1600, height: 900 };
+CATALOGUE_SIZES.bg_battle_forest_boss = { width: 1600, height: 900 };
 
 // Sobi Adventure (GĐ11): the mountain and the ruins.
 for (const enemy of ['rock_beetle', 'cliff_hawk', 'lava_newt', 'snow_goat', 'stone_sentinel', 'rune_wisp', 'tide_wraith', 'ember_idol']) CATALOGUE_SIZES[`enemy_${enemy}`] = { width: 192, height: 192 };

@@ -6,6 +6,7 @@
       "descVi": "Khu rừng đầu tiên: ba khu, đường chính qua cây cầu, lối phụ sau gai và dây leo. Trùm Cổ Thụ Giận Dữ ở Lõi Rừng. Phù hợp đội cấp 1–10.",
       "fromWorldLevel": 8,
       "backdrop": "bg_adventure_forest",
+      "arena": { "normal": "bg_battle_forest", "boss": "bg_battle_forest_boss" },
       "maps": ["map_forest_edge", "map_forest_deep", "map_forest_heart"],
       "levels": [1, 10],
       "branches": ["map_forest_hollow", "map_forest_falls", "map_forest_marsh"]

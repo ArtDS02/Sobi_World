@@ -64,6 +64,7 @@ export const adventureArtIds = (): string[] => [
   ...Object.values(AREA_HUD_ART),
   ...ENEMY_LIST.map((e) => e.art),
   ...ZONE_LIST.map((z) => z.backdrop),
+  ...ZONE_LIST.flatMap((z) => (z.arena ? [z.arena.normal, z.arena.boss, ...Object.values(z.arena.maps ?? {})] : [])),
   ...ADVENTURE_ITEM_IDS.map(itemArtId),
   ...PROP_LIST.map((p) => p.art),
   ...Object.keys(THING_ART),

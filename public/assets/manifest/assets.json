@@ -10832,6 +10832,16 @@
       "asset": "environment/bg_adventure_coast.png"
     },
     {
+      "id": "bg_battle_forest",
+      "status": "production",
+      "asset": "environment/bg_battle_forest.png"
+    },
+    {
+      "id": "bg_battle_forest_boss",
+      "status": "production",
+      "asset": "environment/bg_battle_forest_boss.png"
+    },
+    {
       "id": "bg_first_guardians",
       "status": "production",
       "asset": "environment/bg_first_guardians.png"
