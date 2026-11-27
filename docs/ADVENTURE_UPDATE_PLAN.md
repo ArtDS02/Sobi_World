@@ -193,6 +193,7 @@ Skill Cộng Hưởng của mảnh giữ vị trí cũ (cùng bước E, F cho 4
 
 ### 8.3 Chủ dự án đã duyệt (2026-11-28)
 > 2026-11-28: bước B đã vào game (`docs/decisions/090-co-quai-theo-bac.md`), chờ duyệt trong game.
+> Chủ dự án hoãn chơi thử và cho làm tiếp, sẽ phản hồi một lượt. Bước C: bản thảo `docs/ADVENTURE_GUARD_BLUEPRINT.md`. Bước E (phần rương): số nháp `docs/ADVENTURE_REWARD_DRAFT.md`. Cả hai chờ duyệt. Bước D, F chưa bắt đầu.
 
 - [x] Phần không gian (dời quái, kho, phong ấn) làm cùng map 2D. Không phong ấn tạm trên map cũ.
 - [x] Đường tới Biển (Y2): Thác Rêu và Đầm Sương giữ lối xuyên qua mở, Trùm Phụ ở đó canh kho ngay trong map như Rạn San Hô (Q4). Đây là ngoại lệ của yêu cầu "Trùm Phụ canh lối vào vùng phụ" (`docs/ENEMY_RANK_PROPOSAL.md` mục 1.2).

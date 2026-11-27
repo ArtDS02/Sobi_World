@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Adventure: bản thảo bước C (sơ đồ canh giữ, quy cách map 2D) và số nháp rương (bước E)
+✅ `docs/ADVENTURE_GUARD_BLUEPRINT.md` (kèm 4 sơ đồ ở `docs/adventure_blueprint/`), `docs/ADVENTURE_REWARD_DRAFT.md`; prompt Codex khu Biển `art_inbox/.codex/monsters/PROMPT-BIEN.md` (ngoài git). Chỉ tài liệu, không đổi code hay dữ liệu.
+⚠️ Số rương và tiền chưa so với kinh nghiệm đánh trận; mảnh nguyên tố chưa vào phần E.
+⏭️ Chờ chủ dự án: chơi thử (bước A, B), duyệt hai bản thảo. Bước D cần tranh chuẩn và bộ asset thử.
+
 ### 2026-11-28 — Adventure: quái trên map đứng dáng idle; bấm Space mới vào trận
 ✅ Ảnh quái trên map lấy từ tư thế idle thay cho prowl (19 ảnh, đo lại `art_extents.json`; decision 089). Đi vào vùng chạm không còn tự vào trận: hiện gợi ý "Giao chiến: <tên>", bấm Space / E mới đánh (decision 091). Không đổi save, luật trận.
 🧪 `npm run check` xanh. Thử trên save tạm với Sói Đêm: đi xuyên không vào trận, Space vào trận, bỏ chạy không tự vào lại.
