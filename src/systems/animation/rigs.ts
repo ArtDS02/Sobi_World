@@ -13,6 +13,7 @@ import enemyLavaNewt from '../../../content/anim/rigs/enemy_lava_newt.json';
 import enemyMagmaDrake from '../../../content/anim/rigs/enemy_magma_drake.json';
 import enemyMossling from '../../../content/anim/rigs/enemy_mossling.json';
 import enemyOldTreant from '../../../content/anim/rigs/enemy_old_treant.json';
+import enemyOldTreantP2 from '../../../content/anim/rigs/enemy_old_treant_p2.json';
 import enemyOreGolem from '../../../content/anim/rigs/enemy_ore_golem.json';
 import enemyRockBeetle from '../../../content/anim/rigs/enemy_rock_beetle.json';
 import enemyRuneWisp from '../../../content/anim/rigs/enemy_rune_wisp.json';
@@ -46,7 +47,7 @@ import pigUnicorn from '../../../content/anim/rigs/pig_unicorn.json';
 import pigValkyrie from '../../../content/anim/rigs/pig_valkyrie.json';
 import pigVampire from '../../../content/anim/rigs/pig_vampire.json';
 
-const RAW: readonly unknown[] = [enemyAncientGuardian, enemyBrambleBoar, enemyCliffHawk, enemyDewFrog, enemyEmberFox, enemyEmberIdol, enemyForestWolf, enemyGaleSparrow, enemyLavaNewt, enemyMagmaDrake, enemyMossling, enemyOldTreant, enemyOreGolem, enemyRockBeetle, enemyRuneWisp, enemyShadowPriest, enemySnowGoat, enemyStoneSentinel, enemyThornSprout, enemyThunderRam, enemyTideWraith, enemyWolfAlpha, fishBetta, fishPufferfish, octopus, pigBoar, pigCrystal, pigDragon, pigGalaxy, pigHedgehog, pigKnight, pigNinja, pigPhoenix, pigPirate, pigPoseidon, pigRobot, pigSamurai, pigSunflower, pigThienlong, pigTiger, pigTurtle, pigUnicorn, pigValkyrie, pigVampire];
+const RAW: readonly unknown[] = [enemyAncientGuardian, enemyBrambleBoar, enemyCliffHawk, enemyDewFrog, enemyEmberFox, enemyEmberIdol, enemyForestWolf, enemyGaleSparrow, enemyLavaNewt, enemyMagmaDrake, enemyMossling, enemyOldTreant, enemyOldTreantP2, enemyOreGolem, enemyRockBeetle, enemyRuneWisp, enemyShadowPriest, enemySnowGoat, enemyStoneSentinel, enemyThornSprout, enemyThunderRam, enemyTideWraith, enemyWolfAlpha, fishBetta, fishPufferfish, octopus, pigBoar, pigCrystal, pigDragon, pigGalaxy, pigHedgehog, pigKnight, pigNinja, pigPhoenix, pigPirate, pigPoseidon, pigRobot, pigSamurai, pigSunflower, pigThienlong, pigTiger, pigTurtle, pigUnicorn, pigValkyrie, pigVampire];
 
 function load(): ReadonlyMap<string, RigData> {
   const out = new Map<string, RigData>();

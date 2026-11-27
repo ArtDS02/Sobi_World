@@ -10,8 +10,10 @@ import type { PlayingStep } from '../../ui/battleFxView';
 import { actImages } from '../../../../../content/schemas/adventure/battleScript';
 import { BATTLE_FX } from '../../logic/config/content';
 import { stepPlan, type CueSound, type FxCue } from '../../ui/battlePlan';
-import { rigOf } from '../../../../systems/animation';
+import { rigImages, rigOf } from '../../../../systems/animation';
 import { perfOf } from '../../ui/battlePerf';
+import { phaseLook } from '../../ui/battlePhase';
+import { creatureOf, baseArt } from '../../ui/motionProfiles';
 import { poseOf, type BodyPose, type PoseAnchor } from '../../ui/battlePose';
 import { BattleUnits, type StageUnit } from './battleUnits';
 import { FxPlayer, type FxAnchor } from './fxPlayer';
@@ -20,6 +22,11 @@ import { StatusBadges } from './statusBadges';
 import { TurnMarker } from './turnMarker';
 
 export const BATTLE_SCENE_KEY = 'adventure-battle';
+
+const rigPictures = (art: string): string[] => {
+  const rig = rigOf(art);
+  return rig ? rigImages(rig) : [];
+};
 
 /** What the battle's UI tells the stage every frame. */
 export interface BattleStageState {
@@ -165,6 +172,15 @@ export class BattleScene extends Phaser.Scene {
     const poseSides = this.poseSides;
     poseAnchors.clear();
     poseSides.clear();
+    // A boss that changes its drawing with its phase keeps the old one until the blow that turns it has landed.
+    const turning = new Set<string>();
+    for (const u of units) {
+      for (const later of creatureOf(u.art)?.phases ?? []) for (const id of [`cb_${later}_idle`, ...rigPictures(later)]) this.want(id);
+      if (baseArt(u.art) === u.art) continue;
+      const look = phaseLook(u.id, u.art, p.motion.marks, t, p.motion.speed);
+      u.art = look.art;
+      if (look.transforming && !s.reduce) turning.add(u.id);
+    }
     for (const u of units) {
       poseAnchors.set(u.id, { side: u.side, art: u.art, feet: u.feet, width: u.width, frozen: !u.down && this.badges.frozenBody(u.statuses), swaying: !u.down && this.badges.swaying(u.statuses), low: u.low === true && !u.down, boss: u.boss === true, rigged: rigOf(u.art) !== null });
       poseSides.set(u.id, u.side);
@@ -174,7 +190,9 @@ export class BattleScene extends Phaser.Scene {
       this.want(u.art);
       const pose = s.reduce ? null : holding && this.held.has(u.id) ? this.held.get(u.id)! : poseOf(u.id, poseAnchors.get(u.id)!, poseAnchors, p, t, now, poseSides);
       if (!holding) this.held.set(u.id, pose);
-      this.units.apply(u, pose, now, this.badges.tintOf(u.statuses), perfOf(u.id, p, t, pose?.posture ?? 'idle', u.down));
+      const shown = pose && turning.has(u.id) ? { ...pose, posture: 'victory' as const } : pose;
+      const want = turning.has(u.id) && !u.down ? { action: 'victory' as const, key: `${p.key}:transform` } : perfOf(u.id, p, t, pose?.posture ?? 'idle', u.down);
+      this.units.apply(u, shown, now, this.badges.tintOf(u.statuses), want);
     }
     const fxAnchors = new Map<string, FxAnchor>(
       units.map((u) => [

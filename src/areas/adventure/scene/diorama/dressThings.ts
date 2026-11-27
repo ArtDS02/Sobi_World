@@ -3,7 +3,7 @@
 // area (stones, gates, springs, travellers, exits…) and the enemy groups and chests (foes.ts brings those to life).
 // Pictures come by id through the host's resolver; what each thing shows follows the scene state, as in the 2D map (`thingArt`).
 import * as THREE from 'three';
-import { ENEMIES, PROPS, type AreaMap } from '../../logic/config/content';
+import { BATTLE_FX, ENEMIES, PROPS, type AreaMap } from '../../logic/config/content';
 import { thingsOf } from '../../logic/maps';
 import { decorOf } from '../../logic/scenery';
 import { chestArt, exitArt, MIMIC_ART } from '../mapKit';
@@ -248,7 +248,7 @@ export async function dressThings(art: ArtFn, map: AreaMap, g: Grid, u: CardUnif
     const id = view?.art ?? ENEMIES[gr.pool[0]?.enemies[0] ?? '']?.art;
     const card = id ? await cardOf(art, id, true, undefined, SPRITE) : null;
     if (!card) continue;
-    foes.addFoe({ id: gr.id, card, mimic, x: gr.x + 0.5, z: gr.y + 0.9, h: view?.size || FOE_H[gr.kind ?? 'normal'] || 1.7, phase: hash2(gr.x, gr.y, 22) * 6 });
+    foes.addFoe({ id: gr.id, card, mimic, x: gr.x + 0.5, z: gr.y + 0.9, h: (view?.size || FOE_H[gr.kind ?? 'normal'] || 1.7) * ((id && BATTLE_FX.creatures[id]?.mapScale) || 1), phase: hash2(gr.x, gr.y, 22) * 6 });
     if (view) foes.setFoe(gr.id, { asleep: view.asleep, defeated: view.defeated, golden: !!view.affix?.golden, disguised: view.disguised });
   }
   for (const c of map.chests) {

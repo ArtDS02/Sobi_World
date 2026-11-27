@@ -20,6 +20,7 @@ import { logLine } from './battleLog';
 import type { Run } from '../logic/state';
 import type { ClassId } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
+import { phaseArt } from './motionProfiles';
 import { ACTION_ART, elementName, errorText, foeBadgeArt, nameOfItem, skillArt, statusArt, statusDesc, statusName } from './vmKit';
 
 export interface StatusVm {
@@ -158,7 +159,7 @@ function unitVm(battle: BattleState, c: Combatant, activeId: string | null, ally
     id: c.id,
     side: c.side,
     name: c.name,
-    art: enemy?.art ?? ally?.art ?? '',
+    art: enemy ? phaseArt(enemy.art, c.phase) : (ally?.art ?? ''),
     elements: [c.element, ...(c.element2 ? [c.element2] : [])],
     level: ally?.level ?? null,
     expPercent: ally?.expPercent ?? null,

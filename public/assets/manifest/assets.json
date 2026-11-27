@@ -3146,6 +3146,11 @@
       "asset": "props/enemy_old_treant.png"
     },
     {
+      "id": "enemy_old_treant_p2",
+      "status": "production",
+      "asset": "props/enemy_old_treant_p2.png"
+    },
+    {
       "id": "enemy_rock_beetle",
       "status": "production",
       "asset": "props/enemy_rock_beetle.png"
@@ -4505,6 +4510,36 @@
       "id": "cb_enemy_old_treant_victory",
       "status": "production",
       "asset": "props/combat/cb_enemy_old_treant_victory.png"
+    },
+    {
+      "id": "cb_enemy_old_treant_p2_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_old_treant_p2_idle.png"
+    },
+    {
+      "id": "cb_enemy_old_treant_p2_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_old_treant_p2_attack.png"
+    },
+    {
+      "id": "cb_enemy_old_treant_p2_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_old_treant_p2_cast.png"
+    },
+    {
+      "id": "cb_enemy_old_treant_p2_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_old_treant_p2_hurt.png"
+    },
+    {
+      "id": "cb_enemy_old_treant_p2_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_old_treant_p2_ko.png"
+    },
+    {
+      "id": "cb_enemy_old_treant_p2_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_old_treant_p2_victory.png"
     },
     {
       "id": "cb_enemy_rock_beetle_idle",
@@ -8950,6 +8985,36 @@
       "id": "rig_enemy_old_treant_skin_ko",
       "status": "production",
       "asset": "props/rig/enemy_old_treant/rig_enemy_old_treant_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_old_treant_p2_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin.png"
+    },
+    {
+      "id": "rig_enemy_old_treant_p2_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_old_treant_p2_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_old_treant_p2_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_old_treant_p2_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_old_treant_p2_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_victory.png"
     },
     {
       "id": "rig_enemy_old_treant_skin_victory",

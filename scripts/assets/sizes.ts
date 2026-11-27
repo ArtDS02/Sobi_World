@@ -136,6 +136,7 @@ CATALOGUE_SIZES.prop_sobi_mascot = { width: 256, height: 256 };
 // Sobi Adventure (GĐ10): the enemies (facing left) and the forest backdrop.
 for (const enemy of ['mossling', 'thorn_sprout', 'gale_sparrow', 'ember_fox', 'dew_frog', 'forest_wolf', 'bramble_boar']) CATALOGUE_SIZES[`enemy_${enemy}`] = { width: 192, height: 192 };
 CATALOGUE_SIZES.enemy_old_treant = { width: 320, height: 360 };
+CATALOGUE_SIZES.enemy_old_treant_p2 = { width: 320, height: 360 };
 CATALOGUE_SIZES.bg_adventure_forest = { width: 1600, height: 900 };
 
 // Sobi Adventure (GĐ11): the mountain and the ruins.

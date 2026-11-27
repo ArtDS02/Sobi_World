@@ -1,8 +1,8 @@
 {
   "id": "enemy_old_treant",
   "plan": "heavy",
-  "height": 433,
-  "res": 2,
+  "height": 440,
+  "res": 1.3569,
   "feel": {
     "tempo": 0.85,
     "weight": 0.9,
@@ -10,19 +10,19 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_old_treant_skin", "box": [-165, -434, 330, 436.5] },
-    "skin_attack": { "img": "rig_enemy_old_treant_skin_attack", "box": [-248, -409.5, 495, 412] },
-    "skin_cast": { "img": "rig_enemy_old_treant_skin_cast", "box": [-212.5, -432, 424, 434.5] },
-    "skin_hurt": { "img": "rig_enemy_old_treant_skin_hurt", "box": [-202, -406, 403.5, 409] },
-    "skin_ko": { "img": "rig_enemy_old_treant_skin_ko", "box": [-196, -368.5, 390.5, 371] },
-    "skin_victory": { "img": "rig_enemy_old_treant_skin_victory", "box": [-210, -425, 420, 427.5] }
+    "skin": { "img": "rig_enemy_old_treant_skin", "box": [-359.7, -707.5, 754.7, 754.7] },
+    "skin_attack": { "img": "rig_enemy_old_treant_skin_attack", "box": [-263.8, -707.5, 754.7, 754.7] },
+    "skin_cast": { "img": "rig_enemy_old_treant_skin_cast", "box": [-372.9, -707.5, 754.7, 754.7] },
+    "skin_hurt": { "img": "rig_enemy_old_treant_skin_hurt", "box": [-395.8, -707.5, 754.7, 754.7] },
+    "skin_ko": { "img": "rig_enemy_old_treant_skin_ko", "box": [-368.5, -707.5, 754.7, 754.7] },
+    "skin_victory": { "img": "rig_enemy_old_treant_skin_victory", "box": [-367.8, -707.5, 754.7, 754.7] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
     { "id": "body", "parent": "root", "at": [-0.5, 0] },
-    { "id": "head", "parent": "body", "at": [30.9, -151.9] },
-    { "id": "eyes", "parent": "head", "at": [48.5, -232] },
-    { "id": "mouth", "parent": "head", "at": [48.5, -199.8] },
+    { "id": "head", "parent": "body", "at": [95, -290] },
+    { "id": "eyes", "parent": "head", "at": [112, -300] },
+    { "id": "mouth", "parent": "head", "at": [112, -272] },
     { "id": "tail", "parent": "body", "at": [-137, -216.5] }
   ],
   "chains": [],
@@ -32,34 +32,8 @@
     "soft": 12,
     "z": 0,
     "regions": [
-      { "bind": "body", "poly": [[-256, -491], [256, -491], [256, 21], [-256, 21]] },
-      { "bind": "root", "poly": [[-256, -43.3], [256, -43.3], [256, 21], [-256, 21]], "soft": 26 },
-      {
-        "bind": "head",
-        "poly": [
-          [133.3, -220.3],
-          [129.2, -196.8],
-          [117.1, -175.6],
-          [98.4, -158.8],
-          [74.7, -148],
-          [48.5, -144.2],
-          [22.3, -148],
-          [-1.4, -158.8],
-          [-20.1, -175.6],
-          [-32.2, -196.8],
-          [-36.3, -220.3],
-          [-32.2, -243.8],
-          [-20.1, -265],
-          [-1.4, -281.8],
-          [22.3, -292.6],
-          [48.5, -296.4],
-          [74.7, -292.6],
-          [98.4, -281.8],
-          [117.1, -265],
-          [129.2, -243.8]
-        ],
-        "soft": 14.6
-      }
+      { "bind": "body", "poly": [[-800, -491], [800, -491], [800, 80], [-800, 80]] },
+      { "bind": "root", "poly": [[-800, -43.3], [800, -43.3], [800, 80], [-800, 80]], "soft": 26 }
     ],
     "poses": { "attack": "skin_attack", "cast": "skin_cast", "hurt": "skin_hurt", "victory": "skin_victory", "ko": "skin_ko" },
     "poseFade": 70

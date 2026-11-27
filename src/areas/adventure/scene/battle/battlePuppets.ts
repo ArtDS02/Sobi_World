@@ -28,7 +28,12 @@ export class BattlePuppets {
   /** The puppet of a unit whose art has a rig (made the first time), or null. */
   of(u: StageUnit): Puppet | null {
     const known = this.puppets.get(u.id);
-    if (known) return known;
+    // A unit whose drawing changed (a boss in a new phase) gets the puppet of the new one.
+    if (known && known.rig.id === rigOf(u.art)?.id) return known;
+    if (known) {
+      known.destroy();
+      this.puppets.delete(u.id);
+    }
     const rig = rigOf(u.art);
     if (!rig) return null;
     const p = new Puppet(this.scene, rig, u.id, this.want);

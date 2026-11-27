@@ -13,7 +13,8 @@ import { OrderTracker, slotMotions } from './turnBarMotion';
 import { type ViewCtx, bar, corruptionPips, elementIcon, iconOf, statusChip } from './viewKit';
 import { ACTION_ART } from './vmKit';
 import { act } from './battleCommand';
-import { mirrored } from './motionProfiles';
+import { ESCORT_SPOTS } from './battlePhase';
+import { mirrored, creatureOf } from './motionProfiles';
 
 
 /** Where each unit stands on the field (its feet, % of the field): ours on the left, theirs on the right, the first one in front. */
@@ -39,8 +40,8 @@ export interface Spot {
 export const portrait = (u: { art: string; name: string }, cls: string) =>
   art(u.art, cls, u.name) ?? el('span', { class: cls });
 
-export const spotOf = (side: UnitVm['side'], index: number): Spot => {
-  const spots = SPOTS[side];
+export const spotOf = (side: UnitVm['side'], index: number, besideGiant = false): Spot => {
+  const spots = besideGiant ? ESCORT_SPOTS : SPOTS[side];
   return spots[index % spots.length]!;
 };
 
@@ -97,13 +98,18 @@ export function unitOnField(
     can && aim && vm.actor && aim.action.aim !== 'self'
       ? effectOn(run.battle!, vm.actor, aim.action.element, aim.action.category, u.id)
       : null;
-  const spot = spotOf(u.side, index);
+  const giant = !!creatureOf(u.art)?.giant;
+  // The index among the escorts: the giant's own place in the row is skipped.
+  const foes = vm.units.filter((x) => x.side === 'enemy');
+  const escorts = foes.filter((x) => !creatureOf(x.art)?.giant);
+  const besideGiant = u.side === 'enemy' && !giant && escorts.length < foes.length;
+  const spot = besideGiant ? spotOf(u.side, escorts.findIndex((x) => x.id === u.id), true) : spotOf(u.side, index);
   // A unit knocked out in this step stands until its blow lands, then falls (the stage plays the fall).
   const down = u.down && !falling;
   return el(
     'div',
     {
-      class: `adventure-ui__unit adventure-ui__unit--${u.side}${u.active ? ' is-active' : ''}${down ? ' is-down' : ''}${can ? ' is-aimable' : ''}${u.boss ? ' is-boss' : ''}${u.elite ? ' is-elite' : ''}${u.corrupted ? ' is-corrupted' : ''}${mirrored(u.art, u.side) ? ' is-mirrored' : ''}`,
+      class: `adventure-ui__unit adventure-ui__unit--${u.side}${u.active ? ' is-active' : ''}${down ? ' is-down' : ''}${can ? ' is-aimable' : ''}${u.boss ? ' is-boss' : ''}${u.elite ? ' is-elite' : ''}${giant ? ' is-giant' : ''}${u.corrupted ? ' is-corrupted' : ''}${mirrored(u.art, u.side) ? ' is-mirrored' : ''}`,
       attrs: {
         role: 'group',
         style: `left:${spot.x}%;top:${spot.y}%;z-index:${Math.round(spot.y) + (can ? AIM_Z_LIFT : 0)}`,

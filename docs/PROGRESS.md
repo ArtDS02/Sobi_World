@@ -16,6 +16,15 @@
 
 ## Nhật ký
 
+### 2026-11-27 — Adventure: thử art quái tha hóa trong game (Sói Đêm, Cổ Thụ)
+✅ Bộ prompt vẽ lại 81 quái (`art_inbox/.codex/monsters/`, ngoài git); Codex vẽ gói 00, chủ dự án duyệt Sói Đêm + Cổ Thụ. Thử vào game, giữ nguyên id: ảnh map, 6 `cb_*`, 6 ảnh skin rig, 2 rig JSON, cỡ riêng Cổ Thụ trong `_adventure.scss` (đánh dấu `TRIAL`).
+↩️ Hoàn tác: `python art_inbox/.codex/monsters/trial/apply.py --restore`.
+↪️ Pha lê và vết nứt tím phủ thêm (decision 045): chủ dự án chọn giữ nguyên, cả trên art mới.
+🧪 `npm run check` xanh (2663 test); chơi game thật trên save tạm (map + trận trùm + trận sói), 0 lỗi trang.
+➕ Trùm đổi hình theo pha: `creatures.<art>.phases` / `giant` / `mapScale` trong `battle_fx.json`; id mới `enemy_old_treant_p2` (rig, `cb_*`, ảnh); đổi đúng lúc mốc pha, giữ tư thế biến hình 900 ms (`ui/battlePhase.ts`, test `battlePhase.test.ts`); trùm lớn to hơn trên map, quái đi cùng đứng ra mép phải. `npm run check` xanh (2667 test).
+↩️ `--restore` trả ảnh / rig / `battle_fx.json` cũ (tắt pha 2, cỡ lớn); code và file pha 2 còn lại, không dùng.
+⚠️ Chưa chụp màn thấp ≤ 760 px, bản 2D cổ điển (chưa phóng to ở đó), chưa đo FPS, chưa thử bản desktop. Chưa có decision thay 082. Chủ dự án giữ đá tím / vết nứt phủ thêm. Prompt nền trận tha hóa: `art_inbox/.codex/monsters/PROMPT-NEN-TRAN.md`.
+
 ### 2026-11-27 — Hiệu ứng môi trường, thời tiết, phản hồi và không khí khu (fx-polish)
 
 ✅ Nâng thẩm mỹ mọi hiệu ứng không phải skill trận theo nguyên tắc của chuẩn VFX skill, rồi làm nhẹ lại theo phản hồi chủ dự án. Điểm reviewer (TRƯỚC → SAU, thước ambient 5×2): mùa Farm 5 → 8 (3 lớp sâu, cánh/lá lật, gió); thời tiết + trời đêm 4 → 8 rồi U2b nhẹ nhàng 7 (mưa thưa, tuyết nhẹ, sương mù nhạt bằng giảm tương phản; tuyết mùa giảm ½ khi trời tuyết; API `host.weatherScope`); phản hồi thao tác Farm 5 → 9 (công thức riêng từng loại); Garden/Cloud/nâng bậc 4 → 7,5; Aquarium 3 → 7 (mưa chỉ trên mặt nước, nơi sâu không thời tiết, gợn nhiều vòng, cột trăng); Sảnh 3 → 7 (bỏ hạt vuông, đài phun, sao cổng, đèn thở, mây 3 dải); Adventure 4 → 7 (nền trận hạt có hình 2 dải, tìm chỗ bí mật 4 pha không che mặt). Mọi hiệu ứng theo Mức hiệu ứng (off 0, light ≈ ½) và Giảm chuyển động. Không đụng 134 skill trận, gameplay, save, content.

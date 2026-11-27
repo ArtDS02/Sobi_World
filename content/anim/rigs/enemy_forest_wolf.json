@@ -2,7 +2,7 @@
   "id": "enemy_forest_wolf",
   "plan": "quadruped",
   "height": 320,
-  "res": 2,
+  "res": 1,
   "feel": {
     "tempo": 1.1,
     "weight": 0.55,
@@ -10,12 +10,12 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_forest_wolf_skin", "box": [-171.5, -311.5, 343.5, 314] },
-    "skin_attack": { "img": "rig_enemy_forest_wolf_skin_attack", "box": [-248, -278, 496, 281] },
-    "skin_cast": { "img": "rig_enemy_forest_wolf_skin_cast", "box": [-190, -369.5, 378.5, 372.5] },
-    "skin_hurt": { "img": "rig_enemy_forest_wolf_skin_hurt", "box": [-197.5, -359.5, 394.5, 362.5] },
-    "skin_ko": { "img": "rig_enemy_forest_wolf_skin_ko", "box": [-171, -311.5, 340.5, 314.5] },
-    "skin_victory": { "img": "rig_enemy_forest_wolf_skin_victory", "box": [-175, -365, 349.5, 367.5] }
+    "skin": { "img": "rig_enemy_forest_wolf_skin", "box": [-245, -492, 512, 512] },
+    "skin_attack": { "img": "rig_enemy_forest_wolf_skin_attack", "box": [-245, -492, 512, 512] },
+    "skin_cast": { "img": "rig_enemy_forest_wolf_skin_cast", "box": [-245, -492, 512, 512] },
+    "skin_hurt": { "img": "rig_enemy_forest_wolf_skin_hurt", "box": [-250, -492, 512, 512] },
+    "skin_ko": { "img": "rig_enemy_forest_wolf_skin_ko", "box": [-245, -492, 512, 512] },
+    "skin_victory": { "img": "rig_enemy_forest_wolf_skin_victory", "box": [-245, -492, 512, 512] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
@@ -32,8 +32,8 @@
     "soft": 12,
     "z": 0,
     "regions": [
-      { "bind": "body", "poly": [[-256, -491], [256, -491], [256, 21], [-256, 21]] },
-      { "bind": "root", "poly": [[-256, -32], [256, -32], [256, 21], [-256, 21]], "soft": 19.2 },
+      { "bind": "body", "poly": [[-800, -491], [800, -491], [800, 80], [-800, 80]] },
+      { "bind": "root", "poly": [[-800, -32], [800, -32], [800, 80], [-800, 80]], "soft": 19.2 },
       {
         "bind": "head",
         "poly": [

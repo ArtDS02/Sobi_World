@@ -891,6 +891,8 @@ $adv-pink: #ef5a78;
   &__unit-art { display: block; width: 10rem; height: 10rem; object-fit: contain; object-position: bottom; }
   &__unit.is-elite &__unit-art { width: 12rem; height: 12rem; }
   &__unit.is-boss &__unit-art { width: 15.5rem; height: 15.5rem; }
+  // A boss that towers over the party (`creatures.<art>.giant`).
+  &__unit.is-boss.is-giant &__unit-art { width: 24rem; height: 24rem; }
 
   // ---- nameplate over the head
   &__plate {
@@ -1287,6 +1289,7 @@ $adv-pink: #ef5a78;
   .adventure-ui__unit-art { width: 6.5rem; height: 6.5rem; }
   .adventure-ui__unit.is-elite .adventure-ui__unit-art { width: 7.5rem; height: 7.5rem; }
   .adventure-ui__unit.is-boss .adventure-ui__unit-art { width: 9.5rem; height: 9.5rem; }
+  .adventure-ui__unit.is-boss.is-giant .adventure-ui__unit-art { width: 15rem; height: 15rem; }
   .adventure-ui__field { bottom: 7.4rem; }
   .adventure-ui__dock { grid-template-columns: 19rem minmax(0, 1fr) 6.5rem; }
   .adventure-ui__attack { width: 6.5rem; height: 6.5rem; .adv-icon { width: 2.2rem; height: 2.2rem; } }

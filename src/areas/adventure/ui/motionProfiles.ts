@@ -23,7 +23,26 @@ export const BODY: Readonly<Record<BodyPlan, BodyProfile>> = BATTLE_FX.bodies as
  * on the left and looks right as drawn; an enemy stands on the right and is mirrored to look left. A picture that breaks the convention
  * says so in `creatures` of battle_fx.json (remove its `facing` when the new art lands); a front-facing picture is never mirrored.
  */
-export const artFacing = (art: string): Facing => BATTLE_FX.creatures[art]?.facing ?? 'right';
+export const artFacing = (art: string): Facing => creatureOf(art)?.facing ?? 'right';
+
+/** The art a phase drawing belongs to (itself when it is not one). */
+export const baseArt = (art: string): string => Object.keys(BATTLE_FX.creatures).find((k) => BATTLE_FX.creatures[k]?.phases?.includes(art)) ?? art;
+
+/** What battle_fx.json says about the creature drawn as `art`; a later phase's drawing shares its creature's entry. */
+export const creatureOf = (art: string) => BATTLE_FX.creatures[art] ?? BATTLE_FX.creatures[baseArt(art)];
+
+/** The drawing of a creature in its phase (0 = the first one). */
+export function phaseArt(art: string, phase: number): string {
+  const later = BATTLE_FX.creatures[art]?.phases;
+  return phase > 0 && later ? later[Math.min(phase, later.length) - 1]! : art;
+}
+
+/** The drawing one phase earlier. */
+export function phaseBefore(art: string): string {
+  const base = baseArt(art);
+  const i = BATTLE_FX.creatures[base]?.phases?.indexOf(art) ?? -1;
+  return i > 0 ? BATTLE_FX.creatures[base]!.phases![i - 1]! : base;
+}
 
 /** The picture is mirrored on the field so the unit looks at the other side (ours look right, theirs left). */
 export function mirrored(art: string, side: 'ally' | 'enemy'): boolean {
@@ -40,7 +59,7 @@ export function poseArts(art: string, pose: PoseArt): string[] {
 }
 
 /** How a creature's body moves, by its picture: as battle_fx.json says, else a fish swims and the rest walk on four legs. */
-export const bodyOf = (art: string): BodyPlan => BATTLE_FX.creatures[art]?.body ?? (art.startsWith('fish_') ? 'aquatic' : 'quadruped');
+export const bodyOf = (art: string): BodyPlan => creatureOf(art)?.body ?? (art.startsWith('fish_') ? 'aquatic' : 'quadruped');
 
 /** What an actor does with its body. */
 export type Pose = 'attack' | 'cast' | 'support' | 'ultimate' | 'guard' | 'stunned';
