@@ -1,0 +1,147 @@
+// The fold-away dock of an Area (ui/components/dockToggle.ts): a round button at the bottom right, a dock that slides up from
+// below, a small tab on its top edge that slides it away. Keyframe animations only (no transitions) so a capture hook can step
+// them; "Giảm chuyển động" and prefers-reduced-motion show and hide at once.
+@use '../core/tokens' as *;
+@use '../core/mixins' as *;
+
+$_slide: calc(100% + 16px);
+
+// The host is the Area's `.a-hud__bottom`, stretched over the whole overlay so the button can sit in the corner.
+.a-hud__bottom.c-docktgl-host {
+  inset: 0;
+  display: block;
+  padding: 0;
+}
+
+.a-docktgl {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+
+  &__open {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    display: grid;
+    place-items: center;
+    width: clamp(52px, 4vw, 64px);
+    height: clamp(52px, 4vw, 64px);
+    padding: 0;
+    color: $pz-text-on-violet;
+    cursor: pointer;
+    background: linear-gradient(180deg, #9599f2, $pz-violet 60%, $pz-violet-deep);
+    border: 3px solid $pz-violet-rim;
+    border-radius: 50%;
+    box-shadow: 0 3px 0 rgba(70, 72, 160, 0.35);
+    pointer-events: auto;
+
+    &:focus-visible { outline: $focus-ring solid #fff; outline-offset: 2px; }
+  }
+
+  &__icon { width: 62%; height: 62%; object-fit: contain; filter: drop-shadow(0 2px 0 rgba(50, 40, 120, 0.35)); }
+
+  // The red dot sits on the button's top right corner (the shared `.c-dot` is placed for a card).
+  &__open &__dot { top: -4px; right: -4px; min-width: 14px; height: 14px; padding: 0; }
+
+  &__badge {
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    padding: 0 6px;
+    font-size: 11px;
+    font-weight: $fw-bold;
+    line-height: 16px;
+    color: $pz-text-on-violet;
+    white-space: nowrap;
+    background: $pz-violet-deep;
+    border: 2px solid $pz-violet-rim;
+    border-radius: 9999px;
+    transform: translateX(-50%);
+  }
+
+  // Where the dock sat before: centred at the bottom, clear of the keeper's portrait at the bottom left.
+  &__panel {
+    position: absolute;
+    right: 0;
+    bottom: $sp-2;
+    left: 0;
+    display: flex;
+    justify-content: center;
+    padding: 0 $sp-3 0 6.5rem;
+    pointer-events: none;
+    visibility: hidden;
+  }
+
+  &__frame {
+    position: relative;
+    display: flex;
+    min-width: 0;
+    max-width: 100%;
+    transform: translateY($_slide);
+  }
+
+  &__slot { display: flex; min-width: 0; max-width: 100%; }
+
+  &__close {
+    position: absolute;
+    top: -12px;
+    right: 16px;
+    width: 44px;
+    height: 24px;
+    padding: 0;
+    font-size: 18px;
+    font-weight: $fw-bold;
+    line-height: 20px;
+    color: $pz-text-on-violet;
+    cursor: pointer;
+    background: linear-gradient(180deg, #9599f2, $pz-violet-deep);
+    border: 2px solid $pz-violet-rim;
+    border-radius: 12px;
+    pointer-events: auto;
+
+    &:focus-visible { outline: $focus-ring solid #fff; outline-offset: 2px; }
+  }
+
+  // ---- Open ----
+  &.is-open &__panel { visibility: visible; }
+  &.is-open &__frame { transform: none; }
+  &.is-open &__open { visibility: hidden; pointer-events: none; }
+
+  &.is-fresh.is-open &__frame { animation: docktgl-dock-in 220ms ease-out both; }
+  &.is-fresh.is-open &__open { animation: docktgl-btn-out 160ms ease-in both; }
+  &.is-fresh:not(.is-open) &__frame { animation: docktgl-dock-out 220ms ease-in both; }
+  &.is-fresh:not(.is-open) &__open { animation: docktgl-btn-in 160ms ease-out 120ms both; }
+}
+
+@keyframes docktgl-dock-in {
+  from { visibility: visible; transform: translateY($_slide); }
+  to { visibility: visible; transform: none; }
+}
+
+@keyframes docktgl-dock-out {
+  from { visibility: visible; transform: none; }
+  to { visibility: visible; transform: translateY($_slide); }
+}
+
+@keyframes docktgl-btn-out {
+  from { visibility: visible; opacity: 1; transform: scale(1); }
+  to { visibility: visible; opacity: 0; transform: scale(0.6); }
+}
+
+@keyframes docktgl-btn-in {
+  from { visibility: visible; opacity: 0; transform: scale(0.6); }
+  to { visibility: visible; opacity: 1; transform: scale(1); }
+}
+
+// The frame of the panel needs to be visible while it slides out, whatever the panel's own state.
+.a-docktgl.is-fresh:not(.is-open) .a-docktgl__panel { visibility: visible; }
+
+.is-reduced-motion .a-docktgl.is-fresh .a-docktgl__frame,
+.is-reduced-motion .a-docktgl.is-fresh .a-docktgl__open { animation: none; }
+.is-reduced-motion .a-docktgl.is-fresh:not(.is-open) .a-docktgl__panel { visibility: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  .a-docktgl.is-fresh .a-docktgl__frame,
+  .a-docktgl.is-fresh .a-docktgl__open { animation: none; }
+  .a-docktgl.is-fresh:not(.is-open) .a-docktgl__panel { visibility: hidden; }
+}

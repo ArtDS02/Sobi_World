@@ -2,8 +2,10 @@
 // square buttons, and the bottom tray with the seed palette and the bulk actions. It reads the world
 // through the store and acts through the Garden's actions; the canvas (GardenScene) only reports clicks to `pick`.
 // Mounted by the app into the shell's overlay; the dialogs are gardenDialogs.ts.
-import { AREA_HUD_ART } from '../../../core/config/assetIds';
+import { AREA_HUD_ART, DOCK_OPEN_ART } from '../../../core/config/assetIds';
 import { areaDock, hudLevel, hudNav, hudPill, hudPills } from '../../../ui/components/areaHud';
+import { createDockToggle } from '../../../ui/components/dockToggle';
+import { gardenDockAlert } from './gardenDockAlert';
 import type { PanelId } from '../../../ui/components/popup';
 import { createSideMenu } from '../../../ui/components/sideMenu';
 import { sideMenuItems, upgradeReason } from '../../../ui/world/sideMenuVm';
@@ -62,6 +64,8 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
   const side = el('div', { class: 'garden-ui__side' });
   d.host.append(hud, bottom, side, dialogHost);
   const menu = createSideMenu(side);
+  // The dock folds away (ui-update-01): its toggle owns the bottom host; every visit starts closed.
+  const dockToggle = createDockToggle(bottom);
   let active = false;
   let selected = 'crop_wheat';
   let sceneCache: { world: WorldSave; now: number; state: SceneState } | null = null;
@@ -131,6 +135,7 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
     const chosen = seeds.find((s) => s.selected);
     return areaDock({
       prefix: 'garden-ui',
+      toggle: { control: dockToggle, vm: { art: DOCK_OPEN_ART.garden, label: vi.dock.open, alert: gardenDockAlert(bulk) } },
       seeds: seeds.map((s) => ({ id: s.cropId, name: s.name, art: s.art, price: s.price, owned: s.owned, title: s.locked ? `${s.name} · ${vi.lab.lockedSeed}` : `${s.name} · ${s.growsIn}`, selected: s.selected, ...(s.locked ? { locked: vi.lab.lockedSeed } : {}) })),
       onPick: (id) => {
         // A locked hybrid opens the lab on its first recipe instead (decision 035).
@@ -180,14 +185,14 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
     sceneCache = null;
     if (!w) {
       patch(hud, null);
-      patch(bottom, null);
+      dockToggle.render(null, { art: DOCK_OPEN_ART.garden, label: vi.dock.open, alert: false });
       menu.render(null);
       return;
     }
     renderMenu(w);
     settleZone(w);
     patch(hud, renderHud(w));
-    patch(bottom, renderBottom(w));
+    renderBottom(w);
     dialogs.follow(w);
   }
   const off = d.world.subscribe(refresh);
@@ -213,6 +218,7 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
       d.host.classList.toggle('is-active', next);
       if (!next) dialogs.close();
       if (!next) menu.close();
+      if (!next) dockToggle.set(false, true);
       refresh();
     },
     sceneState() {
@@ -228,6 +234,7 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
       off();
       offZone();
       menu.dispose();
+      dockToggle.dispose();
       dialogs.close();
     },
   };

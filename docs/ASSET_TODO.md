@@ -225,3 +225,9 @@ Còn thiếu:
 
 ## D8 — timing mini-game (Garden / Cloud watering)
 - The bar, the good zone and the marker are plain CSS (`src/styles/features/_rhythm.scss`). Art phase: a watering-can marker, a themed bar per Area, a short sparkle on a perfect round, a soft "tick" sound per press.
+
+## ui-update-01 — nút mở thanh chức năng (dock)
+- `ui_dock_open_garden`: icon tròn 128 px, nền trong, nút mở dock Garden (tạm: `ui_btn_breed`).
+- `ui_dock_open_cloud`: icon tròn 128 px, nền trong, nút mở dock Cloud (tạm: `ui_item_flower_cloud_daisy`).
+- `ui_dock_open_aquarium`: icon tròn 128 px, nền trong, nút mở dock Aquarium (tạm: `ui_aqua_fish`).
+- `ui_dock_open_farm`: icon tròn 128 px, nền trong, nút mở dock Farm (tạm: `ui_btn_feed`).

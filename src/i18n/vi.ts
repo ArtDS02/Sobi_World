@@ -809,6 +809,12 @@ export const vi = {
     qtyMaxHint: "Nhiều nhất mua được lúc này: {count}",
   },
 
+  /** The fold-away dock of an Area (ui-update-01). */
+  dock: {
+    open: "Mở thanh chức năng",
+    close: "Thu thanh chức năng",
+  },
+
   /** The right-hand menu of an Area (decision 057, B1). */
   sideMenu: {
     title: "Tiện ích khu vực",

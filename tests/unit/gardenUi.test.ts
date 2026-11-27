@@ -168,7 +168,7 @@ describe('the scene', () => {
     expect(cropStageOf({ stage: 'wilted', share: 1 })).toBe('wilt');
   });
 
-  it('keeps every plot inside the frame and the field clear of the dock', () => {
+  it('keeps every plot inside the frame (the dock folds away, so the field owns the whole view)', () => {
     for (let i = 0; i < 24; i += 1) {
       const { x, y } = plotCentre(i);
       expect(x).toBeGreaterThan(0);

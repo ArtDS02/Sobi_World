@@ -22,6 +22,8 @@ async function enterGarden(page: Page) {
   await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 }); // the plaza scene is up
   await clickPlaza(page, 625, 230); // the garden gate
   await expect(page.locator('.app.is-garden')).toBeVisible({ timeout: 20_000 });
+  // The dock folds away (ui-update-01): every visit starts with it closed, so open it first.
+  await page.getByRole('button', { name: 'Mở thanh chức năng' }).click();
   await expect(page.locator('.garden-ui__dock')).toBeVisible();
 }
 

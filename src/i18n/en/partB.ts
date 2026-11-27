@@ -327,6 +327,11 @@ export const partB = {
     pigsIcon: "🐷",
   },
 
+  dock: {
+    open: "Open the action bar",
+    close: "Fold the action bar",
+  },
+
   sideMenu: {
     title: "Area tools",
     open: "Open the tools menu",

@@ -170,7 +170,10 @@ function attachHook(c: FxContext) {
         virtual += dt;
         game.step(virtual, dt);
       }
-      for (const a of document.getAnimations()) a.currentTime = Number(a.currentTime ?? 0) + ms;
+      for (const a of document.getAnimations()) {
+        a.pause(); // an animation born after freeze() (a button's slide) starts running: hold it too
+        a.currentTime = Number(a.currentTime ?? 0) + ms;
+      }
     },
     resume() {
       if (!frozen) return;
@@ -201,4 +204,51 @@ function attachHook(c: FxContext) {
     },
   };
   (window as unknown as { __sobiFx: typeof hook }).__sobiFx = hook;
+  (window as unknown as { __sobiUi: typeof uiHook }).__sobiUi = uiHook;
 }
+
+type Rect = { x: number; y: number; w: number; h: number };
+const rectOf = (sel: string): Rect | null => {
+  const e = document.querySelector(sel);
+  if (!e) return null;
+  const r = e.getBoundingClientRect();
+  return { x: Math.round(r.x * 10) / 10, y: Math.round(r.y * 10) / 10, w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10 };
+};
+
+/**
+ * `window.__sobiUi` (ui-update-01 capture tool): screen rects in px of the HUD pieces, so a script can measure a frame instead of
+ * guessing from a picture; `seek` holds every running animation at `ms` from its start (the clock of a slide that just began).
+ * Read-only: it never touches the store or the save.
+ */
+const uiHook = {
+  rects() {
+    const open = document.querySelector('.a-docktgl__open');
+    const dock = document.querySelector('.a-docktgl .a-dock');
+    const active = document.activeElement;
+    return {
+      vw: window.innerWidth,
+      vh: window.innerHeight,
+      open: rectOf('.a-docktgl__open'),
+      dock: rectOf('.a-docktgl .a-dock'),
+      close: rectOf('.a-docktgl__close'),
+      pill: rectOf('.garden-ui__zones'),
+      side: rectOf('.c-sidemenu__toggle'),
+      canvas: rectOf('.app__stage canvas'),
+      dot: rectOf('.a-docktgl__dot'),
+      openOpacity: open ? Number(getComputedStyle(open).opacity) : null,
+      openVisibility: open ? getComputedStyle(open).visibility : null,
+      dockVisibility: dock ? getComputedStyle(dock).visibility : null,
+      /** Animations on the dock and its content / on the frame that slides it. */
+      dockAnimations: dock ? dock.getAnimations({ subtree: true }).length : null,
+      frameAnimations: document.querySelector('.a-docktgl__frame')?.getAnimations().length ?? null,
+      ariaExpanded: open?.getAttribute('aria-expanded') ?? null,
+      focus: active instanceof HTMLElement ? `${active.tagName.toLowerCase()}.${active.className}` : null,
+    };
+  },
+  seek(ms: number) {
+    for (const a of document.getAnimations()) {
+      a.pause();
+      a.currentTime = ms;
+    }
+  },
+};

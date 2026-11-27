@@ -132,6 +132,17 @@ export const AREA_HUD_ART = {
   menu: 'ui_hud_menu',
 } as const;
 
+/**
+ * The round button that opens an Area's fold-away dock (ui-update-01). Stand-ins: ids that already exist, one per Area and all
+ * different, until `ui_dock_open_*` is drawn (docs/ASSET_TODO.md).
+ */
+export const DOCK_OPEN_ART = {
+  garden: 'ui_btn_breed',
+  cloud: 'ui_item_flower_cloud_daisy',
+  aquarium: 'ui_aqua_fish',
+  farm: 'ui_btn_feed',
+} as const;
+
 /** Ambient life (spec §11.1 "clouds may drift slowly"): placements that drift or sway. */
 export const AMBIENT_DRIFT_PREFIX = 'env_cloud_';
 export const AMBIENT_SWAY_IDS: readonly string[] = ['env_trees_mid', 'env_ground_grass'];

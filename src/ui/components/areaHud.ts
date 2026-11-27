@@ -4,6 +4,7 @@
 // Area decides what each piece shows and does. `cls` adds the Area's own class names (tests and e2e look them up).
 import { AREA_HUD_ART } from '../../core/config/assetIds';
 import { el } from '../dom';
+import type { DockToggle, DockToggleVm } from './dockToggle';
 import { art } from './icon';
 
 // ---- Top ----------------------------------------------------------------------------------------------------------
@@ -163,9 +164,17 @@ export interface DockVm {
   onPick?: (id: string) => void;
   groups: readonly DockGroup[];
   strings?: DockStrings;
+  /** A fold-away frame (ui-update-01): the dock is drawn through it instead of being returned for the caller to place. */
+  toggle?: { control: DockToggle; vm: DockToggleVm };
 }
 
 export function areaDock(v: DockVm): HTMLElement {
+  const dock = buildDock(v);
+  v.toggle?.control.render(dock, v.toggle.vm);
+  return dock;
+}
+
+function buildDock(v: DockVm): HTMLElement {
   const palette =
     v.seeds && v.onPick && v.strings
       ? el(
