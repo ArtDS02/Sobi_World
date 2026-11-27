@@ -68,6 +68,8 @@ export const groupSchema = z.strictObject({
   when: z.enum(FOE_WHEN).optional(),
   /** A special group dressed as a treasure chest (a mimic) until the party touches it. */
   disguise: z.enum(['chest']).optional(),
+  /** The widest a big group's touch may reach to each side, tiles: set where its full zone would cut off a thing or a way (decision 090). */
+  reach: z.number().min(0.85).max(6).optional(),
   /** The second element a mutant or a special grows (absent = the class table's pick for its first element). */
   element2: element.optional(),
   pool: z.array(z.strictObject({ weight: posInt, enemies: z.array(z.string().regex(/^enemy_[a-z0-9_]+$/)).min(1).max(4) })).min(1),

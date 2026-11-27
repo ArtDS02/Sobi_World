@@ -2,28 +2,32 @@
 // team of three pigs. The lab has no game
 // behind it; this is what the game would hand the view.
 import { ENEMIES, type AreaMap } from '../../../src/areas/adventure/logic/config/content';
+import { mapDrawing } from '../../../src/areas/adventure/logic/foeSizes';
 import type { AdventureSceneState, SceneGroup } from '../../../src/areas/adventure/scene/sceneState';
-
-const SIZE: Record<string, number> = { normal: 1.7, elite: 2.3, mutant: 2.0, subboss: 2.6, boss: 3.2, special: 2.2 };
 
 /** Team shown in the lab (art ids from the manifest). */
 export const LAB_TEAM = ['pig_knight', 'pig_ninja', 'pig_robot'];
 
 export function labGroups(map: AreaMap): SceneGroup[] {
-  return map.groups.map((gr) => ({
-    id: gr.id,
-    kind: gr.kind ?? 'normal',
-    size: SIZE[gr.kind ?? 'normal'] ?? 1.7,
-    corruption: 0,
-    asleep: false,
-    disguised: false,
-    title: null,
-    art: ENEMIES[gr.pool[0]?.enemies[0] ?? '']?.art ?? '',
-    elements: [],
-    count: 1,
-    defeated: false,
-    affix: null,
-  }));
+  return map.groups.map((gr) => {
+    const art = ENEMIES[gr.pool[0]?.enemies[0] ?? '']?.art ?? '';
+    const d = mapDrawing(art, gr.kind ?? 'normal');
+    return {
+      id: gr.id,
+      kind: gr.kind ?? 'normal',
+      size: d.h,
+      drawn: { w: d.w, frameH: d.frameH, foot: d.foot },
+      corruption: 0,
+      asleep: false,
+      disguised: false,
+      title: null,
+      art,
+      elements: [],
+      count: 1,
+      defeated: false,
+      affix: null,
+    };
+  });
 }
 
 /** `open`: every exit open and every gate opened; else shut as in a fresh save (an exit with a lock is closed, no gate opened). `lit`: every element device lit (a water wheel turns). */

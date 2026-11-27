@@ -16,6 +16,50 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Adventure: bước B, cỡ quái theo bậc vào game (decision 090)
+✅ Cỡ trên map và trong trận tính theo bậc nhóm từ số đo ảnh (`art_extents.json`, `logic/foeSizes.ts`); bỏ `giant`, `battleScale`, `mapScale`, `mapReach`. Chỉ đầu đàn mang cỡ bậc. Đội trên map 2,45 / 1,55 ô ở cả hai bộ vẽ. Vùng chạm Trùm Phụ, Trùm, Kỳ Dị theo bề ngang hình; bốn nhóm có `reach` riêng.
+🧪 `npm run check` xanh (212 file, 2678 test). Chụp trên save tạm: bãi 6 bậc và đội đang đi (3D), Cổ Thụ trên map thật, map 2D Núi (Trùm, Trùm Phụ, Kỳ Dị, Tinh Anh), trận đủ năm cỡ ở 1600×900, Cổ Thụ + 3 quái ở 1600×900 và 1280×600, 0 lỗi trang. Hai lượt chụp cuối dùng map sửa tạm, đã khôi phục.
+⚠️ Cảnh 3 quái đi kèm trùm (phép thử, game hiện tối đa 1): bảng tên che hai con phía sau; màn thấp bảng tên trùm bị thanh lượt che. Cỡ 7,5 ô chật trên map cũ. Chưa chụp: Vết Nứt, Biển, Tàn Tích, bản desktop, FPS.
+⏭️ Chủ dự án chơi thử (bước A và cổng bước B).
+
+### 2026-11-28 — Adventure: chốt cỡ đội trên map ×1,25
+✅ Chủ dự án chốt phóng nhân vật và heo đi theo ×1,25 (2,45 và 1,55 ô), chọn từ ảnh chụp trong game. Ghi ở `docs/ADVENTURE_UPDATE_PLAN.md` mục 8.3.
+⏭️ Chưa đưa vào game (bước B).
+
+### 2026-11-28 — Adventure: chốt hai thang cỡ 6 bậc
+✅ Chủ dự án chốt thang trong trận (1,1 · 1,4 · 1,8 · 2,3 · 3,0 lần heo) và trên map phương án C (2,2 · 2,85 · 3,65 · 4,75 · 7,5 ô), mốc là Cổ Thụ. Số ghi ở `docs/ADVENTURE_UPDATE_PLAN.md` mục 8.3.
+⏭️ Cỡ trong game CHƯA đổi (bước B).
+
+### 2026-11-28 — Adventure: duyệt lộ trình gộp với chuẩn bậc quái
+✅ Chủ dự án duyệt `docs/ADVENTURE_UPDATE_PLAN.md` mục 8 (thay mục 4): chuẩn cỡ 6 bậc làm trước; dời quái và phong ấn làm cùng map 2D; đường tới Biển giữ mở, Trùm Phụ Thác Rêu và Đầm Sương canh kho trong map. Chỉ sửa tài liệu.
+⏭️ Bước A (chơi thử Rừng và Núi, duyệt nét quái và sân trận) chờ chủ dự án; bước B bắt đầu sau đó.
+
+### 2026-11-27 — Adventure: đưa art Núi vào game (8 quái, 2 sân trận)
+✅ Nhập `rock_beetle`, `cliff_hawk`, `lava_newt`, `snow_goat`, `ore_golem`, `thunder_ram`, `mimic_mountain` (id art mới `enemy_mimic_mountain`), cỡ trận 1,25–1,45; sân `bg_battle_mountain`, `bg_battle_mountain_boss`. Công cụ nhập có thêm `moves`: chu kỳ bay của Ưng Vách Đá dùng tư thế victory, idle, prowl; công cụ từ chối nếu rig còn tư thế dùng ảnh cũ.
+✅ Dê Tuyết: ảnh cắt của Codex còn mảng nền xám kẹt giữa lông; đã lọc, ghi riêng ở `ket-qua/02/snow_goat/cat-sach/` (viền còn hơi răng cưa).
+✅ Rồng Dung Nham nhập hai pha (`enemy_magma_drake`, art mới `enemy_magma_drake_p2`): `giant`, đổi hình ở pha 2, `mapScale` 1,6, `mapReach` 0,45. Sửa: bản map 2D cổ điển trước đây bỏ qua `mapScale`.
+⚠️ Bản quyền (048): rồng đỏ, cánh dơi, lửa ở chóp đuôi gợi một nhân vật có bản quyền. Đã báo rủi ro; **chủ dự án quyết giữ đuôi lửa** (2026-11-27) sau khi xem bản đuôi đá bazan (`magma_drake_v2`, không dùng). Khi rà theo `docs/IP_AUDIT_PROMPT.md` vẫn phải nêu mục này.
+🧪 `npm run check` xanh (2669 test). Chụp trên save tạm 1600×900: 8 quái vào trận, rồng sang pha 2, 0 lỗi trang. Chưa kiểm: gục và thắng, màn thấp, desktop, FPS, rà bản quyền đầy đủ. Một khung chụp giữa trận không thấy Người Đá (chưa tìm nguyên nhân). Cổng 1A (Rừng) vẫn chờ duyệt.
+
+### 2026-11-27 — Adventure: bản thảo decision 089 (quái tha hóa, sân trận mới)
+📁 `docs/decisions/089-quai-tha-hoa-va-san-tran-moi.md`: thay một phần 082, 086 ở khu Rừng; ghi chú ở đầu hai trang cũ.
+👉 Chủ dự án duyệt 4 điểm ở mục "Chờ duyệt" (cổng 1A, sau khi chơi thử).
+
+### 2026-11-27 — Adventure: sửa vùng chạm Cổ Thụ trên map
+✅ Quái trên map không chặn đường, chỉ có vùng chạm 34 px nên đội đi sâu vào bộ rễ mới vào trận. Thêm `creatures.<art>.mapReach` (`battle_fx.json`, Cổ Thụ 0,6): vùng chạm bầu dục, ngang theo bộ rễ (trùm 3,8 ô, trùm phụ 3,1 ô), sâu 1,5 ô; cảnh và luật dùng chung `inTouch` (`logic/touch.ts`). Quái khác giữ nguyên. Không đổi map, save.
+🧪 Test mới: điểm xuất phát, điểm đến nằm ngoài vùng chạm; đi vòng vẫn đứng cạnh được mọi vật và tới được mọi nhóm khác. Chụp trên save tạm: trùm Lõi Rừng và trùm phụ Thác Rêu, đội dừng ở đầu rễ.
+⚠️ Chờ chủ dự án chơi thử. Mới chụp hướng đông; đi phía sau cây (cách hơn 1,5 ô) vẫn bị cây che như trước.
+
+### 2026-11-27 — Adventure: đủ quái cũ khu Rừng (Cáo Lửa, Ếch Sương, Heo Rừng Gai, Rương Giả Rừng)
+✅ 10/10 quái cũ Rừng dùng art tha hóa. Cỡ trong trận: Cáo 1,35; Ếch 1,25; Heo Rừng 1,45; Rương Giả 1,35. `enemy_mimic_forest` có id art riêng (manifest, rig dựng từ rig Heo Rừng Gai); 3 khu kia vẫn dùng `enemy_mimic`. Không đổi id quái, save, gameplay.
+🧪 Chơi trên save tạm 1600×900: 4 trận (mỗi con một trận), 0 lỗi trang.
+⚠️ Chờ chủ dự án duyệt. Chưa xem tư thế gục, thắng trong trận; chưa chụp màn thấp, đo FPS, thử desktop. Còn của đợt 1A: va chạm Cổ Thụ trên map, decision thay 082 / 086, lá bay và đốm vàng nếu chủ dự án muốn.
+
+### 2026-11-27 — Adventure: 4 quái Rừng mới vào game (Rêu Con, Mầm Gai, Chim Sẻ Sấm, Sói Đầu Đàn)
+✅ 32 khung Codex đạt; nhập bằng `scripts/art/monsters/` (giữ nguyên id). Cỡ trong trận: Rêu Con 1,15; Mầm Gai 1,15; Chim Sẻ 1,2; Sói Đầu Đàn giữ 1,45 (không còn là cỡ tạm).
+🧪 Chơi trên save tạm 1600×900: trận hỗn hợp, cặp Rêu Con, Sói Đầu Đàn, trận Cổ Thụ kèm Mầm Gai; 0 lỗi trang.
+⚠️ Chờ chủ dự án duyệt. Chưa xem hết mọi tư thế trong trận (ko, victory), màn thấp, FPS, desktop. Vùng va chạm Cổ Thụ trên map chưa sửa. Còn lại của Rừng: Cáo Lửa, Ếch Sương, Heo Rừng Gai, Rương Giả.
+
 ### 2026-11-27 — Adventure: công cụ nhập quái hàng loạt (đợt 1A)
 ✅ `scripts/art/monsters/` (`import_monsters.py` + `monsters.json`, README) thay script thử `trial/apply.py`: kiểm thiếu khung trước, ghi rig, 6 khung trận, ảnh map; giữ nguyên id.
 🧪 Nhập lại Sói Đêm, Cổ Thụ (2 pha): file trong `content/`, `public/` không đổi so với bản đang dùng.

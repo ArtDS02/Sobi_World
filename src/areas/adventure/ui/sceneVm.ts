@@ -8,7 +8,8 @@ import { arenaOf } from '../logic/arena';
 import { CAMP_ART } from '../logic/art';
 import { ENEMIES, MAPS, RIFT, ZONES, ZONE_LIST } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
-import { areaCorruption, corruptionOf, foeClass, groupNow, grownElement, zonePurified, foePresent, foeSize, foeSky, staysBeaten } from '../logic/foes';
+import { areaCorruption, corruptionOf, foeClass, groupNow, grownElement, zonePurified, foePresent, foeSky, staysBeaten } from '../logic/foes';
+import { mapDrawing } from '../logic/foeSizes';
 import { groupAffix } from '../logic/variants';
 import { localOffsetMs } from '../../../ui/localDay';
 import type { AdventureSceneState } from '../scene/sceneState';
@@ -58,11 +59,13 @@ export function sceneVm(world: WorldSave | null, now: number, paused: boolean, z
       const ids = groupEnemies(run.seed, run.mapId, g);
       const enemies = ids.map((id) => ENEMIES[id]!).filter(Boolean);
       const affix = groupAffix(run.seed, run.mapId, g);
+      const drawing = mapDrawing(enemies[0]?.art ?? '', g.kind);
       return {
         affix: affix ? { name: affix.nameVi, golden: affix.escapeAfterRounds !== null } : null,
         id: g.id,
         kind: g.kind,
-        size: foeSize(g),
+        size: drawing.h,
+        drawn: { w: drawing.w, frameH: drawing.frameH, foot: drawing.foot },
         corruption: corruptionOf(groupNow(g, purified)),
         asleep: !!g.sleep,
         disguised: g.disguise === 'chest',

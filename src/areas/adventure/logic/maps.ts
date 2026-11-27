@@ -283,7 +283,7 @@ export function distanceToThing(map: AreaMap, p: Vec, t: Pick<Thing, 'x' | 'y' |
 /** Where a group stands: it waits at its own tile and never walks (adventure-big-update-1 §12). */
 export const groupPosition = (map: AreaMap, g: MapGroup): Vec => tileCenter(map, g.x, g.y);
 
-/** How far `p` is from a group (px): the check that a touch really happened. */
+/** How far `p` is from a group (px). */
 export function groupDistance(map: AreaMap, g: MapGroup, p: Vec): number {
   const at = groupPosition(map, g);
   return Math.hypot(at.x - p.x, at.y - p.y);

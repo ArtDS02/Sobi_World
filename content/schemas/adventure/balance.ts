@@ -13,8 +13,10 @@ const factor = z.number().finite().positive();
 const foeClassSchema = z.strictObject({
   /** Its name, added after the enemy's own for the classes that change it (mutant, subboss, special). */
   nameVi: text,
-  /** Height of the picture on the map, in tiles of the area (before the camera's zoom). */
+  /** The size rank on the map (decision 090): the square root of drawn width x height, in tiles of the area. */
   size: factor,
+  /** The size rank in battle: the same measure of the drawing, against a party pig's. Only a group's leader wears it. */
+  battle: factor,
   /** Its corruption when the group does not say. */
   corruption: z.number().int().min(1).max(5),
   /** Stats multiplied for every enemy of the group (absent = ×1). */
@@ -104,6 +106,8 @@ export const adventureBalanceFileSchema = z.strictObject({
   }),
   /** The six classes of enemy group and the five levels of corruption (decision 045). */
   foes: z.strictObject({
+    /** A monster's drawn width or height is at most this many times its rank: a very long or tall one is scaled down to it. */
+    sizeLimit: factor,
     classes: z.strictObject(Object.fromEntries(FOE_CLASSES.map((k) => [k, foeClassSchema])) as Record<(typeof FOE_CLASSES)[number], typeof foeClassSchema>),
     /**
      * Levels 1–5, in order. Stats, rewards, `resist` (extra share of every element but Light resisted) and the dark `skill`s are

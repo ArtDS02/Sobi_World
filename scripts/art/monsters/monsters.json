@@ -35,5 +35,138 @@
     "mapSize": [320, 360],
     "height": 440,
     "bones": { "head": [95, -290], "eyes": [112, -300], "mouth": [112, -272] }
+  },
+  "mossling": {
+    "art": "enemy_mossling",
+    "frames": "01/mossling/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": { "head": [243, 282], "eyes": [320, 317], "mouth": [275, 384], "tail": [115, 371] }
+  },
+  "thorn_sprout": {
+    "art": "enemy_thorn_sprout",
+    "frames": "01/thorn_sprout/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": { "head": [256, 256], "eyes": [314, 320], "mouth": [314, 378], "tail": [77, 371] }
+  },
+  "gale_sparrow": {
+    "art": "enemy_gale_sparrow",
+    "frames": "01/gale_sparrow/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": { "head": [307, 205], "eyes": [343, 238], "mouth": [358, 262], "tail": [51, 333] }
+  },
+  "wolf_alpha": {
+    "art": "enemy_wolf_alpha",
+    "frames": "01/wolf_alpha/cat",
+    "base": 492,
+    "ax": 245,
+    "anchors": { "head": [384, 275], "eyes": [407, 292], "mouth": [416, 326], "tail": [51, 422] }
+  },
+  "ember_fox": {
+    "art": "enemy_ember_fox",
+    "frames": "01/ember_fox/cat",
+    "base": 492,
+    "ax": 240,
+    "anchors": { "head": [358, 335], "eyes": [384, 369], "mouth": [407, 394], "tail": [179, 301] }
+  },
+  "dew_frog": {
+    "art": "enemy_dew_frog",
+    "frames": "01/dew_frog/cat",
+    "base": 492,
+    "ax": 255,
+    "anchors": { "head": [320, 288], "eyes": [301, 305], "mouth": [339, 335], "tail": [83, 422] }
+  },
+  "bramble_boar": {
+    "art": "enemy_bramble_boar",
+    "frames": "01/bramble_boar/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": { "head": [320, 335], "eyes": [346, 361], "mouth": [371, 394], "tail": [70, 346] }
+  },
+  "mimic_forest": {
+    "art": "enemy_mimic_forest",
+    "frames": "11/mimic_forest/cat",
+    "rigFrom": "enemy_bramble_boar",
+    "mapSize": [240, 240],
+    "base": 492,
+    "ax": 256,
+    "anchors": { "head": [269, 256], "eyes": [307, 314], "mouth": [333, 339], "tail": [77, 435] }
+  },
+  "rock_beetle": {
+    "art": "enemy_rock_beetle",
+    "frames": "02/rock_beetle/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [407, 399], "eyes": [415, 415], "mouth": [453, 430], "tail": [77, 399]}
+  },
+  "cliff_hawk": {
+    "art": "enemy_cliff_hawk",
+    "frames": "02/cliff_hawk/cat",
+    "moves": {"move1": "corr_victory", "move2": "corr_idle", "move3": "corr_prowl"},
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [330, 222], "eyes": [353, 235], "mouth": [366, 252], "tail": [61, 341]}
+  },
+  "lava_newt": {
+    "art": "enemy_lava_newt",
+    "frames": "02/lava_newt/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [422, 381], "eyes": [427, 379], "mouth": [458, 417], "tail": [69, 328]}
+  },
+  "snow_goat": {
+    "art": "enemy_snow_goat",
+    "frames": "02/snow_goat/cat-sach",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [370, 340], "eyes": [389, 361], "mouth": [396, 392], "tail": [84, 292]}
+  },
+  "ore_golem": {
+    "art": "enemy_ore_golem",
+    "frames": "02/ore_golem/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [346, 172], "eyes": [364, 177], "mouth": [369, 203], "tail": [69, 349]}
+  },
+  "thunder_ram": {
+    "art": "enemy_thunder_ram",
+    "frames": "02/thunder_ram/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [369, 205], "eyes": [407, 236], "mouth": [422, 282], "tail": [46, 312]}
+  },
+  "mimic_mountain": {
+    "art": "enemy_mimic_mountain",
+    "frames": "11/mimic_mountain/cat",
+    "rigFrom": "enemy_mimic_forest",
+    "mapSize": [240, 240],
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [260, 230], "eyes": [328, 328], "mouth": [320, 362], "tail": [90, 310]}
+  },
+  "magma_drake": {
+    "art": "enemy_magma_drake",
+    "frames": "02/magma_drake/cat",
+    "k": 0.737,
+    "base": 960,
+    "ax": 500,
+    "poses": {"idle": "corr_p1_idle", "attack": "corr_p1_attack", "cast": "corr_p1_cast", "hurt": "corr_p1_hurt", "ko": "corr_p1_ko", "victory": "corr_p1_intro"},
+    "map": "corr_p1_map",
+    "anchors": {"head": [768, 568], "eyes": [837, 588], "mouth": [837, 622], "tail": [69, 714]}
+  },
+  "magma_drake_p2": {
+    "art": "enemy_magma_drake_p2",
+    "rigFrom": "enemy_magma_drake",
+    "filesKey": "magma_drake",
+    "frames": "02/magma_drake/cat",
+    "k": 0.737,
+    "base": 960,
+    "ax": 500,
+    "poses": {"idle": "corr_p2_idle", "attack": "corr_p2_attack", "cast": "corr_p2_cast", "hurt": "corr_p2_hurt", "ko": "corr_p1_ko", "victory": "corr_p2_transform"},
+    "map": "corr_p1_map",
+    "mapSize": [320, 360],
+    "anchors": {"head": [765, 538], "eyes": [837, 576], "mouth": [837, 614], "tail": [69, 700]}
   }
 }

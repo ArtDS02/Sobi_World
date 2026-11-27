@@ -5,12 +5,32 @@ import { describe, expect, it } from 'vitest';
 import { canStand } from '../../src/systems/character';
 import { startRun, takeExit } from '../../src/areas/adventure/logic/actions/run';
 import { exitLock } from '../../src/areas/adventure/logic/actions/trip';
-import { contentProblems, MAP_LIST, MAPS, PROPS, ZONE_LIST, zoneAreas, type AreaMap, type Zone } from '../../src/areas/adventure/logic/config/content';
+import { AB, contentProblems, ENEMIES, MAP_LIST, MAPS, PROPS, ZONE_LIST, zoneAreas, type AreaMap, type Zone } from '../../src/areas/adventure/logic/config/content';
 import { adventureOf, withAdventure } from '../../src/areas/adventure/logic/save/lens';
 import { T0, adventureWorld, ctxAt, keys, ok, squad, standBy, strong } from './adventureKit';
 import { mapGraphProblems } from '../../src/areas/adventure/logic/mapGraph';
 import { settleWalker } from '../../src/areas/adventure/logic/simulate';
 import { blockedTiles, groupDistance, groupPosition, mapProblems, reachableTiles, thingsOf, tileCenter, walkableOf } from '../../src/areas/adventure/logic/maps';
+import { groupReach, inTouch } from '../../src/areas/adventure/logic/touch';
+
+/** The things and other groups of an area that cannot be walked up to while going round the zone `inside` of group `g`. */
+function cutOff(map: AreaMap, g: { id: string }, inside: (p: { x: number; y: number }) => boolean): string[] {
+  const blocked = blockedTiles(map, new Set(map.gates.map((x) => x.id)));
+  const seen = new Set([map.spawn.y * map.cols + map.spawn.x]);
+  for (const i of seen)
+    for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]] as const) {
+      const x = (i % map.cols) + dx;
+      const y = Math.floor(i / map.cols) + dy;
+      if (x >= 0 && y >= 0 && x < map.cols && y < map.rows && !blocked[y * map.cols + x] && !inside(tileCenter(map, x, y))) seen.add(y * map.cols + x);
+    }
+  const beside = (t: { x: number; y: number; w: number; h: number }) =>
+    [...seen].some((i) => {
+      const dx = Math.max(t.x - (i % map.cols), 0, (i % map.cols) - (t.x + t.w - 1));
+      const dy = Math.max(t.y - Math.floor(i / map.cols), 0, Math.floor(i / map.cols) - (t.y + t.h - 1));
+      return dx + dy <= 1;
+    });
+  return [...thingsOf(map).filter((t) => !beside(t)).map((t) => t.id), ...map.groups.filter((o) => o.id !== g.id && !seen.has(o.y * map.cols + o.x)).map((o) => o.id)];
+}
 
 describe('exploration areas (§3.10)', () => {
   it('has three areas per zone, the last with the boss', () => {
@@ -63,6 +83,24 @@ describe('exploration areas (§3.10)', () => {
     const at = groupPosition(map, g);
     expect(at).toEqual(tileCenter(map, g.x, g.y));
     expect(groupDistance(map, g, at)).toBe(0);
+  });
+
+  it('a big creature is touched at its edge, and its touch takes no way in or thing from the player', () => {
+    const big = MAP_LIST.flatMap((map) => map.groups.map((g) => ({ map, g, art: ENEMIES[g.pool[0]!.enemies[0]!]!.art }))).filter((x) => groupReach(x.map, x.g, x.art).x > AB.explore.touch);
+    // Every sub-boss, boss and uncovered special group; a mimic in its chest keeps the plain touch.
+    expect(big.length).toBe(MAP_LIST.flatMap((m) => m.groups).filter((g) => ['subboss', 'boss', 'special'].includes(g.kind) && !g.disguise).length);
+    for (const { map, g, art } of big) {
+      const at = groupPosition(map, g);
+      const reach = groupReach(map, g, art);
+      expect(inTouch(map, g, art, { x: at.x + reach.x - 1, y: at.y }, false), g.id).toBe(true);
+      expect(inTouch(map, g, art, { x: at.x, y: at.y + reach.y + 1 }, false), g.id).toBe(false);
+      // Every way of arriving stands outside it, and so does everything one walks up to that a plain touch left free.
+      const arrivals = MAP_LIST.flatMap((m) => m.exits.filter((e) => e.to === map.id).map((e) => ({ x: e.arriveX, y: e.arriveY })));
+      for (const p of [map.spawn, ...(map.spawns ?? []), ...arrivals]) expect(inTouch(map, g, art, tileCenter(map, p.x, p.y), false), `${g.id} ${p.x},${p.y}`).toBe(false);
+      const free = cutOff(map, g, (p) => inTouch(map, g, art, p, false));
+      const plain = cutOff(map, g, (p) => Math.hypot(p.x - at.x, p.y - at.y) < AB.explore.touch);
+      expect(free.filter((id) => !plain.includes(id)), g.id).toEqual([]);
+    }
   });
 
   it('every forward gate stands behind its area guardian; zones are chained gate to gate', () => {

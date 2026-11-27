@@ -7,11 +7,12 @@ import type { WorldSave } from '../../../../core/save/world';
 import type { ActionContext } from '../../../../core/types';
 import type { Vec } from '../../../../systems/character';
 import { startBattle } from '../../../../systems/combat';
-import { AB, COMBAT_CONTEXT, ENGAGEMENT, EVENTS, LOOT_TABLES, MAPS, ZONES, type AreaMap } from '../config/content';
+import { AB, COMBAT_CONTEXT, ENEMIES, ENGAGEMENT, EVENTS, LOOT_TABLES, MAPS, ZONES, type AreaMap } from '../config/content';
 import { addCount, enemyInits, playEnemies, rollTable } from '../encounter';
 import { allyInit } from '../fighters';
 import { foePresent, foeSky, groupNow, staysBeaten, withClass, zonePurified } from '../foes';
-import { distanceToThing, groupDistance, thingsOf, tileCenter } from '../maps';
+import { distanceToThing, thingsOf, tileCenter } from '../maps';
+import { inTouch } from '../touch';
 import type { Run } from '../state';
 import { autoBattle, groupAffix, quickWinnable, teamLevel, withAffix } from '../variants';
 import { credit, put, runAdventure, type AdventureResult } from './kit';
@@ -72,8 +73,9 @@ export function engage(world: WorldSave, args: Position & { groupId: string; qui
     if (!foePresent(g, foeSky(st.w, ctx.now, ctx.dayOffsetMs ?? 0))) return fail('INVALID_REQUEST');
     if (run.report) return fail('WRONG_PHASE');
     if (run.graceUntil !== null && ctx.now < run.graceUntil) return fail('TOO_FAR');
-    if (groupDistance(map, g, here(st)) > AB.explore.touch * (g.sleep ? AB.foes.sleepTouch : 1) + map.tile) return fail('TOO_FAR');
     const ids = groupEnemies(run.seed, map.id, g);
+    // The scene's own touch, with a tile of slack.
+    if (!inTouch(map, g, ENEMIES[ids[0] ?? '']?.art ?? '', here(st), !!g.sleep, map.tile)) return fail('TOO_FAR');
     const affix = groupAffix(run.seed, map.id, g);
     meetFoes(st, ids);
     run.encounters += 1;

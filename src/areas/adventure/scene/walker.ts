@@ -9,13 +9,16 @@ import {
   type BodyBob, type FaceState,
 } from '../logic/walkMotion';
 import type { Facing, ScenePos } from './sceneState';
+import { PARTY_TILES } from '../logic/foeSizes';
 
 const CYCLE = ['walk1', 'idle', 'walk2', 'idle'] as const;
 const SHADOW_TEX = 'advmap_shadow';
 /** Distance (px) between two followers on the trail. */
-const GAP = 42;
-const LEADER_HEIGHT = 120;
-const FOLLOWER_HEIGHT = 74;
+const GAP = 52;
+// The flat map draws whole pictures: the share of each that shows (the walking frames; the middle one of the pigs' pictures).
+const TILE_PX = 40;
+const LEADER_HEIGHT = Math.round((PARTY_TILES.leader * TILE_PX) / 0.97);
+const FOLLOWER_HEIGHT = Math.round((PARTY_TILES.follower * TILE_PX) / 0.645);
 
 export class Walker {
   private pos: ScenePos = { x: 0, y: 0, facing: 'down' };

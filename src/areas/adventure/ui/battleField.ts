@@ -14,7 +14,8 @@ import { type ViewCtx, bar, corruptionPips, elementIcon, iconOf, statusChip } fr
 import { ACTION_ART } from './vmKit';
 import { act } from './battleCommand';
 import { ESCORT_SPOTS } from './battlePhase';
-import { mirrored, creatureOf } from './motionProfiles';
+import { battleLook, towers } from '../logic/foeSizes';
+import { mirrored } from './motionProfiles';
 
 
 /** Where each unit stands on the field (its feet, % of the field): ours on the left, theirs on the right, the first one in front. */
@@ -98,11 +99,11 @@ export function unitOnField(
     can && aim && vm.actor && aim.action.aim !== 'self'
       ? effectOn(run.battle!, vm.actor, aim.action.element, aim.action.category, u.id)
       : null;
-  const giant = !!creatureOf(u.art)?.giant;
-  const scale = creatureOf(u.art)?.battleScale;
+  const giant = towers(u.rank);
+  const look = u.rank ? battleLook(u.art, u.rank) : null;
   // The index among the escorts: the giant's own place in the row is skipped.
   const foes = vm.units.filter((x) => x.side === 'enemy');
-  const escorts = foes.filter((x) => !creatureOf(x.art)?.giant);
+  const escorts = foes.filter((x) => !towers(x.rank));
   const besideGiant = u.side === 'enemy' && !giant && escorts.length < foes.length;
   const spot = besideGiant ? spotOf(u.side, escorts.findIndex((x) => x.id === u.id), true) : spotOf(u.side, index);
   // A unit knocked out in this step stands until its blow lands, then falls (the stage plays the fall).
@@ -113,7 +114,7 @@ export function unitOnField(
       class: `adventure-ui__unit adventure-ui__unit--${u.side}${u.active ? ' is-active' : ''}${down ? ' is-down' : ''}${can ? ' is-aimable' : ''}${u.boss ? ' is-boss' : ''}${u.elite ? ' is-elite' : ''}${giant ? ' is-giant' : ''}${u.corrupted ? ' is-corrupted' : ''}${mirrored(u.art, u.side) ? ' is-mirrored' : ''}`,
       attrs: {
         role: 'group',
-        style: `left:${spot.x}%;top:${spot.y}%;z-index:${Math.round(spot.y) + (can ? AIM_Z_LIFT : 0)}${scale ? `;--unit-scale:${scale}` : ''}`,
+        style: `left:${spot.x}%;top:${spot.y}%;z-index:${Math.round(spot.y) + (can ? AIM_Z_LIFT : 0)}${look ? `;--unit-scale:${look.scale.toFixed(3)};--unit-air:${look.air.toFixed(3)}` : ''}`,
         'aria-label': `${u.name} ${u.hpText}`,
         title: u.intent ? `${u.name}: ${u.intent}` : u.name,
         'data-unit': u.id,

@@ -112,6 +112,7 @@ export const CONTENT_FILES: readonly ContentFileDef[] = [
   def('adventure/engagement.json', 'adventure', '🌀', 'Nhịp chơi & Vết Nứt', 'Thắng nhanh, biến thể quái, Vết Nứt Umbraflux, cộng hưởng dòng, danh hiệu, câu nói, mẹo', s('adventure', 'engagement'), 'engagementFileSchema'),
   def('adventure/workshop.json', 'adventure', '⚒️', 'Cửa hàng, Lò Rèn & sách KN', 'Sách kinh nghiệm, giá cửa hàng Phiêu lưu, công thức Lò Rèn', s('adventure', 'workshop'), 'workshopFileSchema'),
   def('adventure/battle_fx.json', 'adventure', '✨', 'Animation trận', 'Nhịp, thân hình, hướng ảnh, hạt, hiệu ứng 9 hệ, phản ứng, kỹ năng riêng (xem thử ở Xưởng animation trận)', s('adventure', 'battleFx'), 'battleFxFileSchema'),
+  def('adventure/art_extents.json', 'adventure', '📐', 'Số đo ảnh quái', 'Sinh tự động (npx tsx scripts/assets/extents.ts), không sửa tay: phần vẽ của từng ảnh, dùng tính cỡ theo bậc', s('adventure', 'artExtents'), 'artExtentsFileSchema'),
   def('adventure/balance.json', 'adventure', '⚔️', 'Cân bằng Adventure', 'Luật đánh, MP, Nộ, SP, đền, năng lượng, bản đồ', s('adventure', 'balance'), 'adventureBalanceFileSchema'),
   def('adventure/area.json', 'adventure', '🚪', 'Khu Adventure', 'Điều kiện mở, công trình, sản phẩm', '/content/schemas/area.ts', 'areaManifestSchema'),
 

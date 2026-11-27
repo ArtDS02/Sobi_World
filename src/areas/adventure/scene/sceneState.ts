@@ -13,8 +13,10 @@ export interface ScenePos {
 export interface SceneGroup {
   id: string;
   kind: 'normal' | 'elite' | 'mutant' | 'subboss' | 'boss' | 'special';
-  /** Height of its picture in tiles, its corruption 1–5, asleep or on guard (decision 045). */
+  /** Its drawn height in tiles, its corruption 1–5, asleep or on guard (decision 045). */
   size: number;
+  /** The drawn width and the whole picture's height, tiles, and the share of the picture under the feet (decision 090). */
+  drawn: { w: number; frameH: number; foot: number };
   corruption: number;
   asleep: boolean;
   /** A mimic: it looks like a closed treasure chest and shows no tag (decision 045). */

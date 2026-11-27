@@ -18,6 +18,7 @@
       "fromWorldLevel": 10,
       "requiresCleared": "zone_forest",
       "backdrop": "bg_adventure_mountain",
+      "arena": { "normal": "bg_battle_mountain", "boss": "bg_battle_mountain_boss" },
       "maps": ["map_mountain_foot", "map_mountain_mine", "map_mountain_peak"],
       "levels": [7, 16],
       "branches": ["map_mountain_pass", "map_mountain_tunnels"]

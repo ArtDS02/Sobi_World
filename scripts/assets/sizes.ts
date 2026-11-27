@@ -137,10 +137,13 @@ CATALOGUE_SIZES.prop_sobi_mascot = { width: 256, height: 256 };
 for (const enemy of ['mossling', 'thorn_sprout', 'gale_sparrow', 'ember_fox', 'dew_frog', 'forest_wolf', 'bramble_boar']) CATALOGUE_SIZES[`enemy_${enemy}`] = { width: 192, height: 192 };
 CATALOGUE_SIZES.enemy_old_treant = { width: 320, height: 360 };
 CATALOGUE_SIZES.enemy_old_treant_p2 = { width: 320, height: 360 };
+CATALOGUE_SIZES.enemy_magma_drake_p2 = { width: 320, height: 360 };
 CATALOGUE_SIZES.bg_adventure_forest = { width: 1600, height: 900 };
 // Battle arenas (zones.json → arena), apart from the zone card's picture.
 CATALOGUE_SIZES.bg_battle_forest = { width: 1600, height: 900 };
 CATALOGUE_SIZES.bg_battle_forest_boss = { width: 1600, height: 900 };
+CATALOGUE_SIZES.bg_battle_mountain = { width: 1600, height: 900 };
+CATALOGUE_SIZES.bg_battle_mountain_boss = { width: 1600, height: 900 };
 
 // Sobi Adventure (GĐ11): the mountain and the ruins.
 for (const enemy of ['rock_beetle', 'cliff_hawk', 'lava_newt', 'snow_goat', 'stone_sentinel', 'rune_wisp', 'tide_wraith', 'ember_idol']) CATALOGUE_SIZES[`enemy_${enemy}`] = { width: 192, height: 192 };
@@ -150,7 +153,7 @@ CATALOGUE_SIZES.bg_adventure_mountain = { width: 1600, height: 900 };
 CATALOGUE_SIZES.bg_adventure_ruins = { width: 1600, height: 900 };
 // The coast (decision 045, batch adventure-15-coast-foes): six sea monsters, the elite, the mimic chest and the boss (wide, its arms spread).
 for (const enemy of ['reef_crab', 'salt_gull', 'coral_eel', 'drift_jelly', 'brine_wraith']) CATALOGUE_SIZES[`enemy_${enemy}`] = { width: 192, height: 192 };
-for (const enemy of ['shell_knight', 'mimic']) CATALOGUE_SIZES[`enemy_${enemy}`] = { width: 240, height: 240 };
+for (const enemy of ['shell_knight', 'mimic', 'mimic_forest', 'mimic_mountain']) CATALOGUE_SIZES[`enemy_${enemy}`] = { width: 240, height: 240 };
 CATALOGUE_SIZES.enemy_abyss_kraken = { width: 400, height: 360 };
 CATALOGUE_SIZES.bg_adventure_coast = { width: 1600, height: 900 };
 // The map kit (decision 045): each picture on its own approved size, so art:process keeps tiles seamless and sprites at their cut scale.

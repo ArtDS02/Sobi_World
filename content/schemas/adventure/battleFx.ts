@@ -172,12 +172,6 @@ export const battleFxFileSchema = z
     bodies: z.record(z.enum(BODY_VALUES), z.strictObject({ idleMs: posInt, lunge: nonNeg, bob: nonNeg, breathe: nonNeg })),
     /** Creatures whose picture breaks the convention (it looks right) or that move in another way; the key is the art id. */
     creatures: z.record(assetId, z.strictObject({ facing: z.enum(FACING_VALUES).optional(), body: z.enum(BODY_VALUES).optional(),
-      /** A boss that towers over the field: a bigger box, its escorts stand aside. */
-      giant: z.boolean().optional(),
-      /** How much bigger than the plain box of its rank it stands in a battle (its picture leaves room in the box, or it should look mightier). */
-      battleScale: z.number().min(0.5).max(2).optional(),
-      /** How much bigger than its kind it stands on the world map. */
-      mapScale: z.number().min(0.5).max(3).optional(),
       /** The art of its later phases, in order (phase 2 first); each is drawn like this one. */
       phases: z.array(assetId).min(1).optional() })),
     particles: z.record(fxRef, burst),

@@ -2707,6 +2707,7 @@
           "x": 17,
           "y": 5,
           "kind": "subboss",
+          "reach": 1.95,
           "pool": [{ "weight": 1, "enemies": ["enemy_wolf_alpha"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
         },
@@ -4091,6 +4092,7 @@
           "x": 60,
           "y": 12,
           "kind": "subboss",
+          "reach": 0.95,
           "pool": [{ "weight": 1, "enemies": ["enemy_ore_golem"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
         },
@@ -4108,6 +4110,7 @@
           "x": 40,
           "y": 24,
           "kind": "special",
+          "reach": 2.6,
           "when": "night",
           "pool": [{ "weight": 1, "enemies": ["enemy_rune_wisp"] }]
         },
@@ -5100,6 +5103,7 @@
           "x": 36,
           "y": 20,
           "kind": "special",
+          "reach": 1.95,
           "when": "rain",
           "pool": [{ "weight": 1, "enemies": ["enemy_drift_jelly"] }]
         },

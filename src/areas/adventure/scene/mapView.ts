@@ -192,9 +192,12 @@ export function buildMap(scene: Phaser.Scene, map: AreaMap, s: AdventureSceneSta
     // A mimic wears a closed chest, a tile high (decision 045).
     const mimic = scene.textures.exists(textureKey(MIMIC_ART)) ? textureKey(MIMIC_ART) : key(scene, 'adv_chest', 'closed');
     const img = scene.add.image(0, 0, g.disguised ? mimic : key(scene, g.art)).setOrigin(0.5, 1);
+    // The picture keeps its empty margins here (the diorama trims them): it is drawn so that what shows is as big as the rank says.
     const size = g.disguised ? 1 : g.size;
-    const ratio = img.height > 0 ? img.width / img.height : 1;
-    img.setDisplaySize(size * t * ratio, size * t);
+    const frameH = g.disguised ? 1 : g.drawn.frameH;
+    const shape = img.height > 0 ? img.width / img.height : 1;
+    const ratio = g.disguised ? shape : g.drawn.w / g.size;
+    img.setOrigin(0.5, g.disguised ? 1 : 1 - g.drawn.foot).setDisplaySize(frameH * t * shape, frameH * t);
     // Corruption darkens the picture toward violet; a golden variant shines gold instead.
     img.setTint(g.disguised ? 0xffffff : g.affix?.golden ? 0xffe27a : (CORRUPTION_TINT[g.corruption - 1] ?? 0xffffff));
     const shadow = scene.add.ellipse(0, 0, size * t * ratio * 0.7, size * t * 0.18, g.corruption >= 3 ? 0x3a0a4a : 0x000000, g.corruption >= 3 ? 0.4 : 0.22);

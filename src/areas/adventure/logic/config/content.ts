@@ -1,6 +1,7 @@
 // The Adventure's content files (content/adventure/*.json), validated once when first imported (ARCHITECTURE §8, core/content), and
 // the tables built from them: the combat context (skills, statuses, reactions, element chart, rules), classes and skill trees, the nine
 // Guardian lines, enemies, zones and their areas, props, equipment.
+import artExtentsRaw from '../../../../../content/adventure/art_extents.json';
 import areaRaw from '../../../../../content/adventure/area.json';
 import balanceRaw from '../../../../../content/adventure/balance.json';
 import battleFxRaw from '../../../../../content/adventure/battle_fx.json';
@@ -19,6 +20,7 @@ import statusesRaw from '../../../../../content/adventure/statuses.json';
 import workshopRaw from '../../../../../content/adventure/workshop.json';
 import zonesRaw from '../../../../../content/adventure/zones.json';
 import { areaManifestSchema } from '../../../../../content/schemas/area';
+import { artExtentsFileSchema } from '../../../../../content/schemas/adventure/artExtents';
 import { adventureBalanceFileSchema } from '../../../../../content/schemas/adventure/balance';
 import { battleFxFileSchema } from '../../../../../content/schemas/adventure/battleFx';
 import { classesFileSchema } from '../../../../../content/schemas/adventure/classes';
@@ -43,6 +45,7 @@ import type { EquipmentDef } from '../../../../systems/equipment';
 
 export const ADVENTURE_CONTENT = {
   area: loadContent('adventure/area.json', areaManifestSchema, areaRaw),
+  artExtents: loadContent('adventure/art_extents.json', artExtentsFileSchema, artExtentsRaw),
   balance: loadContent('adventure/balance.json', adventureBalanceFileSchema, balanceRaw),
   skills: loadContent('adventure/skills.json', skillsFileSchema, skillsRaw),
   elements: loadContent('adventure/elements.json', elementsFileSchema, elementsRaw),

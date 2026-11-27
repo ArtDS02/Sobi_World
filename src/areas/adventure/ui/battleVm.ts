@@ -15,6 +15,7 @@ import { BATTLE_ITEMS, COMBAT_CONTEXT, ENEMIES, MAPS, REACTIONS, SKILLS } from '
 import { enemyIdOf } from '../logic/encounter';
 import { expShare } from '../logic/fighters';
 import { corruptionOfTags, foeClass, type FoeClass } from '../logic/foes';
+import { unitRank } from '../logic/foeSizes';
 import { escapeIn } from './battleFloaters';
 import { logLine } from './battleLog';
 import type { Run } from '../logic/state';
@@ -57,6 +58,7 @@ export interface UnitVm {
   active: boolean;
   boss: boolean;
   elite: boolean;
+  rank: FoeClass | null; // an enemy's size rank (decision 090), null for an ally
   /** An enemy's class badge and its name (decision 045), none for a normal foe or an ally. */
   badge: { art: string; name: string } | null;
   corrupted: boolean;
@@ -151,7 +153,7 @@ interface AllyInfo {
   honor: string | null;
 }
 
-function unitVm(battle: BattleState, c: Combatant, activeId: string | null, ally: AllyInfo | undefined, groupKind: FoeClass): UnitVm {
+function unitVm(battle: BattleState, c: Combatant, activeId: string | null, ally: AllyInfo | undefined, groupKind: FoeClass, leader: boolean, grouped: boolean): UnitVm {
   const enemy = c.side === 'enemy' ? ENEMIES[enemyIdOf(c.id)] : undefined;
   // The boss of a group wears the boss badge, a guardian the elite one, the rest their group's class.
   const kind: FoeClass | null = !enemy ? null : enemy.boss ? 'boss' : enemy.tags.includes('elite') && groupKind === 'normal' ? 'elite' : groupKind === 'normal' ? null : groupKind;
@@ -176,6 +178,7 @@ function unitVm(battle: BattleState, c: Combatant, activeId: string | null, ally
     active: c.id === activeId,
     boss: !!enemy?.boss,
     elite: !!enemy?.tags.includes('elite'),
+    rank: enemy ? unitRank({ boss: !!enemy.boss, elite: enemy.tags.includes('elite') }, leader, grouped ? groupKind : null) : null,
     badge: kind ? { art: foeBadgeArt(kind), name: foeClass(kind).nameVi } : null,
     corrupted: c.tags.includes('umbraflux'),
     corruption: corruptionOfTags(c.tags),
@@ -271,7 +274,7 @@ export function battleVm(world: WorldSave, run: Run): BattleVm | null {
     }),
   );
   const groupKind = run.rift ? 'normal' : foughtKind(run);
-  const units = battle.combatants.map((c) => unitVm(battle, c, cur?.id ?? null, allies.get(c.id), groupKind));
+  const units = battle.combatants.map((c) => unitVm(battle, c, cur?.id ?? null, allies.get(c.id), groupKind, c === battle.combatants.find((x) => x.side === 'enemy'), !run.rift && !!run.fighting));
   const artOf = new Map(units.map((u) => [u.id, u.art]));
   const nameOf = (id: string) => battle.combatants.find((c) => c.id === id)?.name ?? id;
   const alive = battle.combatants.filter((c) => c.hp > 0);

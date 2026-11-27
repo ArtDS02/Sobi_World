@@ -9,10 +9,11 @@ import type { Card } from './textures';
 
 export type Face = 'up' | 'down' | 'left' | 'right';
 const FACES: Face[] = ['up', 'down', 'left', 'right'];
-const FRAMES = ['idle', 'walk1', 'walk2'] as const;
+const FRAMES = ['idle', 'walk1', 'walk2'] as const;import { PARTY_TILES } from '../../logic/foeSizes';
+
 const CYCLE = ['walk1', 'idle', 'walk2', 'idle'] as const;
-const LEADER_H = 1.95;
-const FOLLOWER_H = 1.25;
+const LEADER_H = PARTY_TILES.leader;
+const FOLLOWER_H = PARTY_TILES.follower;
 // Depth pulls toward the camera (world units): the leader is drawn over any foe or companion within ~1.5 tiles in front of it, and the
 // companions over the foes near them; only the depth changes, never the place on screen (cards.ts `near`).
 const LEADER_NEAR = 2.4;
@@ -119,7 +120,7 @@ export class Party {
   }
 
   /**
-   * The sideways offset (tiles, at most 0.4) of companion `i`: when the trail runs straight up or down they would stack behind the
+   * The sideways offset (tiles, at most 0.5) of companion `i`: when the trail runs straight up or down they would stack behind the
    * leader, so they stand to alternate sides. Only drawn: the walker's trail is untouched, and the offset never enters a blocked tile.
    */
   private sideOf(i: number, x: number, z: number, pose: PartyPose, free: (x: number, z: number) => boolean): number {
@@ -131,9 +132,9 @@ export class Party {
     // 1 when the companion stands within about a tile of the leader (it would cover the leader's head or body): it steps aside, away
     // from the leader.
     const lx = pose.leader.x / this.tile;
-    const close = Math.min(1, Math.max(0, (1.1 - Math.hypot(lx - x, pose.leader.y / this.tile - z)) / 0.4));
+    const close = Math.min(1, Math.max(0, (1.35 - Math.hypot(lx - x, pose.leader.y / this.tile - z)) / 0.5));
     const side = close > vertical && Math.abs(x - lx) > 0.05 ? Math.sign(x - lx) : i % 2 === 0 ? 1 : -1;
-    const want = side * 0.4 * Math.max(vertical, close);
+    const want = side * 0.5 * Math.max(vertical, close);
     return [want, -want, 0].find((o) => free(x + o, z)) ?? 0;
   }
 

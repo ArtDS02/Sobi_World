@@ -3151,6 +3151,11 @@
       "asset": "props/enemy_old_treant_p2.png"
     },
     {
+      "id": "enemy_magma_drake_p2",
+      "status": "production",
+      "asset": "props/enemy_magma_drake_p2.png"
+    },
+    {
       "id": "enemy_rock_beetle",
       "status": "production",
       "asset": "props/enemy_rock_beetle.png"
@@ -3254,6 +3259,16 @@
       "id": "enemy_abyss_kraken",
       "status": "production",
       "asset": "props/enemy_abyss_kraken.png"
+    },
+    {
+      "id": "enemy_mimic_forest",
+      "status": "production",
+      "asset": "props/enemy_mimic_forest.png"
+    },
+    {
+      "id": "enemy_mimic_mountain",
+      "status": "production",
+      "asset": "props/enemy_mimic_mountain.png"
     },
     {
       "id": "enemy_mimic",
@@ -4422,6 +4437,66 @@
       "asset": "props/combat/cb_enemy_forest_wolf_victory.png"
     },
     {
+      "id": "cb_enemy_mimic_forest_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_forest_idle.png"
+    },
+    {
+      "id": "cb_enemy_mimic_mountain_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_mountain_idle.png"
+    },
+    {
+      "id": "cb_enemy_mimic_forest_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_forest_attack.png"
+    },
+    {
+      "id": "cb_enemy_mimic_mountain_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_mountain_attack.png"
+    },
+    {
+      "id": "cb_enemy_mimic_forest_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_forest_cast.png"
+    },
+    {
+      "id": "cb_enemy_mimic_mountain_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_mountain_cast.png"
+    },
+    {
+      "id": "cb_enemy_mimic_forest_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_forest_hurt.png"
+    },
+    {
+      "id": "cb_enemy_mimic_mountain_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_mountain_hurt.png"
+    },
+    {
+      "id": "cb_enemy_mimic_forest_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_forest_ko.png"
+    },
+    {
+      "id": "cb_enemy_mimic_mountain_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_mountain_ko.png"
+    },
+    {
+      "id": "cb_enemy_mimic_forest_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_forest_victory.png"
+    },
+    {
+      "id": "cb_enemy_mimic_mountain_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_mountain_victory.png"
+    },
+    {
       "id": "cb_enemy_bramble_boar_idle",
       "status": "production",
       "asset": "props/combat/cb_enemy_bramble_boar_idle.png"
@@ -4517,9 +4592,19 @@
       "asset": "props/combat/cb_enemy_old_treant_p2_idle.png"
     },
     {
+      "id": "cb_enemy_magma_drake_p2_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_magma_drake_p2_idle.png"
+    },
+    {
       "id": "cb_enemy_old_treant_p2_attack",
       "status": "production",
       "asset": "props/combat/cb_enemy_old_treant_p2_attack.png"
+    },
+    {
+      "id": "cb_enemy_magma_drake_p2_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_magma_drake_p2_attack.png"
     },
     {
       "id": "cb_enemy_old_treant_p2_cast",
@@ -4527,9 +4612,19 @@
       "asset": "props/combat/cb_enemy_old_treant_p2_cast.png"
     },
     {
+      "id": "cb_enemy_magma_drake_p2_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_magma_drake_p2_cast.png"
+    },
+    {
       "id": "cb_enemy_old_treant_p2_hurt",
       "status": "production",
       "asset": "props/combat/cb_enemy_old_treant_p2_hurt.png"
+    },
+    {
+      "id": "cb_enemy_magma_drake_p2_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_magma_drake_p2_hurt.png"
     },
     {
       "id": "cb_enemy_old_treant_p2_ko",
@@ -4537,9 +4632,19 @@
       "asset": "props/combat/cb_enemy_old_treant_p2_ko.png"
     },
     {
+      "id": "cb_enemy_magma_drake_p2_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_magma_drake_p2_ko.png"
+    },
+    {
       "id": "cb_enemy_old_treant_p2_victory",
       "status": "production",
       "asset": "props/combat/cb_enemy_old_treant_p2_victory.png"
+    },
+    {
+      "id": "cb_enemy_magma_drake_p2_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_magma_drake_p2_victory.png"
     },
     {
       "id": "cb_enemy_rock_beetle_idle",
@@ -8717,6 +8822,66 @@
       "asset": "props/rig/enemy_ancient_guardian/rig_enemy_ancient_guardian_skin_victory.png"
     },
     {
+      "id": "rig_enemy_mimic_forest_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_forest/rig_enemy_mimic_forest_skin.png"
+    },
+    {
+      "id": "rig_enemy_mimic_mountain_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin.png"
+    },
+    {
+      "id": "rig_enemy_mimic_forest_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_forest/rig_enemy_mimic_forest_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_mimic_mountain_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_mimic_forest_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_forest/rig_enemy_mimic_forest_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_mimic_mountain_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_mimic_forest_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_forest/rig_enemy_mimic_forest_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_mimic_mountain_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_mimic_forest_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_forest/rig_enemy_mimic_forest_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_mimic_mountain_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_mimic_forest_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_forest/rig_enemy_mimic_forest_skin_victory.png"
+    },
+    {
+      "id": "rig_enemy_mimic_mountain_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin_victory.png"
+    },
+    {
       "id": "rig_enemy_bramble_boar_skin_attack",
       "status": "production",
       "asset": "props/rig/enemy_bramble_boar/rig_enemy_bramble_boar_skin_attack.png"
@@ -8992,9 +9157,19 @@
       "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin.png"
     },
     {
+      "id": "rig_enemy_magma_drake_p2_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_magma_drake_p2/rig_enemy_magma_drake_p2_skin.png"
+    },
+    {
       "id": "rig_enemy_old_treant_p2_skin_attack",
       "status": "production",
       "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_magma_drake_p2_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_magma_drake_p2/rig_enemy_magma_drake_p2_skin_attack.png"
     },
     {
       "id": "rig_enemy_old_treant_p2_skin_cast",
@@ -9002,9 +9177,19 @@
       "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_cast.png"
     },
     {
+      "id": "rig_enemy_magma_drake_p2_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_magma_drake_p2/rig_enemy_magma_drake_p2_skin_cast.png"
+    },
+    {
       "id": "rig_enemy_old_treant_p2_skin_hurt",
       "status": "production",
       "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_magma_drake_p2_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_magma_drake_p2/rig_enemy_magma_drake_p2_skin_hurt.png"
     },
     {
       "id": "rig_enemy_old_treant_p2_skin_ko",
@@ -9012,9 +9197,19 @@
       "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_ko.png"
     },
     {
+      "id": "rig_enemy_magma_drake_p2_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_magma_drake_p2/rig_enemy_magma_drake_p2_skin_ko.png"
+    },
+    {
       "id": "rig_enemy_old_treant_p2_skin_victory",
       "status": "production",
       "asset": "props/rig/enemy_old_treant_p2/rig_enemy_old_treant_p2_skin_victory.png"
+    },
+    {
+      "id": "rig_enemy_magma_drake_p2_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_magma_drake_p2/rig_enemy_magma_drake_p2_skin_victory.png"
     },
     {
       "id": "rig_enemy_old_treant_skin_victory",
@@ -10840,6 +11035,16 @@
       "id": "bg_battle_forest_boss",
       "status": "production",
       "asset": "environment/bg_battle_forest_boss.png"
+    },
+    {
+      "id": "bg_battle_mountain",
+      "status": "production",
+      "asset": "environment/bg_battle_mountain.png"
+    },
+    {
+      "id": "bg_battle_mountain_boss",
+      "status": "production",
+      "asset": "environment/bg_battle_mountain_boss.png"
     },
     {
       "id": "bg_first_guardians",

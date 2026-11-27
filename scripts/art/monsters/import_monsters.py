@@ -12,7 +12,7 @@ Entry fields: art, frames (folder). Optional: k (rig units per frame pixel, 1), 
 opaque row of the idle frame), ax (the column that stands on the unit's feet; default: the middle), axByPose, poses (rig pose ->
 file suffix), map (suffix of the map picture), mapSize, height (rig units; default: from the idle frame), keepHead (keep the old
 head region: only when the new head sits where the old one did), bones (rig units) or anchors (idle frame pixels) for
-head / eyes / mouth / tail, rigFrom (a new art id copied from this rig), filesKey (file prefix, default: the entry key).
+head / eyes / mouth / tail, moves (extra rig poses such as a flying cycle: pose -> file suffix), rigFrom (a new art id copied from this rig), filesKey (file prefix, default: the entry key).
 """
 import json
 import os
@@ -55,7 +55,7 @@ def check(key, m):
         errors.append("new art id without mapSize: %s" % m["art"])
     poses, map_pose = suffixes(m)
     sizes = set()
-    for suffix in sorted(set(poses.values()) | {map_pose}):
+    for suffix in sorted(set(poses.values()) | set(m.get("moves", {}).values()) | {map_pose}):
         path = frame_path(key, m, suffix)
         if not os.path.exists(path):
             errors.append("missing frame %s" % os.path.relpath(path, ROOT))
@@ -92,9 +92,14 @@ def install(key, m):
         rig = json.load(f)
     rig_dir = os.path.join(ROOT, "public", "assets", "props", "rig", art)
     os.makedirs(rig_dir, exist_ok=True)
-    for pose in POSES:
+    # A pose the rig has but the entry does not name would keep showing the old drawing.
+    wanted = dict(poses, **m.get("moves", {}))
+    stale = [p for p in rig["skin"].get("poses", {}) if p != "idle" and p not in wanted and "skin_" + p in rig["parts"]]
+    if stale:
+        sys.exit("%s: the rig still has poses with the old drawing: %s (add them to moves)" % (key, ", ".join(stale)))
+    for pose, suffix in wanted.items():
         ax = m.get("axByPose", {}).get(pose, centre)
-        im = frame(poses[pose])
+        im = frame(suffix)
         part = "skin" if pose == "idle" else "skin_" + pose
         im.save(os.path.join(rig_dir, "rig_%s_%s.png" % (art, part)), optimize=True)
         rig["parts"][part]["img"] = "rig_%s_%s" % (art, part)
@@ -162,6 +167,8 @@ def main():
     for key in keys:
         install(key, book[key])
     subprocess.run("npm run -s rig:fmt", cwd=ROOT, shell=True, check=True)
+    # The size ranks are computed from how much of each picture is drawn.
+    subprocess.run("npx tsx scripts/assets/extents.ts", cwd=ROOT, shell=True, check=True)
     print("installed: " + ", ".join(keys))
 
 

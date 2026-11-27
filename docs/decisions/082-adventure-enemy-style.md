@@ -1,5 +1,7 @@
 # 082 — Quái trên bản đồ và trên sân trận
 
+> **2026-11-27:** decision [089](089-quai-tha-hoa-va-san-tran-moi.md) (bản thảo, chờ duyệt) đề xuất thay nét quái ở khu Rừng. Các khu khác vẫn theo trang này.
+
 Ngày 2026-11-26. Codex tự chọn, chủ dự án chưa duyệt.
 
 Chọn mẫu Sói Đêm đứng ở Bìa Rừng, đứng trong trận và chồm đánh. Giữ mảng trăng trên trán, lông chàm và đuôi tím. Sáng mềm từ trên trái, viền dùng màu cùng vùng lông. Lấy kích thước và điểm đặt từ ảnh trong game để đọc đúng dáng đứng và chồm ở cỡ nhỏ. Dùng nét này cho quái có bộ tư thế đã nối rig.
