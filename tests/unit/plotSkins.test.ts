@@ -10,6 +10,7 @@ import { applyTierSkin } from '../../src/areas/cloud/logic/actions/buildings';
 import { sceneState as cloudScene } from '../../src/areas/cloud/logic/derived';
 import { cloudOf } from '../../src/areas/cloud/logic/save/lens';
 import { gardenArea } from '../../src/areas/garden';
+import { ZONE_COUNT } from '../../src/areas/garden/logic/config/content';
 import { applyZoneSkin } from '../../src/areas/garden/logic/actions/buildings';
 import { sceneState as gardenScene } from '../../src/areas/garden/logic/derived';
 import { gardenOf } from '../../src/areas/garden/logic/save/lens';
@@ -158,7 +159,7 @@ describe('applying a skin', () => {
     expect(cloudScene(cloudOf(dressed), T0).skins.slice(0, 3)).toEqual([null, 'starry', null]);
     expect(cloudScene(cloudOf(ok(applyTierSkin(dressed, { group: 1, skinId: null }, ctxAt()))), T0).skins[1]).toBeNull();
     const garden = ok(applyZoneSkin(w, { group: 2, skinId: 'starry' }, ctxAt()));
-    expect(gardenScene(gardenOf(garden), T0).zoneSkins).toEqual([null, null, 'starry', null]);
+    expect(gardenScene(gardenOf(garden), T0).zoneSkins).toEqual([null, null, 'starry', ...Array.from({ length: ZONE_COUNT - 3 }, () => null)]);
   });
   it('refuses a skin the player does not own and a group that does not exist; costs nothing', () => {
     const w = world();

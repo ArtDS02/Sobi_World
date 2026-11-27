@@ -1,5 +1,5 @@
 import type { CropStage } from '../logic/art';
-import { PLOTS_PER_ZONE, type BuildingId } from '../logic/config/content';
+import { PLOTS_PER_ZONE, ZONE_COUNT, type BuildingId } from '../logic/config/content';
 import type { PlotView } from '../logic/derived';
 import { GARDEN_LAYOUT, grid, need, scaled, spotsOf } from '../../../core/config/areaLayout';
 import type { RankFrame, SceneryLayer } from '../../../systems/animation/rankScenery';
@@ -112,7 +112,7 @@ export const GARDEN_VIEW = {
     5: { x: 70 / 140, y: 104 / 220 },
   } as Partial<Record<number, { x: number; y: number }>>,
   /** A soft colour over the backdrop per zone, so each zone feels its own (index = zone). */
-  zoneTints: [0xffffff, 0xfff1d2, 0xffe6d2, 0xe4f5e0],
+  zoneTints: [0xffffff, 0xfff1d2, 0xffe6d2, 0xe4f5e0, 0xfff6b8, 0xe0d4a8, 0xffd3dc, 0xffddb0, 0xe0e3f8, 0xc4e8f0],
   /** Garden life (decision 029): Farm animals strolling the path around the field. */
   life: {
     path: [
@@ -177,6 +177,9 @@ export function cropStageOf(view: Pick<PlotView, 'stage' | 'share'>): CropStage 
   return view.share < 0.5 ? 'sprout' : 'grow';
 }
 
+/** The landmark picture of zone `z`: the four painted ones repeat round (zones 5–10 have no scene of their own yet, decision 088). */
+export const sceneryForZone = (z: number): string => `scn_garden_landmark_${String((z % 4) + 1).padStart(2, '0')}`;
+
 /**
  * Rank scenery of a garden zone (decision 056), over the backdrop and under the plots: a fence and stepping stones (rank 2),
  * the zone's landmark (3), lanterns and a small creature (4), an old tree and a village market (5). Design px.
@@ -185,7 +188,7 @@ export const GARDEN_SCENERY: readonly SceneryLayer[] = [
   { kind: 'tree', art: 'scn_garden_oldtree', minRank: 5, x: 330, y: 560, depth: 7, feet: true, scale: 0.8 },
   { kind: 'fence', art: 'scn_garden_fence', minRank: 2, x: 895, y: 610, depth: 8 },
   { kind: 'path', art: 'scn_garden_path', minRank: 2, x: 895, y: 690, depth: 9 },
-  { kind: 'landmark', art: Array.from({ length: 4 }, (_, i) => `scn_garden_landmark_${String(i + 1).padStart(2, '0')}`), minRank: 3, x: 1400, y: 690, depth: 12, feet: true, scale: 0.7 },
+  { kind: 'landmark', art: Array.from({ length: ZONE_COUNT }, (_, z) => sceneryForZone(z)), minRank: 3, x: 1400, y: 690, depth: 12, feet: true, scale: 0.7 },
   { kind: 'lanterns', art: 'scn_garden_lanterns', minRank: 4, x: 895, y: 232, depth: 9 },
   { kind: 'critter', art: 'scn_garden_critter', minRank: 4, x: 700, y: 650, depth: 40 },
   { kind: 'market', art: 'scn_garden_market', minRank: 5, x: 1180, y: 800, depth: 12, feet: true, scale: 0.7 },

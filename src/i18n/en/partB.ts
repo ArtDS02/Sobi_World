@@ -235,7 +235,7 @@ export const partB = {
     expandZone: "Open zone {n} ({gold})",
     needLevel: "Needs level {level}",
     rankNames: { garden: "Garden Soil", mulch: "Soft Mulch Soil", alluvium: "Alluvial Soil", loess: "Golden Loess", evergrow: "Thousand-Harvest Soil" },
-    zoneNames: ["Home Garden", "Golden Wheat Field", "Sunny Corn Hill", "Veggie Valley"],
+    zoneNames: ["Home Garden", "Golden Wheat Field", "Sunny Corn Hill", "Veggie Valley", "Yellow Blossom Field", "Terraced Paddies", "Red Berry Hill", "Pumpkin Flats", "Evening Breeze Garden", "Sunlit Meadow"],
     zoneTitle: "Zone {n} · {name}",
     zonePrev: "Previous zone",
     zoneNext: "Next zone",

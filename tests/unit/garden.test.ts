@@ -210,18 +210,18 @@ describe('the sprinkler and the plots', () => {
     expect(buyPlots({ ...w, wallet: { ...w.wallet, coins: 1_000_000 } }, ctxAt(T0))).toEqual({ ok: false, error: 'LEVEL_TOO_LOW' });
   });
 
-  it('zones: four zones of 24 plots, each later zone dearer and later; a zone opens whole at its level', () => {
+  it('zones: ten zones of 24 plots, each later zone dearer and later; a zone opens whole at its level', () => {
     expect(PLOTS_PER_ZONE).toBe(24);
-    expect(ZONE_COUNT).toBe(4);
+    expect(ZONE_COUNT).toBe(10);
     const zones = GB.plotExpansions.filter((e) => e.plots > PLOTS_PER_ZONE);
-    expect(zones.map((e) => e.plots)).toEqual([48, 72, 96]);
+    expect(zones.map((e) => e.plots)).toEqual([48, 72, 96, 120, 144, 168, 192, 216, 240]);
     zones.forEach((e, i) => {
       expect(e.level).toBeDefined();
       if (i > 0) expect(e.price).toBeGreaterThan(zones[i - 1]!.price);
       if (i > 0) expect(e.level!).toBeGreaterThan(zones[i - 1]!.level!);
     });
     // The sprinkler can grow to cover every zone.
-    expect(GB.sprinkler.at(-1)!.plots).toBe(96);
+    expect(GB.sprinkler.at(-1)!.plots).toBe(240);
     const at = (plots: number, level: number): WorldSave => {
       const w = gardenWorld({}, 1_000_000);
       const g = gardenOf(w);
@@ -236,8 +236,24 @@ describe('the sprinkler and the plots', () => {
     expect(ownedZones(gardenOf(opened))).toBe(2);
     expect(zonePlots(gardenOf(opened), 1)).toEqual(Array.from({ length: 24 }, (_, k) => 24 + k));
     expect((r as { events: unknown[] }).events).toContainEqual(expect.objectContaining({ type: 'GARDEN_PLOTS_BOUGHT', plots: 48, zone: 1 }));
-    expect(nextExpansion(gardenOf(at(96, 20)))).toBeNull();
-    expect(buyPlots(at(96, 20), ctxAt(T0))).toEqual({ ok: false, error: 'MAX_SLOTS_REACHED' });
+    expect(nextExpansion(gardenOf(at(240, 44)))).toBeNull();
+    expect(buyPlots(at(240, 44), ctxAt(T0))).toEqual({ ok: false, error: 'MAX_SLOTS_REACHED' });
+  });
+
+  it('zones 5 to 10 (decision 088): the approved levels and prices; zone 5 needs level 20 and 150000; an old 96-plot save loads whole', () => {
+    const ex = (plots: number) => GB.plotExpansions.find((e) => e.plots === plots)!;
+    expect([120, 144, 168, 192, 216, 240].map((n) => [ex(n).level, ex(n).price])).toEqual([[20, 150_000], [24, 240_000], [28, 380_000], [33, 600_000], [38, 900_000], [44, 1_400_000]]);
+    expect(GB.sprinkler.slice(-2).map((x) => x.plots)).toEqual([168, 240]);
+    const g = gardenOf(gardenWorld({}, 1_000_000));
+    const old = withGarden(gardenWorld({}, 1_000_000), { ...g, plots: Array.from({ length: 96 }, (_, i) => g.plots[i] ?? emptyPlot()) });
+    expect(gardenOf(old).plots).toHaveLength(96);
+    expect(nextExpansion(gardenOf(old))).toMatchObject({ plots: 120, zone: 4, level: 20, price: 150_000 });
+    const lowLevel = { ...old, progression: { ...old.progression, areas: { ...old.progression.areas, world: { xp: WORLD_LEVELS.xp[18]! } } } };
+    expect(buyPlots(lowLevel, ctxAt(T0))).toEqual({ ok: false, error: 'LEVEL_TOO_LOW' });
+    const lv20 = { ...old, progression: { ...old.progression, areas: { ...old.progression.areas, world: { xp: WORLD_LEVELS.xp[19]! } } } };
+    const opened = buyPlots(lv20, ctxAt(T0));
+    expect(opened.ok).toBe(true);
+    expect(gardenOf((opened as { state: WorldSave }).state).plots).toHaveLength(120);
   });
 
   it('cannot afford what costs more than the wallet', () => {

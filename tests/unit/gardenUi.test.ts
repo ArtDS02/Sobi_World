@@ -156,6 +156,10 @@ describe('workshop card', () => {
     expect(sprinklerVm(w).next).toMatchObject({ level: 4 });
     w = { ...w, inventory: { items: { ...w.inventory.items, item_scale: 80, item_pearl: 13, item_ancient_cog: 13 } } };
     w = ok(upgradeSprinkler(ok(upgradeSprinkler(w, ctxAt(T0))), ctxAt(T0)));
+    // Levels 6 and 7 (decision 088) cover zones 5 to 10.
+    expect(sprinklerVm(w).next).toMatchObject({ level: 6 });
+    w = { ...w, wallet: { ...w.wallet, coins: 1_000_000 }, inventory: { items: { ...w.inventory.items, item_scale: 200, item_pearl: 30, item_ancient_cog: 30 } } };
+    w = ok(upgradeSprinkler(ok(upgradeSprinkler(w, ctxAt(T0))), ctxAt(T0)));
     expect(sprinklerVm(w).next).toBeNull();
   });
 });
@@ -258,7 +262,10 @@ describe('zones on screen (decision 028)', () => {
     const full = withPlots(base(), 24);
     expect(zoneVm(full, 1)).toMatchObject({ title: 'Khu 2 · Đồng Lúa Vàng', viewable: 2 });
     expect(zoneVm(full, 1).locked).toContain('cần cấp 8');
-    expect(zoneVm(withPlots(base(), 96), 3)).toMatchObject({ viewable: 4, locked: null });
+    expect(zoneVm(withPlots(base(), 96), 3)).toMatchObject({ viewable: 5, locked: null });
+    expect(zoneVm(withPlots(base(), 96), 4).locked).toContain('cần cấp 20');
+    expect(zoneVm(withPlots(base(), 216), 9)).toMatchObject({ title: 'Khu 10 · Thảo Nguyên Mặt Trời', viewable: 10 });
+    expect(zoneVm(withPlots(base(), 192), 8).locked).toContain('cần cấp 38');
     expect(slotsToDraw(0, 24)).toBe(24);
   });
 });
