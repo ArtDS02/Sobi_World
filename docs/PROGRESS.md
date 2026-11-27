@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-27 — Adventure: công cụ nhập quái hàng loạt (đợt 1A)
+✅ `scripts/art/monsters/` (`import_monsters.py` + `monsters.json`, README) thay script thử `trial/apply.py`: kiểm thiếu khung trước, ghi rig, 6 khung trận, ảnh map; giữ nguyên id.
+🧪 Nhập lại Sói Đêm, Cổ Thụ (2 pha): file trong `content/`, `public/` không đổi so với bản đang dùng.
+⚠️ Chưa thử với quái mới (chờ Codex vẽ tư thế). Rương Giả Rừng chưa nhập được: 4 khu dùng chung `enemy_mimic`, chưa có rig; cần id art riêng. Mẫu Codex đợt Rừng (4 thanh tẩy, 5 MASTER) chờ chủ dự án duyệt.
+
 ### 2026-11-27 — Adventure: nền trận Rừng (đợt 1A của `docs/ADVENTURE_UPDATE_PLAN.md`)
 ✅ Hai nền Codex gói A vào game: `bg_battle_forest` (trận thường), `bg_battle_forest_boss` (trận trùm vùng). `zones.json` thêm `arena {normal, boss, maps?}`; chọn sân ở `logic/arena.ts`. Bảng thưởng sau trận giữ sân; đi map, thẻ khu, tổng kết vẫn dùng `backdrop`. Khu chưa khai `arena` và Vết Nứt giữ như cũ. Không đổi save, id cũ, gameplay.
 🧪 `npm run check` xanh trên riêng phần được commit (2659 test); chơi trên save tạm 1600×900: trận sói và trận Cổ Thụ (hai pha, bảng thưởng), 0 lỗi trang. Ảnh: `art_inbox/.codex/monsters/nen/bao-cao/trong-game/`.
