@@ -26,6 +26,16 @@ export async function hoverPlaza(page: Page, x: number, y: number) {
   await page.mouse.move(p.x, p.y);
 }
 
+/**
+ * A launch after time away: the plaza comes up with no "while you were away" screen on top. That screen is silent on
+ * launch (src/app/start.ts); it only shows when a window that was already open comes back.
+ */
+export async function expectQuietLaunch(page: Page) {
+  await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 });
+  await page.waitForTimeout(2000); // the catch-up has run by now
+  await expect(page.locator('.c-dialog', { hasText: 'Trong lúc bạn vắng mặt' })).toHaveCount(0);
+}
+
 /** From the plaza: into the farm by the dock. Resolves once the farm HUD is up. */
 export async function enterFarm(page: Page) {
   await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 });
