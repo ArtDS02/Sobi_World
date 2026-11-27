@@ -1,4 +1,5 @@
 // Which top bar the player sees: the plaza's (money and four buttons) or an Area's (gauges and dock).
+import type { DockToggle } from '../../../../ui/components/dockToggle';
 import type { PanelId } from '../../../../ui/components/popup';
 import type { FarmGame } from '../../logic/types';
 import type { BoundAction } from '../../store';
@@ -17,6 +18,8 @@ export interface HudDeps {
   act?: ((run: BoundAction) => void) | undefined;
   /** Rewards waiting in the goals panel (the dock dot); absent = none. */
   goalsDot?: number | undefined;
+  /** The fold-away frame of the area's dock, and whether a tutorial step asks for it to be open. */
+  dock?: { control: DockToggle; forceOpen: boolean } | undefined;
   /** What only the plaza's HUD needs (level, dock, art); absent in an Area. */
   plaza?: Pick<PlazaBarDeps, 'level' | 'doors' | 'hasArt' | 'door'> | undefined;
 }
@@ -41,5 +44,6 @@ export function renderHud(save: FarmGame, d: HudDeps): HTMLElement {
     pig: d.selectPig,
     goalsDot: d.goalsDot ?? 0,
     ...(d.act ? { act: d.act } : {}),
+    ...(d.dock ? { dock: d.dock } : {}),
   });
 }

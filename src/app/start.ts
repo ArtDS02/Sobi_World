@@ -140,6 +140,7 @@ export async function start(root: HTMLElement) {
     openPanel: (panel) => app?.openPanel(panel),
     roster: (save) => AREAS.roster(save),
     give: (save, gift, ctx) => AREAS.give(save, gift, ctx),
+    input, modalOpen: () => app?.isModalOpen() ?? false,
     keys, sound: (key) => audio.play(key), // the battle and the map cue their own sounds (audio is made below)
   });
   let director: FeedbackDirector | null = null; const vfxScenes: Pick<AdventureScene, 'playVfx'>[] = []; // each scene plays only its own effects

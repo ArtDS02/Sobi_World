@@ -95,6 +95,11 @@ export function createSession(d: SessionDeps) {
       return null;
     },
 
+    /** The coach card now showing points at the dock (the dock opens once for it). */
+    coachNeedsDock(snap: FarmSnapshot): boolean {
+      return !!snap.save && !snap.readOnly && (tutorialVm(snap.save, step)?.needsDock ?? false);
+    },
+
     /** §9.5: one summary modal for a long catch-up. */
     showAway(events: GameEvent[], awayMs: number) {
       const save = d.store.getSnapshot().save;

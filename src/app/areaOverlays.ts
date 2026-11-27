@@ -31,6 +31,7 @@ import { PLAZA_ID } from '../core/player/player';
 import type { WorldSave } from '../core/save/world';
 import type { GameStore } from '../core/world/gameStore';
 import { el } from '../ui/dom';
+import type { ControlInput } from '../ui/world/controlInput';
 import { GOALS } from './goals';
 import type { PanelId } from '../ui/components/popup';
 
@@ -46,6 +47,9 @@ export interface AreaOverlaysDeps {
   keys?: () => KeyBindings;
   /** Plays a sound effect (the Adventure's battle and map cue their sounds on their own clock). */
   sound?: (key: AudioKey) => void;
+  /** The key layer and "a popup is open" test: the "dock" key folds the Cloud's and the Aquarium's tray. */
+  input?: Pick<ControlInput, 'onPress'>;
+  modalOpen?: () => boolean;
 }
 
 /** "Space / E": Space always interacts on the Adventure's map, plus the keys bound to "interact". */
@@ -58,16 +62,18 @@ export function createAreaOverlays(d: AreaOverlaysDeps) {
   const adventureHost = el('div', { class: 'adventure-host' });
   const root = el('div', { class: 'area-overlays' }, gardenHost, aquariumHost, cloudHost, adventureHost);
   const common = { world: d.world, now: d.now, leave: d.leave, openPanel: d.openPanel };
-  const gardenUi = createGardenUi({ ...common, host: gardenHost, forgeSkin: GOALS.forgeSkin });
+  const dockKey = { ...(d.input ? { input: d.input } : {}), ...(d.modalOpen ? { modalOpen: d.modalOpen } : {}) };
+  const gardenUi = createGardenUi({ ...common, ...dockKey, host: gardenHost, forgeSkin: GOALS.forgeSkin });
   const aquariumUi = createAquariumUi({
     ...common,
+    ...dockKey,
     host: aquariumHost,
     frame: (fn) => {
       const id = window.setInterval(fn, 33);
       return () => window.clearInterval(id);
     },
   });
-  const cloudUi = createCloudUi({ ...common, host: cloudHost, forgeSkin: GOALS.forgeSkin });
+  const cloudUi = createCloudUi({ ...common, ...dockKey, host: cloudHost, forgeSkin: GOALS.forgeSkin });
   const adventureUi = createAdventureUi({
     ...common,
     host: adventureHost,

@@ -5,7 +5,7 @@ import { _electron as electron, expect, test, type ElectronApplication } from '@
 import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { enterFarm } from './world';
+import { enterFarm, openDock } from './world';
 
 const root = process.cwd(); // npm run test:e2e runs from the repo root
 const network: string[] = [];
@@ -42,6 +42,7 @@ test('first launch, buy, fill, relaunch, export — offline', async () => {
     await page.getByRole('button', { name: 'Bỏ qua' }).click(); // tutorial
 
     // Buy a pig (choose gender).
+    await openDock(page);
     await page.locator('.topbar__nav').getByRole('button', { name: 'Cửa hàng' }).click();
     await page.locator('.shop__actions button').first().click();
     await page.keyboard.press('Escape');

@@ -122,3 +122,6 @@ export interface FarmCanvas {
   setVisible(visible: boolean): void;
   destroy(): void;
 }
+
+/** The Areas a summary line or a guide step can lead into, by the target's name. */
+export const AREA_PLACE = { garden: 'sobi_garden', aquarium: 'sobi_aquarium', cloud: 'sobi_cloud', adventure: 'sobi_adventure' } as const;

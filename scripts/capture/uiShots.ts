@@ -137,11 +137,19 @@ async function strip(page: Page, rec: Rec, press: () => Promise<void>, times = O
 
 /** The slide is over (the toggle drops its marker once every slide animation has ended). */
 const settled = (page: Page) => page.waitForFunction("!document.querySelector('.a-docktgl.is-fresh')", undefined, { timeout: 8000 });
-const openBtn = (page: Page) => page.locator('.a-docktgl__open');
-const closeTab = (page: Page) => page.locator('.a-docktgl__close');
+const openBtn = (page: Page) => page.locator('.a-docktgl__open:visible');
+const closeTab = (page: Page) => page.locator('.a-docktgl__close:visible');
 
 const SCENES: Scene[] = [
-  { id: 'GD0', unit: 'U1', area: 'garden', run: async (_p, rec) => void (await rec('0')) },
+  {
+    id: 'GD0',
+    unit: 'U1',
+    area: 'garden',
+    run: async (page, rec) => {
+      await rec('0');
+      await buttonShot(page, 'GD0');
+    },
+  },
   {
     id: 'GD1',
     unit: 'U1',
@@ -214,6 +222,80 @@ const SCENES: Scene[] = [
   },
 ];
 
+/** U2: the same dock for the Cloud, the Aquarium and the Farm: arrival, the slide, the key, the tutorial, the open button's picture. */
+type DockArea = { code: string; area: Area };
+const DOCK_AREAS: DockArea[] = [
+  { code: 'C', area: 'cloud' },
+  { code: 'A', area: 'aquarium' },
+  { code: 'F', area: 'farm' },
+];
+const tutorialOn: Scene['tweak'] = (sv) => void (sv.settings = { ...sv.settings, tutorialDone: false });
+/** The open button alone, large, for the four-icons sheet (the Garden's is taken in GD0). */
+const buttonShot = async (page: Page, id: string) => void (await openBtn(page).screenshot({ path: join(DIR, `${id}_btn.png`), timeout: 15_000 }));
+const U2: Scene[] = DOCK_AREAS.flatMap(({ code, area }): Scene[] => [
+  { id: `${code}D0`, unit: 'U2', area, run: async (page, rec) => {
+      await rec('0');
+      await buttonShot(page, `${code}D0`);
+    },
+  },
+  { id: `${code}D1`, unit: 'U2', area, run: async (page, rec) => strip(page, rec, () => openBtn(page).click({ timeout: 8000 })) },
+  {
+    id: `${code}D2`,
+    unit: 'U2',
+    area,
+    run: async (page, rec) => {
+      await rec('closed'); // the open button as the player first sees it (AD2: the "n/m" badge)
+      await openBtn(page).click();
+      await settled(page);
+      await rec('open');
+    },
+  },
+  {
+    id: `${code}D6`,
+    unit: 'U2',
+    area,
+    run: async (page, rec) => {
+      await page.keyboard.press('KeyH');
+      await settled(page);
+      await rec('h1');
+      await page.keyboard.press('KeyH');
+      await settled(page);
+      await rec('h2');
+    },
+  },
+]);
+const FT2: Scene = {
+  id: 'FT2',
+  unit: 'U2',
+  area: 'farm',
+  tweak: tutorialOn,
+  run: async (page, rec) => {
+    await wait(page, 600);
+    await settled(page);
+    await rec('0');
+    await closeTab(page).click({ timeout: 8000 }); // the player can still fold it
+    await settled(page);
+    await rec('closed');
+  },
+};
+const GH6: Scene = { ...U2[3]!, id: 'GH6', area: 'garden' }; // the dock key on the Garden (U2 round 2)
+SCENES.push(...U2, FT2, GH6);
+
+/** The four open buttons side by side (U2: each Area has its own picture). Only when all four were shot in this run's folder. */
+async function iconSheet(page: Page) {
+  const files = ['GD0', 'CD0', 'AD0', 'FD0'].map((id) => join(DIR, `${id}_btn.png`));
+  if (!files.every(existsSync)) return;
+  const imgs = files.map((f) => `data:image/png;base64,${readFileSync(f).toString('base64')}`);
+  const url = (await page.evaluate(`(async () => {
+    const list = ${JSON.stringify(imgs)};
+    const c = document.createElement('canvas'); c.width = 4 * 160; c.height = 160;
+    const x = c.getContext('2d'); x.fillStyle = '#cfd6e8'; x.fillRect(0, 0, c.width, c.height);
+    for (let i = 0; i < list.length; i++) { const im = new Image(); im.src = list[i]; await im.decode(); x.drawImage(im, i * 160 + 16, 16, 128, 128); }
+    return c.toDataURL('image/png');
+  })()`)) as string;
+  writeFileSync(join(DIR, 'sheet_icons4.png'), Buffer.from(url.split(',')[1]!, 'base64'));
+}
+
 async function runScene(page: Page, s: Scene) {
   const t0 = Date.now();
   const files: string[] = [];
@@ -265,6 +347,7 @@ async function main() {
       if (ONLY && s.unit !== ONLY && s.id !== ONLY) continue;
       await runScene(page, s);
     }
+    await iconSheet(page);
   } finally {
     await app.close().catch(() => {});
     try {

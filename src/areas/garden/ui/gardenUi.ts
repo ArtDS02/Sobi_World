@@ -5,6 +5,7 @@
 import { AREA_HUD_ART, DOCK_OPEN_ART } from '../../../core/config/assetIds';
 import { areaDock, hudLevel, hudNav, hudPill, hudPills } from '../../../ui/components/areaHud';
 import { createDockToggle } from '../../../ui/components/dockToggle';
+import type { ControlInput } from '../../../ui/world/controlInput';
 import { gardenDockAlert } from './gardenDockAlert';
 import type { PanelId } from '../../../ui/components/popup';
 import { createSideMenu } from '../../../ui/components/sideMenu';
@@ -42,6 +43,10 @@ export interface GardenUiDeps {
   openPanel: (panel: PanelId) => void;
   /** The world action that forges a plot skin (decision 056). */
   forgeSkin: (skinId: string, pay: 'coins' | 'gems') => GardenRun;
+  /** The key layer: the "dock" control folds and unfolds the tray (absent in DOM tests). */
+  input?: Pick<ControlInput, 'onPress'>;
+  /** A panel or dialog sits on top of the world, so the dock key is left alone. */
+  modalOpen?: () => boolean;
 }
 
 export interface GardenUi {
@@ -196,6 +201,7 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
     dialogs.follow(w);
   }
   const off = d.world.subscribe(refresh);
+  const offKey = d.input?.onPress('dock', () => active && !dialogs.isOpen() && !d.modalOpen?.() && dockToggle.toggle());
   const offZone = onViewedZone(() => refresh());
   refresh();
 
@@ -232,6 +238,7 @@ export function createGardenUi(d: GardenUiDeps): GardenUi {
     isModalOpen: () => dialogs.isOpen(),
     dispose: () => {
       off();
+      offKey?.();
       offZone();
       menu.dispose();
       dockToggle.dispose();

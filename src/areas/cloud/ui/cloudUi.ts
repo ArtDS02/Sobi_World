@@ -2,8 +2,11 @@
 // bottom tray with the flower palette and the bulk actions. It reads the world
 // through the store and acts through the Cloud's actions; the canvas (CloudScene) only reports clicks to `pick`.
 // Mounted by the app into the shell's overlay; the dialogs are cloudDialogs.ts.
-import { AREA_HUD_ART } from '../../../core/config/assetIds';
+import { AREA_HUD_ART, DOCK_OPEN_ART } from '../../../core/config/assetIds';
 import { areaDock, hudLevel, hudNav, hudPill, hudPills } from '../../../ui/components/areaHud';
+import { createDockToggle } from '../../../ui/components/dockToggle';
+import type { ControlInput } from '../../../ui/world/controlInput';
+import { cloudDockAlert } from './cloudDockAlert';
 import type { PanelId } from '../../../ui/components/popup';
 import { createSideMenu } from '../../../ui/components/sideMenu';
 import { sideMenuItems, upgradeReason } from '../../../ui/world/sideMenuVm';
@@ -44,6 +47,10 @@ export interface CloudUiDeps {
   openPanel: (panel: PanelId) => void;
   /** The world action that forges a plot skin (decision 056). */
   forgeSkin: (skinId: string, pay: 'coins' | 'gems') => CloudRun;
+  /** The key layer: the "dock" control folds and unfolds the tray (absent in DOM tests). */
+  input?: Pick<ControlInput, 'onPress'>;
+  /** A panel or dialog sits on top of the world, so the dock key is left alone. */
+  modalOpen?: () => boolean;
 }
 
 export interface CloudUi {
@@ -66,6 +73,8 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
   const side = el('div', { class: 'cloud-ui__side' });
   d.host.append(hud, bottom, side, dialogHost);
   const menu = createSideMenu(side);
+  // The dock folds away (ui-update-01): its toggle owns the bottom host; every visit starts closed.
+  const dockToggle = createDockToggle(bottom);
   const offset = () => d.dayOffsetMs?.() ?? -new Date(d.now()).getTimezoneOffset() * 60_000;
   let active = false;
   let selected = 'flower_cloud_daisy';
@@ -106,6 +115,7 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
     const chosen = seeds.find((s) => s.selected);
     return areaDock({
       prefix: 'cloud-ui',
+      toggle: { control: dockToggle, vm: { art: DOCK_OPEN_ART.cloud, label: vi.dock.open, alert: cloudDockAlert(bulk) } },
       seeds: seeds.map((s) => ({ id: s.flowerId, name: s.name, art: s.art, price: s.price, owned: s.owned, title: s.locked ? `${s.name} · ${vi.lab.lockedSeed}` : `${s.name} · ${s.kind} · ${s.growsIn}`, selected: s.selected, ...(s.locked ? { locked: vi.lab.lockedSeed } : {}) })),
       onPick: (id) => {
         // A locked hybrid opens the lab on its first recipe instead (decision 035).
@@ -156,16 +166,17 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
     sceneCache = null;
     if (!w) {
       patch(hud, null);
-      patch(bottom, null);
+      dockToggle.render(null, { art: DOCK_OPEN_ART.cloud, label: vi.dock.open, alert: false });
       menu.render(null);
       return;
     }
     renderMenu(w);
     patch(hud, renderHud(w));
-    patch(bottom, renderBottom(w));
+    renderBottom(w);
     dialogs.follow(w);
   }
   const off = d.world.subscribe(refresh);
+  const offKey = d.input?.onPress('dock', () => active && !dialogs.isOpen() && !d.modalOpen?.() && dockToggle.toggle());
   const offTier = onViewedTier(() => refresh());
   refresh();
 
@@ -188,6 +199,7 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
       d.host.classList.toggle('is-active', next);
       if (!next) dialogs.close();
       if (!next) menu.close();
+      if (!next) dockToggle.set(false, true);
       refresh();
     },
     sceneState() {
@@ -201,8 +213,10 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
     isModalOpen: () => dialogs.isOpen(),
     dispose: () => {
       off();
+      offKey?.();
       offTier();
       menu.dispose();
+      dockToggle.dispose();
       dialogs.close();
     },
   };

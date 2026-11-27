@@ -4,7 +4,7 @@ import { _electron as electron, expect, test } from '@playwright/test';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { clickPlaza, expectQuietLaunch } from './world';
+import { clickPlaza, expectQuietLaunch, openDock } from './world';
 
 const root = process.cwd();
 const HOUR = 3_600_000;
@@ -37,6 +37,7 @@ test('the aquarium: it opens, feed the fish, leave it for a day, come back and c
     await expect(page.locator('.plazabar__dock')).toBeVisible({ timeout: 30_000 }); // the plaza scene is up
     await clickPlaza(page, 575, 470);
     await expect(page.locator('.app.is-aquarium')).toBeVisible({ timeout: 20_000 });
+    await openDock(page); // the dock starts folded
     await expect(page.locator('.aquarium-ui__dock')).toBeVisible();
     await page.getByRole('button', { name: 'Cho ăn cả bể' }).click();
     await expect(page.locator('.aquarium-ui__dock')).toBeVisible();
@@ -73,6 +74,7 @@ test('the aquarium: it opens, feed the fish, leave it for a day, come back and c
     await expectQuietLaunch(page);
     await clickPlaza(page, 575, 470);
     await expect(page.locator('.app.is-aquarium')).toBeVisible({ timeout: 20_000 });
+    await openDock(page);
     await page.getByRole('button', { name: /Thu vảy/ }).first().click();
     await expect(page.locator('.c-toast-host')).toContainText('vảy cá');
     await app.close();

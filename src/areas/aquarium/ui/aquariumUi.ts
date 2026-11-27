@@ -6,8 +6,11 @@ import type { PanelId } from '../../../ui/components/popup';
 import { createSideMenu } from '../../../ui/components/sideMenu';
 import { sideMenuItems } from '../../../ui/world/sideMenuVm';
 import { AQUARIUM_LAYOUT } from '../../../core/config/areaLayout';
-import { AREA_HUD_ART, itemArtId } from '../../../core/config/assetIds';
-import { FISH } from '../logic/config/content';
+import { AREA_HUD_ART, DOCK_OPEN_ART, itemArtId } from '../../../core/config/assetIds';
+import { createDockToggle } from '../../../ui/components/dockToggle';
+import type { ControlInput } from '../../../ui/world/controlInput';
+import { aquariumDockAlert } from './aquariumDockAlert';
+import { FISH, tankCapacity } from '../logic/config/content';
 import type { AquariumEvent } from '../logic/events';
 import { areaDock, hudLevel, hudNav, hudPill, hudPills } from '../../../ui/components/areaHud';
 import { art } from '../../../ui/components/icon';
@@ -35,6 +38,10 @@ export interface AquariumUiDeps {
   openPanel: (panel: PanelId) => void;
   /** Frame callback for the rod's marker (absent in DOM tests). */
   frame?: (fn: () => void) => () => void;
+  /** The key layer: the "dock" control folds and unfolds the bar (absent in DOM tests). */
+  input?: Pick<ControlInput, 'onPress'>;
+  /** A panel or dialog sits on top of the world, so the dock key is left alone. */
+  modalOpen?: () => boolean;
 }
 
 export interface AquariumUi {
@@ -59,6 +66,8 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
   const side = el('div', { class: 'aquarium-ui__side' });
   d.host.append(hud, bottom, side, dialogHost);
   const menu = createSideMenu(side);
+  // The dock folds away (ui-update-01): its toggle owns the bottom host; every visit starts closed.
+  const dockToggle = createDockToggle(bottom);
   let active = false;
   let sceneCache: { world: WorldSave; now: number; state: SceneState } | null = null;
 
@@ -106,8 +115,10 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
         el('span', { class: 'c-bar aquarium-ui__water', attrs: { role: 'progressbar', 'aria-valuenow': String(v.water), 'aria-label': vi.aquarium.hud.waterLabel } }, el('span', { class: 'c-bar__fill', attrs: { style: `width: ${v.water}%` } })),
       ),
     );
+    const a = aquariumOf(w);
     return areaDock({
       prefix: 'aquarium-ui',
+      toggle: { control: dockToggle, vm: { art: DOCK_OPEN_ART.aquarium, label: vi.dock.open, alert: aquariumDockAlert({ fish: a.fish, water: a.tank.water, scales: a.tank.scales }), badge: `${a.fish.length}/${tankCapacity(a.tank.level)}` } },
       lead: status,
       groups: [
         {
@@ -136,11 +147,11 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
     sceneCache = null;
     if (!w) {
       patch(hud, null);
-      patch(bottom, null);
+      dockToggle.render(null, { art: DOCK_OPEN_ART.aquarium, label: vi.dock.open, alert: false });
       return;
     }
     patch(hud, renderHud(w));
-    patch(bottom, renderBottom(w));
+    renderBottom(w);
     menu.render(
       sideMenuItems('aquarium', {
         expand: { reason: null, onClick: () => dialogs.openTank(), icon: BAR_ART.tank },
@@ -152,6 +163,7 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
     dialogs.follow(w);
   }
   const off = d.world.subscribe(refresh);
+  const offKey = d.input?.onPress('dock', () => active && !dialogs.isOpen() && !d.modalOpen?.() && dockToggle.toggle());
   refresh();
 
   function pick(p: AquariumPick) {
@@ -170,6 +182,7 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
       d.host.classList.toggle('is-active', next);
       if (!next) dialogs.close();
       if (!next) menu.close();
+      if (!next) dockToggle.set(false, true);
       refresh();
     },
     sceneState() {
@@ -190,7 +203,9 @@ export function createAquariumUi(d: AquariumUiDeps): AquariumUi {
     },
     dispose: () => {
       off();
+      offKey?.();
       menu.dispose();
+      dockToggle.dispose();
       dialogs.close();
     },
   };

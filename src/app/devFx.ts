@@ -12,6 +12,7 @@ import type { AreaVfx } from '../core/events';
 import type { GameStore, StoreSnapshot } from '../core/world/gameStore';
 import { ripenSparkle } from '../areas/garden/scene/gardenFx';
 import { bubbles, splash } from '../areas/cloud/scene/cloudFx';
+import { CLOUD_VIEW } from '../areas/cloud/scene/cloudView';
 import { upgradeVfx } from '../systems/animation/upgradeFx';
 import { WEATHER_VALUES } from '../systems/weather/weather';
 import { FX_TEXTURE_KEYS, ensureFxTextures } from '../ui/world/fxTextures';
@@ -204,12 +205,37 @@ function attachHook(c: FxContext) {
     },
   };
   (window as unknown as { __sobiFx: typeof hook }).__sobiFx = hook;
+  gameRef = game;
   (window as unknown as { __sobiUi: typeof uiHook }).__sobiUi = uiHook;
 }
 
+let gameRef: Phaser.Game | null = null;
+
+/** The Cloud's tier bar (banner, name, both arrows) in page px: the canvas box and the camera's view turn scene units into screen px. */
+function cloudBarRect(): Rect | null {
+  const scene = gameRef?.scene.getScenes(false).find((x) => x.scene.key === 'cloud') as (Phaser.Scene & { bar?: { title: Phaser.GameObjects.Text; up: Phaser.GameObjects.Image; down: Phaser.GameObjects.Image } }) | undefined;
+  const canvas = document.querySelector('.app__stage canvas')?.getBoundingClientRect();
+  if (!scene?.bar || !canvas) return null;
+  const view = scene.cameras.main.worldView;
+  const k = canvas.width / view.width;
+  const t = CLOUD_VIEW.title;
+  const boxes = [
+    { x: t.x - t.width / 2, y: t.y - t.height / 2, w: t.width, h: t.height },
+    ...[scene.bar.up, scene.bar.down].filter((a) => a.visible).map((a) => ({ x: a.x - a.displayWidth / 2, y: a.y - a.displayHeight / 2, w: a.displayWidth, h: a.displayHeight })),
+  ];
+  const x0 = Math.min(...boxes.map((b) => b.x));
+  const y0 = Math.min(...boxes.map((b) => b.y));
+  const x1 = Math.max(...boxes.map((b) => b.x + b.w));
+  const y1 = Math.max(...boxes.map((b) => b.y + b.h));
+  const r = (n: number) => Math.round(n * 10) / 10;
+  return { x: r(canvas.left + (x0 - view.x) * k), y: r(canvas.top + (y0 - view.y) * k), w: r((x1 - x0) * k), h: r((y1 - y0) * k) };
+}
+
 type Rect = { x: number; y: number; w: number; h: number };
+/** The first match that is laid out: the Areas' overlays all exist at once and only the active one is displayed. */
+const shown = (sel: string): Element | null => [...document.querySelectorAll(sel)].find((e) => e.getClientRects().length > 0) ?? null;
 const rectOf = (sel: string): Rect | null => {
-  const e = document.querySelector(sel);
+  const e = shown(sel);
   if (!e) return null;
   const r = e.getBoundingClientRect();
   return { x: Math.round(r.x * 10) / 10, y: Math.round(r.y * 10) / 10, w: Math.round(r.width * 10) / 10, h: Math.round(r.height * 10) / 10 };
@@ -222,8 +248,8 @@ const rectOf = (sel: string): Rect | null => {
  */
 const uiHook = {
   rects() {
-    const open = document.querySelector('.a-docktgl__open');
-    const dock = document.querySelector('.a-docktgl .a-dock');
+    const open = shown('.a-docktgl__open');
+    const dock = shown('.a-docktgl .a-dock');
     const active = document.activeElement;
     return {
       vw: window.innerWidth,
@@ -232,6 +258,9 @@ const uiHook = {
       dock: rectOf('.a-docktgl .a-dock'),
       close: rectOf('.a-docktgl__close'),
       pill: rectOf('.garden-ui__zones'),
+      npc: rectOf('.npc-button'),
+      cloudBar: cloudBarRect(),
+      badge: rectOf('.a-docktgl__badge'),
       side: rectOf('.c-sidemenu__toggle'),
       canvas: rectOf('.app__stage canvas'),
       dot: rectOf('.a-docktgl__dot'),
@@ -240,7 +269,7 @@ const uiHook = {
       dockVisibility: dock ? getComputedStyle(dock).visibility : null,
       /** Animations on the dock and its content / on the frame that slides it. */
       dockAnimations: dock ? dock.getAnimations({ subtree: true }).length : null,
-      frameAnimations: document.querySelector('.a-docktgl__frame')?.getAnimations().length ?? null,
+      frameAnimations: shown('.a-docktgl__frame')?.getAnimations().length ?? null,
       ariaExpanded: open?.getAttribute('aria-expanded') ?? null,
       focus: active instanceof HTMLElement ? `${active.tagName.toLowerCase()}.${active.className}` : null,
     };

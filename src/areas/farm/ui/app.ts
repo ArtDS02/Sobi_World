@@ -14,13 +14,14 @@ import {
 } from '../../../ui/components/popup';
 import { mountPlaceVeil } from '../../../ui/components/placeVeil';
 import { createToaster } from '../../../ui/components/toast';
+import { createFarmDock } from './farmDock';
 import { renderHud } from './components/hud';
 import { farmSideMenu } from './farmSideMenu';
 import { plazaHud } from './plazaHud';
 import { openBreedDialog } from './breedDialog';
 import { openPedigreeDialog } from './heredityViews';
 import type { FarmGoto } from '../logic/summary';
-import type { AppOptions, FarmPick, MountedApp, Place } from './appTypes';
+import { AREA_PLACE, type AppOptions, type FarmPick, type MountedApp, type Place } from './appTypes';
 import { setIconSource } from '../../../ui/components/icon';
 import { el, patch } from '../../../ui/dom';
 import { goalsDot } from '../../../ui/goals/goalsVm';
@@ -61,14 +62,14 @@ export function mountApp(
   setIconSource(opts.assets ? (id) => opts.assets?.url(id) ?? null : null);
   const ui: UiState = { place: 'area', panel: null, selectedPigId: null, shopTab: 'pigs', ordersTab: 'board', inventory: defaultInventoryView() };
   const topbar = el('header', { class: 'topbar' });
-  const banner = el('div', { class: 'app__banner' });
-  const saveBanner = el('div', { class: 'app__banner' });
+  const [banner, saveBanner] = [el('div', { class: 'app__banner' }), el('div', { class: 'app__banner' })];
   // Fixed host for the Phaser canvas: never passed to patch(), so it is never replaced.
   const stage = el('div', { class: 'app__stage' });
   const hint = el('div', { class: 'app__hint-host' });
   const coach = el('div', { class: 'app__coach-host' });
   const appEl = el('div', { class: 'app' });
-  const worldEl = el('div', { class: 'app__world' }, stage, opts.sky ?? '', opts.overlay ?? '', topbar, hint, coach);
+  const dock = createFarmDock();
+  const worldEl = el('div', { class: 'app__world' }, stage, opts.sky ?? '', opts.overlay ?? '', topbar, dock.host, hint, coach);
   // Status screens (loading / recovery) only; the game itself is the canvas plus popups.
   const main = el('main', { class: 'app__main' });
   const popupHost = el('div', { class: 'app__popup' });
@@ -159,10 +160,7 @@ export function mountApp(
         ui.selectedPigId = to.id;
         go('pig');
       } else if (to.target === 'trough') openTrough();
-      else if (to.target === 'garden') opts.goPlace?.('sobi_garden');
-      else if (to.target === 'aquarium') opts.goPlace?.('sobi_aquarium');
-      else if (to.target === 'cloud') opts.goPlace?.('sobi_cloud');
-      else if (to.target === 'adventure') opts.goPlace?.('sobi_adventure');
+      else if (to.target in AREA_PLACE) opts.goPlace?.(AREA_PLACE[to.target as keyof typeof AREA_PLACE]);
       else go(to.target === 'well' ? 'well' : 'orders');
     },
     dialogHost: dialogs,
@@ -186,6 +184,7 @@ export function mountApp(
     // Any dialog counts, the shell's and the ones an Area opens in its own layer (cloud, garden, aquarium…).
     dialogOpen: () => dialogs.childElementCount > 0 || document.querySelector('.c-dialog') !== null,
     go,
+    dock: () => ui.place === 'area' && dock.toggle.toggle(),
   });
   const offSettings = [opts.keySettings, opts.displayChoice].map((c) => c?.subscribe(() => ui.panel === 'settings' && rerender()));
 
@@ -204,10 +203,7 @@ export function mountApp(
       else if (to.target === 'pig' && to.id) { ui.selectedPigId = to.id; go('pig'); }
       else if (to.target === 'trough') openTrough();
       else if (to.target === 'well') go('well');
-      else if (to.target === 'garden') opts.goPlace?.('sobi_garden');
-      else if (to.target === 'aquarium') opts.goPlace?.('sobi_aquarium');
-      else if (to.target === 'cloud') opts.goPlace?.('sobi_cloud');
-      else if (to.target === 'adventure') opts.goPlace?.('sobi_adventure');
+      else if (to.target in AREA_PLACE) opts.goPlace?.(AREA_PLACE[to.target as keyof typeof AREA_PLACE]);
     },
   });
   if (guide) worldEl.append(guide.host);
@@ -241,6 +237,7 @@ export function mountApp(
     patch(saveBanner, session.banners(snap));
     if (snap.status !== 'ready' || !snap.save) {
       patch(topbar, null);
+      dock.hide();
       side.render(null);
       patch(hint, null);
       patch(coach, null);
@@ -264,8 +261,10 @@ export function mountApp(
         act: handlers.act,
         goalsDot: opts.world && opts.world.save() ? goalsDot(opts.world.save()!, opts.world.goals, localDay(now())) : 0,
         plaza: ui.place === 'plaza' ? plazaHud(opts, toast) : undefined,
+        dock: { control: dock.toggle, forceOpen: session.coachNeedsDock(snap) },
       }),
     );
+    if (ui.place !== 'area') dock.hide();
     side.render(ui.place === 'area' ? save : null);
     patch(coach, ui.place === 'area' ? session.coach(snap) : null);
     patch(main, null);
@@ -293,6 +292,7 @@ export function mountApp(
       offState();
       for (const off of offSettings) off?.();
       offHotkeys();
+      dock.toggle.dispose();
       farm?.destroy();
     },
   };

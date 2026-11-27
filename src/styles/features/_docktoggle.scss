@@ -13,6 +13,10 @@ $_slide: calc(100% + 16px);
   padding: 0;
 }
 
+// The farm's host sits beside its top bar (above the world), and its dock card is no longer placed on its own.
+.topbar-dock { z-index: $z-bars; }
+.a-docktgl .topbar__nav { position: static; transform: none; }
+
 .a-docktgl {
   position: absolute;
   inset: 0;
@@ -41,7 +45,8 @@ $_slide: calc(100% + 16px);
   &__icon { width: 62%; height: 62%; object-fit: contain; filter: drop-shadow(0 2px 0 rgba(50, 40, 120, 0.35)); }
 
   // The red dot sits on the button's top right corner (the shared `.c-dot` is placed for a card).
-  &__open &__dot { top: -4px; right: -4px; min-width: 14px; height: 14px; padding: 0; }
+  // Kept wholly inside the round button's rim (it used to hang 1px outside): 12% in puts its far edge within the circle.
+  &__open &__dot { top: 12%; right: 12%; min-width: 14px; height: 14px; padding: 0; }
 
   &__badge {
     position: absolute;
@@ -67,7 +72,7 @@ $_slide: calc(100% + 16px);
     left: 0;
     display: flex;
     justify-content: center;
-    padding: 0 $sp-3 0 6.5rem;
+    padding: 0 $sp-3 0 7.25rem;
     pointer-events: none;
     visibility: hidden;
   }
@@ -89,15 +94,26 @@ $_slide: calc(100% + 16px);
     width: 44px;
     height: 24px;
     padding: 0;
-    font-size: 18px;
-    font-weight: $fw-bold;
-    line-height: 20px;
-    color: $pz-text-on-violet;
+    font-size: 0; // the "⌄" text stays for the DOM; the chevron below is drawn so it is the same size on every font
+    line-height: 0;
+    color: $pz-violet-deep; // a dark chevron on a white tab: the old pale-on-violet glyph was lost on the light dock
     cursor: pointer;
-    background: linear-gradient(180deg, #9599f2, $pz-violet-deep);
-    border: 2px solid $pz-violet-rim;
+    background: #fff;
+    border: 2px solid $pz-violet;
     border-radius: 12px;
     pointer-events: auto;
+
+    &::after {
+      display: block;
+      width: 9px;
+      height: 9px;
+      margin: -5px auto 0;
+      content: '';
+      border-right: 3px solid $pz-violet-deep;
+      border-bottom: 3px solid $pz-violet-deep;
+      border-radius: 1px;
+      transform: rotate(45deg);
+    }
 
     &:focus-visible { outline: $focus-ring solid #fff; outline-offset: 2px; }
   }

@@ -1,7 +1,7 @@
 // Player settings (ARCHITECTURE core/settings): key bindings, kept in settings.json apart from the
 // save. A damaged or hand-edited file never stops the game: whatever is wrong falls back to defaults.
 import { z } from 'zod';
-import { CONTROLS, DEFAULT_KEYS, KEY_SLOTS, validKeys, type Control, type KeyBindings, type KeySlots } from './keys';
+import { CONTROLS, DEFAULT_KEYS, DOCK_KEY_FALLBACKS, KEY_SLOTS, validKeys, type Control, type KeyBindings, type KeySlots } from './keys';
 import type { SettingsStorage } from './port';
 
 export const SETTINGS_VERSION = 1;
@@ -81,6 +81,13 @@ export function parseSettings(text: string | null): GameSettings {
   for (const c of CONTROLS) {
     const slots = file.data.keys?.[c];
     if (slots && slots.length === KEY_SLOTS) keys[c] = slots;
+  }
+  // A file written before "dock" existed: if the player gave its default key to another control, take the next free one
+  // instead of throwing away every binding.
+  if (!file.data.keys?.dock) {
+    const taken = new Set(CONTROLS.filter((c) => c !== 'dock').flatMap((c) => keys[c]));
+    const free = DOCK_KEY_FALLBACKS.find((k) => !taken.has(k));
+    if (free) keys.dock = [free, null];
   }
   const character = file.data.character ?? DEFAULT_CHARACTER;
   const display: DisplayPrefs = {

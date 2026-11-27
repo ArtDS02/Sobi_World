@@ -10,7 +10,7 @@ export interface PadState {
 
 export const STICK_DEADZONE = 0.45;
 
-/** Standard mapping: d-pad 12-15, stick on axes 0/1, A interact, X codex, Y bag, Start menu. */
+/** Standard mapping: d-pad 12-15, stick on axes 0/1, A interact, X codex, Y bag, Select dock, Start menu. */
 export function padControls(pad: PadState): Set<Control> {
   const on = new Set<Control>();
   const b = (i: number) => pad.buttons[i] === true;
@@ -23,6 +23,7 @@ export function padControls(pad: PadState): Set<Control> {
   if (b(0)) on.add('interact');
   if (b(2)) on.add('codex');
   if (b(3)) on.add('inventory');
+  if (b(8)) on.add('dock');
   if (b(9)) on.add('menu');
   return on;
 }

@@ -4,7 +4,7 @@ import { _electron as electron, expect, test } from '@playwright/test';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { enterFarm, expectQuietLaunch } from './world';
+import { enterFarm, expectQuietLaunch, openDock } from './world';
 
 const root = process.cwd();
 const DAY = 86_400_000;
@@ -23,6 +23,7 @@ test('a farm left for 3 days: quiet launch, hungry pig, the trough opens', async
     let page = await app.firstWindow();
     await enterFarm(page);
     await page.getByRole('button', { name: 'Bỏ qua' }).click();
+    await openDock(page);
     await page.locator('.topbar__nav').getByRole('button', { name: 'Cửa hàng' }).click();
     await page.locator('.shop__actions button').first().click(); // one pig; the trough stays empty
     await page.keyboard.press('Escape');

@@ -169,6 +169,7 @@ export const partA = {
     inventory: "Bag",
     codex: "Codex",
     menu: "Menu",
+    dock: "Show/hide the action bar",
   },
 
 

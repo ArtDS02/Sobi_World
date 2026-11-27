@@ -43,3 +43,11 @@ export async function enterFarm(page: Page) {
   await expect(page.locator('.app:not(.is-plaza)')).toBeVisible();
   await page.waitForTimeout(500);
 }
+
+/** The Areas' dock folds away (ui-update-01): opens it if it is folded, a no-op if it is already open (the Farm's tutorial opens it by itself). */
+export async function openDock(page: Page) {
+  const button = page.locator('.a-docktgl__open:visible');
+  if ((await button.count()) > 0) await button.click();
+  await expect(page.locator('.a-docktgl.is-open .a-dock').first()).toBeVisible({ timeout: 10_000 });
+  await expect(page.locator('.a-docktgl.is-fresh')).toHaveCount(0, { timeout: 5_000 }); // the slide is over
+}

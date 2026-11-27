@@ -4,8 +4,9 @@
 import { readyOrderCount } from '../../logic/actions/fulfillOrder';
 import type { FarmGame } from '../../logic/types';
 import { vi } from '../../../../i18n/vi';
-import { AREA_HUD_ART, type UiIcon } from '../../../../core/config/assetIds';
+import { AREA_HUD_ART, DOCK_OPEN_ART, type UiIcon } from '../../../../core/config/assetIds';
 import { hudLevel, hudNav } from '../../../../ui/components/areaHud';
+import type { DockToggle } from '../../../../ui/components/dockToggle';
 import { el } from '../../../../ui/dom';
 import { icon } from '../../../../ui/components/icon';
 import type { PanelId } from '../../../../ui/components/popup';
@@ -49,6 +50,8 @@ export function renderTopBar(
     goalsDot?: number;
     /** Runs an action (the dock's treat-all card); absent in DOM tests. */
     act?: (run: BoundAction) => void;
+    /** The fold-away frame of the dock (ui-update-01); absent = the dock is drawn in place, always open (DOM tests). */
+    dock?: { control: DockToggle; forceOpen: boolean };
   },
 ): HTMLElement {
   const vm = topBarVm(save, now);
@@ -88,6 +91,9 @@ export function renderTopBar(
         el('span', { class: 'c-dot', text: String(treat.sick), attrs: { 'aria-hidden': 'true' } }),
       )
     : null;
+  const nav = el('nav', { class: 'a-dock topbar__nav', attrs: { 'aria-label': vi.app.title } }, treatButton, ...NAV.map(navButton));
+  // Folded away: the toggle's own host (the app) keeps the nav, so the HUD redrawing every second never replays the slide.
+  on.dock?.control.render(nav, { art: DOCK_OPEN_ART.farm, label: vi.dock.open, alert: farmDockAlert(dots, treat !== null), forceOpen: on.dock.forceOpen });
   return el(
     'div',
     { class: 'topbar__inner' },
@@ -151,6 +157,10 @@ export function renderTopBar(
       ...(on.home ? [{ icon: AREA_HUD_ART.plaza, label: vi.farm.plaza, onClick: on.home, cls: 'topbar__home' }] : []),
       { icon: AREA_HUD_ART.menu, label: vi.nav.menu, onClick: on.menu, cls: 'topbar__menu' },
     ]),
-    el('nav', { class: 'a-dock topbar__nav', attrs: { 'aria-label': vi.app.title } }, treatButton, ...NAV.map(navButton)),
+    on.dock ? null : nav,
   );
 }
+
+/** The red dot on the dock button: some card in the dock shows a dot (orders ready, rewards waiting, the treat-all card). Same data, no DOM. */
+export const farmDockAlert = (dots: Readonly<Record<string, number | undefined>>, hasTreat: boolean): boolean =>
+  hasTreat || Object.values(dots).some((n) => (n ?? 0) > 0);

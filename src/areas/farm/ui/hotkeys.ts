@@ -10,6 +10,8 @@ export interface HotkeyDeps {
   /** A dialog sits on top: it handles its own keys. */
   dialogOpen: () => boolean;
   go: (panel: PanelId | null) => void;
+  /** The "dock" key: folds or unfolds the farm's dock. */
+  dock?: () => void;
 }
 
 /** Returns the way to stop listening. */
@@ -28,6 +30,9 @@ export function bindHotkeys(d: HotkeyDeps): () => void {
   const offs = [
     d.input?.onPress('inventory', toggle('inventory')),
     d.input?.onPress('codex', toggle('collection')),
+    d.input?.onPress('dock', () => {
+      if (!d.panel() && !d.dialogOpen()) d.dock?.();
+    }),
     d.input?.onPress('menu', () => {
       if (!d.dialogOpen()) d.go(d.panel() ? null : 'settings');
     }),

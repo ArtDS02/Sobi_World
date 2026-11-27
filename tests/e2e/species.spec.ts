@@ -5,7 +5,7 @@ import { _electron as electron, expect, test, type ElectronApplication } from '@
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { enterFarm, openFromMenu } from './world';
+import { enterFarm, openDock, openFromMenu } from './world';
 
 const root = process.cwd();
 
@@ -137,6 +137,7 @@ test('new species render on the farm, fill the collection and survive a restart'
     await enterFarm(page); // the game opens in the plaza
     await page.waitForTimeout(2500); // the farm scene's first frames
     await page.screenshot({ path: 'test-results/a5-farm-species.png' });
+    await openDock(page);
     await page.locator('.topbar__nav').getByRole('button', { name: 'Bộ sưu tập' }).click();
     for (const name of ['Heo Trâu', 'Heo Nhím', 'Heo Rùa', 'Heo Kỳ Lân', 'Heo Phượng Hoàng'])
       await expect(page.locator('.collection')).toContainText(name);

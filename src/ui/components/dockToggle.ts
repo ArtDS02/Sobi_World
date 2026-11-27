@@ -59,10 +59,11 @@ export function createDockToggle(host: HTMLElement, opts: DockToggleOpts = {}): 
   const panel = el('div', { class: 'a-docktgl__panel', attrs: { id: panelId, role: 'group' } }, frame);
   const root = el('div', { class: 'a-docktgl' }, openBtn, panel);
   // The slide's marker goes once every slide animation of the toggle has ended.
-  root.addEventListener('animationend', () => {
+  const settle = () => {
     const running = root.getAnimations?.({ subtree: true }).filter((a) => a.playState !== 'finished' && SLIDE.test((a as CSSAnimation).animationName ?? '')) ?? [];
     if (running.length === 0) root.classList.remove('is-fresh');
-  });
+  };
+  root.addEventListener('animationend', settle);
 
   let buttonKey = '';
   function drawButton(s: DockToggleVm) {
@@ -95,6 +96,8 @@ export function createDockToggle(host: HTMLElement, opts: DockToggleOpts = {}): 
     if (!quiet) {
       void root.offsetWidth; // a quick second press restarts the slide
       root.classList.add('is-fresh');
+      // With reduced motion no slide runs, so no animationend comes: drop the marker right after this task instead.
+      setTimeout(settle, 0);
     }
     drawState();
     if (!quiet) (next ? closeBtn : openBtn).focus({ preventScroll: true }); // the panel may still sit below the frame: do not scroll the world to it

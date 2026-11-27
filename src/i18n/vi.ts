@@ -173,6 +173,7 @@ export const vi = {
     inventory: "Túi đồ",
     codex: "Codex",
     menu: "Menu",
+    dock: "Ẩn/hiện thanh chức năng",
   },
 
 
