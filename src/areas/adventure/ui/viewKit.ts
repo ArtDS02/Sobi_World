@@ -29,6 +29,8 @@ export interface UiState {
   aim: { action: BattleActionVm } | null;
   /** The thing in reach on the map (the scene says). */
   focus: string | null;
+  /** The enemy group right against the party. */
+  foe: string | null;
   showMap: boolean;
   /** Camp: the element the companions are filtered by (null = all) and the name searched for. */
   filter: Element | null;

@@ -211,17 +211,23 @@ async function tour(app: ElectronApplication) {
       await pause(page, ms);
       await page.keyboard.up(key);
       await pause(page, 700);
+      // A battle only starts with the interact key, right against a group.
+      const prompt = page.locator('.adventure-explore__prompt');
+      if ((await prompt.isVisible()) && /Giao chiến/.test(await prompt.innerText())) {
+        await page.keyboard.press('Space');
+        await pause(page, 700);
+      }
       if (await page.locator('.adventure-ui__battle').isVisible()) break;
       await shot(page, '02_adventure_maps/encounters', `forest_edge_${name}`, 'Bản đồ khám phá', `đi bộ (${key})`, `Bản đồ → giữ ${key}`);
     }
     if (!(await page.locator('.adventure-ui__battle').isVisible()))
-      blocked('Bản đồ khám phá', 'chạm nhóm quái trên bản đồ', 'đi bộ tới nhóm quái', 'quái đi tuần nên đường đi cố định của script không chắc chạm; đội cấp cao còn bị "Thắng nhanh" xử lý ngay (không có màn trận). Đi tay: tắt Thắng nhanh rồi chạm nhóm.');
+      blocked('Bản đồ khám phá', 'đánh nhóm quái trên bản đồ', 'đi bộ tới nhóm quái', 'quái đi tuần nên đường đi cố định của script không chắc chạm; đội cấp cao còn bị "Thắng nhanh" xử lý ngay (không có màn trận). Đi tay: tắt Thắng nhanh, đến sát nhóm rồi bấm Space.');
   });
 
   await step('Trận trên bản đồ', async () => {
     if (!(await page.locator('.adventure-ui__battle').isVisible())) return;
     await pause(page, 900);
-    await shot(page, '03_combat/initial_state', 'map_battle_start', 'Trận', 'bắt đầu trận chạm trên bản đồ', 'Bản đồ → đi chạm nhóm quái');
+    await shot(page, '03_combat/initial_state', 'map_battle_start', 'Trận', 'bắt đầu trận trên bản đồ', 'Bản đồ → đến sát nhóm quái, bấm Space');
     const flee = button(page, 'Bỏ chạy');
     if (await flee.isEnabled().catch(() => false)) await flee.click();
     await pause(page, 1200);

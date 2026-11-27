@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Adventure: quái trên map đứng dáng idle; bấm Space mới vào trận
+✅ Ảnh quái trên map lấy từ tư thế idle thay cho prowl (19 ảnh, đo lại `art_extents.json`; decision 089). Đi vào vùng chạm không còn tự vào trận: hiện gợi ý "Giao chiến: <tên>", bấm Space / E mới đánh (decision 091). Không đổi save, luật trận.
+🧪 `npm run check` xanh. Thử trên save tạm với Sói Đêm: đi xuyên không vào trận, Space vào trận, bỏ chạy không tự vào lại.
+⚠️ Chưa thử trong game: Rương Giả, quái ngủ, trùm. Người chơi giờ đi ngang qua được mọi nhóm; đứng sát thì người dẫn đội có thể che quái nhỏ.
+
 ### 2026-11-28 — Adventure: bước B, cỡ quái theo bậc vào game (decision 090)
 ✅ Cỡ trên map và trong trận tính theo bậc nhóm từ số đo ảnh (`art_extents.json`, `logic/foeSizes.ts`); bỏ `giant`, `battleScale`, `mapScale`, `mapReach`. Chỉ đầu đàn mang cỡ bậc. Đội trên map 2,45 / 1,55 ô ở cả hai bộ vẽ. Vùng chạm Trùm Phụ, Trùm, Kỳ Dị theo bề ngang hình; bốn nhóm có `reach` riêng.
 🧪 `npm run check` xanh (212 file, 2678 test). Chụp trên save tạm: bãi 6 bậc và đội đang đi (3D), Cổ Thụ trên map thật, map 2D Núi (Trùm, Trùm Phụ, Kỳ Dị, Tinh Anh), trận đủ năm cỡ ở 1600×900, Cổ Thụ + 3 quái ở 1600×900 và 1280×600, 0 lỗi trang. Hai lượt chụp cuối dùng map sửa tạm, đã khôi phục.

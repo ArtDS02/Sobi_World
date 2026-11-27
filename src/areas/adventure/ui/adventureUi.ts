@@ -94,7 +94,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   const audioKeys = new Set<string>(AUDIO_KEYS);
   const stageSound = d.sound ? (key: CueSound) => audioKeys.has(key) && d.sound!(key as AdventureSound) : undefined;
   let lastPos: { x: number; y: number; facing: 'up' | 'down' | 'left' | 'right' } | null = null;
-  const state: UiState = { zoneId: ZONE_LIST[0]!.id, startMap: null, selected: [], prep: [], auto: false, fast: false, menu: null, aim: null, focus: null, showMap: false, filter: null, search: '', legend: false, log: false, quick: true };
+  const state: UiState = { zoneId: ZONE_LIST[0]!.id, startMap: null, selected: [], prep: [], auto: false, fast: false, menu: null, aim: null, focus: null, foe: null, showMap: false, filter: null, search: '', legend: false, log: false, quick: true };
 
   const world = (): WorldSave | null => {
     const s = d.world.getSnapshot();
@@ -207,7 +207,11 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       lastPos = pos;
       if (exploring() && !busy) void dispatch((w, c) => moveTo(w, pos, c));
     },
-    touch(groupId, pos) {
+    foe(groupId) {
+      state.foe = groupId;
+      if (active) render();
+    },
+    engage(groupId, pos) {
       lastPos = pos;
       if (exploring() && !busy && !dialogs.isOpen()) void dispatch((w, c) => engage(w, { ...pos, groupId, quick: state.quick }, c));
     },

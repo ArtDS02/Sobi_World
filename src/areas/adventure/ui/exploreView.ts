@@ -37,7 +37,7 @@ function minimap(ctx: ViewCtx): HTMLElement | null {
 
 export function renderExplore(ctx: ViewCtx): HTMLElement | null {
   const run = adventureOf(ctx.world).run!;
-  const v = exploreVm(ctx.world, run, ctx.state.focus);
+  const v = exploreVm(ctx.world, run, ctx.state.focus, ctx.state.foe);
   if (!v) return null;
   const lore = v.event;
   return el(

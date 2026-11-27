@@ -1482,6 +1482,7 @@ export const vi = {
     affinity: "{element} +{pct}%",
     explore: {
       keys: "Di chuyển: W A S D / phím mũi tên · {interact}: dùng · M: bản đồ · Esc: menu",
+      fight: "Giao chiến: {name}",
       chest: "Mở rương báu",
       chestOpen: "Rương đã mở",
       herb: "Hái thảo mộc",

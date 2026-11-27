@@ -55,7 +55,7 @@ export interface AdventureSceneState {
   usedSpots: readonly string[];
   springUsed: boolean;
   portalLit: boolean;
-  /** The game clock now, and no touch starts a battle before `graceUntil`. */
+  /** The game clock now, and no group can be fought before `graceUntil`. */
   now: number;
   graceUntil: number;
   /** The picture behind the camp and the battle. */
@@ -68,7 +68,10 @@ export interface AdventureSceneState {
 
 export interface SceneReport {
   move(pos: ScenePos): void;
-  touch(groupId: string, pos: ScenePos): void;
+  /** The enemy group right against the party (null: none). */
+  foe(groupId: string | null): void;
+  /** The interact key on that group: start its battle. */
+  engage(groupId: string, pos: ScenePos): void;
   focus(thingId: string | null): void;
   use(thingId: string, pos: ScenePos): void;
   exit(exitId: string, pos: ScenePos): void;

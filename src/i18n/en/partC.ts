@@ -392,6 +392,7 @@ export const partC = {
     affinity: "{element} +{pct}%",
     explore: {
       keys: "Move: W A S D / arrow keys · {interact}: use · M: map · Esc: menu",
+      fight: "Fight: {name}",
       chest: "Open the treasure chest",
       chestOpen: "Chest already opened",
       herb: "Pick herbs",

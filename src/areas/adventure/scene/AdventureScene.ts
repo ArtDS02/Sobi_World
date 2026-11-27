@@ -2,7 +2,7 @@
 // its ground, props, decorations and things dressed with depth (mapDepth.ts), the enemy groups standing and breathing, the teleport gates
 // (open, or locked behind the guardian; walking into an open one lands in the next area), and the party walking with the keys, the camera
 // easing after them (decision 045, 046, 047). The scene reads a plain state from the UI and reports what the walker does (stops, touches
-// a group, has a thing in reach and presses the interact key, walks into an exit); it never reaches the store.
+// a thing or a group in reach and presses the interact key, walks into an exit); it never reaches the store.
 import * as Phaser from 'phaser';
 import type { AreaVfx } from '../../../core/events';
 import { inputVector, type Walkable } from '../../../systems/character';
@@ -17,7 +17,7 @@ export { registryArt } from './diorama/artKit';
 export { dioramaFellBack } from './diorama/quality';
 import { ADVENTURE_DESIGN, fitZoom } from './mapCamera';
 import { coverUnder } from './coverUnder';
-import { touchGroups } from './foeTouch';
+import { foeInReach } from './foeTouch';
 import type { ArtFn } from './diorama/artKit';
 import type { MapLook } from './mapLook';
 import type { MapRenderer } from './mapRenderer';
@@ -69,7 +69,8 @@ export class AdventureScene extends Phaser.Scene {
   private saved = { x: 0, y: 0 };
   private sinceSave = 0;
   private restMs = 0;
-  private touchLockUntil = 0;
+  /** The enemy group right against the party: the interact key starts its battle. */
+  private foe: string | null = null;
   private exitLock = false;
   private texturesChanged = false;
   /** A teleport under way: when it started and the gate it goes through; the moment the party arrived somewhere. */
@@ -134,8 +135,10 @@ export class AdventureScene extends Phaser.Scene {
 
   private useFocus() {
     const s = this.deps.read();
-    if (!s || s.mode !== 'explore' || s.paused || this.deps.paused() || !this.focus) return;
-    this.deps.report.use(this.focus, this.walker.position);
+    if (!s || s.mode !== 'explore' || s.paused || this.deps.paused() || this.warp) return;
+    // A group comes before a thing: the party only reaches one when right against it.
+    if (this.foe) this.deps.report.engage(this.foe, this.walker.position);
+    else if (this.focus) this.deps.report.use(this.focus, this.walker.position);
   }
 
   private showBackdrop(s: AdventureSceneState | null) {
@@ -223,10 +226,17 @@ export class AdventureScene extends Phaser.Scene {
     if (under && under !== this.coverIn && !s.foundSecrets.includes(under) && !s.paused) this.deps.report.move(pos);
     this.coverIn = under;
     this.mapRenderer.frame(s, this.walker, time, delta);
-    this.touchLockUntil = touchGroups(s, map, pos, s.paused, this.touchLockUntil, this.deps.report);
+    this.updateFoe(s, map);
     this.updateFocus(s, map);
     this.updateExit(s, map);
     this.saveNow(s, delta);
+  }
+
+  private updateFoe(s: AdventureSceneState, map: AreaMap) {
+    const id = foeInReach(s, map, this.walker.position);
+    if (id === this.foe) return;
+    this.foe = id;
+    this.deps.report.foe(id);
   }
 
   private updateFocus(s: AdventureSceneState, map: AreaMap) {

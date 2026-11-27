@@ -5,8 +5,8 @@ import type { WorldSave } from '../../../core/save/world';
 import { formatInt, t } from '../../../i18n/format';
 import type { Element } from '../../../systems/combat/types';
 import { vi } from '../../../i18n/vi';
-import { portalLit } from '../logic/actions/trip';
-import { AB, EVENTS, MAPS, TIP_OF_MAP, ZONE_LIST, ZONES, type AreaMap } from '../logic/config/content';
+import { groupEnemies, portalLit } from '../logic/actions/trip';
+import { AB, ENEMIES, EVENTS, MAPS, TIP_OF_MAP, ZONE_LIST, ZONES, type AreaMap } from '../logic/config/content';
 import { blockedTiles, thingsOf, type Thing } from '../logic/maps';
 import { revealWalk, tileSeen } from '../logic/fog';
 import { discovery } from '../logic/progress';
@@ -27,7 +27,7 @@ export interface MemberBarVm {
 
 export interface PromptVm {
   thingId: string;
-  kind: Thing['kind'];
+  kind: Thing['kind'] | 'foe';
   label: string;
   /** Why Space does nothing here (greyed), or null. */
   reason: string | null;
@@ -57,6 +57,15 @@ export interface ExploreVm {
 }
 
 const pctOf = (a: number, b: number) => (b <= 0 ? 0 : Math.round((a / b) * 100));
+
+/** What Space on the group right against the party does; a mimic still reads as the chest it wears. */
+function foePrompt(run: Run, map: AreaMap, groupId: string): PromptVm | null {
+  const g = map.groups.find((x) => x.id === groupId);
+  if (!g) return null;
+  const E = vi.adventure.explore;
+  const name = ENEMIES[groupEnemies(run.seed, map.id, g)[0] ?? '']?.nameVi ?? '';
+  return { thingId: g.id, kind: 'foe', label: g.disguise === 'chest' ? E.chest : t(E.fight, { name }), reason: null };
+}
 
 /** What Space on `thing` would do now, or why not. */
 export function promptFor(world: WorldSave, run: Run, map: AreaMap, thing: Thing): PromptVm {
@@ -102,7 +111,7 @@ export function promptFor(world: WorldSave, run: Run, map: AreaMap, thing: Thing
   }
 }
 
-export function exploreVm(world: WorldSave, run: Run, focus: string | null): ExploreVm | null {
+export function exploreVm(world: WorldSave, run: Run, focus: string | null, foe: string | null = null): ExploreVm | null {
   const map = MAPS[run.mapId];
   if (!map) return null;
   const a = adventureOf(world);
@@ -142,7 +151,7 @@ export function exploreVm(world: WorldSave, run: Run, focus: string | null): Exp
       down: m.hp <= 0,
     })),
     blessings: Object.entries(run.blessings).map(([el, n]) => ({ element: el as Element, text: t(vi.adventure.explore.blessing, { element: elementLabel(el as Element), pct: pct(n) }) })),
-    prompt: thing ? promptFor(world, run, map, thing) : null,
+    prompt: (foe ? foePrompt(run, map, foe) : null) ?? (thing ? promptFor(world, run, map, thing) : null),
     event,
     portal: { lit, destinations },
     tip: tip && !a.tipsSeen.includes(tip.id) ? { id: tip.id, title: tip.titleVi, text: tip.textVi } : null,

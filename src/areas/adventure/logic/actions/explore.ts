@@ -1,4 +1,4 @@
-// Walking an area (spec §3): saving where the walker stands, touching a group (a battle), using a thing with Space (treasure chest,
+// Walking an area (spec §3): saving where the walker stands, fighting a group within reach, using a thing with Space (treasure chest,
 // resource spot, element gate, spring, traveller, lore stone, Guardian shrine), the portals between lit areas, the exits between areas,
 // and going back to the camp. Every action takes the walker's position, checked against the grid: a thing is used only within reach.
 import type { ErrorCode } from '../../../../core/config/errors';
@@ -59,7 +59,7 @@ export function moveTo(world: WorldSave, args: Position, ctx: ActionContext): Ad
 }
 
 /**
- * The walker touched a group: the battle starts (the enemies that act before the party already did). A normal group far weaker than
+ * The walker fights the group right against it (decision 091): the battle starts (the enemies that act before the party already did). A normal group far weaker than
  * the team is beaten at once when the AI of both sides wins it (`quick`, on by default; decision 039); else it is played.
  */
 export function engage(world: WorldSave, args: Position & { groupId: string; quick?: boolean | undefined }, ctx: ActionContext): AdventureResult {
