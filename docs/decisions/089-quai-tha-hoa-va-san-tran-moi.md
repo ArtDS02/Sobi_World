@@ -26,7 +26,7 @@ Quái cũ có mắt to, má hồng; nền trận là đồng cỏ nắng. Chủ 
 
 ### 3. Vào game
 - Giữ nguyên id quái; không đổi save và luật chiến đấu. Nhập bằng `scripts/art/monsters/`.
-- Game dùng 6 tư thế trận (idle, attack, cast, hurt, ko, victory); ảnh map lấy từ prowl, lật sang trái. Tư thế ngủ và dạng thanh tẩy đã vẽ hoặc sẽ vẽ **chưa được game dùng**; chỉ vẽ thêm khi sắp có chỗ dùng.
+- Game dùng 6 tư thế trận (idle, attack, cast, hurt, ko, victory); ảnh map lấy từ tư thế idle, lật sang trái, để quái đứng trên map giống đứng yên trong trận (chủ dự án đổi 2026-11-28; trước đó lấy từ prowl). Tư thế ngủ và dạng thanh tẩy đã vẽ hoặc sẽ vẽ **chưa được game dùng**; chỉ vẽ thêm khi sắp có chỗ dùng.
 - Rig: thân mới thở và nghiêng như một khối (bỏ vùng đầu cũ). Chỉ Sói Đêm giữ vùng đầu.
 - Cỡ trong trận là dữ liệu (`battle_fx.json` → `creatures.<art>.battleScale`), chọn sau khi xem trong game; quái mạnh phải trông mạnh hơn thú chiến đấu của đội. Khu Rừng: Rêu Con 1,15; Mầm Gai 1,15; Chim Sẻ Sấm 1,2; Ếch Sương 1,25; Cáo Lửa 1,35; Rương Giả 1,35; Sói Đêm 1,45; Sói Đầu Đàn 1,45; Heo Rừng Gai 1,45.
 - Trùm khu: `giant` (ô lớn trong trận, quái đi cùng đứng ra mép), `phases` (đổi hình theo pha), `mapScale` (to hơn trên map), `mapReach` (vùng chạm rộng theo chân hình, để đội không đi vào trong thân). Cổ Thụ: `mapScale` 1,6; `mapReach` 0,6; pha 2 là `enemy_old_treant_p2`.

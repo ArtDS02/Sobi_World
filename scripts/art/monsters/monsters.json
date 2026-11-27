@@ -6,7 +6,6 @@
     "base": 492,
     "ax": 245,
     "axByPose": { "hurt": 250 },
-    "map": "corr_prowl",
     "keepHead": true
   },
   "old_treant": {
@@ -17,7 +16,6 @@
     "ax": 488,
     "axByPose": { "attack": 358, "cast": 506, "hurt": 537, "ko": 500, "victory": 499 },
     "poses": { "idle": "corr_p1_idle", "attack": "corr_p1_attack", "cast": "corr_p1_cast", "hurt": "corr_p1_hurt", "ko": "corr_p1_ko", "victory": "corr_p1_intro" },
-    "map": "corr_p1_map",
     "height": 440,
     "bones": { "head": [95, -290], "eyes": [112, -300], "mouth": [112, -272] }
   },
@@ -31,7 +29,6 @@
     "ax": 509,
     "axByPose": { "attack": 378, "cast": 516, "hurt": 539, "ko": 500, "victory": 515 },
     "poses": { "idle": "corr_p2_idle", "attack": "corr_p2_attack", "cast": "corr_p2_cast", "hurt": "corr_p2_hurt", "ko": "corr_p1_ko", "victory": "corr_p2_transform" },
-    "map": "corr_p1_map",
     "mapSize": [320, 360],
     "height": 440,
     "bones": { "head": [95, -290], "eyes": [112, -300], "mouth": [112, -272] }
@@ -153,7 +150,6 @@
     "base": 960,
     "ax": 500,
     "poses": {"idle": "corr_p1_idle", "attack": "corr_p1_attack", "cast": "corr_p1_cast", "hurt": "corr_p1_hurt", "ko": "corr_p1_ko", "victory": "corr_p1_intro"},
-    "map": "corr_p1_map",
     "anchors": {"head": [768, 568], "eyes": [837, 588], "mouth": [837, 622], "tail": [69, 714]}
   },
   "magma_drake_p2": {
@@ -165,7 +161,6 @@
     "base": 960,
     "ax": 500,
     "poses": {"idle": "corr_p2_idle", "attack": "corr_p2_attack", "cast": "corr_p2_cast", "hurt": "corr_p2_hurt", "ko": "corr_p1_ko", "victory": "corr_p2_transform"},
-    "map": "corr_p1_map",
     "mapSize": [320, 360],
     "anchors": {"head": [765, 538], "eyes": [837, 576], "mouth": [837, 614], "tail": [69, 700]}
   }

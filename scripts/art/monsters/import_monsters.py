@@ -10,7 +10,7 @@ named <filesKey>_<pose>.png, all of a monster at one body scale. Running twice g
 
 Entry fields: art, frames (folder). Optional: k (rig units per frame pixel, 1), base (foot line in the frame; default: lowest
 opaque row of the idle frame), ax (the column that stands on the unit's feet; default: the middle), axByPose, poses (rig pose ->
-file suffix), map (suffix of the map picture), mapSize, height (rig units; default: from the idle frame), keepHead (keep the old
+file suffix), mapSize, height (rig units; default: from the idle frame), keepHead (keep the old
 head region: only when the new head sits where the old one did), bones (rig units) or anchors (idle frame pixels) for
 head / eyes / mouth / tail, moves (extra rig poses such as a flying cycle: pose -> file suffix), rigFrom (a new art id copied from this rig), filesKey (file prefix, default: the entry key).
 """
@@ -35,7 +35,7 @@ def frame_path(key, m, suffix):
 
 def suffixes(m):
     poses = {p: m.get("poses", {}).get(p, "corr_" + p) for p in POSES}
-    return poses, m.get("map", "corr_prowl")
+    return poses
 
 
 def solid_box(im):
@@ -53,9 +53,9 @@ def check(key, m):
         errors.append("no rig to start from: %s" % m.get("rigFrom", m["art"]))
     if "mapSize" not in m and not os.path.exists(os.path.join(ROOT, "public", "assets", "props", m["art"] + ".png")):
         errors.append("new art id without mapSize: %s" % m["art"])
-    poses, map_pose = suffixes(m)
+    poses = suffixes(m)
     sizes = set()
-    for suffix in sorted(set(poses.values()) | set(m.get("moves", {}).values()) | {map_pose}):
+    for suffix in sorted(set(poses.values()) | set(m.get("moves", {}).values())):
         path = frame_path(key, m, suffix)
         if not os.path.exists(path):
             errors.append("missing frame %s" % os.path.relpath(path, ROOT))
@@ -79,7 +79,7 @@ def check(key, m):
 def install(key, m):
     art, k = m["art"], m.get("k", 1.0)
     source = m.get("rigFrom", art)
-    poses, map_pose = suffixes(m)
+    poses = suffixes(m)
 
     def frame(suffix):
         return Image.open(frame_path(key, m, suffix)).convert("RGBA")
@@ -126,14 +126,15 @@ def install(key, m):
     with open(rig_file(art), "w", encoding="utf-8", newline="\n") as f:
         json.dump(rig, f, ensure_ascii=False, indent=2)
 
-    # World map picture: the diorama expects pictures that face LEFT; the drawings face right.
+    # World map picture: the idle drawing, so a monster stands the same way on the map and in battle (decision 089).
+    # The diorama expects pictures that face LEFT; the drawings face right.
     out = os.path.join(ROOT, "public", "assets", "props", art + ".png")
     if "mapSize" in m:
         w, h = m["mapSize"]
     else:
         with Image.open(out) as old:
             w, h = old.size
-    im = frame(map_pose).transpose(Image.FLIP_LEFT_RIGHT)
+    im = idle.transpose(Image.FLIP_LEFT_RIGHT)
     im = im.crop(solid_box(im))
     s = min(w * 0.98 / im.width, h * 0.98 / im.height)
     im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
