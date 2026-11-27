@@ -231,3 +231,7 @@ Còn thiếu:
 - `ui_dock_open_cloud`: icon tròn 128 px, nền trong, nút mở dock Cloud (tạm: `ui_item_flower_cloud_daisy`).
 - `ui_dock_open_aquarium`: icon tròn 128 px, nền trong, nút mở dock Aquarium (tạm: `ui_aqua_fish`).
 - `ui_dock_open_farm`: icon tròn 128 px, nền trong, nút mở dock Farm (tạm: `ui_btn_feed`).
+
+## ui-update-01 U6 — Garden khu 5–10 (decision 088)
+- 6 cảnh riêng cho khu 5–10 (landmark `scn_garden_landmark_05..10`, tên khu Đồng Cải Hoa Vàng, Ruộng Bậc Thang, Đồi Dâu Đỏ, Bãi Bí Ngô, Vườn Gió Chiều, Thảo Nguyên Mặt Trời); tạm dùng lại 4 landmark theo vòng (`sceneryForZone`) và 6 màu phủ nền trong code.
+- Vòi tưới cấp 6–7 (`spr_sprinkler_l6`, `_l7`): tạm dùng hình gốc phóng to.

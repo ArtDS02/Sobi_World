@@ -3,7 +3,7 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { CLOUD_SCENERY } from '../../src/areas/cloud/scene/cloudView';
-import { GARDEN_SCENERY } from '../../src/areas/garden/scene/gardenView';
+import { GARDEN_SCENERY, GARDEN_VIEW, sceneryForZone } from '../../src/areas/garden/scene/gardenView';
 import { TIER_COUNT } from '../../src/areas/cloud/logic/config/content';
 import { ZONE_COUNT } from '../../src/areas/garden/logic/config/content';
 import { driftPose, layersAtRank, sceneryArtIds, sceneryMotion } from '../../src/systems/animation/rankScenery';
@@ -35,6 +35,28 @@ describe('what each rank shows', () => {
     const landmark = (layers: typeof CLOUD_SCENERY) => layers.find((l) => l.kind === 'landmark')!.art as readonly string[];
     expect(landmark(CLOUD_SCENERY)).toHaveLength(TIER_COUNT);
     expect(landmark(GARDEN_SCENERY)).toHaveLength(ZONE_COUNT);
+    for (let z = 0; z < ZONE_COUNT; z += 1) expect(landmark(GARDEN_SCENERY)[z]).toBe(sceneryForZone(z));
+    expect(sceneryForZone(4)).toBe(sceneryForZone(0));
+  });
+});
+
+describe('garden zone tints', () => {
+  it('one per zone, the new ones at least 10 CIE76 apart from every earlier one', () => {
+    const lin = (c: number) => (c / 255 <= 0.04045 ? c / 255 / 12.92 : ((c / 255 + 0.055) / 1.055) ** 2.4);
+    const lab = (h: number) => {
+      const [r, g, b] = [lin((h >> 16) & 255), lin((h >> 8) & 255), lin(h & 255)];
+      const f = (t: number) => (t > 0.008856 ? Math.cbrt(t) : 7.787 * t + 16 / 116);
+      const [x, y, z] = [(0.4124 * r + 0.3576 * g + 0.1805 * b) / 0.95047, 0.2126 * r + 0.7152 * g + 0.0722 * b, (0.0193 * r + 0.1192 * g + 0.9505 * b) / 1.08883];
+      return [116 * f(y) - 16, 500 * (f(x) - f(y)), 200 * (f(y) - f(z))];
+    };
+    const tints = GARDEN_VIEW.zoneTints;
+    expect(tints).toHaveLength(ZONE_COUNT);
+    for (let i = 4; i < tints.length; i += 1) {
+      for (let j = 0; j < i; j += 1) {
+        const [a, b] = [lab(tints[i]!), lab(tints[j]!)];
+        expect(Math.hypot(a[0]! - b[0]!, a[1]! - b[1]!, a[2]! - b[2]!)).toBeGreaterThanOrEqual(10);
+      }
+    }
   });
 });
 
@@ -60,7 +82,7 @@ describe('art ids', () => {
     const ids = new Map(manifest.props.map((p) => [p.id, p.status]));
     for (const id of [...sceneryArtIds(CLOUD_SCENERY), ...sceneryArtIds(GARDEN_SCENERY)]) expect(ids.has(id), id).toBe(true);
     expect(sceneryArtIds(CLOUD_SCENERY)).toHaveLength(16);
-    expect(sceneryArtIds(GARDEN_SCENERY)).toHaveLength(10);
+    expect(new Set(sceneryArtIds(GARDEN_SCENERY)).size).toBe(10);
   });
 });
 

@@ -10,7 +10,13 @@
     { "plots": 24, "price": 15000 },
     { "plots": 48, "price": 25000, "level": 8 },
     { "plots": 72, "price": 50000, "level": 12 },
-    { "plots": 96, "price": 90000, "level": 16 }
+    { "plots": 96, "price": 90000, "level": 16 },
+    { "plots": 120, "price": 150000, "level": 20 },
+    { "plots": 144, "price": 240000, "level": 24 },
+    { "plots": 168, "price": 380000, "level": 28 },
+    { "plots": 192, "price": 600000, "level": 33 },
+    { "plots": 216, "price": 900000, "level": 38 },
+    { "plots": 240, "price": 1400000, "level": 44 }
   ],
   "dryGrowthRate": 0.5,
   "waterHours": 3,
@@ -22,7 +28,17 @@
     { "plots": 12, "price": 1500, "materials": { "item_scale": 10 } },
     { "plots": 24, "price": 4000, "materials": { "item_scale": 20, "item_pearl": 3, "item_ancient_cog": 3 } },
     { "plots": 48, "price": 10000, "materials": { "item_scale": 30, "item_pearl": 5, "item_ancient_cog": 5 } },
-    { "plots": 96, "price": 25000, "materials": { "item_scale": 50, "item_pearl": 8, "item_ancient_cog": 8 } }
+    { "plots": 96, "price": 25000, "materials": { "item_scale": 50, "item_pearl": 8, "item_ancient_cog": 8 } },
+    {
+      "plots": 168,
+      "price": 80000,
+      "materials": { "item_scale": 80, "item_pearl": 12, "item_ancient_cog": 12 }
+    },
+    {
+      "plots": 240,
+      "price": 200000,
+      "materials": { "item_scale": 120, "item_pearl": 18, "item_ancient_cog": 18 }
+    }
   ],
   "buildings": {
     "mill": {

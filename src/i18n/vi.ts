@@ -688,7 +688,7 @@ export const vi = {
     // Field zones (decision 028): one zone of 24 plots on screen at a time.
     // Upgrade ranks of a garden zone (decision 056); the ids are in content/garden/zones.json.
     rankNames: { garden: "Đất Vườn", mulch: "Đất Mùn Tơi", alluvium: "Đất Phù Sa", loess: "Đất Hoàng Thổ", evergrow: "Đất Ngàn Mùa" },
-    zoneNames: ["Vườn Nhà", "Đồng Lúa Vàng", "Đồi Bắp Nắng", "Thung Lũng Rau Củ"],
+    zoneNames: ["Vườn Nhà", "Đồng Lúa Vàng", "Đồi Bắp Nắng", "Thung Lũng Rau Củ", "Đồng Cải Hoa Vàng", "Ruộng Bậc Thang", "Đồi Dâu Đỏ", "Bãi Bí Ngô", "Vườn Gió Chiều", "Thảo Nguyên Mặt Trời"],
     zoneTitle: "Khu {n} · {name}",
     zonePrev: "Khu trước",
     zoneNext: "Khu sau",
