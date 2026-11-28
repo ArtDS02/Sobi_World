@@ -16,6 +16,10 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Bàn giao sang máy khác
+✅ Ghi chú `docs/HANDOFF_2026-11-28.md`. Codex khu Biển: xong 2 nền và 3 / 8 quái (Cua Rạn, Mòng Biển Muối, Lươn San Hô); Sứa Trôi thiếu ko và victory do hết hạn mức; còn Hồn Nước Mặn, Hiệp Sĩ Vỏ Ốc, Rương Giả Biển, Bạch Tuộc Vực Thẳm. Chưa soát ảnh, chưa vào game.
+⚠️ Việc dở của phiên khác (Cloud, Garden, Aquarium, Admin) được commit riêng dạng `wip`. `art_inbox/` không có trong git, phải chép tay.
+
 ### 2026-11-28 — Adventure: bản thảo bước C (sơ đồ canh giữ, quy cách map 2D) và số nháp rương (bước E)
 ✅ `docs/ADVENTURE_GUARD_BLUEPRINT.md` (kèm 4 sơ đồ ở `docs/adventure_blueprint/`), `docs/ADVENTURE_REWARD_DRAFT.md`; prompt Codex khu Biển `art_inbox/.codex/monsters/PROMPT-BIEN.md` (ngoài git). Chỉ tài liệu, không đổi code hay dữ liệu.
 ⚠️ Số rương và tiền chưa so với kinh nghiệm đánh trận; mảnh nguyên tố chưa vào phần E.
