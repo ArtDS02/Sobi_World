@@ -26,6 +26,7 @@ import { cloudOf, hasCloud } from '../logic/save/lens';
 import type { CloudPick } from '../scene/CloudScene';
 import { createCloudDialogs } from './cloudDialogs';
 import { onViewedTier, viewedTier } from '../viewedTier';
+import { setDockProbe, type DockBand } from '../dockBand';
 import { actingTier, emptyIn, unfertilizedIn } from './cloudTierVm';
 import { bulkVm, hudVm, paletteVm, type CloudRun } from './cloudVm';
 import { CLOUD_HYBRIDS } from '../logic/config/content';
@@ -74,7 +75,18 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
   d.host.append(hud, bottom, side, dialogHost);
   const menu = createSideMenu(side);
   // The dock folds away (ui-update-01): its toggle owns the bottom host; every visit starts closed.
-  const dockToggle = createDockToggle(bottom);
+  // The canvas lifts the tier bar clear of the open dock (dockBand.ts): it needs the slide's position while the dock is open or moving.
+  let sliding = false;
+  const dockToggle = createDockToggle(bottom, { onChange: () => (sliding = true) });
+  const dockBand = (): DockBand | null => {
+    if (!dockToggle.isOpen() && !sliding) return null;
+    const frame = bottom.querySelector<HTMLElement>('.a-docktgl__frame');
+    if (!frame || frame.getClientRects().length === 0) return null;
+    const down = new DOMMatrixReadOnly(getComputedStyle(frame).transform).m42; // how far the slide still has to go (px)
+    const progress = Math.min(1, Math.max(0, 1 - down / (frame.offsetHeight + 16)));
+    if (!dockToggle.isOpen() && progress === 0) sliding = false;
+    return { top: frame.getBoundingClientRect().top - down, progress };
+  };
   const offset = () => d.dayOffsetMs?.() ?? -new Date(d.now()).getTimezoneOffset() * 60_000;
   let active = false;
   let selected = 'flower_cloud_daisy';
@@ -196,6 +208,7 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
   return {
     setActive(next) {
       active = next;
+      setDockProbe(next ? dockBand : null);
       d.host.classList.toggle('is-active', next);
       if (!next) dialogs.close();
       if (!next) menu.close();
@@ -215,6 +228,7 @@ export function createCloudUi(d: CloudUiDeps): CloudUi {
       off();
       offKey?.();
       offTier();
+      setDockProbe(null);
       menu.dispose();
       dockToggle.dispose();
       dialogs.close();

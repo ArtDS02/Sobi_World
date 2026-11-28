@@ -141,6 +141,18 @@ export const WORLD_SECTIONS: GuideSection[] = [
     notes: ['Số bậc, giá, vật phẩm: "Nội dung game" → Bậc tầng mây / Bậc khu đất. Mẫu, giá, chủ đề màu: Mẫu khuông.', 'Ảnh vàng "placeholder" là hình tạm, chờ art thật (asset/batches/).'],
   },
   {
+    id: 'fish-swim-lab', icon: '🐟', title: 'Cá bơi',
+    purpose: 'So sánh chuyển động trong game với bản thử cho từng kiểu di chuyển của Aquarium. Hai bên dùng cùng ảnh và cùng tình huống.',
+    steps: [
+      'Chọn sinh vật đại diện theo tên và kiểu di chuyển.',
+      'Chọn Bơi chậm, Tăng tốc hoặc Đổi hướng để phát lặp tình huống ở cả hai bên.',
+      'Dùng Tạm dừng hoặc Xem chậm ×0,5 để nhìn kỹ phần chuyển động được ghi dưới tên loài.',
+      'Chọn Rùa Biển Con để so rig tách lớp với bản thử uốn lưới trên cùng vòng quạt chân, thu chân và lướt.',
+    ],
+    example: ['Chọn Bạch Tuộc Con → Tăng tốc → bật Xem chậm ×0,5 → so lúc lấy đà, phóng và trôi.'],
+    notes: ['Mỗi loài dùng ảnh hiện có. Bản thử cho vây, chân chèo hoặc xúc tu cử động ở từng vùng ảnh.'],
+  },
+  {
     id: 'plant-lab', icon: '🌿', title: 'Cây đung đưa',
     purpose: 'Xem cây / hoa của từng khu uốn theo thân trong gió (gốc đứng yên, thân cong, bông trễ nhịp), đặt cạnh cách cũ (cả ảnh xoay quanh gốc) để so, và thử số. Chỉ xem, không lưu.',
     steps: [

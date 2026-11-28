@@ -1,5 +1,5 @@
 // The Cloud on screen (spec §8.4, decision 023): a painted sky island (bg_cloud) with one cloud tier of 5 × 3 flower plots
-// at a time, the spring of pure water and the cauldron on the grass banks at the left, wooden label planks, and the tier's
+// at a time, the spring of pure water and the cauldron on the grass banks at the left, and the tier's
 // title banner with arrows to go up or down a tier. Motion is presentation only and stops with reduceMotion: flowers sway in
 // a breeze, slow idle floating (never in step), light hover answers, the cloud bird and its caterpillars (cloudBird), and a
 // pass through the clouds when the tier changes.
@@ -19,6 +19,7 @@ import { setViewedTier } from '../viewedTier';
 import { CloudBuildings } from './cloudBuildings';
 import { CloudDrone } from './cloudDrone';
 import { CloudTierBar } from './cloudTierBar';
+import { dockLiftPx, readDockBand } from '../dockBand';
 import { canHarvest, watchHarvestCursor } from '../../../ui/world/harvestCursor';
 import { RankLook } from '../../../ui/world/rankLook';
 import { playUpgradeVfx } from '../../../ui/world/upgradeBurst';
@@ -86,7 +87,6 @@ export class CloudScene extends Phaser.Scene {
     this.plots = beds.map((bed, slot) => this.makeFlower(bed, slot));
     this.buildings = new CloudBuildings(this, {
       fixed: (x, y, id) => this.fixed(x, y, id),
-      press: (img) => this.press(img),
       paused: () => this.deps.paused(),
       reduceMotion: () => this.deps.reduceMotion(),
       effects: () => fxScale(this.deps.effects(), false),
@@ -129,6 +129,8 @@ export class CloudScene extends Phaser.Scene {
 
   override update(time: number, delta: number) {
     this.sync(false);
+    // The open dock lifts the tier bar clear of itself, following the dock's slide (also with reduced motion: the slide is then instant).
+    this.bar.setLift(dockLiftPx(readDockBand(), this.game.canvas.getBoundingClientRect(), this.cameras.main.worldView, this.bar.restBottom()));
     this.scenery.update(time, this.skyNight === true, this.deps.reduceMotion(), this.deps.effects());
     if (this.deps.reduceMotion()) return restFlowers(this.plots);
     swayFlowers(this.plots, time);
@@ -151,7 +153,7 @@ export class CloudScene extends Phaser.Scene {
     return img;
   }
 
-  /** Hover press (a small swell) on a plank or an arrow. */
+  /** Hover press (a small swell) on an arrow. */
   private press(img: Phaser.GameObjects.Image) {
     pressable(this, img, { paused: () => this.deps.paused(), reduceMotion: () => this.deps.reduceMotion() });
   }

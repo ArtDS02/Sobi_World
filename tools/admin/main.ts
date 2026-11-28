@@ -15,6 +15,7 @@ import { renderBattleLab } from './battleLab';
 import { renderDioramaLab } from './diorama/dioramaLab';
 import { renderCombatDb } from './combatDb';
 import { renderPlantLab } from './plantLab';
+import { renderFishSwimLab } from './fishSwimLab';
 import { renderPlotLab } from './plotLab';
 import { areaLayoutDirty, renderAreaLayout } from './areaLayout';
 import { renderRigLab } from './rigLab';
@@ -68,13 +69,13 @@ const NAV: readonly (readonly [group: string | null, items: readonly NavItem[]])
   ['Sobi Garden', [['content/garden%2Fcrops.json', '🌱', 'Cây trồng', 'content'], ['content/garden%2Fhybrids.json', '🧪', 'Công thức lai', 'content'], ['content/garden%2Fbalance.json', '⚙️', 'Cân bằng Garden', 'content'], ['content/garden%2Farea.json', '🚪', 'Mở khu Garden', 'content']]],
   ['Sobi Aquarium', [['content/aquarium%2Ffish.json', '🐟', 'Loài cá', 'content'], ['content/aquarium%2Fhybrids.json', '🧪', 'Cặp lai cá', 'content'], ['content/aquarium%2Fbalance.json', '⚙️', 'Cân bằng Aquarium', 'content'], ['content/aquarium%2Farea.json', '🚪', 'Mở khu Aquarium', 'content']]],
   ['Sobi Cloud', [['content/cloud%2Fflowers.json', '🌸', 'Loài hoa', 'content'], ['content/cloud%2Fhybrids.json', '🧪', 'Công thức lai hoa', 'content'], ['content/cloud%2Fbalance.json', '⚙️', 'Cân bằng Cloud', 'content'], ['content/cloud%2Farea.json', '🚪', 'Mở khu Cloud', 'content']]],
-  ['Xưởng hoạt họa', [['battle-lab', '✨', 'Animation trận', 'battle-lab'], ['rig-lab', '🦴', 'Rig sinh vật', 'battle-lab'], ['plant-lab', '🌿', 'Cây đung đưa', 'plant-lab'], ['plot-lab', '🧱', 'Khuông & cảnh bậc', 'plant-lab']]],
+  ['Xưởng hoạt họa', [['battle-lab', '✨', 'Animation trận', 'battle-lab'], ['rig-lab', '🦴', 'Rig sinh vật', 'battle-lab'], ['fish-swim-lab', '🐟', 'Cá bơi', 'fish-swim-lab'], ['plant-lab', '🌿', 'Cây đung đưa', 'plant-lab'], ['plot-lab', '🧱', 'Khuông & cảnh bậc', 'plant-lab']]],
   ['Asset', [['assets', '📥', 'Asset nguồn', 'asset-source'], ['library', '🖼️', 'Thư viện asset', 'asset-library']]],
   ['Hệ thống', [['checks', '🔎', 'Kiểm tra dữ liệu', 'checks'], ['desktop', '🎮', 'Bản desktop', 'desktop'], ['guide', '📘', 'Hướng dẫn', 'overview']]],
 ];
 const ALL = NAV.flatMap(([, items]) => items);
 /** The world / adventure / animation pages share one design (worldUi.css, `.wpage`). The Map Editor is a full-screen tool with its own dark theme. */
-const WORLD_PAGES = new Set(['daynight', 'combat-db', 'adventure', 'adventure-world', 'adventure-network', 'adventure-assets', 'adventure-maps', 'diorama-lab', 'battle-lab', 'rig-lab', 'plant-lab', 'plot-lab']);
+const WORLD_PAGES = new Set(['daynight', 'combat-db', 'adventure', 'adventure-world', 'adventure-network', 'adventure-assets', 'adventure-maps', 'diorama-lab', 'battle-lab', 'rig-lab', 'fish-swim-lab', 'plant-lab', 'plot-lab']);
 /** Pages that edit the species draft: the header save belongs to them. */
 const SPECIES_PAGES = new Set(['pigs', 'validation']);
 /** `#/<page>?key=value` links (overview cards) preset that page's list filters. */
@@ -252,6 +253,7 @@ function render() {
     'battle-lab': () => renderBattleLab(content),
     'diorama-lab': () => renderDioramaLab(content),
     'rig-lab': () => renderRigLab(content),
+    'fish-swim-lab': () => void renderFishSwimLab(content, id),
     'plant-lab': () => renderPlantLab(content),
     'plot-lab': () => renderPlotLab(content),
     'area-layout': () => renderAreaLayout(content),

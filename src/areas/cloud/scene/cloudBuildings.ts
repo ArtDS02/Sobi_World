@@ -1,16 +1,16 @@
 // The Cloud's two buildings on the grass banks at the left (decision 023): the spring of pure water and the cauldron, each
-// with its wooden name plank and a round counter (water waiting, potions ready). A brewing cauldron swells gently.
-// Hover answers differ (owner's ask): drops jump out of the spring; the cauldron hops and bubbles. Hovering a plank wakes
-// its building too.
+// with a round counter (water waiting, potions ready). A brewing cauldron swells gently. No name plank any more (ui-update-01 U3):
+// hovering a building shows its name in the same small bubble as the Garden's.
+// Hover answers differ (owner's ask): drops jump out of the spring; the cauldron hops and bubbles.
 // Draws and reports clicks; CloudScene decides what they do.
-import { signText } from '../../../ui/world/signText';
 import * as Phaser from 'phaser';
 import { vi } from '../../../i18n/vi';
-import { CLOUD_BUILDING_ART, CLOUD_DRESSING_ART } from '../logic/art';
+import { CLOUD_BUILDING_ART } from '../logic/art';
 import type { SceneState } from '../logic/derived';
 import { bubbles, drawBadge, splash, type Badge } from './cloudFx';
 import type { EffectsScale } from '../../../systems/animation/rankAtmosphere';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import { NameTip } from '../../../ui/world/nameTip';
 import { followContactShadow } from '../../../ui/world/contactShadow';
 import { skinBuildingArt } from '../../../core/config/plotSkins';
 import { CLOUD_VIEW } from './cloudView';
@@ -20,8 +20,6 @@ export type BuildingId = 'spring' | 'cauldron';
 
 export interface BuildingsDeps {
   fixed: (x: number, y: number, id: string) => Img;
-  /** Hover press on a plank. */
-  press: (img: Img) => void;
   paused: () => boolean;
   reduceMotion: () => boolean;
   /** The effects intensity (how many drops / bubbles a hover throws). */
@@ -43,18 +41,18 @@ export class CloudBuildings {
   private hovered: { id: BuildingId; timer: Phaser.Time.TimerEvent } | null = null;
   /** The plain art of each building, to put back or theme by skin (decision 056). */
   private readonly plain = new Map<BuildingId, string>();
+  private readonly tip: NameTip;
 
   constructor(
     private readonly scene: Phaser.Scene,
     private readonly d: BuildingsDeps,
   ) {
     const v = CLOUD_VIEW;
+    this.tip = new NameTip(scene, v.depth.badge + 2);
     this.make('spring', CLOUD_BUILDING_ART.spring, v.spring);
     this.make('cauldron', CLOUD_BUILDING_ART.cauldron, v.cauldron);
     // No shop stall on the island (decision 057, B1): the shop opens from the right-hand menu.
     this.plain.set('spring', CLOUD_BUILDING_ART.spring).set('cauldron', CLOUD_BUILDING_ART.cauldron);
-    this.plank(v.springLabel, vi.cloud.spring, 'spring');
-    this.plank(v.cauldronLabel, vi.cloud.cauldron, 'cauldron');
   }
 
   /** Counters, the unbuilt cauldron's grey, and the brewing swell. */
@@ -96,27 +94,18 @@ export class CloudBuildings {
     this.list.set(id, { img, shadow, badge: { box, text }, scale: at.scale });
   }
 
-  /** A wooden plank with the building's name; clicking it is clicking the building. */
-  private plank(at: { x: number; y: number }, name: string, id: BuildingId) {
-    const v = CLOUD_VIEW;
-    const plank = this.d.fixed(at.x, at.y, CLOUD_DRESSING_ART.plank).setDisplaySize(v.plank.width, v.plank.height).setDepth(v.depth.sign).setInteractive({ useHandCursor: true });
-    plank.on(Phaser.Input.Events.POINTER_DOWN, () => !this.d.paused() && this.d.onPick(id));
-    this.d.press(plank);
-    this.hoverAnswer(plank, id);
-    const f = v.plankFace;
-    const face = { x: at.x + ((f.from + f.to) / 2 - 0.5) * v.plank.width, y: at.y + f.dy * v.plank.height, width: (f.to - f.from) * v.plank.width, height: f.height * v.plank.height };
-    signText(this.scene, face, name, { fontFamily: v.label.fontFamily, minPx: v.signPx.plank[0], maxPx: v.signPx.plank[1], look: 'carved' }, v.depth.sign + 1);
-  }
-
-  /** While `target` is hovered, its building answers now and every 1.1 s (nothing when motion is reduced). */
+  /** While `target` is hovered, its name shows and its building answers now and every 1.1 s (no answer when motion is reduced). */
   private hoverAnswer(target: Img, id: BuildingId) {
     target.on(Phaser.Input.Events.POINTER_OVER, () => {
-      if (this.d.paused() || this.d.reduceMotion() || this.hovered?.id === id) return;
+      if (this.d.paused()) return;
+      this.tip.show(vi.cloud[id], target.x, target.y - target.displayHeight);
+      if (this.d.reduceMotion() || this.hovered?.id === id) return;
       this.hovered?.timer.remove();
       this.answer(id);
       this.hovered = { id, timer: this.scene.time.addEvent({ delay: 1100, loop: true, callback: () => this.answer(id) }) };
     });
     target.on(Phaser.Input.Events.POINTER_OUT, () => {
+      this.tip.hide();
       if (this.hovered?.id !== id) return;
       this.hovered.timer.remove();
       this.hovered = null;

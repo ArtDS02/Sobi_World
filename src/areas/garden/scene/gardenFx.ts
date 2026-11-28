@@ -1,5 +1,5 @@
 // Small moving touches of the Garden scene (GĐ14, fx-polish U4): the sprinkler's spray and its mist over watered plots, the harvest
-// flight, the ripening stars, and the name bubble over a hovered building. Shared code-drawn shapes (ui/world/fxTextures.ts), posed
+// flight, the ripening stars. Shared code-drawn shapes (ui/world/fxTextures.ts), posed
 // on the frame loop (ui/world/piecePlayer.ts); nothing here runs when motion is reduced.
 import * as Phaser from 'phaser';
 import { textureKey } from '../../../ui/world/keys';
@@ -43,42 +43,6 @@ export function mist(scene: Phaser.Scene, x: number, y: number, mode: EffectsMod
   const scale = fxScale(mode, false);
   ensureFxTextures(scene);
   playPieces({ scene, at: { x, y: y - 10 }, pieces: planMist(nextRng(Math.round(x + y)), 34, fxCount(3, scale), fxCount(4, scale)), depth: GARDEN_VIEW.depth.fx });
-}
-
-/** The name bubble over a hovered building. */
-export class NameTip {
-  private readonly box: Phaser.GameObjects.Graphics;
-  private readonly text: Phaser.GameObjects.Text;
-
-  constructor(scene: Phaser.Scene) {
-    const t = GARDEN_VIEW.tip;
-    this.box = scene.add.graphics().setDepth(GARDEN_VIEW.depth.badge - 2).setVisible(false);
-    this.text = scene.add
-      .text(0, 0, '', { fontFamily: GARDEN_VIEW.label.fontFamily, fontSize: `${t.fontPx}px`, fontStyle: 'bold', color: t.color })
-      .setOrigin(0.5)
-      .setDepth(GARDEN_VIEW.depth.badge - 1)
-      .setVisible(false);
-  }
-
-  /** Shows `name` centred over (x, top). */
-  show(name: string, x: number, top: number) {
-    const t = GARDEN_VIEW.tip;
-    this.text.setText(name).setPosition(x, top - t.gap - t.fontPx / 2 - t.padY).setVisible(true);
-    const w = this.text.width + t.padX * 2;
-    const h = this.text.height + t.padY * 2;
-    this.box
-      .clear()
-      .fillStyle(t.border, 1)
-      .fillRoundedRect(x - w / 2 - 2, this.text.y - h / 2 - 2, w + 4, h + 4, (h + 4) / 2)
-      .fillStyle(t.background, 1)
-      .fillRoundedRect(x - w / 2, this.text.y - h / 2, w, h, h / 2)
-      .setVisible(true);
-  }
-
-  hide() {
-    this.text.setVisible(false);
-    this.box.setVisible(false);
-  }
 }
 
 let harvestFrame = -1;

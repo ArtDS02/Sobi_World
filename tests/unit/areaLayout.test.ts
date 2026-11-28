@@ -15,10 +15,9 @@ import { gridCells, moveSpot, nudgeSpot, OUTSIDE_PX, patchSpot, sameLayout, toDe
 describe('the positions the game shipped with did not move', () => {
   it('Cloud', () => {
     expect(CLOUD_VIEW.field).toEqual({ x: 554, y: 306, stepX: 156, stepY: 112 }); // re-centred on the cream field, owner review 2026-11-16
-    expect(CLOUD_VIEW.spring).toEqual({ x: 286, y: 372, scale: 0.9 });
-    expect(CLOUD_VIEW.cauldron).toEqual({ x: 222, y: 662, scale: 0.82 });
-    expect(CLOUD_VIEW.springLabel).toEqual({ x: 284, y: 440 });
-    expect(CLOUD_VIEW.cauldronLabel).toEqual({ x: 238, y: 700 });
+    expect(CLOUD_VIEW.spring).toEqual({ x: 298, y: 387, scale: 0.9 }); // moved onto the grass pad (ui-update-01 U3, measured by scripts/measure/cloudBuildings.ts)
+    expect(CLOUD_VIEW.cauldron).toEqual({ x: 257, y: 639, scale: 0.82 });
+    expect('springLabel' in CLOUD_VIEW || 'cauldronLabel' in CLOUD_VIEW).toBe(false); // the name planks are gone (ui-update-01 U3)
     expect(CLOUD_VIEW.title).toEqual({ x: 800, y: 680, width: 480, height: 183 });
     expect(CLOUD_VIEW.tierUp).toEqual({ x: 1074, y: 686 });
     expect(CLOUD_VIEW.tierDown).toEqual({ x: 526, y: 686 });
@@ -68,6 +67,13 @@ describe('schema', () => {
     expect(cloudLayoutFileSchema.safeParse(cloudRaw).success).toBe(true);
     expect(gardenLayoutFileSchema.safeParse(gardenRaw).success).toBe(true);
     expect(aquariumLayoutFileSchema.safeParse(aquariumRaw).success).toBe(true);
+  });
+
+  it('the Cloud file has no label-plank spots, and the schema refuses them', () => {
+    expect(Object.keys(cloudRaw.views[0]!.spots).sort()).toEqual(['bird', 'cauldron', 'field', 'spring', 'tierDown', 'tierUp', 'title']);
+    const old = clone(cloudRaw) as { views: { spots: Record<string, unknown> }[] };
+    old.views[0]!.spots.springLabel = { x: 284, y: 440 };
+    expect(cloudLayoutFileSchema.safeParse(old).success).toBe(false);
   });
 
   it('refuses a missing spot, an unknown spot and a spot without the numbers it needs', () => {
@@ -129,7 +135,7 @@ describe('admin editing (pure)', () => {
     const next = moveSpot(file, 0, 'spring', 303.4, 377.6, 5);
     expect(next.views[0]!.spots.spring).toEqual({ x: 305, y: 380, scale: 0.9 });
     expect(next.views[0]!.spots.cauldron).toEqual(file.views[0]!.spots.cauldron);
-    expect(file.views[0]!.spots.spring).toEqual({ x: 286, y: 372, scale: 0.9 });
+    expect(file.views[0]!.spots.spring).toEqual({ x: 298, y: 387, scale: 0.9 });
     expect(sameLayout(next, file)).toBe(false);
     expect(cloudLayoutFileSchema.safeParse(next).success).toBe(true);
   });

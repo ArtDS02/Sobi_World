@@ -12,7 +12,7 @@ import type { AreaVfx } from '../core/events';
 import type { GameStore, StoreSnapshot } from '../core/world/gameStore';
 import { ripenSparkle } from '../areas/garden/scene/gardenFx';
 import { bubbles, splash } from '../areas/cloud/scene/cloudFx';
-import { CLOUD_VIEW } from '../areas/cloud/scene/cloudView';
+import { cloudBarRect, cloudParts, gardenMillRect, withCloudSkin } from './devFxCloud';
 import { upgradeVfx } from '../systems/animation/upgradeFx';
 import { WEATHER_VALUES } from '../systems/weather/weather';
 import { FX_TEXTURE_KEYS, ensureFxTextures } from '../ui/world/fxTextures';
@@ -25,6 +25,8 @@ export interface FxParams {
   still: boolean;
   seed: number | null;
   phase: DayPhase | null;
+  /** ?cloudskin=<id>: every Cloud tier wears this plot skin (memory only). */
+  cloudSkin: string | null;
 }
 
 export function readFxParams(search: string): FxParams {
@@ -39,6 +41,7 @@ export function readFxParams(search: string): FxParams {
     still: q.get('still') === '1',
     seed: seed !== null && Number.isFinite(Number(seed)) ? Number(seed) : null,
     phase: phase && DAY_PHASES.includes(phase) ? phase : null,
+    cloudSkin: /^[a-z_]+$/.test(q.get('cloudskin') ?? '') ? q.get('cloudskin') : null,
   };
 }
 
@@ -53,6 +56,7 @@ function overlay(p: FxParams) {
         ...save,
         settings: { ...save.settings, ...(p.effects ? { effects: p.effects } : {}), ...(p.still ? { reduceMotion: true } : {}) },
         live: p.weather ? { ...save.live, dev: { ...save.live.dev, weather: p.weather } } : save.live,
+        areas: p.cloudSkin ? withCloudSkin(save.areas, p.cloudSkin) : save.areas,
       };
       cache.set(save, out);
     }
@@ -206,30 +210,13 @@ function attachHook(c: FxContext) {
   };
   (window as unknown as { __sobiFx: typeof hook }).__sobiFx = hook;
   gameRef = game;
+  frameStep = () => void (frozen && game.step(virtual, 0));
   (window as unknown as { __sobiUi: typeof uiHook }).__sobiUi = uiHook;
 }
 
 let gameRef: Phaser.Game | null = null;
-
-/** The Cloud's tier bar (banner, name, both arrows) in page px: the canvas box and the camera's view turn scene units into screen px. */
-function cloudBarRect(): Rect | null {
-  const scene = gameRef?.scene.getScenes(false).find((x) => x.scene.key === 'cloud') as (Phaser.Scene & { bar?: { title: Phaser.GameObjects.Text; up: Phaser.GameObjects.Image; down: Phaser.GameObjects.Image } }) | undefined;
-  const canvas = document.querySelector('.app__stage canvas')?.getBoundingClientRect();
-  if (!scene?.bar || !canvas) return null;
-  const view = scene.cameras.main.worldView;
-  const k = canvas.width / view.width;
-  const t = CLOUD_VIEW.title;
-  const boxes = [
-    { x: t.x - t.width / 2, y: t.y - t.height / 2, w: t.width, h: t.height },
-    ...[scene.bar.up, scene.bar.down].filter((a) => a.visible).map((a) => ({ x: a.x - a.displayWidth / 2, y: a.y - a.displayHeight / 2, w: a.displayWidth, h: a.displayHeight })),
-  ];
-  const x0 = Math.min(...boxes.map((b) => b.x));
-  const y0 = Math.min(...boxes.map((b) => b.y));
-  const x1 = Math.max(...boxes.map((b) => b.x + b.w));
-  const y1 = Math.max(...boxes.map((b) => b.y + b.h));
-  const r = (n: number) => Math.round(n * 10) / 10;
-  return { x: r(canvas.left + (x0 - view.x) * k), y: r(canvas.top + (y0 - view.y) * k), w: r((x1 - x0) * k), h: r((y1 - y0) * k) };
-}
+/** Draws one frame of the frozen world without moving its clock (set while attached). */
+let frameStep: (() => void) | null = null;
 
 type Rect = { x: number; y: number; w: number; h: number };
 /** The first match that is laid out: the Areas' overlays all exist at once and only the active one is displayed. */
@@ -251,6 +238,7 @@ const uiHook = {
     const open = shown('.a-docktgl__open');
     const dock = shown('.a-docktgl .a-dock');
     const active = document.activeElement;
+    const cloud = gameRef ? cloudParts(gameRef) : null;
     return {
       vw: window.innerWidth,
       vh: window.innerHeight,
@@ -259,7 +247,9 @@ const uiHook = {
       close: rectOf('.a-docktgl__close'),
       pill: rectOf('.garden-ui__zones'),
       npc: rectOf('.npc-button'),
-      cloudBar: cloudBarRect(),
+      cloudBar: cloudBarRect(cloud),
+      cloud,
+      mill: gameRef ? gardenMillRect(gameRef) : null,
       badge: rectOf('.a-docktgl__badge'),
       side: rectOf('.c-sidemenu__toggle'),
       canvas: rectOf('.app__stage canvas'),
@@ -276,8 +266,14 @@ const uiHook = {
   },
   seek(ms: number) {
     for (const a of document.getAnimations()) {
+      // The place veil (a cream wash over an Area just entered) is not part of any strip: rewound, it would hide the frame.
+      if ((a.effect as KeyframeEffect | null)?.target?.classList.contains('place-veil')) {
+        a.cancel();
+        continue;
+      }
       a.pause();
       a.currentTime = ms;
     }
+    frameStep?.(); // the canvas follows what the page's animations just did (the Cloud's tier bar rides the dock's slide)
   },
 };

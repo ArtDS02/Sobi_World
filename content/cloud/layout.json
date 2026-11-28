@@ -6,10 +6,8 @@
       "id": "island",
       "spots": {
         "field": { "x": 554, "y": 306, "stepX": 156, "stepY": 112 },
-        "spring": { "x": 286, "y": 372, "scale": 0.9 },
-        "cauldron": { "x": 222, "y": 662, "scale": 0.82 },
-        "springLabel": { "x": 284, "y": 440 },
-        "cauldronLabel": { "x": 238, "y": 700 },
+        "spring": { "x": 298, "y": 387, "scale": 0.9 },
+        "cauldron": { "x": 257, "y": 639, "scale": 0.82 },
         "title": { "x": 800, "y": 680 },
         "tierUp": { "x": 1074, "y": 686 },
         "tierDown": { "x": 526, "y": 686 },

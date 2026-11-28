@@ -8,6 +8,8 @@
 // small (DRAWN_BEND) since the drawings already move the tail. Holding still it shows its plain picture.
 import * as Phaser from 'phaser';
 import { bendAt, DRAWN_BEND, swimFrameAt, type BendMode } from './swimStyles';
+import { TURTLE_ART } from './turtlePaddleMotion';
+import { TurtlePaddleRig } from './turtlePaddleRig';
 
 const SEGMENTS = 14;
 
@@ -18,6 +20,8 @@ export class FishBody {
   private width = 1;
   private height = 1;
   private key: string;
+  private art = '';
+  private paddle?: TurtlePaddleRig;
   /** Texture keys of the drawn swim frames (move 1, 2, 3), or none. */
   private frames: readonly string[] = [];
   /** The next frame dissolving in (a strip on top), made when frames are set. */
@@ -56,6 +60,7 @@ export class FishBody {
 
   /** Uses species art `art`'s drawn swim frames (`<art>_swim1..3`) once all three are loaded; until then the plain picture. */
   useFramesOf(art: string) {
+    this.art = art;
     const keys = [1, 2, 3].map((k) => `${art}_swim${k}`);
     this.setFrames(art && keys.every((k) => this.scene.textures.exists(k)) ? keys : []);
   }
@@ -88,6 +93,11 @@ export class FishBody {
     if (this.rope) this.rope.setColors(colour);
     else (this.obj as Phaser.GameObjects.Image).setTint(colour);
     this.next?.setColors(colour);
+    this.paddle?.setTint(colour);
+  }
+
+  get usesPaddle() {
+    return this.art === TURTLE_ART && this.key === TURTLE_ART && this.width === 192 && this.height === 120;
   }
 
   /** Drawn size at the current scale. */
@@ -103,12 +113,29 @@ export class FishBody {
    * Places the fish: where, which way, tilt, size; `phase` and `bend` (0..1 of its height) shape the tail beat. `swim` false
    * (holding still) shows the plain picture even when the species has drawn frames.
    */
-  pose(x: number, y: number, flip: boolean, rotation: number, sx: number, sy: number, phase: number, bend: number, mode: BendMode = 'tail', swim = true) {
+  pose(x: number, y: number, flip: boolean, rotation: number, sx: number, sy: number, phase: number, bend: number, mode: BendMode = 'tail', swim = true, paddleTime?: number) {
+    this.obj.setPosition(x, y).setRotation(rotation).setScale(sx, sy);
+    if (paddleTime !== undefined && swim && this.usesPaddle) {
+      if (!this.paddle) {
+        this.paddle = new TurtlePaddleRig(this.scene, this.key);
+        this.paddle.root.setDepth(this.obj.depth);
+        this.paddle.setTint(this.tint);
+      }
+      this.obj.setVisible(false);
+      this.next?.setVisible(false);
+      this.paddle.root.setVisible(true).setPosition(x, y).setRotation(rotation).setScale(flip ? -sx : sx, sy);
+      this.paddle.animate(paddleTime);
+      this.placeHit(x, y, sx, sy);
+      return;
+    }
+    if (this.paddle) {
+      this.paddle.root.setVisible(false);
+      this.obj.setVisible(true);
+    }
     const drawn = swim && this.frames.length === 3;
     const at = drawn ? swimFrameAt(phase) : null;
     this.show(at ? this.frames[at.from]! : this.key);
     if (drawn) bend *= DRAWN_BEND;
-    this.obj.setPosition(x, y).setRotation(rotation).setScale(sx, sy);
     if (this.rope) {
       this.rope.setFlipX(flip);
       const pts = this.rope.points;
@@ -134,6 +161,10 @@ export class FishBody {
     } else {
       (this.obj as Phaser.GameObjects.Image).setFlipX(flip);
     }
+    this.placeHit(x, y, sx, sy);
+  }
+
+  private placeHit(x: number, y: number, sx: number, sy: number) {
     const w = this.width * Math.abs(sx);
     const h = this.height * Math.abs(sy);
     this.hit.setPosition(x, y).setSize(w, h);
@@ -141,6 +172,7 @@ export class FishBody {
   }
 
   destroy() {
+    this.paddle?.root.destroy();
     this.next?.destroy();
     this.obj.destroy();
     this.hit.destroy();

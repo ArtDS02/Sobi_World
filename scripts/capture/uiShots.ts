@@ -17,7 +17,8 @@ const SAVE = arg('save', join(tmpdir(), 'sobiworld-sandbox', 'saves', 'save.json
 const URL = arg('url', 'http://localhost:5181');
 const OUT = arg('out', join(root, 'art_inbox', 'ui_update_01'));
 const TAG = arg('tag', 'before');
-const ONLY = arg('only', '');
+/** Comma list of units or shot ids (`U3,CX1`; `CB2` also takes `CB2_verdant`...). */
+const ONLY = arg('only', '').split(',').filter(Boolean);
 const SIZE = arg('size', '1600x900');
 const [W, H] = SIZE.split('x').map(Number) as [number, number];
 const DIR = join(OUT, TAG, String(W));
@@ -35,8 +36,10 @@ interface Scene {
 }
 type Rec = (name: string, extra?: Record<string, unknown>) => Promise<string>;
 
-const boxes: Record<string, unknown> = {};
-const timing: Record<string, unknown> = {};
+// A run that finds boxes.json / timing.json in its folder adds to them, so a long set can be shot in several runs.
+const old = (name: string): Record<string, unknown> => (existsSync(join(DIR, name)) ? (JSON.parse(readFileSync(join(DIR, name), 'utf8')) as Record<string, unknown>) : {});
+const boxes: Record<string, unknown> = old('boxes.json');
+const timing: Record<string, unknown> = old('timing.json');
 const wait = (page: Page, ms: number) => page.waitForTimeout(ms);
 const ui = <T>(page: Page, expr: string) => page.evaluate<T>(`window.__sobiUi.${expr}`);
 const fx = (page: Page, expr: string) => page.evaluate(`window.__sobiFx.${expr}`);
@@ -281,6 +284,125 @@ const FT2: Scene = {
 const GH6: Scene = { ...U2[3]!, id: 'GH6', area: 'garden' }; // the dock key on the Garden (U2 round 2)
 SCENES.push(...U2, FT2, GH6);
 
+/**
+ * U3: the Cloud without name planks, the building names on hover, the buildings on each skin's pads (?cloudskin=), and the tier bar
+ * riding above the open dock (U3-X: closed, the slide strip, reduced motion, an arrow pressed while the dock is open).
+ */
+const CLOUD_SKINS = ['plain', 'verdant', 'pearl_sea', 'crystal', 'starry', 'blossom', 'dew', 'amber', 'moonlit', 'sunset'];
+type Parts = { tipShown: boolean; tier: number | null; arrows: Array<{ x: number; y: number; w: number; h: number }>; spring: { rect: { x: number; y: number; w: number; h: number } } | null; cauldron: { rect: { x: number; y: number; w: number; h: number } } | null };
+const cloudParts = async (page: Page) => (await ui<{ cloud: Parts }>(page, 'rects()')).cloud;
+const hoverBuilding = async (page: Page, which: 'spring' | 'cauldron') => {
+  const r = (await cloudParts(page))[which]!.rect;
+  await page.mouse.move(r.x + r.w / 2, r.y + r.h * 0.6);
+  await wait(page, 220); // the bubble shows within 200 ms
+};
+const U3: Scene[] = [
+  { id: 'CB0', unit: 'U3', area: 'cloud', run: async (_p, rec) => void (await rec('0')) },
+  {
+    id: 'CB1',
+    unit: 'U3',
+    area: 'cloud',
+    run: async (page, rec) => {
+      await page.mouse.move(5, 5);
+      await rec('none');
+      await hoverBuilding(page, 'spring');
+      await rec('spring');
+      await page.mouse.move(5, 5);
+      await wait(page, 300);
+      await hoverBuilding(page, 'cauldron');
+      await rec('cauldron');
+    },
+  },
+  {
+    // The bubble within 200 ms of the pointer arriving: time from the move to the first frame that shows it, then its picture at once.
+    id: 'CB1t',
+    unit: 'U3',
+    area: 'cloud',
+    run: async (page, rec) => {
+      await page.mouse.move(5, 5);
+      await wait(page, 400);
+      for (const which of ['spring', 'cauldron'] as const) {
+        const r = (await cloudParts(page))[which]!.rect;
+        const t0 = Date.now();
+        await page.mouse.move(r.x + r.w / 2, r.y + r.h * 0.6);
+        let ms = -1;
+        while (Date.now() - t0 < 1500) {
+          if ((await cloudParts(page)).tipShown) {
+            ms = Date.now() - t0;
+            break;
+          }
+        }
+        await rec(`${which}_fast`, { bubbleMs: ms });
+        await page.mouse.move(5, 5);
+        await wait(page, 400);
+      }
+    },
+  },
+  ...CLOUD_SKINS.map((skin): Scene => ({ id: `CB2_${skin}`, unit: 'U3', area: 'cloud', query: skin === 'plain' ? undefined : `cloudskin=${skin}`, run: async (_p, rec) => void (await rec('0', { skin })) })),
+  { id: 'CX0', unit: 'U3', area: 'cloud', run: async (_p, rec) => void (await rec('closed')) },
+  { id: 'CX1', unit: 'U3', area: 'cloud', run: async (page, rec) => strip(page, rec, () => openBtn(page).click({ timeout: 8000 })) },
+  {
+    id: 'CX1c',
+    unit: 'U3',
+    area: 'cloud',
+    run: async (page, rec) => {
+      await openBtn(page).click();
+      await settled(page);
+      await strip(page, rec, () => closeTab(page).click({ timeout: 8000 })); // the bar goes back to its place
+      await wait(page, 200);
+      await rec('after');
+    },
+  },
+  {
+    id: 'CX2',
+    unit: 'U3',
+    area: 'cloud',
+    tweak: reduced,
+    run: async (page, rec) => {
+      await rec('pre');
+      await openBtn(page).click();
+      await rec('0');
+      await wait(page, 16);
+      await rec('16');
+    },
+  },
+  {
+    id: 'CX3',
+    unit: 'U3',
+    area: 'cloud',
+    run: async (page, rec) => {
+      await openBtn(page).click();
+      await settled(page);
+      await wait(page, 300);
+      await rec('before');
+      const arrows = (await cloudParts(page)).arrows;
+      const a = arrows[0]!; // the up arrow (down is hidden on the lowest tier)
+      const was = (await cloudParts(page)).tier;
+      await page.mouse.move(a.x + a.w / 2, a.y + a.h / 2);
+      await wait(page, 400); // the frame loop can be slow in a capture: let it see the pointer first
+      await page.mouse.down();
+      await page.mouse.up();
+      // The tier changes once the clouds cover the field (a slow frame loop stretches that): wait for it, up to 10 s.
+      for (let i = 0; i < 50 && (await cloudParts(page)).tier === was; i++) await wait(page, 200);
+      await wait(page, 1500);
+      await rec('after', { tierWas: was });
+    },
+  },
+];
+SCENES.push(...U3);
+/** The Garden's name bubble (shared with the Cloud since U3): hovering the mill. */
+SCENES.push({
+  id: 'GH7',
+  unit: 'U3',
+  area: 'garden',
+  run: async (page, rec) => {
+    const m = (await ui<{ mill: { x: number; y: number; w: number; h: number } }>(page, 'rects()')).mill;
+    await page.mouse.move(m.x + m.w / 2, m.y + m.h * 0.6);
+    await wait(page, 300);
+    await rec('mill');
+  },
+});
+
 /** The four open buttons side by side (U2: each Area has its own picture). Only when all four were shot in this run's folder. */
 async function iconSheet(page: Page) {
   const files = ['GD0', 'CD0', 'AD0', 'FD0'].map((id) => join(DIR, `${id}_btn.png`));
@@ -344,7 +466,7 @@ async function main() {
     const page = await app.firstWindow();
     await page.setViewportSize({ width: W, height: H });
     for (const s of SCENES) {
-      if (ONLY && s.unit !== ONLY && s.id !== ONLY) continue;
+      if (ONLY.length && !ONLY.some((o) => s.unit === o || s.id === o || s.id.startsWith(`${o}_`))) continue;
       await runScene(page, s);
     }
     await iconSheet(page);

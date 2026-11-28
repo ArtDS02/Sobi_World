@@ -62,8 +62,6 @@ const SPOT_LABEL: Record<string, string> = {
   field: 'Ô trồng (ô đầu tiên)',
   spring: vi.cloud.spring,
   cauldron: vi.cloud.cauldron,
-  springLabel: 'Biển tên suối',
-  cauldronLabel: 'Biển tên vạc',
   title: 'Bảng tên tầng',
   tierUp: 'Mũi tên lên tầng',
   tierDown: 'Mũi tên xuống tầng',

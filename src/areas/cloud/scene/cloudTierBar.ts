@@ -1,5 +1,6 @@
 // The Cloud's tier bar (decision 023): the wooden title banner with the tier's name under the field, the arrows that go down
 // or up a tier, and the notice over a tier that is not open yet. Draws and reports clicks; CloudScene decides what they do.
+// The banner, its name and both arrows live in one container so the open dock can lift them as a whole (see dockBand.ts).
 import { setSignText } from '../../../ui/world/signText';
 import * as Phaser from 'phaser';
 import { formatInt, t } from '../../../i18n/format';
@@ -33,6 +34,8 @@ const tierStep = (tier: number) => CB.plotExpansions.find((e) => e.plots === (ti
 
 export class CloudTierBar {
   readonly title: Phaser.GameObjects.Text;
+  /** Everything of the bar, moved as one by `setLift`. */
+  private readonly root: Phaser.GameObjects.Container;
   private readonly up: Img;
   private readonly down: Img;
   private readonly note: Phaser.GameObjects.Text;
@@ -54,6 +57,8 @@ export class CloudTierBar {
     };
     this.down = arrow(v.tierDown, CLOUD_DRESSING_ART.down, -1, vi.cloud.tierDown);
     this.up = arrow(v.tierUp, CLOUD_DRESSING_ART.up, 1, vi.cloud.tierUp);
+    // Banner first, then the arrows, then the name over the banner.
+    this.root = scene.add.container(0, 0, [banner, this.down, this.up, this.title]).setDepth(v.depth.sign);
     const lt = v.lockedText;
     const centre = plotCentre(Math.floor(PLOTS_PER_TIER / 2));
     this.note = scene.add
@@ -63,6 +68,24 @@ export class CloudTierBar {
       .setInteractive({ useHandCursor: true });
     field.add(this.note);
     this.note.on(Phaser.Input.Events.POINTER_DOWN, () => !d.paused() && d.onLocked());
+  }
+
+  /** Lifts the whole bar `px` design px above its place (0 = in place). */
+  setLift(px: number) {
+    if (this.root.y !== -px) this.root.setY(-px);
+  }
+
+  /** The bottom edge of the bar at its place (design px): the banner's, or an arrow's if one reaches lower. */
+  restBottom(): number {
+    const v = CLOUD_VIEW;
+    return Math.max(v.title.y + v.title.height / 2, v.tierUp.y + v.arrowSize / 2, v.tierDown.y + v.arrowSize / 2);
+  }
+
+  /** The banner and the visible arrows where they stand now (design px; without the idle float, which only goes up): the capture hook measures overlaps with them. */
+  rects(): { x: number; y: number; w: number; h: number }[] {
+    const v = CLOUD_VIEW;
+    const box = (at: { x: number; y: number }, w: number, h: number) => ({ x: at.x - w / 2, y: at.y + this.root.y - h / 2, w, h });
+    return [box(v.title, v.title.width, v.title.height), ...[[this.up, v.tierUp] as const, [this.down, v.tierDown] as const].filter(([a]) => a.visible).map(([, at]) => box(at, v.arrowSize, v.arrowSize))];
   }
 
   /** The title's scale so it stays inside the banner (Text.width is the unscaled width). */

@@ -9,6 +9,7 @@ import type { Rng } from '../../../core/rng';
 import { AQUARIUM_VIEW, type Box } from './aquariumView';
 import type { FishBody } from './fishBody';
 import { bendAt, KIND_PERIOD_MS, kindFrame, pulseAt, swimStyleOf, type SwimStyle } from './swimStyles';
+import { PADDLE_DURATION, paddlePitch, paddleSpeed } from './turtlePaddleMotion';
 
 export interface Motion {
   x: number;
@@ -135,10 +136,10 @@ export class Swimmer {
     this.gulpAt = time;
   }
 
-  private topSpeed(time: number, chase: number): number {
-    const { speed, sickFactor } = AQUARIUM_VIEW.swim;
+  private topSpeed(time: number, chase: number, speciesSpeed: number): number {
+    const { sickFactor } = AQUARIUM_VIEW.swim;
     const sick = this.mood === 'sick' ? sickFactor : 1;
-    return speed * this.style.speed * this.kind(time).speed * this.base * sick * Math.max(chase, time < this.boostUntil ? this.boost : 1);
+    return speciesSpeed * this.base * sick * Math.max(chase, time < this.boostUntil ? this.boost : 1);
   }
 
   /**
@@ -148,13 +149,16 @@ export class Swimmer {
   update(time: number, delta: number, box: Box, food: { x: number; y: number } | null, chase: number, hooks: SwimHooks) {
     const s = AQUARIUM_VIEW.swim;
     const dt = Math.min(delta, 50) / 1000;
-    const max = this.topSpeed(time, food ? chase : 1);
+    const paddleTime = this.img.usesPaddle ? (time + this.seed / (Math.PI * 2) * PADDLE_DURATION) % PADDLE_DURATION : undefined;
+    const kind = this.kind(time);
+    const speed = paddleTime === undefined ? s.speed * this.style.speed * kind.speed : paddleSpeed(paddleTime);
+    const max = this.topSpeed(time, food ? chase : 1, speed);
     const tx = food ? food.x : this.tx;
     // Food still in the air: wait just under the surface.
     const ty = food ? Math.max(food.y, box.top + 12) : this.ty;
     this.m = steer(this.m, tx, ty, max, dt);
     // Its own up-and-down: a jellyfish rises on a pulse and sinks, a dolphin porpoises, a seahorse bobs.
-    const drift = food ? 0 : this.kind(time).drift;
+    const drift = food ? 0 : kind.drift;
     if (drift !== 0) this.m = { ...this.m, y: Math.min(box.bottom - 20, Math.max(box.top + 16, this.m.y + drift * dt)) };
     if (!food && Math.hypot(this.tx - this.m.x, this.ty - this.m.y) < 8 && time >= this.restUntil) {
       if (this.restUntil > 0) {
@@ -165,13 +169,12 @@ export class Swimmer {
       }
       this.restUntil = time + (s.pauseMs[0] + this.rng.next() * (s.pauseMs[1] - s.pauseMs[0])) * this.style.rest;
     }
-    this.draw(time, dt, hooks);
+    this.draw(time, dt, hooks, kind, paddleTime);
   }
 
-  private draw(time: number, dt: number, hooks: SwimHooks) {
+  private draw(time: number, dt: number, hooks: SwimHooks, k: ReturnType<typeof kindFrame>, paddleTime: number | undefined) {
     const s = AQUARIUM_VIEW.swim;
     const st = this.style;
-    const k = this.kind(time);
     const speed = Math.hypot(this.m.vx, this.m.vy);
     const effort = Math.min(1, speed / Math.max(1, s.speed * this.base));
     // Turning round: the body narrows to a sliver, flips, and widens again.
@@ -184,7 +187,7 @@ export class Swimmer {
       if (this.turn >= 1) this.turn = 0;
     }
     // A round body (jellyfish, turtle, boxfish…) does not show a flat side: it only squeezes a little as it turns.
-    const narrow = this.turn > 0 ? (st.narrowTurn ? Math.max(0.12, Math.abs(Math.cos(Math.PI * this.turn))) : 0.85 + 0.15 * Math.abs(Math.cos(Math.PI * this.turn))) : 1;
+    const narrow = this.turn > 0 && paddleTime === undefined ? (st.narrowTurn ? Math.max(0.12, Math.abs(Math.cos(Math.PI * this.turn))) : 0.85 + 0.15 * Math.abs(Math.cos(Math.PI * this.turn))) : 1;
     // The tail beat: quicker and wider with speed (and while turning); a resting fish just fans. The body bends in a
     // wave and the whole fish rocks a little against its tail.
     const push = Math.max(effort, this.turn > 0 ? 0.8 : 0);
@@ -199,7 +202,8 @@ export class Swimmer {
     const gulp = gulpT >= 0 && gulpT < 1 ? 1 + 0.16 * Math.sin(Math.PI * gulpT) : 1;
     const bob = Math.sin(time / 700 + this.seed) * s.bobPx * (1 - effort * 0.7);
     const sx = this.base * (1 + beat) * narrow * gulp * k.sx;
-    this.img.pose(this.m.x, this.m.y + bob, this.facing === -1, tilt * 0.8 + wag + k.rot * this.facing, sx, this.base * (1 - beat * 0.7) * gulp * k.sy, this.phase, bend, st.bend);
+    const rock = paddleTime === undefined ? k.rot : paddlePitch(paddleTime / PADDLE_DURATION);
+    this.img.pose(this.m.x, this.m.y + bob, this.facing === -1, tilt * 0.8 + wag + rock * this.facing, sx, this.base * (1 - beat * 0.7) * gulp * k.sy, this.phase, bend, st.bend, true, paddleTime);
     this.icon.setPosition(this.m.x, this.m.y + bob - this.img.displayHeight * 0.6);
     if (time >= this.bubbleAt) {
       this.bubbleAt = time + s.bubbleMs[0] + this.rng.next() * (s.bubbleMs[1] - s.bubbleMs[0]);

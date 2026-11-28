@@ -64,15 +64,10 @@ export const CLOUD_VIEW = {
   /** Feet of the spring and the cauldron on the two grass banks at the left, and their drawing scale. */
   spring: scaled(need(SPOTS, 'spring')),
   cauldron: scaled(need(SPOTS, 'cauldron')),
-  /** Wooden label planks (centre). */
-  springLabel: at(need(SPOTS, 'springLabel')),
-  cauldronLabel: at(need(SPOTS, 'cauldronLabel')),
-  plank: { width: 230, height: 84 },
-  /** Where the name goes on the plank and on the tier banner (shares of the art, decision 035): right of the painted
+  /** Where the name goes on the tier banner (shares of the art, decision 035): right of the painted
    *  cloud, inside the edges; `dy` moves the face down from the art's centre. */
-  plankFace: { from: 0.33, to: 0.93, dy: 0, height: 0.56 },
   titleFace: { from: 0.31, to: 0.82, dy: 0.1, height: 0.42 },
-  signPx: { plank: [17, 27], title: [18, 30] } as const,
+  signPx: { title: [18, 30] } as const,
   /**
    * The tier's title banner (centre) on the green knoll under the field, and the arrows that change tier. Raised 26 px from
    * the knoll's centre (decision 031) so the arrows stay clear of the HUD's bottom tray in the smallest window (1024 × 640).

@@ -1,0 +1,74 @@
+.fish-swim-lab {
+  min-width: 0;
+  max-width: 1060px;
+}
+
+.fish-swim-lab h3 {
+  margin: 0;
+}
+
+.fish-swim-picker {
+  display: grid;
+  width: min(100%, 350px);
+  gap: 5px;
+  font-weight: 700;
+}
+
+.fish-swim-picker select {
+  width: 100%;
+  min-width: 0;
+}
+
+.fish-swim-lab p {
+  margin: 6px 0 0;
+}
+
+.fish-swim-labels {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 22px 0 8px;
+  text-align: center;
+}
+
+.fish-swim-labels h3 {
+  padding-inline: 8px;
+  font-size: 0.9rem;
+}
+
+.fish-swim-stage {
+  position: relative;
+  aspect-ratio: 10 / 3;
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #277277 0%, #19505a 55%, #133748 100%);
+}
+
+.fish-swim-stage::before {
+  position: absolute;
+  inset: 0 auto 0 50%;
+  border-left: 1px solid #ffffff4d;
+  content: '';
+  pointer-events: none;
+}
+
+.fish-swim-stage canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.fish-swim-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 10px;
+}
+
+.fish-swim-controls .btn[aria-pressed='true'] {
+  border-color: currentColor;
+  font-weight: 700;
+}
+
+.fish-swim-controls [hidden] {
+  display: none;
+}

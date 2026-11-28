@@ -91,8 +91,6 @@ export const GARDEN_VIEW = {
   bend: { rows: 14, root: 0.04, stiff: 0.62, lag: 0.7, sprout: 2.1, grow: 3.3, ripe: 4.2, wilt: 1.2 },
   /** Changing zone (decision 028): the field slides out sideways and the next one slides in. */
   zoneMove: { px: 420, outMs: 260, inMs: 380 },
-  /** The building's name in a small bubble over it while hovered (no signs: owner's ask). */
-  tip: { fontPx: 22, padX: 12, padY: 5, gap: 10, background: 0xfff6e6, border: 0x8a5a2b, color: '#6b4423' },
   /**
    * The sprinkler at work: a burst of drops from its head every `everyMs`, and now and then a light mist on a few watered
    * plots of the zone on screen.

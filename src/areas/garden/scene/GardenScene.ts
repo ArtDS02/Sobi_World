@@ -1,8 +1,7 @@
 // The Garden on screen (spec §8.2, GĐ14 on the owner's mock-up, decisions 027 and 028): a painted field (bg_garden) with
-// one zone of plots on the lawn inside the path (GardenField), the mill and the composter at the left, the sprinkler at
-// the right spraying while it works, and the fertiliser drone flying over newly fertilised plots. Draws and reports clicks
-// only — what a click does, and every number, comes from the app through GardenSceneDeps, so the scene never reaches
-// the store or another Area. The zone on screen is the UI's choice (viewedZone).
+// one zone of plots on the lawn inside the path (GardenField), the mill and the composter at the left, the sprinkler at the right
+// spraying while it works, and the fertiliser drone flying over newly fertilised plots. Draws and reports clicks only —
+// what a click does, and every number, comes from the app through GardenSceneDeps (never the store or another Area). The zone on screen is the UI's choice (viewedZone).
 import * as Phaser from 'phaser';
 import type { WorldRect } from '../../../systems/layout/camera';
 import { vi } from '../../../i18n/vi';
@@ -15,7 +14,8 @@ import type { SceneState, WorkshopView } from '../logic/derived';
 import { onViewedZone, viewedZone } from '../viewedZone';
 import { GardenDrone } from './gardenDrone';
 import { GardenField } from './gardenField';
-import { harvestFly, mist, NameTip, ripenSparkle, sprayBurst } from './gardenFx';
+import { harvestFly, mist, ripenSparkle, sprayBurst } from './gardenFx';
+import { NameTip } from '../../../ui/world/nameTip';
 import { GardenLife } from './gardenLife';
 import { watchHarvestCursor } from '../../../ui/world/harvestCursor';
 import { RankLook } from '../../../ui/world/rankLook';
@@ -73,7 +73,7 @@ export class GardenScene extends Phaser.Scene {
     fitCamera(this, GARDEN_DESIGN, (view) => this.coverView(view));
     this.scenery = new RankLook(this, GARDEN_SCENERY, (x, y, id) => this.fixed(x, y, id), { design: GARDEN_DESIGN, field: GARDEN_FRAME, depth: 3200, area: 'garden' });
     this.field = new GardenField(this, { paused: () => this.deps.paused(), onSlot: (slot) => this.pickSlot(slot) });
-    this.tip = new NameTip(this);
+    this.tip = new NameTip(this, GARDEN_VIEW.depth.badge - 1);
     this.drone = new GardenDrone(this, this.field, () => this.deps.reduceMotion());
     this.makeBuilding('mill', GB.buildings.mill.art, v.mill, vi.garden.mill);
     this.makeBuilding('composter', GB.buildings.composter.art, v.composter, vi.garden.composter);
