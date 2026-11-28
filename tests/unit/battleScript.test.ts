@@ -133,6 +133,27 @@ describe('a skill script on the step clock', () => {
     expect(mid.rot).toBeLessThan(0); // rearing up (it looks right)
   });
 
+  it('a body that leaves and comes back late in a step stands until it leaves', () => {
+    for (const move of ['vanish', 'exit_top'] as const) {
+      withScript([
+        { do: 'move', who: 'actor', at: 1000, dur: 200, move },
+        { do: 'move', who: 'actor', at: 1600, dur: 200, move: 'appear' },
+      ]);
+      const p = playing(use(['e1']));
+      const at = (ms: number) => p.motion.beats[0]!.cast + ms * p.motion.speed;
+      const opacity = (ms: number) => poseOf(ally, anchors.get(ally)!, anchors, p, at(ms), 0).opacity;
+      expect(opacity(100), `${move}: before leaving`).toBeGreaterThan(0.9);
+      expect(opacity(1400), `${move}: away`).toBe(0);
+      expect(opacity(1900), `${move}: back`).toBeGreaterThan(0.9);
+    }
+  });
+
+  it('a body that only appears (it comes into the battle) is unseen until then', () => {
+    withScript([{ do: 'move', who: 'actor', at: 400, dur: 200, move: 'appear' }]);
+    const p = playing(use(['e1']));
+    expect(poseOf(ally, anchors.get(ally)!, anchors, p, p.motion.beats[0]!.cast + 100 * p.motion.speed, 0).opacity).toBe(0);
+  });
+
   it('a vanished body stays gone until it appears again; a dash reaches its target and comes home', () => {
     withScript([
       { do: 'move', who: 'actor', at: 0, dur: 200, move: 'vanish' },

@@ -54,7 +54,11 @@ export function addMoves(id: string, a: PoseAnchor, anchors: ReadonlyMap<string,
       if (act.move === 'vanish') gone = Math.max(gone ?? -Infinity, m.at + m.dur);
       else up = Math.max(up ?? -Infinity, m.at + m.dur);
     }
-    if (act.do === 'move' && act.move === 'appear' && k < 0 && (gone === null || t >= gone)) acc.opacity = 0;
+    // Unseen until it appears: from the start when it only comes in; when it left earlier in this step, only once it is gone.
+    if (act.do === 'move' && act.move === 'appear' && k < 0) {
+      const left = moves.filter((o) => o.unit === id && o.at <= m.at && o.act.do === 'move' && (o.act.move === 'vanish' || o.act.move === 'exit_top')).at(-1);
+      if (!left || t >= left.at + left.dur) acc.opacity = 0;
+    }
     // A jump or a dash lands with a squash that rings out after the move itself has ended (follow-through).
     if (act.do === 'move' && (act.move === 'jump' || act.move === 'dash') && k > 1) {
       const ring = (t - m.at - m.dur) / LAND_MS;
