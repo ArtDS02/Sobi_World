@@ -9377,6 +9377,146 @@
       "asset": "props/rig/enemy_abyss_kraken_p2/rig_enemy_abyss_kraken_p2_skin_victory.png"
     },
     {
+      "id": "enemy_mimic_ruins",
+      "status": "production",
+      "asset": "props/enemy_mimic_ruins.png"
+    },
+    {
+      "id": "cb_enemy_mimic_ruins_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_ruins_idle.png"
+    },
+    {
+      "id": "cb_enemy_mimic_ruins_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_ruins_attack.png"
+    },
+    {
+      "id": "cb_enemy_mimic_ruins_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_ruins_cast.png"
+    },
+    {
+      "id": "cb_enemy_mimic_ruins_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_ruins_hurt.png"
+    },
+    {
+      "id": "cb_enemy_mimic_ruins_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_ruins_ko.png"
+    },
+    {
+      "id": "cb_enemy_mimic_ruins_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_ruins_victory.png"
+    },
+    {
+      "id": "rig_enemy_mimic_ruins_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_ruins/rig_enemy_mimic_ruins_skin.png"
+    },
+    {
+      "id": "rig_enemy_mimic_ruins_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_ruins/rig_enemy_mimic_ruins_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_mimic_ruins_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_ruins/rig_enemy_mimic_ruins_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_mimic_ruins_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_ruins/rig_enemy_mimic_ruins_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_mimic_ruins_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_ruins/rig_enemy_mimic_ruins_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_mimic_ruins_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_ruins/rig_enemy_mimic_ruins_skin_victory.png"
+    },
+    {
+      "id": "enemy_ancient_guardian_p2",
+      "status": "production",
+      "asset": "props/enemy_ancient_guardian_p2.png"
+    },
+    {
+      "id": "cb_enemy_ancient_guardian_p2_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_ancient_guardian_p2_idle.png"
+    },
+    {
+      "id": "cb_enemy_ancient_guardian_p2_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_ancient_guardian_p2_attack.png"
+    },
+    {
+      "id": "cb_enemy_ancient_guardian_p2_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_ancient_guardian_p2_cast.png"
+    },
+    {
+      "id": "cb_enemy_ancient_guardian_p2_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_ancient_guardian_p2_hurt.png"
+    },
+    {
+      "id": "cb_enemy_ancient_guardian_p2_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_ancient_guardian_p2_ko.png"
+    },
+    {
+      "id": "cb_enemy_ancient_guardian_p2_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_ancient_guardian_p2_victory.png"
+    },
+    {
+      "id": "cb_enemy_ancient_guardian_p2_windup",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_ancient_guardian_p2_windup.png"
+    },
+    {
+      "id": "rig_enemy_ancient_guardian_p2_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_ancient_guardian_p2/rig_enemy_ancient_guardian_p2_skin.png"
+    },
+    {
+      "id": "rig_enemy_ancient_guardian_p2_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_ancient_guardian_p2/rig_enemy_ancient_guardian_p2_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_ancient_guardian_p2_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_ancient_guardian_p2/rig_enemy_ancient_guardian_p2_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_ancient_guardian_p2_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_ancient_guardian_p2/rig_enemy_ancient_guardian_p2_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_ancient_guardian_p2_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_ancient_guardian_p2/rig_enemy_ancient_guardian_p2_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_ancient_guardian_p2_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_ancient_guardian_p2/rig_enemy_ancient_guardian_p2_skin_victory.png"
+    },
+    {
+      "id": "rig_enemy_ancient_guardian_p2_skin_windup",
+      "status": "production",
+      "asset": "props/rig/enemy_ancient_guardian_p2/rig_enemy_ancient_guardian_p2_skin_windup.png"
+    },
+    {
       "id": "rig_enemy_mimic_mountain_skin",
       "status": "production",
       "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin.png"
@@ -11595,6 +11735,16 @@
       "id": "bg_battle_coast_boss",
       "status": "production",
       "asset": "environment/bg_battle_coast_boss.png"
+    },
+    {
+      "id": "bg_battle_ruins",
+      "status": "production",
+      "asset": "environment/bg_battle_ruins.png"
+    },
+    {
+      "id": "bg_battle_ruins_boss",
+      "status": "production",
+      "asset": "environment/bg_battle_ruins_boss.png"
     },
     {
       "id": "bg_battle_mountain",

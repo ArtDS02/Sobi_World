@@ -4,7 +4,7 @@
 
 **Ngày:** 2026-11-27 · **Trạng thái:** đã duyệt (chủ dự án, 2026-11-28)
 
-**Thay một phần:** 082 (nét quái trên bản đồ và sân trận) và 086 (nền sân trận), **chỉ ở những khu đã thay art**. Tính đến 2026-11-28: Rừng, Núi, Bờ Biển Muối. Tàn Tích giữ 082 và 086 đến đợt của khu.
+**Thay một phần:** 082 (nét quái trên bản đồ và sân trận) và 086 (nền sân trận), **chỉ ở những khu đã thay art**. Tính đến 2026-11-28 đã thay art cả bốn khu cũ: Rừng, Núi, Bờ Biển Muối, Tàn Tích.
 
 ## Bối cảnh
 Quái cũ có mắt to, má hồng; nền trận là đồng cỏ nắng. Chủ dự án muốn quái tha hóa nguy hiểm, hung hăng, tha hóa rõ, trùm khu to và đáng sợ, nền trận cho thấy vùng đất đang bị chiếm. Lộ trình làm theo `docs/ADVENTURE_UPDATE_PLAN.md` mục 4 (đã duyệt 2026-11-27).

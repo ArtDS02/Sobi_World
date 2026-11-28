@@ -144,6 +144,8 @@ CATALOGUE_SIZES.bg_battle_forest = { width: 1600, height: 900 };
 CATALOGUE_SIZES.bg_battle_forest_boss = { width: 1600, height: 900 };
 CATALOGUE_SIZES.bg_battle_mountain = { width: 1600, height: 900 };
 CATALOGUE_SIZES.bg_battle_mountain_boss = { width: 1600, height: 900 };
+CATALOGUE_SIZES.bg_battle_ruins = { width: 1600, height: 900 };
+CATALOGUE_SIZES.bg_battle_ruins_boss = { width: 1600, height: 900 };
 CATALOGUE_SIZES.bg_battle_coast = { width: 1600, height: 900 };
 CATALOGUE_SIZES.bg_battle_coast_boss = { width: 1600, height: 900 };
 
@@ -159,6 +161,8 @@ for (const enemy of ['shell_knight', 'mimic', 'mimic_forest', 'mimic_mountain'])
 CATALOGUE_SIZES.enemy_abyss_kraken = { width: 400, height: 360 };
 CATALOGUE_SIZES.enemy_abyss_kraken_p2 = { width: 400, height: 360 };
 CATALOGUE_SIZES.enemy_mimic_coast = { width: 240, height: 240 };
+CATALOGUE_SIZES.enemy_mimic_ruins = { width: 240, height: 240 };
+CATALOGUE_SIZES.enemy_ancient_guardian_p2 = { width: 320, height: 360 };
 CATALOGUE_SIZES.bg_adventure_coast = { width: 1600, height: 900 };
 // The map kit (decision 045): each picture on its own approved size, so art:process keeps tiles seamless and sprites at their cut scale.
 for (const [id, [width, height]] of Object.entries(mapKitSizes)) CATALOGUE_SIZES[id] = { width: width!, height: height! };

@@ -37,7 +37,7 @@
     "enemy_tide_wraith": { "body": "floater" },
     "enemy_ember_idol": { "body": "heavy" },
     "enemy_shadow_priest": { "body": "floater" },
-    "enemy_ancient_guardian": { "body": "heavy" },
+    "enemy_ancient_guardian": { "body": "heavy", "phases": ["enemy_ancient_guardian_p2"] },
     "fish_betta": { "body": "aquatic" },
     "fish_pufferfish": { "body": "aquatic" },
     "pig_phoenix": { "body": "flyer" },

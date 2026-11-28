@@ -918,7 +918,7 @@ $adv-pink: #ef5a78;
     box-shadow: 0 2px 6px rgba(40, 24, 8, 0.22);
   }
   // An enemy's name row also carries its rank, elements and corruption pips: it may grow wider before the name is cut.
-  &__unit--enemy &__plate { max-width: 14rem; border-color: rgba(154, 106, 214, 0.6); }
+  &__unit--enemy &__plate { max-width: 17rem; border-color: rgba(154, 106, 214, 0.6); }
   &__unit.is-boss &__plate { min-width: 12rem; max-width: 14rem; }
   &__unit.is-active &__plate { border-color: #f5a623; box-shadow: 0 0 0 2px rgba(255, 210, 90, 0.6), 0 2px 6px rgba(40, 24, 8, 0.22); }
 

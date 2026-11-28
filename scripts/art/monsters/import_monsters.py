@@ -18,6 +18,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 
 from PIL import Image
 
@@ -27,6 +28,30 @@ INBOX = os.path.join(ROOT, "art_inbox", ".codex", "monsters", "ket-qua")
 POSES = ["idle", "attack", "cast", "hurt", "ko", "victory"]
 SOLID = 12  # alpha above this counts as part of the drawing
 COMBAT = 512
+
+
+def retry_write(write, tries=12):
+    """Windows now and then refuses a write (OSError 22) while another program holds the file for a moment."""
+    for attempt in range(1, tries + 1):
+        try:
+            return write()
+        except OSError:
+            if attempt == tries:
+                raise
+            time.sleep(0.25 * attempt)
+
+
+def save_png(image, path):
+    retry_write(lambda: image.save(path, optimize=True))
+
+
+def run_step(command, tries=4):
+    """A project script after the import; it writes files too, so a refused write is tried again."""
+    for attempt in range(1, tries + 1):
+        if subprocess.run(command, cwd=ROOT, shell=True).returncode == 0:
+            return
+        time.sleep(1.5 * attempt)
+    sys.exit("failed after %d tries: %s" % (tries, command))
 
 
 def frame_path(key, m, suffix):
@@ -101,11 +126,11 @@ def install(key, m):
         ax = m.get("axByPose", {}).get(pose, centre)
         im = frame(suffix)
         part = "skin" if pose == "idle" else "skin_" + pose
-        im.save(os.path.join(rig_dir, "rig_%s_%s.png" % (art, part)), optimize=True)
+        save_png(im, os.path.join(rig_dir, "rig_%s_%s.png" % (art, part)))
         rig["parts"][part]["img"] = "rig_%s_%s" % (art, part)
         rig["parts"][part]["box"] = [round(-ax * k, 1), round(-base * k, 1), round(im.width * k, 1), round(im.height * k, 1)]
         combat = os.path.join(ROOT, "public", "assets", "props", "combat", "cb_%s_%s.png" % (art, pose))
-        im.resize((COMBAT, COMBAT), Image.LANCZOS).save(combat, optimize=True)
+        save_png(im.resize((COMBAT, COMBAT), Image.LANCZOS), combat)
     rig["res"] = round(1 / k, 4)
     rig["id"] = art
     # Wider regions: the new drawings reach past the old canvas.
@@ -123,8 +148,11 @@ def install(key, m):
     for bone in rig["bones"]:
         if bone["id"] in bones:
             bone["at"] = bones[bone["id"]]
-    with open(rig_file(art), "w", encoding="utf-8", newline="\n") as f:
-        json.dump(rig, f, ensure_ascii=False, indent=2)
+    def write_rig():
+        with open(rig_file(art), "w", encoding="utf-8", newline="\n") as f:
+            json.dump(rig, f, ensure_ascii=False, indent=2)
+
+    retry_write(write_rig)
 
     # World map picture: the idle drawing, so a monster stands the same way on the map and in battle (decision 089).
     # The diorama expects pictures that face LEFT; the drawings face right.
@@ -140,7 +168,7 @@ def install(key, m):
     im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
     canvas = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     canvas.alpha_composite(im, ((w - im.width) // 2, h - im.height - round(h * 0.02)))
-    canvas.save(out, optimize=True)
+    save_png(canvas, out)
 
 
 def main():
@@ -167,9 +195,9 @@ def main():
         return
     for key in keys:
         install(key, book[key])
-    subprocess.run("npm run -s rig:fmt", cwd=ROOT, shell=True, check=True)
+    run_step("npm run -s rig:fmt")
     # The size ranks are computed from how much of each picture is drawn.
-    subprocess.run("npx tsx scripts/assets/extents.ts", cwd=ROOT, shell=True, check=True)
+    run_step("npx tsx scripts/assets/extents.ts")
     print("installed: " + ", ".join(keys))
 
 

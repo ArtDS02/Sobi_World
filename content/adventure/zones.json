@@ -30,6 +30,7 @@
       "fromWorldLevel": 13,
       "requiresCleared": "zone_mountain",
       "backdrop": "bg_adventure_ruins",
+      "arena": { "normal": "bg_battle_ruins", "boss": "bg_battle_ruins_boss" },
       "maps": ["map_ruins_gate", "map_ruins_hall", "map_ruins_sanctum"],
       "levels": [12, 22],
       "branches": ["map_ruins_crypt"]

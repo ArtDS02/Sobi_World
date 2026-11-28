@@ -193,8 +193,8 @@
     "frames": "03/drift_jelly/cat",
     "rigFrom": "enemy_tide_wraith",
     "base": 492,
-    "ax": 245,
-    "anchors": {"head": [265, 200], "eyes": [298, 221], "mouth": [300, 250], "tail": [170, 370]}
+    "ax": 241,
+    "anchors": {"head": [270, 172], "eyes": [320, 210], "mouth": [320, 245], "tail": [150, 420]}
   },
   "brine_wraith": {
     "art": "enemy_brine_wraith",
@@ -244,5 +244,75 @@
     "poses": {"idle": "corr_p2_idle", "attack": "corr_p2_attack", "cast": "corr_p2_cast", "hurt": "corr_p2_hurt", "ko": "corr_p1_ko", "victory": "corr_p2_transform"},
     "mapSize": [400, 360],
     "anchors": {"head": [600, 630], "eyes": [630, 670], "mouth": [660, 700], "tail": [240, 830]}
+  },
+  "stone_sentinel": {
+    "art": "enemy_stone_sentinel",
+    "frames": "04/stone_sentinel/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [285, 345], "eyes": [295, 370], "mouth": [295, 398], "tail": [170, 420]}
+  },
+  "rune_wisp": {
+    "art": "enemy_rune_wisp",
+    "frames": "04/rune_wisp/cat",
+    "axByPose": {"ko": 214},
+    "base": 492,
+    "ax": 162,
+    "anchors": {"head": [250, 200], "eyes": [265, 227], "mouth": [268, 243], "tail": [50, 150]}
+  },
+  "tide_wraith": {
+    "art": "enemy_tide_wraith",
+    "frames": "04/tide_wraith/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [268, 90], "eyes": [284, 108], "mouth": [284, 130], "tail": [245, 455]}
+  },
+  "ember_idol": {
+    "art": "enemy_ember_idol",
+    "frames": "04/ember_idol/cat",
+    "base": 492,
+    "ax": 258,
+    "anchors": {"head": [265, 290], "eyes": [312, 352], "mouth": [300, 400], "tail": [180, 420]}
+  },
+  "shadow_priest": {
+    "art": "enemy_shadow_priest",
+    "frames": "04/shadow_priest/cat",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [370, 185], "eyes": [385, 212], "mouth": [398, 236], "tail": [130, 440]}
+  },
+  "mimic_ruins": {
+    "art": "enemy_mimic_ruins",
+    "frames": "11/mimic_ruins/cat",
+    "rigFrom": "enemy_mimic_forest",
+    "mapSize": [240, 240],
+    "base": 492,
+    "ax": 258,
+    "anchors": {"head": [280, 290], "eyes": [320, 355], "mouth": [340, 378], "tail": [135, 340]}
+  },
+  "ancient_guardian": {
+    "art": "enemy_ancient_guardian",
+    "frames": "04/ancient_guardian/cat",
+    "k": 0.737,
+    "base": 960,
+    "ax": 512,
+    "axByPose": {"attack": 507, "cast": 549, "hurt": 489, "victory": 518, "windup": 518},
+    "poses": {"idle": "corr_p1_idle", "attack": "corr_p1_attack", "cast": "corr_p1_cast", "hurt": "corr_p1_hurt", "ko": "corr_p1_ko", "victory": "corr_p1_intro"},
+    "moves": {"windup": "corr_p1_intro"},
+    "anchors": {"head": [545, 515], "eyes": [556, 544], "mouth": [556, 575], "tail": [100, 760]}
+  },
+  "ancient_guardian_p2": {
+    "art": "enemy_ancient_guardian_p2",
+    "rigFrom": "enemy_ancient_guardian",
+    "filesKey": "ancient_guardian",
+    "frames": "04/ancient_guardian/cat",
+    "k": 0.737,
+    "base": 960,
+    "ax": 477,
+    "axByPose": {"attack": 469, "cast": 484, "hurt": 616, "ko": 512, "victory": 502, "windup": 484},
+    "poses": {"idle": "corr_p2_idle", "attack": "corr_p2_attack", "cast": "corr_p2_cast", "hurt": "corr_p2_hurt", "ko": "corr_p1_ko", "victory": "corr_p2_transform"},
+    "moves": {"windup": "corr_p2_cast"},
+    "mapSize": [320, 360],
+    "anchors": {"head": [480, 490], "eyes": [490, 516], "mouth": [490, 545], "tail": [135, 780]}
   }
 }

@@ -1,7 +1,7 @@
 {
   "id": "enemy_drift_jelly",
   "plan": "cephalopod",
-  "height": 333,
+  "height": 371,
   "res": 1,
   "feel": {
     "tempo": 0.95,
@@ -10,20 +10,20 @@
     "root": { "rot": 0.45, "squash": 0.45 }
   },
   "parts": {
-    "skin": { "img": "rig_enemy_drift_jelly_skin", "box": [-245, -492, 512, 512] },
-    "skin_attack": { "img": "rig_enemy_drift_jelly_skin_attack", "box": [-245, -492, 512, 512] },
-    "skin_cast": { "img": "rig_enemy_drift_jelly_skin_cast", "box": [-245, -492, 512, 512] },
-    "skin_hurt": { "img": "rig_enemy_drift_jelly_skin_hurt", "box": [-245, -492, 512, 512] },
-    "skin_ko": { "img": "rig_enemy_drift_jelly_skin_ko", "box": [-245, -492, 512, 512] },
-    "skin_victory": { "img": "rig_enemy_drift_jelly_skin_victory", "box": [-245, -492, 512, 512] }
+    "skin": { "img": "rig_enemy_drift_jelly_skin", "box": [-241, -492, 512, 512] },
+    "skin_attack": { "img": "rig_enemy_drift_jelly_skin_attack", "box": [-241, -492, 512, 512] },
+    "skin_cast": { "img": "rig_enemy_drift_jelly_skin_cast", "box": [-241, -492, 512, 512] },
+    "skin_hurt": { "img": "rig_enemy_drift_jelly_skin_hurt", "box": [-241, -492, 512, 512] },
+    "skin_ko": { "img": "rig_enemy_drift_jelly_skin_ko", "box": [-241, -492, 512, 512] },
+    "skin_victory": { "img": "rig_enemy_drift_jelly_skin_victory", "box": [-241, -492, 512, 512] }
   },
   "bones": [
     { "id": "root", "parent": null, "at": [0, 0] },
     { "id": "body", "parent": "root", "at": [-0.5, 0] },
-    { "id": "head", "parent": "body", "at": [20, -292] },
-    { "id": "eyes", "parent": "head", "at": [53, -271] },
-    { "id": "mouth", "parent": "head", "at": [55, -242] },
-    { "id": "tail", "parent": "body", "at": [-75, -122] }
+    { "id": "head", "parent": "body", "at": [29, -320] },
+    { "id": "eyes", "parent": "head", "at": [79, -282] },
+    { "id": "mouth", "parent": "head", "at": [79, -247] },
+    { "id": "tail", "parent": "body", "at": [-91, -72] }
   ],
   "chains": [],
   "skin": {

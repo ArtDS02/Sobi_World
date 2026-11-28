@@ -823,7 +823,7 @@
       "coins": 10,
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
       "iq": 0.6,
-      "art": "enemy_mimic",
+      "art": "enemy_mimic_ruins",
       "tags": ["elite"]
     },
     {

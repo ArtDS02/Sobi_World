@@ -198,8 +198,11 @@ describe('view-models', () => {
     expect(arenaOf(own, 'map_forest_marsh', true)).toBe('bg_battle_forest_boss');
     expect(arenaOf(ZONES.zone_mountain!, 'map_mountain_foot', false)).toBe('bg_battle_mountain');
     expect(arenaOf(ZONES.zone_mountain!, 'map_mountain_peak', true)).toBe('bg_battle_mountain_boss');
+    expect(arenaOf(ZONES.zone_ruins!, 'map_ruins_sanctum', true)).toBe('bg_battle_ruins_boss');
     // A zone without its own arenas keeps the card picture.
-    expect(arenaOf(ZONES.zone_ruins!, 'map_ruins_gate', true)).toBe('bg_adventure_ruins');
+    const bare = { ...ZONES.zone_ruins! };
+    delete bare.arena;
+    expect(arenaOf(bare, 'map_ruins_gate', true)).toBe('bg_adventure_ruins');
   });
 
   it('the summary lists experience, SP, coins, level-ups and the loot', () => {

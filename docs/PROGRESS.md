@@ -16,6 +16,32 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Adventure: đưa art Tàn Tích vào game; sửa lỗi quái tàng hình trong trận
+✅ Chủ dự án duyệt gói Tàn Tích. Nhập `stone_sentinel`, `rune_wisp`, `tide_wraith`, `ember_idol`, `shadow_priest`, `mimic_ruins` (id art mới `enemy_mimic_ruins`; `enemy_mimic` không còn quái nào dùng), `ancient_guardian` hai pha (`enemy_ancient_guardian_p2`); nhập lại `drift_jelly` bản cắt to; sân `bg_battle_ruins`, `bg_battle_ruins_boss`. Tư thế lấy đà của trùm: pha 1 dùng hình `intro`, pha 2 dùng `cast` (gói mới không vẽ riêng). Công cụ nhập tự thử lại khi Windows từ chối ghi (`OSError 22`).
+✅ **Lỗi có sẵn** (`battleMoves.ts`): chiêu cho thân rời sân rồi hiện lại (`shadow_bite`, `shadow_dance`, `meteor`, `spike_volley`) làm thân tàng hình **từ đầu lượt** tới khi chiêu chạy. Rất có thể là khung không thấy Người Đá ghi ngày 2026-11-27 (chưa tái hiện riêng ở Núi). Có test.
+✅ Bảng tên quái rộng tối đa 17rem (tên Hồn Ma Thủy Triều Kỳ Dị bị cắt ở 14rem).
+🧪 `npm run check` xanh. Chụp trên save tạm 1600×900: 7 trận (6 trận Tàn Tích gồm trùm hai pha và Hồn Ma Thủy Triều Kỳ Dị, 1 trận Sứa Trôi Kỳ Dị) có vài khung Tự động và 3 cảnh map 2D, 0 lỗi trang; sau khi sửa tàng hình chụp dày lại trận trùm pha 1. Save pha 2 đặt tay `phase` và máu trùm.
+⚠️ Đã xem kỹ một phần ảnh; chưa thấy trong ảnh: chuyển pha khi đánh thật, tư thế gục của trùm trong trận, map Hầm Mộ và Cổng (có chụp, chưa xem), màn thấp cho mọi trận, desktop, FPS, rà bản quyền đầy đủ. Hồn Rune bay cao hơn các quái khác. Quái cỡ Kỳ Dị vẫn chạm thanh lượt (cỡ bậc, 090).
+⏭️ Cả bốn khu cũ đã có art mới: chủ dự án chơi thử. Còn bước D (map 2D, chờ chọn tranh chuẩn), bước E (mảnh nguyên tố).
+
+### 2026-11-28 — Kiểm lại 12 khung cắt lần 2 (Hồn Ma Thủy Triều, Sứa Trôi): đạt
+✅ Đo so bản `-cat-cu`: cả 12 khung đúng hệ số (1,7 và 1,4) trong 2%, lề ≥ 8 px, góc trong suốt. Xem bảng cũ / mới trên nền đỏ: thân đều giữa các tư thế. Cùng với `ancient_guardian_corr_p1_ko`, gói Tàn Tích sẵn sàng nhập, chờ chủ dự án duyệt.
+⏭️ Khi nhập: nhập lại cả `drift_jelly` (đo lại mốc xương); `drift_jelly_corr_cast` xuống dưới đường chân 12 px, kiểm trong game.
+
+### 2026-11-28 — Bước D: soát tranh chuẩn chặng 1 (map 2D)
+✅ Codex vẽ 3 phương án (A sáng, B trung gian, C tối); đủ 7 thành phần, đội đúng tỷ lệ. Claude đề xuất B. Claude đã xem bảng so sánh ba phương án, bản ghép B và tranh A.
+⚠️ Cần sửa ở chặng 2: phong ấn đọc như hàng rào sơn; mép đường và bờ quá thẳng; ở B nền đi được và không đi được gần cùng màu; đường ở đoạn nối cầu khoảng 3 ô thay vì 4. Tranh chuẩn gốc 1672 px (khoảng 35 px mỗi ô), chỉ làm chuẩn, không dùng làm nền.
+⏭️ Chờ chủ dự án chọn phương án.
+
+### 2026-11-28 — Kiểm lại 13 khung Codex sửa (Tàn Tích, Sứa Trôi)
+✅ Chỉ 13 file đổi. `ancient_guardian_corr_p1_ko` đạt.
+⚠️ 12 khung `tide_wraith` và `drift_jelly` **không đạt**: thân to nhỏ không đều giữa các tư thế (so bản cũ: lươt đầu 0,74–1,33 lần, KO và victory 1,47–2,01 lần). Nguyên nhân: câu lệnh của Claude ghi "cùng một tỷ lệ" nên Codex dùng cùng phần trăm trên các ảnh gốc khác cỡ. Yêu cầu mới: mọi khung = bản `-cat-cu` nhân cùng hệ số (tide_wraith 1,7; drift_jelly 1,4). **Không nhập lại `drift_jelly` từ `cat/` cho tới khi sửa xong**; ảnh trong game chưa đổi.
+
+### 2026-11-28 — Soát ảnh gói Tàn Tích (Claude, chưa nhập vào game)
+✅ 2 nền và 61 PNG: đúng cỡ khung, trùm rộng tối đa 1,71 lần cao, 7 quái giữ nhận diện giữa các tư thế, hai pha Hộ Pháp khác bóng dáng rõ, Hồn Ma Thủy Triều khác hẳn Hồn Nước Mặn.
+⚠️ Đề nghị vẽ lại `ancient_guardian_corr_p1_ko` (cuộn thành khối tròn, bề ngang còn khoảng một nửa idle, đọc như thu nhỏ hay ngủ). Đề nghị cắt xuất lại 6 tư thế `tide_wraith` to hơn (làm Trùm Phụ và Kỳ Dị nhưng khung xuất cỡ √(rộng×cao) chỉ 198 px; ảnh gốc đủ lớn, không cần vẽ lại). `drift_jelly` (Biển, đã vào game, có nhóm Kỳ Dị) cũng bị tương tự, chưa chụp cảnh đó.
+Khi nhập: `rune_wisp` lệch trái trong khung (tâm x khoảng 160–190, KO 214) → đặt `ax`, `axByPose`. Kiểm trong game: Hồn Rune vàng nhạt trên sàn sáng ít tương phản; mép sau sàn của hai nền là đường thẳng cứng; viền Rương Giả hơi răng cưa. Bản quyền: soát bằng mắt chưa thấy dấu hiệu trùng, chưa chạy rà đầy đủ.
+
 ### 2026-11-28 — Adventure: sửa bảng tên quái trong trận
 ✅ Bảng cao bất thường: bảng bị kéo giãn trong lưới khi phần kéo xuống (`--unit-air`) lớn hơn chính nó → `align-self: end`. Bảng quái to trôi lên thanh lượt hoặc ra ngoài màn → không vượt mép trên sân (`plate-drop`, đọc chiều cao sân bằng `cqh`). Pha 2 của trùm lấy đỉnh từ hình của chính nó (`art_extents.json` đo thêm 3 hình pha 2; tỷ lệ thân vẫn theo pha 1). Bảng quái được rộng tới 14rem để tên không bị cắt.
 🧪 Đo và chụp 5 trận Biển trên save tạm ở 1600×900; một phần số trận ở 1280×640 và 1024×640: bảng cao 43–45 px, không cắt tên, không đè thanh lượt, 0 lỗi trang.

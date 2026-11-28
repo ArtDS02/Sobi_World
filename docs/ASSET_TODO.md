@@ -64,7 +64,7 @@ Danh mục đầy đủ + đặc tả từng khung: [`docs/animation/library/sce
 | Vết mờ nhỏ chỗ gỡ dấu ✦ | woodpile, mountain lantern, vines_top, ivy_stones, kelp_curtain, anchor, corrupt_tile_grass. Không chặn. |
 | Vật mốc chưa có ảnh kit | Thung Nấm, Thác Rêu, Đầm Sương, Chân Núi, Đèo Gió, Hành Lang Rune, Điện Phong Ấn, Hầm Mộ Rune: dùng `prop_adv_*` cũ gần nhất. |
 | Dấu tha hóa trên quái | Gân tím (cấp 3+), cụm gai (cấp 4+) phủ lên ảnh gốc; mắt phát sáng và ảnh riêng cho quái biến dị / kỳ dị / trùm phụ chưa có. |
-| Key pose trận | Quái biển đã có (2026-11-28). `enemy_mimic` (Rương Giả Tàn Tích) chưa có `cb_<art>_*`; trận dùng ảnh gốc. |
+| Key pose trận | Quái cũ cả bốn khu đã có (2026-11-28). Hộ Pháp Cổ Đại chưa có hình lấy đà vẽ riêng: đang dùng hình `intro` (pha 1) và `cast` (pha 2). |
 
 ## Adventure: kiểu lối ra giữa các map (decision 043)
 | Asset | Ghi chú |

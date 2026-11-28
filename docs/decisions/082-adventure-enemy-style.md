@@ -1,6 +1,6 @@
 # 082 — Quái trên bản đồ và trên sân trận
 
-> **2026-11-28:** decision [089](089-quai-tha-hoa-va-san-tran-moi.md) (đã duyệt) thay nét quái ở Rừng, Núi, Bờ Biển Muối. Tàn Tích vẫn theo trang này đến khi có art mới.
+> **2026-11-28:** decision [089](089-quai-tha-hoa-va-san-tran-moi.md) (đã duyệt) thay nét quái ở cả bốn khu cũ.
 
 Ngày 2026-11-26. Codex tự chọn, chủ dự án chưa duyệt.
 
