@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Bước D: soát dáng map lượt 1 (Sói Đầu Đàn, Mầm Gai, Rêu Con)
+✅ Claude xem ảnh nhận dạng, ảnh cùng bộ, ảnh cạnh bụi và đặt lại trên cảnh đã chiếu sáng (`ghep-thu/soat-quai-2.py`): cả ba cùng phong cách, giữ nhận dạng và vẻ dữ. Đề xuất nhận cả ba; Rêu Con vượt ngưỡng sáng 1 điểm, script chỉnh được. Đã nới dung sai 5% trong prompt trước lượt 2.
+⚠️ Mầm Gai đứng trên dải cỏ thì thân chìm; trên đất đọc tốt. Hai loài xanh đã trầm màu hơn ảnh trận nhiều. Bản quyền mới soát bằng mắt.
+⏭️ Chờ chủ dự án duyệt; rồi chạy lượt 2.
+
 ### 2026-11-28 — Bước D: prompt dáng map cho 6 loài còn lại của Rừng Sâu
 ✅ `art_inbox/.codex/map-2d/PROMPT-QUAI-RUNG-2.md`: lượt 1 Sói Đầu Đàn, Mầm Gai, Rêu Con; lượt 2 Cáo Lửa, Chim Sẻ Sấm, Ếch Sương. Tất cả quay phải; có ảnh kiểm cạnh bụi cây vì hai loài xanh lá dễ lẫn; tự đo bằng `tone.py`. Chạy song song được với `/agent-loop tiếp tục` (Codex chỉ ghi `quai-map-2/`).
 ⏭️ Chủ dự án chạy lượt 1 rồi gửi kết quả.

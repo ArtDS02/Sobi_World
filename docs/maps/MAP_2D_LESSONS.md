@@ -106,9 +106,11 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Quái dáng map kém dữ, dấu tha hóa mờ | prompt dặn tha hóa "dịu hơn", đứng canh không gầm, mà không nêu phải giữ độ đe dọa | dặn giữ mặt dữ và điểm nhận dạng đọc được (trùm: mắt, lõi phải thấy ở 960); chỉ bỏ độ chói và viền sáng |
 | Lõi tha hóa của trùm thành viên ngọc cắt mặt đều | prompt chỉ nêu cỡ lõi (8–10% bề ngang), không tả hình | tả cả hình dạng: cụm tinh thể thô, cạnh không đều, mọc từ trong gỗ / đá |
 | Cách ghép lớp bị hiểu lệch | suy diễn tài liệu rồi nói như điều đã ghi | phân biệt rõ điều tài liệu ghi và điều suy ra; hỏi khi hai tài liệu khác nhau |
-
 | Khu ẩn mở ra không có rương | bộ xuất lấy danh sách của trạng thái đóng, bỏ mất vật chỉ hiện khi mở | xuất **mọi trạng thái** của từng vật; kiểm từng trạng thái bằng ảnh trong game |
 | FPS đo trong khung xem của app ra 1–9 | khung xem bị hãm khung hình | đo FPS bằng Chrome riêng (Playwright, GPU thật) và ghi rõ card, độ phân giải |
+| Ảnh kiểm "cỡ màn chơi" phóng to hơn lúc chơi 1,5 lần, nền trông mờ hơn thật | prompt lấy 26,7 × 15 ô từ `M2_PLAN.md` (zoom ×1.5 đã bỏ) | lấy khung nhìn từ `mapCamera.ts` (zoom ×1: màn 1600 × 900 thấy 40 × 22,5 ô), không lấy từ tài liệu cũ |
+| Rêu Con tốn 3 lượt vẽ và bị ghi "chặn" vì sáng hơn nền 1 điểm | prompt đặt ngưỡng tông cứng cho ảnh gốc | ngưỡng cho ảnh gốc có dung sai 5% (script chỉnh được); chỉ vẽ lại khi lệch rõ |
+| Quái xanh lá chìm khi đứng trên dải cỏ, bụi | cùng sắc với nền cỏ, chỉ mắt và lõi còn nổi | đặt quái xanh lá trên **đất**, không đứng trong dải cỏ hay sát bụi; soát cả hai nền |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
