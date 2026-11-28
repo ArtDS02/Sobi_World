@@ -1,8 +1,8 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
 Nhánh: ui-popup-standard   Commit xanh gần nhất: 6914de22 (trước việc này; cây làm việc chưa commit)
-Mốc hiện tại: U2 xong, commit (viết lúc 22:22); tiếp theo U3 (pilot)   Vòng: 0/3   Model coder: sonnet
-Đang làm: chưa giao agent nào
-Brief đang chạy: —
+Mốc hiện tại: U3a xong, đang U3b (viết lúc 23:02)   Vòng: 0/3   Model coder: sonnet
+Đang làm: C U3b v1 (coder sonnet mới, giao 23:02)
+Brief đang chạy: C U3b — design.md §A + §B2 + §C, R=art_inbox/agent-loop/map-2d/U3b/v1
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
 ## Đọc khi tiếp tục
@@ -14,9 +14,11 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 |---|---|---|---|---|---|
 | U1 | Decision 094 | ✅ | 0 | — | — |
 | U2 | Công cụ vào `scripts/art/map2d/`: tông, tô khối, bóng, ánh sáng, xuất gói; đọc hồ sơ asset + hồ sơ cảnh, không viết cứng tên / tọa độ. Kiểm: gói xuất lại khớp gói thử (so ảnh), kiểm đường đi chạy được | ✅ | 1 | 161/161 PNG khớp | commit này |
-| U3 | Bộ vẽ 2D nhiều lớp trong game (pilot), sau cờ chỉ dev, đọc gói; không đổi maps.json, save; test phần thuần | ⏳ | 0 | — | — |
-| G1 | Cổng chủ dự án: xem U3 trong game | ⏳ | — | — | — |
-| U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | 🧪 có ảnh nền (lượt 3), chờ chủ dự án duyệt | 0 | — | — |
+| U3a | Pilot, phần 1: logic thuần (gói, lưới, lớp) + test | ✅ | 1 | 2730/2730 | commit này |
+| U3b | Pilot, phần 2: scene `map2d-pilot` (F8, cờ dev) + nối game + chụp | ⏳ | 0 | — | — |
+| U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ⏳ | 0 | — | — |
+| G1 | Cổng chủ dự án: xem U3 trong cửa sổ Electron | ⏳ | — | — | — |
+| U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | ✅ chủ dự án nhận nền lượt 3 | 0 | — | — |
 | U5 | Ghép Rừng Sâu: vật, vùng đi được, đặt lại đối tượng (giữ id), test save bản sao, đo FPS Electron | ⏳ | 0 | — | — |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
@@ -30,8 +32,16 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 22:00 chủ dự án cho chạy Codex quái lượt 2 (coi như nhận 3 quái lượt 1), bảo commit rồi triển khai song song. Nền Rừng Sâu chưa nói nhận.
 - 22:15 coder U2 v1 (139k token, 10 phút): xong, báo 161/161 PNG khác 0 pixel, scene.json trùng; #1–#7 ✅. Báo cáo `art_inbox/agent-loop/map-2d/U2/v1/report.md`. Giao checker.
 - 22:22 checker U2 v1: XANH (check, export 70 s, compare + đối chứng Pillow riêng 161 PNG khác 0, lỗi thiếu hồ sơ mã 2). Commit U2.
+- 22:31 chủ dự án: **nhận nền Rừng Sâu** `art_inbox/.codex/map-2d/nen-rung-sau/chon/nen-4096.png`. Ảnh này ngoài git.
 
+- 22:35 R U3 xong (Explore sonnet, 164k token, 2 phút): research.md. Giao designer.
+- 22:40 D U3 xong (designer opus, 87k token, 4 phút): design.md, tách U3a / U3b. §F có 2 câu chỉ ảnh hưởng G1; làm tiếp theo mặc định (xem bằng trình duyệt cổng dev, dùng heo + Sobi của game), hỏi chủ dự án trước G1.
+- 22:43 chủ dự án: G1 **cần chạy Electron** → thêm U3c sau U3b. Câu §F.2 (heo + Sobi của game) chưa trả lời, giữ mặc định.
+- 22:47 coder U3a v1 xong: 37/37 test, tsc / eslint / guard xanh, gói thật parse ok. Báo cáo U3a/v1/report.md (Chỉ đạo ghi). Giao checker.
+- 22:52 checker U3a v1: ĐỎ 1/2720 — assets.test.ts:188 (chữ .png trong pack.ts). Sửa: scene.json tự liệt kê đường dẫn ảnh (export.py + parsePack), không nới test.
+- 22:57 coder U3a v2 xong: gói tự liệt kê ảnh; 63/63 test liên quan; PNG khớp 161/161. Giao checker.
+- 23:02 checker U3a v2: XANH 216 file / 2730 test. Commit U3a. Giao coder U3b.
 Đỏ sẵn (baseline): rỗng. Test đo giờ `a 30-day catch-up finishes quickly` thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
 Lỗi đang mở: —
-Chờ chủ dự án: (1) duyệt nền Rừng Sâu `map-2d/nen-rung-sau/chon/nen-4096.png`; (2) gửi kết quả quái lượt 2 (`map-2d/quai-map-2/`).
+Chờ chủ dự án: gửi kết quả quái lượt 2 (`map-2d/quai-map-2/`) để soát.
 Ghi chú: KHÔNG commit, KHÔNG sửa: src/areas/aquarium/**, tools/admin/** (nơi khác đang làm).

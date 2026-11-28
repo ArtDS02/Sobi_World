@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Map 2D: chủ dự án nhận nền Rừng Sâu
+✅ Nền lượt 3 (`art_inbox/.codex/map-2d/nen-rung-sau/chon/nen-4096.png`, ngoài git) được nhận; không làm lượt vẽ nét.
+⚠️ Vùng đi được chưa vẽ theo tranh, vật chưa đặt, chưa thử trong game (U5). Đường bắc hẹp 3,4–3,9 ô ở vài đoạn.
+⏭️ U3 (bộ vẽ trong game) ở phiên mới; soát quái lượt 2 khi có.
+
 ### 2026-11-28 — Map 2D U2: công cụ dựng gói map vào dự án
 ✅ `scripts/art/map2d/` xuất gói bằng một lệnh từ hồ sơ cảnh và hồ sơ asset. Checker: `npm run check` xanh; gói xuất lại khớp gói thử (161 PNG khác 0 pixel, `scene.json` bằng nhau).
 ⚠️ Mới chạy trên góc thử; thêm map mới chưa thử trên map thứ hai; ảnh nguồn ngoài git; kiểm đường đi theo ô; chưa chuyển ảnh ghép tĩnh và script soát. Gói mới chưa mở trên trang đi thử.

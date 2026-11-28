@@ -147,9 +147,15 @@ def export(scene, out):
             preview = Image.alpha_composite(preview, layer)
     save(preview.convert("RGB"), "di-duoc-xem.png")
 
+    # the pack's own picture list: the game takes every path from here and builds none itself
+    frames = ["nen", "bong-phong-an", "tha-hoa", "sang", "toi-ria"]
+    files = {name: f"{name}.png" for name in frames}
+    files.update({key: f"vat/{key}.png" for key in [p["key"] for p in pieces] + [m["shadow"] for m in monsters]})
+
     pack = {"width": game[0], "height": game[1], "cell": cell, "walk": walk.grid(shut, cell), "walkOpen": walk.grid(opened, cell),
             "brokenSeal": walk_spec["seal"]["broken"] if walk_spec.get("seal") else None,
-            "hiddenArea": walk_spec.get("hidden_area", []), "start": walk_spec["start"], "pieces": pieces, "monsters": monsters}
+            "hiddenArea": walk_spec.get("hidden_area", []), "start": walk_spec["start"], "pieces": pieces, "monsters": monsters,
+            "files": files}
     (out / "scene.json").write_text(json.dumps(pack), encoding="utf-8")
 
     stale = sorted(f"vat/{p.name}" for p in (out / "vat").glob("*.png") if f"vat/{p.name}" not in written)

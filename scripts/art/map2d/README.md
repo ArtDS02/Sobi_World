@@ -12,6 +12,8 @@
 | `py scripts/art/map2d/place.py --scene <cảnh.json>` | đo chỗ đứng của sinh vật trong `stands`, đề xuất chỗ gần nhất không bị đè; chỉ in, không sửa file | 0 · 1 có con không có chỗ · 2 lỗi hồ sơ |
 | `py scripts/art/map2d/tone.py ...` | kiểm tông riêng (MAP_2D_LESSONS §2) | |
 
+`scene.json` có bảng `files` {tên ảnh -> đường dẫn tương đối trong gói} (5 ảnh khung, mọi vật gồm `-vo`, bóng quái); game chỉ lấy đường dẫn từ bảng này.
+
 Kiểm đường đi đi theo ô lưới, không dùng hộp chân của game: khe rộng một ô vẫn tính là thông. Vẫn phải đi thử trong
 trang thử. Xuất vào thư mục cũ thì ảnh thừa trong `vat/` không bị xóa, chỉ có cảnh báo.
 
