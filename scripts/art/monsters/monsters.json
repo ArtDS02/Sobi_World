@@ -163,5 +163,86 @@
     "poses": {"idle": "corr_p2_idle", "attack": "corr_p2_attack", "cast": "corr_p2_cast", "hurt": "corr_p2_hurt", "ko": "corr_p1_ko", "victory": "corr_p2_transform"},
     "mapSize": [320, 360],
     "anchors": {"head": [765, 538], "eyes": [837, 576], "mouth": [837, 614], "tail": [69, 700]}
+  },
+  "reef_crab": {
+    "art": "enemy_reef_crab",
+    "frames": "03/reef_crab/cat",
+    "rigFrom": "enemy_rock_beetle",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [300, 340], "eyes": [285, 319], "mouth": [315, 372], "tail": [70, 400]}
+  },
+  "salt_gull": {
+    "art": "enemy_salt_gull",
+    "frames": "03/salt_gull/cat",
+    "rigFrom": "enemy_gale_sparrow",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [350, 195], "eyes": [362, 197], "mouth": [400, 210], "tail": [120, 370]}
+  },
+  "coral_eel": {
+    "art": "enemy_coral_eel",
+    "frames": "03/coral_eel/cat",
+    "rigFrom": "enemy_tide_wraith",
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [345, 225], "eyes": [356, 233], "mouth": [385, 262], "tail": [190, 395]}
+  },
+  "drift_jelly": {
+    "art": "enemy_drift_jelly",
+    "frames": "03/drift_jelly/cat",
+    "rigFrom": "enemy_tide_wraith",
+    "base": 492,
+    "ax": 245,
+    "anchors": {"head": [265, 200], "eyes": [298, 221], "mouth": [300, 250], "tail": [170, 370]}
+  },
+  "brine_wraith": {
+    "art": "enemy_brine_wraith",
+    "frames": "03/brine_wraith/cat",
+    "rigFrom": "enemy_tide_wraith",
+    "base": 492,
+    "ax": 262,
+    "anchors": {"head": [345, 225], "eyes": [350, 249], "mouth": [345, 275], "tail": [265, 415]}
+  },
+  "shell_knight": {
+    "art": "enemy_shell_knight",
+    "frames": "03/shell_knight/cat",
+    "rigFrom": "enemy_rock_beetle",
+    "base": 492,
+    "ax": 270,
+    "anchors": {"head": [350, 320], "eyes": [366, 345], "mouth": [370, 375], "tail": [115, 240]}
+  },
+  "mimic_coast": {
+    "art": "enemy_mimic_coast",
+    "frames": "11/mimic_coast/cat",
+    "rigFrom": "enemy_mimic_forest",
+    "mapSize": [240, 240],
+    "base": 492,
+    "ax": 256,
+    "anchors": {"head": [270, 230], "eyes": [290, 314], "mouth": [320, 340], "tail": [95, 420]}
+  },
+  "abyss_kraken": {
+    "art": "enemy_abyss_kraken",
+    "frames": "03/abyss_kraken/cat",
+    "rigFrom": "enemy_old_treant",
+    "k": 0.737,
+    "base": 960,
+    "ax": 512,
+    "axByPose": {"attack": 490, "cast": 530, "hurt": 538, "ko": 497, "victory": 503},
+    "poses": {"idle": "corr_p1_idle", "attack": "corr_p1_attack", "cast": "corr_p1_cast", "hurt": "corr_p1_hurt", "ko": "corr_p1_ko", "victory": "corr_p1_intro"},
+    "anchors": {"head": [590, 500], "eyes": [624, 546], "mouth": [658, 600], "tail": [180, 800]}
+  },
+  "abyss_kraken_p2": {
+    "art": "enemy_abyss_kraken_p2",
+    "rigFrom": "enemy_abyss_kraken",
+    "filesKey": "abyss_kraken",
+    "frames": "03/abyss_kraken/cat",
+    "k": 0.737,
+    "base": 960,
+    "ax": 512,
+    "axByPose": {"attack": 500, "cast": 506, "ko": 497, "victory": 452},
+    "poses": {"idle": "corr_p2_idle", "attack": "corr_p2_attack", "cast": "corr_p2_cast", "hurt": "corr_p2_hurt", "ko": "corr_p1_ko", "victory": "corr_p2_transform"},
+    "mapSize": [400, 360],
+    "anchors": {"head": [600, 630], "eyes": [630, 670], "mouth": [660, 700], "tail": [240, 830]}
   }
 }

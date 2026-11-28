@@ -9,7 +9,9 @@ python scripts/art/monsters/import_monsters.py KEY...
 
 Add one entry per monster to `monsters.json` (fields: docstring of the script). Size is not set per monster: it comes from the rank of the enemy group (decision 090). The import measures the new pictures into `content/adventure/art_extents.json` (`npx tsx scripts/assets/extents.ts`).
 
-The forest mimic has its own art id (`enemy_mimic_forest`, rig copied from the boar); the other zones' mimics still share `enemy_mimic`.
+The forest, mountain and coast mimics have their own art ids (`enemy_mimic_forest` rig copied from the boar, the other two from the forest mimic); only the ruins mimic still uses `enemy_mimic`.
+
+The Sea monsters have no rigs of their own: each borrows one (`rigFrom`) from the rock beetle, gale sparrow, tide wraith, forest mimic or old treant.
 
 Not covered: a new art id needs its manifest rows, size and rig import (`src/systems/animation/rigs.ts`) first.
 

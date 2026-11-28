@@ -16,6 +16,27 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Adventure: đưa art Biển vào game (8 quái, 2 sân trận)
+✅ Chủ dự án duyệt gói Biển. Nhập `reef_crab`, `salt_gull`, `coral_eel`, `drift_jelly`, `brine_wraith`, `shell_knight`, `mimic_coast` (id art mới `enemy_mimic_coast`), `abyss_kraken` hai pha (`enemy_abyss_kraken_p2`, `phases` trong `battle_fx.json`); sân `bg_battle_coast`, `bg_battle_coast_boss`. 112 dòng manifest. Rig mượn: Bọ Giáp (cua, ốc), Chim Sẻ Sấm (mòng), `tide_wraith` (lươn, sứa, hồn nước), Rương Giả Rừng, Cổ Thụ (trùm).
+🧪 `npm run check` xanh (213 file, 2680 test). Chụp trong game trên save tạm 1600×900: 5 trận (3 trận phủ đủ 7 quái, trùm pha 1 và pha 2) có vài khung Tự động, và 3 cảnh map 2D; 0 lỗi trang. Save pha 2 đặt tay `phase` và máu trùm. Công cụ chụp ở `art_inbox/.tools/sea/` (ngoài git).
+⚠️ Chưa thấy trong ảnh chụp: chuyển pha khi đánh thật, tư thế thắng, gục của phần lớn quái (có thấy Sứa Trôi gục). Chưa kiểm: màn thấp, desktop đã đóng gói, FPS, rà bản quyền đầy đủ. Bảng tên: che đỉnh xúc tu trùm pha 2; của Rương Giả Biển nằm sát đỉnh màn, bị thanh lượt đè và cắt chữ. Một số bảng tên quái cao hơn bình thường (chưa tìm nguyên nhân).
+⏭️ Chủ dự án chơi thử. Còn khu Tàn Tích (bước A2).
+
+### 2026-11-28 — Soát ảnh gói Biển (Claude, chưa nhập vào game)
+✅ 2 nền và 69 PNG: đúng cỡ khung, đường chân khung đứng đúng, không khung nào chạm mép, trùm rộng tối đa 1,42 lần cao. Đã xem bảng tư thế 8 quái, hai pha trùm trên sân trùm (hai bóng dáng khác rõ).
+⚠️ Đề nghị vẽ lại 2 khung: `shell_knight_corr_ko` (gần như giống idle, không đọc ra là gục); `abyss_kraken_corr_p2_cast` (hai xúc tu khép thành hình trái tim, lòng bị tô đặc bằng xoáy nước). Nhẹ, kiểm lại trong game: viền răng cưa ở Hiệp Sĩ Vỏ Ốc và Rương Giả Biển; Sứa Trôi nhạt trên sân thường; đầu trùm pha 2 nhỏ hơn pha 1. Bản quyền: soát bằng mắt chưa thấy dấu hiệu trùng, chưa chạy rà đầy đủ.
+✅ Codex vẽ lại 2 khung (12:59), các file khác trong `cat/` không đổi. Claude kiểm lại: cả hai đạt. (Ước lệch đế 30 px của khung cast pha 2 là sai: đo theo lõi tinh thể thì gần trùng idle.)
+⏭️ Khi nhập: quái Biển chưa có rig (mượn bằng `rigFrom`, thêm manifest); Rương Giả Biển đang dùng chung `enemy_mimic`, cần id art riêng.
+
+### 2026-11-28 — Adventure bước E: so sách rương với kinh nghiệm đánh trận
+✅ `scripts/measure/adventureXp.ts` (script riêng, chưa gộp vào `sim:adventure`) và mục 3b của `docs/ADVENTURE_REWARD_DRAFT.md`. Chỉ đo và tài liệu, không đổi dữ liệu game.
+⚠️ Dọn sạch 4 khu: đánh trận 3.146 mỗi thú, sách đang có thêm 22.700, đội tới cấp 19,7; sách rương bản nháp đẩy lên 21,7, hết Rừng ở 12,3 (trần khu 10). Đề xuất sách nhẹ (5.085, hơn hiện tại khoảng 0,5 cấp). Rương Gỗ đang chạy có sách nhỏ, khác mục 1 bản nháp.
+⏭️ Chủ dự án chọn **sách nhẹ** (Cổ Đại một sách nhỏ, Vàng 35%, Bạc không). Chưa đưa vào game. Sau đó chốt thêm: số rương Gọn, đợt đầu không Huyền thoại, nâng bậc rương cũ, rương Gỗ giữ sách (decision 092). Mảnh nguyên tố vẫn chưa làm.
+
+### 2026-11-28 — Nhận bàn giao trên máy mới
+✅ `npm run check` xanh (213 file, 2680 test). Gói quái đã chép nằm ở `art_inbox/.codex/sobi-monsters/`; thêm junction `art_inbox/.codex/monsters` trỏ sang để công cụ nhập đọc đúng đường dẫn. Máy này không có lệnh `python`, dùng `py` (Python 3.14, Pillow 13).
+✅ Codex vẽ xong gói Biển (báo cáo `bao-cao/03-bien.md`, 12:15): 2 nền, 69 PNG của 8 quái, tự chấm. Claude chưa soát ảnh, chưa nhập vào game.
+
 ### 2026-11-28 — Bàn giao sang máy khác
 ✅ Ghi chú `docs/HANDOFF_2026-11-28.md`. Codex khu Biển: xong 2 nền và 3 / 8 quái (Cua Rạn, Mòng Biển Muối, Lươn San Hô); Sứa Trôi thiếu ko và victory do hết hạn mức; còn Hồn Nước Mặn, Hiệp Sĩ Vỏ Ốc, Rương Giả Biển, Bạch Tuộc Vực Thẳm. Chưa soát ảnh, chưa vào game.
 ⚠️ Việc dở của phiên khác (Cloud, Garden, Aquarium, Admin) được commit riêng dạng `wip`. `art_inbox/` không có trong git, phải chép tay.

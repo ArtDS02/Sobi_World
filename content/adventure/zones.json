@@ -41,6 +41,7 @@
       "fromWorldLevel": 12,
       "requiresCleared": "zone_mountain",
       "backdrop": "bg_adventure_coast",
+      "arena": { "normal": "bg_battle_coast", "boss": "bg_battle_coast_boss" },
       "maps": ["map_coast_beach", "map_coast_reef", "map_coast_cove"],
       "levels": [14, 24]
     }

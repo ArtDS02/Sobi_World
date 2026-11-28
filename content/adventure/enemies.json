@@ -847,7 +847,7 @@
       "coins": 10,
       "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
       "iq": 0.85,
-      "art": "enemy_mimic",
+      "art": "enemy_mimic_coast",
       "tags": ["elite"]
     }
   ]

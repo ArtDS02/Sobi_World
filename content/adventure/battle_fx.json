@@ -52,7 +52,7 @@
     "enemy_drift_jelly": { "body": "floater" },
     "enemy_brine_wraith": { "body": "floater" },
     "enemy_coral_eel": { "body": "aquatic" },
-    "enemy_abyss_kraken": { "body": "aquatic" },
+    "enemy_abyss_kraken": { "body": "aquatic", "phases": ["enemy_abyss_kraken_p2"] },
     "enemy_reef_crab": { "body": "heavy" },
     "enemy_salt_gull": { "body": "flyer" },
     "enemy_shell_knight": { "body": "heavy" },

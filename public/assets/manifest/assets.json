@@ -8827,6 +8827,556 @@
       "asset": "props/rig/enemy_mimic_forest/rig_enemy_mimic_forest_skin.png"
     },
     {
+      "id": "cb_enemy_reef_crab_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_reef_crab_idle.png"
+    },
+    {
+      "id": "cb_enemy_reef_crab_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_reef_crab_attack.png"
+    },
+    {
+      "id": "cb_enemy_reef_crab_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_reef_crab_cast.png"
+    },
+    {
+      "id": "cb_enemy_reef_crab_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_reef_crab_hurt.png"
+    },
+    {
+      "id": "cb_enemy_reef_crab_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_reef_crab_ko.png"
+    },
+    {
+      "id": "cb_enemy_reef_crab_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_reef_crab_victory.png"
+    },
+    {
+      "id": "rig_enemy_reef_crab_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_reef_crab/rig_enemy_reef_crab_skin.png"
+    },
+    {
+      "id": "rig_enemy_reef_crab_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_reef_crab/rig_enemy_reef_crab_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_reef_crab_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_reef_crab/rig_enemy_reef_crab_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_reef_crab_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_reef_crab/rig_enemy_reef_crab_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_reef_crab_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_reef_crab/rig_enemy_reef_crab_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_reef_crab_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_reef_crab/rig_enemy_reef_crab_skin_victory.png"
+    },
+    {
+      "id": "cb_enemy_salt_gull_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_salt_gull_idle.png"
+    },
+    {
+      "id": "cb_enemy_salt_gull_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_salt_gull_attack.png"
+    },
+    {
+      "id": "cb_enemy_salt_gull_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_salt_gull_cast.png"
+    },
+    {
+      "id": "cb_enemy_salt_gull_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_salt_gull_hurt.png"
+    },
+    {
+      "id": "cb_enemy_salt_gull_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_salt_gull_ko.png"
+    },
+    {
+      "id": "cb_enemy_salt_gull_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_salt_gull_victory.png"
+    },
+    {
+      "id": "rig_enemy_salt_gull_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_salt_gull/rig_enemy_salt_gull_skin.png"
+    },
+    {
+      "id": "rig_enemy_salt_gull_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_salt_gull/rig_enemy_salt_gull_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_salt_gull_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_salt_gull/rig_enemy_salt_gull_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_salt_gull_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_salt_gull/rig_enemy_salt_gull_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_salt_gull_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_salt_gull/rig_enemy_salt_gull_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_salt_gull_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_salt_gull/rig_enemy_salt_gull_skin_victory.png"
+    },
+    {
+      "id": "cb_enemy_coral_eel_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_coral_eel_idle.png"
+    },
+    {
+      "id": "cb_enemy_coral_eel_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_coral_eel_attack.png"
+    },
+    {
+      "id": "cb_enemy_coral_eel_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_coral_eel_cast.png"
+    },
+    {
+      "id": "cb_enemy_coral_eel_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_coral_eel_hurt.png"
+    },
+    {
+      "id": "cb_enemy_coral_eel_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_coral_eel_ko.png"
+    },
+    {
+      "id": "cb_enemy_coral_eel_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_coral_eel_victory.png"
+    },
+    {
+      "id": "rig_enemy_coral_eel_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_coral_eel/rig_enemy_coral_eel_skin.png"
+    },
+    {
+      "id": "rig_enemy_coral_eel_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_coral_eel/rig_enemy_coral_eel_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_coral_eel_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_coral_eel/rig_enemy_coral_eel_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_coral_eel_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_coral_eel/rig_enemy_coral_eel_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_coral_eel_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_coral_eel/rig_enemy_coral_eel_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_coral_eel_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_coral_eel/rig_enemy_coral_eel_skin_victory.png"
+    },
+    {
+      "id": "cb_enemy_drift_jelly_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_drift_jelly_idle.png"
+    },
+    {
+      "id": "cb_enemy_drift_jelly_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_drift_jelly_attack.png"
+    },
+    {
+      "id": "cb_enemy_drift_jelly_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_drift_jelly_cast.png"
+    },
+    {
+      "id": "cb_enemy_drift_jelly_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_drift_jelly_hurt.png"
+    },
+    {
+      "id": "cb_enemy_drift_jelly_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_drift_jelly_ko.png"
+    },
+    {
+      "id": "cb_enemy_drift_jelly_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_drift_jelly_victory.png"
+    },
+    {
+      "id": "rig_enemy_drift_jelly_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_drift_jelly/rig_enemy_drift_jelly_skin.png"
+    },
+    {
+      "id": "rig_enemy_drift_jelly_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_drift_jelly/rig_enemy_drift_jelly_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_drift_jelly_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_drift_jelly/rig_enemy_drift_jelly_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_drift_jelly_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_drift_jelly/rig_enemy_drift_jelly_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_drift_jelly_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_drift_jelly/rig_enemy_drift_jelly_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_drift_jelly_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_drift_jelly/rig_enemy_drift_jelly_skin_victory.png"
+    },
+    {
+      "id": "cb_enemy_brine_wraith_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_brine_wraith_idle.png"
+    },
+    {
+      "id": "cb_enemy_brine_wraith_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_brine_wraith_attack.png"
+    },
+    {
+      "id": "cb_enemy_brine_wraith_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_brine_wraith_cast.png"
+    },
+    {
+      "id": "cb_enemy_brine_wraith_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_brine_wraith_hurt.png"
+    },
+    {
+      "id": "cb_enemy_brine_wraith_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_brine_wraith_ko.png"
+    },
+    {
+      "id": "cb_enemy_brine_wraith_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_brine_wraith_victory.png"
+    },
+    {
+      "id": "rig_enemy_brine_wraith_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_brine_wraith/rig_enemy_brine_wraith_skin.png"
+    },
+    {
+      "id": "rig_enemy_brine_wraith_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_brine_wraith/rig_enemy_brine_wraith_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_brine_wraith_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_brine_wraith/rig_enemy_brine_wraith_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_brine_wraith_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_brine_wraith/rig_enemy_brine_wraith_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_brine_wraith_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_brine_wraith/rig_enemy_brine_wraith_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_brine_wraith_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_brine_wraith/rig_enemy_brine_wraith_skin_victory.png"
+    },
+    {
+      "id": "cb_enemy_shell_knight_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_shell_knight_idle.png"
+    },
+    {
+      "id": "cb_enemy_shell_knight_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_shell_knight_attack.png"
+    },
+    {
+      "id": "cb_enemy_shell_knight_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_shell_knight_cast.png"
+    },
+    {
+      "id": "cb_enemy_shell_knight_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_shell_knight_hurt.png"
+    },
+    {
+      "id": "cb_enemy_shell_knight_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_shell_knight_ko.png"
+    },
+    {
+      "id": "cb_enemy_shell_knight_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_shell_knight_victory.png"
+    },
+    {
+      "id": "rig_enemy_shell_knight_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_shell_knight/rig_enemy_shell_knight_skin.png"
+    },
+    {
+      "id": "rig_enemy_shell_knight_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_shell_knight/rig_enemy_shell_knight_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_shell_knight_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_shell_knight/rig_enemy_shell_knight_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_shell_knight_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_shell_knight/rig_enemy_shell_knight_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_shell_knight_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_shell_knight/rig_enemy_shell_knight_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_shell_knight_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_shell_knight/rig_enemy_shell_knight_skin_victory.png"
+    },
+    {
+      "id": "enemy_mimic_coast",
+      "status": "production",
+      "asset": "props/enemy_mimic_coast.png"
+    },
+    {
+      "id": "cb_enemy_mimic_coast_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_coast_idle.png"
+    },
+    {
+      "id": "cb_enemy_mimic_coast_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_coast_attack.png"
+    },
+    {
+      "id": "cb_enemy_mimic_coast_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_coast_cast.png"
+    },
+    {
+      "id": "cb_enemy_mimic_coast_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_coast_hurt.png"
+    },
+    {
+      "id": "cb_enemy_mimic_coast_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_coast_ko.png"
+    },
+    {
+      "id": "cb_enemy_mimic_coast_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_mimic_coast_victory.png"
+    },
+    {
+      "id": "rig_enemy_mimic_coast_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_coast/rig_enemy_mimic_coast_skin.png"
+    },
+    {
+      "id": "rig_enemy_mimic_coast_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_coast/rig_enemy_mimic_coast_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_mimic_coast_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_coast/rig_enemy_mimic_coast_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_mimic_coast_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_coast/rig_enemy_mimic_coast_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_mimic_coast_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_coast/rig_enemy_mimic_coast_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_mimic_coast_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_mimic_coast/rig_enemy_mimic_coast_skin_victory.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_idle.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_attack.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_cast.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_hurt.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_ko.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_victory.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken/rig_enemy_abyss_kraken_skin.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken/rig_enemy_abyss_kraken_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken/rig_enemy_abyss_kraken_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken/rig_enemy_abyss_kraken_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken/rig_enemy_abyss_kraken_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken/rig_enemy_abyss_kraken_skin_victory.png"
+    },
+    {
+      "id": "enemy_abyss_kraken_p2",
+      "status": "production",
+      "asset": "props/enemy_abyss_kraken_p2.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_p2_idle",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_p2_idle.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_p2_attack",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_p2_attack.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_p2_cast",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_p2_cast.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_p2_hurt",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_p2_hurt.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_p2_ko",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_p2_ko.png"
+    },
+    {
+      "id": "cb_enemy_abyss_kraken_p2_victory",
+      "status": "production",
+      "asset": "props/combat/cb_enemy_abyss_kraken_p2_victory.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_p2_skin",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken_p2/rig_enemy_abyss_kraken_p2_skin.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_p2_skin_attack",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken_p2/rig_enemy_abyss_kraken_p2_skin_attack.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_p2_skin_cast",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken_p2/rig_enemy_abyss_kraken_p2_skin_cast.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_p2_skin_hurt",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken_p2/rig_enemy_abyss_kraken_p2_skin_hurt.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_p2_skin_ko",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken_p2/rig_enemy_abyss_kraken_p2_skin_ko.png"
+    },
+    {
+      "id": "rig_enemy_abyss_kraken_p2_skin_victory",
+      "status": "production",
+      "asset": "props/rig/enemy_abyss_kraken_p2/rig_enemy_abyss_kraken_p2_skin_victory.png"
+    },
+    {
       "id": "rig_enemy_mimic_mountain_skin",
       "status": "production",
       "asset": "props/rig/enemy_mimic_mountain/rig_enemy_mimic_mountain_skin.png"
@@ -11035,6 +11585,16 @@
       "id": "bg_battle_forest_boss",
       "status": "production",
       "asset": "environment/bg_battle_forest_boss.png"
+    },
+    {
+      "id": "bg_battle_coast",
+      "status": "production",
+      "asset": "environment/bg_battle_coast.png"
+    },
+    {
+      "id": "bg_battle_coast_boss",
+      "status": "production",
+      "asset": "environment/bg_battle_coast_boss.png"
     },
     {
       "id": "bg_battle_mountain",
