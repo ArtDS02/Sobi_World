@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Map 2D U2: công cụ dựng gói map vào dự án
+✅ `scripts/art/map2d/` xuất gói bằng một lệnh từ hồ sơ cảnh và hồ sơ asset. Checker: `npm run check` xanh; gói xuất lại khớp gói thử (161 PNG khác 0 pixel, `scene.json` bằng nhau).
+⚠️ Mới chạy trên góc thử; thêm map mới chưa thử trên map thứ hai; ảnh nguồn ngoài git; kiểm đường đi theo ô; chưa chuyển ảnh ghép tĩnh và script soát. Gói mới chưa mở trên trang đi thử.
+⏭️ U3: bộ vẽ 2D trong game (pilot).
+
 ### 2026-11-28 — Bước D: soát dáng map lượt 1 (Sói Đầu Đàn, Mầm Gai, Rêu Con)
 ✅ Claude xem ảnh nhận dạng, ảnh cùng bộ, ảnh cạnh bụi và đặt lại trên cảnh đã chiếu sáng (`ghep-thu/soat-quai-2.py`): cả ba cùng phong cách, giữ nhận dạng và vẻ dữ. Đề xuất nhận cả ba; Rêu Con vượt ngưỡng sáng 1 điểm, script chỉnh được. Đã nới dung sai 5% trong prompt trước lượt 2.
 ⚠️ Mầm Gai đứng trên dải cỏ thì thân chìm; trên đất đọc tốt. Hai loài xanh đã trầm màu hơn ảnh trận nhiều. Bản quyền mới soát bằng mắt.

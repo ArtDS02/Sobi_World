@@ -1,0 +1,190 @@
+"""Exports a scene as a pack the Phaser trial page plays (tools/map2d): baked ground, one picture per piece and per
+state, the layers the game switches (corruption, seal shadow, creature shadows, light) and the walk grid. Pillow only.
+
+  py scripts/art/map2d/export.py --scene scripts/art/map2d/scenes/<scene>.json --out <dir>
+
+Source pictures are at twice the game's resolution; the pack is written at game resolution (half).
+Exit code: 0 done, 1 done but the walk check failed, 2 a profile or source problem (nothing is written).
+"""
+
+import argparse
+import json
+import sys
+import time
+from pathlib import Path
+
+from PIL import Image, ImageChops, ImageFilter
+
+import light
+import profiles
+import shade
+import shadows
+import walk
+
+R = Image.Resampling.LANCZOS
+
+
+def export(scene, out):
+    (out / "vat").mkdir(parents=True, exist_ok=True)
+    size = scene.size  # source px
+    game = (size[0] // 2, size[1] // 2)
+    spec = scene.data["light"]
+    shadow_rgb = spec["shadow_rgb"]
+    written = set()
+
+    def save(img, name):
+        img.save(out / name)
+        written.add(name)
+
+    closed = scene.closed_view()
+    entries = closed + scene.only_open()
+    # switchable shadows stay out of the baked ground; pickups cast none and are not shaded
+    switchable = [e for e in entries if scene.flag(e["file"], "switchable_shadow")]
+    fixed_entries = [e for e in entries if not scene.flag(e["file"], "switchable_shadow") and not scene.flag(e["file"], "pickup")]
+
+    # --- ground: painting, deck, every fixed shadow, sun dapples, the one grade ---
+    base = scene.ground.convert("RGB")
+    if scene.deck():
+        deck, (dx, dy) = scene.deck()
+        cast = scene.deck_spec["water_shadow"]
+        under = Image.new("L", size, 0)
+        under.paste(deck.getchannel("A").point(lambda v: v * cast["strength"] // 255), (dx + cast["offset"][0], dy + cast["offset"][1]))
+        water = light.water_mask(scene.ground, spec["water_blue_over_red"])
+        base = light.darken(base, ImageChops.multiply(under.filter(ImageFilter.GaussianBlur(cast["blur"])), water), shadow_rgb)
+        base = base.convert("RGBA")
+        base.alpha_composite(deck, (dx, dy))
+    fixed, crown = shadows.shadows(scene, fixed_entries)
+    base = light.darken(base.convert("RGB"), fixed, shadow_rgb)
+    base = light.lift(light.dapple(base, crown, spec["dapple"]), spec["grade"])
+    save(base.resize(game, R), "nen.png")
+
+    # --- switchable ground layers ---
+    with_switchable, _ = shadows.shadows(scene, fixed_entries + switchable)
+    save(light.rgba_from_mask(ImageChops.subtract(with_switchable, fixed), shadow_rgb).resize(game, R), "bong-phong-an.png")
+    corruption = scene.data["corruption"]
+    stain = Image.new("L", size, 0)
+    for cx, cy, rx, ry in corruption["stains"]:
+        stain = shadows.ellipse_mask(stain, cx, cy, rx, ry, corruption["strength"])
+    save(light.rgba_from_mask(stain.filter(ImageFilter.GaussianBlur(corruption["blur"])), corruption["rgb"]).resize(game, R), "tha-hoa.png")
+
+    # --- light layers over everything: warm pools, mist and sun shafts (screen), soft dark edges ---
+    quarter = (game[0] // 2, game[1] // 2)
+    save(light.screen_layer(size, spec).resize(quarter, R), "sang.png")
+    save(light.vignette(size, spec["vignette"]).resize(quarter, R), "toi-ria.png")
+
+    # --- one picture per placed piece (toned, mirrored, shaded, graded), anchored on its foot ---
+    pieces = []
+
+    def lift_at(img, x, y):
+        """The scene's one grade, cut from the full frame so its left-to-right ramp lands where the piece stands."""
+        canvas = Image.new("RGB", size, (0, 0, 0))
+        canvas.paste(img.convert("RGB"), (x, y))
+        graded = light.lift(canvas, spec["grade"]).crop((x, y, x + img.width, y + img.height)).convert("RGBA")
+        graded.putalpha(img.getchannel("A"))
+        return graded
+
+    def export_piece(name, img, anchor, chan, extra):
+        graded = lift_at(img, chan[0] - anchor[0], chan[1] - anchor[1])
+        small = graded.resize((max(1, round(graded.width / 2)), max(1, round(graded.height / 2))), R)
+        save(small, f"vat/{name}.png")
+        pieces.append({"key": name, "x": chan[0] / 2, "y": chan[1] / 2, "ax": anchor[0] / 2, "ay": anchor[1] / 2,
+                       "w": small.width, "h": small.height, **extra})
+
+    for i, e in enumerate(entries):
+        name = f"v{i:03d}"
+        img = shade.shade(scene, scene.sprite(e), e, closed)
+        extra = {"layer": e["lop"], "file": e["file"], "group": e.get("nhom"), "order": e.get("thu_tu", 0),
+                 "hiddenCover": bool(e.get("an_khi")), "onlyOpen": bool(e.get("chi_hien_khi"))}
+        if e.get("ban_vo"):
+            broken = dict(e, file=e["ban_vo"])
+            export_piece(name + "-vo", shade.shade(scene, scene.sprite(broken), broken, closed), e["neo_px"], e["chan"],
+                         {"layer": e["lop"], "variantOf": name})
+            extra["seal"] = int(e["id"].rsplit("-", 1)[1])
+        export_piece(name, img, e["neo_px"], e["chan"], extra)
+
+    # --- monsters: sized by the area of their picture, each with its own shadow that leaves with it ---
+    monsters = []
+    for monster in scene.monsters:
+        mid, feet = monster["id"], monster["feet"]
+        asset = profiles.monster_asset(mid)
+        records = profiles.read_json(profiles.ROOT / monster["record"], f"{mid} record")
+        record = next((r for r in records if r["id"] == mid), None) if isinstance(records, list) else records
+        if record is None:
+            raise profiles.ProfileError(f"no entry '{mid}' in {monster['record']}")
+        img = scene.harmonize(asset, Image.open(profiles.ROOT / monster["picture"]).convert("RGBA"))
+        box = img.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
+        k = monster["tiles"] * scene.tile_px / ((box[2] - box[0]) * (box[3] - box[1])) ** 0.5
+        img = img.resize((round(img.width * k), round(img.height * k)), R)
+        anchor = (round(record["chan"][0] * k), round(record["chan"][1] * k))
+        export_piece(f"quai-{mid}", img, anchor, feet, {"layer": 2, "monster": mid})
+        cast = scene.rule(asset)["monster_shadow"]
+        empty = Image.new("L", size, 0)
+        if cast["type"] == "ellipse":
+            mask = shadows.ellipse_mask(empty, feet[0] + cast["offset"][0], feet[1] + cast["offset"][1], img.width * cast["width"],
+                                        cast["ry"], cast["strength"]).filter(ImageFilter.GaussianBlur(cast["blur"]))
+        else:
+            low = img.getchannel("A").crop((0, int(img.height * cast["low"]), img.width, img.height)).getbbox() or (0, 0, img.width, 1)
+            left, right = feet[0] - anchor[0] + low[0], feet[0] - anchor[0] + low[2]
+            contact, soft = shadows.pool(empty, empty.copy(), left, right, feet[1] + cast["drop"], img.height, cast["strength"])
+            mask = ImageChops.lighter(contact.filter(ImageFilter.GaussianBlur(5)), soft.filter(ImageFilter.GaussianBlur(11)))
+        bbox = mask.getbbox()
+        shadow = light.rgba_from_mask(mask.crop(bbox), shadow_rgb)
+        save(shadow.resize((max(1, shadow.width // 2), max(1, shadow.height // 2)), R), f"vat/bong-{mid}.png")
+        monsters.append({"id": mid, "key": f"quai-{mid}", "shadow": f"bong-{mid}", "sx": bbox[0] / 2, "sy": bbox[1] / 2})
+
+    # --- walk grid, with a picture of the blocked area for review ---
+    walk_spec = scene.data["walk"]
+    cell = walk_spec["cell"]
+    blocked = list(walk.footprints(scene, entries))
+    shut, opened = walk.walk_image(scene, game, blocked, False), walk.walk_image(scene, game, blocked, True)
+    preview = Image.open(out / "nen.png").convert("RGBA")
+    preview.alpha_composite(light.rgba_from_mask(ImageChops.invert(shut).point(lambda v: v * 110 // 255), (220, 30, 40)))
+    for p in pieces:
+        if p.get("layer") == 2 and "variantOf" not in p and not p.get("onlyOpen"):
+            layer = Image.new("RGBA", preview.size)
+            layer.paste(Image.open(out / "vat" / f"{p['key']}.png"), (round(p["x"] - p["ax"]), round(p["y"] - p["ay"])))
+            layer.putalpha(layer.getchannel("A").point(lambda v: v * 150 // 255))
+            preview = Image.alpha_composite(preview, layer)
+    save(preview.convert("RGB"), "di-duoc-xem.png")
+
+    pack = {"width": game[0], "height": game[1], "cell": cell, "walk": walk.grid(shut, cell), "walkOpen": walk.grid(opened, cell),
+            "brokenSeal": walk_spec["seal"]["broken"] if walk_spec.get("seal") else None,
+            "hiddenArea": walk_spec.get("hidden_area", []), "start": walk_spec["start"], "pieces": pieces, "monsters": monsters}
+    (out / "scene.json").write_text(json.dumps(pack), encoding="utf-8")
+
+    stale = sorted(f"vat/{p.name}" for p in (out / "vat").glob("*.png") if f"vat/{p.name}" not in written)
+    if stale:
+        print(f"warning: {len(stale)} picture(s) in {out / 'vat'} are not part of this pack (older export?): {', '.join(stale[:5])}")
+    return pack
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--scene", required=True, type=Path, help="scene profile (JSON)")
+    parser.add_argument("--out", required=True, type=Path, help="folder for the pack")
+    args = parser.parse_args()
+    started = time.perf_counter()
+    try:
+        scene = profiles.Scene(args.scene)
+        if args.out.resolve() == scene.assets_dir.resolve():
+            raise profiles.ProfileError("--out must not be the asset source folder")
+        if scene.data["walk"].get("seal"):
+            walk.broken_seal_piece(scene)
+        pack = export(scene, args.out)
+        print(f"pieces {len(pack['pieces'])}, monsters {len(pack['monsters'])} -> {args.out}")
+        checks = scene.data["walk"].get("checks")
+        failed = walk.check_pack(pack, checks) if checks else 0
+        if not checks:
+            print("warning: no walk.checks in the scene profile, paths were not checked")
+    except profiles.ProfileError as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 2
+    except KeyError as error:
+        print(f"error: a profile is missing field {error}", file=sys.stderr)
+        return 2
+    print(f"export took {time.perf_counter() - started:.1f} s")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

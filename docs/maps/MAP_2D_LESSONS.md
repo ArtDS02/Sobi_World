@@ -123,9 +123,8 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 ## 7. Còn mở
 - Nhân vật bị che (cả người đi sau) chưa có viền bóng; hiện chỉ mờ vật che đội trưởng.
 - Nước chưa chuyển động, cây chưa lay.
-- Công thức xếp chỗ, tô khối, bóng, ánh sáng còn nằm ở `art_inbox/.codex/map-2d/nen-lien/ghep-thu/` (**ngoài git**,
-  tọa độ và tên asset viết cứng cho góc thử). Khi làm map thật phải chuyển sang `scripts/art/map2d/` hoặc vào game,
-  tham số hóa theo hồ sơ asset.
+- Công cụ ghép, tô khối, bóng, ánh sáng, xuất gói đã ở `scripts/art/map2d/` (cách dùng: `README.md` ở đó). Mới chạy trên
+  hồ sơ góc thử; ảnh nguồn vẫn **ngoài git**; kiểm đường đi theo ô, chưa theo hộp chân.
 - `ho-so.json` chưa có trường bóng và tô khối đủ chi tiết.
 - Quái quay trái / phải: vẽ hai bản hay cách khác (nắng đảo khi lật).
 - Heo đội và Sobi còn lệch phong cách.

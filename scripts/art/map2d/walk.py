@@ -1,0 +1,121 @@
+"""The walk grid of a scene, and the path check on an exported pack.
+
+Grid: the areas traced on the painting (game px), minus the footing of every standing piece. A seal band blocks a
+mouth until one segment breaks.
+
+Check a pack:  py scripts/art/map2d/walk.py --pack <dir> --scene <scene.json>
+Reads only the pack's scene.json for the grid and the start; the places and what is expected of them come from the
+scene profile ("walk" -> "checks"). Exit code 1 when a place is not as expected, 2 when something cannot be read.
+It walks cell to cell, not with the game's feet box, so a one-cell gap counts as open.
+"""
+
+import argparse
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+import profiles
+import shadows
+
+
+def footprints(scene, entries):
+    """Ellipses (cx, cy, rx, ry) in game px that standing pieces and monsters block."""
+    for e in entries:
+        shape = scene.rule(e["file"]).get("block")
+        if e["lop"] != 2 or shape is None:
+            continue
+        k = scene.assets["blocks"][shape]
+        left, right, ground, _ = shadows.footing(scene, e, 0.14)
+        cx, half = (left + right) / 4, (right - left) / 4
+        yield cx, ground / 2 - k["up"], max(k["min_rx"], half * k["rx"]), k["ry"]
+    for monster in scene.monsters:
+        if monster.get("block"):
+            yield tuple(monster["block"])
+
+
+def walk_image(scene, size, blocked, broken_open):
+    spec = scene.data["walk"]
+    mask = Image.new("L", size, 0)
+    pen = ImageDraw.Draw(mask)
+    for poly in spec["areas"]:
+        pen.polygon([tuple(p) for p in poly], fill=255)
+    for cx, cy, rx, ry in blocked:
+        pen.ellipse([cx - rx, cy - ry, cx + rx, cy + ry], fill=0)
+    seal = spec.get("seal")
+    if seal:
+        pen.rectangle(tuple(seal["band"]), fill=0)
+        if broken_open:
+            x = broken_seal_piece(scene)["chan"][0] / 2
+            y0, y1 = seal["mouth_y"]
+            pen.rectangle([x - seal["gap_half_width"], y0, x + seal["gap_half_width"], y1], fill=255)
+    return mask
+
+
+def broken_seal_piece(scene):
+    number = scene.data["walk"]["seal"]["broken"]
+    found = next((e for e in scene.pieces if e.get("ban_vo") and int(e["id"].rsplit("-", 1)[1]) == number), None)
+    if found is None:
+        raise profiles.ProfileError(f"walk.seal.broken = {number}, but no piece with a broken picture has that number")
+    return found
+
+
+def grid(mask, cell):
+    """Rows of '1' walkable / '0' blocked, one cell = `cell` game px (walkable when most of it is)."""
+    small = mask.resize((mask.width // cell, mask.height // cell), Image.Resampling.BOX)
+    px = small.load()
+    return ["".join("1" if px[x, y] > 150 else "0" for x in range(small.width)) for y in range(small.height)]
+
+
+def reachable(rows, cell, start, goal):
+    def open_cell(x, y):
+        return 0 <= y < len(rows) and 0 <= x < len(rows[0]) and rows[y][x] == "1"
+
+    first = (int(start[0] // cell), int(start[1] // cell))
+    if not open_cell(*first):
+        return False
+    seen, todo = {first}, [first]
+    while todo:
+        x, y = todo.pop()
+        for nx, ny in ((x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)):
+            if (nx, ny) not in seen and open_cell(nx, ny):
+                seen.add((nx, ny))
+                todo.append((nx, ny))
+    return (int(goal[0] // cell), int(goal[1] // cell)) in seen
+
+
+def check_pack(pack, checks):
+    """Prints one line per place and returns the number of places that are not as expected."""
+    if not checks:
+        raise profiles.ProfileError("the scene profile lists no walk.checks")
+    failed = 0
+    for item in checks:
+        got = [reachable(pack[key], pack["cell"], pack["start"], item["at"]) for key in ("walk", "walkOpen")]
+        want = [item["closed"], item["open"]]
+        ok = got == want
+        failed += not ok
+        note = "ok" if ok else f"FAIL expected closed={want[0]} seal-open={want[1]}"
+        print(f"{item['label']:16s} closed={got[0]!s:5s} seal-open={got[1]!s:5s} {note}")
+    print(f"walk check: {len(checks)} places, {failed} failing")
+    return failed
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--pack", required=True, type=Path)
+    parser.add_argument("--scene", required=True, type=Path)
+    args = parser.parse_args()
+    try:
+        pack = profiles.read_json(args.pack / "scene.json", "pack scene.json")
+        checks = profiles.read_json(args.scene, "scene profile")["walk"]["checks"]
+        return 1 if check_pack(pack, checks) else 0
+    except KeyError as error:
+        print(f"error: missing field {error}", file=sys.stderr)
+        return 2
+    except profiles.ProfileError as error:
+        print(f"error: {error}", file=sys.stderr)
+        return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main())
