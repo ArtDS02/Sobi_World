@@ -12,6 +12,8 @@ import { readSettingsText } from '../platform/earlySettings';
 import { installCrashHandlers } from '../ui/crashScreen';
 import type { UninBridge } from '../platform/desktop/bridge';
 import { renderStartupError } from '../ui/startupError';
+import { mountWorldLoading } from '../ui/components/worldLoading';
+import { vi } from '../i18n/vi';
 
 async function applyChosenLanguage(): Promise<void> {
   const { language } = parseSettings(await readSettingsText());
@@ -32,8 +34,13 @@ installCrashHandlers(window, {
 
 const root = document.querySelector<HTMLDivElement>('#app');
 if (root) {
+  const loading = mountWorldLoading(root);
+  loading.describe(vi.app.worldLoading.boot);
+  loading.progress(null);
+  loading.show();
   applyChosenLanguage()
+    .then(() => loading.describe(vi.app.worldLoading.boot))
     .then(() => import('./start'))
-    .then((m) => m.start(root))
-    .catch((e: unknown) => root.replaceChildren(renderStartupError(e)));
+    .then((m) => m.start(root, loading))
+    .catch((e: unknown) => loading.showError(renderStartupError(e)));
 }

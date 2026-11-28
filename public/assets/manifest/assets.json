@@ -11697,6 +11697,11 @@
       "asset": "environment/bg_plaza.png"
     },
     {
+      "id": "bg_loading_world",
+      "status": "production",
+      "asset": "environment/bg_loading_world.png"
+    },
+    {
       "id": "bg_adventure_forest",
       "status": "production",
       "asset": "environment/bg_adventure_forest.png"

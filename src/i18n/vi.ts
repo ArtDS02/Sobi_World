@@ -2,6 +2,13 @@ export const vi = {
   app: {
     title: "Sobi World",
     loading: "Đang tải...",
+    worldLoading: {
+      lore: "Mọi sinh vật đều mang một phần Sobi Essence.",
+      boot: "Đang chuẩn bị Sobi World",
+      plaza: "Đang mở Sảnh Sobi",
+      travel: "Đang đến {name}",
+      return: "Đang về Sảnh Sobi",
+    },
     startupError: "Dữ liệu game bị lỗi nên không mở được. Hãy báo nhà phát triển.",
     crashTitle: "Game gặp lỗi",
     crashBody: "Có lỗi bất ngờ xảy ra. Tiến trình đã lưu vẫn an toàn. Bạn có thể tải lại game hoặc chơi tiếp.",

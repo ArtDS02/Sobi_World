@@ -1,5 +1,4 @@
-// Composition root: pick the platform, create the store, mount the DOM UI + Phaser farm, load the save.
-// Loaded by main.ts; importing this module validates the content files.
+// Composition root, loaded by main.ts after language selection to validate the localized content.
 import '@fontsource/baloo-2/500.css';
 import '@fontsource/baloo-2/700.css';
 import type { Clock } from '../core/clock';
@@ -47,13 +46,12 @@ import { realClock } from './runtime';
 import { mountApp, type AppOptions, type MountedApp } from '../areas/farm/ui/app';
 import type { Place } from '../areas/farm/ui/appTypes';
 import { renderManifestError } from '../areas/farm/ui/screens/statusScreen';
-export async function start(root: HTMLElement) {
-  // §11.4: an invalid manifest is a startup error screen (a development bug, not a player state).
+import type { WorldLoading } from '../ui/components/worldLoading';
+import { createWorldLoadingFlow } from './worldLoadingFlow';
+export async function start(root: HTMLElement, loading: WorldLoading) {
   const assets = await loadAssetRegistry();
-  if (!assets.ok) {
-    root.replaceChildren(renderManifestError(assets.message));
-    return;
-  }
+  if (!assets.ok) return loading.showError(renderManifestError(assets.message));
+  loading.art(assets.registry.url('bg_loading_world'));
   // The farm canvas draws text with Baloo 2: have it (bundled, never fetched online) before Phaser.
   await document.fonts.load('700 20px "Baloo 2"', 'Ủn Ỉn Cấp vàng').catch(() => []);
   let clock: Clock = realClock;
@@ -101,6 +99,7 @@ export async function start(root: HTMLElement) {
   const keys = () => settings.getSnapshot().settings.keys;
   const displayChoice = createDisplay(settings, () => store.persistNow(), () => location.reload(), dioramaFellBack);
   const input = createControlInput(document, keys);
+  const loadingFlow = createWorldLoadingFlow(loading, input, store);
   const keySettings = createKeySettings(settings, input);
   // The key hint over the world: scenes report it, the DOM shows it with the player's own keys.
   const promptHost = el('div', { class: 'world-prompt-host' });
@@ -130,7 +129,7 @@ export async function start(root: HTMLElement) {
   // The dock leads into an Area only once the plaza is drawn (before that the game is still loading its art).
   let plazaUp = false; let launched = false; // launched: store.init() done, a later catch-up is the window returning
   // The sky of the day over the world, and the chips that open its panels (GĐ12).
-  let place: string = PLAZA_ID;
+  let place: Place = PLAZA_ID;
   const sky = createWorldSky({ save: () => world.getSnapshot().save, now: () => clock.now(), open: (panel) => app?.openPanel(panel), place: () => place });
   // The Areas' DOM layers live in one overlay the shell places over the world; each HUD shows only in its own Area.
   const overlays = createAreaOverlays({
@@ -153,7 +152,7 @@ export async function start(root: HTMLElement) {
     go: (place) => (place.startsWith('panel:') ? app?.openPanel(place.slice(6) as PanelId) : void flow.go(place)),
     now: () => (fxDev && fxParams ? fxDev.shiftNow(clock.now(), fxParams) : clock.now()),
     reduceMotion: () => store.getSnapshot().save?.settings.reduceMotion ?? false, effects: () => store.getSnapshot().save?.settings.effects ?? 'full',
-    paused: () => app?.isModalOpen() ?? false,
+    paused: () => root.inert || (app?.isModalOpen() ?? false),
     denied: () => director?.denied(),
     weatherScope: sky.weatherScope,
   };
@@ -167,8 +166,9 @@ export async function start(root: HTMLElement) {
       prompt = null;
       showPrompt();
       place = overlays.enter(to);
-      app?.setPlace(place as Place);
+      app?.setPlace(place);
       sky.show();
+      loadingFlow.travel(farmView, place, AREAS.get(to)?.manifest.name.vi ?? '');
     },
   });
   // §12: the desktop shell allows autoplay; the browser build waits for the first gesture.
@@ -253,11 +253,13 @@ export async function start(root: HTMLElement) {
           assets: assets.registry,
           now: () => clock.now(),
           onPick,
-          firstScene: () => ({ key: PLAZA_SCENE_KEY, from: null }),
+          firstScene: loadingFlow.firstScene,
+          onLoadProgress: loadingFlow.onLoadProgress,
         },
         [plaza, garden, aquarium, cloud, adventure, new BattleScene({ read: () => overlays.adventureUi.battleStage(), image: manifestImages(assets.registry) })],
       );
       const view = farmView;
+      loadingFlow.watchPlaza(view);
       bindGardenStage({ enter: () => view.showScene(GARDEN_SCENE_KEY), exit: () => view.sleepScene(GARDEN_SCENE_KEY) });
       bindAquariumStage({ enter: () => view.showScene(AQUARIUM_SCENE_KEY), exit: () => view.sleepScene(AQUARIUM_SCENE_KEY) });
       bindAdventureStage({ enter: () => view.showScene(ADVENTURE_SCENE_KEY), exit: () => view.sleepScene(ADVENTURE_SCENE_KEY) });

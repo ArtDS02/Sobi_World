@@ -110,6 +110,7 @@ export function farmLoadList(
   const framesOf = new Map(assets.manifest.fx.map((r) => [r.id, r.frames]));
   for (const entry of assets.entries()) {
     if (!FARM_SECTIONS.has(entry.section)) continue;
+    if (entry.id === 'bg_loading_world') continue; // decoded by the DOM loading screen
     for (const file of Object.keys(entry.files)) {
       if (SKIPPED_FILES.has(file)) continue;
       if (isSeasonFile(file) && (!season || file !== seasonFile(season))) continue;

@@ -42,12 +42,6 @@
     background: $c-farm-letterbox; // the canvas fills it; seen only before the first frame
   }
 
-  // AM-2 (mock-up): the HUD frames the loading screen; the hint and the tutorial coach wait for it.
-  &__stage[data-farm-loading] ~ &__hint-host,
-  &__stage[data-farm-loading] ~ &__coach-host {
-    visibility: hidden;
-  }
-
   // Tutorial coach card (spec §10.3): top-left, clear of the bottom hint; never covers the farm.
   // Top centre, over the sky between the back-row buildings.
   &__coach-host {
