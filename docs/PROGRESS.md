@@ -16,6 +16,110 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Bước D: prompt dáng map cho 6 loài còn lại của Rừng Sâu
+✅ `art_inbox/.codex/map-2d/PROMPT-QUAI-RUNG-2.md`: lượt 1 Sói Đầu Đàn, Mầm Gai, Rêu Con; lượt 2 Cáo Lửa, Chim Sẻ Sấm, Ếch Sương. Tất cả quay phải; có ảnh kiểm cạnh bụi cây vì hai loài xanh lá dễ lẫn; tự đo bằng `tone.py`. Chạy song song được với `/agent-loop tiếp tục` (Codex chỉ ghi `quai-map-2/`).
+⏭️ Chủ dự án chạy lượt 1 rồi gửi kết quả.
+
+### 2026-11-28 — Bước D đạt: decision 094, lập kế hoạch đưa map 2D vào dự án
+✅ Chủ dự án đi thử, trả lời "đủ tốt, làm tiếp", rồi chọn **làm trọn Rừng Sâu**. Viết `docs/decisions/094-map-2d-nhieu-lop.md` (2D nhiều lớp, Rừng Sâu trước, giữ 2.5D tới khi từng map được chấp nhận) và `docs/agent-loop/map-2d/STATE.md` (U4 sơ đồ + prompt nền làm trước, rồi U2 công cụ, U3 bộ vẽ trong game, U5 ghép).
+⚠️ Chưa viết code cho các đơn vị này, chưa giao agent, chưa commit. (Mục này ghi bổ sung: lần ghi đầu thất bại mà script vẫn báo thành công.)
+👉 Mở phiên mới, gõ `/agent-loop tiếp tục`.
+
+### 2026-11-28 — Bước D: dựng thử góc map 2D trong Phaser
+✅ Chủ dự án nhận Cổ Thụ bản 2 (Sói, Heo Rừng Gai bản 1). Trang thử chỉ dev `tools/map2d/trial.html` (dùng `stepCharacter` của game; không đụng content, manifest, save, bản build); gói thử `art_inbox/.codex/map-2d/game-thu/` do `ghep-thu/xuat-game.py` xuất. Có: sắp theo chân, vật che đội trưởng mờ theo pixel, khu ẩn, phá phong ấn, bật/tắt tha hóa, ánh sáng, vùng chặn, toàn cảnh, hạt bay, quái thở.
+🧪 Kiểm đường đi: khu ẩn, lùm cây, sân tới được; kho chỉ tới được khi phong ấn vỡ. Chụp 9 ca bằng Chrome ngầm, 0 lỗi; sửa rương khu ẩn bị thiếu. FPS 144 (trần màn hình) ở 1600×900 và 1920×1080, AMD Radeon tích hợp.
+⚠️ Chưa phải map trong game: chưa gặp quái vào trận, rương chưa mở được, chưa nối `maps.json`, chưa đo trong Electron / bản đóng gói; nước đứng yên, cây không lay, người đi sau bị che không có viền bóng; heo và nhân vật còn lệch phong cách. Gói thử và script xuất ngoài git. Chưa viết decision chuyển sang 2D.
+⏭️ Chủ dự án đi thử và đánh giá.
+
+### 2026-11-28 — Bước D: soát Cổ Thụ dáng map bản 2
+✅ `map-2d/quai-map/co-thu-v2/` (3 lần, chọn lần 3, 1024 × 864). Claude đặt bản 1 và 2 trên cùng cảnh (`ghep-thu/soat-co-thu.py`, `co-thu-so-sanh.png`): bản 2 dữ hơn, mặt nằm trên nhánh, khe nứt và lõi đọc được ở cỡ nửa màn; đo tông của Codex đạt không cần chỉnh (0,81 / 0,89 lần nền). Claude đề xuất nhận bản 2.
+⚠️ Lõi là viên ngọc cắt mặt đều (do prompt không tả hình); mắt xa gần như mất ở cỡ nhỏ; bản đen trắng mặt khó đọc hơn bản 1. Bản quyền mới soát bằng mắt.
+⏭️ Chờ chủ dự án duyệt; sau đó dựng thử trong game.
+
+### 2026-11-28 — Bước D: prompt vẽ lại Cổ Thụ dáng map
+✅ Chủ dự án chọn **vẽ lại Cổ Thụ** (Sói và Heo giữ bản 1). Viết `art_inbox/.codex/map-2d/PROMPT-CO-THU.md` (nền sửa là bản 1, mặt dữ theo ảnh trận lật, lõi 8–10% bề ngang, khe nứt lớn, vỏ sẫm theo cảnh chuẩn mới, tự đo bằng `tone.py`). Kết quả sẽ ở `quai-map/co-thu-v2/`.
+⏭️ Chủ dự án chạy rồi gửi kết quả.
+
+
+### 2026-11-28 — Bước D: duyệt tông; soát dáng map 3 quái
+✅ Chủ dự án: tông đồng bộ **đạt**. Soát `map-2d/quai-map/` trên cảnh mới (`ghep-thu/soat-quai.py`, so cũ / mới / chỉnh tông ở `quai-can-canh.png`): cả ba hợp cảnh hơn ảnh chiến đấu. Thêm loại `creature`, `wood_creature` vào `forest.json`; Cổ Thụ chỉnh bằng script từ (91, 152) còn (73, 122), không cần vẽ lại vì tông.
+⚠️ Mất so với ảnh trận: Cổ Thụ kém dữ, lõi và vết tha hóa nhỏ; Heo Rừng Gai vuốt trước thành móng; Sói ngậm miệng, tím ngả đỏ hơn, nhỏ ở 960. Bản quyền mới soát bằng mắt. Chưa quyết cách hai hướng quay.
+⏭️ Chờ chủ dự án duyệt từng con.
+
+### 2026-11-28 — Bước D: đồng bộ tông mọi asset và cơ chế ghi bài học
+✅ Chủ dự án: tông màu phải áp cho mọi asset trên mọi map; cần chỗ ghi bài học. `scripts/art/map2d/tone.py` + `styles/forest.json` (giới hạn theo tỷ lệ so với tranh nền; thiếu phân loại thì báo lỗi); 40 asset chặng 2 qua kiểm, 0 lỗi. Ảnh ghép thử dùng chung bước này (bỏ `BARK_TONE` riêng); dựng lại toàn cảnh và `canh-chuan-*.png`, so ở `ghep-thu/soat-tong-mau.png`. Bài học và danh sách kiểm: `docs/maps/MAP_2D_LESSONS.md`, dẫn từ `CLAUDE.md` và proposal §6.
+⚠️ Mới có hồ sơ vùng Rừng, mới thử trên một góc. Script xếp chỗ, tô khối, bóng vẫn ngoài git. Kết quả 3 quái của Codex dựng trên cảnh trước khi đổi tông, chưa soát.
+⏭️ Chờ chủ dự án duyệt tông; sau đó soát 3 quái trên cảnh mới.
+
+### 2026-11-28 — Bước D: hạ tông thân và rễ cây
+✅ Chủ dự án: thân cây vẫn quá sáng so với môi trường. Đo trên cảnh đã chỉnh sáng: mảng sáng của vỏ (p90) 142 / 135 so với đất 112 / 98 (lùm cây / rừng bắc). `khoi.py` thêm `BARK_TONE` (hạ sáng, bớt bão hòa, ngả tím; cây nhỏ chỉ đổi phần gỗ): còn 112 / 103, trung vị 72 / 62. Không vẽ lại. Dựng lại `canh-chuan-*.png` (tham chiếu của `PROMPT-QUAI-MAP.md`).
+⚠️ Khi đưa vào game nên nướng tông này vào ảnh thân.
+⏭️ Chờ chủ dự án duyệt.
+
+
+### 2026-11-28 — Bước D: chủ dự án duyệt ánh sáng; prompt thử dáng map cho 3 quái
+✅ Chủ dự án: bóng và ánh sáng trên ảnh ghép **đạt**. Viết `art_inbox/.codex/map-2d/PROMPT-QUAI-MAP.md` (Sói Đêm, Heo Rừng Gai, Cổ Thụ pha 1; một dáng đứng canh, góc 3/4, nắng trên-trái vẽ sẵn, không bóng đổ; so cũ / mới trên `ghep-thu/canh-chuan-1920.png`, không chỉnh màu). Chưa chạy trên Codex.
+⚠️ Tự quyết: Sói quay phải, Heo Rừng Gai và Cổ Thụ quay trái, vẽ mới chứ không lật. Cách game xử lý hai hướng (vẽ hai bản hay chấp nhận lật) để sau bài thử.
+⏭️ Chủ dự án chạy prompt rồi gửi kết quả.
+
+
+### 2026-11-28 — Bước D: tô khối sáng tối lên chính vật
+✅ Chủ dự án: thân và rễ cũng phải có phần tối theo hướng nắng. Thêm `ghep-thu/khoi.py`: tối dưới tán, tối dần về phía phải theo bề ngang từng hàng, viền tối dưới-phải và viền ấm trên-trái cho từng nhánh, tối ở chân; áp cho cây, tán, đá, bụi, tường, cột, phong ấn và (nhẹ hơn) sinh vật.
+⚠️ Là xấp xỉ theo bóng dáng ảnh, không hiểu hình khối bên trong; vài thân trong rừng tối phía bắc khá sẫm. Khi vào game: nên nướng sẵn vào ảnh, và vật lật ngang phải tô SAU khi lật (cần bản ảnh riêng) để nắng vẫn từ bên trái.
+⏭️ Chờ chủ dự án duyệt.
+
+
+### 2026-11-28 — Bước D: làm lại bóng theo từng nhóm vật
+✅ Chủ dự án: bóng cây không bao bộ rễ, rào phong ấn thiếu bóng. Bóng tách sang `ghep-thu/bong.py`: cây có bóng bao cả bộ rễ (tỷ lệ vùng rễ đo trên ảnh) và bóng gốc riêng cho cây nhỏ; phong ấn, cột cổng, lan can đổ theo hình vật; vách kho có dải bóng; đá, bụi ôm phần dưới; phong ấn hắt ánh tím xuống đất. Giảm bóng bầu dục dưới Cổ Thụ và vạch bóng vòm. Soát bằng `soat-bong-{cay,cong-trinh,da-bui,lum-cay}.png`.
+⚠️ Công thức theo tên asset, chỉnh bằng mắt trên Pillow: khi dựng trong game phải đưa thành hồ sơ bóng của từng asset (`bong` trong `ho-so.json` mới có tron/dai/khong). Hoa thấp, sỏi lớp 1 không có bóng. Bóng vòm cổng rất nhẹ.
+⏭️ Chờ chủ dự án duyệt.
+
+
+### 2026-11-28 — Bước D: sửa bóng, ánh sáng và chỗ đứng trên ảnh ghép
+✅ Chủ dự án chỉ ra: bóng lệch, sinh vật bị vật khác đè, ánh sáng chưa hợp. Sửa: bóng dựng từ phần đế thật của từng vật (bỏ cách lật hình bóng gây tách rời); mặt cầu không còn bị bóng mặt nước phủ; cảnh sáng hơn, nắng ấm trên-trái, tím mát dưới-phải, đốm nắng trong bóng tán, tối rìa nhẹ hơn. `ghep-thu/xep_cho.py` xếp sinh vật vào chỗ trống (lần chạy cuối cả 6 chạm vật khác 0,0%, chân trên đất đi được); đội đi hàng trên đường; dời một tảng đá `da_b-065`; rương kho dời vào khung hở của phong ấn. Cận cảnh soát: `soat-bong-1.png`, `soat-bong-2.png`.
+⚠️ Bóng Cổ Thụ vẫn là bầu dục đặt tay; bóng đá và cây nhỏ nhẹ. Sói không còn đứng sau cây, nên ca che khuất của bài thử (blueprint §7) phải thử khi đi trong game. Phong cách heo, Sobi, quái vẫn lệch.
+⏭️ Chờ chủ dự án duyệt; sau đó prompt thử dáng map cho 3 quái.
+
+
+### 2026-11-28 — Bước D: thử bóng và ánh sáng trên ảnh ghép
+✅ `map-2d/nen-lien/ghep-thu/anh-sang.py` (Pillow, không vẽ lại art): bóng chân, bóng đổ, bóng tán, chỉnh màu nhân vật, vùng sáng, luồng nắng, sương sông, tối rìa, bào tử, lá, lớp tha hóa trên đất. Đã sửa vệt chéo của gradient và bóng Cổ Thụ bị tách gốc.
+⚠️ Claude xem: vật và sinh vật hết lơ lửng, Cổ Thụ hợp tông hơn; heo và Sobi vẫn lệch phong cách rõ, Sói Đêm phẳng và chìm ở 960 × 540; cả cảnh tối hơn bản chưa chỉnh. Ảnh tĩnh, chưa thử bằng Phaser, chưa đo FPS.
+⏭️ Chờ chủ dự án duyệt mức sáng; sau đó prompt thử dáng map cho 3 quái.
+
+
+### 2026-11-28 — Bước D: chủ dự án đánh giá bản ghép 2D đẹp hơn 2.5D
+✅ Chủ dự án: bản ghép trên nền liền **đẹp hơn 2.5D**. Mới xét trên ảnh tĩnh; chưa đi thử trong game, chưa đo FPS, chưa viết decision chuyển sang 2D.
+⚠️ Yêu cầu thêm: quái lạc tông và lệch phong cách với map (đề nghị dáng riêng cho map, cùng phong cách, tông màu, không khí); cần bóng đổ, ánh sáng, hiệu ứng môi trường theo từng map. Epic Battle Fantasy chỉ để tham khảo cách làm, không sao chép hay đưa ảnh của họ vào prompt (định hướng map §1, AGENT_RULES §9).
+⏭️ Claude đề xuất: (1) thử bóng và ánh sáng bằng code trên ảnh ghép, (2) thử dáng map cho 3 quái, (3) đạt mới làm hàng loạt. Chờ chủ dự án.
+
+
+### 2026-11-28 — Bước D: ghép thử vật chặng 2 lên nền liền mới
+✅ `map-2d/nen-lien/ghep-thu/` (`ghep.py`, Pillow, không tốn lượt Codex): dùng `bo-cuc.json` cũ, đặt lại mặt cầu và lan can, dời cổng vòm, đá và lau theo bờ sông mới; bỏ mảnh `bo_dat` (ghép vào thành gờ hai lớp); bản `ghep-them-bui` thêm bụi, đá, hoa thấp có sẵn dọc gờ. Claude chọn bản này.
+⚠️ Còn thấy: mặt cầu phẳng như tấm ván; nhánh dọc gờ chữ L vẫn hơi giống rãnh; hàng cây dưới lặp; lá sen và một phần hoa, sỏi lớp 1 cũ chưa đặt lại. Chưa làm mặt nạ đi được, chưa kiểm che khuất lại, chưa vào game, chưa đo FPS.
+⏭️ Chờ chủ dự án đánh giá so với bản 2.5D.
+
+
+### 2026-11-28 — Bước D: soát nền liền lượt đầu của Codex
+✅ `map-2d/nen-lien/` (3 lần vẽ, chọn lần 3, nguồn 1672 × 941). Claude xem nền 3072, ảnh lưới, ảnh tỷ lệ, cận cảnh và lần 1: liền mạch, không chắp vá, bám sơ đồ, Cổ Thụ nằm gọn trong sân.
+⚠️ Kém tranh B: mềm nét; vân đất gợn đều khắp; thảm cỏ phẳng; sân và đường vuông (một phần do sơ đồ của Claude); gờ đất ở vài đoạn dễ đọc thành rãnh. Đường hẹp 3,7–3,9 ô và góc sân bo: Claude đề xuất không vẽ lại chỉ vì hai điểm này.
+⏭️ Đề xuất ghép vật chặng 2 lên nền bằng script (không tốn lượt Codex) rồi mới đánh giá đẹp. Chờ chủ dự án.
+
+
+### 2026-11-28 — Bước D: chốt lớp nền là một tranh liền, viết prompt mới
+✅ Chủ dự án chốt: **không ghép mặt đất từ các ô ảnh đất** (chắp vá, xấu); mặt đất là một tranh liền, các lớp khác đặt lên trên. Viết `art_inbox/.codex/map-2d/PROMPT-NEN.md` (chỉ vẽ nền, tối đa 3 lần cả tấm, cấm ghép và vẽ địa hình bằng script, rồi dừng) và sơ đồ `tham-chieu/so-do-nen.png` chỉ có địa hình (`ve-so-do-nen.py`). `PROMPT.md` cũ đánh dấu ngừng dùng. Thư mục này ngoài git.
+⚠️ Tự quyết: gờ thấp (tối đa khoảng 1 ô) vẽ liền vào nền; cầu, vách kho là ảnh riêng; nền ra từ một ảnh gốc, phóng 3072 × 1728 (64 px/ô, code hiện zoom ×1), chưa làm lượt vẽ nét theo mảnh. `ADVENTURE_STORY_MAP_PROPOSAL.md` §6.6–6.7 (bo mềm ranh giới, che đường nối) chưa sửa theo quyết định này. Chưa chạy trên Codex.
+⏭️ Chủ dự án chạy prompt. Nền đạt thì mới ghép vật giữ lại của chặng 2, làm mặt nạ đi được và tọa độ.
+
+### 2026-11-28 — Bước D: prompt map 2D của Claude lệch tài liệu về lớp nền
+⚠️ Chủ dự án thấy bộ ảnh chặng 2 khác ý tưởng. Đối chiếu: `docs/maps/SOBI_ADVENTURE_NEW_MAP_DIRECTION.md` §4.1, §15.5 yêu cầu **nền là một bức tranh địa hình liền**, cấm quay lại cắt / ghép tile địa hình; `ADVENTURE_STORY_MAP_PROPOSAL.md` §6, §8 yêu cầu nhiều lớp, vật đứng vẽ riêng, không cắt lớp từ tranh tổng thể. Không trang nào yêu cầu ô nền lặp. Mục G1–G5 trong `art_inbox/.codex/map-2d/PROMPT.md` (4 ô nền lặp, 6 đoạn viền) do Claude tự thêm; Claude không đọc trang định hướng khi viết. Hệ quả: nền là các mảng đa giác lát texture; lượt sửa (cũng do Claude đề xuất) không chữa được.
+⏭️ Đề xuất: giữ vật lớp 2–4 của chặng 2; thay lớp nền bằng một tranh địa hình liền vẽ theo sơ đồ khối, lấy tranh B làm phong cách. Chờ chủ dự án xác nhận hướng.
+
+### 2026-11-28 — Bước D: soát bộ asset chặng 2 (map 2D, phương án B)
+✅ Chủ dự án chạy chặng 2 theo B. 50 PNG; bản dựng ghép từ asset thật (tranh chuẩn chỉ dùng ở ảnh so sánh). Claude xem bản dựng, ba cảnh che khuất / khu ẩn và 16 mảnh chính trên nền đỏ: vật đứng (cây, vòm, vách, bờ đất, tán phủ) sạch và đẹp; thứ tự che khuất và khu ẩn đúng.
+⚠️ Bản dựng kém tranh B: nước phẳng một màu; mặt cầu là tấm ván không bề dày, lan can mảnh; mép đất nhòe thành mảng; nền trống và phẳng; hàng cây dưới lặp rõ; phong ấn chỉ cao khoảng 1 ô (quy cách 3) nên thấp hơn heo; bản vỡ chỉ còn hai trụ.
+⚠️ Cho việc đưa vào game: hình đường, sông, sân là công thức trong `cong-cu/dung-goc-thu.py`, vị trí vật ghi cứng trong script, không có trong `ho-so.json`. Đề xuất Codex xuất lớp nền dựng sẵn (80 px/ô), `bo-cuc.json` và mặt nạ đi được.
+⏭️ Đề xuất một lượt sửa trước khi viết phần dựng map trong game. Chờ chủ dự án.
+
 ### 2026-11-28 — Adventure: đưa art Tàn Tích vào game; sửa lỗi quái tàng hình trong trận
 ✅ Chủ dự án duyệt gói Tàn Tích. Nhập `stone_sentinel`, `rune_wisp`, `tide_wraith`, `ember_idol`, `shadow_priest`, `mimic_ruins` (id art mới `enemy_mimic_ruins`; `enemy_mimic` không còn quái nào dùng), `ancient_guardian` hai pha (`enemy_ancient_guardian_p2`); nhập lại `drift_jelly` bản cắt to; sân `bg_battle_ruins`, `bg_battle_ruins_boss`. Tư thế lấy đà của trùm: pha 1 dùng hình `intro`, pha 2 dùng `cast` (gói mới không vẽ riêng). Công cụ nhập tự thử lại khi Windows từ chối ghi (`OSError 22`).
 ✅ **Lỗi có sẵn** (`battleMoves.ts`): chiêu cho thân rời sân rồi hiện lại (`shadow_bite`, `shadow_dance`, `meteor`, `spike_volley`) làm thân tàng hình **từ đầu lượt** tới khi chiêu chạy. Rất có thể là khung không thấy Người Đá ghi ngày 2026-11-27 (chưa tái hiện riêng ở Núi). Có test.

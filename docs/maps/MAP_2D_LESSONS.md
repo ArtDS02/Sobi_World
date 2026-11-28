@@ -1,0 +1,131 @@
+# Map 2D nhiều lớp: bài học và danh sách kiểm
+
+**Đọc toàn bộ file này trước khi làm bất cứ việc gì cho một map 2D** (prompt vẽ, ghép, ánh sáng, dựng trong game).
+Rút từ bài thử góc Rừng Sâu (2026-11-28). Trạng thái bài thử: chủ dự án thấy đẹp hơn 2.5D và đã duyệt bóng /
+ánh sáng ở vòng trước khi hạ tông thân cây và đồng bộ tông; **chưa dựng trong game, chưa đo FPS, chưa có decision
+chuyển hẳn sang 2D.**
+
+## 0. Quy tắc cập nhật (bắt buộc)
+- Chủ dự án chỉ ra một lỗi, hoặc một lượt làm hỏng: **ngay trong lượt đó** thêm một dòng vào §6 (lỗi → nguyên nhân
+  → cách tránh). Nếu thành quy tắc thì sửa luôn §1–§5; nếu đo được thì đưa vào script kiểm.
+- Không ghi trạng thái công việc ở đây (việc đó của `docs/PROGRESS.md`).
+- Quy tắc nào hết đúng thì sửa hoặc xóa, không để hai quy tắc trái nhau.
+
+## 1. Cách dựng map
+| Lớp | Cách làm |
+|---|---|
+| Mặt đất | **Một tranh địa hình liền**, vẽ trọn trong một lần. **Cấm ghép từ ô ảnh đất, đoạn viền hay công thức script** (chủ dự án đã bác: chắp vá, xấu) |
+| Sát đất | mặt cầu, hoa thấp, sỏi, lá sen: ảnh riêng |
+| Vật đứng, trên đầu, lớp phủ khu ẩn | ảnh riêng, sắp theo điểm chân |
+| Bóng, ánh sáng, không khí, tha hóa | do game / code tạo, **không vẽ chết vào nền** (tha hóa phải thanh tẩy được) |
+
+Thứ tự làm, mỗi bước chủ dự án duyệt rồi mới sang bước sau (đỡ tốn lượt vẽ):
+1. Sơ đồ khối **chỉ có địa hình**: không chữ, không lưới, không vật đứng, đường mép lượn nhẹ. Sân đừng vẽ thành
+   hình chữ nhật vuông vức, vì tranh sẽ chép theo.
+2. Vẽ nền (mẫu prompt: `art_inbox/.codex/map-2d/PROMPT-NEN.md`). Tối đa 3 lần, hỏng thì vẽ lại cả tấm.
+3. Vẽ vật rời, rồi ghép thử bằng script (không tốn lượt vẽ).
+4. **Đồng bộ tông** (§2) → xếp chỗ (§3) → tô khối và đổ bóng (§4) → soát (§5).
+5. Dáng map cho quái (mẫu: `PROMPT-QUAI-MAP.md`).
+6. Dựng trong game bằng dữ liệu thử, không đụng save thật; đo FPS; thử đi sau / trước vật.
+
+Trong prompt: nói rõ tham chiếu nào dùng để làm gì và **không** dùng để làm gì. Không yêu cầu phương pháp nào mà tài
+liệu định hướng không yêu cầu. Không đưa ảnh game khác vào prompt hay `asset/` (decision 048).
+
+## 2. Tông màu: mọi asset đặt lên map đều phải qua
+- Công cụ: `scripts/art/map2d/tone.py`, hồ sơ từng vùng `scripts/art/map2d/styles/<vùng>.json`.
+- Giới hạn là **tỷ lệ so với chính tranh nền của map**, nên dùng lại được cho map sáng hay tối hơn.
+- Dáng map của quái: đặt tên `quai/<id>`; loại `creature`, riêng quái thân gỗ `wood_creature` (giới hạn gần vỏ cây).
+- Loại asset: `bark` (vỏ, rễ: tối hơn đất), `foliage`, `sapling` (lá + gỗ trong một ảnh), `stone`, `wood`, `magic`
+  (giữ phần phát sáng), `accent` (hoa, dấu gợi ý: được nổi hơn một chút), `character` và `pickup` (giữ nguyên: phải
+  nổi khỏi nền).
+- Asset mới **bắt buộc thêm mẫu tên vào hồ sơ**; thiếu thì script báo lỗi.
+- Kiểm (mã thoát 1 nếu có file sai):
+  `py scripts/art/map2d/tone.py --style forest --ground <nền.png> --assets <thư mục asset> [--only a.png,b.png]`
+- Vùng mới: chép `forest.json`, đổi `shade_tint` theo không khí vùng, chỉnh giới hạn nếu cần, **duyệt trên cảnh đã
+  ghép** chứ không chỉ dựa vào số.
+- Thứ tự: đồng bộ tông trước, rồi mới tô khối sáng tối. Khi dựng trong game, nướng sẵn kết quả vào ảnh.
+- Prompt vẽ asset mới: đính kèm cảnh đã đồng bộ tông làm chuẩn màu.
+
+## 3. Chỗ đứng
+- Sinh vật không được bị cây, rễ, đá đè vô lý và không chồng lên nhau. Đo bằng pixel, **không xếp bằng mắt**; chừa
+  khoảng hở khoảng 14 px (nguồn 80 px/ô); chân đứng trên đất đi được (bài thử: `ghep-thu/xep_cho.py`).
+- Muốn có ca "quái nấp sau vật": chỉ che phần dưới hoặc đuôi, mặt và phần lớn thân phải thấy rõ. Rễ vắt ngang thân
+  bị đọc là lỗi.
+- Đội đi thành hàng trên đường, cùng hướng.
+- Đổi nền thì phải đặt lại cầu, cổng, vật bờ sông theo hình mới; không dùng lại tọa độ của sơ đồ.
+- Nền đã vẽ gờ thì không đặt thêm mảnh gờ rời (thành hai lớp). Che gờ bằng bụi, đá.
+
+## 4. Ánh sáng (nắng từ trên bên trái)
+Hai phần, **thiếu một là hỏng**: tô khối lên chính vật, và bóng trên đất.
+
+**Trên vật** (bài thử: `ghep-thu/khoi.py`): thân tối dưới tán; tối dần về phía phải theo bề ngang từng hàng; mỗi
+nhánh có mép tối dưới-phải và mép ấm trên-trái; tối ở chân. Áp cho mọi vật, sinh vật nhẹ hơn. Vật lật ngang phải tô
+**sau khi lật** (hoặc có ảnh riêng), nếu không nắng bị đảo.
+
+**Bóng đất** (bài thử: `ghep-thu/bong.py`), dựng từ **phần đế thật** của vật, luôn chồng lên đế:
+
+| Nhóm | Bóng |
+|---|---|
+| Cây lớn | bao **cả bộ rễ** (đo tỷ lệ vùng rễ theo chiều cao ảnh: 0,30–0,36), thêm bóng tán ngả dưới-phải |
+| Cây nhỏ | vùng bóng rộng hơn gốc nhiều, nếu không gần như không thấy |
+| Rào, phong ấn, lan can | đổ theo hình, chân trụ đậm; phép thuật hắt màu xuống đất |
+| Vách, tường | dải bóng dọc phía khuất nắng |
+| Đá, bụi | ôm theo phần dưới + vũng bóng |
+| Sinh vật | vệt đậm sát chân + vệt mềm ngả dưới-phải |
+| Cầu | bóng mặt cầu chỉ rơi xuống nước (chặn bằng mặt nạ nước), lan can đổ lên mặt cầu |
+
+**Không khí:** đủ sáng để đọc đường (đừng để thành đêm); một lớp chỉnh chung buộc nền và vật; nắng ấm trên-trái,
+tím mát dưới-phải; đốm nắng **chỉ** trong bóng tán; tối rìa nhẹ. Hiệu ứng phủ lên sinh vật yếu hơn (khoảng một phần
+ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
+
+## 5. Soát trước khi gửi chủ dự án
+1. `tone.py` không còn file lỗi.
+2. Mọi **loại** vật có ảnh cận cảnh trước / sau ở cỡ nguồn (`ghep-thu/soat-bong.py`); xem hết, không chỉ vài chỗ.
+   Loại asset mới thì thêm vào danh sách soát.
+3. Với từng loại, hỏi: bóng có **bao hết đế** và dính vào vật không? vật có mặt sáng và mặt tối không? tông có chìm
+   vào nền không?
+4. Không sinh vật nào bị đè (số đo chạm ≤ 1%).
+5. Xem toàn cảnh ở 1920 và 960: đọc được đường, đội, quái.
+6. Nói rõ phần nào mới thử trên ảnh tĩnh, phần nào chưa kiểm.
+
+## 6. Nhật ký bài học
+| Lỗi | Nguyên nhân | Cách tránh |
+|---|---|---|
+| Nền thành mảng đa giác lát hoa văn (3 lượt vẽ hỏng) | prompt tự thêm ô nền lặp và đoạn viền; không đọc tài liệu định hướng | đọc đủ tài liệu trước khi viết prompt; mặt đất là một tranh liền |
+| Quái lạc phong cách | dùng thẳng ảnh chiến đấu (nhìn ngang, rực, viền sáng) | dáng map riêng, vẽ theo cảnh đã chỉnh sáng |
+| Bóng tách khỏi vật | lật nguyên bóng hình quanh đường chân | dựng bóng từ phần đế thật |
+| Bóng cây như dán dưới gốc | chỉ đổ theo dải pixel thấp nhất | bao cả bộ rễ |
+| Phong ấn không có bóng | chỉ làm bóng hai chân trụ | bóng đổ theo cả khung |
+| Thân, rễ sáng đều dù đất có bóng | mới đổ bóng đất, chưa tô khối vật | làm cả hai phần ở §4 |
+| Sói bị rễ đè | đặt tọa độ bằng tay | đo chồng lấp |
+| Thân cây quá sáng; sau đó cầu, đá, cổng cũng lệch | asset vẽ riêng nên mỗi cái một tông; sửa lẻ từng loại | đồng bộ tông cho **mọi** asset bằng một bước chung |
+| Mặt cầu bị sẫm bẩn | bóng cho mặt nước phủ cả mặt cầu | chặn bóng bằng mặt nạ nước, vẽ cầu sau |
+| Vệt chéo đen trên sinh vật | xoay gradient làm lộ góc đen | cắt hình vuông bên trong sau khi xoay |
+| Chủ dự án phải chỉ từng chỗ thiếu bóng | chỉ soát vài chỗ | soát đủ mọi loại (§5) |
+| Cổ Thụ dáng map sáng hơn cây quanh nó | cảnh chuẩn bị đổi tông sau khi đã gửi prompt quái | **khóa tông cảnh trước, rồi mới gửi prompt vẽ**; đổi cảnh chuẩn thì báo ngay lượt vẽ nào đang dùng bản cũ |
+| Quái dáng map kém dữ, dấu tha hóa mờ | prompt dặn tha hóa "dịu hơn", đứng canh không gầm, mà không nêu phải giữ độ đe dọa | dặn giữ mặt dữ và điểm nhận dạng đọc được (trùm: mắt, lõi phải thấy ở 960); chỉ bỏ độ chói và viền sáng |
+| Lõi tha hóa của trùm thành viên ngọc cắt mặt đều | prompt chỉ nêu cỡ lõi (8–10% bề ngang), không tả hình | tả cả hình dạng: cụm tinh thể thô, cạnh không đều, mọc từ trong gỗ / đá |
+| Cách ghép lớp bị hiểu lệch | suy diễn tài liệu rồi nói như điều đã ghi | phân biệt rõ điều tài liệu ghi và điều suy ra; hỏi khi hai tài liệu khác nhau |
+
+| Khu ẩn mở ra không có rương | bộ xuất lấy danh sách của trạng thái đóng, bỏ mất vật chỉ hiện khi mở | xuất **mọi trạng thái** của từng vật; kiểm từng trạng thái bằng ảnh trong game |
+| FPS đo trong khung xem của app ra 1–9 | khung xem bị hãm khung hình | đo FPS bằng Chrome riêng (Playwright, GPU thật) và ghi rõ card, độ phân giải |
+
+## 6b. Dựng thử trong game
+- Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
+- Nướng sẵn vào ảnh: tông, khối sáng tối (sau khi lật), lớp chỉnh chung, bóng cố định vào nền. Để riêng: tha hóa, bóng
+  phong ấn, bóng quái, ánh sáng phủ, vật đổi trạng thái.
+- Vùng đi được vẽ **theo tranh đã vẽ** rồi trừ chân từng vật; xuất ảnh chồng vùng chặn để soát, và kiểm bằng đường
+  đi: mỗi khu tới được, khu khóa không tới được.
+- Ca phải chụp: sau thân cây, trước thân cây, qua cổng, khu ẩn mở (đủ vật), khu khóa đóng và đã mở.
+
+## 7. Còn mở
+- Nhân vật bị che (cả người đi sau) chưa có viền bóng; hiện chỉ mờ vật che đội trưởng.
+- Nước chưa chuyển động, cây chưa lay.
+- Công thức xếp chỗ, tô khối, bóng, ánh sáng còn nằm ở `art_inbox/.codex/map-2d/nen-lien/ghep-thu/` (**ngoài git**,
+  tọa độ và tên asset viết cứng cho góc thử). Khi làm map thật phải chuyển sang `scripts/art/map2d/` hoặc vào game,
+  tham số hóa theo hồ sơ asset.
+- `ho-so.json` chưa có trường bóng và tô khối đủ chi tiết.
+- Quái quay trái / phải: vẽ hai bản hay cách khác (nắng đảo khi lật).
+- Heo đội và Sobi còn lệch phong cách.
+- Độ nét: nguồn vẽ 1672 px phóng 3072; chưa quyết lượt vẽ nét.
+- Bản đề xuất `docs/ADVENTURE_STORY_MAP_PROPOSAL.md` §6.6–6.7 chưa cập nhật theo §1.

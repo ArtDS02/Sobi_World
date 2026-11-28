@@ -174,6 +174,9 @@ Cần rà thêm: map Thác Rêu đang dùng lại trùm Cổ Thụ, trong khi n�
 
 ## 6. Map: 2D nhiều lớp ✅
 
+> Khi làm map, đọc `docs/maps/MAP_2D_LESSONS.md` trước. Từ 2026-11-28: **mặt đất là một tranh liền**, không ghép từ
+> ô ảnh đất; quy tắc ở file đó thắng §6.6–6.7 khi khác nhau.
+
 Chủ dự án đề xuất cách ghép nhiều lớp và đồng ý với các chỉnh sửa dưới đây.
 
 ### 6.1. Các lớp
