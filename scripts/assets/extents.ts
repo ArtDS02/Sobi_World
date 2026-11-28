@@ -74,7 +74,10 @@ export function measureExtents(root = '.'): Extents {
 
   const enemies = (json(join(root, 'content/adventure/enemies.json')) as { enemies: { art: string }[] }).enemies;
   const arts: Record<string, Extent> = {};
-  for (const art of [...new Set(enemies.map((e) => e.art))].sort()) {
+  // A boss's later phases are drawn in its place in battle: measured too, for how high each one reaches.
+  const fx = json(join(root, 'content/adventure/battle_fx.json')) as { creatures: Record<string, { phases?: string[] }> };
+  const drawnArts = enemies.flatMap((e) => [e.art, ...(fx.creatures[e.art]?.phases ?? [])]);
+  for (const art of [...new Set(drawnArts)].sort()) {
     const m = drawn(art);
     const battle = rigDrawing(art) ?? fitted(paths.has(`cb_${art}_idle`) ? `cb_${art}_idle` : art);
     arts[art] = { map: [m.w, m.h, m.x1 - m.x0, m.y1 - m.y0, m.h - m.y1], battle };

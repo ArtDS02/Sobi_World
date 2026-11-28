@@ -18,6 +18,13 @@ $adv-elements: (
   light: #e9c45f,
   void: #2f6c66,
 );
+// The bottom margin of a scaled unit's name plate, for a unit box of `$box`. The first value puts the plate on top of the
+// drawing (--unit-air); the second is the lowest margin that still leaves a plate 3.2rem tall under the field's top edge
+// (--spot-y = the feet, % of the field). The smaller (more negative) one wins.
+@function plate-drop($box) {
+  @return unquote('min(calc(var(--unit-air, 0) * -#{$box}), calc(var(--spot-y, 100) * 1cqh - var(--unit-scale, 1) * #{$box} - 3.2rem))');
+}
+
 $adv-cream: #fdf4de;
 $adv-cream-2: #f7e8c6;
 $adv-wood: #8a5a2b;
@@ -843,7 +850,8 @@ $adv-pink: #ef5a78;
   &__tools { position: absolute; top: 1rem; right: 0; z-index: 30; display: grid; gap: 2px; justify-items: end; .adv-round { transform: scale(0.85); transform-origin: right center; } }
 
   // ---- the field: feet on the ground (under the effects canvas, battleStage.ts)
-  &__field { position: absolute; top: 0.5rem; right: 5rem; bottom: 8.4rem; left: 1rem; z-index: 10; pointer-events: none; }
+  // A size container: a name plate reads the field's height (cqh) to stay inside it (plate-drop).
+  &__field { position: absolute; top: 0.5rem; right: 5rem; bottom: 8.4rem; left: 1rem; z-index: 10; pointer-events: none; container-type: size; }
 
   // The effects canvas of the battle stage: over the field, under the banner, the dock and the turn bar; never takes a click.
   &__fxcanvas { position: absolute; inset: 0; z-index: 12; display: none; width: 100%; height: 100%; pointer-events: none; &.is-on { display: block; } &.is-ground { z-index: 9; } }
@@ -884,8 +892,9 @@ $adv-pink: #ef5a78;
   &__body.is-hurt &__unit-hurt { opacity: 1; }
   &__body.is-hurt &__face:has(&__unit-hurt) > &__unit-art:not(&__unit-hurt) { opacity: 0; }
   // Every creature is drawn looking right (motionProfiles.ART_FACING): a unit is mirrored only when its picture looks the wrong way.
-  // A scaled box leaves more air over the picture: the name plate comes down by the extra.
-  &__unit[style*='--unit-scale'] &__plate { margin-bottom: calc(var(--unit-air, 0) * -10rem); }
+  // A scaled box leaves more air over the picture: the name plate comes down by the extra (up, when a later phase is taller
+  // than its box), and further when it would leave the top of the field, where the turn bar is.
+  &__unit[style*='--unit-scale'] &__plate { margin-bottom: plate-drop(10rem); }
   &__unit.is-mirrored &__face { transform: scaleX(-1); }
   // The Phaser battle stage draws the fighters (decision 042): the DOM keeps their boxes (the layout, the markers) but not their pictures.
   .adventure-host.has-stage &__face { visibility: hidden; }
@@ -895,6 +904,8 @@ $adv-pink: #ef5a78;
   // ---- nameplate over the head
   &__plate {
     position: relative;
+    // Never stretched: pulled down further than its own height, the grid row is empty and a stretched plate grew to fill the pull.
+    align-self: end;
     display: grid;
     gap: 2px;
     min-width: 8.5rem;
@@ -906,7 +917,8 @@ $adv-pink: #ef5a78;
     border-radius: 0.7rem;
     box-shadow: 0 2px 6px rgba(40, 24, 8, 0.22);
   }
-  &__unit--enemy &__plate { border-color: rgba(154, 106, 214, 0.6); }
+  // An enemy's name row also carries its rank, elements and corruption pips: it may grow wider before the name is cut.
+  &__unit--enemy &__plate { max-width: 14rem; border-color: rgba(154, 106, 214, 0.6); }
   &__unit.is-boss &__plate { min-width: 12rem; max-width: 14rem; }
   &__unit.is-active &__plate { border-color: #f5a623; box-shadow: 0 0 0 2px rgba(255, 210, 90, 0.6), 0 2px 6px rgba(40, 24, 8, 0.22); }
 
@@ -1285,7 +1297,7 @@ $adv-pink: #ef5a78;
 
 @include mq-short {
   .adventure-ui__unit-art { width: calc(6.5rem * var(--unit-scale, 1)); height: calc(6.5rem * var(--unit-scale, 1)); }
-  .adventure-ui__unit[style*='--unit-scale'] .adventure-ui__plate { margin-bottom: calc(var(--unit-air, 0) * -6.5rem); }
+  .adventure-ui__unit[style*='--unit-scale'] .adventure-ui__plate { margin-bottom: plate-drop(6.5rem); }
   .adventure-ui__field { bottom: 7.4rem; }
   .adventure-ui__dock { grid-template-columns: 19rem minmax(0, 1fr) 6.5rem; }
   .adventure-ui__attack { width: 6.5rem; height: 6.5rem; .adv-icon { width: 2.2rem; height: 2.2rem; } }

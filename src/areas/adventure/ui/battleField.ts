@@ -114,7 +114,7 @@ export function unitOnField(
       class: `adventure-ui__unit adventure-ui__unit--${u.side}${u.active ? ' is-active' : ''}${down ? ' is-down' : ''}${can ? ' is-aimable' : ''}${u.boss ? ' is-boss' : ''}${u.elite ? ' is-elite' : ''}${giant ? ' is-giant' : ''}${u.corrupted ? ' is-corrupted' : ''}${mirrored(u.art, u.side) ? ' is-mirrored' : ''}`,
       attrs: {
         role: 'group',
-        style: `left:${spot.x}%;top:${spot.y}%;z-index:${Math.round(spot.y) + (can ? AIM_Z_LIFT : 0)}${look ? `;--unit-scale:${look.scale.toFixed(3)};--unit-air:${look.air.toFixed(3)}` : ''}`,
+        style: `left:${spot.x}%;top:${spot.y}%;z-index:${Math.round(spot.y) + (can ? AIM_Z_LIFT : 0)}${look ? `;--unit-scale:${look.scale.toFixed(3)};--unit-air:${look.air.toFixed(3)};--spot-y:${spot.y}` : ''}`,
         'aria-label': `${u.name} ${u.hpText}`,
         title: u.intent ? `${u.name}: ${u.intent}` : u.name,
         'data-unit': u.id,

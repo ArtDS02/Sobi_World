@@ -53,7 +53,18 @@ describe('monster size ranks', () => {
 
   it('a later phase keeps the body scale of its boss', () => {
     expect(baseArt('enemy_old_treant_p2')).toBe('enemy_old_treant');
-    expect(battleLook('enemy_magma_drake_p2', 'boss')).toEqual(battleLook('enemy_magma_drake', 'boss'));
+    expect(battleLook('enemy_magma_drake_p2', 'boss')!.scale).toBe(battleLook('enemy_magma_drake', 'boss')!.scale);
+  });
+
+  it('a later phase hangs its name plate from its own top, even above the box', () => {
+    const first = battleLook('enemy_abyss_kraken', 'boss')!;
+    const second = battleLook('enemy_abyss_kraken_p2', 'boss')!;
+    const [, , top] = EXTENTS.arts.enemy_abyss_kraken_p2!.battle;
+    expect(second.scale).toBe(first.scale);
+    expect(second.air).toBeCloseTo(second.scale * (1 - top / 512), 5);
+    // The kraken's two raised arms stand taller than the 512 box its first phase fits in.
+    expect(second.air).toBeLessThan(0);
+    expect(first.air).toBeGreaterThan(0);
   });
 
   it('only the leader wears the rank of its group; a boss species always does', () => {

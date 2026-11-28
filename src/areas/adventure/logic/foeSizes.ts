@@ -55,7 +55,7 @@ export function mapDrawing(art: string, rank: FoeRank): MapDrawing {
 export interface BattleLook {
   /** The unit's box over a party member's box. */
   scale: number;
-  /** The empty height between the box's top and the drawing's top, in party boxes (0 when the drawing reaches it). */
+  /** The empty height between the box's top and the drawing's top, in party boxes (negative when the drawing rises above the box). */
   air: number;
 }
 
@@ -66,7 +66,9 @@ const BOX_UNITS = 512;
 export function battleLook(art: string, rank: FoeRank): BattleLook | null {
   const b = EXTENTS.arts[baseArt(art)]?.battle;
   if (!b) return null;
-  const [w, h, top] = b;
+  const [w, h] = b;
   const scale = ((AB.foes.classes[rank].battle * EXTENTS.pig) / Math.sqrt(w * h)) * sideFit(w / h);
-  return { scale, air: Math.max(0, scale * (1 - top / BOX_UNITS)) };
+  // The body scale is the boss's; how high it reaches is the drawing of the phase on the field.
+  const top = (EXTENTS.arts[art]?.battle ?? b)[2];
+  return { scale, air: scale * (1 - top / BOX_UNITS) };
 }
