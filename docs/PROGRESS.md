@@ -16,6 +16,20 @@
 
 ## Nhật ký
 
+### 2026-11-28 — Adventure: sửa bảng tên quái trong trận
+✅ Bảng cao bất thường: bảng bị kéo giãn trong lưới khi phần kéo xuống (`--unit-air`) lớn hơn chính nó → `align-self: end`. Bảng quái to trôi lên thanh lượt hoặc ra ngoài màn → không vượt mép trên sân (`plate-drop`, đọc chiều cao sân bằng `cqh`). Pha 2 của trùm lấy đỉnh từ hình của chính nó (`art_extents.json` đo thêm 3 hình pha 2; tỷ lệ thân vẫn theo pha 1). Bảng quái được rộng tới 14rem để tên không bị cắt.
+🧪 Đo và chụp 5 trận Biển trên save tạm ở 1600×900; một phần số trận ở 1280×640 và 1024×640: bảng cao 43–45 px, không cắt tên, không đè thanh lượt, 0 lỗi trang.
+⚠️ Màn thấp: bảng của quái cỡ lớn đè lên đỉnh hình; hình Rương Giả vẫn bị thanh lượt che một phần (do cỡ bậc, 090). Ở 1024×640 biểu tượng ý định của một con có thể đè mép bảng con bên cạnh. Chưa xem: trùm Rừng, Núi, Tàn Tích, lúc đang nhắm mục tiêu.
+
+### 2026-11-28 — Adventure bước D: prompt Codex cho bài thử map 2D
+✅ `art_inbox/.codex/map-2d/PROMPT.md` (ngoài git) cùng sơ đồ khối 48 × 27 ô, tranh Rừng Sâu hiện tại và ảnh chụp cỡ đội. Hai chặng: 3 phương án tranh chuẩn → chủ dự án chọn → bộ asset thử kèm `ho-so.json` và ảnh dựng lại.
+⚠️ Tự quyết: góc thử rộng 48 × 27 ô (khoảng 1,5 màn), sân canh 17 × 10 ô, cổng vòm đặt trên nhánh đường đi lên. Chưa chạy trên Codex. Chưa viết code dựng map 2D.
+
+### 2026-11-28 — Chủ dự án duyệt cổng A (089) và bước C (sơ đồ canh giữ)
+✅ Decision 089 chuyển sang đã duyệt (bỏ số cỡ cũ, phạm vi gồm Rừng, Núi, Biển); 1.3 và 1.4 giữ như đang chạy. Sơ đồ canh giữ duyệt cả 6 mục, Thác Rêu chọn Heo Rừng Gai (decision 093). Chỉ sửa tài liệu.
+⚠️ Các mục "Chưa kiểm" của 089 (rà bản quyền đầy đủ, FPS, bản desktop, màn thấp) vẫn chưa làm. Cổng cỡ quái bước B (090) chưa được nói tới.
+⏭️ Bước D: cần tranh chuẩn góc thử Rừng Sâu và bộ ảnh thử (Codex vẽ). Bước E còn mảnh nguyên tố.
+
 ### 2026-11-28 — Adventure: đưa art Biển vào game (8 quái, 2 sân trận)
 ✅ Chủ dự án duyệt gói Biển. Nhập `reef_crab`, `salt_gull`, `coral_eel`, `drift_jelly`, `brine_wraith`, `shell_knight`, `mimic_coast` (id art mới `enemy_mimic_coast`), `abyss_kraken` hai pha (`enemy_abyss_kraken_p2`, `phases` trong `battle_fx.json`); sân `bg_battle_coast`, `bg_battle_coast_boss`. 112 dòng manifest. Rig mượn: Bọ Giáp (cua, ốc), Chim Sẻ Sấm (mòng), `tide_wraith` (lươn, sứa, hồn nước), Rương Giả Rừng, Cổ Thụ (trùm).
 🧪 `npm run check` xanh (213 file, 2680 test). Chụp trong game trên save tạm 1600×900: 5 trận (3 trận phủ đủ 7 quái, trùm pha 1 và pha 2) có vài khung Tự động, và 3 cảnh map 2D; 0 lỗi trang. Save pha 2 đặt tay `phase` và máu trùm. Công cụ chụp ở `art_inbox/.tools/sea/` (ngoài git).

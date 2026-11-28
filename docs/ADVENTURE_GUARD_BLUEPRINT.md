@@ -1,6 +1,6 @@
 # Sơ đồ canh giữ 18 map và quy cách map 2D (bước C)
 
-**Ngày:** 2026-11-28 · **Trạng thái:** bản thảo, **chờ chủ dự án duyệt** (mục 8). Chưa đổi code hay dữ liệu game.
+**Ngày:** 2026-11-28 · **Trạng thái:** đã duyệt (mục 8, decision 093). Chưa đổi code hay dữ liệu game.
 
 Dựa trên `ADVENTURE_UPDATE_PLAN.md` mục 8, `ENEMY_RANK_PROPOSAL.md`, decision 090 và `maps.json` ngày 2026-11-28.
 Sơ đồ chỉ nói **cái gì canh cái gì**. Hình dạng thật của map vẽ khi dựng 2D.
@@ -67,7 +67,7 @@ Hiện dùng Cổ Thụ Giận Dữ, trùng trùm vùng Rừng.
 
 | Phương án | Cần gì |
 |---|---|
-| **A (đề xuất): Heo Rừng Gai**, tên riêng "Chúa Gai Thác Rêu" | không vẽ thêm; giữ id nhóm `g_n2_boss` |
+| **A (đã chọn): Heo Rừng Gai**, tên riêng "Chúa Gai Thác Rêu" | không vẽ thêm; giữ id nhóm `g_n2_boss` |
 | B: biến thể mới có hình riêng | một bộ art mới; làm được sau, thay thế A |
 
 Đổi loài làm đổi chỉ số và kỹ năng của trận này, phải chạy `npm run sim:adventure` khi làm.
@@ -137,11 +137,11 @@ che; một khu ẩn; **một phong ấn nhìn xuyên được, một quái cỡ 
 
 **Cần trước khi làm:** tranh chuẩn tổng thể của góc thử và bộ asset thử (Codex vẽ theo bảng trên).
 
-## 8. Cần chủ dự án duyệt
+## 8. Chủ dự án đã duyệt (2026-11-28)
 
-- [ ] Cách phong ấn "tiền sảnh" và cửa chính của 4 vùng phụ (mục 2).
-- [ ] Phong ấn Thung Nấm đóng lối đi sớm tới Thác Rêu (mục 3).
-- [ ] Kỳ Dị: phòng kín, đóng cả khi nó vắng (mục 4).
-- [ ] Trùm Phụ Thác Rêu: phương án A hay B (mục 5.1).
-- [ ] Bảng save cũ (mục 5.2).
-- [ ] Khoảng trống theo bậc và quy cách bài thử (mục 6, 7), gồm ảnh quái map 640 px.
+- [x] Cách phong ấn "tiền sảnh" và cửa chính của 4 vùng phụ (mục 2).
+- [x] Phong ấn Thung Nấm đóng lối đi sớm tới Thác Rêu (mục 3).
+- [x] Kỳ Dị: phòng kín, đóng cả khi nó vắng (mục 4).
+- [x] Trùm Phụ Thác Rêu: **phương án A** (mục 5.1).
+- [x] Bảng save cũ (mục 5.2).
+- [x] Khoảng trống theo bậc và quy cách bài thử (mục 6, 7), gồm ảnh quái map 640 px.

@@ -2,7 +2,7 @@
 
 > 2026-11-28: phần cỡ (ngoại lệ khổng lồ và số chỉnh tay) được thay bằng decision 090.
 
-> **2026-11-27:** decision [089](089-quai-tha-hoa-va-san-tran-moi.md) (bản thảo, chờ duyệt) đề xuất thay nền sân trận ở khu Rừng. Các khu khác vẫn theo trang này.
+> **2026-11-28:** decision [089](089-quai-tha-hoa-va-san-tran-moi.md) (đã duyệt) thay nền sân trận ở Rừng, Núi, Bờ Biển Muối. Tàn Tích vẫn theo trang này đến khi có art mới.
 
 Ngày 2026-11-27. Codex tự chọn, chủ dự án chưa duyệt.
 

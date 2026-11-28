@@ -1,10 +1,10 @@
-# 089 — Quái tha hóa và sân trận mới (khu Rừng làm mẫu)
+# 089 — Quái tha hóa và sân trận mới
 
 > 2026-11-28: phần cỡ ở mục 3 đã được thay bằng decision 090.
 
-**Ngày:** 2026-11-27 · **Trạng thái:** Bản thảo, chờ chủ dự án duyệt (các điểm ở mục "Chờ duyệt")
+**Ngày:** 2026-11-27 · **Trạng thái:** đã duyệt (chủ dự án, 2026-11-28)
 
-**Thay một phần:** 082 (nét quái trên bản đồ và sân trận) và 086 (nền sân trận), **chỉ ở những khu đã thay art**. Hiện là khu Rừng. Núi, Biển, Tàn Tích giữ 082 và 086 đến đợt của từng khu.
+**Thay một phần:** 082 (nét quái trên bản đồ và sân trận) và 086 (nền sân trận), **chỉ ở những khu đã thay art**. Tính đến 2026-11-28: Rừng, Núi, Bờ Biển Muối. Tàn Tích giữ 082 và 086 đến đợt của khu.
 
 ## Bối cảnh
 Quái cũ có mắt to, má hồng; nền trận là đồng cỏ nắng. Chủ dự án muốn quái tha hóa nguy hiểm, hung hăng, tha hóa rõ, trùm khu to và đáng sợ, nền trận cho thấy vùng đất đang bị chiếm. Lộ trình làm theo `docs/ADVENTURE_UPDATE_PLAN.md` mục 4 (đã duyệt 2026-11-27).
@@ -28,9 +28,9 @@ Quái cũ có mắt to, má hồng; nền trận là đồng cỏ nắng. Chủ 
 - Giữ nguyên id quái; không đổi save và luật chiến đấu. Nhập bằng `scripts/art/monsters/`.
 - Game dùng 6 tư thế trận (idle, attack, cast, hurt, ko, victory); ảnh map lấy từ tư thế idle, lật sang trái, để quái đứng trên map giống đứng yên trong trận (chủ dự án đổi 2026-11-28; trước đó lấy từ prowl). Tư thế ngủ và dạng thanh tẩy đã vẽ hoặc sẽ vẽ **chưa được game dùng**; chỉ vẽ thêm khi sắp có chỗ dùng.
 - Rig: thân mới thở và nghiêng như một khối (bỏ vùng đầu cũ). Chỉ Sói Đêm giữ vùng đầu.
-- Cỡ trong trận là dữ liệu (`battle_fx.json` → `creatures.<art>.battleScale`), chọn sau khi xem trong game; quái mạnh phải trông mạnh hơn thú chiến đấu của đội. Khu Rừng: Rêu Con 1,15; Mầm Gai 1,15; Chim Sẻ Sấm 1,2; Ếch Sương 1,25; Cáo Lửa 1,35; Rương Giả 1,35; Sói Đêm 1,45; Sói Đầu Đàn 1,45; Heo Rừng Gai 1,45.
-- Trùm khu: `giant` (ô lớn trong trận, quái đi cùng đứng ra mép), `phases` (đổi hình theo pha), `mapScale` (to hơn trên map), `mapReach` (vùng chạm rộng theo chân hình, để đội không đi vào trong thân). Cổ Thụ: `mapScale` 1,6; `mapReach` 0,6; pha 2 là `enemy_old_treant_p2`.
-- Rương Giả Rừng có id art riêng `enemy_mimic_forest`. Ba khu kia dùng chung `enemy_mimic` đến khi có art riêng.
+- Cỡ trên map và trong trận theo bậc nhóm quái: decision 090 (thay các số cỡ chỉnh tay của bản thảo này).
+- Trùm khu đổi hình theo pha bằng `phases`.
+- Rương Giả Rừng, Núi, Biển có id art riêng. Rương Giả Tàn Tích dùng `enemy_mimic` đến khi có art riêng.
 
 ### 4. Sân trận
 - Mỗi khu có sân thường và sân trùm 1600×900. Khai ở `zones.json` → `arena {normal, boss, maps?}`; `maps` cho phép một map có sân thường riêng. Sân trùm dùng cho trận trùm khu.
@@ -55,13 +55,13 @@ Quái cũ có mắt to, má hồng; nền trận là đồng cỏ nắng. Chủ 
 - Sói Đêm và Sói Đầu Đàn phải to hơn.
 - Lộ trình đợt 1.
 
-## Chờ duyệt (cổng 1A, sau khi chơi thử khu Rừng)
-> 2026-11-28: lộ trình `docs/ADVENTURE_UPDATE_PLAN.md` mục 8 đã duyệt. Phần **cỡ** (mục 3 và các ô duyệt cỡ) sẽ được thay bằng chuẩn bậc quái; cổng này chỉ còn duyệt nét quái và sân trận.
+## Đã duyệt ở cổng 1A (2026-11-28)
+Phần cỡ đã thuộc decision 090, không duyệt ở đây.
 
-- [ ] Nét quái trong game và cỡ từng con ở mục 3.
-- [ ] Hai sân trận Rừng. Sân trùm có mép sân ở y 440–445, thấp hơn yêu cầu y 380–430; đề xuất: giữ, trừ khi chơi thử thấy trùm đứng sai.
-- [ ] Cỡ Cổ Thụ trên map và vùng chạm của nó. Suối hồi máu ở Lõi Rừng nằm sát vùng chạm.
-- [ ] Lá bay và đốm vàng của không khí Rừng trên nền u tối: giữ hay chỉnh (chưa chỉnh).
+- [x] Nét quái trong game.
+- [x] Hai sân trận Rừng. Giữ sân trùm với mép sân ở y 440–445 (thấp hơn yêu cầu y 380–430).
+- [x] Suối hồi máu ở Lõi Rừng sát vùng chạm của Cổ Thụ: giữ như đang chạy.
+- [x] Lá bay và đốm vàng của không khí Rừng: giữ như đang chạy.
 
 ## Chưa kiểm
 Tư thế gục và thắng trong trận, màn thấp, bản 2D cổ điển với Cổ Thụ cỡ lớn, FPS, bản desktop. Chưa chạy rà bản quyền theo `docs/IP_AUDIT_PROMPT.md` cho art mới (mới có phần tự chấm của Codex). Biến thể sân thường cho map gần nước chưa làm.

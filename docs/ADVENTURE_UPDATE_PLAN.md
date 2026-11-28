@@ -191,6 +191,9 @@ Art và nền trận đã vào game giữ nguyên.
 
 Skill Cộng Hưởng của mảnh giữ vị trí cũ (cùng bước E, F cho 4 khu cũ).
 
+> **Cổng đã qua (2026-11-28):** A (decision 089), C (decision 093), phần rương của E (decision 092). Còn của E: mảnh
+> nguyên tố, danh sách vật phẩm. Bước D chờ tranh chuẩn và bộ ảnh thử.
+
 ### 8.3 Chủ dự án đã duyệt (2026-11-28)
 > 2026-11-28: bước B đã vào game (`docs/decisions/090-co-quai-theo-bac.md`), chờ duyệt trong game.
 > Chủ dự án hoãn chơi thử và cho làm tiếp, sẽ phản hồi một lượt. Bước C: bản thảo `docs/ADVENTURE_GUARD_BLUEPRINT.md`. Bước E (phần rương): số nháp `docs/ADVENTURE_REWARD_DRAFT.md`. Cả hai chờ duyệt. Bước D, F chưa bắt đầu.
