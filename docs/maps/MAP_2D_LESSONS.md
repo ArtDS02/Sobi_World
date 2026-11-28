@@ -111,6 +111,7 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Ảnh kiểm "cỡ màn chơi" phóng to hơn lúc chơi 1,5 lần, nền trông mờ hơn thật | prompt lấy 26,7 × 15 ô từ `M2_PLAN.md` (zoom ×1.5 đã bỏ) | lấy khung nhìn từ `mapCamera.ts` (zoom ×1: màn 1600 × 900 thấy 40 × 22,5 ô), không lấy từ tài liệu cũ |
 | Rêu Con tốn 3 lượt vẽ và bị ghi "chặn" vì sáng hơn nền 1 điểm | prompt đặt ngưỡng tông cứng cho ảnh gốc | ngưỡng cho ảnh gốc có dung sai 5% (script chỉnh được); chỉ vẽ lại khi lệch rõ |
 | Quái xanh lá chìm khi đứng trên dải cỏ, bụi | cùng sắc với nền cỏ, chỉ mắt và lõi còn nổi | đặt quái xanh lá trên **đất**, không đứng trong dải cỏ hay sát bụi; soát cả hai nền |
+| Trong game, mép gói lộ dải tối cứng và bóng cây đen thui | camera của map game chừa chỗ cuộn quá mép cho HUD; gói không vẽ gì ngoài khung, vật lấn ra ngoài khung nướng thành đen | camera dừng ở mép gói; gói ghép thành map thật phải vẽ dư viền cho phần HUD che |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.

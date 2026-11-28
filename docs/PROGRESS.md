@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-29 — Map 2D U3: màn đi thử trong game (chủ dự án nhận U3b)
+✅ U3a (đọc gói, lưới đi được, lớp vẽ, test) đã commit `2ee093ee`. U3b: F8 trong chuyến mở màn thử (cờ `?dev&map2d`), các kiểm không ghi save đạt, `npm run check` 2735/2735.
+⚠️ U3b chấm 7,0/10 sau 3 vòng (cần > 7,5), chủ dự án nhận và đã commit; reviewer v3 lỗi 2–7 để lại. Bước kiểm khu ẩn báo đạt sai đã sửa (tán mờ dần thật). `verify:build` đỏ sẵn do 2 URL trong FXAAShader (bộ vẽ 2.5D). Chưa chạy trong Electron (U3c).
+➡️ U3c: chạy trong cửa sổ Electron, rồi cổng G1.
+
 ### 2026-11-28 — Map 2D: chủ dự án nhận nền Rừng Sâu
 ✅ Nền lượt 3 (`art_inbox/.codex/map-2d/nen-rung-sau/chon/nen-4096.png`, ngoài git) được nhận; không làm lượt vẽ nét.
 ⚠️ Vùng đi được chưa vẽ theo tranh, vật chưa đặt, chưa thử trong game (U5). Đường bắc hẹp 3,4–3,9 ô ở vài đoạn.

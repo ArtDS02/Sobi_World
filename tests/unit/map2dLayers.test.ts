@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DEPTH, FADE_MS, SEE_THROUGH, coverHits, depthOf, fadeStep, inPolygon, revealStep } from '../../src/areas/adventure/logic/map2d/layers';
+import { DEPTH, FADE_MS, FOLLOWER_TALL, LEADER_TALL, SEE_THROUGH, coverHits, depthOf, fadeStep, hidesParty, inPolygon, partyBodies, revealStep } from '../../src/areas/adventure/logic/map2d/layers';
 
 describe('depthOf', () => {
   const ys = [0, 720, 1440];
@@ -106,5 +106,51 @@ describe('coverHits', () => {
     expect(asked).toHaveLength(4);
     expect(asked.every(([x, y]) => x === 4 && y >= 0 && y < 100)).toBe(true);
     expect(coverHits(piece, { x: 900, y: 900 }, () => 255)).toBe(false);
+  });
+});
+
+describe('hidesParty', () => {
+  // a trunk 40 px wide, 300 px tall, foot at y = 400, its picture solid everywhere
+  const trunk = { x: 200, y: 400, ax: 20, ay: 300, w: 40, h: 300, layer: 2 };
+  const solid = () => 255;
+  const leaderInFront = { x: 200, y: 450 };
+  const pigBehind = { x: 200, y: 380 };
+  const pigAside = { x: 330, y: 380 };
+
+  it('fades for a follower behind it even while the leader stands in front', () => {
+    expect(hidesParty(trunk, partyBodies(leaderInFront, [pigAside, pigBehind]), solid, false)).toBe(true);
+    expect(hidesParty(trunk, partyBodies(leaderInFront, [pigAside]), solid, false)).toBe(false);
+  });
+
+  it('stays solid when the whole party stands in front of it, wherever its picture is', () => {
+    expect(hidesParty(trunk, partyBodies(leaderInFront, [{ x: 200, y: 420 }, { x: 205, y: 401 }]), solid, false)).toBe(false);
+  });
+
+  it('a layer-3 piece hangs over everyone; ground and over-all layers never fade', () => {
+    const party = partyBodies(leaderInFront, [pigBehind]);
+    expect(hidesParty({ ...trunk, layer: 3 }, partyBodies(leaderInFront, []), solid, false)).toBe(true);
+    expect(hidesParty({ ...trunk, layer: 1 }, party, solid, false)).toBe(false);
+    expect(hidesParty({ ...trunk, layer: 4 }, party, solid, false)).toBe(false);
+  });
+
+  it('samples a follower on its own smaller body', () => {
+    const asked: [number, number][] = [];
+    hidesParty(trunk, [{ ...pigBehind, tall: FOLLOWER_TALL }], (x, y) => (asked.push([x, y]), 0), false);
+    const top = pigBehind.y - FOLLOWER_TALL - (trunk.y - trunk.ay);
+    expect(asked).toHaveLength(12);
+    expect(asked.every(([, y]) => y >= top && y < pigBehind.y - (trunk.y - trunk.ay))).toBe(true);
+    expect(FOLLOWER_TALL).toBeLessThan(LEADER_TALL);
+  });
+
+  it('holds a faded piece while one point of a hidden body is still on it (no flicker along the rim)', () => {
+    // the picture is solid on one sampled point of the leader only: the rim of the trunk
+    const body = [{ x: 200, y: 380, tall: LEADER_TALL }];
+    const asked: string[] = [];
+    hidesParty(trunk, body, (x, y) => (asked.push(String([x, y])), 0), false);
+    const rimOnly = (x: number, y: number) => (String([x, y]) === asked[0] ? 255 : 0);
+    expect(hidesParty(trunk, body, rimOnly, false)).toBe(false);
+    expect(hidesParty(trunk, body, rimOnly, true)).toBe(true);
+    expect(hidesParty(trunk, body, () => 0, true)).toBe(false);
+    expect(hidesParty(trunk, [{ x: 200, y: 450, tall: LEADER_TALL }], solid, true)).toBe(false);
   });
 });

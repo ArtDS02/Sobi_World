@@ -15,6 +15,10 @@ const ALLOWED_ROOTS = ['dist/', 'dist-electron/', 'package.json'];
 /** Strings that only exist in the Admin dashboard or in dev servers. */
 const FORBIDDEN_TEXT = ['admin.html', '/__admin', 'adminApi', 'unin-dev-saves'];
 
+/** Strings that only a dev-only chunk of the game holds (the 2D map pilot, art kept outside the build); script files only. */
+const DEV_ONLY_IN_SCRIPTS = ['map2d-pilot', 'art_inbox'];
+const isScript = (path: string) => /\.(js|cjs|mjs)$/i.test(path);
+
 /** Hosts that appear in the bundle only as XML/JSON-schema identifiers or comments, never fetched. */
 const INERT_URL = /^https?:\/\/(www\.w3\.org|json-schema\.org|phaser\.io|json-schema\.org|github\.com\/photonstorm)\b/;
 const URL_PATTERN = /https?:\/\/[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+[^\s"'`)<>\\]*/g;
@@ -39,7 +43,7 @@ export function checkPackage(files: BuildFile[]): string[] {
 
   for (const f of files) {
     if (f.text === null || !isText(f.path)) continue;
-    for (const needle of FORBIDDEN_TEXT) {
+    for (const needle of isScript(f.path) ? [...FORBIDDEN_TEXT, ...DEV_ONLY_IN_SCRIPTS] : FORBIDDEN_TEXT) {
       if (f.text.includes(needle)) problems.push(`${f.path} mentions "${needle}"`);
     }
     for (const url of f.text.match(URL_PATTERN) ?? []) {

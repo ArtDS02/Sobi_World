@@ -36,7 +36,7 @@ export class MapCamera {
   }
 
   /** Zooms in on the area and bounds the scroll, the HUD's room shrunk by the zoom so it stays the same on screen. */
-  fit(map: AreaMap, fitZoom: number) {
+  fit(map: Pick<AreaMap, 'cols' | 'rows' | 'tile'>, fitZoom: number) {
     const zoom = fitZoom * EXPLORE_ZOOM;
     if (zoom === this.zoom) return;
     this.zoom = zoom;

@@ -83,6 +83,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     };
   }
   const fxDev = import.meta.env.DEV && new URLSearchParams(location.search).has('dev') ? await import('./devFx') : null; const fxParams = fxDev?.readFxParams(location.search) ?? null; // dev-only hook, never saved (devFx.ts)
+  const map2dDev = import.meta.env.DEV && new URLSearchParams(location.search).has('dev') && new URLSearchParams(location.search).has('map2d') ? await import('./devMap2d') : null; // layered 2D map pilot (F8), never saved
   const platform = createPlatform(parseWorldSave);
   const realWorld = createGameStore({
     clock,
@@ -260,6 +261,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
       );
       const view = farmView;
       loadingFlow.watchPlaza(view);
+      map2dDev?.attach(view.game(), { read: () => overlays.adventureUi.sceneState(), input, paused: () => host.paused(), reduceMotion: () => host.reduceMotion() });
       bindGardenStage({ enter: () => view.showScene(GARDEN_SCENE_KEY), exit: () => view.sleepScene(GARDEN_SCENE_KEY) });
       bindAquariumStage({ enter: () => view.showScene(AQUARIUM_SCENE_KEY), exit: () => view.sleepScene(AQUARIUM_SCENE_KEY) });
       bindAdventureStage({ enter: () => view.showScene(ADVENTURE_SCENE_KEY), exit: () => view.sleepScene(ADVENTURE_SCENE_KEY) });

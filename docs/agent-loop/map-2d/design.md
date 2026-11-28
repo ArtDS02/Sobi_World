@@ -76,7 +76,20 @@ cách vật `seal = brokenSeal` 60 px, `run` về phía nó 1500 ms; P6 = P5 sau
 ### B2. U3b — vẽ + nối game + chụp (cảm giác: đúng góc rừng của trang thử, nhưng đội và camera là của game)
 - Vật mốc: thân cây lớn nhất (P2/P3) ≥ 1/8 chiều cao khung ở P2; tranh nền phủ khung.
 - PHẢI THẤY (theo điểm duyệt):
-  1. P1: tỷ lệ điểm ảnh không gần đen (`litShare`) ≥ 0,85; `leaderScreen` trong [400..1200]×[225..675]; 3 heo theo sau.
+  1. P1: tỷ lệ điểm ảnh không gần đen (`litShare`) ≥ 0,85; `leaderScreen` nằm trọn trong khung, đội không bị cắt mép; 3 heo
+     theo sau. (Sửa sau v1: ngưỡng cũ [400..1200] không đạt được vì `start` của gói ở x = 120 và camera kẹp mép.)
+     Cũng sau v1: camera pilot kẹp trong mép gói, **không** chừa khoảng HUD 270 / 70 (chừa thì lộ dải tối mép cứng).
+     Reviewer chấm cả hệ quả: thẻ đội HUD che rương ở P4. → v2: khi pilot mở, **ẩn HUD đi đường** (ví / cấp, thẻ đội, bảng
+     phải; không ẩn menu / panel người chơi mở), phím dev H bật lại, đóng pilot trả lại nguyên trạng, không ghi cài đặt.
+     Lúc mở, **cả 3 heo** nằm trọn trong khung và script kiểm từng con.
+  → v3 (Chỉ đạo chốt, sau hai lần chấm cùng một lỗi): vật che **bất kỳ thành viên nào của đội** (đội trưởng hoặc heo theo
+     sau) thì mờ, cùng luật "vật đứng trước" tính theo chân của chính thành viên đó. Áp cho **cả pilot và trang thử**
+     (`tools/map2d/trial.ts`) để B2#6 vẫn so bằng nhau. P2: cả đội trưởng và 3 heo đọc được qua vật mờ; không thành viên
+     nào bị một vật còn đục che quá nửa thân. Thêm bằng chứng: (i) dải ≥ 8 khung liên tiếp cách đều khi đi P1→P3 và khi
+     bước vào khu ẩn (thấy mờ dần, không chớp); (ii) một ảnh mở Vật phẩm hoặc Menu lúc pilot đang mở, bảng hiện đủ.
+  C10 từ v2: `verify:build` đỏ sẵn vì 2 URL trong FXAAShader (three, `diorama/look.ts` nhập, đơn vị này không đụng). Đạt C10
+  khi lỗi duy nhất còn lại là 2 URL đó và phép thử bỏ điều kiện DEV làm thêm lỗi `map2d-pilot` / `art_inbox`. Không nới danh
+  sách URL trong đơn vị này.
   2. P2: `faded` có thân cây đó trong ≤ 400 ms; đội đọc được qua vật mờ (ảnh `p2_behind`).
   3. P3: `faded` không có thân cây đó; đội vẽ trước thân (ảnh `p3_front`).
   4. P4: `revealed = 1` sau 700 ms; mọi vật `onlyOpen` alpha ≥ 0,99 (đếm = số trong gói, có rương); `hiddenCover` alpha ≤ 0,01.

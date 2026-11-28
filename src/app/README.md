@@ -8,3 +8,5 @@ GĐ13: `main.ts` đọc `settings.json` trước khi nạp game để chọn ng�
 `worldLoadingFlow.ts` nối màn hình tải chung với tiến độ Phaser và khung hình đầu của cảnh đích. Chuyển khu nhanh đi thẳng vào cảnh.
 
 fx-polish (U0): `devFx.ts` + `devFxStats.ts` là hook chụp/đo chỉ nạp khi `import.meta.env.DEV` + `?dev=1` (bản build không có): `?weather= ?effects= ?still=1 ?fxseed= ?phase=` phủ lên snapshot mà Area đọc (trong bộ nhớ, không ghi save) và `window.__sobiFx` (`freeze/step/resume/stats/textures/play`). Công cụ chụp: `scripts/capture/fxShots.ts`.
+
+map-2d (U3b): `devMap2d.ts` là pilot map 2D nhiều lớp, chỉ nạp khi `import.meta.env.DEV` + `?dev&map2d` (bản build không có): F8 trong chuyến Adventure mở / đóng scene `map2d-pilot` trên `AdventureScene` đang ngủ (HUD đi đường ẩn khi mở, H bật lại); gói theo `?pack=` (mặc định `art_inbox/.codex/map-2d/game-thu`); `window.map2dPilot` cho script; không đụng store, save, cài đặt.

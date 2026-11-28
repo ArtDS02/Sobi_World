@@ -2,10 +2,14 @@
 // ground, one picture per piece, a walk grid) with the game's own walking rule. It reads no content map and no save, and
 // is not part of the game build.
 import * as Phaser from 'phaser';
-import { stepCharacter, type Facing, type Rect, type Walkable } from '../../src/systems/character';
+import { stepCharacter, type Facing, type Walkable } from '../../src/systems/character';
 import { AB } from '../../src/areas/adventure/logic/config/content';
 import { approachVelocity, unitOf } from '../../src/areas/adventure/logic/walkMotion';
 import { PARTY_TILES } from '../../src/areas/adventure/logic/foeSizes';
+import { obstaclesOf } from '../../src/areas/adventure/logic/map2d/grid';
+import { fadeStep, hidesParty, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../src/areas/adventure/logic/map2d/layers';
+import type { Pack, Piece } from '../../src/areas/adventure/logic/map2d/pack';
+import { AlphaMasks } from '../../src/areas/adventure/scene/map2d/alphaMasks';
 
 const PACK = new URLSearchParams(location.search).get('pack') ?? '/art_inbox/.codex/map-2d/game-thu';
 const KIT = '/art_inbox/.codex/map-2d/chang-2/asset/kiem-game';
@@ -14,44 +18,8 @@ const VIEW = { width: 1600, height: 900 };
 const FOLLOWERS = ['cb_pig_knight_idle', 'cb_pig_samurai_idle', 'cb_pig_ninja_idle'];
 const FACINGS: Facing[] = ['down', 'up', 'left', 'right'];
 const FRAMES = ['walk1', 'idle', 'walk2', 'idle'] as const;
-const GAP = 58; // game px between two walkers on the trail
-const FADE_MS = 160;
-const REVEAL_MS = 500;
-const SEE_THROUGH = 0.42;
+const GAP = 52; // game px between two walkers on the trail (the game's walker.ts)
 const OVER = 100_000;
-
-interface Piece {
-  key: string; x: number; y: number; ax: number; ay: number; w: number; h: number; layer: number; order?: number;
-  file?: string; group?: string | null; hiddenCover?: boolean; onlyOpen?: boolean; seal?: number; variantOf?: string; monster?: string;
-}
-interface Pack {
-  width: number; height: number; cell: number; walk: string[]; walkOpen: string[]; brokenSeal: number;
-  hiddenArea: [number, number][]; start: [number, number]; pieces: Piece[];
-  monsters: { id: string; key: string; shadow: string; sx: number; sy: number }[];
-}
-
-/** Blocked cells as rectangles: runs along each row, equal runs of the next rows merged into one. */
-function obstaclesOf(rows: string[], cell: number): Rect[] {
-  const out: Rect[] = [];
-  let open = new Map<string, Rect>();
-  rows.forEach((row, y) => {
-    const next = new Map<string, Rect>();
-    for (const m of row.matchAll(/0+/g)) {
-      const id = `${m.index}:${m[0].length}`;
-      const above = open.get(id);
-      if (above) {
-        above.height += cell;
-        next.set(id, above);
-      } else {
-        const rect = { x: m.index * cell, y: y * cell, width: m[0].length * cell, height: cell };
-        out.push(rect);
-        next.set(id, rect);
-      }
-    }
-    open = next;
-  });
-  return out;
-}
 
 class TrialScene extends Phaser.Scene {
   private pack!: Pack;
@@ -59,6 +27,7 @@ class TrialScene extends Phaser.Scene {
   private vel = { x: 0, y: 0 };
   private frames = 0;
   private trail: { x: number; y: number }[] = [];
+  private alphas!: AlphaMasks;
   private leader!: Phaser.GameObjects.Image;
   private followers: Phaser.GameObjects.Image[] = [];
   private shadows: Phaser.GameObjects.Ellipse[] = [];
@@ -95,6 +64,7 @@ class TrialScene extends Phaser.Scene {
 
   create() {
     this.pack = this.cache.json.get('pack') as Pack;
+    this.alphas = new AlphaMasks(this.textures);
     const { width, height, cell } = this.pack;
     const walkable = (rows: string[]): Walkable => ({
       halfW: AB.explore.feetHalfWidth, halfH: AB.explore.feetHalfHeight, bounds: { x: 0, y: 0, width, height }, obstacles: obstaclesOf(rows, cell),
@@ -172,7 +142,8 @@ class TrialScene extends Phaser.Scene {
   private place(x: number, y: number) {
     this.pos = { x, y, facing: 'right', moving: false };
     this.vel = { x: 0, y: 0 };
-    this.trail = Array.from({ length: 160 }, (_, i) => ({ x: x - i * 1.4, y }));
+    // The game's walker lines the followers up the same way.
+    this.trail = Array.from({ length: 120 }, (_, i) => ({ x: x - i * 1.5, y: y - i * 0.4 }));
   }
 
   private pointBehind(dist: number) {
@@ -185,24 +156,6 @@ class TrialScene extends Phaser.Scene {
       left -= d;
     }
     return this.trail.at(-1)!;
-  }
-
-  private inHidden(x: number, y: number) {
-    return Phaser.Geom.Polygon.Contains(new Phaser.Geom.Polygon(this.pack.hiddenArea.flat()), x, y);
-  }
-
-  /** True when this piece really paints over the leader's body (checked on its pixels, not on its box). */
-  private covers(p: Piece, img: Phaser.GameObjects.Image) {
-    const tall = PARTY_TILES.leader * TILE;
-    let hits = 0;
-    for (const dx of [-14, 0, 14])
-      for (const k of [0.2, 0.45, 0.7, 0.9]) {
-        const lx = this.pos.x + dx - img.x;
-        const ly = this.pos.y - tall * k - img.y;
-        if (lx < 0 || ly < 0 || lx >= p.w || ly >= p.h) continue;
-        if ((this.textures.getPixelAlpha(Math.floor(lx), Math.floor(ly), img.texture.key) ?? 0) > 90) hits += 1;
-      }
-    return hits >= 3;
   }
 
   update(time: number, delta: number) {
@@ -267,9 +220,8 @@ class TrialScene extends Phaser.Scene {
   }
 
   private fadePieces(dt: number) {
-    const inside = this.inHidden(this.pos.x, this.pos.y);
-    this.revealed = Phaser.Math.Clamp(this.revealed + (inside ? dt : -dt) / REVEAL_MS, 0, 1);
-    const ease = 1 - Math.exp(-dt / FADE_MS);
+    this.revealed = revealStep(this.revealed, inPolygon(this.pos.x, this.pos.y, this.pack.hiddenArea), dt);
+    const bodies = partyBodies(this.pos, this.followers.map((_, i) => this.pointBehind((i + 1) * GAP)));
     for (const { p, img } of this.pieces) {
       if (p.hiddenCover) {
         img.setAlpha(1 - this.revealed);
@@ -279,11 +231,9 @@ class TrialScene extends Phaser.Scene {
         img.setAlpha(this.revealed);
         continue;
       }
-      if (p.layer < 2) continue;
-      // what stands in front of the leader (or hangs over them) turns see-through while it really hides them
-      const front = p.layer === 3 || (p.layer === 2 && p.y > this.pos.y);
-      const target = front && p.layer !== 4 && this.covers(p, img) ? SEE_THROUGH : 1;
-      img.setAlpha(img.alpha + (target - img.alpha) * ease);
+      // what stands in front of anyone of the party (or hangs over them) turns see-through while it really hides them
+      const alpha = (x: number, y: number) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h);
+      if (p.layer === 2 || p.layer === 3) img.setAlpha(fadeStep(img.alpha, hidesParty(p, bodies, alpha, img.alpha < HOLD_BELOW), dt));
     }
   }
 
@@ -312,6 +262,7 @@ class TrialScene extends Phaser.Scene {
           x: Math.round(this.pos.x), y: Math.round(this.pos.y), revealed: Number(this.revealed.toFixed(2)), seal: this.sealBroken,
           fps: Math.round(this.game.loop.actualFps), worstMs: Math.round(Math.max(0, ...this.frameTimes)),
           faded: this.pieces.filter(({ p, img }) => !p.hiddenCover && !p.onlyOpen && img.alpha < 0.9).map(({ p }) => p.file),
+          fading: Object.fromEntries(this.pieces.filter(({ p, img }) => !p.hiddenCover && !p.onlyOpen && img.alpha < HOLD_BELOW).map(({ p, img }) => [p.key, Number(img.alpha.toFixed(3))])),
         }),
         /** Runs the walk without waiting for frames: `ms` in steps of 16 ms along (x, y). */
         run: (x: number, y: number, ms: number) => {

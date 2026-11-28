@@ -1,8 +1,8 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
-Nhánh: ui-popup-standard   Commit xanh gần nhất: 6914de22 (trước việc này; cây làm việc chưa commit)
-Mốc hiện tại: U3a xong, đang U3b (viết lúc 23:02)   Vòng: 0/3   Model coder: sonnet
-Đang làm: C U3b v1 (coder sonnet mới, giao 23:02)
-Brief đang chạy: C U3b — design.md §A + §B2 + §C, R=art_inbox/agent-loop/map-2d/U3b/v1
+Nhánh: ui-popup-standard   Commit xanh gần nhất: 2ee093ee (U3a); HEAD bca752db là của phiên khác; U3b chưa commit
+Mốc hiện tại: U3b commit, đang U3c (viết lúc 02:06)   Vòng: 0/3 (U3c)   Model coder: sonnet
+Đang làm: C U3c v1 (coder sonnet mới, giao 02:06)
+Brief đang chạy: C U3c — design.md §A + §B3, R=art_inbox/agent-loop/map-2d/U3c/v1
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
 ## Đọc khi tiếp tục
@@ -15,7 +15,7 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 | U1 | Decision 094 | ✅ | 0 | — | — |
 | U2 | Công cụ vào `scripts/art/map2d/`: tông, tô khối, bóng, ánh sáng, xuất gói; đọc hồ sơ asset + hồ sơ cảnh, không viết cứng tên / tọa độ. Kiểm: gói xuất lại khớp gói thử (so ảnh), kiểm đường đi chạy được | ✅ | 1 | 161/161 PNG khớp | commit này |
 | U3a | Pilot, phần 1: logic thuần (gói, lưới, lớp) + test | ✅ | 1 | 2730/2730 | commit này |
-| U3b | Pilot, phần 2: scene `map2d-pilot` (F8, cờ dev) + nối game + chụp | ⏳ | 0 | — | — |
+| U3b | Pilot, phần 2: scene `map2d-pilot` (F8, cờ dev) + nối game + chụp | ✅ chủ dự án nhận ở 7,0 | 3 | 5,0 → 7,0 → 7,0 | commit này |
 | U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ⏳ | 0 | — | — |
 | G1 | Cổng chủ dự án: xem U3 trong cửa sổ Electron | ⏳ | — | — | — |
 | U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | ✅ chủ dự án nhận nền lượt 3 | 0 | — | — |
@@ -41,7 +41,20 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 22:52 checker U3a v1: ĐỎ 1/2720 — assets.test.ts:188 (chữ .png trong pack.ts). Sửa: scene.json tự liệt kê đường dẫn ảnh (export.py + parsePack), không nới test.
 - 22:57 coder U3a v2 xong: gói tự liệt kê ảnh; 63/63 test liên quan; PNG khớp 161/161. Giao checker.
 - 23:02 checker U3a v2: XANH 216 file / 2730 test. Commit U3a. Giao coder U3b.
-Đỏ sẵn (baseline): rỗng. Test đo giờ `a 30-day catch-up finishes quickly` thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
-Lỗi đang mở: —
-Chờ chủ dự án: gửi kết quả quái lượt 2 (`map-2d/quai-map-2/`) để soát.
+- 23:59 coder U3b v1 xong (276k token, 56 phút): C2–C5, C7–C9, C12 ✅; mở: P1 leaderScreen (kiểm không đạt được vì start sát mép), camera bỏ khoảng HUD (lệch thiết kế), verify:build đỏ do URL FXAA, FPS khung chậm không ổn định. Phiên KHÁC commit bca752db (màn loading) trên cùng nhánh lúc 23:48. Giao checker.
+- 00:11 checker U3b v1: check XANH 216/2730. FPS: lượt RTX 2060 đạt (144 fps, chậm nhất 7,7 ms); lượt 1 lại chạy trên AMD (143 fps, 27,7 ms) dù đặt high. verify:build đỏ sẵn (URL FXAA từ three, diorama không đổi). Sửa kiểm B2#1 trong design. Giao reviewer.
+- 00:14 reviewer U3b v1: 5,0/10 KHÔNG ĐẠT (HUD che đội + rương ở P4; P1 chỉ thấy 2 heo; script còn ngưỡng cũ; p5–p7 mất HUD). Gửi vòng 2.
+- 00:33 coder U3b v2 xong: sửa đủ 8 mục; RTX 5 lượt 144 fps, chậm nhất ≤ 7,8 ms. Giao checker.
+- 00:36 checker U3b v2: XANH 216 / 2730. Giao reviewer chấm lại.
+- 00:39 reviewer U3b v2: 7,0/10 KHÔNG ĐẠT (không còn lỗi chặn xem map; còn heo đi sau bị che, thiếu bằng chứng chuyển động và bảng menu). Vòng 3: opus mới; Chỉ đạo chốt mờ vật che cả đội ở pilot + trang thử.
+- 00:43 tiếp tục sau khi máy đơ: coder v3 giao 00:39 chưa sửa file nào, v3/ trống, không còn dev server. Giao lại brief cho coder opus mới.
+- 01:15 coder opus U3b v3 xong: 4 mục ✅, run_high 24/24, RTX 144 fps / 7,7 ms. Giao checker.
+- 01:20 checker U3b v3: XANH 216 / 2735. Giao reviewer mới.
+- 01:23 reviewer U3b v3: 7,0/10 KHÔNG ĐẠT, hết 3 vòng → dừng đơn vị, hỏi chủ dự án. Code U3b chưa commit (check xanh 2735/2735).
+- 01:49 chủ dự án: **nhận U3b ở 7,0**, làm Electron. Sửa kiểm khu ẩn trước khi commit.
+- 02:02 coder sửa kiểm khu ẩn xong: tán mờ dần thật (4 khung trung gian), 24/24 PASS, đỏ với điểm xuất phát cũ. Giao checker.
+- 02:06 checker: XANH 216 / 2735. Commit U3b. Giao coder U3c.
+Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ `a 30-day catch-up finishes quickly` thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
+Lỗi đang mở: U3b/v3 reviewer #2–#7 để lại sau (chủ dự án nhận U3b).
+Chờ chủ dự án: gửi / soát quái lượt 2 (`map-2d/quai-map-2/`).
 Ghi chú: KHÔNG commit, KHÔNG sửa: src/areas/aquarium/**, tools/admin/** (nơi khác đang làm).

@@ -135,7 +135,7 @@ export class AdventureScene extends Phaser.Scene {
 
   private useFocus() {
     const s = this.deps.read();
-    if (!s || s.mode !== 'explore' || s.paused || this.deps.paused() || this.warp) return;
+    if (!s || s.mode !== 'explore' || s.paused || this.deps.paused() || this.warp || !this.sys.isActive()) return;
     // A group comes before a thing: the party only reaches one when right against it.
     if (this.foe) this.deps.report.engage(this.foe, this.walker.position);
     else if (this.focus) this.deps.report.use(this.focus, this.walker.position);
