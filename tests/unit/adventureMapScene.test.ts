@@ -3,9 +3,10 @@
 // on `terrain`, and the saved trip of a reshaped area settles on walkable ground.
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { canStand } from '../../src/systems/character';
 import { startRun } from '../../src/areas/adventure/logic/actions/run';
 import { MAP_LIST, MAPS } from '../../src/areas/adventure/logic/config/content';
-import { tileCenter, WALK_TILES } from '../../src/areas/adventure/logic/maps';
+import { reachableTiles, tileCenter, walkableOf, WALK_TILES } from '../../src/areas/adventure/logic/maps';
 import { adventureOf } from '../../src/areas/adventure/logic/save/lens';
 import { settleWalker } from '../../src/areas/adventure/logic/simulate';
 import { sceneChunks } from '../../src/areas/adventure/scene/mapScene';
@@ -47,7 +48,7 @@ describe('painted areas', () => {
     expect(sceneChunks({ ...MAPS.map_mountain_foot!, scene: undefined })).toEqual([]);
   });
 
-  it('keeps an older save of M2 whole: its ids still name the same things, a walk left where the trail used to be goes to the spawn', () => {
+  it('keeps an older save of M2 whole: its ids still name the same things, a walk left where the trail used to be comes onto ground walked from the spawn', () => {
     const m = MAPS.map_forest_deep!;
     // Ids a save made on the v2 layout holds (openedChests, openedGates, foundSecrets, beaten, loreFound).
     expect(m.chests.map((c) => c.id).sort()).toEqual([
@@ -71,7 +72,15 @@ describe('painted areas', () => {
       ),
     );
     const stuck = { ...a, run: { ...a.run!, mapId: m.id, ...tileCenter(m, 40, 11) } };
-    expect(settleWalker(stuck).run).toMatchObject({
+    // One tile from good ground: moved there, standable and walkable from the spawn.
+    const out = settleWalker(stuck).run!;
+    expect(out).toMatchObject({ mapId: m.id, ...tileCenter(m, 40, 12) });
+    expect(canStand({ x: out.x, y: out.y }, walkableOf(m))).toBe(true);
+    expect(reachableTiles(m, m.spawn).has(12 * m.cols + 40)).toBe(true);
+    // Far out in the water, no good ground within 3 tiles: the spawn.
+    expect(WALK_TILES.has(m.terrain[1]![39]!)).toBe(false);
+    const deepIn = { ...stuck, run: { ...stuck.run, ...tileCenter(m, 39, 1) } };
+    expect(settleWalker(deepIn).run).toMatchObject({
       mapId: m.id,
       ...tileCenter(m, m.spawn.x, m.spawn.y),
     });

@@ -10,7 +10,7 @@ import { adventureOf, withAdventure } from '../../src/areas/adventure/logic/save
 import { T0, adventureWorld, ctxAt, keys, ok, squad, standBy, strong } from './adventureKit';
 import { mapGraphProblems } from '../../src/areas/adventure/logic/mapGraph';
 import { settleWalker } from '../../src/areas/adventure/logic/simulate';
-import { blockedTiles, groupDistance, groupPosition, mapProblems, reachableTiles, thingsOf, tileCenter, walkableOf } from '../../src/areas/adventure/logic/maps';
+import { blockedTiles, groupDistance, groupPosition, mapProblems, reachableTiles, thingsOf, tileCenter, walkableOf, WALK_TILES } from '../../src/areas/adventure/logic/maps';
 import { groupReach, inTouch } from '../../src/areas/adventure/logic/touch';
 
 /** The things and other groups of an area that cannot be walked up to while going round the zone `inside` of group `g`. */
@@ -189,7 +189,7 @@ describe('every area its own layout (decision 043, wave 1)', () => {
     }
   });
 
-  it('a walker left on ground that is no longer walkable goes back to the spawn; elsewhere nothing moves', () => {
+  it('a walker left on ground that is no longer walkable moves to good ground near it, else to the spawn; elsewhere nothing moves', () => {
     const w = ok(startRun(strong(adventureWorld()), { zoneId: 'zone_forest', keys, roster: squad }, ctxAt(T0)));
     const a = adventureOf(w);
     expect(settleWalker(a)).toBe(a);
@@ -197,7 +197,15 @@ describe('every area its own layout (decision 043, wave 1)', () => {
     const y = peak.terrain.findIndex((row, i) => i > 0 && /[#~Fw]/.test(row.slice(1, -1)));
     const lava = tileCenter(peak, peak.terrain[y]!.slice(1, -1).search(/[#~Fw]/) + 1, y);
     const stuck = { ...a, run: { ...a.run!, zoneId: 'zone_mountain', mapId: peak.id, ...lava } };
-    expect(settleWalker(stuck).run).toMatchObject({ mapId: peak.id, ...tileCenter(peak, peak.spawn.x, peak.spawn.y) });
+    // Within 3 tiles of good ground: moved there, standable and walkable from the spawn.
+    const out = settleWalker(stuck).run!;
+    expect(out).toMatchObject({ mapId: peak.id, ...tileCenter(peak, 7, 1) });
+    expect(canStand({ x: out.x, y: out.y }, walkableOf(peak))).toBe(true);
+    expect(reachableTiles(peak, peak.spawn).has(1 * peak.cols + 7)).toBe(true);
+    // Deep in the lava lake, no good ground within 3 tiles: the spawn.
+    expect(WALK_TILES.has(peak.terrain[13]![19]!)).toBe(false);
+    const deepIn = { ...stuck, run: { ...stuck.run, ...tileCenter(peak, 19, 13) } };
+    expect(settleWalker(deepIn).run).toMatchObject({ mapId: peak.id, ...tileCenter(peak, peak.spawn.x, peak.spawn.y) });
     const rift = { ...stuck, run: { ...stuck.run, rift: { floor: 0, ruleId: 'x' } } };
     expect(settleWalker(rift)).toBe(rift);
   });
