@@ -3,7 +3,7 @@ name: agent-loop
 description: >-
   Runs a Sobi World multi-agent loop end to end for a large, multi-step task (a map set, a batch of battle skills,
   a feature across many files): plan → research → design (opus, once) → per unit: code (sonnet) → check (haiku) →
-  review (sonnet, visible work only) → fix (≤3 rounds, opus on round 3) → commit → retrospective. Keeps state on
+  review (sonnet, visible work only) → fix (≤3 rounds, opus from round 2) → commit → retrospective. Keeps state on
   disk (docs/agent-loop/<task>/STATE.md) so "tiếp tục việc còn đang dang dở" resumes without redoing steps. Use
   for "/agent-loop <task>", "chạy vòng lặp agent cho …", "tiếp tục loop", or any big task CLAUDE.md routes to
   docs/AGENT_LOOP.md. Not for small fixes (≤ a few files, clear how) — do those directly.
@@ -18,6 +18,10 @@ already summarised. Answers to the owner: Vietnamese, AGENT_RULES §7 format. Le
 `docs/agent-loop/LESSONS.md`.
 
 ## 0. Start
+
+**Orchestrator model (owner, 2026-11-29): always Opus 5.5** (`claude-opus-5-5`), for new tasks and for `tiếp tục`.
+Check the model your system prompt names before any work. Not Opus 5.5 → tell the owner in one line to pick it in
+the app's model selector and wait; this check happens only at the start, never mid-run.
 
 1. Argument is `tiếp tục` (or the owner says "tiếp tục việc còn đang dang dở") → go to **§6 Resume**. Stop here.
 2. Read `docs/AGENT_RULES.md`, then only the `PROGRESS.md` section about this area (grep the heading; never the
@@ -38,7 +42,7 @@ already summarised. Answers to the owner: Vietnamese, AGENT_RULES §7 format. Le
 | C | Code | coder · sonnet | brief C (unit) | code + report file + contract checklist | self-check green; every PHẢI THẤY marked built | — | coder says the design cannot be built |
 | K | Check | checker · haiku | brief K (commands verbatim) | XANH / ĐỎ + new failures only | `npm run check` green vs baseline; capture done if visible | 2 per round | red that is pre-existing but unknown |
 | V | Review | reviewer · sonnet, **fresh per unit** | design.md checks, shots dir, rubric, threshold | score + numbered defects | score ≥ threshold **and** hard rules hold | — | — |
-| F | Fix | same coder (SendMessage); round 3 = **new opus coder** | reviewer list verbatim (or checker failure) | as C | as K + V | 3 rounds / unit | 3 rounds failed → stop that unit, report |
+| F | Fix | round 2 = **new opus coder**; round 3 = that opus coder (SendMessage), see §2 rule 5 | reviewer list verbatim (or checker failure) | as C | as K + V | 3 rounds / unit | 3 rounds failed → stop that unit, report |
 | M | Commit | Chỉ đạo | green K (+ passing V) | one commit per unit, STATE updated in it | checker green **after the last edit**, incl. your own edits | — | push / merge only if the owner asked |
 | T | Retro | Chỉ đạo | STATE, scores, token/time per agent | LESSONS.md append, PROGRESS entry, §7 report | every lesson cites a file or commit | 1 | — |
 
@@ -57,8 +61,10 @@ holds the acceptance checks. Owner gate in the plan (G0, G1…) → stop after t
 3. **Fresh reviewer per unit**, fresh coder per unit. Continue an agent only inside its own unit.
 4. **Review only a complete unit**: the coder report marks every PHẢI THẤY item `✅ dựng` or `⏳ chưa`; any `⏳`
    → back to the coder, no capture, no review.
-5. **Escalate the model early**: the same visual defect reported in two consecutive reviews → round 3 now,
-   opus coder, even if the round count is not used up.
+5. **Opus from round 2** (owner, 2026-11-29): round 1 does not pass for any reason (red check, review below
+   threshold, a PHẢI THẤY left `⏳`) → every further fix is done by an **opus** coder (`model: "opus"`); round 2
+   opens a new one (brief C + the defect list; a sonnet agent cannot be switched by SendMessage). Round 3
+   continues it, except when the same visual defect was reported in two consecutive reviews → new opus coder.
 6. **Measurements on disk**: agents write numbers (FPS + adapter name, scores, timings) to
    `art_inbox/agent-loop/<task>/<unit>/v<n>/report.md` (gitignored). A lost hand-back loses nothing.
    **Verify, don't trust**: after each hand-back `ls` the report path; missing → paste the hand-back there

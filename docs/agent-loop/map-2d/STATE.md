@@ -6,6 +6,7 @@ Brief đang chạy: —
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
 ## Đọc khi tiếp tục
+- Chủ dự án chốt (2026-11-29): chỉ đạo = Opus 5.5; coder vòng 1 sonnet, từ vòng 2 opus; `/agent-loop tiếp tục` làm hết U5f → U5i, tự quyết, không dừng giữa chừng (kể cả G3: tự chọn, ghi lại để chủ dự án xem sau); không push / merge.
 - `docs/maps/MAP_2D_LESSONS.md` (bắt buộc), `docs/decisions/094-map-2d-nhieu-lop.md`, `tools/map2d/README.md`.
 - Công cụ ghép / xuất gói: `scripts/art/map2d/README.md`. Gói thử đối chiếu (ngoài git): `art_inbox/.codex/map-2d/game-thu/`.
 
@@ -105,6 +106,7 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 18:58 coder U5e v1 xong (286k token): #1–#3 ✅, 13 đối tượng / 22 ảnh tạm, 756 PNG cũ khác 0, pilot U3 24/24; ảnh đối tượng còn yếu (chấm ở U5h). Giao checker.
 - 19:08 checker U5e: XANH 220 file / 2776; 5 lệnh map2d mã 0; góc thử 161 khớp; content/ không đổi. Commit U5e.
 - 19:50 chủ dự án: **nhận cả hai đề xuất**: F1 = (c) thêm U5g2 nước suối chảy, ngưỡng giữ > 7,5; F3 = viền dư dựng bằng code. Ghi vào design-u5.md §B8b, §F. Dừng để mở phiên mới (phiên rất dài).
+- 20:17 chủ dự án cho commit quy tắc loop mới (model chỉ đạo / coder) và xin prompt cho phiên mới.
 Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ 30 ngày trong `simulation.test.ts` (`a 30-day catch-up finishes quickly`, `24 neglected pigs … under 3 s`) thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
 Lỗi đang mở: U3b/v3 reviewer #2–#7 (chủ dự án nhận U3b); U5a/v3 reviewer #2–#7 (vật mốc yếu khi thu nhỏ, đầu cầu nhòe, đất thiếu hướng nắng, gốc cây non, bóng tường trái, dáng heo / quái thở — #7 cho U5f / U5g), xem lại ở G2. U5e: ảnh vật tạm yếu (cổng đá đóng như 4 quả bóng, dây leo mở gần như không thấy, cổng vòm nhìn thẳng trên lối ngang, rương viền đậm) — chấm ở U5h; bind chưa so vị trí chan với maps.json.
 Chờ chủ dự án: không còn câu nào chặn U5f–U5i; cổng G3 sau U5i; cắm sạc để đo FPS Electron (U3c còn nợ, U5i cần).

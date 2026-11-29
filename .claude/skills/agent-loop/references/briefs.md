@@ -28,7 +28,7 @@ Thước: <tên, §>, ngưỡng <x>. Mỗi kiểm phải đo được (ảnh ở
 Ngoài phạm vi: <…>. Cần đổi gameplay / save / art mới → ghi "Cần chủ dự án quyết", không tự quyết.
 ```
 
-## C — coder, một đơn vị (sonnet; vòng 3 opus mới)
+## C — coder, một đơn vị (vòng 1 sonnet; từ vòng 2 opus)
 ```
 Đơn vị <unit> của <task>. Làm đúng design.md §<n> (đọc §<chung> + §<n>; không đọc mục đơn vị khác).
 Đọc thêm: <file:dòng>. Được sửa: <file / thư mục>. Không đổi: save, số trong content/ (trừ khi design ghi),
@@ -43,7 +43,7 @@ Báo cáo ≤ 20 dòng VÀ ghi <R>/report.md:
 Không commit, không đổi nhánh, không junction / symlink node_modules.
 ```
 
-## F — vòng sửa (SendMessage cho coder cũ; vòng 3: coder opus MỚI + brief C + danh sách này)
+## F — vòng sửa (vòng 2: coder opus MỚI + brief C + danh sách này; vòng 3: SendMessage cho coder opus đó, lỗi hình lặp 2 lượt thì opus mới)
 ```
 Vòng <n>/3 đơn vị <unit>. Reviewer <điểm> (ngưỡng <x>). Sửa theo thứ tự, không làm thêm:
 <chép nguyên danh sách lỗi đánh số của reviewer / lỗi checker>

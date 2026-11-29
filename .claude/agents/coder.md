@@ -1,6 +1,6 @@
 ---
 name: coder
-description: Sobi World loop coder. Implements exactly what the orchestrator's brief (and design.md, if any) asks, self-checks cheaply, reports briefly. Continue the same coder via SendMessage for fix rounds.
+description: Sobi World loop coder. Implements exactly what the orchestrator's brief (and design.md, if any) asks, self-checks cheaply, reports briefly. Round 1 runs on sonnet; if it does not pass, fix rounds run with model opus (a new coder at round 2, continued afterwards).
 tools: Read, Edit, Write, Bash, Grep, Glob
 model: sonnet
 effort: medium

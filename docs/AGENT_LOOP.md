@@ -8,13 +8,13 @@
 
 | Vai | Ở đâu | Model | Khi nào chạy |
 |---|---|---|---|
-| **Chỉ đạo** | phiên chính | model của phiên | luôn — lập kế hoạch, giao việc, đọc báo cáo, quyết dừng |
+| **Chỉ đạo** | phiên chính | **Opus 5.5** (chủ dự án chốt 2026-11-29; chọn ở ô model của app khi mở phiên) | luôn — lập kế hoạch, giao việc, đọc báo cáo, quyết dừng |
 | **designer** | `.claude/agents/designer.md` | opus | 1 lần mỗi việc có phần nhìn thấy / thiết kế mới; bỏ qua với sửa lỗi |
-| **coder** | `.claude/agents/coder.md` | sonnet | mỗi vòng; vòng 3 nâng lên opus (tham số `model`) |
+| **coder** | `.claude/agents/coder.md` | sonnet (vòng 1), opus (từ vòng 2) | mỗi vòng; vòng 1 không đạt thì từ vòng 2 dùng opus (tham số `model`) |
 | **checker** | `.claude/agents/checker.md` | haiku | mỗi vòng sau coder — cổng máy móc |
 | **reviewer** | `.claude/agents/reviewer.md` | sonnet | chỉ khi checker xanh **và** việc có phần nhìn thấy |
 
-Lý do: phần đắt (opus) chỉ dùng cho quyết định cần óc thẩm mỹ / kiến trúc và chỉ chạy một lần; phần lặp nhiều lần (code, chạy test, đọc log) dùng model rẻ hơn.
+Lý do: opus dùng cho thiết kế (một lần) và cho việc sửa khi vòng 1 không đạt (chủ dự án chọn 2026-11-29 để code tốt hơn); lượt code đầu, chạy test và đọc log dùng model rẻ hơn.
 
 ## 2. Vòng lặp
 
@@ -33,7 +33,7 @@ Chỉ đạo: brief + tiêu chí xong
 ## 3. Luật tiết kiệm token
 
 1. **Brief tự đủ.** Chỉ đạo ghi rõ: mục tiêu, file cần đọc (đường dẫn, dòng nếu biết), file được sửa, tiêu chí xong, đỏ sẵn đã biết. Agent con **không** đọc `PROGRESS.md` (1700+ dòng), không đọc `docs/archive/`, không dò cả repo.
-2. **Tiếp tục agent cũ thay vì mở mới.** Vòng sửa gửi `SendMessage` cho coder / checker đã chạy (giữ ngữ cảnh, khỏi đọc lại). Chỉ mở coder mới khi nâng model ở vòng 3.
+2. **Tiếp tục agent cũ thay vì mở mới.** Gửi `SendMessage` cho coder / checker đã chạy (giữ ngữ cảnh, khỏi đọc lại). Coder mới chỉ mở khi: sang vòng 2 (nâng lên opus), hoặc cùng lỗi thẩm mỹ lặp 2 lượt chấm.
 3. **Báo cáo ngắn, có cấu trúc** (≤ 25 dòng): kết quả, `file:dòng`, lỗi kèm 1–3 dòng log. Không dán nguyên file, nguyên diff, nguyên log.
 4. **Log dài ghi ra file.** Lệnh có output dài: ghi ra file tạm rồi `grep` / `tail` phần lỗi.
 5. **Kiểm rẻ trước.** coder tự chạy typecheck + lint + test liên quan tới file đã sửa; checker chạy `npm run check` đầy đủ một lần; ảnh / FPS chỉ khi việc có phần nhìn thấy và mọi cổng trước đã xanh.
@@ -42,7 +42,7 @@ Chỉ đạo: brief + tiêu chí xong
 8. **Không chạy song song hai coder trên cùng file.** Việc chia được theo vùng / file thì mỗi coder dùng `isolation: "worktree"` với `npm ci` riêng (cấm junction / symlink `node_modules`).
 9. **File trên đĩa cho mỗi việc (được commit):** `docs/agent-loop/<việc>/STATE.md` (sổ trạng thái, mục 5), `design.md` (thiết kế), `research.md` nếu có bước nghiên cứu. Báo cáo + số đo của agent ghi thêm vào `art_inbox/agent-loop/<việc>/<đơn vị>/v<n>/report.md` (không commit) để mất tin nhắn không mất số; STATE giữ một dòng tóm tắt mỗi báo cáo.
 10. **Reviewer mới cho mỗi đơn vị** (map, lô skill): reviewer dùng lại qua nhiều đơn vị tích ảnh cũ, 73k → 230k token (LESSONS §2.1). Coder cũng mới cho mỗi đơn vị; chỉ tiếp tục trong vòng sửa cùng đơn vị.
-11. **Chỉ chấm đơn vị đã dựng đủ hợp đồng** (coder đánh dấu từng mục ✅ / ⏳). **Cùng lỗi thẩm mỹ 2 lần liên tiếp → nâng coder opus ngay.**
+11. **Chỉ chấm đơn vị đã dựng đủ hợp đồng** (coder đánh dấu từng mục ✅ / ⏳). **Vòng 1 không đạt (kiểm đỏ, điểm dưới ngưỡng, còn mục ⏳) → từ vòng 2 dùng coder opus; cùng lỗi thẩm mỹ 2 lượt liên tiếp → mở coder opus mới.**
 12. **Chỉ đạo không tự mở ảnh**, lệnh dài luôn có giới hạn thời gian.
 
 ## 4. Điểm dừng chờ chủ dự án
