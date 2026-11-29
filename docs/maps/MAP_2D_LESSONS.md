@@ -126,7 +126,7 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 
 ## 7. Còn mở
 - Nhân vật bị che (cả người đi sau) chưa có viền bóng; hiện chỉ mờ vật che đội trưởng.
-- Nước chưa chuyển động, cây chưa lay.
+- Cây chưa lay. Nước suối đã chảy bằng code (U5g2): nền tranh trượt + vệt sáng dài thưa theo dòng, chỉ trong mặt nạ nước của gói; chấm sáng đều theo lưới trông như vảy nhân tạo (lượt 1 bị trả), biên độ quá nhẹ thì mắt không thấy chảy (lượt 2 bị trả). Mặt nạ nước = `walk.water` giao `light.water_mask`: thùy tây ao ở cầu chính nằm ngoài nên đứng yên, sửa đa giác nước khi làm lại.
 - Công cụ ghép, tô khối, bóng, ánh sáng, xuất gói đã ở `scripts/art/map2d/` (cách dùng: `README.md` ở đó). Mới chạy trên
   hồ sơ góc thử; ảnh nguồn vẫn **ngoài git**; kiểm đường đi theo ô, chưa theo hộp chân.
 - `ho-so.json` chưa có trường bóng và tô khối đủ chi tiết.

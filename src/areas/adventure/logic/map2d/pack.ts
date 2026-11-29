@@ -2,6 +2,7 @@
 // a loaded scene.json, and the pictures it needs. The pack comes from outside the build, so nothing in it is trusted. Pure.
 import { z } from 'zod';
 import type { ThingKind } from '../maps';
+import { waterProblem, waterSchema } from './water';
 
 /** What a state object can be: the usable things of a content map (logic/maps.ts) and its props. */
 export const OBJECT_KINDS = ['chest', 'node', 'gate', 'puzzle', 'spring', 'npc', 'lore', 'shrine', 'portal', 'exit', 'prop'] as const satisfies readonly (ThingKind | 'prop')[];
@@ -69,6 +70,8 @@ const packSchema = z.object({
   /** The content map the pack draws, and the pictures of its objects. Absent in a pack that stands for no map. */
   mapId: z.string().min(1).optional(),
   objects: z.array(objectSchema).optional(),
+  /** The stream's picture and flow field (water.ts); absent in a pack with no moving water. */
+  water: waterSchema.optional(),
   /** The pack's own manifest: picture name to path under the pack's base. */
   files: z.record(z.string(), path),
 });
@@ -95,7 +98,7 @@ function objectPictures(pack: Pack): string[] {
   return (pack.objects ?? []).map((o) => o.file).filter((f) => !pieces.has(f));
 }
 
-const pictureNames = (pack: Pack): string[] => [...FRAME_PICTURES, ...pack.pieces.map((p) => p.key), ...pack.monsters.map((m) => m.shadow), ...objectPictures(pack)];
+const pictureNames = (pack: Pack): string[] => [...FRAME_PICTURES, ...(pack.water ? [pack.water.file] : []), ...pack.pieces.map((p) => p.key), ...pack.monsters.map((m) => m.shadow), ...objectPictures(pack)];
 
 const firstTwice = (list: readonly string[]): string | undefined => list.find((n, i) => list.indexOf(n) !== i);
 
@@ -124,7 +127,7 @@ function packProblem(pack: Pack): string | null {
   if (pack.width % pack.cell !== 0 || pack.height % pack.cell !== 0) return 'cell: width and height must be whole numbers of cells';
   const grids = gridProblem(pack, 'walk') ?? gridProblem(pack, 'walkOpen');
   if (grids) return grids;
-  const objects = objectProblem(pack);
+  const objects = objectProblem(pack) ?? (pack.water ? waterProblem(pack.water) : null);
   if (objects) return objects;
   const names = pictureNames(pack);
   const twice = firstTwice(names);

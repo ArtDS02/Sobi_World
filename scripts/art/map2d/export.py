@@ -23,6 +23,7 @@ import profiles
 import shade
 import shadows
 import walk
+import water as water_pack
 
 R = Image.Resampling.LANCZOS
 
@@ -48,13 +49,17 @@ def export(scene, out):
     # --- ground: painting, deck, every fixed shadow, sun dapples, the one grade ---
     base = scene.ground.convert("RGB")
     water = None
+    still = Image.new("L", size, 0)  # what the moving water must leave alone: decks with their water shadow
     for deck, (dx, dy), deck_spec in scene.decks():
         cast = deck_spec["water_shadow"]
         under = Image.new("L", size, 0)
         under.paste(deck.getchannel("A").point(lambda v: v * cast["strength"] // 255), (dx + cast["offset"][0], dy + cast["offset"][1]))
         if water is None:
             water = light.water_mask(scene.ground, spec["water_blue_over_red"])
-        base = light.darken(base.convert("RGB"), ImageChops.multiply(under.filter(ImageFilter.GaussianBlur(cast["blur"])), water), shadow_rgb)
+        shade_on_water = ImageChops.multiply(under.filter(ImageFilter.GaussianBlur(cast["blur"])), water)
+        base = light.darken(base.convert("RGB"), shade_on_water, shadow_rgb)
+        still = ImageChops.lighter(still, shade_on_water)
+        still.paste(255, (dx, dy), deck.getchannel("A").filter(ImageFilter.MaxFilter(9)))
         if deck_spec.get("end_shadow"):
             base = dress.deck_contact(base, deck, (dx, dy), deck_spec["end_shadow"], shadow_rgb, water)
         base = base.convert("RGBA")
@@ -63,7 +68,11 @@ def export(scene, out):
     base = dress.ground_light(scene, fixed_entries, base.convert("RGB"))
     base = light.darken(base, fixed, shadow_rgb)
     base = light.lift(light.dapple(base, crown, spec["dapple"]), spec["grade"])
-    save(base.resize(game, R), "nen.png")
+    ground = base.resize(game, R)
+    save(ground, "nen.png")
+    stream = water_pack.water_layer(scene, ground, ImageChops.lighter(still, fixed).resize(game, R))
+    if stream:
+        save(stream[0], f"{water_pack.FILE}.png")
 
     # --- switchable ground layers ---
     with_switchable, _ = shadows.shadows(scene, fixed_entries + switchable)
@@ -151,12 +160,16 @@ def export(scene, out):
     # the pack's own picture list: the game takes every path from here and builds none itself
     frames = ["nen", "bong-phong-an", "tha-hoa", "sang", "toi-ria"]
     files = {name: f"{name}.png" for name in frames}
+    if stream:
+        files[water_pack.FILE] = f"{water_pack.FILE}.png"
     files.update({key: f"vat/{key}.png" for key in [p["key"] for p in pieces] + [m["shadow"] for m in monsters]})
 
     pack = {"width": game[0], "height": game[1], "cell": cell, "walk": walk.grid(shut, cell), "walkOpen": walk.grid(opened, cell),
             "brokenSeal": walk_spec["seal"]["broken"] if walk_spec.get("seal") else None,
             "hiddenArea": walk_spec.get("hidden_area", []), "start": walk_spec["start"], "pieces": pieces, "monsters": monsters,
             "files": files}
+    if stream:
+        pack["water"] = stream[1]
     # --- state objects: one picture per object and state, placed where the content map has them (objects.py) ---
     if scene.data.get("objects"):
         piece_names = {e["id"]: f"v{i:03d}" for i, e in enumerate(entries) if e.get("id")}

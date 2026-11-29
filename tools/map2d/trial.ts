@@ -11,6 +11,8 @@ import { fadeStep, hidesParty, HOLD_BELOW, inPolygon, partyBodies, revealStep } 
 import { parsePack, type Pack, type Piece } from '../../src/areas/adventure/logic/map2d/pack';
 import { AlphaMasks } from '../../src/areas/adventure/scene/map2d/alphaMasks';
 import { objectFiles, TrialObjects } from './trialObjects';
+import { addWater, loadWater } from './trialWater';
+import type { WaterLayer, WaterMode } from '../../src/areas/adventure/scene/map2d/waterLayer';
 
 const PACK = new URLSearchParams(location.search).get('pack') ?? '/art_inbox/.codex/map-2d/game-thu';
 const KIT = '/art_inbox/.codex/map-2d/chang-2/asset/kiem-game';
@@ -37,6 +39,7 @@ class TrialScene extends Phaser.Scene {
   private walks!: { closed: Walkable; open: Walkable };
   private sealBroken = false;
   private objects!: TrialObjects;
+  private water: WaterLayer | null = null;
   private revealed = 0;
   private overview = false;
   private corruption: Phaser.GameObjects.Image[] = [];
@@ -59,6 +62,7 @@ class TrialScene extends Phaser.Scene {
       for (const p of pack.pieces) this.load.image(p.key, `${PACK}/vat/${p.key}.png`);
       for (const m of pack.monsters) this.load.image(m.shadow, `${PACK}/vat/${m.shadow}.png`);
       for (const o of objectFiles(pack)) this.load.image(o.key, `${PACK}/${o.path}`);
+      loadWater(this, PACK, pack);
     });
     for (const name of ['nen', 'bong-phong-an', 'tha-hoa', 'sang', 'toi-ria']) this.load.image(name, `${PACK}/${name}.png`);
     for (const f of FACINGS) for (const s of ['walk1', 'idle', 'walk2']) this.load.image(`so_${f}_${s}`, `/assets/props/chr_so_${f}_${s}.png`);
@@ -79,6 +83,7 @@ class TrialScene extends Phaser.Scene {
     full('nen', -30);
     full('bong-phong-an', -29);
     this.corruption.push(full('tha-hoa', -28));
+    this.water = addWater(this, this.pack);
     for (const p of this.pack.pieces) {
       if (p.monster || p.variantOf) continue;
       const img = this.add.image(p.x - p.ax, p.y - p.ay, p.key).setOrigin(0).setDisplaySize(p.w, p.h);
@@ -96,10 +101,7 @@ class TrialScene extends Phaser.Scene {
     this.followers = FOLLOWERS.map((k) => this.add.image(0, 0, k).setOrigin(0.5, 1).setScale(0.5).setTint(0xeee6ec));
     this.leader = this.add.image(0, 0, 'so_right_idle').setOrigin(0.5, 1);
     this.air(width, height);
-    this.lightLayers.push(
-      full('sang', OVER * 4).setBlendMode(Phaser.BlendModes.SCREEN),
-      full('toi-ria', OVER * 4 + 1),
-    );
+    this.lightLayers.push(full('sang', OVER * 4).setBlendMode(Phaser.BlendModes.SCREEN), full('toi-ria', OVER * 4 + 1));
     this.maskLayer = this.add.graphics().setDepth(OVER * 5).setVisible(false);
     this.drawMask();
     this.place(this.pack.start[0], this.pack.start[1]);
@@ -149,8 +151,7 @@ class TrialScene extends Phaser.Scene {
 
   private place(x: number, y: number) {
     this.pos = { x, y, facing: 'right', moving: false };
-    this.vel = { x: 0, y: 0 };
-    // The game's walker lines the followers up the same way.
+    this.vel = { x: 0, y: 0 }; // The game's walker lines the followers up the same way.
     this.trail = Array.from({ length: 120 }, (_, i) => ({ x: x - i * 1.5, y: y - i * 0.4 }));
   }
 
@@ -186,6 +187,7 @@ class TrialScene extends Phaser.Scene {
       if (img.y > this.pack.height + 10 || img.y < -10) img.y = d.leaf ? -8 : this.pack.height + 8;
       if (img.x > this.pack.width + 10) img.x = -8;
     }
+    this.water?.frame(time, false);
     this.moveCamera();
     this.frameTimes.push(delta);
     if (this.frameTimes.length > 120) this.frameTimes.shift();
@@ -207,8 +209,7 @@ class TrialScene extends Phaser.Scene {
       : { ...this.pos, moving: false };
     if (!next.moving && share > 0) this.vel = { x: 0, y: 0 };
     this.pos = next;
-    if (next.moving) this.frames += (dt / 1000) * 8 * share;
-    else this.frames = 0;
+    this.frames = next.moving ? this.frames + (dt / 1000) * 8 * share : 0;
     const head = this.trail[0]!;
     if (Math.hypot(next.x - head.x, next.y - head.y) >= 4) {
       this.trail.unshift({ x: next.x, y: next.y });
@@ -236,12 +237,8 @@ class TrialScene extends Phaser.Scene {
     this.revealed = revealStep(this.revealed, inPolygon(this.pos.x, this.pos.y, this.pack.hiddenArea), dt);
     const bodies = partyBodies(this.pos, this.followers.map((_, i) => this.pointBehind((i + 1) * GAP)));
     for (const { p, img } of this.pieces) {
-      if (p.hiddenCover) {
-        img.setAlpha(1 - this.revealed);
-        continue;
-      }
-      if (p.onlyOpen) {
-        img.setAlpha(this.revealed);
+      if (p.hiddenCover || p.onlyOpen) {
+        img.setAlpha(p.hiddenCover ? 1 - this.revealed : this.revealed);
         continue;
       }
       // what stands in front of anyone of the party (or hangs over them) turns see-through while it really hides them
@@ -253,11 +250,9 @@ class TrialScene extends Phaser.Scene {
   private moveCamera() {
     const cam = this.cameras.main;
     const { width, height } = this.pack;
-    const fit = Math.min(this.scale.width / VIEW.width, this.scale.height / VIEW.height);
-    const zoom = this.overview ? Math.min(this.scale.width / width, this.scale.height / height) : fit;
+    const zoom = this.overview ? Math.min(this.scale.width / width, this.scale.height / height) : Math.min(this.scale.width / VIEW.width, this.scale.height / VIEW.height);
     cam.setZoom(zoom);
-    const halfW = this.scale.width / zoom / 2;
-    const halfH = this.scale.height / zoom / 2;
+    const [halfW, halfH] = [this.scale.width / zoom / 2, this.scale.height / zoom / 2];
     const cx = this.overview || halfW * 2 >= width ? width / 2 : Phaser.Math.Clamp(this.pos.x, halfW, width - halfW);
     const cy = this.overview || halfH * 2 >= height ? height / 2 : Phaser.Math.Clamp(this.pos.y - 60, halfH, height - halfH);
     cam.centerOn(cx, cy);
@@ -273,8 +268,10 @@ class TrialScene extends Phaser.Scene {
         /** One object in one state: `object('chest:chest_f2_vines', 'open')`. */
         object: (id: string, state: string) => this.objects.show(id, state),
         overview: (on: boolean) => (this.overview = on),
+        /** The stream: 'live', 'off' or a moment of the loop in ms. */
+        water: (mode: WaterMode) => this.water?.setMode(mode),
         state: () => ({
-          x: Math.round(this.pos.x), y: Math.round(this.pos.y), revealed: Number(this.revealed.toFixed(2)), seal: this.sealBroken, objects: this.objects.states(),
+          x: Math.round(this.pos.x), y: Math.round(this.pos.y), waterCells: this.water?.cells ?? 0, revealed: Number(this.revealed.toFixed(2)), seal: this.sealBroken, objects: this.objects.states(),
           fps: Math.round(this.game.loop.actualFps), worstMs: Math.round(Math.max(0, ...this.frameTimes)),
           faded: this.pieces.filter(({ p, img }) => !p.hiddenCover && !p.onlyOpen && img.alpha < 0.9).map(({ p }) => p.file),
           fading: Object.fromEntries(this.pieces.filter(({ p, img }) => !p.hiddenCover && !p.onlyOpen && img.alpha < HOLD_BELOW).map(({ p, img }) => [p.key, Number(img.alpha.toFixed(3))])),

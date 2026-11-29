@@ -11,5 +11,5 @@
   (`trialObjects.ts`): B mở / đóng mọi vật cùng lúc với vùng đi khi cổng mở; `window.trial.object('chest:<id>', 'open')`
   đổi riêng một vật. Gói góc thử cũ (không có `objects`) chạy như trước.
 - Đã có: sắp theo chân, vật đang che đội mờ đi (kiểm trên pixel), khu ẩn, phá phong ấn (B), tắt tha hóa (C), tắt
-  ánh sáng (L), vùng chặn (G), toàn cảnh (F), hạt bay, quái thở, số FPS. `window.trial` để kiểm bằng script.
-- Chưa có: gặp quái vào trận, mở rương theo luật game, nước chuyển động, cây lay, viền bóng nhân vật bị che, nối với map của game.
+  ánh sáng (L), vùng chặn (G), toàn cảnh (F), hạt bay, quái thở, nước suối chảy (gói có `water`; `window.trial.water('live' | 'off' | ms)`), số FPS. `window.trial` để kiểm bằng script.
+- Chưa có: gặp quái vào trận, mở rương theo luật game, cây lay, viền bóng nhân vật bị che, nối với map của game.

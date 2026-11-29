@@ -19,6 +19,8 @@
 
 `scene.json` có bảng `files` {tên ảnh -> đường dẫn tương đối trong gói} (5 ảnh khung, mọi vật gồm `-vo`, bóng quái); game chỉ lấy đường dẫn từ bảng này.
 
+**Nước suối chảy (U5g2).** Hồ sơ có `walk.water` thì gói có thêm `agua.png` (mặt nền đã nướng, cắt theo mặt nạ nước: màu nước của chính tranh trong đa giác `walk.water` nở 12 px, trừ mặt cầu + bóng cầu trên nước và mọi bóng nướng cố định; mép mềm ~3 px) và mục `water` trong `scene.json`: `file`, `x`, `y`, `w`, `h` (px game), lưới `cell` 48 px (`cols`, `rows`), `cells` (ô có nước) và `flow` (vector chảy đơn vị tại mọi góc ô). Vector chảy = trục cục bộ của dòng nước trong bán kính 144 px, quay về phía hạ lưu: `walk.water_flow` [dx, dy] nếu hồ sơ ghi, không thì từ đầu trên mặt nạ nước xuống đầu dưới. Code `scripts/art/map2d/water.py`; game trượt ảnh theo vector (`src/areas/adventure/logic/map2d/water.ts`, `scene/map2d/waterPipeline.ts`). Không đổi ảnh nào khác của gói.
+
 Kiểm đường đi đi theo ô lưới, không dùng hộp chân của game: khe rộng một ô vẫn tính là thông. Vẫn phải đi thử trong
 trang thử. Xuất vào thư mục cũ thì ảnh thừa trong `vat/` không bị xóa, chỉ có cảnh báo.
 

@@ -2,7 +2,7 @@
 // --out <dir> --gpu` plays the Deep Forest drawn by the layered 2D map (src/areas/adventure/scene/map2d/, flag ?dev&m2d) in the
 // real game on the Vite dev server (`UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort`; ANIM_GPU=high | low). Review points
 // are computed from maps.json and the pack (map2dDeepKit.ts). It prints PASS / FAIL per step with its numbers and the GPU adapter;
-// a FAIL or a page error exits 1. `--steps p1,p2p3,p13,battle,edges,leave,noflag,fps,foes` runs some of them (default all);
+// a FAIL or a page error exits 1. `--steps p1,p2p3,p13,battle,edges,leave,noflag,fps,foes,water` runs some of them (default all);
 // `--fpsOnly` = `--steps fps`; `--loadMs <ms>` gives a slow machine longer per page load. Later units add their steps to STEPS.
 // It only ever edits the throw-away save of the folder given (never a player's).
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -15,6 +15,7 @@ import { fps, here, litShare, openGame, readRun, shot, sleep, teleport, unlockWa
 import { DEEP, edgeSpots, gameState, hasHook, loadDeep, overview, placeAt, pointsOf, screenBox, stripJump, type Deep } from './map2dDeepKit';
 import { MAPS } from '../../src/areas/adventure/logic/config/content';
 import { foeStep } from './map2dFoeStep';
+import { waterStep } from './map2dWaterStep';
 import { adapter, assertTestSave, mapOf, prepareSave, waitInPage } from './map2dPilotKit';
 
 const arg = (name: string, fallback: string) => {
@@ -239,7 +240,10 @@ const rate: Step = async (ctx) => {
 const foes: Step = (ctx) =>
   foeStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: (tile, facing) => deepPage(ctx, tile, facing), closeSession: () => closeSession(ctx), picture: (page, name) => picture(ctx, page, name), ready, hud });
 
-const STEPS: Record<string, Step> = { p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes };
+const water: Step = (ctx) =>
+  waterStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: () => deepPage(ctx), picture: (page, name) => picture(ctx, page, name), hud }, ctx.gpu);
+
+const STEPS: Record<string, Step> = { p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes, water };
 
 async function main() {
   if (!USER) throw new Error('--userData is required (the folder the dev server runs on)');
