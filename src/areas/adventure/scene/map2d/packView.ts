@@ -16,7 +16,7 @@ const MOTE_KEY = textureKey('fx-mote');
 const LEAF_KEY = textureKey('fx-leaf');
 const MASK_DEPTH = DEPTH.vignette + 1;
 /** Pieces reach past the pack's frame, where nothing is baked: they show as black shapes. A flat surround cuts them off. */
-const SURROUND_DEPTH = DEPTH.vignette + 2;
+export const SURROUND_DEPTH = DEPTH.vignette + 2;
 const SURROUND = 4000;
 export const PACK_BACKGROUND = 0x16141c;
 /** A piece counts as faded below this alpha (the trial page reports the same). */
@@ -91,6 +91,11 @@ export class PackView {
   private drawMask() {
     this.mask.clear().fillStyle(0xdc1e28, 0.4);
     for (const r of walkableOf(this.pack, this.broken).obstacles) this.mask.fillRect(r.x, r.y, r.width, r.height);
+  }
+
+  /** Shows or hides the whole picture (the game's battle and camp go over the map). The dev mask keeps its own switch. */
+  setVisible(on: boolean) {
+    for (const o of this.objects) if (o !== this.mask) (o as Phaser.GameObjects.Image).setVisible(on);
   }
 
   /** Dev: the red overlay of the blocked cells. */

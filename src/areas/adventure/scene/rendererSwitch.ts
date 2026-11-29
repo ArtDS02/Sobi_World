@@ -10,6 +10,7 @@ import { CONTRACTS } from './diorama/contracts';
 import { DioramaRenderer } from './diorama/dioramaRenderer';
 import { sessionLimit } from './diorama/quality';
 import type { MapLook } from './mapLook';
+import { Map2dGate } from './map2d/map2dGate';
 import type { MapRenderer } from './mapRenderer';
 import type { AdventureSceneState } from './sceneState';
 import type { Walker } from './walker';
@@ -26,6 +27,8 @@ export class RendererSwitch implements MapRenderer {
   private diorama: DioramaRenderer | null = null;
   private active: MapRenderer;
   private map: AreaMap | null = null;
+  /** The layered 2D map (dev flag `?dev&m2d` only): wins over the diorama for the map its pack draws. */
+  private readonly m2d = new Map2dGate();
 
   constructor(
     private readonly scene: Phaser.Scene,
@@ -48,9 +51,14 @@ export class RendererSwitch implements MapRenderer {
     return this.diorama;
   }
 
+  /** The drawing `map` wants now. */
+  private want(map: AreaMap): MapRenderer {
+    return this.m2d.wants(map) ? this.m2d.draw(this.scene, this.walker, this.deps) : this.pick(this.wants(map));
+  }
+
   /** Leaves the drawing in use and draws `map` with the one the settings call for. */
   private swapTo(map: AreaMap, s: AdventureSceneState) {
-    const next = this.pick(this.wants(map));
+    const next = this.want(map);
     if (next !== this.active) {
       // The diorama gives its GPU share back for good; the classic map is only left.
       if (this.active === this.diorama) this.diorama.dispose();
@@ -74,7 +82,7 @@ export class RendererSwitch implements MapRenderer {
 
   frame(s: AdventureSceneState, walker: Walker, time: number, delta: number) {
     const map = this.map;
-    if (map && (this.wants(map) !== (this.active === this.diorama) || (this.active === this.diorama && this.diorama?.failed()))) this.swapTo(map, s);
+    if (map && (this.want(map) !== this.active || (this.active === this.diorama && this.diorama?.failed()))) this.swapTo(map, s);
     this.active.frame(s, walker, time, delta);
   }
 
@@ -113,5 +121,6 @@ export class RendererSwitch implements MapRenderer {
   dispose() {
     this.classic.dispose();
     this.diorama?.dispose();
+    this.m2d.current?.dispose();
   }
 }

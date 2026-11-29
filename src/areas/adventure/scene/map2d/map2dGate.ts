@@ -1,0 +1,61 @@
+// Whether a content map is drawn by the layered 2D map in the game, and which renderer does it (dev flag only: `?dev&m2d`,
+// logic/map2d/flag.ts). The pack is fetched once at start; a map is drawn this way once the pack is checked, names that map
+// and has a picture for every state of its objects. Anything else (no flag, a pack that is still loading, a wrong pack, pictures
+// that did not load) is the classic drawing, with a console.warn on the first refusal. A build has none of this: the dynamic
+// import sits behind import.meta.env.DEV.
+import type * as Phaser from 'phaser';
+import type { AreaMap } from '../../logic/config/content';
+import { bindPack } from '../../logic/map2d/bind';
+import { packBaseOf } from '../../logic/map2d/flag';
+import { parsePack, type Pack } from '../../logic/map2d/pack';
+import type { MapRenderer } from '../mapRenderer';
+import type { Walker } from '../walker';
+import type { Map2dDeps, Map2dRenderer } from './map2dRenderer';
+
+type Ctor = new (scene: Phaser.Scene, walker: Walker, deps: Map2dDeps, pack: Pack, base: string) => Map2dRenderer;
+
+export class Map2dGate {
+  private readonly base: string | null = import.meta.env.DEV ? packBaseOf(location.search) : null;
+  private pack: Pack | null = null;
+  private Renderer: Ctor | null = null;
+  private renderer: Map2dRenderer | null = null;
+  private readonly refused = new Map<string, boolean>();
+
+  constructor() {
+    if (import.meta.env.DEV && this.base !== null) void this.prepare(this.base);
+  }
+
+  private async prepare(base: string) {
+    try {
+      const raw: unknown = JSON.parse(await (await fetch(`${base}/scene.json`)).text());
+      const result = parsePack(raw);
+      if (!result.ok) throw new Error(result.reason);
+      this.Renderer = (await import('./map2dRenderer')).Map2dRenderer;
+      this.pack = result.pack;
+    } catch (e) {
+      console.warn(`map2d: the pack at ${base} cannot be used: ${(e as Error).message}`);
+    }
+  }
+
+  /** True when `map` is drawn by the layered 2D map now. */
+  wants(map: AreaMap): boolean {
+    if (!this.pack || !this.Renderer || this.renderer?.failedIds.has(map.id)) return false;
+    let fits = this.refused.get(map.id);
+    if (fits === undefined) {
+      const bound = bindPack(this.pack, map);
+      if (!bound.ok && this.pack.mapId === map.id) console.warn(`map2d: the pack does not fit '${map.id}': ${bound.reason}`);
+      this.refused.set(map.id, (fits = bound.ok));
+    }
+    return fits;
+  }
+
+  /** The renderer (built on first use; only after `wants` was true). */
+  draw(scene: Phaser.Scene, walker: Walker, deps: Map2dDeps): MapRenderer {
+    this.renderer ??= new this.Renderer!(scene, walker, deps, this.pack!, this.base!);
+    return this.renderer;
+  }
+
+  get current(): MapRenderer | null {
+    return this.renderer;
+  }
+}
