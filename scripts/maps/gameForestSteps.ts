@@ -9,7 +9,8 @@ const TILE = 40;
 export interface Step { step: string; pass: boolean; detail: Record<string, unknown> }
 export interface Run { mapId: string; x: number; y: number; phase: string; chests: string[]; defeated: string[]; tx: number; ty: number }
 export interface Session { context: BrowserContext; page: Page }
-export interface Env { browser: Browser; base: string; view: string; out: string; save: string; errors: string[]; steps: Step[] }
+/** `loadMs`: how long a page may take to load (default: the browser's own limits). */
+export interface Env { browser: Browser; base: string; view: string; out: string; save: string; errors: string[]; steps: Step[]; loadMs?: number }
 interface SaveFile { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean }; areas: { sobi_adventure: { openedChests: string[]; run: { mapId: string; x: number; y: number; facing: string; phase: string; defeated?: string[]; team: { stats: object; hp: number }[] } } } }
 export interface MapJson { id: string; cols: number; rows: number; terrain: string[]; spawn: { x: number; y: number }; chests: { id: string; x: number; y: number }[]; groups: { id: string; x: number; y: number; kind: string }[]; exits: { x: number; y: number; w: number; h: number; to: string; facing: string; lock?: string; arriveX: number; arriveY: number }[] }
 
@@ -95,8 +96,8 @@ async function plazaClick(page: Page, x: number, y: number) {
 
 export const here = (loc: ReturnType<Page['locator']>) => loc.first().isVisible().catch(() => false);
 
-/** Opens a fresh page on the game, goes into the Adventure and to the trip's map (first pig, fighter, set off, tip closed). */
-export async function openGame(env: Env, existing?: Session): Promise<Session> {
+/** Opens a fresh page on the game (`loaded`: `existing` has only just loaded it), goes into the Adventure and to the trip's map (first pig, fighter, set off, tip closed). */
+export async function openGame(env: Env, existing?: Session, loaded = false): Promise<Session> {
   const context = existing?.context ?? (await env.browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 }));
   if (!existing) await context.addInitScript(`localStorage.setItem('sobiworld.settings', JSON.stringify({ mapView: '${env.view}' }));`);
   const page = existing?.page ?? (await context.newPage());
@@ -106,10 +107,10 @@ export async function openGame(env: Env, existing?: Session): Promise<Session> {
       if (m.type() === 'error') env.errors.push(`console: ${m.text()}`);
     });
   }
-  await page.goto(env.base);
-  await page.locator('.plazabar__dock').waitFor({ timeout: 60_000 });
+  if (!loaded) await page.goto(env.base, { timeout: env.loadMs ?? 30_000 });
+  await page.locator('.plazabar__dock').waitFor({ timeout: env.loadMs ?? 60_000 });
   await plazaClick(page, 300, 380);
-  await page.locator('.app.is-adventure').waitFor({ timeout: 20_000 });
+  await page.locator('.app.is-adventure').waitFor({ timeout: env.loadMs ?? 20_000 });
   await page.waitForTimeout(1500);
   const gift = page.getByRole('button', { name: 'Nhận heo phiêu lưu đầu tiên' });
   if (await here(gift)) await gift.click();
@@ -118,7 +119,7 @@ export async function openGame(env: Env, existing?: Session): Promise<Session> {
     if (!(await here(page.locator('.adventure-ui__fighter.is-selected')))) await pick.first().click({ force: true, timeout: 8000 });
     await page.getByRole('button', { name: /Lên đường/ }).click();
   }
-  await page.locator('.adventure-explore').waitFor({ timeout: 15_000 });
+  await page.locator('.adventure-explore').waitFor({ timeout: env.loadMs ?? 15_000 });
   await page.waitForTimeout(3000);
   const tip = page.getByRole('button', { name: 'Đã hiểu' });
   if (await here(tip)) await tip.click();

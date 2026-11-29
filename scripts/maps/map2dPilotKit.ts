@@ -92,16 +92,29 @@ interface SaveFile {
   areas: { sobi_adventure?: { openedChests: string[]; run: { team: { key: string; art: string }[] } | null } };
 }
 
-/** The test save: the Adventure open, a trip under way with three fighters on the spawn of the first forest map. */
-export async function prepareSave(ctx: Ctx) {
-  const { env } = ctx;
-  if (!existsSync(env.save)) {
+/** The two launches the test save needs: a first run that writes a new save, and a visit that starts a trip. */
+export interface SaveHost { firstRun: () => Promise<void>; startTrip: () => Promise<void> }
+
+const browserHost = (env: Env): SaveHost => ({
+  firstRun: async () => {
     const first = await env.browser.newContext({ viewport: { width: 1600, height: 900 } });
     const p = await first.newPage();
     await p.goto(env.base);
     await p.locator('.plazabar').waitFor({ timeout: 60_000 });
     await p.waitForTimeout(2500);
     await first.close();
+  },
+  startTrip: async () => {
+    const trip: Session = await openGame(env);
+    await trip.context.close();
+  },
+});
+
+/** The test save: the Adventure open, a trip under way with three fighters on the spawn of the first forest map. */
+export async function prepareSave(ctx: Pick<Ctx, 'env'>, host: SaveHost = browserHost(ctx.env)) {
+  const { env } = ctx;
+  if (!existsSync(env.save)) {
+    await host.firstRun();
     await sleep(1000);
   }
   const edit = (fn: (s: SaveFile) => void) => {
@@ -116,8 +129,7 @@ export async function prepareSave(ctx: Ctx) {
     if (s.areas.sobi_adventure) s.areas.sobi_adventure.openedChests = [];
   });
   if (!hasRun(env)) {
-    const trip: Session = await openGame(env);
-    await trip.context.close();
+    await host.startTrip();
     await sleep(1500);
   }
   edit((s) => {

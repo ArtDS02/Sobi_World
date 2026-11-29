@@ -1,8 +1,8 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
 Nhánh: ui-popup-standard   Commit xanh gần nhất: 2ee093ee (U3a); HEAD bca752db là của phiên khác; U3b chưa commit
-Mốc hiện tại: U3b commit, đang U3c (viết lúc 02:06)   Vòng: 0/3 (U3c)   Model coder: sonnet
-Đang làm: C U3c v1 (coder sonnet mới, giao 02:06)
-Brief đang chạy: C U3c — design.md §A + §B3, R=art_inbox/agent-loop/map-2d/U3c/v1
+Mốc hiện tại: U1–U4 xong; ở cổng G1, tiếp theo U5 (viết lúc 11:48)
+Đang làm: G1 — chờ chủ dự án xem màn thử trong Electron; còn nợ: đo FPS Electron khi máy cắm sạc (ghi 11:48)
+Brief đang chạy: —
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
 ## Đọc khi tiếp tục
@@ -16,7 +16,7 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 | U2 | Công cụ vào `scripts/art/map2d/`: tông, tô khối, bóng, ánh sáng, xuất gói; đọc hồ sơ asset + hồ sơ cảnh, không viết cứng tên / tọa độ. Kiểm: gói xuất lại khớp gói thử (so ảnh), kiểm đường đi chạy được | ✅ | 1 | 161/161 PNG khớp | commit này |
 | U3a | Pilot, phần 1: logic thuần (gói, lưới, lớp) + test | ✅ | 1 | 2730/2730 | commit này |
 | U3b | Pilot, phần 2: scene `map2d-pilot` (F8, cờ dev) + nối game + chụp | ✅ chủ dự án nhận ở 7,0 | 3 | 5,0 → 7,0 → 7,0 | commit này |
-| U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ⏳ | 0 | — | — |
+| U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ✅ (FPS Electron chờ đo khi cắm sạc) | 1 | check 2738/2738; Electron 8/8 | commit này |
 | G1 | Cổng chủ dự án: xem U3 trong cửa sổ Electron | ⏳ | — | — | — |
 | U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | ✅ chủ dự án nhận nền lượt 3 | 0 | — | — |
 | U5 | Ghép Rừng Sâu: vật, vùng đi được, đặt lại đối tượng (giữ id), test save bản sao, đo FPS Electron | ⏳ | 0 | — | — |
@@ -54,7 +54,15 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 01:49 chủ dự án: **nhận U3b ở 7,0**, làm Electron. Sửa kiểm khu ẩn trước khi commit.
 - 02:02 coder sửa kiểm khu ẩn xong: tán mờ dần thật (4 khung trung gian), 24/24 PASS, đỏ với điểm xuất phát cũ. Giao checker.
 - 02:06 checker: XANH 216 / 2735. Commit U3b. Giao coder U3c.
+- 03:45 coder U3c v1 xong: §B3 #1, #2, #4 ✅; FPS Electron RTX 69 / 64, khung tệ 83 ms (trượt ≤ 25); iGPU 61 / 52, tệ 312 ms; Electron dev nạp 137–165 s. Báo cáo U3c/coder_report.md. Giao checker.
+- 04:19 checker U3c lượt 1: ĐỎ 17/2738, test chạy 963 s (thường ~150 s), nhiều test quá giờ; không còn tiến trình sót. Chạy lại một lần.
+- 05:07 checker U3c lượt 2: 16 đỏ, toàn quá giờ. Đo: CPU chỉ đạt 14% hiệu năng (vòng node 5e8 = 15 s). Dừng, không commit; FPS / thời gian nạp Electron chưa tin được.
+- 05:24 chủ dự án báo máy ổn; đo lại vẫn 14% hiệu năng, vòng node 15,3 s, Windows khởi động từ 00:40 (chưa Restart). Chưa chạy check.
+- 06:30 chủ dự án báo đã sửa; đo lại vẫn 14% / 15,2 s, boot vẫn 00:40. ASUS TUF A15 FA506IV; Windows đặt min 80% / max 100% khi cắm điện, overlay Best performance, mức thấp nhất hệ điều hành yêu cầu được 48% → suy luận: giới hạn ở firmware / phần cứng. Không đổi cài đặt máy. Chưa chạy check.
+- 11:29 sau xả nguồn và khởi động lại (11:26): CPU ~100%, vòng node 1,9 s; lúc đo báo chạy pin 99%. Giao checker U3c.
+- 11:35 checker U3c trên máy bình thường: XANH 217 file / 2738 test (173 s). Máy còn chạy pin (93%) nên chưa đo FPS.
+- 11:48 kiểm chức năng U3c: trình duyệt 24/24, Electron 8/8, save thật không đổi. Commit U3c. FPS Electron nợ (máy chạy pin, 77% lúc 11:48).
 Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ `a 30-day catch-up finishes quickly` thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
 Lỗi đang mở: U3b/v3 reviewer #2–#7 để lại sau (chủ dự án nhận U3b).
-Chờ chủ dự án: gửi / soát quái lượt 2 (`map-2d/quai-map-2/`).
+Chờ chủ dự án: (1) G1: xem màn thử trong Electron; (2) cắm sạc để đo FPS Electron; (3) gửi / soát quái lượt 2 (`map-2d/quai-map-2/`).
 Ghi chú: KHÔNG commit, KHÔNG sửa: src/areas/aquarium/**, tools/admin/** (nơi khác đang làm).

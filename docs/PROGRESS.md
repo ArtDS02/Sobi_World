@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-11-29 — Map 2D U3c: màn thử chạy trong Electron; tới cổng G1
+✅ `npm run dev:desktop -- --map2d` mở Electron dev có màn thử (F8). `npm run check` 2738/2738; trình duyệt 24/24; Electron mở / save / không cờ 8/8; mtime save thật không đổi.
+⚠️ Hai lượt kiểm đỏ trước đó là do CPU máy kẹt ở 14% hiệu năng; chủ dự án xả nguồn thì hết. **Chưa có số FPS Electron dùng được** (số cũ đo lúc máy hạ tốc, sau đó máy chạy pin). Màn thử vẫn là góc rừng 48×27, chưa phải Rừng Sâu 64×36. `verify:build` đỏ sẵn (2 URL FXAAShader). `npm run dev:desktop` không cờ đang tắt công cụ `?dev` (lỗi có sẵn).
+👉 G1: chủ dự án xem màn thử. ➡️ Sau G1: U5 (ghép trọn Rừng Sâu).
+
 ### 2026-11-29 — Map 2D U3: màn đi thử trong game (chủ dự án nhận U3b)
 ✅ U3a (đọc gói, lưới đi được, lớp vẽ, test) đã commit `2ee093ee`. U3b: F8 trong chuyến mở màn thử (cờ `?dev&map2d`), các kiểm không ghi save đạt, `npm run check` 2735/2735.
 ⚠️ U3b chấm 7,0/10 sau 3 vòng (cần > 7,5), chủ dự án nhận và đã commit; reviewer v3 lỗi 2–7 để lại. Bước kiểm khu ẩn báo đạt sai đã sửa (tán mờ dần thật). `verify:build` đỏ sẵn do 2 URL trong FXAAShader (bộ vẽ 2.5D). Chưa chạy trong Electron (U3c).

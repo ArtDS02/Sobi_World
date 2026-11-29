@@ -3,7 +3,8 @@
 // (`UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort`): the review points computed from the pack, the trial page at
 // the same points, the checks that the real game and its save stay untouched, and the frame rate (ANIM_GPU=high | low).
 // `--fpsOnly` measures the frame rate alone (`--trialFirst`: the trial page is measured before the pilot); `--pack <url>` opens that pack and checks it is refused; a `--base` without
-// `map2d` checks that nothing of the pilot is there. Prints PASS / FAIL per step; a FAIL or a page error exits 1.
+// `map2d` checks that nothing of the pilot is there. `--loadMs <ms>` gives a slow machine longer for each page load.
+// Prints PASS / FAIL per step; a FAIL or a page error exits 1.
 // It only ever edits the throw-away save of the folder given (never a player's).
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
@@ -11,7 +12,8 @@ import type { Page } from '@playwright/test';
 import { parsePack, type Pack } from '../../src/areas/adventure/logic/map2d/pack';
 import { openBrowser } from '../anim-review/lib/session';
 import { openGame, type Env } from './gameForestSteps';
-import { adapter, assertTestSave, hold, openPilot, picture, prepareSave, rate, type Ctx, type Rate, type Report } from './map2dPilotKit';
+import { fpsChecks } from './map2dPilotFps';
+import { adapter, assertTestSave, openPilot, picture, prepareSave, type Ctx, type Report } from './map2dPilotKit';
 import { badPackCheck, chestCheck, hudChecks, noFlagCheck, saveChecks } from './map2dPilotSave';
 import { panelCheck, stripChecks } from './map2dPilotStrip';
 import { pointsOf, viewChecks, type Point, type Points } from './map2dPilotView';
@@ -60,47 +62,6 @@ async function trialChecks(ctx: Ctx, at: Points, pilot: string[][]) {
   await trial.close();
 }
 
-/** C11: standing 3 s on P1, then 2 s of walking from P1 toward P3, on the pilot and then on the trial page. */
-async function fpsChecks(ctx: Ctx, at: Points) {
-  const keys = [at.front.x > at.start.x ? 'KeyD' : 'KeyA', at.front.y > at.start.y ? 'KeyS' : 'KeyW'];
-  const measure = async (page: Page, hook: string) => {
-    await page.evaluate(`${hook}.place(${at.start.x}, ${at.start.y})`);
-    await page.waitForTimeout(1500);
-    const idle = await rate(page, 3000);
-    const from = (await page.evaluate(`${hook}.state()`)) as Point;
-    const [walk] = await Promise.all([rate(page, 2000), hold(page, keys, 2000)]);
-    const to = (await page.evaluate(`${hook}.state()`)) as Point;
-    return { idle, walk, movedPx: Math.round(Math.hypot(to.x - from.x, to.y - from.y)) };
-  };
-  let gpu = '';
-  const onPilot = async () => {
-    const session = await openGame(ctx.env);
-    gpu = await adapter(session.page);
-    const opened = await openPilot(session.page);
-    if (!opened.ready) throw new Error(`the pilot did not open: ${opened.packError}`);
-    const result = await measure(session.page, 'window.map2dPilot');
-    await session.context.close();
-    return result;
-  };
-  const onTrial = async () => {
-    const t = await openTrial(ctx);
-    const result = await measure(t.page, 'window.trial');
-    await t.close();
-    return result;
-  };
-  const trialFirst = has('trialFirst');
-  const early = trialFirst ? await onTrial() : null;
-  const pilot = await onPilot();
-  const trial = early ?? (await onTrial());
-  const order = trialFirst ? 'trial then pilot' : 'pilot then trial';
-  console.log(`GPU adapter: ${gpu} · order: ${order}`);
-  const tier = process.env.ANIM_GPU === 'low' ? 'low' : 'high';
-  const floor = (r: Rate) => (tier === 'low' ? Math.round(r.fps) >= 30 : Math.round(r.fps) >= 60 && r.worstMs <= 25);
-  const against = (a: Rate, b: Rate) => a.fps >= 0.9 * b.fps;
-  ctx.report('C11_fps_floor', floor(pilot.idle) && floor(pilot.walk) && pilot.movedPx > 50, { tier, adapter: gpu, order, pilot });
-  ctx.report('C11_fps_vs_trial', against(pilot.idle, trial.idle) && against(pilot.walk, trial.walk), { tier, adapter: gpu, order, pilot, trial });
-}
-
 async function main() {
   if (!USER) throw new Error('--userData is required (the folder the dev server runs on)');
   await assertTestSave(BASE, USER);
@@ -108,7 +69,7 @@ async function main() {
   const noFlag = !new URL(BASE).searchParams.has('map2d');
   const base = PACK_ARG ? `${BASE}&pack=${PACK_ARG}` : BASE;
   const { browser, gpu } = await openBrowser(has('gpu'));
-  const env: Env = { browser, base, view: 'classic', out: OUT, save: join(USER, 'saves', 'save.json'), errors: [], steps: [] };
+  const env: Env = { browser, base, view: 'classic', out: OUT, save: join(USER, 'saves', 'save.json'), errors: [], steps: [], loadMs: Number(arg('loadMs', '')) || undefined };
   const report: Report = (step, pass, detail) => {
     env.steps.push({ step, pass, detail });
     console.log(`${pass ? 'PASS' : 'FAIL'} ${step} ${JSON.stringify(detail)}`);
@@ -136,7 +97,14 @@ async function main() {
         await saveChecks(ctx);
         await chestCheck(ctx);
       }
-      await fpsChecks(ctx, at);
+      await fpsChecks(ctx, at, {
+        onPilot: async () => {
+          const session = await openGame(env);
+          return { page: session.page, close: () => session.context.close() };
+        },
+        onTrial: () => openTrial(ctx),
+        trialFirst: has('trialFirst'),
+      });
     }
     console.log(JSON.stringify({ gpu, errors: env.errors, steps: env.steps.map((s) => `${s.step}:${s.pass ? 'PASS' : 'FAIL'}`) }, null, 2));
   } finally {

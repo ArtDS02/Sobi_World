@@ -51,16 +51,38 @@ export async function hudChecks(ctx: Ctx) {
   await session.context.close();
 }
 
+/** What differs between the browser and the Electron window in `saveChecks`. */
+export interface SaveRunHost {
+  open: () => Promise<Session>;
+  /** The device settings as stored, as one string; `marker` must be in it (so an empty read never passes C5). */
+  settings: (page: Session['page']) => Promise<string>;
+  marker: string;
+  /** Quits the game the way a player does (page or window closed) and says whether that close was seen. */
+  quit: (session: Session) => Promise<{ ok: boolean; detail: Record<string, unknown> }>;
+}
+
+const browserRun = (ctx: Ctx): SaveRunHost => ({
+  open: () => openGame(ctx.env),
+  settings: storage,
+  marker: 'sobiworld.settings',
+  quit: async (session) => {
+    await session.page.close({ runBeforeUnload: true });
+    await sleep(1500);
+    await session.context.close();
+    return { ok: true, detail: {} };
+  },
+});
+
 /** C2, C4, C5, C8 on one page, then C3 on the same page closed with the pilot open. */
-export async function saveChecks(ctx: Ctx) {
+export async function saveChecks(ctx: Ctx, host: SaveRunHost = browserRun(ctx)) {
   const { env, report } = ctx;
-  const session: Session = await openGame(env);
+  const session: Session = await host.open();
   const { page } = session;
   // A real walk first, so the position to keep is one the game itself saved a moment ago.
   await hold(page, ['KeyD'], 600);
   await page.waitForTimeout(3500);
   const before = where(ctx);
-  const storageBefore = await storage(page);
+  const storageBefore = await host.settings(page);
   const mapBefore = await picture(ctx, page, 'p0_before_open');
 
   const opened = await openPilot(page);
@@ -79,8 +101,8 @@ export async function saveChecks(ctx: Ctx) {
   const closed = await state(page);
   report('C8_textures_after_close', !closed.open && closed.m2dTextures === 0 && opened.m2dTextures > 0, { openTextures: opened.m2dTextures, afterClose: closed.m2dTextures });
   const after = await picture(ctx, page, 'p8_after_close');
-  const storageAfter = await storage(page);
-  report('C5_local_storage', storageBefore === storageAfter && storageBefore.includes('sobiworld.settings'), { bytes: storageBefore.length, identical: storageBefore === storageAfter });
+  const storageAfter = await host.settings(page);
+  report('C5_local_storage', storageBefore === storageAfter && storageBefore.includes(host.marker), { bytes: storageBefore.length, identical: storageBefore === storageAfter });
   await openGame(env, session);
   await page.waitForTimeout(2000);
   const reloaded = where(ctx);
@@ -101,11 +123,9 @@ export async function saveChecks(ctx: Ctx) {
   const quit = await openPilot(page);
   await hold(page, ['KeyD'], 1500);
   const far = await state(page);
-  await page.close({ runBeforeUnload: true });
-  await sleep(1500);
+  const closing = await host.quit(session);
   const afterQuit = where(ctx);
-  report('C3_close_page_with_pilot_open', quit.ready && Math.abs(far.x - quit.x) > 30 && same(beforeQuit, afterQuit), { before: beforeQuit, afterQuit, pilotMovedPx: Math.round(Math.abs(far.x - quit.x)) });
-  await session.context.close();
+  report('C3_close_page_with_pilot_open', closing.ok && quit.ready && Math.abs(far.x - quit.x) > 30 && same(beforeQuit, afterQuit), { before: beforeQuit, afterQuit, pilotMovedPx: Math.round(Math.abs(far.x - quit.x)), ...closing.detail });
 }
 
 /** Opens the game beside a chest of the map, on the first spot where the game's own hint offers to use it. */

@@ -16,6 +16,7 @@ import { extname, join } from 'node:path';
 import type { IpcChannel, SaveCandidateSource } from '../src/platform/desktop/bridge';
 import { adoptLegacySaves, DATA_DIR_NAME, devUserDataDir, LEGACY_DATA_DIR_NAME } from './dataDir';
 import { resolveAppPath } from './appPath';
+import { devPageUrl } from './devUrl';
 import { writeBinaryFile } from './importExport';
 import { createErrorLog, type ErrorLog } from './errorLog';
 import { createReloadLimiter } from './reloadLimiter';
@@ -31,6 +32,8 @@ const RELOAD_WINDOW_MS = 5 * 60_000;
 const SCHEME = 'app';
 const ORIGIN = `${SCHEME}://game`;
 const DEV_URL = app.isPackaged ? null : process.env.UNIN_DEV_URL || null; // empty = unset
+// What the window loads: DEV_URL plus UNIN_DEV_QUERY. Requests and navigation are still allowed by DEV_URL alone.
+const DEV_PAGE = DEV_URL && devPageUrl(DEV_URL, process.env.UNIN_DEV_QUERY);
 // SOBIWORLD_APPDATA replaces %APPDATA% (installer check, tests): the packed exe can then run on a
 // throw-away folder instead of the player's own saves. Unset for players.
 const APP_DATA = process.env.SOBIWORLD_APPDATA || app.getPath('appData');
@@ -72,6 +75,7 @@ app.setPath(
     ? join(APP_DATA, DATA_DIR_NAME.installed)
     : devUserDataDir(APP_DATA, process.env.UNIN_USER_DATA),
 );
+if (!app.isPackaged) console.log(`userData: ${app.getPath('userData')}`);
 protocol.registerSchemesAsPrivileged([
   {
     scheme: SCHEME,
@@ -298,7 +302,7 @@ async function createWindow(errorLog: ErrorLog): Promise<BrowserWindow> {
   });
 
   guardRenderer(win, errorLog);
-  await win.loadURL(DEV_URL ?? `${ORIGIN}/index.html`);
+  await win.loadURL(DEV_PAGE ?? `${ORIGIN}/index.html`);
   return win;
 }
 
