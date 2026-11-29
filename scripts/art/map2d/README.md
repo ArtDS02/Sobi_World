@@ -8,6 +8,7 @@
 |---|---|---|
 | `py scripts/art/map2d/export.py --scene <cảnh.json> --out <thư mục>` | xuất gói (tông → lật → tô khối → chỉnh chung, mọi trạng thái của vật), rồi kiểm đường đi; góc thử mất khoảng 70 s | 0 xong · 1 đã xuất nhưng đường đi sai · 2 lỗi hồ sơ / thiếu nguồn (không ghi gì) |
 | `py scripts/art/map2d/walk.py --pack <gói> --scene <cảnh.json>` | chỉ kiểm đường đi, tính từ lưới trong `scene.json` của gói | 0 · 1 sai · 2 không đọc được |
+| `py scripts/art/map2d/terrain.py --scene <cảnh.json> --map <id> --out <gốc tên> [--pack <gói>] [--write\|--check] [--maps <maps.json>]` | sinh địa hình ô 40 px của một map từ khối `walk` (luật ở `terrain_grid.py`: ô đi được khi ≥ 10/16 ô 10 px đi được; chân vật đặc, có `pin_min_rx` ở `blocks` của hồ sơ asset, chặn thêm ô chứa phần lớn chân và ô chứa ≥ 1/5; ảnh của một prop (trường `prop` ở vật) không chặn ô của chính prop đó; ô thò ra chỉ còn dưới 2 ô kề đi được thì chặn), in số đo khớp màu tranh và bề rộng đường, ô đổi, đối tượng rơi vào ô chặn kèm ô đề xuất, kiểm tới được; ghi `<gốc tên>.png` (đối chiếu trên tranh) và `.txt`; có `--pack` thì thêm `-luoi.png` (lưới 40 px trên bản ghép đủ vật) và `-cat-<tên>.png` (phóng 2×). Không `--write` thì không sửa maps.json | 0 · 1 `--check` thấy maps.json khác · 2 lỗi hồ sơ |
 | `py scripts/art/map2d/compare.py <gói A> <gói B>` | so `scene.json` và từng PNG (số pixel khác, độ lệch lớn nhất), bỏ `anh-chay/` | 0 bằng · 1 khác · 2 không đọc được |
 | `py scripts/art/map2d/place.py --scene <cảnh.json>` | đo chỗ đứng của sinh vật trong `stands`, đề xuất chỗ gần nhất không bị đè; chỉ in, không sửa file | 0 · 1 có con không có chỗ · 2 lỗi hồ sơ |
 | `py scripts/art/map2d/review.py --scene <cảnh.json> --pack <gói> --out <thư mục>` | ảnh toàn cảnh `tong-1920/960.png`, `soat-bong/<loại>.png` (mỗi loại vật và quái một ảnh: trái chỉ tông, phải gói), `cau-<n>.png`, và đo mặt cầu phủ bề ngang suối trên mặt nạ nước | 0 · 1 có cầu phủ < 90 % ở một hàng · 2 lỗi hồ sơ |
@@ -37,7 +38,7 @@ thiếu một bên là lỗi.
 | `stands` | chỗ muốn đứng, cho `place.py`; xếp con to trước. Không vào gói |
 | `monsters` | `id` (không trùng), `species` (tùy chọn, mặc định bằng `id`: nhiều con cùng một loài), `picture`, `record` (điểm chân trong ảnh), `tiles`, `feet`, tùy chọn `block`, `lat`. Cảnh không có `stands` thì `place.py` đo chính các con này |
 | `corruption`, `light` | vết tha hóa; màu bóng, đốm nắng, lớp chỉnh chung, vũng sáng / sương, tia nắng, tối rìa (mỗi vùng một bộ) |
-| `walk` | `cell`, `start`, `areas` (đa giác vẽ theo tranh), `seal` (tùy chọn: `band`, `mouth_y`, `gap_half_width`, `broken`), `hidden_area`, `earth_red_over_green`, `checks` (`label`, `at`, `closed`, `open`) |
+| `walk` | `cell`, `start`, `areas` (đa giác vẽ theo tranh), `bridges` (đa giác mặt cầu, cộng vào vùng đi), `cuts` (`note`, `poly`: bớt khỏi vùng đi, như lan can cầu, rễ cây), `gates` (`id`, `band`: chặn ở trạng thái đóng, trùng ô cổng của maps.json), `moves` (`id`, `why`, tùy chọn `to`: đối tượng maps.json cần dời dù ô đi được; không có `to` thì tìm ô gần nhất không bị vật che), `review_crops`, `water`, `roads` (`id`, `line`, `min_tiles`) và `water_blue_over_red` (chỉ `terrain.py` đọc), `seal` (tùy chọn: `band`, `mouth_y`, `gap_half_width`, `broken`), `hidden_area`, `earth_red_over_green`, `checks` (`label`, `at`, `closed`, `open`) |
 
 **Asset**, `assets/<vùng>.json`. `assets` là danh sách `match` (mẫu tên file), mẫu khớp **đầu tiên** được dùng:
 
@@ -88,7 +89,9 @@ Lớp 4 được trang thử xếp theo `y` (bỏ qua `thu_tu`): muốn vật n�
 lau_say_ la_sen_ hoa_thap_ soi_ goi_y_ phu_khu_an cau_ cong_ kho_vach_`, thêm
 `public/assets/props/adventure_map/adv_map_forest_landmark_stone_ring.png` (vật mốc, ảnh tạm). Không chép `nen_*`, `vien_*`
 (ô ảnh đất, đoạn viền), `bo_dat_*` (gờ rời) và `phong_an_*` (cổng là vật có trạng thái của game). Gói:
-`art_inbox/.codex/map-2d/rung-sau-goi/`. Quái trong gói chỉ để xem; `walk.areas` là vùng tạm, chưa có `walk.checks`.
+`art_inbox/.codex/map-2d/rung-sau-goi/`. Quái trong gói chỉ để xem. `walk` vẽ theo tranh; đối chiếu với maps.json:
+`py scripts/art/map2d/terrain.py --scene scripts/art/map2d/scenes/forest_deep.json --map map_forest_deep --out art_inbox/.codex/map-2d/rung-sau-goi/doi-chieu`
+(`--check` / `--write`). `terrain_grid.py` (luật lưới 40 px), `terrain_report.py` (đối tượng, tới được) và `terrain_views.py` (số đo, ảnh) là phần của nó.
 
 Cảnh này dùng các trường hoàn thiện tùy chọn ở trên.
 

@@ -1,7 +1,7 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
-Nhánh: ui-popup-standard   Commit xanh gần nhất: commit U5a
-Mốc hiện tại: U5a ✅; tiếp theo U5b (design-u5.md §B2), sau đó cổng G2   Vòng: 0/3 (U5b)   Model coder: sonnet
-Đang làm: — U5a xong và đã commit; tiếp theo U5b (ghi 16:14)
+Nhánh: ui-popup-standard   Commit xanh gần nhất: commit U5b
+Mốc hiện tại: cổng G2 (sau U5b); chủ dự án chưa nhận thì KHÔNG làm U5c   Vòng: 0/3 (U5c)   Model coder: sonnet
+Đang làm: — U5b xong và đã commit; DỪNG ở cổng G2 chờ chủ dự án (ghi 17:03)
 Brief đang chạy: —
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
@@ -19,7 +19,7 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 | U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ✅ (FPS Electron chờ đo khi cắm sạc) | 1 | check 2738/2738; Electron 8/8 | commit này |
 | G1 | Cổng chủ dự án: xem U3 trong cửa sổ Electron | ✅ chủ dự án đạt | — | — | — |
 | U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | ✅ chủ dự án nhận nền lượt 3 | 0 | — | — |
-| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ U5a ✅ (chủ dự án nhận 7,0 sau khi sửa vật mốc); còn U5b–U5i | 3 + sửa vật mốc (U5a) | 6,5 → 6,5 → 7,0 | commit này (U5a) |
+| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ U5a ✅ 7,0 chủ dự án nhận · U5b ✅ (đủ trình G2) · chờ G2 · còn U5c–U5i | U5a 3 + sửa vật mốc; U5b 2 | U5a 7,0 | 7f0291b0 (U5a), commit này (U5b) |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 21:29 chỉ đạo P: đọc 064, 065, 094; map_forest_deep 64×36 có 12 nhóm, 3 rương, 2 cổng, 3 lối ra, 1 lớp che.
@@ -86,7 +86,14 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 15:15 soát v5: ĐẠT (cả lỗi cắt vật mốc đã hết; ở 3× đáy đá hơi thẳng). Chờ checker.
 - 16:03 phiên dừng khi checker v5 chưa xong. Chỉ đạo tự chạy kiểm ở tiền cảnh để khỏi bị ngắt lần nữa.
 - 16:14 kiểm cuối U5a (Chỉ đạo chạy): typecheck / lint / guard / assets qua; test 2737/2738, 1 test đo giờ `24 neglected pigs … under 3 s` quá hạn (4,4 s), chạy lại riêng 11/11; tone / place / export mã 0; góc thử 161 PNG khác 0. Commit U5a. Lỗi để lại cho G2: U5a/v3/report.md reviewer #2–#7.
+- 16:14 U5a đã commit 7f0291b0. Giao coder U5b.
+- 16:31 coder U5b v1 xong: #1–#5 ✅; 384 ô đổi, phải dời 1/32 (prop_adv_lm_f2 11,4 → 11,3); 3 câu cho G2 (U5b/v1/report.md). Giao checker + reviewer.
+- 16:34 reviewer U5b v1: #1–#5 pass, túi khóa đúng; còn 6 chỗ chặn duyệt (lan can 2 cầu, suối trong gốc cây, vòng đá đi xuyên, prop lệch, ảnh đối chiếu thiếu vật). Chờ checker rồi sửa vòng 2.
+- 16:40 checker U5b v1: XANH 217 / 2738; --check mã 1 (384 ô); góc thử khớp. Giao coder vòng 2.
+- 16:52 coder U5b v2 xong (324k token — U5b to cho một coder): sửa mục 1–11, dời 2/32 (spring_f2 → 6,26; prop_adv_lm_f2 → 10,3), 399 ô khác. Giao checker + reviewer.
+- 16:54 reviewer U5b v2: ĐỦ ĐỂ TRÌNH G2. Chờ checker.
+- 17:03 checker U5b v2: XANH 217 / 2738; export + walk mã 0; --check mã 1 (399 ô); content/ không đổi; góc thử 161 khớp. Commit U5b. Trình G2.
 Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ 30 ngày trong `simulation.test.ts` (`a 30-day catch-up finishes quickly`, `24 neglected pigs … under 3 s`) thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
 Lỗi đang mở: U3b/v3 reviewer #2–#7 (chủ dự án nhận U3b); U5a/v3 reviewer #2–#7 (vật mốc yếu khi thu nhỏ, đầu cầu nhòe, đất thiếu hướng nắng, gốc cây non, bóng tường trái, dáng heo / quái thở — #7 cho U5f / U5g), xem lại ở G2.
-Chờ chủ dự án: design-u5.md §F (4 câu; U5a không phụ thuộc, hỏi F2 trước U5d, F1 và F3 trước U5f, F4 ở G2); cắm sạc để đo FPS Electron (U3c còn nợ).
+Chờ chủ dự án: **G2** (nhận vùng đi + 2 chỗ dời spring_f2 6,25→6,26, prop_adv_lm_f2 11,4→10,3; U5c phải dời cả hai cùng lúc với --write); design-u5.md §F (F2 trước U5d, F1 / F3 trước U5f, F4 = duyệt chỗ dời ở G2); cắm sạc để đo FPS Electron (U3c còn nợ).
 Ghi chú: KHÔNG commit, KHÔNG sửa: src/areas/aquarium/**, tools/admin/** (nơi khác đang làm).
