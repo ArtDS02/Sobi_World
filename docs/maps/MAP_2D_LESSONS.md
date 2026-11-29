@@ -112,6 +112,9 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Rêu Con tốn 3 lượt vẽ và bị ghi "chặn" vì sáng hơn nền 1 điểm | prompt đặt ngưỡng tông cứng cho ảnh gốc | ngưỡng cho ảnh gốc có dung sai 5% (script chỉnh được); chỉ vẽ lại khi lệch rõ |
 | Quái xanh lá chìm khi đứng trên dải cỏ, bụi | cùng sắc với nền cỏ, chỉ mắt và lõi còn nổi | đặt quái xanh lá trên **đất**, không đứng trong dải cỏ hay sát bụi; soát cả hai nền |
 | Trong game, mép gói lộ dải tối cứng và bóng cây đen thui | camera của map game chừa chỗ cuộn quá mép cho HUD; gói không vẽ gì ngoài khung, vật lấn ra ngoài khung nướng thành đen | camera dừng ở mép gói; gói ghép thành map thật phải vẽ dư viền cho phần HUD che |
+| Mép trên bản đồ có đoạn sẫm cắt thẳng | phần vật tràn ra ngoài khung bị nướng thành đen | kéo dãn pixel trong khung ra mép trước khi nướng; soát mấy hàng pixel ngoài cùng |
+| Đường loang đốm cam như vết bẩn | đặt tay mảng nắng và quầng ấm trên đất trống, không có tán nào phía trên | đất trống chỉ nhận ánh sáng từ lớp chỉnh chung theo hướng nắng và bóng của vật thật |
+| Vật mốc còn mảnh vụn, mép khuyết, bóng tách chân | hộp tách khối ôm cả dải cỏ; đáy khối chéo nên bóng không dính | mỗi khối giữ một vùng liền, hộp bó sát; đáy chéo thì cắt phẳng (chôn chân); phóng 3× soát từng chân |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.

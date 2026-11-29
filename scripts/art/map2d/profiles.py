@@ -12,6 +12,7 @@ from pathlib import Path
 
 from PIL import Image, ImageOps
 
+import dress
 import tone
 
 HERE = Path(__file__).resolve().parent
@@ -37,9 +38,10 @@ def draw_order(entry):
     return entry["lop"], entry["chan"][1], entry.get("thu_tu", 0)
 
 
-def monster_asset(monster_id):
-    """The name a monster's map picture is classified under, in both the tone style and the asset profile."""
-    return f"quai/{monster_id}.png"
+def monster_asset(monster):
+    """The name a monster's map picture is classified under, in both the tone style and the asset profile.
+    `species` lets several monsters of one scene share a kind of picture while keeping their own ids."""
+    return f"quai/{monster.get('species', monster['id'])}.png"
 
 
 class Scene:
@@ -56,7 +58,8 @@ class Scene:
             self.stands = [dict(e) for e in self.data.get("stands", [])]
             self.assets_dir = ROOT / self.data["sources"]["assets"]
             self.ground_path = ROOT / self.data["sources"]["ground"]
-            self.deck_spec = self.data.get("deck")
+            # one flat deck ("deck") or several ("decks"), one for each crossing
+            self.deck_specs = self.data.get("decks") or ([self.data["deck"]] if self.data.get("deck") else [])
             self._validate()
             self._complete()
         except KeyError as error:
@@ -71,8 +74,7 @@ class Scene:
             names.append(e["file"])
             if e.get("ban_vo"):
                 names.append(e["ban_vo"])
-        if self.deck_spec:
-            names.append(self.deck_spec["file"])
+        names += [d["file"] for d in self.deck_specs]
         return list(dict.fromkeys(names))
 
     def _validate(self):
@@ -88,7 +90,7 @@ class Scene:
                 problems.append(f"missing source file ({monster['id']} picture): {ROOT / monster['picture']}")
             if not (ROOT / monster["record"]).is_file():
                 problems.append(f"missing source file ({monster['id']} record): {ROOT / monster['record']}")
-        for name in files + [monster_asset(m["id"]) for m in self.monsters]:
+        for name in files + [monster_asset(m) for m in self.monsters]:
             if self._rule(name) is None:
                 problems.append(f"asset not in the asset profile '{self.data['asset_profile']}': {name}")
             try:
@@ -150,7 +152,9 @@ class Scene:
         return tone.measure(self.ground)
 
     def harmonize(self, name, image):
-        return tone.harmonize(self.style, name, image, self.ground_tone)
+        toned = tone.harmonize(self.style, name, image, self.ground_tone)
+        extra = self.data.get("retouch", {}).get(name)
+        return tone.retouch(toned, extra, image) if extra else toned
 
     @lru_cache(maxsize=None)
     def toned(self, name):
@@ -158,13 +162,31 @@ class Scene:
 
     def sprite(self, e):
         """The piece as placed. Treat the result as read only: it may be the cached toned picture."""
-        img = self.toned(e["file"])
+        img = e["image"] if "image" in e else self.toned(e["file"])
         if tuple(e["co_px"]) != img.size:
             img = img.resize(tuple(e["co_px"]), R)
         return ImageOps.mirror(img) if e.get("lat") else img
 
-    def deck(self):
-        """(picture, position) of a flat deck baked into the ground, or None."""
-        if not self.deck_spec:
-            return None
-        return self.toned(self.deck_spec["file"]), tuple(self.deck_spec["at"])
+    def decks(self):
+        """(picture, position, spec) of every flat deck baked into the ground; its "co_px" resizes it."""
+        for spec in self.deck_specs:
+            img = self.toned(spec["file"])
+            if tuple(spec.get("co_px", img.size)) != img.size:
+                img = img.resize(tuple(spec["co_px"]), R)
+            if spec.get("end_blend"):
+                img = dress.blend_ends(img, spec["end_blend"])
+            yield img, tuple(spec["at"]), spec
+
+    def monster_picture(self, monster):
+        """A creature as placed: toned, sized by the area of its picture. Returns (picture, anchor)."""
+        mid = monster["id"]
+        species = monster.get("species", mid)
+        records = read_json(ROOT / monster["record"], f"{mid} record")
+        record = next((r for r in records if r["id"] == species), None) if isinstance(records, list) else records
+        if record is None:
+            raise ProfileError(f"no entry '{species}' in {monster['record']}")
+        img = self.harmonize(monster_asset(monster), Image.open(ROOT / monster["picture"]).convert("RGBA"))
+        box = img.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
+        k = monster["tiles"] * self.tile_px / ((box[2] - box[0]) * (box[3] - box[1])) ** 0.5
+        img = img.resize((round(img.width * k), round(img.height * k)), R)
+        return img, (round(record["chan"][0] * k), round(record["chan"][1] * k))

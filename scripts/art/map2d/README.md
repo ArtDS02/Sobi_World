@@ -10,7 +10,9 @@
 | `py scripts/art/map2d/walk.py --pack <gói> --scene <cảnh.json>` | chỉ kiểm đường đi, tính từ lưới trong `scene.json` của gói | 0 · 1 sai · 2 không đọc được |
 | `py scripts/art/map2d/compare.py <gói A> <gói B>` | so `scene.json` và từng PNG (số pixel khác, độ lệch lớn nhất), bỏ `anh-chay/` | 0 bằng · 1 khác · 2 không đọc được |
 | `py scripts/art/map2d/place.py --scene <cảnh.json>` | đo chỗ đứng của sinh vật trong `stands`, đề xuất chỗ gần nhất không bị đè; chỉ in, không sửa file | 0 · 1 có con không có chỗ · 2 lỗi hồ sơ |
-| `py scripts/art/map2d/tone.py ...` | kiểm tông riêng (MAP_2D_LESSONS §2) | |
+| `py scripts/art/map2d/review.py --scene <cảnh.json> --pack <gói> --out <thư mục>` | ảnh toàn cảnh `tong-1920/960.png`, `soat-bong/<loại>.png` (mỗi loại vật và quái một ảnh: trái chỉ tông, phải gói), `cau-<n>.png`, và đo mặt cầu phủ bề ngang suối trên mặt nạ nước | 0 · 1 có cầu phủ < 90 % ở một hàng · 2 lỗi hồ sơ |
+| `py scripts/art/map2d/tone.py ...` | kiểm tông riêng (MAP_2D_LESSONS §2); thêm `--scene <cảnh.json>` để kiểm cả ảnh đã qua `retouch` của cảnh | 0 · 1 |
+| `ANIM_GPU=high npx tsx scripts/art/map2d/trialShot.ts --pack <gói> --out <thư mục> --at <tên>=x,y ... [--landmark <file>] [--strip <tên>=x,y,dx,dy --frames 16 --frameMs 125]` | chụp trang thử 1600×900 (cần dev server cổng 5197); `--strip`: dải khung đánh số đội đi bộ trong `strip_<tên>/`, đồng hồ trang (Playwright) bước đúng `--frameMs` giữa hai khung, `frames.txt` ghi thời điểm và chỗ đội trưởng | 0 · 1 lỗi trang |
 
 `scene.json` có bảng `files` {tên ảnh -> đường dẫn tương đối trong gói} (5 ảnh khung, mọi vật gồm `-vo`, bóng quái); game chỉ lấy đường dẫn từ bảng này.
 
@@ -29,17 +31,19 @@ thiếu một bên là lỗi.
 |---|---|
 | `style`, `asset_profile`, `size`, `tile_px` | tên hồ sơ tông, hồ sơ asset, cỡ cảnh |
 | `sources` | `ground` (tranh nền liền), `assets` (thư mục ảnh vật; `file` tính từ đây) |
-| `deck` (tùy chọn) | mặt cầu nướng vào nền: `file`, `at`, `water_shadow` |
+| `deck` hoặc `decks` (tùy chọn) | mặt cầu nướng vào nền (một, hoặc một danh sách cho nhiều chỗ vượt): `file`, `at`, `water_shadow`; tùy chọn `co_px` (đổi cỡ), `walk_rows` |
 | `pieces` | vật: `file`, `chan` (điểm chân), `lop`; tùy chọn `lat`, `nhom`, `co_px` (mặc định cỡ ảnh), `neo_px` (mặc định giữa đáy, cao 8 px), `thu_tu` |
 | trạng thái của vật | `an_khi` (lớp phủ ẩn đi khi mở), `chi_hien_khi` (chỉ hiện khi mở), `ban_vo` (ảnh vỡ; `id` phải kết thúc bằng `-<số>`) |
 | `stands` | chỗ muốn đứng, cho `place.py`; xếp con to trước. Không vào gói |
-| `monsters` | `id`, `picture`, `record` (điểm chân trong ảnh), `tiles`, `feet`, `block` |
+| `monsters` | `id` (không trùng), `species` (tùy chọn, mặc định bằng `id`: nhiều con cùng một loài), `picture`, `record` (điểm chân trong ảnh), `tiles`, `feet`, tùy chọn `block`, `lat`. Cảnh không có `stands` thì `place.py` đo chính các con này |
 | `corruption`, `light` | vết tha hóa; màu bóng, đốm nắng, lớp chỉnh chung, vũng sáng / sương, tia nắng, tối rìa (mỗi vùng một bộ) |
 | `walk` | `cell`, `start`, `areas` (đa giác vẽ theo tranh), `seal` (tùy chọn: `band`, `mouth_y`, `gap_half_width`, `broken`), `hidden_area`, `earth_red_over_green`, `checks` (`label`, `at`, `closed`, `open`) |
 
 **Asset**, `assets/<vùng>.json`. `assets` là danh sách `match` (mẫu tên file), mẫu khớp **đầu tiên** được dùng:
 
 - `shade`: tên cách tô khối trong `shading.kinds`, hoặc `null`.
+- `parts` (tùy chọn): `{"size", "boxes"}` khi một ảnh có nhiều khối rời (vòng đá): mỗi khối được tô sáng tối riêng và
+  có bóng riêng (nhóm bóng `stones`: `contact`, `cast`). Hộp đọc trên ảnh chưa lật.
 - `shadow.group`: `tree` / `sapling` (cần `roots` = tỷ lệ vùng rễ theo chiều cao, `pool` = [rộng, cao, đậm]), `crown`,
   `seal` (`posts`), `wall` (`offset`), `rail` (đổ lên mặt cầu), `arch` (các vật cùng `nhom` đổ chung một bóng), `mound`,
   `actor`, `none`. Chỉ vật `lop` 2 đổ bóng, trừ `crown` và `rail`.
@@ -50,6 +54,24 @@ thiếu một bên là lỗi.
 
 **Tông**, `styles/<vùng>.json`: xem MAP_2D_LESSONS §2.
 
+### Hoàn thiện tùy chọn của một cảnh (`dress.py`, `tone.retouch`)
+
+Cảnh không khai các trường này thì xuất ra như cũ (góc thử không dùng).
+
+| Trường | Việc |
+|---|---|
+| `retouch` {file: {`soften_lines`, `greens`, `balance`, `bodies`}} | xử lý thêm sau bước đồng bộ tông: làm mềm viền, hạ bão hòa màu xanh, cân màu; `bodies` bỏ đế nhạt vẽ dưới từng khối, dời / đổi cỡ / bỏ từng khối (phá thế xếp đều như icon). Sau đó `parts.boxes` trong hồ sơ asset phải bằng `info["boxes"]` của ảnh kết quả |
+| vật `bong_roi` {`offset`, `blur`, `strength`, `rgb`} | bóng mềm nằm trong chính ảnh vật (đi theo vật khi bị ẩn; dùng cho lớp 4, vật nằm sát đất) |
+| vật `vien_nuoc` (thêm `ring`, `ring_rgb`, `ring_strength`) | mép tiếp nước: bóng lệch và viền sáng mỏng |
+| vật `bong` {`group`, ...} | công thức bóng đất riêng cho vật đó; `wall` nhận thêm `strength`, `sweep` (dải bóng liền từ chân), `fade` (nhạt dần về đầu xa), `cast` {`strength`, `kx`, `ky`, `dx`} (tường quay ra người xem đổ cả bóng đỉnh tường xuống đất) |
+| cầu `end_shadow` [{`offset`, `blur`, `strength`, `on`}] | bóng tiếp đất quanh hai đầu cầu; `"on": "land"` giữ bóng khỏi mặt nước (trên nước đã có `water_shadow`) |
+| cầu `end_blend` {`width`, `seed`, `sides`} | hai đầu ván nhạt dần vào đất theo một dải mép lởm chởm, không cắt thẳng trên đường |
+| `light.ground_light` {`canopy`, tùy chọn `contrast`, `sun`} | bóng tán của cây thật đổ xuống dưới-phải; `sun` (mảng nắng tại chỗ khai) không dùng ở đất trống: không có tán phía trên thì đọc như vết bẩn (MAP_2D_LESSONS §4) |
+| `light.creature` + quái `pop` | quái chỉ nhận `overlay` phần lớp phủ (tính trước lớp `sang`, `toi-ria` tại chỗ đứng) và có viền sáng / tối riêng (`edge_soft` {`smooth`, `dark_blur`, `rim_blur`}: viền theo alpha mềm, không thành mép răng cưa). Chỉ đúng khi quái đứng yên đúng chỗ |
+| `light.bleed_edges` | vật tràn khung không bị nướng đen phần ngoài (nếu không, thu nhỏ kéo dải tối vào mép gói) |
+
+Lớp 4 được trang thử xếp theo `y` (bỏ qua `thu_tu`): muốn vật nằm trên lớp phủ thì cho lớp phủ `y` nhỏ hơn và bù `neo_px`.
+
 ## Thêm map mới
 
 1. Có tranh nền liền, ảnh vật rời và dáng map của quái (MAP_2D_LESSONS §1).
@@ -58,6 +80,16 @@ thiếu một bên là lỗi.
 4. Chép một cảnh trong `scenes/`, sửa `sources`, `pieces`, `monsters`, `light`, `corruption`, `walk`. Đa giác vùng đi
    được vẽ theo tranh đã vẽ; `walk.checks` phải có mọi khu tới được và mọi khu đang khóa.
 5. Chạy `place.py`, chép chỗ đứng đạt vào `monsters[].feet` (và `block`).
-6. Chạy `export.py`, xem `di-duoc-xem.png`, rồi mở `/tools/map2d/trial.html?pack=<đường dẫn gói trong repo>`.
+6. Chạy `export.py`, rồi `review.py`; xem `di-duoc-xem.png`, ảnh toàn cảnh, ảnh soát bóng, rồi mở `/tools/map2d/trial.html?pack=<đường dẫn gói trong repo>`.
+
+## Rừng Sâu trọn map (`scenes/forest_deep.json`)
+
+Ảnh vật ở `art_inbox/.codex/map-2d/rung-sau-asset/` (ngoài git): chép từ `chang-2/asset/` các nhóm `cay_ bui_ da_
+lau_say_ la_sen_ hoa_thap_ soi_ goi_y_ phu_khu_an cau_ cong_ kho_vach_`, thêm
+`public/assets/props/adventure_map/adv_map_forest_landmark_stone_ring.png` (vật mốc, ảnh tạm). Không chép `nen_*`, `vien_*`
+(ô ảnh đất, đoạn viền), `bo_dat_*` (gờ rời) và `phong_an_*` (cổng là vật có trạng thái của game). Gói:
+`art_inbox/.codex/map-2d/rung-sau-goi/`. Quái trong gói chỉ để xem; `walk.areas` là vùng tạm, chưa có `walk.checks`.
+
+Cảnh này dùng các trường hoàn thiện tùy chọn ở trên.
 
 Trang thử hiện còn lấy ảnh đội từ thư mục của góc thử và giả định có một phong ấn.

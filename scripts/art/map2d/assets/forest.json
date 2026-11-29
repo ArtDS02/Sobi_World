@@ -9,6 +9,7 @@
       "tree": { "side": 205, "rim": 215, "foot": 120, "sun": 150, "foot_reach": 0.16, "under_crown": 190 },
       "young": { "side": 130, "rim": 150, "foot": 100, "sun": 110, "foot_reach": 0.3 },
       "crown": { "side": 105, "rim": 0, "foot": 120, "sun": 70, "foot_reach": 0.3 },
+      "marker": { "side": 205, "rim": 150, "foot": 95, "sun": 245, "foot_reach": 0.22 },
       "stone": { "side": 125, "rim": 135, "foot": 135, "sun": 100, "foot_reach": 0.3 },
       "plant": { "side": 100, "rim": 100, "foot": 115, "sun": 80, "foot_reach": 0.3 }
     }
@@ -42,6 +43,8 @@
 
     { "match": "da_*.png", "shade": "stone", "shadow": { "group": "mound" }, "block": "rock" },
     { "match": "bo_dat_*.png", "shade": null, "shadow": { "group": "mound" }, "block": "rock" },
+
+    { "match": "adv_map_forest_landmark_*.png", "parts": { "size": [397, 472], "boxes": [[91, 0, 177, 160], [224, 44, 300, 173], [306, 78, 390, 203], [0, 91, 85, 235], [97, 207, 150, 310], [22, 237, 91, 386], [316, 293, 369, 395], [99, 331, 168, 455], [226, 321, 314, 471]], "note": "boxes after the scene's retouch \"bodies\" (tone.moved_boxes); change both together" }, "shade": "marker", "shadow": { "group": "stones", "contact": 190, "cast": 120 }, "block": "rock" },
 
     { "match": "cong_*.png", "shade": "stone", "shadow": { "group": "arch" }, "block": "rock" },
     { "match": "kho_vach_sau.png", "shade": "stone", "shadow": { "group": "wall", "offset": [26, 40] } },

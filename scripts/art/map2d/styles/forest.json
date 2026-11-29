@@ -32,6 +32,7 @@
     ["kho_vach_*.png", "stone"],
     ["bo_dat_*.png", "stone"],
     ["cong_*.png", "stone"],
+    ["adv_map_forest_landmark_*.png", "stone"],
     ["phong_an_*.png", "magic"],
     ["cau_*.png", "wood"],
     ["hoa_thap_*.png", "accent"],

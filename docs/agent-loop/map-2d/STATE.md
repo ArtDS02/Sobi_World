@@ -1,7 +1,7 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
-Nhánh: ui-popup-standard   Commit xanh gần nhất: 2ee093ee (U3a); HEAD bca752db là của phiên khác; U3b chưa commit
-Mốc hiện tại: U5 đã có design-u5.md (U5a–U5i, cổng G2 sau U5b, G3 sau U5i); tiếp theo U5a pilot (viết lúc 12:20)   Vòng: 0/3 (U5a)   Model coder: sonnet
-Đang làm: — chưa giao agent nào; phiên mới bắt đầu code U5a theo design-u5.md (ghi 12:20)
+Nhánh: ui-popup-standard   Commit xanh gần nhất: commit U5a
+Mốc hiện tại: U5a ✅; tiếp theo U5b (design-u5.md §B2), sau đó cổng G2   Vòng: 0/3 (U5b)   Model coder: sonnet
+Đang làm: — U5a xong và đã commit; tiếp theo U5b (ghi 16:14)
 Brief đang chạy: —
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
@@ -19,7 +19,7 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 | U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ✅ (FPS Electron chờ đo khi cắm sạc) | 1 | check 2738/2738; Electron 8/8 | commit này |
 | G1 | Cổng chủ dự án: xem U3 trong cửa sổ Electron | ✅ chủ dự án đạt | — | — | — |
 | U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | ✅ chủ dự án nhận nền lượt 3 | 0 | — | — |
-| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ thiết kế xong | 0 | — | — |
+| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ U5a ✅ (chủ dự án nhận 7,0 sau khi sửa vật mốc); còn U5b–U5i | 3 + sửa vật mốc (U5a) | 6,5 → 6,5 → 7,0 | commit này (U5a) |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 21:29 chỉ đạo P: đọc 064, 065, 094; map_forest_deep 64×36 có 12 nhóm, 3 rương, 2 cổng, 3 lối ra, 1 lớp che.
@@ -66,7 +66,27 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 12:00 R U5 xong (Explore sonnet): research-u5.md. Hỏi chủ dự án: nguồn bố cục, art thiếu, cách bật 2D, quái lượt 2.
 - 12:16 chủ dự án chốt (decision 095): sửa maps.json theo tranh; art thiếu dùng tạm ảnh cũ; chỉ cờ dev; quái lượt 2 tạm dùng, chấm trong game. Giao designer U5.
 - 12:20 D U5 xong (designer opus): design-u5.md, 9 đơn vị. Dừng phiên ở đây vì phiên đã rất dài; phiên mới đọc STATE + design-u5.md.
-Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ `a 30-day catch-up finishes quickly` thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
-Lỗi đang mở: U3b/v3 reviewer #2–#7 để lại sau (chủ dự án nhận U3b).
+- 12:30 phiên mới (`/agent-loop tiếp tục`): đối chiếu git khớp STATE (HEAD 52f8cc33, cây chỉ bẩn file cá bơi). Giao coder U5a.
+- 13:03 coder U5a v1 xong (249k token, 33 phút): #1–#6 ✅, vật mốc 19,8 % khung ở P11; coder không ghi được report (Chỉ đạo dán vào U5a/v1/report.md). Giao checker.
+- 13:11 checker U5a v1: XANH 217 file / 2738 test, guard 0; tone / place / export mã 0 (652 mảnh, 12 quái). Giao reviewer.
+- 13:22 phiên trước dừng khi reviewer chưa xong (report.md chưa có mục reviewer, chưa có điểm). Giao reviewer mới.
+- 13:25 reviewer U5a v1: 6,5 KHÔNG ĐẠT (mọi PHẢI THẤY pass; 9 lỗi hình: khu ẩn, vật mốc, tường túi bắc, quái chìm, ánh sáng phẳng…). Giao vòng 2.
+- 13:57 coder U5a v2 xong: báo sửa đủ 9 lỗi, §B1 pass; báo cáo U5a/v2/report.md (Chỉ đạo dán). Giao checker.
+- 14:04 checker U5a v2: XANH 217 / 2738; tone / place / export mã 0 (709 mảnh); góc thử U2 khớp 161/161. Giao reviewer chấm lại.
+- 14:08 phiên dừng khi reviewer chấm v2 chưa xong. Giao reviewer mới (chỉ chấm, không làm lại code / check).
+- 14:10 reviewer U5a v2: 6,5 KHÔNG ĐẠT (PHẢI THẤY pass; TC3 = 1 vì thiếu dải đi bộ; 7 lỗi, lỗi vật mốc và đất lặp lại 2 lượt). Vòng cuối: coder opus mới; theo mặc định §F1(a) nộp thêm dải đi bộ.
+- 14:35 coder opus U5a v3 xong: báo sửa đủ 7 lỗi (gốc lỗi đất: mảng nắng đặt tay), dải đi bộ 16 khung; vật mốc 23,7 %; báo cáo U5a/v3/report.md (Chỉ đạo dán). Giao checker.
+- 14:46 checker U5a v3: XANH 217 / 2738; export 738 mảnh; góc thử U2 khớp. Giao reviewer chấm lượt cuối.
+- 14:48 reviewer U5a v3: 7,0 KHÔNG ĐẠT (PHẢI THẤY pass; còn: vật mốc cắt lỗi + yếu, cầu nhòe, đất thiếu hướng nắng, bóng tường trái). Hết 3 vòng → dừng, hỏi chủ dự án. Code U5a chưa commit (check xanh 2738/2738).
+- 14:51 chủ dự án: **sửa vật mốc rồi nhận U5a**. Giao coder (lượt nhỏ ngoài 3 vòng, chỉ lỗi 1).
+- 14:59 coder U5a v4 xong: chỉ vùng vật mốc đổi (so pixel), 211 px = 23,4 %. Giao checker + soát ảnh.
+- 15:00 soát v4: còn bóng đá trên-phải tách chân (3/4 ý đã hết). Chờ checker xong rồi giao coder sửa nốt.
+- 15:09 checker U5a v4: XANH 217 / 2738, góc thử khớp. Giao coder v5 sửa nốt bóng đá.
+- 15:15 coder U5a v5 xong: cắt phẳng chân đá, đổi 1655 pixel quanh đá đó. Giao checker + soát.
+- 15:15 soát v5: ĐẠT (cả lỗi cắt vật mốc đã hết; ở 3× đáy đá hơi thẳng). Chờ checker.
+- 16:03 phiên dừng khi checker v5 chưa xong. Chỉ đạo tự chạy kiểm ở tiền cảnh để khỏi bị ngắt lần nữa.
+- 16:14 kiểm cuối U5a (Chỉ đạo chạy): typecheck / lint / guard / assets qua; test 2737/2738, 1 test đo giờ `24 neglected pigs … under 3 s` quá hạn (4,4 s), chạy lại riêng 11/11; tone / place / export mã 0; góc thử 161 PNG khác 0. Commit U5a. Lỗi để lại cho G2: U5a/v3/report.md reviewer #2–#7.
+Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ 30 ngày trong `simulation.test.ts` (`a 30-day catch-up finishes quickly`, `24 neglected pigs … under 3 s`) thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
+Lỗi đang mở: U3b/v3 reviewer #2–#7 (chủ dự án nhận U3b); U5a/v3 reviewer #2–#7 (vật mốc yếu khi thu nhỏ, đầu cầu nhòe, đất thiếu hướng nắng, gốc cây non, bóng tường trái, dáng heo / quái thở — #7 cho U5f / U5g), xem lại ở G2.
 Chờ chủ dự án: design-u5.md §F (4 câu; U5a không phụ thuộc, hỏi F2 trước U5d, F1 và F3 trước U5f, F4 ở G2); cắm sạc để đo FPS Electron (U3c còn nợ).
 Ghi chú: KHÔNG commit, KHÔNG sửa: src/areas/aquarium/**, tools/admin/** (nơi khác đang làm).

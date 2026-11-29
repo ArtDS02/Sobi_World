@@ -6,10 +6,12 @@ wall, rail (falls on the deck), arch (pieces of one nhom cast one shadow), mound
 Only layer 2 pieces cast, except crowns (layer 3) and rails.
 """
 
+from functools import lru_cache
+
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 R = Image.Resampling.LANCZOS
-GROUPS = ("tree", "sapling", "crown", "seal", "wall", "rail", "arch", "mound", "actor", "none")
+GROUPS = ("tree", "sapling", "crown", "seal", "wall", "rail", "arch", "mound", "stones", "actor", "none")
 
 
 def stamp_max(mask, piece, xy):
@@ -23,6 +25,32 @@ def ellipse_mask(mask, cx, cy, rx, ry, strength):
     piece = Image.new("L", (int(rx * 2) + 2, int(ry * 2) + 2), 0)
     ImageDraw.Draw(piece).ellipse([0, 0, rx * 2, ry * 2], fill=strength)
     return stamp_max(mask, piece, (cx - rx, cy - ry))
+
+
+def bodies(alpha, parts):
+    """The separate bodies of one picture (a ring of stones): one alpha per box of the asset profile's "parts"
+    ({"size": the picture the boxes were read on, "boxes": [...]}), full picture size, in the order listed."""
+    kx, ky = alpha.width / parts["size"][0], alpha.height / parts["size"][1]
+    boxes = [(round(a * kx), round(b * ky), round(c * kx), round(d * ky)) for a, b, c, d in parts["boxes"]]
+    return [ImageChops.multiply(alpha, owned) for owned in _owned(alpha.size, tuple(boxes))]
+
+
+@lru_cache(maxsize=4)
+def _owned(size, boxes):
+    """One mask per box. Boxes of bodies that lean into each other overlap: a pixel belongs to the box whose oval it
+    lies deepest in."""
+    inside = [bytearray(size[0] * size[1]) for _ in boxes]
+    for y in range(size[1]):
+        for x in range(size[0]):
+            best, who = None, None
+            for n, (a, b, c, d) in enumerate(boxes):
+                if a <= x < c and b <= y < d:
+                    far = ((2 * x - a - c) / (c - a)) ** 2 + ((2 * y - b - d) / (d - b)) ** 2
+                    if best is None or far < best:
+                        best, who = far, n
+            if who is not None:
+                inside[who][y * size[0] + x] = 255
+    return tuple(Image.frombytes("L", size, bytes(data)) for data in inside)
 
 
 def footing(scene, e, share=0.2):
@@ -100,7 +128,7 @@ def shadows(scene, entries):
     arches = {}
     for e in entries:
         x, y = e["chan"]
-        recipe = scene.shadow_of(e["file"])
+        recipe = e.get("bong") or scene.shadow_of(e["file"])  # a placed piece may state its own recipe
         group = recipe["group"]
         if group == "arch":
             arches.setdefault(e.get("nhom"), []).append(e)
@@ -134,10 +162,31 @@ def shadows(scene, entries):
                 soft = ellipse_mask(soft, x + dx + 8, y - 8, 54, 24, 125)
                 contact = ellipse_mask(contact, x + dx + 2, y - 7, 40, 14, 160)
             continue
+        if group == "stones":  # every standing stone of the picture gets its own foot shade and its own cast shadow
+            picture = scene.sprite(e).getchannel("A")
+            for body in bodies(picture, scene.rule(e["file"])["parts"]):
+                left, top, right, bottom = body.point(lambda v: 255 if v > 128 else 0).getbbox()
+                x0, y0 = x - e["neo_px"][0] + left, y - e["neo_px"][1]
+                half, base = (right - left) / 2, y0 + bottom
+                contact = ellipse_mask(contact, x0 + half + 5, base - 7, half * 1.02, max(9, half * 0.30), recipe["contact"])
+                piece, spot = project(body.crop((left, top, right, bottom)), x0 + 3, base - 6, recipe["cast"], 0.55, 0.30)
+                thrown = stamp_max(thrown, piece, spot)
+            continue
         if group == "wall":  # a band along the wall's side away from the light
             dx, dy = recipe["offset"]
-            alpha = scene.sprite(e).getchannel("A").point(lambda v: v * 125 // 255)
-            soft = stamp_max(soft, alpha, (x - e["neo_px"][0] + dx, y - e["neo_px"][1] + dy))
+            strength = recipe.get("strength", 125)
+            source = scene.sprite(e).getchannel("A")
+            # "sweep" fills the gap between the wall and the far end of its shadow, so the band starts at the foot;
+            # "fade" (optional, 0-1) lets it thin out toward the far end, darkest along the wall
+            for step in range(1, recipe.get("sweep", 1) + 1):
+                t = step / recipe.get("sweep", 1)
+                s = round(strength * (1 - recipe.get("fade", 0) * t))
+                alpha = source.point(lambda v, s=s: v * s // 255)
+                soft = stamp_max(soft, alpha, (x - e["neo_px"][0] + round(dx * t), y - e["neo_px"][1] + round(dy * t)))
+            if recipe.get("cast"):  # a wall facing the viewer also lays its own top outline on the ground below it
+                c = recipe["cast"]
+                piece, spot = project(source, x - e["neo_px"][0] + c.get("dx", 0), y - 2, c["strength"], c["kx"], c["ky"])
+                thrown = stamp_max(thrown, piece, spot)
             part, px, py, _ = lower_part(scene, e, 0.12)
             contact = halo(contact, part, px, py, 5, 5, 7, 115)
             continue
@@ -159,9 +208,8 @@ def shadows(scene, entries):
                 contact, soft = pool(contact, soft, a, b, g + 3, h, 165)
     # the rails lay their own shadow on the deck
     on_deck, rails = full(), full()
-    if scene.deck():
-        deck, (dx, dy) = scene.deck()
-        on_deck.paste(deck.getchannel("A"), (dx, dy))
+    for deck, (dx, dy), _ in scene.decks():
+        on_deck = stamp_max(on_deck, deck.getchannel("A"), (dx, dy))
     for e in entries:
         if scene.shadow_of(e["file"])["group"] == "rail":
             piece, spot = project(scene.sprite(e).getchannel("A"), e["chan"][0] - e["neo_px"][0], e["chan"][1] - 4, 140, 0.45, 0.34)

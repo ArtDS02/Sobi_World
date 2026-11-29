@@ -235,3 +235,6 @@ Còn thiếu:
 ## ui-update-01 U6 — Garden khu 5–10 (decision 088)
 - 6 cảnh riêng cho khu 5–10 (landmark `scn_garden_landmark_05..10`, tên khu Đồng Cải Hoa Vàng, Ruộng Bậc Thang, Đồi Dâu Đỏ, Bãi Bí Ngô, Vườn Gió Chiều, Thảo Nguyên Mặt Trời); tạm dùng lại 4 landmark theo vòng (`sceneryForZone`) và 6 màu phủ nền trong code.
 - Vòi tưới cấp 6–7 (`spr_sprinkler_l6`, `_l7`): tạm dùng hình gốc phóng to.
+
+## map-2d U5a — Rừng Sâu bản 2D nhiều lớp (decision 094/095)
+- Vật mốc vòng đá (ô 11,4): **art tạm**. Đang dùng ảnh game `adv_map_forest_landmark_stone_ring` qua `tone.py`, 300×357 px nguồn, làm mềm viền, hạ bão hòa rêu, bỏ đế cỏ nhạt, bỏ hai miếu nhỏ và một cột đá, dời / đổi cỡ các cột còn lại bằng `retouch` (`bodies`) trong `scripts/art/map2d/scenes/forest_deep.json` (chỉ xử lý ảnh có sẵn, mép cắt còn thô khi phóng to). Cần vẽ riêng theo phong cách nền 2D: không viền đậm, đá không đều, cao ≥ 1/8 khung 900, nắng trên-trái, bóng do code tạo (không vẽ chết).

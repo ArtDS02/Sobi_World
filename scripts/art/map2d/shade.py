@@ -5,6 +5,8 @@ placed (after mirroring), or the sun flips with it. Pillow only.
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
+import shadows
+
 
 def side_ramp(alpha):
     """Per row: 0 on the sunny (left) part of that row's own width, 255 at its far (right) edge. Rounds every trunk."""
@@ -47,7 +49,24 @@ def under_crown(scene, e, size, crowns):
 
 
 def shade(scene, img, e, entries):
-    """`img` is the placed picture of piece `e`; `entries` are the pieces standing around it (for tree crowns)."""
+    """`img` is the placed picture of piece `e`; `entries` are the pieces standing around it (for tree crowns). An asset
+    with "parts" in the asset profile (several bodies in one picture) has each body lit on its own; the boxes
+    are read on the unmirrored picture, so such a piece is not mirrored."""
+    if not scene.rule(e["file"]).get("parts"):
+        return _shade_one(scene, img, e, entries)
+    out = img.copy()
+    alpha = img.getchannel("A")
+    for body in shadows.bodies(alpha, scene.rule(e["file"])["parts"]):
+        alone = img.copy()
+        alone.putalpha(body)
+        box = body.getbbox()
+        lit = _shade_one(scene, alone.crop(box), e, entries)
+        out.paste(lit, box[:2], lit.getchannel("A").point(lambda v: 255 if v > 0 else 0))
+    out.putalpha(alpha)
+    return out
+
+
+def _shade_one(scene, img, e, entries):
     recipe = scene.rule(e["file"]).get("shade")
     if recipe is None:
         return img

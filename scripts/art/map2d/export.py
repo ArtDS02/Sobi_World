@@ -15,6 +15,7 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageFilter
 
+import dress
 import light
 import profiles
 import shade
@@ -44,17 +45,21 @@ def export(scene, out):
 
     # --- ground: painting, deck, every fixed shadow, sun dapples, the one grade ---
     base = scene.ground.convert("RGB")
-    if scene.deck():
-        deck, (dx, dy) = scene.deck()
-        cast = scene.deck_spec["water_shadow"]
+    water = None
+    for deck, (dx, dy), deck_spec in scene.decks():
+        cast = deck_spec["water_shadow"]
         under = Image.new("L", size, 0)
         under.paste(deck.getchannel("A").point(lambda v: v * cast["strength"] // 255), (dx + cast["offset"][0], dy + cast["offset"][1]))
-        water = light.water_mask(scene.ground, spec["water_blue_over_red"])
-        base = light.darken(base, ImageChops.multiply(under.filter(ImageFilter.GaussianBlur(cast["blur"])), water), shadow_rgb)
+        if water is None:
+            water = light.water_mask(scene.ground, spec["water_blue_over_red"])
+        base = light.darken(base.convert("RGB"), ImageChops.multiply(under.filter(ImageFilter.GaussianBlur(cast["blur"])), water), shadow_rgb)
+        if deck_spec.get("end_shadow"):
+            base = dress.deck_contact(base, deck, (dx, dy), deck_spec["end_shadow"], shadow_rgb, water)
         base = base.convert("RGBA")
         base.alpha_composite(deck, (dx, dy))
     fixed, crown = shadows.shadows(scene, fixed_entries)
-    base = light.darken(base.convert("RGB"), fixed, shadow_rgb)
+    base = dress.ground_light(scene, fixed_entries, base.convert("RGB"))
+    base = light.darken(base, fixed, shadow_rgb)
     base = light.lift(light.dapple(base, crown, spec["dapple"]), spec["grade"])
     save(base.resize(game, R), "nen.png")
 
@@ -77,14 +82,13 @@ def export(scene, out):
 
     def lift_at(img, x, y):
         """The scene's one grade, cut from the full frame so its left-to-right ramp lands where the piece stands."""
-        canvas = Image.new("RGB", size, (0, 0, 0))
-        canvas.paste(img.convert("RGB"), (x, y))
-        graded = light.lift(canvas, spec["grade"]).crop((x, y, x + img.width, y + img.height)).convert("RGBA")
+        graded = light.lift_at(img.convert("RGB"), (x, y), size, spec["grade"], spec.get("bleed_edges", False)).convert("RGBA")
         graded.putalpha(img.getchannel("A"))
         return graded
 
-    def export_piece(name, img, anchor, chan, extra):
-        graded = lift_at(img, chan[0] - anchor[0], chan[1] - anchor[1])
+    def export_piece(name, img, anchor, chan, extra, graded=None):
+        if graded is None:
+            graded = lift_at(img, chan[0] - anchor[0], chan[1] - anchor[1])
         small = graded.resize((max(1, round(graded.width / 2)), max(1, round(graded.height / 2))), R)
         save(small, f"vat/{name}.png")
         pieces.append({"key": name, "x": chan[0] / 2, "y": chan[1] / 2, "ax": anchor[0] / 2, "ay": anchor[1] / 2,
@@ -100,23 +104,18 @@ def export(scene, out):
             export_piece(name + "-vo", shade.shade(scene, scene.sprite(broken), broken, closed), e["neo_px"], e["chan"],
                          {"layer": e["lop"], "variantOf": name})
             extra["seal"] = int(e["id"].rsplit("-", 1)[1])
-        export_piece(name, img, e["neo_px"], e["chan"], extra)
+        img, anchor = dress.piece(img, e)
+        export_piece(name, img, anchor, e["chan"], extra)
 
     # --- monsters: sized by the area of their picture, each with its own shadow that leaves with it ---
     monsters = []
+    creature_light = dress.CreatureLight(scene) if spec.get("creature") else None
     for monster in scene.monsters:
         mid, feet = monster["id"], monster["feet"]
-        asset = profiles.monster_asset(mid)
-        records = profiles.read_json(profiles.ROOT / monster["record"], f"{mid} record")
-        record = next((r for r in records if r["id"] == mid), None) if isinstance(records, list) else records
-        if record is None:
-            raise profiles.ProfileError(f"no entry '{mid}' in {monster['record']}")
-        img = scene.harmonize(asset, Image.open(profiles.ROOT / monster["picture"]).convert("RGBA"))
-        box = img.getchannel("A").point(lambda v: 255 if v > 24 else 0).getbbox()
-        k = monster["tiles"] * scene.tile_px / ((box[2] - box[0]) * (box[3] - box[1])) ** 0.5
-        img = img.resize((round(img.width * k), round(img.height * k)), R)
-        anchor = (round(record["chan"][0] * k), round(record["chan"][1] * k))
-        export_piece(f"quai-{mid}", img, anchor, feet, {"layer": 2, "monster": mid})
+        asset = profiles.monster_asset(monster)
+        img, anchor = scene.monster_picture(monster)
+        lit = creature_light.apply(img, anchor, monster) if creature_light else None
+        export_piece(f"quai-{mid}", img, anchor, feet, {"layer": 2, "monster": mid}, lit)
         cast = scene.rule(asset)["monster_shadow"]
         empty = Image.new("L", size, 0)
         if cast["type"] == "ellipse":

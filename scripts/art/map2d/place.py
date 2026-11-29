@@ -4,6 +4,7 @@ It only reports (MAP_2D_LESSONS section 3: measure overlap, never place by eye);
 
   py scripts/art/map2d/place.py --scene <scene.json>
 
+A scene with no "stands" has its "monsters" measured instead, at their "feet" (moved=(0, 0) means the feet are good).
 List the stands in the order to place them, the biggest first: it has the fewest places to go.
 Exit code: 0 every character has a good spot, 1 one has not, 2 a profile or source problem.
 """
@@ -18,6 +19,13 @@ import profiles
 
 MAX_TOUCH = 0.005  # share of a character's pixels allowed to touch scenery or others
 MIN_FOOTING = 0.7  # share of its footing that has to be walkable
+
+
+def monster_stands(scene):
+    for monster in scene.monsters:
+        image, anchor = scene.monster_picture(monster)
+        yield {"file": f"{monster['id']}.png", "image": image, "chan": list(monster["feet"]), "neo_px": list(anchor),
+               "co_px": list(image.size), "lat": False}
 
 
 def arrange(scene):
@@ -53,8 +61,10 @@ def arrange(scene):
             occupied = ImageChops.lighter(occupied, at_full(solid(e), e, e["chan"]))
     # a clear gap of about 14 px is kept around every piece
     occupied = occupied.filter(ImageFilter.GaussianBlur(9)).point(lambda v: 255 if v > 14 else 0)
+    # a scene without "stands" has its creatures measured where its "monsters" put them
+    stands = scene.stands or list(monster_stands(scene))
     rings = sorted(((dx, dy) for dx in range(-240, 241, 20) for dy in range(-160, 161, 20)), key=lambda d: d[0] ** 2 + 2 * d[1] ** 2)
-    for e in scene.stands:
+    for e in stands:
         wx, wy = e["chan"]
         best = None
         for dx, dy in rings:

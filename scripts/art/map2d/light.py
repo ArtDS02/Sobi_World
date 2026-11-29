@@ -3,6 +3,7 @@ Pillow only.
 """
 
 import random
+from functools import lru_cache
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
@@ -44,12 +45,55 @@ def dapple(img, crown, spec):
     return ImageChops.screen(img, Image.composite(Image.new("RGB", img.size, tuple(spec["rgb"])), Image.new("RGB", img.size, 0), spots))
 
 
+@lru_cache(maxsize=4)
+def _grade_ramp(size):
+    """The grade's diagonal ramp over a whole frame. The inner square is cut after rotating, so the rotation's empty
+    corners never show. Treat the result as read only."""
+    return Image.linear_gradient("L").resize((512, 512)).rotate(45, Image.BILINEAR).crop((106, 106, 406, 406)).resize(size)
+
+
 def lift(img, grade):
     """One grade over everything: warm sun from the top left fading into a cool shade toward the bottom right."""
+    return _graded(img, _grade_ramp(img.size), grade)
+
+
+def _stretch_edges(part, size, at):
+    """`part` placed at `at` inside a `size` canvas, its border rows and columns repeated outward to fill the rest."""
+    out = Image.new(part.mode, size)
+    x, y = at
+    w, h = part.size
+    out.paste(part, at)
+    if x:
+        out.paste(part.crop((0, 0, 1, h)).resize((x, h)), (0, y))
+    if x + w < size[0]:
+        out.paste(part.crop((w - 1, 0, w, h)).resize((size[0] - x - w, h)), (x + w, y))
+    if y:
+        out.paste(out.crop((0, y, size[0], y + 1)).resize((size[0], y)), (0, 0))
+    if y + h < size[1]:
+        out.paste(out.crop((0, y + h - 1, size[0], y + h)).resize((size[0], size[1] - y - h)), (0, y + h))
+    return out
+
+
+def lift_at(img, xy, frame, grade, bleed=False):
+    """The same grade for a picture whose top left corner is at `xy` of a `frame`-sized scene; what falls outside the
+    frame comes out black. Works on the picture's own area only, so a big map does not pay a full frame per piece.
+    With `bleed` the outside takes the ramp of the nearest edge instead: black out there would be pulled back into the
+    outermost rows of the frame when the picture is downscaled."""
+    x, y = xy
+    inside = (max(0, x), max(0, y), min(frame[0], x + img.width), min(frame[1], y + img.height))
+    out = Image.new("RGB", img.size, (0, 0, 0))
+    if bleed and inside[0] < inside[2] and inside[1] < inside[3]:
+        ramp = _stretch_edges(_grade_ramp(tuple(frame)).crop(inside), img.size, (inside[0] - x, inside[1] - y))
+        return _graded(img, ramp, grade)
+    if inside[0] < inside[2] and inside[1] < inside[3]:
+        part = img.crop((inside[0] - x, inside[1] - y, inside[2] - x, inside[3] - y))
+        out.paste(_graded(part, _grade_ramp(tuple(frame)).crop(inside), grade), (inside[0] - x, inside[1] - y))
+    return out
+
+
+def _graded(img, ramp, grade):
     size = img.size
     img = ImageChops.multiply(img, Image.new("RGB", size, tuple(grade["multiply"])))
-    # the inner square is cut after rotating, so the rotation's empty corners never show
-    ramp = Image.linear_gradient("L").resize((512, 512)).rotate(45, Image.BILINEAR).crop((106, 106, 406, 406)).resize(size)
     warm = ImageChops.screen(img, Image.new("RGB", size, tuple(grade["sun"])))
     cool = ImageChops.multiply(img, Image.new("RGB", size, tuple(grade["shade"])))
     img = Image.composite(warm, img, ramp.point(lambda v: max(0, 128 - v) * 2))
