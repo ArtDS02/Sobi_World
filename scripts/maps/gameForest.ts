@@ -5,14 +5,16 @@
 // `--view classic` writes mapView = classic into the device settings first. `--gpu` uses the machine's own GPU (ANIM_GPU=high: the
 // discrete one). It reports page errors; it never touches a player's save (the dev server's own folder is the one given).
 // Play-test steps (any mix, in this order; the game state is read from the dev server's save file, the autosave keeps it):
-//   `--battle` (with `--at x,y`)  walks into a group, fights, comes back;  `--chest`  stands next to the nearest unopened chest,
-//   presses Space, checks openedChests and that the chest's picture changed;  `--exit`  walks into the north exit and back;
+//   `--battle` (with `--at x,y`)  walks up to a group, presses Space on its fight prompt (decision 091), fights, comes back;  `--chest`  stands next to the nearest unopened chest,
+//   presses Space, checks openedChests and that the chest's picture changed;  `--exit`  walks into the north exit and back
+//   (a way back locked behind the other area's guardian: that guardian is first marked beaten in the temp save);
 //   `--reload`  walks, waits for the autosave, reloads the page and checks map, position (+- 1 tile) and the opened chests.
+// --userData must lie inside the temp folder (the script edits that save).
 // Each step prints PASS / FAIL with the values it compared; a FAIL or a page error makes the exit code 1.
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { openBrowser } from '../anim-review/lib/session';
-import { chestSpots, type MapJson, closeWindows, diff, diffCell, fps, hasRun, here, litShare, openGame, readRun, shot, sleep, strongPig, teleport, waitRun, type Env, type Session } from './gameForestSteps';
+import { chestSpots, type MapJson, closeWindows, diff, diffCell, fps, hasRun, here, litShare, openGame, readRun, requireTempDir, shot, sleep, strongPig, teleport, unlockWayBack, waitRun, type Env, type Session } from './gameForestSteps';
 
 const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -31,6 +33,7 @@ const STEPS = ['chest', 'exit', 'reload'].some(has);
 
 async function main() {
   if (!USER) throw new Error('--userData is required (the folder the dev server runs on)');
+  requireTempDir(USER);
   mkdirSync(OUT, { recursive: true });
   const SAVE = join(USER, 'saves', 'save.json');
   const { browser, gpu } = await openBrowser(has('gpu'));
@@ -87,10 +90,17 @@ async function main() {
       const killed0 = before.defeated.length;
       await shoot('b1_before');
       await page.keyboard.down(arg('key', 'KeyA'));
-      await page.waitForTimeout(3000);
+      // Reaching a group only shows its fight prompt (decision 091): walk until it shows, then press Space.
+      const prompt = page.locator('.adventure-explore__prompt', { hasText: 'Giao chiến' });
+      let prompted = false;
+      for (let i = 0; i < 60 && !prompted; i += 1) {
+        await page.waitForTimeout(100);
+        prompted = await here(prompt);
+      }
+      await page.keyboard.up(arg('key', 'KeyA')); // stand still: walking on would leave the group's reach
       await shoot('b1b_walked');
+      if (prompted) await page.keyboard.press('Space');
       await page.getByRole('button', { name: 'Bỏ chạy' }).first().waitFor({ timeout: 15_000 });
-      await page.keyboard.up(arg('key', 'KeyA'));
       await page.waitForTimeout(1500);
       await shoot('b2_battle');
       const phase = readRun(env).phase;
@@ -105,7 +115,7 @@ async function main() {
       await shoot('b3_back');
       rates.back = await fps(page, 2000);
       const after = await waitRun(env, (r) => r.phase === 'explore', 8000);
-      report('battle', phase === 'battle' && after.phase === 'explore' && after.mapId === before.mapId && (!has('map') || after.defeated.length > killed0), { defeated: after.defeated.length - killed0, phaseDuring: phase, phaseAfter: after.phase, map: after.mapId, fps: rates.back });
+      report('battle', prompted && phase === 'battle' && after.phase === 'explore' && after.mapId === before.mapId && (!has('map') || after.defeated.length > killed0), { prompted, defeated: after.defeated.length - killed0, phaseDuring: phase, phaseAfter: after.phase, map: after.mapId, fps: rates.back });
     }
     if (!STEPS && !has('battle')) {
       // Walk: east along the path, then south, a few steps each (the keys are the game's own).
@@ -118,10 +128,11 @@ async function main() {
       }
     }
     /** A page of the trip standing on a tile of an area (the game is closed and opened again: the save file is the teleport). */
-    const standAt = async (mapId: string, x: number, y: number, facing: string) => {
+    const standAt = async (mapId: string, x: number, y: number, facing: string, edit?: () => void) => {
       await session!.context.close();
       await sleep(1500); // let the closing page's last autosave land before the save file is edited
       teleport(env, mapId, x, y, facing);
+      edit?.();
       session = await openGame(env);
       page = session.page;
     };
@@ -158,7 +169,8 @@ async function main() {
       const dir = { up: [0, -1, 'KeyW', 'KeyS'], down: [0, 1, 'KeyS', 'KeyW'], left: [-1, 0, 'KeyA', 'KeyD'], right: [1, 0, 'KeyD', 'KeyA'] }[ex.facing as 'up']!;
       const sx = ex.x + (ex.facing === 'left' ? 2 : ex.facing === 'right' ? -2 : 0);
       const sy = ex.y + (ex.facing === 'up' ? 2 : ex.facing === 'down' ? -2 : 0);
-      await standAt(EDGE, sx, sy, ex.facing);
+      let unlocked: string | null = null;
+      await standAt(EDGE, sx, sy, ex.facing, () => (unlocked = unlockWayBack(env, maps.find((m) => m.id === ex.to)!, EDGE)));
       await shoot('x1_before_exit');
       await page.keyboard.down(dir[2] as string);
       const gone = await waitRun(env, (r) => r.mapId !== EDGE, 9000);
@@ -166,7 +178,7 @@ async function main() {
       await page.waitForTimeout(4500);
       const arrive = await shoot('x2_new_map');
       const lit = litShare(arrive);
-      report('exit', gone.mapId === ex.to && lit > 0.3, { from: EDGE, to: gone.mapId, at: [+gone.tx.toFixed(1), +gone.ty.toFixed(1)], expectedAt: [ex.arriveX, ex.arriveY], litShare: +lit.toFixed(2), explore: await here(page.locator('.adventure-explore')), fps: await fps(page, 1500) });
+      report('exit', gone.mapId === ex.to && lit > 0.3, { preparedBeaten: unlocked, from: EDGE, to: gone.mapId, at: [+gone.tx.toFixed(1), +gone.ty.toFixed(1)], expectedAt: [ex.arriveX, ex.arriveY], litShare: +lit.toFixed(2), explore: await here(page.locator('.adventure-explore')), fps: await fps(page, 1500) });
       await page.keyboard.down(dir[3] as string);
       const back = await waitRun(env, (r) => r.mapId === EDGE, 9000);
       await page.keyboard.up(dir[3] as string);

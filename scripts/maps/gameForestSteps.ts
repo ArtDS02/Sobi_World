@@ -1,7 +1,8 @@
 // Helpers of gameForest.ts: the game's state is read from the dev server's save file (the autosave writes the Adventure's run there),
 // a "teleport" is an edit of that file between two page loads, and a picture check compares the pixels of two screenshots.
-import { readFileSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { basename, dirname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 import type { Browser, BrowserContext, Page } from '@playwright/test';
 import { PNG } from 'pngjs';
 
@@ -11,7 +12,7 @@ export interface Run { mapId: string; x: number; y: number; phase: string; chest
 export interface Session { context: BrowserContext; page: Page }
 /** `loadMs`: how long a page may take to load (default: the browser's own limits). */
 export interface Env { browser: Browser; base: string; view: string; out: string; save: string; errors: string[]; steps: Step[]; loadMs?: number }
-interface SaveFile { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean }; areas: { sobi_adventure: { openedChests: string[]; run: { mapId: string; x: number; y: number; facing: string; phase: string; defeated?: string[]; team: { stats: object; hp: number }[] } } } }
+interface SaveFile { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean }; areas: { sobi_adventure: { openedChests: string[]; beaten?: string[]; run: { mapId: string; x: number; y: number; facing: string; phase: string; defeated?: string[]; team: { stats: object; hp: number }[] } } } }
 export interface MapJson { id: string; cols: number; rows: number; terrain: string[]; spawn: { x: number; y: number }; chests: { id: string; x: number; y: number }[]; groups: { id: string; x: number; y: number; kind: string }[]; exits: { x: number; y: number; w: number; h: number; to: string; facing: string; lock?: string; arriveX: number; arriveY: number }[] }
 
 export const hasRun = (env: Env) => (JSON.parse(readFileSync(env.save, 'utf8')) as { areas: { sobi_adventure?: { run: object | null } } }).areas.sobi_adventure?.run != null;
@@ -28,6 +29,34 @@ export function teleport(env: Env, mapId: string, tx: number, ty: number, facing
   const s = readSave(env);
   Object.assign(s.areas.sobi_adventure.run, { mapId, x: (tx + 0.5) * TILE, y: (ty + 0.5) * TILE, facing, phase: 'explore' });
   writeFileSync(env.save, JSON.stringify(s));
+}
+
+/** The real path of a folder that may not exist yet (short names and links resolved on the part that does). */
+const realDir = (dir: string): string => (existsSync(dir) ? realpathSync.native(dir) : join(realDir(dirname(dir)), basename(dir)));
+
+/** The play test edits the save file by hand: it refuses any userData that is not a folder inside the temp folder. */
+export function requireTempDir(userData: string) {
+  const temp = realDir(resolve(tmpdir()));
+  for (const dir of [userData, join(userData, 'saves')]) {
+    const inside = relative(temp, realDir(resolve(dir)));
+    if (!inside || inside === '..' || inside.startsWith(`..${sep}`) || isAbsolute(inside)) throw new Error(`--userData must be a folder inside ${temp} (got ${dir}): the play test writes into its save`);
+  }
+}
+
+/**
+ * Marks the guardian of an area beaten when a way from it back to `to` waits for that (a party that walked on from there has beaten it).
+ * Returns the key written, or null when no way back is guardian locked. The page must be closed, as for a teleport.
+ */
+export function unlockWayBack(env: Env, from: MapJson, to: string): string | null {
+  if (!from.exits.some((e) => e.to === to && e.lock === 'guardian')) return null;
+  const guardian = from.groups.find((g) => g.kind === 'elite' || g.kind === 'boss');
+  if (!guardian) return null;
+  const s = readSave(env);
+  const key = `${from.id}/${guardian.id}`;
+  const beaten = s.areas.sobi_adventure.beaten ?? [];
+  if (!beaten.includes(key)) s.areas.sobi_adventure.beaten = [...beaten, key];
+  writeFileSync(env.save, JSON.stringify(s));
+  return key;
 }
 
 /** A strong pig, so a battle on the way is won by the Auto button and the trip goes on. */
