@@ -75,6 +75,10 @@ class Scene:
             if e.get("ban_vo"):
                 names.append(e["ban_vo"])
         names += [d["file"] for d in self.deck_specs]
+        if self.data.get("objects"):
+            import objects  # objects.py imports this module
+
+            names += objects.files_of(self.data["objects"])
         return list(dict.fromkeys(names))
 
     def _validate(self):
@@ -100,6 +104,11 @@ class Scene:
         for e in self.pieces:
             if e.get("ban_vo") and not str(e.get("id", "")).rsplit("-", 1)[-1].isdigit():
                 problems.append(f"piece with a broken picture needs an id ending in -<number>: {e['file']} at {e['chan']}")
+        if self.data.get("objects"):
+            import objects
+
+            spec = self.data["objects"]
+            problems += objects.problems_of(spec, objects.content_map(spec["map"]), self.pieces)
         if problems:
             raise ProfileError("\n".join(problems))
 

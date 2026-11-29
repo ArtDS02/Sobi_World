@@ -7,6 +7,8 @@
 | Lệnh | Việc | Mã thoát |
 |---|---|---|
 | `py scripts/art/map2d/export.py --scene <cảnh.json> --out <thư mục>` | xuất gói (tông → lật → tô khối → chỉnh chung, mọi trạng thái của vật), rồi kiểm đường đi; góc thử mất khoảng 70 s | 0 xong · 1 đã xuất nhưng đường đi sai · 2 lỗi hồ sơ / thiếu nguồn (không ghi gì) |
+| `py scripts/art/map2d/copy_objects.py --scene <cảnh.json>` | chép ảnh game của vật có trạng thái (id → manifest, theo `objects.sources`) vào thư mục asset ngoài git; trên bản chép bỏ đế xám vẽ dưới vật (`objects.strip` nới ngưỡng cho quầng nhạt, `objects.fill_holes` vá lỗ thủng) | 0 · 2 lỗi hồ sơ / thiếu nguồn |
+| `py scripts/art/map2d/objects_report.py --scene <cảnh.json> --pack <gói> --out <thư mục>` | in bảng đối tượng × trạng thái của map và `contact-sheet.png` (mọi ảnh đối tượng đúng chỗ trên bản ghép; vật trong khu ẩn chụp lúc khu mở; không vẽ quái) | 0 · 1 thiếu ảnh · 2 lỗi hồ sơ |
 | `py scripts/art/map2d/walk.py --pack <gói> --scene <cảnh.json>` | chỉ kiểm đường đi, tính từ lưới trong `scene.json` của gói | 0 · 1 sai · 2 không đọc được |
 | `py scripts/art/map2d/terrain.py --scene <cảnh.json> --map <id> --out <gốc tên> [--pack <gói>] [--write\|--check] [--maps <maps.json>]` | sinh địa hình ô 40 px của một map từ khối `walk` (luật ở `terrain_grid.py`: ô đi được khi ≥ 10/16 ô 10 px đi được; chân vật đặc, có `pin_min_rx` ở `blocks` của hồ sơ asset, chặn thêm ô chứa phần lớn chân và ô chứa ≥ 1/5; ảnh của một prop (trường `prop` ở vật) không chặn ô của chính prop đó; ô thò ra chỉ còn dưới 2 ô kề đi được thì chặn), in số đo khớp màu tranh và bề rộng đường, ô đổi, đối tượng rơi vào ô chặn kèm ô đề xuất, kiểm tới được; ghi `<gốc tên>.png` (đối chiếu trên tranh) và `.txt`; có `--pack` thì thêm `-luoi.png` (lưới 40 px trên bản ghép đủ vật) và `-cat-<tên>.png` (phóng 2×). Không `--write` thì không sửa maps.json | 0 · 1 `--check` thấy maps.json khác · 2 lỗi hồ sơ |
 | `py scripts/art/map2d/compare.py <gói A> <gói B>` | so `scene.json` và từng PNG (số pixel khác, độ lệch lớn nhất), bỏ `anh-chay/` | 0 bằng · 1 khác · 2 không đọc được |
@@ -73,6 +75,16 @@ Cảnh không khai các trường này thì xuất ra như cũ (góc thử khôn
 
 Lớp 4 được trang thử xếp theo `y` (bỏ qua `thu_tu`): muốn vật nằm trên lớp phủ thì cho lớp phủ `y` nhỏ hơn và bù `neo_px`.
 
+## Gói của một map: vật có trạng thái (`objects.py`)
+
+Cảnh có khối `objects` (`map` = id map; `sources`, `looks`, `use`, `contact`; trường ghi ở đầu `objects.py`) thì gói thêm
+`mapId` và `objects: [{kind, id, state, file, chan, ax, ay, w, h, lop}]` (`file` = tên ảnh trong bảng `files`, px game).
+Đối tượng và vị trí lấy từ `content/adventure/maps.json`; hồ sơ chỉ nói trông thế nào. Thiếu đối tượng / trạng thái là
+lỗi hồ sơ (mã 2, không ghi gì). Vật mốc đã là một vật của cảnh thì khai `{"piece": <id>}` và dùng lại ảnh của nó. Ảnh
+vật không nướng vào nền (kể cả bóng chân) và không đổi lưới đi; ảnh tràn mép gói được dời vào trong. Bảng trạng thái:
+`STATES` ở `objects.py` = `REQUIRED_STATES` ở `src/areas/adventure/logic/map2d/bind.ts` (game từ chối gói thiếu).
+Cảnh không có `objects` (góc thử) xuất ra như cũ.
+
 ## Thêm map mới
 
 1. Có tranh nền liền, ảnh vật rời và dáng map của quái (MAP_2D_LESSONS §1).
@@ -85,6 +97,10 @@ Lớp 4 được trang thử xếp theo `y` (bỏ qua `thu_tu`): muốn vật n�
 
 ## Rừng Sâu trọn map (`scenes/forest_deep.json`)
 
+Ảnh đối tượng (rương, cổng, lối ra, portal, suối, NPC, bia) cũng ở thư mục asset đó, chép lại bất cứ lúc nào bằng
+`py scripts/art/map2d/copy_objects.py --scene scripts/art/map2d/scenes/forest_deep.json` (chạy trước `tone.py` /
+`export.py`; chỉ ghi đè file nó liệt kê). Kiểm tông: thêm `--scene` cho `tone.py` (cảnh có `retouch`). Export khoảng 3 phút.
+
 Ảnh vật ở `art_inbox/.codex/map-2d/rung-sau-asset/` (ngoài git): chép từ `chang-2/asset/` các nhóm `cay_ bui_ da_
 lau_say_ la_sen_ hoa_thap_ soi_ goi_y_ phu_khu_an cau_ cong_ kho_vach_`, thêm
 `public/assets/props/adventure_map/adv_map_forest_landmark_stone_ring.png` (vật mốc, ảnh tạm). Không chép `nen_*`, `vien_*`
@@ -95,4 +111,4 @@ lau_say_ la_sen_ hoa_thap_ soi_ goi_y_ phu_khu_an cau_ cong_ kho_vach_`, thêm
 
 Cảnh này dùng các trường hoàn thiện tùy chọn ở trên.
 
-Trang thử hiện còn lấy ảnh đội từ thư mục của góc thử và giả định có một phong ấn.
+Trang thử hiện còn lấy ảnh đội từ thư mục của góc thử.

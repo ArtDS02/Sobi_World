@@ -823,5 +823,58 @@
       {"label": "boulder_pocket", "at": [320, 1300], "closed": false, "open": true}
     ]
   },
-  "retouch": {"adv_map_forest_landmark_stone_ring.png": {"soften_lines": {"size": 5, "amount": 0.85}, "greens": {"hue": [40, 120], "sat": 0.22, "value": 0.8}, "balance": [1.1, 1.05, 1.0], "bodies": {"size": [397, 472], "boxes": [[18, 62, 92, 228], [88, 4, 174, 166], [146, 72, 252, 206], [232, 8, 320, 164], [312, 80, 390, 238], [76, 188, 136, 304], [254, 188, 314, 308], [144, 216, 248, 366], [6, 254, 82, 400], [318, 258, 392, 398], [68, 334, 170, 472], [244, 326, 340, 470]], "moves": [[-6, 12, 0.9], [4, 0, 1.0], null, [-16, 14, 0.86], [8, -2, 1.02], [18, 4, 0.88], null, null, [10, -10, 1.06], [-12, 8, 0.78], [18, -12, 0.94], [-24, 2, 1.06]], "base": {"hue": [40, 95], "sat_min": 30, "sat_max": 125, "value_min": 150, "share": 0.24, "grow": 5}, "min_piece": 40, "solid": {"open": 5}, "flat_foot": [4]}}, "phu_khu_an.png": {"balance": [1.08, 1.0, 0.86]}, "la_sen_a.png": {"balance": [1.0, 1.02, 1.04]}, "la_sen_b.png": {"balance": [1.0, 1.02, 1.04]}}
+  "objects": {
+    "map": "map_forest_deep",
+    "contact": 125,
+    "strip": {"adv_map_forest_exit_arch.png": {"holes": true, "value_max": 246, "spread": 24}, "adv_map_forest_exit_bramble.png": {"holes": true, "value_max": 246, "spread": 22}, "adv_map_chest_hidden_open.png": {"value_max": 240, "spread": 48}},
+    "fill_holes": ["adv_map_chest_silver.png"],
+    "sources": {
+      "adv_map_chest_hidden.png": ["adv_map_chest_hidden"],
+      "adv_map_chest_hidden_open.png": ["adv_map_chest_hidden_open"],
+      "adv_map_chest_silver.png": ["adv_map_chest_silver"],
+      "adv_map_chest_silver_open.png": ["adv_map_chest_silver_open"],
+      "adv_map_chest_wood.png": ["adv_map_chest_wood"],
+      "adv_map_chest_wood_open.png": ["adv_map_chest_wood_open"],
+      "adv_gate_nature.png": ["adv_gate_nature"],
+      "adv_map_mountain_exit_boulder.png": ["adv_map_mountain_exit_boulder"],
+      "adv_map_mountain_exit_boulder_broken.png": ["adv_map_mountain_exit_boulder_broken"],
+      "adv_map_forest_exit_arch.png": ["adv_map_forest_exit_arch"],
+      "adv_map_forest_exit_log_tunnel.png": ["adv_map_forest_exit_log_tunnel"],
+      "adv_map_forest_exit_bramble.png": ["adv_map_forest_exit_bramble"],
+      "adv_map_spring_forest.png": ["adv_map_spring_forest"],
+      "adv_npc_traveler.png": ["adv_npc_traveler"],
+      "adv_lore_stone.png": ["adv_lore_stone"],
+      "adv_portal_off.png": ["adv_portal", "off"],
+      "adv_portal_on.png": ["adv_portal", "on"]
+    },
+    "looks": {
+      "chest_hidden": {"states": {"closed": [{"file": "adv_map_chest_hidden.png", "tiles": 1.15}], "open": [{"file": "adv_map_chest_hidden_open.png", "tiles": 1.27}]}},
+      "chest_silver": {"states": {"closed": [{"file": "adv_map_chest_silver.png", "tiles": 1.15}], "open": [{"file": "adv_map_chest_silver_open.png", "tiles": 1.27}]}},
+      "chest_wood": {"states": {"closed": [{"file": "adv_map_chest_wood.png", "tiles": 1.15}], "open": [{"file": "adv_map_chest_wood_open.png", "tiles": 1.27}]}},
+      "gate_vines": {"states": {"closed": [{"file": "adv_gate_nature.png", "tiles": 1.7, "dx": -1.2, "dy": 0.0}, {"file": "adv_gate_nature.png", "tiles": 1.65, "dx": 0.02, "dy": -0.12, "mirror": true}, {"file": "adv_gate_nature.png", "tiles": 1.7, "dx": 1.2, "dy": 0.02}], "open": [{"file": "adv_gate_nature.png", "tiles": 1.0, "dx": -1.75, "keep_bottom": 0.45}, {"file": "adv_gate_nature.png", "tiles": 1.0, "dx": 1.75, "keep_bottom": 0.45, "mirror": true}]}, "derived": {"open": "closed picture, only its lower 45 % at the two ends of the gate (the game hides the gate)"}},
+      "gate_boulder": {"states": {"closed": [{"file": "adv_map_mountain_exit_boulder.png", "tiles": 1.6, "dx": -2.2, "dy": -0.08}, {"file": "adv_map_mountain_exit_boulder.png", "tiles": 1.75, "dx": -0.74, "dy": 0.05, "mirror": true}, {"file": "adv_map_mountain_exit_boulder.png", "tiles": 1.55, "dx": 0.74, "dy": -0.12}, {"file": "adv_map_mountain_exit_boulder.png", "tiles": 1.7, "dx": 2.17, "dy": 0.0, "mirror": true}], "open": [{"file": "adv_map_mountain_exit_boulder_broken.png", "tiles": 1.35, "dx": -2.35}, {"file": "adv_map_mountain_exit_boulder_broken.png", "tiles": 1.3, "dx": 2.35, "mirror": true}]}, "derived": {"closed": "one boulder repeated 4 times across the 6 tiles", "open": "the broken boulder only at the two ends"}},
+      "exit_trail": {"states": {"locked": [{"file": "adv_map_forest_exit_bramble.png", "tiles": 2.1}], "open": [{"file": "adv_map_forest_exit_arch.png", "tiles": 2.1}]}},
+      "exit_tunnel": {"states": {"locked": [{"file": "adv_map_forest_exit_bramble.png", "tiles": 1.8, "dx": -1.35}, {"file": "adv_map_forest_exit_bramble.png", "tiles": 1.9, "dy": 0.04, "mirror": true}, {"file": "adv_map_forest_exit_bramble.png", "tiles": 1.8, "dx": 1.35}], "open": [{"file": "adv_map_forest_exit_log_tunnel.png", "tiles": 3.2, "fade": {"top": 0.3, "right": 0.3}}]}, "derived": {"locked": "the bramble repeated 3 times across the 4 tiles"}},
+      "portal": {"states": {"off": [{"file": "adv_portal_off.png", "tiles": 1.9}], "on": [{"file": "adv_portal_on.png", "tiles": 1.9}]}},
+      "spring": {"states": {"default": [{"file": "adv_map_spring_forest.png", "tiles": 1.5}]}},
+      "traveller": {"states": {"default": [{"file": "adv_npc_traveler.png", "tiles": 1.15}]}},
+      "lore_stone": {"states": {"default": [{"file": "adv_lore_stone.png", "tiles": 0.95}]}}
+    },
+    "use": {
+      "chest_f2_hidden": "chest_hidden",
+      "chest_f2_vines": "chest_silver",
+      "chest_f2_boulder": "chest_wood",
+      "gate_f2_vines": "gate_vines",
+      "gate_f2_boulder": "gate_boulder",
+      "exit_f2_west": "exit_trail",
+      "exit_f2_east": "exit_trail",
+      "exit_f2_south": "exit_tunnel",
+      "map_forest_deep": "portal",
+      "spring_f2": "spring",
+      "npc_f2_shrine": "traveller",
+      "lore_f2_pond": "lore_stone",
+      "prop_adv_lm_f2@10,3": {"piece": "adv_map_forest_landmark_stone_ring-001"}
+    }
+  },
+  "retouch": {"adv_map_forest_landmark_stone_ring.png": {"soften_lines": {"size": 5, "amount": 0.85}, "greens": {"hue": [40, 120], "sat": 0.22, "value": 0.8}, "balance": [1.1, 1.05, 1.0], "bodies": {"size": [397, 472], "boxes": [[18, 62, 92, 228], [88, 4, 174, 166], [146, 72, 252, 206], [232, 8, 320, 164], [312, 80, 390, 238], [76, 188, 136, 304], [254, 188, 314, 308], [144, 216, 248, 366], [6, 254, 82, 400], [318, 258, 392, 398], [68, 334, 170, 472], [244, 326, 340, 470]], "moves": [[-6, 12, 0.9], [4, 0, 1.0], null, [-16, 14, 0.86], [8, -2, 1.02], [18, 4, 0.88], null, null, [10, -10, 1.06], [-12, 8, 0.78], [18, -12, 0.94], [-24, 2, 1.06]], "base": {"hue": [40, 95], "sat_min": 30, "sat_max": 125, "value_min": 150, "share": 0.24, "grow": 5}, "min_piece": 40, "solid": {"open": 5}, "flat_foot": [4]}}, "phu_khu_an.png": {"balance": [1.08, 1.0, 0.86]}, "la_sen_a.png": {"balance": [1.0, 1.02, 1.04]}, "la_sen_b.png": {"balance": [1.0, 1.02, 1.04]}, "adv_map_mountain_exit_boulder.png": {"balance": [0.92, 0.92, 0.92]}, "adv_map_spring_forest.png": {"balance": [0.92, 0.92, 0.93]}, "adv_portal_on.png": {"balance": [0.65, 0.65, 0.68]}}
 }

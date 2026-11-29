@@ -101,6 +101,64 @@ describe('parsePack', () => {
   });
 });
 
+describe('parsePack with a map and state objects', () => {
+  const chest = (state: string, file: string) => ({ kind: 'chest' as const, id: 'chest_a', state, file, chan: [20, 20] as [number, number], ax: 4, ay: 8, w: 8, h: 8, lop: 2 });
+  /** The corner pack as a map's pack: no seal to name, a chest in two states and a prop that is the tree piece. */
+  const mapped = (): Pack => {
+    const pack = good();
+    delete pack.brokenSeal;
+    pack.mapId = 'map_a';
+    pack.objects = [chest('closed', 'obj-closed'), chest('open', 'obj-open'), { ...chest('default', 'v000'), kind: 'prop', id: 'prop_a@1,1' }];
+    pack.files['obj-closed'] = 'vat/obj-closed.png';
+    pack.files['obj-open'] = 'vat/obj-open.png';
+    return pack;
+  };
+  const refusedMapped = (change: (pack: Pack) => void) => {
+    const pack = mapped();
+    change(pack);
+    const result = parsePack(pack);
+    return result.ok ? '' : result.reason;
+  };
+
+  it('accepts it, without a brokenSeal, and keeps the map id and the objects', () => {
+    expect(parsePack(mapped())).toEqual({ ok: true, pack: mapped() });
+  });
+
+  it('still reads a pack from before, which names no map', () => {
+    for (const brokenSeal of [2, null]) {
+      const result = parsePack({ ...good(), brokenSeal });
+      expect(result.ok && result.pack.mapId === undefined && result.pack.objects === undefined).toBe(true);
+    }
+  });
+
+  it('lists every object picture once, a piece it shares with an object included', () => {
+    const urls = packFiles(mapped(), '/p').map((f) => f.url);
+    expect(urls).toContain('/p/vat/obj-open.png');
+    expect(urls.filter((u) => u === '/p/vat/v000.png')).toHaveLength(1);
+    expect(new Set(urls).size).toBe(urls.length);
+  });
+
+  it('refuses objects without a map id', () => {
+    expect(refusedMapped((p) => delete p.mapId)).toMatch(/^mapId/);
+  });
+
+  it('refuses a state listed twice and a picture shown by two entries', () => {
+    expect(refusedMapped((p) => (p.objects![1]!.state = 'closed'))).toMatch(/state 'closed' is listed twice/);
+    expect(refusedMapped((p) => (p.objects![1]!.file = 'obj-closed'))).toMatch(/'obj-closed' is used twice/);
+  });
+
+  it('refuses an object picture that is missing from the file table, or takes a frame, creature or variant picture', () => {
+    expect(refusedMapped((p) => delete p.files['obj-open'])).toBe("files: no entry for picture 'obj-open'");
+    expect(refusedMapped((p) => (p.objects![0]!.file = 'nen'))).toMatch(/'nen' is used twice/);
+    expect(refusedMapped((p) => (p.objects![0]!.file = 'quai-wolf'))).toMatch(/takes a creature or a variant/);
+    expect(refusedMapped((p) => (p.objects![0]!.file = 'v001-vo'))).toMatch(/takes a creature or a variant/);
+  });
+
+  it('refuses a kind it does not know', () => {
+    expect(refusedMapped((p) => ((p.objects![0] as { kind: string }).kind = 'monster'))).toMatch(/^objects\.0\.kind/);
+  });
+});
+
 describe('packFiles', () => {
   const files = packFiles(good(), '/packs/corner/');
   const urlOf = (key: string) => files.find((f) => f.key === key)?.url;

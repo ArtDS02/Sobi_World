@@ -47,6 +47,16 @@
 
     { "match": "adv_map_forest_landmark_*.png", "parts": { "size": [397, 472], "boxes": [[91, 0, 177, 160], [224, 44, 300, 173], [306, 78, 390, 203], [0, 91, 85, 235], [97, 207, 150, 310], [22, 237, 91, 386], [316, 293, 369, 395], [99, 331, 168, 455], [226, 321, 314, 471]], "note": "boxes after the scene's retouch \"bodies\" (tone.moved_boxes); change both together" }, "shade": "marker", "shadow": { "group": "stones", "contact": 190, "cast": 120 }, "block": "standing_stone" },
 
+    { "match": "adv_map_chest_*.png", "pickup": true, "shade": "friend", "shadow": { "group": "none" } },
+    { "match": "adv_npc_*.png", "shade": "friend", "shadow": { "group": "none" } },
+    { "match": "adv_gate_nature.png", "shade": "plant", "shadow": { "group": "none" } },
+    { "match": "adv_map_forest_exit_bramble.png", "shade": "plant", "shadow": { "group": "none" } },
+    { "match": "adv_map_forest_exit_*.png", "shade": "young", "shadow": { "group": "none" } },
+    { "match": "adv_map_mountain_exit_boulder*.png", "shade": "stone", "shadow": { "group": "none" } },
+    { "match": "adv_portal_*.png", "shade": "plant", "shadow": { "group": "none" } },
+    { "match": "adv_map_spring_*.png", "shade": null, "shadow": { "group": "none" } },
+    { "match": "adv_lore_stone.png", "shade": "stone", "shadow": { "group": "none" } },
+
     { "match": "cong_*.png", "shade": "stone", "shadow": { "group": "arch" }, "block": "rock" },
     { "match": "kho_vach_sau.png", "shade": "stone", "shadow": { "group": "wall", "offset": [26, 40] } },
     { "match": "kho_vach_trai.png", "shade": "stone", "shadow": { "group": "wall", "offset": [48, 20] } },

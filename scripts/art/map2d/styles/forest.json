@@ -36,6 +36,16 @@
     ["phong_an_*.png", "magic"],
     ["cau_*.png", "wood"],
     ["hoa_thap_*.png", "accent"],
-    ["goi_y_*.png", "accent"]
+    ["goi_y_*.png", "accent"],
+    ["adv_map_chest_*.png", "pickup"],
+    ["adv_npc_*.png", "character"],
+    ["adv_gate_nature.png", "sapling"],
+    ["adv_map_forest_exit_bramble.png", "sapling"],
+    ["adv_map_forest_exit_*.png", "wood"],
+    ["adv_map_mountain_exit_boulder*.png", "stone"],
+    ["adv_portal_off.png", "stone"],
+    ["adv_portal_on.png", "magic"],
+    ["adv_map_spring_*.png", "magic"],
+    ["adv_lore_stone.png", "stone"]
   ]
 }

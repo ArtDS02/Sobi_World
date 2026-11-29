@@ -17,6 +17,8 @@ from PIL import Image, ImageChops, ImageFilter
 
 import dress
 import light
+import objects
+import objects_report
 import profiles
 import shade
 import shadows
@@ -155,6 +157,12 @@ def export(scene, out):
             "brokenSeal": walk_spec["seal"]["broken"] if walk_spec.get("seal") else None,
             "hiddenArea": walk_spec.get("hidden_area", []), "start": walk_spec["start"], "pieces": pieces, "monsters": monsters,
             "files": files}
+    # --- state objects: one picture per object and state, placed where the content map has them (objects.py) ---
+    if scene.data.get("objects"):
+        piece_names = {e["id"]: f"v{i:03d}" for i, e in enumerate(entries) if e.get("id")}
+        made, names = objects.export_objects(scene, lift_at, save, piece_names, pieces)
+        files.update({n: f"vat/{n}.png" for n in names})
+        pack.update({"mapId": scene.data["objects"]["map"], "objects": made})
     (out / "scene.json").write_text(json.dumps(pack), encoding="utf-8")
 
     stale = sorted(f"vat/{p.name}" for p in (out / "vat").glob("*.png") if f"vat/{p.name}" not in written)
@@ -177,6 +185,7 @@ def main():
             walk.broken_seal_piece(scene)
         pack = export(scene, args.out)
         print(f"pieces {len(pack['pieces'])}, monsters {len(pack['monsters'])} -> {args.out}")
+        missing = objects_report.table(scene, pack) if scene.data.get("objects") else 0
         checks = scene.data["walk"].get("checks")
         failed = walk.check_pack(pack, checks) if checks else 0
         if not checks:
@@ -188,7 +197,7 @@ def main():
         print(f"error: a profile is missing field {error}", file=sys.stderr)
         return 2
     print(f"export took {time.perf_counter() - started:.1f} s")
-    return 1 if failed else 0
+    return 1 if failed or missing else 0
 
 
 if __name__ == "__main__":

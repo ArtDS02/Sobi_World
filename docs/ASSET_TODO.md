@@ -238,3 +238,24 @@ Còn thiếu:
 
 ## map-2d U5a — Rừng Sâu bản 2D nhiều lớp (decision 094/095)
 - Vật mốc vòng đá (ô 11,4): **art tạm**. Đang dùng ảnh game `adv_map_forest_landmark_stone_ring` qua `tone.py`, 300×357 px nguồn, làm mềm viền, hạ bão hòa rêu, bỏ đế cỏ nhạt, bỏ hai miếu nhỏ và một cột đá, dời / đổi cỡ các cột còn lại bằng `retouch` (`bodies`) trong `scripts/art/map2d/scenes/forest_deep.json` (chỉ xử lý ảnh có sẵn, mép cắt còn thô khi phóng to). Cần vẽ riêng theo phong cách nền 2D: không viền đậm, đá không đều, cao ≥ 1/8 khung 900, nắng trên-trái, bóng do code tạo (không vẽ chết).
+
+## map-2d U5e — vật có trạng thái của Rừng Sâu 2D (decision 095 §2): mọi ảnh dưới đây là **tạm**
+Ảnh game hiện có, chép bằng `scripts/art/map2d/copy_objects.py` (bỏ đế xám / quầng nhạt trên bản chép; ảnh game không đổi), rồi `tone.py`, tô khối, bóng chân nướng trong ảnh. Cần vẽ riêng dáng map 2D (nhìn chếch, nắng trên-trái, không viền đậm, không đế).
+
+| Đối tượng (trạng thái) | Ảnh tạm | Ghi chú |
+|---|---|---|
+| `chest_f2_hidden` (đóng / mở) | `adv_map_chest_hidden`, `_open` | viền đậm, lạc phong cách nền |
+| `chest_f2_vines` (đóng / mở) | `adv_map_chest_silver`, `_open` | ảnh đóng của game thủng nắp, bản chép được vá bằng màu xung quanh |
+| `chest_f2_boulder` (đóng / mở) | `adv_map_chest_wood`, `_open` | |
+| `gate_f2_vines` đóng | `adv_gate_nature` × 3 | lặp một ảnh cho đủ 4 ô |
+| `gate_f2_vines` mở | **suy ra** từ `adv_gate_nature`: 45 % phần dưới, ở hai đầu cổng | rất thấp, khó thấy; cần ảnh dây leo đã rẽ |
+| `gate_f2_boulder` đóng | `adv_map_mountain_exit_boulder` × 4 | **suy ra** (lặp một tảng, đọc như bốn quả bóng đá); cần tường đá nứt 6 ô |
+| `gate_f2_boulder` mở | `adv_map_mountain_exit_boulder_broken` × 2 ở hai đầu | **suy ra** vị trí |
+| `exit_f2_west`, `_east`, `_south` khóa | `adv_map_forest_exit_bramble` (lối nam × 3) | một ảnh khóa cho mọi lý do khóa |
+| `exit_f2_west`, `_east` mở | `adv_map_forest_exit_arch` | cổng nhìn thẳng đặt trên lối đi ngang; ảnh được dời vào trong mép gói |
+| `exit_f2_south` mở | `adv_map_forest_exit_log_tunnel` | ảnh game bị cắt thẳng ở cạnh trên và phải, bản ghép làm mờ dần 30 % |
+| portal (tắt / bật) | `adv_portal` off / on | bản bật bị hạ sáng 0,65 để qua giới hạn tông `magic` |
+| `spring_f2` | `adv_map_spring_forest` | |
+| `npc_f2_shrine` | `adv_npc_traveler` | nhân vật, giữ nguyên tông; phong cách còn lệch |
+| `lore_f2_pond` | `adv_lore_stone` | |
+| `prop_adv_lm_f2` | `adv_map_forest_landmark_stone_ring` | đã ghi ở mục U5a |

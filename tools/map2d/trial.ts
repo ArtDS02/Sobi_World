@@ -8,8 +8,9 @@ import { approachVelocity, unitOf } from '../../src/areas/adventure/logic/walkMo
 import { PARTY_TILES } from '../../src/areas/adventure/logic/foeSizes';
 import { obstaclesOf } from '../../src/areas/adventure/logic/map2d/grid';
 import { fadeStep, hidesParty, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../src/areas/adventure/logic/map2d/layers';
-import type { Pack, Piece } from '../../src/areas/adventure/logic/map2d/pack';
+import { parsePack, type Pack, type Piece } from '../../src/areas/adventure/logic/map2d/pack';
 import { AlphaMasks } from '../../src/areas/adventure/scene/map2d/alphaMasks';
+import { objectFiles, TrialObjects } from './trialObjects';
 
 const PACK = new URLSearchParams(location.search).get('pack') ?? '/art_inbox/.codex/map-2d/game-thu';
 const KIT = '/art_inbox/.codex/map-2d/chang-2/asset/kiem-game';
@@ -35,6 +36,7 @@ class TrialScene extends Phaser.Scene {
   private monsters: { img: Phaser.GameObjects.Image; sx: number; sy: number; phase: number }[] = [];
   private walks!: { closed: Walkable; open: Walkable };
   private sealBroken = false;
+  private objects!: TrialObjects;
   private revealed = 0;
   private overview = false;
   private corruption: Phaser.GameObjects.Image[] = [];
@@ -56,6 +58,7 @@ class TrialScene extends Phaser.Scene {
     this.load.once('filecomplete-json-pack', (_k: string, _t: string, pack: Pack) => {
       for (const p of pack.pieces) this.load.image(p.key, `${PACK}/vat/${p.key}.png`);
       for (const m of pack.monsters) this.load.image(m.shadow, `${PACK}/vat/${m.shadow}.png`);
+      for (const o of objectFiles(pack)) this.load.image(o.key, `${PACK}/${o.path}`);
     });
     for (const name of ['nen', 'bong-phong-an', 'tha-hoa', 'sang', 'toi-ria']) this.load.image(name, `${PACK}/${name}.png`);
     for (const f of FACINGS) for (const s of ['walk1', 'idle', 'walk2']) this.load.image(`so_${f}_${s}`, `/assets/props/chr_so_${f}_${s}.png`);
@@ -63,7 +66,9 @@ class TrialScene extends Phaser.Scene {
   }
 
   create() {
-    this.pack = this.cache.json.get('pack') as Pack;
+    const checked = parsePack(this.cache.json.get('pack'));
+    if (!checked.ok) throw new Error(`pack ${PACK}: ${checked.reason}`);
+    this.pack = checked.pack;
     this.alphas = new AlphaMasks(this.textures);
     const { width, height, cell } = this.pack;
     const walkable = (rows: string[]): Walkable => ({
@@ -80,6 +85,7 @@ class TrialScene extends Phaser.Scene {
       img.setDepth(p.layer === 1 ? -20 + p.y / 10_000 : p.layer === 2 ? p.y + (p.order ?? 0) * 0.01 : OVER * (p.layer - 2) + p.y);
       this.pieces.push({ p, img });
     }
+    this.objects = new TrialObjects(this, this.pack);
     for (const m of this.pack.monsters) {
       const p = this.pack.pieces.find((x) => x.key === m.key)!;
       this.add.image(m.sx, m.sy, m.shadow).setOrigin(0).setDepth(-25);
@@ -135,7 +141,9 @@ class TrialScene extends Phaser.Scene {
   private setSeal(broken: boolean) {
     this.sealBroken = broken;
     for (const { p, img } of this.pieces)
-      if (p.seal === this.pack.brokenSeal) img.setTexture(broken ? `${p.key}-vo` : p.key).setDisplaySize(p.w, p.h);
+      if (p.seal !== undefined && p.seal === this.pack.brokenSeal) img.setTexture(broken ? `${p.key}-vo` : p.key).setDisplaySize(p.w, p.h);
+    // A pack with state objects has no seal: the same key opens (or shuts) its gates and shows every object so.
+    this.objects.setAll(broken);
     this.drawMask();
   }
 
@@ -183,7 +191,12 @@ class TrialScene extends Phaser.Scene {
     if (this.frameTimes.length > 120) this.frameTimes.shift();
     this.hud.textContent =
       `FPS ${Math.round(this.game.loop.actualFps)} · khung chậm nhất ${Math.round(Math.max(...this.frameTimes))} ms · ` +
-      `WASD / mũi tên: đi · F: toàn cảnh · G: vùng chặn · B: ${this.sealBroken ? 'dựng lại' : 'phá'} phong ấn · C: tha hóa · L: ánh sáng`;
+      `WASD / mũi tên: đi · F: toàn cảnh · G: vùng chặn · B: ${this.keyB()} · C: tha hóa · L: ánh sáng`;
+  }
+
+  private keyB(): string {
+    if (this.objects.count > 0) return this.sealBroken ? 'đóng vật' : 'mở vật';
+    return `${this.sealBroken ? 'dựng lại' : 'phá'} phong ấn`;
   }
 
   private walkStep(dir: { x: number; y: number }, dt: number) {
@@ -257,9 +270,11 @@ class TrialScene extends Phaser.Scene {
         place: (x: number, y: number) => this.place(x, y),
         walk: (x: number, y: number) => (this.forced = { x, y }),
         seal: (broken: boolean) => this.setSeal(broken),
+        /** One object in one state: `object('chest:chest_f2_vines', 'open')`. */
+        object: (id: string, state: string) => this.objects.show(id, state),
         overview: (on: boolean) => (this.overview = on),
         state: () => ({
-          x: Math.round(this.pos.x), y: Math.round(this.pos.y), revealed: Number(this.revealed.toFixed(2)), seal: this.sealBroken,
+          x: Math.round(this.pos.x), y: Math.round(this.pos.y), revealed: Number(this.revealed.toFixed(2)), seal: this.sealBroken, objects: this.objects.states(),
           fps: Math.round(this.game.loop.actualFps), worstMs: Math.round(Math.max(0, ...this.frameTimes)),
           faded: this.pieces.filter(({ p, img }) => !p.hiddenCover && !p.onlyOpen && img.alpha < 0.9).map(({ p }) => p.file),
           fading: Object.fromEntries(this.pieces.filter(({ p, img }) => !p.hiddenCover && !p.onlyOpen && img.alpha < HOLD_BELOW).map(({ p, img }) => [p.key, Number(img.alpha.toFixed(3))])),

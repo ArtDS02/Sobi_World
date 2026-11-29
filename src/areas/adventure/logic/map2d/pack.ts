@@ -1,6 +1,10 @@
 // A layered 2D map pack (written by scripts/art/map2d/export.py; docs/maps/MAP_2D_LESSONS.md): its shape, the check of
 // a loaded scene.json, and the pictures it needs. The pack comes from outside the build, so nothing in it is trusted. Pure.
 import { z } from 'zod';
+import type { ThingKind } from '../maps';
+
+/** What a state object can be: the usable things of a content map (logic/maps.ts) and its props. */
+export const OBJECT_KINDS = ['chest', 'node', 'gate', 'puzzle', 'spring', 'npc', 'lore', 'shrine', 'portal', 'exit', 'prop'] as const satisfies readonly (ThingKind | 'prop')[];
 
 /** Full-frame pictures of every pack, back to front. */
 export const FRAME_PICTURES = ['nen', 'bong-phong-an', 'tha-hoa', 'sang', 'toi-ria'] as const;
@@ -33,23 +37,45 @@ const pieceSchema = z.object({
   monster: z.string().optional(),
 });
 
+/** One picture of a content map's object in one of its states. Which objects and states must be there: bind.ts. */
+const objectSchema = z.object({
+  kind: z.enum(OBJECT_KINDS),
+  id: z.string().min(1),
+  state: name,
+  /** A picture name of the file table; a prop that already stands in the scene names its piece. */
+  file: name,
+  /** The point that stands on the middle of the object's bottom edge, and the picture's anchor and size. */
+  chan: point,
+  ax: z.number(),
+  ay: z.number(),
+  w: size,
+  h: size,
+  lop: z.number().int().min(1).max(4),
+});
+
 const packSchema = z.object({
   width: size,
   height: size,
   cell: size,
   walk: z.array(z.string()),
   walkOpen: z.array(z.string()),
-  brokenSeal: z.number().nullable(),
+  /** The one seal of a corner pack that can be broken; a pack with state objects has none. */
+  brokenSeal: z.number().nullish(),
   hiddenArea: z.array(point),
   start: point,
   pieces: z.array(pieceSchema),
   monsters: z.array(z.object({ id: z.string(), key: name, shadow: name, sx: z.number(), sy: z.number() })),
+  /** The content map the pack draws, and the pictures of its objects. Absent in a pack that stands for no map. */
+  mapId: z.string().min(1).optional(),
+  objects: z.array(objectSchema).optional(),
   /** The pack's own manifest: picture name to path under the pack's base. */
   files: z.record(z.string(), path),
 });
 
 export type Pack = z.infer<typeof packSchema>;
 export type Piece = z.infer<typeof pieceSchema>;
+export type PackObject = z.infer<typeof objectSchema>;
+export type ObjectKind = PackObject['kind'];
 
 export type PackResult = { ok: true; pack: Pack } | { ok: false; reason: string };
 
@@ -61,7 +87,26 @@ export interface PackFile {
 /** The texture key of a pack picture; the prefix lets the view remove every one of them when it closes. */
 export const textureKey = (picture: string): string => KEY_PREFIX + picture;
 
-const pictureNames = (pack: Pack): string[] => [...FRAME_PICTURES, ...pack.pieces.map((p) => p.key), ...pack.monsters.map((m) => m.shadow)];
+/** The objects' own pictures: those that are not a piece of the scene. */
+function objectPictures(pack: Pack): string[] {
+  const pieces = new Set(pack.pieces.map((p) => p.key));
+  return (pack.objects ?? []).map((o) => o.file).filter((f) => !pieces.has(f));
+}
+
+const pictureNames = (pack: Pack): string[] => [...FRAME_PICTURES, ...pack.pieces.map((p) => p.key), ...pack.monsters.map((m) => m.shadow), ...objectPictures(pack)];
+
+const firstTwice = (list: readonly string[]): string | undefined => list.find((n, i) => list.indexOf(n) !== i);
+
+function objectProblem(pack: Pack): string | null {
+  const objects = pack.objects ?? [];
+  if (objects.length > 0 && pack.mapId === undefined) return 'mapId: a pack with objects must name its map';
+  const state = firstTwice(objects.map((o) => `${o.kind} '${o.id}' state '${o.state}'`));
+  if (state !== undefined) return `objects: ${state} is listed twice`;
+  const shared = firstTwice(objects.map((o) => o.file));
+  if (shared !== undefined) return `objects: picture '${shared}' is used twice`;
+  const taken = objects.find((o) => pack.pieces.some((p) => p.key === o.file && (p.monster !== undefined || p.variantOf !== undefined)));
+  return taken ? `objects: '${taken.id}' takes a creature or a variant picture ('${taken.file}')` : null;
+}
 
 function gridProblem(pack: Pack, field: 'walk' | 'walkOpen'): string | null {
   const cols = pack.width / pack.cell;
@@ -77,8 +122,10 @@ function packProblem(pack: Pack): string | null {
   if (pack.width % pack.cell !== 0 || pack.height % pack.cell !== 0) return 'cell: width and height must be whole numbers of cells';
   const grids = gridProblem(pack, 'walk') ?? gridProblem(pack, 'walkOpen');
   if (grids) return grids;
+  const objects = objectProblem(pack);
+  if (objects) return objects;
   const names = pictureNames(pack);
-  const twice = names.find((n, i) => names.indexOf(n) !== i);
+  const twice = firstTwice(names);
   if (twice !== undefined) return `picture key '${twice}' is used twice`;
   const unlisted = names.find((n) => !Object.hasOwn(pack.files, n));
   if (unlisted !== undefined) return `files: no entry for picture '${unlisted}'`;
