@@ -33,7 +33,8 @@ export class PackView {
   private disposed = false;
   private readonly alphas: AlphaMasks;
 
-  constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack) {
+  /** `monsters` false: the creatures baked into the pack are left out (the game draws its groups itself). */
+  constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack, monsters = true) {
     this.alphas = new AlphaMasks(scene.textures);
     const { width, height } = pack;
     const full = (name: string, depth: number) => this.keep(scene.add.image(0, 0, textureKey(name)).setOrigin(0).setDisplaySize(width, height).setDepth(depth));
@@ -46,7 +47,7 @@ export class PackView {
       if (p.onlyOpen) img.setAlpha(0);
       this.pieces.push({ p, img });
     }
-    for (const m of pack.monsters) {
+    for (const m of monsters ? pack.monsters : []) {
       const p = pack.pieces.find((x) => x.key === m.key)!;
       this.keep(scene.add.image(m.sx, m.sy, textureKey(m.shadow)).setOrigin(0).setDepth(-25));
       const img = this.keep(scene.add.image(p.x, p.y, textureKey(p.key)).setOrigin(p.ax / p.w, p.ay / p.h).setDepth(depthOf(p)));

@@ -64,7 +64,8 @@ const packSchema = z.object({
   hiddenArea: z.array(point),
   start: point,
   pieces: z.array(pieceSchema),
-  monsters: z.array(z.object({ id: z.string(), key: name, shadow: name, sx: z.number(), sy: z.number() })),
+  /** The baked creature of a group (for viewing); `species` is the enemy it shows, so the game can use it when that enemy is the one drawn. */
+  monsters: z.array(z.object({ id: z.string(), key: name, shadow: name, sx: z.number(), sy: z.number(), species: z.string().optional() })),
   /** The content map the pack draws, and the pictures of its objects. Absent in a pack that stands for no map. */
   mapId: z.string().min(1).optional(),
   objects: z.array(objectSchema).optional(),
@@ -74,6 +75,7 @@ const packSchema = z.object({
 
 export type Pack = z.infer<typeof packSchema>;
 export type Piece = z.infer<typeof pieceSchema>;
+export type PackMonster = Pack['monsters'][number];
 export type PackObject = z.infer<typeof objectSchema>;
 export type ObjectKind = PackObject['kind'];
 

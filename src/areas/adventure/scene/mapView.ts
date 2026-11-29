@@ -12,7 +12,7 @@ import { vi } from '../../../i18n/vi';
 import { decalsOf, wallPropsOf } from './decals';
 import { drawCliffs } from './mapCliffs';
 import { dressCorruption } from './mapCorruption';
-import { corruptionMarks, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from './foeMarks';
+import { chestSparkle, corruptionMarks, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from './foeMarks';
 import { drawCover } from './mapCovers';
 import { edgeColour, layGround } from './mapGround';
 import { layScenery, type SceneryFades } from './mapScenery';
@@ -182,7 +182,7 @@ export function buildMap(scene: Phaser.Scene, map: AreaMap, s: AdventureSceneSta
       layer.add(img.setData('crack', crackOver(scene, map, th)).getData('crack') as Phaser.GameObjects.Graphics);
     }
     if (th.kind === 'chest') {
-      const sp = scene.add.text((th.x + 0.5) * t, (th.y - 0.2) * t, '✦', { fontSize: '22px', color: '#fff6a0' }).setOrigin(0.5).setDepth(99999).setAlpha(0);
+      const sp = chestSparkle(scene, (th.x + 0.5) * t, (th.y - 0.2) * t);
       sparkles.set(th.id, sp);
       layer.add(sp);
     }
@@ -245,7 +245,7 @@ const lockWords = (lock: AdventureSceneState['exits'][number]['lock']): string =
   lock === 'shortcut' ? vi.adventure.explore.shortcutLocked : lock === 'zone' ? vi.adventure.explore.zoneLocked : vi.adventure.explore.gateLocked;
 
 /** Tint of a group's picture by corruption 1–5 (decision 045): from its own colours toward a sick violet. */
-const CORRUPTION_TINT = [0xffffff, 0xf0e2f6, 0xe0c8ee, 0xcfaae6, 0xb98ad8];
+export const CORRUPTION_TINT = [0xffffff, 0xf0e2f6, 0xe0c8ee, 0xcfaae6, 0xb98ad8];
 
 /** Re-points the things whose state changed (a chest opened, a gate gone, a portal lit, a teleport gate opened). */
 export function refreshThings(scene: Phaser.Scene, map: AreaMap, objs: MapObjects, s: AdventureSceneState, time = 0, near: { x: number; y: number } | null = null) {

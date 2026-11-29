@@ -258,4 +258,7 @@ Còn thiếu:
 | `spring_f2` | `adv_map_spring_forest` | |
 | `npc_f2_shrine` | `adv_npc_traveler` | nhân vật, giữ nguyên tông; phong cách còn lệch |
 | `lore_f2_pond` | `adv_lore_stone` | |
+
+## map-2d U5g — quái của Rừng Sâu 2D vẽ từ trạng thái game
+- Nhóm có loài game chọn khác loài nướng sẵn trong gói dùng **ảnh map của game qua manifest, chưa qua `tone.py`** (lượt chụp U5g: 4/12 nhóm, `enemy_forest_wolf`), có thể lệch tông với tranh 2D. Cần dáng map 2D đã qua tông cho cả 8 loài Rừng Sâu (095 §4: quái lượt 2 chấm trong game ở G3).
 | `prop_adv_lm_f2` | `adv_map_forest_landmark_stone_ring` | đã ghi ở mục U5a |

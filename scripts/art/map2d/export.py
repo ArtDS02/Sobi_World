@@ -131,7 +131,7 @@ def export(scene, out):
         bbox = mask.getbbox()
         shadow = light.rgba_from_mask(mask.crop(bbox), shadow_rgb)
         save(shadow.resize((max(1, shadow.width // 2), max(1, shadow.height // 2)), R), f"vat/bong-{mid}.png")
-        monsters.append({"id": mid, "key": f"quai-{mid}", "shadow": f"bong-{mid}", "sx": bbox[0] / 2, "sy": bbox[1] / 2})
+        monsters.append({"id": mid, "key": f"quai-{mid}", "shadow": f"bong-{mid}", "sx": bbox[0] / 2, "sy": bbox[1] / 2, "species": monster["species"]})
 
     # --- walk grid, with a picture of the blocked area for review ---
     walk_spec = scene.data["walk"]

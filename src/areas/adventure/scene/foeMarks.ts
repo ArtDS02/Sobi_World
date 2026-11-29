@@ -13,6 +13,10 @@ export function sleepMark(scene: Phaser.Scene, t: number): Phaser.GameObjects.Im
   return scene.add.text(0, 0, 'z Z', { fontSize: '18px', fontStyle: 'bold', color: '#e8f0ff', stroke: '#3a4a7a', strokeThickness: 4 }).setOrigin(0.5, 1);
 }
 
+/** The glint over an unopened chest, shown at 0 alpha until the party is near (the map renderer sets its alpha). */
+export const chestSparkle = (scene: Phaser.Scene, x: number, y: number): Phaser.GameObjects.Text =>
+  scene.add.text(x, y, '✦', { fontSize: '22px', color: '#fff6a0' }).setOrigin(0.5).setDepth(99999).setAlpha(0);
+
 export interface CorruptionMarks {
   veins: Phaser.GameObjects.Image | null;
   spikes: Phaser.GameObjects.Image[];

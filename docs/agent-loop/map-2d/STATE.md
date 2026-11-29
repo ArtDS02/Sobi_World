@@ -1,8 +1,8 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
 Nhánh: ui-popup-standard   Commit xanh gần nhất: commit U5e
-Mốc hiện tại: U5f ✅; tiếp theo U5g → U5g2 (nước, §B8b) → U5h → U5i → G3   Vòng: 1/3 (U5g)   Model coder: sonnet
-Đang làm: U5g — coder v1 (sonnet)
-Brief đang chạy: brief C U5g (design-u5.md §A + §B7), báo cáo art_inbox/agent-loop/map-2d/U5g/v1/report.md
+Mốc hiện tại: U5g ✅; tiếp theo → U5g2 (nước, §B8b) → U5h → U5i → G3   Vòng: 1/3 (U5g2)   Model coder: sonnet
+Đang làm: U5g2 — coder v1 (sonnet)
+Brief đang chạy: brief C U5g2 (design-u5.md §A + §B8b), báo cáo art_inbox/agent-loop/map-2d/U5g2/v1/report.md
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
 ## Đọc khi tiếp tục
@@ -20,7 +20,7 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 | U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ✅ (FPS Electron chờ đo khi cắm sạc) | 1 | check 2738/2738; Electron 8/8 | commit này |
 | G1 | Cổng chủ dự án: xem U3 trong cửa sổ Electron | ✅ chủ dự án đạt | — | — | — |
 | U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | ✅ chủ dự án nhận nền lượt 3 | 0 | — | — |
-| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ U5a–U5f ✅ · còn U5g–U5i | U5a 3 + sửa vật mốc; U5b 2; U5c, U5d 1 + bổ sung; U5e 1; U5f 2 | U5a 7,0 | 7f0291b0, 5f4f4a0f, dcd843a5, 3816f188, commit này (U5e) |
+| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ U5a–U5g ✅ · còn U5g2, U5h, U5i | U5a 3 + sửa vật mốc; U5b 2; U5c, U5d 1 + bổ sung; U5e 1; U5f 2; U5g 1 | U5a 7,0 | 7f0291b0, 5f4f4a0f, dcd843a5, 3816f188, commit này (U5e) |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 21:29 chỉ đạo P: đọc 064, 065, 094; map_forest_deep 64×36 có 12 nhóm, 3 rương, 2 cổng, 3 lối ra, 1 lớp che.
@@ -111,6 +111,8 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 21:01 coder U5f v1 xong (205k token, 39 phút): #1–#4 ✅, 13 bước script PASS (RTX 2060 144 fps, nạp 780 ảnh 1,9–2,6 s); coder không ghi được report (Chỉ đạo dán). Giao checker.
 - 21:02 checker U5f v1: ĐỎ typecheck — logic/map2d/flag.ts:9 dùng URLSearchParams (logic thuần không có lib DOM). Vòng 2: coder opus mới.
 - 21:15 coder opus U5f v2 xong (26k token, 11 phút): flag.ts tách query thuần; npm run check XANH 221 file / 2782 test; script 12/12 PASS (RTX 144 fps, nạp 2,3 s). Chỉ đạo chạy lại typecheck + eslint + map2dEdge: xanh. Commit U5f (đơn vị chỉ code: không chấm điểm).
+- 21:26 coder U5g v1 xong (123k token, 10 phút): #1–#4 ✅ (12 nhóm lệch 0,0 ô; đánh g_f2_a → ẩn; Zzz, nhãn Tinh Anh; chestHint 1 ở 1,2 ô), 12 bước PASS, RTX 143 fps. Gói scene.json vá tay thêm species → checker xuất lại bằng export.py. Chỉ đạo ghi ASSET_TODO (quái ảnh manifest chưa qua tông). Giao checker.
+- 21:35 checker U5g: npm run check XANH 222 / 2786; checker haiku kẹt chờ nền nên Chỉ đạo chạy nốt: export.py mã 0 (12/12 quái có species), map2d 83/83. Commit U5g.
 Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ 30 ngày trong `simulation.test.ts` (`a 30-day catch-up finishes quickly`, `24 neglected pigs … under 3 s`) thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
 Lỗi đang mở: U3b/v3 reviewer #2–#7 (chủ dự án nhận U3b); U5a/v3 reviewer #2–#7 (vật mốc yếu khi thu nhỏ, đầu cầu nhòe, đất thiếu hướng nắng, gốc cây non, bóng tường trái, dáng heo / quái thở — #7 cho U5f / U5g), xem lại ở G2. U5e: ảnh vật tạm yếu (cổng đá đóng như 4 quả bóng, dây leo mở gần như không thấy, cổng vòm nhìn thẳng trên lối ngang, rương viền đậm) — chấm ở U5h; bind chưa so vị trí chan với maps.json.
 Chờ chủ dự án: không còn câu nào chặn U5f–U5i; cổng G3 sau U5i; cắm sạc để đo FPS Electron (U3c còn nợ, U5i cần).
