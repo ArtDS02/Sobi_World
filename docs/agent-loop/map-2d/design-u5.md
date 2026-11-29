@@ -132,6 +132,14 @@ P12 cầu chính; P13 toàn cảnh. 8 chỗ rậm: 8 ô đi được có nhiều
   `diffCell` ≥ 0,05 ở chỗ vật. 3. Mở rương: ảnh mở; tải lại trang vẫn mở. 4. Đi qua cổng đã mở, qua 3 lối ra (west, south,
   east sau elite), về lại: vị trí đúng `spawn_from_*`.
 
+### B8b. U5g2 — nước suối chảy (chủ dự án chọn F1(c); làm sau U5g, TRƯỚC U5h)
+- Làm: nước trượt UV / gợn bằng code trong mặt nạ nước của gói (`walk.water` đã vẽ ở U5b), trong game và trên trang thử.
+  Không vẽ art mới; không đổi tranh nền, vật, vùng đi. Phép tính thuần (pha theo thời gian được truyền vào) tách khỏi Phaser.
+- PHẢI THẤY: 1. Hai khung cách 500 ms, đội đứng yên: `diffCell` trong mặt nạ nước ≥ 0,02; ngoài mặt nạ (nở 2 px), bỏ vùng
+  quái / bụi bay, khác do nước = 0 (so cùng khung khi tắt nước). 2. Dải ≥ 12 khung cách đều ở P12: thấy hướng chảy, không
+  giật khi lặp vòng. 3. Cầu, lá sen, đá, bờ không bị méo hay trôi. 4. FPS vẫn đạt C7. 5. Tắt cờ: không có gì đổi.
+- Với đơn vị này, TC3 không còn trần 1,5 ở đầu file: reviewer chấm theo §8 của thước. Ngưỡng giữ > 7,5.
+
 ### B9. U5i — Electron, FPS, build, chấm
 - Làm: `--m2d` cho `dev:desktop` (như §B3 design.md, không nới CSP / lọc mạng); `map2dDeep.ts --cdp <port>`; ảnh đủ P1–P13,
   8 chỗ rậm, dải ≥ 12 khung đi bộ P1→P3.
@@ -164,6 +172,9 @@ nhân vật bị che; quái quay hai hướng; phong cách heo + Sobi; đưa và
 093; đổi gameplay, số lượng, hành vi đối tượng.
 
 ## F. Cần chủ dự án quyết
+**Đã quyết (2026-11-29):** F1 = (c), thêm đơn vị U5g2 (§B8b), ngưỡng giữ > 7,5. F2 = đồng ý (đã làm ở U5d). F3 = viền dư
+dựng bằng code từ mép tranh (U5f). F4 = hai chỗ dời đã nhận ở G2.
+
 1. **Ngưỡng > 7,5 khi TC3 ≤ 1,5.** Cần TC1 + TC2 + TC4 + TC5 ≥ 6,5 (ví dụ 2 + 2 + 1,5 + 1). U3b cho thấy khó. Chọn:
    (a) giữ ngưỡng, nộp dải đi bộ để TC3 = 1,5; (b) U5 đạt ở ≥ 7,0 với TC3 = 1, nâng ngưỡng khi có nước / cây chuyển động;
    (c) thêm một đơn vị nhỏ nước trượt UV trên mặt nạ suối (art không mới). Mặc định nếu chưa trả lời: (a).

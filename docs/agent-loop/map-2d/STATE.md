@@ -1,7 +1,7 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
 Nhánh: ui-popup-standard   Commit xanh gần nhất: commit U5e
-Mốc hiện tại: U5e ✅; tiếp theo U5f (Map2dRenderer tĩnh) — hỏi §F1 / F3 trước   Vòng: 0/3 (U5f)   Model coder: sonnet
-Đang làm: — U5e xong và đã commit; U5f chờ chủ dự án trả lời §F1 / F3 (ghi 19:08)
+Mốc hiện tại: U5e ✅; tiếp theo U5f → U5g → U5g2 (nước, §B8b) → U5h → U5i → G3   Vòng: 0/3 (U5f)   Model coder: sonnet
+Đang làm: — chưa giao agent nào; phiên mới bắt đầu code U5f (ghi 19:50)
 Brief đang chạy: —
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
@@ -104,7 +104,8 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 18:30 chủ dự án: làm U5e (tiếp trong phiên này); F1 / F3 chưa trả lời. Giao coder U5e.
 - 18:58 coder U5e v1 xong (286k token): #1–#3 ✅, 13 đối tượng / 22 ảnh tạm, 756 PNG cũ khác 0, pilot U3 24/24; ảnh đối tượng còn yếu (chấm ở U5h). Giao checker.
 - 19:08 checker U5e: XANH 220 file / 2776; 5 lệnh map2d mã 0; góc thử 161 khớp; content/ không đổi. Commit U5e.
+- 19:50 chủ dự án: **nhận cả hai đề xuất**: F1 = (c) thêm U5g2 nước suối chảy, ngưỡng giữ > 7,5; F3 = viền dư dựng bằng code. Ghi vào design-u5.md §B8b, §F. Dừng để mở phiên mới (phiên rất dài).
 Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ 30 ngày trong `simulation.test.ts` (`a 30-day catch-up finishes quickly`, `24 neglected pigs … under 3 s`) thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
 Lỗi đang mở: U3b/v3 reviewer #2–#7 (chủ dự án nhận U3b); U5a/v3 reviewer #2–#7 (vật mốc yếu khi thu nhỏ, đầu cầu nhòe, đất thiếu hướng nắng, gốc cây non, bóng tường trái, dáng heo / quái thở — #7 cho U5f / U5g), xem lại ở G2. U5e: ảnh vật tạm yếu (cổng đá đóng như 4 quả bóng, dây leo mở gần như không thấy, cổng vòm nhìn thẳng trên lối ngang, rương viền đậm) — chấm ở U5h; bind chưa so vị trí chan với maps.json.
-Chờ chủ dự án: design-u5.md §F1 / F3 trước U5f; cắm sạc để đo FPS Electron (U3c còn nợ).
+Chờ chủ dự án: không còn câu nào chặn U5f–U5i; cổng G3 sau U5i; cắm sạc để đo FPS Electron (U3c còn nợ, U5i cần).
 Ghi chú: KHÔNG commit, KHÔNG sửa: src/areas/aquarium/**, tools/admin/** (nơi khác đang làm).
