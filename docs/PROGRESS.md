@@ -16,6 +16,10 @@
 
 ## Nhật ký
 
+### 2026-11-29 — Map 2D: G1 đạt, U5 đã thiết kế (decision 095)
+✅ Chủ dự án đạt G1. Chốt: sửa maps.json theo tranh, art thiếu dùng tạm ảnh cũ, chỉ cờ dev, quái lượt 2 tạm dùng. Thiết kế `docs/agent-loop/map-2d/design-u5.md` (U5a–U5i; G2 trước khi sửa maps.json, G3 cuối). Chưa đổi code / content.
+👉 Còn 4 câu ở design-u5.md §F; còn nợ số FPS Electron. ➡️ Phiên mới: `/agent-loop tiếp tục` → U5a.
+
 ### 2026-11-29 — Map 2D U3c: màn thử chạy trong Electron; tới cổng G1
 ✅ `npm run dev:desktop -- --map2d` mở Electron dev có màn thử (F8). `npm run check` 2738/2738; trình duyệt 24/24; Electron mở / save / không cờ 8/8; mtime save thật không đổi.
 ⚠️ Hai lượt kiểm đỏ trước đó là do CPU máy kẹt ở 14% hiệu năng; chủ dự án xả nguồn thì hết. **Chưa có số FPS Electron dùng được** (số cũ đo lúc máy hạ tốc, sau đó máy chạy pin). Màn thử vẫn là góc rừng 48×27, chưa phải Rừng Sâu 64×36. `verify:build` đỏ sẵn (2 URL FXAAShader). `npm run dev:desktop` không cờ đang tắt công cụ `?dev` (lỗi có sẵn).
