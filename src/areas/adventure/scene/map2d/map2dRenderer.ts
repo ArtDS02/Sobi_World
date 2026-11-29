@@ -1,12 +1,13 @@
 // The layered 2D map as a MapRenderer (dev flag only, see map2dGate.ts): the pack's still picture under the game's own party,
 // camera and walking rules. It loads the pack's pictures on `enter` (`ready` is false until they are all in), draws the
 // ground, the layers and the see-through covers (PackView), the moving stream (WaterLayer) and the surplus past the picture's edges (EdgeFill). The foe
-// groups, their tags and the chests' glint come from the game's state each frame (ObjectLayer); the state of chests, gates, exits
-// and portals is not drawn yet. It owns every `m2d:` texture and
+// groups, their tags and the chests' glint come from the game's state each frame (ObjectLayer); so do the chests, gates, exits and
+// portal in the state they are in (StateLayer), and the hidden area opens under the game's own cover (coverUnder). It owns every `m2d:` texture and
 // gives all of them back on `leave`. `window.map2dGame` lets a script place the party and read what is drawn.
 import * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
 import { packFiles, textureKey, type Pack } from '../../logic/map2d/pack';
+import { coverUnder } from '../coverUnder';
 import { fitZoom, MapCamera } from '../mapCamera';
 import type { MapRenderer } from '../mapRenderer';
 import type { AdventureSceneState } from '../sceneState';
@@ -14,6 +15,7 @@ import type { Walker } from '../walker';
 import { EdgeFill } from './edgeFill';
 import { ObjectLayer, type ObjectsReport } from './objectLayer';
 import { PACK_BACKGROUND, PackView, packTextures, removePackTextures } from './packView';
+import { StateLayer, type ThingReport } from './stateLayer';
 import { WaterLayer, type WaterMode } from './waterLayer';
 
 export interface Map2dDeps {
@@ -45,9 +47,12 @@ export class Map2dRenderer implements MapRenderer {
   private view: PackView | null = null;
   private edges: EdgeFill | null = null;
   private objects: ObjectLayer | null = null;
+  private things: StateLayer | null = null;
   private water: WaterLayer | null = null;
   /** Dev: the motes, the foes' breathing and the covers stand still (a script compares two pictures), at this clock. */
   private held: number | null = null;
+  /** Dev: the covers' clock runs at this share of real time (a script catches a 500 ms fade in many pictures). */
+  private pace = 1;
   private map: AreaMap | null = null;
   private loading = false;
   private hidden = false;
@@ -76,6 +81,11 @@ export class Map2dRenderer implements MapRenderer {
         this.camera.snapNext();
       },
       objects: (): ObjectsReport => this.objects?.report() ?? { foes: [], hints: [] },
+      things: (): ThingReport[] => this.things?.report() ?? [],
+      revealed: (): number => this.view?.revealed ?? 0,
+      pace: (k: number) => {
+        this.pace = k;
+      },
       water: (mode: WaterMode) => this.water?.setMode(mode),
       hold: (on: boolean) => {
         this.held = on ? this.lastTime : null;
@@ -109,6 +119,7 @@ export class Map2dRenderer implements MapRenderer {
     this.view?.setVisible(true);
     this.edges?.setVisible(true);
     this.objects?.setVisible(true);
+    this.things?.setVisible(true);
     this.water?.setVisible(true);
     this.walker.setSpritesVisible(true);
     this.scene.cameras.main.setBackgroundColor(PACK_BACKGROUND);
@@ -141,12 +152,14 @@ export class Map2dRenderer implements MapRenderer {
       this.view = new PackView(this.scene, this.pack, false);
       if (this.pack.water) this.water = new WaterLayer(this.scene, textureKey(this.pack.water.file), this.pack.water);
       this.objects = new ObjectLayer(this.scene, map, this.pack);
+      this.things = new StateLayer(this.scene, this.pack);
       this.edges = new EdgeFill(this.scene, this.pack);
       this.buildMs = Math.round(performance.now() - t1);
       if (this.hidden) {
         this.view.setVisible(false);
         this.edges.setVisible(false);
         this.objects.setVisible(false);
+        this.things.setVisible(false);
         this.water?.setVisible(false);
       }
     });
@@ -172,8 +185,9 @@ export class Map2dRenderer implements MapRenderer {
     }
     this.lastTime = time;
     const at = this.held ?? time;
-    view.frame(pos, walker.followerSpots(), this.held === null ? Math.min(delta, 100) : 0, at);
+    view.frame(pos, walker.followerSpots(), this.held === null ? Math.min(delta, 100) * this.pace : 0, at, coverUnder(map, pos) !== null);
     this.objects?.frame(s, pos, at, this.deps.reduceMotion());
+    this.things?.frame(s, pos);
     this.water?.frame(time, this.deps.reduceMotion());
   }
 
@@ -203,6 +217,7 @@ export class Map2dRenderer implements MapRenderer {
     this.view?.setVisible(false);
     this.edges?.setVisible(false);
     this.objects?.setVisible(false);
+    this.things?.setVisible(false);
     this.water?.setVisible(false);
     this.walker.setSpritesVisible(false);
     this.camera.reset();
@@ -220,6 +235,8 @@ export class Map2dRenderer implements MapRenderer {
     this.view?.dispose();
     this.edges?.dispose();
     this.objects?.dispose();
+    this.things?.dispose();
+    this.things = null;
     this.water?.dispose();
     this.water = null;
     this.held = null;

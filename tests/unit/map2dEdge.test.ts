@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { edgeStrips, maxJump } from '../../src/areas/adventure/logic/map2d/edge';
+import { edgeBand, edgeStrips, maxJump, seamStats } from '../../src/areas/adventure/logic/map2d/edge';
 import { DEFAULT_PACK_BASE, packBaseOf } from '../../src/areas/adventure/logic/map2d/flag';
 
 describe('packBaseOf', () => {
@@ -40,5 +40,32 @@ describe('maxJump', () => {
     expect(maxJump([10, 10, 10])).toBe(0);
     expect(maxJump([0, 51, 51, 0])).toBeCloseTo(0.2);
     expect(maxJump([])).toBe(0);
+  });
+});
+
+describe('seamStats', () => {
+  it('sees nothing where a strip mirrors the picture', () => {
+    // The picture darkens toward its edge; the strip mirrors it (line k out = line -k-1 in).
+    const picture = (k: number) => Array.from({ length: 8 }, (_, i) => 120 + k * 2 + (i % 3));
+    const s = seamStats((k) => (k < 0 ? picture(k) : picture(-k - 1)), 16);
+    expect(s.step).toBeLessThan(0.02);
+    expect(s.pixel).toBeLessThanOrEqual(s.basePixel);
+    expect(Math.abs(s.tone)).toBeLessThan(0.01);
+  });
+  it('sees a dark line and a darker strip', () => {
+    const s = seamStats((k) => Array.from({ length: 8 }, () => (k === 0 ? 20 : k > 0 ? 70 : 140)), 16);
+    expect(s.step).toBeGreaterThan(0.4);
+    expect(s.tone).toBeLessThan(-0.2);
+  });
+});
+
+describe('edgeBand', () => {
+  const strips = edgeStrips(2560, 1440, { top: 320, bottom: 120, side: 700 });
+  const of = (name: string) => edgeBand(strips.find((s) => s.name === name)!, 2560, 1440, 40);
+  it('takes only the band next to the edge it fades from', () => {
+    expect(of('top')).toEqual({ x: 0, y: 0, w: 2560, h: 40 });
+    expect(of('bottom')).toEqual({ x: 0, y: 1400, w: 2560, h: 40 });
+    expect(of('right')).toEqual({ x: 2520, y: 0, w: 40, h: 1440 });
+    expect(of('top-left')).toEqual({ x: 0, y: 0, w: 40, h: 40 });
   });
 });

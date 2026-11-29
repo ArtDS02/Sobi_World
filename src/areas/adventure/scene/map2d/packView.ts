@@ -116,8 +116,9 @@ export class PackView {
     return this.shown;
   }
 
-  frame(leader: Vec, followers: readonly Vec[], dtMs: number, time: number) {
-    this.shown = revealStep(this.shown, inPolygon(leader.x, leader.y, this.pack.hiddenArea), dtMs);
+  /** `under`: the game's own answer to "is the party in the hidden area" (its cover); null = the pack's own polygon (trial page). */
+  frame(leader: Vec, followers: readonly Vec[], dtMs: number, time: number, under: boolean | null = null) {
+    this.shown = revealStep(this.shown, under ?? inPolygon(leader.x, leader.y, this.pack.hiddenArea), dtMs);
     const bodies = partyBodies(leader, followers);
     for (const { p, img } of this.pieces) {
       if (p.hiddenCover) img.setAlpha(1 - this.shown);

@@ -1,8 +1,8 @@
 # STATE — map-2d (đưa map 2D nhiều lớp vào dự án, Rừng Sâu trước)
 Nhánh: ui-popup-standard   Commit xanh gần nhất: commit U5e
-Mốc hiện tại: U5g2 ✅ (8,0); tiếp theo U5h → U5i → G3 (tự quyết) → tổng kết   Vòng: 1/3 (U5h)   Model coder: sonnet
-Đang làm: U5h — coder v1 (sonnet)
-Brief đang chạy: brief C U5h (design-u5.md §A + §B8), báo cáo art_inbox/agent-loop/map-2d/U5h/v1/report.md
+Mốc hiện tại: U5h ✅ (8,0); tiếp theo U5i → G3 (tự quyết) → tổng kết   Vòng: 1/3 (U5i)   Model coder: sonnet
+Đang làm: U5i — coder v1 (sonnet)
+Brief đang chạy: brief C U5i (design-u5.md §A + §B9 + §C), báo cáo art_inbox/agent-loop/map-2d/U5i/v1/report.md
 Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 7,5; tiêu chí 2 ≥ 1,5), điểm chủ dự án là cuối   Pilot: U3
 
 ## Đọc khi tiếp tục
@@ -20,7 +20,7 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 | U3c | Pilot chạy trong cửa sổ Electron dev (design §B3) | ✅ (FPS Electron chờ đo khi cắm sạc) | 1 | check 2738/2738; Electron 8/8 | commit này |
 | G1 | Cổng chủ dự án: xem U3 trong cửa sổ Electron | ✅ chủ dự án đạt | — | — | — |
 | U4 | Rừng Sâu trọn 64×36: sơ đồ chỉ địa hình + prompt nền (chủ dự án chạy Codex) | ✅ chủ dự án nhận nền lượt 3 | 0 | — | — |
-| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ U5a–U5g2 ✅ · còn U5h, U5i | U5a 3 + sửa vật mốc; U5b 2; U5c, U5d 1 + bổ sung; U5e 1; U5f 2; U5g 1; U5g2 3 | U5a 7,0; U5g2 7,5 → 7,5 → 8,0 | 7f0291b0, 5f4f4a0f, dcd843a5, 3816f188, commit này (U5e) |
+| U5 | Ghép Rừng Sâu trọn trong game — tách U5a–U5i theo `design-u5.md` | ⏳ U5a–U5h ✅ · còn U5i | U5a 3 + sửa vật mốc; U5b 2; U5c, U5d 1 + bổ sung; U5e 1; U5f 2; U5g 1; U5g2 3; U5h 2 | U5a 7,0; U5g2 7,5 → 7,5 → 8,0; U5h 7,5 → 8,0 | 7f0291b0, 5f4f4a0f, dcd843a5, 3816f188, commit này (U5e) |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 21:29 chỉ đạo P: đọc 064, 065, 094; map_forest_deep 64×36 có 12 nhóm, 3 rương, 2 cổng, 3 lối ra, 1 lớp che.
@@ -121,7 +121,11 @@ Ngưỡng: màn hình thấy được: `docs/maps/MAP_SCENE_STANDARD.md` §8 (> 
 - 22:36 reviewer U5g2 v2: 7,5 KHÔNG ĐẠT (1,5 × 5): hết vảy chấm, vật không trôi, tông hợp; dòng chảy vẫn không thấy bằng mắt (biên độ quá nhẹ), ảnh hướng là nhiễu hạt. Lỗi hướng chảy lặp 2 lượt → vòng 3 coder opus mới.
 - 23:34 coder opus U5g2 v3 xong (151k token, 36 phút): npm run check XANH 223 / 2799; vệt sáng dài trôi 50–60 px/s, diffCell sống 0,038 (khóa 0,064); ảnh phơi sáng dài + kymograph; dải đi bộ 16 khung qua cầu P12; RTX 144 / 7,1 ms, AMD đi 143,7 / 20,9 ms. Còn: phía tây ao P12 ngoài mặt nạ nước (đứng yên). Giao reviewer (SendMessage reviewer v2).
 - 23:35 reviewer U5g2 v3: 8,0 ĐẠT (TC1 2 · TC2 1,5 · TC3 1,5 · TC4 1,5 · TC5 1,5). Lỗi để lại: thùy tây ao P12 ngoài mặt nạ nước; cây / đất đứng yên; kymograph mờ; dải đi bộ còn thanh dev. Ghi MAP_2D_LESSONS §7. Commit U5g2 (check xanh của coder sau lần sửa cuối).
+- 00:22 coder U5h v1 xong: #1–#4 + C2 + C4 ✅ (19/19 bước state, P5–P10 diffCell 0,18–0,30; 3 lối ra về đúng spawn_from_*), npm run check XANH 224 / 2803, RTX 144 fps. Coder đặt ngưỡng đổi ảnh rương 0,03 (rương vines nhỏ 0,047) — Chỉ đạo nhận: §B8 #2 chỉ áp 0,05 cho cổng / lối ra / portal, rương thuộc #3. Suối / NPC / lore chưa bấm thử trong script. Giao reviewer.
+- 00:23 Chỉ đạo: typecheck + eslint xanh sau lần chỉnh script cuối. reviewer U5h v1: 7,5 KHÔNG ĐẠT (TC1 1 · TC2 1,5 · TC3 1,5 · TC4 1,5 · TC5 2): viền dư khối tối kẻ ngang cứng; nhãn khóa lối đông cắt mép, đè đội; cổng dây leo quá thấp; vòm lối đông cắt mép phải; art tạm lạc tông (đã ở ASSET_TODO, không sửa). Vòng 2 coder opus mới (lỗi 1, 2, 3 phần code, 5).
+- 01:11 coder opus U5h v2 xong: lỗi 1/2/3/5 ✅ (gốc đường kẻ viền: ramp 64×1 lũy thừa 2 → Phaser lặp texture; viền giờ là mép tranh đủ vật kéo dãn; đường nối 0,002–0,004), npm run check XANH 224 / 2808, lượt đầy đủ 42/42 PASS. Chỉ đạo nhận đo tông viền theo trung vị (đội + ảnh lối nam đứng trong dải đáy; trung bình −0,062). Giao reviewer (SendMessage).
+- 01:12 reviewer U5h v2: 8,0 ĐẠT (TC1 1,5 · TC2 1,5 · TC3 1,5 · TC4 1,5 · TC5 2). Lỗi để lại: dải viền kéo dãn lộ vệt ở màn rộng 3200; nhãn khóa còn cắt ở màn siêu rộng; cổng dây leo mở quá nhạt (art tạm); boulder / portal / rương viền đậm (art tạm, ASSET_TODO). Ghi MAP_2D_LESSONS §6 (vạch viền do texture lặp). Commit U5h.
 Đỏ sẵn (baseline): `npm run check` rỗng. `verify:build` đỏ sẵn: 2 URL trong FXAAShader (three, do diorama/look.ts nhập). Test đo giờ 30 ngày trong `simulation.test.ts` (`a 30-day catch-up finishes quickly`, `24 neglected pigs … under 3 s`) thỉnh thoảng quá 3 s khi máy bận; chạy lại riêng thì đạt.
-Lỗi đang mở: U5g2/v3 reviewer #1–#4 (thùy tây ao ngoài mặt nạ nước, kymograph mờ, dải đi bộ còn thanh dev). U3b/v3 reviewer #2–#7 (chủ dự án nhận U3b); U5a/v3 reviewer #2–#7 (vật mốc yếu khi thu nhỏ, đầu cầu nhòe, đất thiếu hướng nắng, gốc cây non, bóng tường trái, dáng heo / quái thở — #7 cho U5f / U5g), xem lại ở G2. U5e: ảnh vật tạm yếu (cổng đá đóng như 4 quả bóng, dây leo mở gần như không thấy, cổng vòm nhìn thẳng trên lối ngang, rương viền đậm) — chấm ở U5h; bind chưa so vị trí chan với maps.json.
+Lỗi đang mở: U5h/v2 reviewer #1–#4 (vệt dải viền ở màn rộng, nhãn khóa cắt ở màn siêu rộng, cổng dây leo mở nhạt, art tạm). U5g2/v3 reviewer #1–#4 (thùy tây ao ngoài mặt nạ nước, kymograph mờ, dải đi bộ còn thanh dev). U3b/v3 reviewer #2–#7 (chủ dự án nhận U3b); U5a/v3 reviewer #2–#7 (vật mốc yếu khi thu nhỏ, đầu cầu nhòe, đất thiếu hướng nắng, gốc cây non, bóng tường trái, dáng heo / quái thở — #7 cho U5f / U5g), xem lại ở G2. U5e: ảnh vật tạm yếu (cổng đá đóng như 4 quả bóng, dây leo mở gần như không thấy, cổng vòm nhìn thẳng trên lối ngang, rương viền đậm) — chấm ở U5h; bind chưa so vị trí chan với maps.json.
 Chờ chủ dự án: không còn câu nào chặn U5f–U5i; cổng G3 sau U5i; cắm sạc để đo FPS Electron (U3c còn nợ, U5i cần).
 Ghi chú: KHÔNG commit, KHÔNG sửa: src/areas/aquarium/**, tools/admin/** (nơi khác đang làm).

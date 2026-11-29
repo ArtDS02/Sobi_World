@@ -115,6 +115,7 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Mép trên bản đồ có đoạn sẫm cắt thẳng | phần vật tràn ra ngoài khung bị nướng thành đen | kéo dãn pixel trong khung ra mép trước khi nướng; soát mấy hàng pixel ngoài cùng |
 | Đường loang đốm cam như vết bẩn | đặt tay mảng nắng và quầng ấm trên đất trống, không có tán nào phía trên | đất trống chỉ nhận ánh sáng từ lớp chỉnh chung theo hướng nắng và bóng của vật thật |
 | Vật mốc còn mảnh vụn, mép khuyết, bóng tách chân | hộp tách khối ôm cả dải cỏ; đáy khối chéo nên bóng không dính | mỗi khối giữ một vùng liền, hộp bó sát; đáy chéo thì cắt phẳng (chôn chân); phóng 3× soát từng chân |
+| Viền dư trong game có vạch tối kẻ ngang ngay mép tranh, dải viền là khối tối lệch tông | dải mờ 64×1 là lũy thừa của 2 nên Phaser cho lặp texture, bộ lọc trộn đầu đậm vào đầu trong suốt; dải chỉ lặp nền, thiếu cây và vật ở mép | dải mờ không để cỡ lũy thừa 2 (hoặc kẹp texture); viền lấy mép tranh như đã vẽ (đủ vật) rồi kéo dãn; đo cả **đường nối** tranh ↔ viền, không chỉ nhảy sáng trong dải; soát ở màn rộng (3200) vì kéo dãn lộ vệt |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.

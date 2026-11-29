@@ -2,7 +2,7 @@
 // --out <dir> --gpu` plays the Deep Forest drawn by the layered 2D map (src/areas/adventure/scene/map2d/, flag ?dev&m2d) in the
 // real game on the Vite dev server (`UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort`; ANIM_GPU=high | low). Review points
 // are computed from maps.json and the pack (map2dDeepKit.ts). It prints PASS / FAIL per step with its numbers and the GPU adapter;
-// a FAIL or a page error exits 1. `--steps p1,p2p3,p13,battle,edges,leave,noflag,fps,foes,water` runs some of them (default all);
+// a FAIL or a page error exits 1. `--steps p1,p2p3,p13,battle,edges,leave,noflag,fps,foes,water,state` runs some of them (default all);
 // `--fpsOnly` = `--steps fps`; `--loadMs <ms>` gives a slow machine longer per page load. Later units add their steps to STEPS.
 // It only ever edits the throw-away save of the folder given (never a player's).
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -12,10 +12,13 @@ import { packBaseOf } from '../../src/areas/adventure/logic/map2d/flag';
 import { tileCenter } from '../../src/areas/adventure/logic/maps';
 import { openBrowser } from '../anim-review/lib/session';
 import { fps, here, litShare, openGame, readRun, shot, sleep, teleport, unlockWayBack, waitRun, type Env, type Session } from './gameForestSteps';
-import { DEEP, edgeSpots, gameState, hasHook, loadDeep, overview, placeAt, pointsOf, screenBox, stripJump, type Deep } from './map2dDeepKit';
+import { DEEP, gameState, hasHook, loadDeep, overview, placeAt, pointsOf, type Deep } from './map2dDeepKit';
 import { MAPS } from '../../src/areas/adventure/logic/config/content';
 import { foeStep } from './map2dFoeStep';
 import { waterStep } from './map2dWaterStep';
+import { stateStep } from './map2dStateStep';
+import { edgeStep } from './map2dEdgeStep';
+import { resetDeep } from './map2dStateKit';
 import { adapter, assertTestSave, mapOf, prepareSave, waitInPage } from './map2dPilotKit';
 
 const arg = (name: string, fallback: string) => {
@@ -27,8 +30,6 @@ const BASE = arg('base', 'http://localhost:5197/?dev&m2d');
 const USER = arg('userData', '');
 const OUT = arg('out', join(process.cwd(), 'art_inbox', 'map2d_pilot', 'u5f'));
 const ORIGIN = new URL(BASE).origin;
-/** A step of the strips may not jump brighter than this between two neighbouring lines (share of the full range). */
-const MAX_JUMP = 0.25;
 
 interface Ctx { env: Env; deep: Deep; session: Session | null; gpu: string; report: (step: string, pass: boolean, detail: Record<string, unknown>) => void }
 type Step = (ctx: Ctx) => Promise<void>;
@@ -38,7 +39,7 @@ const picture = (ctx: Ctx, page: Page, name: string) => shot({ ...ctx.env, view:
 
 /** The walk's HUD is left out of a picture of the map itself (it stays for the one picture that shows it). */
 const hud = (page: Page, show: boolean) =>
-  page.evaluate(`(() => { let s = document.getElementById('m2d-hud'); if (!s) { s = document.createElement('style'); s.id = 'm2d-hud'; document.head.append(s); } s.textContent = ${show ? "''" : "'.adventure-ui { visibility: hidden !important; }'"}; })()`);
+  page.evaluate(`(() => { let s = document.getElementById('m2d-hud'); if (!s) { s = document.createElement('style'); s.id = 'm2d-hud'; document.head.append(s); } s.textContent = ${show ? "''" : "'.adventure-ui { visibility: hidden !important; } .c-devtools { display: none !important; }'"}; })()`);
 const ready = (page: Page) => waitInPage(page, 'window.map2dGame && window.map2dGame.state().active', 90_000);
 
 /** Every group stands again (a battle won in an earlier run is kept in the save): the page must be closed. */
@@ -115,40 +116,8 @@ const p13: Step = async (ctx) => {
   ctx.report('P13_overview', s.active && lit >= 0.85 && fits, { litShare: round(lit), zoom: round(s.view.zoom), pictureOnScreen: [Math.round(w), Math.round(h)], canvas: [s.view.width, s.view.height], textures: s.m2dTextures });
 };
 
-/** B6 2: the party stands at x=1, x=62, y=34; the brightness step between neighbouring lines of the surplus strip is printed. */
-const edges: Step = async (ctx) => {
-  const page = await deepPage(ctx);
-  const spots = edgeSpots(ctx.deep.map);
-  const { pack } = ctx.deep;
-  await hud(page, false);
-  for (const side of ['bottom', 'left', 'right'] as const) {
-    // The stage shows nothing past a side of the picture at 16:9; a stage 3200 wide shows 320 px of it.
-    if (side === 'right') await page.setViewportSize({ width: 3200, height: 900 });
-    await placeAt(page, spots[side]);
-    await page.waitForTimeout(1800);
-    await placeAt(page, spots[side]);
-    await page.waitForTimeout(1200);
-    // The camera stops at the picture's left edge (the strip never shows there in play), so the left one is looked at zoomed out.
-    if (side === 'left') {
-      await overview(page, true, 0.35);
-      await page.waitForTimeout(1200);
-    }
-    const s = await gameState(page);
-    const png = await picture(ctx, page, `edge_${side}`);
-    const visibleH = s.view.y + s.view.height / s.screenPerPx;
-    const past = { bottom: visibleH - pack.height, left: -s.view.x, right: s.view.x + s.view.width / s.screenPerPx - pack.width }[side];
-    const box = {
-      bottom: screenBox(s, 0, pack.height + 2, pack.width, pack.height + 400),
-      left: screenBox(s, -700, 0, -2, pack.height),
-      right: screenBox(s, pack.width + 2, 0, pack.width + 700, pack.height),
-    }[side];
-    const measured = stripJump(png, box, side === 'bottom' ? 'cols' : 'rows');
-    ctx.report(`edge_${side}`, past > 8 && measured.lines > 20 && measured.jump <= MAX_JUMP, { party: [Math.round(s.x), Math.round(s.y)], stripVisiblePx: round(past, 1), measured: side === 'left' ? 'strip, zoomed out to 0.35 (the camera never shows it)' : 'strip', jump: round(measured.jump), maxAllowed: MAX_JUMP, lines: measured.lines, box: measured.box });
-    if (side === 'left') await overview(page, false);
-    if (side === 'right') await page.setViewportSize({ width: 1600, height: 900 });
-  }
-  await page.waitForTimeout(800);
-};
+/** B6 2 + U5h fix 1: the surplus strips and their seam to the picture (map2dEdgeStep.ts). */
+const edges: Step = (ctx) => edgeStep({ deep: ctx.deep, page: () => deepPage(ctx), picture: (page, name) => picture(ctx, page, name), hud, report: ctx.report });
 
 /** B6 3: into a battle and back; the pictures stay (same count) and none piles up. */
 const battle: Step = async (ctx) => {
@@ -243,7 +212,10 @@ const foes: Step = (ctx) =>
 const water: Step = (ctx) =>
   waterStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: () => deepPage(ctx), picture: (page, name) => picture(ctx, page, name), hud }, ctx.gpu);
 
-const STEPS: Record<string, Step> = { p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes, water };
+const state: Step = (ctx) =>
+  stateStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: (tile, facing) => deepPage(ctx, tile, facing), closeSession: () => closeSession(ctx), picture: (page, name) => picture(ctx, page, name), ready, hud });
+
+const STEPS: Record<string, Step> = { p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes, water, state };
 
 async function main() {
   if (!USER) throw new Error('--userData is required (the folder the dev server runs on)');
@@ -262,6 +234,8 @@ async function main() {
   const ctx: Ctx = { env, deep: await loadDeep(ORIGIN, '/art_inbox/.codex/map-2d/rung-sau-goi'), session: null, gpu, report };
   try {
     await prepareSave(ctx);
+    // A first visit to the Deep Forest: an earlier run's elite, chests and gates must not change what the steps expect.
+    resetDeep(env, ctx.deep.map.gates.map((g) => g.id), ctx.deep.map.chests.map((c) => c.id));
     for (const name of wanted) {
       try {
         await STEPS[name]!(ctx);
