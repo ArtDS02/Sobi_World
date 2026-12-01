@@ -145,3 +145,22 @@ Lỗi / tốn:
 4. **Số FPS overlay khi freeze/step là `actualFps` giả** (31–43) làm reviewer báo nhầm; FPS thật phải đo rAF chạy thật 5 s.
 5. **Lặp seed (C2) không đạt** cả việc — số khung thật trước freeze khác nhau; bỏ khỏi cổng, ghi lỗi mở.
 6. **Coder bị kẹt khi ổ đầy / hết hạn mức**: báo cáo mất, phải dừng và giao coder mới "hoàn thiện phần dở" bằng `git diff`; STATE trên đĩa cứu được.
+
+## 10. `map-2d` U5f → U5i — Rừng Sâu 2D chạy trọn trong game sau cờ dev (2026-11-29 → 12-01)
+
+Đường đi: U5f (2 vòng, chỉ code) → U5g (1 vòng) → U5g2 nước (3 vòng: 7,5 → 7,5 → 8,0) → U5h (2 vòng: 7,5 → 8,0) → U5i (3 vòng, 7,5 CHƯA ĐẠT: C7, C8 high) → G3 Chỉ đạo tự quyết. Phiên chết 3 lần giữa chừng; STATE + `art_inbox/agent-loop/map-2d/<unit>/v<n>/report.md` cứu cả ba. Commit ddfe9180, 494d39a4, 310182bf, 10195780, 2f0eb155.
+
+Hiệu quả:
+1. **Script chấm một bảng bước (`scripts/maps/map2dDeep.ts`, cờ `--steps`) mở từ U5f, mỗi đơn vị thêm bước**: U5i có sẵn 40+ bước PASS/FAIL của U5f–U5h làm hồi quy, không phải viết lại.
+2. **Reviewer tiếp tục trong cùng đơn vị (SendMessage)** rẻ (25–40 s, 8–15 lượt công cụ) và so được với lượt trước; reviewer mới mỗi đơn vị vẫn giữ.
+3. **Hỏi nguyên nhân bằng số trước khi sửa hình**: vạch tối ở viền dư hóa ra là texture ramp 64×1 bị Phaser lặp (U5h v2), không phải màu; khung chậm 55 ms hóa ra là chuỗi việc game dồn một khung, renderer 2D ≤ 0,8 ms (U5i, CPU profile `map2dCpuProfile.ts`).
+4. **Commit trước khi giao reviewer khi phiên hay chết** (U5i): check xanh, đơn vị đã hết vòng — commit rồi mới chấm, điểm ghi vào STATE sau.
+
+Lỗi / tốn:
+1. **Checker haiku dừng sớm khi lệnh bị đẩy sang nền** (U5g, U5g2: báo "chưa xong" rồi kẹt chờ). → Brief K ghi rõ chạy `npm run check` tiền cảnh với timeout công cụ 720000 ms và một lệnh `… > log; echo EXIT=$?`; kẹt thì Chỉ đạo dừng nó và tự chạy nốt lệnh ngắn.
+2. **Logic thuần dùng API trình duyệt** (`URLSearchParams` trong `logic/map2d/flag.ts`, U5f v1) — `tsc -p tsconfig.core.json` đỏ, mất một vòng opus. → Brief C ghi "logic/ không có lib DOM; tự kiểm bằng `npm run typecheck`, không chỉ `npx tsc --noEmit`".
+3. **Chữ đuôi `.png` trong comment src** làm đỏ `assets.test.ts:188` (U5g2 v1) — lần thứ hai sau U3a. → Brief C ghi luật này sẵn.
+4. **Hiệu ứng chuyển động: số đo đạt nhưng mắt không thấy** (U5g2 v2: diffCell 0,022 > 0,02 mà reviewer không thấy nước chảy). → Ngưỡng chuyển động đặt cao hơn ngưỡng "có khác" (≥ 0,04) và nộp ảnh phơi sáng dài / dải 250 ms ngay từ vòng 1.
+5. **Coder tự hạ ngưỡng** (rương 0,05 → 0,03 ở U5h; đo tông viền đổi sang trung vị) — báo ra thì Chỉ đạo quyết và ghi STATE; không để im.
+6. **Đo FPS Electron khi máy chạy pin**: GPU rời bị khóa 30 fps dù CPU bình thường (vòng node 1,5 s) — phép kiểm CPU không đủ, phải kiểm cả `PowerLineStatus` trước khi tin số GPU rời.
+7. **Đơn vị cuối gom quá nhiều** (U5i: Electron + CDP + 12 mục C + perf) — coder sonnet hết giờ khi phiên chết, opus 2 vòng 85 phút. → Tách "cổng nghiệm thu" thành 2 đơn vị: chụp / đếm và perf / Electron.

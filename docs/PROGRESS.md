@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-12-01 — Map 2D: Rừng Sâu chơi trọn trong game sau cờ dev (U5f–U5i, G3 tạm đạt)
+✅ `?dev&m2d` (trình duyệt) và `npm run dev:desktop -- --m2d` (Electron) vẽ Rừng Sâu bằng gói 2D nhiều lớp: quái / nhãn / gợi ý từ trạng thái game (U5g), nước suối chảy bằng code (U5g2, 8,0), rương / cổng / lối ra / portal / khu ẩn theo game (U5h, 8,0), tải gói sớm khi mở khu Adventure (vào map 0,34–0,42 s). `npm run check` 224 / 2808. Save, content/, bản đóng gói không đổi.
+⚠️ U5i 7,5 CHƯA ĐẠT: khung chậm nhất khi bắt đầu đi 27,8 ms (RTX, ngưỡng 25; chuỗi việc game dồn một khung); FPS Electron GPU rời bị khóa 30 fps vì máy chạy pin. Viền dư kéo dãn lộ vệt ở mép; thùy tây ao đứng yên; art tạm (ASSET_TODO).
+👉 Chủ dự án đi thử, chấm G3 và quái lượt 2; đo lại FPS Electron khi cắm sạc. Sổ: `docs/agent-loop/map-2d/STATE.md`.
+
 ### 2026-11-29 — Map 2D: G1 đạt, U5 đã thiết kế (decision 095)
 ✅ Chủ dự án đạt G1. Chốt: sửa maps.json theo tranh, art thiếu dùng tạm ảnh cũ, chỉ cờ dev, quái lượt 2 tạm dùng. Thiết kế `docs/agent-loop/map-2d/design-u5.md` (U5a–U5i; G2 trước khi sửa maps.json, G3 cuối). Chưa đổi code / content.
 👉 Còn 4 câu ở design-u5.md §F; còn nợ số FPS Electron. ➡️ Phiên mới: `/agent-loop tiếp tục` → U5a.
