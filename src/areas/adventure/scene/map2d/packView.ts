@@ -32,6 +32,7 @@ export class PackView {
   private shown = 0;
   private disposed = false;
   private readonly alphas: AlphaMasks;
+  private warmOrder: string[] | null = null;
 
   /** `monsters` false: the creatures baked into the pack are left out (the game draws its groups itself). */
   constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack, monsters = true) {
@@ -142,6 +143,25 @@ export class PackView {
       if (img.y > this.pack.height + 10 || img.y < -10) img.y = d.leaf ? -8 : this.pack.height + 8;
       if (img.x > this.pack.width + 10) img.x = -8;
     }
+  }
+
+  /**
+   * Copies the alpha masks the cover test will ask for (layers 2 and 3, the broken seal's too), nearest to `near` first,
+   * while `budgetMs` lasts; returns how many are left. Called each frame after the build, so walking into a piece never
+   * pays for its copy (a large one costs tens of ms).
+   */
+  warmMasks(near: Vec, budgetMs: number): number {
+    if (!this.warmOrder) {
+      const covers = this.pieces.filter(({ p }) => (p.layer === 2 || p.layer === 3) && !p.hiddenCover && !p.onlyOpen);
+      covers.sort((a, b) => Math.hypot(a.p.x - near.x, a.p.y - near.y) - Math.hypot(b.p.x - near.x, b.p.y - near.y));
+      this.warmOrder = covers.flatMap(({ p }) => (p.seal !== undefined && p.seal === this.pack.brokenSeal ? [textureKey(p.key), textureKey(`${p.key}-vo`)] : [textureKey(p.key)]));
+    }
+    return this.alphas.warm(this.warmOrder, budgetMs);
+  }
+
+  /** Dev: alpha masks copied so far and the ms spent copying them. */
+  get maskReads(): { reads: number; ms: number } {
+    return { reads: this.alphas.reads, ms: this.alphas.readMs };
   }
 
   /** The pieces that are see-through now (hidden-area pieces not counted). */

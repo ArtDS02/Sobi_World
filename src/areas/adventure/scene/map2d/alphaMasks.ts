@@ -1,6 +1,7 @@
 // The alpha of a pack picture's pixels, copied once per texture. Phaser's getPixelAlpha draws and reads back one pixel
-// per call; the cover test asks up to twelve points per member of the party, per piece, every frame. Phaser and DOM
-// only (the dev pilot and the trial page).
+// per call; the cover test asks up to twelve points per member of the party, per piece, every frame. Copying a large
+// picture costs tens of ms, so the renderer warms the masks a few ms per frame right after the map is built (`warm`),
+// before the party first walks into a piece. Phaser and DOM only (the dev pilot and the trial page).
 import type * as Phaser from 'phaser';
 
 interface Mask {
@@ -11,6 +12,9 @@ interface Mask {
 
 export class AlphaMasks {
   private masks = new Map<string, Mask | null>();
+  /** Dev numbers: masks copied and the ms spent copying them (a script reads what a frame cost). */
+  reads = 0;
+  readMs = 0;
 
   constructor(private readonly textures: Phaser.Textures.TextureManager) {}
 
@@ -21,9 +25,22 @@ export class AlphaMasks {
     return m.a[Math.floor(y) * m.w + Math.floor(x)] ?? null;
   }
 
+  /** Copies the masks of `keys` not copied yet while `budgetMs` lasts (at least one); returns how many are still left. */
+  warm(keys: readonly string[], budgetMs: number): number {
+    const t0 = performance.now();
+    let left = 0;
+    for (const key of keys) {
+      if (this.masks.has(key)) continue;
+      if (performance.now() - t0 >= budgetMs) left += 1;
+      else this.mask(key);
+    }
+    return left;
+  }
+
   private mask(key: string): Mask | null {
     const known = this.masks.get(key);
     if (known !== undefined) return known;
+    const t0 = performance.now();
     let made: Mask | null = null;
     const image = this.textures.exists(key) ? (this.textures.get(key).getSourceImage() as CanvasImageSource & { width: number; height: number }) : null;
     if (image && image.width > 0 && image.height > 0) {
@@ -41,6 +58,8 @@ export class AlphaMasks {
       }
     }
     this.masks.set(key, made);
+    this.reads += 1;
+    this.readMs += performance.now() - t0;
     return made;
   }
 

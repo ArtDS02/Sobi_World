@@ -66,7 +66,7 @@ export function mainRoad(map: AreaMap): Point[] {
 
 const pictures = new Map<string, PNG>();
 /** The alpha (0..255) of a piece's picture at a point of the piece's own px. */
-function alphaReader(deep: Deep, p: Piece) {
+export function alphaReader(deep: Deep, p: Piece) {
   const file = join(deep.dir, deep.pack.files[p.key]!);
   if (!pictures.has(file)) pictures.set(file, PNG.sync.read(readFileSync(file)));
   const img = pictures.get(file)!;

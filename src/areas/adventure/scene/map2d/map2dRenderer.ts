@@ -1,22 +1,28 @@
 // The layered 2D map as a MapRenderer (dev flag only, see map2dGate.ts): the pack's still picture under the game's own party,
-// camera and walking rules. It loads the pack's pictures on `enter` (`ready` is false until they are all in), draws the
+// camera and walking rules. On `enter` it decodes the pack's pictures (PackPictures, fetched ahead) and hands them to Phaser
+// (`ready` is false until they are all in), then warms the cover test's alpha masks a few ms per frame. It draws the
 // ground, the layers and the see-through covers (PackView), the moving stream (WaterLayer) and the surplus past the picture's edges (EdgeFill). The foe
 // groups, their tags and the chests' glint come from the game's state each frame (ObjectLayer); so do the chests, gates, exits and
 // portal in the state they are in (StateLayer), and the hidden area opens under the game's own cover (coverUnder). It owns every `m2d:` texture and
 // gives all of them back on `leave`. `window.map2dGame` lets a script place the party and read what is drawn.
 import * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
-import { packFiles, textureKey, type Pack } from '../../logic/map2d/pack';
+import { textureKey, type Pack } from '../../logic/map2d/pack';
 import { coverUnder } from '../coverUnder';
 import { fitZoom, MapCamera } from '../mapCamera';
 import type { MapRenderer } from '../mapRenderer';
 import type { AdventureSceneState } from '../sceneState';
 import type { Walker } from '../walker';
 import { EdgeFill } from './edgeFill';
+import { FrameProfile, type FrameSample } from './frameProfile';
 import { ObjectLayer, type ObjectsReport } from './objectLayer';
+import type { PackPictures } from './packPictures';
 import { PACK_BACKGROUND, PackView, packTextures, removePackTextures } from './packView';
 import { StateLayer, type ThingReport } from './stateLayer';
 import { WaterLayer, type WaterMode } from './waterLayer';
+
+/** Ms per frame spent copying alpha masks ahead of the cover test (at least one mask per frame until all are in). */
+const WARM_MS = 3;
 
 export interface Map2dDeps {
   reduceMotion(): boolean;
@@ -32,6 +38,10 @@ export interface Map2dState {
   waterCells: number;
   loadMs: number;
   buildMs: number;
+  /** Of `loadMs`: waiting for the bytes and decoding them, and handing them to Phaser (GPU upload); the whole fetch (ms since its start). */
+  loadParts: { decodeMs: number; uploadMs: number; fetchMs: number };
+  /** Alpha masks still to warm (0: all in). */
+  warmLeft: number;
   x: number;
   y: number;
   faded: string[];
@@ -39,6 +49,8 @@ export interface Map2dState {
   /** The camera: the world point at the stage's top left, the zoom and where the stage's canvas lies on the page. */
   view: { x: number; y: number; zoom: number; left: number; top: number; width: number; height: number };
   screenPerPx: number;
+  /** Where the followers stand (the points between their feet), leader first in `x` / `y`. */
+  followers: { x: number; y: number }[];
 }
 
 export class Map2dRenderer implements MapRenderer {
@@ -64,6 +76,9 @@ export class Map2dRenderer implements MapRenderer {
   private lastTime = 0;
   private loadMs = 0;
   private buildMs = 0;
+  private loadParts = { decodeMs: 0, uploadMs: 0, fetchMs: 0 };
+  private warmLeft = -1;
+  private readonly profile = new FrameProfile();
   private readonly camera: MapCamera;
 
   constructor(
@@ -71,7 +86,7 @@ export class Map2dRenderer implements MapRenderer {
     private readonly walker: Walker,
     private readonly deps: Map2dDeps,
     private readonly pack: Pack,
-    private readonly base: string,
+    private readonly pictures: PackPictures,
   ) {
     this.camera = new MapCamera(scene.cameras.main);
     const hook = {
@@ -83,6 +98,7 @@ export class Map2dRenderer implements MapRenderer {
       objects: (): ObjectsReport => this.objects?.report() ?? { foes: [], hints: [] },
       things: (): ThingReport[] => this.things?.report() ?? [],
       revealed: (): number => this.view?.revealed ?? 0,
+      profile: (since?: number): FrameSample[] => this.profile.since(since),
       pace: (k: number) => {
         this.pace = k;
       },
@@ -116,11 +132,7 @@ export class Map2dRenderer implements MapRenderer {
 
   private show() {
     this.hidden = false;
-    this.view?.setVisible(true);
-    this.edges?.setVisible(true);
-    this.objects?.setVisible(true);
-    this.things?.setVisible(true);
-    this.water?.setVisible(true);
+    this.setLayersVisible(true);
     this.walker.setSpritesVisible(true);
     this.scene.cameras.main.setBackgroundColor(PACK_BACKGROUND);
     this.camera.reset();
@@ -129,19 +141,13 @@ export class Map2dRenderer implements MapRenderer {
   private load(map: AreaMap) {
     const generation = this.generation;
     const t0 = performance.now();
-    const loader = new Phaser.Loader.LoaderPlugin(this.scene);
-    const missing: string[] = [];
     this.loading = true;
-    loader.on(Phaser.Loader.Events.FILE_LOAD_ERROR, (file: { src: string }) => missing.push(file.src));
-    loader.once(Phaser.Loader.Events.COMPLETE, () => {
-      loader.destroy();
+    void this.pictures.decodeAll().then(({ pictures, missing }) => {
       if (generation !== this.generation) {
-        // Left while loading: whatever arrived goes again (unless the map is being entered again, which keeps the same pictures).
-        if (!this.loading && !this.view) removePackTextures(this.scene.textures);
+        // Left while decoding: none of it reached Phaser.
+        for (const bitmap of pictures.values()) bitmap.close();
         return;
       }
-      this.loading = false;
-      this.loadMs = Math.round(performance.now() - t0);
       if (missing.length > 0) {
         console.warn(`map2d: ${missing.length} picture(s) of the pack did not load (first: ${missing[0]}); '${map.id}' is drawn the classic way`);
         this.failedIds.add(map.id);
@@ -149,22 +155,30 @@ export class Map2dRenderer implements MapRenderer {
         return;
       }
       const t1 = performance.now();
+      // `loading` stays true: adding a texture enters the scene again, which must keep this map as it is.
+      for (const [key, bitmap] of pictures) if (!this.scene.textures.exists(key)) this.scene.textures.addImage(key, bitmap as unknown as HTMLImageElement);
+      const t2 = performance.now();
+      this.loadMs = Math.round(t2 - t0);
+      this.loadParts = { decodeMs: Math.round(t1 - t0), uploadMs: Math.round(t2 - t1), fetchMs: this.pictures.fetchMs };
       this.view = new PackView(this.scene, this.pack, false);
       if (this.pack.water) this.water = new WaterLayer(this.scene, textureKey(this.pack.water.file), this.pack.water);
       this.objects = new ObjectLayer(this.scene, map, this.pack);
       this.things = new StateLayer(this.scene, this.pack);
       this.edges = new EdgeFill(this.scene, this.pack);
-      this.buildMs = Math.round(performance.now() - t1);
-      if (this.hidden) {
-        this.view.setVisible(false);
-        this.edges.setVisible(false);
-        this.objects.setVisible(false);
-        this.things.setVisible(false);
-        this.water?.setVisible(false);
-      }
+      this.buildMs = Math.round(performance.now() - t2);
+      this.loading = false;
+      this.warmLeft = -1;
+      this.profile.clear();
+      if (this.hidden) this.setLayersVisible(false);
     });
-    for (const f of packFiles(this.pack, this.base)) loader.image(f.key, f.url);
-    loader.start();
+  }
+
+  private setLayersVisible(on: boolean) {
+    this.view?.setVisible(on);
+    this.edges?.setVisible(on);
+    this.objects?.setVisible(on);
+    this.things?.setVisible(on);
+    this.water?.setVisible(on);
   }
 
   ready(): boolean {
@@ -174,6 +188,8 @@ export class Map2dRenderer implements MapRenderer {
   frame(s: AdventureSceneState, walker: Walker, time: number, delta: number) {
     const { map, view } = this;
     if (!map || !view || this.hidden) return;
+    const t0 = performance.now();
+    const reads0 = view.maskReads;
     const pos = walker.position;
     if (this.whole) {
       const { width, height } = this.pack;
@@ -189,6 +205,9 @@ export class Map2dRenderer implements MapRenderer {
     this.objects?.frame(s, pos, at, this.deps.reduceMotion());
     this.things?.frame(s, pos);
     this.water?.frame(time, this.deps.reduceMotion());
+    if (this.warmLeft !== 0) this.warmLeft = view.warmMasks(pos, WARM_MS);
+    const reads = view.maskReads;
+    this.profile.push({ t: time, workMs: performance.now() - t0, alphaMs: reads.ms - reads0.ms, reads: reads.reads - reads0.reads, warmLeft: this.warmLeft });
   }
 
   chestHint(id: string, k: number) {
@@ -214,11 +233,7 @@ export class Map2dRenderer implements MapRenderer {
   /** The camp or a battle is drawn over: the picture stays built (so the way back is at once) but is not shown. */
   hide() {
     this.hidden = true;
-    this.view?.setVisible(false);
-    this.edges?.setVisible(false);
-    this.objects?.setVisible(false);
-    this.things?.setVisible(false);
-    this.water?.setVisible(false);
+    this.setLayersVisible(false);
     this.walker.setSpritesVisible(false);
     this.camera.reset();
   }
@@ -265,12 +280,15 @@ export class Map2dRenderer implements MapRenderer {
       waterCells: this.water?.cells ?? 0,
       loadMs: this.loadMs,
       buildMs: this.buildMs,
+      loadParts: this.loadParts,
+      warmLeft: this.warmLeft,
       x: this.walker.position.x,
       y: this.walker.position.y,
       faded: faded.map((p) => p.file ?? p.key),
       fadedKeys: faded.map((p) => p.key),
       view: { x: cam.worldView.x, y: cam.worldView.y, zoom: cam.zoom, left: canvas.left, top: canvas.top, width: canvas.width, height: canvas.height },
       screenPerPx: cam.zoom * k,
+      followers: this.walker.followerSpots().map((f) => ({ x: f.x, y: f.y })),
     };
   }
 }

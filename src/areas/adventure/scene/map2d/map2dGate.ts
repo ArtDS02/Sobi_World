@@ -1,22 +1,25 @@
 // Whether a content map is drawn by the layered 2D map in the game, and which renderer does it (dev flag only: `?dev&m2d`,
 // logic/map2d/flag.ts). The pack is fetched once at start; a map is drawn this way once the pack is checked, names that map
-// and has a picture for every state of its objects. Anything else (no flag, a pack that is still loading, a wrong pack, pictures
+// and has a picture for every state of its objects. The pack's picture files start loading right then (PackPictures), so the
+// first entry into the map does not wait for them all. Anything else (no flag, a pack that is still loading, a wrong pack, pictures
 // that did not load) is the classic drawing, with a console.warn on the first refusal. A build has none of this: the dynamic
 // import sits behind import.meta.env.DEV.
 import type * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
 import { bindPack } from '../../logic/map2d/bind';
 import { packBaseOf } from '../../logic/map2d/flag';
-import { parsePack, type Pack } from '../../logic/map2d/pack';
+import { packFiles, parsePack, type Pack } from '../../logic/map2d/pack';
 import type { MapRenderer } from '../mapRenderer';
 import type { Walker } from '../walker';
 import type { Map2dDeps, Map2dRenderer } from './map2dRenderer';
+import { PackPictures } from './packPictures';
 
-type Ctor = new (scene: Phaser.Scene, walker: Walker, deps: Map2dDeps, pack: Pack, base: string) => Map2dRenderer;
+type Ctor = new (scene: Phaser.Scene, walker: Walker, deps: Map2dDeps, pack: Pack, pictures: PackPictures) => Map2dRenderer;
 
 export class Map2dGate {
   private readonly base: string | null = import.meta.env.DEV ? packBaseOf(location.search) : null;
   private pack: Pack | null = null;
+  private pictures: PackPictures | null = null;
   private Renderer: Ctor | null = null;
   private renderer: Map2dRenderer | null = null;
   private readonly refused = new Map<string, boolean>();
@@ -30,6 +33,8 @@ export class Map2dGate {
       const raw: unknown = JSON.parse(await (await fetch(`${base}/scene.json`)).text());
       const result = parsePack(raw);
       if (!result.ok) throw new Error(result.reason);
+      this.pictures = new PackPictures(packFiles(result.pack, base));
+      void this.pictures.fetchAll();
       this.Renderer = (await import('./map2dRenderer')).Map2dRenderer;
       this.pack = result.pack;
     } catch (e) {
@@ -51,7 +56,7 @@ export class Map2dGate {
 
   /** The renderer (built on first use; only after `wants` was true). */
   draw(scene: Phaser.Scene, walker: Walker, deps: Map2dDeps): MapRenderer {
-    this.renderer ??= new this.Renderer!(scene, walker, deps, this.pack!, this.base!);
+    this.renderer ??= new this.Renderer!(scene, walker, deps, this.pack!, this.pictures!);
     return this.renderer;
   }
 

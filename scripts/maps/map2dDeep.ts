@@ -3,15 +3,17 @@
 // real game on the Vite dev server (`UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort`; ANIM_GPU=high | low). Review points
 // are computed from maps.json and the pack (map2dDeepKit.ts). It prints PASS / FAIL per step with its numbers and the GPU adapter;
 // a FAIL or a page error exits 1. `--steps p1,p2p3,p13,battle,edges,leave,noflag,fps,foes,water,state` runs some of them (default all);
-// `--fpsOnly` = `--steps fps`; `--loadMs <ms>` gives a slow machine longer per page load. Later units add their steps to STEPS.
+// `--fpsOnly` = `--steps perf` (the frame rate at every review point); `--cdp <port>` plays the same steps on the window of
+// `npm run dev:desktop -- --m2d --remote-debugging-port=<port>` (map2dElectronDeep.ts starts it) with `--userData <its userData>`; `--loadMs <ms>` gives a slow machine longer per page load. Later units add their steps to STEPS.
 // It only ever edits the throw-away save of the folder given (never a player's).
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Page } from '@playwright/test';
 import { packBaseOf } from '../../src/areas/adventure/logic/map2d/flag';
 import { tileCenter } from '../../src/areas/adventure/logic/maps';
+import type { Browser } from '@playwright/test';
 import { openBrowser } from '../anim-review/lib/session';
-import { fps, here, litShare, openGame, readRun, shot, sleep, teleport, unlockWayBack, waitRun, type Env, type Session } from './gameForestSteps';
+import { fps, hasRun, here, litShare, openGame, readRun, requireTempDir, shot, sleep, teleport, unlockWayBack, waitRun, type Env, type Session } from './gameForestSteps';
 import { DEEP, gameState, hasHook, loadDeep, overview, placeAt, pointsOf, type Deep } from './map2dDeepKit';
 import { MAPS } from '../../src/areas/adventure/logic/config/content';
 import { foeStep } from './map2dFoeStep';
@@ -20,6 +22,10 @@ import { stateStep } from './map2dStateStep';
 import { edgeStep } from './map2dEdgeStep';
 import { resetDeep } from './map2dStateKit';
 import { adapter, assertTestSave, mapOf, prepareSave, waitInPage } from './map2dPilotKit';
+import { connectElectron, type Electron } from './map2dCdp';
+import { denseStep, greyStep, p11Step, saveStep, walkStep, type AcceptApi } from './map2dAcceptStep';
+import { classicWalkStep, cyclesStep, perfStep } from './map2dPerfStep';
+import { table } from './map2dAcceptTable';
 
 const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -30,6 +36,8 @@ const BASE = arg('base', 'http://localhost:5197/?dev&m2d');
 const USER = arg('userData', '');
 const OUT = arg('out', join(process.cwd(), 'art_inbox', 'map2d_pilot', 'u5f'));
 const ORIGIN = new URL(BASE).origin;
+const CDP = arg('cdp', '');
+const PACK = '/art_inbox/.codex/map-2d/rung-sau-goi';
 
 interface Ctx { env: Env; deep: Deep; session: Session | null; gpu: string; report: (step: string, pass: boolean, detail: Record<string, unknown>) => void }
 type Step = (ctx: Ctx) => Promise<void>;
@@ -215,25 +223,40 @@ const water: Step = (ctx) =>
 const state: Step = (ctx) =>
   stateStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: (tile, facing) => deepPage(ctx, tile, facing), closeSession: () => closeSession(ctx), picture: (page, name) => picture(ctx, page, name), ready, hud });
 
-const STEPS: Record<string, Step> = { p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes, water, state };
+const accept = (ctx: Ctx): AcceptApi => ({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: (tile, facing) => deepPage(ctx, tile, facing), closeSession: () => closeSession(ctx), picture: (page, name) => picture(ctx, page, name), hud });
+
+const STEPS: Record<string, Step> = {
+  p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes, water, state,
+  p11: (ctx) => p11Step(accept(ctx)), dense: (ctx) => denseStep(accept(ctx)), walk: (ctx) => walkStep(accept(ctx)), gray: (ctx) => greyStep(accept(ctx)), save: (ctx) => saveStep(accept(ctx)),
+  perf: (ctx) => perfStep(accept(ctx), ctx.gpu, CDP !== '', CDP !== ''), cycles: (ctx) => cyclesStep(accept(ctx), { cdp: CDP !== '' }), classicwalk: (ctx) => classicWalkStep(accept(ctx), ORIGIN),
+};
 
 async function main() {
   if (!USER) throw new Error('--userData is required (the folder the dev server runs on)');
   if (packBaseOf(new URL(BASE).search) === null && !has('noflagOnly')) console.warn('note: --base has no ?dev&m2d flag; only the noflag step can pass');
-  await assertTestSave(BASE, USER);
+  if (CDP) requireTempDir(USER);
+  else await assertTestSave(BASE, USER);
   mkdirSync(OUT, { recursive: true });
-  const wanted = (has('fpsOnly') ? 'fps' : arg('steps', Object.keys(STEPS).join(','))).split(',');
+  const wanted = (has('fpsOnly') ? 'perf' : arg('steps', Object.keys(STEPS).join(','))).split(',');
   const unknown = wanted.find((n) => !STEPS[n]);
   if (unknown) throw new Error(`unknown step '${unknown}' (have ${Object.keys(STEPS).join(', ')})`);
-  const { browser, gpu } = await openBrowser(has('gpu'));
+  let electron: Electron | null = null;
+  let browser: Browser;
+  let gpu = 'electron';
+  if (CDP) {
+    electron = await connectElectron(CDP, USER, `${ORIGIN}${PACK}/scene.json`);
+    browser = electron.fake;
+  } else ({ browser, gpu } = await openBrowser(has('gpu')));
   const env: Env = { browser, base: BASE, view: 'classic', out: OUT, save: join(USER, 'saves', 'save.json'), errors: [], steps: [], loadMs: Number(arg('loadMs', '')) || undefined };
   const report: Ctx['report'] = (step, pass, detail) => {
     env.steps.push({ step, pass, detail });
     console.log(`${pass ? 'PASS' : 'FAIL'} ${step} ${JSON.stringify(detail)}`);
   };
-  const ctx: Ctx = { env, deep: await loadDeep(ORIGIN, '/art_inbox/.codex/map-2d/rung-sau-goi'), session: null, gpu, report };
+  const ctx: Ctx = { env, deep: await loadDeep(ORIGIN, PACK), session: null, gpu, report };
   try {
-    await prepareSave(ctx);
+    if (CDP) {
+      if (!hasRun(env)) throw new Error("--cdp: the window's save has no trip yet (map2dElectronDeep.ts prepares it)");
+    } else await prepareSave(ctx);
     // A first visit to the Deep Forest: an earlier run's elite, chests and gates must not change what the steps expect.
     resetDeep(env, ctx.deep.map.gates.map((g) => g.id), ctx.deep.map.chests.map((c) => c.id));
     for (const name of wanted) {
@@ -243,9 +266,10 @@ async function main() {
         report(name, false, { error: (e as Error).message });
       }
     }
+    console.log(table(env.steps).join('\n'));
     console.log(JSON.stringify({ gpu, errors: env.errors, steps: env.steps.map((s) => `${s.step}:${s.pass ? 'PASS' : 'FAIL'}`) }, null, 2));
   } finally {
-    await browser.close();
+    await (electron ? electron.real.close() : browser.close()).catch(() => undefined);
   }
   if (env.errors.length > 0 || env.steps.some((s) => !s.pass)) process.exitCode = 1;
 }

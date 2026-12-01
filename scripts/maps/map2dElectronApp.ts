@@ -69,7 +69,7 @@ export const killApp = () => {
   if (running) killTree(running);
 };
 
-export async function launchApp(options: { user: string; map2d: boolean; port: number; errors: string[] }): Promise<App> {
+export async function launchApp(options: { user: string; map2d: boolean; port: number; errors: string[]; flag?: string }): Promise<App> {
   const { user, map2d, port } = options;
   const dir = tempUserData(user);
   const debug = `http://127.0.0.1:${port}`;
@@ -79,7 +79,7 @@ export async function launchApp(options: { user: string; map2d: boolean; port: n
   delete env.UNIN_DEV_URL;
   delete env.UNIN_DEV_QUERY;
   // One CSS pixel per screen pixel and no pause for a covered window; ANIM_GPU picks the adapter, as in the browser runs.
-  const args = ['scripts/dev-desktop.mjs', ...(map2d ? ['--map2d'] : []), `--remote-debugging-port=${port}`, '--force-device-scale-factor=1', '--disable-features=CalculateNativeWinOcclusion'];
+  const args = ['scripts/dev-desktop.mjs', ...(map2d ? [options.flag ?? '--map2d'] : []), `--remote-debugging-port=${port}`, '--force-device-scale-factor=1', '--disable-features=CalculateNativeWinOcclusion'];
   if (process.env.ANIM_GPU === 'high') args.push('--force_high_performance_gpu');
   if (process.env.ANIM_GPU === 'low') args.push('--force_low_power_gpu');
   const started = Date.now();
