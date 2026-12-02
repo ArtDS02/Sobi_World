@@ -1,7 +1,8 @@
 // The layered 2D map as a MapRenderer (dev flag only, see map2dGate.ts): the pack's still picture under the game's own party,
 // camera and walking rules. On `enter` it decodes the pack's pictures (PackPictures, fetched ahead) and hands them to Phaser
 // (`ready` is false until they are all in), then warms the cover test's alpha masks a few ms per frame. It draws the
-// ground, the layers and the see-through covers (PackView), the moving stream (WaterLayer) and the surplus past the picture's edges (EdgeFill). The foe
+// ground, the layers and the see-through covers (PackView), the moving stream (WaterLayer) and, on a stage bigger than the picture, the
+// ramp into the flat surround (EdgeFill); the camera never shows past the picture's edges (Map2dCamera). The foe
 // groups, their tags and the chests' glint come from the game's state each frame (ObjectLayer); so do the chests, gates, exits and
 // portal in the state they are in (StateLayer), and the hidden area opens under the game's own cover (coverUnder). It owns every `m2d:` texture and
 // gives all of them back on `leave`. `window.map2dGame` lets a script place the party and read what is drawn.
@@ -9,12 +10,13 @@ import * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
 import { textureKey, type Pack } from '../../logic/map2d/pack';
 import { coverUnder } from '../coverUnder';
-import { fitZoom, MapCamera } from '../mapCamera';
+import { fitZoom } from '../mapCamera';
 import type { MapRenderer } from '../mapRenderer';
 import type { AdventureSceneState } from '../sceneState';
 import type { Walker } from '../walker';
 import { EdgeFill } from './edgeFill';
 import { FrameProfile, type FrameSample } from './frameProfile';
+import { Map2dCamera } from './map2dCamera';
 import { ObjectLayer, type ObjectsReport } from './objectLayer';
 import type { PackPictures } from './packPictures';
 import { PACK_BACKGROUND, PackView, packTextures, removePackTextures } from './packView';
@@ -79,7 +81,7 @@ export class Map2dRenderer implements MapRenderer {
   private loadParts = { decodeMs: 0, uploadMs: 0, fetchMs: 0 };
   private warmLeft = -1;
   private readonly profile = new FrameProfile();
-  private readonly camera: MapCamera;
+  private readonly camera: Map2dCamera;
 
   constructor(
     private readonly scene: Phaser.Scene,
@@ -88,11 +90,11 @@ export class Map2dRenderer implements MapRenderer {
     private readonly pack: Pack,
     private readonly pictures: PackPictures,
   ) {
-    this.camera = new MapCamera(scene.cameras.main);
+    this.camera = new Map2dCamera(scene.cameras.main);
     const hook = {
       state: () => this.state(),
-      place: (x: number, y: number) => {
-        this.walker.place({ x, y, facing: 'right' });
+      place: (x: number, y: number, facing: 'up' | 'down' | 'left' | 'right' = 'right') => {
+        this.walker.place({ x, y, facing });
         this.camera.snapNext();
       },
       objects: (): ObjectsReport => this.objects?.report() ?? { foes: [], hints: [] },
@@ -196,9 +198,11 @@ export class Map2dRenderer implements MapRenderer {
       const zoom = this.wholeZoom ?? Math.min(this.scene.scale.width / width, this.scene.scale.height / height);
       this.scene.cameras.main.removeBounds().setZoom(zoom).centerOn(width / 2, height / 2);
     } else {
-      this.camera.fit(map, fitZoom(this.scene.scale));
-      this.camera.follow(pos, delta, this.deps.reduceMotion());
+      this.camera.fit(fitZoom(this.scene.scale));
+      this.camera.follow(pos, this.pack, delta, this.deps.reduceMotion());
     }
+    const cam = this.scene.cameras.main;
+    this.edges?.frame(cam.width / cam.zoom, cam.height / cam.zoom, this.pack);
     this.lastTime = time;
     const at = this.held ?? time;
     view.frame(pos, walker.followerSpots(), this.held === null ? Math.min(delta, 100) * this.pace : 0, at, coverUnder(map, pos) !== null);

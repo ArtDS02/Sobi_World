@@ -13,7 +13,7 @@ import type { ObjectsReport } from '../../src/areas/adventure/scene/map2d/object
 import type { Map2dState } from '../../src/areas/adventure/scene/map2d/map2dRenderer';
 import type { Env } from './gameForestSteps';
 import { gameState, mainRoad, placeAt, pointsOf, type Deep, type Point } from './map2dDeepKit';
-import { AREA, strip, world, type Skip } from './map2dWaterStrip';
+import { AREA, strip, world, type Area, type Skip } from './map2dWaterStrip';
 import { rate } from './map2dPilotKit';
 import { walkStrip } from './map2dWaterWalk';
 
@@ -30,7 +30,7 @@ const round = (n: number, d = 3) => Number(n.toFixed(d));
 const GAP_MS = 500;
 
 /** The pack's stream picture as a mask: its alpha at a world point, and the same grown by 2 px. */
-function maskOf(deep: Deep) {
+export function maskOf(deep: Deep) {
   const water = deep.pack.water!;
   const img = PNG.sync.read(readFileSync(join(deep.dir, deep.pack.files[water.file]!)));
   const at = (x: number, y: number) => (x < 0 || y < 0 || x >= img.width || y >= img.height ? 0 : img.data[(y * img.width + x) * 4 + 3]!);
@@ -44,27 +44,29 @@ function maskOf(deep: Deep) {
   const cell = (x: number, y: number) => [Math.round(x - water.x), Math.round(y - water.y)] as const;
   return {
     inside: (x: number, y: number) => at(...cell(x, y)) >= 200,
+    /** The picture covers the point at all (its soft edge too). */
+    touched: (x: number, y: number) => at(...cell(x, y)) > 8,
     near: (x: number, y: number) => {
       const [cx, cy] = cell(x, y);
       return cx >= 0 && cy >= 0 && cx < img.width && cy < img.height && grown[cy * img.width + cx] === 1;
     },
   };
 }
-type Mask = ReturnType<typeof maskOf>;
+export type Mask = ReturnType<typeof maskOf>;
 
 /** Where the party and the foes stand (they are not the water's business): world boxes. */
-function crowd(s: Map2dState, foes: ObjectsReport['foes']): Skip {
+export function crowd(s: Map2dState, foes: ObjectsReport['foes']): Skip {
   const boxes = [{ x0: s.x - 200, y0: s.y - 150, x1: s.x + 200, y1: s.y + 40 }];
   for (const f of foes) if (f.visible) boxes.push({ x0: f.x - 100, y0: f.y - 130, x1: f.x + 100, y1: f.y + 50 });
   return (x, y) => boxes.some((b) => x >= b.x0 && x <= b.x1 && y >= b.y0 && y <= b.y1);
 }
 
 /** The biggest mean difference (0..1) of a 48 px cell, counting only the pixels inside the water (and not in the crowd). */
-function insideDiff(a: PNG, b: PNG, s: Map2dState, mask: Mask, skip: Skip) {
+export function insideDiff(a: PNG, b: PNG, s: Map2dState, mask: Mask, skip: Skip, area: Area = AREA) {
   let best = 0;
   let counted = 0;
-  for (let cy = AREA.y0; cy < AREA.y1; cy += 48)
-    for (let cx = AREA.x0; cx < AREA.x1; cx += 48) {
+  for (let cy = area.y0; cy < area.y1; cy += 48)
+    for (let cx = area.x0; cx < area.x1; cx += 48) {
       let sum = 0;
       let n = 0;
       for (let y = cy; y < cy + 48; y += 2)
@@ -84,11 +86,11 @@ function insideDiff(a: PNG, b: PNG, s: Map2dState, mask: Mask, skip: Skip) {
 }
 
 /** Pixels outside the grown mask (and the crowd) that differ between two pictures of the same moment: those the water must not touch. */
-function outsideDiff(a: PNG, b: PNG, s: Map2dState, mask: Mask, skip: Skip) {
+export function outsideDiff(a: PNG, b: PNG, s: Map2dState, mask: Mask, skip: Skip, area: Area = AREA) {
   let pixels = 0;
   const first: [number, number][] = [];
-  for (let y = AREA.y0; y < AREA.y1; y += 1)
-    for (let x = AREA.x0; x < AREA.x1; x += 1) {
+  for (let y = area.y0; y < area.y1; y += 1)
+    for (let x = area.x0; x < area.x1; x += 1) {
       const w = world(s, x, y);
       if (mask.near(w.x, w.y) || skip(w.x, w.y)) continue;
       const i = (y * a.width + x) * 4;

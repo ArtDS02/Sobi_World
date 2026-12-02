@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { FRAME_PICTURES, packFiles, parsePack } from '../../src/areas/adventure/logic/map2d/pack';
 import { flowAt, flowTint, tintFlow, waterCells, waterProblem, type PackWater } from '../../src/areas/adventure/logic/map2d/water';
-import { cycle, GLINT_MAX, hash, LOOP_MS, loopPhase, noise, RIPPLES, rippleAt, SLIDE, slideAt, waterAt } from '../../src/areas/adventure/logic/map2d/waterMotion';
+import { cycle, GLINT_MAX, hash, LOOP_MS, loopPhase, noise, paceOf, RIPPLES, rippleAt, SLIDE, slideAt, SPEED_MAX, waterAt } from '../../src/areas/adventure/logic/map2d/waterMotion';
 
 /** A 2 x 2 cell stream picture (cell 10) whose flow turns from east (left corners) to south (right corners). */
 const stream = (): PackWater => ({
@@ -107,6 +107,41 @@ describe('waterAt', () => {
   it('is a pure function of its inputs', () => {
     expect(waterAt(5, 6, 0, 1, 99)).toEqual(waterAt(5, 6, 0, 1, 99));
     expect(slideAt(10, 20, 0, 1, 99)).toEqual(slideAt(10, 20, 0, 1, 99));
+  });
+});
+
+describe('pace', () => {
+  it('a vector carries its pace by its length: the stream (1) is 1 / SPEED_MAX long, a fall longer, none is the stream', () => {
+    expect(paceOf(0, 1 / SPEED_MAX)).toBeCloseTo(1, 9);
+    expect(paceOf(0, 0.9)).toBeCloseTo(0.9 * SPEED_MAX, 9);
+    expect(paceOf(0, 0)).toBe(1);
+    expect(Math.abs(paceOf(0.6, 0.8) - SPEED_MAX)).toBeLessThan(1e-9);
+  });
+
+  it('the painting slides pace times as far, and a ripple layer runs pace times as fast', () => {
+    const [slow, fast] = [slideAt(50, 50, 0, 1, 1000, 1), slideAt(50, 50, 0, 1, 1000, 1.8)];
+    expect(Math.abs(fast.a.y - 50)).toBeCloseTo(1.8 * Math.abs(slow.a.y - 50), 6);
+    const layer = RIPPLES[0]!;
+    const col = (t: number, pace: number) => Array.from({ length: 200 }, (_, i) => rippleAt(40, i, 0, 1, t, layer, pace));
+    const shiftOf = (pace: number) => {
+      const [from, to] = [col(1000, pace), col(1120, pace)];
+      let at = 0;
+      let low = Infinity;
+      for (let s = -40; s <= 40; s += 1) {
+        let sad = 0;
+        for (let i = 50; i < 150; i += 1) sad += Math.abs(to[i]!.va - from[i - s]!.va);
+        if (sad < low) [low, at] = [sad, s];
+      }
+      return at;
+    };
+    expect(shiftOf(1)).toBeGreaterThan(0);
+    expect(shiftOf(1.8)).toBeGreaterThan(shiftOf(1));
+  });
+
+  it('a fall loops like the stream: the same picture one loop later', () => {
+    const a = waterAt(37.3, 81.9, 0, 1, 1234, 1.8);
+    const b = waterAt(37.3, 81.9, 0, 1, 1234 + LOOP_MS, 1.8);
+    expect(b.glint).toBeCloseTo(a.glint, 6);
   });
 });
 

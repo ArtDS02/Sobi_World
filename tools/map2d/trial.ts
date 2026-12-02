@@ -7,7 +7,7 @@ import { AB } from '../../src/areas/adventure/logic/config/content';
 import { approachVelocity, unitOf } from '../../src/areas/adventure/logic/walkMotion';
 import { PARTY_TILES } from '../../src/areas/adventure/logic/foeSizes';
 import { obstaclesOf } from '../../src/areas/adventure/logic/map2d/grid';
-import { fadeStep, hidesParty, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../src/areas/adventure/logic/map2d/layers';
+import { CoverStack, fadeStep, hiddenBodies, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../src/areas/adventure/logic/map2d/layers';
 import { parsePack, type Pack, type Piece } from '../../src/areas/adventure/logic/map2d/pack';
 import { AlphaMasks } from '../../src/areas/adventure/scene/map2d/alphaMasks';
 import { objectFiles, TrialObjects } from './trialObjects';
@@ -233,7 +233,9 @@ class TrialScene extends Phaser.Scene {
     });
   }
 
+  private readonly stack = new CoverStack();
   private fadePieces(dt: number) {
+    this.stack.next();
     this.revealed = revealStep(this.revealed, inPolygon(this.pos.x, this.pos.y, this.pack.hiddenArea), dt);
     const bodies = partyBodies(this.pos, this.followers.map((_, i) => this.pointBehind((i + 1) * GAP)));
     for (const { p, img } of this.pieces) {
@@ -243,7 +245,8 @@ class TrialScene extends Phaser.Scene {
       }
       // what stands in front of anyone of the party (or hangs over them) turns see-through while it really hides them
       const alpha = (x: number, y: number) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h);
-      if (p.layer === 2 || p.layer === 3) img.setAlpha(fadeStep(img.alpha, hidesParty(p, bodies, alpha, img.alpha < HOLD_BELOW), dt));
+      const bits = hiddenBodies(p, bodies, alpha, img.alpha < HOLD_BELOW);
+      if (p.layer === 2 || p.layer === 3) img.setAlpha(fadeStep(img.alpha, bits !== 0, dt, this.stack.add(bits)));
     }
   }
 

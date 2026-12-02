@@ -5,7 +5,7 @@
 import * as Phaser from 'phaser';
 import type { Vec } from '../../../../systems/character';
 import { walkableOf } from '../../logic/map2d/grid';
-import { DEPTH, depthOf, fadeStep, hidesParty, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../logic/map2d/layers';
+import { CoverStack, DEPTH, depthOf, fadeStep, hiddenBodies, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../logic/map2d/layers';
 import { textureKey, type Pack, type Piece } from '../../logic/map2d/pack';
 import { AlphaMasks } from './alphaMasks';
 
@@ -24,7 +24,8 @@ const FADED_BELOW = 0.9;
 
 export class PackView {
   private objects: Phaser.GameObjects.GameObject[] = [];
-  private pieces: { p: Piece; img: Phaser.GameObjects.Image }[] = [];
+  /** `alpha`: reads the piece's picture in the piece's own px (the picture itself may be stored at another size); made once, not per frame. */
+  private pieces: { p: Piece; img: Phaser.GameObjects.Image; alpha: (x: number, y: number) => number | null }[] = [];
   private monsters: { img: Phaser.GameObjects.Image; sx: number; sy: number; phase: number }[] = [];
   private motes: { img: Phaser.GameObjects.Image; speed: number; sway: number; leaf: boolean }[] = [];
   private mask!: Phaser.GameObjects.Graphics;
@@ -32,6 +33,7 @@ export class PackView {
   private shown = 0;
   private disposed = false;
   private readonly alphas: AlphaMasks;
+  private readonly stack = new CoverStack();
   private warmOrder: string[] | null = null;
 
   /** `monsters` false: the creatures baked into the pack are left out (the game draws its groups itself). */
@@ -46,7 +48,7 @@ export class PackView {
       if (p.monster || p.variantOf) continue;
       const img = this.keep(scene.add.image(p.x - p.ax, p.y - p.ay, textureKey(p.key)).setOrigin(0).setDisplaySize(p.w, p.h).setDepth(depthOf(p)));
       if (p.onlyOpen) img.setAlpha(0);
-      this.pieces.push({ p, img });
+      this.pieces.push({ p, img, alpha: (x, y) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h) });
     }
     for (const m of monsters ? pack.monsters : []) {
       const p = pack.pieces.find((x) => x.key === m.key)!;
@@ -121,14 +123,15 @@ export class PackView {
   frame(leader: Vec, followers: readonly Vec[], dtMs: number, time: number, under: boolean | null = null) {
     this.shown = revealStep(this.shown, under ?? inPolygon(leader.x, leader.y, this.pack.hiddenArea), dtMs);
     const bodies = partyBodies(leader, followers);
-    for (const { p, img } of this.pieces) {
+    this.stack.next();
+    for (let i = 0; i < this.pieces.length; i += 1) {
+      const { p, img, alpha } = this.pieces[i]!;
       if (p.hiddenCover) img.setAlpha(1 - this.shown);
       else if (p.onlyOpen) img.setAlpha(this.shown);
       else if (p.layer === 2 || p.layer === 3) {
         // What stands in front of anyone of the party, or hangs over them, turns see-through while it really hides them.
-        // Asked in the piece's own px; the picture itself may be stored at another size.
-        const alpha = (x: number, y: number) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h);
-        img.setAlpha(fadeStep(img.alpha, hidesParty(p, bodies, alpha, img.alpha < HOLD_BELOW), dtMs));
+        const bits = hiddenBodies(p, bodies, alpha, img.alpha < HOLD_BELOW);
+        img.setAlpha(fadeStep(img.alpha, bits !== 0, dtMs, this.stack.add(bits)));
       }
     }
     for (const m of this.monsters) {

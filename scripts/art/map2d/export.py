@@ -70,7 +70,7 @@ def export(scene, out):
     base = light.lift(light.dapple(base, crown, spec["dapple"]), spec["grade"])
     ground = base.resize(game, R)
     save(ground, "nen.png")
-    stream = water_pack.water_layer(scene, ground, ImageChops.lighter(still, fixed).resize(game, R))
+    stream = water_pack.water_layer(scene, ground, still.resize(game, R), fixed.resize(game, R))
     if stream:
         save(stream[0], f"{water_pack.FILE}.png")
 

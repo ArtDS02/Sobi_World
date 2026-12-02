@@ -6,6 +6,7 @@ import * as Phaser from 'phaser';
 import { vi } from '../../../../i18n/vi';
 import { depthOf } from '../../logic/map2d/layers';
 import { objectKey } from '../../logic/map2d/bind';
+import { BELL, keepWords, type Area, type Spot } from '../../logic/map2d/words';
 import { objectLeft, objectSpent, objectState } from '../../logic/map2d/objectState';
 import { textureKey, type ObjectKind, type Pack, type PackObject } from '../../logic/map2d/pack';
 import type { AdventureSceneState } from '../sceneState';
@@ -41,6 +42,8 @@ export interface ThingReport {
   w: number;
   h: number;
   words: string | null;
+  /** Where the words lie (game px), while they show. */
+  wordsBox: Area | null;
 }
 
 const lockWords = (lock: 'guardian' | 'shortcut' | 'zone' | null): string =>
@@ -49,6 +52,10 @@ const lockWords = (lock: 'guardian' | 'shortcut' | 'zone' | null): string =>
 export class StateLayer {
   private readonly items = new Map<string, Item>();
   private shown = true;
+  /** Reused every frame for the words' place. */
+  private readonly area: Area = { left: 0, top: 0, right: 0, bottom: 0 };
+  private readonly bell: Area = { left: 0, top: 0, right: 0, bottom: 0 };
+  private readonly spot: Spot = { x: 0, y: 0 };
 
   constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack) {
     const pieces = new Set(pack.pieces.map((p) => p.key));
@@ -83,20 +90,30 @@ export class StateLayer {
         const near = state === 'locked' && Math.hypot(pos.x - o.chan[0], pos.y - o.chan[1]) < WORDS_NEAR;
         const text = lockWords(s.exits.find((e) => e.id === item.id)?.lock ?? null);
         if (item.words.text !== text) item.words.setText(text);
-        this.placeWords(item.words, o, pos);
+        if (near) this.placeWords(item.words, o, pos);
         item.words.setVisible(this.shown && near);
       }
     }
   }
 
-  /** Over the exit's picture and over the leader's head, kept whole inside the camera's view (an exit stands on the map's edge). */
+  /** Over the exit's picture and over the leader's head, kept whole inside the picture on screen and clear of the notice bell (logic/map2d/words.ts). */
   private placeWords(words: Phaser.GameObjects.Text, o: PackObject, pos: { x: number; y: number }) {
-    const view = this.scene.cameras.main.worldView;
-    const room = WORDS_ROOM / Math.max(0.01, this.scene.cameras.main.zoom);
-    const half = words.width / 2;
-    const x = Math.min(Math.max(objectLeft(o, this.pack.width) + o.ax, view.x + room + half), view.right - room - half);
-    const y = Math.max(Math.min(o.chan[1] - o.h - 6, pos.y - HEAD_ABOVE), view.y + room + words.height);
-    words.setPosition(x, y).setDepth(Math.max(o.chan[1], pos.y) + 1);
+    const { area, bell, spot } = this;
+    const { worldView: view, zoom } = this.scene.cameras.main;
+    area.left = Math.max(0, view.x);
+    area.top = Math.max(0, view.y);
+    area.right = Math.min(this.pack.width, view.right);
+    area.bottom = Math.min(this.pack.height, view.bottom);
+    // Game px per CSS px of the page (the bell is the page's).
+    const k = this.scene.scale.displayScale.x / Math.max(0.01, zoom);
+    bell.left = view.right - BELL.width * k;
+    bell.right = view.right;
+    bell.top = view.y + BELL.top * k;
+    bell.bottom = view.y + BELL.bottom * k;
+    spot.x = objectLeft(o, this.pack.width) + o.ax;
+    spot.y = Math.min(o.chan[1] - o.h - 6, pos.y - HEAD_ABOVE);
+    keepWords(spot, words.width, words.height, area, bell, WORDS_ROOM / Math.max(0.01, zoom));
+    words.setPosition(spot.x, spot.y).setDepth(Math.max(o.chan[1], pos.y) + 1);
   }
 
   setVisible(on: boolean) {
@@ -123,6 +140,7 @@ export class StateLayer {
         w: o?.w ?? 0,
         h: o?.h ?? 0,
         words: i.words?.visible ? i.words.text : null,
+        wordsBox: i.words?.visible ? { left: i.words.x - i.words.width / 2, top: i.words.y - i.words.height, right: i.words.x + i.words.width / 2, bottom: i.words.y } : null,
       };
     });
   }

@@ -1,6 +1,7 @@
 // U5i steps of map2dDeep.ts (design map-2d U5 §B9): C7 / C8 the frame rate at P1 standing, P1 -> P3 walking and at every review
 // point (with the adapter, the window's size and, in Electron, the CPU / power gate that decides whether it is measured at all),
 // and C12 the build time of the map and six trips out of the map and back (`m2dTextures` after each `leave`).
+import { join } from 'node:path';
 import type { Page } from '@playwright/test';
 import { tileCenter } from '../../src/areas/adventure/logic/maps';
 import { MAPS } from '../../src/areas/adventure/logic/config/content';
@@ -11,6 +12,7 @@ import { DEEP, gameState, overview, placeAt, pointsOf, standNear, type Point } f
 import { adapter, hold, mapOf, rate, waitInPage } from './map2dPilotKit';
 import { mainBridge } from './map2dWaterStep';
 import { profiled } from './map2dCpuProfile';
+import { allocations, mark, startTrace } from './map2dTrace';
 
 /** Thresholds of C7 / C8: a discrete GPU 60 fps, an integrated one (`ANIM_GPU=low`) 30; the slowest frame 25 ms for the discrete one. */
 const LOW = process.env.ANIM_GPU === 'low';
@@ -60,24 +62,34 @@ export async function perfStep(api: AcceptApi, gpu: string, cdp: boolean, gate: 
   const page = await api.page();
   await api.hud(page, true);
   const info = { gpuRun: process.env.ANIM_GPU ?? 'unset', adapter: await adapter(page), window: await page.evaluate('[innerWidth, innerHeight]'), gate: g, gpu };
+  // The machine's state at this very run (loop time, power line), and, with M2D_TRACE=1, what filled each slow frame (map2dTrace.ts).
+  const machine = g ?? cpuGate();
+  const tracing = process.env.M2D_TRACE ? await startTrace(page) : null;
+  const within = async <T>(point: string, work: () => Promise<T>): Promise<T> => {
+    if (!tracing) return work();
+    await mark(page, point, true);
+    const r = await work();
+    await mark(page, point, false);
+    return r;
+  };
   const at = pointsOf(deep);
   await placeAt(page, at.spawn);
   await page.waitForTimeout(1500);
   const idleFrom = ((await profile(page)).at(-1)?.t ?? 0) + 1;
-  const idle = await rate(page, 3000);
+  const idle = await within('P1_idle', () => rate(page, 3000));
   const walkFrom = ((await profile(page)).at(-1)?.t ?? 0) + 1;
   const idleFrames = await slowestOf(page, idleFrom);
   const keys = [at.front.x > at.spawn.x ? 'KeyD' : 'KeyA', at.front.y > at.spawn.y ? 'KeyS' : 'KeyW'];
   // M2D_CPUPROFILE=1: the walk runs under the CPU profiler too (its own cost shows in the numbers; a dev aid, not the measure).
   const walk = () => Promise.all([rate(page, 2000), hold(page, keys, 2000)]);
   const traced = process.env.M2D_CPUPROFILE ? await profiled(page, walk) : null;
-  const [walking] = traced ? traced.result : await walk();
+  const [walking] = traced ? traced.result : await within('P1_to_P3_walk', walk);
   const walkFrames = await slowestOf(page, walkFrom);
-  const rows: { point: string; fps: number; worstMs: number }[] = [];
+  const rows: { point: string; fps: number; worstMs: number; over25: [number, number][] }[] = [];
   const measure = async (name: string) => {
     await page.waitForTimeout(1200);
-    const r = await rate(page, 2000);
-    rows.push({ point: name, fps: r.fps, worstMs: r.worstMs });
+    const r = await within(name, () => rate(page, 2000));
+    rows.push({ point: name, fps: r.fps, worstMs: r.worstMs, over25: r.over25 });
   };
   for (const [name, p] of reviewPoints(api)) {
     await placeAt(page, p);
@@ -87,10 +99,17 @@ export async function perfStep(api: AcceptApi, gpu: string, cdp: boolean, gate: 
   await overview(page, true);
   await measure('P13');
   await overview(page, false);
-  const all = [{ point: 'P1_idle', fps: idle.fps, worstMs: idle.worstMs }, { point: 'P1_to_P3_walk', fps: walking.fps, worstMs: walking.worstMs }, ...rows];
+  const all = [{ point: 'P1_idle', fps: idle.fps, worstMs: idle.worstMs, over25: idle.over25 }, { point: 'P1_to_P3_walk', fps: walking.fps, worstMs: walking.worstMs, over25: walking.over25 }, ...rows];
+  // The same walk once more on the same page (a reference, not a gate): a cost paid once per browser is gone from it.
+  await placeAt(page, at.spawn);
+  await page.waitForTimeout(1500);
+  const [again] = await within('second_walk', () => Promise.all([rate(page, 2000), hold(page, keys, 2000)]));
+  // M2D_ALLOC=1: who makes garbage while the party stands at the spawn (a dev aid, after the measure).
+  const allocated = process.env.M2D_ALLOC ? await allocations(page, 5000) : undefined;
+  const slowFrames = await tracing?.stop(join(api.env.out, 'm2d_slow_frames.json'));
   const low = all.reduce((m, r) => (r.fps < m.fps ? r : m));
   const slow = all.reduce((m, r) => (r.worstMs > m.worstMs ? r : m));
-  report(cdp ? 'C8_fps_electron' : 'C7_fps_browser', low.fps >= MIN_FPS && slow.worstMs <= MAX_WORST, { ...info, minFps: MIN_FPS, maxWorstMs: MAX_WORST, lowestFps: low, slowestFrame: slow, over25AtP1: idle.over25.length, points: all, idleFrames, walkFrames, walkBusy: traced?.stretches, load: await loadOf(page) });
+  report(cdp ? 'C8_fps_electron' : 'C7_fps_browser', low.fps >= MIN_FPS && slow.worstMs <= MAX_WORST, { ...info, machine, allocated, slowFrames, secondWalkReference: again, minFps: MIN_FPS, maxWorstMs: MAX_WORST, lowestFps: low, slowestFrame: slow, over25AtP1: idle.over25.length, points: all, idleFrames, walkFrames, walkBusy: traced?.stretches, load: await loadOf(page) });
 }
 
 /** C12: the map's build time at its first drawing, then six trips out and back: nothing of the pack stays after a `leave`. */

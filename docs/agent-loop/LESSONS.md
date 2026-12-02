@@ -164,3 +164,13 @@ Lỗi / tốn:
 5. **Coder tự hạ ngưỡng** (rương 0,05 → 0,03 ở U5h; đo tông viền đổi sang trung vị) — báo ra thì Chỉ đạo quyết và ghi STATE; không để im.
 6. **Đo FPS Electron khi máy chạy pin**: GPU rời bị khóa 30 fps dù CPU bình thường (vòng node 1,5 s) — phép kiểm CPU không đủ, phải kiểm cả `PowerLineStatus` trước khi tin số GPU rời.
 7. **Đơn vị cuối gom quá nhiều** (U5i: Electron + CDP + 12 mục C + perf) — coder sonnet hết giờ khi phiên chết, opus 2 vòng 85 phút. → Tách "cổng nghiệm thu" thành 2 đơn vị: chụp / đếm và perf / Electron.
+
+## 11. `map-2d` U6 — camera trong phạm vi map, thác chảy (2026-12-01 → 12-02)
+
+U6 3 vòng: 7,5 → 8,0 (Chỉ đạo không nhận) → 7,5, commit CHƯA ĐẠT. Coder v1 264k, v2 278k, v3 427k token (cùng agent v2 → v3); reviewer 39k → 64k → 89k.
+
+1. **Reviewer chấm TC5 lệch chữ của thang** (v2: 1,0 dù vượt ngân sách 38–122 %). → Chỉ đạo đọc lại dòng §8 tương ứng trước khi nhận điểm sát ngưỡng; brief chấm yêu cầu nêu số dùng để chấm.
+2. **Reviewer bỏ sót ảnh** (7/8 ảnh mép ở v2, p3 / p4 / dense cả ba lượt) và máy không có numpy. → Chỉ đạo ghép contact sheet bằng PIL rồi tự xem; nhờ vậy thấy đầu heo bị cắt.
+3. **Gán nguyên nhân theo lần trước là sai**: v1, v2 ghi khung chậm là "GC như U5i"; trace cho thấy lượt chạy riêng là tiến trình GPU raster HUD, GC chỉ ở lượt đủ bộ. → Có khung chậm thì bắt trace ngay vòng đầu, so xen kẽ với commit trước trong worktree tạm, ghi mọi lượt.
+4. **Phiên đóng làm mất một vòng coder** (01/12 21:19): chạy lại đúng agent bằng SendMessage, tóm tắt trạng thái file trên đĩa, không mất phần đã làm.
+5. **Tên file nháp trùng phiên cũ** (`edit1.py`) bị chạy nhầm, may dừng ở assert. → File nháp đặt tiền tố đơn vị + vòng.

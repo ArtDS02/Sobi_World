@@ -181,3 +181,19 @@ dựng bằng code từ mép tranh (U5f). F4 = hai chỗ dời đã nhận ở G
 2. **Save:** ô tới được gần nhất trong 3 ô, quá thì về `spawn` (mặc định ở §A) — đồng ý? Giữ nguyên `explored` — đồng ý?
 3. **Viền dư cho HUD:** dựng bằng code từ mép tranh (U5f) chấp nhận tạm, hay cần vẽ thêm (ngoài 095 §2)?
 4. Nếu G2 cho thấy phải dời đối tượng: chủ dự án duyệt từng chỗ dời trong `doi-chieu.txt` (dời là đổi vị trí, không đổi hành vi).
+
+## B10. U6 — phản hồi chủ dự án sau khi đi thử (2026-12-01; Chỉ đạo viết)
+Chủ dự án: bố cục, phối cảnh, màu, dòng nước đã tốt — Rừng Sâu 2D là chuẩn cho mọi map Adventure. Hai việc:
+- **U6a — camera trong phạm vi map.** Camera 2D không bao giờ cho thấy ngoài tranh: khung chạm mép map thì dừng theo chiều
+  đó (thay cho §F3 "viền dư kéo dãn" và cho phần "chừa HUD" ở U5f). HUD đè lên mép map là chấp nhận. Chỉ khi khung hình lớn hơn
+  map theo một chiều (màn siêu rộng) thì canh giữa theo chiều đó và lấp phần dư bằng màu nền tối dịu (không kéo dãn asset,
+  không mép cứng: dải chuyển ≥ 48 px từ mép tranh sang màu nền). `edgeFill` kéo dãn bỏ khỏi đường chạy thường.
+  PHẢI THẤY: 1. Đội ở x=1, x=62, y=1, y=34 (và 4 góc): ảnh 1600×900 không có pixel ngoài tranh (script in khoảng hở mỗi mép
+  = 0 px). 2. Ở 3200×900: phần dư hai bên là màu nền + dải chuyển, nhảy sáng giữa hai cột liền kề ≤ 0,04. 3. Đội vẫn luôn
+  trong khung (không ra khỏi màn) ở mọi mép. 4. Classic và pilot F8 không đổi.
+- **U6b — thác chảy.** Thác ở mép trên tranh (gần x≈1100–1200 px trên ảnh 1600 của chủ dự án, trên suối) vào mặt nạ nước
+  với hướng chảy xuống, nhanh hơn suối (vệt dài dọc); nối liền với suối ở chân thác (không đường nối tốc độ / hướng). Soát cả
+  tranh tìm mặt nước còn đứng yên (kể cả thùy tây ao ở cầu chính, lỗi U5g2/v3 #1) và đưa vào mặt nạ. Không vẽ art mới.
+  PHẢI THẤY: 1. Dải ≥ 12 khung cách 250 ms ở thác: vệt đi xuống (in hướng đo, cos ≥ 0,9 với (0,1)); ảnh phơi sáng dài.
+  2. Ngoài mặt nạ 0 px khác do nước (như U5g2 #1). 3. Thùy tây ao chảy. 4. FPS như C7 ở P12 và ở thác.
+Thước: MAP_SCENE_STANDARD §8, > 7,5. Chấm ở U6 bằng ảnh mới cả hai việc.

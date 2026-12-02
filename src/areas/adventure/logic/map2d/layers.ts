@@ -44,9 +44,15 @@ export function revealStep(revealed: number, inside: boolean, dtMs: number): num
   return Math.min(1, Math.max(0, revealed + (inside ? dtMs : -dtMs) / REVEAL_MS));
 }
 
-/** The alpha of a piece after `dtMs`, easing to see-through while it covers the leader and back to solid. */
-export function fadeStep(alpha: number, covering: boolean, dtMs: number): number {
-  const target = covering ? SEE_THROUGH : 1;
+/** The alpha each of `stack` pieces lying over one another takes, so that together they hide as much as one see-through piece. */
+export const stackedAlpha = (stack: number): number => (stack <= 1 ? SEE_THROUGH : 1 - (1 - SEE_THROUGH) ** (1 / stack));
+
+/**
+ * The alpha of a piece after `dtMs`, easing to see-through while it covers someone of the party and back to solid.
+ * `stack`: how many pieces cover that same member (under several crowns each one fades further, or they add up to a wall).
+ */
+export function fadeStep(alpha: number, covering: boolean, dtMs: number, stack = 1): number {
+  const target = covering ? stackedAlpha(stack) : 1;
   return alpha + (target - alpha) * (1 - Math.exp(-dtMs / FADE_MS));
 }
 
@@ -72,6 +78,14 @@ export const partyBodies = (leader: Vec, followers: readonly Vec[]): Body[] => [
   ...followers.map((f) => ({ x: f.x, y: f.y, tall: FOLLOWER_TALL })),
 ];
 
+/** Whether the sampled points of a body can lie on the piece's picture at all (its box). Asked for every piece every frame: nearly all end here. */
+function boxMeets(piece: CoverPiece, body: Vec, tall: number): boolean {
+  const reach = (14 * tall) / LEADER_TALL;
+  const left = piece.x - piece.ax;
+  const top = piece.y - piece.ay;
+  return body.x + reach >= left && body.x - reach < left + piece.w && body.y - tall * 0.2 >= top && body.y - tall * 0.9 < top + piece.h;
+}
+
 /** Solid points of the piece's picture on the body; the sample grid narrows with a smaller body. */
 function bodyHits(piece: CoverPiece, body: Vec, tall: number, getAlpha: AlphaOf): number {
   const k = tall / LEADER_TALL;
@@ -95,12 +109,46 @@ export function coverHits(piece: CoverPiece, leader: Vec, getAlpha: AlphaOf, tal
 }
 
 /**
- * True when the piece should be see-through: it stands in front of some member of the party (its foot below that
- * member's own feet; layer 3 hangs over everyone) and paints over that member's body. `holding` = the piece is faded
+ * Which members of the party the piece hides, one bit each in the order of `bodies`: it stands in front of that member (its
+ * foot below the member's own feet; layer 3 hangs over everyone) and paints over its body. `holding` = the piece is faded
  * now: it then stays faded while any point of such a body is still on it, so walking along its rim does not flicker.
  */
-export function hidesParty(piece: CoverPiece & Pick<Piece, 'layer'>, bodies: readonly Body[], getAlpha: AlphaOf, holding: boolean): boolean {
-  if (piece.layer !== 2 && piece.layer !== 3) return false;
+export function hiddenBodies(piece: CoverPiece & Pick<Piece, 'layer'>, bodies: readonly Body[], getAlpha: AlphaOf, holding: boolean): number {
+  if (piece.layer !== 2 && piece.layer !== 3) return 0;
   const need = holding ? HOLD_HITS : HITS_TO_COVER;
-  return bodies.some((b) => (piece.layer === 3 || piece.y > b.y) && bodyHits(piece, b, b.tall, getAlpha) >= need);
+  let bits = 0;
+  for (let i = 0; i < bodies.length; i += 1) {
+    const b = bodies[i]!;
+    if ((piece.layer === 3 || piece.y > b.y) && boxMeets(piece, b, b.tall) && bodyHits(piece, b, b.tall, getAlpha) >= need) bits |= 1 << i;
+  }
+  return bits;
+}
+
+/** True when the piece should be see-through: it hides someone of the party (`hiddenBodies`). */
+export const hidesParty = (piece: CoverPiece & Pick<Piece, 'layer'>, bodies: readonly Body[], getAlpha: AlphaOf, holding: boolean): boolean =>
+  hiddenBodies(piece, bodies, getAlpha, holding) !== 0;
+
+/** How many pieces hide each member of the party: counted over one frame, read in the next (nothing is made per frame). */
+export class CoverStack {
+  private counts = new Uint8Array(32);
+  private counting = new Uint8Array(32);
+
+  /** A new frame: `add` now reads what the last one counted. */
+  next() {
+    const done = this.counting;
+    this.counting = this.counts;
+    this.counts = done;
+    this.counting.fill(0);
+  }
+
+  /** Counts a piece that hides `bits`; returns how many pieces lay over the most covered of those members in the last frame. */
+  add(bits: number): number {
+    let most = 1;
+    for (let i = 0; bits >> i > 0; i += 1)
+      if ((bits >> i) & 1) {
+        this.counting[i]! += 1;
+        most = Math.max(most, this.counts[i]!);
+      }
+    return most;
+  }
 }

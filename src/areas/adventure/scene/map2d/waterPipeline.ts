@@ -4,9 +4,11 @@
 // what stands in it. The flow comes from the quad's corner tints (x in red, y in green). Steps and numbers are those of logic/map2d/waterMotion.ts (the GLSL below is built from them;
 // the noise is a hash of the coordinates; the cross-fade of the two copies keeps the painting's contrast round its local mean,
 // so the painted ripples do not blur). The picture's own alpha is the water mask: everything fades to the painting at its
-// soft edge, so the bank and what stands on it do not move.
+// soft edge, so the bank and what stands on it do not move. A fall (a pace above the stream's) adds threads and foam (waterFallGlsl.ts).
 import * as Phaser from 'phaser';
-import { DENSITY, EDGE, GLINT_MAX, GLINT_RGB, loopPhase, RIPPLE_PHASE_SCALE, RIPPLES, SLIDE, STREAK_TAPS, type RippleLayer } from '../../logic/map2d/waterMotion';
+import { DENSITY, EDGE, GLINT_MAX, GLINT_RGB, loopPhase, RIPPLE_PHASE_SCALE, RIPPLES, SLIDE, SPEED_MAX, STREAK_TAPS, type RippleLayer } from '../../logic/map2d/waterMotion';
+import { FALL_PACE } from '../../logic/map2d/waterFall';
+import { FALL_BLOCK, FALL_FUNCTIONS } from './waterFallGlsl';
 
 export const WATER_PIPELINE = 'M2dWater';
 
@@ -15,7 +17,7 @@ const f = (v: number) => v.toFixed(5);
 /** One ripple layer (the GLSL of waterMotion.rippleAt); the edge layer also adds the edge streaks. */
 function layerGlsl(l: RippleLayer, i: number): string {
   const r = (l.turnDeg * Math.PI) / 180;
-  const at = (p: string) => `streak((p - d * ${f(l.travelPx)} * (${p} - 0.5)) / ${f(l.scale)}, d, ${f(l.stretch)})`;
+  const at = (p: string) => `streak((p - d * ${f(l.travelPx)} * pace * (${p} - 0.5)) / ${f(l.scale)}, d, ${f(l.stretch)} * pace)`;
   const fade = (from: number, to: number, v: string) => (to <= from ? `step(${f(to)}, ${v})` : `smoothstep(${f(from)}, ${f(to)}, ${v})`);
   return `  {
     vec2 d = vec2(flow.x * ${f(Math.cos(r))} - flow.y * ${f(Math.sin(r))}, flow.x * ${f(Math.sin(r))} + flow.y * ${f(Math.cos(r))});
@@ -67,12 +69,15 @@ vec4 slid(vec2 p, vec2 at) {
   vec2 wobble = (vec2(noise(q), noise(q + vec2(7.7, 3.1))) - 0.5) * ${f(2 * SLIDE.warpPx)};
   return texture2D(uMainSampler, (at + wobble) / uSize);
 }
+${FALL_FUNCTIONS}
 
 void main() {
   vec4 here = texture2D(uMainSampler, outTexCoord);
   vec3 own = here.rgb / max(here.a, 0.001);
   vec2 flow = outTint.bg * 2.0 - 1.0;
   float len = length(flow);
+  // The vector's length is the pace (1 = the stream's own, a fall's more); its direction the heading.
+  float pace = len > 0.001 ? len * ${f(SPEED_MAX)} : 1.0;
   flow = len > 0.001 ? flow / len : vec2(0.0, 1.0);
   vec2 p = outTexCoord * uSize;
   // Inside the mask only: everything fades out toward the soft edge.
@@ -82,8 +87,8 @@ void main() {
   float sa = fract(uLoop * ${f(SLIDE.cycles)} + noise(p / ${f(SLIDE.phaseScale)} + vec2(${f(SLIDE.phaseSeed)})));
   float sb = fract(sa + 0.5);
   float sw = 1.0 - abs(2.0 * sa - 1.0);
-  vec4 ca = slid(p, p - flow * ${f(SLIDE.travelPx)} * (sa - 0.5));
-  vec4 cb = slid(p, p - flow * ${f(SLIDE.travelPx)} * (sb - 0.5));
+  vec4 ca = slid(p, p - flow * ${f(SLIDE.travelPx)} * pace * (sa - 0.5));
+  vec4 cb = slid(p, p - flow * ${f(SLIDE.travelPx)} * pace * (sb - 0.5));
   vec3 moved = ca.rgb * sw + cb.rgb * (1.0 - sw) + own * (1.0 - ca.a * sw - cb.a * (1.0 - sw));
   // Two copies averaged lose contrast mid-fade; keep the painting's own contrast round the local mean (variance-preserving blend).
   vec4 m4 = texture2D(uMainSampler, (p + vec2(${f(SLIDE.meanPx)}, ${f(SLIDE.meanPx)})) / uSize) + texture2D(uMainSampler, (p - vec2(${f(SLIDE.meanPx)}, ${f(SLIDE.meanPx)})) / uSize)
@@ -101,9 +106,12 @@ void main() {
   float busy = ${f(DENSITY.floor)} + ${f(1 - DENSITY.floor)} * smoothstep(${f(DENSITY.from)}, ${f(DENSITY.to)}, noise(p / ${f(DENSITY.scale)} + vec2(${f(DENSITY.seed)}, ${f(-DENSITY.seed)})));
 ${RIPPLES.map(layerGlsl).join('\n')}
 
+  // A fall's own threads (below) take the place of the stream's glints there.
+  glint *= 1.0 - smoothstep(${f(FALL_PACE.from)}, ${f(FALL_PACE.to)}, pace);
   vec3 rgb = mix(own, moved, inner);
   float light = 0.55 + dot(own, vec3(0.3, 0.59, 0.11));
   rgb = rgb * (1.0 + shade * inner) + vec3(${GLINT_RGB.map(f).join(', ')}) * min(glint, ${f(GLINT_MAX)}) * light * inner;
+${FALL_BLOCK}
   gl_FragColor = vec4(rgb * here.a, here.a);
 }
 `;

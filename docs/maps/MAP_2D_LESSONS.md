@@ -12,6 +12,8 @@ chuyển hẳn sang 2D.**
 - Quy tắc nào hết đúng thì sửa hoặc xóa, không để hai quy tắc trái nhau.
 
 ## 1. Cách dựng map
+**Chuẩn (chủ dự án, 2026-12-01):** Rừng Sâu 2D (commit 2f0eb155 trở đi) là mẫu bố cục, phối cảnh, màu và nước cho **mọi map Sobi Adventure**.
+
 | Lớp | Cách làm |
 |---|---|
 | Mặt đất | **Một tranh địa hình liền**, vẽ trọn trong một lần. **Cấm ghép từ ô ảnh đất, đoạn viền hay công thức script** (chủ dự án đã bác: chắp vá, xấu) |
@@ -116,6 +118,13 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Đường loang đốm cam như vết bẩn | đặt tay mảng nắng và quầng ấm trên đất trống, không có tán nào phía trên | đất trống chỉ nhận ánh sáng từ lớp chỉnh chung theo hướng nắng và bóng của vật thật |
 | Vật mốc còn mảnh vụn, mép khuyết, bóng tách chân | hộp tách khối ôm cả dải cỏ; đáy khối chéo nên bóng không dính | mỗi khối giữ một vùng liền, hộp bó sát; đáy chéo thì cắt phẳng (chôn chân); phóng 3× soát từng chân |
 | Viền dư trong game có vạch tối kẻ ngang ngay mép tranh, dải viền là khối tối lệch tông | dải mờ 64×1 là lũy thừa của 2 nên Phaser cho lặp texture, bộ lọc trộn đầu đậm vào đầu trong suốt; dải chỉ lặp nền, thiếu cây và vật ở mép | dải mờ không để cỡ lũy thừa 2 (hoặc kẹp texture); viền lấy mép tranh như đã vẽ (đủ vật) rồi kéo dãn; đo cả **đường nối** tranh ↔ viền, không chỉ nhảy sáng trong dải; soát ở màn rộng (3200) vì kéo dãn lộ vệt |
+| Đi về mép trên / dưới thấy cảnh ngoài rìa bị kéo dài, lem nhem (chủ dự án chỉ ra) | camera cho cuộn quá mép tranh để chừa HUD, phần ngoài tranh dựng bằng cách kéo dãn mép | **camera chỉ đi trong phạm vi map**: khung chạm mép map thì dừng theo chiều đó; không dựng cảnh ngoài rìa bằng kéo dãn. Chỉ khi khung hình lớn hơn cả map mới lấp phần dư, và lấp bằng màu nền tối dịu, không kéo dãn asset |
+| Thác nước đứng yên trong khi suối chảy (chủ dự án chỉ ra) | mặt nạ nước chỉ vẽ dòng suối, bỏ sót thác; vector chảy chỉ theo trục suối nằm ngang | mọi mặt nước trong tranh (suối, ao, thác) đều vào mặt nạ nước; thác có hướng chảy riêng (xuống) và nhanh hơn suối; soát cả map tìm chỗ nước còn đứng yên |
+| Thác đã chảy nhưng nhìn bình thường vẫn như đứng yên (U6 v1, 7,5) | vệt thác dùng chung cường độ với suối, dải thác hẹp và tối; số đo hướng đạt mà mắt không thấy | vệt và bọt của thác có cường độ riêng theo độ dài vector chảy; đo mức đổi giữa 2 khung cách 250 ms (thác ≥ 0,05) và xem ảnh thường, không chỉ ảnh phơi sáng dài |
+| Vệt nước thành chuỗi hạt hoặc lộ cột thẳng | lấy mẫu dọc vệt thưa hơn ô nhiễu; vệt chạy đúng dọc lưới nhiễu | lấy mẫu dày hơn ô nhiễu, xoay lưới nhiễu lệch khỏi hướng chảy |
+| Đội đứng dưới nhiều tán vẫn bị che gần hết dù từng tán đã mờ | độ mờ từng vật cộng dồn: 4 vật, mỗi vật 0,42, che khoảng 89% | nhiều vật chồng lên cùng một thành viên thì mờ thêm để tổng che bằng một vật (`stackedAlpha` trong `logic/map2d/layers.ts`) |
+| Ảnh mép map cho thấy đầu đồ đệ bị khung cắt, trong khi chơi thật thì không | hook `place()` xếp đồ đệ lên chỗ không đi được; bước đo chỉ đo điểm chân | chụp mép bằng **đi bộ thật bằng phím**, đo cả khung thân từng người, không chỉ điểm chân |
+| Nhãn nổi gần mép map bị khung cắt hoặc bị nút HUD che | camera dừng ở mép nên vật ở mép nằm sát rìa khung | kẹp nhãn trong phần tranh đang thấy và né nút HUD (`logic/map2d/words.ts`); bước edges đo với nút thật trên trang |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
@@ -127,7 +136,7 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 
 ## 7. Còn mở
 - Nhân vật bị che (cả người đi sau) chưa có viền bóng; hiện chỉ mờ vật che đội trưởng.
-- Cây chưa lay. Nước suối đã chảy bằng code (U5g2): nền tranh trượt + vệt sáng dài thưa theo dòng, chỉ trong mặt nạ nước của gói; chấm sáng đều theo lưới trông như vảy nhân tạo (lượt 1 bị trả), biên độ quá nhẹ thì mắt không thấy chảy (lượt 2 bị trả). Mặt nạ nước = `walk.water` giao `light.water_mask`: thùy tây ao ở cầu chính nằm ngoài nên đứng yên, sửa đa giác nước khi làm lại.
+- Cây chưa lay. Nước suối đã chảy bằng code (U5g2): nền tranh trượt + vệt sáng dài thưa theo dòng, chỉ trong mặt nạ nước của gói; chấm sáng đều theo lưới trông như vảy nhân tạo (lượt 1 bị trả), biên độ quá nhẹ thì mắt không thấy chảy (lượt 2 bị trả). Mặt nạ nước = `walk.water` (nở 20 px) giao `light.water_mask`, trừ mặt cầu và lõi bóng tối cố định (U6b đã đưa thùy tây ao và thác vào; thác chảy xuống nhanh gấp đôi suối qua `walk.water_flow.segments`, nhịp nằm ở độ dài vector chảy).
 - Công cụ ghép, tô khối, bóng, ánh sáng, xuất gói đã ở `scripts/art/map2d/` (cách dùng: `README.md` ở đó). Mới chạy trên
   hồ sơ góc thử; ảnh nguồn vẫn **ngoài git**; kiểm đường đi theo ô, chưa theo hộp chân.
 - `ho-so.json` chưa có trường bóng và tô khối đủ chi tiết.

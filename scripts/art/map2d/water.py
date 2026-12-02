@@ -6,6 +6,11 @@ the bridge decks with their water shadow, and every fixed shadow (a rock's, a tr
 their own pictures above the ground, so they never move with it. The flow at each corner of a 48 px grid is the local axis
 of the stream (principal axis of the water within 144 px), turned to the downstream side: `walk.water_flow` [dx, dy] when
 the profile says so, else from the mask's top end toward its bottom end.
+
+`walk.water_flow` may also be {"guide": [dx, dy] (optional), "segments": [...]}: each segment {"note", "poly", "dir": [dx, dy],
+"speed", "blend"} (game px) turns the flow to `dir` and sets the pace to `speed` (the stream is 1) inside `poly`, easing back to the
+stream's own flow over `blend` px outside it, so a waterfall runs down fast and joins the stream without a seam. A vector's length
+carries the pace: length = speed / SPEED_MAX (the shader reads it back), its direction the heading.
 """
 
 import math
@@ -20,12 +25,17 @@ REACH = 144  # game px: how far around a corner the stream's axis is read
 STEP = 8  # game px per sample of the coarse mask
 MIN_SAMPLES = 12
 FILE = "agua"
+SPEED_MAX = 2.0  # pace carried by a flow vector of length 1 (the stream's own pace is 1); keep equal to SPEED_MAX in waterMotion.ts
+GROW = 41  # px (odd): how far the traced water polygons are grown before the painted water inside them is taken (the shore rim)
+FIXED_MIN = 150  # a baked shadow darker than this (0..255) on the water stays still; fainter ones move with the water
 
 
 def _guide(coarse, spec):
     """The stream's overall downstream direction (a unit vector): from the profile, else top end of the water to its bottom end."""
-    if spec.get("water_flow"):
-        dx, dy = spec["water_flow"]
+    given = spec.get("water_flow")
+    given = given.get("guide") if isinstance(given, dict) else given
+    if given:
+        dx, dy = given
     else:
         rows = [(y, [x for x in range(coarse.width) if coarse.getpixel((x, y)) > 128]) for y in range(coarse.height)]
         rows = [(y, xs) for y, xs in rows if xs]
@@ -38,11 +48,43 @@ def _guide(coarse, spec):
     return dx / length, dy / length
 
 
+def _inside(poly, x, y):
+    hit = False
+    for (ax, ay), (bx, by) in zip(poly, poly[1:] + poly[:1]):
+        if (ay > y) != (by > y) and x < ax + (y - ay) * (bx - ax) / (by - ay):
+            hit = not hit
+    return hit
+
+
+def _distance(poly, x, y):
+    """Game px from (x, y) to the polygon's outline."""
+    best = float("inf")
+    for (ax, ay), (bx, by) in zip(poly, poly[1:] + poly[:1]):
+        ex, ey = bx - ax, by - ay
+        t = 0.0 if ex == ey == 0 else max(0.0, min(1.0, ((x - ax) * ex + (y - ay) * ey) / (ex * ex + ey * ey)))
+        best = min(best, math.hypot(x - ax - t * ex, y - ay - t * ey))
+    return best
+
+
+def _weight(seg, x, y):
+    """1 inside the segment's polygon, easing to 0 over `blend` px outside it."""
+    if _inside(seg["poly"], x, y):
+        return 1.0
+    t = 1 - _distance(seg["poly"], x, y) / max(1.0, seg.get("blend", 0))
+    return 0.0 if t <= 0 else t * t * (3 - 2 * t)
+
+
+def _segments(spec):
+    given = spec.get("water_flow")
+    return given.get("segments", []) if isinstance(given, dict) else []
+
+
 def flow_field(raw, cols, rows, x0, y0, spec):
     """Flat [fx, fy, ...] for (cols + 1) x (rows + 1) corners of the cell grid whose top left lies at game px (x0, y0)."""
     coarse = raw.resize((raw.width // STEP, raw.height // STEP), Image.Resampling.BOX)
     px = coarse.load()
     guide = _guide(coarse, spec)
+    segments = _segments(spec)
     reach = REACH // STEP
     flow = []
     for j in range(rows + 1):
@@ -66,27 +108,43 @@ def flow_field(raw, cols, rows, x0, y0, spec):
                     ax, ay = -ax, -ay
                 vx, vy = strength * ax + (1 - strength) * guide[0], strength * ay + (1 - strength) * guide[1]
             length = math.hypot(vx, vy) or 1
-            flow += [round(vx / length, 2), round(vy / length, 2)]
+            vx, vy, pace = vx / length, vy / length, 1.0
+            for seg in segments:
+                w = _weight(seg, x0 + i * CELL, y0 + j * CELL)
+                if w > 0:
+                    sx_, sy_ = seg["dir"]
+                    sl = math.hypot(sx_, sy_) or 1
+                    vx, vy = vx * (1 - w) + sx_ / sl * w, vy * (1 - w) + sy_ / sl * w
+                    pace = pace * (1 - w) + seg["speed"] * w
+                    length = math.hypot(vx, vy) or 1
+                    vx, vy = vx / length, vy / length
+            k = min(1.0, pace / SPEED_MAX)
+            flow += [round(vx * k, 3), round(vy * k, 3)]
     return flow
 
 
-def water_mask_game(scene, game, still):
-    """(mask L at game size, raw mask before the still parts are taken out). `still`: L mask at game size of what must not move."""
+def water_mask_game(scene, game, still, fixed=None):
+    """(mask L at game size, raw mask before the still parts are taken out). `still`: L mask at game size of what must not move
+    (decks and their water shadow); `fixed`: the baked shadows, of which only the dark cores stay still (a bank's soft shadow on
+    the water moves with it, or the lobe it falls on would stand still)."""
     spec = scene.data["walk"]
-    zone = terrain_grid.polygon_mask(game, spec["water"]).filter(ImageFilter.MaxFilter(25))
+    zone = terrain_grid.polygon_mask(game, spec["water"]).filter(ImageFilter.MaxFilter(GROW))
     painted = light.water_mask(scene.ground, scene.data["light"]["water_blue_over_red"]).resize(game, Image.Resampling.BOX)
     closed = painted.point(lambda v: 255 if v > 100 else 0).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.MinFilter(9))
     raw = ImageChops.multiply(closed, zone)
-    kept = ImageChops.multiply(raw, ImageChops.invert(still.point(lambda v: 255 if v > 14 else 0).filter(ImageFilter.MaxFilter(5))))
+    stay = still.point(lambda v: 255 if v > 14 else 0)
+    if fixed is not None:
+        stay = ImageChops.lighter(stay, fixed.point(lambda v: 255 if v > FIXED_MIN else 0))
+    kept = ImageChops.multiply(raw, ImageChops.invert(stay.filter(ImageFilter.MaxFilter(5))))
     soft = kept.filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(2.5))
     return soft.point(lambda v: max(0, min(255, (v - 90) * 255 // 110))), raw
 
 
-def water_layer(scene, ground, still):
-    """(RGBA picture of the water, pack entry) from the finished game-size ground and the still-mask; None when the profile has no water."""
+def water_layer(scene, ground, still, fixed=None):
+    """(RGBA picture of the water, pack entry) from the finished game-size ground, the still-mask and the baked shadows; None when the profile has no water."""
     if not scene.data["walk"].get("water"):
         return None
-    mask, raw = water_mask_game(scene, ground.size, still)
+    mask, raw = water_mask_game(scene, ground.size, still, fixed)
     box = mask.point(lambda v: 255 if v > 8 else 0).getbbox()
     if box is None:
         return None

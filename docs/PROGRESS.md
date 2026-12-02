@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-12-02 — Map 2D U6: camera trong phạm vi map, thác chảy (7,5 CHƯA ĐẠT)
+✅ Theo góp ý chủ dự án: camera dừng khi khung chạm mép map, bỏ cảnh rìa kéo dãn (khung rộng hơn map thì nền tối, chuyển mềm); thác chảy xuống, có bọt ở chân; thùy tây ao có sóng; nhiều tán chồng nhau mờ thêm để thấy đội; nhãn cổng nguyên chữ ở mép. Electron high cắm sạc 144 fps, chậm nhất 8,0 ms (C8 đạt). `npm run check` 226 / 2826.
+⚠️ C7 trình duyệt 27,6–34,8 ms (ngưỡng 25) ở 5/5 lượt riêng, do HUD vẽ lại khi bắt đầu đi (`adventureUi.ts`), U6 không nặng hơn U5i. Tóc đội trưởng bị cắt 5 px ở hàng đi được cao nhất. Nhãn cổng đè lên heo ở mép phải. Rừng Sâu 2D là chuẩn cho mọi map Adventure (`docs/maps/MAP_2D_LESSONS.md` §1).
+👉 Chủ dự án xem lại trong game; quyết có mở `walker.ts` / `maps.json` và `adventureUi.ts` để sửa hai lỗi đầu không.
+
 ### 2026-12-01 — Map 2D: Rừng Sâu chơi trọn trong game sau cờ dev (U5f–U5i, G3 tạm đạt)
 ✅ `?dev&m2d` (trình duyệt) và `npm run dev:desktop -- --m2d` (Electron) vẽ Rừng Sâu bằng gói 2D nhiều lớp: quái / nhãn / gợi ý từ trạng thái game (U5g), nước suối chảy bằng code (U5g2, 8,0), rương / cổng / lối ra / portal / khu ẩn theo game (U5h, 8,0), tải gói sớm khi mở khu Adventure (vào map 0,34–0,42 s). `npm run check` 224 / 2808. Save, content/, bản đóng gói không đổi.
 ⚠️ U5i 7,5 CHƯA ĐẠT: khung chậm nhất khi bắt đầu đi 27,8 ms (RTX, ngưỡng 25; chuỗi việc game dồn một khung); FPS Electron GPU rời bị khóa 30 fps vì máy chạy pin. Viền dư kéo dãn lộ vệt ở mép; thùy tây ao đứng yên; art tạm (ASSET_TODO).

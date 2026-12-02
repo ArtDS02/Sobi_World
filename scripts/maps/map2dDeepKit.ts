@@ -18,7 +18,7 @@ export interface Box { left: number; top: number; right: number; bottom: number 
 
 export const gameState = (page: Page) => page.evaluate('window.map2dGame.state()') as Promise<Map2dState>;
 export const hasHook = (page: Page) => page.evaluate('typeof window.map2dGame !== "undefined"') as Promise<boolean>;
-export const placeAt = (page: Page, p: Point) => page.evaluate(`window.map2dGame.place(${p.x}, ${p.y})`);
+export const placeAt = (page: Page, p: Point, facing?: 'up' | 'down' | 'left' | 'right') => page.evaluate(`window.map2dGame.place(${p.x}, ${p.y}, ${facing ? `'${facing}'` : 'undefined'})`);
 export const overview = (page: Page, on: boolean, zoom?: number) => page.evaluate(`window.map2dGame.overview(${on}, ${zoom ?? 'undefined'})`);
 
 /** The checked pack, the content map it draws and the folder it lies in on disk. */

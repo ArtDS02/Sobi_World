@@ -2,7 +2,7 @@
 // --out <dir> --gpu` plays the Deep Forest drawn by the layered 2D map (src/areas/adventure/scene/map2d/, flag ?dev&m2d) in the
 // real game on the Vite dev server (`UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort`; ANIM_GPU=high | low). Review points
 // are computed from maps.json and the pack (map2dDeepKit.ts). It prints PASS / FAIL per step with its numbers and the GPU adapter;
-// a FAIL or a page error exits 1. `--steps p1,p2p3,p13,battle,edges,leave,noflag,fps,foes,water,state` runs some of them (default all);
+// a FAIL or a page error exits 1. `--steps p1,p2p3,p13,battle,edges,leave,noflag,fps,foes,water,fall,state` runs some of them (default all);
 // `--fpsOnly` = `--steps perf` (the frame rate at every review point); `--cdp <port>` plays the same steps on the window of
 // `npm run dev:desktop -- --m2d --remote-debugging-port=<port>` (map2dElectronDeep.ts starts it) with `--userData <its userData>`; `--loadMs <ms>` gives a slow machine longer per page load. Later units add their steps to STEPS.
 // It only ever edits the throw-away save of the folder given (never a player's).
@@ -18,6 +18,7 @@ import { DEEP, gameState, hasHook, loadDeep, overview, placeAt, pointsOf, type D
 import { MAPS } from '../../src/areas/adventure/logic/config/content';
 import { foeStep } from './map2dFoeStep';
 import { waterStep } from './map2dWaterStep';
+import { fallStep } from './map2dFallStep';
 import { stateStep } from './map2dStateStep';
 import { edgeStep } from './map2dEdgeStep';
 import { resetDeep } from './map2dStateKit';
@@ -220,13 +221,16 @@ const foes: Step = (ctx) =>
 const water: Step = (ctx) =>
   waterStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: () => deepPage(ctx), picture: (page, name) => picture(ctx, page, name), hud }, ctx.gpu);
 
+const fall: Step = (ctx) =>
+  fallStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: () => deepPage(ctx), picture: (page, name) => picture(ctx, page, name), hud }, ctx.gpu);
+
 const state: Step = (ctx) =>
   stateStep({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: (tile, facing) => deepPage(ctx, tile, facing), closeSession: () => closeSession(ctx), picture: (page, name) => picture(ctx, page, name), ready, hud });
 
 const accept = (ctx: Ctx): AcceptApi => ({ env: ctx.env, deep: ctx.deep, report: ctx.report, page: (tile, facing) => deepPage(ctx, tile, facing), closeSession: () => closeSession(ctx), picture: (page, name) => picture(ctx, page, name), hud });
 
 const STEPS: Record<string, Step> = {
-  p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes, water, state,
+  p1, p2p3, p13, battle, edges, leave, noflag, fps: rate, foes, water, fall, state,
   p11: (ctx) => p11Step(accept(ctx)), dense: (ctx) => denseStep(accept(ctx)), walk: (ctx) => walkStep(accept(ctx)), gray: (ctx) => greyStep(accept(ctx)), save: (ctx) => saveStep(accept(ctx)),
   perf: (ctx) => perfStep(accept(ctx), ctx.gpu, CDP !== '', CDP !== ''), cycles: (ctx) => cyclesStep(accept(ctx), { cdp: CDP !== '' }), classicwalk: (ctx) => classicWalkStep(accept(ctx), ORIGIN),
 };

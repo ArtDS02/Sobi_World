@@ -15,6 +15,7 @@ import { bestWindow, exposure, flowLine, kymograph } from './map2dWaterLook';
 export const FRAMES = 16;
 export const GAP_MS = 250;
 export const AREA = { x0: 250, x1: 1340, y0: 120, y1: 800 };
+export type Area = typeof AREA;
 const SIZE = 300;
 const KYMO_PX = 260;
 
@@ -30,22 +31,60 @@ const luma = (img: PNG, x: number, y: number) => {
 };
 
 /** The shift (screen px) of the moving part of frame `b` against frame `a` that matches best, over the pixels of `pts`. */
-function movement(a: Float32Array, b: Float32Array, w: number, pts: [number, number][]) {
-  let best = { dx: 0, dy: 0, sad: Infinity };
-  for (let dy = -20; dy <= 20; dy += 1)
-    for (let dx = -20; dx <= 20; dx += 1) {
-      let sad = 0;
-      for (const [x, y] of pts) sad += Math.abs(b[y * w + x]! - a[(y - dy) * w + (x - dx)]!);
-      if (sad < best.sad) best = { dx, dy, sad };
-    }
-  return best;
+function movement(a: Float32Array, b: Float32Array, w: number, pts: [number, number][], reach: number, normalised: boolean) {
+  const grid = (normalised ? nccGrid : sadGrid)(a, b, w, pts, reach);
+  return { ...bestOf(grid, reach), grid };
 }
 
-export interface StripPlace { tag: string; state: Map2dState; mask: StripMask; skip: Skip }
+/** The sum of absolute differences for every shift in [-reach, reach]^2 (row by row, dy then dx). */
+function sadGrid(a: Float32Array, b: Float32Array, w: number, pts: [number, number][], reach: number): Float64Array {
+  const side = 2 * reach + 1;
+  const grid = new Float64Array(side * side);
+  for (let dy = -reach; dy <= reach; dy += 1)
+    for (let dx = -reach; dx <= reach; dx += 1) {
+      let sad = 0;
+      for (const [x, y] of pts) sad += Math.abs(b[y * w + x]! - a[(y - dy) * w + (x - dx)]!);
+      grid[(dy + reach) * side + dx + reach] = sad;
+    }
+  return grid;
+}
+
+/** 1 - the normalised cross-correlation for every shift (a plain difference favours shifts onto calm water; this does not). */
+function nccGrid(a: Float32Array, b: Float32Array, w: number, pts: [number, number][], reach: number): Float64Array {
+  const side = 2 * reach + 1;
+  const grid = new Float64Array(side * side);
+  for (let dy = -reach; dy <= reach; dy += 1)
+    for (let dx = -reach; dx <= reach; dx += 1) {
+      let [ab, aa, bb] = [0, 1e-9, 1e-9];
+      for (const [x, y] of pts) {
+        const [p, q] = [a[(y - dy) * w + (x - dx)]!, b[y * w + x]!];
+        ab += p * q;
+        aa += p * p;
+        bb += q * q;
+      }
+      grid[(dy + reach) * side + dx + reach] = 1 - ab / Math.sqrt(aa * bb);
+    }
+  return grid;
+}
+
+function bestOf(grid: Float64Array, reach: number) {
+  const side = 2 * reach + 1;
+  let at = 0;
+  grid.forEach((v, i) => {
+    if (v < grid[at]!) at = i;
+  });
+  return { dx: (at % side) - reach, dy: Math.floor(at / side) - reach };
+}
+
+/** `area`: the screen rectangle the strip reads (default AREA); `reach`: the largest shift (screen px per frame) looked for (default 20, a fall runs further);
+ * `pooled`: the matching is by normalised correlation and the mean shift is the one best matching ALL pairs at once
+ * (long streaks make a single pair's best shift along them a toss-up). */
+export interface StripPlace { tag: string; state: Map2dState; mask: StripMask; skip: Skip; area?: Area; reach?: number; pooled?: boolean }
 
 /** The strip at the place the game shows now (water and the rest held by the caller's hooks). */
 export async function strip(deep: Deep, out: string, place: StripPlace, shoot: (ms: number, name: string) => Promise<Buffer>, diff: Diff) {
   const { tag, state, mask, skip } = place;
+  const area = place.area ?? AREA;
   const name = (k: string) => `water_${tag}_${k}`;
   const frames: PNG[] = [];
   for (let k = 0; k < FRAMES; k += 1) frames.push(PNG.sync.read(await shoot(k * GAP_MS, name(String(k).padStart(2, '0')))));
@@ -54,8 +93,8 @@ export async function strip(deep: Deep, out: string, place: StripPlace, shoot: (
   const jumps = [...frames.slice(1).map((f, k) => diff(frames[k]!, f)), diff(lastGap, wrapped)];
   const wrap = diff(frames[0]!, wrapped);
   const inside: [number, number][] = [];
-  for (let y = AREA.y0 + 24; y < AREA.y1 - 24; y += 3)
-    for (let x = AREA.x0 + 24; x < AREA.x1 - 24; x += 3) {
+  for (let y = area.y0 + 24; y < area.y1 - 24; y += 3)
+    for (let x = area.x0 + 24; x < area.x1 - 24; x += 3) {
       const w = world(state, x, y);
       if (mask.inside(w.x, w.y) && !skip(w.x, w.y)) inside.push([x, y]);
     }
@@ -77,10 +116,17 @@ export async function strip(deep: Deep, out: string, place: StripPlace, shoot: (
     ex += v.x / Math.max(1, inside.length);
     ey += v.y / Math.max(1, inside.length);
   }
-  const pts = inside.filter((_, i) => i % 3 === 0).slice(0, 3000);
-  const along = residual.slice(0, FRAMES - 1).map((r, k) => movement(r, residual[k + 1]!, width, pts));
+  // A small stretch of water (a fall) is read whole; a wide one is sampled.
+  const pts = (inside.length > 4500 ? inside.filter((_, i) => i % 3 === 0) : inside).slice(0, 3000);
+  const along = residual.slice(0, FRAMES - 1).map((r, k) => movement(r, residual[k + 1]!, width, pts, place.reach ?? 20, place.pooled === true));
   const agree = along.filter((m) => m.dx * ex + m.dy * ey > 0).length;
-  const [mx, my] = [along.reduce((n, m) => n + m.dx, 0) / along.length, along.reduce((n, m) => n + m.dy, 0) / along.length];
+  let [mx, my] = [along.reduce((n, m) => n + m.dx, 0) / along.length, along.reduce((n, m) => n + m.dy, 0) / along.length];
+  if (place.pooled) {
+    const reach = place.reach ?? 20;
+    const total = new Float64Array(along[0]!.grid.length);
+    for (const m of along) m.grid.forEach((v, i) => (total[i]! += v));
+    ({ dx: mx, dy: my } = bestOf(total, reach));
+  }
 
   // The window where the water fills most of the picture: the contact sheet, the long exposure, the kymograph.
   const { x0, y0 } = bestWindow(inside, width, height, SIZE);
@@ -101,6 +147,7 @@ export async function strip(deep: Deep, out: string, place: StripPlace, shoot: (
   const typical = [...jumps].sort((p, q) => p - q)[Math.floor(jumps.length / 2)]!;
   const cos = (mx * ex + my * ey) / Math.max(1e-6, Math.hypot(mx, my) * Math.hypot(ex, ey));
   return {
+    frames,
     pass: FRAMES >= 12 && wrap <= 0.003 && Math.max(...jumps) <= 2.5 * typical && agree >= Math.ceil(0.7 * along.length),
     detail: {
       frames: FRAMES, gapMs: GAP_MS, loopMs: LOOP_MS, expectedFlow: [round(ex, 2), round(ey, 2)], meanShiftPx: [round(mx, 2), round(my, 2)], cosToFlow: round(cos, 2),

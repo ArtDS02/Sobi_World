@@ -13,6 +13,16 @@
 
 export const LOOP_MS = 8000;
 
+/** The pace a flow vector of length 1 stands for (the stream's own pace is 1, so its vectors are 1 / SPEED_MAX long, a fall's longer).
+ * The same number as SPEED_MAX in scripts/art/map2d/water.py, which writes the pack's flow. */
+export const SPEED_MAX = 2;
+
+/** The pace (1 = the stream's own) a flow vector carries by its length; a vector with none (nothing there) is the stream's pace. */
+export const paceOf = (fx: number, fy: number): number => {
+  const len = Math.hypot(fx, fy);
+  return len > 0.001 ? len * SPEED_MAX : 1;
+};
+
 /** The painting's slide: cycles per loop, px travelled per cycle, scale (px) of the noise that shifts the cycle per place, wobble. */
 /** `meanPx`: how far round a point the view reads the painting's local mean (it keeps the contrast of the cross-fade there). */
 export const SLIDE = { cycles: 6, travelPx: 36, phaseScale: 190, phaseSeed: 5.3, warpPx: 2.4, warpScale: 34, meanPx: 6 } as const;
@@ -104,19 +114,19 @@ export function turn(fx: number, fy: number, deg: number): { x: number; y: numbe
   return { x: fx * Math.cos(r) - fy * Math.sin(r), y: fx * Math.sin(r) + fy * Math.cos(r) };
 }
 
-/** The painting's slide at a point of the stream picture: where the two copies are read (px, before the wobble) and a's weight. */
-export function slideAt(x: number, y: number, fx: number, fy: number, timeMs: number) {
+/** The painting's slide at a point of the stream picture: where the two copies are read (px, before the wobble) and a's weight. `pace`: 1 = the stream's own. */
+export function slideAt(x: number, y: number, fx: number, fy: number, timeMs: number, pace = 1) {
   const { a, b, wa } = cycle(loopPhase(timeMs), SLIDE.cycles, noise(x / SLIDE.phaseScale + SLIDE.phaseSeed, y / SLIDE.phaseScale + SLIDE.phaseSeed));
-  const at = (p: number) => ({ x: x - fx * SLIDE.travelPx * (p - 0.5), y: y - fy * SLIDE.travelPx * (p - 0.5) });
+  const at = (p: number) => ({ x: x - fx * SLIDE.travelPx * pace * (p - 0.5), y: y - fy * SLIDE.travelPx * pace * (p - 0.5) });
   return { a: at(a), b: at(b), wa };
 }
 
 /** One ripple layer at a point: the glint it adds, its shading, and its raw values (copies a and b, a's weight) for the edge. */
-export function rippleAt(x: number, y: number, fx: number, fy: number, timeMs: number, layer: RippleLayer) {
+export function rippleAt(x: number, y: number, fx: number, fy: number, timeMs: number, layer: RippleLayer, pace = 1) {
   const d = turn(fx, fy, layer.turnDeg);
   const s = layer.seed;
   const { a, b, wa } = cycle(loopPhase(timeMs), layer.cycles, noise(x / RIPPLE_PHASE_SCALE + s, y / RIPPLE_PHASE_SCALE - s));
-  const at = (p: number) => streak((x - d.x * layer.travelPx * (p - 0.5)) / layer.scale, (y - d.y * layer.travelPx * (p - 0.5)) / layer.scale, d.x, d.y, layer.stretch);
+  const at = (p: number) => streak((x - d.x * layer.travelPx * pace * (p - 0.5)) / layer.scale, (y - d.y * layer.travelPx * pace * (p - 0.5)) / layer.scale, d.x, d.y, layer.stretch * pace);
   const [va, vb] = [at(a), at(b)];
   const wb = 1 - wa;
   return {
@@ -129,10 +139,10 @@ export function rippleAt(x: number, y: number, fx: number, fy: number, timeMs: n
 }
 
 /** The ripples at a point away from any edge: the glint added (0..GLINT_MAX) and the shading (± share of the colour). */
-export function waterAt(x: number, y: number, fx: number, fy: number, timeMs: number): { glint: number; shade: number } {
+export function waterAt(x: number, y: number, fx: number, fy: number, timeMs: number, pace = 1): { glint: number; shade: number } {
   let [glint, shade] = [0, 0];
   for (const layer of RIPPLES) {
-    const r = rippleAt(x, y, fx, fy, timeMs, layer);
+    const r = rippleAt(x, y, fx, fy, timeMs, layer, pace);
     glint += r.glint;
     shade += r.shade;
   }
