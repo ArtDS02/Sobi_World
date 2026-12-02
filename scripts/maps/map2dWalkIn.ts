@@ -2,7 +2,7 @@
 // walks: the party is put down on a way to the spot that its feet can walk, far enough off for the whole line of followers to trail
 // on it, and goes there with the keys (`place` alone lays the followers out in a line of its own, on trees or past the picture).
 // `bodiesOut` measures every member's whole body against the canvas, not the point between its feet. `topScan` goes over every
-// spot that can be reached on the map and says how far a standing leader's head would rise past the picture's top.
+// spot that can be reached on the map and says how far a standing leader's head would rise past the picture's top if it were not held below it.
 import type { Page } from '@playwright/test';
 import { canStand } from '../../src/systems/character';
 import { MAPS, type AreaMap } from '../../src/areas/adventure/logic/config/content';
@@ -112,14 +112,15 @@ export function bodiesOut(s: Map2dState) {
     const left = (p.x - HALF[kind] - s.view.x) * k;
     const right = (p.x + HALF[kind] - s.view.x) * k;
     const bottom = (p.y + FEET[kind] - s.view.y) * k;
-    const top = bottom - tall * k;
+    // The leader's picture is held below the map's top edge (walker.ts keepBelow): its own drawn top counts, not a guess from its feet.
+    const top = kind === 'leader' ? (s.leaderTop - s.view.y) * k : bottom - tall * k;
     return { who: p.who, left: -left, top: -top, right: right - s.view.width, bottom: bottom - s.view.height };
   });
   const out = rows.map((r) => ({ who: r.who, px: Math.round(Math.max(0, r.left, r.top, r.right, r.bottom) * 10) / 10 }));
   return { inside: out.every((o) => o.px === 0), out };
 }
 
-/** Every spot the leader's feet can reach from the spawn with all gates open (10 px grid): where its head would pass the picture's top, and by how much. */
+/** Every spot the leader's feet can reach from the spawn with all gates open (10 px grid): where its head would pass the picture's top were it not held below it (walker.ts keepBelow), and by how much. */
 export function topScan(map: AreaMap = MAPS.map_forest_deep!) {
   const open = new Set(map.gates.map((g) => g.id));
   const ground = walkableOf(map, open);
@@ -139,5 +140,5 @@ export function topScan(map: AreaMap = MAPS.map_forest_deep!) {
     }
   }
   const xs = over.map((o) => o.x);
-  return { reachable: queue.length, headPastTheTop: over.length, worstPx: Math.round(Math.max(0, ...over.map((o) => o.px)) * 10) / 10, xFrom: xs.length ? Math.min(...xs) : null, xTo: xs.length ? Math.max(...xs) : null, lowestY: Math.min(...queue.map((q) => q.y)) };
+  return { reachable: queue.length, spotsHeldDown: over.length, worstPx: Math.round(Math.max(0, ...over.map((o) => o.px)) * 10) / 10, xFrom: xs.length ? Math.min(...xs) : null, xTo: xs.length ? Math.max(...xs) : null, lowestY: Math.min(...queue.map((q) => q.y)) };
 }

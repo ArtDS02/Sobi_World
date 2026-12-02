@@ -42,6 +42,47 @@ export function patch(host: HTMLElement, next: HTMLElement | null) {
   const markup = next.outerHTML;
   const last = drawn.get(host);
   if (prev && (last && last.node === prev ? last.markup : prev.outerHTML) === markup) return;
-  host.replaceChildren(next);
-  drawn.set(host, { node: next, markup });
+  const kept = prev && last?.node === prev && last.markup !== markup && samePart(prev, next) ? prev : null;
+  if (kept) patchParts(kept, next);
+  else host.replaceChildren(next);
+  drawn.set(host, { node: kept ?? next, markup });
+}
+
+/** How many items at the start and at the end of two lists are the same (the two runs never overlap). */
+export function sameEnds<T>(a: readonly T[], b: readonly T[], same: (x: T, y: T) => boolean): { head: number; tail: number } {
+  const most = Math.min(a.length, b.length);
+  let head = 0;
+  while (head < most && same(a[head]!, b[head]!)) head += 1;
+  let tail = 0;
+  while (tail < most - head && same(a[a.length - 1 - tail]!, b[b.length - 1 - tail]!)) tail += 1;
+  return { head, tail };
+}
+
+/** Two elements marked `data-parts` with the same tag and attributes: only what differs inside them is replaced. */
+const samePart = (a: Node, b: Node): boolean =>
+  a instanceof HTMLElement && b instanceof HTMLElement && a.dataset.parts !== undefined && a.cloneNode(false).isEqualNode(b.cloneNode(false));
+
+/**
+ * Redraws an element marked `data-parts` child by child: a child whose markup is unchanged stays on screen (nothing of it is laid out
+ * or painted again), the others are replaced whole. A kept child keeps its old listeners, so mark only a layer whose children's
+ * handlers depend on nothing but their markup (the same rule `patch` has for a whole view).
+ */
+function patchParts(shown: Element, next: Element) {
+  const a = [...shown.childNodes];
+  const b = [...next.childNodes];
+  const { head, tail } = sameEnds<Node>(a, b, (x, y) => x.isEqualNode(y));
+  const old = a.slice(head, a.length - tail);
+  const fresh = b.slice(head, b.length - tail);
+  if (old.length === fresh.length) {
+    old.forEach((o, i) => {
+      const f = fresh[i]!;
+      if (o.isEqualNode(f)) return;
+      if (samePart(o, f)) patchParts(o as Element, f as Element);
+      else o.replaceWith(f);
+    });
+    return;
+  }
+  const before = a[a.length - tail] ?? null;
+  for (const o of old) o.remove();
+  for (const f of fresh) shown.insertBefore(f, before);
 }

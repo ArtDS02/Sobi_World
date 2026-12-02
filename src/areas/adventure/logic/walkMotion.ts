@@ -70,6 +70,12 @@ export function leaderBob(steps: number, vertical: boolean): BodyBob {
   return { lift: lift * BOB_PX, sy: 1 - SQUASH_SHARE * (1 - lift), rot: Math.sin(steps * Math.PI) * (vertical ? 3 : 1.5) };
 }
 
+/** Where a picture `tall` px high stands so that its head stays below `top` (null: anywhere); it is moved down, never made smaller. */
+export const keptFeet = (feetY: number, tall: number, top: number | null): number => (top === null ? feetY : Math.max(feetY, top + tall));
+
+/** How much of the bob's lift is left for a picture standing at `feetY` (from keptFeet) under `top`. */
+export const keptLift = (lift: number, feetY: number, tall: number, top: number | null): number => (top === null ? lift : Math.min(lift, Math.max(0, feetY - tall - top)));
+
 export type Face = 'up' | 'down' | 'left' | 'right';
 
 export interface FaceState {

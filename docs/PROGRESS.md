@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-12-02 — Map 2D U7: tóc đội trưởng, HUD khám phá vẽ lại từng mảnh (reviewer 8,5)
+✅ Chủ dự án cho mở file ngoài phạm vi 2D. Hình đội trưởng giữ dưới mép trên map (`walker.ts`, chỉ bản 2D); HUD khám phá chỉ vẽ lại mảnh đổi (`src/ui/dom.ts` `data-parts`, `exploreView.ts`; dùng cho mọi map Adventure). C7 trình duyệt chạy riêng 7/7 đạt, 13,6–20,9 ms (trước 27,6–34,8). Electron high cắm sạc C8 đạt, chậm nhất 13,8 ms. `npm run check` 227 / 2831, e2e Adventure 2/2.
+⚠️ C7 trong lượt chạy đủ bộ vẫn FAIL: một khung 48,5 ms ở P10 (nghi dọn bộ nhớ, chưa trace); chấm hiệu năng đúng chữ thì tổng 7,0. Ở góc trên trái heo che đội trưởng; nhãn cổng đè lên heo ở mép phải.
+👉 Chủ dự án xem lại trong game, cho điểm cuối.
+
 ### 2026-12-02 — Map 2D U6: camera trong phạm vi map, thác chảy (7,5 CHƯA ĐẠT)
 ✅ Theo góp ý chủ dự án: camera dừng khi khung chạm mép map, bỏ cảnh rìa kéo dãn (khung rộng hơn map thì nền tối, chuyển mềm); thác chảy xuống, có bọt ở chân; thùy tây ao có sóng; nhiều tán chồng nhau mờ thêm để thấy đội; nhãn cổng nguyên chữ ở mép. Electron high cắm sạc 144 fps, chậm nhất 8,0 ms (C8 đạt). `npm run check` 226 / 2826.
 ⚠️ C7 trình duyệt 27,6–34,8 ms (ngưỡng 25) ở 5/5 lượt riêng, do HUD vẽ lại khi bắt đầu đi (`adventureUi.ts`), U6 không nặng hơn U5i. Tóc đội trưởng bị cắt 5 px ở hàng đi được cao nhất. Nhãn cổng đè lên heo ở mép phải. Rừng Sâu 2D là chuẩn cho mọi map Adventure (`docs/maps/MAP_2D_LESSONS.md` §1).

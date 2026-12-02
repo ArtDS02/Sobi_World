@@ -44,8 +44,8 @@ export interface Map2dState {
   loadParts: { decodeMs: number; uploadMs: number; fetchMs: number };
   /** Alpha masks still to warm (0: all in). */
   warmLeft: number;
-  x: number;
-  y: number;
+  /** The leader's feet, and the top of its picture as it is drawn (game px). */
+  x: number; y: number; leaderTop: number;
   faded: string[];
   fadedKeys: string[];
   /** The camera: the world point at the stage's top left, the zoom and where the stage's canvas lies on the page. */
@@ -193,6 +193,7 @@ export class Map2dRenderer implements MapRenderer {
     const t0 = performance.now();
     const reads0 = view.maskReads;
     const pos = walker.position;
+    walker.keepBelow(0);
     if (this.whole) {
       const { width, height } = this.pack;
       const zoom = this.wholeZoom ?? Math.min(this.scene.scale.width / width, this.scene.scale.height / height);
@@ -264,6 +265,7 @@ export class Map2dRenderer implements MapRenderer {
     this.objects = null;
     this.map = null;
     this.whole = false;
+    this.walker.keepBelow(null);
     removePackTextures(this.scene.textures);
   }
 
@@ -286,8 +288,7 @@ export class Map2dRenderer implements MapRenderer {
       buildMs: this.buildMs,
       loadParts: this.loadParts,
       warmLeft: this.warmLeft,
-      x: this.walker.position.x,
-      y: this.walker.position.y,
+      x: this.walker.position.x, y: this.walker.position.y, leaderTop: this.walker.leaderTop,
       faded: faded.map((p) => p.file ?? p.key),
       fadedKeys: faded.map((p) => p.key),
       view: { x: cam.worldView.x, y: cam.worldView.y, zoom: cam.zoom, left: canvas.left, top: canvas.top, width: canvas.width, height: canvas.height },

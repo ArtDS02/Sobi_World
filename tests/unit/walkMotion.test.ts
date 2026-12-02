@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  FACING_HOLD_MS, FPS_MAX, FPS_MIN, approachVelocity, followerBob, followerFlip, frameRate, leaderBob, pickFace, snapToPixel, stepLift, unitOf, type FaceState,
+  FACING_HOLD_MS, FPS_MAX, FPS_MIN, approachVelocity, followerBob, followerFlip, frameRate, keptFeet, keptLift, leaderBob, pickFace, snapToPixel, stepLift, unitOf, type FaceState,
 } from '../../src/areas/adventure/logic/walkMotion';
 
 const run = (target: { x: number; y: number }, from = { x: 0, y: 0 }, ms = 0, dt = 16) => {
@@ -92,5 +92,19 @@ describe('followers (ANIM-093)', () => {
     expect(followerFlip({ x: 100, y: 0 }, { x: 90, y: 0 }, false)).toBe(true);
     expect(followerFlip({ x: 100, y: 0 }, { x: 110, y: 0 }, true)).toBe(false);
     expect(followerFlip({ x: 100, y: 0 }, { x: 100.2, y: 0 }, true)).toBe(true);
+  });
+});
+
+describe('a head kept below the top of the map', () => {
+  it('moves the picture down only as far as needed', () => {
+    expect(keptFeet(94, 101, 0)).toBe(101);
+    expect(keptFeet(150, 101, 0)).toBe(150);
+    expect(keptFeet(94, 101, null)).toBe(94);
+  });
+  it('leaves only the lift that fits', () => {
+    expect(keptLift(5, 101, 101, 0)).toBe(0);
+    expect(keptLift(5, 104, 101, 0)).toBe(3);
+    expect(keptLift(5, 150, 101, 0)).toBe(5);
+    expect(keptLift(5, 94, 101, null)).toBe(5);
   });
 });

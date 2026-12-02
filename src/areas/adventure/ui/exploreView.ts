@@ -42,13 +42,14 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
   const lore = v.event;
   return el(
     'div',
-    { class: 'adventure-explore' },
+    // Walking changes the hint and the area's share all the time: only those pieces are drawn again, not the team's pictures (dom.ts patch).
+    { class: 'adventure-explore', data: { parts: '' } },
     el(
       'div',
-      { class: 'adventure-explore__top' },
+      { class: 'adventure-explore__top', data: { parts: '' } },
       el(
         'div',
-        { class: 'adventure-explore__team' },
+        { class: 'adventure-explore__team', data: { parts: '' } },
         ...v.team.map(memberBar),
       ),
       el(

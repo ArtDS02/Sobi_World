@@ -98,7 +98,7 @@ async function wordsClear(page: Page, s: Map2dState, deep: Deep) {
 
 /**
  * The highest the party can go on this map: the pocket behind the vines, walked up against its wall. The camera stops at the picture's
- * top (the owner's rule), so a head that reaches past it is cut by that much; `topScan` says where and how far over the whole map.
+ * top (the owner's rule), so the leader's picture is held below it (walker.ts keepBelow); `topScan` says where and how far over the whole map.
  */
 async function topMost(api: EdgeApi, page: Page) {
   const { map } = api.deep;
@@ -108,7 +108,7 @@ async function topMost(api: EdgeApi, page: Page) {
   const s = await gameState(page);
   await api.picture(page, 'edge_top_most');
   const body = bodiesOut(s);
-  api.report('U6a_top_most', body.inside, { party: [Math.round(s.x), Math.round(s.y)], bodyPastTheCanvasPx: body.out, wholeMap: topScan(map) });
+  api.report('U6a_top_most', body.inside, { party: [Math.round(s.x), Math.round(s.y)], leaderTop: round(s.leaderTop, 2), bodyPastTheCanvasPx: body.out, wholeMap: topScan(map) });
 }
 
 /** The spot the first round's top_left picture was taken at: `place` lays the last follower under four crowns, where no one can walk. */

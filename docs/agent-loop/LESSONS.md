@@ -174,3 +174,5 @@ U6 3 vòng: 7,5 → 8,0 (Chỉ đạo không nhận) → 7,5, commit CHƯA ĐẠ
 3. **Gán nguyên nhân theo lần trước là sai**: v1, v2 ghi khung chậm là "GC như U5i"; trace cho thấy lượt chạy riêng là tiến trình GPU raster HUD, GC chỉ ở lượt đủ bộ. → Có khung chậm thì bắt trace ngay vòng đầu, so xen kẽ với commit trước trong worktree tạm, ghi mọi lượt.
 4. **Phiên đóng làm mất một vòng coder** (01/12 21:19): chạy lại đúng agent bằng SendMessage, tóm tắt trạng thái file trên đĩa, không mất phần đã làm.
 5. **Tên file nháp trùng phiên cũ** (`edit1.py`) bị chạy nhầm, may dừng ở assert. → File nháp đặt tiền tố đơn vị + vòng.
+6. **U7 (sửa ngay sau U6, Chỉ đạo làm trực tiếp)**: khung chậm lúc bắt đầu đi do `patch` thay cả HUD khi một dòng gợi ý đổi; `data-parts` trong `src/ui/dom.ts` chỉ vẽ lại mảnh đổi. Chứng minh bằng bật / tắt bản sửa xen giữa trên cùng máy (7/7 PASS so với 3/3 FAIL), không chỉ so với số cũ.
+7. **Quên cờ `--gpu` của `map2dDeep.ts`** thì Chrome dùng SwiftShader (4 fps). → Đọc dòng `GPU adapter` đầu log trước khi tin số; lượt sai để riêng, không tính.

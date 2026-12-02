@@ -5,7 +5,7 @@ import { stepCharacter, type Vec, type Walkable } from '../../../systems/charact
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { AB } from '../logic/config/content';
 import {
-  SETTLE_MS, FOLLOWER_EASE_MS, SQUASH_SHARE, approachVelocity, followerBob, followerFlip, frameRate, leaderBob, pickFace, snapToPixel, unitOf,
+  SETTLE_MS, FOLLOWER_EASE_MS, SQUASH_SHARE, approachVelocity, followerBob, followerFlip, frameRate, keptFeet, keptLift, leaderBob, pickFace, snapToPixel, unitOf,
   type BodyBob, type FaceState,
 } from '../logic/walkMotion';
 import type { Facing, ScenePos } from './sceneState';
@@ -40,6 +40,8 @@ export class Walker {
   private warp = 0;
   /** Whether the sprites are shown (a renderer that draws the party itself hides them). */
   private shown = true;
+  /** No head is drawn past this line (a renderer whose camera stops at the map's edge sets it); null: no limit. */
+  private top: number | null = null;
 
   constructor(private readonly scene: Phaser.Scene) {
     this.leader = scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, 1);
@@ -135,10 +137,11 @@ export class Walker {
       : { lift: 0, sy: 1, rot: 0 };
     const zoom = this.scene.cameras.main.zoom;
     const px = snapToPixel(this.pos.x, zoom);
-    const py = snapToPixel(this.pos.y + 6, zoom);
+    const py = keptFeet(snapToPixel(this.pos.y + 6, zoom), LEADER_HEIGHT, this.top);
+    const lift = keptLift(body.lift, py, LEADER_HEIGHT, this.top);
     this.leader.setDisplaySize(LEADER_HEIGHT * ratio, LEADER_HEIGHT);
-    this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setAngle(body.rot).setPosition(px, py - body.lift).setDepth(this.pos.y);
-    this.drawShadow(0, px, py, LEADER_HEIGHT * ratio * 0.7, body.lift, this.pos.y);
+    this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setAngle(body.rot).setPosition(px, py - lift).setDepth(this.pos.y);
+    this.drawShadow(0, px, py, LEADER_HEIGHT * ratio * 0.7, lift, this.pos.y);
     this.followers.forEach((img, i) => {
       const at = this.pointBehind((i + 1) * GAP);
       const ahead = this.pointBehind(i * GAP + 14);
@@ -196,6 +199,16 @@ export class Walker {
     this.leader.setVisible(on);
     for (const f of this.followers) f.setVisible(on);
     if (!on) for (const sh of this.shadows) sh.setVisible(false);
+  }
+
+  /** Keeps the leader's head below a line of the map (game px; null: no limit). Only the picture moves, never the spot it stands on. */
+  keepBelow(top: number | null) {
+    this.top = top;
+  }
+
+  /** The top of the leader's picture as it is drawn now (game px). */
+  get leaderTop(): number {
+    return this.leader.getTopCenter().y;
   }
 
   /** Where the followers stand now on the leader's trail (read-only; the same spots their sprites are drawn at), nearest first. */
