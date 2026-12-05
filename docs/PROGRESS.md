@@ -16,6 +16,10 @@
 
 ## Nhật ký
 
+### 2026-12-05 — Đại bản đồ Adventure (nháp) và trọn bộ mô tả art cho Codex
+✅ 14 map mặt đất xếp trên một lưới chung, lối ra hai map kề nhau trùng ô, sông và dung nham chạy tiếp; Rừng Sâu giữ nguyên, map dưới đất là tầng riêng (`docs/maps/atlas/`, `scripts/art/map2d/atlas.py`, `atlas_carve.py`, `blockout.py`; `scripts/maps/atlasCheck.ts`: không có lỗi mới). `MAP_2D_STANDARD` 1.2 thêm luật 12, LESSONS §6 thêm bài học lối đi lệch. Thư mục `art_inbox/.codex/tron-bo-adventure/` (ngoài git): chuẩn chung, 17 mô tả map + sơ đồ + `atlas.png`, bộ cảnh quan 4 khu cũ và vật dùng chung, 81 quái (bộ trận theo chuẩn 11 hành động của demo `combat-clip-demo`, dáng map), khu mới (tranh khóa phong cách, bộ cảnh quan, nền trận E/F), `PROMPT.md` chạy một lượt.
+👉 `content/adventure/maps.json` chưa đổi: bản nháp áp theo từng map khi dựng 2D. 23 map mới chưa có bố cục.
+
 ### 2026-12-05 — Chuẩn map 2D Adventure (mẫu Rừng Sâu)
 ✅ Gom luật cứng, hợp đồng map, nghiệm thu N1–N16 có số, quy trình, cách đo và danh sách soát vào `docs/maps/MAP_2D_STANDARD.md`; nối vào `CLAUDE.md`, `MAP_2D_LESSONS.md`, skill agent-loop, `docs/agent-loop/LESSONS.md` §12.
 👉 Map 2D sau phải đạt đủ N1–N16 rồi mới chấm điểm; không kém Rừng Sâu.

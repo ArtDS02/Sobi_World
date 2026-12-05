@@ -1,0 +1,327 @@
+{
+ "note": "Draft world atlas (docs/maps/atlas/README.md). Positions in tiles; surface maps only.",
+ "maps": {
+  "map_forest_hollow": {
+   "x": 0,
+   "y": 9,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_forest",
+   "name": "Thung Nấm",
+   "locked": false
+  },
+  "map_forest_falls": {
+   "x": 64,
+   "y": 5,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_forest",
+   "name": "Thác Rêu",
+   "locked": false
+  },
+  "map_forest_marsh": {
+   "x": 136,
+   "y": 0,
+   "cols": 80,
+   "rows": 45,
+   "zone": "zone_forest",
+   "name": "Đầm Sương",
+   "locked": false
+  },
+  "map_coast_beach": {
+   "x": 216,
+   "y": 0,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_coast",
+   "name": "Bãi Vỏ Sò",
+   "locked": false
+  },
+  "map_coast_reef": {
+   "x": 288,
+   "y": 0,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_coast",
+   "name": "Rạn San Hô",
+   "locked": false
+  },
+  "map_coast_cove": {
+   "x": 252,
+   "y": 40,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_coast",
+   "name": "Vịnh Đắm Tàu",
+   "locked": false
+  },
+  "map_forest_edge": {
+   "x": 0,
+   "y": 45,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_forest",
+   "name": "Bìa Rừng",
+   "locked": false
+  },
+  "map_forest_deep": {
+   "x": 64,
+   "y": 45,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_forest",
+   "name": "Rừng Sâu",
+   "locked": true
+  },
+  "map_forest_heart": {
+   "x": 128,
+   "y": 45,
+   "cols": 48,
+   "rows": 27,
+   "zone": "zone_forest",
+   "name": "Lõi Rừng",
+   "locked": false
+  },
+  "map_mountain_foot": {
+   "x": 176,
+   "y": 45,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_mountain",
+   "name": "Chân Núi",
+   "locked": false
+  },
+  "map_mountain_pass": {
+   "x": 176,
+   "y": 81,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_mountain",
+   "name": "Đèo Gió",
+   "locked": false
+  },
+  "map_mountain_peak": {
+   "x": 248,
+   "y": 94,
+   "cols": 48,
+   "rows": 27,
+   "zone": "zone_mountain",
+   "name": "Đỉnh Dung Nham",
+   "locked": false
+  },
+  "map_ruins_gate": {
+   "x": 232,
+   "y": 121,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_ruins",
+   "name": "Cổng Tàn Tích",
+   "locked": false
+  },
+  "map_ruins_hall": {
+   "x": 296,
+   "y": 121,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_ruins",
+   "name": "Hành Lang Rune",
+   "locked": false
+  },
+  "map_ruins_sanctum": {
+   "x": 360,
+   "y": 125,
+   "cols": 48,
+   "rows": 27,
+   "zone": "zone_ruins",
+   "name": "Điện Phong Ấn",
+   "locked": false
+  }
+ },
+ "underground": [
+  "map_mountain_mine",
+  "map_mountain_tunnels",
+  "map_ruins_crypt"
+ ],
+ "links": [
+  {
+   "a": "map_coast_beach",
+   "b": "map_coast_cove",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 269,
+   "w": 2
+  },
+  {
+   "a": "map_coast_beach",
+   "b": "map_coast_reef",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 14,
+   "w": 2
+  },
+  {
+   "a": "map_coast_beach",
+   "b": "map_forest_marsh",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 16,
+   "w": 2
+  },
+  {
+   "a": "map_coast_cove",
+   "b": "map_coast_reef",
+   "side_a": "N",
+   "side_b": "S",
+   "world_start": 306,
+   "w": 2
+  },
+  {
+   "a": "map_forest_deep",
+   "b": "map_forest_edge",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 65,
+   "w": 3
+  },
+  {
+   "a": "map_forest_deep",
+   "b": "map_forest_heart",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 51,
+   "w": 3
+  },
+  {
+   "a": "map_forest_edge",
+   "b": "map_forest_hollow",
+   "side_a": "N",
+   "side_b": "S",
+   "world_start": 38,
+   "w": 2
+  },
+  {
+   "a": "map_forest_falls",
+   "b": "map_forest_heart",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 131,
+   "w": 3
+  },
+  {
+   "a": "map_forest_falls",
+   "b": "map_forest_hollow",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 22,
+   "w": 2
+  },
+  {
+   "a": "map_forest_falls",
+   "b": "map_forest_marsh",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 30,
+   "w": 2
+  },
+  {
+   "a": "map_forest_heart",
+   "b": "map_mountain_foot",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 66,
+   "w": 2
+  },
+  {
+   "a": "map_mountain_foot",
+   "b": "map_mountain_pass",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 222,
+   "w": 2
+  },
+  {
+   "a": "map_mountain_pass",
+   "b": "map_mountain_peak",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 111,
+   "w": 2
+  },
+  {
+   "a": "map_mountain_pass",
+   "b": "map_ruins_gate",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 243,
+   "w": 2
+  },
+  {
+   "a": "map_mountain_peak",
+   "b": "map_ruins_gate",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 288,
+   "w": 2
+  },
+  {
+   "a": "map_ruins_gate",
+   "b": "map_ruins_hall",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 135,
+   "w": 2
+  },
+  {
+   "a": "map_ruins_hall",
+   "b": "map_ruins_sanctum",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 138,
+   "w": 2
+  }
+ ],
+ "report": {
+  "map_forest_hollow": {
+   "changed_tiles": 7
+  },
+  "map_forest_falls": {
+   "changed_tiles": 53
+  },
+  "map_forest_marsh": {
+   "changed_tiles": 12
+  },
+  "map_coast_beach": {
+   "changed_tiles": 27
+  },
+  "map_coast_reef": {
+   "changed_tiles": 22
+  },
+  "map_coast_cove": {
+   "changed_tiles": 66
+  },
+  "map_forest_edge": {
+   "changed_tiles": 17
+  },
+  "map_forest_heart": {
+   "changed_tiles": 57
+  },
+  "map_mountain_foot": {
+   "changed_tiles": 35
+  },
+  "map_mountain_pass": {
+   "changed_tiles": 38
+  },
+  "map_mountain_peak": {
+   "changed_tiles": 31
+  },
+  "map_ruins_gate": {
+   "changed_tiles": 41
+  },
+  "map_ruins_hall": {
+   "changed_tiles": 9
+  },
+  "map_ruins_sanctum": {
+   "changed_tiles": 0
+  }
+ }
+}

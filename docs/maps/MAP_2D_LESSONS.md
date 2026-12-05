@@ -126,6 +126,7 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Ảnh mép map cho thấy đầu đồ đệ bị khung cắt, trong khi chơi thật thì không | hook `place()` xếp đồ đệ lên chỗ không đi được; bước đo chỉ đo điểm chân | chụp mép bằng **đi bộ thật bằng phím**, đo cả khung thân từng người, không chỉ điểm chân |
 | Nhãn nổi gần mép map bị khung cắt hoặc bị nút HUD che | camera dừng ở mép nên vật ở mép nằm sát rìa khung | kẹp nhãn trong phần tranh đang thấy và né nút HUD (`logic/map2d/words.ts`); bước edges đo với nút thật trên trang |
 | Đứng sát hàng đi được cao nhất thì tóc đội trưởng bị khung cắt | camera dừng ở mép tranh, hình nhân vật cao hơn khoảng đất còn lại phía trên | giữ hình đội trưởng dưới mép tranh (`walker.keepBelow`), chỗ đứng và luật đi không đổi; không cho camera ra ngoài map |
+| Ghép các map thành một bản đồ lớn thì lối đi lệch nhau, không thấy liên kết (chủ dự án chỉ ra) | mỗi map được dựng riêng; lối ra chỉ cần "có ở mép", không ai đặt các map lên một lưới chung | xếp mọi map mặt đất lên `docs/maps/atlas/world_atlas.json` trước khi vẽ; lối ra hai bên trùng ô trên lưới chung, sông và vách chạy tiếp; xem `atlas.png` trước khi gửi prompt tranh nền (STANDARD luật 12) |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.

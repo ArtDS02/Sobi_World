@@ -1,5 +1,5 @@
 # CHUẨN MAP 2D NHIỀU LỚP — SOBI ADVENTURE
-## Phiên bản 1.1 — 2026-12-05 · changelog cuối file
+## Phiên bản 1.2 — 2026-12-05 · changelog cuối file
 
 **Áp dụng cho mọi map Adventure dựng bằng bộ vẽ 2D nhiều lớp, từ nay về sau.** Mẫu chuẩn là **Rừng Sâu**
 (`map_forest_deep`, commit `2f0eb155` → `9c20d412`). Chủ dự án nhận bố cục, phối cảnh, màu và nước (2026-12-01), rồi nhận
@@ -39,6 +39,10 @@ bản cuối U7 (2026-12-05). Map sau không được kém Rừng Sâu ở bất
     `m2d` / `art_inbox`. Gói lỗi thì lùi về classic, có `console.warn`.
 11. **Mã**: `logic/` thuần (không DOM, `Date.now`, `Math.random`, `URLSearchParams`); mỗi file ≤ 300 dòng tính cả dòng
     cuối (guard); `npm run check` xanh trước mỗi commit; không có tên file `.png` trong comment của `src/`.
+12. **Bản đồ lớn liền mạch** (chủ dự án yêu cầu 2026-12-05). Mọi map mặt đất có chỗ trên lưới chung
+    `docs/maps/atlas/world_atlas.json`; hai map kề nhau chung một cạnh, lối ra hai bên **trùng ô trên lưới chung**, sông,
+    dung nham, vách chạy tiếp qua mép. Map mới được xếp vào đại bản đồ (`scripts/art/map2d/atlas.py`, kiểm
+    `npx tsx scripts/maps/atlasCheck.ts`) **trước** khi làm sơ đồ. Map dưới đất là tầng riêng, không xếp chung lưới.
 
 # 2. HÌNH ẢNH ĐẠT CHUẨN (mức Rừng Sâu)
 | Mục | Mức phải đạt | Cách làm (chi tiết) |
@@ -143,3 +147,4 @@ Chi tiết và nguyên nhân: LESSONS §6. Trước khi gửi chủ dự án, tr
 # CHANGELOG
 - **1.0 — 2026-12-05**: bản đầu, rút từ Rừng Sâu 2D (U5a–U7) sau khi chủ dự án nhận bản cuối.
 - **1.1 — 2026-12-05**: §5 bước 0: báo chủ dự án để Codex tạo ảnh trước khi làm map mới.
+- **1.2 — 2026-12-05**: luật 12: mọi map mặt đất nối khớp trên đại bản đồ (`docs/maps/atlas/`).
