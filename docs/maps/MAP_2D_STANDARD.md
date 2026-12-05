@@ -1,5 +1,5 @@
 # CHUẨN MAP 2D NHIỀU LỚP — SOBI ADVENTURE
-## Phiên bản 1.0 — 2026-12-05 · changelog cuối file
+## Phiên bản 1.1 — 2026-12-05 · changelog cuối file
 
 **Áp dụng cho mọi map Adventure dựng bằng bộ vẽ 2D nhiều lớp, từ nay về sau.** Mẫu chuẩn là **Rừng Sâu**
 (`map_forest_deep`, commit `2f0eb155` → `9c20d412`). Chủ dự án nhận bố cục, phối cảnh, màu và nước (2026-12-01), rồi nhận
@@ -94,6 +94,10 @@ TC5 = 1 chỉ khi thiếu ≤ 10 % ngân sách ở một điểm; vượt nhiề
 
 # 5. QUY TRÌNH MỘT MAP MỚI
 Chạy bằng `/agent-loop` (quy trình `docs/AGENT_LOOP.md`). Mỗi bước có ⛳ chờ chủ dự án duyệt rồi mới sang bước sau.
+0. **Báo chủ dự án trước, chưa làm gì khác** (chủ dự án yêu cầu 2026-12-05). Muốn làm map mới thì dừng lại báo:
+   tên map, vật mốc và điểm nhấn, danh sách ảnh cần (tranh nền, vật rời, quái, vật có trạng thái) kèm prompt theo
+   LESSONS §1–§4. Chủ dự án cho Codex tạo ảnh phù hợp trước. Chỉ khi ảnh đã về (`art_inbox/.codex/…`) mới sang bước 1.
+   Không tự vẽ, không dùng tạm ảnh map khác để bắt đầu dựng map mới.
 1. **Art** (theo LESSONS §1): sơ đồ khối chỉ có địa hình ⛳ → tranh nền liền (≤ 3 lượt vẽ) ⛳ → vật rời → đồng bộ tông →
    xếp chỗ → tô khối, bóng → soát (LESSONS §5) ⛳. Khóa tông cảnh trước khi gửi prompt vẽ quái.
 2. **Gói**: hồ sơ cảnh `scripts/art/map2d/scenes/<map>.json` (vùng đi vẽ theo tranh, nước và hướng chảy, cầu, cổng, khu
@@ -138,3 +142,4 @@ Chi tiết và nguyên nhân: LESSONS §6. Trước khi gửi chủ dự án, tr
 
 # CHANGELOG
 - **1.0 — 2026-12-05**: bản đầu, rút từ Rừng Sâu 2D (U5a–U7) sau khi chủ dự án nhận bản cuối.
+- **1.1 — 2026-12-05**: §5 bước 0: báo chủ dự án để Codex tạo ảnh trước khi làm map mới.
