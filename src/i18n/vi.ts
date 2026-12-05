@@ -1535,6 +1535,12 @@ export const vi = {
         level: "{level} · {xp}",
         coinChip: "+{gain} · {total}",
         coinChipLabel: "Vừa nhận {gain} xu, trong ví có {total}",
+        pct: "{pct}%",
+        quick: "Thắng nhanh",
+        on: "BẬT",
+        menu: "Menu",
+        openMap: "Mở bản đồ ({key})",
+        menuItems: { items: "Vật phẩm", plaza: "Ra Sảnh", settings: "Cài đặt / Lưu" },
       },
     },
     battle: {

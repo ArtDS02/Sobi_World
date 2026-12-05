@@ -27,6 +27,7 @@ import { battleVm } from './battleVm';
 import { hudVm } from './campVm';
 import { renderCamp } from './campView';
 import { createExploreHudFx } from './exploreHudFx';
+import { createHudMenu } from './exploreHudMenu';
 import { hudSections } from './exploreHudVm';
 import { renderDone, renderExplore, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
@@ -91,15 +92,15 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     return !!w?.settings.reduceMotion || (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches);
   };
   d.host.classList.toggle('has-stage', !!d.stage);
-  let drawn = 0;
-  let battleOn = false;
+  let drawn = 0, battleOn = false;
   const stageCache = { drawn: -1, size: '', at: 0, units: [] as BattleStageState['units'] };
   // A script may name any `adv_…` sound (decision 044); only the game's audio keys are played.
   const audioKeys = new Set<string>(AUDIO_KEYS);
   const stageSound = d.sound ? (key: CueSound) => audioKeys.has(key) && d.sound!(key as AdventureSound) : undefined;
   let lastPos: { x: number; y: number; facing: 'up' | 'down' | 'left' | 'right' } | null = null;
-  const state: UiState = { zoneId: ZONE_LIST[0]!.id, startMap: null, selected: [], prep: [], auto: false, fast: false, menu: null, aim: null, focus: null, foe: null, showMap: false, filter: null, search: '', legend: false, log: false, quick: true };
+  const state: UiState = { zoneId: ZONE_LIST[0]!.id, startMap: null, selected: [], prep: [], auto: false, fast: false, menu: null, aim: null, focus: null, foe: null, showMap: false, hudMenu: false, filter: null, search: '', legend: false, log: false, quick: true };
 
+  const hudMenu = createHudMenu({ doc: d.host.ownerDocument, state, rerender: () => render(), leave: d.leave, openPanel: d.openPanel });
   const world = (): WorldSave | null => {
     const s = d.world.getSnapshot();
     return s.status === 'ready' && s.save && hasAdventure(s.save) ? s.save : null;
@@ -114,7 +115,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
 
   /**
    * `inBattle`: the fight keeps the screen to itself — no way out to the plaza, no bag, no menu until it is over. `exploring`: the map
-   * shows the level and the party in its own cluster and the wallet as a chip when coins come in, so the pills are left out.
+   * has its own clusters (the party, the compass with its Menu) and the wallet shows as a chip when coins come in: no pills, no nav.
    */
   function renderHud(w: WorldSave, inBattle: boolean, exploring: boolean): HTMLElement {
     const v = hudVm(w);
@@ -146,6 +147,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     openPortal: () => dialogs.openPortal(),
     openWorkshop: () => dialogs.openWorkshop(),
     openSkillBook: () => dialogs.openSkillBook(),
+    hudMenu,
     interactKey: () => d.interactKey?.() ?? 'Space',
     dayOffsetMs: -new Date(d.now()).getTimezoneOffset() * 60_000,
   });
@@ -159,10 +161,9 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     }
     const top = main.scrollTop;
     const run = adventureOf(w).run;
-    if (!run || run.phase !== 'battle') {
-      state.aim = null;
-      state.menu = null;
-    }
+    if (!run || run.phase !== 'battle') [state.aim, state.menu] = [null, null];
+    if (state.hudMenu && !(run?.phase === 'explore' && !run.rift && !run.report)) state.hudMenu = false;
+    hudMenu.sync();
     const report = run?.report ?? null;
     const rift = run?.phase === 'explore' && !!run.rift && !report;
     const exploring = run?.phase === 'explore' && !run.rift && !report;
@@ -291,6 +292,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       stop?.();
       hudFx.dispose();
       d.keys?.removeEventListener('keydown', onKey);
+      hudMenu.dispose();
       dialogs.close();
     },
   };

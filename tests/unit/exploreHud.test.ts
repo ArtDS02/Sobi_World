@@ -53,8 +53,8 @@ describe('the level ring', () => {
 });
 
 describe('the shared Area HUD on the exploration screen', () => {
-  it('has no wallet pill while the map shows, and keeps it in the camp, the fight and the Rift', () => {
-    expect(hudSections(true, false)).toEqual({ pills: false, nav: true });
+  it('has no wallet pill and no nav while the map shows, and keeps them in the camp, the fight and the Rift', () => {
+    expect(hudSections(true, false)).toEqual({ pills: false, nav: false });
     expect(hudSections(false, false)).toEqual({ pills: true, nav: true });
     expect(hudSections(false, true)).toEqual({ pills: true, nav: false });
   });

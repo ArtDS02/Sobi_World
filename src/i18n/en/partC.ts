@@ -437,6 +437,12 @@ export const partC = {
         level: "{level} · {xp}",
         coinChip: "+{gain} · {total}",
         coinChipLabel: "Just received {gain} coins, {total} in the wallet",
+        pct: "{pct}%",
+        quick: "Quick win",
+        on: "ON",
+        menu: "Menu",
+        openMap: "Open the map ({key})",
+        menuItems: { items: "Items", plaza: "Back to the plaza", settings: "Settings / Save" },
       },
     },
     battle: {

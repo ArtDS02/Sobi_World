@@ -10,9 +10,9 @@ export type HpTone = 'high' | 'mid' | 'low';
 /** The health ring: above 50% green, 25–50% orange, below 25% red. */
 export const hpTone = (percent: number): HpTone => (percent > 50 ? 'high' : percent >= 25 ? 'mid' : 'low');
 
-/** The shared Area HUD's pieces on each screen: the exploration screen has no wallet pill (the chip shows what comes in), the fight has no nav. */
+/** The shared Area HUD's pieces on each screen: the exploration screen has no wallet pill (the chip shows what comes in) and no nav (its Menu holds the way out), the fight has no nav. */
 export function hudSections(exploring: boolean, inBattle: boolean): { pills: boolean; nav: boolean } {
-  return { pills: !exploring, nav: !inBattle };
+  return { pills: !exploring, nav: !inBattle && !exploring };
 }
 
 export interface CoinTrack {
@@ -42,3 +42,13 @@ export interface CoinChip {
 
 /** A new receipt joins the chip that is lit (the sum grows, the wallet is the latest). */
 export const chipAdd = (chip: CoinChip | null, gain: number, total: number): CoinChip => ({ gain: (chip?.gain ?? 0) + gain, total });
+
+/** The Menu's entries, in order: the bag, the way out to the plaza (never one click from the HUD), the settings and save. */
+export const HUD_MENU_ITEMS = ['items', 'plaza', 'settings'] as const;
+export type HudMenuId = (typeof HUD_MENU_ITEMS)[number];
+
+/** What each Menu entry does: open a panel of the shell, or leave the Area. */
+export const hudMenuTarget = (id: HudMenuId): { panel: 'inventory' | 'menu' } | 'leave' => (id === 'items' ? { panel: 'inventory' } : id === 'settings' ? { panel: 'menu' } : 'leave');
+
+/** An open Menu closes on Esc, and on a press that is neither on its list nor on its own button. */
+export const closesMenu = (e: { type: 'key'; code: string } | { type: 'press'; inside: boolean }): boolean => (e.type === 'key' ? e.code === 'Escape' : !e.inside);

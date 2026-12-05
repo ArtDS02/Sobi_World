@@ -14,10 +14,11 @@ import { adventureOf } from '../logic/save/lens';
 import { lossAdvice } from './adviceVm';
 import { hudVm } from './campVm';
 import { partyCluster } from './exploreHud';
+import { whereCluster } from './exploreHudRight';
 import { resultVm } from './tripResultVm';
 import { exploreVm, minimapVm, type MemberBarVm } from './exploreVm';
 import { riftVm } from './riftVm';
-import { actionButton, bar, elementIcon, iconOf, roundButton, type ViewCtx } from './viewKit';
+import { actionButton, bar, iconOf, type ViewCtx } from './viewKit';
 import { ACTION_ART, pct } from './vmKit';
 
 const MINI_COLOUR: Record<string, string> = { f: '#2a2638', '.': '#cfe8b4', '#': '#5d7a4a', '~': '#7fc4e8', P: '#b98cf0', C: '#f2c14e', c: '#c9b37a', G: '#e0703a', '>': '#fff6d8' };
@@ -34,7 +35,7 @@ function minimap(ctx: ViewCtx): HTMLElement | null {
     }),
   );
   cells.push(el('i', { class: 'adventure-mini__me', attrs: { style: `grid-column:${m.player.x + 1};grid-row:${m.player.y + 1}` } }));
-  return el('div', { class: 'adventure-mini', attrs: { style: `grid-template-columns:repeat(${m.cols},1fr);grid-template-rows:repeat(${m.rows},1fr);aspect-ratio:${m.cols}/${m.rows}`, 'aria-label': vi.adventure.explore.map } }, ...cells);
+  return el('div', { class: 'adventure-mini', attrs: { style: `grid-template-columns:repeat(${m.cols},1fr);grid-template-rows:repeat(${m.rows},1fr);aspect-ratio:${m.cols}/${m.rows};--ar:${m.cols / m.rows}`, 'aria-label': vi.adventure.explore.map } }, ...cells);
 }
 
 export function renderExplore(ctx: ViewCtx): HTMLElement | null {
@@ -48,23 +49,26 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
     { class: 'adventure-explore', data: { parts: '' } },
     // Top left: the party cluster (explore-hud-minimal B1); its portraits only change with health, mana, rage and level.
     el('div', { class: 'adventure-explore__top', data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.hud.team } }, ...partyCluster(hudVm(ctx.world), v.team)),
-    el(
-      'div',
-      { class: 'adventure-explore__where' },
-      el('b', { class: 'adventure-explore__name', text: v.zoneName }),
-      el('span', { class: 'adventure-explore__found' }, bar(v.exploredPct, 'explore', v.explored), el('small', { text: v.explored })),
-      ...v.blessings.map((b) => el('small', { class: 'adventure-explore__bless' }, elementIcon(b.element), el('span', { text: b.text }))),
-      el(
-        'div',
-        { class: 'adventure-explore__buttons' },
-        roundButton(ACTION_ART.map, vi.adventure.explore.map, ctx.state.showMap, () => ((ctx.state.showMap = !ctx.state.showMap), ctx.rerender())),
-        el(
-          'span',
-          { attrs: { title: t(vi.adventure.engage.quickHint, { pct: pct(ENGAGEMENT.quickWin.share) }) } },
-          roundButton(ACTION_ART.sweep, ctx.state.quick ? vi.adventure.engage.quickOn : vi.adventure.engage.quickOff, ctx.state.quick, () => ((ctx.state.quick = !ctx.state.quick), ctx.rerender())),
-        ),
-        roundButton(ACTION_ART.camp, vi.adventure.explore.returnCamp, false, () => ctx.dispatch((w, c) => returnToCamp(w, c))),
-      ),
+    // Top right: the compass (explore-hud-minimal B2): the area and its share, the small map, three round buttons.
+    whereCluster(
+      {
+        zoneName: v.zoneName,
+        exploredPct: v.exploredPct,
+        explored: v.explored,
+        blessings: v.blessings,
+        mini: minimap(ctx),
+        quick: ctx.state.quick,
+        quickHint: t(vi.adventure.engage.quickHint, { pct: pct(ENGAGEMENT.quickWin.share) }),
+        menuOpen: ctx.state.hudMenu,
+        mapKey: 'M',
+      },
+      {
+        openMap: () => ((ctx.state.showMap = !ctx.state.showMap), ctx.rerender()),
+        toggleQuick: () => ((ctx.state.quick = !ctx.state.quick), ctx.rerender()),
+        backToCamp: () => ctx.dispatch((w, c) => returnToCamp(w, c)),
+        toggleMenu: () => ctx.hudMenu.toggle(),
+        pick: (id) => ctx.hudMenu.pick(id),
+      },
     ),
     ctx.state.showMap ? el('div', { class: 'adventure-explore__map' }, el('b', { text: v.explored }), minimap(ctx)) : null,
     lore ? el('div', { class: 'adventure-explore__event' }, el('b', { text: lore.title }), el('p', { text: lore.text })) : null,

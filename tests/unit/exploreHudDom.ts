@@ -14,7 +14,18 @@ export class FakeEl {
   getAttribute(k: string): string | null {
     return this.attrs[k] ?? null;
   }
-  addEventListener() {}
+  listeners: Record<string, ((e: unknown) => void)[]> = {};
+  addEventListener(type: string, fn: (e: unknown) => void) {
+    (this.listeners[type] ??= []).push(fn);
+  }
+  /** Runs the handlers of `type` (a click). */
+  fire(type: string, e: unknown = {}) {
+    for (const fn of this.listeners[type] ?? []) fn(e);
+  }
+  /** Every descendant (or itself) with this attribute value. */
+  all(attr: string, value: string): FakeEl[] {
+    return [...(this.attrs[attr] === value ? [this] : []), ...this.children.flatMap((c) => c.all(attr, value))];
+  }
   append(...kids: (FakeEl | string)[]) {
     for (const k of kids) {
       if (typeof k === 'string') continue;

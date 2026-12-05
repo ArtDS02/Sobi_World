@@ -17,7 +17,7 @@ export async function hudChecks(ctx: Ctx) {
   const { page } = session;
   const seen = () =>
     page.evaluate(
-      `(() => { const of = (sel) => [...document.querySelectorAll(sel)].map((e) => getComputedStyle(e).visibility); return { walkHud: of('.adventure-ui .a-hud__pills, .adventure-ui .adventure-explore__top'), nav: of('.adventure-ui .a-hud__nav'), styles: document.querySelectorAll('style[data-map2d-hud]').length }; })()`,
+      `(() => { const of = (sel) => [...document.querySelectorAll(sel)].map((e) => getComputedStyle(e).visibility); return { walkHud: of('.adventure-ui .a-hud__pills, .adventure-ui .adventure-explore__top'), nav: of('.adventure-ui .adventure-explore__buttons'), styles: document.querySelectorAll('style[data-map2d-hud]').length }; })()`,
     ) as Promise<{ walkHud: string[]; nav: string[]; styles: number }>;
   const all = (list: string[], value: string) => list.length > 0 && list.every((v) => v === value);
   const hidden = (v: { walkHud: string[]; nav: string[]; styles: number }) => all(v.walkHud, 'hidden') && all(v.nav, 'visible') && v.styles === 1;
@@ -42,7 +42,8 @@ export async function hudChecks(ctx: Ctx) {
   await openPilot(page);
   steps.hiddenAgain = hidden(await seen());
   // Leaving the Area by the HUD's own button: the pilot closes by itself.
-  await page.locator('.adventure-ui .a-hud__nav .a-hud__btn').first().click();
+  await page.locator('.adventure-ui .adventure-explore__btn[aria-haspopup="menu"]').click();
+  await page.locator('.adventure-ui .adventure-explore__menu-item.is-plaza').click();
   await page.waitForTimeout(2000);
   const left = await seen();
   steps.backAfterLeavingArea = !(await state(page)).open && left.styles === 0 && !(await here(page.locator('.app.is-adventure')));

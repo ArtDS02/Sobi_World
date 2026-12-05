@@ -199,7 +199,8 @@ async function hiddenStrip(ctx: Ctx, page: Page, pack: Pack, at: Points) {
 export async function panelCheck(ctx: Ctx, page: Page, at: Points) {
   await call(page, `place(${at.start.x}, ${at.start.y})`);
   await page.waitForTimeout(800);
-  await page.locator('.adventure-ui .a-hud__nav .a-hud__btn').nth(1).click();
+  await page.locator('.adventure-ui .adventure-explore__btn[aria-haspopup="menu"]').click();
+  await page.locator('.adventure-ui .adventure-explore__menu-item.is-items').click();
   const panel = page.locator('.c-window__panel').first();
   await panel.waitFor({ state: 'visible', timeout: 5000 }).catch(() => undefined);
   await page.waitForTimeout(800);

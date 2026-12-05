@@ -1,10 +1,12 @@
 // `npx tsx scripts/maps/exploreHudShots.ts --base http://localhost:5197 --userData <temp dir the dev server runs on> --out <dir> [--states s-idle,s-coin,...]
-// [--view classic|diorama] [--m2d] [--baseline] [--gpu]`: takes the REAL game's exploration HUD pictures (1600 x 900) for the explore-hud-minimal task
+// [--view classic|diorama] [--m2d] [--baseline] [--gpu] [--size 1024x640]`: takes the REAL game's exploration HUD pictures (1600 x 900 unless --size) for the explore-hud-minimal task
 // (docs/agent-loop/explore-hud-minimal/design.md §A) and writes `<out>/report.json`. Start the dev server with
 // `UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort` (the dir must lie inside the temp folder: the script edits its save).
 // Each state starts from the same normalised save (coins, level, chests, one pig), so two runs are comparable.
 //   s-idle    standing still 2 s on the area's spawn tile (nothing in reach)      s-coin    opens a chest: the picture at +0.5 s and +3.5 s
 //   s-camp    the camp (no trip)   s-battle  a fight prompt, the fight, the win and the way back   s-garden  the Garden's HUD
+//   s-menu    the Menu's list open (and the three ways to close it)   s-map  the big map opened by the small one and by M
+//   s-hp-mixed  three pigs: one healthy, one at ~40% (orange ring), one at 0% (grey)
 // `--baseline` records the pictures and the HUD markup (hud-camp.html, hud-battle.html, hud-garden.html) of the code BEFORE the change into
 // --out (use art_inbox/explore_hud/baseline); a normal run compares its own markup with the baseline's (--baselineDir, default that folder).
 // Every check prints PASS / FAIL; a FAIL or a page error makes the exit code 1 (in --baseline mode the checks of the new HUD only print INFO).
@@ -29,7 +31,8 @@ const VIEW = arg('view', 'diorama');
 const BASE = arg('base', 'http://localhost:5197') + (has('m2d') ? '/?dev&m2d' : '');
 const MAP = 'map_forest_edge';
 const XP_TEXT = /[\d.,]+\/[\d.,]+ KN/g;
-const ALL = ['s-idle', 's-coin', 's-camp', 's-battle', 's-garden'];
+const ALL = ['s-idle', 's-coin', 's-camp', 's-battle', 's-garden', 's-menu', 's-map', 's-hp-mixed'];
+const [W, H] = arg('size', '1600x900').split('x').map(Number) as [number, number];
 const STATES = arg('states', ALL.join(',')).split(',');
 
 interface Check { id: string; pass: boolean; detail: unknown }
@@ -51,7 +54,7 @@ const edit = (env: Env, fn: (s: SaveShape) => void) => {
 };
 
 /** The same save every state starts from: rich, the Adventure open, no chest opened, nobody beaten, one pig at full health. */
-function normalise(env: Env, team = 1) {
+function normalise(env: Env, team = 1, shares = [0.55, 0.2]) {
   edit(env, (s) => {
     // Every Area's experience back to a fixed value (a win or a chest adds some), so the level pill reads the same in every run.
     for (const k of Object.keys(s.progression.areas)) s.progression.areas[k] = { ...(s.progression.areas[k] as object), xp: 0 };
@@ -69,7 +72,7 @@ function normalise(env: Env, team = 1) {
       lead.hp = lead.stats.hp;
       a.run.team = [lead];
       // A bigger party for the pictures that read the health ring: the same pig twice more, wounded.
-      for (const [i, share] of [0.55, 0.2].slice(0, team - 1).entries()) a.run.team.push({ ...structuredClone(lead), key: `${lead.key}-x${i}`, hp: Math.round(lead.stats.hp * share) });
+      for (const [i, share] of shares.slice(0, team - 1).entries()) a.run.team.push({ ...structuredClone(lead), key: `${lead.key}-x${i}`, hp: Math.round(lead.stats.hp * share) });
     }
   });
 }
@@ -113,7 +116,7 @@ const measure = (page: Page): Promise<Measure> => page.evaluate(MEASURE) as Prom
 const html = (page: Page, sel: string) => page.evaluate(`document.querySelector(${JSON.stringify(sel)})?.outerHTML ?? ''`) as Promise<string>;
 
 async function plazaTo(env: Env, to: 'adventure' | 'garden', settle = 2500) {
-  const context = await env.browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
+  const context = await env.browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   await context.addInitScript(`localStorage.setItem('sobiworld.settings', JSON.stringify({ mapView: '${env.view}' }));`);
   const page = await context.newPage();
   page.on('pageerror', (e) => env.errors.push(`pageerror: ${e.message}`));
@@ -159,7 +162,7 @@ async function main() {
   const map = maps.find((m) => m.id === MAP)!;
   try {
     if (!existsSync(env.save)) {
-      const first = await browser.newContext({ viewport: { width: 1600, height: 900 } });
+      const first = await browser.newContext({ viewport: { width: W, height: H } });
       const p = await first.newPage();
       await p.goto(BASE);
       await p.locator('.plazabar').waitFor({ timeout: 60_000 });
@@ -170,17 +173,22 @@ async function main() {
     for (const id of STATES) {
       console.log(`--- ${id}`);
       await ensureRun(env);
-      normalise(env, id === 's-idle' ? 3 : 1);
-      if (id === 's-idle' || id === 's-coin' || id === 's-battle') strongPig(env);
+      normalise(env, id === 's-idle' || id === 's-hp-mixed' ? 3 : 1, id === 's-hp-mixed' ? [0.4, 0] : undefined);
+      if (['s-idle', 's-coin', 's-battle', 's-menu', 's-map', 's-hp-mixed'].includes(id)) strongPig(env);
       if (id === 's-camp') edit(env, (s) => void (s.areas.sobi_adventure.run = null)); // no trip: the page opens on the camp
-      if (id === 's-idle') {
+      if (id === 's-idle' || id === 's-hp-mixed' || id === 's-menu' || id === 's-map') {
         teleport(env, MAP, map.spawn.x, map.spawn.y, 'right');
         const { context, page } = await openTrip(env);
         await page.waitForTimeout(2000);
         await shot(env, page, id);
         const m = await measure(page);
         states[id] = { tile: [map.spawn.x, map.spawn.y], ...m };
-        await idleChecks(m, page);
+        if (id === 's-idle') {
+          await idleChecks(m, page);
+          await rightChecks(m, page);
+        } else if (id === 's-hp-mixed') hpChecks(m);
+        else if (id === 's-menu') await menuState(env, page);
+        else await mapState(env, page);
         await context.close();
       } else if (id === 's-coin') {
         // The nearest chest a walk from the spawn can reach, touched from the tile next to it (facing it).
@@ -230,9 +238,95 @@ async function idleChecks(m: Measure, page: Page) {
   const glass = (m.glass as Record<string, { alpha: number; lum: number } | null>).top;
   check('idle-top-size', !!r && r.w <= 300 && r.h <= 90, r, true);
   check('idle-top-corner', !!r && r.x <= 16 && r.y <= 16, r, true);
-  check('idle-top-share', typeof m.shareTop === 'number' && m.shareTop <= 2.0, { shareTop: m.shareTop }, true);
+  check('idle-top-share', W !== 1600 || (typeof m.shareTop === 'number' && m.shareTop <= 2.0), { shareTop: m.shareTop, note: W === 1600 ? undefined : 'the 2.0% ceiling is of the 1600 x 900 frame' }, true);
   check('idle-no-pills', (await page.locator('.adventure-ui__hud .a-hud__pills').count()) === 0, {}, true);
   check('idle-glass', !!glass && glass.alpha >= 0.5 && glass.alpha <= 0.8 && glass.lum < 0.15, glass, true);
+}
+
+type Edge = { left: number; top: number; right: number; bottom: number };
+type Edges = Record<string, Edge | null>;
+/** The widest gap between a box and the frame's sides it touches (the corner margin); a missing box has none. */
+const gap = (e: Edge | null | undefined, sides: (keyof Edge)[]) => (e ? Math.max(0, ...sides.map((k) => e[k])) : 0);
+const inside = (e: Edge | null | undefined) => !!e && Math.min(e.left, e.top, e.right, e.bottom) >= 0;
+
+/** U2 `s-idle`: the right corner is a compass in its corner, no nav; the HUD's total share (1600 x 900 only: the ceiling is of that frame) and the middle stay clear. */
+async function rightChecks(m: Measure, page: Page) {
+  const w = (m.rects as Record<string, { x: number; y: number; w: number; h: number } | null>).where;
+  const e = m.edges as Edges;
+  const glass = (m.glass as Record<string, { alpha: number; lum: number } | null>).where;
+  check('idle-where-size', !!w && w.w <= 280 && w.h <= 200, w, true);
+  check('idle-where-corner', !!e.where && e.where.right <= 16 && e.where.top <= 16, e.where, true);
+  check('idle-no-nav', m.navCount === 0 && (await page.locator('.adventure-ui .a-hud__nav').count()) === 0, { navCount: m.navCount }, true);
+  check('idle-where-glass', !!glass && glass.alpha >= 0.5 && glass.alpha <= 0.8 && glass.lum < 0.15, glass, true);
+  check('idle-quick-pressed', (m.quick as { pressed: string } | null)?.pressed === 'true', m.quick, true);
+  check('idle-margins-16', gap(e.top, ['left', 'top']) <= 16 && gap(e.where, ['right', 'top']) <= 16, { top: e.top, where: e.where }, true);
+  check('idle-not-cut', inside(e.top) && inside(e.where) && inside(e.hint), { top: e.top, where: e.where, hint: e.hint }, true);
+  if (W === 1600) check('idle-share-5.7', (m.shareTeamRight as number) <= 5.7, { shareTeamRight: m.shareTeamRight, hudShareAll: m.hudShare }, true);
+  // The middle-60% rule is the 1600 x 900 frame's: in a 1024 wide frame a 262 px corner cannot stay out of x 205-819 (its left edge is at 750).
+  check('idle-center-0', W !== 1600 || m.centerHits === 0, { centerHits: m.centerHits, fixed: m.fixed, note: W === 1600 ? undefined : 'measured only' }, true);
+}
+
+/** `s-hp-mixed`: three pigs; the one at ~40% rings orange (is-hp-mid), the one at 0% is grey (is-down), the healthy one is green. */
+function hpChecks(m: Measure) {
+  const dots = m.members as { cls: string; aria: string }[];
+  check('hp-three-pigs', dots.length === 3, dots.map((d) => d.aria));
+  check('hp-mid-orange', dots.some((d) => d.cls.includes('is-hp-mid') && !d.cls.includes('is-down')), dots.map((d) => d.cls));
+  check('hp-down-grey', dots.some((d) => d.cls.includes('is-down') && d.cls.includes('is-hp-low')), dots.map((d) => d.cls));
+  check('hp-high-green', dots.some((d) => d.cls.includes('is-hp-high')), dots.map((d) => d.cls));
+}
+
+/** U2 `s-menu`: the list opens (aria), sits inside the frame and holds three entries; Esc, a press outside and a pick close it. */
+async function menuState(env: Env, page: Page) {
+  const btn = page.locator('.adventure-explore__btn[aria-haspopup="menu"]');
+  const list = page.locator('.adventure-explore__menu');
+  await btn.click();
+  await page.waitForTimeout(400);
+  await shot(env, page, 's-menu');
+  const m = await measure(page);
+  states['s-menu'] = { ...(states['s-menu'] as object), ...m };
+  const e = m.edges as Edges;
+  const ms = m.menuState as { expanded: string; haspopup: string; role: string; items: string[] } | null;
+  const glass = (m.glass as Record<string, { alpha: number; lum: number } | null>).menu;
+  check('menu-aria', ms?.haspopup === 'menu' && ms.expanded === 'true' && ms.role === 'menu' && ms.items.length === 3, ms);
+  check('menu-inside-frame', inside(e.menu), e.menu);
+  check('menu-glass', !!glass && glass.alpha >= 0.5 && glass.alpha <= 0.8 && glass.lum < 0.15, glass);
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(300);
+  const escClosed = !(await here(list)) && (await btn.getAttribute('aria-expanded')) === 'false' && !(await here(page.locator('.c-window__panel')));
+  await btn.click();
+  await page.mouse.click(Math.round(W / 2), Math.round(H / 2));
+  await page.waitForTimeout(300);
+  const outsideClosed = !(await here(list));
+  await btn.click();
+  await page.locator('.adventure-explore__menu-item.is-items').click();
+  await page.waitForTimeout(600);
+  const picked = !(await here(list)) && (await here(page.locator('.c-window__panel')));
+  await closeWindows(page);
+  check('menu-closes-esc', escClosed, {});
+  check('menu-closes-outside', outsideClosed, {});
+  check('menu-pick-opens-bag-and-closes', picked, {});
+}
+
+/** U2 `s-map`: the small map is there; a click on it opens the big one, M closes and opens it again. */
+async function mapState(env: Env, page: Page) {
+  const big = page.locator('.adventure-explore__map');
+  const mini = page.locator('.adventure-explore__mini');
+  const hadMini = await here(mini);
+  await mini.click();
+  await page.waitForTimeout(500);
+  const afterClick = await here(big);
+  await shot(env, page, 's-map');
+  const m = await measure(page);
+  states['s-map'] = { ...(states['s-map'] as object), ...m };
+  await page.keyboard.press('KeyM');
+  await page.waitForTimeout(300);
+  const afterM = await here(big);
+  await page.keyboard.press('KeyM');
+  await page.waitForTimeout(300);
+  const mAgain = await here(big);
+  check('map-mini-always', hadMini, {});
+  check('map-click-opens-big', afterClick, {});
+  check('map-M-toggles', !afterM && mAgain, { afterM, mAgain });
 }
 
 /** U1 `s-coin`: the chip is there at +0.5 s and gone at +3.5 s; its life is measured in the page (rAF), not by the screenshots. */

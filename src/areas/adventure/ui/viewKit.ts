@@ -11,6 +11,7 @@ import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
 import type { ClassId } from '../logic/config/content';
 import type { ActionTab, BattleActionVm, StatusVm } from './battleVm';
+import type { HudMenu } from './exploreHudMenu';
 import { ACTION_ART, classArt, className, elementArt, elementName, skillArt, type AdventureRun, type ButtonVm } from './vmKit';
 
 /** What the screens remember between two renders. */
@@ -32,6 +33,8 @@ export interface UiState {
   /** The enemy group right against the party. */
   foe: string | null;
   showMap: boolean;
+  /** The exploration HUD's Menu list is open (kept here so a redraw does not close it). */
+  hudMenu: boolean;
   /** Camp: the element the companions are filtered by (null = all) and the name searched for. */
   filter: Element | null;
   search: string;
@@ -59,6 +62,8 @@ export interface ViewCtx {
   openWorkshop(): void;
   /** The skill book: every skill by group, element, class and rank. */
   openSkillBook(): void;
+  /** The exploration HUD's Menu list (open flag in `state.hudMenu`). */
+  hudMenu: HudMenu;
   /** The key bound to "interact" (for the hint). */
   interactKey(): string;
   /** Local time minus UTC (ms): the game day the Rift's rule follows. */
