@@ -11,8 +11,8 @@ import { packFiles, parsePack, type PackResult } from '../areas/adventure/logic/
 
 const DEFAULT_PACK = '/art_inbox/.codex/map-2d/game-thu';
 
-/** The walk's HUD: wallet and level pills, the team's bars and the area panel. Menus and panels stay. */
-const WALK_HUD_CSS = '.adventure-ui .a-hud__pills, .adventure-ui .adventure-explore__top { visibility: hidden !important; }';
+/** The walk's HUD: wallet and level pills, the party cluster, the coin chip and the area panel. Menus and panels stay. */
+const WALK_HUD_CSS = '.adventure-ui .a-hud__pills, .adventure-ui .adventure-explore__top, .adventure-ui .adventure-explore__where, .adventure-ui .adventure-ui__coin-chip { visibility: hidden !important; }';
 
 type Deps = Pick<PilotDeps, 'read' | 'input' | 'paused' | 'reduceMotion'>;
 

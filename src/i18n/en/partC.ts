@@ -431,6 +431,13 @@ export const partC = {
       zoneLocked: "The zone beyond is not open yet",
       down: "Down",
       lastEvent: "Just now",
+      hud: {
+        team: "Party",
+        member: "{name}: {hp}",
+        level: "{level} · {xp}",
+        coinChip: "+{gain} · {total}",
+        coinChipLabel: "Just received {gain} coins, {total} in the wallet",
+      },
     },
     battle: {
       level: "Lv. {level}",

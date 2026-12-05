@@ -1,4 +1,4 @@
-// The exploration HUD over the map (spec §3, §17): the team's bars, the area and its discovery, the shrine blessings, the key hint for
+// The exploration HUD over the map (spec §3, §17): the party cluster (exploreHud.ts), the area and its discovery, the shrine blessings, the key hint for
 // the thing in reach, the last event (a traveller, a lore stone), the small map (M) and the way back to the camp. The map itself is the
 // Phaser scene underneath; this layer only takes clicks on its own pieces. Decision 039: the area's tip the first time, the quick-win
 // switch, the Rift between two floors, the advice after a lost trip.
@@ -12,6 +12,8 @@ import { riftNext } from '../logic/actions/rift';
 import { ENGAGEMENT } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
 import { lossAdvice } from './adviceVm';
+import { hudVm } from './campVm';
+import { partyCluster } from './exploreHud';
 import { resultVm } from './tripResultVm';
 import { exploreVm, minimapVm, type MemberBarVm } from './exploreVm';
 import { riftVm } from './riftVm';
@@ -44,31 +46,24 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
     'div',
     // Walking changes the hint and the area's share all the time: only those pieces are drawn again, not the team's pictures (dom.ts patch).
     { class: 'adventure-explore', data: { parts: '' } },
+    // Top left: the party cluster (explore-hud-minimal B1); its portraits only change with health, mana, rage and level.
+    el('div', { class: 'adventure-explore__top', data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.hud.team } }, ...partyCluster(hudVm(ctx.world), v.team)),
     el(
       'div',
-      { class: 'adventure-explore__top', data: { parts: '' } },
+      { class: 'adventure-explore__where' },
+      el('b', { class: 'adventure-explore__name', text: v.zoneName }),
+      el('span', { class: 'adventure-explore__found' }, bar(v.exploredPct, 'explore', v.explored), el('small', { text: v.explored })),
+      ...v.blessings.map((b) => el('small', { class: 'adventure-explore__bless' }, elementIcon(b.element), el('span', { text: b.text }))),
       el(
         'div',
-        { class: 'adventure-explore__team', data: { parts: '' } },
-        ...v.team.map(memberBar),
-      ),
-      el(
-        'div',
-        { class: 'adventure-explore__where' },
-        el('b', { class: 'adventure-explore__name', text: v.zoneName }),
-        el('span', { class: 'adventure-explore__found' }, bar(v.exploredPct, 'explore', v.explored), el('small', { text: v.explored })),
-        ...v.blessings.map((b) => el('small', { class: 'adventure-explore__bless' }, elementIcon(b.element), el('span', { text: b.text }))),
+        { class: 'adventure-explore__buttons' },
+        roundButton(ACTION_ART.map, vi.adventure.explore.map, ctx.state.showMap, () => ((ctx.state.showMap = !ctx.state.showMap), ctx.rerender())),
         el(
-          'div',
-          { class: 'adventure-explore__buttons' },
-          roundButton(ACTION_ART.map, vi.adventure.explore.map, ctx.state.showMap, () => ((ctx.state.showMap = !ctx.state.showMap), ctx.rerender())),
-          el(
-            'span',
-            { attrs: { title: t(vi.adventure.engage.quickHint, { pct: pct(ENGAGEMENT.quickWin.share) }) } },
-            roundButton(ACTION_ART.sweep, ctx.state.quick ? vi.adventure.engage.quickOn : vi.adventure.engage.quickOff, ctx.state.quick, () => ((ctx.state.quick = !ctx.state.quick), ctx.rerender())),
-          ),
-          roundButton(ACTION_ART.camp, vi.adventure.explore.returnCamp, false, () => ctx.dispatch((w, c) => returnToCamp(w, c))),
+          'span',
+          { attrs: { title: t(vi.adventure.engage.quickHint, { pct: pct(ENGAGEMENT.quickWin.share) }) } },
+          roundButton(ACTION_ART.sweep, ctx.state.quick ? vi.adventure.engage.quickOn : vi.adventure.engage.quickOff, ctx.state.quick, () => ((ctx.state.quick = !ctx.state.quick), ctx.rerender())),
         ),
+        roundButton(ACTION_ART.camp, vi.adventure.explore.returnCamp, false, () => ctx.dispatch((w, c) => returnToCamp(w, c))),
       ),
     ),
     ctx.state.showMap ? el('div', { class: 'adventure-explore__map' }, el('b', { text: v.explored }), minimap(ctx)) : null,

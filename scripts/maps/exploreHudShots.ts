@@ -1,0 +1,305 @@
+// `npx tsx scripts/maps/exploreHudShots.ts --base http://localhost:5197 --userData <temp dir the dev server runs on> --out <dir> [--states s-idle,s-coin,...]
+// [--view classic|diorama] [--m2d] [--baseline] [--gpu]`: takes the REAL game's exploration HUD pictures (1600 x 900) for the explore-hud-minimal task
+// (docs/agent-loop/explore-hud-minimal/design.md §A) and writes `<out>/report.json`. Start the dev server with
+// `UNIN_USER_DATA=<dir> npx vite --port 5197 --strictPort` (the dir must lie inside the temp folder: the script edits its save).
+// Each state starts from the same normalised save (coins, level, chests, one pig), so two runs are comparable.
+//   s-idle    standing still 2 s on the area's spawn tile (nothing in reach)      s-coin    opens a chest: the picture at +0.5 s and +3.5 s
+//   s-camp    the camp (no trip)   s-battle  a fight prompt, the fight, the win and the way back   s-garden  the Garden's HUD
+// `--baseline` records the pictures and the HUD markup (hud-camp.html, hud-battle.html, hud-garden.html) of the code BEFORE the change into
+// --out (use art_inbox/explore_hud/baseline); a normal run compares its own markup with the baseline's (--baselineDir, default that folder).
+// Every check prints PASS / FAIL; a FAIL or a page error makes the exit code 1 (in --baseline mode the checks of the new HUD only print INFO).
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { Page } from '@playwright/test';
+import { MAPS } from '../../src/areas/adventure/logic/config/content';
+import { reachableTiles } from '../../src/areas/adventure/logic/maps';
+import { openBrowser } from '../anim-review/lib/session';
+import { MEASURE } from './exploreHudMeasure';
+import { chestSpots, closeWindows, hasRun, here, readRun, requireTempDir, shot, sleep, strongPig, teleport, waitRun, type Env, type MapJson } from './gameForestSteps';
+
+const arg = (name: string, fallback: string) => {
+  const i = process.argv.indexOf(`--${name}`);
+  return i > 0 && process.argv[i + 1] ? process.argv[i + 1]! : fallback;
+};
+const has = (name: string) => process.argv.includes(`--${name}`);
+const BASELINE = has('baseline');
+const OUT = arg('out', join(process.cwd(), 'art_inbox', 'explore_hud', BASELINE ? 'baseline' : 'run'));
+const BASELINE_DIR = arg('baselineDir', join(process.cwd(), 'art_inbox', 'explore_hud', 'baseline'));
+const VIEW = arg('view', 'diorama');
+const BASE = arg('base', 'http://localhost:5197') + (has('m2d') ? '/?dev&m2d' : '');
+const MAP = 'map_forest_edge';
+const XP_TEXT = /[\d.,]+\/[\d.,]+ KN/g;
+const ALL = ['s-idle', 's-coin', 's-camp', 's-battle', 's-garden'];
+const STATES = arg('states', ALL.join(',')).split(',');
+
+interface Check { id: string; pass: boolean; detail: unknown }
+type Measure = Record<string, unknown> & { hudShare: number; centerHits: number };
+const checks: Check[] = [];
+const states: Record<string, unknown> = {};
+
+/** The U1 checks only print INFO while recording the baseline (the old HUD cannot pass them). */
+function check(id: string, pass: boolean, detail: unknown, info = false) {
+  checks.push({ id, pass: pass || (BASELINE && info), detail });
+  console.log(`${BASELINE && info ? 'INFO' : pass ? 'PASS' : 'FAIL'} ${id} ${JSON.stringify(detail)}`);
+}
+
+interface SaveShape { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean }; areas: { sobi_adventure: { openedChests: string[]; fighters?: Record<string, { energy: number; exhaustedUntil: number | null }>; run: null | { defeated?: string[]; team: { key: string; hp: number; stats: { hp: number } }[] } } } }
+const edit = (env: Env, fn: (s: SaveShape) => void) => {
+  const s = JSON.parse(readFileSync(env.save, 'utf8')) as SaveShape;
+  fn(s);
+  writeFileSync(env.save, JSON.stringify(s));
+};
+
+/** The same save every state starts from: rich, the Adventure open, no chest opened, nobody beaten, one pig at full health. */
+function normalise(env: Env, team = 1) {
+  edit(env, (s) => {
+    // Every Area's experience back to a fixed value (a win or a chest adds some), so the level pill reads the same in every run.
+    for (const k of Object.keys(s.progression.areas)) s.progression.areas[k] = { ...(s.progression.areas[k] as object), xp: 0 };
+    s.progression.areas.sobi_farm = { xp: 100_000 };
+    s.wallet.coins = 20_000;
+    s.settings.tutorialDone = true;
+    const a = s.areas.sobi_adventure;
+    if (!a) return; // a fresh save: the Adventure's slice is made when the game first opens it
+    a.openedChests = [];
+    // Trips and fights tire the pig (a tired pig cannot be picked in the camp): rested again for every state.
+    for (const f of Object.values(a.fighters ?? {})) Object.assign(f, { energy: 100, exhaustedUntil: null });
+    if (a.run) {
+      a.run.defeated = [];
+      const lead = a.run.team[0]!;
+      lead.hp = lead.stats.hp;
+      a.run.team = [lead];
+      // A bigger party for the pictures that read the health ring: the same pig twice more, wounded.
+      for (const [i, share] of [0.55, 0.2].slice(0, team - 1).entries()) a.run.team.push({ ...structuredClone(lead), key: `${lead.key}-x${i}`, hp: Math.round(lead.stats.hp * share) });
+    }
+  });
+}
+
+/**
+ * A page of the game on the trip's map (gameForestSteps' openGame, but it waits for the screen to take its first picture: on a slow machine
+ * the world needs longer than openGame's 1.5 s to show the map or the camp). A camp gets a pig picked and the trip started.
+ */
+async function openTrip(env: Env) {
+  const { context, page } = await plazaTo(env, 'adventure', 1000);
+  const screen = page.locator('.adventure-explore, .adventure-ui__fighter-pick, .adventure-ui.is-camp').first();
+  await screen.waitFor({ state: 'visible', timeout: 150_000 }); // the Adventure's layer shows only once its scene has loaded
+  await page.waitForTimeout(2500);
+  if (!(await here(page.locator('.adventure-explore')))) {
+    // Pick the first pig until the start button takes the click (the camp may not be ready for clicks when it first shows).
+    const go = page.getByRole('button', { name: /Lên đường/ });
+    for (let i = 0; i < 6 && !(await go.isEnabled().catch(() => false)); i += 1) {
+      await page.locator('.adventure-ui__fighter .adventure-ui__fighter-pick').first().click({ force: true, timeout: 15_000 });
+      await page.waitForTimeout(800);
+    }
+    await go.click({ timeout: 15_000 });
+  }
+  await page.locator('.adventure-explore').waitFor({ timeout: 30_000 });
+  await page.waitForTimeout(3000);
+  const tip = page.getByRole('button', { name: 'Đã hiểu' });
+  if (await here(tip)) await tip.click();
+  await page.waitForTimeout(1500);
+  return { context, page };
+}
+
+/** A trip must exist before a teleport can edit it: the first page starts one. */
+async function ensureRun(env: Env) {
+  normalise(env);
+  if (hasRun(env)) return;
+  const first = await openTrip(env);
+  await first.context.close();
+  await sleep(1500);
+}
+
+const measure = (page: Page): Promise<Measure> => page.evaluate(MEASURE) as Promise<Measure>;
+const html = (page: Page, sel: string) => page.evaluate(`document.querySelector(${JSON.stringify(sel)})?.outerHTML ?? ''`) as Promise<string>;
+
+async function plazaTo(env: Env, to: 'adventure' | 'garden', settle = 2500) {
+  const context = await env.browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });
+  await context.addInitScript(`localStorage.setItem('sobiworld.settings', JSON.stringify({ mapView: '${env.view}' }));`);
+  const page = await context.newPage();
+  page.on('pageerror', (e) => env.errors.push(`pageerror: ${e.message}`));
+  page.on('console', (m) => m.type() === 'error' && env.errors.push(`console: ${m.text()}`));
+  await page.goto(env.base);
+  await page.locator('.plazabar__dock').waitFor({ timeout: 60_000 });
+  await page.waitForTimeout(1500);
+  if (to === 'garden') await page.locator('.plazabar__area--garden').click();
+  else {
+    const box = (await page.locator('.app__stage canvas').boundingBox())!;
+    const zoom = Math.min(box.width / 1932, box.height / 900);
+    await page.mouse.click(box.x + box.width / 2 + (300 - 966) * zoom, box.y + box.height / 2 + (380 - 450) * zoom);
+  }
+  await page.locator(to === 'garden' ? '.app:not(.is-plaza)' : '.app.is-adventure').waitFor({ timeout: 30_000 });
+  // The world's loading screen covers the page and makes it inert (no click lands) until the Area's scene has loaded.
+  await page.waitForTimeout(1500);
+  await page.waitForFunction("!document.querySelector('.world-loading.is-visible')", undefined, { timeout: 150_000 });
+  await page.waitForTimeout(settle);
+  const gift = page.getByRole('button', { name: 'Nhận heo phiêu lưu đầu tiên' });
+  if (await here(gift)) await gift.click();
+  await closeWindows(page);
+  return { context, page };
+}
+
+/** The HUD markup of Area `name`: written next to the pictures (baseline) or compared with the baseline's copy. */
+function markup(name: string, text: string) {
+  const file = `hud-${name}.html`;
+  if (BASELINE) return void writeFileSync(join(OUT, file), text);
+  const base = join(BASELINE_DIR, file);
+  writeFileSync(join(OUT, file), text);
+  // The level's "100.008/101.435 KN" is masked: the baseline was recorded before the experience was reset between runs.
+  const same = (a: string, b: string) => a.replace(XP_TEXT, '<xp>') === b.replace(XP_TEXT, '<xp>');
+  check(`markup-${name}`, text.length > 0 && existsSync(base) && same(readFileSync(base, 'utf8'), text), { file, bytes: text.length, baselineBytes: existsSync(base) ? readFileSync(base, 'utf8').length : null });
+}
+
+async function main() {
+  if (!arg('userData', '')) throw new Error('--userData is required (the folder the dev server runs on)');
+  requireTempDir(arg('userData', ''));
+  mkdirSync(OUT, { recursive: true });
+  const { browser, gpu } = await openBrowser(has('gpu'));
+  const env: Env = { browser, base: BASE, view: VIEW, out: OUT, save: join(arg('userData', ''), 'saves', 'save.json'), errors: [], steps: [] };
+  const maps = (JSON.parse(readFileSync('content/adventure/maps.json', 'utf8')) as { maps: MapJson[] }).maps;
+  const map = maps.find((m) => m.id === MAP)!;
+  try {
+    if (!existsSync(env.save)) {
+      const first = await browser.newContext({ viewport: { width: 1600, height: 900 } });
+      const p = await first.newPage();
+      await p.goto(BASE);
+      await p.locator('.plazabar').waitFor({ timeout: 60_000 });
+      await p.waitForTimeout(2500);
+      await first.close();
+    }
+    normalise(env);
+    for (const id of STATES) {
+      console.log(`--- ${id}`);
+      await ensureRun(env);
+      normalise(env, id === 's-idle' ? 3 : 1);
+      if (id === 's-idle' || id === 's-coin' || id === 's-battle') strongPig(env);
+      if (id === 's-camp') edit(env, (s) => void (s.areas.sobi_adventure.run = null)); // no trip: the page opens on the camp
+      if (id === 's-idle') {
+        teleport(env, MAP, map.spawn.x, map.spawn.y, 'right');
+        const { context, page } = await openTrip(env);
+        await page.waitForTimeout(2000);
+        await shot(env, page, id);
+        const m = await measure(page);
+        states[id] = { tile: [map.spawn.x, map.spawn.y], ...m };
+        await idleChecks(m, page);
+        await context.close();
+      } else if (id === 's-coin') {
+        // The nearest chest a walk from the spawn can reach, touched from the tile next to it (facing it).
+        const reach = reachableTiles(MAPS[MAP]!, map.spawn);
+        const c = chestSpots(maps, MAP, { tx: map.spawn.x, ty: map.spawn.y }, []).find((q) => q.spots.some((p) => reach.has(p.y * map.cols + p.x)))!;
+        const spot = c.spots.find((p) => reach.has(p.y * map.cols + p.x))!;
+        const chest = map.chests.find((k) => k.id === c.id)!;
+        const facing = spot.x < chest.x ? 'right' : spot.x > chest.x ? 'left' : spot.y < chest.y ? 'down' : 'up';
+        teleport(env, MAP, spot.x, spot.y, facing);
+        const { context, page } = await openTrip(env);
+        await coinState(env, page, c.id);
+        await context.close();
+      } else if (id === 's-camp') {
+        const { context, page } = await plazaTo(env, 'adventure');
+        await page.locator('.adventure-ui.is-camp').waitFor({ timeout: 10_000 });
+        await shot(env, page, id);
+        states[id] = await measure(page);
+        markup('camp', await html(page, '.adventure-ui__hud'));
+        check('camp-has-pills', await here(page.locator('.adventure-ui__hud .a-hud__pills')), {});
+        await context.close();
+      } else if (id === 's-battle') {
+        await battleState(env, map);
+      } else if (id === 's-garden') {
+        const { context, page } = await plazaTo(env, 'garden');
+        await shot(env, page, id);
+        states[id] = await measure(page);
+        markup('garden', await html(page, '.garden-ui__hud'));
+        await context.close();
+      }
+      await sleep(1500);
+    }
+  } finally {
+    await browser.close();
+  }
+  // A run of some states only (--states) keeps what an earlier run of the others wrote in the same folder.
+  const file = join(OUT, 'report.json');
+  const before = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as { states: Record<string, unknown>; checks: Check[] }) : { states: {}, checks: [] };
+  const ids = new Set(checks.map((c) => c.id));
+  writeFileSync(file, JSON.stringify({ view: VIEW, gpu, baseline: BASELINE, states: { ...before.states, ...states }, checks: [...before.checks.filter((c) => !ids.has(c.id)), ...checks], errors: env.errors }, null, 2));
+  console.log(`errors: ${env.errors.length}; report: ${join(OUT, 'report.json')}`);
+  if (env.errors.length > 0 || checks.some((c) => !c.pass)) process.exitCode = 1;
+}
+
+/** U1 `s-idle`: the party cluster is small, in the corner, dark glass; no wallet pill while exploring. */
+async function idleChecks(m: Measure, page: Page) {
+  const r = (m.rects as Record<string, { x: number; y: number; w: number; h: number } | null>).top;
+  const glass = (m.glass as Record<string, { alpha: number; lum: number } | null>).top;
+  check('idle-top-size', !!r && r.w <= 300 && r.h <= 90, r, true);
+  check('idle-top-corner', !!r && r.x <= 16 && r.y <= 16, r, true);
+  check('idle-top-share', typeof m.shareTop === 'number' && m.shareTop <= 2.0, { shareTop: m.shareTop }, true);
+  check('idle-no-pills', (await page.locator('.adventure-ui__hud .a-hud__pills').count()) === 0, {}, true);
+  check('idle-glass', !!glass && glass.alpha >= 0.5 && glass.alpha <= 0.8 && glass.lum < 0.15, glass, true);
+}
+
+/** U1 `s-coin`: the chip is there at +0.5 s and gone at +3.5 s; its life is measured in the page (rAF), not by the screenshots. */
+async function coinState(env: Env, page: Page, chestId: string) {
+  await page.evaluate(`void (window.__chipLife = new Promise((done) => { const sel = '.adventure-ui__coin-chip.is-on'; let on = null; const t0 = performance.now(); const tick = () => { const now = performance.now() - t0; const live = !!document.querySelector(sel); if (live && on === null) on = now; if (!live && on !== null) return done({ on, off: now, life: now - on }); if (now > 9000) return done({ on, off: null, life: null }); requestAnimationFrame(tick); }; requestAnimationFrame(tick); }))`);
+  const t0 = Date.now();
+  await page.keyboard.press('Space');
+  await page.waitForTimeout(500 - (Date.now() - t0));
+  const early = Date.now() - t0;
+  const a = await shot(env, page, 's-coin_0.5s');
+  const chipA = await chipState(page);
+  await page.waitForTimeout(Math.max(0, 3500 - (Date.now() - t0)));
+  const late = Date.now() - t0;
+  await shot(env, page, 's-coin_3.5s');
+  const chipB = await chipState(page);
+  const life = (await page.evaluate('window.__chipLife')) as { on: number | null; off: number | null; life: number | null };
+  const opened = (await waitRun(env, (r) => r.chests.includes(chestId), 6000)).chests.includes(chestId);
+  const m = await measure(page);
+  states['s-coin'] = { chest: chestId, opened, shotAt: { early, late }, chipAt0_5: chipA, chipAt3_5: chipB, life, bytes: a.length, ...m };
+  check('coin-chip-0.5s', !!chipA.text && /^\+[\d.,]+ · /.test(chipA.text), chipA, true);
+  check('coin-chip-3.5s-gone', !chipB.on, chipB, true);
+  check('coin-chip-3000ms', life.life !== null && Math.abs(life.life - 3000) <= 150, life, true);
+  check('coin-opened', opened, { chestId });
+}
+
+const chipState = (page: Page) =>
+  page.evaluate(`(() => { const c = document.querySelector('.adventure-ui__coin-chip'); if (!c) return { on: false, text: '', alpha: null, lum: null }; const cs = getComputedStyle(c); const m = cs.backgroundColor.match(/[\\d.]+/g) ?? []; const [r, g, b] = m.map(Number); const alpha = m.length > 3 ? Number(m[3]) : 1; return { on: c.classList.contains('is-on') && getComputedStyle(c).display !== 'none', text: c.textContent, alpha, lum: (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255, rect: JSON.parse(JSON.stringify(c.getBoundingClientRect())) }; })()`) as Promise<{ on: boolean; text: string; alpha: number | null; lum: number | null }>;
+
+/** U1 `s-battle`: a fight prompt, the fight (its HUD markup), then the win: the chip shows when the map is back. */
+async function battleState(env: Env, map: MapJson) {
+  const ok = (x: number, y: number) => x > 0 && x < map.cols && !'#~'.includes(map.terrain[y]![x]!);
+  const gs = [...map.groups].sort((a, b) => Number(a.kind !== 'normal') - Number(b.kind !== 'normal'));
+  const g = gs.find((q) => [1, 2, 3, 4].every((d) => ok(q.x + d, q.y))) ?? gs[0]!;
+  teleport(env, MAP, g.x + 4, g.y, 'left');
+  const { context, page } = await openTrip(env);
+  await page.evaluate(`window.__chipSeen = false; new MutationObserver(() => { if (document.querySelector('.adventure-ui__coin-chip.is-on')) window.__chipSeen = true; }).observe(document.body, { subtree: true, attributes: true, childList: true });`);
+  await page.keyboard.down('KeyA');
+  const prompt = page.locator('.adventure-explore__prompt', { hasText: 'Giao chiến' });
+  let prompted = false;
+  for (let i = 0; i < 60 && !prompted; i += 1) {
+    await page.waitForTimeout(100);
+    prompted = await here(prompt);
+  }
+  await page.keyboard.up('KeyA');
+  if (prompted) {
+    await shot(env, page, 's-battle_prompt');
+    await page.keyboard.press('Space');
+  }
+  await page.getByRole('button', { name: 'Bỏ chạy' }).first().waitFor({ timeout: 15_000 });
+  await page.waitForTimeout(1500);
+  await shot(env, page, 's-battle');
+  states['s-battle'] = await measure(page);
+  markup('battle', await html(page, '.adventure-ui__hud'));
+  check('battle-has-pills', await here(page.locator('.adventure-ui__hud .a-hud__pills')), {});
+  check('battle-prompt', prompted, { text: 'Giao chiến' });
+  await page.getByRole('button', { name: 'Tự động' }).first().click({ timeout: 4000 }).catch(() => undefined);
+  for (let i = 0; i < 40 && !(await here(page.locator('.adventure-explore'))); i += 1) {
+    const done = page.getByRole('button', { name: /Nhận thưởng|Tiếp tục|Đóng/ }).first();
+    if (await here(done)) await done.click().catch(() => undefined);
+    await page.waitForTimeout(1000);
+  }
+  await page.waitForTimeout(600);
+  const seen = (await page.evaluate('window.__chipSeen')) as boolean;
+  await shot(env, page, 's-battle_back');
+  const back = readRun(env);
+  check('win-chip-on-return', seen, { phase: back.phase, chipSeen: seen }, true);
+  await context.close();
+}
+
+void main();

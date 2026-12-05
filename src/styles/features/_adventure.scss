@@ -1373,8 +1373,7 @@ $adv-pink: #ef5a78;
   pointer-events: none;
 
   &__top { display: flex; flex-wrap: wrap; gap: $sp-2; align-items: flex-start; justify-content: space-between; }
-  &__team, &__where, &__map, &__event, &__hint > * { pointer-events: auto; }
-  &__team { display: flex; flex-wrap: wrap; gap: $sp-2; }
+  &__where, &__map, &__event, &__hint > * { pointer-events: auto; }
 
   &__member {
     display: flex;
@@ -1968,3 +1967,123 @@ $adv-pink: #ef5a78;
 
 .adventure-workshop { display: grid; gap: $sp-2; }
 
+
+// ======================================================================================================================
+// explore-hud-minimal (B1): the exploration screen's party cluster, three corners and an empty middle. Dark glass, no cream cards; every
+// rule here lives under `.adventure-ui.is-exploring` so the camp, the fight and the other Areas keep their HUD (decision 031).
+
+.adventure-ui__fx { display: none; }
+
+.adventure-ui.is-exploring {
+  --xhud-glass: rgba(28, 22, 36, 0.58);
+  --xhud-glass-strong: rgba(28, 22, 36, 0.78);
+  --xhud-rim: rgba(255, 236, 200, 0.22);
+  --xhud-ink: #fff3dc;
+  --xhud-gold: #f2c14e;
+  --xhud-hp-high: #5fd35f;
+  --xhud-hp-mid: #f29a2e;
+  --xhud-hp-low: #e5484d;
+
+  // The map is the picture: the layer fills the frame and each piece sits in its own corner.
+  .adventure-ui__main { inset: 0; padding: 0; }
+  .adventure-ui__fx { position: absolute; inset: 0; z-index: 1; display: block; pointer-events: none; }
+  .adventure-explore__where { position: absolute; top: 5.5rem; right: $sp-3; }
+  .adventure-explore__map { top: 14.5rem; right: $sp-3; }
+  .adventure-explore__event { bottom: 4.75rem; }
+  .adventure-explore__event.is-tip { bottom: auto; top: 11.4rem; }
+  .adventure-explore__hint { bottom: $sp-3; }
+
+  .adventure-explore__top {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    flex-wrap: nowrap;
+    gap: 6px;
+    align-items: flex-start;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    padding: 6px 8px;
+    color: var(--xhud-ink);
+    pointer-events: auto;
+    background: var(--xhud-glass);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+  }
+
+  // The level: a gold arc round the number is the share of experience to the next level.
+  .adventure-explore__level {
+    position: relative;
+    display: grid;
+    flex: none;
+    place-items: center;
+    width: 56px;
+    height: 56px;
+    background: conic-gradient(var(--xhud-gold) calc(var(--p) * 1%), rgba(255, 243, 220, 0.18) 0);
+    border-radius: 50%;
+    &::before { position: absolute; inset: 4px; content: ''; background: var(--xhud-glass-strong); border-radius: 50%; }
+    b { position: relative; font-size: 1.25rem; color: var(--xhud-ink); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+  }
+
+  // A pig: its portrait in a ring that is its health, mana and rage as two slim bars under it.
+  .adventure-explore__dot {
+    --hp: var(--xhud-hp-high);
+    display: flex;
+    flex: none;
+    flex-direction: column;
+    gap: 2px;
+    align-items: center;
+    width: 48px;
+    &.is-hp-mid { --hp: var(--xhud-hp-mid); }
+    &.is-hp-low { --hp: var(--xhud-hp-low); }
+    &.is-leader { width: 56px; }
+    &.is-down { filter: grayscale(1); opacity: 0.6; }
+  }
+
+  .adventure-explore__ring {
+    position: relative;
+    box-sizing: border-box;
+    display: block;
+    width: 48px;
+    height: 48px;
+    background: var(--xhud-glass-strong);
+    border: 3px solid var(--hp);
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35);
+  }
+  .adventure-explore__dot.is-leader .adventure-explore__ring { width: 56px; height: 56px; }
+  .adventure-explore__portrait { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
+  .adventure-explore__lead { position: absolute; top: -7px; left: 50%; font-size: 9px; font-style: normal; line-height: 1; color: var(--xhud-ink); text-shadow: 0 1px 2px #000; transform: translateX(-50%); }
+
+  .adventure-explore__vbar {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background: rgba(255, 243, 220, 0.18);
+    border-radius: 2px;
+    i { display: block; height: 100%; border-radius: inherit; }
+    &.is-mp i { background: #6fb8ff; }
+    &.is-rage i { background: #ff8a6b; }
+  }
+
+  // The chip of coins that just came in: under the cluster, lit 3 s (exploreHudFx.ts).
+  .adventure-ui__coin-chip {
+    position: absolute;
+    top: 98px;
+    left: 12px;
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    padding: 3px 12px 3px 8px;
+    color: var(--xhud-ink);
+    visibility: hidden;
+    background: var(--xhud-glass);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 999px;
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity 0.2s, transform 0.2s, visibility 0s 0.2s;
+    .c-icon { width: 18px; height: 18px; }
+    &.is-on { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+  }
+}

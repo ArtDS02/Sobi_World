@@ -26,6 +26,8 @@ import { renderBattle } from './battleView';
 import { battleVm } from './battleVm';
 import { hudVm } from './campVm';
 import { renderCamp } from './campView';
+import { createExploreHudFx } from './exploreHudFx';
+import { hudSections } from './exploreHudVm';
 import { renderDone, renderExplore, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
 import { sceneVm } from './sceneVm';
@@ -79,6 +81,8 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   const dialogHost = el('div', { class: 'app__dialogs' });
   d.host.classList.add('adventure-ui');
   d.host.append(hud, main, dialogHost);
+  // The passing pieces (the coin chip) live in a layer of their own, outside the trees `patch` redraws.
+  const hudFx = createExploreHudFx(d.host);
 
   let active = false;
   let busy = false;
@@ -108,14 +112,18 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   };
   const dialogs = createAdventureDialogs({ host: dialogHost, world, now: d.now, dispatch: (run) => void dispatch(run), roster: d.roster, position: () => lastPos });
 
-  /** `inBattle`: the fight keeps the screen to itself — no way out to the plaza, no bag, no menu until it is over. */
-  function renderHud(w: WorldSave, inBattle: boolean): HTMLElement {
+  /**
+   * `inBattle`: the fight keeps the screen to itself — no way out to the plaza, no bag, no menu until it is over. `exploring`: the map
+   * shows the level and the party in its own cluster and the wallet as a chip when coins come in, so the pills are left out.
+   */
+  function renderHud(w: WorldSave, inBattle: boolean, exploring: boolean): HTMLElement {
     const v = hudVm(w);
+    const show = hudSections(exploring, inBattle);
     return el(
       'div',
       { class: 'adventure-ui__inner' },
-      hudPills(hudPill(AREA_HUD_ART.coin, v.coins, vi.adventure.coins), hudLevel(v)),
-      inBattle
+      show.pills ? hudPills(hudPill(AREA_HUD_ART.coin, v.coins, vi.adventure.coins), hudLevel(v)) : null,
+      !show.nav
         ? null
         : hudNav(vi.adventure.title, [
           { icon: AREA_HUD_ART.plaza, label: vi.adventure.plaza, onClick: d.leave },
@@ -160,7 +168,8 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     const exploring = run?.phase === 'explore' && !run.rift && !report;
     d.host.classList.toggle('is-exploring', exploring);
     const inBattle = run?.phase === 'battle' || !!report?.battle;
-    patch(hud, renderHud(w, inBattle));
+    patch(hud, renderHud(w, inBattle, exploring));
+    hudFx.coins(w.wallet.coins, active && !!run, exploring);
     const ctx = ctxFor(w);
     d.host.classList.toggle('is-battle', inBattle);
     d.host.classList.toggle('is-report', !!report);
@@ -280,6 +289,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       off();
       offDrag();
       stop?.();
+      hudFx.dispose();
       d.keys?.removeEventListener('keydown', onKey);
       dialogs.close();
     },

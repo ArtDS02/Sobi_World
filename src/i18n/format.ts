@@ -39,6 +39,14 @@ const pctFormat = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
 /** Percent figure: one decimal below 10 (e.g. 0,6), whole above (e.g. 63). */
 export const formatPercent = (n: number): string => pctFormat.format(n < 10 ? n : Math.round(n));
 
+/** A wallet or a count, short: whole below a million, then "6,37 Tr" (vi) / "6.37M" (en); cut, not rounded, like formatInt. */
+export function formatCompact(n: number): string {
+  const [unit, template] = n >= 1e9 ? ([1e9, vi.format.compactBillion] as const) : n >= 1e6 ? ([1e6, vi.format.compactMillion] as const) : ([1, ''] as const);
+  if (template === '') return formatInt(n);
+  const short = new Intl.NumberFormat(currentLocale(), { maximumFractionDigits: 2 }).format(Math.floor((n / unit) * 100) / 100);
+  return t(template, { n: short });
+}
+
 /** Two-decimal number, e.g. 1,11. */
 export const formatDec = (n: number): string => decFormat.format(n);
 

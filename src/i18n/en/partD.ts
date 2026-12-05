@@ -556,4 +556,8 @@ export const partD = {
     days: "{n} days",
     hoursMinutes: "{h} h {m} min",
   },
+  format: {
+    compactMillion: "{n}M",
+    compactBillion: "{n}B",
+  },
 };

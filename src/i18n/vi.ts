@@ -1528,6 +1528,14 @@ export const vi = {
       zoneLocked: "Vùng bên kia chưa mở",
       down: "Gục",
       lastEvent: "Vừa rồi",
+      // The party cluster and the chip of coins on the exploration screen (explore-hud-minimal).
+      hud: {
+        team: "Đội",
+        member: "{name}: {hp}",
+        level: "{level} · {xp}",
+        coinChip: "+{gain} · {total}",
+        coinChipLabel: "Vừa nhận {gain} xu, trong ví có {total}",
+      },
     },
     battle: {
       level: "Cấp {level}",
@@ -2670,5 +2678,10 @@ export const vi = {
     hours: "{n} giờ",
     days: "{n} ngày",
     hoursMinutes: "{h} giờ {m} phút",
+  },
+  /** Short numbers (formatCompact): from a million up. */
+  format: {
+    compactMillion: "{n} Tr",
+    compactBillion: "{n} Tỷ",
   },
 } as const;
