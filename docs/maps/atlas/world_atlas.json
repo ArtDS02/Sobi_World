@@ -135,6 +135,56 @@
    "zone": "zone_ruins",
    "name": "Điện Phong Ấn",
    "locked": false
+  },
+  "map_turtle_shore": {
+   "x": 316,
+   "y": 40,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_turtle",
+   "name": "Bờ Mai Nứt",
+   "locked": false,
+   "new": true
+  },
+  "map_turtle_ridge": {
+   "x": 380,
+   "y": 40,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_turtle",
+   "name": "Sống Lưng Rùa",
+   "locked": false,
+   "new": true
+  },
+  "map_turtle_crown": {
+   "x": 444,
+   "y": 44,
+   "cols": 48,
+   "rows": 27,
+   "zone": "zone_turtle",
+   "name": "Ngọn Cây Mai",
+   "locked": false,
+   "new": true
+  },
+  "map_turtle_fossil": {
+   "x": 316,
+   "y": 76,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_turtle",
+   "name": "Hốc Hóa Thạch",
+   "locked": false,
+   "new": true
+  },
+  "map_turtle_slide": {
+   "x": 388,
+   "y": 76,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_turtle",
+   "name": "Vực Sạt Lở",
+   "locked": false,
+   "new": true
   }
  },
  "underground": [
@@ -278,6 +328,46 @@
    "side_b": "W",
    "world_start": 138,
    "w": 2
+  },
+  {
+   "a": "map_coast_cove",
+   "b": "map_turtle_shore",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 56,
+   "w": 3
+  },
+  {
+   "a": "map_turtle_ridge",
+   "b": "map_turtle_shore",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 49,
+   "w": 3
+  },
+  {
+   "a": "map_turtle_fossil",
+   "b": "map_turtle_shore",
+   "side_a": "N",
+   "side_b": "S",
+   "world_start": 329,
+   "w": 3
+  },
+  {
+   "a": "map_turtle_crown",
+   "b": "map_turtle_ridge",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 59,
+   "w": 3
+  },
+  {
+   "a": "map_turtle_ridge",
+   "b": "map_turtle_slide",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 419,
+   "w": 3
   }
  ],
  "report": {
