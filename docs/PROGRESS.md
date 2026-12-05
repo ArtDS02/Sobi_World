@@ -16,6 +16,10 @@
 
 ## Nhật ký
 
+### 2026-12-05 — Chuẩn map 2D Adventure (mẫu Rừng Sâu)
+✅ Gom luật cứng, hợp đồng map, nghiệm thu N1–N16 có số, quy trình, cách đo và danh sách soát vào `docs/maps/MAP_2D_STANDARD.md`; nối vào `CLAUDE.md`, `MAP_2D_LESSONS.md`, skill agent-loop, `docs/agent-loop/LESSONS.md` §12.
+👉 Map 2D sau phải đạt đủ N1–N16 rồi mới chấm điểm; không kém Rừng Sâu.
+
 ### 2026-12-02 — Map 2D U7: tóc đội trưởng, HUD khám phá vẽ lại từng mảnh (reviewer 8,5)
 ✅ Chủ dự án cho mở file ngoài phạm vi 2D. Hình đội trưởng giữ dưới mép trên map (`walker.ts`, chỉ bản 2D); HUD khám phá chỉ vẽ lại mảnh đổi (`src/ui/dom.ts` `data-parts`, `exploreView.ts`; dùng cho mọi map Adventure). C7 trình duyệt chạy riêng 7/7 đạt, 13,6–20,9 ms (trước 27,6–34,8). Electron high cắm sạc C8 đạt, chậm nhất 13,8 ms. `npm run check` 227 / 2831, e2e Adventure 2/2.
 ⚠️ C7 trong lượt chạy đủ bộ vẫn FAIL: một khung 48,5 ms ở P10 (nghi dọn bộ nhớ, chưa trace); chấm hiệu năng đúng chữ thì tổng 7,0. Ở góc trên trái heo che đội trưởng; nhãn cổng đè lên heo ở mép phải.

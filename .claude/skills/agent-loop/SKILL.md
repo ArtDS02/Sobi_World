@@ -90,6 +90,7 @@ holds the acceptance checks. Owner gate in the plan (G0, G1…) → stop after t
 | Work | Rubric | Threshold |
 |---|---|---|
 | Adventure map / scene | `docs/maps/MAP_SCENE_STANDARD.md` §8 (5 × 2) | > 7,5 and criterion 2 ≥ 1,5 |
+| Adventure 2D layered map | `docs/maps/MAP_2D_STANDARD.md` (hard rules §1, acceptance N1–N16 §4) + the §8 rubric above | all N1–N16 pass, then > 7,5; put the standard in every designer / coder / reviewer brief |
 | Battle skill VFX | `docs/SKILL_ANIMATION_STANDARD.md` §7 | ≥ max(7, lowest approved score of the same element and attack kind); ults ≥ 7,5 |
 | UI / screen | design.md checks + AGENT_RULES §8 (placeholder OK before GĐ14) | all checks ✅ |
 | Logic only | tests named in design.md | all green, regression test red without the fix |

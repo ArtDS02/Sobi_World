@@ -1,9 +1,9 @@
 # Map 2D nhiều lớp: bài học và danh sách kiểm
 
 **Đọc toàn bộ file này trước khi làm bất cứ việc gì cho một map 2D** (prompt vẽ, ghép, ánh sáng, dựng trong game).
-Rút từ bài thử góc Rừng Sâu (2026-11-28). Trạng thái bài thử: chủ dự án thấy đẹp hơn 2.5D và đã duyệt bóng /
-ánh sáng ở vòng trước khi hạ tông thân cây và đồng bộ tông; **chưa dựng trong game, chưa đo FPS, chưa có decision
-chuyển hẳn sang 2D.**
+Rút từ Rừng Sâu 2D (bài thử 2026-11-28, dựng trong game U5a–U7). Chủ dự án nhận bản cuối ngày 2026-12-05.
+**Tiêu chuẩn và ngưỡng nghiệm thu mọi map 2D sau phải đạt: `docs/maps/MAP_2D_STANDARD.md`.** File này giữ cách vẽ,
+ghép và nhật ký lỗi; file chuẩn giữ luật cứng, hợp đồng, số nghiệm thu, quy trình và cách đo.
 
 ## 0. Quy tắc cập nhật (bắt buộc)
 - Chủ dự án chỉ ra một lỗi, hoặc một lượt làm hỏng: **ngay trong lượt đó** thêm một dòng vào §6 (lỗi → nguyên nhân
@@ -136,12 +136,12 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Ca phải chụp: sau thân cây, trước thân cây, qua cổng, khu ẩn mở (đủ vật), khu khóa đóng và đã mở.
 
 ## 7. Còn mở
-- Nhân vật bị che (cả người đi sau) chưa có viền bóng; hiện chỉ mờ vật che đội trưởng.
-- Cây chưa lay. Nước suối đã chảy bằng code (U5g2): nền tranh trượt + vệt sáng dài thưa theo dòng, chỉ trong mặt nạ nước của gói; chấm sáng đều theo lưới trông như vảy nhân tạo (lượt 1 bị trả), biên độ quá nhẹ thì mắt không thấy chảy (lượt 2 bị trả). Mặt nạ nước = `walk.water` (nở 20 px) giao `light.water_mask`, trừ mặt cầu và lõi bóng tối cố định (U6b đã đưa thùy tây ao và thác vào; thác chảy xuống nhanh gấp đôi suối qua `walk.water_flow.segments`, nhịp nằm ở độ dài vector chảy).
-- Công cụ ghép, tô khối, bóng, ánh sáng, xuất gói đã ở `scripts/art/map2d/` (cách dùng: `README.md` ở đó). Mới chạy trên
-  hồ sơ góc thử; ảnh nguồn vẫn **ngoài git**; kiểm đường đi theo ô, chưa theo hộp chân.
-- `ho-so.json` chưa có trường bóng và tô khối đủ chi tiết.
+- Cây chưa lay.
+- Mỗi map mới cần tách phần riêng của Rừng Sâu trong `scripts/maps/map2dDeep.ts` (điểm duyệt, mặt nước, cổng) thành
+  tham số.
+- GPU tích hợp chưa đo (ngưỡng ≥ 30 fps, `MAP_2D_STANDARD` N13).
+- Ảnh nguồn vẫn **ngoài git**; `ho-so.json` chưa có trường bóng và tô khối đủ chi tiết.
 - Quái quay trái / phải: vẽ hai bản hay cách khác (nắng đảo khi lật).
-- Heo đội và Sobi còn lệch phong cách.
+- Heo đội và Sobi còn lệch phong cách; art Rừng Sâu là tạm (`docs/ASSET_TODO.md`).
 - Độ nét: nguồn vẽ 1672 px phóng 3072; chưa quyết lượt vẽ nét.
 - Bản đề xuất `docs/ADVENTURE_STORY_MAP_PROPOSAL.md` §6.6–6.7 chưa cập nhật theo §1.

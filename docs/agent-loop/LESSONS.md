@@ -176,3 +176,10 @@ U6 3 vòng: 7,5 → 8,0 (Chỉ đạo không nhận) → 7,5, commit CHƯA ĐẠ
 5. **Tên file nháp trùng phiên cũ** (`edit1.py`) bị chạy nhầm, may dừng ở assert. → File nháp đặt tiền tố đơn vị + vòng.
 6. **U7 (sửa ngay sau U6, Chỉ đạo làm trực tiếp)**: khung chậm lúc bắt đầu đi do `patch` thay cả HUD khi một dòng gợi ý đổi; `data-parts` trong `src/ui/dom.ts` chỉ vẽ lại mảnh đổi. Chứng minh bằng bật / tắt bản sửa xen giữa trên cùng máy (7/7 PASS so với 3/3 FAIL), không chỉ so với số cũ.
 7. **Quên cờ `--gpu` của `map2dDeep.ts`** thì Chrome dùng SwiftShader (4 fps). → Đọc dòng `GPU adapter` đầu log trước khi tin số; lượt sai để riêng, không tính.
+
+## 12. Chuẩn map 2D sau Rừng Sâu (2026-12-05)
+
+Chủ dự án nhận Rừng Sâu 2D và yêu cầu mọi map sau đạt bằng. Toàn bộ luật cứng, hợp đồng map, ngưỡng N1–N16, quy trình,
+cách đo và danh sách soát đã gom vào `docs/maps/MAP_2D_STANDARD.md`. → Mọi brief designer / coder / reviewer cho map 2D
+đưa file này kèm `MAP_2D_LESSONS.md`; reviewer chấm N1–N16 trước rồi mới chấm thước §8. Chia đơn vị nhỏ ngay từ đầu (U5i
+quá to là nguồn trễ lớn nhất).
