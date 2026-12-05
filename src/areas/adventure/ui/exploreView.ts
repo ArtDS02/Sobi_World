@@ -21,7 +21,7 @@ import { riftVm } from './riftVm';
 import { actionButton, bar, iconOf, type ViewCtx } from './viewKit';
 import { ACTION_ART, pct } from './vmKit';
 
-const MINI_COLOUR: Record<string, string> = { f: '#2a2638', '.': '#cfe8b4', '#': '#5d7a4a', '~': '#7fc4e8', P: '#b98cf0', C: '#f2c14e', c: '#c9b37a', G: '#e0703a', '>': '#fff6d8' };
+const MINI_COLOUR: Record<string, string> = { f: '#4a4468', '.': '#cfe8b4', '#': '#5d7a4a', '~': '#7fc4e8', P: '#b98cf0', C: '#f2c14e', c: '#c9b37a', G: '#e0703a', '>': '#fff6d8' };
 
 function minimap(ctx: ViewCtx): HTMLElement | null {
   const run = adventureOf(ctx.world).run;
@@ -42,7 +42,8 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
   const run = adventureOf(ctx.world).run!;
   const v = exploreVm(ctx.world, run, ctx.state.focus, ctx.state.foe);
   if (!v) return null;
-  const lore = v.event;
+  const shown = ctx.hudShow(run.mapId, v.event?.key ?? null);
+  const lore = shown.event ? v.event : null;
   return el(
     'div',
     // Walking changes the hint and the area's share all the time: only those pieces are drawn again, not the team's pictures (dom.ts patch).
@@ -89,7 +90,9 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
       { class: 'adventure-explore__hint' },
       v.prompt
         ? el('span', { class: `adventure-explore__prompt${v.prompt.reason ? ' is-off' : ''}` }, iconOf(ACTION_ART.interact, ''), el('kbd', { text: ctx.interactKey() }), el('b', { text: v.prompt.label }), v.prompt.reason ? el('small', { text: v.prompt.reason }) : null)
-        : el('small', { text: t(vi.adventure.explore.keys, { interact: ctx.interactKey() }) }),
+        : shown.keys
+          ? el('small', { class: 'adventure-explore__keys', text: t(vi.adventure.explore.keys, { interact: ctx.interactKey() }) })
+          : null,
     ),
   );
 }

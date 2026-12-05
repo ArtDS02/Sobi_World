@@ -1998,6 +1998,33 @@ $adv-pink: #ef5a78;
   }
   .adventure-explore__event { bottom: 4.75rem; }
   .adventure-explore__event.is-tip { bottom: auto; top: 11.4rem; }
+  // B3: the words that come and go sit on dark glass like the rest (no cream cards): the key strip, a traveller's / lore card, the tip.
+  .adventure-explore__event, .adventure-explore__event.is-tip {
+    color: var(--xhud-ink);
+    background: var(--xhud-glass-strong);
+    border: 1px solid var(--xhud-rim);
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    b { color: var(--xhud-gold); }
+  }
+  .adventure-explore__hint > small.adventure-explore__keys { color: var(--xhud-ink); background: var(--xhud-glass); border: 1px solid var(--xhud-rim); }
+  // The Space / E prompt (bottom middle) on the same glass; its key cap a lighter glass.
+  .adventure-explore__prompt {
+    color: var(--xhud-ink);
+    background: var(--xhud-glass-strong);
+    border: 1px solid var(--xhud-rim);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    kbd { color: var(--xhud-ink); background: rgba(255, 243, 220, 0.14); border: 1px solid var(--xhud-rim); }
+    &.is-off small { color: #ff8a8e; }
+  }
+  // The tip's "Got it": glass with the gold rim (an action waiting), not a solid pink block.
+  .adventure-explore__event.is-tip .c-button {
+    color: var(--xhud-ink);
+    background: var(--xhud-glass);
+    border: 2px solid var(--xhud-gold);
+    box-shadow: none;
+    &:hover, &:focus-visible { background: rgba(242, 193, 78, 0.18); }
+  }
   .adventure-explore__hint { bottom: $sp-3; }
 
   .adventure-explore__top {
@@ -2106,7 +2133,7 @@ $adv-pink: #ef5a78;
     align-items: start;
     justify-items: stretch;
     min-width: 0;
-    padding: 6px 8px;
+    padding: 6px 12px 6px 8px;
     color: var(--xhud-ink);
     background: var(--xhud-glass);
     border: 1px solid var(--xhud-rim);
@@ -2114,8 +2141,8 @@ $adv-pink: #ef5a78;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
   }
   .adventure-explore__info { display: flex; grid-column: 1 / -1; gap: 6px; align-items: center; min-width: 0; }
-  .adventure-explore__name { flex: 1; min-width: 0; overflow: hidden; font-size: 14px; color: var(--xhud-ink); text-overflow: ellipsis; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); white-space: nowrap; }
-  .adventure-explore__pct { flex: none; font-size: 12px; font-weight: 700; color: var(--xhud-ink); }
+  .adventure-explore__name { flex: 1; min-width: 0; overflow: hidden; font-size: 13px; color: var(--xhud-ink); text-overflow: ellipsis; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); white-space: nowrap; }
+  .adventure-explore__pct { flex: none; padding-right: 4px; font-size: 13px; font-weight: 700; color: var(--xhud-ink); }
   .adventure-explore__bless { display: inline-flex; flex: none; .adv-icon { width: 18px; height: 18px; } }
   .adventure-explore__buttons { display: flex; flex-direction: column; grid-column: 1; gap: 6px; margin: 0; }
 
@@ -2139,7 +2166,7 @@ $adv-pink: #ef5a78;
     &.is-open { background: rgba(255, 243, 220, 0.22); }
   }
   .adventure-explore__btn-icon { width: 24px; height: 24px; object-fit: contain; font-weight: 700; }
-  .adventure-explore__badge { position: absolute; bottom: -5px; left: 50%; padding: 0 4px; font-size: 9px; font-style: normal; font-weight: 700; line-height: 12px; color: #2a1c10; pointer-events: none; background: var(--xhud-gold); border-radius: 6px; transform: translateX(-50%); }
+  .adventure-explore__badge { position: absolute; bottom: -5px; left: 50%; padding: 0 4px; font-size: 10px; font-style: normal; font-weight: 700; line-height: 13px; color: #2a1c10; pointer-events: none; background: var(--xhud-gold); border-radius: 6px; transform: translateX(-50%); }
 
   // The small map: a button that opens the big one.
   .adventure-explore__mini {
@@ -2153,7 +2180,9 @@ $adv-pink: #ef5a78;
     border: 1px solid var(--xhud-rim);
     border-radius: 8px;
     &:focus-visible { outline: 2px solid var(--xhud-ink); outline-offset: 2px; }
-    .adventure-mini { display: grid; width: 100%; margin: 0; border: 0; }
+    .adventure-mini { display: grid; width: 100%; margin: 0; background: rgba(28, 22, 36, 0.5); border: 0; }
+    // The party's dot: at least 7 px with a bright rim (a cell of a big map is smaller than that); the fog is a lighter violet than the glass.
+    .adventure-mini__me { z-index: 1; min-width: 7px; min-height: 7px; background: #e0303a !important; border: 1px solid #fff6d8; border-radius: 50%; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.5); transform: scale(2.2); }
   }
 
   .adventure-explore__menu {
@@ -2194,7 +2223,7 @@ $adv-pink: #ef5a78;
 // explore-hud-minimal (B2): the guide's bell would sit under the compass at the top right; on the exploration screen it moves to the
 // compass's left edge, smaller, out of the middle of the frame. (Only the Adventure's exploration screen; other Areas keep their bell.)
 .app.is-adventure:has(.adventure-ui.is-exploring) {
-  .guide__bell-host { top: 12px; right: 278px; }
+  .guide__bell-host { top: 12px; right: 288px; } // a 10 px gap to the compass (266 px wide, 12 px from the edge)
   .notices__bell { width: 38px; height: 38px; }
   .notices__icon { width: 1.1rem; height: 1.1rem; }
 }

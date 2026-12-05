@@ -257,6 +257,7 @@ export const vi = {
     go: "Đi",
     bell: "Thông báo",
     bellCount: "Thông báo: {count} việc đang chờ",
+    npcNews: "có điều mới",
   },
 
   // Away-screen lines of each Area (AreaModule.getSummary keys: summary.<area>.<line>).

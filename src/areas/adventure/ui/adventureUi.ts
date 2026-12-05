@@ -28,7 +28,7 @@ import { hudVm } from './campVm';
 import { renderCamp } from './campView';
 import { createExploreHudFx } from './exploreHudFx';
 import { createHudMenu } from './exploreHudMenu';
-import { hudSections } from './exploreHudVm';
+import { exploreScreen, hudSections } from './exploreHudVm';
 import { renderDone, renderExplore, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
 import { sceneVm } from './sceneVm';
@@ -65,6 +65,7 @@ export interface AdventureUi {
   isModalOpen(): boolean;
   /** One step of the Auto mode (the timer calls it; tests too). */
   autoStep(): void;
+  isExploring(): boolean; // the map is what shows: the shell makes the guide's NPC compact
   /** What the scene draws now. */
   sceneState(): AdventureSceneState | null;
   /** What the scene reports. */
@@ -83,7 +84,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   d.host.classList.add('adventure-ui');
   d.host.append(hud, main, dialogHost);
   // The passing pieces (the coin chip) live in a layer of their own, outside the trees `patch` redraws.
-  const hudFx = createExploreHudFx(d.host);
+  const hudFx = createExploreHudFx(d.host, () => render());
 
   let active = false;
   let busy = false;
@@ -148,6 +149,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     openWorkshop: () => dialogs.openWorkshop(),
     openSkillBook: () => dialogs.openSkillBook(),
     hudMenu,
+    hudShow: (mapId, eventKey) => hudFx.show(active, mapId, eventKey),
     interactKey: () => d.interactKey?.() ?? 'Space',
     dayOffsetMs: -new Date(d.now()).getTimezoneOffset() * 60_000,
   });
@@ -184,8 +186,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     dialogs.follow(w);
   }
 
-  const off = d.world.subscribe(render);
-  const offDrag = typeof window !== 'undefined' ? dragScroll(d.host) : () => {};
+  const off = d.world.subscribe(render); const offDrag = typeof window !== 'undefined' ? dragScroll(d.host) : () => {};
   render();
 
   /** Auto: when it is an ally's turn the AI chooses for it; the enemies already answered inside the action. */
@@ -278,6 +279,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       render();
     },
     isModalOpen: () => dialogs.isOpen(),
+    isExploring: () => { const w = world(); return active && !!w && exploreScreen(adventureOf(w).run); },
     autoStep,
     sceneState: () => (active ? sceneVm(world(), d.now(), dialogs.isOpen() || (d.paused?.() ?? false), state.zoneId) : null),
     scene,
@@ -287,9 +289,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       return { active: battleOn, units, step: playingStep(), reduce: reduceNow(), effects: world()?.settings.effects, sound: stageSound };
     },
     dispose: () => {
-      off();
-      offDrag();
-      stop?.();
+      off(); offDrag(); stop?.();
       hudFx.dispose();
       d.keys?.removeEventListener('keydown', onKey);
       hudMenu.dispose();

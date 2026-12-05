@@ -52,3 +52,33 @@ export const hudMenuTarget = (id: HudMenuId): { panel: 'inventory' | 'menu' } | 
 
 /** An open Menu closes on Esc, and on a press that is neither on its list nor on its own button. */
 export const closesMenu = (e: { type: 'key'; code: string } | { type: 'press'; inside: boolean }): boolean => (e.type === 'key' ? e.code === 'Escape' : !e.inside);
+
+/** How long the key strip stays after the first walk into a map of the session, and how long a traveller's / lore card stays (ms). */
+export const KEYS_MS = 8000;
+export const EVENT_MS = 6000;
+
+/** A piece that shows for a while: the key it is lit for (null: nothing offered) and whether it is on. */
+export interface Timed {
+  key: string | null;
+  on: boolean;
+}
+
+/**
+ * Offers `key` to a timed piece. A key it has not shown yet lights it (`start`: the caller arms the clock); the same key again changes
+ * nothing, so a piece whose time ran out stays dark while the same thing is still the last event. Nothing offered (null) forgets the key.
+ */
+export function offerTimed(prev: Timed, key: string | null): { next: Timed; start: boolean } {
+  if (key === null) return { next: { key: null, on: false }, start: false };
+  if (key === prev.key) return { next: prev, start: false };
+  return { next: { key, on: true }, start: true };
+}
+
+/** The first walk into each map of the session lights its key strip; coming back to a map already seen does not. */
+export function firstVisit(seen: Set<string>, mapId: string): boolean {
+  if (seen.has(mapId)) return false;
+  seen.add(mapId);
+  return true;
+}
+
+/** A trip's map is what shows (not a fight, not the Rift's card, not a report): the compact corners and the timed words are on. */
+export const exploreScreen = (run: { phase: string; rift?: unknown; report?: unknown } | null): boolean => run?.phase === 'explore' && !run.rift && !run.report;

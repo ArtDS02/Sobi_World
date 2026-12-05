@@ -86,6 +86,8 @@ export interface AppOptions {
   sky?: HTMLElement;
   /** A dialog of the overlay is open: the world stands still like under a panel. */
   overlayModal?: () => boolean;
+  /** The guide NPC's shape over an Area's crowded screen (the Adventure's exploration HUD): round and small, or hidden; false = the full button. */
+  guideCompact?: () => 'compact' | 'hidden' | false;
   /** Mounts the Phaser farm into the stage (main.ts injects src/game; absent in DOM tests). */
   farm?: (host: HTMLElement, onPick: (pick: FarmPick) => void) => FarmCanvas;
 }

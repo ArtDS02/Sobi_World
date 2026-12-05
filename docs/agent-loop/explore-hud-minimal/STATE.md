@@ -1,16 +1,16 @@
 # STATE — explore-hud-minimal (HUD màn khám phá Adventure gọn ở 3 góc, giữa màn trống, theo docs/ui-hud/EXPLORE_HUD_PROPOSAL.md)
-Nhánh: ui-popup-standard (ở lại nhánh hiện tại: có phiên khác đang sửa Aquarium cùng thư mục, không đổi nhánh)   Commit xanh gần nhất: 9d711957 (U1)
-Mốc hiện tại: U2 H2 — code   Vòng: 1/3   Model coder: sonnet
-Đang làm: checker K U2 v1 + reviewer U2 v1 song song (bắt đầu 16:00)
-Brief đang chạy: C (U2, design §A + §B2; R=art_inbox/agent-loop/explore-hud-minimal/U2/v1; kèm lỗi phụ U1: trạng thái s-hp-mixed (cam + xám) và chụp 1024×640)
+Nhánh: ui-popup-standard (ở lại nhánh hiện tại: có phiên khác đang sửa Aquarium cùng thư mục, không đổi nhánh)   Commit xanh gần nhất: 3a7afb3d (U2)
+Mốc hiện tại: U3 H3 — sửa   Vòng: 2/3   Model coder: opus
+Đang làm: checker K U3 v2 (build trước smoke) + reviewer U3 v2 (cùng reviewer, SendMessage) (bắt đầu 19:35)
+Brief đang chạy: C (U3, như v1) + F vòng 2: 5 lỗi reviewer U3 v1 (art_inbox/agent-loop/explore-hud-minimal/U3/v1/report.md mục reviewer); R=…/U3/v2
 Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pilot: U1 8,0
 
 ## Đơn vị
 | # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
 |---|---|---|---|---|---|
 | U1 | H1 pilot: cụm đội tròn + vòng Cấp, ẩn xu khi khám phá + chip xu 3 giây, nền kính tối, công cụ chụp HUD | ✅ | 1 | 8,0 | 9d711957 |
-| U2 | H2: bản đồ nhỏ luôn hiện + tên khu + %, cột 3 nút icon, Menu gộp (Vật phẩm / Ra Sảnh / Cài đặt), decision 096 | ✅ | 1 | 8,0 | commit này |
-| U3 | H3: gợi ý phím chỉ lần đầu vào map, thẻ sự kiện tự ẩn 6 giây, NPC hướng dẫn thu gọn, thanh dev gập | ⏳ | 0 | — | — |
+| U2 | H2: bản đồ nhỏ luôn hiện + tên khu + %, cột 3 nút icon, Menu gộp (Vật phẩm / Ra Sảnh / Cài đặt), decision 096 | ✅ | 1 | 8,0 | 3a7afb3d |
+| U3 | H3: gợi ý phím chỉ lần đầu vào map, thẻ sự kiện tự ẩn 6 giây, NPC hướng dẫn thu gọn, thanh dev gập | ✅ | 2 | 7,5 → 9,0 | commit này |
 | U4 | H4: bong bóng "phím + việc" nổi trên vật trong map | ⏳ | 0 | — | — |
 | U5 | H5: HUD mờ khi đi, né đội, phím H ẩn HUD, cỡ HUD 80/100/120% | ⏳ | 0 | — | — |
 
@@ -26,8 +26,15 @@ Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pi
 - 16:00 coder U2 v1: B2 #1–4 ✅ + (a)(b) ✅; cụm phải 262×172, đội+phải+chuông 4,62%, toàn HUD 6,39%, 1024×640 centerHits 1 (chỉ đo); nhãn phím Menu theo DEFAULT_KEYS (—)
 - 16:01 reviewer U2 v1: 8,0/10 (đạt). Lỗi nhỏ → giao U3: chấm đội minimap ≥ 7 px viền sáng + sương sáng hơn nền, nhãn BẬT ≥ 9 px, tên khu/% 12–13 px + lề phải, chụp lại đủ; icon Cài đặt = ASSET_TODO; khung < 1100 px thu cụm phải → U5 (40k)
 - 16:05 checker K U2 v1: XANH typecheck/lint/guard/assets/test 2859/2859, e2e 2/2 (—)
+- 18:06 Chỉ đạo §6: phiên trước dừng, coder U3 v1 chưa để lại thay đổi nào → giao lại nguyên brief cho coder mới
+- 18:51 coder U3 v1: B3 #1–5 ✅ + lỗi nhỏ U2 ✅; hudShare s-idle 4,94%, centerHits 0; dải phím 7924 ms, thẻ sự kiện 5885 ms, NPC 64×64, dev gập 40×28; chip U1 đo 3187 ms (dao động tải) (156k, 44′)
+- 18:52 reviewer U3 v1: 7,5/10 CHƯA ĐẠT — dải phím không thấy ở ảnh 1 s; tab dev gập, viên Space/E, nút Đã hiểu còn kem/đặc; chuông sát cụm phải (khe 0) → vòng 2 coder opus mới
+- 19:04 checker K U3 v1: unit/typecheck/lint/guard/assets xanh (đỏ dao động simulation ×2, breedingSim — chạy riêng xanh), e2e adventure 2/2 xanh, e2e smoke.spec.ts:35 ĐỎ 2/2 (.plazabar__dock không thấy) → giao thêm làm lỗi 6 cho coder U3 v2 (25k, 13′)
+- 19:35 coder U3 v2 (opus): 6 lỗi ✅; dải phím đếm 8 s từ lúc lớp loading nhấc (8007 ms), kính cho tab dev / viên Space / nút Đã hiểu, khe chuông 10 px; smoke đỏ vì dist/ cũ 2026-12-02 → build lại thì xanh, không sửa code; hudShare 4,95% (113k, 40′)
+- 19:35 reviewer U3 v2: 9,0/10 ĐẠT; lỗi nhỏ không chặn: chữ dải phím hơi mờ trên cỏ sáng, tab dev fixed dịch layout (?dev)
+- 19:42 checker K U3 v2: XANH typecheck/lint/guard/assets/test 2870/2870, e2e adventure 2/2, npm run build rồi e2e smoke 1/1
 
-Đỏ sẵn (baseline): tests/unit/simulation.test.ts:104 (giới hạn 3 s, dao động khi chạy cả bộ; chạy riêng xanh)
+Đỏ sẵn (baseline): tests/unit/simulation.test.ts (2 test thời gian), tests/unit/breedingSim.test.ts mutation rate (timeout khi chạy cả bộ) — dao động tải, chạy riêng xanh
 Lỗi đang mở: (U3) minimap chấm đội/sương, BẬT 9 px, tên khu/% 12–13 px; (U5) nhãn phím Menu theo phím đã đổi, khung < 1100 px thu cụm phải ~0,8
 Chờ chủ dự án: —
-Ghi chú: KHÔNG commit — src/areas/aquarium/** (README, fishBody, fishSwim, swimStyles, fishMesh, fishSwimRigMotion), tools/admin/** (README, fishArticulation, fishSwimChoreography, fishSwimLab, fishSwimTrial): việc cá của phiên khác. Chỉ git add từng file của đơn vị. Server dev cổng 5173 do Chỉ đạo mở để xem mockup.
+Ghi chú: KHÔNG commit — docs/agent-loop/new-map-layouts/ (phiên khác), src/areas/aquarium/** (README, fishBody, fishSwim, swimStyles, fishMesh, fishSwimRigMotion), tools/admin/** (README, fishArticulation, fishSwimChoreography, fishSwimLab, fishSwimTrial): việc cá của phiên khác. Chỉ git add từng file của đơn vị. Server dev cổng 5173 do Chỉ đạo mở để xem mockup.

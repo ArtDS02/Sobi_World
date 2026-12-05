@@ -7,6 +7,8 @@
 //   s-camp    the camp (no trip)   s-battle  a fight prompt, the fight, the win and the way back   s-garden  the Garden's HUD
 //   s-menu    the Menu's list open (and the three ways to close it)   s-map  the big map opened by the small one and by M
 //   s-hp-mixed  three pigs: one healthy, one at ~40% (orange ring), one at 0% (grey)
+//   s-enter   the key strip: on at 1 s, gone at 9 s after the first walk into the map   s-lore  the lore card: on at 1 s, gone at 7 s
+//   s-tip     a save that has not read the area's tip: the card is still there at 10 s and goes with "Đã hiểu"   s-dev  `?dev`: the dev bar, then folded
 // `--baseline` records the pictures and the HUD markup (hud-camp.html, hud-battle.html, hud-garden.html) of the code BEFORE the change into
 // --out (use art_inbox/explore_hud/baseline); a normal run compares its own markup with the baseline's (--baselineDir, default that folder).
 // Every check prints PASS / FAIL; a FAIL or a page error makes the exit code 1 (in --baseline mode the checks of the new HUD only print INFO).
@@ -28,15 +30,17 @@ const BASELINE = has('baseline');
 const OUT = arg('out', join(process.cwd(), 'art_inbox', 'explore_hud', BASELINE ? 'baseline' : 'run'));
 const BASELINE_DIR = arg('baselineDir', join(process.cwd(), 'art_inbox', 'explore_hud', 'baseline'));
 const VIEW = arg('view', 'diorama');
-const BASE = arg('base', 'http://localhost:5197') + (has('m2d') ? '/?dev&m2d' : '');
+const ROOT = arg('base', 'http://localhost:5197');
+const BASE = ROOT + (has('m2d') ? '/?dev&m2d' : '');
 const MAP = 'map_forest_edge';
 const XP_TEXT = /[\d.,]+\/[\d.,]+ KN/g;
-const ALL = ['s-idle', 's-coin', 's-camp', 's-battle', 's-garden', 's-menu', 's-map', 's-hp-mixed'];
+const ALL = ['s-idle', 's-coin', 's-menu', 's-map', 's-hp-mixed', 's-camp', 's-battle', 's-garden', 's-enter', 's-lore', 's-tip', 's-dev'];
 const [W, H] = arg('size', '1600x900').split('x').map(Number) as [number, number];
 const STATES = arg('states', ALL.join(',')).split(',');
 
 interface Check { id: string; pass: boolean; detail: unknown }
-type Measure = Record<string, unknown> & { hudShare: number; centerHits: number };
+type Box = { x: number; y: number; w: number; h: number } | null;
+type Measure = Record<string, unknown> & { hudShare: number; centerHits: number; rects: Record<string, Box> };
 const checks: Check[] = [];
 const states: Record<string, unknown> = {};
 
@@ -46,7 +50,7 @@ function check(id: string, pass: boolean, detail: unknown, info = false) {
   console.log(`${BASELINE && info ? 'INFO' : pass ? 'PASS' : 'FAIL'} ${id} ${JSON.stringify(detail)}`);
 }
 
-interface SaveShape { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean }; areas: { sobi_adventure: { openedChests: string[]; fighters?: Record<string, { energy: number; exhaustedUntil: number | null }>; run: null | { defeated?: string[]; team: { key: string; hp: number; stats: { hp: number } }[] } } } }
+interface SaveShape { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean }; areas: { sobi_adventure: { openedChests: string[]; tipsSeen?: string[]; loreFound?: string[]; fighters?: Record<string, { energy: number; exhaustedUntil: number | null }>; run: null | { defeated?: string[]; team: { key: string; hp: number; stats: { hp: number } }[] } } } }
 const edit = (env: Env, fn: (s: SaveShape) => void) => {
   const s = JSON.parse(readFileSync(env.save, 'utf8')) as SaveShape;
   fn(s);
@@ -115,9 +119,10 @@ async function ensureRun(env: Env) {
 const measure = (page: Page): Promise<Measure> => page.evaluate(MEASURE) as Promise<Measure>;
 const html = (page: Page, sel: string) => page.evaluate(`document.querySelector(${JSON.stringify(sel)})?.outerHTML ?? ''`) as Promise<string>;
 
-async function plazaTo(env: Env, to: 'adventure' | 'garden', settle = 2500) {
+async function plazaTo(env: Env, to: 'adventure' | 'garden', settle = 2500, init = '', quiet = false) {
   const context = await env.browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
   await context.addInitScript(`localStorage.setItem('sobiworld.settings', JSON.stringify({ mapView: '${env.view}' }));`);
+  if (init) await context.addInitScript(init);
   const page = await context.newPage();
   page.on('pageerror', (e) => env.errors.push(`pageerror: ${e.message}`));
   page.on('console', (m) => m.type() === 'error' && env.errors.push(`console: ${m.text()}`));
@@ -137,7 +142,7 @@ async function plazaTo(env: Env, to: 'adventure' | 'garden', settle = 2500) {
   await page.waitForTimeout(settle);
   const gift = page.getByRole('button', { name: 'Nhận heo phiêu lưu đầu tiên' });
   if (await here(gift)) await gift.click();
-  await closeWindows(page);
+  if (!quiet) await closeWindows(page); // a quiet page keeps what the screen shows by itself (a tip card would be dismissed)
   return { context, page };
 }
 
@@ -174,7 +179,7 @@ async function main() {
       console.log(`--- ${id}`);
       await ensureRun(env);
       normalise(env, id === 's-idle' || id === 's-hp-mixed' ? 3 : 1, id === 's-hp-mixed' ? [0.4, 0] : undefined);
-      if (['s-idle', 's-coin', 's-battle', 's-menu', 's-map', 's-hp-mixed'].includes(id)) strongPig(env);
+      if (['s-idle', 's-coin', 's-battle', 's-menu', 's-map', 's-hp-mixed', 's-enter', 's-lore', 's-tip', 's-dev'].includes(id)) strongPig(env);
       if (id === 's-camp') edit(env, (s) => void (s.areas.sobi_adventure.run = null)); // no trip: the page opens on the camp
       if (id === 's-idle' || id === 's-hp-mixed' || id === 's-menu' || id === 's-map') {
         teleport(env, MAP, map.spawn.x, map.spawn.y, 'right');
@@ -186,6 +191,7 @@ async function main() {
         if (id === 's-idle') {
           await idleChecks(m, page);
           await rightChecks(m, page);
+          npcChecks(m);
         } else if (id === 's-hp-mixed') hpChecks(m);
         else if (id === 's-menu') await menuState(env, page);
         else await mapState(env, page);
@@ -201,6 +207,8 @@ async function main() {
         const { context, page } = await openTrip(env);
         await coinState(env, page, c.id);
         await context.close();
+      } else if (id === 's-enter' || id === 's-lore' || id === 's-tip' || id === 's-dev') {
+        await wordsState(env, id, map);
       } else if (id === 's-camp') {
         const { context, page } = await plazaTo(env, 'adventure');
         await page.locator('.adventure-ui.is-camp').waitFor({ timeout: 10_000 });
@@ -260,10 +268,32 @@ async function rightChecks(m: Measure, page: Page) {
   check('idle-where-glass', !!glass && glass.alpha >= 0.5 && glass.alpha <= 0.8 && glass.lum < 0.15, glass, true);
   check('idle-quick-pressed', (m.quick as { pressed: string } | null)?.pressed === 'true', m.quick, true);
   check('idle-margins-16', gap(e.top, ['left', 'top']) <= 16 && gap(e.where, ['right', 'top']) <= 16, { top: e.top, where: e.where }, true);
-  check('idle-not-cut', inside(e.top) && inside(e.where) && inside(e.hint), { top: e.top, where: e.where, hint: e.hint }, true);
+  check('idle-not-cut', inside(e.top) && inside(e.where) && (e.hint === null || inside(e.hint)), { top: e.top, where: e.where, hint: e.hint }, true);
   if (W === 1600) check('idle-share-5.7', (m.shareTeamRight as number) <= 5.7, { shareTeamRight: m.shareTeamRight, hudShareAll: m.hudShare }, true);
   // The middle-60% rule is the 1600 x 900 frame's: in a 1024 wide frame a 262 px corner cannot stay out of x 205-819 (its left edge is at 750).
   check('idle-center-0', W !== 1600 || m.centerHits === 0, { centerHits: m.centerHits, fixed: m.fixed, note: W === 1600 ? undefined : 'measured only' }, true);
+  check('idle-bell-gap-8', typeof m.bellGap === 'number' && m.bellGap >= 8, { bellGap: m.bellGap, bell: m.rects.bell, where: m.rects.where });
+}
+
+/** U3: a piece on dark glass (token A): alpha 0.5-0.8, RGB brightness < 0.15. */
+function glassCheck(id: string, m: Measure, piece: string) {
+  const g = (m.glass as Record<string, { alpha: number; lum: number } | null>)[piece] ?? null;
+  check(id, !!g && g.alpha >= 0.5 && g.alpha <= 0.8 && g.lum < 0.15, g);
+}
+
+/** U3 `s-idle`: the guide's NPC is a 64 px round face with its name in `title`; the HUD's share is 6.0% at most; no dev bar without `?dev`; the small fixes of the right corner. */
+function npcChecks(m: Measure) {
+  const n = m.npcInfo as { cls: string; title: string; aria: string; news: string | null; name: boolean } | null;
+  const r = (m.rects as Record<string, { w: number; h: number } | null>).npc;
+  check('npc-compact-64', !!n && n.cls.includes('is-compact') && !!r && Math.abs(r.w - 64) <= 2 && Math.abs(r.h - 64) <= 2, { rect: r, info: n });
+  check('npc-name-in-title', !!n && n.title.length > 0 && !n.name && n.aria.startsWith(n.title), n);
+  check('npc-news-only-with-task', !!n && (n.news === null || n.aria.includes('có điều mới')), n);
+  if (W === 1600) check('idle-share-6.0', m.hudShare <= 6.0 && m.centerHits === 0, { hudShare: m.hudShare, centerHits: m.centerHits, fixed: m.fixed });
+  check('idle-no-devbar', m.devBars === 0, { devBars: m.devBars });
+  const f = m.fonts as { name: number | null; pct: number | null; badge: number | null };
+  check('fix-fonts', !!f.name && f.name >= 12 && f.name <= 13 && !!f.pct && f.pct >= 12 && f.pct <= 13 && !!f.badge && f.badge >= 9, f);
+  const d = m.miniDot as { w: number; h: number; border: string } | null;
+  check('fix-mini-dot-7px', !!d && d.w >= 7 && d.h >= 7, d);
 }
 
 /** `s-hp-mixed`: three pigs; the one at ~40% rings orange (is-hp-mid), the one at 0% is grey (is-down), the healthy one is green. */
@@ -373,6 +403,9 @@ async function battleState(env: Env, map: MapJson) {
   await page.keyboard.up('KeyA');
   if (prompted) {
     await shot(env, page, 's-battle_prompt');
+    const mp = await measure(page);
+    states['s-battle_prompt'] = { prompt: mp.rects.prompt, glass: (mp.glass as Record<string, unknown>).prompt };
+    glassCheck('prompt-glass', mp, 'prompt');
     await page.keyboard.press('Space');
   }
   await page.getByRole('button', { name: 'Bỏ chạy' }).first().waitFor({ timeout: 15_000 });
@@ -393,6 +426,98 @@ async function battleState(env: Env, map: MapJson) {
   await shot(env, page, 's-battle_back');
   const back = readRun(env);
   check('win-chip-on-return', seen, { phase: back.phase, chipSeen: seen }, true);
+  await context.close();
+}
+
+/**
+ * Watches the page's own clock: when each piece (a selector) last showed and when that showing went (performance.now, in the page);
+ * `shows` counts the showings, `lastOff` is the last time it went (the loading screen's lift). A strip cut short by the loading screen
+ * and shown again in full is measured by its full showing.
+ */
+const WATCH = (pieces: Record<string, string>) => `(() => { window.__life = {}; const pieces = ${JSON.stringify(pieces)}; const look = () => { for (const [k, sel] of Object.entries(pieces)) { const live = !!document.querySelector(sel); const r = (window.__life[k] ??= { on: null, off: null, shows: 0 }); const now = performance.now(); if (live && !r.live) { r.on = now; r.off = null; r.shows += 1; const at = (r.at = {}); for (const ms of [1000, 7000, 9000, 10000]) setTimeout(() => { at[ms] = !!document.querySelector(sel); }, ms); } if (!live && r.live) { r.off = now; r.lastOff = now; } r.live = live; } }; new MutationObserver(look).observe(document, { subtree: true, childList: true, attributes: true }); })()`;
+const lifeOf = (page: Page, k: string) => page.evaluate(`window.__life['${k}']`) as Promise<{ on: number | null; off: number | null; at: Record<string, boolean> } | null>;
+const inPage = (page: Page, sel: string) => page.evaluate(`!!document.querySelector(${JSON.stringify(sel)})`) as Promise<boolean>;
+
+/** Waits until `ms` have passed since piece `k` showed (the page's clock), then the picture and whether `sel` is there. */
+async function atMs(env: Env, page: Page, k: string, ms: number, name: string, sel: string) {
+  await page.waitForFunction(`window.__life['${k}'] && window.__life['${k}'].on !== null && performance.now() - window.__life['${k}'].on >= ${ms}`, undefined, { timeout: 30_000 }).catch(() => undefined);
+  const present = await inPage(page, sel);
+  await shot(env, page, name);
+  return present;
+}
+
+/** U3 `s-enter`, `s-lore`, `s-tip`, `s-dev`: the words that stay only as long as they take to read, and the dev bar's fold. */
+async function wordsState(env: Env, id: string, map: MapJson) {
+  const KEYS = '.adventure-explore__keys';
+  const EVENT = '.adventure-explore__event:not(.is-tip)';
+  const TIP = '.adventure-explore__event.is-tip';
+  const watch = WATCH({ keys: KEYS, event: EVENT, tip: TIP, cover: '.world-loading.is-visible' });
+  const fresh = { ...env, base: id === 's-dev' ? `${ROOT}/?dev` : env.base };
+  if (id === 's-tip') edit(env, (s) => void (s.areas.sobi_adventure.tipsSeen = []));
+  if (id === 's-lore') {
+    edit(env, (s) => void (s.areas.sobi_adventure.loreFound = []));
+    teleport(env, MAP, 29, 28, 'up'); // under the sapling stone (29, 27)
+  } else teleport(env, MAP, map.spawn.x, map.spawn.y, 'right');
+  const { context, page } = await plazaTo(fresh, 'adventure', 1000, watch, true);
+  await page.locator('.adventure-explore').waitFor({ timeout: 60_000 });
+  if (id === 's-enter') {
+    await page.waitForFunction("window.__life.keys && window.__life.keys.on !== null", undefined, { timeout: 30_000 });
+    const shown1 = await atMs(env, page, 'keys', 1000, 's-enter_1s', KEYS);
+    const m1 = await measure(page); // the strip's box while it shows (rects.keys)
+    await atMs(env, page, 'keys', 9000, 's-enter_9s', KEYS);
+    const life = await lifeOf(page, 'keys');
+    const cover = (await page.evaluate("window.__life.cover ?? null")) as { lastOff?: number } | null;
+    const at1 = life?.at['1000'] === true, at9 = life?.at['9000'] === true; // the page's own clock, not the screenshot's
+    // The clock starts when the loading screen lifts: ms from the cover going to the strip showing (small, not seconds).
+    const afterCover = life?.on != null && cover?.lastOff != null ? Math.round(life.on - cover.lastOff) : null;
+    states[id] = { at1, at9, shown1, afterCover, life: life && life.on !== null && life.off !== null ? life.off - life.on : null, ...m1, at9s: { keys: (await measure(page)).rects.keys } };
+    check('enter-keys-rect-1s', !!m1.rects.keys && m1.rects.keys.w > 0 && m1.rects.keys.h > 0, m1.rects.keys);
+    check('enter-keys-after-cover', afterCover !== null && afterCover >= 0 && afterCover < 1000, { afterCover });
+    check('enter-keys-1s', at1, {});
+    check('enter-keys-9s-gone', !at9, {});
+    check('enter-keys-8000ms', !!life && life.on !== null && life.off !== null && Math.abs(life.off - life.on - 8000) <= 200, life);
+  } else if (id === 's-lore') {
+    await page.waitForTimeout(2500);
+    if (!(await inPage(page, EVENT))) await page.keyboard.press('Space');
+    await page.waitForFunction("window.__life.event && window.__life.event.on !== null", undefined, { timeout: 15_000 }).catch(() => undefined);
+    await atMs(env, page, 'event', 1000, 's-lore_1s', EVENT);
+    const m1 = await measure(page);
+    await atMs(env, page, 'event', 7000, 's-lore_7s', EVENT);
+    const life = await lifeOf(page, 'event');
+    const at1 = life?.at['1000'] === true, at7 = life?.at['7000'] === true;
+    states[id] = { at1, at7, life: life && life.on !== null && life.off !== null ? life.off - life.on : null, card: m1.eventCard, ...m1 };
+    check('lore-card-1s', at1, {});
+    check('lore-card-7s-gone', !at7, {});
+    check('lore-card-6000ms', !!life && life.on !== null && life.off !== null && Math.abs(life.off - life.on - 6000) <= 200, life);
+  } else if (id === 's-tip') {
+    await page.waitForFunction("window.__life.tip && window.__life.tip.on !== null", undefined, { timeout: 30_000 });
+    await atMs(env, page, 'tip', 10_000, 's-tip_10s', TIP);
+    const at10 = (await lifeOf(page, 'tip'))?.at['10000'] === true;
+    const m = await measure(page);
+    await page.getByRole('button', { name: 'Đã hiểu' }).click();
+    await page.waitForTimeout(500);
+    const after = await inPage(page, TIP);
+    await shot(env, page, 's-tip_after');
+    const seen = ((JSON.parse(readFileSync(env.save, 'utf8')) as SaveShape).areas.sobi_adventure.tipsSeen ?? []).length;
+    states[id] = { at10, afterClick: after, tipsSeen: seen, ...m };
+    check('tip-still-at-10s', at10, {});
+    glassCheck('tip-ok-glass', m, 'tipOk');
+    check('tip-gone-on-ok', !after, {});
+  } else {
+    await page.waitForTimeout(2500);
+    const bar = page.locator('.c-devtools');
+    const open = (await bar.boundingBox())!;
+    await shot(env, page, 's-dev_open');
+    await page.locator('.c-devtools__fold').click();
+    await page.waitForTimeout(400);
+    const folded = (await bar.boundingBox())!;
+    await shot(env, page, 's-dev');
+    const m = await measure(page);
+    states[id] = { open, folded, ...m };
+    check('dev-folded-size', folded.height <= 28 && folded.width <= 40 && folded.y <= 1, { open, folded });
+    glassCheck('dev-fold-glass', m, 'fold');
+    check('dev-aria',(await page.locator('.c-devtools__fold').getAttribute('aria-expanded')) === 'false', {});
+  }
   await context.close();
 }
 

@@ -92,3 +92,79 @@ describe('the pure steps of the chip', () => {
     expect(chipAdd({ gain: 5, total: 10 }, 7, 17)).toEqual({ gain: 12, total: 17 });
   });
 });
+
+describe('the words that stay as long as they take to read (B3)', () => {
+  const live = () => {
+    const host = new FakeEl('div');
+    const change = spy.fn();
+    const fx = createExploreHudFx(host as unknown as HTMLElement, change);
+    return { fx, change };
+  };
+
+  it('lights the key strip on the first walk into a map for 8000 ms and not again in the session', () => {
+    const { fx, change } = live();
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+    spy.advanceTimersByTime(7999);
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+    spy.advanceTimersByTime(2);
+    expect(change).toHaveBeenCalledTimes(1);
+    expect(fx.show(true, 'map_a', null).keys).toBe(false);
+    expect(fx.show(true, 'map_b', null).keys).toBe(true);
+    spy.advanceTimersByTime(8001);
+    expect(fx.show(true, 'map_a', null).keys).toBe(false); // back in a map already seen
+  });
+
+  it('does not count a map while the Adventure is off screen', () => {
+    const { fx } = live();
+    expect(fx.show(false, 'map_a', null).keys).toBe(false);
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+  });
+
+  it('starts the key strip clock only when the loading screen lifts (the page under it is inert)', () => {
+    const root = new FakeEl('div');
+    const host = new FakeEl('div');
+    root.append(host);
+    root.inert = true;
+    const change = spy.fn();
+    const fx = createExploreHudFx(host as unknown as HTMLElement, change);
+    expect(fx.show(true, 'map_a', null).keys).toBe(false);
+    spy.advanceTimersByTime(20_000); // a slow load: no clock runs under the cover
+    root.setInert(false);
+    expect(change).toHaveBeenCalledTimes(1);
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+    spy.advanceTimersByTime(7999);
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+    spy.advanceTimersByTime(2);
+    expect(fx.show(true, 'map_a', null).keys).toBe(false);
+  });
+
+  it('starts the key strip over in full when the loading screen falls over it (the first render beat the cover)', () => {
+    const root = new FakeEl('div');
+    const host = new FakeEl('div');
+    root.append(host);
+    const change = spy.fn();
+    const fx = createExploreHudFx(host as unknown as HTMLElement, change);
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+    spy.advanceTimersByTime(140);
+    root.setInert(true);
+    expect(fx.show(true, 'map_a', null).keys).toBe(false);
+    spy.advanceTimersByTime(20_000);
+    root.setInert(false);
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+    spy.advanceTimersByTime(7999);
+    expect(fx.show(true, 'map_a', null).keys).toBe(true);
+    spy.advanceTimersByTime(2);
+    expect(fx.show(true, 'map_a', null).keys).toBe(false);
+  });
+
+  it('shows an event card for 6000 ms; the same event stays dark, a new key lights it again', () => {
+    const { fx, change } = live();
+    expect(fx.show(true, 'm', 'lore:a').event).toBe(true);
+    spy.advanceTimersByTime(5999);
+    expect(fx.show(true, 'm', 'lore:a').event).toBe(true);
+    spy.advanceTimersByTime(2);
+    expect(change).toHaveBeenCalled();
+    expect(fx.show(true, 'm', 'lore:a').event).toBe(false);
+    expect(fx.show(true, 'm', 'npc:b').event).toBe(true);
+  });
+});

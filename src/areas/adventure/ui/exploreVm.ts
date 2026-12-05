@@ -50,7 +50,8 @@ export interface ExploreVm {
   /** The shrine blessings carried: the element and the words. */
   blessings: { element: Element; text: string }[];
   prompt: PromptVm | null;
-  event: { title: string; text: string } | null;
+  /** `key`: `kind:id` of what happened, so the HUD shows each new event for a while and not the same one again. */
+  event: { key: string; title: string; text: string } | null;
   portal: { lit: boolean; destinations: { mapId: string; label: string }[] };
   /** The area's tip the first time it is walked (decision 039 §5), until read. */
   tip: { id: string; title: string; text: string } | null;
@@ -121,11 +122,11 @@ export function exploreVm(world: WorldSave, run: Run, focus: string | null, foe:
   if (run.lastEvent?.kind === 'npc') {
     const npc = map.npcs.find((n) => n.id === run.lastEvent!.id);
     const ev = npc ? EVENTS[npc.event] : undefined;
-    if (ev) event = { title: ev.nameVi, text: ev.textVi };
+    if (ev) event = { key: `npc:${run.lastEvent.id}`, title: ev.nameVi, text: ev.textVi };
   } else if (run.lastEvent?.kind === 'lore' || (thing?.kind === 'lore' && a.loreFound.includes(thing.id))) {
     const id = run.lastEvent?.kind === 'lore' ? run.lastEvent.id : thing!.id;
     const lore = map.lore.find((l) => l.id === id);
-    if (lore) event = { title: vi.adventure.explore.lore, text: lore.textVi };
+    if (lore) event = { key: `lore:${id}`, title: vi.adventure.explore.lore, text: lore.textVi };
   }
   const tip = TIP_OF_MAP[map.id];
   const lit = portalLit(world, a, map.id);

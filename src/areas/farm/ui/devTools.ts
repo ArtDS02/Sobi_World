@@ -85,17 +85,23 @@ export function renderDevTools(
       })
     : null;
   const meter = el('span', { class: 'c-devtools__fps', text: 'fps -' });
-  return el(
-    'div',
-    { class: 'c-devtools' },
-    button(1),
-    button(6),
-    assets,
-    fill,
-    previewPhase ? phaseSelect(previewPhase) : null,
-    previewSeason ? seasonSelect(previewSeason) : null,
-    meter,
-  );
+  // The fold: a folded bar is one small tab on the top edge, out of the way of the game's HUD (the bar's state is not saved).
+  const bar = el('div', { class: 'c-devtools' });
+  const fold = el('button', {
+    class: 'c-devtools__fold',
+    text: '▾',
+    attrs: { type: 'button', title: 'fold / unfold the dev bar', 'aria-label': 'fold the dev bar', 'aria-expanded': 'true' },
+    on: {
+      click: () => {
+        const folded = bar.classList.toggle('is-folded');
+        fold.textContent = folded ? '▸' : '▾';
+        fold.setAttribute('aria-expanded', String(!folded));
+      },
+    },
+  });
+  const parts = [fold, button(1), button(6), assets, fill, previewPhase ? phaseSelect(previewPhase) : null, previewSeason ? seasonSelect(previewSeason) : null, meter];
+  bar.append(...parts.filter((x): x is HTMLElement => x !== null));
+  return bar;
 }
 
 /** Day / night preview (DN): auto = local clock; a phase is shown until auto again. Never saved. */

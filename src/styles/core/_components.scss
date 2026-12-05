@@ -558,6 +558,43 @@
   justify-content: center;
   padding: $sp-1;
   background: $c-surface-alt;
+
+  &__fold {
+    width: 2rem;
+    padding: 0;
+    font: inherit;
+    line-height: 1;
+    cursor: pointer;
+    background: none;
+    border: 1px solid $c-border;
+    border-radius: $radius-sm;
+  }
+
+  // Folded: one 40 x 28 tab on the top edge (out of the layout, so the game below does not move).
+  &.is-folded {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    z-index: $z-dialog;
+    box-sizing: border-box;
+    width: 40px;
+    height: 28px;
+    padding: 0;
+    overflow: hidden;
+    transform: translateX(-50%);
+    background: none;
+    > :not(.c-devtools__fold) { display: none; }
+    // Dark glass like the exploration HUD (explore-hud-minimal token A), not a cream tab over the map.
+    .c-devtools__fold {
+      width: 100%;
+      height: 100%;
+      color: #fff3dc;
+      background: rgba(28, 22, 36, 0.58);
+      border: 1px solid rgba(255, 236, 200, 0.22);
+      border-top: 0;
+      border-radius: 0 0 8px 8px;
+    }
+  }
 }
 
 // Dev-only asset gallery (src/ui/devGallery.ts).

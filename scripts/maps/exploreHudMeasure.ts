@@ -32,6 +32,7 @@ export const MEASURE = `(() => {
     chip: '.adventure-ui__coin-chip.is-on', prompt: '.adventure-explore__prompt', hint: '.adventure-explore__hint', event: '.adventure-explore__event', map: '.adventure-explore__map',
     bell: '.guide .notices__bell', npc: '.guide .npc-button', members: '.adventure-explore__dot',
     buttons: '.adventure-explore__buttons', quick: '.adventure-explore__btn[aria-pressed]', mini: '.adventure-explore__mini', menu: '.adventure-explore__menu', menuBtn: '.adventure-explore__btn[aria-haspopup]',
+    keys: '.adventure-explore__keys', tip: '.adventure-explore__event.is-tip', dev: '.c-devtools', fold: '.c-devtools__fold', meDot: '.adventure-explore__mini .adventure-mini__me',
   };
   const rects = {};
   for (const [k, s] of Object.entries(sel)) { const e = one(s); rects[k] = e ? box(e) : null; }
@@ -54,9 +55,17 @@ export const MEASURE = `(() => {
     shareTeamRight: cover(fixed.filter((e) => ['adventure-explore__top', 'adventure-explore__where', 'notices__bell'].some((c) => e.classList.contains(c)))),
     centerHits: fixed.filter(touchesMiddle).length,
     fixed: fixed.map((e) => (e.className && typeof e.className === 'string' ? e.className.split(' ')[0] : e.tagName)),
-    glass: { top: glassOf(sel.top), where: glassOf(sel.where), chip: glassOf(sel.chip), menu: glassOf(sel.menu) },
+    glass: { top: glassOf(sel.top), where: glassOf(sel.where), chip: glassOf(sel.chip), menu: glassOf(sel.menu), keys: glassOf(sel.keys), prompt: glassOf(sel.prompt), fold: glassOf(sel.fold), tipOk: glassOf('.adventure-explore__event.is-tip .c-button') },
+    // The space between the bell and the compass on its right (px; >= 8 wanted).
+    bellGap: rects.bell && rects.where ? +(rects.where.x - (rects.bell.x + rects.bell.w)).toFixed(1) : null,
     quick: (() => { const q = one(sel.quick); return q ? { pressed: q.getAttribute('aria-pressed'), border: getComputedStyle(q).borderTopColor, badge: q.querySelector('.adventure-explore__badge')?.textContent ?? null } : null; })(),
     menuState: (() => { const b = one(sel.menuBtn); return b ? { expanded: b.getAttribute('aria-expanded'), haspopup: b.getAttribute('aria-haspopup'), role: document.querySelector(sel.menu)?.getAttribute('role') ?? null, items: [...document.querySelectorAll('.adventure-explore__menu [role=menuitem]')].map((i) => i.textContent) } : null; })(),
+    // U3: the words that come and go, the guide's face, the dev bar, and the small fixes of the right corner (dot, fog, type sizes).
+    npcInfo: (() => { const e = one(sel.npc); return e ? { cls: e.className, title: e.getAttribute('title'), aria: e.getAttribute('aria-label'), news: e.querySelector('.npc-button__news')?.textContent ?? null, name: !!e.querySelector('.npc-button__name'), radius: getComputedStyle(e).borderRadius } : null; })(),
+    devBars: document.querySelectorAll('.c-devtools').length,
+    eventCard: (() => { const e = document.querySelector('.adventure-explore__event:not(.is-tip)'); return e ? { rect: box(e), bg: getComputedStyle(e).backgroundColor } : null; })(),
+    fonts: (() => { const f = (s) => { const e = one(s); return e ? parseFloat(getComputedStyle(e).fontSize) : null; }; return { name: f('.adventure-explore__name'), pct: f('.adventure-explore__pct'), badge: f('.adventure-explore__badge') }; })(),
+    miniDot: (() => { const d = one(sel.meDot); if (!d) return null; const cs = getComputedStyle(d); const mini = document.querySelector('.adventure-explore__mini'); const fog = [...document.querySelectorAll('.adventure-explore__mini .adventure-mini i')].find((i) => i.style.background.includes('74, 68, 104') || i.style.background.includes('#4a4468')); const sc = new DOMMatrix(cs.transform).a || 1; return { w: +(d.getBoundingClientRect().width).toFixed(1), h: +(d.getBoundingClientRect().height).toFixed(1), scale: +sc.toFixed(2), border: cs.borderTopColor + ' ' + cs.borderTopWidth, fog: fog ? fog.style.background : null, glass: mini ? getComputedStyle(mini).backgroundColor : null }; })(),
     navCount: document.querySelectorAll('.adventure-ui__hud .a-hud__nav').length,
     pills: document.querySelectorAll('.a-hud__pills').length,
     members: [...document.querySelectorAll('.adventure-explore__dot')].map((e) => ({ cls: e.className, aria: e.getAttribute('aria-label'), rect: box(e) })),

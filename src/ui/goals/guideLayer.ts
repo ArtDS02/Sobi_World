@@ -30,6 +30,11 @@ export interface GuideDeps {
   covered: () => boolean;
   /** Follows a chip's button (the shell knows its panels, its pigs, its places). */
   go: (to: NextGoto) => void;
+  /**
+   * The NPC's shape where the screen is crowded (the Adventure's exploration HUD): `compact` = a round 64 px face with its name in `title`
+   * and a "!" dot when a notice waits; `hidden` = no NPC. Absent or false: the full button (every other place).
+   */
+  compact?: () => 'compact' | 'hidden' | false;
 }
 
 export function createGuideLayer(d: GuideDeps) {
@@ -122,10 +127,27 @@ export function createGuideLayer(d: GuideDeps) {
     patch(bellHost, i ? bellView(noticesVm(i)) : null);
     const area = AREA_OF[place];
     const npc = area && !d.covered() ? npcOf(area) : undefined;
-    patch(npcHost, npc ? el('button', { class: 'npc-button', attrs: { type: 'button', title: npc.nameVi, 'aria-label': npc.nameVi }, on: { click: () => openNpc(npc.area) } }, art(npc.artId, 'npc-button__art', npc.nameVi), el('span', { class: 'npc-button__name', text: npc.nameVi })) : null);
+    const shape = d.compact?.() ?? false;
+    const news = shape === 'compact' && !!i && noticesVm(i).some((n) => n.task);
+    patch(npcHost, npc ? npcButton(npc, shape, news, () => openNpc(npc.area)) : null);
   }
 
   return { host, sync, dispose: () => document.removeEventListener('pointerdown', outside, true) };
+}
+
+type Npc = NonNullable<ReturnType<typeof npcOf>>;
+
+/**
+ * The Area's NPC button. Full (every place but the Adventure's exploration screen): the face and the name. `compact`: a round face, the name only
+ * in `title`, a "!" dot when `news` (the aria-label then says so too). `hidden`: none.
+ */
+export function npcButton(npc: Npc, shape: 'compact' | 'hidden' | false, news: boolean, click: () => void): HTMLElement | null {
+  if (shape === 'hidden') return null;
+  if (shape === 'compact') {
+    const label = news ? `${npc.nameVi} · ${vi.suggest.npcNews}` : npc.nameVi;
+    return el('button', { class: 'npc-button is-compact', attrs: { type: 'button', title: npc.nameVi, 'aria-label': label }, on: { click } }, art(npc.artId, 'npc-button__art', ''), news ? el('i', { class: 'npc-button__news', text: '!', attrs: { 'aria-hidden': 'true' } }) : null);
+  }
+  return el('button', { class: 'npc-button', attrs: { type: 'button', title: npc.nameVi, 'aria-label': npc.nameVi }, on: { click } }, art(npc.artId, 'npc-button__art', npc.nameVi), el('span', { class: 'npc-button__name', text: npc.nameVi }));
 }
 
 const SVG = 'http://www.w3.org/2000/svg';

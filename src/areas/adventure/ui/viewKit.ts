@@ -64,6 +64,8 @@ export interface ViewCtx {
   openSkillBook(): void;
   /** The exploration HUD's Menu list (open flag in `state.hudMenu`). */
   hudMenu: HudMenu;
+  /** Which timed pieces of the exploration HUD are on (the clocks are in exploreHudFx.ts). */
+  hudShow(mapId: string, eventKey: string | null): { keys: boolean; event: boolean };
   /** The key bound to "interact" (for the hint). */
   interactKey(): string;
   /** Local time minus UTC (ms): the game day the Rift's rule follows. */

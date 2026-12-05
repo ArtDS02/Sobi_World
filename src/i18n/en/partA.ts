@@ -252,6 +252,7 @@ export const partA = {
     go: "Go",
     bell: "Notices",
     bellCount: "Notices: {count} things waiting",
+    npcNews: "something new",
   },
 
   summary: {

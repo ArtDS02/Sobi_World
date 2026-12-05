@@ -1,20 +1,27 @@
 // The exploration HUD's passing pieces (explore-hud-minimal design §A): drawn by hand into a layer of their own on the Adventure's host,
 // NOT into the tree `patch` redraws (a redraw would drop a timer's node). B1: the chip of coins that just came in, lit 3 s, the sum growing
 // while it is lit. It is not a toast (the FeedbackDirector's toast says the same thing in words and stays).
+// B3: the clocks of the words that stay only as long as they take to read — the key strip (8 s, the first walk into each map of the
+// session) and the traveller's / lore card (6 s). The clocks live here, in closures; the view only asks what is on.
 import { AREA_HUD_ART } from '../../../core/config/assetIds';
 import { formatCompact, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
-import { CHIP_MS, chipAdd, coinTrack, type CoinChip } from './exploreHudVm';
+import { CHIP_MS, EVENT_MS, KEYS_MS, chipAdd, coinTrack, firstVisit, offerTimed, type CoinChip, type Timed } from './exploreHudVm';
 
 export interface ExploreHudFx {
   /** Called on every render with the wallet: `watching` = the Adventure is on screen with a trip, `exploring` = the map is what shows. */
   coins(coins: number, watching: boolean, exploring: boolean): void;
+  /**
+   * Called on every exploration render (`live`: the Adventure is on screen and the map shows): the map and the key of the last event
+   * (`kind:id`, null: none). Says which timed pieces are on; when a clock runs out it calls `onChange` so the screen is drawn again.
+   */
+  show(live: boolean, mapId: string, eventKey: string | null): { keys: boolean; event: boolean };
   dispose(): void;
 }
 
-export function createExploreHudFx(host: HTMLElement): ExploreHudFx {
+export function createExploreHudFx(host: HTMLElement, onChange: () => void = () => {}): ExploreHudFx {
   const label = el('b', { class: 'adventure-ui__coin-chip-text' });
   const chipEl = el('div', { class: 'adventure-ui__coin-chip', attrs: { role: 'status', 'aria-live': 'polite' } }, el('span', { class: 'adventure-ui__coin-chip-icon' }, art(AREA_HUD_ART.coin, 'c-icon')), label);
   const layer = el('div', { class: 'adventure-ui__fx' }, chipEl);
@@ -23,6 +30,33 @@ export function createExploreHudFx(host: HTMLElement): ExploreHudFx {
   let base: number | null = null;
   let chip: CoinChip | null = null;
   let timer: ReturnType<typeof setTimeout> | null = null;
+
+  // Timed pieces: the maps already walked into this session (not saved), the key strip's clock and the event card's.
+  const seenMaps = new Set<string>();
+  let keysOn = false;
+  let keysTimer: ReturnType<typeof setTimeout> | null = null;
+  let event: Timed = { key: null, on: false };
+  let eventTimer: ReturnType<typeof setTimeout> | null = null;
+
+  // The world's loading screen makes the page under it inert: the key strip's 8 s count only while the map is really seen. A strip
+  // offered under the cover waits (`keysDue`); one already running when the cover falls (the first render can beat the travel screen's
+  // short delay) stops and starts over in full when the cover lifts, and the screen is drawn again then.
+  const covered = () => host.closest('[inert]') !== null;
+  let keysDue = false;
+  const stopKeys = () => {
+    if (keysTimer !== null) clearTimeout(keysTimer);
+    keysTimer = null;
+    keysOn = false;
+  };
+  const lift = new MutationObserver(() => {
+    if (covered()) {
+      if (!keysOn) return;
+      stopKeys();
+      keysDue = true;
+      onChange();
+    } else if (keysDue) onChange();
+  });
+  lift.observe(host.ownerDocument.documentElement, { subtree: true, attributes: true, attributeFilter: ['inert'] });
 
   const hide = () => {
     if (timer !== null) clearTimeout(timer);
@@ -44,7 +78,27 @@ export function createExploreHudFx(host: HTMLElement): ExploreHudFx {
       if (timer !== null) clearTimeout(timer);
       timer = setTimeout(hide, CHIP_MS);
     },
+    show(live, mapId, eventKey) {
+      if (!live) return { keys: keysOn, event: event.on };
+      if (firstVisit(seenMaps, mapId)) keysDue = true;
+      if (keysDue && !covered()) {
+        keysDue = false;
+        stopKeys();
+        keysOn = true;
+        keysTimer = setTimeout(() => (stopKeys(), onChange()), KEYS_MS);
+      }
+      const offer = offerTimed(event, eventKey);
+      event = offer.next;
+      if (offer.start) {
+        if (eventTimer !== null) clearTimeout(eventTimer);
+        eventTimer = setTimeout(() => ((event = { ...event, on: false }), onChange()), EVENT_MS);
+      }
+      return { keys: keysOn, event: event.on };
+    },
     dispose() {
+      lift.disconnect();
+      if (keysTimer !== null) clearTimeout(keysTimer);
+      if (eventTimer !== null) clearTimeout(eventTimer);
       hide();
       layer.remove();
     },

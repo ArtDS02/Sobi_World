@@ -196,6 +196,7 @@ export function mountApp(
     place: () => ui.place,
     dialogs,
     covered: () => ui.panel !== null || dialogs.childElementCount > 0 || !!opts.overlayModal?.(),
+    ...(opts.guideCompact ? { compact: opts.guideCompact } : {}),
     go: (to) => {
       if (to.target === 'panel') go(to.id as PanelId);
       else if (to.target === 'pig' && to.id) { ui.selectedPigId = to.id; go('pig'); }

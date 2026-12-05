@@ -7,7 +7,22 @@ export class FakeEl {
   dataset: Record<string, string> = {};
   attrs: Record<string, string> = {};
   parent: FakeEl | null = null;
+  inert = false;
   constructor(public tag: string) {}
+  get ownerDocument() {
+    return (globalThis as unknown as { document: unknown }).document;
+  }
+  /** Only `[inert]` (the loading screen's cover): itself or an ancestor that is inert. */
+  closest(sel: string): FakeEl | null {
+    if (sel !== '[inert]') return null;
+    if (this.inert) return this;
+    return this.parent ? this.parent.closest(sel) : null;
+  }
+  /** Covers / uncovers the element (the loading screen) and tells the observers, like the attribute change would. */
+  setInert(v: boolean) {
+    this.inert = v;
+    for (const o of FakeObserver.live) o.fn([]);
+  }
   setAttribute(k: string, v: string) {
     this.attrs[k] = v;
   }
@@ -57,7 +72,20 @@ export class FakeEl {
   }
 }
 
+/** A MutationObserver that the fake elements call on `setInert`. */
+class FakeObserver {
+  static live = new Set<FakeObserver>();
+  constructor(public fn: (records: unknown[]) => void) {}
+  observe() {
+    FakeObserver.live.add(this);
+  }
+  disconnect() {
+    FakeObserver.live.delete(this);
+  }
+}
+
 /** Installs the fake `document` that `el()` builds with. */
 export function installFakeDocument() {
-  (globalThis as unknown as { document: unknown }).document = { createElement: (tag: string) => new FakeEl(tag) };
+  (globalThis as unknown as { document: unknown }).document = { createElement: (tag: string) => new FakeEl(tag), documentElement: new FakeEl('html') };
+  (globalThis as unknown as { MutationObserver: unknown }).MutationObserver = FakeObserver;
 }

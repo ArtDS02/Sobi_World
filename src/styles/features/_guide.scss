@@ -183,6 +183,49 @@
   color: $c-wood-dark;
 }
 
+// The compact shape (the Adventure's exploration HUD, guideLayer `compact`): a round dark-glass face, 64 px, the name only in `title`.
+.guide__npc-host:has(.npc-button.is-compact) { bottom: 12px; left: 12px; }
+
+.npc-button.is-compact {
+  position: relative;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  padding: 0;
+  background: rgb(28 22 36 / 58%);
+  border: 2px solid rgb(255 236 200 / 22%);
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 28%);
+  transition: border-color $dur-fast ease-out;
+
+  &:hover { border-color: rgb(255 243 220 / 60%); }
+  &:focus-visible { outline: 2px solid #fff3dc; outline-offset: 2px; }
+
+  .npc-button__art { width: 52px; height: 52px; border-radius: 50%; }
+}
+
+// "!" : the guide has something new (a notice that waits to be done).
+.npc-button__news {
+  position: absolute;
+  top: -2px;
+  right: -2px;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  font-size: 13px;
+  font-style: normal;
+  font-weight: $fw-bold;
+  line-height: 16px;
+  color: #2a1c10;
+  text-align: center;
+  pointer-events: none;
+  background: #f2c14e;
+  border: 2px solid #fff3dc;
+  border-radius: 50%;
+}
+
 .npc {
   display: grid;
   gap: $sp-3;
