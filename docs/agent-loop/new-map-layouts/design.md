@@ -139,3 +139,29 @@ Sửa `content/` (maps, enemies, props, events, zones); quái mới; art, tranh 
 3. Thành Chìm "vào khi triều rút": nháp là lối thường; Hang Xoáy Nước đặt tầng dưới đất (miệng ở cove).
 4. Đỉnh Giông, Thung Lũng, Thành Đèn: map trùm là đường cụt (không nối khu sau) — đồng ý không.
 5. Lối ra rộng 3 ô như Rừng Sâu (research ghi 2 ô ở map cũ).
+
+## G. U6 — sơ đồ vẽ được (thêm 2026-12-06, Chỉ đạo viết)
+Lý do: Codex chạy giai đoạn 1 (`art_inbox/.codex/tron-bo-adventure/TIEN-DO.md`) bị chặn ở 20/22 map cũ: chuẩn vẽ
+(`CHUAN-CHUNG.md` §6, MAP_2D_STANDARD) đòi đường chính ≥ 4,5 ô, đường phụ ≥ 4 ô, tranh lệch sơ đồ ≤ 1 ô, trong khi sơ đồ có
+lối ra 2 ô (map cũ) / 3 ô (map mới), hầm hẹp 1–2 ô, nước ở mép chung hai map lệch nhau (Thác Rêu ↔ Rừng Sâu). Đo bằng
+`art_inbox/agent-loop/new-map-layouts/paintable_probe.py` (đọc maps.json ← maps_draft ← maps_new + world_atlas).
+Áp cho **mọi map trừ Rừng Sâu** (map cũ trong `maps_draft.json`, kể cả 3 map dưới đất; map mới trong plans). `content/` không đổi.
+- G1 Lối ra: lối ở mép (trail, shore) có **miệng đi được ≥ 5 ô** liền nhau trên cạnh mép (ô giữa = `at`), phễu `,` rộng 5 sâu
+  ≥ 3; rect lối ra rộng 4 (như Rừng Sâu). Lối trong lòng map (tunnel, stairs): nền đi được trước miệng ≥ 4 × 4. Hai bên một
+  link vẫn cùng ô lưới chung.
+- G2 Đường: (a) từ spawn tới mọi lối ra và mọi nhóm boss / subboss / elite có đường qua hộp 5 × 5 toàn đi được (C5 hiện tại,
+  nay áp cả map cũ); (b) ô đi được "mỏng" (không nằm trong hộp 4 × 4 toàn đi được nào) ≤ 10 % số ô đi được của map (Rừng Sâu 7 %);
+  ngõ cụt có rương, lối vào khu ẩn rộng ≥ 4; (c) mỗi dải `=` (cầu) rộng ≥ 4 theo chiều ngang đường, hai đầu cầu nối ô đi được.
+- G3 Mép chung: mọi cặp map mặt đất kề nhau trên lưới chung (có link hay không): cùng loại nước (nước/biển cùng nhau; mây;
+  dung nham) thì ô nước hai bên mép trùng nhau từng ô; khác loại thì không có ô nước nào chạm cạnh chung ở cả hai bên (bịt
+  bằng khối chặn ≥ 2 ô vào trong). Rừng Sâu khóa: map kề sửa theo nó.
+- G4 Cách làm map cũ (gợi ý, coder quyết): bước "nở" tất định sau `atlas.py` (ví dụ `scripts/art/map2d/widen.py`): nở ô đi
+  được vào `#` (không ăn `~ w F`, không đè ô đối tượng / vật mốc / cover) tới khi đạt G1–G2; giữ dáng chính của map (sông,
+  cao nguyên, vị trí lối ra, chỗ trùm). Map mới: sửa plan. Không dời đối tượng > 2 ô (C8).
+- G5 Kiểm: thêm vào `newmaps_metrics.py` các kiểm C12 (G1), C13 (G2b, G2c), C14 (G3) cho mọi map trừ Rừng Sâu; C5 áp cả map
+  cũ; atlasCheck vẫn "no new problems"; các kiểm C1–C11 cũ vẫn ✅ (C6 tỷ lệ đi được map cũ: báo, không chặn nếu vượt 0,55 do nở).
+- PHẢI THẤY (reviewer, so-do-kiem + atlas.png + sheet): 1. mọi lối ra thấy miệng đường rộng (≈ 5 ô); 2. hầm Mỏ Quặng, Đường
+  Hầm Cổ, Hầm Mộ Rune, Hành Lang Rune thành hành lang rộng, không còn khe 1–2 ô; 3. dáng chính map cũ còn nhận ra so với
+  `A-map/so-do/` cũ (sông, cao nguyên, hồ dung nham ở đúng chỗ); 4. atlas: nước liền qua mép chung, Thác Rêu ↔ Rừng Sâu khớp.
+- Sau U6: Chỉ đạo sinh lại `A-map/so-do/`, `A-map/so-do-kiem/`, `A-map/atlas.png`, `A-map/<map>.md` cho 39 map (16 cũ + 23 mới) và
+  báo Codex làm lại các ảnh BỊ CHẶN.

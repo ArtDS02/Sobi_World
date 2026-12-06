@@ -71,7 +71,9 @@ def compose(atlas, by_id, small, marks, out, tp=8):
     for mo in atlas.get("mouths", []):  # a cave mouth on a surface map: an orange ring with the name of the map below
         v = ms[mo["map"]]
         cx, cy = (v["x"] + mo["x"] + mo["w"] / 2) * tp + tp, (v["y"] + mo["y"] + mo["h"] / 2) * tp + tp
-        d.ellipse([cx - 2 * tp, cy - 2 * tp, cx + 2 * tp, cy + 2 * tp], outline=MOUTH, width=4)
-        d.text((cx + 2 * tp + 3, cy - 8), "hang: " + mo["to"].replace("map_", ""), fill=MOUTH, font=lf, stroke_width=2, stroke_fill=(0, 0, 0))
+        r = 3 * tp
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=(0, 0, 0), width=10)  # dark under-ring so the mark reads on any ground
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=MOUTH, width=6)
+        d.text((cx + r + 5, cy - 11), "hang: " + mo["to"].replace("map_", ""), fill=(255, 190, 80), font=font(22), stroke_width=3, stroke_fill=(0, 0, 0))
     img.save(os.path.join(out, "atlas.png"))
     print("atlas", img.size)
