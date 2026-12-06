@@ -1,8 +1,8 @@
 # STATE — explore-hud-minimal (HUD màn khám phá Adventure gọn ở 3 góc, giữa màn trống, theo docs/ui-hud/EXPLORE_HUD_PROPOSAL.md)
-Nhánh: ui-popup-standard (ở lại nhánh hiện tại: có phiên khác đang sửa Aquarium cùng thư mục, không đổi nhánh)   Commit xanh gần nhất: bc4bee7b (U4)
-Mốc hiện tại: tổng kết   Vòng: —   Model coder: —
-Đang làm: commit U5 + tổng kết
-Brief đang chạy: C (U5, như v1) + F vòng 2: 5 lỗi reviewer U5 v1; R=…/U5/v2
+Nhánh: ui-popup-standard (ở lại nhánh hiện tại: có phiên khác đang sửa Aquarium cùng thư mục, không đổi nhánh)   Commit xanh gần nhất: 5771cc24 (U5)
+Mốc hiện tại: xong (5/5 đơn vị đạt)   Vòng: —   Model coder: —
+Đang làm: — (VIỆC XONG)
+Brief đang chạy: —
 Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pilot: U1 8,0
 
 ## Đơn vị
@@ -12,7 +12,7 @@ Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pi
 | U2 | H2: bản đồ nhỏ luôn hiện + tên khu + %, cột 3 nút icon, Menu gộp (Vật phẩm / Ra Sảnh / Cài đặt), decision 096 | ✅ | 1 | 8,0 | 3a7afb3d |
 | U3 | H3: gợi ý phím chỉ lần đầu vào map, thẻ sự kiện tự ẩn 6 giây, NPC hướng dẫn thu gọn, thanh dev gập | ✅ | 2 | 7,5 → 9,0 | 48acd1b8 |
 | U4 | H4: bong bóng "phím + việc" nổi trên vật trong map | ✅ | 2 | 7,5 → 8,5 | bc4bee7b |
-| U5 | H5: HUD mờ khi đi, né đội, phím H ẩn HUD, cỡ HUD 80/100/120% | ✅ | 2 | 7,5 → 9,0 | (commit này) |
+| U5 | H5: HUD mờ khi đi, né đội, phím H ẩn HUD, cỡ HUD 80/100/120% | ✅ | 2 | 7,5 → 9,0 | 5771cc24 |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 14:17 Chỉ đạo P: chủ dự án duyệt phương án + 4 điểm §6 (kính tối mờ, ẩn xu, Ra Sảnh vào Menu, bản đồ nhỏ luôn hiện)
@@ -48,8 +48,9 @@ Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pi
 - 17:31 coder U5 v2 (opus): 5 lỗi ✅ (marks ≤ 29/1 s đo trong trang, cụm phải 120 mép x 1282, né cụm phải classic + diorama, chuông ẩn cùng, máu giảm rõ lại 74 ms, phím B hiện trong Menu, outerHTML Trại/trận/Garden trùng); script exit 0 cả 3 thư mục; lỗi 6 ⏳ e2e .plazabar: lượt đầu sau build màn tải Sảnh > 30 s, 3 lượt sau xanh 2/2 (—)
 - 17:32 reviewer U5 v2: 9.0 (C1–C9 ✅, C10 0,5 chờ checker; lỗi 1–5 vòng 1 đã sửa, nhìn ảnh xác nhận)
 - 17:48 checker K U5 v2: XANH typecheck/lint/guard/assets/test 2899/2899, build, e2e adventure 3 lượt 3×2/2 (màn tải < 30 s), smoke 1/1; display.spec 1 lần đỏ khi chạy 6 spec song song, chạy riêng xanh; aquarium/live/species đỏ sẵn (file phiên khác)
+- 17:49 Chỉ đạo: commit U5 5771cc24; tổng kết: LESSONS §13, PROGRESS 2026-12-06
 
 Đỏ sẵn (baseline): tests/unit/simulation.test.ts (2 test thời gian), tests/unit/breedingSim.test.ts mutation rate (timeout khi chạy cả bộ) — dao động tải, chạy riêng xanh
 Lỗi đang mở: —
 Chờ chủ dự án: —
-Ghi chú: KHÔNG commit — scripts/art/map2d/blockout.py, newmaps_paint.py, docs/maps/atlas/plans/** (phiên khác), docs/maps/atlas/**, scripts/art/map2d/newmaps_checks.py (phiên khác), docs/agent-loop/new-map-layouts/ (phiên khác), src/areas/aquarium/** (README, fishBody, fishSwim, swimStyles, fishMesh, fishSwimRigMotion), tools/admin/** (README, fishArticulation, fishSwimChoreography, fishSwimLab, fishSwimTrial): việc cá của phiên khác. Chỉ git add từng file của đơn vị. Server dev cổng 5173 do Chỉ đạo mở để xem mockup.
+Ghi chú: KHÔNG commit — scripts/art/map2d/blockout.py, newmaps_paint.py, docs/maps/atlas/plans/** (phiên khác), docs/maps/atlas/**, scripts/art/map2d/newmaps_checks.py (phiên khác), docs/agent-loop/new-map-layouts/ (phiên khác), src/areas/aquarium/** (README, fishBody, fishSwim, swimStyles, fishMesh, fishSwimRigMotion), tools/admin/** (README, fishArticulation, fishSwimChoreography, fishSwimLab, fishSwimTrial): việc cá của phiên khác. Chỉ git add từng file của đơn vị.

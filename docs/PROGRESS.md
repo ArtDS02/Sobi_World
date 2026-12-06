@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-12-06 — HUD màn khám phá Adventure gọn ở 3 góc (decision 096, U1–U5)
+✅ Theo `docs/ui-hud/EXPLORE_HUD_PROPOSAL.md` chủ dự án đã duyệt. Trên trái: vòng Cấp + 3 chân dung tròn (viền là máu). Trên phải: bản đồ nhỏ luôn hiện, tên khu, %, cột 3 nút (Thắng nhanh, Về Trại, Menu gộp Vật phẩm / Ra Sảnh / Cài đặt). Dưới trái: NPC thu thành nút tròn. Nền kính tối; xu ẩn, nhận xu hiện chip 3 s. Dải phím 8 s lần đầu mỗi map, thẻ sự kiện tự ẩn 6 s, thanh dev gập. Bong bóng "phím + việc" nổi trên vật / quái ở cả 3 kiểu map. HUD mờ 45% khi đi, ô bị đội trưởng chạm còn 20%; phím H ẩn HUD (chỉ trong phiên); cỡ HUD 80/100/120% (settings.json). HUD đứng yên che 4,95% (trước 11,5%), giữa màn trống. Điểm reviewer 8,0 · 8,0 · 9,0 · 8,5 · 9,0. `npm run check` 235 / 2899, e2e Adventure 3 × 2/2, smoke 1/1. Save và content/ không đổi.
+⚠️ Mục Cài đặt trong Menu dùng tạm icon Menu (`docs/ASSET_TODO.md`). E2E `.plazabar` đôi khi đỏ khi máy tải nặng; chạy riêng thì xanh.
+👉 Chủ dự án chơi thử màn khám phá. Sổ: `docs/agent-loop/explore-hud-minimal/STATE.md`.
+
 ### 2026-12-05 — Đại bản đồ Adventure (nháp) và trọn bộ mô tả art cho Codex
 ✅ 14 map mặt đất xếp trên một lưới chung, lối ra hai map kề nhau trùng ô, sông và dung nham chạy tiếp; Rừng Sâu giữ nguyên, map dưới đất là tầng riêng (`docs/maps/atlas/`, `scripts/art/map2d/atlas.py`, `atlas_carve.py`, `blockout.py`; `scripts/maps/atlasCheck.ts`: không có lỗi mới). `MAP_2D_STANDARD` 1.2 thêm luật 12, LESSONS §6 thêm bài học lối đi lệch. Thư mục `art_inbox/.codex/tron-bo-adventure/` (ngoài git): chuẩn chung, 17 mô tả map + sơ đồ + `atlas.png`, bộ cảnh quan 4 khu cũ và vật dùng chung, 81 quái (bộ trận theo chuẩn 11 hành động của demo `combat-clip-demo`, dáng map), khu mới (tranh khóa phong cách, bộ cảnh quan, nền trận E/F), `PROMPT.md` chạy một lượt.
 👉 `content/adventure/maps.json` chưa đổi: bản nháp áp theo từng map khi dựng 2D. 23 map mới chưa có bố cục.

@@ -183,3 +183,16 @@ Chủ dự án nhận Rừng Sâu 2D và yêu cầu mọi map sau đạt bằng.
 cách đo và danh sách soát đã gom vào `docs/maps/MAP_2D_STANDARD.md`. → Mọi brief designer / coder / reviewer cho map 2D
 đưa file này kèm `MAP_2D_LESSONS.md`; reviewer chấm N1–N16 trước rồi mới chấm thước §8. Chia đơn vị nhỏ ngay từ đầu (U5i
 quá to là nguồn trễ lớn nhất).
+
+## 13. `explore-hud-minimal` — HUD màn khám phá gọn ở 3 góc (2026-12-05 → 12-06)
+
+5 đơn vị, 5 commit `9d711957` → `5771cc24`, điểm 8,0 · 8,0 · 7,5→9,0 · 7,5→8,5 · 7,5→9,0. Vòng 1 đạt 2/5; mọi vòng 2 dùng opus đều đạt.
+Coder sonnet 150–250k / lượt, opus 110–145k; checker 16–28k; reviewer 40–90k.
+
+1. **Agent chậm bị tưởng đã chết** (U5 v2): phiên dừng, Chỉ đạo giao lại cho coder mới trong khi coder cũ vẫn chạy (checker U5 v1 báo về sau 4,7 giờ). Hai coder cùng sửa một file. → Trước khi giao lại theo §6, kiểm thông báo hoàn thành / file đầu ra của agent cũ; còn chạy thì `TaskStop` trước, rồi báo coder mới đọc lại diff.
+2. **Smoke e2e chạy trên `dist/` cũ** (U3 v1 đỏ `.plazabar__dock`): đó là bản build ngày 12-02, không phải lỗi code. → Brief checker luôn có `npm run build` trước smoke / e2e.
+3. **Typecheck bao cả `tsconfig.scripts.json`**: tham số thừa trong script chụp làm đỏ checker U1. → Coder tự kiểm bằng `npm run typecheck`, không chỉ tsc của src.
+4. **Đo thời gian bằng vòng thăm dò từ Playwright cho số sai** (thẻ lore "7,3 s" khi thật là 6000 ms; marks "33,6/s" vì cộng lần gửi lúc chụp). → Đo trong trang: MutationObserver + `performance.now`, cửa sổ trượt 1 s, rồi trả số về.
+5. **Write bị chặn với coder** (U1): coder không ghi được report.md. → Brief cho phép ghi bằng shell (heredoc); nếu vẫn không được thì Chỉ đạo chép hand-back.
+6. **Giới hạn API 5 giờ ngắt coder giữa chừng** (U4 v2): SendMessage cho chính agent đó làm tiếp, ảnh đã chụp còn nguyên, không mất vòng.
+7. **E2E dao động khi máy tải nặng** (`.plazabar` hidden ở adventure / display khi chạy song song, màn tải Sảnh > 30 s): chạy lại riêng 3 lần mới kết luận; ghi rõ là dao động, không sửa code theo một lần đỏ.
