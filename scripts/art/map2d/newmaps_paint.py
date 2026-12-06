@@ -4,6 +4,7 @@
 #   ring      cx cy rx ry th c     ellipse border, th thick      outline  x y w h th c       rectangle border
 #   road      pts w c              polyline, square brush (w >= 5, ',')   river  pts w c      same, '~' (w 2..6)
 #   plateau   reg | regs [c]       region (rect | ellipse, or the union of a list) of '^' with a rim of 'F' one tile outside it
+#             rim8: true -> the rim also takes the diagonal neighbours, so a curved rim stays one unbroken line
 #   steps     x y dir w d          'one stair run': d tiles from (x, y) in dir (N/S/E/W), w wide, of 's'
 WALK = set(".,=^sc")
 
@@ -61,7 +62,10 @@ def plateau(g, sh):
         inside.update(region(r))
     cells = sorted(inside)
     stamp(g, cells, sh.get("c", "^"))
-    rim = {(x + dx, y + dy) for x, y in cells for dx, dy in ((1, 0), (-1, 0), (0, 1), (0, -1))} - inside
+    near = ((1, 0), (-1, 0), (0, 1), (0, -1))
+    if sh.get("rim8"):
+        near += ((1, 1), (1, -1), (-1, 1), (-1, -1))
+    rim = {(x + dx, y + dy) for x, y in cells for dx, dy in near} - inside
     stamp(g, sorted(rim), "F")
 
 

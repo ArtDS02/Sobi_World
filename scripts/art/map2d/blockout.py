@@ -35,7 +35,7 @@ LANDMARK = (236, 72, 168)  # review pictures only: the landmark block
 BLOCKED = {"forest": (62, 92, 66), "mountain": (92, 84, 100), "ruins": (104, 92, 84), "coast": (60, 96, 92),
            "turtle": (112, 74, 60), "storm": (120, 126, 150), "sleepless": (52, 44, 84), "darklamp": (90, 86, 70)}
 LAVA = (214, 84, 40)  # the mountain zone's '~' is lava
-WATER_OF = {"mountain": LAVA, "turtle": (70, 178, 172), "storm": (206, 216, 232), "sleepless": (34, 30, 58), "darklamp": (60, 96, 130)}
+WATER_OF = {"mountain": LAVA, "turtle": (70, 178, 172), "storm": (206, 216, 232), "sleepless": (112, 120, 228), "darklamp": (84, 156, 214)}
 ZONE_EDGE = {"turtle": (255, 140, 60), "storm": (120, 200, 255), "sleepless": (190, 120, 255), "darklamp": (255, 235, 120)}
 THIN = {"cliff", "stairs", "fall"}  # one-tile features keep a sharper blur or they vanish
 ORDER = ["blocked", "cliff", "floor", "high", "path", "stairs", "water", "fall", "bridge"]

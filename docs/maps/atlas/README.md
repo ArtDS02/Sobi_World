@@ -35,7 +35,7 @@ py scripts/art/map2d/blockout.py --out <thư mục> --draft docs/maps/atlas/maps
 
 ## Map mới (đang dựng theo đơn vị, `docs/agent-loop/new-map-layouts/design.md`)
 
-Bố cục nháp của 23 map mới (4 khu mới + 3 map khu cũ). Đến nay có **Đảo Mai Rùa** (`plans/zone_turtle.json`, 5 map, đông của
+Bố cục nháp của 23 map mới (4 khu mới + 3 map khu cũ). Đến nay có **Thung Lũng Không Ngủ** (`plans/zone_sleepless.json`, 5 map, đông của Điện Phong Ấn) và **Đảo Mai Rùa** (`plans/zone_turtle.json`, 5 map, đông của
 Vịnh Đắm Tàu). Không đổi `content/`; áp vào game là việc sau, từng map.
 
 ```

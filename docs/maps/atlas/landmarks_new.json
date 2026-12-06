@@ -1,6 +1,46 @@
 {
  "landmarks": [
   {
+   "nameVi": "Gốc cây mộng rỗng",
+   "x": 44,
+   "y": 20,
+   "w": 5,
+   "h": 5,
+   "map": "map_sleepless_gate"
+  },
+  {
+   "nameVi": "Khung dệt đêm đứt chỉ",
+   "x": 30,
+   "y": 9,
+   "w": 5,
+   "h": 3,
+   "map": "map_sleepless_loom"
+  },
+  {
+   "nameVi": "Đá đồng hồ cát",
+   "x": 23,
+   "y": 14,
+   "w": 4,
+   "h": 4,
+   "map": "map_sleepless_hill"
+  },
+  {
+   "nameVi": "Chòi ngủ treo",
+   "x": 36,
+   "y": 6,
+   "w": 5,
+   "h": 4,
+   "map": "map_sleepless_village"
+  },
+  {
+   "nameVi": "Vòm cành khép",
+   "x": 56,
+   "y": 26,
+   "w": 6,
+   "h": 3,
+   "map": "map_sleepless_shade"
+  },
+  {
    "nameVi": "Cột thu lôi khổng lồ",
    "x": 30,
    "y": 4,

@@ -136,6 +136,56 @@
    "name": "Điện Phong Ấn",
    "locked": false
   },
+  "map_sleepless_gate": {
+   "x": 408,
+   "y": 121,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_sleepless",
+   "name": "Cửa Thung Mộng",
+   "locked": false,
+   "new": true
+  },
+  "map_sleepless_loom": {
+   "x": 408,
+   "y": 157,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_sleepless",
+   "name": "Bãi Khung Dệt",
+   "locked": false,
+   "new": true
+  },
+  "map_sleepless_hill": {
+   "x": 472,
+   "y": 166,
+   "cols": 48,
+   "rows": 27,
+   "zone": "zone_sleepless",
+   "name": "Đồi Đồng Hồ Cát",
+   "locked": false,
+   "new": true
+  },
+  "map_sleepless_village": {
+   "x": 472,
+   "y": 121,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_sleepless",
+   "name": "Làng Mộng",
+   "locked": false,
+   "new": true
+  },
+  "map_sleepless_shade": {
+   "x": 400,
+   "y": 193,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_sleepless",
+   "name": "Rừng Bóng",
+   "locked": false,
+   "new": true
+  },
   "map_storm_landing": {
    "x": 112,
    "y": 81,
@@ -378,6 +428,46 @@
    "side_b": "W",
    "world_start": 138,
    "w": 2
+  },
+  {
+   "a": "map_ruins_sanctum",
+   "b": "map_sleepless_gate",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 138,
+   "w": 3
+  },
+  {
+   "a": "map_sleepless_gate",
+   "b": "map_sleepless_loom",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 437,
+   "w": 3
+  },
+  {
+   "a": "map_sleepless_gate",
+   "b": "map_sleepless_village",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 128,
+   "w": 3
+  },
+  {
+   "a": "map_sleepless_hill",
+   "b": "map_sleepless_loom",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 182,
+   "w": 3
+  },
+  {
+   "a": "map_sleepless_loom",
+   "b": "map_sleepless_shade",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 423,
+   "w": 3
   },
   {
    "a": "map_mountain_pass",
