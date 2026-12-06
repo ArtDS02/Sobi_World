@@ -136,6 +136,56 @@
    "name": "Điện Phong Ấn",
    "locked": false
   },
+  "map_darklamp_clock": {
+   "x": 492,
+   "y": 40,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_darklamp",
+   "name": "Phố Đồng Hồ Tắt",
+   "locked": false,
+   "new": true
+  },
+  "map_darklamp_fountain": {
+   "x": 492,
+   "y": 4,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_darklamp",
+   "name": "Quảng Trường Đài Cạn",
+   "locked": false,
+   "new": true
+  },
+  "map_darklamp_citadel": {
+   "x": 556,
+   "y": 8,
+   "cols": 48,
+   "rows": 27,
+   "zone": "zone_darklamp",
+   "name": "Cổng Thành Lớn",
+   "locked": false,
+   "new": true
+  },
+  "map_darklamp_library": {
+   "x": 556,
+   "y": 40,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_darklamp",
+   "name": "Thư Viện Chìm",
+   "locked": false,
+   "new": true
+  },
+  "map_darklamp_lighthouse": {
+   "x": 480,
+   "y": 76,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_darklamp",
+   "name": "Tháp Hải Đăng",
+   "locked": false,
+   "new": true
+  },
   "map_sleepless_gate": {
    "x": 408,
    "y": 121,
@@ -430,6 +480,38 @@
    "w": 2
   },
   {
+   "a": "map_darklamp_clock",
+   "b": "map_darklamp_fountain",
+   "side_a": "N",
+   "side_b": "S",
+   "world_start": 531,
+   "w": 3
+  },
+  {
+   "a": "map_darklamp_clock",
+   "b": "map_darklamp_library",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 63,
+   "w": 3
+  },
+  {
+   "a": "map_darklamp_clock",
+   "b": "map_darklamp_lighthouse",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 503,
+   "w": 3
+  },
+  {
+   "a": "map_darklamp_citadel",
+   "b": "map_darklamp_fountain",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 17,
+   "w": 3
+  },
+  {
    "a": "map_ruins_sanctum",
    "b": "map_sleepless_gate",
    "side_a": "E",
@@ -547,6 +629,14 @@
    "side_a": "S",
    "side_b": "N",
    "world_start": 419,
+   "w": 3
+  },
+  {
+   "a": "map_darklamp_clock",
+   "b": "map_turtle_crown",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 51,
    "w": 3
   }
  ],

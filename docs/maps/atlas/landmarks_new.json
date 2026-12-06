@@ -1,6 +1,46 @@
 {
  "landmarks": [
   {
+   "nameVi": "Tháp đồng hồ tắt",
+   "x": 30,
+   "y": 9,
+   "w": 3,
+   "h": 5,
+   "map": "map_darklamp_clock"
+  },
+  {
+   "nameVi": "Đài phun nước cạn",
+   "x": 30,
+   "y": 16,
+   "w": 5,
+   "h": 5,
+   "map": "map_darklamp_fountain"
+  },
+  {
+   "nameVi": "Tháp cổng thành lớn",
+   "x": 32,
+   "y": 4,
+   "w": 4,
+   "h": 4,
+   "map": "map_darklamp_citadel"
+  },
+  {
+   "nameVi": "Cửa thư viện chạm khắc",
+   "x": 66,
+   "y": 3,
+   "w": 4,
+   "h": 4,
+   "map": "map_darklamp_library"
+  },
+  {
+   "nameVi": "Chân tháp đèn",
+   "x": 56,
+   "y": 30,
+   "w": 5,
+   "h": 5,
+   "map": "map_darklamp_lighthouse"
+  },
+  {
    "nameVi": "Gốc cây mộng rỗng",
    "x": 44,
    "y": 20,
