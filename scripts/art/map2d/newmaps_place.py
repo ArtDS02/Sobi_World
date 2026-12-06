@@ -86,7 +86,7 @@ def group_of(gid, spec, x, y):
     out = {"id": gid, "x": x, "y": y, "kind": spec["k"]}
     if spec["k"] == "subboss":
         out["corruption"] = 4
-    for key, plan_key in (("when", "when"), ("element2", "el2")):
+    for key, plan_key in (("when", "when"), ("element2", "el2"), ("disguise", "disguise")):
         if plan_key in spec:
             out[key] = spec[plan_key]
     out["pool"] = pool_of(spec)

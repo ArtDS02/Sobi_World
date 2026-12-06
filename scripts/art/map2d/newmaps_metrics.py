@@ -9,10 +9,11 @@ import subprocess
 import sys
 
 import newmaps_checks as C
+from atomic_io import write_json
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 ATLAS = os.path.join(ROOT, "docs", "maps", "atlas")
-OWN_FILES = ["scripts/art/map2d/newmaps*.py", "docs/maps/atlas/plans/*.json", "scripts/maps/atlasCheck.ts", "scripts/art/map2d/blockout.py"]
+OWN_FILES = ["scripts/art/map2d/newmaps*.py", "docs/maps/atlas/plans/*.json", "scripts/maps/atlasCheck.ts", "scripts/art/map2d/blockout.py", "scripts/art/map2d/blockout_compose.py", "scripts/art/map2d/atomic_io.py"]
 
 
 def read(*p):
@@ -89,6 +90,33 @@ def links_check(world, maps):
     return bad
 
 
+def under_check(world, maps, new):
+    """Underground maps have no place on the shared grid (C2/C3 skip them), but both ends of their link must work: the arrival tile
+    on each side is walkable and reachable from that map's spawn with gates shut, the mouth is reachable and 15+ tiles from any boss."""
+    bad = []
+    for mid in world["underground"]:
+        if mid not in new:
+            continue
+        for e in maps[mid]["exits"]:
+            top = maps[e["to"]]
+            twin = [t for t in top["exits"] if t["to"] == mid]
+            if len(twin) != 1:
+                bad.append(f"under {mid}->{e['to']}: no single mouth")
+                continue
+            t = twin[0]
+            for src, dst, ex in ((mid, e["to"], e), (e["to"], mid, t)):
+                m = maps[dst]
+                at = (ex["arriveX"], ex["arriveY"])
+                if m["terrain"][at[1]][at[0]] not in C.WALK or at not in C.reach(m, False):
+                    bad.append(f"under {src}->{dst}: arrival {at} not walkable/reachable")
+            if not C.touches(C.reach(top, False), t["x"], t["y"], t["w"], t["h"], True):
+                bad.append(f"under mouth {t['id']} not reachable")
+            far = min((max(abs(t["x"] - g["x"]), abs(t["y"] - g["y"])) for g in top["groups"] if g["kind"] == "boss"), default=99)
+            if far < 15:
+                bad.append(f"under mouth {t['id']} only {far} tiles from the boss")
+    return bad
+
+
 def run_ts():
     r = subprocess.run("npx tsx scripts/maps/atlasCheck.ts", cwd=ROOT, shell=True, capture_output=True, text=True, encoding="utf-8")
     lines = (r.stdout + r.stderr).strip().splitlines()
@@ -133,8 +161,10 @@ def main():
     report["C9"] = {"ok": ok9, **n9}
     link_bad = links_check(world, maps)
     report["C2_C3"] = {"ok": not link_bad, "problems": link_bad}
+    under_bad = under_check(world, maps, new)
+    report["under"] = {"ok": not under_bad, "maps": sorted(set(world["underground"]) & set(new)), "problems": under_bad}
     report["forest_deep_walkable"] = C.c6_ratio(maps["map_forest_deep"], False)[1]["walkable"]
-    fails += (["C9"] if not ok9 else []) + (["C2_C3"] if link_bad else [])
+    fails += (["C9"] if not ok9 else []) + (["C2_C3"] if link_bad else []) + (["under"] if under_bad else [])
     if not a.no_ts:
         ok1, line = run_ts()
         report["C1"] = {"ok": ok1, "atlasCheck_last_line": line}
@@ -145,7 +175,7 @@ def main():
     report["C10"] = {"ok": not diff and not over, "content_diff": diff, "files_over_300": over, "lines": lines}
     fails += [] if report["C10"]["ok"] else ["C10"]
     os.makedirs(os.path.dirname(os.path.abspath(a.report)), exist_ok=True)
-    json.dump(report, open(a.report, "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    write_json(a.report, report)
     for mid, r in report["maps"].items():
         print(mid, " ".join(f"{k}={'ok' if v['ok'] else 'FAIL'}" for k, v in r.items()), "walk", r["C6"]["walkable"])
     print("C9 max pair", n9["max_pair"], "C2/C3", "ok" if not link_bad else link_bad, "deep walk", report["forest_deep_walkable"])

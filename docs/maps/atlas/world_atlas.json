@@ -186,6 +186,26 @@
    "locked": false,
    "new": true
   },
+  "map_coast_sunken": {
+   "x": 360,
+   "y": 0,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_coast",
+   "name": "Thành Chìm",
+   "locked": false,
+   "new": true
+  },
+  "map_ruins_workshop": {
+   "x": 296,
+   "y": 157,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_ruins",
+   "name": "Xưởng Tượng",
+   "locked": false,
+   "new": true
+  },
   "map_sleepless_gate": {
    "x": 408,
    "y": 121,
@@ -338,6 +358,7 @@
   }
  },
  "underground": [
+  "map_coast_whirl",
   "map_mountain_mine",
   "map_mountain_tunnels",
   "map_ruins_crypt"
@@ -512,6 +533,22 @@
    "w": 3
   },
   {
+   "a": "map_coast_reef",
+   "b": "map_coast_sunken",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 19,
+   "w": 3
+  },
+  {
+   "a": "map_ruins_hall",
+   "b": "map_ruins_workshop",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 328,
+   "w": 3
+  },
+  {
    "a": "map_ruins_sanctum",
    "b": "map_sleepless_gate",
    "side_a": "E",
@@ -683,5 +720,15 @@
   "map_ruins_sanctum": {
    "changed_tiles": 0
   }
- }
+ },
+ "mouths": [
+  {
+   "map": "map_coast_cove",
+   "x": 12,
+   "y": 31,
+   "w": 2,
+   "h": 1,
+   "to": "map_coast_whirl"
+  }
+ ]
 }

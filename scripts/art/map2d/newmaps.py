@@ -9,6 +9,7 @@ import json
 import os
 import sys
 
+from atomic_io import write_json
 from atlas_carve import component, carve, rects
 from newmaps_paint import WALK, paint
 from newmaps_place import FACING, arrival, close_border, exit_rect, mouth_cells, open_exit, place_objects, side_of
@@ -23,9 +24,7 @@ def read(path):
 
 
 def write(path, data):
-    with open(path, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(data, f, ensure_ascii=False, indent=1)
-        f.write("\n")
+    write_json(path, data, final_newline=True)
 
 
 def world_start(pos, side, at):
@@ -43,9 +42,16 @@ def resolve_exits(plans, world):
     old_added, links, deferred = {}, {}, []
     decl = {(p["id"], e["to"]): e for p in plans for e in p["exits"]}
     for p in plans:
-        pos, (cols, rows) = p["pos"], p["size"]
+        pos, (cols, rows) = p.get("pos"), p["size"]
         for e in p["exits"]:
             b = e["to"]
+            if p.get("layer") == "under":  # an underground map joins a surface map through a mouth inside it, not a shared edge
+                mouth = e["mouth"]
+                ex[p["id"]][e["id"]] = dict(exit_rect(cols, rows, e["side"], e["at"]), id=f"exit_{p['short']}_{e['id']}", to=b,
+                                            facing=FACING[e["side"]], kind=e.get("kind", "tunnel"))
+                old_added.setdefault(b, []).append(dict({k: mouth[k] for k in "xywh"}, id=mouth["id"], to=p["id"], facing=mouth["facing"],
+                                                        kind=mouth.get("kind", "tunnel")))
+                continue
             if b not in world["maps"]:
                 deferred.append(f"{p['id']} exit {e['id']} -> {b}: target not drawn yet")
                 continue
@@ -157,12 +163,18 @@ def main():
     for path in sorted(glob.glob(os.path.join(ATLAS, "plans", "*.json"))):
         data = read(path)
         for p in data["maps"]:
-            p["zone"] = data["zone"]
-            tables_of[p["id"]] = data["tables"]
+            p["zone"] = p.get("zone", data["zone"])  # a file holds one zone; a map may name its own zone and chest tables
+            tables_of[p["id"]] = p.get("tables", data["tables"])
             plans.append(p)
     world, draft = read(os.path.join(ATLAS, "world_atlas.json")), read(os.path.join(ATLAS, "maps_draft.json"))
     content = {m["id"]: m for m in read(os.path.join(ROOT, "content", "adventure", "maps.json"))["maps"]}
+    world["mouths"] = []
     for p in plans:
+        if p.get("layer") == "under":  # no place on the shared grid
+            world["underground"] = sorted(set(world["underground"]) | {p["id"]})
+            world["mouths"].extend(dict(map=e["to"], x=e["mouth"]["x"], y=e["mouth"]["y"], w=e["mouth"]["w"], h=e["mouth"]["h"],
+                                                       to=p["id"]) for e in p["exits"])
+            continue
         world["maps"][p["id"]] = {"x": p["pos"][0], "y": p["pos"][1], "cols": p["size"][0], "rows": p["size"][1], "zone": p["zone"],
                                   "name": p["nameVi"], "locked": False, "new": True}
     ex, old_added, links, deferred = resolve_exits(plans, world)

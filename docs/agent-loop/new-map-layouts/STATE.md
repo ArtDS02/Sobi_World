@@ -1,7 +1,7 @@
 # STATE — new-map-layouts (bố cục nháp 23 map mới, xếp lên đại bản đồ, sơ đồ + mô tả cho Codex)
 Nhánh: ui-popup-standard   Commit xanh gần nhất: 460f618f (đại bản đồ map cũ)
 Mốc hiện tại: U5 — map mới khu cũ + tổng hợp   Vòng: 1/3   Model coder: sonnet
-Đang làm: coder U5 v1 (brief art_inbox/agent-loop/new-map-layouts/U5/v1/brief.md: 3 map, tầng dưới đất, ghi file chắc)
+Đang làm: coder U5b v1 chỉnh lỗi nhỏ 17 mục (brief art_inbox/agent-loop/new-map-layouts/U5b/v1/brief.md)
 Brief đang chạy: F U1 v2 (coder opus mới + brief C + 7 lỗi reviewer, chỉnh 1–2: so-do giữ sạch, đánh dấu ở sheet/atlas, nền vật mốc là đất); trước đó C U1 v1: design.md §A + §B1; R = art_inbox/agent-loop/new-map-layouts/U1/v1 (ảnh, metrics, report thay cho docs/agent-loop/.../shots)
 Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (design.md §C)   Pilot: U1 Đảo Mai Rùa 8,0 (tham khảo)
 
@@ -12,7 +12,8 @@ Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (desi
 | U2 | Đỉnh Giông Trôi (5 map) | ✅ | 2 | 7,5 | (commit này) |
 | U3 | Thung Lũng Không Ngủ (5 map) | ✅ | 2 | 8,0 | da105e9f |
 | U4 | Thành Đèn Tắt (5 map) | ✅ | 2 | 7,5 | (commit này) |
-| U5 | Thành Chìm, Hang Xoáy Nước, Xưởng Tượng + atlas.png, sơ đồ, A-map md cho cả 23 map | ⏳ | 0 | — | — |
+| U5 | Thành Chìm, Hang Xoáy Nước, Xưởng Tượng + tầng dưới đất + ghi file chắc | ✅ | 1 | 8,0 | (commit này) |
+| U5b | Chỉnh lỗi nhỏ 17 mục (U1–U5) + A-map md, so-do cho Codex | ⏳ | 0 | — | — |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 19:40 Chỉ đạo P/R: kế hoạch 5 đơn vị; research.md tự soạn từ số liệu maps.json + world_atlas.json (không gọi agent R). Baseline: lấy lượt npm run check 19:14 hôm nay.
@@ -43,7 +44,11 @@ Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (desi
 - checker U4 v1: XANH, npm run check 2899/2899 (19k)
 - coder opus U4 v2: đĩa `,` r12 + 6 đại lộ; tường suốt chiều cao 1 cửa 5 ô + 2 tháp, sân trại lính; L1 vành tháp + phố chéo; L5 tầng giữa để nguyên (105k, 22′)
 - reviewer U4 v2: 7,5 ĐẠT; lỗi nhỏ → U5 (fountain đại lộ hòa đĩa, clock vành mờ + bàn cờ, lighthouse tầng giữa 2 ô)
-- checker U4 v2: XANH, md5 y hệt, npm run check 2899/2899 → commit U4
+- checker U4 v2: XANH, md5 y hệt, npm run check 2899/2899 → commit U4 df78152b
+- Chỉ đạo: tách U5 → U5 (3 map + tầng dưới đất + ghi file chắc) và U5b (chỉnh lỗi nhỏ gom 17 mục); A-map md do Chỉ đạo tự mở rộng tao_map_md.py (+ ghi_chu_map_moi.py, art_inbox)
+- coder U5 v1: zone_oldnew 3 map; atomic_io.py, blockout_compose.py; layer under + mouths; hall S x30→x33 (cover chắn) (166k, 16′)
+- reviewer U5 v1: 8,0 ĐẠT; lỗi nhỏ → U5b (workshop chặn ít nét, whirl walk sát trần, sunken sân đều, atlas dấu miệng nhỏ, reef E khó thấy) (67k)
+- checker U5 v1: XANH, 23 map mới, npm run check 2899/2899 → commit U5
 
 Đỏ sẵn (baseline): khi máy bận, test tốc độ có thể quá giờ (simulation.test.ts 30 ngày < 3 s, breedingHeredity, breedingSim, assetsCheck.test.ts timeout); chạy riêng thì qua 40/40.
 Lỗi đang mở: lỗi nhỏ → U5: U1 (T5 đông trống, T1 vòng phụ, T2 hốc); U2 (S3 bo góc đường vòng, S1 tách 2 cầu + mỏm đá góc trống, S5 lệch đê). U5: thêm ghi file có thử lại (OSError 22 tạm thời trên Windows) cho atlas.py / newmaps.py; U3 (village nước, hill bậc cung, shade túi trống). Guard đỏ do adventureUi.ts của việc khác (không sửa, không commit). newmaps_metrics C4 cho qua node bị vây (atlasCheck bắt) — sửa ở U2. U4: lỗi nhỏ fountain/clock/lighthouse → U5 polish.

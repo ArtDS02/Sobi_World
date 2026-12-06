@@ -9,6 +9,7 @@ import json
 import os
 import sys
 
+from atomic_io import write_json
 from atlas_carve import WALK, WATER, carve, component, grid, inward, rects, usable  # noqa: F401
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
@@ -181,8 +182,8 @@ def main():
              "maps": {mid: {"x": POS[mid][0], "y": POS[mid][1], "cols": M[mid]["cols"], "rows": M[mid]["rows"],
                             "zone": M[mid]["zoneId"], "name": M[mid]["nameVi"], "locked": mid in LOCKED} for mid in POS},
              "underground": sorted(UNDER), "links": links, "report": report}
-    json.dump(atlas, open(os.path.join(OUT, "world_atlas.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
-    json.dump(draft, open(os.path.join(OUT, "maps_draft.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+    write_json(os.path.join(OUT, "world_atlas.json"), atlas)
+    write_json(os.path.join(OUT, "maps_draft.json"), draft)
     for f in failures:
         print("FAIL", f)
     for mid, r in report.items():

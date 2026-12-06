@@ -41,6 +41,30 @@
    "map": "map_darklamp_lighthouse"
   },
   {
+   "nameVi": "Cổng thành chìm",
+   "x": 64,
+   "y": 18,
+   "w": 5,
+   "h": 5,
+   "map": "map_coast_sunken"
+  },
+  {
+   "nameVi": "Vòm đá xoáy ốc",
+   "x": 34,
+   "y": 4,
+   "w": 5,
+   "h": 4,
+   "map": "map_coast_whirl"
+  },
+  {
+   "nameVi": "Tượng khổng lồ dang dở",
+   "x": 60,
+   "y": 30,
+   "w": 6,
+   "h": 6,
+   "map": "map_ruins_workshop"
+  },
+  {
    "nameVi": "Gốc cây mộng rỗng",
    "x": 44,
    "y": 20,
