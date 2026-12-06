@@ -44,6 +44,7 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
   if (!v) return null;
   const shown = ctx.hudShow(run.mapId, v.event?.key ?? null);
   const lore = shown.event ? v.event : null;
+  ctx.hudPrompt(v.prompt ? { key: ctx.interactKey(), label: v.prompt.label, reason: v.prompt.reason } : null);
   return el(
     'div',
     // Walking changes the hint and the area's share all the time: only those pieces are drawn again, not the team's pictures (dom.ts patch).

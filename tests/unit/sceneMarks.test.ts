@@ -1,0 +1,101 @@
+// Where things are on the canvas (explore-hud-minimal B4): the camera maths each renderer's `canvasOf` stands on, the marks of a
+// frame, and how often they go out.
+import { describe, expect, it, vi } from 'vitest';
+
+vi.mock('phaser', () => ({ default: {} }));
+
+import { MAPS } from '../../src/areas/adventure/logic/config/content';
+import { cameraToCanvas, MarkSender, marksMoved, marksOf, scaleAt, type SceneMarks } from '../../src/areas/adventure/scene/sceneMarks';
+import type { AdventureSceneState } from '../../src/areas/adventure/scene/sceneState';
+
+const CAM = { scrollX: 400, scrollY: 200, zoom: 1.5, width: 1600, height: 900 };
+
+describe('cameraToCanvas', () => {
+  it('puts the point at the middle of the frame on the middle of the canvas', () => {
+    expect(cameraToCanvas(CAM, { x: 400 + 800, y: 200 + 450 })).toEqual({ x: 800, y: 450 });
+  });
+
+  it('zooms about the middle', () => {
+    expect(cameraToCanvas(CAM, { x: 400 + 800 + 100, y: 200 + 450 - 20 })).toEqual({ x: 950, y: 420 });
+  });
+});
+
+describe('canvasOf of the classic renderer', async () => {
+  const { ClassicRenderer } = await import('../../src/areas/adventure/scene/classicRenderer');
+  it('reads the scene camera', () => {
+    const scene = { cameras: { main: CAM } };
+    const r = new ClassicRenderer(scene as never, {} as never, { reduceMotion: () => false });
+    expect(r.canvasOf({ x: 1200, y: 650 })).toEqual({ x: 800, y: 450 });
+    CAM.scrollX = 0;
+    expect(r.canvasOf({ x: 800, y: 650 })).toEqual({ x: 800, y: 450 });
+    CAM.scrollX = 400;
+  });
+});
+
+const MAP = MAPS.map_forest_edge!;
+const size = { w: 1600, h: 900 };
+const state = { groups: MAP.groups.map((g) => ({ id: g.id, kind: 'normal', size: 2.5, disguised: false, title: null, affix: null, elements: ['NATURE'], count: 3, corruption: 2, asleep: false })) } as unknown as AdventureSceneState;
+const flat = (px: { x: number; y: number }) => ({ x: px.x * 2, y: px.y * 2 });
+
+describe('marksOf', () => {
+  it('measures the scale at a point', () => {
+    expect(scaleAt(flat, { x: 10, y: 10 })).toBeCloseTo(2, 6);
+  });
+
+  it('frames the leader on its feet and no focus when nothing is in reach', () => {
+    const m = marksOf(flat, size, MAP, state, { x: 400, y: 450 }, null, null);
+    expect(m.focus).toBeNull();
+    expect(m.leader!.x * 1600 + (m.leader!.w * 1600) / 2).toBeCloseTo(800, 3);
+    expect((m.leader!.y + m.leader!.h) * 900).toBeCloseTo(900, 3);
+  });
+
+  it('points over the top of a chest, centred on it', () => {
+    const chest = MAP.chests[0]!;
+    const m = marksOf(flat, size, MAP, state, { x: 0, y: 0 }, null, chest.id);
+    expect(m.focus!.x * 1600).toBeCloseTo((chest.x + 0.5) * MAP.tile * 2, 3);
+    expect(m.focus!.y * 900).toBeLessThan((chest.y + 1) * MAP.tile * 2);
+  });
+
+  it('a foe in reach wins over a thing, stands on its head (its tag rides in the bubble)', () => {
+    const g = MAP.groups[0]!;
+    const chest = MAP.chests[0]!;
+    const m = marksOf(flat, size, MAP, state, { x: 0, y: 0 }, g.id, chest.id);
+    expect(m.focus!.x * 1600).toBeCloseTo((g.x + 0.5) * MAP.tile * 2, 3);
+    expect(m.focus!.y * 900).toBeCloseTo(((g.y + 0.5) * MAP.tile - 2.5 * MAP.tile) * 2, 3);
+    expect(m.focus!.tag).toEqual({ kind: 'normal', elements: ['NATURE'], count: 3, corruption: 2, ribbon: null, asleep: false });
+    const mimic = { groups: state.groups.map((x) => ({ ...x, disguised: true })) } as unknown as AdventureSceneState;
+    expect(marksOf(flat, size, MAP, mimic, { x: 0, y: 0 }, g.id, null).focus!.tag).toBeNull();
+  });
+});
+
+describe('how often marks go out', () => {
+  const a: SceneMarks = { leader: { x: 0.1, y: 0.1, w: 0.04, h: 0.1 }, focus: { x: 0.5, y: 0.5 } };
+
+  it('ignores a move of a pixel or less, sees a bigger one', () => {
+    expect(marksMoved(a, { ...a, focus: { x: 0.5 + 0.5 / 1600, y: 0.5 } }, size)).toBe(false);
+    expect(marksMoved(a, { ...a, focus: { x: 0.5 + 2 / 1600, y: 0.5 } }, size)).toBe(true);
+    expect(marksMoved(a, { ...a, focus: null }, size)).toBe(true);
+    const tag = { kind: 'normal' as const, elements: [], count: 2, corruption: 1, ribbon: null, asleep: false };
+    expect(marksMoved({ ...a, focus: { x: 0.5, y: 0.5, tag } }, { ...a, focus: { x: 0.5, y: 0.5, tag: { ...tag, count: 1 } } }, size)).toBe(true);
+  });
+
+  it('sends at most 30 a second, and at once when forced', () => {
+    const sent: number[] = [];
+    const s = new MarkSender();
+    const out = (m: SceneMarks) => sent.push(m.focus!.x);
+    for (let t = 0; t < 1000; t += 4) s.send({ ...a, focus: { x: 0.2 + t / 1000, y: 0.5 } }, size, t, false, out);
+    expect(sent.length).toBeLessThanOrEqual(31);
+    expect(sent.length).toBeGreaterThan(20);
+    const n = sent.length;
+    s.send({ ...a, focus: { x: 0.1, y: 0.1 } }, size, 1001, true, out);
+    expect(sent.length).toBe(n + 1);
+  });
+
+  it('sends nothing when nothing moved', () => {
+    const sent: SceneMarks[] = [];
+    const s = new MarkSender();
+    s.send(a, size, 0, false, (m) => sent.push(m));
+    s.send(a, size, 100, false, (m) => sent.push(m));
+    expect(sent.length).toBe(1);
+  });
+});

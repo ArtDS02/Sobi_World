@@ -17,6 +17,8 @@ export interface MapRenderer {
   warp(k: number): void;
   /** Where a point of the area (design px) is drawn, in the scene's own coordinates (for labels and one-shot effects over the map). */
   screenOf(px: { x: number; y: number }): { x: number; y: number };
+  /** Where a point of the area (design px) is on the canvas, in canvas px, the camera counted in (for the DOM layer over the map: the bubble, the leader's frame). */
+  canvasOf(px: { x: number; y: number }): { x: number; y: number };
   /** The size of things drawn over the map at `screenOf` points (they are fixed on the screen then); null: they live in the map's own world. */
   overlayScale(): number | null;
   /** The camera jumps to the party on the next frame (they were put somewhere else). */

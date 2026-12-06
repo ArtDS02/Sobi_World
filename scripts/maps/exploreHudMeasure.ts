@@ -71,3 +71,26 @@ export const MEASURE = `(() => {
     members: [...document.querySelectorAll('.adventure-explore__dot')].map((e) => ({ cls: e.className, aria: e.getAttribute('aria-label'), rect: box(e) })),
   };
 })()`;
+
+/** U4: what the bubble over the thing in reach is, in page px: the words, the box, the anchor it was placed on, the leader's frame (shares of the canvas -> px) and the pill's words. */
+export const FOCUS_MEASURE = `(() => {
+  const b = document.querySelector('.adventure-ui__bubble');
+  const layer = document.querySelector('.adventure-ui__fx');
+  const pill = document.querySelector('.adventure-explore__prompt');
+  const canvas = document.querySelector('.app__stage canvas') || document.querySelector('canvas');
+  const host = document.querySelector('.adventure-ui');
+  const box = (e) => { if (!e) return null; const r = e.getBoundingClientRect(); return { x: +r.left.toFixed(1), y: +r.top.toFixed(1), w: +r.width.toFixed(1), h: +r.height.toFixed(1) }; };
+  const bb = box(b), cv = box(canvas);
+  const on = !!b && b.classList.contains('is-on') && getComputedStyle(b).visibility !== 'hidden' && Number(getComputedStyle(b).opacity) > 0.5;
+  const parts = layer && layer.dataset.leader ? layer.dataset.leader.split(',').map(Number) : null;
+  const leader = parts && cv ? { x: +(cv.x + parts[0] * cv.w).toFixed(1), y: +(cv.y + parts[1] * cv.h).toFixed(1), w: +(parts[2] * cv.w).toFixed(1), h: +(parts[3] * cv.h).toFixed(1) } : null;
+  const hit = bb && leader ? Math.max(0, Math.min(bb.x + bb.w, leader.x + leader.w) - Math.max(bb.x, leader.x)) * Math.max(0, Math.min(bb.y + bb.h, leader.y + leader.h) - Math.max(bb.y, leader.y)) : null;
+  const ax = b && b.dataset.x ? Number(b.dataset.x) : null;
+  const ay = b && b.dataset.y ? Number(b.dataset.y) : null;
+  const glass = (() => { if (!b) return null; const cs = getComputedStyle(b); const q = (cs.backgroundColor.match(/[\\d.]+/g) || []).map(Number); return { bg: cs.backgroundColor, alpha: q.length > 3 ? q[3] : 1, lum: +((0.2126 * q[0] + 0.7152 * q[1] + 0.0722 * q[2]) / 255).toFixed(3) }; })();
+  return {
+    on, text: b ? [...b.querySelectorAll(':scope > kbd, :scope > b, :scope > small')].map((e) => e.textContent).join('') : null, tag: b && b.querySelector('.adventure-ui__bubble-tag') ? b.querySelector('.adventure-ui__bubble-tag').textContent : null, pill: pill ? pill.textContent : null, rect: bb, canvas: cv, host: box(host), anchor: { x: ax, y: ay },
+    dx: bb && ax !== null ? +Math.abs(bb.x + bb.w / 2 - ax).toFixed(1) : null, bottomToAnchor: bb && ay !== null ? +(ay - (bb.y + bb.h)).toFixed(1) : null,
+    leader, leaderHit: hit, marks: layer ? Number(layer.dataset.marks || 0) : 0, glass,
+  };
+})()`;

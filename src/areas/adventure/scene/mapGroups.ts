@@ -3,11 +3,14 @@
 import { AB, type AreaMap } from '../logic/config/content';
 import { groupPosition } from '../logic/maps';
 import { placeMarks } from './foeMarks';
+import { foeInReach } from './foeTouch';
 import type { MapObjects } from './mapView';
 import type { AdventureSceneState } from './sceneState';
 
 /** Shown and moved for one frame. */
 export function updateGroups(s: AdventureSceneState, map: AreaMap, objs: MapObjects, pos: { x: number; y: number }, time: number, reduceMotion: boolean) {
+  // The foe in reach shows its tag in the bubble over it (exploreBubble.ts), not on the canvas.
+  const reach = foeInReach(s, map, pos);
   for (const g of s.groups) {
     const view = objs.groups.get(g.id);
     const row = map.groups.find((x) => x.id === g.id);
@@ -26,7 +29,7 @@ export function updateGroups(s: AdventureSceneState, map: AreaMap, objs: MapObje
     placeMarks(view.marks, at, view.img.displayWidth, still ? 0 : Math.sin(time / 420 + view.phase));
     view.shadow.setPosition(at.x, at.y + 4).setScale(1 - 0.06 * beat, 1).setDepth(at.y - 1);
     const d = Math.hypot(at.x - pos.x, at.y - pos.y);
-    if (d < AB.explore.foeInfo * map.tile && !g.disguised) {
+    if (d < AB.explore.foeInfo * map.tile && !g.disguised && g.id !== reach) {
       view.label.setPosition(at.x, at.y - view.img.displayHeight - 4).setVisible(true);
     }
   }

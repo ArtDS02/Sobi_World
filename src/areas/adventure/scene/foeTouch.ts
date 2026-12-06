@@ -6,7 +6,7 @@ import { inTouch } from '../logic/touch';
 import type { AdventureSceneState, ScenePos } from './sceneState';
 
 /** The nearest standing group whose reach the party is inside, or null. */
-export function foeInReach(s: AdventureSceneState, map: AreaMap, pos: ScenePos): string | null {
+export function foeInReach(s: AdventureSceneState, map: AreaMap, pos: Pick<ScenePos, 'x' | 'y'>): string | null {
   if (s.now < s.graceUntil) return null;
   let best: { id: string; d: number } | null = null;
   for (const g of s.groups) {

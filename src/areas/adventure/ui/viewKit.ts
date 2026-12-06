@@ -66,6 +66,8 @@ export interface ViewCtx {
   hudMenu: HudMenu;
   /** Which timed pieces of the exploration HUD are on (the clocks are in exploreHudFx.ts). */
   hudShow(mapId: string, eventKey: string | null): { keys: boolean; event: boolean };
+  /** What the interact key would do now (null: nothing in reach): the bubble over the thing says it. */
+  hudPrompt(p: { key: string; label: string; reason: string | null } | null): void;
   /** The key bound to "interact" (for the hint). */
   interactKey(): string;
   /** Local time minus UTC (ms): the game day the Rift's rule follows. */

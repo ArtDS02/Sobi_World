@@ -8,6 +8,9 @@ export class FakeEl {
   attrs: Record<string, string> = {};
   parent: FakeEl | null = null;
   inert = false;
+  style: Record<string, string> = {};
+  offsetWidth = 0;
+  offsetHeight = 0;
   constructor(public tag: string) {}
   get ownerDocument() {
     return (globalThis as unknown as { document: unknown }).document;
@@ -48,6 +51,11 @@ export class FakeEl {
       this.children.push(k);
     }
   }
+  replaceChildren(...kids: (FakeEl | string)[]) {
+    for (const c of this.children) c.parent = null;
+    this.children = [];
+    this.append(...kids);
+  }
   remove() {
     if (this.parent) this.parent.children = this.parent.children.filter((c) => c !== this);
     this.parent = null;
@@ -59,6 +67,7 @@ export class FakeEl {
       add: (...c: string[]) => put([...list(), ...c]),
       remove: (c: string) => put(list().filter((x) => x !== c)),
       contains: (c: string) => list().includes(c),
+      toggle: (c: string, on: boolean) => put(on ? [...list(), c] : list().filter((x) => x !== c)),
     };
   }
   /** The first descendant (or itself) with this class. */

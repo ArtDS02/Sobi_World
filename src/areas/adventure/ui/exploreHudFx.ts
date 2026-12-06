@@ -8,6 +8,8 @@ import { formatCompact, formatInt, t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
+import { createExploreBubble, type BubbleText } from './exploreBubble';
+import type { SceneMarks } from '../scene/sceneMarks';
 import { CHIP_MS, EVENT_MS, KEYS_MS, chipAdd, coinTrack, firstVisit, offerTimed, type CoinChip, type Timed } from './exploreHudVm';
 
 export interface ExploreHudFx {
@@ -18,6 +20,10 @@ export interface ExploreHudFx {
    * (`kind:id`, null: none). Says which timed pieces are on; when a clock runs out it calls `onChange` so the screen is drawn again.
    */
   show(live: boolean, mapId: string, eventKey: string | null): { keys: boolean; event: boolean };
+  /** What the interact key would do now (null: nothing); the bubble over the thing shows it once the scene says where the thing is. */
+  prompt(p: BubbleText | null): void;
+  /** The scene's marks (where the leader and the thing in reach are, shares of the canvas). */
+  mark(m: SceneMarks): void;
   dispose(): void;
 }
 
@@ -26,6 +32,7 @@ export function createExploreHudFx(host: HTMLElement, onChange: () => void = () 
   const chipEl = el('div', { class: 'adventure-ui__coin-chip', attrs: { role: 'status', 'aria-live': 'polite' } }, el('span', { class: 'adventure-ui__coin-chip-icon' }, art(AREA_HUD_ART.coin, 'c-icon')), label);
   const layer = el('div', { class: 'adventure-ui__fx' }, chipEl);
   host.append(layer);
+  const bubble = createExploreBubble(layer, () => host.getBoundingClientRect());
 
   let base: number | null = null;
   let chip: CoinChip | null = null;
@@ -70,6 +77,7 @@ export function createExploreHudFx(host: HTMLElement, onChange: () => void = () 
       const seen = coinTrack(base, coins, watching, exploring);
       base = seen.base;
       if (!exploring) hide();
+      if (!(watching && exploring)) bubble.prompt(null);
       if (seen.gain <= 0) return;
       chip = chipAdd(chip, seen.gain, coins);
       label.textContent = t(vi.adventure.explore.hud.coinChip, { gain: formatInt(chip.gain), total: formatCompact(chip.total) });
@@ -95,7 +103,15 @@ export function createExploreHudFx(host: HTMLElement, onChange: () => void = () 
       }
       return { keys: keysOn, event: event.on };
     },
+    prompt: (p) => bubble.prompt(p),
+    mark(m) {
+      bubble.mark(m);
+      // For a script that measures: how many marks came, and the leader's frame (shares of the canvas).
+      layer.dataset.marks = String(bubble.marks());
+      layer.dataset.leader = m.leader ? [m.leader.x, m.leader.y, m.leader.w, m.leader.h].map((v) => v.toFixed(4)).join(',') : '';
+    },
     dispose() {
+      bubble.dispose();
       lift.disconnect();
       if (keysTimer !== null) clearTimeout(keysTimer);
       if (eventTimer !== null) clearTimeout(eventTimer);

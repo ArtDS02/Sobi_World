@@ -10,6 +10,7 @@ import { PaintedArt } from './mapScene';
 import { fadeScenery } from './mapScenery';
 import { buildMap, edgeColour, refreshThings, type MapObjects } from './mapView';
 import type { MapRenderer } from './mapRenderer';
+import { cameraToCanvas } from './sceneMarks';
 import type { AdventureSceneState } from './sceneState';
 import type { Walker } from './walker';
 
@@ -72,6 +73,10 @@ export class ClassicRenderer implements MapRenderer {
 
   screenOf(px: { x: number; y: number }) {
     return { x: px.x, y: px.y };
+  }
+
+  canvasOf(px: { x: number; y: number }) {
+    return cameraToCanvas(this.scene.cameras.main, px);
   }
 
   overlayScale(): number | null {

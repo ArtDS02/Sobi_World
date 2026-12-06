@@ -1,8 +1,8 @@
 # STATE — explore-hud-minimal (HUD màn khám phá Adventure gọn ở 3 góc, giữa màn trống, theo docs/ui-hud/EXPLORE_HUD_PROPOSAL.md)
-Nhánh: ui-popup-standard (ở lại nhánh hiện tại: có phiên khác đang sửa Aquarium cùng thư mục, không đổi nhánh)   Commit xanh gần nhất: 3a7afb3d (U2)
-Mốc hiện tại: U3 H3 — sửa   Vòng: 2/3   Model coder: opus
-Đang làm: checker K U3 v2 (build trước smoke) + reviewer U3 v2 (cùng reviewer, SendMessage) (bắt đầu 19:35)
-Brief đang chạy: C (U3, như v1) + F vòng 2: 5 lỗi reviewer U3 v1 (art_inbox/agent-loop/explore-hud-minimal/U3/v1/report.md mục reviewer); R=…/U3/v2
+Nhánh: ui-popup-standard (ở lại nhánh hiện tại: có phiên khác đang sửa Aquarium cùng thư mục, không đổi nhánh)   Commit xanh gần nhất: 48acd1b8 (U3)
+Mốc hiện tại: U4 H4 — sửa   Vòng: 2/3   Model coder: opus
+Đang làm: checker K U4 v2 + reviewer U4 v2 (SendMessage) (bắt đầu 10:56)
+Brief đang chạy: C (U4, như v1) + F vòng 2: 4 lỗi reviewer U4 v1 + m2d chụp với thanh dev gập + chạy lại thẻ lore classic 2 lần; R=…/U4/v2
 Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pilot: U1 8,0
 
 ## Đơn vị
@@ -10,8 +10,8 @@ Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pi
 |---|---|---|---|---|---|
 | U1 | H1 pilot: cụm đội tròn + vòng Cấp, ẩn xu khi khám phá + chip xu 3 giây, nền kính tối, công cụ chụp HUD | ✅ | 1 | 8,0 | 9d711957 |
 | U2 | H2: bản đồ nhỏ luôn hiện + tên khu + %, cột 3 nút icon, Menu gộp (Vật phẩm / Ra Sảnh / Cài đặt), decision 096 | ✅ | 1 | 8,0 | 3a7afb3d |
-| U3 | H3: gợi ý phím chỉ lần đầu vào map, thẻ sự kiện tự ẩn 6 giây, NPC hướng dẫn thu gọn, thanh dev gập | ✅ | 2 | 7,5 → 9,0 | commit này |
-| U4 | H4: bong bóng "phím + việc" nổi trên vật trong map | ⏳ | 0 | — | — |
+| U3 | H3: gợi ý phím chỉ lần đầu vào map, thẻ sự kiện tự ẩn 6 giây, NPC hướng dẫn thu gọn, thanh dev gập | ✅ | 2 | 7,5 → 9,0 | 48acd1b8 |
+| U4 | H4: bong bóng "phím + việc" nổi trên vật trong map | ✅ | 2 | 7,5 → 8,5 | commit này |
 | U5 | H5: HUD mờ khi đi, né đội, phím H ẩn HUD, cỡ HUD 80/100/120% | ⏳ | 0 | — | — |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
@@ -33,8 +33,15 @@ Ngưỡng: mọi kiểm design.md B+C ✅ + reviewer ≥ 8/10 (design.md C)   Pi
 - 19:35 coder U3 v2 (opus): 6 lỗi ✅; dải phím đếm 8 s từ lúc lớp loading nhấc (8007 ms), kính cho tab dev / viên Space / nút Đã hiểu, khe chuông 10 px; smoke đỏ vì dist/ cũ 2026-12-02 → build lại thì xanh, không sửa code; hudShare 4,95% (113k, 40′)
 - 19:35 reviewer U3 v2: 9,0/10 ĐẠT; lỗi nhỏ không chặn: chữ dải phím hơi mờ trên cỏ sáng, tab dev fixed dịch layout (?dev)
 - 19:42 checker K U3 v2: XANH typecheck/lint/guard/assets/test 2870/2870, e2e adventure 2/2, npm run build rồi e2e smoke 1/1
+- 20:30 coder U4 v1: B4 #1–3 ✅ 3 renderer, lệch tâm ≤ 0,3 px, leaderHit 0, gameForest --battle --chest PASS (cần --at 30,11); lưu ý: thẻ lore U3 đo 6,6–7,0 s ở lượt này, m2d ?dev thanh dev đẩy HUD 52 px (kiểm s-idle m2d FAIL) (—)
+- 20:31 reviewer U4 v1: 7,5/10 CHƯA ĐẠT — ca rương: rương không thấy, bong bóng như nhãn của đội trưởng; tag quái kem chen giữa (≈80 px); vật tối lọt mép trái bong bóng; thiếu ảnh 0/100 ms hết focus → vòng 2 opus mới
+- 20:36 checker K U4 v1: XANH 2886/2886, e2e adventure 2/2, build + smoke 1/1 (—)
+- 10:49 coder U4 v2 (opus): bị ngắt vì giới hạn API 5 giờ khi đang chụp m2d; diorama + classic v2 đã chụp → SendMessage cho tiếp tục
+- 10:56 coder U4 v2 (opus): lỗi 1–5 ✅ (rương thấy, tag quái gộp vào bong bóng + tag canvas kính tối, khoảng 8,4 px, cặp 0/100 ms, m2d gập dev); lỗi 6 ⏳ thẻ lore classic 7,3 s (tắt marks vẫn 7,5–7,9 s → không do U4; diorama 6,8 s, m2d 6,0 s) (—)
+- 10:57 reviewer U4 v2: 8,5/10 ĐẠT; lore classic không do U4 (nghi đo life bằng vòng thăm dò chậm) → U5 đo life trong trang bằng MutationObserver + performance.now, > 6,3 s mới sửa hẹn giờ; lỗi nhẹ: rương khác chạm mép bong bóng foe, bong bóng rương chìa sang heo trợ thủ
+- 11:06 checker K U4 v2: XANH 2887/2887, e2e adventure 2/2, build + smoke 1/1 (—)
 
 Đỏ sẵn (baseline): tests/unit/simulation.test.ts (2 test thời gian), tests/unit/breedingSim.test.ts mutation rate (timeout khi chạy cả bộ) — dao động tải, chạy riêng xanh
-Lỗi đang mở: (U3) minimap chấm đội/sương, BẬT 9 px, tên khu/% 12–13 px; (U5) nhãn phím Menu theo phím đã đổi, khung < 1100 px thu cụm phải ~0,8
+Lỗi đang mở: (U5) nhãn phím Menu theo phím đã đổi; khung < 1100 px thu cụm phải ~0,8; đo life thẻ lore trong trang (classic 6,9–7,3 s theo đo cũ)
 Chờ chủ dự án: —
-Ghi chú: KHÔNG commit — docs/agent-loop/new-map-layouts/ (phiên khác), src/areas/aquarium/** (README, fishBody, fishSwim, swimStyles, fishMesh, fishSwimRigMotion), tools/admin/** (README, fishArticulation, fishSwimChoreography, fishSwimLab, fishSwimTrial): việc cá của phiên khác. Chỉ git add từng file của đơn vị. Server dev cổng 5173 do Chỉ đạo mở để xem mockup.
+Ghi chú: KHÔNG commit — docs/maps/atlas/**, scripts/art/map2d/newmaps_checks.py (phiên khác), docs/agent-loop/new-map-layouts/ (phiên khác), src/areas/aquarium/** (README, fishBody, fishSwim, swimStyles, fishMesh, fishSwimRigMotion), tools/admin/** (README, fishArticulation, fishSwimChoreography, fishSwimLab, fishSwimTrial): việc cá của phiên khác. Chỉ git add từng file của đơn vị. Server dev cổng 5173 do Chỉ đạo mở để xem mockup.

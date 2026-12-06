@@ -23,6 +23,7 @@ import type { MapLook } from './mapLook';
 import type { MapRenderer } from './mapRenderer';
 import { RendererSwitch } from './rendererSwitch';
 import { playMapVfx } from './mapVfx';
+import { MarkSender } from './sceneMarks';
 import type { AdventureSceneState, SceneReport } from './sceneState';
 import { Walker } from './walker';
 import { BattleAmbient, styleOfBackdrop } from './battleAmbient';
@@ -66,6 +67,7 @@ export class AdventureScene extends Phaser.Scene {
   private placeKey = '';
   private walk: { gates: string; ground: Walkable } | null = null;
   private focus: string | null = null;
+  private readonly markSender = new MarkSender();
   private saved = { x: 0, y: 0 };
   private sinceSave = 0;
   private restMs = 0;
@@ -164,6 +166,7 @@ export class AdventureScene extends Phaser.Scene {
     this.mapRenderer.enter(map, s);
     this.map = map;
     this.builtCorruption = s.corruption;
+    this.markSender.reset();
     this.walk = null;
     this.backdrop.setVisible(false);
   }
@@ -228,6 +231,8 @@ export class AdventureScene extends Phaser.Scene {
     this.mapRenderer.frame(s, this.walker, time, delta);
     this.updateFoe(s, map);
     this.updateFocus(s, map);
+    // The DOM layer over the map learns where the leader and the thing in reach are (B4).
+    if (this.deps.report.marks && this.mapRenderer.ready()) this.markSender.frame((p) => this.mapRenderer.canvasOf(p), { w: this.scale.width, h: this.scale.height }, map, s, this.walker.position, this.foe, this.focus, time, this.deps.report.marks);
     this.updateExit(s, map);
     this.saveNow(s, delta);
   }

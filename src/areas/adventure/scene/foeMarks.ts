@@ -48,9 +48,12 @@ export function placeMarks(marks: CorruptionMarks, at: { x: number; y: number },
   marks.spikes[1]?.setPosition(at.x - width * 0.32, at.y + 8).setDepth(at.y + 0.5);
 }
 
+/** The exploration HUD's dark glass (token A of explore-hud-minimal, `--xhud-glass-strong` / `--xhud-rim` / `--xhud-ink` / `--xhud-gold`). */
+const GLASS = { fill: 0x1c1624, alpha: 0.78, rim: 0xffecc8, rimAlpha: 0.22, ink: '#fff3dc', gold: '#f2c14e' } as const;
+
 /**
- * The tag over a group seen up close: its elements' badges, how many it is and its corruption pips; above it, a ribbon with its variant
- * or its class (origin at the bottom centre).
+ * The tag over a group seen up close, on the HUD's dark glass: its elements' badges, how many it is and its corruption pips; above it,
+ * its variant or its class in gold (origin at the bottom centre). Hidden while the group is in reach: the bubble over it carries the tag.
  */
 export function foeLabel(scene: Phaser.Scene, kind: AdventureSceneState['groups'][number]['kind'], elements: readonly AdventureSceneState['groups'][number]['elements'][number][], count: number, ribbonText: string | null, corruption: number, asleep: boolean): Phaser.GameObjects.Container {
   const icon = 22;
@@ -68,18 +71,18 @@ export function foeLabel(scene: Phaser.Scene, kind: AdventureSceneState['groups'
     parts.push(scene.add.image(x + icon / 2, -icon / 2 - 4, k).setDisplaySize(icon, icon));
     x += icon + 2;
   }
-  const text = scene.add.text(x + 2, -icon / 2 - 4, `×${count}`, { fontSize: '16px', fontStyle: 'bold', color: '#4a2e17' }).setOrigin(0, 0.5);
-  const pips = scene.add.text(x + 2 + text.width + 6, -icon / 2 - 4, '◆'.repeat(corruption) + '◇'.repeat(Math.max(0, 5 - corruption)), { fontSize: '13px', color: corruption >= 4 ? '#6b1f8f' : '#a24fc8' }).setOrigin(0, 0.5);
+  const text = scene.add.text(x + 2, -icon / 2 - 4, `×${count}`, { fontSize: '16px', fontStyle: 'bold', color: GLASS.ink }).setOrigin(0, 0.5);
+  const pips = scene.add.text(x + 2 + text.width + 6, -icon / 2 - 4, '◆'.repeat(corruption) + '◇'.repeat(Math.max(0, 5 - corruption)), { fontSize: '13px', color: corruption >= 4 ? '#e08cff' : '#c9a2ff' }).setOrigin(0, 0.5);
   const w = x + 4 + text.width + 6 + pips.width + 6;
-  const bg = scene.add.graphics().fillStyle(0xfff6e0, 0.95).lineStyle(2, 0x8a5a2b, 1).fillRoundedRect(0, -icon - 8, w, icon + 8, 10).strokeRoundedRect(0, -icon - 8, w, icon + 8, 10);
+  const bg = scene.add.graphics().fillStyle(GLASS.fill, GLASS.alpha).lineStyle(1, GLASS.rim, GLASS.rimAlpha).fillRoundedRect(0, -icon - 8, w, icon + 8, 10).strokeRoundedRect(0, -icon - 8, w, icon + 8, 10);
   const box = scene.add.container(0, 0, [bg, ...parts, text, pips]).setDepth(99998).setVisible(false);
   for (const p of box.list as unknown as Phaser.GameObjects.Components.Transform[]) p.x -= w / 2;
   const words = ribbonText && asleep ? `${ribbonText} · ${vi.adventure.foes.asleep}` : (ribbonText ?? (asleep ? vi.adventure.foes.asleep : null));
   if (words) {
-    // The variant's or the class's name on a gold ribbon above the tag.
-    const name = scene.add.text(0, -icon - 20, words, { fontSize: '15px', fontStyle: 'bold', color: '#5b3a1c' }).setOrigin(0.5, 0.5);
+    // The variant's or the class's name in gold on the same glass above the tag.
+    const name = scene.add.text(0, -icon - 20, words, { fontSize: '15px', fontStyle: 'bold', color: GLASS.gold }).setOrigin(0.5, 0.5);
     const rw = name.width + 16;
-    const ribbon = scene.add.graphics().fillStyle(0xffe27a, 0.97).lineStyle(2, 0xb8860b, 1).fillRoundedRect(-rw / 2, -icon - 30, rw, 20, 9).strokeRoundedRect(-rw / 2, -icon - 30, rw, 20, 9);
+    const ribbon = scene.add.graphics().fillStyle(GLASS.fill, GLASS.alpha).lineStyle(1, GLASS.rim, GLASS.rimAlpha).fillRoundedRect(-rw / 2, -icon - 30, rw, 20, 9).strokeRoundedRect(-rw / 2, -icon - 30, rw, 20, 9);
     box.add([ribbon, name]);
   }
   return box;

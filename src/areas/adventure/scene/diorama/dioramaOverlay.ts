@@ -5,6 +5,7 @@ import type * as Phaser from 'phaser';
 import { AB, type AreaMap } from '../../logic/config/content';
 import { groupPosition } from '../../logic/maps';
 import { foeLabel, sleepMark } from '../foeMarks';
+import { foeInReach } from '../foeTouch';
 import type { AdventureSceneState } from '../sceneState';
 
 interface Marks {
@@ -28,13 +29,15 @@ export class FoeOverlay {
 
   /** Places the tags for one frame; `k` is the size they keep (the fitted zoom), `party` the party's feet in game px. */
   update(s: AdventureSceneState, map: AreaMap, party: { x: number; y: number }, screenOf: ScreenOf, k: number, time: number, still: boolean) {
+    // The foe in reach shows its tag in the bubble over it (exploreBubble.ts), not here.
+    const reach = foeInReach(s, map, party);
     for (const g of s.groups) {
       const m = this.marks.get(g.id);
       const row = map.groups.find((x) => x.id === g.id);
       if (!m || !row) continue;
       const at = groupPosition(map, row);
       const near = !g.defeated && Math.hypot(at.x - party.x, at.y - party.y) < AB.explore.foeInfo * map.tile;
-      m.label.setVisible(near && !g.disguised);
+      m.label.setVisible(near && !g.disguised && g.id !== reach);
       if (m.label.visible) {
         const p = screenOf(at, g.size);
         m.label.setPosition(p.x, p.y - 4 * k).setScale(k);

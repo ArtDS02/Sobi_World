@@ -85,9 +85,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   d.host.append(hud, main, dialogHost);
   // The passing pieces (the coin chip) live in a layer of their own, outside the trees `patch` redraws.
   const hudFx = createExploreHudFx(d.host, () => render());
-
-  let active = false;
-  let busy = false;
+  let active = false, busy = false;
   const reduceNow = () => {
     const w = world();
     return !!w?.settings.reduceMotion || (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches);
@@ -150,6 +148,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     openSkillBook: () => dialogs.openSkillBook(),
     hudMenu,
     hudShow: (mapId, eventKey) => hudFx.show(active, mapId, eventKey),
+    hudPrompt: (p) => hudFx.prompt(active ? p : null),
     interactKey: () => d.interactKey?.() ?? 'Space',
     dayOffsetMs: -new Date(d.now()).getTimezoneOffset() * 60_000,
   });
@@ -244,6 +243,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     warp() {
       d.sound?.('adv_teleport');
     },
+    marks: (m) => hudFx.mark(m),
     exit(exitId, pos) {
       lastPos = pos;
       if (exploring()) void dispatch((w, c) => takeExit(w, { ...pos, exitId }, c));

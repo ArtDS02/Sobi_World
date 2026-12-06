@@ -98,6 +98,10 @@ export class RendererSwitch implements MapRenderer {
     return this.active.screenOf(px);
   }
 
+  canvasOf(px: { x: number; y: number }) {
+    return this.active.canvasOf(px);
+  }
+
   overlayScale() {
     return this.active.overlayScale();
   }

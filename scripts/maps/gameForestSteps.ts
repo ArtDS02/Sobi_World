@@ -140,13 +140,22 @@ export async function openGame(env: Env, existing?: Session, loaded = false): Pr
   await page.locator('.plazabar__dock').waitFor({ timeout: env.loadMs ?? 60_000 });
   await plazaClick(page, 300, 380);
   await page.locator('.app.is-adventure').waitFor({ timeout: env.loadMs ?? 20_000 });
+  // The world's loading screen makes the page inert until the Area's scene has loaded (a slow machine needs seconds): no click before it lifts.
+  await page.waitForFunction("!document.querySelector('.world-loading.is-visible')", undefined, { timeout: 150_000 }).catch(() => undefined);
   await page.waitForTimeout(1500);
   const gift = page.getByRole('button', { name: 'Nhận heo phiêu lưu đầu tiên' });
   if (await here(gift)) await gift.click();
+  // Either the trip's map or the camp's picks show once the Area's layer is up (a slow machine takes a while): decide only then.
+  await page.locator('.adventure-explore, .adventure-ui__fighter-pick').first().waitFor({ timeout: 60_000 }).catch(() => undefined);
   if (!(await here(page.locator('.adventure-explore')))) {
     const pick = page.locator('.adventure-ui__fighter .adventure-ui__fighter-pick');
-    if (!(await here(page.locator('.adventure-ui__fighter.is-selected')))) await pick.first().click({ force: true, timeout: 8000 });
-    await page.getByRole('button', { name: /Lên đường/ }).click();
+    const go = page.getByRole('button', { name: /Lên đường/ });
+    // The camp may redraw right after it shows and drop the pick (a slow machine): pick again until the start button takes the click.
+    for (let i = 0; i < 6 && !(await go.isEnabled().catch(() => false)); i += 1) {
+      if (!(await here(page.locator('.adventure-ui__fighter.is-selected')))) await pick.first().click({ force: true, timeout: 8000 });
+      await page.waitForTimeout(800);
+    }
+    await go.click();
   }
   await page.locator('.adventure-explore').waitFor({ timeout: env.loadMs ?? 15_000 });
   await page.waitForTimeout(3000);

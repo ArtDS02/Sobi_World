@@ -8,6 +8,8 @@
 //   s-menu    the Menu's list open (and the three ways to close it)   s-map  the big map opened by the small one and by M
 //   s-hp-mixed  three pigs: one healthy, one at ~40% (orange ring), one at 0% (grey)
 //   s-enter   the key strip: on at 1 s, gone at 9 s after the first walk into the map   s-lore  the lore card: on at 1 s, gone at 7 s
+//   s-focus-chest / s-focus-foe  the bubble over the chest / foe in reach (U4): its words, its anchor, the leader clear of it, gone with the pill
+//             (pictures `_leave-0ms` / `_leave-100ms`), the marks' rate
 //   s-tip     a save that has not read the area's tip: the card is still there at 10 s and goes with "Đã hiểu"   s-dev  `?dev`: the dev bar, then folded
 // `--baseline` records the pictures and the HUD markup (hud-camp.html, hud-battle.html, hud-garden.html) of the code BEFORE the change into
 // --out (use art_inbox/explore_hud/baseline); a normal run compares its own markup with the baseline's (--baselineDir, default that folder).
@@ -18,7 +20,7 @@ import type { Page } from '@playwright/test';
 import { MAPS } from '../../src/areas/adventure/logic/config/content';
 import { reachableTiles } from '../../src/areas/adventure/logic/maps';
 import { openBrowser } from '../anim-review/lib/session';
-import { MEASURE } from './exploreHudMeasure';
+import { FOCUS_MEASURE, MEASURE } from './exploreHudMeasure';
 import { chestSpots, closeWindows, hasRun, here, readRun, requireTempDir, shot, sleep, strongPig, teleport, waitRun, type Env, type MapJson } from './gameForestSteps';
 
 const arg = (name: string, fallback: string) => {
@@ -34,7 +36,7 @@ const ROOT = arg('base', 'http://localhost:5197');
 const BASE = ROOT + (has('m2d') ? '/?dev&m2d' : '');
 const MAP = 'map_forest_edge';
 const XP_TEXT = /[\d.,]+\/[\d.,]+ KN/g;
-const ALL = ['s-idle', 's-coin', 's-menu', 's-map', 's-hp-mixed', 's-camp', 's-battle', 's-garden', 's-enter', 's-lore', 's-tip', 's-dev'];
+const ALL = ['s-idle', 's-coin', 's-menu', 's-map', 's-hp-mixed', 's-camp', 's-battle', 's-garden', 's-enter', 's-lore', 's-tip', 's-dev', 's-focus-chest', 's-focus-foe'];
 const [W, H] = arg('size', '1600x900').split('x').map(Number) as [number, number];
 const STATES = arg('states', ALL.join(',')).split(',');
 
@@ -143,6 +145,14 @@ async function plazaTo(env: Env, to: 'adventure' | 'garden', settle = 2500, init
   const gift = page.getByRole('button', { name: 'Nhận heo phiêu lưu đầu tiên' });
   if (await here(gift)) await gift.click();
   if (!quiet) await closeWindows(page); // a quiet page keeps what the screen shows by itself (a tip card would be dismissed)
+  // A `?dev&m2d` run folds the dev bar (U3's fold) so the HUD's corners are measured where the shipped game has them.
+  if (env.base.includes('m2d')) {
+    const fold = page.locator('.c-devtools__fold');
+    if ((await here(fold)) && (await fold.getAttribute('aria-expanded')) === 'true') {
+      await fold.click();
+      await page.waitForTimeout(400);
+    }
+  }
   return { context, page };
 }
 
@@ -179,7 +189,7 @@ async function main() {
       console.log(`--- ${id}`);
       await ensureRun(env);
       normalise(env, id === 's-idle' || id === 's-hp-mixed' ? 3 : 1, id === 's-hp-mixed' ? [0.4, 0] : undefined);
-      if (['s-idle', 's-coin', 's-battle', 's-menu', 's-map', 's-hp-mixed', 's-enter', 's-lore', 's-tip', 's-dev'].includes(id)) strongPig(env);
+      if (['s-idle', 's-coin', 's-battle', 's-menu', 's-map', 's-hp-mixed', 's-enter', 's-lore', 's-tip', 's-dev', 's-focus-chest', 's-focus-foe'].includes(id)) strongPig(env);
       if (id === 's-camp') edit(env, (s) => void (s.areas.sobi_adventure.run = null)); // no trip: the page opens on the camp
       if (id === 's-idle' || id === 's-hp-mixed' || id === 's-menu' || id === 's-map') {
         teleport(env, MAP, map.spawn.x, map.spawn.y, 'right');
@@ -207,6 +217,8 @@ async function main() {
         const { context, page } = await openTrip(env);
         await coinState(env, page, c.id);
         await context.close();
+      } else if (id === 's-focus-chest' || id === 's-focus-foe') {
+        await focusState(env, id, map, maps);
       } else if (id === 's-enter' || id === 's-lore' || id === 's-tip' || id === 's-dev') {
         await wordsState(env, id, map);
       } else if (id === 's-camp') {
@@ -520,5 +532,118 @@ async function wordsState(env: Env, id: string, map: MapJson) {
   }
   await context.close();
 }
+
+/**
+ * U4 `s-focus-chest`, `s-focus-foe`: the bubble over the thing in reach. The party stands next to a chest (or walks west into a foe group
+ * until its fight prompt shows); the bubble's words are the pill's, it stands on its anchor, the leader's frame is clear of it; then the
+ * party walks away: the bubble is gone in the frame the pill goes (no fade on the way out), and the scene's marks are counted over a walk.
+ */
+async function focusState(env: Env, id: string, map: MapJson, maps: MapJson[]) {
+  const foe = id === 's-focus-foe';
+  let away: string;
+  let chestAt: { chest: number[]; party: number[] } | null = null;
+  if (foe) {
+    const ok = (x: number, y: number) => x > 0 && x < map.cols && !'#~'.includes(map.terrain[y]![x]!);
+    const gs = [...map.groups].sort((a, b) => Number(a.kind !== 'normal') - Number(b.kind !== 'normal'));
+    const g = gs.find((q) => [1, 2, 3, 4].every((d) => ok(q.x + d, q.y))) ?? gs[0]!;
+    teleport(env, MAP, g.x + 4, g.y, 'left');
+    away = 'KeyD';
+  } else {
+    // The party stands one tile below and beside the chest (south-west first: the followers line up west of the leader): the chest's interact reach (58 px) takes the diagonal, the
+    // leader stands in front of the chest's corner, not over it, and only its head is as high as the chest, so the bubble stays just over
+    // the chest. From below the leader's picture would hide the chest; from above its body would stand where the bubble goes. Then the
+    // plain sides, then any tile next to the chest. The nearest chest with such a tile the spawn can walk to.
+    const reach = reachableTiles(MAPS[MAP]!, map.spawn);
+    const free = (p: { x: number; y: number }) => p.x >= 0 && p.y >= 0 && p.x < map.cols && reach.has(p.y * map.cols + p.x);
+    const list = chestSpots(maps, MAP, { tx: map.spawn.x, ty: map.spawn.y }, []);
+    let c = list[0]!;
+    let spot: { x: number; y: number } | undefined;
+    for (const [dx, dy] of [[-1, 1], [1, 1], [-1, 0], [1, 0]] as const) {
+      const hit = list.find((q) => {
+        const k = map.chests.find((x) => x.id === q.id)!;
+        return free({ x: k.x + dx, y: k.y + dy });
+      });
+      if (!hit) continue;
+      const k = map.chests.find((x) => x.id === hit.id)!;
+      [c, spot] = [hit, { x: k.x + dx, y: k.y + dy }];
+      break;
+    }
+    if (!spot) {
+      c = list.find((q) => q.spots.some(free))!;
+      spot = c.spots.find(free)!;
+    }
+    const chest = map.chests.find((k) => k.id === c.id)!;
+    chestAt = { chest: [chest.x, chest.y], party: [spot.x, spot.y] };
+    const facing = spot.x < chest.x ? 'right' : spot.x > chest.x ? 'left' : spot.y < chest.y ? 'down' : 'up';
+    teleport(env, MAP, spot.x, spot.y, facing);
+    // From below the chest the way out is south (away from the chest and from what stands north of it).
+    away = spot.y > chest.y ? 'KeyS' : { right: 'KeyA', left: 'KeyD', down: 'KeyW', up: 'KeyS' }[facing]!;
+  }
+  const { context, page } = await openTrip(env);
+  if (foe) {
+    await page.keyboard.down('KeyA');
+    for (let i = 0; i < 60 && !(await here(page.locator('.adventure-explore__prompt', { hasText: 'Giao chiến' }))); i += 1) await page.waitForTimeout(100);
+    await page.keyboard.up('KeyA');
+  }
+  await page.waitForTimeout(800);
+  const shown = await here(page.locator('.adventure-explore__prompt'));
+  await shot(env, page, id);
+  const f = (await page.evaluate(FOCUS_MEASURE)) as FocusMeasure;
+  const m = await measure(page);
+  // The pill stays (and says 'Giao chiến' for a foe); the bubble says what it says.
+  const pillOk = !!f.pill && (!foe || f.pill.includes('Giao chiến'));
+  // How long the bubble outlives the pill once the party walks out of reach: a MutationObserver sees the pill go and the bubble lose
+  // `is-on` in the same task they happen; 100 ms after the pill went the bubble's computed opacity is read (it has no fade on the way out).
+  await page.evaluate(`void (window.__gone = new Promise((done) => { const t = { was: true }; const look = () => { const now = performance.now(); const pill = !!document.querySelector('.adventure-explore__prompt'); const b = document.querySelector('.adventure-ui__bubble'); if (!pill && t.was) window.__offAt = now; t.was = pill; if (!pill && t.pill === undefined) { t.pill = now; setTimeout(() => { const c = b && getComputedStyle(b); t.at100 = { ms: Math.round(performance.now() - t.pill), on: !!b && b.classList.contains('is-on'), opacity: c ? Number(c.opacity) : 0, visibility: c ? c.visibility : null }; if (t.bubble !== undefined) done(t); }, 100); } if (!(b && b.classList.contains('is-on')) && t.bubble === undefined) t.bubble = now; if (t.at100 && t.bubble !== undefined) done(t); }; new MutationObserver(look).observe(document, { subtree: true, childList: true, attributes: true, attributeFilter: ['class'] }); setTimeout(() => done(null), 40000); }))`);
+  // The pair of pictures for B4#3: the bubble on the last moment in reach (the leave key not yet down), then 100 ms after the pill went.
+  const offPlus = `new Promise((r) => { const t0 = performance.now(); const tick = () => { const now = performance.now(); if (window.__offAt !== undefined && now >= window.__offAt + 100) return r(Math.round(now - window.__offAt)); if (now > t0 + 3000) return r(null); setTimeout(tick, 2); }; tick(); })`;
+  let pair: { key: string; before: { on: boolean; pill: boolean }; afterMs: number; after: { on: boolean; pill: boolean } } | null = null;
+  const bubbleOn = async () => ({ on: ((await page.evaluate(FOCUS_MEASURE)) as FocusMeasure).on, pill: await here(page.locator('.adventure-explore__prompt')) });
+  // The way out first, then the others (a chest by a tree may not give way on the first): until the party is out of reach.
+  let rate = 0;
+  for (const key of [...new Set([away, 'KeyA', 'KeyD', 'KeyS', 'KeyW'])]) {
+    if (!(await here(page.locator('.adventure-explore__prompt')))) break;
+    const n0 = ((await page.evaluate(FOCUS_MEASURE)) as FocusMeasure).marks;
+    const before: { on: boolean; pill: boolean } | null = pair ? null : await bubbleOn();
+    if (!pair) await shot(env, page, `${id}_leave-0ms`);
+    await page.keyboard.down(key);
+    const w0 = Date.now();
+    const afterMs: number | null = pair ? null : ((await page.evaluate(offPlus)) as number | null);
+    // Only a clean leave counts (nothing else came into reach on the way): else the next way out is tried, its own 0 ms picture first.
+    if (afterMs !== null && before && !(await here(page.locator('.adventure-explore__prompt')))) {
+      const after = await bubbleOn(); // read at +100 ms, before the picture (a picture takes a while on a slow machine)
+      await shot(env, page, `${id}_leave-100ms`);
+      pair = { key, before, afterMs, after };
+    }
+    await page.evaluate('window.__offAt = undefined');
+    const rest = 1000 - (Date.now() - w0);
+    if (rest > 0) await page.waitForTimeout(rest);
+    const n1 = ((await page.evaluate(FOCUS_MEASURE)) as FocusMeasure).marks;
+    rate = Math.max(rate, +((n1 - n0) / ((Date.now() - w0) / 1000)).toFixed(1));
+    await page.keyboard.up(key);
+    await page.waitForTimeout(400);
+  }
+  const gone = (await page.evaluate('window.__gone')) as { pill: number; bubble: number; at100: { ms: number; on: boolean; opacity: number; visibility: string | null } } | null;
+  const lateMs = gone ? Math.round(gone.bubble - gone.pill) : null;
+  states[id] = { shown, ...f, pillOk, goneMs: lateMs, at100: gone?.at100 ?? null, pair, chestAt, marksPerS: rate, ...m };
+  const name = foe ? 'foe' : 'chest';
+  check(`${name}-bubble-on`, shown && f.on, { on: f.on, shown });
+  check(`${name}-bubble-words`, f.on && f.text === f.pill && pillOk, { bubble: f.text, pill: f.pill });
+  check(`${name}-bubble-centre-4px`, f.dx !== null && f.dx <= 4, { dx: f.dx, anchor: f.anchor, rect: f.rect });
+  check(`${name}-bubble-over-thing-80`, f.bottomToAnchor !== null && f.bottomToAnchor >= 0 && f.bottomToAnchor <= 80, { bottomToAnchor: f.bottomToAnchor, chestAt });
+  if (foe) check('foe-tag-in-bubble', !!f.tag && f.tag.includes('×'), { tag: f.tag });
+  check(`${name}-leader-clear`, f.leaderHit === 0, { leaderHit: f.leaderHit, leader: f.leader, rect: f.rect });
+  check(`${name}-glass`, !!f.glass && f.glass.alpha >= 0.5 && f.glass.alpha <= 0.8 && f.glass.lum < 0.15, f.glass);
+  // The bubble fades in only: it goes with no fade, so its class going in the pill's task and the 100 ms read are the whole story.
+  check(`${name}-gone-100ms`, lateMs !== null && lateMs <= 100 && !!gone && gone.at100.opacity <= 0.05 && gone.at100.visibility === 'hidden', { lateMs, at100: gone?.at100 });
+  // The pair needs a clean way out (nothing else in reach on it): the foe's walk east has one; the chest's corner may not (then INFO).
+  if (foe || pair) check(`${name}-leave-pair`, !!pair && pair.before.on && pair.before.pill && !pair.after.on && !pair.after.pill, pair);
+  else console.log(`INFO ${name}-leave-pair no clean way out of reach from this spot`);
+  check(`${name}-marks-30s`, rate <= 31, { marksPerS: rate });
+  check(`${name}-canvas-is-frame`, !!f.canvas && !!f.host && Math.abs(f.canvas.x - f.host.x) <= 2 && Math.abs(f.canvas.w - f.host.w) <= 2 && Math.abs(f.canvas.h - f.host.h) <= 2, { canvas: f.canvas, host: f.host });
+  await context.close();
+}
+
+interface FocusMeasure { on: boolean; text: string | null; tag: string | null; pill: string | null; rect: Box; canvas: Box; host: Box; anchor: { x: number | null; y: number | null }; dx: number | null; bottomToAnchor: number | null; leader: Box; leaderHit: number | null; marks: number; glass: { alpha: number; lum: number } | null }
 
 void main();

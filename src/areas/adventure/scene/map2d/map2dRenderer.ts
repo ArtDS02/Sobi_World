@@ -12,11 +12,13 @@ import { textureKey, type Pack } from '../../logic/map2d/pack';
 import { coverUnder } from '../coverUnder';
 import { fitZoom } from '../mapCamera';
 import type { MapRenderer } from '../mapRenderer';
+import { cameraToCanvas } from '../sceneMarks';
 import type { AdventureSceneState } from '../sceneState';
 import type { Walker } from '../walker';
 import { EdgeFill } from './edgeFill';
 import { FrameProfile, type FrameSample } from './frameProfile';
 import { Map2dCamera } from './map2dCamera';
+import type { Map2dState } from './map2dState';
 import { ObjectLayer, type ObjectsReport } from './objectLayer';
 import type { PackPictures } from './packPictures';
 import { PACK_BACKGROUND, PackView, packTextures, removePackTextures } from './packView';
@@ -30,30 +32,7 @@ export interface Map2dDeps {
   reduceMotion(): boolean;
 }
 
-/** What `window.map2dGame.state()` tells a script. */
-export interface Map2dState {
-  active: boolean;
-  mapId: string;
-  failed: string[];
-  m2dTextures: number;
-  /** Quads of the moving stream (0: none in the pack, or not WebGL). */
-  waterCells: number;
-  loadMs: number;
-  buildMs: number;
-  /** Of `loadMs`: waiting for the bytes and decoding them, and handing them to Phaser (GPU upload); the whole fetch (ms since its start). */
-  loadParts: { decodeMs: number; uploadMs: number; fetchMs: number };
-  /** Alpha masks still to warm (0: all in). */
-  warmLeft: number;
-  /** The leader's feet, and the top of its picture as it is drawn (game px). */
-  x: number; y: number; leaderTop: number;
-  faded: string[];
-  fadedKeys: string[];
-  /** The camera: the world point at the stage's top left, the zoom and where the stage's canvas lies on the page. */
-  view: { x: number; y: number; zoom: number; left: number; top: number; width: number; height: number };
-  screenPerPx: number;
-  /** Where the followers stand (the points between their feet), leader first in `x` / `y`. */
-  followers: { x: number; y: number }[];
-}
+export type { Map2dState } from './map2dState';
 
 export class Map2dRenderer implements MapRenderer {
   /** Maps whose pictures did not load: the switch does not ask for them again. */
@@ -225,6 +204,10 @@ export class Map2dRenderer implements MapRenderer {
 
   screenOf(px: { x: number; y: number }) {
     return { x: px.x, y: px.y };
+  }
+
+  canvasOf(px: { x: number; y: number }) {
+    return cameraToCanvas(this.scene.cameras.main, px);
   }
 
   overlayScale(): number | null {

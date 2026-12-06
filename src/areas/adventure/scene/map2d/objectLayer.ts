@@ -9,6 +9,7 @@ import { packFoeFor } from '../../logic/map2d/foes';
 import { textureKey as packKey, type Pack } from '../../logic/map2d/pack';
 import { groupPosition, thingsOf } from '../../logic/maps';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../../ui/world/keys';
+import { foeInReach } from '../foeTouch';
 import { chestSparkle, corruptionMarks, foeLabel, NO_MARKS, placeMarks, sleepMark, type CorruptionMarks } from '../foeMarks';
 import { MIMIC_ART } from '../mapKit';
 import { CORRUPTION_TINT } from '../mapView';
@@ -119,6 +120,8 @@ export class ObjectLayer {
   /** The groups and glints for one frame of `s`; `pos` is the party's feet. */
   frame(s: AdventureSceneState, pos: { x: number; y: number }, time: number, still: boolean) {
     if (!this.shown) return;
+    // The foe in reach shows its tag in the bubble over it (exploreBubble.ts), not on the canvas.
+    const reach = foeInReach(s, this.map, pos);
     for (const g of s.groups) {
       const row = this.map.groups.find((x) => x.id === g.id);
       if (!row) continue;
@@ -128,11 +131,11 @@ export class ObjectLayer {
         view = undefined;
       }
       if (!view) this.foes.set(g.id, (view = this.build(g)));
-      this.place(view, g, groupPosition(this.map, row), pos, time, still);
+      this.place(view, g, groupPosition(this.map, row), pos, time, still, g.id !== reach);
     }
   }
 
-  private place(view: FoeView, g: SceneGroup, at: { x: number; y: number }, pos: { x: number; y: number }, time: number, still: boolean) {
+  private place(view: FoeView, g: SceneGroup, at: { x: number; y: number }, pos: { x: number; y: number }, time: number, still: boolean, tag: boolean) {
     for (const o of this.all(view)) (o as Phaser.GameObjects.Image).setVisible(!g.defeated);
     view.label.setVisible(false);
     if (g.defeated) return;
@@ -147,7 +150,7 @@ export class ObjectLayer {
       const m = this.pack.monsters.find((x) => x.id === g.id);
       if (m) view.shadow.setPosition(m.sx + at.x + 6 - view.shadowFrom.x, m.sy + at.y + 6 - view.shadowFrom.y);
     } else view.shadow.setPosition(at.x, at.y + 4).setScale(1 - 0.06 * beat, 1).setDepth(at.y - 1);
-    if (Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile && !g.disguised) view.label.setPosition(at.x, at.y - img.displayHeight - 4).setVisible(true);
+    if (Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile && !g.disguised && tag) view.label.setPosition(at.x, at.y - img.displayHeight - 4).setVisible(true);
   }
 
   /** The glint over chest `id` at strength `k` (0 = none). */

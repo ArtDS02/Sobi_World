@@ -1,6 +1,7 @@
 // What the Adventure's scene reads from its UI and reports back (spec §3): plain data, so the scene never reaches the store. The UI
 // builds the state from the world each frame (cheaply) and turns the reports into actions.
 import type { Element } from '../../../systems/combat/types';
+import type { SceneMarks } from './sceneMarks';
 
 export type Facing = 'up' | 'down' | 'left' | 'right';
 
@@ -75,6 +76,8 @@ export interface SceneReport {
   focus(thingId: string | null): void;
   use(thingId: string, pos: ScenePos): void;
   exit(exitId: string, pos: ScenePos): void;
+  /** Where the leader and the thing in reach are on the canvas, in shares of it (not faster than 30 a second, only when one moved over 1 px). */
+  marks?(m: SceneMarks): void;
   /** The party stepped into an open teleport gate (its light and sound start; `exit` follows when it is over). */
   warp?(exitId: string): void;
 }

@@ -226,6 +226,8 @@ export class DioramaRenderer implements MapRenderer {
 
   screenOf = (px: { x: number; y: number }) => this.screenAt(px);
 
+  canvasOf = (px: { x: number; y: number }) => this.screenAt(px);
+
   overlayScale = (): number | null => fitZoom(this.scene.scale);
 
   chestHint = (id: string, k: number) => this.view?.hintChest(id, k);
