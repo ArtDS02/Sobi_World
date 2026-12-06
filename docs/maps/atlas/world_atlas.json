@@ -136,6 +136,56 @@
    "name": "Điện Phong Ấn",
    "locked": false
   },
+  "map_storm_landing": {
+   "x": 112,
+   "y": 81,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_storm",
+   "name": "Bến Gió Lên",
+   "locked": false,
+   "new": true
+  },
+  "map_storm_isles": {
+   "x": 112,
+   "y": 117,
+   "cols": 64,
+   "rows": 36,
+   "zone": "zone_storm",
+   "name": "Quần Đảo Neo Xích",
+   "locked": false,
+   "new": true
+  },
+  "map_storm_eyrie": {
+   "x": 64,
+   "y": 121,
+   "cols": 48,
+   "rows": 27,
+   "zone": "zone_storm",
+   "name": "Đài Chim Gió",
+   "locked": false,
+   "new": true
+  },
+  "map_storm_nest": {
+   "x": 40,
+   "y": 81,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_storm",
+   "name": "Tổ Mây",
+   "locked": false,
+   "new": true
+  },
+  "map_storm_rods": {
+   "x": 112,
+   "y": 153,
+   "cols": 72,
+   "rows": 40,
+   "zone": "zone_storm",
+   "name": "Cột Thu Lôi",
+   "locked": false,
+   "new": true
+  },
   "map_turtle_shore": {
    "x": 316,
    "y": 40,
@@ -328,6 +378,46 @@
    "side_b": "W",
    "world_start": 138,
    "w": 2
+  },
+  {
+   "a": "map_mountain_pass",
+   "b": "map_storm_landing",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 100,
+   "w": 3
+  },
+  {
+   "a": "map_storm_isles",
+   "b": "map_storm_landing",
+   "side_a": "N",
+   "side_b": "S",
+   "world_start": 145,
+   "w": 3
+  },
+  {
+   "a": "map_storm_landing",
+   "b": "map_storm_nest",
+   "side_a": "W",
+   "side_b": "E",
+   "world_start": 88,
+   "w": 3
+  },
+  {
+   "a": "map_storm_eyrie",
+   "b": "map_storm_isles",
+   "side_a": "E",
+   "side_b": "W",
+   "world_start": 138,
+   "w": 3
+  },
+  {
+   "a": "map_storm_isles",
+   "b": "map_storm_rods",
+   "side_a": "S",
+   "side_b": "N",
+   "world_start": 161,
+   "w": 3
   },
   {
    "a": "map_coast_cove",

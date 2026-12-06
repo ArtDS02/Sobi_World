@@ -41,8 +41,17 @@ def reach(m, open_gates, allowed=None):
     return seen
 
 
-def touches(cells, x, y, w=1, h=1):
-    return any((i, j) in cells for i in range(x - 1, x + w + 1) for j in range(y - 1, y + h + 1))
+def touches(cells, x, y, w=1, h=1, exit_=False):
+    """Same rule as mapIssues usableFrom: a reachable tile on the 4-side ring of the thing (corners never count; own tiles only for exits)."""
+    for j in range(y - 1, y + h + 1):
+        for i in range(x - 1, x + w + 1):
+            inside = x <= i < x + w and y <= j < y + h
+            corner = i in (x - 1, x + w) and j in (y - 1, y + h)
+            if corner or (inside and not exit_):
+                continue
+            if (i, j) in cells:
+                return True
+    return False
 
 
 def things(m):
@@ -65,8 +74,9 @@ def c4_reach(m, lm, behind):
     for tid, x, y, w, h in things(m):
         gate = behind.get(tid)
         isg = tid.startswith("g_")
-        inc = (x, y) in closed if isg else touches(closed, x, y, w, h)
-        ino = (x, y) in opened if isg else touches(opened, x, y, w, h)
+        ex = tid.startswith("exit_")
+        inc = (x, y) in closed if isg else touches(closed, x, y, w, h, ex)
+        ino = (x, y) in opened if isg else touches(opened, x, y, w, h, ex)
         if gate is None and not inc:
             bad.append(f"{tid} not reachable with gates shut")
         if gate is not None and (inc or not ino):
