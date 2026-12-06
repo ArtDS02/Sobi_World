@@ -45,10 +45,12 @@ export interface AreaOverlaysDeps {
   give: (world: WorldSave, gift: CreatureGift, ctx: ActionContext) => GiftResult;
   /** The player's key bindings (the Adventure's map hint says which keys interact: Space and the bound ones). */
   keys?: () => KeyBindings;
+  /** Something else owns the key that hides the Adventure's HUD (the dev pilot). */
+  hudKeyTaken?: () => boolean;
   /** Plays a sound effect (the Adventure's battle and map cue their sounds on their own clock). */
   sound?: (key: AudioKey) => void;
   /** The key layer and "a popup is open" test: the "dock" key folds the Cloud's and the Aquarium's tray. */
-  input?: Pick<ControlInput, 'onPress'>;
+  input?: Pick<ControlInput, 'onPress' | 'held'>;
   modalOpen?: () => boolean;
 }
 
@@ -81,6 +83,9 @@ export function createAreaOverlays(d: AreaOverlaysDeps) {
     give: d.give,
     ...(d.keys ? { interactKey: () => interactLabel(d.keys!()) } : {}),
     ...(d.sound ? { sound: d.sound } : {}),
+    ...(d.keys ? { controlKey: (c: 'inventory' | 'menu') => { const code = d.keys!()[c].find((k): k is string => !!k); return code ? keyLabel(code) : null; } } : {}),
+    ...dockKey,
+    ...(d.hudKeyTaken ? { hudKeyTaken: d.hudKeyTaken } : {}),
     keys: document,
     stage: true,
     frame: (fn, ms) => {

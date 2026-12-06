@@ -93,14 +93,24 @@ export function marksOf(canvasOf: CanvasOf, size: Size, map: AreaMap, s: Adventu
   return { leader, focus: tag === undefined ? { x: at.x / size.w, y } : { x: at.x / size.w, y, tag } };
 }
 
-/** At most this many marks a second. */
+/** At most this many marks in any second, forced ones included. */
 export const MARKS_PER_S = 30;
+/** Of the 30, this many are kept for forced sends (what is in reach changed), so such a change still goes out on its own frame. */
+export const MARKS_FORCED_RESERVE = 2;
 
-/** Sends marks to the DOM layer: not faster than 30 a second, and only when something moved by more than a pixel (or at once, `force`). */
+/**
+ * Sends marks to the DOM layer: never more than 30 in any 1 s window (forced sends counted too); plain sends not closer than 1/30 s,
+ * only when something moved by more than a pixel, and only while the window has more than the forced reserve left. A forced send
+ * goes out on its frame while the window has room; else it waits for the first frame that has room.
+ */
 export class MarkSender {
   private last: SceneMarks | null = null;
   private at = -Infinity;
   private key = '';
+  /** When the sends of the last second went out, oldest first. */
+  private readonly times: number[] = [];
+  /** A forced send waiting for room in the window. */
+  private pending = false;
 
   /** Forgets what was sent (a map entered again): the next marks go out. */
   reset() {
@@ -116,9 +126,17 @@ export class MarkSender {
   }
 
   send(m: SceneMarks, size: Size, now: number, force: boolean, out: (m: SceneMarks) => void) {
-    if (!force && this.last && (now - this.at < 1000 / MARKS_PER_S || !marksMoved(this.last, m, size))) return;
+    while (this.times.length > 0 && now - this.times[0]! >= 1000) this.times.shift();
+    if (force || this.pending || !this.last) {
+      if (this.times.length >= MARKS_PER_S) {
+        this.pending = true;
+        return;
+      }
+    } else if (now - this.at < 1000 / MARKS_PER_S || this.times.length >= MARKS_PER_S - MARKS_FORCED_RESERVE || !marksMoved(this.last, m, size)) return;
+    this.pending = false;
     this.last = m;
     this.at = now;
+    this.times.push(now);
     out(m);
   }
 }

@@ -16,6 +16,7 @@ export function createDisplay(settings: SettingsStore, flushSave: () => Promise<
     const prefs = settings.getSnapshot().settings;
     document.documentElement.dataset.textSize = prefs.textSize;
     document.documentElement.dataset.colorMode = prefs.colorMode;
+    document.documentElement.dataset.hudScale = String(prefs.hudScale); // the Adventure's exploration HUD size (80 / 100 / 120)
   };
   show();
   settings.subscribe(show);

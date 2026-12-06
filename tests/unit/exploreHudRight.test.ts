@@ -8,7 +8,7 @@ import { FakeEl, installFakeDocument } from './exploreHudDom';
 
 beforeAll(installFakeDocument);
 const node = (e: HTMLElement) => e as unknown as FakeEl;
-const view = (over: Partial<WhereView> = {}): WhereView => ({ zoneName: 'Rừng', exploredPct: 12, explored: 'Rừng · 12%', blessings: [], mini: null, quick: true, quickHint: 'hint', menuOpen: false, mapKey: 'M', ...over });
+const view = (over: Partial<WhereView> = {}): WhereView => ({ zoneName: 'Rừng', exploredPct: 12, explored: 'Rừng · 12%', blessings: [], mini: null, quick: true, quickHint: 'hint', menuOpen: false, mapKey: 'M', menuKey: (id) => (id === 'items' ? 'I' : id === 'settings' ? 'Esc' : null), ...over });
 const actions = (): WhereActions => ({ openMap: vi.fn(), toggleQuick: vi.fn(), backToCamp: vi.fn(), toggleMenu: vi.fn(), pick: vi.fn() });
 
 describe('the quick-win switch', () => {
@@ -39,11 +39,15 @@ describe('the Menu button and its list', () => {
   });
   it('lists the bag (I), the way to the plaza and the settings (Esc), each calling pick', () => {
     const pick = vi.fn();
-    const list = node(menuList(pick));
+    const list = node(menuList(pick, (id) => (id === 'items' ? 'I' : id === 'settings' ? 'Esc' : null)));
     const rows = list.all('role', 'menuitem');
     expect(rows.map((r) => r.children.slice(1).map((c) => c.textContent).join('|'))).toEqual(['Vật phẩm|I', 'Ra Sảnh', 'Cài đặt / Lưu|Esc']);
     rows.forEach((r) => r.fire('click'));
     expect(pick.mock.calls.map((c) => c[0])).toEqual(['items', 'plaza', 'settings']);
+  });
+  it('names the keys the player has bound, not the defaults', () => {
+    const list = node(menuList(vi.fn(), (id) => (id === 'items' ? 'B' : id === 'settings' ? 'P' : null)));
+    expect(list.all('role', 'menuitem').map((r) => r.children.slice(1).map((c) => c.textContent).join('|'))).toEqual(['Vật phẩm|B', 'Ra Sảnh', 'Cài đặt / Lưu|P']);
   });
   it('sends each entry to its panel, and the plaza entry out', () => {
     expect([hudMenuTarget('items'), hudMenuTarget('settings'), hudMenuTarget('plaza')]).toEqual([{ panel: 'inventory' }, { panel: 'menu' }, 'leave']);

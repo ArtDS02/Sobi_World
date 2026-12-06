@@ -65,7 +65,9 @@ export interface ViewCtx {
   /** The exploration HUD's Menu list (open flag in `state.hudMenu`). */
   hudMenu: HudMenu;
   /** Which timed pieces of the exploration HUD are on (the clocks are in exploreHudFx.ts). */
-  hudShow(mapId: string, eventKey: string | null): { keys: boolean; event: boolean };
+  hudShow(mapId: string, eventKey: string | null, team: { hpPercent: number }[]): { keys: boolean; event: boolean; dodged: { top: boolean; where: boolean } };
+  /** The key label of a control the Menu names (the player's own binding; null: none). */
+  controlKey(control: 'inventory' | 'menu'): string | null;
   /** What the interact key would do now (null: nothing in reach): the bubble over the thing says it. */
   hudPrompt(p: { key: string; label: string; reason: string | null } | null): void;
   /** The key bound to "interact" (for the hint). */

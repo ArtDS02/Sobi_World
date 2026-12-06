@@ -42,7 +42,7 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
   const run = adventureOf(ctx.world).run!;
   const v = exploreVm(ctx.world, run, ctx.state.focus, ctx.state.foe);
   if (!v) return null;
-  const shown = ctx.hudShow(run.mapId, v.event?.key ?? null);
+  const shown = ctx.hudShow(run.mapId, v.event?.key ?? null, v.team);
   const lore = shown.event ? v.event : null;
   ctx.hudPrompt(v.prompt ? { key: ctx.interactKey(), label: v.prompt.label, reason: v.prompt.reason } : null);
   return el(
@@ -50,7 +50,7 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
     // Walking changes the hint and the area's share all the time: only those pieces are drawn again, not the team's pictures (dom.ts patch).
     { class: 'adventure-explore', data: { parts: '' } },
     // Top left: the party cluster (explore-hud-minimal B1); its portraits only change with health, mana, rage and level.
-    el('div', { class: 'adventure-explore__top', data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.hud.team } }, ...partyCluster(hudVm(ctx.world), v.team)),
+    el('div', { class: `adventure-explore__top${shown.dodged.top ? ' is-dodged' : ''}`, data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.hud.team } }, ...partyCluster(hudVm(ctx.world), v.team)),
     // Top right: the compass (explore-hud-minimal B2): the area and its share, the small map, three round buttons.
     whereCluster(
       {
@@ -62,6 +62,8 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
         quick: ctx.state.quick,
         quickHint: t(vi.adventure.engage.quickHint, { pct: pct(ENGAGEMENT.quickWin.share) }),
         menuOpen: ctx.state.hudMenu,
+        dodged: shown.dodged.where,
+        menuKey: (id) => (id === 'items' ? ctx.controlKey('inventory') : id === 'settings' ? ctx.controlKey('menu') : null),
         mapKey: 'M',
       },
       {

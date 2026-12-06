@@ -91,6 +91,42 @@ describe('how often marks go out', () => {
     expect(sent.length).toBe(n + 1);
   });
 
+  it('keeps forced sends inside 30 in any second, and a focus change still goes out on its own frame', () => {
+    const times: number[] = [];
+    const forcedAt: number[] = [];
+    const s = new MarkSender();
+    const out = () => times.push(t);
+    let t = 0;
+    // 60 frames a second for 5 s, the leader moving every frame; what is in reach changes twice a second (the leave of foe-marks-30s).
+    for (let f = 0; f < 300; f += 1) {
+      t = f * (1000 / 60);
+      const force = f % 30 === 7;
+      const before = times.length;
+      s.send({ ...a, leader: { x: 0.1 + f / 1000, y: 0.5, w: 0.05, h: 0.1 } }, size, t, force, out);
+      if (force) forcedAt.push(times.length - before);
+    }
+    const maxWindow = Math.max(...times.map((t0) => times.filter((x) => x >= t0 && x < t0 + 1000).length));
+    expect(maxWindow).toBeLessThanOrEqual(30);
+    expect(maxWindow).toBeGreaterThan(20);
+    expect(forcedAt.every((n) => n === 1)).toBe(true);
+  });
+
+  it('never goes past 30 in a second even when every frame is forced; a forced send that waits goes out once there is room', () => {
+    const times: number[] = [];
+    const s = new MarkSender();
+    let t = 0;
+    for (let f = 0; f < 240; f += 1) {
+      t = f * (1000 / 120);
+      s.send({ ...a, focus: { x: 0.1 + f / 1000, y: 0.5 } }, size, t, true, () => times.push(t));
+    }
+    const maxWindow = Math.max(...times.map((t0) => times.filter((x) => x >= t0 && x < t0 + 1000).length));
+    expect(maxWindow).toBeLessThanOrEqual(30);
+    const last = times[times.length - 1]!;
+    // A frame that comes later with nothing forced still carries the waiting one.
+    s.send({ ...a, focus: { x: 0.1, y: 0.5 } }, size, last + 1000, false, () => times.push(last + 1000));
+    expect(times[times.length - 1]).toBe(last + 1000);
+  });
+
   it('sends nothing when nothing moved', () => {
     const sent: SceneMarks[] = [];
     const s = new MarkSender();

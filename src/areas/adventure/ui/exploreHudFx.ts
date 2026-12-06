@@ -9,6 +9,7 @@ import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
 import { el } from '../../../ui/dom';
 import { createExploreBubble, type BubbleText } from './exploreBubble';
+import { createHudMotion, type ClusterId } from './exploreHudMotion';
 import type { SceneMarks } from '../scene/sceneMarks';
 import { CHIP_MS, EVENT_MS, KEYS_MS, chipAdd, coinTrack, firstVisit, offerTimed, type CoinChip, type Timed } from './exploreHudVm';
 
@@ -19,20 +20,24 @@ export interface ExploreHudFx {
    * Called on every exploration render (`live`: the Adventure is on screen and the map shows): the map and the key of the last event
    * (`kind:id`, null: none). Says which timed pieces are on; when a clock runs out it calls `onChange` so the screen is drawn again.
    */
-  show(live: boolean, mapId: string, eventKey: string | null): { keys: boolean; event: boolean };
+  show(live: boolean, mapId: string, eventKey: string | null, team?: { hpPercent: number }[]): { keys: boolean; event: boolean; dodged: Record<ClusterId, boolean> };
   /** What the interact key would do now (null: nothing); the bubble over the thing shows it once the scene says where the thing is. */
   prompt(p: BubbleText | null): void;
   /** The scene's marks (where the leader and the thing in reach are, shares of the canvas). */
   mark(m: SceneMarks): void;
+  /** A key went down: the corners look at the move keys (the fade while the party walks on). */
+  poke(): void;
   dispose(): void;
 }
 
-export function createExploreHudFx(host: HTMLElement, onChange: () => void = () => {}): ExploreHudFx {
+export function createExploreHudFx(host: HTMLElement, onChange: () => void = () => {}, now: () => number = () => Date.now(), moving: () => boolean = () => false): ExploreHudFx {
   const label = el('b', { class: 'adventure-ui__coin-chip-text' });
   const chipEl = el('div', { class: 'adventure-ui__coin-chip', attrs: { role: 'status', 'aria-live': 'polite' } }, el('span', { class: 'adventure-ui__coin-chip-icon' }, art(AREA_HUD_ART.coin, 'c-icon')), label);
   const layer = el('div', { class: 'adventure-ui__fx' }, chipEl);
   host.append(layer);
   const bubble = createExploreBubble(layer, () => host.getBoundingClientRect());
+  // B5: the fade while the party walks and the clusters that step aside for the leader.
+  const motion = createHudMotion(host, now, () => onChange(), moving);
 
   let base: number | null = null;
   let chip: CoinChip | null = null;
@@ -86,8 +91,9 @@ export function createExploreHudFx(host: HTMLElement, onChange: () => void = () 
       if (timer !== null) clearTimeout(timer);
       timer = setTimeout(hide, CHIP_MS);
     },
-    show(live, mapId, eventKey) {
-      if (!live) return { keys: keysOn, event: event.on };
+    show(live, mapId, eventKey, team) {
+      motion.team(live ? (team ?? null) : null);
+      if (!live) return { keys: keysOn, event: event.on, dodged: motion.dodged() };
       if (firstVisit(seenMaps, mapId)) keysDue = true;
       if (keysDue && !covered()) {
         keysDue = false;
@@ -101,17 +107,20 @@ export function createExploreHudFx(host: HTMLElement, onChange: () => void = () 
         if (eventTimer !== null) clearTimeout(eventTimer);
         eventTimer = setTimeout(() => ((event = { ...event, on: false }), onChange()), EVENT_MS);
       }
-      return { keys: keysOn, event: event.on };
+      return { keys: keysOn, event: event.on, dodged: motion.dodged() };
     },
     prompt: (p) => bubble.prompt(p),
+    poke: () => motion.poke(),
     mark(m) {
       bubble.mark(m);
+      motion.mark(m);
       // For a script that measures: how many marks came, and the leader's frame (shares of the canvas).
       layer.dataset.marks = String(bubble.marks());
       layer.dataset.leader = m.leader ? [m.leader.x, m.leader.y, m.leader.w, m.leader.h].map((v) => v.toFixed(4)).join(',') : '';
     },
     dispose() {
       bubble.dispose();
+      motion.dispose();
       lift.disconnect();
       if (keysTimer !== null) clearTimeout(keysTimer);
       if (eventTimer !== null) clearTimeout(eventTimer);

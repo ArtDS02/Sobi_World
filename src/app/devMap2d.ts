@@ -7,6 +7,7 @@ import type * as Phaser from 'phaser';
 import { ADVENTURE_SCENE_KEY } from '../areas/adventure/scene/AdventureScene';
 import { packTextures, removePackTextures } from '../areas/adventure/scene/map2d/packView';
 import { PILOT_SCENE_KEY, PilotScene, type PilotDeps } from '../areas/adventure/scene/map2d/pilotScene';
+import type { ControlInput } from '../ui/world/controlInput';
 import { packFiles, parsePack, type PackResult } from '../areas/adventure/logic/map2d/pack';
 
 const DEFAULT_PACK = '/art_inbox/.codex/map-2d/game-thu';
@@ -17,7 +18,11 @@ const WALK_HUD_CSS =
   '.adventure-ui .adventure-explore__where { visibility: hidden !important; background: none !important; border-color: transparent !important; box-shadow: none !important; } ' +
   '.adventure-ui .adventure-explore__where .adventure-explore__buttons, .adventure-ui .adventure-explore__where .adventure-explore__menu { visibility: visible !important; }';
 
-type Deps = Pick<PilotDeps, 'read' | 'input' | 'paused' | 'reduceMotion'>;
+type Deps = Pick<PilotDeps, 'read' | 'paused' | 'reduceMotion'> & { input: Pick<ControlInput, 'held' | 'onPress'> };
+
+/** The pilot is open: it owns the key that hides the HUD (the control `dock`, H by default) and the Adventure's own hide key stands down. */
+let pilotOpen = false;
+export const pilotIsOpen = (): boolean => pilotOpen;
 
 /** The pack's scene.json. A missing file comes back as the dev server's HTML page; the check says what is wrong with it. */
 async function loadPack(base: string): Promise<PackResult> {
@@ -71,6 +76,7 @@ export function attach(game: Phaser.Game, deps: Deps) {
     removePackTextures(game.textures);
     hideHud(false);
     phase = 'closed';
+    pilotOpen = false;
     // Only while the player is still in the Adventure: after leaving the Area the shell wakes it on the next visit.
     if (deps.read() && game.scene.isSleeping(ADVENTURE_SCENE_KEY)) game.scene.wake(ADVENTURE_SCENE_KEY);
   };
@@ -111,6 +117,7 @@ export function attach(game: Phaser.Game, deps: Deps) {
             return;
           }
           phase = 'open';
+          pilotOpen = true;
           hideHud(true);
           game.scene.sleep(ADVENTURE_SCENE_KEY);
           game.scene.bringToTop(PILOT_SCENE_KEY);
@@ -129,9 +136,10 @@ export function attach(game: Phaser.Game, deps: Deps) {
   game.events.on('prestep', () => {
     if (phase === 'open' && deps.read()?.mode !== 'explore') close();
   });
+  // The control `dock` (H by default) shows and hides the walk's HUD while the pilot is open, the same key and the same press the Adventure's own hide uses.
+  deps.input.onPress('dock', () => phase === 'open' && hideHud(!hudStyle));
   document.addEventListener('keydown', (e) => {
     if (e.repeat) return;
-    if (e.code === 'KeyH' && phase === 'open' && !(e.target instanceof HTMLInputElement)) hideHud(!hudStyle);
     if (e.code !== 'F8') return;
     e.preventDefault();
     if (phase === 'closed') void open();

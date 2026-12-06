@@ -3,12 +3,11 @@
 // `sceneState()` and reports what the walker does (`scene`). The roster and the way to hand a creature over come from the app (the
 // Areas never reach each other). Mounted by the app into the shell's overlay.
 import type { CreatureGift, GiftResult, RosterEntry } from '../../../core/area-registry/registry';
-import { AREA_HUD_ART, AUDIO_KEYS } from '../../../core/config/assetIds';
+import { AUDIO_KEYS } from '../../../core/config/assetIds';
 import type { WorldSave } from '../../../core/save/world';
+import type { ControlInput } from '../../../ui/world/controlInput';
 import type { ActionContext } from '../../../core/types';
 import type { GameStore } from '../../../core/world/gameStore';
-import { vi } from '../../../i18n/vi';
-import { hudLevel, hudNav, hudPill, hudPills } from '../../../ui/components/areaHud';
 import type { PanelId } from '../../../ui/components/popup';
 import { el, patch } from '../../../ui/dom';
 import { battleAct } from '../logic/actions/battle';
@@ -16,6 +15,7 @@ import { engage, interact, moveTo, takeExit } from '../logic/actions/explore';
 import { ZONE_LIST } from '../logic/config/content';
 import { adventureOf, hasAdventure } from '../logic/save/lens';
 import type { AdventureSceneState, SceneReport } from '../scene/sceneState';
+import { renderHud } from './adventureHud';
 import { createAdventureDialogs } from './adventureDialogs';
 import type { BattleStageState } from '../scene/battle/BattleScene';
 import { playingStep, stepRemaining } from './battleFxView';
@@ -24,11 +24,10 @@ import { measureStage } from './battleStageVm';
 import { choose } from './battleCommand';
 import { renderBattle } from './battleView';
 import { battleVm } from './battleVm';
-import { hudVm } from './campVm';
 import { renderCamp } from './campView';
 import { createExploreHudFx } from './exploreHudFx';
 import { createHudMenu } from './exploreHudMenu';
-import { exploreScreen, hudSections } from './exploreHudVm';
+import { exploreScreen } from './exploreHudVm';
 import { renderDone, renderExplore, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
 import { sceneVm } from './sceneVm';
@@ -48,6 +47,14 @@ export interface AdventureUiDeps {
   frame?: (fn: () => void, ms: number) => () => void;
   /** The label of the key bound to "interact" (Space by default). */
   interactKey?: () => string;
+  /** The key label the player has bound to a control the Menu names (absent in tests: no key shown). */
+  controlKey?: (control: 'inventory' | 'menu') => string | null;
+  /** The player's key bindings: the control `dock` (H) hides and shows the exploration HUD (B5). Absent in DOM tests. */
+  input?: Pick<ControlInput, 'onPress' | 'held'>;
+  /** A panel or dialog of the shell covers the world (the hide key does nothing then). */
+  modalOpen?: () => boolean;
+  /** Something else owns the hide key now (the dev pilot): the HUD's own hide stands down so one press acts once. */
+  hudKeyTaken?: () => boolean;
   /** Keyboard events (M for the map, digits in a battle); absent in tests. */
   keys?: Pick<EventTarget, 'addEventListener' | 'removeEventListener'>;
   /** A panel or dialog of the shell covers the world. */
@@ -66,6 +73,10 @@ export interface AdventureUi {
   /** One step of the Auto mode (the timer calls it; tests too). */
   autoStep(): void;
   isExploring(): boolean; // the map is what shows: the shell makes the guide's NPC compact
+  /** The guide NPC's shape: compact on the map (the HUD's hide key hides it by stylesheet: the guide redraws only when the store changes). */
+  guideShape(): 'compact' | false;
+  /** Hides or shows the exploration HUD (the control `dock`, and the dev pilot's own key); remembered for the session only. */
+  toggleHud(): void;
   /** What the scene draws now. */
   sceneState(): AdventureSceneState | null;
   /** What the scene reports. */
@@ -78,20 +89,15 @@ export interface AdventureUi {
 const AUTO_MS = 900;
 
 export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
-  const hud = el('div', { class: 'adventure-ui__hud a-hud' });
-  const main = el('div', { class: 'adventure-ui__main' });
-  const dialogHost = el('div', { class: 'app__dialogs' });
+  const [hud, main, dialogHost] = [el('div', { class: 'adventure-ui__hud a-hud' }), el('div', { class: 'adventure-ui__main' }), el('div', { class: 'app__dialogs' })];
   d.host.classList.add('adventure-ui');
   d.host.append(hud, main, dialogHost);
   // The passing pieces (the coin chip) live in a layer of their own, outside the trees `patch` redraws.
-  const hudFx = createExploreHudFx(d.host, () => render());
+  const hudFx = createExploreHudFx(d.host, () => render(), d.now, () => active && !dialogs.isOpen() && !d.modalOpen?.() && !!d.input && [...d.input.held()].some((c) => c.startsWith('move')));
   let active = false, busy = false;
-  const reduceNow = () => {
-    const w = world();
-    return !!w?.settings.reduceMotion || (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches);
-  };
+  const reduceNow = () => !!world()?.settings.reduceMotion || (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches);
   d.host.classList.toggle('has-stage', !!d.stage);
-  let drawn = 0, battleOn = false;
+  let drawn = 0, battleOn = false, hudHidden = false; // hudHidden: the player hid the exploration HUD with the control `dock` (session only, never saved)
   const stageCache = { drawn: -1, size: '', at: 0, units: [] as BattleStageState['units'] };
   // A script may name any `adv_…` sound (decision 044); only the game's audio keys are played.
   const audioKeys = new Set<string>(AUDIO_KEYS);
@@ -100,10 +106,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   const state: UiState = { zoneId: ZONE_LIST[0]!.id, startMap: null, selected: [], prep: [], auto: false, fast: false, menu: null, aim: null, focus: null, foe: null, showMap: false, hudMenu: false, filter: null, search: '', legend: false, log: false, quick: true };
 
   const hudMenu = createHudMenu({ doc: d.host.ownerDocument, state, rerender: () => render(), leave: d.leave, openPanel: d.openPanel });
-  const world = (): WorldSave | null => {
-    const s = d.world.getSnapshot();
-    return s.status === 'ready' && s.save && hasAdventure(s.save) ? s.save : null;
-  };
+  const world = (): WorldSave | null => ((s) => (s.status === 'ready' && s.save && hasAdventure(s.save) ? s.save : null))(d.world.getSnapshot());
   const dispatch = (run: AdventureRun): Promise<unknown> => {
     busy = true;
     return Promise.resolve(d.world.dispatch(run)).finally(() => {
@@ -111,27 +114,6 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     });
   };
   const dialogs = createAdventureDialogs({ host: dialogHost, world, now: d.now, dispatch: (run) => void dispatch(run), roster: d.roster, position: () => lastPos });
-
-  /**
-   * `inBattle`: the fight keeps the screen to itself — no way out to the plaza, no bag, no menu until it is over. `exploring`: the map
-   * has its own clusters (the party, the compass with its Menu) and the wallet shows as a chip when coins come in: no pills, no nav.
-   */
-  function renderHud(w: WorldSave, inBattle: boolean, exploring: boolean): HTMLElement {
-    const v = hudVm(w);
-    const show = hudSections(exploring, inBattle);
-    return el(
-      'div',
-      { class: 'adventure-ui__inner' },
-      show.pills ? hudPills(hudPill(AREA_HUD_ART.coin, v.coins, vi.adventure.coins), hudLevel(v)) : null,
-      !show.nav
-        ? null
-        : hudNav(vi.adventure.title, [
-          { icon: AREA_HUD_ART.plaza, label: vi.adventure.plaza, onClick: d.leave },
-          { icon: AREA_HUD_ART.items, label: vi.adventure.items, onClick: () => d.openPanel('inventory') },
-          { icon: AREA_HUD_ART.menu, label: vi.adventure.menu, onClick: () => d.openPanel('menu') },
-        ]),
-    );
-  }
 
   const ctxFor = (w: WorldSave): ViewCtx => ({
     world: w,
@@ -147,7 +129,8 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     openWorkshop: () => dialogs.openWorkshop(),
     openSkillBook: () => dialogs.openSkillBook(),
     hudMenu,
-    hudShow: (mapId, eventKey) => hudFx.show(active, mapId, eventKey),
+    hudShow: (mapId, eventKey, team) => hudFx.show(active, mapId, eventKey, team),
+    controlKey: (c) => d.controlKey?.(c) ?? null,
     hudPrompt: (p) => hudFx.prompt(active ? p : null),
     interactKey: () => d.interactKey?.() ?? 'Space',
     dayOffsetMs: -new Date(d.now()).getTimezoneOffset() * 60_000,
@@ -169,8 +152,10 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     const rift = run?.phase === 'explore' && !!run.rift && !report;
     const exploring = run?.phase === 'explore' && !run.rift && !report;
     d.host.classList.toggle('is-exploring', exploring);
+    d.host.classList.toggle('is-hud-hidden', hudHidden && exploring);
+    d.host.classList.toggle('is-reduce', reduceNow());
     const inBattle = run?.phase === 'battle' || !!report?.battle;
-    patch(hud, renderHud(w, inBattle, exploring));
+    patch(hud, renderHud(w, inBattle, exploring, d));
     hudFx.coins(w.wallet.coins, active && !!run, exploring);
     const ctx = ctxFor(w);
     d.host.classList.toggle('is-battle', inBattle);
@@ -253,6 +238,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   /** M toggles the small map; digits pick an action in a battle. */
   const onKey = (ev: Event) => {
     const e = ev as KeyboardEvent;
+    if (active) hudFx.poke();
     if (!active || dialogs.isOpen() || e.ctrlKey || e.altKey || e.metaKey) return;
     const w = world();
     const run = w ? adventureOf(w).run : null;
@@ -267,6 +253,14 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     }
   };
   d.keys?.addEventListener('keydown', onKey);
+  const toggleHud = () => {
+    const w = world();
+    if (!active || !w || !exploreScreen(adventureOf(w).run)) return;
+    hudHidden = !hudHidden;
+    if (hudHidden) state.hudMenu = false;
+    render();
+  };
+  const offHide = d.input?.onPress('dock', () => active && !dialogs.isOpen() && !d.modalOpen?.() && !d.hudKeyTaken?.() && toggleHud());
 
   return {
     setActive(next) {
@@ -280,6 +274,8 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     },
     isModalOpen: () => dialogs.isOpen(),
     isExploring: () => { const w = world(); return active && !!w && exploreScreen(adventureOf(w).run); },
+    guideShape: () => { const w = world(); return active && !!w && exploreScreen(adventureOf(w).run) ? 'compact' : false; },
+    toggleHud,
     autoStep,
     sceneState: () => (active ? sceneVm(world(), d.now(), dialogs.isOpen() || (d.paused?.() ?? false), state.zoneId) : null),
     scene,
@@ -292,6 +288,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       off(); offDrag(); stop?.();
       hudFx.dispose();
       d.keys?.removeEventListener('keydown', onKey);
+      offHide?.();
       hudMenu.dispose();
       dialogs.close();
     },

@@ -179,6 +179,14 @@ describe('display settings (GĐ13)', () => {
     expect(parseSettings(JSON.stringify({ mapView: 'hologram' }))).toEqual(defaultGameSettings());
   });
 
+  it('the exploration HUD size reads 100 from a file written before it existed, keeps 80 / 120, and falls back to 100 on a bad value', () => {
+    expect(parseSettings(null).hudScale).toBe(100);
+    expect(parseSettings(JSON.stringify({ language: 'en', textSize: 'large' })).hudScale).toBe(100);
+    expect(parseSettings(JSON.stringify({ hudScale: 120 })).hudScale).toBe(120);
+    expect(parseSettings(JSON.stringify({ hudScale: 80, language: 'en' }))).toMatchObject({ hudScale: 80, language: 'en' });
+    expect(parseSettings(JSON.stringify({ hudScale: 90, language: 'en' }))).toMatchObject({ hudScale: 100, language: 'en' });
+  });
+
   it('survive clashing keys (only the keys go back to the default)', () => {
     const got = parseSettings(JSON.stringify({ language: 'en', keys: { interact: ['KeyI', null] } }));
     expect(got.keys).toEqual(DEFAULT_KEYS);

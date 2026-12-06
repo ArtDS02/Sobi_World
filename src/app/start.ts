@@ -141,7 +141,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     roster: (save) => AREAS.roster(save),
     give: (save, gift, ctx) => AREAS.give(save, gift, ctx),
     input, modalOpen: () => app?.isModalOpen() ?? false,
-    keys, sound: (key) => audio.play(key), // the battle and the map cue their own sounds (audio is made below)
+    keys, hudKeyTaken: () => !!map2dDev && map2dDev.pilotIsOpen(), sound: (key) => audio.play(key), // the battle and the map cue their own sounds (audio is made below)
   });
   let director: FeedbackDirector | null = null; const vfxScenes: Pick<AdventureScene, 'playVfx'>[] = []; // each scene plays only its own effects
   const host: WorldHost = {
@@ -217,7 +217,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     plaza: { doors: () => (plazaUp ? plazaDoors(portals()) : []), denied: () => director?.denied() },
     overlay: overlays.root, sky: sky.root,
     overlayModal: overlays.isModalOpen,
-    guideCompact: () => (overlays.adventureUi.isExploring() ? 'compact' : false),
+    guideCompact: () => overlays.adventureUi.guideShape(),
     areaLines: (events) => overlays.summaryLines(events, world.getSnapshot().save),
     onPigTap: (pigId) => director?.pigTapped(pigId),
     dialogs: platform.dialogs,

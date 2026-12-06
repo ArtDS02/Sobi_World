@@ -25,6 +25,10 @@ export type MapView = (typeof MAP_VIEWS)[number];
 export const MAP_QUALITIES = ['auto', 'full', 'light'] as const;
 export type MapQuality = (typeof MAP_QUALITIES)[number];
 
+/** The size of the exploration HUD's clusters, in percent (the Adventure's map screen only). */
+export const HUD_SCALES = [80, 100, 120] as const;
+export type HudScale = (typeof HUD_SCALES)[number];
+
 export interface DisplayPrefs {
   language: LanguageId;
   textSize: TextSize;
@@ -33,9 +37,10 @@ export interface DisplayPrefs {
   screenShake: boolean;
   mapView: MapView;
   mapQuality: MapQuality;
+  hudScale: HudScale;
 }
 
-export const DEFAULT_DISPLAY: DisplayPrefs = { language: 'vi', textSize: 'normal', colorMode: 'normal', screenShake: true, mapView: 'diorama', mapQuality: 'auto' };
+export const DEFAULT_DISPLAY: DisplayPrefs = { language: 'vi', textSize: 'normal', colorMode: 'normal', screenShake: true, mapView: 'diorama', mapQuality: 'auto', hudScale: 100 };
 
 export interface GameSettings extends DisplayPrefs {
   version: typeof SETTINGS_VERSION;
@@ -61,6 +66,8 @@ const fileSchema = z.object({
   screenShake: z.boolean().optional(),
   mapView: z.enum(MAP_VIEWS).optional(),
   mapQuality: z.enum(MAP_QUALITIES).optional(),
+  // A file written before the HUD size existed has none: 100.
+  hudScale: z.union([z.literal(80), z.literal(100), z.literal(120)]).default(100).catch(100),
 });
 
 /**
@@ -97,6 +104,7 @@ export function parseSettings(text: string | null): GameSettings {
     screenShake: file.data.screenShake ?? DEFAULT_DISPLAY.screenShake,
     mapView: file.data.mapView ?? DEFAULT_DISPLAY.mapView,
     mapQuality: file.data.mapQuality ?? DEFAULT_DISPLAY.mapQuality,
+    hudScale: file.data.hudScale,
   };
   // Clashing keys fall back to the defaults, but the player's character and display choices are kept.
   return validKeys(keys)

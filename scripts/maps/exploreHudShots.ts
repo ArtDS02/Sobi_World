@@ -10,6 +10,8 @@
 //   s-enter   the key strip: on at 1 s, gone at 9 s after the first walk into the map   s-lore  the lore card: on at 1 s, gone at 7 s
 //   s-focus-chest / s-focus-foe  the bubble over the chest / foe in reach (U4): its words, its anchor, the leader clear of it, gone with the pill
 //             (pictures `_leave-0ms` / `_leave-100ms`), the marks' rate
+//   s-walk / s-dodge / s-hidden / s-scale80 / s-scale120 / s-reduce  (U5, exploreHudWalk.ts): the fade while walking, a cluster stepping aside for the leader, H hides the HUD,
+//             the HUD size setting, no tweening with reduce motion; s-hurt  health falling while walking lights the HUD; s-menu-key  the Menu shows a rebound key
 //   s-tip     a save that has not read the area's tip: the card is still there at 10 s and goes with "Đã hiểu"   s-dev  `?dev`: the dev bar, then folded
 // `--baseline` records the pictures and the HUD markup (hud-camp.html, hud-battle.html, hud-garden.html) of the code BEFORE the change into
 // --out (use art_inbox/explore_hud/baseline); a normal run compares its own markup with the baseline's (--baselineDir, default that folder).
@@ -21,6 +23,7 @@ import { MAPS } from '../../src/areas/adventure/logic/config/content';
 import { reachableTiles } from '../../src/areas/adventure/logic/maps';
 import { openBrowser } from '../anim-review/lib/session';
 import { FOCUS_MEASURE, MEASURE } from './exploreHudMeasure';
+import { walkState } from './exploreHudWalk';
 import { chestSpots, closeWindows, hasRun, here, readRun, requireTempDir, shot, sleep, strongPig, teleport, waitRun, type Env, type MapJson } from './gameForestSteps';
 
 const arg = (name: string, fallback: string) => {
@@ -36,8 +39,10 @@ const ROOT = arg('base', 'http://localhost:5197');
 const BASE = ROOT + (has('m2d') ? '/?dev&m2d' : '');
 const MAP = 'map_forest_edge';
 const XP_TEXT = /[\d.,]+\/[\d.,]+ KN/g;
-const ALL = ['s-idle', 's-coin', 's-menu', 's-map', 's-hp-mixed', 's-camp', 's-battle', 's-garden', 's-enter', 's-lore', 's-tip', 's-dev', 's-focus-chest', 's-focus-foe'];
+const ALL = ['s-idle', 's-coin', 's-menu', 's-map', 's-hp-mixed', 's-camp', 's-battle', 's-garden', 's-enter', 's-lore', 's-tip', 's-dev', 's-focus-chest', 's-focus-foe', 's-walk', 's-dodge', 's-hidden', 's-scale80', 's-scale120', 's-reduce', 's-hurt', 's-menu-key'];
 const [W, H] = arg('size', '1600x900').split('x').map(Number) as [number, number];
+/** The page's size: the run's own, or a state's (s-dodge makes the window short so the leader stands near a cluster). */
+let vp = { w: 0, h: 0 };
 const STATES = arg('states', ALL.join(',')).split(',');
 
 interface Check { id: string; pass: boolean; detail: unknown }
@@ -52,7 +57,7 @@ function check(id: string, pass: boolean, detail: unknown, info = false) {
   console.log(`${BASELINE && info ? 'INFO' : pass ? 'PASS' : 'FAIL'} ${id} ${JSON.stringify(detail)}`);
 }
 
-interface SaveShape { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean }; areas: { sobi_adventure: { openedChests: string[]; tipsSeen?: string[]; loreFound?: string[]; fighters?: Record<string, { energy: number; exhaustedUntil: number | null }>; run: null | { defeated?: string[]; team: { key: string; hp: number; stats: { hp: number } }[] } } } }
+interface SaveShape { progression: { areas: Record<string, unknown> }; wallet: { coins: number }; settings: { tutorialDone: boolean; reduceMotion?: boolean }; areas: { sobi_adventure: { openedChests: string[]; tipsSeen?: string[]; loreFound?: string[]; fighters?: Record<string, { energy: number; exhaustedUntil: number | null }>; run: null | { defeated?: string[]; team: { key: string; hp: number; stats: { hp: number } }[] } } } }
 const edit = (env: Env, fn: (s: SaveShape) => void) => {
   const s = JSON.parse(readFileSync(env.save, 'utf8')) as SaveShape;
   fn(s);
@@ -67,6 +72,7 @@ function normalise(env: Env, team = 1, shares = [0.55, 0.2]) {
     s.progression.areas.sobi_farm = { xp: 100_000 };
     s.wallet.coins = 20_000;
     s.settings.tutorialDone = true;
+    s.settings.reduceMotion = false;
     const a = s.areas.sobi_adventure;
     if (!a) return; // a fresh save: the Adventure's slice is made when the game first opens it
     a.openedChests = [];
@@ -87,8 +93,8 @@ function normalise(env: Env, team = 1, shares = [0.55, 0.2]) {
  * A page of the game on the trip's map (gameForestSteps' openGame, but it waits for the screen to take its first picture: on a slow machine
  * the world needs longer than openGame's 1.5 s to show the map or the camp). A camp gets a pig picked and the trip started.
  */
-async function openTrip(env: Env) {
-  const { context, page } = await plazaTo(env, 'adventure', 1000);
+async function openTrip(env: Env, init = '') {
+  const { context, page } = await plazaTo(env, 'adventure', 1000, init);
   const screen = page.locator('.adventure-explore, .adventure-ui__fighter-pick, .adventure-ui.is-camp').first();
   await screen.waitFor({ state: 'visible', timeout: 150_000 }); // the Adventure's layer shows only once its scene has loaded
   await page.waitForTimeout(2500);
@@ -122,7 +128,7 @@ const measure = (page: Page): Promise<Measure> => page.evaluate(MEASURE) as Prom
 const html = (page: Page, sel: string) => page.evaluate(`document.querySelector(${JSON.stringify(sel)})?.outerHTML ?? ''`) as Promise<string>;
 
 async function plazaTo(env: Env, to: 'adventure' | 'garden', settle = 2500, init = '', quiet = false) {
-  const context = await env.browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 });
+  const context = await env.browser.newContext({ viewport: { width: vp.w || W, height: vp.h || H }, deviceScaleFactor: 1 });
   await context.addInitScript(`localStorage.setItem('sobiworld.settings', JSON.stringify({ mapView: '${env.view}' }));`);
   if (init) await context.addInitScript(init);
   const page = await context.newPage();
@@ -217,6 +223,8 @@ async function main() {
         const { context, page } = await openTrip(env);
         await coinState(env, page, c.id);
         await context.close();
+      } else if (['s-walk', 's-dodge', 's-hidden', 's-scale80', 's-scale120', 's-reduce', 's-hurt', 's-menu-key'].includes(id)) {
+        await walkState({ env, map, mapId: MAP, W, check, states, open: async (init, size) => { vp = size ?? { w: 0, h: 0 }; try { return await openTrip(env, init); } finally { vp = { w: 0, h: 0 }; } }, openQuiet: (init) => plazaTo(env, 'adventure', 1000, init, true), measure: (p) => measure(p) as never, prepare: (n) => (normalise(env, n), strongPig(env)), edit: (fn) => edit(env, fn as never) }, id);
       } else if (id === 's-focus-chest' || id === 's-focus-foe') {
         await focusState(env, id, map, maps);
       } else if (id === 's-enter' || id === 's-lore' || id === 's-tip' || id === 's-dev') {
@@ -284,6 +292,11 @@ async function rightChecks(m: Measure, page: Page) {
   if (W === 1600) check('idle-share-5.7', (m.shareTeamRight as number) <= 5.7, { shareTeamRight: m.shareTeamRight, hudShareAll: m.hudShare }, true);
   // The middle-60% rule is the 1600 x 900 frame's: in a 1024 wide frame a 262 px corner cannot stay out of x 205-819 (its left edge is at 750).
   check('idle-center-0', W !== 1600 || m.centerHits === 0, { centerHits: m.centerHits, fixed: m.fixed, note: W === 1600 ? undefined : 'measured only' }, true);
+  // U5 (b): a narrow frame (< 1100 px) shrinks the compass a step more: its small map is at most 160 px, and the numbers are written down.
+  if (W < 1100) {
+    const mini = (m.rects as Record<string, { w: number } | null>).mini;
+    check('narrow-mini-160', !!mini && mini.w <= 160.5, { mini, where: m.rects.where, hudShare: m.hudShare, centerHits: m.centerHits, edges: { top: e.top, where: e.where } });
+  }
   check('idle-bell-gap-8', typeof m.bellGap === 'number' && m.bellGap >= 8, { bellGap: m.bellGap, bell: m.rects.bell, where: m.rects.where });
 }
 
@@ -463,7 +476,7 @@ async function wordsState(env: Env, id: string, map: MapJson) {
   const KEYS = '.adventure-explore__keys';
   const EVENT = '.adventure-explore__event:not(.is-tip)';
   const TIP = '.adventure-explore__event.is-tip';
-  const watch = WATCH({ keys: KEYS, event: EVENT, tip: TIP, cover: '.world-loading.is-visible' });
+  const watch = WATCH({ keys: KEYS, event: EVENT, tip: TIP, cover: '.world-loading.is-visible', active: '.adventure-ui.is-active' });
   const fresh = { ...env, base: id === 's-dev' ? `${ROOT}/?dev` : env.base };
   if (id === 's-tip') edit(env, (s) => void (s.areas.sobi_adventure.tipsSeen = []));
   if (id === 's-lore') {
@@ -480,11 +493,15 @@ async function wordsState(env: Env, id: string, map: MapJson) {
     const life = await lifeOf(page, 'keys');
     const cover = (await page.evaluate("window.__life.cover ?? null")) as { lastOff?: number } | null;
     const at1 = life?.at['1000'] === true, at9 = life?.at['9000'] === true; // the page's own clock, not the screenshot's
-    // The clock starts when the loading screen lifts: ms from the cover going to the strip showing (small, not seconds).
-    const afterCover = life?.on != null && cover?.lastOff != null ? Math.round(life.on - cover.lastOff) : null;
+    // The clock starts when the map is on screen: the later of the loading screen lifting and the Adventure becoming the shown Area (on a fast
+    // machine the door is taken after the plaza's cover went and the scene, already in memory, comes up before a travel cover would show).
+    // ms from that moment to the strip showing (small, not seconds).
+    const active = (await page.evaluate("window.__life.active ?? null")) as { on: number | null } | null;
+    const shownAt = cover?.lastOff != null ? Math.max(cover.lastOff, active?.on ?? -Infinity) : null;
+    const afterCover = life?.on != null && shownAt !== null ? Math.round(life.on - shownAt) : null;
     states[id] = { at1, at9, shown1, afterCover, life: life && life.on !== null && life.off !== null ? life.off - life.on : null, ...m1, at9s: { keys: (await measure(page)).rects.keys } };
     check('enter-keys-rect-1s', !!m1.rects.keys && m1.rects.keys.w > 0 && m1.rects.keys.h > 0, m1.rects.keys);
-    check('enter-keys-after-cover', afterCover !== null && afterCover >= 0 && afterCover < 1000, { afterCover });
+    check('enter-keys-after-cover', afterCover !== null && afterCover >= 0 && afterCover < 1000, { afterCover, coverOff: cover?.lastOff ?? null, activeOn: active?.on ?? null });
     check('enter-keys-1s', at1, {});
     check('enter-keys-9s-gone', !at9, {});
     check('enter-keys-8000ms', !!life && life.on !== null && life.off !== null && Math.abs(life.off - life.on - 8000) <= 200, life);
@@ -500,7 +517,10 @@ async function wordsState(env: Env, id: string, map: MapJson) {
     states[id] = { at1, at7, life: life && life.on !== null && life.off !== null ? life.off - life.on : null, card: m1.eventCard, ...m1 };
     check('lore-card-1s', at1, {});
     check('lore-card-7s-gone', !at7, {});
-    check('lore-card-6000ms', !!life && life.on !== null && life.off !== null && Math.abs(life.off - life.on - 6000) <= 200, life);
+    // The card's life as the PAGE clocks it (a MutationObserver stamping performance.now() when the card enters and leaves the DOM).
+    const span = life && life.on !== null && life.off !== null ? +(life.off - life.on).toFixed(1) : null;
+    check('lore-card-6000ms', span !== null && Math.abs(span - 6000) <= 150, { span, ...life });
+    check('lore-card-le-6300', span !== null && span <= 6300, { span });
   } else if (id === 's-tip') {
     await page.waitForFunction("window.__life.tip && window.__life.tip.on !== null", undefined, { timeout: 30_000 });
     await atMs(env, page, 'tip', 10_000, 's-tip_10s', TIP);
@@ -600,10 +620,13 @@ async function focusState(env: Env, id: string, map: MapJson, maps: MapJson[]) {
   let pair: { key: string; before: { on: boolean; pill: boolean }; afterMs: number; after: { on: boolean; pill: boolean } } | null = null;
   const bubbleOn = async () => ({ on: ((await page.evaluate(FOCUS_MEASURE)) as FocusMeasure).on, pill: await here(page.locator('.adventure-explore__prompt')) });
   // The way out first, then the others (a chest by a tree may not give way on the first): until the party is out of reach.
-  let rate = 0;
+  // The marks' rate as the page clocks it: every change of the layer's mark count stamped with performance.now(), then the most stamps in any
+  // 1 s window from here to the last leave (B4: at most 30 marks in any second). A count over a wall-clock span would also take in the marks sent while a picture
+  // was being taken before the span began.
+  await page.evaluate(`void (() => { const fx = document.querySelector('.adventure-ui__fx'); const mk = (window.__mk = []); if (fx) new MutationObserver((rs) => { for (const r of rs) if (r.attributeName === 'data-marks') mk.push(performance.now()); }).observe(fx, { attributes: true, attributeFilter: ['data-marks'] }); })()`);
+  let span = 0;
   for (const key of [...new Set([away, 'KeyA', 'KeyD', 'KeyS', 'KeyW'])]) {
     if (!(await here(page.locator('.adventure-explore__prompt')))) break;
-    const n0 = ((await page.evaluate(FOCUS_MEASURE)) as FocusMeasure).marks;
     const before: { on: boolean; pill: boolean } | null = pair ? null : await bubbleOn();
     if (!pair) await shot(env, page, `${id}_leave-0ms`);
     await page.keyboard.down(key);
@@ -618,14 +641,16 @@ async function focusState(env: Env, id: string, map: MapJson, maps: MapJson[]) {
     await page.evaluate('window.__offAt = undefined');
     const rest = 1000 - (Date.now() - w0);
     if (rest > 0) await page.waitForTimeout(rest);
-    const n1 = ((await page.evaluate(FOCUS_MEASURE)) as FocusMeasure).marks;
-    rate = Math.max(rate, +((n1 - n0) / ((Date.now() - w0) / 1000)).toFixed(1));
+    span += Date.now() - w0;
     await page.keyboard.up(key);
     await page.waitForTimeout(400);
   }
+  const stamps = (await page.evaluate('window.__mk')) as number[];
+  const rate = Math.max(0, ...stamps.map((t0) => stamps.filter((x) => x >= t0 && x < t0 + 1000).length));
+  const marksInfo = { n: stamps.length, walkMs: span, maxIn1s: rate };
   const gone = (await page.evaluate('window.__gone')) as { pill: number; bubble: number; at100: { ms: number; on: boolean; opacity: number; visibility: string | null } } | null;
   const lateMs = gone ? Math.round(gone.bubble - gone.pill) : null;
-  states[id] = { shown, ...f, pillOk, goneMs: lateMs, at100: gone?.at100 ?? null, pair, chestAt, marksPerS: rate, ...m };
+  states[id] = { shown, ...f, pillOk, goneMs: lateMs, at100: gone?.at100 ?? null, pair, chestAt, marksPerS: rate, marksInfo, ...m };
   const name = foe ? 'foe' : 'chest';
   check(`${name}-bubble-on`, shown && f.on, { on: f.on, shown });
   check(`${name}-bubble-words`, f.on && f.text === f.pill && pillOk, { bubble: f.text, pill: f.pill });
@@ -639,7 +664,7 @@ async function focusState(env: Env, id: string, map: MapJson, maps: MapJson[]) {
   // The pair needs a clean way out (nothing else in reach on it): the foe's walk east has one; the chest's corner may not (then INFO).
   if (foe || pair) check(`${name}-leave-pair`, !!pair && pair.before.on && pair.before.pill && !pair.after.on && !pair.after.pill, pair);
   else console.log(`INFO ${name}-leave-pair no clean way out of reach from this spot`);
-  check(`${name}-marks-30s`, rate <= 31, { marksPerS: rate });
+  check(`${name}-marks-30s`, rate <= 30 && stamps.length > 0, marksInfo);
   check(`${name}-canvas-is-frame`, !!f.canvas && !!f.host && Math.abs(f.canvas.x - f.host.x) <= 2 && Math.abs(f.canvas.w - f.host.w) <= 2 && Math.abs(f.canvas.h - f.host.h) <= 2, { canvas: f.canvas, host: f.host });
   await context.close();
 }

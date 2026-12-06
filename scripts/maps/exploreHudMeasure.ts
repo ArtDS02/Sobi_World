@@ -47,7 +47,7 @@ export const MEASURE = `(() => {
   const edge = (s) => { const e = one(s); if (!e) return null; const r = e.getBoundingClientRect(); return { left: +r.left.toFixed(1), top: +r.top.toFixed(1), right: +(W - r.right).toFixed(1), bottom: +(H - r.bottom).toFixed(1) }; };
   return {
     frame: { w: W, h: H },
-    edges: { top: edge(sel.top), where: edge(sel.where), menu: edge(sel.menu), hint: edge(sel.hint), npc: edge(sel.npc), bell: edge(sel.bell), chip: edge(sel.chip) },
+    edges: { top: edge(sel.top), where: edge(sel.where), mini: edge(sel.mini), menu: edge(sel.menu), hint: edge(sel.hint), npc: edge(sel.npc), bell: edge(sel.bell), chip: edge(sel.chip) },
     rects,
     hudShare: cover(fixed),
     shareTop: top ? cover([top]) : 0,
@@ -66,6 +66,8 @@ export const MEASURE = `(() => {
     eventCard: (() => { const e = document.querySelector('.adventure-explore__event:not(.is-tip)'); return e ? { rect: box(e), bg: getComputedStyle(e).backgroundColor } : null; })(),
     fonts: (() => { const f = (s) => { const e = one(s); return e ? parseFloat(getComputedStyle(e).fontSize) : null; }; return { name: f('.adventure-explore__name'), pct: f('.adventure-explore__pct'), badge: f('.adventure-explore__badge') }; })(),
     miniDot: (() => { const d = one(sel.meDot); if (!d) return null; const cs = getComputedStyle(d); const mini = document.querySelector('.adventure-explore__mini'); const fog = [...document.querySelectorAll('.adventure-explore__mini .adventure-mini i')].find((i) => i.style.background.includes('74, 68, 104') || i.style.background.includes('#4a4468')); const sc = new DOMMatrix(cs.transform).a || 1; return { w: +(d.getBoundingClientRect().width).toFixed(1), h: +(d.getBoundingClientRect().height).toFixed(1), scale: +sc.toFixed(2), border: cs.borderTopColor + ' ' + cs.borderTopWidth, fog: fog ? fog.style.background : null, glass: mini ? getComputedStyle(mini).backgroundColor : null }; })(),
+    // U5: how the clusters stand (opacity, pointer, class, tween length, layout size before the size setting scales them) and the host's state classes.
+    u5: (() => { const g = (s) => { const e = document.querySelector(s); if (!e) return null; const cs = getComputedStyle(e); return { opacity: +cs.opacity, pe: cs.pointerEvents, cls: e.className, td: cs.transitionDuration, ow: e.offsetWidth, oh: e.offsetHeight, vis: cs.visibility }; }; return { top: g(sel.top), where: g(sel.where), chip: g('.adventure-ui__coin-chip'), event: g('.adventure-explore__event:not(.is-tip)'), bubble: g('.adventure-ui__bubble'), mini: g(sel.mini), host: document.querySelector('.adventure-ui')?.className ?? null, hudScale: document.documentElement.dataset.hudScale ?? null }; })(),
     navCount: document.querySelectorAll('.adventure-ui__hud .a-hud__nav').length,
     pills: document.querySelectorAll('.a-hud__pills').length,
     members: [...document.querySelectorAll('.adventure-explore__dot')].map((e) => ({ cls: e.className, aria: e.getAttribute('aria-label'), rect: box(e) })),

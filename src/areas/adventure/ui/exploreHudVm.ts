@@ -82,3 +82,47 @@ export function firstVisit(seen: Set<string>, mapId: string): boolean {
 
 /** A trip's map is what shows (not a fight, not the Rift's card, not a report): the compact corners and the timed words are on. */
 export const exploreScreen = (run: { phase: string; rift?: unknown; report?: unknown } | null): boolean => run?.phase === 'explore' && !run.rift && !run.report;
+
+// B5: the clusters step aside for the party (explore-hud-minimal design §B5). All of it is plain numbers, so the tests drive it without a clock.
+
+/** A walk fades the corners after this long without a pause (ms), and the leader's frame is kept this far (px) from a cluster before it steps aside. */
+export const WALK_FADE_MS = 600;
+export const DODGE_PAD = 16;
+
+/** When the walk in progress began (null: standing). */
+export interface WalkState {
+  since: number | null;
+}
+export const STANDING: WalkState = { since: null };
+
+/** One look at the move keys: a hand on them starts (or goes on with) a walk, a hand off ends it at once. */
+export const walkSample = (s: WalkState, held: boolean, now: number): WalkState => (!held ? STANDING : s.since === null ? { since: now } : s);
+
+/** The corners are faded: the party has walked on for `WALK_FADE_MS` without a pause. */
+export const walkFaded = (s: WalkState, now: number): boolean => s.since !== null && now - s.since >= WALK_FADE_MS;
+
+/** Health falling (a hit, a trap) lights the corners again at once and the walk has to run its 600 ms again. */
+export const walkHurt = (s: WalkState, hp: number | null, prev: number | null): WalkState => (hp !== null && prev !== null && hp < prev ? STANDING : s);
+
+/** The party's total health as the sum of the members' shares (what the corner's rings show). */
+export const teamHp = (team: readonly { hpPercent: number }[]): number => team.reduce((sum, m) => sum + m.hpPercent, 0);
+
+export interface Box {
+  x: number;
+  y: number;
+  w: number;
+  h: number;
+}
+
+/** Whether two boxes touch once `a` grows by `pad` on every side. */
+export const touches = (a: Box, b: Box, pad: number): boolean => a.x - pad < b.x + b.w && a.x + a.w + pad > b.x && a.y - pad < b.y + b.h && a.y + a.h + pad > b.y;
+
+/** The leader's frame (shares of the canvas) as a box in page px, over the frame the canvas fills. */
+export const leaderBox = (l: Box, frame: { left: number; top: number; width: number; height: number }): Box => ({ x: frame.left + l.x * frame.width, y: frame.top + l.y * frame.height, w: l.w * frame.width, h: l.h * frame.height });
+
+/** The clusters (by id) the leader's frame touches: those step aside. */
+export function dodgedClusters(leader: Box | null, clusters: Readonly<Record<string, Box | null>>, pad = DODGE_PAD): string[] {
+  if (!leader) return [];
+  return Object.entries(clusters).filter(([, box]) => !!box && touches(leader, box, pad)).map(([id]) => id);
+}
+

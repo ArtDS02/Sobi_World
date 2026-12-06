@@ -1,6 +1,6 @@
 // The accessibility and language sections of the settings screen (GĐ13): text size, easy-to-see colors,
 // screen shake and language. The choices live in settings.json (core/settings) and apply to every Area.
-import { COLOR_MODES, LANGUAGE_IDS, MAP_QUALITIES, MAP_VIEWS, TEXT_SIZES, type DisplayPrefs } from '../../core/settings/settings';
+import { COLOR_MODES, LANGUAGE_IDS, MAP_QUALITIES, HUD_SCALES, MAP_VIEWS, TEXT_SIZES, type DisplayPrefs } from '../../core/settings/settings';
 import { vi } from '../../i18n/vi';
 import { el } from '../dom';
 
@@ -41,6 +41,15 @@ function options<T extends string>(
   );
 }
 
+type ScaleId = `${(typeof HUD_SCALES)[number]}`;
+
+/** The exploration HUD's size: 80 / 100 / 120 %, a row like the others (the radio's value is the number as text). */
+function hudScaleRow(prefs: DisplayPrefs, choice: DisplayChoice): HTMLElement {
+  const s = vi.settings;
+  const ids = HUD_SCALES.map(String) as ScaleId[];
+  return options(s.hudScale, ids, s.hudScales, String(prefs.hudScale) as ScaleId, (v) => choice.choose('hudScale', Number(v) as DisplayPrefs['hudScale']), 'hudScale');
+}
+
 export function renderDisplaySettings(choice: DisplayChoice): HTMLElement[] {
   const prefs = choice.current();
   const s = vi.settings;
@@ -64,6 +73,8 @@ export function renderDisplaySettings(choice: DisplayChoice): HTMLElement[] {
     el('p', { class: 'settings__hint', text: s.shakeHint }),
     options(s.mapView, MAP_VIEWS, s.mapViews, prefs.mapView, (v) => choice.choose('mapView', v), 'mapView'),
     options(s.mapQuality, MAP_QUALITIES, s.mapQualities, prefs.mapQuality, (v) => choice.choose('mapQuality', v), 'mapQuality'),
+    hudScaleRow(prefs, choice),
+    el('p', { class: 'settings__hint', text: s.hudScaleHint }),
     choice.mapSlow?.() ? el('p', { class: 'settings__hint', text: s.mapSlow }) : null,
     choice.saveFailed() ? el('p', { class: 'settings__hint settings__hint--error', text: s.settingsSaveError }) : null,
   );

@@ -3,7 +3,6 @@
 // camp and the Menu, whose list holds the bag, the way out to the plaza and the settings. Plain functions of what to show and what to do,
 // so the tests drive them without a world.
 import { AREA_HUD_ART } from '../../../core/config/assetIds';
-import { DEFAULT_KEYS, keyLabel } from '../../../core/settings/keys';
 import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
@@ -23,6 +22,10 @@ export interface WhereView {
   mini: HTMLElement | null;
   quick: boolean;
   menuOpen: boolean;
+  /** The leader's frame is near: the compass steps aside (B5). */
+  dodged?: boolean;
+  /** The label of the key the player has bound to what a Menu entry does (null: none). */
+  menuKey(id: HudMenuId): string | null;
   /** What the quick-win button tells the mouse (the hint with its share). */
   quickHint: string;
   /** Label of the key that opens the big map. */
@@ -62,10 +65,8 @@ function round(o: RoundOpts): HTMLElement {
   );
 }
 
-const MENU_KEY: Partial<Record<HudMenuId, string>> = { items: keyLabel(DEFAULT_KEYS.inventory[0]!), settings: keyLabel(DEFAULT_KEYS.menu[0]!) };
-
 /** The Menu's list: one row per entry, an icon, its words and the key that does the same. */
-export function menuList(pick: (id: HudMenuId) => void): HTMLElement {
+export function menuList(pick: (id: HudMenuId) => void, keyOf: (id: HudMenuId) => string | null): HTMLElement {
   const names = vi.adventure.explore.hud.menuItems;
   return el(
     'div',
@@ -76,7 +77,7 @@ export function menuList(pick: (id: HudMenuId) => void): HTMLElement {
         { class: `adventure-explore__menu-item is-${id}`, attrs: { type: 'button', role: 'menuitem' }, on: { click: () => pick(id) } },
         icon(MENU_ART[id], names[id], 'adventure-explore__menu-icon'),
         el('span', { text: names[id] }),
-        MENU_KEY[id] ? el('kbd', { text: MENU_KEY[id]! }) : null,
+        keyOf(id) ? el('kbd', { text: keyOf(id)! }) : null,
       ),
     ),
   );
@@ -98,7 +99,7 @@ export function whereCluster(v: WhereView, a: WhereActions): HTMLElement {
   const quickLabel = v.quick ? vi.adventure.engage.quickOn : vi.adventure.engage.quickOff;
   return el(
     'div',
-    { class: 'adventure-explore__where', data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.map } },
+    { class: `adventure-explore__where${v.dodged ? ' is-dodged' : ''}`, data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.map } },
     el(
       'div',
       { class: 'adventure-explore__info' },
@@ -122,6 +123,6 @@ export function whereCluster(v: WhereView, a: WhereActions): HTMLElement {
       round({ art: AREA_HUD_ART.menu, label: H.menu, cls: v.menuOpen ? 'is-open' : '', attrs: { 'aria-haspopup': 'menu', 'aria-expanded': String(v.menuOpen) }, click: a.toggleMenu }),
     ),
     miniButton(v, a),
-    v.menuOpen ? menuList(a.pick) : null,
+    v.menuOpen ? menuList(a.pick, v.menuKey) : null,
   );
 }
