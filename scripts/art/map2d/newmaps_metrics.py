@@ -1,5 +1,6 @@
-# Prints and records the acceptance numbers of design.md §C for every new map (and the links around them); exit code 1 when a
-# check fails. Reads the files newmaps.py wrote plus content/ and the plans; changes nothing.
+# Prints and records the acceptance numbers of design.md §C for every new map (and the links around them) and the paintable-map
+# checks of §G (C5 on old maps, C12-C14 on every map but the locked Deep Forest); exit code 1 when a check fails. Reads the files
+# newmaps.py / widen.py wrote plus content/ and the plans; changes nothing.
 # Run: py scripts/art/map2d/newmaps_metrics.py --report <dir>/metrics.json [--no-ts]
 import argparse
 import glob
@@ -9,11 +10,13 @@ import subprocess
 import sys
 
 import newmaps_checks as C
+import newmaps_paintable as P
 from atomic_io import write_json
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 ATLAS = os.path.join(ROOT, "docs", "maps", "atlas")
-OWN_FILES = ["scripts/art/map2d/newmaps*.py", "docs/maps/atlas/plans/*.json", "scripts/maps/atlasCheck.ts", "scripts/art/map2d/blockout.py", "scripts/art/map2d/blockout_compose.py", "scripts/art/map2d/atomic_io.py"]
+OWN_FILES = ["scripts/art/map2d/newmaps*.py", "docs/maps/atlas/plans/*.json", "scripts/maps/atlasCheck.ts", "scripts/art/map2d/blockout.py", "scripts/art/map2d/blockout_compose.py", "scripts/art/map2d/atomic_io.py",
+             "scripts/art/map2d/widen.py", "scripts/art/map2d/widen_water.py", "scripts/art/map2d/seams.py", "scripts/art/map2d/atlas.py"]
 
 
 def read(*p):
@@ -54,7 +57,7 @@ def moves_of(plan, m):
 
 
 def links_check(world, maps):
-    """C2 (no overlap, shared border >= 8) and C3 (twin exits: 3 long, same world strip, on the shared edge, walkable arrival)."""
+    """C2 (no overlap, shared border >= 8) and C3 (twin exits: as long as the link (4), same world strip, on the shared edge, walkable arrival)."""
     bad, ms = [], world["maps"]
     ids = sorted(ms)
     for i, a in enumerate(ids):
@@ -75,8 +78,8 @@ def links_check(world, maps):
         starts = []
         for src, dst in ((a, b), (b, a)):
             ex = [e for e in maps[src]["exits"] if e["to"] == dst]
-            if len(ex) != 1 or (e := ex[0])["w"] * e["h"] != 3:
-                bad.append(f"C3 {src}->{dst}: exit missing or not 3 long")
+            if len(ex) != 1 or (e := ex[0])["w"] * e["h"] != ln["w"]:
+                bad.append(f"C3 {src}->{dst}: exit missing or not {ln['w']} long")
                 continue
             pos = ms[src]
             starts.append((pos["y"] + e["y"]) if horizontal else (pos["x"] + e["x"]))
@@ -115,6 +118,39 @@ def under_check(world, maps, new):
             if far < 15:
                 bad.append(f"under mouth {t['id']} only {far} tiles from the boss")
     return bad
+
+
+def paintable(report, maps, new, world):
+    """§G: C12, C13 on every map but the locked one (+ C5 on old maps), C14 on every shared edge of the world grid."""
+    locked = {mid for mid, v in world["maps"].items() if v.get("locked")}
+    link_w = {}
+    for ln in world["links"]:
+        for src, dst in ((ln["a"], ln["b"]), (ln["b"], ln["a"])):
+            for e in maps[src]["exits"]:
+                if e["to"] == dst:
+                    link_w[(src, e["id"])] = ln["w"]
+    fails, worst = [], {"mouth": (99, ""), "thin4": (0, "")}
+    for mid in sorted(maps):
+        if mid in locked:
+            continue
+        m = maps[mid]
+        r = {"C12": P.c12_exits(m, {eid: w for (src, eid), w in link_w.items() if src == mid}), "C13": P.c13_thin(m)}
+        if mid not in new:
+            r["C5"] = P.c5_old(m)
+            report.setdefault("old_maps", {})[mid] = {k: {"ok": ok, **num} for k, (ok, num) in r.items()}
+        else:
+            report["maps"][mid].update({k: {"ok": ok, **num} for k, (ok, num) in r.items()})
+        fails += [f"{mid} {k}" for k, (ok, _) in r.items() if not ok]
+        worst["mouth"] = min(worst["mouth"], (r["C12"][1]["smallest_mouth"], mid))
+        worst["thin4"] = max(worst["thin4"], (r["C13"][1]["thin4"], mid))
+    terrains = {mid: m["terrain"] for mid, m in maps.items()}
+    ok14, n14 = P.c14_seams(terrains, world["maps"], {mid: v["zone"] for mid, v in world["maps"].items()}, locked)
+    report["C14"] = {"ok": ok14, **n14}
+    report["paintable"] = {"smallest_mouth": worst["mouth"], "largest_thin4": worst["thin4"]}
+    for mid, r in report.get("old_maps", {}).items():
+        print(mid, " ".join(f"{k}={'ok' if v['ok'] else 'FAIL'}" for k, v in r.items()), "thin4", r["C13"]["thin4"])
+    print("C14", "ok" if ok14 else n14["problems"], "smallest mouth", worst["mouth"], "largest thin4", worst["thin4"])
+    return fails + ([] if ok14 else ["C14"])
 
 
 def run_ts():
@@ -157,6 +193,8 @@ def main():
         r["C11"] = C.c11_landmark(m, marks[mid], p["kind"] == "boss")
         report["maps"][mid] = {k: {"ok": ok, **num} for k, (ok, num) in r.items()}
         fails += [f"{mid} {k}" for k, (ok, _) in r.items() if not ok]
+    paint_fails = paintable(report, maps, new, world)
+    fails += paint_fails
     ok9, n9 = C.c9_differ(set(new), maps)
     report["C9"] = {"ok": ok9, **n9}
     link_bad = links_check(world, maps)

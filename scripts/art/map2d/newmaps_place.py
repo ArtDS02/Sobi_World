@@ -1,16 +1,18 @@
-# Exits, arrivals and gameplay objects of a new map (newmaps.py). Exits are 3 tiles wide with a 3-deep road funnel; objects
+# Exits, arrivals and gameplay objects of a new map (newmaps.py). Exits are 4 tiles wide (rect), their mouth on the edge is 5
+# tiles wide and a 5 x 3 road funnel leads in (design §G1, paintable maps); objects
 # are placed at the plan's hand-picked tiles and moved to the nearest free walkable tile when needed (every move over 2
 # tiles is reported and counted by the metrics, which must find none). Pure and deterministic.
 from newmaps_paint import WALK, put
 
 SIDES = {"W": (1, 0), "E": (-1, 0), "N": (0, 1), "S": (0, -1)}  # inward direction of an edge
 FACING = {"E": "right", "W": "left", "N": "up", "S": "down"}
-FUNNEL = (3, 3, 5)  # road width at depth 0, 1, 2 from the mouth
+EXIT_W = 4  # exit rect width (design §G1)
+FUNNEL = (5, 5, 5)  # road width at depth 0, 1, 2 from the mouth, centred on the exit's middle tile
 GIFT = {"elite": {"item_adv_exp_small": 4, "item_potion_mana": 2}, "subboss": {"item_adv_exp_small": 5, "item_skill_scroll": 1},
         "boss": {"item_adv_exp_medium": 3, "item_potion_battle": 2}}
 
 
-def exit_rect(cols, rows, side, at, w=3):
+def exit_rect(cols, rows, side, at, w=EXIT_W):
     s = at - w // 2
     return {"E": {"x": cols - 1, "y": s, "w": 1, "h": w}, "W": {"x": 0, "y": s, "w": 1, "h": w},
             "N": {"x": s, "y": 0, "w": w, "h": 1}, "S": {"x": s, "y": rows - 1, "w": w, "h": 1}}[side]
@@ -31,7 +33,7 @@ def arrival(cols, rows, e):
 
 
 def open_exit(g, e, side):
-    """Open the mouth and a ',' funnel three deep (3, 3, 5 wide) straight in from it."""
+    """Open the mouth and a ',' funnel three deep (5 wide) straight in from it."""
     dx, dy = SIDES[side]
     cols, rows = len(g[0]), len(g)
     horizontal = e["h"] == 1  # N / S mouth: runs along x
@@ -44,10 +46,10 @@ def open_exit(g, e, side):
 
 
 def mouth_cells(e, side):
-    """The 3 x 3 tiles at the mouth of an exit (nothing but road may stand there)."""
+    """The 5 x 3 tiles at the mouth of an exit (nothing but road may stand there)."""
     dx, dy = SIDES[side]
     mid = (e["x"] + e["w"] // 2) if e["h"] == 1 else (e["y"] + e["h"] // 2)
-    return {((mid + a, e["y"] + dy * k) if e["h"] == 1 else (e["x"] + dx * k, mid + a)) for k in range(3) for a in (-1, 0, 1)}
+    return {((mid + a, e["y"] + dy * k) if e["h"] == 1 else (e["x"] + dx * k, mid + a)) for k in range(3) for a in (-2, -1, 0, 1, 2)}
 
 
 def close_border(g, keep):

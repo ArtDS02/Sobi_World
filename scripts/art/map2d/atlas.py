@@ -25,9 +25,11 @@ POS = {
     "map_ruins_gate": (232, 121), "map_ruins_hall": (296, 121), "map_ruins_sanctum": (360, 125),
 }
 # Hand-picked link starts (world tiles) where the automatic choice breaks a rule: the peak's way on must stay behind its
-# boss, and the gate's north-west corner is a closed-off pocket.
-OVERRIDE = {("map_mountain_peak", "map_ruins_gate"): 288, ("map_mountain_pass", "map_ruins_gate"): 243}
+# boss, the gate's north-west corner is a closed-off pocket, and the sanctum's portal sits just south of its west mouth.
+OVERRIDE = {("map_mountain_peak", "map_ruins_gate"): 288, ("map_mountain_pass", "map_ruins_gate"): 243,
+            ("map_ruins_hall", "map_ruins_sanctum"): 137}  # 4-wide exit: its arrival stays off the sanctum portal
 FACING = {"E": "right", "W": "left", "N": "up", "S": "down"}
+EXIT_W = 4
 
 
 def load():
@@ -113,20 +115,23 @@ def main():
         sa, sb, lo, hi = s
         ea = next(e for e in M[a]["exits"] if e["to"] == b)
         eb = next(e for e in M[b]["exits"] if e["to"] == a)
-        w = max(ea["w"] * ea["h"], eb["w"] * eb["h"], 2)
+        # exits are 4 wide (design §G1, paintable maps); a link to the locked map keeps that map's own width
+        locked = [e for mid, e in ((a, ea), (b, eb)) if mid in LOCKED]
+        w = locked[0]["w"] * locked[0]["h"] if locked else EXIT_W
         cands = []
         for mid, e, sd in ((a, ea, sa), (b, eb, sb)):
             if mid in LOCKED:
-                cands = [along(mid, e)]
+                cands = [along(mid, e) + w / 2]
                 break
             if side_of_cache[mid][e["id"]] == sd:
-                cands.append(along(mid, e))
+                cands.append(along(mid, e) + e["w"] * e["h"] / 2)
         if not cands:  # reuse an old road end on this side that no longer has its own link there
             for mid, sd in ((a, sa), (b, sb)):
                 for e in M[mid]["exits"]:
                     if side_of_cache[mid][e["id"]] == sd and e["to"] in POS and (shared(mid, e["to"], M) or (None, ""))[0] != sd:
-                        cands.append(along(mid, e))
-        start = round(sum(cands) / len(cands)) if cands else (lo + hi - w) // 2
+                        cands.append(along(mid, e) + e["w"] * e["h"] / 2)
+        # candidates are old exit middles: the new (wider) exit keeps the same middle tile
+        start = int(sum(cands) / len(cands) - w / 2 + 0.5) if cands else (lo + hi - w) // 2
         start = free_start(M, new_exits, ((a, sa, ea), (b, sb, eb)), lo, hi, w, OVERRIDE.get((a, b), start))
         links.append({"a": a, "b": b, "side_a": sa, "side_b": sb, "world_start": start, "w": w})
         for mid, e, sd, other in ((a, ea, sa, b), (b, eb, sb, a)):

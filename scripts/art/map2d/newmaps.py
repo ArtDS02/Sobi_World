@@ -12,7 +12,7 @@ import sys
 from atomic_io import write_json
 from atlas_carve import component, carve, rects
 from newmaps_paint import WALK, paint
-from newmaps_place import FACING, arrival, close_border, exit_rect, mouth_cells, open_exit, place_objects, side_of
+from newmaps_place import EXIT_W, FACING, arrival, close_border, exit_rect, mouth_cells, open_exit, place_objects, side_of
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 ATLAS = os.path.join(ROOT, "docs", "maps", "atlas")
@@ -28,7 +28,7 @@ def write(path, data):
 
 
 def world_start(pos, side, at):
-    return (pos[1] if side in "EW" else pos[0]) + at - 1
+    return (pos[1] if side in "EW" else pos[0]) + at - EXIT_W // 2
 
 
 def short_of(mid):
@@ -62,7 +62,7 @@ def resolve_exits(plans, world):
             bside = OPP[e["side"]]
             twin = decl.get((b, p["id"]))
             if twin is None:  # the other side is made from this one: same world tiles
-                bat = start + 1 - (bpos[1] if bside in "EW" else bpos[0])
+                bat = start + EXIT_W // 2 - (bpos[1] if bside in "EW" else bpos[0])
                 back = e.get("back", {})
                 rect = exit_rect(world["maps"][b]["cols"], world["maps"][b]["rows"], bside, bat)
                 spec = dict(rect, id=back.get("id", f"exit_{short_of(b)}_{short_of(p['id'])}"), to=p["id"], facing=FACING[bside],
@@ -74,7 +74,7 @@ def resolve_exits(plans, world):
             key = tuple(sorted((p["id"], b)))
             if key not in links:
                 a_side = e["side"] if key[0] == p["id"] else bside
-                links[key] = {"a": key[0], "b": key[1], "side_a": a_side, "side_b": OPP[a_side], "world_start": start, "w": 3}
+                links[key] = {"a": key[0], "b": key[1], "side_a": a_side, "side_b": OPP[a_side], "world_start": start, "w": EXIT_W}
     return ex, old_added, list(links.values()), deferred
 
 

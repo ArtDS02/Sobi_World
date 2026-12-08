@@ -1,7 +1,7 @@
 # STATE — new-map-layouts (bố cục nháp 23 map mới, xếp lên đại bản đồ, sơ đồ + mô tả cho Codex)
 Nhánh: ui-popup-standard   Commit xanh gần nhất: 460f618f (đại bản đồ map cũ)
 Mốc hiện tại: U6 — sơ đồ vẽ được   Vòng: 1/3   Model coder: opus (việc công cụ mới, Chỉ đạo chọn opus ngay vòng 1)
-Đang làm: coder U6 v1 (brief art_inbox/agent-loop/new-map-layouts/U6/v1/brief.md)
+Đang làm: Chỉ đạo — sinh lại A-map (so-do, so-do-kiem, atlas, md 39 map) cho Codex, rồi tổng kết
 Brief đang chạy: F U1 v2 (coder opus mới + brief C + 7 lỗi reviewer, chỉnh 1–2: so-do giữ sạch, đánh dấu ở sheet/atlas, nền vật mốc là đất); trước đó C U1 v1: design.md §A + §B1; R = art_inbox/agent-loop/new-map-layouts/U1/v1 (ảnh, metrics, report thay cho docs/agent-loop/.../shots)
 Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (design.md §C)   Pilot: U1 Đảo Mai Rùa 8,0 (tham khảo)
 
@@ -11,10 +11,10 @@ Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (desi
 | U1 | Công cụ sinh + Đảo Mai Rùa (5 map) — pilot | ✅ | 2 | 8,0 | (commit này) |
 | U2 | Đỉnh Giông Trôi (5 map) | ✅ | 2 | 7,5 | (commit này) |
 | U3 | Thung Lũng Không Ngủ (5 map) | ✅ | 2 | 8,0 | da105e9f |
-| U4 | Thành Đèn Tắt (5 map) | ✅ | 2 | 7,5 | (commit này) |
-| U5 | Thành Chìm, Hang Xoáy Nước, Xưởng Tượng + tầng dưới đất + ghi file chắc | ✅ | 1 | 8,0 | (commit này) |
-| U5b | Chỉnh lỗi nhỏ 17 mục (U1–U5) | ✅ | 1 | 8,0 | (commit này) |
-| U6 | Sơ đồ vẽ được: lối ra ≥ 5 ô, đường ≥ 4–5 ô, cầu ≥ 4, nước khớp mép chung (design §G), map cũ + mới; rồi A-map cho Codex | ⏳ | 0 | — | — |
+| U4 | Thành Đèn Tắt (5 map) | ✅ | 2 | 7,5 | df78152b |
+| U5 | Thành Chìm, Hang Xoáy Nước, Xưởng Tượng + tầng dưới đất + ghi file chắc | ✅ | 1 | 8,0 | 9f277f0c |
+| U5b | Chỉnh lỗi nhỏ 17 mục (U1–U5) | ✅ | 1 | 8,0 | bc4e94ad |
+| U6 | Sơ đồ vẽ được: lối ra ≥ 5 ô, đường ≥ 4–5 ô, cầu ≥ 4, nước khớp mép chung (design §G), map cũ + mới | ✅ | 2 | 8,0 | (commit này) |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 19:40 Chỉ đạo P/R: kế hoạch 5 đơn vị; research.md tự soạn từ số liệu maps.json + world_atlas.json (không gọi agent R). Baseline: lấy lượt npm run check 19:14 hôm nay.
@@ -53,7 +53,13 @@ Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (desi
 - Chỉ đạo: Codex đã chạy GĐ1, TIEN-DO.md: 20/22 map cũ BỊ CHẶN (lối ra 2 ô < 4, hầm hẹp, nước Thác Rêu lệch Rừng Sâu). Đo paintable_probe.py: lối map mới 3 ô, ô mỏng tới 56 %, 22 cặp mép lệch nước. Quyết thêm U6 (design §G) sau U5b, áp cả map cũ (chủ dự án đã giao làm lại mọi map trừ Rừng Sâu).
 - coder U5b v1: 17 mục (10 một phần, 12 đã đạt sẵn); §C ✅ (189k, 16′)
 - reviewer U5b v1: 8,0 ĐẠT; ⚠ còn (eyrie, rods, hill bậc, fountain đĩa, workshop, sunken, reef) → tùy chọn ở U6 (35k)
-- checker U5b v1: XANH, npm run check 2899/2899 → commit U5b
+- checker U5b v1: XANH, npm run check 2899/2899 → commit U5b bc4e94ad
+- coder opus U6 v1 (bị ngắt 1 lần do mất mạng, tiếp tục bằng SendMessage): widen.py, seams.py, newmaps_paintable.py; lối 5 ô, thin4 ≤ 8,9 %, no edge water mismatch (323k, 46′)
+- reviewer U6 v1: 7,5 CHƯA ĐẠT: sông Thác Rêu bịt ở mép không nối Rừng Sâu; mine cầu hóa, reef dính khối, crypt blob, foot dung nham rời (70k)
+- checker U6 v1: XANH (tham khảo) (20k)
+- coder opus U6 v2 (cùng agent): widen_water.py (giữ ≥ 60 % nước, cầu ≤ 6 theo dòng, quãng sông ≥ 6 không cầu); suối Thác Rêu tới mép nam đúng cột Rừng Sâu; mine/foot/reef/crypt sửa (148k, 28′)
+- reviewer U6 v2: 8,0 ĐẠT; lỗi nhỏ để lại: foot chỗ nối dung nham hẹp, reef vài bãi ván 6–8 ô (97k)
+- checker U6 v2: XANH, npm run check 2899/2899 → commit U6
 
 Đỏ sẵn (baseline): khi máy bận, test tốc độ có thể quá giờ (simulation.test.ts 30 ngày < 3 s, breedingHeredity, breedingSim, assetsCheck.test.ts timeout); chạy riêng thì qua 40/40.
 Lỗi đang mở: lỗi nhỏ → U5: U1 (T5 đông trống, T1 vòng phụ, T2 hốc); U2 (S3 bo góc đường vòng, S1 tách 2 cầu + mỏm đá góc trống, S5 lệch đê). U5: thêm ghi file có thử lại (OSError 22 tạm thời trên Windows) cho atlas.py / newmaps.py; U3 (village nước, hill bậc cung, shade túi trống). Guard đỏ do adventureUi.ts của việc khác (không sửa, không commit). newmaps_metrics C4 cho qua node bị vây (atlasCheck bắt) — sửa ở U2. U4: lỗi nhỏ fountain/clock/lighthouse → U5 polish.

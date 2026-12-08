@@ -39,16 +39,29 @@ Bố cục nháp của 23 map mới (4 khu mới + 3 map khu cũ). Đến nay c�
 Vịnh Đắm Tàu). Không đổi `content/`; áp vào game là việc sau, từng map.
 
 ```
-py scripts/art/map2d/atlas.py && py scripts/art/map2d/newmaps.py && npx tsx scripts/maps/atlasCheck.ts
+py scripts/art/map2d/atlas.py && py scripts/art/map2d/newmaps.py && py scripts/art/map2d/widen.py && npx tsx scripts/maps/atlasCheck.ts
 py scripts/art/map2d/newmaps_metrics.py --report <thư mục>/metrics.json
 py scripts/art/map2d/blockout.py --out <thư mục> --draft docs/maps/atlas/maps_draft.json --new docs/maps/atlas/maps_new.json --atlas docs/maps/atlas/world_atlas.json --sheet
 ```
 
 - `plans/*.json`: mỗi map có `shapes` (vẽ theo thứ tự lên nền `#`: rect, ellipse, ring, outline, road, river, plateau, steps),
-  `exits` (cạnh + ô giữa `at`; lối ra rộng 3 ô, phễu `,` sâu 3 ô; bên kia của link tự sinh cùng ô lưới chung), `spawn`,
+  `exits` (cạnh + ô giữa `at`; lối ra rộng 4 ô, miệng 5 ô, phễu `,` 5×3; bên kia của link tự sinh cùng ô lưới chung), `spawn`,
   `portal`, `landmark` (khối `#`), `objects` (ô tay; công cụ dời về ô đi được gần nhất và báo nếu dời quá 2 ô).
   Lối ra tới map chưa vẽ (ví dụ Thành Đèn Tắt) được bỏ qua và báo `target not drawn yet`; khi plan của map đích có mặt thì tự nối.
 - `newmaps.py`: vẽ, nối, ghi 4 file (`maps_new`, `landmarks_new`, `world_atlas`, `maps_draft`); chạy lại ra y hệt. Phải chạy sau `atlas.py`.
+- `widen.py` (sau `newmaps.py`, U6 "sơ đồ vẽ được", design §G): nở mọi map cũ trừ Rừng Sâu (kể cả Mỏ Quặng, Đường Hầm Cổ,
+  Hầm Mộ Rune, được thêm vào `maps_draft.json`): miệng lối ra 5 ô + phễu 5×3, đường hộp 5×5 từ spawn tới mọi lối ra và
+  elite / boss / subboss, ô "mỏng" (không nằm trong hộp 4×4 đi được) nở thành hộp 4×4. Chỉ ăn `#` (cầu nở trên nước; vách giữ nguyên, chỉ
+  đường 5 ô cắt một dải bậc qua vách, gọt ≤ 3 ô bờ khi nước còn ≥ 2 ô, không thì bắc cầu), không đụng viền ngoài, cover, không nối hai
+  vùng mà cổng ngăn. Rồi `seams.py` khớp nước ở mép chung mọi cặp map kề (cùng loại nước: khớp từng ô; khác loại: bịt 2 ô; Rừng
+  Sâu khóa, map kề theo nó). Lối ra rộng 4 ô (link với Rừng Sâu giữ 3 ô của nó).
+- `widen_water.py` (luật nước của `widen.py`, U6 v2): mỗi khối nước / dung nham giữ ≥ 60 % ô gốc; cầu mới bắc trên nước không dài
+  quá 6 ô theo dòng chảy (lối ván gốc dọc bờ không tính); sông (khối dài, rộng trung bình ≤ 6) giữ một quãng ≥ 6 dòng không cầu (hoặc
+  quãng dài nhất map gốc có). `EDITS` = sửa tay trước khi nở, ô sửa không đổi nữa: `block` (cột 4×4 Hầm Mộ), `water` (suối Thác
+  Nước chảy xuống mép Nam đúng cột sông Rừng Sâu, lưỡi dung nham Chân Núi chảy qua đường), `dry`, `keep` (giữ nước mở: 2 kênh của
+  Rạn San Hô, dung nham Mỏ Quặng cạnh 2 chỗ qua).
+- `newmaps_metrics.py` in thêm C12 (miệng lối ra ≥ 5 + phễu 5×3, rect bằng link), C13 (ô mỏng ≤ 10 %, cầu ≥ 4 ô ngang),
+  C14 (nước mép chung) cho mọi map trừ Rừng Sâu và C5 cho map cũ (`newmaps_paintable.py`).
 - `newmaps_metrics.py` + `atlasCheck.ts`: các kiểm §C (tới được, đường chính 5 ô, tỷ lệ đi được, địa hình nhấn, đếm đối tượng,
   khác nhau Jaccard < 0,5, link cùng ô lưới chung, vật mốc); thoát mã 1 khi một kiểm hỏng.
 - `blockout.py --new`: `so-do/<map>.png` là ảnh cho họa sĩ vẽ tranh nền: vật mốc và cầu là ảnh rời đặt sau, nên ô vật mốc vẽ
