@@ -3,6 +3,9 @@
 **Ngày:** 2026-11-26 · **Trạng thái:** Q1–Q6 đã chốt (2026-11-26), các phần 🟡 còn lại chờ chủ dự án duyệt. Chưa phải decision, chưa đổi code, content
 hay save.
 
+Tiếp theo (2026-12-09): các arc theo đại bản đồ, nhịp kể trong khu, plot twist, cơ chế suy luận, chơi chữ, easter egg:
+`docs/ADVENTURE_STORY_ARCS_MYSTERY.md` (đề xuất).
+
 Cách đọc nhãn:
 - ✅ **Đã chốt:** chủ dự án đã nêu hoặc đã đồng ý.
 - 🟡 **Đề xuất:** tư vấn đã bàn nhưng chưa được đồng ý rõ.
