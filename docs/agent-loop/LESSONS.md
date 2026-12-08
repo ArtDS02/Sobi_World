@@ -196,3 +196,22 @@ Coder sonnet 150–250k / lượt, opus 110–145k; checker 16–28k; reviewer 4
 5. **Write bị chặn với coder** (U1): coder không ghi được report.md. → Brief cho phép ghi bằng shell (heredoc); nếu vẫn không được thì Chỉ đạo chép hand-back.
 6. **Giới hạn API 5 giờ ngắt coder giữa chừng** (U4 v2): SendMessage cho chính agent đó làm tiếp, ảnh đã chụp còn nguyên, không mất vòng.
 7. **E2E dao động khi máy tải nặng** (`.plazabar` hidden ở adventure / display khi chạy song song, màn tải Sảnh > 30 s): chạy lại riêng 3 lần mới kết luận; ghi rõ là dao động, không sửa code theo một lần đỏ.
+
+## 14. `new-map-layouts` — bố cục nháp 23 map mới + sơ đồ vẽ được cho mọi map (2026-12-05 → 12-08)
+
+8 đơn vị, 7 commit `3753b819` → `78947062`, điểm 6,5→8,0 · 7,5 · 6,5→8,0 · 6,5→7,5 · 8,0 · 8,0 (chỉnh) · 7,5→8,0. Vòng 1 đạt 3/8;
+mọi vòng 2 dùng opus đều đạt. Coder sonnet 165–270k / lượt, opus 105–325k; checker 17–22k; reviewer 35–100k.
+
+1. **Kết quả của người dùng cuối mới là thước** (U6): công cụ, kiểm §C và reviewer đều xanh, nhưng họa sĩ (Codex) bị chặn ở
+   20/22 map vì sơ đồ không đạt chuẩn vẽ (lối 2 ô, hầm 1–2 ô). → Khi đầu ra giao cho bước sau (họa sĩ, game), đưa chuẩn của
+   bước sau thành kiểm có số ngay từ design, và đọc `TIEN-DO` / báo cáo của bước sau trước khi tổng kết.
+2. **Hình đọc được trên ảnh, không chỉ đúng số** (U3, U4 v1): quảng trường 19 % ô nhưng vẽ bằng `.` nên không thấy tròn; nước
+   trùng màu khối chặn. → Brief ghi "vùng nhấn vẽ bằng ký tự sáng / màu tách nền", coder phải tự mở sheet.png trước khi báo.
+3. **Nở tự động ăn mất chất map** (U6 v1): đường 5 ô biến sông dung nham thành cầu dài, quần đảo dính thành khối. → Luật giữ
+   ≥ 60 % nước mỗi khối, cầu ≤ 6 ô theo dòng, quãng sông ≥ 6 không cầu; reviewer so ảnh trước / sau.
+4. **Map khóa thì sửa phía kia, nhưng không được "bịt cho xanh"** (U6 v1): bịt sông ở mép làm hết lỗi số nhưng hỏng ý đồ. →
+   Reviewer chấm ý đồ (sông liền), không chỉ kiểm; ghi rõ khi buộc phải chấp nhận.
+5. **Brief tích lũy bài học từ đơn vị trước** giúp vòng 1 đạt (U5, U5b 8,0 ngay vòng 1). Gom lỗi nhỏ của nhiều đơn vị vào một
+   đơn vị chỉnh riêng (U5b) rẻ hơn sửa rải rác.
+6. **Mất mạng / giới hạn API giữa chừng** (U2, U6): SendMessage cho chính coder đó, nó đọc diff và làm tiếp, không mất vòng.
+7. `python` không có trên máy này, dùng `py` (lệnh sửa STATE bằng `python` lặng lẽ không chạy, commit thiếu STATE).

@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-12-08 — Bố cục nháp 23 map mới Adventure + sơ đồ vẽ được cho mọi map (agent-loop `new-map-layouts`, U1–U6)
+✅ 23 map mới trên đại bản đồ chung: Đảo Mai Rùa, Đỉnh Giông Trôi, Thung Lũng Không Ngủ, Thành Đèn Tắt (mỗi khu 5 map), Thành Chìm, Hang Xoáy Nước (tầng dưới đất, miệng ở Vịnh Đắm Tàu), Xưởng Tượng; đầu vào `docs/maps/atlas/plans/*.json`, công cụ `scripts/art/map2d/newmaps*.py`. U6: mọi map trừ Rừng Sâu (cả map cũ và 3 map dưới đất) nở thành sơ đồ vẽ được: miệng lối ra ≥ 5 ô, đường ≥ 4–5 ô, cầu ≥ 4, nước hai map kề trùng ở mép chung (`widen.py`, `widen_water.py`, `seams.py`, kiểm C12–C14). Điểm reviewer 8,0 · 7,5 · 8,0 · 7,5 · 8,0 · 8,0 · 8,0. Bộ Codex (`art_inbox/.codex/tron-bo-adventure/`): `A-map/` sinh lại cho 39 map, PROMPT có giai đoạn 6 tranh nền map mới và mục làm lại ảnh BỊ CHẶN.
+⚠️ `content/adventure/maps.json` chưa đổi: bản nháp áp từng map khi dựng 2D. Tên map, zone id mới, điều kiện mở khu là tạm (design.md §F). Lỗi nhỏ còn: Chân Núi chỗ nối dung nham hẹp, Rạn San Hô vài bãi ván 6–8 ô.
+👉 Chủ dự án xem `art_inbox/.codex/tron-bo-adventure/A-map/atlas.png`, rồi chạy lại Codex bằng PROMPT.md. Sổ: `docs/agent-loop/new-map-layouts/STATE.md`.
+
 ### 2026-12-06 — HUD màn khám phá Adventure gọn ở 3 góc (decision 096, U1–U5)
 ✅ Theo `docs/ui-hud/EXPLORE_HUD_PROPOSAL.md` chủ dự án đã duyệt. Trên trái: vòng Cấp + 3 chân dung tròn (viền là máu). Trên phải: bản đồ nhỏ luôn hiện, tên khu, %, cột 3 nút (Thắng nhanh, Về Trại, Menu gộp Vật phẩm / Ra Sảnh / Cài đặt). Dưới trái: NPC thu thành nút tròn. Nền kính tối; xu ẩn, nhận xu hiện chip 3 s. Dải phím 8 s lần đầu mỗi map, thẻ sự kiện tự ẩn 6 s, thanh dev gập. Bong bóng "phím + việc" nổi trên vật / quái ở cả 3 kiểu map. HUD mờ 45% khi đi, ô bị đội trưởng chạm còn 20%; phím H ẩn HUD (chỉ trong phiên); cỡ HUD 80/100/120% (settings.json). HUD đứng yên che 4,95% (trước 11,5%), giữa màn trống. Điểm reviewer 8,0 · 8,0 · 9,0 · 8,5 · 9,0. `npm run check` 235 / 2899, e2e Adventure 3 × 2/2, smoke 1/1. Save và content/ không đổi.
 ⚠️ Mục Cài đặt trong Menu dùng tạm icon Menu (`docs/ASSET_TODO.md`). E2E `.plazabar` đôi khi đỏ khi máy tải nặng; chạy riêng thì xanh.
