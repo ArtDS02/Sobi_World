@@ -70,6 +70,9 @@ Không đọc `docs/archive/` nếu không cần.
 ## 5. Quy trình tạo ảnh
 
 ### Trước khi tạo
+
+Khi thiết kế sinh vật mới, đọc và áp dụng [Chuẩn chuyển động sinh vật Sobi World](docs/animation/CREATURE_MOTION_STANDARD.md) ngay từ lúc lên brief tạo hình. Xác định bộ phận tạo lực, các phần chuyển động theo sau và chỗ nối cần giữ liền trước khi vẽ.
+
 1. Xác định đúng batch hoặc brief. Thiếu mô tả, kích thước hoặc tên file thì hỏi, không tự đoán.
 2. Đọc `asset/batches/<id>.md` (không sửa tay). Prompt viết cho Gemini; dùng lại nội dung prompt,
    bỏ các bước thao tác trên trang Gemini.

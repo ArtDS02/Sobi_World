@@ -1,8 +1,10 @@
-# docs/animation — Animation trận Sobi Adventure (GĐ14, decision 040)
+# docs/animation — Chuyển động sinh vật và animation trận Sobi Adventure
 
 Bộ tài liệu theo prompt `art_inbox/.batch/Sobi_Adventure_UI_Animation_Claude_Prompt.md`. Đặt trong `docs/` (có git); `art_inbox/` bị `.gitignore` nên chỉ chứa ảnh chụp và file trỏ về đây.
 
 **Bắt đầu đọc:** [`HUONG_DAN_CHU_DU_AN.md`](HUONG_DAN_CHU_DU_AN.md) — hướng dẫn từng bước cho chủ dự án.
+
+**Chuyển động sinh vật:** [Chuẩn chuyển động sinh vật Sobi World](CREATURE_MOTION_STANDARD.md) hướng dẫn duyệt hình, dựng nhịp, giữ khớp liền và nghiệm thu trong game. Có mẫu Bạch Tuộc, Sứa, Rùa và Cá Betta từ Aquarium.
 
 **Mới (decision 050):** animation **thân sinh vật** chuyển sang puppet rig cắt mảnh — [`rig/README.md`](rig/README.md) (audit, kiến trúc, pipeline, asset, nghiệm thu, roadmap). Tài liệu dưới đây vẫn đúng cho lớp VFX / kịch bản; phần "key pose + tween" của thân được thay dần bằng rig.
 
