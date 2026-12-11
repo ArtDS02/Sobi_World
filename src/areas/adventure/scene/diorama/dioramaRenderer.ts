@@ -177,7 +177,7 @@ export class DioramaRenderer implements MapRenderer {
     view.frame({
       dt: delta / 1000,
       snap: this.snap,
-      pose: { leader: { x: p.x, y: p.y, face: p.facing, moving: walker.isMoving }, share: walker.isMoving ? 1 : 0, followers: walker.followerSpots() },
+      pose: { leader: { x: p.x, y: p.y, face: p.facing, moving: walker.isMoving }, share: walker.isMoving ? 1 : 0, followers: walker.followerSpots(), animate: !this.deps.reduceMotion() },
     });
     this.snap = false;
     this.copy();

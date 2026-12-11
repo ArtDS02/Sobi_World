@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="107" viewBox="74 602 168 214">
+<defs>
+  <linearGradient id="leg_back_near-skin" x1=".15" y1=".15" x2=".85" y2=".93">
+    <stop stop-color="#FEAC9C"/><stop offset=".54" stop-color="#FCA192"/><stop offset="1" stop-color="#E57673"/>
+  </linearGradient>
+  <linearGradient id="leg_back_near-hoof" x1=".23" y1=".03" x2=".75" y2=".87">
+    <stop stop-color="#B05D58"/><stop offset=".46" stop-color="#733832"/><stop offset="1" stop-color="#622C27"/>
+  </linearGradient>
+  <linearGradient id="hip-seam" x1="0" y1="614" x2="0" y2="746" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FEAA9A"/><stop offset=".36" stop-color="#F6A196"/>
+      <stop offset=".64" stop-color="#DB7E72"/><stop offset="1" stop-color="#AD5C59"/>
+    </linearGradient>
+    <linearGradient id="rear-hoof-edge" x1=".10" y1=".12" x2=".80" y2=".90">
+    <stop stop-color="#9C5046"/><stop offset="1" stop-color="#63302C"/>
+  </linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path fill="url(#leg_back_near-skin)" stroke="url(#hip-seam)" stroke-width="5" d="M89 657C84 633 108 612 136 613 165 614 204 629 217 653 231 677 216 702 208 723 202 739 204 759 198 776 193 793 176 805 148 805 116 807 104 791 100 771 96 750 91 732 91 708 92 692 94 674 89 657Z"/>
+  <path fill="url(#leg_back_near-hoof)" stroke="url(#rear-hoof-edge)" stroke-width="4.5" d="M98 745C118 744 129 753 148 752L177 751C186 753 197 752 202 748L198 775C194 795 175 803 147 805 118 806 105 795 101 773Z"/>
+  <path fill="none" stroke="#B05D58" stroke-opacity=".64" stroke-width="4" d="M104 753C126 754 129 760 147 759L173 757"/>
+  <path fill="none" stroke="#512523" stroke-width="6" d="M172 770Q175 781 174 794"/>
+  <path fill="none" stroke="#FEC3B0" stroke-opacity=".88" stroke-width="5" d="M104 693C106 712 103 726 110 737"/>
+</g>
+</svg>

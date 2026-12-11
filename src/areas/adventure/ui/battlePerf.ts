@@ -5,6 +5,8 @@
 import type { ActionTiming, Want } from '../../../systems/animation';
 import type { PlayingStep } from './battleFxView';
 import { REACT_MS } from './poseKit';
+import { ENTER_MS } from './battleFxView';
+import type { ReactionCue, StepMark } from './battleMotion';
 import type { PoseArt } from '../../../../content/schemas/adventure/battleFx';
 import type { Gesture } from '../../../../content/schemas/adventure/battlePoses';
 import { BATTLE_FX } from '../logic/config/content';
@@ -116,4 +118,55 @@ export function perfOf(id: string, p: Readonly<PlayingStep>, t: number, posture:
   if (posture !== 'idle') return { action: POSTURE_ACTION[posture], key: `${p.key}:${posture}` };
   if (p.motion.marks.some((m) => m.kind === 'victory' && m.unit === id && t >= m.at)) return { action: 'victory', key: `${p.key}:win` };
   return { action: 'idle' };
+}
+
+/** Cutouts carry their own faces and whole-body reactions while the stage owns the skill effects. */
+export function cutoutPerfOf(id: string, p: Readonly<PlayingStep>, t: number, posture: PoseArt, down: boolean, frozen: boolean, ally = true): Want {
+  let ko: ReactionCue | undefined;
+  let hit: ReactionCue | undefined;
+  let revive: StepMark | undefined;
+  let fallPending = false;
+  for (const r of p.motion.reactions) {
+    if (r.unit !== id) continue;
+    if (r.kind === 'ko') {
+      if (r.at > t) fallPending = true;
+      else if (!ko || r.at >= ko.at) ko = r;
+    } else if ((r.kind === 'hit' || r.kind === 'hit-heavy' || r.kind === 'hit-crit') && t >= r.at && t < r.at + REACT_MS[r.kind] && (!hit || r.at >= hit.at)) hit = r;
+  }
+  for (const m of p.motion.marks) {
+    if (m.unit === id && m.kind === 'revive' && m.at <= t && (!revive || m.at >= revive.at)) revive = m;
+  }
+  if (ko && (!revive || ko.at > revive.at)) return { action: 'ko', key: `${p.key}:ko`, timing: { t: t - ko.at } };
+  if (down && !fallPending && !revive) return { action: 'ko', key: 'down', timing: { t: 10_000 } };
+
+  if (hit && (!revive || hit.at > revive.at)) {
+    return { action: REACTION_ACTION[hit.kind]!, key: `${p.key}:r${hit.at}`, timing: { t: t - hit.at, marks: { end: REACT_MS[hit.kind] } } };
+  }
+  if (revive && t - revive.at <= 650) return { action: 'revive', key: `${p.key}:revive`, timing: { t: t - revive.at } };
+  if (p.enter && t >= -ENTER_MS * 0.42 && t < 0) {
+    return { action: 'enter', key: `${p.key}:enter`, timing: { t: t + ENTER_MS * 0.42, marks: { end: ENTER_MS * 0.42 } } };
+  }
+  const beat = p.motion.beats.find((b) => b.actor === id && t >= b.start && t < b.end);
+  if (beat?.circle && t < beat.cast) {
+    return { action: 'charge_up', key: `${p.key}:charge`, timing: { t: t - beat.start, marks: { end: beat.cast - beat.start } } };
+  }
+  if (beat?.pose === 'guard') {
+    return { action: 'guard', key: `${p.key}:b${beat.start}`, timing: { t: t - beat.start, marks: { end: beat.end - beat.start } } };
+  }
+  const skip = p.motion.marks.find((m) => m.unit === id && m.kind === 'skip' && t >= m.at && t < m.at + (m.id === 'freeze' ? 600 : 700) * p.motion.speed);
+  if (skip || beat?.pose === 'stunned') {
+    const at = skip?.at ?? beat!.start;
+    const ice = skip ? skip.id === 'freeze' : frozen;
+    return { action: ice ? 'frozen' : 'stunned', key: `${p.key}:skip:${at}`, timing: { t: t - at, marks: { end: (ice ? 600 : 700) * p.motion.speed } } };
+  }
+  // Earlier KOs must not hide a unit that has since been raised in the same step.
+  const step = revive ? { ...p, motion: { ...p.motion, reactions: p.motion.reactions.filter((r) => r.unit !== id || r.at >= revive.at && r.kind !== 'ko') } } : p;
+  const want = perfOf(id, step, t, posture === 'ko' ? 'idle' : posture, false);
+  if ((want.action === 'idle' || want.action === 'victory') && ally
+      && p.motion.marks.some((m) => m.kind === 'victory' && t >= m.at)) return { action: 'victory', key: `${p.key}:win` };
+  if (want.action === 'idle') {
+    const reaction = p.motion.marks.find((m) => m.unit === id && (m.kind === 'cleanse' || m.kind === 'resist') && t >= m.at && t < m.at + 520);
+    if (reaction) return { action: reaction.kind, key: `${p.key}:${reaction.kind}:${reaction.at}`, timing: { t: t - reaction.at } };
+  }
+  return want;
 }

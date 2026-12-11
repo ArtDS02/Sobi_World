@@ -165,7 +165,7 @@ export class DioramaView {
     if (mist) root.add(mist.group);
     const cover = dress.cover;
     if (cover) root.add(cover.group);
-    if (gen !== this.gen) return disposeTree(root);
+    if (gen !== this.gen) { party.dispose(); return disposeTree(root); }
     this.g = g;
     this.decks = decks;
     this.contract = contract;
@@ -181,6 +181,7 @@ export class DioramaView {
   leave() {
     this.gen += 1;
     this.ready = false;
+    this.party?.dispose();
     if (this.root) {
       this.scene.remove(this.root);
       disposeTree(this.root);

@@ -8,7 +8,7 @@ import type { ViewCtx } from './viewKit';
 export function act(action: BattleActionVm, ctx: ViewCtx, target?: string) {
   ctx.state.aim = null;
   ctx.state.menu = null;
-  if (action.kind === 'flee') return ctx.dispatch((ww, c) => flee(ww, c));
+  if (action.kind === 'flee') return (ctx.fleeBattle ?? ctx.dispatch)(flee);
   const base =
     action.kind === 'attack'
       ? ({ kind: 'attack', target: target ?? '' } as const)

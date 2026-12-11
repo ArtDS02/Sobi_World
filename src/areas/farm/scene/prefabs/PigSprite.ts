@@ -1,8 +1,7 @@
-// One pig on the farm canvas (§11.2): image, selection marker, fx overlays. Feedback tweens (§11.3)
-// move a separate `motion` offset and PigMover owns wandering, so a re-sync never fights them.
+// Farm sprite, feedback and overlays. PigMover owns its feet position.
 import * as Phaser from 'phaser';
 import { anchorOffset, type Anchors } from '../../../../core/assets/anchors';
-import { PIG_FEET_Y, type AnchorName, type FxId } from '../../../../core/config/assetIds';
+import { type AnchorName, type FxId } from '../../../../core/config/assetIds';
 import { FARM_VIEW } from '../config/farmView';
 import { FEEDBACK } from '../config/feedback';
 import type { AnimationId } from '../feedback/feedbackTable';
@@ -21,8 +20,9 @@ import { FeetShadow } from './ObjectDecor';
 import type { PigEnv } from './pigEnv';
 import { PigOverlays } from './PigOverlays';
 import { SickTint } from './SickTint';
+import { FarmCutout, makePigImage, PIG_ID_DATA } from './FarmCutout';
 
-export const PIG_ID_DATA = 'pigId';
+export { PIG_ID_DATA };
 
 interface Applied {
   view: PigView;
@@ -35,6 +35,7 @@ const T = FEEDBACK.TWEEN;
 
 export class PigSprite {
   private readonly image: Phaser.GameObjects.Image;
+  private readonly cutout: FarmCutout;
   private readonly marker: Phaser.GameObjects.Ellipse;
   private readonly shadow: FeetShadow;
   private readonly bright: Phaser.FX.ColorMatrix | null;
@@ -45,12 +46,11 @@ export class PigSprite {
   private feedback: ActiveFeedback | null = null;
   private leaving = false;
   private readonly sick: SickTint;
-  /** What the shared animation code may touch. */
   private readonly handle: TweenablePig;
 
   constructor(
     private readonly scene: Phaser.Scene,
-    pigId: string,
+    private readonly pigId: string,
     view: PigView,
     private readonly env: PigEnv,
     /** The pose the pig appears in (asleep when it appears at night, PL-1). */
@@ -62,16 +62,9 @@ export class PigSprite {
       .ellipse(0, 0, 1, 1, sel.color, sel.alpha)
       .setStrokeStyle(sel.strokeWidth, sel.stroke)
       .setVisible(false);
-    this.image = scene.add
-      .image(view.x, view.y, this.textureFor(view))
-      .setOrigin(0.5, PIG_FEET_Y)
-      .setData(PIG_ID_DATA, pigId)
-      .setInteractive({
-        pixelPerfect: true,
-        alphaTolerance: FARM_VIEW.HIT_ALPHA,
-        useHandCursor: true,
-      });
+    this.image = makePigImage(scene, pigId, view.x, view.y, this.textureFor(view));
     this.overlays = new PigOverlays(scene);
+    this.cutout = new FarmCutout(scene, this.image, env.cutoutUrl);
     this.sick = new SickTint(scene, env.reduceMotion, () => this.layout());
     this.bright = this.image.preFX?.addColorMatrix() ?? null; // WebGL only
     this.mover = new PigMover(
@@ -82,6 +75,7 @@ export class PigSprite {
       () => this.held() || this.interacting(),
       () => this.interacting(),
       () => env.reduceMotion(),
+      () => this.cutout.active,
     );
     this.handle = {
       motion: this.motion,
@@ -120,7 +114,6 @@ export class PigSprite {
     return this.applied?.view.artId ?? null;
   }
 
-  /** The state this pig shows right now (spec §11 table). */
   visualState(): VisualState {
     const care = this.applied?.view.care ?? { isSick: false, pregnancy: null };
     return pigVisualState(care, this.scene.time.now, this.feedback, this.mover.motion);
@@ -130,6 +123,7 @@ export class PigSprite {
     if (this.leaving) return;
     this.sick.follow(view.care.isSick);
     this.applied = { view, anchors, selected, anchorOf };
+    this.cutout.setArt(view.artId);
     this.mover.place({ x: view.x, y: view.y }, view.flipX, this.initialRest);
     this.mover.refresh();
     this.layout();
@@ -178,6 +172,7 @@ export class PigSprite {
       .setDepth(pos.y); // Y-sort (spec §11, D23)
     this.bright?.brightness(1 + m.bright * T.cleanBright.amount);
     const displayW = this.image.width * base;
+    this.cutout.place(x, y, displayH, this.mover, this.motion, this.sick.color());
 
     this.shadow.follow(x, pos.y, displayW, m.alpha);
     const sel = FARM_VIEW.SELECTION;
@@ -201,6 +196,10 @@ export class PigSprite {
       y,
       alpha: m.alpha,
     });
+  }
+
+  updateCutout(delta: number) {
+    this.cutout.update(delta, this.mover, this.env.reduceMotion(), this.pigId, this.leaving, () => this.layout());
   }
 
   /** World position of an anchor right now (for particle bursts). */
@@ -232,7 +231,6 @@ export class PigSprite {
     return { x: this.image.x, feetY: this.image.y, depth: pos.y, alpha: this.motion.alpha };
   }
 
-  /** Feet position right now (start point for a newborn). */
   feet(): { x: number; y: number } {
     return { x: this.image.x, y: this.image.y };
   }
@@ -254,6 +252,7 @@ export class PigSprite {
   play(animation: AnimationId, delay: number, from?: { x: number; y: number }) {
     if (this.leaving) return;
     this.hold(animation, delay);
+    if (this.cutout.play(animation, delay, this.mover, this.env.troughX)) return;
     playPigAnimation(this.handle, animation, delay, from);
   }
 
@@ -267,6 +266,7 @@ export class PigSprite {
     this.leaving = true;
     this.mover.refresh();
     this.image.disableInteractive();
+    this.cutout.disablePicking();
     this.marker.setVisible(false);
     this.shadow.hide();
     if (reduceMotion) {
@@ -290,6 +290,7 @@ export class PigSprite {
     this.mover.destroy();
     this.sick.destroy();
     this.scene.tweens.killTweensOf(this.motion);
+    this.cutout.destroy();
     this.image.destroy();
     this.marker.destroy();
     this.shadow.destroy();

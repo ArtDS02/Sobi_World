@@ -44,9 +44,13 @@ export class SickTint {
     }
   }
 
+  color(): number {
+    return mixTint(FARM_VIEW.SICK_TINT, this.state.level);
+  }
+
   apply(image: Phaser.GameObjects.Image) {
     if (this.state.level <= 0) image.clearTint();
-    else image.setTint(mixTint(FARM_VIEW.SICK_TINT, this.state.level));
+    else image.setTint(this.color());
   }
 
   destroy() {

@@ -42,7 +42,7 @@ const isShape = (ref: string) => !ref.startsWith('fx_');
 const TRAIL_STEP_PX = 9;
 
 /** What the effects ask of the scene: to hold the stage still (hit stop), every fighter's ghost pictures (a colour split). */
-export interface FxHooks { hold(ms: number): void; ghosts(): Ghost[] }
+export interface FxHooks { hold(ms: number): void; ghosts(): Ghost[]; now?(): number }
 
 export class FxPlayer {
   readonly bursts: Bursts;
@@ -61,7 +61,7 @@ export class FxPlayer {
     hooks: FxHooks,
   ) {
     this.bursts = new Bursts(scene);
-    this.screen = new ScreenFx(scene, hooks.hold);
+    this.screen = new ScreenFx(scene, hooks.hold, hooks.now);
     this.stage3d = Stage3d.enabled() ? new Stage3d(scene, AIR_DEPTH + 3) : null;
     this.acts = new ActPlayer({ scene, bursts: this.bursts, screen: this.screen, stage3d: this.stage3d, add: (dur, step, done) => this.add(dur, step, done), flash: (c, a, ms) => this.flash(c, a, ms), hold: hooks.hold, ghosts: hooks.ghosts });
     this.strokes = scene.add.graphics().setDepth(AIR_DEPTH + 1).setBlendMode(Phaser.BlendModes.ADD);

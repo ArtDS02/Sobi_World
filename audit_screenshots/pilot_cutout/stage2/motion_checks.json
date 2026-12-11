@@ -1,0 +1,117 @@
+{
+  "attack": {
+    "frames": 76,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": [],
+    "observedMarkersMs": {
+      "release": 283.33,
+      "impact": 466.67,
+      "end": 1083.33
+    }
+  },
+  "cast": {
+    "frames": 63,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": []
+  },
+  "guard": {
+    "frames": 52,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": []
+  },
+  "hurt_heavy": {
+    "frames": 47,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": []
+  },
+  "hurt": {
+    "frames": 40,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": []
+  },
+  "idle": {
+    "frames": 661,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": [],
+    "firstBlinkMs": 4900,
+    "blinkFrames": 15
+  },
+  "ko": {
+    "frames": 70,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": []
+  },
+  "run": {
+    "frames": 73,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": [],
+    "maxPlantedDriftScreenPx": 5.6e-05,
+    "stancesByFoot": {
+      "leg_back_far": 4,
+      "leg_front_near": 4,
+      "leg_front_far": 4,
+      "leg_back_near": 4
+    }
+  },
+  "victory": {
+    "frames": 78,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": [
+      {
+        "frame": 5,
+        "t": 83.33,
+        "holes": [
+          {
+            "area": 1,
+            "zeroAlpha": 0,
+            "x": 287,
+            "y": 388
+          }
+        ],
+        "islands": 1,
+        "clipped": false
+      },
+      {
+        "frame": 6,
+        "t": 100,
+        "holes": [
+          {
+            "area": 1,
+            "zeroAlpha": 0,
+            "x": 287,
+            "y": 383
+          }
+        ],
+        "islands": 1,
+        "clipped": false
+      }
+    ]
+  },
+  "walk": {
+    "frames": 106,
+    "silhouetteIssues": [],
+    "halfAlphaIssues": [
+      {
+        "frame": 51,
+        "t": 850.0,
+        "holes": [
+          {
+            "area": 5,
+            "zeroAlpha": 0,
+            "x": 391,
+            "y": 378
+          }
+        ],
+        "islands": 1,
+        "clipped": false
+      }
+    ],
+    "maxPlantedDriftScreenPx": 4.3e-05,
+    "stancesByFoot": {
+      "leg_back_far": 4,
+      "leg_front_far": 5,
+      "leg_back_near": 5,
+      "leg_front_near": 4
+    }
+  }
+}

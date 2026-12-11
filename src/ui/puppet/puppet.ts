@@ -5,6 +5,7 @@
 // WebGL (no CSS filter); tint goes on each part. Shared by every Area: it knows nothing of battles.
 import * as Phaser from 'phaser';
 import { SkinView } from './skinView';
+import { BodyEffects } from './bodyEffects';
 import { Performer, rigImages, type DrawnChain, type DrawnPart, type Frame, type RigData, type Want } from '../../systems/animation';
 
 /** Where and how the whole puppet stands this frame (screen px). */
@@ -56,8 +57,7 @@ export class Puppet {
   private images = new Map<string, Phaser.GameObjects.Image>();
   private ropes = new Map<string, Phaser.GameObjects.Rope | Phaser.GameObjects.Image>();
   private readonly origin = new Map<string, { ox: number; oy: number }>();
-  private matrix: Phaser.FX.ColorMatrix | null = null;
-  private glowFx: Phaser.FX.Glow | null = null;
+  private readonly effects: BodyEffects;
   private frame: Frame | null = null;
   private lastRoot: { x: number; y: number } | null = null;
   private ready = false;
@@ -71,6 +71,8 @@ export class Puppet {
   ) {
     this.performer = new Performer(rig, unitId);
     this.container = scene.add.container(0, 0).setVisible(false);
+    if (import.meta.env.DEV) this.container.setData('puppetRigId', rig.id);
+    this.effects = new BodyEffects(this.container);
     for (const id of rigImages(rig)) want(id);
     // Each picture's origin: the joint of the bone that carries it, inside the picture's box.
     for (const b of rig.bones) {
@@ -80,13 +82,6 @@ export class Puppet {
         this.origin.set(`${b.id}/${n}`, { ox: (b.at[0] - box[0]) / box[2], oy: (b.at[1] - box[1]) / box[3] });
       }
     }
-  }
-
-  /** The Container's post-FX, on WebGL. They are added only while a look needs them: a Container drawn through post-FX (even
-   *  inactive ones) washes out when it is mirrored, which every enemy is. */
-  private get fx(): Phaser.GameObjects.Components.FX | null {
-    if (this.scene.game.renderer.type !== Phaser.WEBGL) return null;
-    return (this.container as unknown as { postFX?: Phaser.GameObjects.Components.FX }).postFX ?? null;
   }
 
   /** All its pictures are loaded (until then the caller draws something else). */
@@ -199,36 +194,8 @@ export class Puppet {
       .setAngle(place.rot ?? 0)
       .setDepth(place.depth)
       .setAlpha(place.alpha ?? 1);
-    this.applyLook(look);
+    this.effects.apply(look);
     return f;
-  }
-
-  private applyLook(look: PuppetLook) {
-    const fx = this.fx;
-    if (!fx) return;
-    const bright = look.bright ?? 1;
-    const gray = look.gray ?? 0;
-    const wantMatrix = bright > 1.01 || gray > 0.01;
-    if (wantMatrix && !this.matrix) this.matrix = fx.addColorMatrix();
-    if (!wantMatrix && this.matrix) {
-      fx.remove(this.matrix as unknown as Phaser.FX.Controller);
-      this.matrix = null;
-    }
-    if (this.matrix) {
-      this.matrix.reset();
-      if (gray > 0.01) this.matrix.grayscale(gray, true);
-      if (bright > 1.01) this.matrix.brightness(bright, true);
-    }
-    const wantGlow = look.glow !== null && look.glow !== undefined && (look.glowAlpha ?? 0.6) > 0.01;
-    if (wantGlow && !this.glowFx) this.glowFx = fx.addGlow(0xffffff, 0, 0, false, 0.1, 10);
-    if (!wantGlow && this.glowFx) {
-      fx.remove(this.glowFx as unknown as Phaser.FX.Controller);
-      this.glowFx = null;
-    }
-    if (this.glowFx) {
-      this.glowFx.color = look.glow!;
-      this.glowFx.outerStrength = 4 * (look.glowAlpha ?? 0.6);
-    }
   }
 
   /** The screen point of a bone (its joint), for effects that land on the head or come out of the mouth. */

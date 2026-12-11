@@ -1,0 +1,1031 @@
+{
+  "electron": "44.5.1",
+  "webgl": "enabled",
+  "errors": [],
+  "liveControls": {
+    "guard": true,
+    "attack": true,
+    "skill": true,
+    "flee": true
+  },
+  "liveSkill": "ChÃ©m ThÃ©p",
+  "actions": {
+    "live_guard": {
+      "name": "Phòng thủ qua nút trong game",
+      "gifFrames": 87,
+      "expected": [
+        "guard"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "enter": 8,
+        "idle": 106,
+        "guard": 9
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 123,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "live_attack": {
+      "name": "Đánh thường qua nút trong game",
+      "gifFrames": 102,
+      "expected": [
+        "attack"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 124,
+        "hurt": 23,
+        "debuff": 3,
+        "attack": 16
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_closed",
+          "mouth_open"
+        ],
+        [
+          "eyes_open",
+          "mouth_closed"
+        ],
+        [
+          "eyes_open",
+          "mouth_open"
+        ]
+      ],
+      "frames": 166,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "live_skill": {
+      "name": "Thi triển qua nút trong game",
+      "gifFrames": 45,
+      "expected": [
+        "g_shoot"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 39,
+        "charge_up": 13,
+        "g_shoot": 24
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 76,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "idle": {
+      "name": "Chờ lượt",
+      "gifFrames": 18,
+      "expected": [
+        "idle"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 54
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ]
+      ],
+      "frames": 54,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "enter": {
+      "name": "Vào trận",
+      "gifFrames": 21,
+      "expected": [
+        "enter"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 35,
+        "enter": 28
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 63,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "attack": {
+      "name": "Đánh thường",
+      "gifFrames": 30,
+      "expected": [
+        "attack"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 49,
+        "attack": 41
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_closed",
+          "mouth_open"
+        ],
+        [
+          "eyes_open",
+          "mouth_closed"
+        ],
+        [
+          "eyes_open",
+          "mouth_open"
+        ]
+      ],
+      "frames": 90,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "guard": {
+      "name": "Phòng thủ",
+      "gifFrames": 17,
+      "expected": [
+        "guard"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 27,
+        "guard": 24
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 51,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "cast": {
+      "name": "Thi triển phép",
+      "gifFrames": 39,
+      "expected": [
+        "charge_up",
+        "cast"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 18,
+        "charge_up": 9,
+        "cast": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_closed",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_closed"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 117,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "support": {
+      "name": "Dùng vật phẩm hỗ trợ",
+      "gifFrames": 30,
+      "expected": [
+        "support"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 47,
+        "support": 43
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 90,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "dodge": {
+      "name": "Né đòn",
+      "gifFrames": 19,
+      "expected": [
+        "dodge"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 29,
+        "dodge": 28
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 57,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "hurt": {
+      "name": "Trúng đòn",
+      "gifFrames": 19,
+      "expected": [
+        "hurt"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 26,
+        "hurt": 31
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ],
+        [
+          "eyes_wince",
+          "mouth_grit"
+        ]
+      ],
+      "frames": 57,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "hurt_heavy": {
+      "name": "Trúng đòn mạnh",
+      "gifFrames": 21,
+      "expected": [
+        "hurt_heavy"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 21,
+        "hurt_heavy": 42
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ],
+        [
+          "eyes_wince",
+          "mouth_grit"
+        ]
+      ],
+      "frames": 63,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "hurt_crit": {
+      "name": "Trúng chí mạng",
+      "gifFrames": 22,
+      "expected": [
+        "hurt_crit"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 20,
+        "hurt_crit": 46
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ],
+        [
+          "eyes_wince",
+          "mouth_grit"
+        ]
+      ],
+      "frames": 66,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "ko": {
+      "name": "Gục",
+      "gifFrames": 31,
+      "expected": [
+        "ko"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 8,
+        "hurt": 7,
+        "ko": 78
+      },
+      "faces": [
+        [
+          "eyes_down",
+          "mouth_grit"
+        ],
+        [
+          "eyes_down",
+          "mouth_tense"
+        ],
+        [
+          "eyes_wince",
+          "mouth_grit"
+        ]
+      ],
+      "frames": 93,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "revive": {
+      "name": "Hồi sinh",
+      "gifFrames": 48,
+      "expected": [
+        "revive"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 42,
+        "hurt": 7,
+        "ko": 56,
+        "revive": 39
+      },
+      "faces": [
+        [
+          "eyes_down",
+          "mouth_tense"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ],
+        [
+          "eyes_open",
+          "mouth_closed"
+        ],
+        [
+          "eyes_open",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 144,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "heal": {
+      "name": "Nhận hồi máu",
+      "gifFrames": 20,
+      "expected": [
+        "heal"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 28,
+        "heal": 32
+      },
+      "faces": [
+        [
+          "eyes_down",
+          "mouth_tense"
+        ],
+        [
+          "eyes_open",
+          "mouth_closed"
+        ],
+        [
+          "eyes_open",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 60,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "buff": {
+      "name": "Nhận cường hóa",
+      "gifFrames": 19,
+      "expected": [
+        "buff"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 7,
+        "support": 21,
+        "buff": 29
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ],
+        [
+          "eyes_open",
+          "mouth_closed"
+        ]
+      ],
+      "frames": 57,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "debuff": {
+      "name": "Chịu suy yếu",
+      "gifFrames": 20,
+      "expected": [
+        "debuff"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 23,
+        "debuff": 37
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ],
+        [
+          "eyes_wince",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 60,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "cleanse": {
+      "name": "Được giải hiệu ứng",
+      "gifFrames": 18,
+      "expected": [
+        "cleanse"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 23,
+        "cleanse": 31
+      },
+      "faces": [
+        [
+          "eyes_open",
+          "mouth_closed"
+        ],
+        [
+          "eyes_open",
+          "mouth_tense"
+        ],
+        [
+          "eyes_wince",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 54,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "resist": {
+      "name": "Kháng hiệu ứng",
+      "gifFrames": 18,
+      "expected": [
+        "resist"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 23,
+        "resist": 31
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 54,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "stunned": {
+      "name": "Choáng",
+      "gifFrames": 17,
+      "expected": [
+        "stunned"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 9,
+        "stunned": 42
+      },
+      "faces": [
+        [
+          "eyes_down",
+          "mouth_tense"
+        ],
+        [
+          "eyes_wince",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 51,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "frozen": {
+      "name": "Đóng băng",
+      "gifFrames": 17,
+      "expected": [
+        "frozen"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 15,
+        "frozen": 36
+      },
+      "faces": [
+        [
+          "eyes_wince",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 51,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "victory": {
+      "name": "Chiến thắng",
+      "gifFrames": 30,
+      "expected": [
+        "victory"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "victory": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_closed",
+          "mouth_open"
+        ],
+        [
+          "eyes_open",
+          "mouth_closed"
+        ],
+        [
+          "eyes_open",
+          "mouth_open"
+        ]
+      ],
+      "frames": 90,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "ultimate": {
+      "name": "Tuyệt kỹ",
+      "gifFrames": 45,
+      "expected": [
+        "charge_up",
+        "ultimate"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 6,
+        "charge_up": 38,
+        "ultimate": 91
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_closed",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 135,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_shoot": {
+      "name": "Phóng phép",
+      "gifFrames": 43,
+      "expected": [
+        "g_shoot"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 30,
+        "charge_up": 34,
+        "g_shoot": 65
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_charge": {
+      "name": "Đột kích",
+      "gifFrames": 43,
+      "expected": [
+        "g_charge"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 5,
+        "charge_up": 34,
+        "g_charge": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_lash": {
+      "name": "Quét",
+      "gifFrames": 43,
+      "expected": [
+        "g_lash"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 5,
+        "charge_up": 34,
+        "g_lash": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_roar": {
+      "name": "Gầm",
+      "gifFrames": 43,
+      "expected": [
+        "g_roar"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 5,
+        "charge_up": 34,
+        "g_roar": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_slam": {
+      "name": "Đập",
+      "gifFrames": 43,
+      "expected": [
+        "g_slam"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 5,
+        "charge_up": 34,
+        "g_slam": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_summon_ground": {
+      "name": "Gọi phép từ đất",
+      "gifFrames": 43,
+      "expected": [
+        "g_summon_ground"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 5,
+        "charge_up": 34,
+        "g_summon_ground": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_summon_sky": {
+      "name": "Gọi phép từ trời",
+      "gifFrames": 43,
+      "expected": [
+        "g_summon_sky"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 6,
+        "charge_up": 34,
+        "g_summon_sky": 89
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_channel": {
+      "name": "Dẫn phép",
+      "gifFrames": 43,
+      "expected": [
+        "g_channel"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 5,
+        "charge_up": 34,
+        "g_channel": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_closed",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "g_brace": {
+      "name": "Chống đỡ",
+      "gifFrames": 43,
+      "expected": [
+        "g_brace"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 5,
+        "charge_up": 34,
+        "g_brace": 90
+      },
+      "faces": [
+        [
+          "",
+          ""
+        ],
+        [
+          "eyes_focus",
+          "mouth_grit"
+        ],
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 129,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    },
+    "flee": {
+      "name": "Rút lui",
+      "gifFrames": 22,
+      "expected": [
+        "flee"
+      ],
+      "missing": [],
+      "clipSamples": {
+        "idle": 4,
+        "flee": 11
+      },
+      "faces": [
+        [
+          "eyes_focus",
+          "mouth_tense"
+        ]
+      ],
+      "frames": 15,
+      "holes": 0,
+      "withHoles": [],
+      "disconnectedFrames": 0,
+      "clippedFrames": 0
+    }
+  }
+}

@@ -122,9 +122,11 @@ function draftBeats(events: readonly BattleEvent[], battle: BattleState): Draft[
         break;
       }
       case 'guard':
+        d.actor ??= e.actor;
         d.pose = 'guard';
         break;
       case 'skip':
+        d.actor ??= e.actor;
         d.pose = 'stunned';
         break;
       case 'damage':
@@ -140,9 +142,11 @@ function draftBeats(events: readonly BattleEvent[], battle: BattleState): Draft[
         break;
     }
     // An item works like a support skill: no `use` event, but it heals or changes a status from the actor.
-    if (d.pose === null && (e.type === 'heal' || e.type === 'status') && d.actor !== null && e.actor === d.actor) {
+    if (d.pose === null && (e.type === 'heal' || e.type === 'status') && (d.actor === null || e.actor === d.actor)) {
+      d.actor = e.actor;
       d.pose = 'support';
       d.delivery = 'aura';
+      aim(d, e.target);
     }
   });
   return out;

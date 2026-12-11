@@ -18,6 +18,7 @@ import { WEATHER_VALUES } from '../systems/weather/weather';
 import { FX_TEXTURE_KEYS, ensureFxTextures } from '../ui/world/fxTextures';
 import type { FarmView } from '../areas/farm/scene/farmView';
 import { fxStats } from './devFxStats';
+import { cutoutFarmWalk, cutoutFps, cutoutLoadProbe, cutoutSamples } from './devCutout';
 
 export interface FxParams {
   weather: string | null;
@@ -159,6 +160,7 @@ function attachHook(c: FxContext) {
   }
   let frozen = false;
   let virtual = 0;
+  let readLoadProbe: ReturnType<typeof cutoutLoadProbe> | undefined;
   const hook = {
     freeze() {
       if (frozen) return;
@@ -173,6 +175,8 @@ function attachHook(c: FxContext) {
       const dt = 1000 / 60;
       for (let left = ms; left > 0; left -= dt) {
         virtual += dt;
+        const replay = game.scene.getScene('adventure-battle')?.data?.get('cutoutReplay') as { now: number } | undefined;
+        if (replay) replay.now += dt;
         game.step(virtual, dt);
       }
       for (const a of document.getAnimations()) {
@@ -188,6 +192,18 @@ function attachHook(c: FxContext) {
     },
     stats: () => fxStats(game),
     textures: () => textureSheet(game),
+    cutoutWalk: (slot: number, distance: number, start?: { x: number; y: number }) => cutoutFarmWalk(game, slot, distance, start),
+    cutoutSamples: (masks = false, id?: string) => cutoutSamples(game, masks, id),
+    cutoutBattle: () => game.scene.getScenes(true).find((s) => s.data.get('cutoutBattle'))?.data.get('cutoutBattle'),
+    cutoutArmImpact: (actor: string) => game.scene.getScene('adventure-battle').data.set('cutoutImpactActor', actor),
+    cutoutExactImpact: () => game.scene.getScene('adventure-battle').data.get('cutoutExactImpact'),
+    cutoutReplay: (replay: { step: { at: number }; from: number; id: string; statuses?: string[] } | null) => {
+      const now = performance.now();
+      if (replay) replay.step.at = now - replay.from;
+      game.scene.getScene('adventure-battle').data.set('cutoutReplay', replay ? { ...replay, now } : null);
+    },
+    cutoutFps: (ms: number, raw = false) => cutoutFps(game, ms, raw),
+    cutoutLoadProbe: (art?: string) => art ? void (readLoadProbe = cutoutLoadProbe(game, art)) : readLoadProbe?.(),
     /** `burst:<fxId>` on pig #i (i < 0: the top of the scene, as LEVEL_UP), `vfx:<fxId>[@at]`, `upgrade:garden|cloud` (tier i), `secret`: through the same entry points the director uses. */
     play(kind: string, i = 0) {
       const [what, arg = ''] = kind.split(':');

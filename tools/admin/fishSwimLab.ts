@@ -10,6 +10,7 @@ import { choreographyFor, sampleTake, type Clip } from './fishSwimChoreography';
 import { LAB_SCALE, LAB_SEED, REPRESENTATIVES, TrialBody } from './fishSwimTrial';
 import { PADDLE_DURATION, paddlePitch, paddleThrustProgress, TURTLE_ART } from '../../src/areas/aquarium/scene/turtlePaddleMotion';
 import { TurtlePaddleRig } from '../../src/areas/aquarium/scene/turtlePaddleRig';
+import { TURTLE_PADDLE_ART } from '../../src/areas/aquarium/logic/art';
 import './fishSwimLab.css';
 
 const WIDTH = 840;
@@ -49,12 +50,13 @@ class FishSwimLabScene extends Phaser.Scene {
   comparePaddle = false;
   onPaddlePhase = (_phase: string) => {};
 
-  constructor(private readonly roster: readonly LabSpecies[], private readonly onReady: (loaded: LabSpecies[]) => void) {
+  constructor(private readonly roster: readonly LabSpecies[], private readonly paddleUrl: string | undefined, private readonly onReady: (loaded: LabSpecies[]) => void) {
     super('fish-swim-lab');
   }
 
   preload() {
     for (const species of this.roster) this.load.image(species.art, species.url);
+    if (this.paddleUrl) this.load.image(TURTLE_PADDLE_ART, this.paddleUrl);
   }
 
   create() {
@@ -63,7 +65,7 @@ class FishSwimLabScene extends Phaser.Scene {
 
   select(species: LabSpecies) {
     this.selected = species;
-    this.comparePaddle = species.art === TURTLE_ART;
+    this.comparePaddle = species.art === TURTLE_ART && this.textures.exists(TURTLE_PADDLE_ART);
     this.restartClip();
   }
 
@@ -84,7 +86,7 @@ class FishSwimLabScene extends Phaser.Scene {
     if (this.comparePaddle) {
       this.paddleLooped = false;
       this.articulated = new FishArticulation(this, species.art, 'turtle');
-      this.paddle = new TurtlePaddleRig(this, species.art);
+      this.paddle = new TurtlePaddleRig(this);
       this.drawPaddle();
       return;
     }
@@ -205,7 +207,8 @@ export async function renderFishSwimLab(root: HTMLElement, preset: string | null
       status.textContent = 'Không tìm thấy ảnh production chưa có khung bơi riêng.';
       return;
     }
-    const scene = new FishSwimLabScene(roster, (loaded) => {
+    const paddleAsset = props.find(({ id }) => id === TURTLE_PADDLE_ART)?.asset;
+    const scene = new FishSwimLabScene(roster, paddleAsset && `/assets/${paddleAsset}`, (loaded) => {
       if (!stage.isConnected) return;
       if (!loaded.length) {
         status.textContent = 'Không tải được ảnh sinh vật từ manifest.';
@@ -216,11 +219,11 @@ export async function renderFishSwimLab(root: HTMLElement, preset: string | null
       if (preset && loaded.some(({ id }) => id === preset)) picker.value = preset;
       picker.disabled = false;
       const refreshMode = (species: LabSpecies) => {
-        paddle.hidden = species.art !== TURTLE_ART;
+        paddle.hidden = species.art !== TURTLE_ART || !scene.textures.exists(TURTLE_PADDLE_ART);
         paddle.setAttribute('aria-pressed', String(scene.comparePaddle));
         for (const button of clips) button.hidden = scene.comparePaddle;
         left.textContent = scene.comparePaddle ? 'Bản thử uốn lưới' : 'Đang dùng trong game';
-        right.textContent = scene.comparePaddle ? 'Rig tách lớp' : 'Bản thử theo loài';
+        right.textContent = scene.comparePaddle ? 'Chuyển động trong game' : 'Bản thử theo loài';
         focus.textContent = scene.comparePaddle ? 'Cùng đường bơi và tốc độ. Quan sát điểm gập ở gốc chân và dáng lúc lướt.' : species.note;
         status.textContent = scene.comparePaddle ? paddlePhase(0) : CLIPS[scene.clip].note;
         stage.setAttribute('aria-label', `So sánh hai kiểu chuyển động của ${species.label}`);
@@ -234,7 +237,7 @@ export async function renderFishSwimLab(root: HTMLElement, preset: string | null
       scene.onPaddlePhase = (phase) => { if (status.textContent !== phase) status.textContent = phase; };
       paddle.addEventListener('click', () => {
         const species = loaded[picker.selectedIndex];
-        if (species?.art !== TURTLE_ART) return;
+        if (species?.art !== TURTLE_ART || !scene.textures.exists(TURTLE_PADDLE_ART)) return;
         scene.comparePaddle = !scene.comparePaddle;
         scene.restartClip();
         refreshMode(species);

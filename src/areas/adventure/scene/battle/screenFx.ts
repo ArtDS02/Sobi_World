@@ -39,6 +39,7 @@ export class ScreenFx {
   constructor(
     private readonly scene: Phaser.Scene,
     private readonly hold: (ms: number) => void,
+    private readonly now: () => number = () => performance.now(),
   ) {
     this.bars = { from: 0, to: 0, start: 0, ms: 1, cur: 0 };
     this.top = scene.add.rectangle(0, 0, 10, 0, 0x000000, 1).setOrigin(0, 0).setDepth(CINEMATIC_DEPTH).setVisible(false);
@@ -52,23 +53,23 @@ export class ScreenFx {
   }
 
   /** The stage runs at `scale` of its speed, easing back to normal over `ms`. */
-  slowMo(scale: number, ms: number, now = performance.now()) {
+  slowMo(scale: number, ms: number, now = this.now()) {
     this.slow = { start: now, ms: Math.max(1, ms), scale: Math.min(1, Math.max(0.1, scale)) };
   }
 
   /** A shake of `amount` px along `dir` (a unit vector; default: sideways) that dies away exponentially over `ms`. */
-  shake(amount: number, ms: number, dir: readonly [number, number] = [1, 0.4], now = performance.now()) {
+  shake(amount: number, ms: number, dir: readonly [number, number] = [1, 0.4], now = this.now()) {
     const len = Math.hypot(dir[0], dir[1]) || 1;
     this.shakes.push({ start: now, ms: Math.max(1, ms), amount, dx: dir[0] / len, dy: dir[1] / len });
   }
 
   /** Two black bars close in (on) or open (off) over `ms`. */
-  letterbox(on: boolean, ms: number, now = performance.now()) {
+  letterbox(on: boolean, ms: number, now = this.now()) {
     this.bars = { from: this.bars.cur, to: on ? 1 : 0, start: now, ms: Math.max(1, ms), cur: this.bars.cur };
   }
 
   /** The screen edges darken in `color` and fade out over `ms`. */
-  vignette(color: number, alpha: number, ms: number, now = performance.now()) {
+  vignette(color: number, alpha: number, ms: number, now = this.now()) {
     this.vig.setTint(color);
     this.vigState = { start: now, ms: Math.max(1, ms), alpha };
   }

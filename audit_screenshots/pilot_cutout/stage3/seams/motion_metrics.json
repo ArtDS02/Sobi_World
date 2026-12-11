@@ -1,0 +1,85 @@
+{
+  "capturedInElectron": true,
+  "captures": {
+    "farm-after": {
+      "errors": [],
+      "records": {
+        "farm_many": 78,
+        "farm_walk": 40
+      },
+      "fps": {
+        "fps": 59.98447166006455,
+        "frames": 480,
+        "ms": 7985.400000095367,
+        "p95FrameMs": 19.100000381469727,
+        "renderer": 2
+      },
+      "visibleCutouts": 20,
+      "gpu": {
+        "devices": [
+          {
+            "active": false,
+            "deviceId": 9604,
+            "deviceString": "NVIDIA GeForce RTX 3050",
+            "driverVersion": "32.0.16.1088",
+            "gpuPreference": 0,
+            "revision": 161,
+            "subSysId": -2128538526,
+            "vendorId": 4318
+          },
+          {
+            "active": false,
+            "deviceId": 140,
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVersion": "10.0.19041.5794",
+            "gpuPreference": 0,
+            "revision": 0,
+            "subSysId": 0,
+            "vendorId": 5140
+          }
+        ],
+        "feature": "enabled",
+        "electron": "44.5.1"
+      }
+    },
+    "walk-after": {
+      "errors": [],
+      "records": {
+        "farm_walk": 40
+      }
+    },
+    "combat-after": {
+      "errors": [],
+      "records": {
+        "battle_attack": 93,
+        "battle_hurt": 103
+      }
+    }
+  },
+  "farmFeet": {
+    "maxDriftPx": 6.7e-05,
+    "stances": 37,
+    "measured": 70
+  },
+  "farmSilhouette": {
+    "frames": 120,
+    "holes": 0,
+    "withHoles": [],
+    "disconnectedFrames": 0,
+    "clippedFrames": 0
+  },
+  "battle_attackSilhouette": {
+    "frames": 71,
+    "holes": 0,
+    "withHoles": [],
+    "disconnectedFrames": 0,
+    "clippedFrames": 0
+  },
+  "battle_hurtSilhouette": {
+    "frames": 77,
+    "holes": 0,
+    "withHoles": [],
+    "disconnectedFrames": 0,
+    "clippedFrames": 0
+  }
+}

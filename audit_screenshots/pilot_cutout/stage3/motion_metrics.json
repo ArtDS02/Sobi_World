@@ -1,0 +1,184 @@
+{
+  "capturedInElectron": true,
+  "captures": {
+    "farm-after": {
+      "errors": [],
+      "records": {
+        "farm_many": 79,
+        "farm_walk": 40
+      },
+      "fps": {
+        "fps": 59.99423854983298,
+        "frames": 480,
+        "ms": 7984.099999904633,
+        "p95FrameMs": 19.09999990463257,
+        "renderer": 2
+      },
+      "visibleCutouts": 20,
+      "gpu": {
+        "devices": [
+          {
+            "active": false,
+            "deviceId": 9604,
+            "deviceString": "NVIDIA GeForce RTX 3050",
+            "driverVersion": "32.0.16.1088",
+            "gpuPreference": 0,
+            "revision": 161,
+            "subSysId": -2128538526,
+            "vendorId": 4318
+          },
+          {
+            "active": false,
+            "deviceId": 140,
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVersion": "10.0.19041.5794",
+            "gpuPreference": 0,
+            "revision": 0,
+            "subSysId": 0,
+            "vendorId": 5140
+          }
+        ],
+        "feature": "enabled",
+        "electron": "44.5.1"
+      }
+    },
+    "farm-before": {
+      "errors": [],
+      "records": {
+        "farm_walk": 40
+      },
+      "fps": {
+        "fps": 59.98071601125481,
+        "frames": 480,
+        "ms": 7985.900000095367,
+        "p95FrameMs": 17.90000009536743,
+        "renderer": 2
+      },
+      "visibleCutouts": 0,
+      "gpu": {
+        "devices": [
+          {
+            "active": false,
+            "deviceId": 9604,
+            "deviceString": "NVIDIA GeForce RTX 3050",
+            "driverVersion": "32.0.16.1088",
+            "gpuPreference": 0,
+            "revision": 161,
+            "subSysId": -2128538526,
+            "vendorId": 4318
+          },
+          {
+            "active": false,
+            "deviceId": 140,
+            "deviceString": "Microsoft Basic Render Driver",
+            "driverVersion": "10.0.19041.5794",
+            "gpuPreference": 0,
+            "revision": 0,
+            "subSysId": 0,
+            "vendorId": 5140
+          }
+        ],
+        "feature": "enabled",
+        "electron": "44.5.1"
+      }
+    },
+    "walk-after": {
+      "errors": [],
+      "records": {
+        "farm_walk": 40
+      }
+    },
+    "walk-before": {
+      "errors": [],
+      "records": {
+        "farm_walk": 40
+      }
+    },
+    "classic-after": {
+      "errors": [],
+      "records": {
+        "adventure_follow": 40
+      }
+    },
+    "diorama-after": {
+      "errors": [],
+      "records": {
+        "adventure_follow": 48
+      }
+    },
+    "combat-after": {
+      "errors": [],
+      "records": {
+        "battle_attack": 104,
+        "battle_hurt": 111
+      }
+    },
+    "combat-before": {
+      "errors": [],
+      "records": {
+        "battle_attack": 90,
+        "battle_hurt": 109
+      }
+    }
+  },
+  "farmFeet": {
+    "maxDriftPx": 7.4e-05,
+    "stances": 22,
+    "measured": 84
+  },
+  "farmSilhouette": {
+    "frames": 120,
+    "holes": 3,
+    "withHoles": [
+      {
+        "frame": 0,
+        "empty": false,
+        "holes": 1,
+        "holePixels": 1
+      },
+      {
+        "frame": 81,
+        "empty": false,
+        "holes": 1,
+        "holePixels": 2
+      },
+      {
+        "frame": 82,
+        "empty": false,
+        "holes": 1,
+        "holePixels": 2
+      }
+    ]
+  },
+  "battle_attackSilhouette": {
+    "frames": 66,
+    "holes": 1,
+    "withHoles": [
+      {
+        "frame": 13,
+        "empty": false,
+        "holes": 1,
+        "holePixels": 1
+      }
+    ]
+  },
+  "battle_hurtSilhouette": {
+    "frames": 72,
+    "holes": 0,
+    "withHoles": []
+  },
+  "impactComparison": {
+    "before": {
+      "t": 330,
+      "release": 220,
+      "impact": 330,
+      "end": 650
+    },
+    "after": {
+      "t": 330,
+      "release": 220,
+      "impact": 330,
+      "end": 650
+    }
+  }
+}

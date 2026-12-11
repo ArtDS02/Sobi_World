@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="308" height="209" viewBox="36 346 616 418">
+<defs>
+  <radialGradient id="coat" cx=".31" cy=".21" r=".88">
+    <stop stop-color="#FEDAC6"/>
+    <stop offset=".46" stop-color="#FEAC9C"/>
+    <stop offset=".78" stop-color="#FA8F8B"/>
+    <stop offset="1" stop-color="#D85D60"/>
+  </radialGradient>
+  <linearGradient id="bronze" x1=".12" y1=".14" x2=".79" y2=".94">
+    <stop stop-color="#A95936"/>
+    <stop offset=".34" stop-color="#DF864D"/>
+    <stop offset=".62" stop-color="#D17B45"/>
+    <stop offset="1" stop-color="#7B3D24"/>
+  </linearGradient>
+  <linearGradient id="chest" x1=".16" y1=".24" x2=".74" y2=".9">
+    <stop stop-color="#E5E7E6"/>
+    <stop offset=".45" stop-color="#B3BDC6"/>
+    <stop offset=".76" stop-color="#929BA9"/>
+    <stop offset="1" stop-color="#778091"/>
+  </linearGradient>
+  <linearGradient id="armor-shadow" x1=".38" y1=".12" x2=".58" y2=".79">
+    <stop stop-color="#525A70" stop-opacity=".47"/>
+    <stop offset="1" stop-color="#525A70" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="hip-light" cx=".29" cy=".21" r=".78">
+    <stop stop-color="#FFF4D9" stop-opacity=".87"/>
+    <stop offset="1" stop-color="#FFF4D9" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="coat-edge" x1=".10" y1=".12" x2=".80" y2=".90">
+    <stop stop-color="#D68D7B"/><stop offset="1" stop-color="#AC5258"/>
+  </linearGradient>
+  <linearGradient id="belt-edge" x1=".10" y1=".12" x2=".80" y2=".90">
+    <stop stop-color="#B67042"/><stop offset="1" stop-color="#85482C"/>
+  </linearGradient>
+  <linearGradient id="chest-edge" x1=".10" y1=".12" x2=".80" y2=".90">
+    <stop stop-color="#A3AFB8"/><stop offset="1" stop-color="#626E83"/>
+  </linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path fill="url(#coat)" stroke="url(#coat-edge)" stroke-width="5" d="M87 663C49 624 41 569 56 511 72 446 114 392 186 373 239 356 314 362 376 387 429 407 472 453 488 499 511 561 498 634 457 684 421 733 353 755 280 742 229 733 193 705 154 705 126 706 102 686 87 663Z"/>
+  <path fill="#BC454A" opacity=".17" d="M66 605C88 653 112 671 154 673 201 677 235 705 283 716 361 735 434 706 476 662 443 721 364 754 283 738 225 728 193 701 154 702 123 702 80 660 66 605Z"/>
+  <path fill="url(#hip-light)" d="M120 475C137 435 164 416 190 411 221 405 205 441 178 458 148 476 134 490 120 475Z"/>
+  <path d="M65 538C79 468 132 406 198 387 222 380 249 378 269 381" fill="none" stroke="#FFF2DE" stroke-opacity=".79" stroke-width="6"/>
+  <path fill="url(#bronze)" stroke="url(#belt-edge)" stroke-width="4.5" d="M270 412C239 445 219 516 223 577 227 653 256 715 301 743 321 753 345 753 364 743L345 708C292 683 269 632 266 566 263 513 278 466 307 434Z"/>
+  <path fill="none" stroke="#F6AD67" stroke-opacity=".52" stroke-width="6" d="M258 450C236 491 232 538 233 563 235 632 260 692 297 720"/>
+  <path fill="url(#chest)" stroke="url(#chest-edge)" stroke-width="5" d="M307 416C350 393 394 411 460 439 539 455 617 494 634 549 655 612 608 688 548 722 501 748 405 760 344 744 293 729 267 632 263 564 260 510 275 456 307 416Z"/>
+  <path fill="url(#armor-shadow)" d="M272 511C290 477 296 448 315 430 350 411 400 427 452 449 519 466 597 498 622 539 603 589 543 614 493 609 405 599 346 576 272 511Z"/>
+  <path fill="none" stroke="#EEF1EC" stroke-opacity=".82" stroke-width="7" d="M550 568C548 638 519 702 474 732"/>
+  <path fill="none" stroke="#F4F1E9" stroke-opacity=".56" stroke-width="6" d="M278 536C273 598 296 685 325 717"/>
+</g>
+</svg>

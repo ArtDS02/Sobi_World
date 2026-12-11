@@ -27,6 +27,7 @@ import { GiftBoxes } from '../prefabs/GiftBoxes';
 import { Nameplates } from '../prefabs/Nameplates';
 import { addContactShadow, addHover, addShadow, Badge } from '../prefabs/ObjectDecor';
 import type { PigEnv } from '../prefabs/pigEnv';
+import { KNIGHT_ATLAS } from '../../../../ui/cutout/assets';
 import { PigSprite } from '../prefabs/PigSprite';
 import { giftSpot, type Rect } from '../view/giftPlacement';
 import { pigView, type FarmLayout } from '../view/pigView';
@@ -74,6 +75,7 @@ export class MainFarmScene extends Phaser.Scene {
     this.layout = visibleLayout(FARM_LAYOUT);
     this.art = new PigArt(this, this.deps.assets, () => this.bridge.refresh());
     this.pigEnv = {
+      cutoutUrl: this.deps.assets.url(KNIGHT_ATLAS),
       layout: this.layout,
       troughX: () => this.trough?.x ?? null,
       reduceMotion: () => this.deps.store.getSnapshot().save?.settings.reduceMotion ?? false,
@@ -227,6 +229,7 @@ export class MainFarmScene extends Phaser.Scene {
     this.season.tick(time);
     this.life.update(delta);
     spreadCrowd(this.pigs, delta);
+    for (const pig of this.pigs.values()) pig.updateCutout(delta);
     this.plates.update((id) => this.pigs.get(id)?.plateAnchor() ?? null);
   }
 

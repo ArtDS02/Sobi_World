@@ -5,11 +5,15 @@ import * as THREE from 'three';
 import { SPRITE, cardOf, type ArtFn } from './artKit';
 import { TILT, cardSprite, setSprite, withXray, type CardUniforms } from './cards';
 import { AO_OPACITY, AO_RADIUS, litSprite } from './spriteLight';
-import type { Card } from './textures';
+import { texture, type Card } from './textures';
+import { activeCutout, cutoutBitmap, CUTOUT_CANVAS, CUTOUT_HEIGHT, KNIGHT_ATLAS } from '../../../../ui/cutout/assets';
+import { CutoutCanvas, CUTOUT_BASELINE } from '../../../../ui/cutout/canvas';
+import { PARTY_TILES } from '../../logic/foeSizes';
+import { CutoutMotion } from '../../../../systems/cutout/motion';
 
 export type Face = 'up' | 'down' | 'left' | 'right';
 const FACES: Face[] = ['up', 'down', 'left', 'right'];
-const FRAMES = ['idle', 'walk1', 'walk2'] as const;import { PARTY_TILES } from '../../logic/foeSizes';
+const FRAMES = ['idle', 'walk1', 'walk2'] as const;
 
 const CYCLE = ['walk1', 'idle', 'walk2', 'idle'] as const;
 const LEADER_H = PARTY_TILES.leader;
@@ -24,6 +28,7 @@ export interface PartyPose {
   leader: { x: number; y: number; face: Face; moving: boolean };
   /** Share of full walking speed, 0–1 (the walking cycle runs faster with it). */
   share: number;
+  animate?: boolean;
   /** The companions' feet in order, game px. */
   followers: readonly { x: number; y: number }[];
 }
@@ -36,6 +41,11 @@ export class Party {
   private shadows: THREE.Mesh[] = [];
   private readonly leaderCards = new Map<string, Card>();
   private followerCards: Card[] = [];
+  private cutouts = new Map<number, {
+    motion: CutoutMotion; surface: CutoutCanvas; card: Card;
+    last?: { x: number; y: number }; left: boolean;
+  }>();
+  private down: readonly boolean[] = [];
   private readonly shadowMat: THREE.MeshBasicMaterial;
   /** How far each companion's drawn place is moved sideways (tiles), eased, so a straight trail up or down does not stack them. */
   private spread: number[] = [];
@@ -64,7 +74,22 @@ export class Party {
       if (idle && walk && (idle.tex.image as HTMLCanvasElement).width > (walk.tex.image as HTMLCanvasElement).width * 2) this.leaderCards.set(`${f}_idle`, walk);
     }
     const first = this.leaderCards.get('down_idle');
-    this.followerCards = (await Promise.all(followerArts.map((id) => cardOf(art, id, true, undefined, SPRITE)))).filter((c): c is Card => !!c);
+    this.dispose();
+    const atlasUrl = art(KNIGHT_ATLAS);
+    if (atlasUrl && followerArts.some((id) => activeCutout(id))) {
+      const atlas = await cutoutBitmap(atlasUrl).catch(() => null);
+      if (atlas) followerArts.forEach((id, i) => {
+        const rig = activeCutout(id);
+        if (!rig) return;
+        const surface = new CutoutCanvas(rig, atlas);
+        surface.draw({ pose: new Map(), files: new Map() });
+        const tex = texture(surface.canvas);
+        tex.generateMipmaps = false;
+        tex.minFilter = THREE.LinearFilter;
+        this.cutouts.set(i, { motion: new CutoutMotion(rig, i), surface, card: { tex, aspect: 1 }, left: false });
+      });
+    }
+    this.followerCards = (await Promise.all(followerArts.map((id, i) => this.cutouts.get(i)?.card ?? cardOf(art, id, true, undefined, SPRITE)))).filter((c): c is Card => !!c);
     this.leader = first ? withXray(cardSprite(first, this.u, { sway: 0, tilt: TILT, near: LEADER_NEAR }), first, this.u, LEADER_NEAR) : null;
     this.followers = this.followerCards.map((c) => withXray(cardSprite(c, this.u, { sway: 0, tilt: TILT, near: FOLLOWER_NEAR }), c, this.u, FOLLOWER_NEAR));
     const bodies = [...(this.leader ? [this.leader] : []), ...this.followers];
@@ -87,7 +112,13 @@ export class Party {
 
   /** Greys the companions that are knocked out (same order as `setTeam`'s list; a picture that did not load keeps its place). */
   setDown(down: readonly boolean[]) {
+    this.down = down;
     this.followers.forEach((m, i) => (m.material as THREE.MeshLambertMaterial).color.setHex(down[i] ? 0x6a6a6a : 0xffffff));
+  }
+
+  dispose() {
+    for (const r of this.cutouts.values()) r.card.tex.dispose();
+    this.cutouts.clear();
   }
 
   /** World position of the leader's feet. */
@@ -115,7 +146,34 @@ export class Party {
       const side = this.sideOf(i, x, z, pose, free);
       this.spread[i] = (this.spread[i] ?? 0) + (side - (this.spread[i] ?? 0)) * (1 - Math.exp(-dtMs / 260));
       const sx = x + this.spread[i]!;
-      this.stand(m, this.shadows[i + 1]!, free(sx, z) ? sx : x, z, ground, hop, 1 + Math.sin(t * 2.2 + i) * 0.015);
+      const drawX = free(sx, z) ? sx : x;
+      const rig = this.cutouts.get(i);
+      if (rig) {
+        const screenX = drawX * this.tile;
+        const screenY = at.y;
+        const scale = FOLLOWER_H * this.tile / CUTOUT_HEIGHT;
+        const dx = rig.last ? screenX - rig.last.x : 0;
+        const dy = rig.last ? screenY - rig.last.y : 0;
+        const distance = Math.hypot(dx, dy);
+        const changed = Math.abs(dx) > 0.04 && (dx < 0) !== rig.left;
+        if (Math.abs(dx) > 0.04) rig.left = dx < 0;
+        const frame = rig.motion.update(pose.animate === false ? 0 : dtMs, {
+          gait: pose.animate !== false && distance > 0.015 && !this.down[i] ? 'walk' : 'idle',
+          distance: distance / scale, mirrored: rig.left, instant: pose.animate === false,
+          position: { x: screenX / scale, y: screenY / scale },
+          ground: changed ? undefined : { x: screenX, y: screenY, scale },
+          action: this.down[i] ? { id: 'ko', key: 'ko', timing: { t: 960 } } : undefined,
+        });
+        rig.last = { x: screenX, y: screenY };
+        rig.surface.draw(frame);
+        rig.card.tex.needsUpdate = true;
+        const height = FOLLOWER_H * CUTOUT_CANVAS / CUTOUT_HEIGHT;
+        setSprite(m, rig.card, height, rig.left);
+        this.stand(m, this.shadows[i + 1]!, drawX, z, ground, 0, 1);
+        m.position.y -= height * (1 - CUTOUT_BASELINE / CUTOUT_CANVAS);
+      } else {
+        this.stand(m, this.shadows[i + 1]!, drawX, z, ground, hop, 1 + Math.sin(t * 2.2 + i) * 0.015);
+      }
     });
   }
 

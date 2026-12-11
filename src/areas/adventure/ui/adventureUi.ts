@@ -19,6 +19,7 @@ import type { AdventureSceneState, SceneReport } from '../scene/sceneState';
 import { createAdventureDialogs } from './adventureDialogs';
 import type { BattleStageState } from '../scene/battle/BattleScene';
 import { playingStep, stepRemaining } from './battleFxView';
+import { battleDeparture } from './battleDeparture';
 import type { BattleSound, CueSound } from './battlePlan';
 import { measureStage } from './battleStageVm';
 import { choose } from './battleCommand';
@@ -90,6 +91,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
   let drawn = 0;
   let battleOn = false;
   const stageCache = { drawn: -1, size: '', at: 0, units: [] as BattleStageState['units'] };
+  const departure = battleDeparture();
   // A script may name any `adv_…` sound (decision 044); only the game's audio keys are played.
   const audioKeys = new Set<string>(AUDIO_KEYS);
   const stageSound = d.sound ? (key: CueSound) => audioKeys.has(key) && d.sound!(key as AdventureSound) : undefined;
@@ -132,6 +134,10 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     state,
     rerender: () => render(),
     dispatch: (run) => void dispatch(run),
+    fleeBattle: (run) => {
+      const units = battleOn && d.stage && !reduceNow() ? measureStage(main, stageCache, drawn, d.host) : [];
+      departure.start(units, () => dispatch(run));
+    },
     dispatchThen: (first, then) => void dispatch(first).then(() => dispatch(then)),
     give: d.give,
     openSheet: (key) => dialogs.openSheet(key),
@@ -151,6 +157,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     }
     const top = main.scrollTop;
     const run = adventureOf(w).run;
+    if (active && run?.phase !== 'battle' && departure.hold(render)) return;
     if (!run || run.phase !== 'battle') {
       state.aim = null;
       state.menu = null;
@@ -262,6 +269,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
       active = next;
       d.host.classList.toggle('is-active', next);
       if (!next) {
+        departure.clear();
         dialogs.close();
         state.auto = false;
       }
@@ -274,9 +282,10 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     battleStage: () => {
       if (!active) return null;
       const units = battleOn ? measureStage(main, stageCache, drawn, d.host) : [];
-      return { active: battleOn, units, step: playingStep(), reduce: reduceNow(), effects: world()?.settings.effects, sound: stageSound };
+      return departure.stage() ?? { active: battleOn, units, step: playingStep(), reduce: reduceNow(), effects: world()?.settings.effects, sound: stageSound };
     },
     dispose: () => {
+      departure.clear();
       off();
       offDrag();
       stop?.();

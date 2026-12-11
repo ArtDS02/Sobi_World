@@ -24,6 +24,7 @@ import type { MapRenderer } from './mapRenderer';
 import { RendererSwitch } from './rendererSwitch';
 import { playMapVfx } from './mapVfx';
 import type { AdventureSceneState, SceneReport } from './sceneState';
+import { KNIGHT_ATLAS } from '../../../ui/cutout/assets';
 import { Walker } from './walker';
 import { BattleAmbient, styleOfBackdrop } from './battleAmbient';
 
@@ -87,7 +88,7 @@ export class AdventureScene extends Phaser.Scene {
 
   create() {
     this.backdrop = this.add.image(ADVENTURE_DESIGN.width / 2, ADVENTURE_DESIGN.height / 2, FALLBACK_PROP_KEY).setDepth(-1000);
-    this.walker = new Walker(this);
+    this.walker = new Walker(this, this.deps.image?.(KNIGHT_ATLAS)?.url ?? null);
     this.ambient = new BattleAmbient(this, () => this.deps.mapLook?.().effects ?? 'full');
     this.mapRenderer = createRenderer(this, this.walker, this.deps);
     const onTexture = () => (this.texturesChanged = true);

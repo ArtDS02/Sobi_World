@@ -50,6 +50,7 @@ export interface ViewCtx {
   /** Draws the screens again (the local state changed). */
   rerender(): void;
   dispatch(run: AdventureRun): void;
+  fleeBattle?(run: AdventureRun): void;
   /** Runs `first`, then `then` (the summary's "take the reward"). */
   dispatchThen(first: AdventureRun, then: AdventureRun): void;
   give: (world: WorldSave, gift: CreatureGift, ctx: ActionContext) => GiftResult;

@@ -7,11 +7,28 @@
 // the frame that holds, a second strip bent the same way dissolves the next one in over it, and the coded bend is kept
 // small (DRAWN_BEND) since the drawings already move the tail. Holding still it shows its plain picture.
 import * as Phaser from 'phaser';
+import { SWIM_ATLASES, TURTLE_PADDLE_ART } from '../logic/art';
 import { bendAt, DRAWN_BEND, swimFrameAt, type BendMode } from './swimStyles';
 import { TURTLE_ART } from './turtlePaddleMotion';
 import { TurtlePaddleRig } from './turtlePaddleRig';
 
 const SEGMENTS = 14;
+const SWIM_GRID = { columns: 8, width: 192, height: 120 };
+
+function atlasFrame(textures: Phaser.Textures.TextureManager, key: string, count: number, cycle: number): string | undefined {
+  if (!textures.exists(key)) return;
+  const atlas = textures.get(key);
+  const { columns, width, height } = SWIM_GRID;
+  const rows = Math.ceil(count / columns);
+  if (!atlas.has(`swim-${count - 1}`)) {
+    const source = atlas.source[0];
+    if (source?.width !== columns * width || source.height !== rows * height) return;
+    for (let i = 0; i < count; i += 1) {
+      atlas.add(`swim-${i}`, 0, (i % columns) * width, Math.floor(i / columns) * height, width, height);
+    }
+  }
+  return `swim-${Math.floor(cycle * count)}`;
+}
 
 export class FishBody {
   readonly obj: Phaser.GameObjects.Rope | Phaser.GameObjects.Image;
@@ -38,7 +55,7 @@ export class FishBody {
     art = '',
   ) {
     this.key = key;
-    const bendable = scene.renderer.type === Phaser.WEBGL;
+    const bendable = !SWIM_ATLASES[art] && scene.renderer.type === Phaser.WEBGL;
     this.rope = bendable ? scene.add.rope(x, y, key) : null;
     this.obj = (this.rope ?? scene.add.image(x, y, key)).setDepth(depth);
     this.hit = scene.add.zone(x, y, 1, 1).setDepth(depth).setInteractive({ useHandCursor: true });
@@ -79,10 +96,10 @@ export class FishBody {
   }
 
   /** Puts a picture on the strip; re-measures only when its size changes. */
-  private show(key: string) {
-    if (this.obj.texture.key === key) return;
+  private show(key: string, frame?: string) {
+    if (this.obj.texture.key === key && (frame === undefined || this.obj.frame.name === frame)) return;
     const before = `${this.width}x${this.height}`;
-    this.obj.setTexture(key);
+    this.obj.setTexture(key, frame);
     const f = this.obj.frame;
     if (`${f.width}x${f.height}` !== before) this.measure();
     if (this.rope) this.rope.setColors(this.tint);
@@ -97,7 +114,7 @@ export class FishBody {
   }
 
   get usesPaddle() {
-    return this.art === TURTLE_ART && this.key === TURTLE_ART && this.width === 192 && this.height === 120;
+    return this.art === TURTLE_ART && this.key === TURTLE_ART && this.scene.textures.exists(TURTLE_PADDLE_ART);
   }
 
   /** Drawn size at the current scale. */
@@ -113,11 +130,11 @@ export class FishBody {
    * Places the fish: where, which way, tilt, size; `phase` and `bend` (0..1 of its height) shape the tail beat. `swim` false
    * (holding still) shows the plain picture even when the species has drawn frames.
    */
-  pose(x: number, y: number, flip: boolean, rotation: number, sx: number, sy: number, phase: number, bend: number, mode: BendMode = 'tail', swim = true, paddleTime?: number) {
+  pose(x: number, y: number, flip: boolean, rotation: number, sx: number, sy: number, phase: number, bend: number, mode: BendMode = 'tail', swim = true, paddleTime?: number, cycle?: number) {
     this.obj.setPosition(x, y).setRotation(rotation).setScale(sx, sy);
     if (paddleTime !== undefined && swim && this.usesPaddle) {
       if (!this.paddle) {
-        this.paddle = new TurtlePaddleRig(this.scene, this.key);
+        this.paddle = new TurtlePaddleRig(this.scene);
         this.paddle.root.setDepth(this.obj.depth);
         this.paddle.setTint(this.tint);
       }
@@ -134,7 +151,9 @@ export class FishBody {
     }
     const drawn = swim && this.frames.length === 3;
     const at = drawn ? swimFrameAt(phase) : null;
-    this.show(at ? this.frames[at.from]! : this.key);
+    const atlas = swim ? SWIM_ATLASES[this.art] : undefined;
+    const frame = atlas && cycle !== undefined ? atlasFrame(this.scene.textures, atlas.key, atlas.count, cycle) : undefined;
+    this.show(atlas && frame ? atlas.key : at ? this.frames[at.from]! : this.key, frame);
     if (drawn) bend *= DRAWN_BEND;
     if (this.rope) {
       this.rope.setFlipX(flip);

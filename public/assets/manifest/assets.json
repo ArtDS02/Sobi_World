@@ -2381,14 +2381,29 @@
       "asset": "props/fish_jellyfish.png"
     },
     {
+      "id": "fish_jellyfish_swim",
+      "status": "production",
+      "asset": "props/fish_jellyfish_swim.png"
+    },
+    {
       "id": "fish_octopus",
       "status": "production",
       "asset": "props/fish_octopus.png"
     },
     {
+      "id": "fish_octopus_swim",
+      "status": "production",
+      "asset": "props/fish_octopus_swim.png"
+    },
+    {
       "id": "fish_sea_turtle",
       "status": "production",
       "asset": "props/fish_sea_turtle.png"
+    },
+    {
+      "id": "fish_sea_turtle_paddle",
+      "status": "production",
+      "asset": "props/fish_sea_turtle_paddle.png"
     },
     {
       "id": "fish_manta",
@@ -6425,6 +6440,16 @@
       "id": "rig_pig_knight_mouth_smile",
       "status": "production",
       "asset": "props/rig/pig_knight/rig_pig_knight_mouth_smile.png"
+    },
+    {
+      "id": "rig_pig_knight_cutout",
+      "status": "production",
+      "asset": "props/rig/pig_knight/rig_pig_knight_cutout.png"
+    },
+    {
+      "id": "rig_pig_boar_cutout",
+      "status": "production",
+      "asset": "props/rig/pig_boar/rig_pig_boar_cutout.png"
     },
     {
       "id": "rig_pig_knight_skin",

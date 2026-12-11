@@ -12,7 +12,6 @@ import { stepScript, type Side } from './battleScript';
 import { CAST_BY_BODY, CAST_TRACKS, trackFor } from './castTracks';
 import { BODY, bodyOf, lookOf } from './motionProfiles';
 import { bump, clamp01, easeIn, easeInOut, easeOut, hash, idleLife, lerp, REACT_MS, type Pt } from './poseKit';
-
 /** How long after its release a cast keeps settling (ms). */
 const CAST_SETTLE_MS = 360;
 
@@ -34,6 +33,7 @@ export interface PoseAnchor {
   boss?: boolean;
   /** Drawn as a puppet (decision 050): its cast gestures are clips of its rig, not whole-body tracks. */
   rigged?: boolean;
+  cutout?: boolean;
 }
 
 /** A body at one moment: pushed (px), turned (deg), squashed, how bright (1 = as drawn), how grey and faded, its glow (0xRRGGBB). */
@@ -216,6 +216,7 @@ export function poseOf(id: string, a: PoseAnchor, anchors: ReadonlyMap<string, P
     if (k >= 0 && (k <= 1 || r.kind === 'ko')) busy = true;
     if (r.kind === 'ko') {
       if (k < 0) continue;
+      if (a.cutout && p.motion.marks.some((m) => m.unit === id && m.kind === 'revive' && m.at >= r.at && m.at <= t)) continue;
       const e = easeOut(clamp01(k));
       rot += -dir * 14 * e;
       sy *= 1 - 0.14 * e;

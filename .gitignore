@@ -7,6 +7,7 @@ release
 test-results/
 art_inbox/
 saves-export/
+/AUDIT_CREATURES.zip
 
 .admin-backups/
 

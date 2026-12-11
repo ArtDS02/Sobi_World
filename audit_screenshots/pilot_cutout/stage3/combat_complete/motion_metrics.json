@@ -1,0 +1,23 @@
+{
+  "capturedInElectron": true,
+  "captures": {
+    "walk-after": {
+      "errors": [],
+      "records": {
+        "farm_walk": 40
+      }
+    }
+  },
+  "farmFeet": {
+    "maxDriftPx": 6.9e-05,
+    "stances": 38,
+    "measured": 50
+  },
+  "farmSilhouette": {
+    "frames": 120,
+    "holes": 0,
+    "withHoles": [],
+    "disconnectedFrames": 0,
+    "clippedFrames": 0
+  }
+}

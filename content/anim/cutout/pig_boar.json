@@ -1,0 +1,3029 @@
+{
+  "version": 1,
+  "id": "pig_boar",
+  "resolution": 2,
+  "torso": "body",
+  "head": "head",
+  "tail": "tail",
+  "parts": {
+    "tail": {
+      "parent": "body",
+      "z": 0,
+      "rotation": [
+        -22,
+        24
+      ],
+      "spring": {
+        "stiff": 100,
+        "damp": 11,
+        "max": 17,
+        "gain": [
+          0.0025,
+          -0.003
+        ]
+      },
+      "file": "tail",
+      "pivot": [
+        72,
+        91
+      ],
+      "at": [
+        -140,
+        -24
+      ]
+    },
+    "leg_back_far": {
+      "parent": "body",
+      "z": 1,
+      "rotation": [
+        -30,
+        29
+      ],
+      "file": "leg_back_far",
+      "pivot": [
+        40,
+        25
+      ],
+      "at": [
+        -55,
+        37
+      ],
+      "foot": {
+        "offset": [
+          8,
+          77
+        ],
+        "phase": 0
+      }
+    },
+    "leg_front_far": {
+      "parent": "body",
+      "z": 2,
+      "rotation": [
+        -28,
+        28
+      ],
+      "file": "leg_front_far",
+      "pivot": [
+        46,
+        26
+      ],
+      "at": [
+        109,
+        45
+      ],
+      "foot": {
+        "offset": [
+          3,
+          78
+        ],
+        "phase": 0.5
+      }
+    },
+    "body": {
+      "parent": null,
+      "z": 3,
+      "rotation": [
+        -15,
+        15
+      ],
+      "file": "body",
+      "pivot": [
+        165,
+        130
+      ],
+      "at": [
+        -24,
+        -137
+      ]
+    },
+    "leg_back_near": {
+      "parent": "body",
+      "z": 4,
+      "rotation": [
+        -30,
+        28
+      ],
+      "file": "leg_back_near",
+      "pivot": [
+        46,
+        31
+      ],
+      "at": [
+        -105,
+        32
+      ],
+      "foot": {
+        "offset": [
+          5,
+          95
+        ],
+        "phase": 0.5
+      }
+    },
+    "leg_front_near": {
+      "parent": "body",
+      "z": 5,
+      "rotation": [
+        -29,
+        28
+      ],
+      "file": "leg_front_near",
+      "pivot": [
+        61,
+        30
+      ],
+      "at": [
+        33,
+        40
+      ],
+      "foot": {
+        "offset": [
+          5,
+          96
+        ],
+        "phase": 0
+      }
+    },
+    "ear_far": {
+      "parent": "head",
+      "z": 6,
+      "rotation": [
+        -18,
+        17
+      ],
+      "spring": {
+        "stiff": 127,
+        "damp": 14,
+        "max": 9,
+        "gain": [
+          -0.0014,
+          0.0012
+        ]
+      },
+      "file": "ear_far",
+      "pivot": [
+        59,
+        73
+      ],
+      "at": [
+        114,
+        -101
+      ]
+    },
+    "mane": {
+      "parent": "head",
+      "z": 7,
+      "rotation": [
+        -14,
+        14
+      ],
+      "spring": {
+        "stiff": 106,
+        "damp": 13,
+        "max": 8,
+        "gain": [
+          -0.0014,
+          0.0015
+        ]
+      },
+      "file": "mane",
+      "pivot": [
+        184,
+        158
+      ],
+      "at": [
+        2,
+        -55
+      ]
+    },
+    "head": {
+      "parent": "body",
+      "z": 8,
+      "rotation": [
+        -21,
+        22
+      ],
+      "file": "head",
+      "pivot": [
+        101,
+        190
+      ],
+      "at": [
+        56,
+        -64
+      ]
+    },
+    "ear_near": {
+      "parent": "head",
+      "z": 9,
+      "rotation": [
+        -23,
+        22
+      ],
+      "spring": {
+        "stiff": 115,
+        "damp": 12,
+        "max": 11,
+        "gain": [
+          -0.0017,
+          0.0015
+        ]
+      },
+      "file": "ear_near",
+      "pivot": [
+        88,
+        46
+      ],
+      "at": [
+        -34,
+        -83
+      ]
+    },
+    "eyes": {
+      "parent": "head",
+      "z": 10,
+      "rotation": [
+        0,
+        0
+      ],
+      "file": "eyes_open",
+      "pivot": [
+        58,
+        51
+      ],
+      "at": [
+        57,
+        -33
+      ]
+    },
+    "mouth": {
+      "parent": "head",
+      "z": 11,
+      "rotation": [
+        0,
+        0
+      ],
+      "file": "mouth_closed",
+      "pivot": [
+        44,
+        22
+      ],
+      "at": [
+        110,
+        49
+      ]
+    },
+    "tusks": {
+      "parent": "head",
+      "z": 12,
+      "rotation": [
+        0,
+        0
+      ],
+      "file": "tusks",
+      "pivot": [
+        86,
+        67
+      ],
+      "at": [
+        120,
+        44
+      ]
+    },
+    "snout": {
+      "parent": "head",
+      "z": 13,
+      "rotation": [
+        -5,
+        5
+      ],
+      "file": "snout",
+      "pivot": [
+        49,
+        47
+      ],
+      "at": [
+        133,
+        3
+      ]
+    }
+  },
+  "variants": {
+    "eyes": {
+      "open": "eyes_open",
+      "closed": "eyes_closed",
+      "focus": "eyes_focus",
+      "wince": "eyes_wince",
+      "down": "eyes_down",
+      "dizzy": "eyes_dizzy",
+      "happy": "eyes_happy"
+    },
+    "mouth": {
+      "closed": "mouth_closed",
+      "tense": "mouth_tense",
+      "grit": "mouth_grit",
+      "open": "mouth_open",
+      "breath": "mouth_breath"
+    }
+  },
+  "feel": {
+    "weight": 1.19,
+    "bounciness": 0.47,
+    "tempo": 1,
+    "hold": 60,
+    "blend": 145,
+    "idle": {
+      "period": 2450,
+      "sx": 0.015,
+      "sy": 0.027,
+      "nod": 1.9,
+      "tail": 10,
+      "tailPeriod": 1790
+    },
+    "blink": {
+      "interval": [
+        2500,
+        5000
+      ],
+      "duration": 90,
+      "double": 0.18
+    },
+    "fidget": {
+      "interval": [
+        6000,
+        12000
+      ],
+      "clips": [
+        "look",
+        "stamp",
+        "shake"
+      ]
+    },
+    "walk": {
+      "stride": 85,
+      "duty": 0.66,
+      "lift": 20,
+      "rotation": 18,
+      "lean": 0,
+      "bounce": 11
+    },
+    "run": {
+      "stride": 124,
+      "duty": 0.43,
+      "lift": 27,
+      "rotation": 30,
+      "lean": 5.5,
+      "bounce": 17
+    }
+  },
+  "clips": {
+    "attack": {
+      "len": 1080,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, 0, "inOut"],
+            [220, -19, "hold"],
+            [280, -19, "in"],
+            [390, 73, "out"],
+            [460, 181, "out"],
+            [512, 194, "outBack"],
+            [580, 185, "inOut"],
+            [638, 185, "inOut"],
+            [984, -5, "outBack"],
+            [1080, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "y": [
+            [0, 0, "inOut"],
+            [220, 11.25, "hold"],
+            [280, 11.25, "out"],
+            [390, -3, "inOut"],
+            [460, 0, "inOut"],
+            [512, 1.5, "inOut"],
+            [580, 7.5, "hold"],
+            [638, 7.5, "inOut"],
+            [795, 0, "inOut"],
+            [1000, 1.5, "inOut"],
+            [1080, 0, "inOut"]
+          ],
+          "rot": [
+            [0, 0, "inOut"],
+            [220, -8, "hold"],
+            [280, -8, "out"],
+            [460, 8, "outBack"],
+            [510, 11, "out"],
+            [580, 4, "hold"],
+            [638, 4, "inOut"],
+            [795, -4, "inOut"],
+            [1000, 2, "inOut"],
+            [1080, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [220, 0.89, "hold"],
+            [280, 0.89, "out"],
+            [460, 1.045, "outBack"],
+            [510, 0.96, "inOut"],
+            [580, 0.98, "inOut"],
+            [790, 1, "inOut"],
+            [1080, 1, "inOut"]
+          ],
+          "sx": [
+            [0, 1, "inOut"],
+            [220, 1.045, "hold"],
+            [280, 1.045, "inOut"],
+            [460, 1.09, "outBack"],
+            [510, 1.035, "inOut"],
+            [580, 1, "inOut"],
+            [1080, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [230, 12, "hold"],
+            [280, 12, "in"],
+            [460, -12, "outBack"],
+            [540, 8, "inOut"],
+            [680, 2, "inOut"],
+            [1080, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [230, -8, "hold"],
+            [280, -8, "in"],
+            [458, 14, "out"],
+            [590, 4, "inOut"],
+            [915, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [220, 6.27, "hold"],
+            [280, 6.27, "out"],
+            [460, -6.84, "outBack"],
+            [555, -1.14, "inOut"],
+            [1080, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 1080,
+        "release": 280,
+        "impact": 460
+      },
+      "strides": [
+        {
+          "to": 460,
+          "fade": 32,
+          "gait": "run",
+          "from": 280
+        },
+        {
+          "to": 984,
+          "fade": 40,
+          "gait": "run",
+          "from": 638
+        }
+      ],
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ],
+          [
+            464,
+            "wince"
+          ],
+          [
+            550,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            276,
+            "grit"
+          ],
+          [
+            600,
+            "tense"
+          ]
+        ]
+      }
+    },
+    "hurt": {
+      "len": 490,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, 0, "out"],
+            [80, -23, "outBack"],
+            [190, -14.26, "outElastic"],
+            [490, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "out"],
+            [80, -9, "outBack"],
+            [220, 3, "outElastic"],
+            [490, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [75, 0.9, "outBack"],
+            [230, 1.03, "inOut"],
+            [490, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [110, -10, "outBack"],
+            [280, 7, "inOut"],
+            [490, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [85, -4.56, "out"],
+            [490, 0, "inOut"]
+          ]
+        },
+        "ear_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [103, -14, "out"],
+            [250, 5, "inOut"],
+            [490, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 490
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ],
+          [
+            319,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "grit"
+          ],
+          [
+            319,
+            "tense"
+          ]
+        ]
+      }
+    },
+    "hurt_heavy": {
+      "len": 700,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, 0, "out"],
+            [80, -49, "outBack"],
+            [190, -30.38, "outElastic"],
+            [700, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "out"],
+            [80, -13, "outBack"],
+            [220, 3, "outElastic"],
+            [700, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [75, 0.9, "outBack"],
+            [230, 1.03, "inOut"],
+            [700, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [110, -15, "outBack"],
+            [280, 7, "inOut"],
+            [700, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [85, -4.56, "out"],
+            [700, 0, "inOut"]
+          ]
+        },
+        "ear_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [103, -14, "out"],
+            [250, 5, "inOut"],
+            [700, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 700
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ],
+          [
+            455,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "grit"
+          ],
+          [
+            455,
+            "tense"
+          ]
+        ]
+      }
+    },
+    "victory": {
+      "len": 1120,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [176, 0, "inOut"],
+            [356, -50, "inOut"],
+            [540, 0, "inOut"],
+            [733, 0, "inOut"],
+            [852, -23, "inOut"],
+            [982, 0, "inOut"],
+            [1120, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [145, -5, "inOut"],
+            [340, -7, "inOut"],
+            [535, 4, "inOut"],
+            [820, -4, "inOut"],
+            [985, 3, "inOut"],
+            [1120, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [145, 0.88, "out"],
+            [257, 1.055, "inOut"],
+            [465, 1.03, "inOut"],
+            [557, 0.91, "inOut"],
+            [670, 1, "inOut"],
+            [814, 1.035, "inOut"],
+            [985, 0.94, "inOut"],
+            [1120, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [145, 6, "inOut"],
+            [335, -10, "inOut"],
+            [535, 10, "inOut"],
+            [820, -8, "inOut"],
+            [1120, 0, "inOut"]
+          ]
+        },
+        "leg_back_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [335, 5.92, "inOut"],
+            [535, 0, "inOut"],
+            [820, 3.8, "inOut"],
+            [985, 0, "inOut"]
+          ]
+        },
+        "leg_front_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [335, -5.92, "inOut"],
+            [535, 0, "inOut"],
+            [820, -3.8, "inOut"],
+            [985, 0, "inOut"]
+          ]
+        },
+        "leg_back_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [335, -5.92, "inOut"],
+            [535, 0, "inOut"],
+            [820, -3.8, "inOut"],
+            [985, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [335, 5.92, "inOut"],
+            [535, 0, "inOut"],
+            [820, 3.8, "inOut"],
+            [985, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [395, 0, "inOut"],
+            [485, 7, "hold"],
+            [985, 7, "inOut"],
+            [1120, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 1120
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "open"
+          ],
+          [
+            165,
+            "happy"
+          ],
+          [
+            980,
+            "open"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "closed"
+          ],
+          [
+            156,
+            "open"
+          ],
+          [
+            1030,
+            "closed"
+          ]
+        ]
+      }
+    },
+    "cast": {
+      "len": 960,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, 1.3, "inOut"],
+            [448, -9.1, "outBack"],
+            [650, -4.55, "inOut"],
+            [960, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [300, -10, "hold"],
+            [450, -10, "inOut"],
+            [530, 2, "inOut"],
+            [960, 0, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [290, 9, "inOut"],
+            [480, -16, "outBack"],
+            [660, -6, "inOut"],
+            [960, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 960,
+        "release": 450
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            355,
+            "breath"
+          ],
+          [
+            605,
+            "tense"
+          ]
+        ]
+      }
+    },
+    "guard": {
+      "len": 770,
+      "tracks": {
+        "body": {
+          "y": [
+            [0, 0, "inOut"],
+            [145, 13, "hold"],
+            [563, 13, "inOut"],
+            [770, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [145, 0.88, "hold"],
+            [563, 0.88, "inOut"],
+            [770, 1, "inOut"]
+          ],
+          "rot": [
+            [0, 0, "inOut"],
+            [145, 6, "hold"],
+            [563, 6, "inOut"],
+            [770, 0, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [145, 14, "hold"],
+            [563, 14, "inOut"],
+            [770, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [165, 12.54, "hold"],
+            [545, 12.54, "inOut"],
+            [770, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [145, -19, "hold"],
+            [563, -19, "inOut"],
+            [770, 0, "inOut"]
+          ]
+        },
+        "leg_front_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [145, -14, "hold"],
+            [563, -14, "inOut"],
+            [770, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 770
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "grit"
+          ]
+        ]
+      }
+    },
+    "ko": {
+      "len": 640,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, 0, "inOut"],
+            [105, -24, "out"],
+            [245, -30, "inOut"],
+            [640, -27, "inOut"]
+          ]
+        },
+        "body": {
+          "y": [
+            [0, 0, "inOut"],
+            [115, 3, "inOut"],
+            [335, 48, "in"],
+            [405, 53, "out"],
+            [640, 49, "inOut"]
+          ],
+          "rot": [
+            [0, 0, "inOut"],
+            [110, -12, "inOut"],
+            [365, 13, "out"],
+            [640, 9, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [345, 0.8, "in"],
+            [640, 0.82, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [122, -9, "inOut"],
+            [362, 20, "out"],
+            [640, 17, "inOut"]
+          ]
+        },
+        "leg_back_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [150, 22, "inOut"],
+            [365, 26, "inOut"],
+            [640, 25, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [150, 0.92, "inOut"],
+            [350, 0.72, "inOut"],
+            [640, 0.72, "inOut"]
+          ]
+        },
+        "leg_front_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [150, -20, "inOut"],
+            [365, -28, "inOut"],
+            [640, -27, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [150, 0.92, "inOut"],
+            [350, 0.31, "inOut"],
+            [640, 0.31, "inOut"]
+          ]
+        },
+        "leg_back_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [150, 22, "inOut"],
+            [365, 26, "inOut"],
+            [640, 25, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [150, 0.92, "inOut"],
+            [350, 0.72, "inOut"],
+            [640, 0.72, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [150, -20, "inOut"],
+            [365, -28, "inOut"],
+            [640, -27, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [150, 0.92, "inOut"],
+            [350, 0.31, "inOut"],
+            [640, 0.31, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [125, -3.99, "inOut"],
+            [365, -8.55, "inOut"],
+            [640, -6.84, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ],
+          [
+            260,
+            "down"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "grit"
+          ],
+          [
+            320,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 640
+      },
+      "holdLast": true
+    },
+    "look": {
+      "len": 1060,
+      "tracks": {
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [280, -7, "hold"],
+            [475, -7, "inOut"],
+            [690, 5, "inOut"],
+            [1060, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 1060
+      }
+    },
+    "stamp": {
+      "len": 580,
+      "tracks": {
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [160, 12, "inOut"],
+            [325, -3, "inOut"],
+            [580, 0, "inOut"]
+          ],
+          "y": [
+            [0, 0, "inOut"],
+            [170, -14, "in"],
+            [322, 0, "inOut"],
+            [580, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "y": [
+            [0, 0, "inOut"],
+            [322, 3, "outBack"],
+            [580, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 580
+      }
+    },
+    "shake": {
+      "len": 730,
+      "tracks": {
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [140, -3, "inOut"],
+            [260, 4, "inOut"],
+            [400, -3, "inOut"],
+            [540, 2, "inOut"],
+            [730, 0, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [170, 7, "inOut"],
+            [301, -7, "inOut"],
+            [452, 4, "inOut"],
+            [730, 0, "inOut"]
+          ]
+        }
+      },
+      "marks": {
+        "end": 730
+      }
+    },
+    "hurt_crit": {
+      "len": 780,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, 0, "inOut"],
+            [110, -48, "out"],
+            [315, -25, "inOut"],
+            [560, 4, "inOut"],
+            [780, 0, "inOut"]
+          ],
+          "y": [
+            [0, 0, "inOut"],
+            [100, -23, "out"],
+            [300, 0, "inOut"],
+            [360, 5, "inOut"],
+            [780, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [112, -14, "out"],
+            [300, 11, "inOut"],
+            [545, -3, "inOut"],
+            [780, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [105, 0.89, "inOut"],
+            [330, 0.89, "inOut"],
+            [780, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [110, -19, "outBack"],
+            [280, 7, "inOut"],
+            [780, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [115, -6.27, "inOut"],
+            [340, 5.13, "inOut"],
+            [780, 0, "inOut"]
+          ]
+        },
+        "ear_far": {
+          "rot": [
+            [0, 0, "inOut"],
+            [103, -14, "out"],
+            [250, 5, "inOut"],
+            [780, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ],
+          [
+            514,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "grit"
+          ],
+          [
+            520,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 780
+      }
+    },
+    "revive": {
+      "len": 650,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, -27, "inOut"],
+            [290, -16, "inOut"],
+            [650, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "y": [
+            [0, 49, "inOut"],
+            [155, 49, "inOut"],
+            [425, -4, "out"],
+            [650, 0, "inOut"]
+          ],
+          "rot": [
+            [0, 9, "inOut"],
+            [155, 9, "inOut"],
+            [440, -7, "inOut"],
+            [650, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 0.82, "inOut"],
+            [155, 0.83, "inOut"],
+            [425, 1.03, "inOut"],
+            [650, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 17, "inOut"],
+            [185, 17, "inOut"],
+            [438, -12, "inOut"],
+            [650, 0, "inOut"]
+          ]
+        },
+        "leg_back_far": {
+          "rot": [
+            [0, 25, "inOut"],
+            [155, 25, "inOut"],
+            [450, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 0.72, "inOut"],
+            [150, 0.72, "inOut"],
+            [432, 1, "inOut"]
+          ]
+        },
+        "leg_front_far": {
+          "rot": [
+            [0, -27, "inOut"],
+            [155, -27, "inOut"],
+            [450, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 0.31, "inOut"],
+            [150, 0.31, "inOut"],
+            [432, 1, "inOut"]
+          ]
+        },
+        "leg_back_near": {
+          "rot": [
+            [0, 25, "inOut"],
+            [155, 25, "inOut"],
+            [450, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 0.72, "inOut"],
+            [150, 0.72, "inOut"],
+            [432, 1, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, -27, "inOut"],
+            [155, -27, "inOut"],
+            [450, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 0.31, "inOut"],
+            [150, 0.31, "inOut"],
+            [432, 1, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, -6.84, "inOut"],
+            [190, -6.84, "inOut"],
+            [432, 5.7, "inOut"],
+            [650, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "down"
+          ],
+          [
+            275,
+            "focus"
+          ],
+          [
+            505,
+            "open"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            525,
+            "closed"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 650
+      }
+    },
+    "dodge": {
+      "len": 480,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, 0, "inOut"],
+            [55, 1, "inOut"],
+            [171, -57, "out"],
+            [278, -55, "inOut"],
+            [480, 0, "inOut"]
+          ],
+          "y": [
+            [0, 0, "inOut"],
+            [67, 4, "inOut"],
+            [174, -9, "inOut"],
+            [312, 3, "inOut"],
+            [480, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [60, 6, "inOut"],
+            [180, -11, "inOut"],
+            [315, 4, "inOut"],
+            [480, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [70, 0.88, "inOut"],
+            [195, 1.01, "inOut"],
+            [480, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [175, 9, "inOut"],
+            [294, 14, "inOut"],
+            [480, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [128, -25, "inOut"],
+            [285, 14, "inOut"],
+            [480, 0, "inOut"]
+          ]
+        },
+        "leg_back_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [140, -17, "inOut"],
+            [300, 18, "inOut"],
+            [480, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [180, 9.12, "inOut"],
+            [480, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "grit"
+          ],
+          [
+            281,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 480
+      }
+    },
+    "stunned": {
+      "len": 630,
+      "tracks": {
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [130, -8, "inOut"],
+            [300, 7, "inOut"],
+            [490, -8, "inOut"],
+            [630, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [125, 0.96, "inOut"],
+            [510, 0.96, "inOut"],
+            [630, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [115, 16, "inOut"],
+            [290, -17, "inOut"],
+            [485, 15, "inOut"],
+            [630, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [300, -6.84, "inOut"],
+            [630, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ],
+          [
+            140,
+            "dizzy"
+          ],
+          [
+            488,
+            "wince"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 630
+      }
+    },
+    "frozen": {
+      "len": 480,
+      "tracks": {
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [65, -3, "inOut"],
+            [410, -3, "hold"],
+            [480, 0, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [70, 7, "inOut"],
+            [407, 7, "hold"],
+            [480, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "grit"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 480
+      }
+    },
+    "debuff": {
+      "len": 620,
+      "tracks": {
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [115, -7, "inOut"],
+            [217, 6, "inOut"],
+            [358, -4, "inOut"],
+            [620, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [115, 0.94, "inOut"],
+            [365, 0.96, "inOut"],
+            [620, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [100, 15, "inOut"],
+            [225, -10, "inOut"],
+            [350, 7, "inOut"],
+            [620, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ],
+          [
+            340,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 620
+      }
+    },
+    "buff": {
+      "len": 560,
+      "tracks": {
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [180, -6, "inOut"],
+            [355, -3, "inOut"],
+            [560, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [210, 1.05, "inOut"],
+            [560, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [235, -13, "inOut"],
+            [560, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [240, 6.84, "inOut"],
+            [560, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ],
+          [
+            400,
+            "open"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            400,
+            "closed"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 560
+      }
+    },
+    "heal": {
+      "len": 620,
+      "tracks": {
+        "body": {
+          "sy": [
+            [0, 1, "inOut"],
+            [140, 0.96, "inOut"],
+            [330, 1.06, "inOut"],
+            [620, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [180, 9, "inOut"],
+            [355, -8, "inOut"],
+            [620, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "down"
+          ],
+          [
+            360,
+            "happy"
+          ],
+          [
+            560,
+            "open"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            380,
+            "closed"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 620
+      }
+    },
+    "enter": {
+      "len": 400,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, -32, "inOut"],
+            [240, 0, "in"],
+            [285, 4, "inOut"],
+            [400, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "sy": [
+            [0, 1, "inOut"],
+            [255, 0.9, "inOut"],
+            [400, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [260, 10, "inOut"],
+            [400, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 400
+      }
+    },
+    "charge_up": {
+      "len": 470,
+      "tracks": {
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -8, "inOut"],
+            [410, -8, "hold"],
+            [470, 0, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [185, 14, "inOut"],
+            [394, 14, "hold"],
+            [470, 0, "inOut"]
+          ],
+          "y": [
+            [0, 0, "inOut"],
+            [220, 8, "inOut"],
+            [410, 8, "hold"],
+            [470, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [260, 6.84, "inOut"],
+            [410, 6.84, "hold"],
+            [470, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "breath"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 470
+      }
+    },
+    "g_shoot": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, 0, "inOut"],
+            [345, 0, "out"],
+            [445, 0, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 3, "inOut"],
+            [345, -2.75, "out"],
+            [445, -5, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 7, "inOut"],
+            [345, -13, "out"],
+            [445, -8.45, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 3.2, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -3, "inOut"],
+            [345, -6, "out"],
+            [445, -2.7, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 2.736, "inOut"],
+            [445, 6.84, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_breath": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, 0, "inOut"],
+            [345, 0, "out"],
+            [445, 0, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 2.4, "inOut"],
+            [345, -2.2, "out"],
+            [445, -4, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -5, "inOut"],
+            [345, -10, "out"],
+            [445, -6.5, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 10.24, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 0, "inOut"],
+            [345, 0, "out"],
+            [445, 0, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -1.368, "inOut"],
+            [445, -3.42, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            250,
+            "breath"
+          ],
+          [
+            500,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_charge": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, 0.585, "inOut"],
+            [345, 1.3, "out"],
+            [445, 0.325, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -7.2, "inOut"],
+            [345, 6.6, "out"],
+            [445, 12, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 10, "inOut"],
+            [345, 8, "out"],
+            [445, 5.2, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 7.68, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -10, "inOut"],
+            [345, -20, "out"],
+            [445, -9, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 3.42, "inOut"],
+            [445, 8.55, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_lash": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, 0.2925, "inOut"],
+            [345, 0.65, "out"],
+            [445, 0.1625, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -6.6, "inOut"],
+            [345, 6.05, "out"],
+            [445, 11, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -8, "inOut"],
+            [345, 13, "out"],
+            [445, 8.45, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 6.4, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 1, "inOut"],
+            [345, 7, "out"],
+            [445, 5, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -4.56, "inOut"],
+            [445, -11.4, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_roar": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, -2.925, "inOut"],
+            [345, -6.5, "out"],
+            [445, -1.625, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 4.2, "inOut"],
+            [345, -3.85, "out"],
+            [445, -7, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 9, "inOut"],
+            [345, -21, "out"],
+            [445, -13.65, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 3.84, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -3, "inOut"],
+            [345, -6, "out"],
+            [445, -2.7, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -2.052, "inOut"],
+            [445, -5.13, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            250,
+            "breath"
+          ],
+          [
+            500,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_slam": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, -4.3875, "inOut"],
+            [345, -9.75, "out"],
+            [445, -2.4375, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -7.8, "inOut"],
+            [345, 7.15, "out"],
+            [445, 13, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -17, "inOut"],
+            [345, 18, "out"],
+            [445, 11.7, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 8.96, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -12.5, "inOut"],
+            [345, -25, "out"],
+            [445, -11.25, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -3.192, "inOut"],
+            [445, -7.98, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_summon_ground": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, -2.6325, "inOut"],
+            [345, -5.85, "out"],
+            [445, -1.4625, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, -5.4, "inOut"],
+            [345, 4.95, "out"],
+            [445, 9, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 5, "inOut"],
+            [345, 17, "out"],
+            [445, 11.05, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 4.48, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [272, -8, "inOut"],
+            [345, -23, "out"],
+            [439, 10, "in"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 1.14, "inOut"],
+            [445, 2.85, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "mane": {
+          "y": [
+            [0, 0, "inOut"],
+            [220, 6, "out"],
+            [550, 6, "hold"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_summon_sky": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, -4.3875, "inOut"],
+            [345, -9.75, "out"],
+            [445, -2.4375, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 6.6, "inOut"],
+            [345, -6.05, "out"],
+            [445, -11, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 8, "inOut"],
+            [345, -20, "out"],
+            [445, -13, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 0.64, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -5.5, "inOut"],
+            [345, -11, "out"],
+            [445, -4.95, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 3.192, "inOut"],
+            [445, 7.98, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_channel": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, 0, "inOut"],
+            [345, 0, "out"],
+            [445, 0, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 2.4, "inOut"],
+            [345, -2.2, "out"],
+            [445, -4, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 13, "inOut"],
+            [345, -9, "out"],
+            [445, -5.85, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 1.92, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -1.5, "inOut"],
+            [345, -3, "out"],
+            [445, -1.35, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 4.332, "inOut"],
+            [445, 10.83, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "g_brace": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, 2.0475, "inOut"],
+            [345, 4.55, "out"],
+            [445, 1.1375, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [300, 5, "inOut"],
+            [445, 12, "out"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 10, "inOut"],
+            [345, 14, "out"],
+            [445, 9.1, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 2.56, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 4, "inOut"],
+            [345, 8, "out"],
+            [445, 3.6, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 5.7, "inOut"],
+            [445, 14.25, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "support": {
+      "len": 900,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [260, -1.4625, "inOut"],
+            [345, -3.25, "out"],
+            [445, -0.8125, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 3, "inOut"],
+            [345, -2.75, "out"],
+            [445, -5, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [260, 0.95, "inOut"],
+            [345, 1.02, "out"],
+            [445, 0.94, "inOut"],
+            [900, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [270, 13, "inOut"],
+            [345, -13, "out"],
+            [445, -8.45, "inOut"],
+            [900, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [275, -2.56, "inOut"],
+            [445, 1.28, "out"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, -4, "inOut"],
+            [345, -8, "out"],
+            [445, -3.6, "inOut"],
+            [900, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [275, 3.42, "inOut"],
+            [445, 8.55, "out"],
+            [900, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            300,
+            "grit"
+          ],
+          [
+            545,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 345,
+        "impact": 445,
+        "end": 900
+      }
+    },
+    "ultimate": {
+      "len": 1120,
+      "tracks": {
+        "root": {
+          "y": [
+            [0, 0, "inOut"],
+            [435, -6.435, "inOut"],
+            [520, -14.3, "out"],
+            [660, -3.575, "inOut"],
+            [1120, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [445, 7.8, "inOut"],
+            [520, -7.15, "out"],
+            [660, -13, "inOut"],
+            [1120, 0, "inOut"]
+          ],
+          "sy": [
+            [0, 1, "inOut"],
+            [435, 0.95, "inOut"],
+            [520, 1.02, "out"],
+            [660, 0.94, "inOut"],
+            [1120, 1, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [445, 12, "inOut"],
+            [520, -21, "out"],
+            [660, -13.65, "inOut"],
+            [1120, 0, "inOut"]
+          ],
+          "x": [
+            [0, 0, "inOut"],
+            [450, -2.56, "inOut"],
+            [660, 10.24, "out"],
+            [1120, 0, "inOut"]
+          ]
+        },
+        "leg_front_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [450, -11.5, "inOut"],
+            [520, -23, "out"],
+            [660, -10.35, "inOut"],
+            [1120, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [450, 5.7, "inOut"],
+            [660, 14.25, "out"],
+            [1120, 0, "inOut"]
+          ]
+        },
+        "mane": {
+          "y": [
+            [0, 0, "inOut"],
+            [220, 6, "out"],
+            [550, 6, "hold"],
+            [1120, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            475,
+            "grit"
+          ],
+          [
+            760,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "release": 520,
+        "impact": 660,
+        "end": 1120
+      }
+    },
+    "flee": {
+      "len": 480,
+      "tracks": {
+        "root": {
+          "x": [
+            [0, 0, "in"],
+            [70, 8, "inOut"],
+            [155, -23, "in"],
+            [360, -260, "in"],
+            [480, -485, "out"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [140, -6, "out"],
+            [480, -8, "hold"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [125, 10, "out"],
+            [480, 12, "hold"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [170, 7.41, "out"],
+            [480, 6.84, "hold"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 480
+      },
+      "strides": [
+        {
+          "from": 85,
+          "to": 480,
+          "fade": 55,
+          "gait": "run"
+        }
+      ]
+    },
+    "cleanse": {
+      "len": 520,
+      "tracks": {
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [115, -13, "out"],
+            [230, 8, "inOut"],
+            [385, -4, "inOut"],
+            [520, 0, "inOut"]
+          ]
+        },
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [135, -5, "out"],
+            [270, 4, "inOut"],
+            [520, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [175, 6.84, "out"],
+            [520, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "wince"
+          ],
+          [
+            262,
+            "open"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ],
+          [
+            350,
+            "closed"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 520
+      }
+    },
+    "resist": {
+      "len": 520,
+      "tracks": {
+        "body": {
+          "rot": [
+            [0, 0, "inOut"],
+            [115, 5, "out"],
+            [355, 5, "hold"],
+            [520, 0, "inOut"]
+          ]
+        },
+        "head": {
+          "rot": [
+            [0, 0, "inOut"],
+            [100, 12, "out"],
+            [370, 9, "hold"],
+            [520, 0, "inOut"]
+          ]
+        },
+        "ear_near": {
+          "rot": [
+            [0, 0, "inOut"],
+            [100, 11.4, "out"],
+            [350, 11.4, "hold"],
+            [520, 0, "inOut"]
+          ]
+        }
+      },
+      "variants": {
+        "eyes": [
+          [
+            0,
+            "focus"
+          ]
+        ],
+        "mouth": [
+          [
+            0,
+            "tense"
+          ]
+        ]
+      },
+      "marks": {
+        "end": 520
+      }
+    }
+  }
+}

@@ -6,18 +6,19 @@
 // still for a moment: the bodies keep their pose, particles and effects wait, sounds (and the DOM's numbers) go on.
 import * as Phaser from 'phaser';
 import type { AssetRegistry } from '../../../../core/assets/registry';
-import type { PlayingStep } from '../../ui/battleFxView';
+import { FLEE_MS, type PlayingStep } from '../../ui/battleFxView';
 import { actImages } from '../../../../../content/schemas/adventure/battleScript';
 import { BATTLE_FX } from '../../logic/config/content';
 import { stepPlan, type CueSound, type FxCue } from '../../ui/battlePlan';
 import { rigImages, rigOf } from '../../../../systems/animation';
-import { perfOf } from '../../ui/battlePerf';
+import { cutoutPerfOf, perfOf } from '../../ui/battlePerf';
 import { phaseLook } from '../../ui/battlePhase';
 import { creatureOf, baseArt } from '../../ui/motionProfiles';
 import { poseOf, type BodyPose, type PoseAnchor } from '../../ui/battlePose';
 import { BattleUnits, type StageUnit } from './battleUnits';
 import { FxPlayer, type FxAnchor } from './fxPlayer';
 import { ensureFxTextures } from './fxTextures';
+import { combatCutout } from '../../../../ui/cutout/assets';
 import { StatusBadges } from './statusBadges';
 import { TurnMarker } from './turnMarker';
 
@@ -36,6 +37,7 @@ export interface BattleStageState {
   units: readonly StageUnit[];
   step: Readonly<PlayingStep>;
   reduce: boolean;
+  departAt?: number;
   /** The effects setting (decision 057, B8): the 3D layer draws less below `full`. Absent = full. */
   effects?: 'off' | 'light' | 'full' | undefined;
   sound?: ((key: CueSound) => void) | undefined;
@@ -71,6 +73,7 @@ export class BattleScene extends Phaser.Scene {
   private turn!: TurnMarker;
   /** The stage holds still until then (hit stop, performance.now ms). */
   private holdUntil = 0;
+  private frameNow = 0;
   /** Real ms the stage has lost to slow motion so far; the step's clock is `now - lost` (ANIM-004, one clock for cues and poses). */
   private lost = 0;
   private lostAtStep = 0;
@@ -86,8 +89,8 @@ export class BattleScene extends Phaser.Scene {
 
   create() {
     ensureFxTextures(this);
-    this.units = new BattleUnits(this, (id) => this.want(id));
-    this.fx = new FxPlayer(this, { hold: (ms) => (this.holdUntil = Math.max(this.holdUntil, performance.now() + ms)), ghosts: () => this.units.allGhosts() });
+    this.units = new BattleUnits(this, (id) => this.want(id), (id) => this.deps.image(id)?.url ?? null);
+    this.fx = new FxPlayer(this, { hold: (ms) => (this.holdUntil = Math.max(this.holdUntil, this.frameNow + ms)), ghosts: () => this.units.allGhosts(), now: () => this.frameNow });
     this.badges = new StatusBadges(this, (id) => this.want(id));
     this.turn = new TurnMarker(this);
     // The sprites of the particles and the status badges are small: loaded up front so a burst never starts with the drawn shape.
@@ -121,8 +124,11 @@ export class BattleScene extends Phaser.Scene {
   }
 
   override update() {
-    const now = performance.now();
-    const dt = Math.min(0.05, this.last ? (now - this.last) / 1000 : 0.016);
+    const replay = import.meta.env.DEV ? this.data.get('cutoutReplay') as
+      { step: PlayingStep; id: string; statuses?: string[]; now: number } | null : null;
+    const now = replay?.now ?? performance.now();
+    this.frameNow = now;
+    const dt = Math.max(0, Math.min(0.05, this.last ? (now - this.last) / 1000 : 0.016));
     this.last = now;
     const s = this.deps.read();
     if (!s || !s.active) {
@@ -138,11 +144,16 @@ export class BattleScene extends Phaser.Scene {
     }
     const base = this.game.canvas.getBoundingClientRect();
     const units = s.units.map((u) => ({ ...u, feet: { x: u.feet.x - base.left, y: u.feet.y - base.top } }));
+    if (replay?.statuses) {
+      const unit = units.find((u) => u.id === replay.id);
+      if (unit) unit.statuses = replay.statuses;
+    }
     this.units.sync(units);
-    const p = s.step;
+    const p = replay?.step ?? s.step;
     if (p.key !== this.key) {
       this.key = p.key;
       this.lostAtStep = this.lost;
+      this.stageLast = now;
       this.fx.screen.reset();
       if (p.fresh) this.restart();
       const sides = new Map(units.map((u) => [u.id, u.side] as const));
@@ -157,11 +168,21 @@ export class BattleScene extends Phaser.Scene {
     // Slow motion (screenFx.slowMo) stretches the stage's clock: cues, poses, tweens, particles all read it; reduced motion has none.
     this.fx.stage3d?.setMode(s.effects ?? 'full');
     const scale = s.reduce ? 1 : this.fx.screen.timeScale(now);
-    this.lost += Math.min(50, now - (this.stageLast || now)) * (1 - scale);
+    this.lost += Math.max(0, Math.min(50, now - (this.stageLast || now))) * (1 - scale);
     this.stageLast = now;
-    const t = now - this.lost - (p.at - this.lostAtStep);
+    let t = now - this.lost - (p.at - this.lostAtStep);
+    if (import.meta.env.DEV) {
+      const actor = this.data.get('cutoutImpactActor') as string | undefined;
+      const beat = actor && p.motion.beats.find((b) => b.actor === actor && t >= b.impact && t <= b.end);
+      if (beat) {
+        t = beat.impact;
+        this.data.remove('cutoutImpactActor');
+        this.data.set('cutoutExactImpact', { t, release: beat.release, impact: beat.impact, end: beat.end });
+        this.game.events.once('postrender', () => this.game.loop.sleep());
+      }
+    }
     // Hit stop: the bodies keep the pose they had, the effects and particles wait.
-    const holding = !s.reduce && now < this.holdUntil;
+    const holding = !s.reduce && s.departAt === undefined && now < this.holdUntil;
     this.tweens.timeScale = holding ? 0 : scale;
     this.time.timeScale = holding ? 0 : scale;
     this.fx.bursts.pause(holding);
@@ -182,17 +203,39 @@ export class BattleScene extends Phaser.Scene {
       if (look.transforming && !s.reduce) turning.add(u.id);
     }
     for (const u of units) {
-      poseAnchors.set(u.id, { side: u.side, art: u.art, feet: u.feet, width: u.width, frozen: !u.down && this.badges.frozenBody(u.statuses), swaying: !u.down && this.badges.swaying(u.statuses), low: u.low === true && !u.down, boss: u.boss === true, rigged: rigOf(u.art) !== null });
+      poseAnchors.set(u.id, { side: u.side, art: u.art, feet: u.feet, width: u.width, frozen: !u.down && this.badges.frozenBody(u.statuses), swaying: !u.down && this.badges.swaying(u.statuses), low: u.low === true && !u.down, boss: u.boss === true, rigged: rigOf(u.art) !== null, cutout: !!combatCutout(u.art) });
       poseSides.set(u.id, u.side);
     }
     for (const u of units) {
       this.want(`cb_${u.art}_idle`);
       this.want(u.art);
-      const pose = s.reduce ? null : holding && this.held.has(u.id) ? this.held.get(u.id)! : poseOf(u.id, poseAnchors.get(u.id)!, poseAnchors, p, t, now, poseSides);
+      const anchor = poseAnchors.get(u.id)!;
+      const pose = s.reduce ? null : holding && this.held.has(u.id) ? this.held.get(u.id)! : poseOf(u.id, anchor, poseAnchors, p, t, now, poseSides);
       if (!holding) this.held.set(u.id, pose);
-      const shown = pose && turning.has(u.id) ? { ...pose, posture: 'victory' as const } : pose;
-      const want = turning.has(u.id) && !u.down ? { action: 'victory' as const, key: `${p.key}:transform` } : perfOf(u.id, p, t, pose?.posture ?? 'idle', u.down);
-      this.units.apply(u, shown, now, this.badges.tintOf(u.statuses), want);
+      const retreat = s.departAt !== undefined && u.side === 'ally' && !u.down && anchor.cutout;
+      const departMs = s.departAt === undefined ? 0 : now - s.departAt;
+      const shown = pose && retreat ? { ...pose, opacity: Math.min(1, Math.max(0, (FLEE_MS - departMs) / 150)) }
+        : pose && turning.has(u.id) ? { ...pose, posture: 'victory' as const } : pose;
+      const cutout = anchor.cutout;
+      const posture = pose?.posture ?? 'idle';
+      const want = retreat ? { action: 'flee', timing: { t: departMs } }
+        : turning.has(u.id) && !u.down ? { action: 'victory' as const, key: `${p.key}:transform` }
+        : cutout ? cutoutPerfOf(u.id, p, t, posture, u.down, anchor.frozen === true, u.side === 'ally')
+          : perfOf(u.id, p, t, posture, u.down);
+      const melee = cutout && want.action === 'attack'
+        ? p.motion.beats.find((b) => b.actor === u.id && b.delivery === 'melee' && !b.skillId && t >= b.cast && t <= b.end + 40)
+        : undefined;
+      const target = melee && units.find((v) => v.id === melee.targets[0]);
+      const sign = u.side === 'ally' ? 1 : -1;
+      const travel = target
+        ? { x: target.feet.x - u.feet.x - sign * (u.width * 0.32 + target.width * 0.32), y: (target.feet.y - u.feet.y) * 0.9 }
+        : undefined;
+      this.units.apply(u, shown, now, this.badges.tintOf(u.statuses), { ...want, travel });
+    }
+    if (import.meta.env.DEV) {
+      const beat = p.motion.beats.find((b) => t >= b.cast && t <= b.end);
+      this.data.set('cutoutBattle', { t, holding, beat: beat && { cast: beat.cast, release: beat.release,
+        impact: beat.impact, end: beat.end, actor: beat.actor, targets: beat.targets } });
     }
     const fxAnchors = new Map<string, FxAnchor>(
       units.map((u) => [
@@ -202,7 +245,7 @@ export class BattleScene extends Phaser.Scene {
           width: u.width,
           height: u.height,
           feet: u.feet,
-          chest: { x: u.feet.x, y: u.feet.y - u.height * 0.45 },
+          chest: this.units.puppets.usesCutout(u.id) ? this.units.puppets.anchor(u.id, 'body') ?? u.feet : { x: u.feet.x, y: u.feet.y - u.height * 0.45 },
           // A puppet's head is where its eyes are now (it ducks, rears, is knocked back); a picture's is guessed from its box.
           head: this.units.puppets.head(u.id) ?? { x: u.feet.x + (u.side === 'ally' ? 1 : -1) * u.width * 0.16, y: u.feet.y - u.height * 0.58 },
           picture: this.units.picture(u.id),

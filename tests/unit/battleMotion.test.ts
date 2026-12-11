@@ -57,12 +57,12 @@ describe('battle motion (GĐ14 vertical slice)', () => {
 
   it('a knock-out follows its blow; guard and a lost turn are beats with no effect', () => {
     const m = stepMotion(battle, [
-      { type: 'turn', actor: ally },
       { type: 'guard', actor: ally },
       { type: 'turn', actor: foe },
       { type: 'skip', actor: foe, reason: 'stun' },
     ] as BattleEvent[]);
     expect(m.beats.map((b) => b.pose)).toEqual(['guard', 'stunned']);
+    expect(m.beats[0]?.actor).toBe(ally);
     expect(m.beats.every((b) => b.delivery === null)).toBe(true);
     const blow: BattleEvent[] = [{ type: 'turn', actor: ally }, { type: 'use', actor: ally, skillId: null, ultimate: false }, hit(ally, foe), { type: 'defeat', target: foe }];
     const ko = stepMotion(battle, blow);
@@ -85,9 +85,9 @@ describe('battle motion (GĐ14 vertical slice)', () => {
   });
 
   it('an item is a support beat; damage over time alone is a quiet beat', () => {
-    const potion: BattleEvent[] = [{ type: 'turn', actor: ally }, { type: 'heal', actor: ally, target: ally, amount: 30, skillId: null }];
+    const potion: BattleEvent[] = [{ type: 'heal', actor: ally, target: ally, amount: 30, skillId: null }];
     const item = stepMotion(battle, potion);
-    expect(item.beats[0]).toMatchObject({ pose: 'support', delivery: 'aura', targets: [ally] });
+    expect(item.beats[0]).toMatchObject({ actor: ally, pose: 'support', delivery: 'aura', targets: [ally] });
     const dot: BattleEvent[] = [{ type: 'tick', target: foe, status: 'poison', amount: 9 }];
     const tick = stepMotion(battle, dot);
     expect(tick.beats[0]).toMatchObject({ actor: null, pose: null, delivery: null });

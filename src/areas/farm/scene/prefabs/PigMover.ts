@@ -30,6 +30,7 @@ export class PigMover {
   dest: { x: number; y: number } | null = null;
   private walk: Phaser.Tweens.Tween | null = null;
   private poseTween: Phaser.Tweens.Tween | null = null;
+  private turnTarget: boolean | null = null;
   private turnTween: Phaser.Tweens.TweenChain | null = null;
   private poseKind: PoseKind | null = null;
   /** Rest pose (PL-1); IDLE while awake (WALKING = IDLE + a running walk). */
@@ -49,6 +50,7 @@ export class PigMover {
     private readonly interacting: () => boolean,
     /** settings.reduceMotion: no walks, no pose tweens, instant turns. */
     private readonly reduceMotion: () => boolean,
+    private readonly cutout: () => boolean = () => false,
   ) {}
 
   /** First view: stand at home facing the derived way, in the brain's starting pose. */
@@ -72,6 +74,30 @@ export class PigMover {
     this.walk?.stop();
     this.anchored = false;
     this.dest = { ...to };
+    if (this.cutout()) {
+      const from = { ...pos };
+      const dx = to.x - from.x;
+      const dy = to.y - from.y;
+      const bend = Math.min(17, Math.hypot(dx, dy) * 0.13) * (hashId(this.pigId) % 2 ? -1 : 1);
+      const mid = clampToEllipse(this.layout, { x: (from.x + to.x) / 2, y: (from.y + to.y) / 2 + bend });
+      const progress = { t: 0 };
+      this.walk = this.scene.tweens.add({
+        targets: progress, t: 1, duration: walkMs(walkDistance(dx, dy)) / Math.max(0.1, speed),
+        ease: 'Sine.easeInOut',
+        onUpdate: () => {
+          const { t } = progress;
+          const x = from.x + dx * t;
+          const velocityX = x - pos.x;
+          pos.x = x;
+          pos.y = (1-t)**2 * from.y + 2*t*(1-t)*mid.y + t*t*to.y;
+          if (Math.abs(velocityX) > 1e-5) this.face(velocityX < 0);
+          this.onChange();
+        },
+        onComplete: () => this.arrive(pos),
+      });
+      this.refresh();
+      return;
+    }
     this.face(facesLeft(pos.x, to.x, this.facingLeft));
     this.walk = this.scene.tweens.add({
       targets: pos,
@@ -80,12 +106,14 @@ export class PigMover {
       duration: walkMs(walkDistance(to.x - pos.x, to.y - pos.y)) / Math.max(0.1, speed),
       ease: 'Sine.easeInOut',
       onUpdate: this.onChange,
-      onComplete: () => {
-        this.walk = null;
-        this.anchored = !insideEllipse(this.layout, pos) || this.restState !== 'IDLE';
-        this.refresh();
-      },
+      onComplete: () => this.arrive(pos),
     });
+    this.refresh();
+  }
+
+  private arrive(pos: { x: number; y: number }) {
+    this.walk = null;
+    this.anchored = !insideEllipse(this.layout, pos) || this.restState !== 'IDLE';
     this.refresh();
   }
 
@@ -109,6 +137,7 @@ export class PigMover {
     if (this.walk) this.stop();
     this.poseKind = 'rest';
     this.poseTween?.stop();
+    if (this.cutout()) { this.onChange(); return; }
     const phase = hashId(this.pigId);
     this.poseTween = playRestPose(
       this.scene,
@@ -123,7 +152,7 @@ export class PigMover {
 
   /** Look over the shoulder and back (curious pigs): two quick turns. */
   lookAround() {
-    if (this.reduceMotion()) return;
+    if (this.reduceMotion() || this.cutout()) return;
     const back = this.facingLeft;
     this.face(!back);
     this.scene.time.delayedCall(PIG_LIFE.idle.lookAroundMs / 2, () => this.face(back));
@@ -170,38 +199,44 @@ export class PigMover {
     }
     const walking = this.walk !== null && !blocked;
     const still = this.interacting() || this.reduceMotion();
-    this.setPose(still ? 'still' : walking ? 'walk' : 'idle');
+    this.setPose(this.cutout() || still ? 'still' : walking ? 'walk' : 'idle');
     this.onChange();
   }
 
   /** Turn to face left / right: scaleX 1 → 0, flip, 0 → 1 in POSE.turnMs (art standard §2.4). */
   face(left: boolean) {
-    if (left === this.facingLeft) return;
+    const wanted = this.cutout() ? this.turnTarget ?? this.facingLeft : this.facingLeft;
+    if (left === wanted) return;
     this.turnTween?.stop();
+    this.turnTarget = left;
     if (this.reduceMotion()) {
       this.facingLeft = left;
+      this.turnTarget = null;
       this.pose.turn = 1;
       this.onChange();
       return;
     }
-    const half = FEEDBACK.POSE.turnMs / 2;
+    const half = (this.cutout() ? 140 : FEEDBACK.POSE.turnMs) / 2;
+    const ease = this.cutout() ? 'Sine.easeInOut' : 'Linear';
     this.turnTween = this.scene.tweens.chain({
       targets: this.pose,
       tweens: [
         {
           turn: 0,
           duration: half,
+          ease,
           onComplete: () => {
             this.facingLeft = left;
           },
         },
-        { turn: 1, duration: half },
+        { turn: 1, duration: half, ease },
       ],
       onUpdate: this.onChange,
       onComplete: () => {
         this.pose.turn = 1;
         this.facingLeft = left;
         this.turnTween = null;
+        this.turnTarget = null;
         this.onChange();
       },
     });

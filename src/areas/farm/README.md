@@ -13,3 +13,7 @@ GĐ2: mô phỏng theo lát (`core/simulation`), sức khỏe/chết (`logic/mor
 GĐ3: Farm chơi bằng click (không có nhân vật; spec §4). Về Sảnh bằng nút "Ra Sảnh" ở HUD (`ui/components/topBar.ts`, bộ HUD tím dùng chung của các Area — decision 031); `stage.ts` nối hook `onEnter/onExit` với canvas; phím I/C/menu ở `ui/hotkeys.ts`.
 
 GĐ7: tính trạng / phả hệ / vận may của heo (`logic/heredity.ts`, `logic/breedingSim.ts`, `logic/codexText.ts`), UI `ui/heredityVm.ts` + `ui/heredityViews.ts` (chip tính trạng, Phả hệ, bảng Nhà lai giống). Luật ở `src/systems/breeding`.
+
+### Rig thí điểm
+
+Heo Hiệp Sĩ dùng atlas cutout và động tác đi theo quãng đường. `scene/prefabs/FarmCutout.ts` nối hình, điểm chọn và các clip chăm sóc với `PigMover`. Số liệu và ảnh nghiệm thu nằm trong `PILOT_CUTOUT_RIG.md` ở gốc repo.

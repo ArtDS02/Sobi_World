@@ -52,7 +52,7 @@ export const SWIM_STYLES = {
   /** Jellyfish: pulses its bell to rise, then sinks slowly (the upright bell does not bend). */
   jelly: style({ kind: 'jelly', bend: 'none', speed: 0.45, tilt: 0, dart: 0, rest: 0.6, narrowTurn: false }),
   /** Octopus: squeezes and jets forward, then drifts with curling arms. */
-  octopus: style({ kind: 'octopus', bend: 'tentacles', speed: 0.9, tilt: 0.2, dart: 0, rest: 1.2, low: true, narrowTurn: false }),
+  octopus: style({ kind: 'octopus', bend: 'none', speed: 0.9, tilt: 0.2, dart: 0, rest: 1.2, low: true, narrowTurn: false }),
   /** Sea turtle: slow paddle strokes that surge it forward and rock it. */
   turtle: style({ kind: 'turtle', bend: 'none', speed: 0.6, tilt: 0.6, dart: 0, rest: 1.3, narrowTurn: false }),
   /** Manta ray: long gliding arcs on slow flaps of its wings. */
@@ -156,10 +156,9 @@ export function kindFrame(kind: SwimKind, p: number, time: number, seed: number)
       return { speed: 0.3 + contract * 2.4, sx: 1 - contract * 0.16, sy: 1 + contract * 0.12 - (p >= 0.33 ? 0.04 * Math.sin(((p - 0.33) / 0.67) * Math.PI) : 0), rot: Math.sin(time / 900 + seed) * 0.06, drift: contract > 0 ? -contract * 26 : 9 };
     }
     case 'octopus': {
-      // Squeeze (0..0.25), jet (0.25..0.45), then drift with arms out.
-      const squeeze = p < 0.25 ? Math.sin((p / 0.25) * (Math.PI / 2)) : p < 0.45 ? 1 - (p - 0.25) / 0.2 : 0;
-      const jet = p >= 0.25 && p < 0.55 ? Math.sin(((p - 0.25) / 0.3) * Math.PI) : 0;
-      return { speed: 0.25 + jet * 2.6, sx: 1 - squeeze * 0.14 + jet * 0.12, sy: 1 + squeeze * 0.1 - jet * 0.06, rot: 0, drift: 0 };
+      // Lead the visible arm release slightly so the steered velocity peaks during the push.
+      const jet = p >= 0.24 && p < 0.48 ? Math.sin(((p - 0.24) / 0.24) * Math.PI) : 0;
+      return { speed: 0.13 + jet * 3.55, sx: 1, sy: 1, rot: 0, drift: 0 };
     }
     case 'turtle':
       // Two strokes per pulse: each one surges it and rocks it a little.

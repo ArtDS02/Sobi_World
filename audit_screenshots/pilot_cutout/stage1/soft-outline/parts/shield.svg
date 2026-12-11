@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="101" height="129" viewBox="566 536 202 258">
+<defs>
+  <linearGradient id="rim" x1=".11" y1=".07" x2=".88" y2=".98">
+    <stop stop-color="#E5E7E6"/><stop offset=".51" stop-color="#B3BDC6"/><stop offset="1" stop-color="#758194"/>
+  </linearGradient>
+  <linearGradient id="gold" x1=".06" y1=".34" x2=".89" y2=".88">
+    <stop stop-color="#C16C36"/><stop offset=".5" stop-color="#F19A52"/><stop offset="1" stop-color="#DB7F40"/>
+  </linearGradient>
+  <linearGradient id="ivory" x1=".13" y1=".06" x2=".81" y2=".9">
+    <stop stop-color="#FDF7EB"/><stop offset=".51" stop-color="#F2EADB"/><stop offset="1" stop-color="#D1B99B"/>
+  </linearGradient>
+  <linearGradient id="shield-edge" x1=".10" y1=".12" x2=".80" y2=".90">
+    <stop stop-color="#A3AEB7"/><stop offset="1" stop-color="#58677D"/>
+  </linearGradient>
+  <linearGradient id="shield-band" x1=".10" y1=".12" x2=".80" y2=".90">
+    <stop stop-color="#A96C3F"/><stop offset="1" stop-color="#895234"/>
+  </linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path d="M578 593C578 584 586 582 596 581 622 577 646 566 668 550 673 545 677 545 681 549 701 563 727 572 748 574 758 575 761 583 760 591 762 679 744 733 700 770 690 779 679 787 671 784 612 760 576 682 578 593Z" fill="url(#rim)" stroke="url(#shield-edge)" stroke-width="5"/>
+  <path d="M589 595C620 593 649 579 674 557 697 573 721 582 748 584L748 608" fill="none" stroke="#FAF6E9" stroke-width="6"/>
+  <path d="M602 608C628 602 650 592 677 576 694 587 718 598 735 599 735 666 724 720 673 757 629 737 604 679 602 608Z" fill="url(#ivory)"/>
+  <path d="M602 608C628 602 650 592 677 576L680 665C661 668 634 668 613 666 606 644 603 625 602 608ZM680 665C698 665 716 662 732 658 727 696 712 729 673 757Z" fill="url(#gold)"/>
+  <path d="M602 608C628 602 650 592 677 576 694 587 718 598 735 599 735 666 724 720 673 757 629 737 604 679 602 608Z" fill="none" stroke="url(#shield-band)" stroke-width="4"/>
+  <path d="M680 584L682 658M619 667C634 670 656 670 672 668" fill="none" stroke="#FFF9EE" stroke-opacity=".52" stroke-width="3"/>
+  <path d="M592 626C596 696 626 748 671 773" fill="none" stroke="#EDF0E9" stroke-opacity=".71" stroke-width="5"/>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="65" height="99" viewBox="458 604 130 198">
+<defs>
+  <linearGradient id="leg_front_far-skin" x1=".15" y1=".15" x2=".85" y2=".93">
+    <stop stop-color="#E09789"/><stop offset=".54" stop-color="#DE8E80"/><stop offset="1" stop-color="#CA6865"/>
+  </linearGradient>
+  <linearGradient id="leg_front_far-hoof" x1=".23" y1=".03" x2=".75" y2=".87">
+    <stop stop-color="#9B514D"/><stop offset=".46" stop-color="#65312C"/><stop offset="1" stop-color="#502521"/>
+  </linearGradient>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+  <path fill="url(#leg_front_far-skin)" stroke="#743840" stroke-width="9" d="M486 629C503 612 531 614 548 627 564 638 575 663 572 690L567 754C565 780 548 793 521 795 493 798 475 785 471 758L467 684C466 657 474 640 486 629Z"/>
+  <path fill="url(#leg_front_far-hoof)" stroke="#582B2A" stroke-width="8" d="M471 747C492 749 509 752 523 750 539 748 551 743 568 734L567 754C565 780 548 793 521 795 493 798 475 785 471 758Z"/>
+  <path fill="none" stroke="#9B514D" stroke-opacity=".64" stroke-width="4" d="M478 754C509 766 543 755 562 746"/>
+  <path fill="none" stroke="#512523" stroke-width="6" d="M544 764Q540 780 545 787"/>
+  <path fill="none" stroke="#E09789" stroke-opacity=".88" stroke-width="5" d="M481 665C475 682 479 711 482 732"/>
+</g>
+</svg>

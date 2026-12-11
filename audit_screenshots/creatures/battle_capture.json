@@ -1,0 +1,93 @@
+{
+  "gpu": "gpu/chrome",
+  "logs": [
+    {
+      "actor": "pig_knight",
+      "target": "enemy_forest_wolf",
+      "timing": {
+        "actor": "ally",
+        "pose": "attack",
+        "delivery": "melee",
+        "element": "METAL",
+        "skillId": null,
+        "targets": [
+          "enemy"
+        ],
+        "circle": false,
+        "thinkAt": 0,
+        "thinkMs": 0,
+        "start": 0,
+        "cast": 0,
+        "release": 220,
+        "impact": 330,
+        "end": 650
+      }
+    },
+    {
+      "actor": "enemy_forest_wolf",
+      "target": "pig_knight",
+      "timing": {
+        "actor": "enemy",
+        "pose": "attack",
+        "delivery": "melee",
+        "element": "METAL",
+        "skillId": null,
+        "targets": [
+          "ally"
+        ],
+        "circle": false,
+        "thinkAt": 0,
+        "thinkMs": 2581,
+        "start": 2581,
+        "cast": 2581,
+        "release": 2801,
+        "impact": 2911,
+        "end": 3231
+      }
+    },
+    {
+      "actor": "enemy_mossling",
+      "target": "pig_knight",
+      "timing": {
+        "actor": "enemy",
+        "pose": "attack",
+        "delivery": "melee",
+        "element": "METAL",
+        "skillId": null,
+        "targets": [
+          "ally"
+        ],
+        "circle": false,
+        "thinkAt": 0,
+        "thinkMs": 2581,
+        "start": 2581,
+        "cast": 2581,
+        "release": 2801,
+        "impact": 2911,
+        "end": 3231
+      }
+    },
+    {
+      "actor": "pig_knight",
+      "target": "enemy_mossling",
+      "timing": {
+        "actor": "ally",
+        "pose": "attack",
+        "delivery": "melee",
+        "element": "METAL",
+        "skillId": null,
+        "targets": [
+          "enemy"
+        ],
+        "circle": false,
+        "thinkAt": 0,
+        "thinkMs": 0,
+        "start": 0,
+        "cast": 0,
+        "release": 220,
+        "impact": 330,
+        "end": 650
+      }
+    }
+  ]
+}

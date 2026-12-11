@@ -3,7 +3,8 @@ import { describe, expect, it } from 'vitest';
 import type { PlayingStep } from '../../src/areas/adventure/ui/battleFxView';
 import lineagesRaw from '../../content/adventure/lineages.json';
 import { deliveryOf } from '../../src/areas/adventure/ui/battleMotion';
-import { altOf, gestureOf, perfOf } from '../../src/areas/adventure/ui/battlePerf';
+import { altOf, cutoutPerfOf, gestureOf, perfOf } from '../../src/areas/adventure/ui/battlePerf';
+import { CutoutMotion, cutoutRigFor } from '../../src/systems/cutout/motion';
 import { Performer, RIGS } from '../../src/systems/animation';
 
 const beat = { actor: 'a', pose: 'attack', delivery: 'melee', element: null, skillId: null, targets: ['f'], circle: false, thinkAt: 0, thinkMs: 0, start: 0, cast: 0, release: 220, impact: 330, end: 650 };
@@ -31,6 +32,34 @@ describe('battle perf (puppets on the battle stage)', () => {
     expect(perfOf('a', step(), 100, 'idle', true).action).toBe('ko');
     const won = step({ marks: [{ unit: 'a', kind: 'victory', id: 'win', at: 650, from: null }] });
     expect(perfOf('a', won, 900, 'idle', false).action).toBe('victory');
+  });
+});
+
+describe('cutout battle actions', () => {
+  it('keeps a wince on damage even when a status lands at the same time', () => {
+    const p = step({ reactions: [
+      { unit: 'a', kind: 'hit-crit', at: 200 },
+      { unit: 'a', kind: 'debuff', at: 200 },
+    ] });
+    const rig = cutoutRigFor('pig_knight', true)!;
+    const motion = new CutoutMotion(rig, 'a');
+    for (const t of [200, 290, 950]) {
+      const want = cutoutPerfOf('a', p, t, 'hurt', false, false);
+      expect(want.action).toBe('hurt_crit');
+      const frame = motion.update(16, { gait: 'idle', action: { id: want.action, key: want.key!, timing: want.timing } });
+      expect(frame.files.get('eyes')).toBe(t === 950 ? 'eyes_focus' : 'eyes_wince');
+      expect(frame.files.get('mouth')).toBe(t === 950 ? 'mouth_tense' : 'mouth_grit');
+    }
+  });
+
+  it('times the fall before holding the down pose and can transition out of it on revive', () => {
+    const p = step({ beats: [], reactions: [{ unit: 'a', kind: 'hit', at: 150 }, { unit: 'a', kind: 'ko', at: 270 }],
+      marks: [{ unit: 'a', kind: 'revive', at: 1200, id: 'revive', from: null }] });
+    expect(cutoutPerfOf('a', p, 170, 'idle', true, false).action).toBe('hurt');
+    expect(cutoutPerfOf('a', p, 300, 'ko', true, false)).toMatchObject({ action: 'ko', timing: { t: 30 } });
+    expect(cutoutPerfOf('a', p, 1100, 'ko', true, false).action).toBe('ko');
+    expect(cutoutPerfOf('a', p, 1400, 'ko', false, false).action).toBe('revive');
+    expect(cutoutPerfOf('a', p, 2000, 'ko', false, false).action).toBe('idle');
   });
 });
 

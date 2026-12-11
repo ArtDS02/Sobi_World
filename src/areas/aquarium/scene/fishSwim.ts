@@ -101,7 +101,8 @@ export class Swimmer {
   /** This frame's extra of the species' own motion (pulse, jet, stroke, flap…). */
   private kind(time: number) {
     const k = this.style.kind;
-    return kindFrame(k, pulseAt(time, KIND_PERIOD_MS[k], this.seed / (Math.PI * 2)), time, this.seed);
+    const cycle = pulseAt(time, KIND_PERIOD_MS[k], this.seed / (Math.PI * 2));
+    return { ...kindFrame(k, cycle, time, this.seed), cycle };
   }
 
   constructor(
@@ -158,7 +159,7 @@ export class Swimmer {
     const ty = food ? Math.max(food.y, box.top + 12) : this.ty;
     this.m = steer(this.m, tx, ty, max, dt);
     // Its own up-and-down: a jellyfish rises on a pulse and sinks, a dolphin porpoises, a seahorse bobs.
-    const drift = food ? 0 : kind.drift;
+    const drift = food || this.style.kind === 'jelly' ? 0 : kind.drift;
     if (drift !== 0) this.m = { ...this.m, y: Math.min(box.bottom - 20, Math.max(box.top + 16, this.m.y + drift * dt)) };
     if (!food && Math.hypot(this.tx - this.m.x, this.ty - this.m.y) < 8 && time >= this.restUntil) {
       if (this.restUntil > 0) {
@@ -172,7 +173,7 @@ export class Swimmer {
     this.draw(time, dt, hooks, kind, paddleTime);
   }
 
-  private draw(time: number, dt: number, hooks: SwimHooks, k: ReturnType<typeof kindFrame>, paddleTime: number | undefined) {
+  private draw(time: number, dt: number, hooks: SwimHooks, k: ReturnType<Swimmer['kind']>, paddleTime: number | undefined) {
     const s = AQUARIUM_VIEW.swim;
     const st = this.style;
     const speed = Math.hypot(this.m.vx, this.m.vy);
@@ -187,7 +188,8 @@ export class Swimmer {
       if (this.turn >= 1) this.turn = 0;
     }
     // A round body (jellyfish, turtle, boxfish…) does not show a flat side: it only squeezes a little as it turns.
-    const narrow = this.turn > 0 && paddleTime === undefined ? (st.narrowTurn ? Math.max(0.12, Math.abs(Math.cos(Math.PI * this.turn))) : 0.85 + 0.15 * Math.abs(Math.cos(Math.PI * this.turn))) : 1;
+    const jelly = st.kind === 'jelly';
+    const narrow = this.turn > 0 && paddleTime === undefined && !jelly && st.kind !== 'octopus' ? (st.narrowTurn ? Math.max(0.12, Math.abs(Math.cos(Math.PI * this.turn))) : 0.85 + 0.15 * Math.abs(Math.cos(Math.PI * this.turn))) : 1;
     // The tail beat: quicker and wider with speed (and while turning); a resting fish just fans. The body bends in a
     // wave and the whole fish rocks a little against its tail.
     const push = Math.max(effort, this.turn > 0 ? 0.8 : 0);
@@ -200,11 +202,15 @@ export class Swimmer {
     const beat = st.bend === 'none' ? 0 : Math.sin(this.phase * 2) * s.squash;
     const gulpT = (time - this.gulpAt) / AQUARIUM_VIEW.feed.gulpMs;
     const gulp = gulpT >= 0 && gulpT < 1 ? 1 + 0.16 * Math.sin(Math.PI * gulpT) : 1;
-    const bob = Math.sin(time / 700 + this.seed) * s.bobPx * (1 - effort * 0.7);
-    const sx = this.base * (1 + beat) * narrow * gulp * k.sx;
-    const rock = paddleTime === undefined ? k.rot : paddlePitch(paddleTime / PADDLE_DURATION);
-    this.img.pose(this.m.x, this.m.y + bob, this.facing === -1, tilt * 0.8 + wag + rock * this.facing, sx, this.base * (1 - beat * 0.7) * gulp * k.sy, this.phase, bend, st.bend, true, paddleTime);
-    this.icon.setPosition(this.m.x, this.m.y + bob - this.img.displayHeight * 0.6);
+    const jellyOffset = jelly ? jellyStroke(k.cycle, this.base) : null;
+    const bob = jellyOffset?.y ?? Math.sin(time / 700 + this.seed) * s.bobPx * (1 - effort * 0.7);
+    const x = this.m.x + (jellyOffset?.x ?? 0) * this.facing;
+    const y = this.m.y + bob;
+    const sx = this.base * (1 + beat) * narrow * gulp * (jelly ? 1 : k.sx);
+    const sy = this.base * (1 - beat * 0.7) * gulp * (jelly ? 1 : k.sy);
+    const rock = paddleTime === undefined ? (jelly ? 0 : k.rot) : paddlePitch(paddleTime / PADDLE_DURATION);
+    this.img.pose(x, y, this.facing === -1, tilt * 0.8 + wag + rock * this.facing, sx, sy, this.phase, bend, st.bend, true, paddleTime, k.cycle);
+    this.icon.setPosition(x, y - this.img.displayHeight * 0.6);
     if (time >= this.bubbleAt) {
       this.bubbleAt = time + s.bubbleMs[0] + this.rng.next() * (s.bubbleMs[1] - s.bubbleMs[0]);
       hooks.bubble(this.m.x + this.facing * this.img.displayWidth * 0.42, this.m.y - this.img.displayHeight * 0.1);
@@ -216,6 +222,16 @@ export class Swimmer {
     this.img.pose(this.m.x, this.m.y, this.facing === -1, 0, this.base, this.base, 0, 0, 'none', false);
     this.icon.setPosition(this.m.x, this.m.y - this.img.displayHeight * 0.6);
   }
+}
+
+/** The rise and release from the approved jellyfish preview, scaled from an adult. */
+function jellyStroke(phase: number, scale: number) {
+  const ease = (value: number) => {
+    const t = Math.min(1, Math.max(0, value));
+    return t * t * (3 - 2 * t);
+  };
+  const thrust = ease((phase - 0.13) / 0.27) - ease((phase - 0.43) / 0.57);
+  return { x: (scale / 0.6) * 2 * Math.sin(2 * Math.PI * phase), y: -(scale / 0.6) * 10 * thrust };
 }
 
 /** Where a fish at `m` flees from a poke at `at`: straight away from it by `dist` px, kept inside `box`. */

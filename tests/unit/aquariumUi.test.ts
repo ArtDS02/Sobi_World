@@ -380,7 +380,8 @@ describe('admin time travel and art', () => {
     expect(aquariumArtIds()).toContain('fish_goldfish');
     expect(aquariumArtIds()).toContain('ui_item_pearl');
     expect(aquariumArtIds()).toContain('ui_item_food_fish');
-    expect(aquariumArtIds().filter((id) => id.startsWith('fish_'))).toHaveLength(FISH_LIST.length);
+    expect(aquariumArtIds()).toContain('fish_octopus_swim');
+    expect(aquariumArtIds()).toEqual(expect.arrayContaining(FISH_LIST.map((fish) => fish.art)));
   });
 });
 

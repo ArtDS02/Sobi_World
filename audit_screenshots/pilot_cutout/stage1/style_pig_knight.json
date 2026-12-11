@@ -1,0 +1,399 @@
+{
+  "source": "public/assets/props/rig/pig_knight/rig_pig_knight_skin.png",
+  "source_size_px": [
+    766,
+    826
+  ],
+  "measurement_notes": "Source pixel coordinates with origin top left. Boxes are [left, top, right, bottom). Visible landmarks are marked by eye at 100%; torso contour under armor is estimated. Palette values are single pixel samples in RGBA.",
+  "palette": {
+    "background": {
+      "transparent": {
+        "xy": [
+          0,
+          0
+        ],
+        "rgba": "#00000000"
+      }
+    },
+    "skin": {
+      "base": {
+        "xy": [
+          155,
+          592
+        ],
+        "rgba": "#FEAC9CFF"
+      },
+      "shadow": {
+        "xy": [
+          64,
+          571
+        ],
+        "rgba": "#FA8F8BFF"
+      },
+      "light": {
+        "xy": [
+          146,
+          430
+        ],
+        "rgba": "#FEDAC6FF"
+      },
+      "outline": {
+        "xy": [
+          47,
+          561
+        ],
+        "rgba": "#A14647FF"
+      },
+      "face": {
+        "xy": [
+          426,
+          345
+        ],
+        "rgba": "#FEC3B0FF"
+      }
+    },
+    "cheek": {
+      "base": {
+        "xy": [
+          445,
+          475
+        ],
+        "rgba": "#FF837DFF"
+      },
+      "shadow": {
+        "xy": [
+          461,
+          459
+        ],
+        "rgba": "#FE8079FF"
+      },
+      "light": {
+        "xy": [
+          478,
+          432
+        ],
+        "rgba": "#FFBEAEFF"
+      }
+    },
+    "snout": {
+      "base": {
+        "xy": [
+          606,
+          414
+        ],
+        "rgba": "#FE958AFF"
+      },
+      "shadow": {
+        "xy": [
+          628,
+          470
+        ],
+        "rgba": "#CD524FFF"
+      },
+      "light": {
+        "xy": [
+          609,
+          397
+        ],
+        "rgba": "#FDAA9CFF"
+      },
+      "nostril": {
+        "xy": [
+          621,
+          434
+        ],
+        "rgba": "#CD3939FF"
+      }
+    },
+    "steel": {
+      "base": {
+        "xy": [
+          451,
+          226
+        ],
+        "rgba": "#B3BDC6FF"
+      },
+      "shadow": {
+        "xy": [
+          318,
+          382
+        ],
+        "rgba": "#758194FF"
+      },
+      "light": {
+        "xy": [
+          376,
+          157
+        ],
+        "rgba": "#E5E7E6FF"
+      },
+      "outline": {
+        "xy": [
+          520,
+          143
+        ],
+        "rgba": "#373B4AFF"
+      },
+      "slot": {
+        "xy": [
+          473,
+          186
+        ],
+        "rgba": "#485162FF"
+      }
+    },
+    "plume": {
+      "base": {
+        "xy": [
+          307,
+          70
+        ],
+        "rgba": "#F75249FF"
+      },
+      "shadow": {
+        "xy": [
+          267,
+          164
+        ],
+        "rgba": "#B2292EFF"
+      },
+      "light": {
+        "xy": [
+          308,
+          23
+        ],
+        "rgba": "#FC705FFF"
+      },
+      "outline": {
+        "xy": [
+          166,
+          126
+        ],
+        "rgba": "#861619FF"
+      }
+    },
+    "shield_orange": {
+      "base": {
+        "xy": [
+          663,
+          654
+        ],
+        "rgba": "#E78D48FF"
+      },
+      "shadow": {
+        "xy": [
+          613,
+          619
+        ],
+        "rgba": "#C16C36FF"
+      },
+      "light": {
+        "xy": [
+          677,
+          601
+        ],
+        "rgba": "#F19A52FF"
+      },
+      "outline": {
+        "xy": [
+          613,
+          610
+        ],
+        "rgba": "#9D542FFF"
+      }
+    },
+    "shield_ivory": {
+      "base": {
+        "xy": [
+          717,
+          628
+        ],
+        "rgba": "#F2EADBFF"
+      },
+      "shadow": {
+        "xy": [
+          696,
+          705
+        ],
+        "rgba": "#D67C3EFF"
+      },
+      "light": {
+        "xy": [
+          703,
+          605
+        ],
+        "rgba": "#FDF7EBFF"
+      },
+      "outline": {
+        "xy": [
+          685,
+          745
+        ],
+        "rgba": "#7D3D1FFF"
+      }
+    },
+    "belt": {
+      "base": {
+        "xy": [
+          238,
+          565
+        ],
+        "rgba": "#D17B45FF"
+      },
+      "shadow": {
+        "xy": [
+          248,
+          664
+        ],
+        "rgba": "#A95936FF"
+      },
+      "light": {
+        "xy": [
+          242,
+          533
+        ],
+        "rgba": "#DF864DFF"
+      },
+      "outline": {
+        "xy": [
+          224,
+          551
+        ],
+        "rgba": "#642710FF"
+      }
+    },
+    "hoof": {
+      "base": {
+        "xy": [
+          140,
+          774
+        ],
+        "rgba": "#733832FF"
+      },
+      "shadow": {
+        "xy": [
+          143,
+          791
+        ],
+        "rgba": "#622C27FF"
+      },
+      "light": {
+        "xy": [
+          133,
+          752
+        ],
+        "rgba": "#B05D58FF"
+      },
+      "outline": {
+        "xy": [
+          107,
+          769
+        ],
+        "rgba": "#40120FF3"
+      }
+    },
+    "eye": {
+      "base": {
+        "xy": [
+          519,
+          405
+        ],
+        "rgba": "#562610FF"
+      },
+      "shadow": {
+        "xy": [
+          520,
+          396
+        ],
+        "rgba": "#4D220EFF"
+      },
+      "light": {
+        "xy": [
+          528,
+          369
+        ],
+        "rgba": "#F9F8F8FF"
+      },
+      "outline": {
+        "xy": [
+          510,
+          343
+        ],
+        "rgba": "#240700FF"
+      },
+      "iris_light": {
+        "xy": [
+          516,
+          421
+        ],
+        "rgba": "#BB6130FF"
+      }
+    }
+  },
+  "landmarks_px": {
+    "silhouette": [
+      3,
+      2,
+      763,
+      824
+    ],
+    "head_skin": [
+      349,
+      255,
+      729,
+      572
+    ],
+    "torso_estimated_under_armor": [
+      46,
+      356,
+      639,
+      751
+    ],
+    "helmet": [
+      218,
+      82,
+      727,
+      554
+    ],
+    "shield": [
+      570,
+      539,
+      762,
+      789
+    ],
+    "eye_near_center": [
+      508,
+      382
+    ],
+    "eye_far_center": [
+      661,
+      355
+    ],
+    "eye_near_size": [
+      102,
+      111
+    ],
+    "eye_far_size": [
+      47,
+      99
+    ],
+    "legs_visible_height_near": {
+      "front": 143,
+      "back": 134
+    },
+    "ground_near_front_y": 823
+  },
+  "proportions": {
+    "head_skin_to_torso_height": 0.803,
+    "visor_to_silhouette_height": 0.574,
+    "shield_to_silhouette_height": 0.304,
+    "visible_near_front_leg_to_silhouette_height": 0.174,
+    "far_to_near_eye_width": 0.461
+  },
+  "farm_source_alpha_bbox": [
+    97,
+    92,
+    415,
+    420
+  ]
+}

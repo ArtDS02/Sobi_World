@@ -10,6 +10,9 @@ import {
 } from '../logic/walkMotion';
 import type { Facing, ScenePos } from './sceneState';
 import { PARTY_TILES } from '../logic/foeSizes';
+import { activeCutout, CUTOUT_HEIGHT, KNIGHT_ATLAS, loadCutout } from '../../../ui/cutout/assets';
+import { CutoutMotion } from '../../../systems/cutout/motion';
+import { CutoutView } from '../../../ui/cutout/view';
 
 const CYCLE = ['walk1', 'idle', 'walk2', 'idle'] as const;
 const SHADOW_TEX = 'advmap_shadow';
@@ -36,12 +39,14 @@ export class Walker {
   private trail: Vec[] = [];
   private readonly leader: Phaser.GameObjects.Image;
   private followers: Phaser.GameObjects.Image[] = [];
+  private arts: { art: string; down: boolean }[] = [];
+  private readonly rigs = new Map<number, { view: CutoutView; motion: CutoutMotion; last?: Vec; left: boolean }>();
   /** How far the party has dissolved into a gate's light (0 = solid, 1 = gone). */
   private warp = 0;
   /** Whether the sprites are shown (a renderer that draws the party itself hides them). */
   private shown = true;
 
-  constructor(private readonly scene: Phaser.Scene) {
+  constructor(private readonly scene: Phaser.Scene, private readonly atlasUrl: string | null = null) {
     this.leader = scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, 1);
   }
 
@@ -60,6 +65,7 @@ export class Walker {
     this.moving = false;
     this.vel = { x: 0, y: 0 };
     this.frames = 0;
+    for (const rig of this.rigs.values()) rig.last = undefined;
     this.face = { shown: p.facing, pending: null, pendingMs: 0 };
   }
 
@@ -83,6 +89,13 @@ export class Walker {
 
   /** The followers' pictures (one per team member). */
   setFollowers(arts: { art: string; down: boolean }[]) {
+    this.arts = arts;
+    for (const [i, r] of this.rigs) {
+      if (arts[i]?.art === r.view.rig.id) continue;
+      r.view.destroy();
+      this.rigs.delete(i);
+    }
+    if (arts.some((a) => activeCutout(a.art))) loadCutout(this.scene, this.atlasUrl);
     while (this.followers.length > arts.length) this.followers.pop()!.destroy();
     while (this.followers.length < arts.length) this.followers.push(this.scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, 1).setVisible(this.shown));
     arts.forEach((a, i) => {
@@ -140,7 +153,39 @@ export class Walker {
     this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setAngle(body.rot).setPosition(px, py - body.lift).setDepth(this.pos.y);
     this.drawShadow(0, px, py, LEADER_HEIGHT * ratio * 0.7, body.lift, this.pos.y);
     this.followers.forEach((img, i) => {
-      const at = this.pointBehind((i + 1) * GAP);
+      const art = this.arts[i]!;
+      const pilot = activeCutout(art.art);
+      const at = this.pointBehind((i + 1) * GAP, !!pilot);
+      if (this.shown && pilot && this.scene.textures.exists(KNIGHT_ATLAS)) {
+        let r = this.rigs.get(i);
+        if (!r) {
+          r = { view: new CutoutView(this.scene, pilot, KNIGHT_ATLAS), motion: new CutoutMotion(pilot, i), left: this.flips[i] ?? false };
+          this.rigs.set(i, r);
+        }
+        const x = at.x;
+        const y = at.y + 4;
+        const scale = PARTY_TILES.follower * TILE_PX / CUTOUT_HEIGHT;
+        const dx = r.last ? x - r.last.x : 0;
+        const dy = r.last ? y - r.last.y : 0;
+        const distance = Math.hypot(dx, dy);
+        if (Math.abs(dx) > 0.04) r.left = dx < 0;
+        const ground = { x, y, scale };
+        const frame = r.motion.update(bob ? dtMs : 0, {
+          gait: bob && distance > 0.01 && !art.down ? 'walk' : 'idle',
+          distance: distance / scale, mirrored: r.left, instant: !bob,
+          position: { x: x / scale, y: y / scale }, ground,
+          action: art.down ? { id: 'ko', key: 'ko', timing: { t: 960 } } : undefined,
+        });
+        r.last = { x, y };
+        r.view.lastFrame = frame;
+        r.view.place(x, y, scale, r.left);
+        r.view.apply(frame.pose, frame.files);
+        r.view.root.setVisible(true).setDepth(at.y - 0.001 * (i + 1)).setAlpha(art.down ? 0.45 : 1);
+        img.setVisible(false);
+        this.drawShadow(i + 1, x, y, PARTY_TILES.follower * TILE_PX * 0.76, 0, at.y);
+        return;
+      }
+      img.setVisible(this.shown);
       const ahead = this.pointBehind(i * GAP + 14);
       this.flips[i] = followerFlip(at, ahead, this.flips[i] ?? false);
       const target = this.moving ? 1 : 0;
@@ -166,8 +211,14 @@ export class Walker {
   }
 
   /** The point `dist` px back along the trail. */
-  private pointBehind(dist: number): Vec {
+  private pointBehind(dist: number, smooth = false): Vec {
     let left = dist;
+    const first = this.trail[0];
+    if (smooth && first) {
+      const d = Math.hypot(first.x - this.pos.x, first.y - this.pos.y);
+      if (d >= left && d > 0) return { x: this.pos.x + (first.x - this.pos.x) * left / d, y: this.pos.y + (first.y - this.pos.y) * left / d };
+      left -= d;
+    }
     for (let i = 1; i < this.trail.length; i += 1) {
       const a = this.trail[i - 1]!;
       const b = this.trail[i]!;
@@ -187,6 +238,12 @@ export class Walker {
       if (k <= 0) img.clearTint();
       else img.setScale(img.scaleX * (1 - 0.55 * k), img.scaleY * (1 + 0.5 * k)).setAlpha(1 - k).setTint(0xffffff, 0xffffff, 0xbfefff, 0xbfefff);
     }
+    for (const [i, r] of this.rigs) {
+      const root = r.view.root;
+      root.setAlpha((1 - k) * (this.arts[i]?.down ? 0.45 : 1));
+      if (k > 0) root.setScale(root.scaleX * (1 - 0.55 * k), root.scaleY * (1 + 0.5 * k));
+      r.view.tint(k > 0 ? 0xd8f4ff : 0xffffff);
+    }
     if (k <= 0) this.leader.setAlpha(1);
   }
 
@@ -194,12 +251,13 @@ export class Walker {
   setSpritesVisible(on: boolean) {
     this.shown = on;
     this.leader.setVisible(on);
-    for (const f of this.followers) f.setVisible(on);
+    this.followers.forEach((f, i) => f.setVisible(on && !this.rigs.has(i)));
+    for (const r of this.rigs.values()) { r.view.root.setVisible(on); if (!on) r.last = undefined; }
     if (!on) for (const sh of this.shadows) sh.setVisible(false);
   }
 
   /** Where the followers stand now on the leader's trail (read-only; the same spots their sprites are drawn at), nearest first. */
   followerSpots(): readonly Vec[] {
-    return this.followers.map((_, i) => this.pointBehind((i + 1) * GAP));
+    return this.followers.map((_, i) => this.pointBehind((i + 1) * GAP, !!activeCutout(this.arts[i]!.art)));
   }
 }

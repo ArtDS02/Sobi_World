@@ -5,12 +5,12 @@
 import * as Phaser from 'phaser';
 import type { PoseArt } from '../../../../../content/schemas/adventure/battleFx';
 import type { BodyPose } from '../../ui/battlePose';
-import type { Want } from '../../../../systems/animation';
 import { poseArts } from '../../ui/motionProfiles';
 import { VEINS_TINT } from '../foeMarks';
-import { BattlePuppets } from './battlePuppets';
+import { BattlePuppets, type StageWant } from './battlePuppets';
 import type { Ghost } from './fxGhosts';
 import { SHADOW_KEY } from './fxTextures';
+import { combatCutout } from '../../../../ui/cutout/assets';
 
 /** One fighter as the DOM laid it out (game px). */
 export interface StageUnit {
@@ -65,12 +65,14 @@ export class BattleUnits {
     private readonly scene: Phaser.Scene,
     /** Asks for a manifest image the scene does not have yet (it arrives later). */
     private readonly want: (id: string) => void,
+    atlasUrl: (id: string) => string | null,
   ) {
-    this.puppets = new BattlePuppets(scene, want);
+    this.puppets = new BattlePuppets(scene, want, atlasUrl);
   }
 
   /** What a ghost of a unit copies (an afterimage, a trail): its puppet's parts as they stand, or its picture. */
   ghosts(id: string): Ghost[] {
+    if (this.puppets.usesCutout(id)) return [];
     const parts = this.puppets.copies(id);
     if (parts) return parts.map((c) => ({ ...c, flipX: false }));
     const m = this.bodies.get(id)?.main;
@@ -131,10 +133,11 @@ export class BattleUnits {
    * Draws a unit at its pose (`pose` null: standing still, reduced motion). `now` drives the pulse of a unit that can be aimed at;
    * `statusTint` colours the body while a status says so (a pose's own tint wins). `want` is what a puppet performs (a fighter with a rig).
    */
-  apply(u: StageUnit, pose: BodyPose | null, now: number, statusTint: number | null = null, want: Want = { action: 'idle' }) {
+  apply(u: StageUnit, pose: BodyPose | null, now: number, statusTint: number | null = null, want: StageWant = { action: 'idle' }) {
     const b = this.bodies.get(u.id);
     if (!b) return;
-    const posture: PoseArt = u.down ? 'ko' : (pose?.posture ?? 'idle');
+    const boarCutout = u.art === 'pig_boar' && combatCutout(u.art);
+    const posture: PoseArt = (boarCutout || this.puppets.usesCutout(u.id)) ? 'idle' : u.down ? 'ko' : (pose?.posture ?? 'idle');
     const key = this.texture(u.art, posture);
     if (!key) {
       for (const img of everyImage(b)) img.setVisible(false);
@@ -169,8 +172,10 @@ export class BattleUnits {
     const glowAimAlpha = p.glow !== null ? 0.6 : u.aimable ? 0.35 + 0.2 * Math.sin(now / 160) : 0;
     if (this.puppets.draw(u, pose, want, { bright: p.bright, gray, tint, glow: glowAim, glowAlpha: glowAimAlpha, opacity }, depth)) {
       for (const img of [b.main, b.light, b.glow]) img.setVisible(false);
-      this.marks(u, b, u.width * 0.9, u.height * 0.8, p.dx, opacity, depth);
-      this.shadow(u, b, p, opacity, depth);
+      const origin = this.puppets.cutoutRoot(u.id);
+      const adjusted = origin ? { ...p, dx: origin.x-u.feet.x, dy: origin.y-u.feet.y, air: 0 } : p;
+      this.marks(u, b, u.width * 0.9, u.height * 0.8, adjusted.dx, opacity, depth);
+      this.shadow(u, b, adjusted, opacity, depth);
       return;
     }
     this.puppets.hide(u.id);

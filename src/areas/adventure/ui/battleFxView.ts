@@ -12,6 +12,7 @@ export const FX_MS = 1600;
 export const SHAKE_MS = 420;
 /** A battle that has just begun first brings its fighters in (the teleport light, battleStage.ts), then plays its first step. */
 export const ENTER_MS = 1100;
+export const FLEE_MS = 480;
 
 export interface PlayingStep {
   key: string;

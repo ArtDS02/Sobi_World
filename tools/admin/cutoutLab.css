@@ -1,0 +1,14 @@
+.cutout-lab { max-width: 1160px; }
+.cutout-columns { display: grid; grid-template-columns: minmax(0, 760px) minmax(215px, 280px); gap: 18px; }
+.cutout-columns aside { background: var(--panel, #f5f0e9); padding: 14px; border-radius: 12px; align-self: start; }
+.cutout-stage canvas { display: block; width: 100%; height: auto; border-radius: 10px; }
+.cutout-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; margin-block: 8px; }
+.cutout-lab label { display: grid; gap: 3px; margin-bottom: 5px; }
+.cutout-lab label:has(input[type='checkbox']) { display: flex; align-items: center; }
+.cutout-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 7px; }
+.cutout-lab input, .cutout-lab select { max-width: 100%; }
+.cutout-fields label { min-width: 0; }
+.cutout-fields input { width: 100%; min-width: 0; box-sizing: border-box; }
+.cutout-lab button { border: 1px solid #967b61; background: #fff7ea; border-radius: 6px; padding: 5px 9px; }
+.cutout-lab output[data-status] { display: block; min-height: 1.5em; }
+@media (max-width: 1000px) { .cutout-columns { grid-template-columns: minmax(0, 1fr); } }

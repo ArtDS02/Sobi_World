@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="75" height="71" viewBox="-2 368 150 142">
+<defs>
+  <radialGradient id="tail-pink" cx=".33" cy=".21" r=".9">
+    <stop stop-color="#FEDAC6"/>
+    <stop offset=".48" stop-color="#FEAC9C"/>
+    <stop offset="1" stop-color="#E57673"/>
+  </radialGradient>
+</defs>
+<g stroke-linecap="round" stroke-linejoin="round">
+  <path d="M132 482C109 503 64 496 36 484 10 472 1 447 10 422 18 393 44 377 68 385 90 391 100 410 100 429 100 444 113 444 126 444 141 445 145 470 132 482Z" fill="url(#tail-pink)" stroke="#8F3E42" stroke-width="8"/>
+  <path d="M123 471C106 468 91 473 72 473 48 472 33 461 34 441 34 427 44 415 57 414 70 413 82 423 78 435 75 443 66 446 60 441 56 438 55 433 59 430" fill="none" stroke="#A14647" stroke-width="7"/>
+  <path d="M18 432C23 402 45 390 64 393 83 397 92 410 88 423" fill="none" stroke="#FFF0DB" stroke-opacity=".84" stroke-width="5"/>
+</g>
+</svg>
