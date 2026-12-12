@@ -65,6 +65,19 @@ export const SWIM_STYLES = {
 
 export type SwimStyleId = keyof typeof SWIM_STYLES;
 
+type TailProfile = Extract<SwimStyleId, 'fish' | 'darter' | 'graceful' | 'flat'>;
+export const isTailProfile = (profile: SwimStyleId): profile is TailProfile =>
+  profile === 'fish' || profile === 'darter' || profile === 'graceful' || profile === 'flat';
+
+/** The approved tail beat pins the head and increases the wave towards the tail. */
+export function tailBeatAt(profile: TailProfile, u: number, phase: number, push: number, narrow: number) {
+  const length = profile === 'flat' ? 0.35 : profile === 'graceful' ? 0.62 : 0.54;
+  const weight = Math.max(0, 1 - u / length) ** 2;
+  const lag = u * (profile === 'graceful' ? 4.4 : 3.4);
+  const wave = Math.sin(phase + lag);
+  return weight * (0.76 + 0.48 * push) * (wave + (1 - wave) * (1 - narrow) * 0.55);
+}
+
 /** The style of each species; a species not listed swims as a plain fish. */
 export const SPECIES_SWIM: Readonly<Record<string, SwimStyleId>> = {
   fish_goldfish: 'fish',

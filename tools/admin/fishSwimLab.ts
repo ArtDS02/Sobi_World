@@ -7,7 +7,8 @@ import { esc } from './labels';
 import { json } from './store';
 import { FishArticulation } from './fishArticulation';
 import { choreographyFor, sampleTake, type Clip } from './fishSwimChoreography';
-import { LAB_SCALE, LAB_SEED, REPRESENTATIVES, TrialBody } from './fishSwimTrial';
+import { LAB_SCALE, LAB_SEED, REPRESENTATIVES } from './fishSwimTrial';
+import { isSwimRigKind, SWIM_RIG_PERIOD } from '../../src/areas/aquarium/scene/fishSwimRigMotion';
 import { PADDLE_DURATION, paddlePitch, paddleThrustProgress, TURTLE_ART } from '../../src/areas/aquarium/scene/turtlePaddleMotion';
 import { TurtlePaddleRig } from '../../src/areas/aquarium/scene/turtlePaddleRig';
 import './fishSwimLab.css';
@@ -20,9 +21,9 @@ const SWIM = AQUARIUM_VIEW.swim;
 const BOX: Box = { left: 0, right: LANE, top: 0, bottom: HEIGHT };
 const HOOKS = { bubble() {} };
 const CLIPS = {
-  slow: { label: 'Bơi chậm', startX: 140, duration: 5000, note: 'Quan sát nhịp di chuyển khi thong thả.' },
-  dart: { label: 'Tăng tốc', startX: 92, duration: 4100, note: 'Quan sát cách sinh vật lấy đà và tăng tốc.' },
-  turn: { label: 'Đổi hướng', startX: 188, duration: 5000, note: 'Quan sát cách sinh vật hãm lại và đổi hướng.' },
+  slow: { label: 'Bơi chậm', startX: 140, duration: SWIM_RIG_PERIOD.slow * 1000, note: 'Quan sát nhịp di chuyển khi thong thả.' },
+  dart: { label: 'Tăng tốc', startX: 92, duration: SWIM_RIG_PERIOD.dart * 1000, note: 'Quan sát cách sinh vật lấy đà và tăng tốc.' },
+  turn: { label: 'Đổi hướng', startX: 188, duration: SWIM_RIG_PERIOD.turn * 1000, note: 'Quan sát cách sinh vật hãm lại và đổi hướng.' },
 } as const;
 type ManifestRow = { id: string; status: string; asset?: string };
 type LabSpecies = (typeof REPRESENTATIVES)[number] & { url: string };
@@ -89,9 +90,9 @@ class FishSwimLabScene extends Phaser.Scene {
       return;
     }
     const choreography = choreographyFor(species.profile);
-    this.fish = (choreography ? [FishBody] : [FishBody, TrialBody]).map((Body, lane) => {
-      const body = new Body(this, CLIPS[this.clip].startX + lane * LANE, 134, species.art, 1);
-      if (body instanceof TrialBody) body.motionProfile = species.profile;
+    const currentArt = isSwimRigKind(species.profile) ? species.art : '';
+    this.fish = (choreography ? [currentArt] : ['', species.art]).map((art, lane) => {
+      const body = new FishBody(this, CLIPS[this.clip].startX + lane * LANE, 134, species.art, 1, art);
       const fish = new Swimmer(body, this.add.text(0, 0, '').setVisible(false), mulberry32(LAB_SEED), species.id);
       fish.base = LAB_SCALE;
       fish.restUntil = Infinity;
@@ -123,9 +124,9 @@ class FishSwimLabScene extends Phaser.Scene {
     const clip = CLIPS[this.clip];
     if (!this.articulated) return;
     const progress = elapsed / clip.duration;
-    const { x, y, angle, scale, flip } = sampleTake(take, progress);
+    const { x, y, angle, scale, width, flip } = sampleTake(take, progress);
     const size = LAB_SCALE * scale;
-    this.articulated.mesh.setPosition(LANE + clip.startX + x, 134 + y).setAngle(angle).setScale(flip ? -size : size, size);
+    this.articulated.mesh.setPosition(LANE + clip.startX + x, 134 + y).setAngle(angle).setScale((flip ? -size : size) * width, size);
     this.articulated.animate(elapsed, progress, this.clip);
   }
 
@@ -219,8 +220,9 @@ export async function renderFishSwimLab(root: HTMLElement, preset: string | null
         paddle.hidden = species.art !== TURTLE_ART;
         paddle.setAttribute('aria-pressed', String(scene.comparePaddle));
         for (const button of clips) button.hidden = scene.comparePaddle;
-        left.textContent = scene.comparePaddle ? 'Bản thử uốn lưới' : 'Đang dùng trong game';
-        right.textContent = scene.comparePaddle ? 'Rig tách lớp' : 'Bản thử theo loài';
+        const tail = !choreographyFor(species.profile);
+        left.textContent = scene.comparePaddle ? 'Bản thử uốn lưới' : tail ? 'Chuyển động trước khi chỉnh' : 'Đang dùng trong game';
+        right.textContent = scene.comparePaddle ? 'Rig tách lớp' : tail ? 'Đang dùng trong game' : 'Bản thử theo loài';
         focus.textContent = scene.comparePaddle ? 'Cùng đường bơi và tốc độ. Quan sát điểm gập ở gốc chân và dáng lúc lướt.' : species.note;
         status.textContent = scene.comparePaddle ? paddlePhase(0) : CLIPS[scene.clip].note;
         stage.setAttribute('aria-label', `So sánh hai kiểu chuyển động của ${species.label}`);
