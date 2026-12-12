@@ -1,0 +1,28 @@
+
+brine_wraith_pure_calm_idle
+Tham chiếu
+E:\AI_Project\Sobi_World\Sobi_World\public\assets\props\enemy_brine_wraith.png
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\chuan\forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour, soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped, wide outside margins. No ground, base, cast shadow, text, frame, watermark, gore, distant effects, or imitation of any existing game, film, brand, or artist. One CALM IDLE only. A calm deep-teal water spirit hooded in seaweed, dark indigo-violet accent, healthy and gentle, clean warm eyes, no magenta, no black stone, no cracks. An adult sea creature, elongated flowing seaweed leaves and a compact water body that narrows down to a single softly curling wave, readable on the game map. Reference 1 for established identity only. Reference 2 for richly painted finish only. True transparent PNG RGBA, retaining gentle translucency in the water body; no mist, no halo, no disconnected droplets.
+
+brine_wraith_corr_master
+Tham chiếu
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\ket-qua\03\brine_wraith\goc\brine_wraith_pure_calm_idle.png
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\chuan\forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour, soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped, wide outside margins. No ground, base, cast shadow, text, frame, watermark, gore, distant effects, or imitation of any existing game, film, brand, or artist. Creature: brine wraith. Element accent: deep indigo-violet. NORMAL foe: one black stone cluster, a few magenta cracks and one major mutation. One large MASTER in a threatening hovering idle stance. Same deep teal aquatic identity as reference 1: seaweed hood hanging like a drowned shroud, hollow non-human face with just two narrow magenta eyes, long hooked arms formed of dripping water, and lower body a compact churning murky wave with some natural translucent water at its edges. Lean forward aggressively. Jagged dark shards in one asymmetrical cluster, thin cracks only from there, no smile or blush. Use the brushwork from reference 2 only. Actual clear RGBA with partial alpha in wisps at the wave tip, no ambient halo, no separate water or drops.
+
+brine_wraith_corr_sheet_b
+Tham chiếu
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\ket-qua\03\brine_wraith\goc\brine_wraith_corr_master.png
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\chuan\forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour, soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped, wide outside margins. No ground, base, cast shadow, text, frame, watermark, gore, distant effects, or imitation of any existing game, film, brand, or artist. Exact same creature as the first attached MASTER image: anatomy, shape, markings, relative proportions, color, limb count, shard location and scale of hood/core must match in all panels. Second reference is brushwork only. Show each complete sprite facing RIGHT, wide margins, no overlap or boundaries crossed, no labels. True RGBA transparency, isolated subject and internal open gaps, retain partial alpha in the water body, no atmospheric haze or glow outside the contour. Exactly two equal cells in a single horizontal row. Left KO, collapsed low to the ground, hood fallen forward and limbs slack pooled underneath, dim eyes and fading cracks. Right VICTORY, expand upright and curl both claw tips up above its lowered hood in a triumphant threat pose distinct from IDLE. Keep the seaweed and body-wave compact. 
+
+brine_wraith_corr_sheet_a
+Tham chiếu
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\ket-qua\03\brine_wraith\goc\brine_wraith_corr_master.png
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\chuan\forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour, soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped, wide outside margins. No ground, base, cast shadow, text, frame, watermark, gore, distant effects, or imitation of any existing game, film, brand, or artist. Exact same creature as the first attached MASTER image: anatomy, shape, markings, relative proportions, color, limb count, shard location and scale of hood/core must match in all panels. Second reference is brushwork only. Show each complete sprite facing RIGHT, wide margins, no overlap or boundaries crossed, no labels. True RGBA transparency, isolated subject and internal open gaps, retain partial alpha in the water body, no atmospheric haze or glow outside the contour. Exactly four equal cells in a 2x2 sprite sheet. Top left IDLE, compact threatening hover. Top right ATTACK, strong lunge striking to the right with the near claw, other claw visible. Bottom left CAST, rear up curling the two claws in front with deep indigo light tight to their contact point. Bottom right HURT, recoil left, lower claw withdrawn. Keep the body-wave and trailing seaweed compact. 

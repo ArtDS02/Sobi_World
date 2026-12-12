@@ -1,0 +1,48 @@
+
+
+mimic_mountain_corr_master.png
+Tham chiếu theo thứ tự:
+public/assets/props/enemy_mimic.png
+art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: mimic mountain. Element accent: amber-ochre.
+MIMIC: predatory trap creature. In-game height about 1.2x a party pig.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: an iron-banded ore chest with rock-shard teeth, chain tongue, stone claw legs.
+ONE single large image of this creature in a threatening idle stance, long side at least 1024 px.
+
+Reference 1 is the source anatomy, and the last reference supplies painted craft only. Develop a compact iron-banded substantial chest with chunky ore teeth and a thick short chain tongue, three visible stone claw legs on mostly opaque mass. Design belongs in high mountain mines. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Front mouth and chain tongue point right, a heavy iron-studded curved lid with amber ore pockets, scorched timber bands and thick gnashing dark slate teeth. Stone claws support the ore chest. A heavy chain tongue ends in one small dark worn iron hook, never a flesh tongue. Deep narrow magenta eyes; asymmetric ore cluster near one hinge, magenta seams around that hinge. Preserve readable chest silhouette and detail across the material surfaces. Distinguish from a leafy forest chest: use subtle mountain iron, rust, dark stone and ochre minerals. Original design.
+
+
+mimic_mountain_corr_sheet_a.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/11/mimic_mountain/goc/mimic_mountain_corr_master.png
+art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER image: identical anatomy, colours, shard and crack placement and relative size. 2x2 grid of four equal cells, no grid lines, wide empty gaps, nothing crosses a cell edge, every pose faces RIGHT, same scale and same foot line in all cells (flying creatures: same hover height).
+1 IDLE: tense threatening stance, breathing, ready to strike
+2 ATTACK: full-force lunge or strike toward the right, strongest silhouette
+3 CAST: gathering power, body reared back, element energy glowing at the source (keep effects tight to the body)
+4 HURT: recoiling to the left, snarling in pain
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. Use four equal cells ordered top-left, top-right, bottom-left, bottom-right. Leave wide blank gutters. Keep every pose comfortably inside its own quarter. Match a common torso size. Keep knockout fully relaxed with splayed legs, faded glow. Sleep has both eyes shut and limbs tucked, still in an intact braced position. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Exact same mountain iron-banded timber chest, three visible stony claw feet, amber crystals, one extremely distinct iron chain tongue ending in one worn hook, dark stone teeth. Attack snaps to the right with hook only modestly ahead of jaw and roots lunge. Cast rear on hind feet with amber mineral glowing at the source only. Hurt tilt backward, lift a front foot and let chain droop. Keep wide blank gutters.
+
+
+mimic_mountain_corr_sheet_b.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/11/mimic_mountain/goc/mimic_mountain_corr_master.png
+art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER image: identical anatomy, colours, shard and crack placement and relative size. 2x2 grid of four equal cells, no grid lines, wide empty gaps, nothing crosses a cell edge, every pose faces RIGHT, same scale and same foot line in all cells (flying creatures: same hover height).
+1 KNOCKED OUT: collapsed and limp, eyes dim, cracks fading, black stone starting to crumble (calm, no gore)
+2 VICTORY: dominant roar or taunt
+3 PROWL (world map): menacing walking or hovering pose, readable at very small size
+4 SLEEP (world map, ambush): curled or slumped asleep, cracks pulsing faintly, still clearly dangerous
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. Use four equal cells ordered top-left, top-right, bottom-left, bottom-right. Leave wide blank gutters. Keep every pose comfortably inside its own quarter. Match a common torso size. Keep knockout fully relaxed with splayed legs, faded glow. Sleep has both eyes shut and limbs tucked, still in an intact braced position. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Exact same iron-banded chest construction, ore clusters, short iron chain tongue with hook, jagged grey stone teeth, stony claw feet. KO tips the torso sideways with jaw ajar and chain hanging slack to gray beneath paws, eyes faded. Victory dominant yawning snarl and wide-set feet. Prowl distinct walking step with jaw partly open. SLEEP closes the hinged lid flush and folds stone claws underneath, only faint magenta seams and metal ore preserved.

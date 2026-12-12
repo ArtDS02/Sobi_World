@@ -1,0 +1,35 @@
+reef_crab_pure_calm_idle · lần 1
+Original hand-painted 2D game creature, soft thin tinted outlines, varied painted detail and soft volume, upper-left light. 3/4 side view facing RIGHT. One full-body image: calm purified Reef Crab, a teal crab with a small pink coral growth on its shell, normal-sized pincers, gentle clear eyes and complete natural crab anatomy. Use ref 1 only for identifying anatomy, teal and pink accent, and ref 2 only for textured, softly drawn finish. Flat even #C8C8C8 background. No black stone, magenta glow, cracks, ground, shadows, border, text, labels or watermark. Ample space around claws and legs, all parts completely in frame. Original design, no borrowed characters, scenes or artist style.
+
+reef_crab_pure_calm_idle · lần 2
+Tham chiếu:
+D:/Local/Sobi_World/public/assets/props/enemy_reef_crab.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original hand-painted 2D game creature, soft thin tinted outlines, varied painted detail and soft volume, upper-left light. 3/4 side view facing RIGHT. One full-body image: calm purified Reef Crab, a teal crab with a small pink coral growth on its shell, normal-sized pincers, gentle clear eyes and complete natural crab anatomy. Use ref 1 only for identifying anatomy, teal and pink accent, and ref 2 only for textured, softly drawn finish. Flat even #C8C8C8 background. No black stone, magenta glow, cracks, ground, shadows, border, text, labels or watermark. Ample space around claws and legs, all parts completely in frame. Original design, no borrowed characters, scenes or artist style. The small coral is only a low compact three-pronged growth, at most one fifth of the shell's width and one fifth of its height.
+
+
+reef_crab_corr_master · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/reef_crab/goc/reef_crab_pure_calm_idle-lan-2.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+D:/Local/Sobi_World/public/assets/props/enemy_reef_crab.png
+
+Original hand-painted 2D game creature with the finish of reference 2 (brushwork only). Reference 1 shows THIS same crab before transformation; retain its species anatomy, teal family and distinctive barnacles. One full-body large master in 3/4 side view clearly facing RIGHT, visibly dangerous. LOW asymmetrical forward shell and tense legs. ONE huge closer serrated claw, far claw smaller. The pink coral becomes one uneven short black-violet spike cluster rising more on one side. Eyes on stalks with narrowed solid magenta glow and no friendly highlights, jagged tips, few magenta cracks from the cluster, cold cyan-blue on dark teal shell, weathered textures and barnacles. Preserve natural leg count. No cute smile. Main light from upper left, soft dark local-color outline, painterly materials, no shiny 3D or flat vector. Solid flat #C8C8C8 with generous empty margin around all parts. No ground, shadow, props away from body, labels, UI, border, gore or watermark. Fully original.
+
+
+reef_crab_corr_sheet_a · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/reef_crab/goc/reef_crab_corr_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original detailed hand-painted 2D game creature, Image 1 is the exact design MASTER, Image 2 is brushwork reference only. Keep identical anatomy, two claw sizes, barnacle-pocked shell, cluster on the same side, eye stalks, dark teal and limited magenta. 3/4 side view clearly FACING RIGHT in every pose. Flat uniform #C8C8C8 background with no shadow, floor, graphic labels or watermark. Full figures with generous empty gaps and external margins, no cropped parts. Each pose same body scale. No blood, no effects detached from subject. In exactly 2 columns by 2 rows of equal cells (no grid lines), four distinct poses: upper left idle, low tense compact stable stance; upper right attack, low committed forward lunge with the larger pincer open to the right; lower left cast, brace low and hold the body back with both pincers drawing together in front of chest and small cyan glimmer attached; lower right hurt, recoil away from impact toward left, eyes still oriented right.
+
+
+reef_crab_corr_sheet_b · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/reef_crab/goc/reef_crab_corr_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original detailed hand-painted 2D game creature, Image 1 is the exact design MASTER, Image 2 is brushwork reference only. Keep identical anatomy, two claw sizes, barnacle-pocked shell, cluster on the same side, eye stalks, dark teal and limited magenta. 3/4 side view clearly FACING RIGHT in every pose. Flat uniform #C8C8C8 background with no shadow, floor, graphic labels or watermark. Full figures with generous empty gaps and external margins, no cropped parts. Each pose same body scale. No blood, no effects detached from subject. Exactly two figures arranged horizontally side by side with an empty center gap: left KO crouched on its belly, claws relaxed to ground and eyelids lowered to closed/dim; right victory pushing proudly upright, huge pincer raised over the head, legs planted.
+

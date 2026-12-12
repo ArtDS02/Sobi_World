@@ -1,0 +1,561 @@
+{
+  "view": "diorama",
+  "gpu": "swiftshader/chrome",
+  "baseline": false,
+  "states": {
+    "s-idle": {
+      "tile": [
+        3,
+        18
+      ],
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 244,
+          "h": 80
+        },
+        "where": {
+          "x": 1351.1,
+          "y": 88,
+          "w": 236.9,
+          "h": 144.5
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": {
+          "x": 1356,
+          "y": 8,
+          "w": 232,
+          "h": 72
+        },
+        "chip": null,
+        "prompt": null,
+        "hint": {
+          "x": 579.5,
+          "y": 857.3,
+          "w": 440.9,
+          "h": 30.7
+        },
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1541.6,
+          "y": 92.8,
+          "w": 46.4,
+          "h": 46.4
+        },
+        "npc": {
+          "x": 12,
+          "y": 728,
+          "w": 131.4,
+          "h": 84
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        }
+      },
+      "hudShare": 6.75,
+      "shareTop": 1.36,
+      "centerHits": 0,
+      "fixed": [
+        "a-hud__nav",
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "SMALL",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null
+      },
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-high",
+          "aria": "Chè Đỗ: 58/105",
+          "rect": {
+            "x": 145,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-low",
+          "aria": "Chè Đỗ: 21/105",
+          "rect": {
+            "x": 199,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        }
+      ]
+    },
+    "s-coin": {
+      "chest": "chest_f1_grove",
+      "opened": true,
+      "shotAt": {
+        "early": 515,
+        "late": 3509
+      },
+      "chipAt0_5": {
+        "on": true,
+        "text": "+101 · 20.101",
+        "alpha": 0.58,
+        "lum": 0.09524078431372547,
+        "rect": {
+          "x": 12,
+          "y": 98,
+          "width": 110.5,
+          "height": 30.390625,
+          "top": 98,
+          "right": 122.5,
+          "bottom": 128.390625,
+          "left": 12
+        }
+      },
+      "chipAt3_5": {
+        "on": false,
+        "text": "+101 · 20.101",
+        "alpha": 0.58,
+        "lum": 0.09524078431372547,
+        "rect": {
+          "x": 12,
+          "y": 94,
+          "width": 110.5,
+          "height": 30.390625,
+          "top": 94,
+          "right": 122.5,
+          "bottom": 124.390625,
+          "left": 12
+        }
+      },
+      "life": {
+        "on": 138.70000000018626,
+        "off": 3193.7000000001863,
+        "life": 3055
+      },
+      "bytes": 1785329,
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1351.1,
+          "y": 88,
+          "w": 236.9,
+          "h": 144.5
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": {
+          "x": 1356,
+          "y": 8,
+          "w": 232,
+          "h": 72
+        },
+        "chip": null,
+        "prompt": {
+          "x": 635.9,
+          "y": 850.4,
+          "w": 328.3,
+          "h": 36.4
+        },
+        "hint": {
+          "x": 635.9,
+          "y": 850.4,
+          "w": 328.3,
+          "h": 37.6
+        },
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1541.6,
+          "y": 92.8,
+          "w": 46.4,
+          "h": 46.4
+        },
+        "npc": {
+          "x": 12,
+          "y": 728,
+          "w": 131.4,
+          "h": 84
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        }
+      },
+      "hudShare": 5.15,
+      "shareTop": 0.76,
+      "centerHits": 0,
+      "fixed": [
+        "a-hud__nav",
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null
+      },
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        }
+      ]
+    },
+    "s-camp": {
+      "rects": {
+        "top": null,
+        "where": null,
+        "level": null,
+        "pills": {
+          "x": 12,
+          "y": 8,
+          "w": 398.6,
+          "h": 46.4
+        },
+        "nav": {
+          "x": 1356,
+          "y": 8,
+          "w": 232,
+          "h": 72
+        },
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1541.6,
+          "y": 92.8,
+          "w": 46.4,
+          "h": 46.4
+        },
+        "npc": {
+          "x": 12,
+          "y": 728,
+          "w": 131.4,
+          "h": 84
+        },
+        "members": null
+      },
+      "hudShare": 3.42,
+      "shareTop": 0,
+      "centerHits": 0,
+      "fixed": [
+        "a-hud__pills",
+        "a-hud__nav",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": null,
+        "chip": null
+      },
+      "pills": 4,
+      "members": []
+    },
+    "s-battle": {
+      "rects": {
+        "top": null,
+        "where": null,
+        "level": null,
+        "pills": {
+          "x": 12,
+          "y": 8,
+          "w": 398.6,
+          "h": 46.4
+        },
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1541.6,
+          "y": 92.8,
+          "w": 46.4,
+          "h": 46.4
+        },
+        "npc": {
+          "x": 12,
+          "y": 728,
+          "w": 131.4,
+          "h": 84
+        },
+        "members": null
+      },
+      "hudShare": 2.26,
+      "shareTop": 0,
+      "centerHits": 0,
+      "fixed": [
+        "a-hud__pills",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": null,
+        "chip": null
+      },
+      "pills": 4,
+      "members": []
+    },
+    "s-garden": {
+      "rects": {
+        "top": null,
+        "where": null,
+        "level": null,
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1541.6,
+          "y": 92.8,
+          "w": 46.4,
+          "h": 46.4
+        },
+        "npc": {
+          "x": 12,
+          "y": 728,
+          "w": 74,
+          "h": 84
+        },
+        "members": null
+      },
+      "hudShare": 0.6,
+      "shareTop": 0,
+      "centerHits": 0,
+      "fixed": [
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": null,
+        "chip": null
+      },
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "idle-top-size",
+      "pass": true,
+      "detail": {
+        "x": 12,
+        "y": 12,
+        "w": 244,
+        "h": 80
+      }
+    },
+    {
+      "id": "idle-top-corner",
+      "pass": true,
+      "detail": {
+        "x": 12,
+        "y": 12,
+        "w": 244,
+        "h": 80
+      }
+    },
+    {
+      "id": "idle-top-share",
+      "pass": true,
+      "detail": {
+        "shareTop": 1.36
+      }
+    },
+    {
+      "id": "idle-no-pills",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "idle-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.58)",
+        "alpha": 0.58,
+        "lum": 0.095,
+        "color": "rgb(255, 243, 220)"
+      }
+    },
+    {
+      "id": "coin-chip-0.5s",
+      "pass": true,
+      "detail": {
+        "on": true,
+        "text": "+101 · 20.101",
+        "alpha": 0.58,
+        "lum": 0.09524078431372547,
+        "rect": {
+          "x": 12,
+          "y": 98,
+          "width": 110.5,
+          "height": 30.390625,
+          "top": 98,
+          "right": 122.5,
+          "bottom": 128.390625,
+          "left": 12
+        }
+      }
+    },
+    {
+      "id": "coin-chip-3.5s-gone",
+      "pass": true,
+      "detail": {
+        "on": false,
+        "text": "+101 · 20.101",
+        "alpha": 0.58,
+        "lum": 0.09524078431372547,
+        "rect": {
+          "x": 12,
+          "y": 94,
+          "width": 110.5,
+          "height": 30.390625,
+          "top": 94,
+          "right": 122.5,
+          "bottom": 124.390625,
+          "left": 12
+        }
+      }
+    },
+    {
+      "id": "coin-chip-3000ms",
+      "pass": true,
+      "detail": {
+        "on": 138.70000000018626,
+        "off": 3193.7000000001863,
+        "life": 3055
+      }
+    },
+    {
+      "id": "coin-opened",
+      "pass": true,
+      "detail": {
+        "chestId": "chest_f1_grove"
+      }
+    },
+    {
+      "id": "markup-camp",
+      "pass": true,
+      "detail": {
+        "file": "hud-camp.html",
+        "bytes": 1674,
+        "baselineBytes": 1674
+      }
+    },
+    {
+      "id": "camp-has-pills",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "markup-battle",
+      "pass": true,
+      "detail": {
+        "file": "hud-battle.html",
+        "bytes": 839,
+        "baselineBytes": 839
+      }
+    },
+    {
+      "id": "battle-has-pills",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "battle-prompt",
+      "pass": true,
+      "detail": {
+        "text": "Giao chiến"
+      }
+    },
+    {
+      "id": "win-chip-on-return",
+      "pass": true,
+      "detail": {
+        "phase": "explore",
+        "chipSeen": true
+      }
+    },
+    {
+      "id": "markup-garden",
+      "pass": true,
+      "detail": {
+        "file": "hud-garden.html",
+        "bytes": 1771,
+        "baselineBytes": 1771
+      }
+    }
+  ],
+  "errors": []
+}

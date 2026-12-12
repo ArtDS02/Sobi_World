@@ -1,0 +1,1340 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sobi Adventure · Khung trung gian combat</title>
+<style>
+:root{color-scheme:dark;background:#141d1e;color:#f2ede1;font:16px system-ui,sans-serif;--panel:#202c2c;--line:#3a4846;--muted:#bcc9c1;--mint:#cce4be}
+*{box-sizing:border-box}
+body{margin:0}
+main{width:min(100% - 32px,1152px);margin:28px auto 42px}
+h1{font-size:clamp(1.85rem,4vw,2.8rem);letter-spacing:-.045em;margin:0 0 5px}
+p{color:var(--muted);margin:0;line-height:1.5}
+button,select{font:inherit;color:inherit;background:#283535;border:1px solid var(--line);border-radius:8px;padding:8px 11px}
+button{cursor:pointer}
+button:hover{border-color:var(--mint)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #f5d38d;outline-offset:2px}
+[aria-pressed=true],#play{background:var(--mint);color:#19241e;border-color:var(--mint);font-weight:650}
+button:disabled{opacity:.55;cursor:wait}
+.elements{display:grid;grid-template-columns:repeat(auto-fit,minmax(102px,1fr));gap:7px;margin:17px 0 12px}
+.elem{display:flex;align-items:center;justify-content:center;gap:6px;padding:8px 6px;font-size:.88rem}
+.elem-dot{width:9px;height:9px;border-radius:50%;background:var(--color);border:1px solid #ffffff55;flex:none}
+.elem[aria-pressed=true] .elem-dot{border-color:#23303688}
+.board{border:1px solid var(--line);border-radius:12px;background:var(--panel);overflow:hidden}
+.pair{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;gap:0 1px;background:var(--line)}
+.unit{display:grid;grid-row:span 2;grid-template-rows:subgrid;min-width:0;background:#1a2626}
+.unit header{min-height:71px;padding:9px 14px 8px}
+.pair {display:block}
+.unit {display:block}
+.unit canvas {width:min(100%,800px);margin-inline:auto}
+.variations {display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.variations button {font-size:.9rem}
+.variations [data-role]+[data-version] {margin-left:9px}
+.unit h2{font-size:1.06rem;margin:1px 0 0}
+.role{font-size:.75rem;color:var(--muted)}
+.flag{color:#f1cb83;font-size:.76rem;margin-top:3px}
+canvas{display:block;width:100%;height:auto}
+.readout,.controls,.marks{display:flex;gap:9px;flex-wrap:wrap;align-items:center;padding:10px 14px}
+.readout{justify-content:space-between;background:#263435}
+#time{color:var(--mint);font-variant-numeric:tabular-nums}
+.controls label{display:inline-flex;gap:5px;align-items:center;color:var(--muted)}
+.controls label span{white-space:nowrap}
+input[type=checkbox],input[type=range]{accent-color:var(--mint)}
+#timeline{display:block;width:calc(100% - 28px);margin:2px 14px 3px}
+.marks button{font-size:.83rem}
+.note{font-size:.85rem;margin:10px 0 0}
+.pose-strip {margin-top:14px}
+.pose-strip h2 {font-size:1.05rem;margin:0 0 8px}
+.pose-buttons {display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.pose-buttons button {text-align:left;min-width:0;font-size:.82rem;padding:6px 7px}
+.pose-buttons canvas {background:#1a2727;border-radius:5px;margin-bottom:5px}
+.pose-buttons small {display:block;opacity:.78}
+[hidden] {display:none !important}
+@media(max-width:540px){.pose-buttons{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:540px){main{width:calc(100% - 18px);margin-top:17px}.unit header{min-height:82px;padding:8px 6px}.unit h2{font-size:.86rem}.role,.flag{font-size:.69rem}.elements{grid-template-columns:repeat(3,1fr)}.unit .flag{min-height:1.5em}}
+.actions {display:flex;flex-wrap:wrap;gap:6px;padding:10px 14px;background:#1b2727;border-bottom:1px solid var(--line)}
+.actions button {font-size:.86rem;padding:7px 10px}
+.variations {gap:10px 14px;padding:8px 14px}
+.variations label {font-size:.88rem;color:var(--muted);display:inline-flex;align-items:center;gap:5px}
+.stage-names {display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center;padding:8px 12px;color:var(--muted)}
+.stage-names strong {display:block;color:#f2ede1;margin-top:2px}
+.stage-names .flag {display:block}
+#combat-stage {width:100%;aspect-ratio:1040/370;height:auto}
+.pose-buttons {grid-template-columns:repeat(auto-fit,minmax(225px,1fr))}
+.pose-buttons button {padding:7px 9px}
+.pose-buttons canvas {aspect-ratio:264/104;width:100%}
+.pose-buttons small {margin-top:2px;line-height:1.4}
+.handoff {margin:10px 0;color:var(--muted);font-size:.86rem}
+.handoff table {width:100%;table-layout:fixed;border-collapse:collapse;margin-top:8px}
+.handoff th,.handoff td {padding:7px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.handoff th:first-child,.handoff td:first-child {width:88px}
+@media(max-width:540px){.pose-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.actions{gap:5px;padding:8px}.actions button{font-size:.76rem;padding:6px 7px}.stage-names strong{font-size:.84rem}}
+
+</style>
+</head>
+<body>
+<main>
+  <h1>Khung trung gian combat</h1>
+  <p>Chọn nguyên tố và hành động. Chiến binh bên trái và quái vật bên phải diễn cùng một timeline.</p>
+  <div class="elements" id="elements" role="group" aria-label="Nguyên tố"></div>
+  <section class="board" aria-label="Duyệt theo cặp">
+    <div class="actions" id="actions" role="group" aria-label="11 hành động combat"></div>
+    <div class="variations" role="group" aria-label="Bản chuyển động">
+      <button type="button" data-version="base" aria-pressed="false">Bản trước</button>
+      <button type="button" data-version="extra" aria-pressed="true">Thêm khung</button>
+      <label><input type="checkbox" id="effects" checked> VFX</label>
+      <label><input type="checkbox" id="no-blend" checked> Tắt hòa khung</label>
+    </div>
+    <div class="stage-names">
+      <div><small>Chiến binh</small><strong id="ally-name"></strong><span id="ally-note" class="flag" hidden></span></div>
+      <div><small>Quái vật</small><strong id="enemy-name"></strong><span id="enemy-note" class="flag" hidden></span></div>
+    </div>
+    <canvas id="combat-stage" width="1040" height="370" aria-label="Chiến binh và quái vật trên cùng sân"></canvas>
+    <div class="readout"><strong id="phase">Đang nạp ảnh…</strong><output id="time">0 ms</output></div>
+    <div class="controls">
+      <button type="button" id="play" disabled>Phát</button>
+      <button type="button" id="reset" aria-label="Về đầu">↺</button>
+      <button type="button" id="previous" aria-label="Lùi một khung">◀ Khung</button>
+      <button type="button" id="next" aria-label="Tiến một khung">Khung ▶</button>
+
+      <label><span>Tốc độ</span><select id="speed"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+      <label id="loop-label" hidden><input type="checkbox" id="loop"> Lặp pha giữ</label>
+    </div>
+    <input type="range" id="timeline" min="0" max="1530" step="1" value="0" aria-label="Mốc thời gian">
+    <div class="marks" id="marks"></div>
+  </section>
+  <section class="pose-strip" id="pose-strip" hidden><h2>Tư thế trong clip</h2><div class="pose-buttons" id="pose-buttons"></div></section>
+  <details id="handoff" class="handoff" hidden><summary>Mốc và ảnh nguồn cho Claude Code</summary><p id="handoff-meta"></p><table><thead><tr><th>Mốc</th><th>Tư thế</th><th>Chiến binh</th><th>Quái vật</th></tr></thead><tbody id="handoff-rows"></tbody></table></details>
+  <p class="note">Hai sinh vật phát cùng hành động để đối chiếu. Demo đọc PNG gốc và khung bổ sung theo cặp đang xem. Các hành động có thể dùng lại tư thế chuyển tiếp. Vòng phép và hiệu ứng nguyên tố chỉ hiện khi vào thế vận sức.</p>
+<details class="note"><summary>Prompt và ảnh gốc của các sheet</summary><p><a href="void-pangolin/enemy_void_pangolin_idle_sheet.png">Đứng yên</a> · <a href="void-pangolin/enemy_void_pangolin_attack_sheet.png">Tấn công</a> · <a href="void-pangolin/enemy_void_pangolin_guard_sheet.png">Phòng thủ</a> · <a href="void-pangolin/enemy_void_pangolin_cast_sheet.png">Cast phép</a> · <a href="void-pangolin/enemy_void_pangolin_hurt_sheet.png">Bị đau</a> · <a href="void-pangolin/enemy_void_pangolin_stun_sheet.png">Bị choáng</a> · <a href="void-pangolin/enemy_void_pangolin_dodge_sheet.png">Né đòn</a> · <a href="void-pangolin/enemy_void_pangolin_ultimate_sheet.png">Tuyệt kỹ</a> · <a href="void-pangolin/enemy_void_pangolin_ko_sheet.png">Gục</a> · <a href="void-pangolin/enemy_void_pangolin_sacrifice_sheet.png">Hi sinh</a> · <a href="void-pangolin/enemy_void_pangolin_victory_sheet.png">Ăn mừng</a></p><pre style="white-space:pre-wrap">Ảnh gốc
+Create one original full-body 2D combat character sprite standing idle: a cozy fantasy crevice pangolin (an original void-element monster), facing firmly LEFT in a 3/4 side view with both eyes visible, near eye larger. Reference 1 is only for rendering (soft rounded warm ink, soft cel shading, top-left lighting); reference 2 is only for camera and combat presentation. Do not use pig or beetle anatomy. Original design: small squat four-footed pangolin with a tapered rounded pale lilac snout, two small round ears, pale dusty mauve skin, a compact coat of three broad rounded scalloped smoky-indigo ceramic back bands with subtle lavender edges, muted apricot throat, a short thick tapering shell-plated tail curving back on the RIGHT and clearly attached. Its identifying motif is a small oval negative-space window between first and second ceramic shoulder bands; the void is a dark velvet oval within the armor with a faint lavender edge. Eyes warm blue-violet with one light reflection. Friendly but focused. All four feet on baseline around 91 percent down within a square frame, sprite occupies roughly lower 68 percent height and 74 percent width, fully visible. Genuine transparent canvas; clean antialiased edges. No scene, floor, ground shadow, lettering, sparkles, floating parts, glow, rings, weapon, chrome, pixel art or 3D. One stable neutral idle as the identity reference for later poses.
+
+Đứng yên
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. QUIET IDLE LOOP. Top left calm neutral stance and open eyes; top right breath in, chest slightly raised and ears slightly lifted; bottom left soft natural blink with eyes closed, body relaxed and paws planted; bottom right breathe out, lid open again, chest coming back to the neutral height. Four almost identical snapshots of the same stance, plant all feet.
+
+Tấn công
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. SHORT BODY LUNGE. Top left crouch and coil with front paws flexed, head drawn back but facing left. Top right drive off rear paws and stretch low to the left, front paws lifting and reaching. Bottom left contact pose with forepaws visibly planted low in front to absorb momentum, shoulder armor dipping and tail extending to the right. Bottom right retract forepaws back beneath shoulders and raise chest halfway to idle, focused face. Make the silhouettes differ clearly while retaining character and proportions.
+
+Phòng thủ
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. DEFENSIVE SHELL BRACE. Top left lower head and splay the feet slightly. Top right tuck head down behind near shoulder armor, compress legs and turn the outer shell a little toward the incoming blow, eye visible. Bottom left at impact: body drops slightly further onto braced paws and rocks back, tail curled tight. Bottom right raise head and loosen stance halfway back to idle, feet stable. Clearly sheltered by its OWN ceramic shoulder plate, no shield prop.
+
+Cast phép
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. NORMAL MAGIC CAST, body-only frames. Top left crouch gently and shift feet to a stable gathering stance, near forepaw slightly lifted. Top right hold the near forepaw forward and upwards next to the snout, eyes fixed, chest lifted; visual cue of actively channeling. Bottom left RELEASE: extend the near forepaw forward and lower chest to send power to the left, far forepaw on ground and mouth open. Bottom right lower near forepaw halfway, settle chest and relax tail. Show no actual magic, preserve identical body parts and size.
+
+Bị đau
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. GETTING HIT. Top left abrupt startled wince and near forepaw beginning to lift. Top right recoil back on rear legs with eyes squeezed, muzzle drawn back, chest jolted up. Bottom left catch weight on forepaws with head lowered and shoulders compressed. Bottom right halfway recover to calm upright stance with eyes opening and focused. No bruises, wounds, tears, stars or effects. Exact same reference creature.
+
+Bị choáng
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. STUN HOLD AND RECOVERY. Top left enter stun, head briefly recoils and ears drop. Top right hold dazed while leaning mildly to the screen left around planted paws, mouth slack and eyes half-lidded. Bottom left complementary held pose leaning mildly backwards to screen right, eyes slightly uneven, still all four feet cognizable. Bottom right regain balance near center, eyes reopening, head mid-rise. Do not draw spiral eyes or icons in the air.
+
+Né đòn
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. DODGE BACK TO THE RIGHT WITHOUT TURNING. Top left drop weight on forepaws and pull head back slightly. Top right side-hop backward, body stretched slightly, tuck near forepaw and let tail trail, keep entire body facing left. Bottom left land, rear paws receive weight and bend low, forepaws lowering. Bottom right recover balanced standing posture. No motion smear, same camera and character size.
+
+Tuyệt kỹ
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. SIGNATURE STRONG CAST, BODY ONLY, more dramatic than a normal cast. Top left DEEP WINDUP low bow with both fronts planted and tail curled in. Top right HIGH CHANNELING pose begins to rise on hind feet, front paws lift together toward chin, muzzle tipped upward to left, back plates hold exact shape. Bottom left STRONG RELEASE: thrust both forepaws to the left at shoulder height and extend body, eyes drawn in focus, mouth open, hind feet pushing from ground. Bottom right land in a deep braced crouch, forepaws down, shoulders dropped before recovery. No magic or particles drawn.
+
+Gục
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. KNOCKOUT, cute non-graphic. Top left lost balance, knees soft and eyes squeezed. Top right front legs buckle and head drops. Bottom left belly touches ground, ears droop, eyelids close, tail settles. Bottom right final fully grounded resting collapse with closed eyes and body stable on belly, preserves shell plates and tail. No violent injury, markings or effects.
+
+Hi sinh
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. CALM VOLUNTARY SACRIFICE, visually distinct from a hit or KO. Top left lower snout in quiet resolve, planted feet. Top right bring near forepaw calmly up toward chest and close eyes gently. Bottom left extend near forepaw gently to the left with relaxed open gesture and bow the head, transferring energy as a pure pose. Bottom right bring the paw down and sink close to the floor on folded front legs, eyes peaceful; all body still visible, no fading in the raster image. No glow, aura or magic drawn.
+
+Ăn mừng
+Original game combat spritesheet: four and only four full-body drawings of the EXACT same original left-facing crevice pangolin in the attached raster reference. Use the reference as model and style lock, not as one of the four panels. Preserve the identical face/head shape, eye color, two round ears, short plated curved tail, three oversized lavender-edged smoky indigo shoulder/back ceramic bands, apricot throat and iconic single oval dark notch in the near shoulder. Soft ink outlines and gentle 2D cel paint, same 3/4 side camera as reference, left-facing in ALL cells, identical body scale and lighting. TRUE transparent background no marks, no painted floor or shadow. Strict 2-by-2 equal square grid with divisions at exactly 50% horizontal and vertical. One complete character per cell, centered inside its cell with at least 7% spare side and bottom margins, same local floor baseline at 91% cell height, same distance to camera in all four positions. The four frames are mandatory in reading order: top-left, top-right, bottom-left, bottom-right. Do not draw panels, gutters, letters, lines, boxes, labels or duplicate heads. No rings, glow, particles or VFX. Render changes in body and limb pose, not changes in the species. SMALL VICTORY CELEBRATION. Top left delighted smile and crouch to spring. Top right lift chest and one paw in a joyful bounce while tail lifts. Bottom left peak of a small celebratory hop with all four paws visible tucked lightly and wide smile. Bottom right soft landing, forepaws down and tail settling, eyes happy. No background, no shine effects.</pre></details>
+<details class="note"><summary>17 sheet khung bổ sung</summary><p><a href="roster-sheets/enemy_rock_beetle-intermediate.png">Bọ Giáp Thép</a> · <a href="roster-sheets/pig_knight-intermediate.png">Heo Hiệp Sĩ</a> · <a href="roster-sheets/enemy_thorn_sprout-intermediate.png">Mầm Gai</a> · <a href="roster-sheets/pig_sunflower-intermediate.png">Heo Hướng Dương</a> · <a href="roster-sheets/enemy_reef_crab-intermediate.png">Cua Rạn</a> · <a href="roster-sheets/pig_poseidon-intermediate.png">Heo Poseidon</a> · <a href="roster-sheets/enemy_lava_newt-intermediate.png">Kỳ Nhông Dung Nham</a> · <a href="roster-sheets/pig_phoenix-intermediate.png">Heo Phượng Hoàng</a> · <a href="roster-sheets/enemy_stone_sentinel-intermediate.png">Lính Gác Đá</a> · <a href="roster-sheets/pig_turtle-intermediate.png">Heo Rùa</a> · <a href="roster-sheets/enemy_thunder_ram-intermediate.png">Cừu Sừng Sấm</a> · <a href="roster-sheets/pig_tiger-intermediate.png">Heo Hổ</a> · <a href="roster-sheets/enemy_shadow_priest-intermediate.png">Thầy Tế Bóng Tối</a> · <a href="roster-sheets/pig_vampire-intermediate.png">Heo Ma Cà Rồng</a> · <a href="roster-sheets/enemy_rune_wisp-intermediate.png">Hồn Rune</a> · <a href="roster-sheets/pig_valkyrie-intermediate-2.png">Heo Valkyrie</a> · <a href="roster-sheets/pig_galaxy-intermediate.png">Heo Ngân Hà</a></p><p>Lưới 4×4, một sinh vật mỗi ô. Hàng 1 thở, chớp mắt, lấy đà và lao. Hàng 2 ghìm đà, thế thủ, chịu lực và vận phép. Hàng 3 bung phép, giật lùi, chao tới và chao lùi. Hàng 4 né, vận tuyệt kỹ, bung tuyệt kỹ và trao lực. Khóa thiết kế theo ảnh idle, cast và attack trong game. Nền trong suốt. Vòng phép chạy theo timeline trong demo.</p></details>
+<details class="note"><summary>Ảnh vẽ lại 11 khung sát mép</summary><p><a href="roster-sheets/enemy_thorn_sprout-margin-frames.png">Mầm Gai</a> · <a href="roster-sheets/enemy_stone_sentinel-margin-frames.png">Lính Gác Đá</a> · <a href="roster-sheets/pig_poseidon-margin-frames.png">Heo Poseidon</a> · <a href="roster-sheets/pig_vampire-margin-frames.png">Heo Ma Cà Rồng</a> · <a href="roster-sheets/pig_valkyrie-margin-frames.png">Heo Valkyrie</a> · <a href="roster-sheets/pig_poseidon-margin-cast.png">Heo Poseidon · bung phép</a></p></details>
+</main>
+<script>
+/* Vòng cast nguyên tố. Gọi drawGround trước sprite, drawElemental và drawCharge cho lớp sau/trước. */
+(() => {
+  'use strict';
+
+  const elements = Object.freeze({
+  "METAL": {
+    "nameVi": "Kim loại",
+    "color": "#cfd9e6",
+    "glow": "#ffffff",
+    "ring": "#cfd9e6"
+  },
+  "NATURE": {
+    "nameVi": "Thiên nhiên",
+    "color": "#5cc24e",
+    "glow": "#d6ffa8",
+    "ring": "#5cc24e"
+  },
+  "WATER": {
+    "nameVi": "Nước",
+    "color": "#3fb2ff",
+    "glow": "#d8f4ff",
+    "ring": "#9ad8ff"
+  },
+  "FIRE": {
+    "nameVi": "Lửa",
+    "color": "#ff7a2a",
+    "glow": "#ffd36a",
+    "ring": "#ffb04a"
+  },
+  "EARTH": {
+    "nameVi": "Đất",
+    "color": "#c08a50",
+    "glow": "#f6deb0",
+    "ring": "#d6b07a"
+  },
+  "LIGHTNING": {
+    "nameVi": "Sấm",
+    "color": "#ffe14a",
+    "glow": "#fffbd0",
+    "ring": "#ffe14a"
+  },
+  "DARK": {
+    "nameVi": "Bóng tối",
+    "color": "#7a4ed0",
+    "glow": "#d9b8ff",
+    "ring": "#7a4ed0"
+  },
+  "LIGHT": {
+    "nameVi": "Ánh sáng",
+    "color": "#ffe98a",
+    "glow": "#ffffff",
+    "ring": "#fff2a8"
+  },
+  "VOID": {
+    "nameVi": "Hư Không",
+    "color": "#8c7cff",
+    "glow": "#e4dcff",
+    "ring": "#8c7cff"
+  }
+});
+  const clamp = (n) => Math.max(0, Math.min(1, n));
+  const ease = (n) => n * n * (3 - 2 * n);
+  const tau = Math.PI * 2;
+  const ultimateStages = Object.freeze({ secondary: .30, focus: .70 });
+  const neutral = Object.freeze({ nameVi: 'Trung tính', color: '#dfe5eb', glow: '#f5f7fb', ring: '#dce7f1' });
+  const paletteOf = (element) => elements[element] ?? neutral;
+
+  function sample({ elapsed, startsAt = 0, endsAt, chargeStartsAt, cancelledAt = Infinity, reducedMotion = false, tier = 'standard' }) {
+    if (![elapsed, startsAt, endsAt, chargeStartsAt].every(Number.isFinite)) return null;
+    const cue = Math.max(startsAt, chargeStartsAt);
+    if (cue >= endsAt || elapsed < cue || elapsed >= Math.min(endsAt, cancelledAt)) return null;
+
+    const duration = endsAt - startsAt;
+    const progress = clamp((elapsed - startsAt) / duration);
+    const chargeOnset = clamp((cue - startsAt) / duration);
+    const ultimate = tier === 'ultimate';
+    if (reducedMotion) return { progress, scale: 1, alpha: .68, innerAlpha: .68, charge: 0, chargeOnset, reducedMotion, ultimate };
+
+    const opening = ease(clamp((elapsed - cue) / 105));
+    const chargeProgress = clamp((elapsed - cue) / (endsAt - cue));
+    const fadeStart = ultimate ? .92 : .90;
+    const disappear = 1 - ease(clamp((progress - fadeStart) / (1 - fadeStart)));
+    const alpha = opening * disappear;
+    const gather = ultimate ? .25 + .75 * ease(clamp((progress - .48) / .39)) : .37 + .63 * ease(clamp(chargeProgress / .70));
+    return {
+      progress,
+      scale: .82 + .18 * opening,
+      alpha,
+      innerAlpha: alpha,
+      charge: alpha * gather,
+      chargeOnset,
+      reducedMotion,
+      ultimate
+    };
+  }
+
+  function line(ctx, points) {
+    ctx.beginPath();
+    ctx.moveTo(...points[0]);
+    for (const point of points.slice(1)) ctx.lineTo(...point);
+    ctx.stroke();
+  }
+
+  function arc(ctx, radius, start = 0, end = tau) {
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, start, end);
+    ctx.stroke();
+  }
+
+  function symbol(ctx, element) {
+    switch (element) {
+      case 'METAL':
+        line(ctx, [[-9,-4],[-4,-9],[4,-9],[9,-4],[9,4],[4,9],[-4,9],[-9,4],[-9,-4]]);
+        line(ctx, [[-9,-4],[0,-1],[9,-4]]);
+        line(ctx, [[0,-1],[0,9]]);
+        break;
+      case 'NATURE':
+        ctx.beginPath();
+        ctx.moveTo(-7,6);
+        ctx.quadraticCurveTo(-10,-8,9,-8);
+        ctx.quadraticCurveTo(9,8,-7,6);
+        ctx.stroke();
+        line(ctx, [[-9,9],[3,-3]]);
+        break;
+      case 'WATER':
+        ctx.beginPath();
+        ctx.moveTo(0,-10);
+        ctx.bezierCurveTo(5,-3,8,0,8,3);
+        ctx.bezierCurveTo(8,12,-8,12,-8,3);
+        ctx.bezierCurveTo(-8,0,-5,-3,0,-10);
+        ctx.stroke();
+        break;
+      case 'FIRE':
+        ctx.beginPath();
+        ctx.moveTo(-1,-10);
+        ctx.bezierCurveTo(7,-6,12,2,6,7);
+        ctx.bezierCurveTo(-2,14,-12,6,-7,-1);
+        ctx.quadraticCurveTo(-5,3,-2,2);
+        ctx.quadraticCurveTo(0,-3,-1,-10);
+        ctx.stroke();
+        break;
+      case 'EARTH':
+        line(ctx, [[-11,7],[-1,-9],[9,7],[-11,7]]);
+        line(ctx, [[-4,-3],[-1,0],[2,-3]]);
+        break;
+      case 'LIGHTNING':
+        line(ctx, [[2,-11],[-7,2],[-1,2],[-3,11],[8,-3],[2,-3],[2,-11]]);
+        break;
+      case 'DARK':
+        ctx.beginPath();
+        ctx.moveTo(4,-9);
+        ctx.bezierCurveTo(-14,-9,-12,15,7,8);
+        ctx.bezierCurveTo(-1,6,-2,-3,4,-9);
+        ctx.stroke();
+        break;
+      case 'LIGHT':
+        line(ctx, [[0,-10],[3,-3],[10,0],[3,3],[0,10],[-3,3],[-10,0],[-3,-3],[0,-10]]);
+        break;
+      case 'VOID':
+        arc(ctx,9,.36,2.1);
+        arc(ctx,9,2.45,4.18);
+        arc(ctx,9,4.55,6.12);
+        arc(ctx,3);
+        break;
+      default:
+        line(ctx, [[0,-7],[7,0],[0,7],[-7,0],[0,-7]]);
+    }
+  }
+
+  function polygon(ctx, sides, radius, angle = 0) {
+    ctx.beginPath();
+    for (let i = 0; i <= sides; i++) {
+      const a = angle + i * tau / sides;
+      const x = Math.cos(a) * radius;
+      const y = Math.sin(a) * radius;
+      if (i === 0) ctx.moveTo(x, y);
+      else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  }
+
+  function groundBadge(ctx, x, y, size, element, colors, alpha) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.scale(size, size);
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = '#152127';
+    ctx.strokeStyle = colors.ring;
+    ctx.lineWidth = 1.7;
+    ctx.beginPath();
+    ctx.arc(0, 0, 16, 0, tau);
+    ctx.fill();
+    ctx.stroke();
+    ctx.strokeStyle = colors.glow;
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    polygon(ctx, 4, 21, Math.PI / 4);
+    symbol(ctx, element);
+    ctx.restore();
+  }
+
+  function drawGround(ctx, { x, feetY, radius, element, frame }) {
+    if (!frame || frame.alpha <= 0 || radius <= 0) return;
+    const colors = paletteOf(element);
+    const size = radius * frame.scale;
+    const depth = 0.30;
+    const turn = frame.reducedMotion ? 0 : frame.progress;
+    const inner = frame.innerAlpha;
+    const surge = Math.sin(Math.PI * ease(clamp((frame.progress - .12) / .78)));
+    ctx.save();
+    ctx.translate(x, feetY);
+    ctx.scale(size / 100, size * depth / 100);
+    ctx.lineCap = 'round';
+    ctx.lineJoin = 'round';
+    const glow = ctx.createRadialGradient(0, 0, 8, 0, 0, 110);
+    const innerFill = clamp(inner / frame.alpha);
+    const tint = opacity => colors.color + Math.round(opacity).toString(16).padStart(2,'0');
+    glow.addColorStop(0, tint(32 * innerFill));
+    glow.addColorStop(.57, tint(13 + 43 * innerFill));
+    glow.addColorStop(.83, colors.ring + '68');
+    glow.addColorStop(1, colors.color + '00');
+    ctx.globalAlpha = frame.alpha * (.72 + surge * .23);
+    ctx.fillStyle = glow;
+    ctx.fillRect(-110, -110, 220, 220);
+
+    ctx.globalCompositeOperation = 'screen';
+    ctx.strokeStyle = colors.ring;
+    ctx.lineWidth = 7;
+    ctx.globalAlpha = frame.alpha * .20;
+    arc(ctx, 99);
+    ctx.globalAlpha = inner * .20;
+    arc(ctx, 80);
+    ctx.strokeStyle = colors.glow;
+    ctx.lineWidth = 2;
+    ctx.globalAlpha = frame.alpha * .84;
+    arc(ctx, 99);
+    arc(ctx, 91);
+    ctx.globalAlpha = inner * .84;
+    arc(ctx, 82);
+    ctx.globalAlpha = inner * .52;
+    arc(ctx, 68);
+    arc(ctx, 48);
+
+    ctx.save();
+    ctx.rotate(.15 + .8 * turn);
+    for (let i = 0; i < 6; i++) {
+      const a = i * tau / 6;
+      ctx.strokeStyle = colors.ring;
+      ctx.lineWidth = 3.8;
+      ctx.globalAlpha = frame.alpha * (.52 + surge * .28);
+      arc(ctx, 87, a + .10, a + .75);
+      ctx.strokeStyle = colors.glow;
+      ctx.lineWidth = 1.25;
+      ctx.globalAlpha = frame.alpha * .90;
+      arc(ctx, 87, a + .14, a + .51);
+    }
+    ctx.restore();
+
+    ctx.save();
+    ctx.rotate(-.18 - turn * .6);
+    for (let i = 0; i < 24; i++) {
+      ctx.save();
+      ctx.rotate(i * tau / 24);
+      const major = i % 3 === 0;
+      ctx.lineWidth = major ? 1.8 : 1;
+      ctx.globalAlpha = inner * (major ? .76 : .54);
+      line(ctx, [[0,-71],[0,-77]]);
+      if (major) {
+        line(ctx, [[-3,-73],[0,-79],[3,-73],[0,-69],[-3,-73]]);
+        ctx.globalAlpha = frame.alpha * .76;
+        line(ctx, [[0,-94],[0,-98]]);
+      }
+      ctx.restore();
+    }
+    ctx.restore();
+
+    ctx.save();
+    ctx.rotate(-.12 + turn * .26);
+    ctx.strokeStyle = colors.ring;
+    ctx.lineWidth = 1.65;
+    ctx.globalAlpha = inner * .63;
+    polygon(ctx, 8, 80, Math.PI / 8);
+    polygon(ctx, 4, 70);
+    polygon(ctx, 4, 70, Math.PI / 4);
+    ctx.restore();
+    ctx.strokeStyle = colors.glow;
+    ctx.lineWidth = 1.3;
+    ctx.globalAlpha = inner * .37;
+    polygon(ctx, 8, 54, .4 - turn * .34);
+    polygon(ctx, 4, 34, Math.PI / 4);
+    ctx.restore();
+
+    groundBadge(ctx, x, feetY + size * .232, Math.min(1.13, size / 155), element, colors, frame.alpha * .98);
+    groundBadge(ctx, x - size * .90, feetY + size * .055, Math.min(.68, size / 216), element, colors, frame.alpha * .68);
+    groundBadge(ctx, x + size * .90, feetY + size * .055, Math.min(.68, size / 216), element, colors, frame.alpha * .68);
+  }
+
+  const motifsVi = Object.freeze({
+    METAL: 'Mảnh kim loại tụ về vòng',
+    NATURE: 'Dây leo bật lên cùng lá',
+    WATER: 'Dải sóng cuộn cùng giọt nước',
+    FIRE: 'Lưỡi lửa dâng cùng tàn lửa',
+    EARTH: 'Đá vụn nhấc lên từ mặt đất',
+    LIGHTNING: 'Tia điện nối các điểm quanh vòng',
+    DARK: 'Khói tím cuộn quanh mép vòng',
+    LIGHT: 'Cột sáng và tia sao hướng lên',
+    VOID: 'Mảnh sáng xoắn vào các khe rỗng'
+  });
+
+  function ribbon(ctx, bend, height) {
+    ctx.beginPath();
+    ctx.moveTo(-12, 12);
+    ctx.bezierCurveTo(-bend, 4, bend, -height * .37, 4, -height);
+    ctx.stroke();
+  }
+
+  function closed(ctx, points) {
+    ctx.beginPath();
+    ctx.moveTo(...points[0]);
+    for (const point of points.slice(1)) ctx.lineTo(...point);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+  }
+
+  function glyphEffect(ctx, element, i, life) {
+    switch (element) {
+      case 'METAL':
+        ctx.rotate(i * 1.77 + life * 1.5);
+        closed(ctx, [[-7,0],[-1,-12],[7,-5],[5,9],[-2,14]]);
+        line(ctx, [[-1,-11],[1,1],[5,9]]);
+        break;
+      case 'NATURE':
+        ribbon(ctx, 32, 42);
+        for (const side of [-1,1]) {
+          ctx.beginPath();
+          ctx.moveTo(0,-14);
+          ctx.quadraticCurveTo(side*10,-32,side*21,-29);
+          ctx.quadraticCurveTo(side*14,-13,0,-14);
+          ctx.fill();
+          ctx.stroke();
+        }
+        break;
+      case 'WATER':
+        ctx.beginPath();
+        ctx.moveTo(-27,8);
+        ctx.bezierCurveTo(-19,-14,-3,15,11,-8);
+        ctx.quadraticCurveTo(20,-24,30,-9);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(16,-24);
+        ctx.quadraticCurveTo(27,-13,16,-12);
+        ctx.quadraticCurveTo(8,-13,16,-24);
+        ctx.fill();
+        ctx.stroke();
+        break;
+      case 'FIRE':
+        ctx.beginPath();
+        ctx.moveTo(-12,10);
+        ctx.bezierCurveTo(-25,-5,-2,-14,-4,-44);
+        ctx.bezierCurveTo(14,-31,8,-25,12,-21);
+        ctx.quadraticCurveTo(17,-19,20,-29);
+        ctx.bezierCurveTo(31,-9,24,7,11,12);
+        ctx.quadraticCurveTo(12,0,5,-8);
+        ctx.quadraticCurveTo(-1,0,-2,12);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+        break;
+      case 'EARTH':
+        ctx.rotate(i * 1.08 - life * 1.2);
+        closed(ctx,[[-14,-5],[-6,-13],[5,-12],[13,-3],[9,10],[-7,9]]);
+        line(ctx,[[-14,-5],[-1,-1],[13,-3]]);
+        line(ctx,[[-1,-1],[-3,8]]);
+        break;
+      case 'LIGHTNING': {
+        const bend = 7 * Math.sin(i * 3 + life * 21);
+        line(ctx,[[-20,21],[-9,4],[bend,8],[4,-9],[16,-11],[19,-31]]);
+        line(ctx,[[4,-9],[-4,-21],[-2,-29]]);
+        break;
+      }
+      case 'DARK':
+        ctx.beginPath();
+        ctx.moveTo(-22,14);
+        ctx.bezierCurveTo(-34,-8,3,-21,9,-4);
+        ctx.bezierCurveTo(15,11,1,14,-2,6);
+        ctx.stroke();
+        ctx.lineWidth *= 2.6;
+        ctx.beginPath();
+        ctx.moveTo(-22,11);
+        ctx.bezierCurveTo(-12,-12,16,13,23,-18);
+        ctx.stroke();
+        break;
+      case 'LIGHT':
+        line(ctx,[[-11,27],[0,-23],[10,22]]);
+        closed(ctx,[[0,-35],[3,-21],[15,-18],[3,-15],[0,-3],[-3,-15],[-15,-18],[-3,-21]]);
+        break;
+      case 'VOID':
+        ctx.rotate(i + life * .8);
+        arc(ctx, 17, .18, 2.3);
+        arc(ctx, 11, 2.6, 5.2);
+        line(ctx,[[12,-12],[5,-1],[11,2],[3,14]]);
+        break;
+      default:
+        line(ctx, [[-7,0],[0,-12],[7,0],[0,12],[-7,0]]);
+    }
+  }
+
+  function drawElemental(ctx, { x, feetY, radius, element, frame, layer = 'back' }) {
+    if (!frame || frame.reducedMotion || frame.alpha <= 0 || radius <= 0) return;
+    const colors = paletteOf(element);
+    const { progress, alpha } = frame;
+    const count = layer === 'front' ? 4 : 7;
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+    for (let i = 0; i < count; i++) {
+      const ratio = (i + .5) / count;
+      const angle = layer === 'front' ? .17 + ratio * (Math.PI - .34) : Math.PI + ratio * Math.PI;
+      const phase = (progress * .86 + i * .618 + .14) % 1;
+      const intensity = Math.sin(phase * Math.PI);
+      const reach = radius * (.83 + phase * .12) * frame.scale;
+      const pointX = x + Math.cos(angle) * reach;
+      const height = (12 + 43 * ease(phase)) * (radius / 177);
+      const pointY = feetY + Math.sin(angle) * reach * .22 - height;
+      const avoidCenter = layer === 'front' && Math.abs(pointX - x) < radius * .39;
+      if (avoidCenter) continue;
+      const strength = alpha * intensity * (layer === 'front' ? .73 : .88);
+
+      ctx.save();
+      ctx.translate(pointX, pointY);
+      const scale = radius / 177 * (.77 + phase * .38);
+      ctx.scale(scale, scale);
+      ctx.rotate((ratio-.5)*.44);
+      ctx.lineCap = 'round';
+      ctx.lineJoin = 'round';
+
+      // Silhouette own to the element, plus the colored light it throws.
+      ctx.strokeStyle = colors.color;
+      ctx.fillStyle = colors.color + '75';
+      ctx.lineWidth = element === 'DARK' ? 5 : 4.6;
+      ctx.globalAlpha = strength * (element === 'DARK' ? .59 : .30);
+
+
+      glyphEffect(ctx, element, i, phase);
+
+      ctx.strokeStyle = colors.glow;
+      ctx.fillStyle = colors.color + '35';
+      ctx.lineWidth = element === 'LIGHTNING' ? 2.5 : 1.7;
+      ctx.globalAlpha = strength * (element === 'DARK' ? .40 : .94);
+      glyphEffect(ctx, element, i, phase);
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  function drawCharge(ctx, { x, feetY, radius, focusHeight, element, frame, layer = 'back' }) {
+    if (!frame || frame.charge <= 0 || radius <= 0 || focusHeight <= 0) return;
+    const colors = paletteOf(element);
+    const { progress, charge } = frame;
+    const focusY = feetY - focusHeight;
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+
+    if (layer === 'back') {
+      const bloom = ctx.createRadialGradient(x, focusY, 0, x, focusY, radius * 1.08);
+      bloom.addColorStop(0, colors.glow + '58');
+      bloom.addColorStop(.58, colors.color + '31');
+      bloom.addColorStop(1, colors.color + '00');
+      ctx.fillStyle = bloom;
+      ctx.globalAlpha = charge;
+      ctx.fillRect(x-radius*1.1, focusY-radius*1.1, radius*2.2, radius*2.2);
+    }
+
+    // Mỗi hạt đi từ mép vòng lên rồi gom vào thân. Các hạt phía trước luôn mờ hơn.
+    const count = layer === 'back' ? 14 : 8;
+    for (let i = 0; i < count; i++) {
+      const cycle = (progress * 1.72 + i * 0.618) % 1;
+      const angle = i * 2.399963 + (layer === 'front' ? 1.2 : 0) + cycle * 0.67;
+      const horizontal = radius * (0.98 - 0.68 * ease(cycle));
+      const strength = Math.sin(cycle * Math.PI) * charge;
+      if (layer === 'front' && Math.abs(Math.cos(angle)) < .58) continue;
+      const headX = x + Math.cos(angle) * horizontal;
+      const headY = feetY - focusHeight * ease(cycle) + Math.sin(angle) * radius * 0.13;
+      const tailX = headX + Math.cos(angle) * radius * 0.075;
+      const tailY = headY + 8 + cycle * radius * 0.08;
+      ctx.globalAlpha = strength * (layer === 'front' ? 0.60 : 0.85);
+      ctx.strokeStyle = colors.color;
+      ctx.lineWidth = 1.5 + strength;
+      ctx.lineCap = 'round';
+      line(ctx, [[tailX,tailY],[headX,headY]]);
+      ctx.fillStyle = colors.glow;
+
+
+      ctx.beginPath();
+      ctx.arc(headX, headY, 1.2 + 1.8 * strength, 0, tau);
+      ctx.fill();
+
+    }
+    ctx.restore();
+  }
+
+  function drawUltimateAccents(ctx, { x, feetY, radius, focusHeight, element, frame, layer = 'back' }) {
+    if (!frame || !frame.ultimate || frame.reducedMotion || radius <= 0) return;
+    const colors = paletteOf(element);
+    const r = radius * frame.scale;
+    const p = frame.progress;
+    const secondRing = ease(clamp((p - frame.chargeOnset) / .15));
+    const readied = ease(clamp((p - ultimateStages.focus) / .13));
+    const rise = frame.alpha * secondRing;
+    if (rise <= 0) return;
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+    if (layer === 'back') {
+      ctx.save();
+      ctx.translate(x, feetY);
+      ctx.scale(r / 100, r * .30 / 100);
+      ctx.rotate(-.55 + p * .94);
+      ctx.strokeStyle = colors.ring;
+      ctx.lineWidth = 7;
+      ctx.globalAlpha = rise * .28;
+      arc(ctx, 113);
+      ctx.strokeStyle = colors.glow;
+      ctx.lineWidth = 2.2;
+      ctx.globalAlpha = rise * .92;
+      arc(ctx, 113);
+      polygon(ctx, 8, 111, Math.PI / 8);
+      ctx.strokeStyle = colors.ring;
+      ctx.lineWidth = 3;
+      for (let i = 0; i < 8; i++) {
+        const a = i * tau / 8;
+        arc(ctx, 119, a + .12, a + .43);
+        ctx.save();
+        ctx.rotate(a);
+        line(ctx, [[-5,-108],[0,-116],[5,-108]]);
+        ctx.restore();
+      }
+      ctx.restore();
+    }
+
+    // Pillars stay outside the center of the sprite and rise late in the charge.
+    for (const side of [-1, 1]) {
+      const pillarX = x + side * r * (layer === 'front' ? .76 : .89);
+      const baseY = feetY + (layer === 'front' ? 18 : -13);
+      const topY = baseY - (focusHeight + 79) * readied;
+      if (topY >= baseY) continue;
+      const pillar = ctx.createLinearGradient(0, baseY, 0, topY);
+      pillar.addColorStop(0, colors.glow + 'aa');
+      pillar.addColorStop(.45, colors.ring + '9b');
+      pillar.addColorStop(1, colors.color + '00');
+      ctx.strokeStyle = pillar;
+      ctx.lineCap = 'round';
+      ctx.globalAlpha = rise * readied * (layer === 'front' ? .67 : .93);
+      ctx.lineWidth = layer === 'front' ? 4 : 9;
+
+
+      ctx.beginPath();
+      ctx.moveTo(pillarX - side * 11, baseY);
+      ctx.quadraticCurveTo(pillarX + side * 19, baseY - (baseY-topY)*.43, pillarX + side*5, topY);
+      ctx.stroke();
+
+
+      ctx.save();
+      ctx.translate(pillarX, baseY - (baseY-topY)*.65);
+      ctx.strokeStyle = colors.glow;
+      ctx.fillStyle = colors.color + '45';
+      ctx.lineWidth = 1.8;
+      glyphEffect(ctx, element, side + 3, p);
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  function drawUltimateBurst(ctx, { x, focusY, direction, radius, element, elapsed, travelMs, reducedMotion = false }) {
+    if (elapsed < 0 || elapsed > travelMs + 390 || travelMs <= 0 || radius <= 0) return;
+    const colors = paletteOf(element);
+    const p = clamp(elapsed / travelMs);
+    const post = clamp((elapsed - travelMs) / 390);
+    const pulse = 1 - ease(clamp(elapsed / 175));
+    const distance = radius * 1.30;
+    const launchX = x + direction * radius * .44;
+    const targetX = launchX + direction * distance;
+    const shotX = launchX + direction * distance * p;
+    const shotY = focusY - Math.sin(p * Math.PI) * 41;
+    ctx.save();
+    ctx.globalCompositeOperation = 'screen';
+
+    function glow(cx, cy, size, alpha) {
+      if (alpha <= 0) return;
+      const aura = ctx.createRadialGradient(cx, cy, 0, cx, cy, size);
+      aura.addColorStop(0, colors.glow + 'c4');
+      aura.addColorStop(.28, colors.ring + '64');
+      aura.addColorStop(1, colors.color + '00');
+      ctx.fillStyle = aura;
+      ctx.globalAlpha = alpha;
+      ctx.fillRect(cx-size,cy-size,size*2,size*2);
+    }
+
+    if (!reducedMotion) glow(launchX,focusY,radius*.51,pulse*.76);
+    if (elapsed < travelMs) {
+      if (!reducedMotion) {
+        ctx.strokeStyle = colors.ring;
+        ctx.lineCap = 'round';
+        for (let i = 0; i < 4; i++) {
+          const drop = (i - 1.5) * 14;
+          const length = Math.min(p * distance, radius * (.38 + i*.10));
+          ctx.globalAlpha = .23 + i*.10;
+          ctx.lineWidth = 3 + i*2.4;
+          ctx.beginPath();
+          ctx.moveTo(shotX - direction * length, shotY + drop);
+          ctx.quadraticCurveTo(shotX - direction * length*.42, shotY + drop*1.35, shotX, shotY);
+          ctx.stroke();
+        }
+        glow(shotX,shotY,radius*.34,.96);
+        const core = ctx.createRadialGradient(shotX,shotY,0,shotX,shotY,radius*.15);
+        core.addColorStop(0, colors.glow + 'f4');
+        core.addColorStop(.46, colors.ring + 'b8');
+        core.addColorStop(1, colors.color + '00');
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = core;
+        ctx.beginPath();
+        ctx.ellipse(shotX,shotY,radius*.15,radius*.105,0,0,tau);
+        ctx.fill();
+        ctx.save();
+        ctx.translate(shotX,shotY);
+        ctx.rotate(direction*p*1.4);
+        ctx.strokeStyle = colors.glow;
+        ctx.globalAlpha = .74;
+        ctx.lineWidth = 1.9;
+        arc(ctx,radius*.16,.12,1.87);
+        arc(ctx,radius*.16,3.22,4.96);
+        ctx.restore();
+      }
+      ctx.save();
+      ctx.translate(shotX,shotY);
+      ctx.scale(1.27,1.27);
+      ctx.globalAlpha = .94;
+      ctx.strokeStyle = colors.glow;
+      ctx.lineWidth = 2.6;
+      symbol(ctx,element);
+      ctx.restore();
+    } else {
+      const strength = 1 - ease(post);
+      if (!reducedMotion) glow(targetX,focusY,radius*(.35 + post*.49),strength*.76);
+      ctx.save();
+      ctx.translate(targetX,focusY);
+      ctx.strokeStyle = colors.glow;
+      ctx.globalAlpha = strength * .88;
+      ctx.lineWidth = 2.4;
+      arc(ctx, radius * (.12 + post*.49));
+      if (!reducedMotion) {
+        ctx.strokeStyle = colors.ring;
+        arc(ctx, radius * (.22 + post*.64));
+        for (let i = 0; i < 9; i++) {
+          const a = i * tau / 9 + .15;
+          const r = radius * (.16 + post*.62);
+          const outer = r + radius * (.09 + strength*.13);
+          line(ctx, [[Math.cos(a)*r,Math.sin(a)*r],[Math.cos(a)*outer,Math.sin(a)*outer]]);
+        }
+      }
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  globalThis.SobiCastPrelude = Object.freeze({ elements, motifsVi, ultimateStages, paletteOf, sample, drawGround, drawCharge, drawElemental, drawUltimateAccents, drawUltimateBurst });
+})();
+
+</script>
+<script>
+'use strict';
+const roster = {"METAL":{"enemy":{"id":"enemy_rock_beetle","name":"Bọ Giáp Thép","art":"enemy_rock_beetle","actual":"METAL","size":245,"focus":77,"gridMirror":[true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_rock_beetle_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_rock_beetle_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_rock_beetle_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_rock_beetle_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_rock_beetle_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_rock_beetle_victory.png"}},"grid":[{"baseline":0.80625,"tile":[0,0,313.5,313.5],"center":0.540625,"box":{"l":0.1125,"r":0.96875,"top":0.225,"bottom":0.80625},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.80625,"tile":[313.5,0,313.5,313.5],"center":0.540625,"box":{"l":0.1125,"r":0.96875,"top":0.225,"bottom":0.80625},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.8125,"tile":[627,0,313.5,313.5],"center":0.490625,"box":{"l":0.06875,"r":0.9125,"top":0.29375,"bottom":0.8125},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.8125,"tile":[940.5,0,313.5,313.5],"center":0.4875,"box":{"l":0.0375,"r":0.9375,"top":0.35,"bottom":0.8125},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.80625,"tile":[0,313.5,313.5,313.5],"center":0.521875,"box":{"l":0.05625,"r":0.9875,"top":0.3625,"bottom":0.80625},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.80625,"tile":[313.5,313.5,313.5,313.5],"center":0.5375,"box":{"l":0.1125,"r":0.9625,"top":0.20625,"bottom":0.80625},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.80625,"tile":[627,313.5,313.5,313.5],"center":0.5,"box":{"l":0.075,"r":0.925,"top":0.24375,"bottom":0.80625},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.80625,"tile":[940.5,313.5,313.5,313.5],"center":0.46562499999999996,"box":{"l":0.075,"r":0.85625,"top":0.175,"bottom":0.80625},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.7875,"tile":[0,627,313.5,313.5],"center":0.5375,"box":{"l":0.13125,"r":0.94375,"top":0.075,"bottom":0.7875},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.7875,"tile":[313.5,627,313.5,313.5],"center":0.496875,"box":{"l":0.11875,"r":0.875,"top":0.13125,"bottom":0.7875},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.8,"tile":[627,627,313.5,313.5],"center":0.49374999999999997,"box":{"l":0.075,"r":0.9125,"top":0.20625,"bottom":0.8},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.79375,"tile":[940.5,627,313.5,313.5],"center":0.490625,"box":{"l":0.09375,"r":0.8875,"top":0.125,"bottom":0.79375},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.70625,"tile":[0,940.5,313.5,313.5],"center":0.496875,"box":{"l":0.15,"r":0.84375,"top":0.11875,"bottom":0.70625},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.78125,"tile":[313.5,940.5,313.5,313.5],"center":0.484375,"box":{"l":0.1,"r":0.86875,"top":0.0625,"bottom":0.78125},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.79375,"tile":[627,940.5,313.5,313.5],"center":0.509375,"box":{"l":0.0375,"r":0.98125,"top":0.3,"bottom":0.79375},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"},{"baseline":0.79375,"tile":[940.5,940.5,313.5,313.5],"center":0.50625,"box":{"l":0.09375,"r":0.91875,"top":0.2375,"bottom":0.79375},"src":"roster-sheets/enemy_rock_beetle-intermediate.png"}]},"ally":{"id":"PIG_KNIGHT","name":"Heo Hiệp Sĩ","art":"pig_knight","actual":"METAL","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_knight_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_knight_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_knight_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_knight_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_knight_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_knight_victory.png"}},"grid":[{"baseline":0.86875,"tile":[0,0,313.5,313.5],"center":0.49374999999999997,"box":{"l":0.13125,"r":0.85625,"top":0.075,"bottom":0.86875},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.86875,"tile":[313.5,0,313.5,313.5],"center":0.496875,"box":{"l":0.13125,"r":0.8625,"top":0.08125,"bottom":0.86875},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.88125,"tile":[627,0,313.5,313.5],"center":0.496875,"box":{"l":0.13125,"r":0.8625,"top":0.13125,"bottom":0.88125},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.88125,"tile":[940.5,0,313.5,313.5],"center":0.47812499999999997,"box":{"l":0.06875,"r":0.8875,"top":0.1875,"bottom":0.88125},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.875,"tile":[0,313.5,313.5,313.5],"center":0.5,"box":{"l":0.1,"r":0.9,"top":0.18125,"bottom":0.875},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.8625,"tile":[313.5,313.5,313.5,313.5],"center":0.509375,"box":{"l":0.1375,"r":0.88125,"top":0.08125,"bottom":0.8625},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.85625,"tile":[627,313.5,313.5,313.5],"center":0.5,"box":{"l":0.13125,"r":0.86875,"top":0.10625,"bottom":0.85625},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.88125,"tile":[940.5,313.5,313.5,313.5],"center":0.503125,"box":{"l":0.15625,"r":0.85,"top":0.0375,"bottom":0.88125},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.89375,"tile":[0,627,313.5,313.5],"center":0.5187499999999999,"box":{"l":0.15,"r":0.8875,"top":0.05,"bottom":0.89375},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.9,"tile":[313.5,627,313.5,313.5],"center":0.484375,"box":{"l":0.1125,"r":0.85625,"top":0.0625,"bottom":0.9},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.90625,"tile":[627,627,313.5,313.5],"center":0.5125,"box":{"l":0.15625,"r":0.86875,"top":0.1375,"bottom":0.90625},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.90625,"tile":[940.5,627,313.5,313.5],"center":0.47187500000000004,"box":{"l":0.08125,"r":0.8625,"top":0.1,"bottom":0.90625},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.8,"tile":[0,940.5,313.5,313.5],"center":0.503125,"box":{"l":0.15625,"r":0.85,"top":0.06875,"bottom":0.8},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.90625,"tile":[313.5,940.5,313.5,313.5],"center":0.503125,"box":{"l":0.15625,"r":0.85,"top":0.0375,"bottom":0.90625},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.86875,"tile":[627,940.5,313.5,313.5],"center":0.4875,"box":{"l":0.05625,"r":0.91875,"top":0.1875,"bottom":0.86875},"src":"roster-sheets/pig_knight-intermediate.png"},{"baseline":0.8875,"tile":[940.5,940.5,313.5,313.5],"center":0.49687499999999996,"box":{"l":0.1375,"r":0.85625,"top":0.14375,"bottom":0.8875},"src":"roster-sheets/pig_knight-intermediate.png"}]}},"NATURE":{"enemy":{"id":"enemy_thorn_sprout","name":"Mầm Gai","art":"enemy_thorn_sprout","actual":"NATURE","size":218,"focus":90,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thorn_sprout_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thorn_sprout_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thorn_sprout_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thorn_sprout_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thorn_sprout_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thorn_sprout_victory.png"}},"grid":[{"baseline":0.9,"tile":[0,0,313.5,313.5],"center":0.525,"box":{"l":0.14375,"r":0.90625,"top":0.1375,"bottom":0.9},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.9,"tile":[313.5,0,313.5,313.5],"center":0.5,"box":{"l":0.1125,"r":0.8875,"top":0.1375,"bottom":0.9},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.9,"tile":[627,0,313.5,313.5],"center":0.465625,"box":{"l":0.0625,"r":0.86875,"top":0.21875,"bottom":0.9},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.89375,"tile":[940.5,0,313.5,313.5],"center":0.44375000000000003,"box":{"l":0.05,"r":0.8375,"top":0.21875,"bottom":0.89375},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.84375,"tile":[0,313.5,313.5,313.5],"center":0.540625,"box":{"l":0.125,"r":0.95625,"top":0.1375,"bottom":0.84375},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.84375,"tile":[313.5,313.5,313.5,313.5],"center":0.509375,"box":{"l":0.14375,"r":0.875,"top":0.1,"bottom":0.84375},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.85,"tile":[627,313.5,313.5,313.5],"center":0.453125,"box":{"l":0.09375,"r":0.8125,"top":0.13125,"bottom":0.85},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.85,"tile":[940.5,313.5,313.5,313.5],"center":0.4125,"box":{"l":0.0125,"r":0.8125,"top":0.08125,"bottom":0.85},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.80625,"tile":[0,627,313.5,313.5],"center":0.5375,"box":{"l":0.1125,"r":0.9625,"top":0.10625,"bottom":0.80625},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.80625,"tile":[313.5,627,313.5,313.5],"center":0.5375,"box":{"l":0.175,"r":0.9,"top":0.1,"bottom":0.80625},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.825,"tile":[627,627,313.5,313.5],"center":0.48750000000000004,"box":{"l":0.1375,"r":0.8375,"top":0.15,"bottom":0.825},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.825,"tile":[940.5,627,313.5,313.5],"center":0.453125,"box":{"l":0.0625,"r":0.84375,"top":0.1,"bottom":0.825},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.75625,"tile":[0,940.5,313.5,313.5],"center":0.53125,"box":{"l":0.16875,"r":0.89375,"top":0.09375,"bottom":0.75625},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"},{"baseline":0.8359375,"aspect":1,"fit":1.2751025067632298,"tile":[0,0,887,887],"center":0.498046875,"box":{"l":0.18359375,"r":0.8125,"top":0.1875,"bottom":0.8359375},"repaired":"enemy_thorn_sprout-margin-frames.png","src":"roster-sheets/enemy_thorn_sprout-margin-frames.png"},{"baseline":0.74609375,"aspect":1,"fit":1.1580021311140032,"tile":[0,887,887,887],"center":0.486328125,"box":{"l":0.06640625,"r":0.90625,"top":0.2109375,"bottom":0.74609375},"repaired":"enemy_thorn_sprout-margin-frames.png","src":"roster-sheets/enemy_thorn_sprout-margin-frames.png"},{"baseline":0.83125,"tile":[940.5,940.5,313.5,313.5],"center":0.4375,"box":{"l":0.075,"r":0.8,"top":0.08125,"bottom":0.83125},"src":"roster-sheets/enemy_thorn_sprout-intermediate.png"}],"gridRepairs":[{"file":"enemy_thorn_sprout-margin-frames.png","poses":[{"index":13,"cell":0},{"index":14,"cell":1}]}]},"ally":{"id":"PIG_SUNFLOWER","name":"Heo Hướng Dương","art":"pig_sunflower","actual":"NATURE","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_sunflower_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_sunflower_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_sunflower_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_sunflower_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_sunflower_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_sunflower_victory.png"}},"grid":[{"baseline":0.875,"tile":[0,0,313.5,313.5],"center":0.546875,"box":{"l":0.16875,"r":0.925,"top":0.1,"bottom":0.875},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[313.5,0,313.5,313.5],"center":0.528125,"box":{"l":0.15,"r":0.90625,"top":0.1,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.8875,"tile":[627,0,313.5,313.5],"center":0.5125,"box":{"l":0.125,"r":0.9,"top":0.13125,"bottom":0.8875},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[940.5,0,313.5,313.5],"center":0.471875,"box":{"l":0.04375,"r":0.9,"top":0.14375,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[0,313.5,313.5,313.5],"center":0.53125,"box":{"l":0.10625,"r":0.95625,"top":0.125,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[313.5,313.5,313.5,313.5],"center":0.53125,"box":{"l":0.1375,"r":0.925,"top":0.0875,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[627,313.5,313.5,313.5],"center":0.528125,"box":{"l":0.125,"r":0.93125,"top":0.10625,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[940.5,313.5,313.5,313.5],"center":0.503125,"box":{"l":0.125,"r":0.88125,"top":0.0375,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.875,"tile":[0,627,313.5,313.5],"center":0.5375,"box":{"l":0.15,"r":0.925,"top":0.05,"bottom":0.875},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.90625,"tile":[313.5,627,313.5,313.5],"center":0.475,"box":{"l":0.1,"r":0.85,"top":0.05625,"bottom":0.90625},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[627,627,313.5,313.5],"center":0.50625,"box":{"l":0.1,"r":0.9125,"top":0.08125,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.89375,"tile":[940.5,627,313.5,313.5],"center":0.440625,"box":{"l":0.05625,"r":0.825,"top":0.075,"bottom":0.89375},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.84375,"tile":[0,940.5,313.5,313.5],"center":0.521875,"box":{"l":0.15625,"r":0.8875,"top":0.05,"bottom":0.84375},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.8875,"tile":[313.5,940.5,313.5,313.5],"center":0.48124999999999996,"box":{"l":0.10625,"r":0.85625,"top":0.03125,"bottom":0.8875},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.88125,"tile":[627,940.5,313.5,313.5],"center":0.48125,"box":{"l":0.03125,"r":0.93125,"top":0.09375,"bottom":0.88125},"src":"roster-sheets/pig_sunflower-intermediate.png"},{"baseline":0.8875,"tile":[940.5,940.5,313.5,313.5],"center":0.515625,"box":{"l":0.10625,"r":0.925,"top":0.08125,"bottom":0.8875},"src":"roster-sheets/pig_sunflower-intermediate.png"}]}},"WATER":{"enemy":{"id":"enemy_reef_crab","name":"Cua Rạn","art":"enemy_reef_crab","actual":"WATER","size":254,"focus":76,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_reef_crab_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_reef_crab_cast.png"},"attack":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_reef_crab_attack.png"},"hurt":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_reef_crab_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_reef_crab_ko.png"},"victory":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_reef_crab_victory.png"}},"grid":[{"baseline":0.825,"tile":[0,0,313.5,313.5],"center":0.534375,"box":{"l":0.1,"r":0.96875,"top":0.25625,"bottom":0.825},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.825,"tile":[313.5,0,313.5,313.5],"center":0.509375,"box":{"l":0.075,"r":0.94375,"top":0.25625,"bottom":0.825},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.81875,"tile":[627,0,313.5,313.5],"center":0.475,"box":{"l":0.04375,"r":0.90625,"top":0.2875,"bottom":0.81875},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.80625,"tile":[940.5,0,313.5,313.5],"center":0.47500000000000003,"box":{"l":0.025,"r":0.925,"top":0.34375,"bottom":0.80625},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.79375,"tile":[0,313.5,313.5,313.5],"center":0.51875,"box":{"l":0.06875,"r":0.96875,"top":0.33125,"bottom":0.79375},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.8,"tile":[313.5,313.5,313.5,313.5],"center":0.509375,"box":{"l":0.08125,"r":0.9375,"top":0.25625,"bottom":0.8},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.8,"tile":[627,313.5,313.5,313.5],"center":0.503125,"box":{"l":0.075,"r":0.93125,"top":0.28125,"bottom":0.8},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.79375,"tile":[940.5,313.5,313.5,313.5],"center":0.49687499999999996,"box":{"l":0.075,"r":0.91875,"top":0.2,"bottom":0.79375},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.7625,"tile":[0,627,313.5,313.5],"center":0.521875,"box":{"l":0.06875,"r":0.975,"top":0.225,"bottom":0.7625},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.78125,"tile":[313.5,627,313.5,313.5],"center":0.5125000000000001,"box":{"l":0.1,"r":0.925,"top":0.15625,"bottom":0.78125},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.78125,"tile":[627,627,313.5,313.5],"center":0.50625,"box":{"l":0.0875,"r":0.925,"top":0.30625,"bottom":0.78125},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.75625,"tile":[940.5,627,313.5,313.5],"center":0.490625,"box":{"l":0.04375,"r":0.9375,"top":0.2375,"bottom":0.75625},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.6625,"tile":[0,940.5,313.5,313.5],"center":0.540625,"box":{"l":0.125,"r":0.95625,"top":0.2125,"bottom":0.6625},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.70625,"tile":[313.5,940.5,313.5,313.5],"center":0.515625,"box":{"l":0.11875,"r":0.9125,"top":0.125,"bottom":0.70625},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.68125,"tile":[627,940.5,313.5,313.5],"center":0.5,"box":{"l":0.00625,"r":0.99375,"top":0.25,"bottom":0.68125},"src":"roster-sheets/enemy_reef_crab-intermediate.png"},{"baseline":0.70625,"tile":[940.5,940.5,313.5,313.5],"center":0.503125,"box":{"l":0.1,"r":0.90625,"top":0.24375,"bottom":0.70625},"src":"roster-sheets/enemy_reef_crab-intermediate.png"}]},"ally":{"id":"PIG_POSEIDON","name":"Heo Poseidon","art":"pig_poseidon","actual":"WATER","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_poseidon_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_poseidon_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_poseidon_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_poseidon_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_poseidon_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_poseidon_victory.png"}},"grid":[{"baseline":0.9,"tile":[0,0,313.5,313.5],"center":0.578125,"box":{"l":0.16875,"r":0.9875,"top":0.20625,"bottom":0.9},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.9,"tile":[313.5,0,313.5,313.5],"center":0.525,"box":{"l":0.11875,"r":0.93125,"top":0.20625,"bottom":0.9},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.9125,"tile":[627,0,313.5,313.5],"center":0.47812499999999997,"box":{"l":0.075,"r":0.88125,"top":0.2625,"bottom":0.9125},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.89375,"tile":[940.5,0,313.5,313.5],"center":0.459375,"box":{"l":0.00625,"r":0.9125,"top":0.30625,"bottom":0.89375},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.7890625,"aspect":1,"fit":1.1354626203970084,"tile":[0,0,627,627],"center":0.53515625,"box":{"l":0.1640625,"r":0.90625,"top":0.25,"bottom":0.7890625},"repaired":"pig_poseidon-margin-frames.png","src":"roster-sheets/pig_poseidon-margin-frames.png"},{"baseline":0.80078125,"aspect":1,"fit":1.2523020240772758,"tile":[627,0,627,627],"center":0.490234375,"box":{"l":0.1484375,"r":0.83203125,"top":0.2109375,"bottom":0.80078125},"repaired":"pig_poseidon-margin-frames.png","src":"roster-sheets/pig_poseidon-margin-frames.png"},{"baseline":0.875,"tile":[627,313.5,313.5,313.5],"center":0.46875,"box":{"l":0.075,"r":0.8625,"top":0.2375,"bottom":0.875},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.89375,"tile":[940.5,313.5,313.5,313.5],"center":0.41562499999999997,"box":{"l":0.06875,"r":0.7625,"top":0.10625,"bottom":0.89375},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.7109375,"aspect":1,"fit":1.5852659175619666,"tile":[0,0,1254,1254],"center":0.494140625,"box":{"l":0.19140625,"r":0.796875,"top":0.31640625,"bottom":0.7109375},"repaired":"pig_poseidon-margin-cast.png","src":"roster-sheets/pig_poseidon-margin-cast.png"},{"baseline":0.8046875,"aspect":1,"fit":1.2786507036382178,"tile":[627,627,627,627],"center":0.486328125,"box":{"l":0.19140625,"r":0.78125,"top":0.16015625,"bottom":0.8046875},"repaired":"pig_poseidon-margin-frames.png","src":"roster-sheets/pig_poseidon-margin-frames.png"},{"baseline":0.83125,"tile":[627,627,313.5,313.5],"center":0.490625,"box":{"l":0.06875,"r":0.9125,"top":0.18125,"bottom":0.83125},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.85625,"tile":[940.5,627,313.5,313.5],"center":0.40625,"box":{"l":0.05,"r":0.7625,"top":0.08125,"bottom":0.85625},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.7375,"tile":[0,940.5,313.5,313.5],"center":0.559375,"box":{"l":0.175,"r":0.94375,"top":0.04375,"bottom":0.7375},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.85,"tile":[313.5,940.5,313.5,313.5],"center":0.5125,"box":{"l":0.1375,"r":0.8875,"top":0.025,"bottom":0.85},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.825,"tile":[627,940.5,313.5,313.5],"center":0.475,"box":{"l":0.0125,"r":0.9375,"top":0.18125,"bottom":0.825},"src":"roster-sheets/pig_poseidon-intermediate.png"},{"baseline":0.81875,"tile":[940.5,940.5,313.5,313.5],"center":0.446875,"box":{"l":0.03125,"r":0.8625,"top":0.125,"bottom":0.81875},"src":"roster-sheets/pig_poseidon-intermediate.png"}],"gridRepairs":[{"file":"pig_poseidon-margin-frames.png","poses":[{"index":4,"cell":0},{"index":5,"cell":1},{"index":9,"cell":3}]},{"file":"pig_poseidon-margin-cast.png","poses":[{"index":8,"cell":0}]}]}},"FIRE":{"enemy":{"id":"enemy_lava_newt","name":"Kỳ Nhông Dung Nham","art":"enemy_lava_newt","actual":"FIRE","size":236,"focus":80,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_lava_newt_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_lava_newt_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_lava_newt_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_lava_newt_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_lava_newt_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_lava_newt_victory.png"}},"grid":[{"baseline":0.78125,"tile":[0,0,313.5,313.5],"center":0.515625,"box":{"l":0.125,"r":0.90625,"top":0.325,"bottom":0.78125},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.78125,"tile":[313.5,0,313.5,313.5],"center":0.51875,"box":{"l":0.13125,"r":0.90625,"top":0.325,"bottom":0.78125},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.78125,"tile":[627,0,313.5,313.5],"center":0.496875,"box":{"l":0.09375,"r":0.9,"top":0.3375,"bottom":0.78125},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.7875,"tile":[940.5,0,313.5,313.5],"center":0.465625,"box":{"l":0.0375,"r":0.89375,"top":0.3375,"bottom":0.7875},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.79375,"tile":[0,313.5,313.5,313.5],"center":0.5,"box":{"l":0.09375,"r":0.90625,"top":0.31875,"bottom":0.79375},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.8,"tile":[313.5,313.5,313.5,313.5],"center":0.521875,"box":{"l":0.125,"r":0.91875,"top":0.26875,"bottom":0.8},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.8,"tile":[627,313.5,313.5,313.5],"center":0.521875,"box":{"l":0.13125,"r":0.9125,"top":0.28125,"bottom":0.8},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.8,"tile":[940.5,313.5,313.5,313.5],"center":0.51875,"box":{"l":0.125,"r":0.9125,"top":0.275,"bottom":0.8},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.7875,"tile":[0,627,313.5,313.5],"center":0.496875,"box":{"l":0.0625,"r":0.93125,"top":0.3,"bottom":0.7875},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.78125,"tile":[313.5,627,313.5,313.5],"center":0.5125000000000001,"box":{"l":0.1,"r":0.925,"top":0.28125,"bottom":0.78125},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.79375,"tile":[627,627,313.5,313.5],"center":0.5,"box":{"l":0.0875,"r":0.9125,"top":0.2875,"bottom":0.79375},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.7875,"tile":[940.5,627,313.5,313.5],"center":0.5,"box":{"l":0.0875,"r":0.9125,"top":0.275,"bottom":0.7875},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.69375,"tile":[0,940.5,313.5,313.5],"center":0.5,"box":{"l":0.1,"r":0.9,"top":0.25,"bottom":0.69375},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.78125,"tile":[313.5,940.5,313.5,313.5],"center":0.509375,"box":{"l":0.1125,"r":0.90625,"top":0.275,"bottom":0.78125},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.7875,"tile":[627,940.5,313.5,313.5],"center":0.47812499999999997,"box":{"l":0.0125,"r":0.94375,"top":0.275,"bottom":0.7875},"src":"roster-sheets/enemy_lava_newt-intermediate.png"},{"baseline":0.78125,"tile":[940.5,940.5,313.5,313.5],"center":0.50625,"box":{"l":0.1,"r":0.9125,"top":0.2875,"bottom":0.78125},"src":"roster-sheets/enemy_lava_newt-intermediate.png"}]},"ally":{"id":"PIG_PHOENIX","name":"Heo Phượng Hoàng","art":"pig_phoenix","actual":"FIRE","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_phoenix_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_phoenix_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_phoenix_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_phoenix_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_phoenix_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_phoenix_victory.png"}},"grid":[{"baseline":0.8375,"tile":[0,0,313.5,313.5],"center":0.50625,"box":{"l":0.1,"r":0.9125,"top":0.21875,"bottom":0.8375},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.8375,"tile":[313.5,0,313.5,313.5],"center":0.50625,"box":{"l":0.1,"r":0.9125,"top":0.21875,"bottom":0.8375},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.84375,"tile":[627,0,313.5,313.5],"center":0.509375,"box":{"l":0.1,"r":0.91875,"top":0.29375,"bottom":0.84375},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.84375,"tile":[940.5,0,313.5,313.5],"center":0.5,"box":{"l":0.09375,"r":0.90625,"top":0.2875,"bottom":0.84375},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.85,"tile":[0,313.5,313.5,313.5],"center":0.5125000000000001,"box":{"l":0.1,"r":0.925,"top":0.2375,"bottom":0.85},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.85625,"tile":[313.5,313.5,313.5,313.5],"center":0.5,"box":{"l":0.08125,"r":0.91875,"top":0.1875,"bottom":0.85625},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.8625,"tile":[627,313.5,313.5,313.5],"center":0.48750000000000004,"box":{"l":0.08125,"r":0.89375,"top":0.18125,"bottom":0.8625},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.8625,"tile":[940.5,313.5,313.5,313.5],"center":0.465625,"box":{"l":0.0875,"r":0.84375,"top":0.1,"bottom":0.8625},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.85625,"tile":[0,627,313.5,313.5],"center":0.50625,"box":{"l":0.1125,"r":0.9,"top":0.125,"bottom":0.85625},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.8375,"tile":[313.5,627,313.5,313.5],"center":0.47500000000000003,"box":{"l":0.08125,"r":0.86875,"top":0.11875,"bottom":0.8375},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.84375,"tile":[627,627,313.5,313.5],"center":0.50625,"box":{"l":0.0875,"r":0.925,"top":0.2375,"bottom":0.84375},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.85,"tile":[940.5,627,313.5,313.5],"center":0.4625,"box":{"l":0.08125,"r":0.84375,"top":0.1375,"bottom":0.85},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.81875,"tile":[0,940.5,313.5,313.5],"center":0.46875,"box":{"l":0.11875,"r":0.81875,"top":0.1125,"bottom":0.81875},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.875,"tile":[313.5,940.5,313.5,313.5],"center":0.45937500000000003,"box":{"l":0.05,"r":0.86875,"top":0.075,"bottom":0.875},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.85,"tile":[627,940.5,313.5,313.5],"center":0.5,"box":{"l":0.04375,"r":0.95625,"top":0.18125,"bottom":0.85},"src":"roster-sheets/pig_phoenix-intermediate.png"},{"baseline":0.86875,"tile":[940.5,940.5,313.5,313.5],"center":0.509375,"box":{"l":0.09375,"r":0.925,"top":0.26875,"bottom":0.86875},"src":"roster-sheets/pig_phoenix-intermediate.png"}]}},"EARTH":{"enemy":{"id":"enemy_stone_sentinel","name":"Lính Gác Đá","art":"enemy_stone_sentinel","actual":"EARTH","size":243,"focus":106,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_stone_sentinel_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_stone_sentinel_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_stone_sentinel_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_stone_sentinel_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_stone_sentinel_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_stone_sentinel_victory.png"}},"grid":[{"baseline":0.825,"tile":[0,0,313.5,313.5],"center":0.55,"box":{"l":0.1875,"r":0.9125,"top":0.26875,"bottom":0.825},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.825,"tile":[313.5,0,313.5,313.5],"center":0.534375,"box":{"l":0.16875,"r":0.9,"top":0.26875,"bottom":0.825},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.75390625,"aspect":1,"fit":1.4140398222757282,"tile":[0,0,887,887],"center":0.494140625,"box":{"l":0.20703125,"r":0.78125,"top":0.3515625,"bottom":0.75390625},"repaired":"enemy_stone_sentinel-margin-frames.png","src":"roster-sheets/enemy_stone_sentinel-margin-frames.png"},{"baseline":0.703125,"aspect":1,"fit":1.2383821374046624,"tile":[0,887,887,887],"center":0.44921875,"box":{"l":0.0703125,"r":0.828125,"top":0.34375,"bottom":0.703125},"repaired":"enemy_stone_sentinel-margin-frames.png","src":"roster-sheets/enemy_stone_sentinel-margin-frames.png"},{"baseline":0.7875,"tile":[0,313.5,313.5,313.5],"center":0.5125,"box":{"l":0.05,"r":0.975,"top":0.28125,"bottom":0.7875},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.7875,"tile":[313.5,313.5,313.5,313.5],"center":0.534375,"box":{"l":0.175,"r":0.89375,"top":0.24375,"bottom":0.7875},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.7875,"tile":[627,313.5,313.5,313.5],"center":0.478125,"box":{"l":0.125,"r":0.83125,"top":0.24375,"bottom":0.7875},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.78125,"tile":[940.5,313.5,313.5,313.5],"center":0.453125,"box":{"l":0.08125,"r":0.825,"top":0.1875,"bottom":0.78125},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.73125,"tile":[0,627,313.5,313.5],"center":0.53125,"box":{"l":0.0875,"r":0.975,"top":0.18125,"bottom":0.73125},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.7375,"tile":[313.5,627,313.5,313.5],"center":0.60625,"box":{"l":0.29375,"r":0.91875,"top":0.13125,"bottom":0.7375},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.73125,"tile":[627,627,313.5,313.5],"center":0.44375,"box":{"l":0.06875,"r":0.81875,"top":0.2375,"bottom":0.73125},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.7375,"tile":[940.5,627,313.5,313.5],"center":0.50625,"box":{"l":0.19375,"r":0.81875,"top":0.20625,"bottom":0.7375},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.64375,"tile":[0,940.5,313.5,313.5],"center":0.5875,"box":{"l":0.25,"r":0.925,"top":0.1,"bottom":0.64375},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.69375,"tile":[313.5,940.5,313.5,313.5],"center":0.5375,"box":{"l":0.175,"r":0.9,"top":0.10625,"bottom":0.69375},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.68125,"tile":[627,940.5,313.5,313.5],"center":0.465625,"box":{"l":0.03125,"r":0.9,"top":0.1875,"bottom":0.68125},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"},{"baseline":0.7125,"tile":[940.5,940.5,313.5,313.5],"center":0.48125,"box":{"l":0.13125,"r":0.83125,"top":0.16875,"bottom":0.7125},"src":"roster-sheets/enemy_stone_sentinel-intermediate.png"}],"gridRepairs":[{"file":"enemy_stone_sentinel-margin-frames.png","poses":[{"index":2,"cell":0},{"index":3,"cell":1}]}]},"ally":{"id":"PIG_TURTLE","name":"Heo Rùa","art":"pig_turtle","actual":"EARTH","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_turtle_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_turtle_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_turtle_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_turtle_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_turtle_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_turtle_victory.png"}},"grid":[{"baseline":0.8875,"tile":[0,0,313.5,313.5],"center":0.534375,"box":{"l":0.14375,"r":0.925,"top":0.20625,"bottom":0.8875},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.89375,"tile":[313.5,0,313.5,313.5],"center":0.5125,"box":{"l":0.125,"r":0.9,"top":0.20625,"bottom":0.89375},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.9,"tile":[627,0,313.5,313.5],"center":0.490625,"box":{"l":0.10625,"r":0.875,"top":0.25625,"bottom":0.9},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.86875,"tile":[940.5,0,313.5,313.5],"center":0.46875,"box":{"l":0.06875,"r":0.86875,"top":0.25,"bottom":0.86875},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.86875,"tile":[0,313.5,313.5,313.5],"center":0.553125,"box":{"l":0.16875,"r":0.9375,"top":0.23125,"bottom":0.86875},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.86875,"tile":[313.5,313.5,313.5,313.5],"center":0.528125,"box":{"l":0.15,"r":0.90625,"top":0.2375,"bottom":0.86875},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.86875,"tile":[627,313.5,313.5,313.5],"center":0.50625,"box":{"l":0.13125,"r":0.88125,"top":0.25,"bottom":0.86875},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.85625,"tile":[940.5,313.5,313.5,313.5],"center":0.44375,"box":{"l":0.09375,"r":0.79375,"top":0.1125,"bottom":0.85625},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.85625,"tile":[0,627,313.5,313.5],"center":0.534375,"box":{"l":0.16875,"r":0.9,"top":0.09375,"bottom":0.85625},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.8625,"tile":[313.5,627,313.5,313.5],"center":0.48125,"box":{"l":0.15625,"r":0.80625,"top":0.10625,"bottom":0.8625},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.85625,"tile":[627,627,313.5,313.5],"center":0.4875,"box":{"l":0.1,"r":0.875,"top":0.18125,"bottom":0.85625},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.86875,"tile":[940.5,627,313.5,313.5],"center":0.440625,"box":{"l":0.1,"r":0.78125,"top":0.1125,"bottom":0.86875},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.74375,"tile":[0,940.5,313.5,313.5],"center":0.528125,"box":{"l":0.1875,"r":0.86875,"top":0.09375,"bottom":0.74375},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.88125,"tile":[313.5,940.5,313.5,313.5],"center":0.503125,"box":{"l":0.14375,"r":0.8625,"top":0.075,"bottom":0.88125},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.83125,"tile":[627,940.5,313.5,313.5],"center":0.46875,"box":{"l":0.05,"r":0.8875,"top":0.1875,"bottom":0.83125},"src":"roster-sheets/pig_turtle-intermediate.png"},{"baseline":0.8625,"tile":[940.5,940.5,313.5,313.5],"center":0.48125,"box":{"l":0.1,"r":0.8625,"top":0.1875,"bottom":0.8625},"src":"roster-sheets/pig_turtle-intermediate.png"}]}},"LIGHTNING":{"enemy":{"id":"enemy_thunder_ram","name":"Cừu Sừng Sấm","art":"enemy_thunder_ram","actual":"LIGHTNING","size":235,"focus":89,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_thunder_ram_idle.png"},"cast":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_thunder_ram_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thunder_ram_attack.png"},"hurt":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_thunder_ram_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_thunder_ram_ko.png"},"victory":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_enemy_thunder_ram_victory.png"}},"grid":[{"baseline":0.85,"tile":[0,0,313.5,313.5],"center":0.5125,"box":{"l":0.1125,"r":0.9125,"top":0.1125,"bottom":0.85},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.85,"tile":[313.5,0,313.5,313.5],"center":0.515625,"box":{"l":0.11875,"r":0.9125,"top":0.1125,"bottom":0.85},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.85,"tile":[627,0,313.5,313.5],"center":0.47812499999999997,"box":{"l":0.04375,"r":0.9125,"top":0.1875,"bottom":0.85},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.84375,"tile":[940.5,0,313.5,313.5],"center":0.48125,"box":{"l":0.03125,"r":0.93125,"top":0.2625,"bottom":0.84375},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.85,"tile":[0,313.5,313.5,313.5],"center":0.51875,"box":{"l":0.075,"r":0.9625,"top":0.225,"bottom":0.85},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.875,"tile":[313.5,313.5,313.5,313.5],"center":0.5375,"box":{"l":0.15,"r":0.925,"top":0.06875,"bottom":0.875},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.875,"tile":[627,313.5,313.5,313.5],"center":0.496875,"box":{"l":0.06875,"r":0.925,"top":0.175,"bottom":0.875},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.88125,"tile":[940.5,313.5,313.5,313.5],"center":0.540625,"box":{"l":0.14375,"r":0.9375,"top":0.0375,"bottom":0.88125},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.875,"tile":[0,627,313.5,313.5],"center":0.51875,"box":{"l":0.0625,"r":0.975,"top":0.2375,"bottom":0.875},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.875,"tile":[313.5,627,313.5,313.5],"center":0.515625,"box":{"l":0.1,"r":0.93125,"top":0.05,"bottom":0.875},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.875,"tile":[627,627,313.5,313.5],"center":0.4875,"box":{"l":0.0375,"r":0.9375,"top":0.24375,"bottom":0.875},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.875,"tile":[940.5,627,313.5,313.5],"center":0.525,"box":{"l":0.125,"r":0.925,"top":0.075,"bottom":0.875},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.775,"tile":[0,940.5,313.5,313.5],"center":0.51875,"box":{"l":0.09375,"r":0.94375,"top":0.11875,"bottom":0.775},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.90625,"tile":[313.5,940.5,313.5,313.5],"center":0.51875,"box":{"l":0.1125,"r":0.925,"top":0.025,"bottom":0.90625},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.8375,"tile":[627,940.5,313.5,313.5],"center":0.5,"box":{"l":0.0125,"r":0.9875,"top":0.275,"bottom":0.8375},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"},{"baseline":0.86875,"tile":[940.5,940.5,313.5,313.5],"center":0.5,"box":{"l":0.0625,"r":0.9375,"top":0.1375,"bottom":0.86875},"src":"roster-sheets/enemy_thunder_ram-intermediate.png"}]},"ally":{"id":"PIG_TIGER","name":"Heo Hổ","art":"pig_tiger","actual":"LIGHTNING","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_tiger_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_tiger_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_tiger_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_tiger_hurt.png"},"ko":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_pig_tiger_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_tiger_victory.png"}},"grid":[{"baseline":0.8375,"tile":[0,0,313.5,313.5],"center":0.546875,"box":{"l":0.1875,"r":0.90625,"top":0.23125,"bottom":0.8375},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.8375,"tile":[313.5,0,313.5,313.5],"center":0.521875,"box":{"l":0.16875,"r":0.875,"top":0.225,"bottom":0.8375},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.8375,"tile":[627,0,313.5,313.5],"center":0.47500000000000003,"box":{"l":0.11875,"r":0.83125,"top":0.33125,"bottom":0.8375},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.8375,"tile":[940.5,0,313.5,313.5],"center":0.45625,"box":{"l":0.06875,"r":0.84375,"top":0.325,"bottom":0.8375},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.83125,"tile":[0,313.5,313.5,313.5],"center":0.5375,"box":{"l":0.15625,"r":0.91875,"top":0.30625,"bottom":0.83125},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.85625,"tile":[313.5,313.5,313.5,313.5],"center":0.5,"box":{"l":0.14375,"r":0.85625,"top":0.075,"bottom":0.85625},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.85625,"tile":[627,313.5,313.5,313.5],"center":0.49375,"box":{"l":0.15,"r":0.8375,"top":0.06875,"bottom":0.85625},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.85625,"tile":[940.5,313.5,313.5,313.5],"center":0.4625,"box":{"l":0.1125,"r":0.8125,"top":0.0625,"bottom":0.85625},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.85625,"tile":[0,627,313.5,313.5],"center":0.546875,"box":{"l":0.19375,"r":0.9,"top":0.0625,"bottom":0.85625},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.8375,"tile":[313.5,627,313.5,313.5],"center":0.503125,"box":{"l":0.19375,"r":0.8125,"top":0.05625,"bottom":0.8375},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.8,"tile":[627,627,313.5,313.5],"center":0.503125,"box":{"l":0.13125,"r":0.875,"top":0.21875,"bottom":0.8},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.80625,"tile":[940.5,627,313.5,313.5],"center":0.46249999999999997,"box":{"l":0.13125,"r":0.79375,"top":0.0875,"bottom":0.80625},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.7125,"tile":[0,940.5,313.5,313.5],"center":0.525,"box":{"l":0.19375,"r":0.85625,"top":0.05625,"bottom":0.7125},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.81875,"tile":[313.5,940.5,313.5,313.5],"center":0.5031249999999999,"box":{"l":0.15,"r":0.85625,"top":0.00625,"bottom":0.81875},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.78125,"tile":[627,940.5,313.5,313.5],"center":0.47500000000000003,"box":{"l":0.05625,"r":0.89375,"top":0.225,"bottom":0.78125},"src":"roster-sheets/pig_tiger-intermediate.png"},{"baseline":0.7875,"tile":[940.5,940.5,313.5,313.5],"center":0.484375,"box":{"l":0.11875,"r":0.85,"top":0.1875,"bottom":0.7875},"src":"roster-sheets/pig_tiger-intermediate.png"}]}},"DARK":{"enemy":{"id":"enemy_shadow_priest","name":"Thầy Tế Bóng Tối","art":"enemy_shadow_priest","actual":"DARK","size":236,"focus":103,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,true,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_shadow_priest_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_shadow_priest_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_shadow_priest_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_shadow_priest_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_shadow_priest_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_shadow_priest_victory.png"}},"grid":[{"baseline":0.9,"tile":[0,0,313.5,313.5],"center":0.528125,"box":{"l":0.2,"r":0.85625,"top":0.11875,"bottom":0.9},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.9,"tile":[313.5,0,313.5,313.5],"center":0.528125,"box":{"l":0.2,"r":0.85625,"top":0.125,"bottom":0.9},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.89375,"tile":[627,0,313.5,313.5],"center":0.528125,"box":{"l":0.18125,"r":0.875,"top":0.21875,"bottom":0.89375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.89375,"tile":[940.5,0,313.5,313.5],"center":0.484375,"box":{"l":0.08125,"r":0.8875,"top":0.25,"bottom":0.89375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.8875,"tile":[0,313.5,313.5,313.5],"center":0.490625,"box":{"l":0.04375,"r":0.9375,"top":0.21875,"bottom":0.8875},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.89375,"tile":[313.5,313.5,313.5,313.5],"center":0.5375,"box":{"l":0.23125,"r":0.84375,"top":0.13125,"bottom":0.89375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.89375,"tile":[627,313.5,313.5,313.5],"center":0.49375,"box":{"l":0.175,"r":0.8125,"top":0.13125,"bottom":0.89375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.89375,"tile":[940.5,313.5,313.5,313.5],"center":0.478125,"box":{"l":0.1375,"r":0.81875,"top":0.06875,"bottom":0.89375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.8875,"tile":[0,627,313.5,313.5],"center":0.4875,"box":{"l":0.05625,"r":0.91875,"top":0.13125,"bottom":0.8875},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.89375,"tile":[313.5,627,313.5,313.5],"center":0.5187499999999999,"box":{"l":0.15,"r":0.8875,"top":0.11875,"bottom":0.89375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.9,"tile":[627,627,313.5,313.5],"center":0.509375,"box":{"l":0.15625,"r":0.8625,"top":0.1875,"bottom":0.9},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.89375,"tile":[940.5,627,313.5,313.5],"center":0.5125000000000001,"box":{"l":0.1625,"r":0.8625,"top":0.1125,"bottom":0.89375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.8375,"tile":[0,940.5,313.5,313.5],"center":0.5375,"box":{"l":0.1875,"r":0.8875,"top":0.05625,"bottom":0.8375},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.8875,"tile":[313.5,940.5,313.5,313.5],"center":0.484375,"box":{"l":0.13125,"r":0.8375,"top":0.075,"bottom":0.8875},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.8875,"tile":[627,940.5,313.5,313.5],"center":0.471875,"box":{"l":0.025,"r":0.91875,"top":0.175,"bottom":0.8875},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"},{"baseline":0.8875,"tile":[940.5,940.5,313.5,313.5],"center":0.45625,"box":{"l":0.06875,"r":0.84375,"top":0.15,"bottom":0.8875},"src":"roster-sheets/enemy_shadow_priest-intermediate.png"}]},"ally":{"id":"PIG_VAMPIRE","name":"Heo Ma Cà Rồng","art":"pig_vampire","actual":"DARK","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_vampire_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_vampire_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_vampire_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_vampire_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_vampire_ko.png"},"victory":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_pig_vampire_victory.png"}},"grid":[{"baseline":0.8625,"tile":[0,0,313.5,313.5],"center":0.521875,"box":{"l":0.10625,"r":0.9375,"top":0.1875,"bottom":0.8625},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.8625,"tile":[313.5,0,313.5,313.5],"center":0.51875,"box":{"l":0.10625,"r":0.93125,"top":0.1875,"bottom":0.8625},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.86875,"tile":[627,0,313.5,313.5],"center":0.475,"box":{"l":0.04375,"r":0.90625,"top":0.30625,"bottom":0.86875},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.86875,"tile":[940.5,0,313.5,313.5],"center":0.465625,"box":{"l":0.025,"r":0.90625,"top":0.3125,"bottom":0.86875},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.8625,"tile":[0,313.5,313.5,313.5],"center":0.528125,"box":{"l":0.08125,"r":0.975,"top":0.2625,"bottom":0.8625},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.85625,"tile":[313.5,313.5,313.5,313.5],"center":0.515625,"box":{"l":0.08125,"r":0.95,"top":0.24375,"bottom":0.85625},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.8625,"tile":[627,313.5,313.5,313.5],"center":0.503125,"box":{"l":0.06875,"r":0.9375,"top":0.24375,"bottom":0.8625},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.91875,"tile":[940.5,313.5,313.5,313.5],"center":0.44375,"box":{"l":0.03125,"r":0.85625,"top":0.0625,"bottom":0.91875},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.90625,"tile":[0,627,313.5,313.5],"center":0.515625,"box":{"l":0.1125,"r":0.91875,"top":0.04375,"bottom":0.90625},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.8625,"tile":[313.5,627,313.5,313.5],"center":0.503125,"box":{"l":0.13125,"r":0.875,"top":0.04375,"bottom":0.8625},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.85,"tile":[627,627,313.5,313.5],"center":0.484375,"box":{"l":0.05625,"r":0.9125,"top":0.2,"bottom":0.85},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.88125,"tile":[940.5,627,313.5,313.5],"center":0.471875,"box":{"l":0.0875,"r":0.85625,"top":0.05625,"bottom":0.88125},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.7125,"tile":[0,940.5,313.5,313.5],"center":0.51875,"box":{"l":0.10625,"r":0.93125,"top":0.11875,"bottom":0.7125},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.875,"tile":[313.5,940.5,313.5,313.5],"center":0.44375,"box":{"l":0.04375,"r":0.84375,"top":0.0125,"bottom":0.875},"src":"roster-sheets/pig_vampire-intermediate.png"},{"baseline":0.7578125,"aspect":1,"fit":1.5625653169189606,"tile":[0,0,1254,1254],"center":0.498046875,"box":{"l":0.19921875,"r":0.796875,"top":0.29296875,"bottom":0.7578125},"repaired":"pig_vampire-margin-frames.png","src":"roster-sheets/pig_vampire-margin-frames.png"},{"baseline":0.83125,"tile":[940.5,940.5,313.5,313.5],"center":0.471875,"box":{"l":0.0625,"r":0.88125,"top":0.1625,"bottom":0.83125},"src":"roster-sheets/pig_vampire-intermediate.png"}],"gridRepairs":[{"file":"pig_vampire-margin-frames.png","poses":[{"index":14,"cell":0}]}]}},"LIGHT":{"enemy":{"id":"enemy_rune_wisp","name":"Hồn Rune","art":"enemy_rune_wisp","actual":"LIGHT","size":226,"focus":103,"gridMirror":[true,true,true,true,true,true,true,true,true,true,true,true,true,true,true,true],"poses":{"idle":{"baseline":0.58984375,"src":"../../../public/assets/props/combat/cb_enemy_rune_wisp_idle.png"},"cast":{"baseline":0.67578125,"src":"../../../public/assets/props/combat/cb_enemy_rune_wisp_cast.png"},"attack":{"baseline":0.515625,"src":"../../../public/assets/props/combat/cb_enemy_rune_wisp_attack.png"},"hurt":{"baseline":0.578125,"src":"../../../public/assets/props/combat/cb_enemy_rune_wisp_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_enemy_rune_wisp_ko.png"},"victory":{"baseline":0.6484375,"src":"../../../public/assets/props/combat/cb_enemy_rune_wisp_victory.png"}},"grid":[{"baseline":0.8125,"tile":[0,0,313.5,313.5],"center":0.503125,"box":{"l":0.10625,"r":0.9,"top":0.23125,"bottom":0.8125},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.8125,"tile":[313.5,0,313.5,313.5],"center":0.503125,"box":{"l":0.1125,"r":0.89375,"top":0.2375,"bottom":0.8125},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.79375,"tile":[627,0,313.5,313.5],"center":0.484375,"box":{"l":0.08125,"r":0.8875,"top":0.25625,"bottom":0.79375},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.75625,"tile":[940.5,0,313.5,313.5],"center":0.47812499999999997,"box":{"l":0.04375,"r":0.9125,"top":0.28125,"bottom":0.75625},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.76875,"tile":[0,313.5,313.5,313.5],"center":0.490625,"box":{"l":0.0625,"r":0.91875,"top":0.29375,"bottom":0.76875},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.81875,"tile":[313.5,313.5,313.5,313.5],"center":0.515625,"box":{"l":0.1625,"r":0.86875,"top":0.19375,"bottom":0.81875},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.8,"tile":[627,313.5,313.5,313.5],"center":0.503125,"box":{"l":0.175,"r":0.83125,"top":0.2125,"bottom":0.8},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.84375,"tile":[940.5,313.5,313.5,313.5],"center":0.5125,"box":{"l":0.16875,"r":0.85625,"top":0.15,"bottom":0.84375},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.74375,"tile":[0,627,313.5,313.5],"center":0.49687499999999996,"box":{"l":0.04375,"r":0.95,"top":0.2375,"bottom":0.74375},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.8125,"tile":[313.5,627,313.5,313.5],"center":0.546875,"box":{"l":0.1875,"r":0.90625,"top":0.125,"bottom":0.8125},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.75625,"tile":[627,627,313.5,313.5],"center":0.49062500000000003,"box":{"l":0.08125,"r":0.9,"top":0.25625,"bottom":0.75625},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.78125,"tile":[940.5,627,313.5,313.5],"center":0.5,"box":{"l":0.14375,"r":0.85625,"top":0.15,"bottom":0.78125},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.7375,"tile":[0,940.5,313.5,313.5],"center":0.528125,"box":{"l":0.15,"r":0.90625,"top":0.2,"bottom":0.7375},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.85625,"tile":[313.5,940.5,313.5,313.5],"center":0.49062500000000003,"box":{"l":0.1125,"r":0.86875,"top":0.0375,"bottom":0.85625},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.7125,"tile":[627,940.5,313.5,313.5],"center":0.49374999999999997,"box":{"l":0.04375,"r":0.94375,"top":0.2375,"bottom":0.7125},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"},{"baseline":0.7875,"tile":[940.5,940.5,313.5,313.5],"center":0.484375,"box":{"l":0.13125,"r":0.8375,"top":0.225,"bottom":0.7875},"src":"roster-sheets/enemy_rune_wisp-intermediate.png"}]},"ally":{"id":"PIG_VALKYRIE","name":"Heo Valkyrie","art":"pig_valkyrie","actual":"LIGHT","size":233,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_valkyrie_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_valkyrie_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_valkyrie_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_valkyrie_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_valkyrie_ko.png"},"victory":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_valkyrie_victory.png"}},"grid":[{"baseline":0.91875,"tile":[0,0,313.5,313.5],"center":0.5,"box":{"l":0.1125,"r":0.8875,"top":0.10625,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.91875,"tile":[313.5,0,313.5,313.5],"center":0.496875,"box":{"l":0.1125,"r":0.88125,"top":0.1125,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.925,"tile":[627,0,313.5,313.5],"center":0.4875,"box":{"l":0.1,"r":0.875,"top":0.225,"bottom":0.925},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.89375,"tile":[940.5,0,313.5,313.5],"center":0.503125,"box":{"l":0.01875,"r":0.9875,"top":0.2625,"bottom":0.89375},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.925,"tile":[0,313.5,313.5,313.5],"center":0.55625,"box":{"l":0.125,"r":0.9875,"top":0.2375,"bottom":0.925},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.91875,"tile":[313.5,313.5,313.5,313.5],"center":0.496875,"box":{"l":0.13125,"r":0.8625,"top":0.1375,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.91875,"tile":[627,313.5,313.5,313.5],"center":0.496875,"box":{"l":0.125,"r":0.86875,"top":0.13125,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.91875,"tile":[940.5,313.5,313.5,313.5],"center":0.49375,"box":{"l":0.11875,"r":0.86875,"top":0.1125,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.925,"tile":[0,627,313.5,313.5],"center":0.4875,"box":{"l":0.075,"r":0.9,"top":0.1,"bottom":0.925},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.91875,"tile":[313.5,627,313.5,313.5],"center":0.45937500000000003,"box":{"l":0.11875,"r":0.8,"top":0.0875,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.91875,"tile":[627,627,313.5,313.5],"center":0.51875,"box":{"l":0.1375,"r":0.9,"top":0.16875,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.91875,"tile":[940.5,627,313.5,313.5],"center":0.4625,"box":{"l":0.05625,"r":0.86875,"top":0.11875,"bottom":0.91875},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.85625,"tile":[0,940.5,313.5,313.5],"center":0.453125,"box":{"l":0.125,"r":0.78125,"top":0.06875,"bottom":0.85625},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.925,"tile":[313.5,940.5,313.5,313.5],"center":0.4625,"box":{"l":0.08125,"r":0.84375,"top":0.08125,"bottom":0.925},"src":"roster-sheets/pig_valkyrie-intermediate-2.png"},{"baseline":0.734375,"aspect":1,"fit":1.4775596212214341,"tile":[0,0,887,887],"center":0.515625,"box":{"l":0.15234375,"r":0.87890625,"top":0.26953125,"bottom":0.734375},"repaired":"pig_valkyrie-margin-frames.png","src":"roster-sheets/pig_valkyrie-margin-frames.png"},{"baseline":0.76171875,"aspect":1,"fit":1.510356656153192,"tile":[0,887,887,887],"center":0.5,"box":{"l":0.2265625,"r":0.7734375,"top":0.2421875,"bottom":0.76171875},"repaired":"pig_valkyrie-margin-frames.png","src":"roster-sheets/pig_valkyrie-margin-frames.png"}],"gridRepairs":[{"file":"pig_valkyrie-margin-frames.png","poses":[{"index":14,"cell":0},{"index":15,"cell":1}]}]}},"VOID":{"enemy":{"id":"enemy_void_pangolin","name":"Tê Tê Khe Rỗng","actual":"VOID","art":"enemy_void_pangolin","size":252,"focus":91,"note":"Quái Hư Không mới · mẫu thử","poses":{"idle":{"baseline":0.92578125,"src":"void-pangolin/enemy_void_pangolin_idle_master.png"}},"sheets":{"idle":[{"baseline":0.80078125,"tile":[0,0,631,623],"center":0.53515625,"box":{"l":0.1015625,"r":0.96875,"top":0.26171875,"bottom":0.80078125},"src":"void-pangolin/enemy_void_pangolin_idle_sheet.png"},{"baseline":0.80078125,"tile":[631,0,631,623],"center":0.51953125,"box":{"l":0.08203125,"r":0.95703125,"top":0.2578125,"bottom":0.80078125},"src":"void-pangolin/enemy_void_pangolin_idle_sheet.png"},{"baseline":0.8046875,"tile":[0,623,631,623],"center":0.537109375,"box":{"l":0.1015625,"r":0.97265625,"top":0.2734375,"bottom":0.8046875},"src":"void-pangolin/enemy_void_pangolin_idle_sheet.png"},{"baseline":0.8046875,"tile":[631,623,631,623],"center":0.5234375,"box":{"l":0.0859375,"r":0.9609375,"top":0.2734375,"bottom":0.8046875},"src":"void-pangolin/enemy_void_pangolin_idle_sheet.png"}],"attack":[{"baseline":0.8203125,"tile":[0,0,631.5,623],"center":0.513671875,"box":{"l":0.1171875,"r":0.91015625,"top":0.265625,"bottom":0.8203125},"src":"void-pangolin/enemy_void_pangolin_attack_sheet.png"},{"baseline":0.82421875,"tile":[631.5,0,631.5,623],"center":0.48046875,"box":{"l":0.0078125,"r":0.953125,"top":0.28515625,"bottom":0.82421875},"src":"void-pangolin/enemy_void_pangolin_attack_sheet.png"},{"baseline":0.796875,"tile":[0,623,631.5,623],"center":0.51953125,"box":{"l":0.0546875,"r":0.984375,"top":0.30859375,"bottom":0.796875},"src":"void-pangolin/enemy_void_pangolin_attack_sheet.png"},{"baseline":0.78125,"tile":[631.5,623,631.5,623],"center":0.50390625,"box":{"l":0.0625,"r":0.9453125,"top":0.23828125,"bottom":0.78125},"src":"void-pangolin/enemy_void_pangolin_attack_sheet.png"}],"guard":[{"baseline":0.8515625,"tile":[0,0,630.5,623.5],"center":0.548828125,"box":{"l":0.12109375,"r":0.9765625,"top":0.28125,"bottom":0.8515625},"src":"void-pangolin/enemy_void_pangolin_guard_sheet.png"},{"baseline":0.85546875,"tile":[630.5,0,630.5,623.5],"center":0.5234375,"box":{"l":0.140625,"r":0.90625,"top":0.28515625,"bottom":0.85546875},"src":"void-pangolin/enemy_void_pangolin_guard_sheet.png"},{"baseline":0.8359375,"tile":[0,623.5,630.5,623.5],"center":0.541015625,"box":{"l":0.15625,"r":0.92578125,"top":0.27734375,"bottom":0.8359375},"src":"void-pangolin/enemy_void_pangolin_guard_sheet.png"},{"baseline":0.8359375,"tile":[630.5,623.5,630.5,623.5],"center":0.5078125,"box":{"l":0.0859375,"r":0.9296875,"top":0.2734375,"bottom":0.8359375},"src":"void-pangolin/enemy_void_pangolin_guard_sheet.png"}],"cast":[{"baseline":0.84375,"tile":[0,0,631,623],"center":0.537109375,"box":{"l":0.11328125,"r":0.9609375,"top":0.28125,"bottom":0.84375},"src":"void-pangolin/enemy_void_pangolin_cast_sheet.png"},{"baseline":0.84375,"tile":[631,0,631,623],"center":0.51171875,"box":{"l":0.08203125,"r":0.94140625,"top":0.25390625,"bottom":0.84375},"src":"void-pangolin/enemy_void_pangolin_cast_sheet.png"},{"baseline":0.8359375,"tile":[0,623,631,623],"center":0.50390625,"box":{"l":0.04296875,"r":0.96484375,"top":0.2734375,"bottom":0.8359375},"src":"void-pangolin/enemy_void_pangolin_cast_sheet.png"},{"baseline":0.8359375,"tile":[631,623,631,623],"center":0.529296875,"box":{"l":0.1015625,"r":0.95703125,"top":0.26953125,"bottom":0.8359375},"src":"void-pangolin/enemy_void_pangolin_cast_sheet.png"}],"hurt":[{"baseline":0.86328125,"tile":[0,0,627,627],"center":0.529296875,"box":{"l":0.07421875,"r":0.984375,"top":0.26953125,"bottom":0.86328125},"src":"void-pangolin/enemy_void_pangolin_hurt_sheet.png"},{"baseline":0.85546875,"tile":[627,0,627,627],"center":0.53515625,"box":{"l":0.13671875,"r":0.93359375,"top":0.18359375,"bottom":0.85546875},"src":"void-pangolin/enemy_void_pangolin_hurt_sheet.png"},{"baseline":0.86328125,"tile":[0,627,627,627],"center":0.521484375,"box":{"l":0.08984375,"r":0.953125,"top":0.296875,"bottom":0.86328125},"src":"void-pangolin/enemy_void_pangolin_hurt_sheet.png"},{"baseline":0.859375,"tile":[627,627,627,627],"center":0.50390625,"box":{"l":0.05078125,"r":0.95703125,"top":0.2578125,"bottom":0.859375},"src":"void-pangolin/enemy_void_pangolin_hurt_sheet.png"}],"stun":[{"baseline":0.8515625,"tile":[0,0,627,627],"center":0.525390625,"box":{"l":0.0859375,"r":0.96484375,"top":0.26171875,"bottom":0.8515625},"src":"void-pangolin/enemy_void_pangolin_stun_sheet.png"},{"baseline":0.85546875,"tile":[627,0,627,627],"center":0.505859375,"box":{"l":0.08203125,"r":0.9296875,"top":0.2734375,"bottom":0.85546875},"src":"void-pangolin/enemy_void_pangolin_stun_sheet.png"},{"baseline":0.796875,"tile":[0,627,627,627],"center":0.5546875,"box":{"l":0.16015625,"r":0.94921875,"top":0.203125,"bottom":0.796875},"src":"void-pangolin/enemy_void_pangolin_stun_sheet.png"},{"baseline":0.796875,"tile":[627,627,627,627],"center":0.501953125,"box":{"l":0.06640625,"r":0.9375,"top":0.19921875,"bottom":0.796875},"src":"void-pangolin/enemy_void_pangolin_stun_sheet.png"}],"dodge":[{"baseline":0.83203125,"tile":[0,0,631.5,623],"center":0.517578125,"box":{"l":0.08984375,"r":0.9453125,"top":0.3046875,"bottom":0.83203125},"src":"void-pangolin/enemy_void_pangolin_dodge_sheet.png"},{"baseline":0.7890625,"tile":[631.5,0,631.5,623],"center":0.501953125,"box":{"l":0.05078125,"r":0.953125,"top":0.26171875,"bottom":0.7890625},"src":"void-pangolin/enemy_void_pangolin_dodge_sheet.png"},{"baseline":0.79296875,"tile":[0,623,631.5,623],"center":0.521484375,"box":{"l":0.09765625,"r":0.9453125,"top":0.30078125,"bottom":0.79296875},"src":"void-pangolin/enemy_void_pangolin_dodge_sheet.png"},{"baseline":0.79296875,"tile":[631.5,623,631.5,623],"center":0.521484375,"box":{"l":0.09765625,"r":0.9453125,"top":0.28515625,"bottom":0.79296875},"src":"void-pangolin/enemy_void_pangolin_dodge_sheet.png"}],"ultimate":[{"baseline":0.91015625,"tile":[0,0,630.5,623.5],"center":0.51171875,"box":{"l":0.07421875,"r":0.94921875,"top":0.359375,"bottom":0.91015625},"src":"void-pangolin/enemy_void_pangolin_ultimate_sheet.png"},{"baseline":0.8984375,"tile":[630.5,0,630.5,623.5],"center":0.51171875,"box":{"l":0.1015625,"r":0.921875,"top":0.15625,"bottom":0.8984375},"src":"void-pangolin/enemy_void_pangolin_ultimate_sheet.png"},{"baseline":0.8671875,"tile":[0,623.5,630.5,623.5],"center":0.5,"box":{"l":0.0390625,"r":0.9609375,"top":0.14453125,"bottom":0.8671875},"src":"void-pangolin/enemy_void_pangolin_ultimate_sheet.png"},{"baseline":0.875,"tile":[630.5,623.5,630.5,623.5],"center":0.509765625,"box":{"l":0.0546875,"r":0.96484375,"top":0.29296875,"bottom":0.875},"src":"void-pangolin/enemy_void_pangolin_ultimate_sheet.png"}],"ko":[{"baseline":0.86328125,"tile":[0,0,630.5,623.5],"center":0.501953125,"box":{"l":0.0546875,"r":0.94921875,"top":0.2265625,"bottom":0.86328125},"src":"void-pangolin/enemy_void_pangolin_ko_sheet.png"},{"baseline":0.8671875,"tile":[630.5,0,630.5,623.5],"center":0.5078125,"box":{"l":0.0546875,"r":0.9609375,"top":0.2734375,"bottom":0.8671875},"src":"void-pangolin/enemy_void_pangolin_ko_sheet.png"},{"baseline":0.82421875,"tile":[0,623.5,630.5,623.5],"center":0.51171875,"box":{"l":0.05859375,"r":0.96484375,"top":0.296875,"bottom":0.82421875},"src":"void-pangolin/enemy_void_pangolin_ko_sheet.png"},{"baseline":0.828125,"tile":[630.5,623.5,630.5,623.5],"center":0.501953125,"box":{"l":0.046875,"r":0.95703125,"top":0.296875,"bottom":0.828125},"src":"void-pangolin/enemy_void_pangolin_ko_sheet.png"}],"sacrifice":[{"baseline":0.86328125,"tile":[0,0,623.5,630.5],"center":0.5390625,"box":{"l":0.109375,"r":0.96875,"top":0.26953125,"bottom":0.86328125},"src":"void-pangolin/enemy_void_pangolin_sacrifice_sheet.png"},{"baseline":0.86328125,"tile":[623.5,0,623.5,630.5],"center":0.513671875,"box":{"l":0.08984375,"r":0.9375,"top":0.2734375,"bottom":0.86328125},"src":"void-pangolin/enemy_void_pangolin_sacrifice_sheet.png"},{"baseline":0.85546875,"tile":[0,630.5,623.5,630.5],"center":0.505859375,"box":{"l":0.05859375,"r":0.953125,"top":0.2421875,"bottom":0.85546875},"src":"void-pangolin/enemy_void_pangolin_sacrifice_sheet.png"},{"baseline":0.85546875,"tile":[623.5,630.5,623.5,630.5],"center":0.51953125,"box":{"l":0.09765625,"r":0.94140625,"top":0.3046875,"bottom":0.85546875},"src":"void-pangolin/enemy_void_pangolin_sacrifice_sheet.png"}],"victory":[{"baseline":0.85546875,"tile":[0,0,630.5,623.5],"center":0.51953125,"box":{"l":0.0859375,"r":0.953125,"top":0.32421875,"bottom":0.85546875},"src":"void-pangolin/enemy_void_pangolin_victory_sheet.png"},{"baseline":0.859375,"tile":[630.5,0,630.5,623.5],"center":0.494140625,"box":{"l":0.0625,"r":0.92578125,"top":0.2578125,"bottom":0.859375},"src":"void-pangolin/enemy_void_pangolin_victory_sheet.png"},{"baseline":0.73046875,"tile":[0,623.5,630.5,623.5],"center":0.517578125,"box":{"l":0.11328125,"r":0.921875,"top":0.125,"bottom":0.73046875},"src":"void-pangolin/enemy_void_pangolin_victory_sheet.png"},{"baseline":0.84765625,"tile":[630.5,623.5,630.5,623.5],"center":0.48828125,"box":{"l":0.05078125,"r":0.92578125,"top":0.27734375,"bottom":0.84765625},"src":"void-pangolin/enemy_void_pangolin_victory_sheet.png"}]}},"ally":{"id":"PIG_GALAXY","name":"Heo Ngân Hà","art":"pig_galaxy","actual":"VOID","size":235,"focus":96,"gridMirror":[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false],"poses":{"idle":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_galaxy_idle.png"},"cast":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_galaxy_cast.png"},"attack":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_galaxy_attack.png"},"hurt":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_galaxy_hurt.png"},"ko":{"baseline":0.9609375,"src":"../../../public/assets/props/combat/cb_pig_galaxy_ko.png"},"victory":{"baseline":0.95703125,"src":"../../../public/assets/props/combat/cb_pig_galaxy_victory.png"}},"grid":[{"baseline":0.775,"tile":[0,0,313.5,313.5],"center":0.54375,"box":{"l":0.1875,"r":0.9,"top":0.21875,"bottom":0.775},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.775,"tile":[313.5,0,313.5,313.5],"center":0.5,"box":{"l":0.14375,"r":0.85625,"top":0.21875,"bottom":0.775},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.80625,"tile":[627,0,313.5,313.5],"center":0.484375,"box":{"l":0.10625,"r":0.8625,"top":0.275,"bottom":0.80625},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.80625,"tile":[940.5,0,313.5,313.5],"center":0.46249999999999997,"box":{"l":0.075,"r":0.85,"top":0.275,"bottom":0.80625},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.76875,"tile":[0,313.5,313.5,313.5],"center":0.5625,"box":{"l":0.175,"r":0.95,"top":0.20625,"bottom":0.76875},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.7625,"tile":[313.5,313.5,313.5,313.5],"center":0.53125,"box":{"l":0.14375,"r":0.91875,"top":0.20625,"bottom":0.7625},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.775,"tile":[627,313.5,313.5,313.5],"center":0.484375,"box":{"l":0.10625,"r":0.8625,"top":0.21875,"bottom":0.775},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.7875,"tile":[940.5,313.5,313.5,313.5],"center":0.421875,"box":{"l":0.05,"r":0.79375,"top":0.125,"bottom":0.7875},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.74375,"tile":[0,627,313.5,313.5],"center":0.5437500000000001,"box":{"l":0.1625,"r":0.925,"top":0.14375,"bottom":0.74375},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.80625,"tile":[313.5,627,313.5,313.5],"center":0.478125,"box":{"l":0.125,"r":0.83125,"top":0.10625,"bottom":0.80625},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.78125,"tile":[627,627,313.5,313.5],"center":0.49375,"box":{"l":0.11875,"r":0.86875,"top":0.225,"bottom":0.78125},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.8125,"tile":[940.5,627,313.5,313.5],"center":0.39999999999999997,"box":{"l":0.075,"r":0.725,"top":0.125,"bottom":0.8125},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.68125,"tile":[0,940.5,313.5,313.5],"center":0.525,"box":{"l":0.1875,"r":0.8625,"top":0.0875,"bottom":0.68125},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.775,"tile":[313.5,940.5,313.5,313.5],"center":0.475,"box":{"l":0.1,"r":0.85,"top":0.05,"bottom":0.775},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.74375,"tile":[627,940.5,313.5,313.5],"center":0.4625,"box":{"l":0.0625,"r":0.8625,"top":0.175,"bottom":0.74375},"src":"roster-sheets/pig_galaxy-intermediate.png"},{"baseline":0.75,"tile":[940.5,940.5,313.5,313.5],"center":0.45,"box":{"l":0.06875,"r":0.83125,"top":0.2,"bottom":0.75},"src":"roster-sheets/pig_galaxy-intermediate.png"}]}}};
+const voidClips = {"idle":{"name":"Đứng yên","end":1600,"loop":[0,1600],"frames":[[0,0,"Đứng yên"],[350,1,"Hít vào"],[820,2,"Chớp mắt"],[970,3,"Thở ra"],[1340,0,"Về tư thế nghỉ"]]},"attack":{"name":"Tấn công","end":620,"impact":330,"frames":[[0,-1,"Sẵn sàng"],[100,0,"Co người lấy đà"],[218,1,"Đạp chân lao tới"],[330,2,"Chạm đòn"],[435,3,"Ghìm đà"],[555,-1,"Về tư thế nghỉ"]]},"guard":{"name":"Phòng thủ","end":810,"impact":360,"frames":[[0,-1,"Sẵn sàng"],[105,0,"Hạ đầu"],[220,1,"Che thân bằng giáp"],[360,2,"Chịu lực"],[562,3,"Nhả thế"],[731,-1,"Về tư thế nghỉ"]]},"cast":{"name":"Cast phép","cue":256,"release":950,"impact":1235,"recover":1380,"end":1530,"frames":[[0,-1,"Chuẩn bị"],[256,0,"Vào thế · mở vòng"],[490,1,"Giữ thế vận sức"],[950,2,"Bung chiêu"],[1280,3,"Thu chân trước"],[1430,-1,"Về tư thế nghỉ"]]},"hurt":{"name":"Bị đau","end":660,"impact":105,"frames":[[0,-1,"Sẵn sàng"],[105,0,"Vừa trúng đòn"],[166,1,"Giật lùi"],[305,2,"Chống chân"],[455,3,"Hồi thế"],[575,-1,"Về tư thế nghỉ"]]},"stun":{"name":"Bị choáng","end":1450,"loop":[240,1200],"frames":[[0,-1,"Sẵn sàng"],[100,0,"Chao người"],[240,1,"Nghiêng tới"],[480,2,"Nghiêng lùi"],[720,1,"Nghiêng tới"],[960,2,"Nghiêng lùi"],[1130,1,"Giữ thăng bằng"],[1200,3,"Thoát choáng"],[1360,-1,"Về tư thế nghỉ"]]},"dodge":{"name":"Né đòn","end":620,"frames":[[0,-1,"Sẵn sàng"],[105,0,"Hạ trọng tâm"],[179,1,"Lùi né"],[308,2,"Chân chạm đất"],[422,3,"Lấy lại thăng bằng"],[540,-1,"Về tư thế nghỉ"]]},"ultimate":{"name":"Tuyệt kỹ","cue":510,"focus":1190,"release":1700,"impact":1920,"recover":2250,"end":2530,"frames":[[0,-1,"Chuẩn bị"],[510,0,"Vào thế · mở vòng"],[850,1,"Dâng người giữ lực"],[1700,2,"Bung tuyệt kỹ"],[2100,3,"Chống chân, hồi thế"],[2370,-1,"Về tư thế nghỉ"]]},"ko":{"name":"Gục","end":1050,"impact":135,"frames":[[0,-1,"Sẵn sàng"],[135,0,"Mất thăng bằng"],[270,1,"Chân khuỵu"],[450,2,"Chạm đất"],[700,3,"Giữ tư thế gục"]]},"sacrifice":{"name":"Hi sinh","end":1310,"transfer":650,"leave":1010,"frames":[[0,-1,"Chuẩn bị"],[155,0,"Cúi đầu"],[360,1,"Gom lực"],[650,2,"Trao lực"],[860,3,"Suy yếu"]]},"victory":{"name":"Ăn mừng","end":1170,"frames":[[0,-1,"Sẵn sàng"],[155,0,"Hạ người lấy đà"],[285,1,"Bật lên"],[419,2,"Nhảy mừng"],[600,3,"Chạm đất"],[960,-1,"Về tư thế nghỉ"]]}};
+const fx = globalThis.SobiCastPrelude;
+const get = id => document.getElementById(id);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+const addedKeys = {
+  idle:['idle',0,1,'idle'], attack:[2,3,'attack',4], guard:[2,5,6,4],
+  cast:[7,'cast',8,4], hurt:['hurt',9,6,4], stun:['hurt',10,11,4],
+  dodge:[2,12,6,4], ultimate:[7,13,14,4], ko:['hurt',9,6,'ko'],
+  sacrifice:[2,13,15,'ko'], victory:[2,12,'victory',0]
+};
+const baseKeys = {
+  idle:['idle','idle','idle','idle'], attack:['idle','attack','attack','idle'],
+  guard:['idle','idle','hurt','idle'], cast:['cast','cast','cast','idle'],
+  hurt:['hurt','hurt','hurt','idle'], stun:['hurt','hurt','hurt','idle'],
+  dodge:['idle','idle','idle','idle'], ultimate:['cast','cast','attack','idle'],
+  ko:['hurt','hurt','ko','ko'], sacrifice:['idle','cast','cast','ko'],
+  victory:['idle','victory','victory','idle']
+};
+const voidBase = {
+  idle:[-1,-1,-1,-1], attack:[-1,2,2,-1], guard:[-1,1,2,-1],
+  cast:[1,1,2,-1], hurt:[0,0,0,-1], stun:[0,1,1,-1],
+  dodge:[-1,1,-1,-1], ultimate:[1,1,2,-1], ko:[0,0,3,3],
+  sacrifice:[-1,1,2,3], victory:[-1,2,2,-1]
+};
+const selection=()=>action;
+const clock=()=>voidClips[selection()];
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+const ease=v=>v*v*(3-2*v);
+const asMs=v=>String(Math.round(v));
+const pairCache=new Map();
+let activeTile=null;
+let frameTiles=new Map();
+let element='WATER';
+let action='attack';
+let version='extra';
+let loaded=null;
+let loadId=0;
+let time=0;
+let last=0;
+let playing=false;
+let handle=0;
+
+function loadImage(src) {
+  const image=new Image();
+  image.src=src;
+  return image.decode().then(()=>image);
+}
+
+async function loadUnit(unit) {
+  const imageCache=new Map();
+  async function resolveFrame(entry) {
+    if(!imageCache.has(entry.src))imageCache.set(entry.src,loadImage(entry.src));
+    return {...entry,image:await imageCache.get(entry.src)};
+  }
+  async function resolveMap(data,mapper) {
+    const keys=Object.keys(data);
+    const entries=await Promise.all(keys.map(key=>mapper(data[key])));
+    return Object.fromEntries(keys.map((key,i)=>[key,entries[i]]));
+  }
+
+  const [frames,grid,sheets]=await Promise.all([
+    resolveMap(unit.poses,resolveFrame),
+    unit.grid?Promise.all(unit.grid.map(resolveFrame)):undefined,
+    unit.sheets?resolveMap(unit.sheets,rows=>Promise.all(rows.map(resolveFrame))):undefined,
+  ]);
+  return {...unit,frames,grid,sheets};
+}
+
+function loadPair(key) {
+  let request=pairCache.get(key);
+  if(request)pairCache.delete(key);
+  else {
+    const pair=roster[key];
+    request=Promise.all([loadUnit(pair.enemy),loadUnit(pair.ally)])
+      .then(([enemy,ally])=>({enemy,ally}))
+      .catch(error=>{
+        if(pairCache.get(key)===request)pairCache.delete(key);
+        throw error;
+      });
+  }
+  pairCache.set(key,request);
+  if(pairCache.size>3)pairCache.delete(pairCache.keys().next().value);
+  return request;
+}
+
+function sphere(ctx,x,y,r,palette,alpha) {
+  const glow=ctx.createRadialGradient(x,y,0,x,y,r);
+  glow.addColorStop(0,palette.glow+'de');
+  glow.addColorStop(.46,palette.ring+'69');
+  glow.addColorStop(1,palette.color+'00');
+  ctx.fillStyle=glow;
+  ctx.globalAlpha=alpha;
+  ctx.fillRect(x-r,y-r,2*r,2*r);
+}
+
+function castShot(ctx,{x,y,dir,elapsed,travel}) {
+  const palette=fx.paletteOf(element);
+  const fraction=clamp(elapsed/travel);
+  const length=114;
+  const pos=x+dir*(56+fraction*length);
+  const height=y-Math.sin(fraction*Math.PI)*19;
+  ctx.save();
+  ctx.globalCompositeOperation='screen';
+  if(elapsed<travel) {
+    const lengthOfTrail=Math.min(fraction*length,39);
+    if(!reduced.matches) {
+      ctx.strokeStyle=palette.ring;
+      ctx.globalAlpha=.49;
+      ctx.lineWidth=3;
+      ctx.lineCap='round';
+      ctx.beginPath();
+      ctx.moveTo(pos-dir*lengthOfTrail,height+6);
+      ctx.quadraticCurveTo(pos-dir*lengthOfTrail*.42,height+10,pos,height);
+      ctx.stroke();
+    }
+    sphere(ctx,pos,height,16,palette,.97);
+  } else {
+    const tail=clamp((elapsed-travel)/210);
+    sphere(ctx,pos,y,18+tail*20,palette,(1-tail)*.82);
+    ctx.globalAlpha=(1-tail)*.82;
+    ctx.strokeStyle=palette.ring;
+    ctx.lineWidth=1.5;
+    ctx.beginPath();
+    ctx.arc(pos,y,8+22*tail,0,Math.PI*2);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function background(ctx,w,h) {
+  const field=ctx.createLinearGradient(0,0,0,h);
+  field.addColorStop(0,'#29413d');
+  field.addColorStop(.63,'#1c302c');
+  field.addColorStop(.64,'#23352f');
+  field.addColorStop(1,'#1b2826');
+  ctx.fillStyle=field;
+  ctx.fillRect(0,0,w,h);
+
+}
+
+function drawFrame(ctx,pose,{x,feet,size,mirrored,alpha,squash}) {
+  if(alpha<=0)return;
+  ctx.save();
+  ctx.globalAlpha=alpha;
+  ctx.translate(x,feet);
+  ctx.scale(mirrored?-1:1,squash);
+  if(pose.tile) {
+    const height=size*(pose.fit??1);
+    const width=height*(pose.aspect??1);
+    ctx.drawImage(pose.image,...pose.tile,-pose.center*width,-pose.baseline*height,width,height);
+  }
+  else ctx.drawImage(pose.image,-size/2,-pose.baseline*size,size,size);
+  ctx.restore();
+}
+
+function frameAt(frames,t) {
+  return frames.findLastIndex(([at])=>at<=t);
+}
+
+function resolvePose(unit,mode,index,side,variant=version) {
+  const defaultMirror=side==='enemy';
+  if(unit.sheets) {
+    const i=variant==='extra'||index<0 ? index : voidBase[mode][index];
+    return {frame:i<0?unit.frames.idle:unit.sheets[mode][i],mirror:false};
+  }
+  if(index<0)return {frame:unit.frames.idle,mirror:defaultMirror};
+  const choice=variant==='extra'&&unit.grid?addedKeys[mode][index]:baseKeys[mode][index];
+  if(typeof choice==='number')return {frame:unit.grid[choice],mirror:unit.gridMirror[choice]};
+  return {frame:unit.frames[choice],mirror:defaultMirror};
+}
+
+function prepareCanvas(canvas,width,height) {
+  const scale=canvas.clientWidth/width||1;
+  const density=clamp(Math.max(1,(devicePixelRatio||1)*scale),1,3);
+  const backingWidth=Math.ceil(width*density),backingHeight=Math.ceil(height*density);
+  if(canvas.width!==backingWidth)canvas.width=backingWidth;
+  if(canvas.height!==backingHeight)canvas.height=backingHeight;
+  const ctx=canvas.getContext('2d');
+  ctx.setTransform(backingWidth/width,0,0,backingHeight/height,0,0);
+  ctx.imageSmoothingQuality='high';
+  return ctx;
+}
+
+function poseCitation(unit,mode,slot) {
+  if(slot<0 || (unit.sheets&&version==='base'&&voidBase[mode][slot]<0)) {
+    return unit.sheets?'void-pangolin/enemy_void_pangolin_idle_master.png':'cb_'+unit.art+'_idle';
+  }
+  if(unit.sheets) {
+    const cell=version==='extra'?slot:voidBase[mode][slot];
+    return 'void-pangolin/enemy_void_pangolin_'+mode+'_sheet.png · ô '+(cell+1);
+  }
+  const key=version==='extra'?addedKeys[mode][slot]:baseKeys[mode][slot];
+  if(typeof key==='string')return 'cb_'+unit.art+'_'+key;
+  const repair=unit.gridRepairs?.find(item=>item.poses.some(p=>p.index===key));
+  if(repair) return 'roster-sheets/'+repair.file+' · ô '+(repair.poses.find(p=>p.index===key).cell+1);
+  return 'roster-sheets/'+unit.art+'-intermediate'+(unit.art==='pig_valkyrie'?'-2':'')+'.png · ô '+(key+1);
+}
+
+function renderFramePair(ctx,unit,side,mode,slot,x,variant) {
+  const pose=resolvePose(unit,mode,slot,side,variant);
+  const {frame}=pose;
+  const bounds=frame.box??{l:0,r:1,top:0,bottom:1};
+  const scale=frame.fit??1, aspect=frame.aspect??1;
+  const size=Math.min(113,116/((bounds.r-bounds.l)*scale*aspect),86/((bounds.bottom-bounds.top)*scale));
+  drawFrame(ctx,frame,{x,feet:96,size,mirrored:pose.mirror,alpha:1,squash:1});
+}
+
+const pendingThumbnails=new WeakMap();
+const thumbnailObserver=new IntersectionObserver(entries=>{
+  for(const entry of entries){
+    if(!entry.isIntersecting)continue;
+    thumbnailObserver.unobserve(entry.target);
+    const paint=pendingThumbnails.get(entry.target);
+    if(paint){pendingThumbnails.delete(entry.target);paint();}
+  }
+},{rootMargin:'180px'});
+
+function paintPairThumbnail(thumb,pair,mode,slot,variant) {
+  thumb.width=528;thumb.height=208;
+  const ctx=thumb.getContext('2d');
+  ctx.setTransform(2,0,0,2,0,0);
+  ctx.imageSmoothingQuality='high';
+  renderFramePair(ctx,pair.ally,'ally',mode,slot,67,variant);
+  renderFramePair(ctx,pair.enemy,'enemy',mode,slot,197,variant);
+}
+
+
+function useVoidFrames() {
+  const list=get('pose-buttons'),table=get('handoff-rows');
+  thumbnailObserver.disconnect();
+  activeTile=null;
+  frameTiles=new Map();
+  get('pose-strip').hidden=!loaded;
+  get('handoff').hidden=!loaded;
+  if(!loaded) { list.replaceChildren();table.replaceChildren();return; }
+  const mode=selection(),clip=clock(),pair=loaded,variant=version;
+  list.replaceChildren(...clip.frames.map(([at,slot,label],index)=>{
+    const button=document.createElement('button');
+    button.type='button';button.dataset.start=at;
+    const thumb=document.createElement('canvas');
+    thumb.width=264;thumb.height=104;
+    thumb.setAttribute('aria-hidden','true');
+    pendingThumbnails.set(thumb,()=>paintPairThumbnail(thumb,pair,mode,slot,variant));
+    const caption=document.createElement('span');
+    caption.textContent=(index+1)+'. '+label;
+    const stamp=document.createElement('small');
+    const changed=['ally','enemy'].some(side=>resolvePose(loaded[side],mode,slot,side).frame.repaired);
+    stamp.textContent=at+' ms'+(changed?' · Khung vẽ lại':'');
+    button.append(thumb,caption,stamp);
+    button.onclick=()=>seek(at);
+    frameTiles.set(at,button);
+    return button;
+  }));
+  for(const thumb of list.querySelectorAll("canvas"))thumbnailObserver.observe(thumb);
+  table.replaceChildren(...clip.frames.map(([at,slot,label])=>{
+    const row=document.createElement('tr');
+    for (const value of [at+' ms',label,poseCitation(loaded.ally,mode,slot),poseCitation(loaded.enemy,mode,slot)]) {
+      const cell=document.createElement('td');cell.textContent=value;row.append(cell);
+    }
+    return row;
+  }));
+  const moments=clip.cue===undefined?'':(' Mở vòng '+clip.cue+' ms, bung chiêu '+clip.release+' ms, tác động '+clip.impact+' ms.');
+  get('handoff-meta').textContent=clip.name+' · '+clip.end+' ms.'+moments;
+  get('pose-strip').querySelector('h2').textContent='Trình tự khung vẽ · '+clip.name;
+}
+
+function characterMotion(kind,marks,t) {
+  const rise=(start,end)=>ease(clamp((t-start)/(end-start)));
+  switch(kind) {
+    case 'attack': return {dx:-51*(rise(178,330)-rise(435,590)),dy:-9*(rise(175,268)-rise(270,330))};
+    case 'guard': return {dx:9*(rise(360,412)-rise(440,680))};
+    case 'hurt': return {dx:31*(rise(105,190)-rise(309,602))};
+    case 'dodge': return {dx:48*(rise(140,308)-rise(422,585)),dy:-34*(rise(147,203)-rise(212,308))};
+    case 'ko': return {dx:19*rise(135,455)};
+    case 'sacrifice': return {opacity:1-rise(marks.leave,marks.end-50)};
+    case 'victory': return {dy:-29*(rise(280,430)-rise(460,600))};
+    default: return {};
+  }
+}
+
+function actionEffects(ctx,kind,marks,x,y,t,dir) {
+  const palette=fx.paletteOf(element);
+  if(kind==='sacrifice'&&t>=marks.transfer&&t<marks.leave) {
+    castShot(ctx,{x,y,dir,elapsed:t-marks.transfer,travel:210});
+    return;
+  }
+  if(kind==='stun'&&t>=180&&t<1200) {
+    if(reduced.matches)return;
+    ctx.save();
+    ctx.fillStyle=palette.glow;
+    ctx.globalAlpha=.65;
+    for(let i=0;i<3;i++){
+      const a=t/110+i*Math.PI*2/3;
+      const cx=x+Math.cos(a)*33,cy=y-49+Math.sin(a)*9;
+      ctx.fillRect(cx-2,cy-2,4,4);
+    }
+    ctx.restore();
+    return;
+  }
+  if(marks.impact===undefined||t<marks.impact||t>=marks.impact+160)return;
+  const strength=1-clamp((t-marks.impact)/160);
+  ctx.save();
+  sphere(ctx,x+dir*58,y+20,34+12*(1-strength),palette,strength*.8);
+  ctx.restore();
+}
+
+function drawActor(ctx,unit,side) {
+  const marks=clock(),mode=selection(),ultimate=mode==='ultimate';
+  const dir=side==='enemy'?-1:1;
+  const caster=marks.cue!==undefined;
+  const {dx=0,dy=0,opacity=1}=characterMotion(mode,marks,time);
+  const lunge=caster ? 18*ease(clamp((time-marks.release)/200))-18*ease(clamp((time-marks.recover)/130)) : 0;
+  const x=(side==='ally'?270:770)+dir*(lunge-dx),feet=289;
+  if(!unit)return;
+  ctx.save();
+  ctx.globalAlpha=opacity;
+  ctx.fillStyle='#0c171d64';
+  ctx.beginPath();ctx.ellipse(x,feet+5,74,10,0,0,Math.PI*2);ctx.fill();
+  ctx.restore();
+
+  const index=frameAt(marks.frames,time);
+  const [start,current]=marks.frames[index];
+  const before=resolvePose(unit,mode,marks.frames[Math.max(0,index-1)][1],side);
+  const after=resolvePose(unit,mode,current,side);
+  const shouldBlend=before.frame!==after.frame&&!reduced.matches&&!get('no-blend').checked;
+  const blendTime=['attack','cast','ultimate','hurt','ko'].includes(mode)?36:58;
+  const blend=shouldBlend?ease(clamp((time-start)/blendTime)):1;
+  const charging=caster&&time>=marks.cue&&time<marks.release;
+  const phase=charging ? Math.sin(Math.PI*clamp((time-marks.cue)/(marks.release-marks.cue))) : 0;
+  const squash=1-.033*phase;
+  const showFx=get('effects').checked;
+  const frame=showFx&&charging ? fx.sample({elapsed:time,chargeStartsAt:marks.cue,endsAt:marks.release,tier:mode,reducedMotion:reduced.matches}) : null;
+  const sigil={x,feetY:feet+5,radius:ultimate?142:123,focusHeight:unit.focus,element,frame};
+  if(frame) {
+    fx.drawGround(ctx,sigil);
+    fx.drawUltimateAccents(ctx,sigil);
+    fx.drawElemental(ctx,sigil);
+    fx.drawCharge(ctx,sigil);
+  }
+  drawFrame(ctx,before.frame,{x,feet:feet+dy,size:unit.size,mirrored:before.mirror,squash,alpha:opacity*(1-blend)});
+  drawFrame(ctx,after.frame,{x,feet:feet+dy,size:unit.size,mirrored:after.mirror,squash,alpha:opacity*blend});
+  if(frame) {
+    const front={...sigil,layer:'front'};
+    fx.drawUltimateAccents(ctx,front);
+    fx.drawElemental(ctx,front);
+    fx.drawCharge(ctx,front);
+  }
+  if(showFx&&caster&&time>=marks.release) {
+    const elapsed=time-marks.release, travelMs=marks.impact-marks.release;
+    if(ultimate) fx.drawUltimateBurst(ctx,{x,focusY:feet-unit.focus,direction:dir,radius:109,element,elapsed,travelMs,reducedMotion:reduced.matches});
+    else if(elapsed<travelMs+210) castShot(ctx,{x,y:feet-unit.focus,dir,elapsed,travel:travelMs});
+  } else if(showFx&&!caster) {
+    actionEffects(ctx,mode,marks,x,feet-unit.focus,time,dir);
+  }
+}
+
+const stageCanvas=get('combat-stage');
+let stageContext=prepareCanvas(stageCanvas,1040,370);
+
+function render() {
+  const ctx=stageContext;
+  background(ctx,1040,370);
+  drawActor(ctx,loaded?.ally,'ally');
+  drawActor(ctx,loaded?.enemy,'enemy');
+  const limits=clock();
+  get('time').textContent=asMs(time)+' / '+limits.end+' ms';
+  get('timeline').value=asMs(time);
+  if(!loaded)return;
+  const active=limits.frames[frameAt(limits.frames,time)];
+  const label=limits.leave!==undefined && time>=limits.leave?'Rời sân'
+    : limits.focus&&time>=limits.focus&&time<limits.release?'Giữ thế và dồn lực'
+    : limits.cue!==undefined&&time>=limits.impact&&time<limits.recover?'Tác động'
+    : active[2];
+  if(get('phase').textContent!==label)get('phase').textContent=label;
+  const tile=frameTiles.get(active[0]);
+  if(tile!==activeTile){
+    activeTile?.setAttribute('aria-pressed','false');
+    activeTile=tile;
+    activeTile?.setAttribute('aria-pressed','true');
+  }
+}
+
+function setPlaying(flag) {
+  playing=flag;
+  last=0;
+  get('play').textContent=flag?'Tạm dừng':'Phát';
+  cancelAnimationFrame(handle);
+  if(flag)handle=requestAnimationFrame(loop);
+}
+
+function loop(now) {
+  if(!playing)return;
+  if(last)time+= (now-last)*Number(get('speed').value);
+  const clockNow=clock();
+  if(clockNow.loop && get('loop').checked && time>=clockNow.loop[1]) {
+    const [a,b]=clockNow.loop;
+    time=a+(time-b)%(b-a);
+  }
+  time=Math.min(clockNow.end,time);
+  last=now;
+  render();
+  if(time<clock().end)handle=requestAnimationFrame(loop);
+  else setPlaying(false);
+}
+
+function seek(t) {
+  setPlaying(false);
+  time=clamp(t,0,clock().end);
+  render();
+}
+
+function reloadMarks() {
+  const clip=clock();
+  get('timeline').max=clip.end;
+  get('loop-label').hidden=!clip.loop;
+  get('loop').checked=selection()==='idle';
+  const marks=clip.frames.map(([at,,label])=>[at,label]);
+  if(clip.focus!==undefined)marks.push([clip.focus,'Dồn lực']);
+  if(clip.cue!==undefined)marks.push([clip.impact,'Tác động']);
+  if(clip.leave!==undefined)marks.push([clip.leave,'Rời sân']);
+  marks.sort((a,b)=>a[0]-b[0]);
+  get('marks').replaceChildren(...marks.map(([at,label])=>{
+    const button=document.createElement('button');
+    button.type='button';button.textContent=label+' · '+at;
+    button.onclick=()=>seek(at);
+    return button;
+  }));
+  for(const button of get('actions').children)button.setAttribute('aria-pressed',String(button.dataset.action===action));
+}
+
+function updateModes() { reloadMarks(); }
+
+function setUnitLabels(role,unit) {
+  get(role+'-name').textContent=unit.name;
+  const flag=get(role+'-note');
+  flag.textContent=unit.note??'';
+  flag.hidden=!unit.note;
+  const pair=roster[element];
+  get('combat-stage').setAttribute('aria-label',pair.ally.name+' và '+pair.enemy.name);
+}
+
+async function selectElement(key) {
+  const request=++loadId;
+  loaded=null;
+  element=key;
+  get('play').disabled=true;
+  get('phase').textContent='Đang nạp ảnh…';
+  updateModes();
+  useVoidFrames();
+  for(const button of get('elements').children)button.setAttribute('aria-pressed',String(button.dataset.element===key));
+  const pair=roster[key];
+  setUnitLabels('enemy',pair.enemy);setUnitLabels('ally',pair.ally);
+  seek(0);
+  try {
+    const next=await loadPair(key);
+    if(request!==loadId)return;
+    loaded=next;
+    get('play').disabled=false;
+    useVoidFrames();
+    render();
+  } catch {
+    if(request===loadId)get('phase').textContent='Không nạp được ảnh cho hệ này.';
+  }
+}
+
+for(const [id,palette] of Object.entries(fx.elements)) {
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='elem';
+  button.dataset.element=id;
+  const dot=document.createElement('span');
+  dot.className='elem-dot';
+  dot.setAttribute('aria-hidden','true');
+  dot.style.setProperty('--color',palette.color);
+  button.append(dot,palette.nameVi);
+  button.onclick=()=>selectElement(id);
+  get('elements').append(button);
+}
+
+for(const [key,clip] of Object.entries(voidClips)) {
+  const button=document.createElement('button');
+  button.type='button';button.dataset.action=key;
+  button.textContent=clip.name;
+  button.onclick=()=>{action=key;reloadMarks();useVoidFrames();seek(0);};
+  get('actions').append(button);
+}
+for(const button of document.querySelectorAll('[data-version]'))button.onclick=()=>{
+  version=button.dataset.version;
+  for(const b of document.querySelectorAll('[data-version]'))b.setAttribute('aria-pressed',String(b===button));
+  useVoidFrames();
+  render();
+};
+
+get('play').onclick=()=>{
+  if(!loaded)return;
+  if(!playing&&time>=clock().end)time=0;
+  setPlaying(!playing);
+};
+get('timeline').oninput=event=>seek(Number(event.target.value));
+get('reset').onclick=()=>seek(0);
+function stepPose(direction) {
+  const clip=clock();
+  const points=[...clip.frames.map(row=>row[0]),clip.end];
+  const step=direction>0?points.find(at=>at>time):points.findLast(at=>at<time);
+  if(step!==undefined)seek(step);
+}
+
+get('previous').onclick=()=>stepPose(-1);
+get('next').onclick=()=>stepPose(1);
+get('effects').onchange=render;
+get('no-blend').onchange=render;
+reduced.addEventListener('change',render);
+reloadMarks();
+selectElement(element);
+new ResizeObserver(()=>{
+  stageContext=prepareCanvas(stageCanvas,1040,370);
+  render();
+}).observe(stageCanvas);
+</script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./scripts/dev/saveApi" without a file extension (vite.config.ts:2:28). Add the file extension
+  - import "../../electron/dataDir" without a file extension (scripts/dev/saveApi.ts:9:72). Add the file extension
+  - import "../../electron/saveFiles" without a file extension (scripts/dev/saveApi.ts:10:58). Add the file extension
+  - import "../../src/platform/desktop/bridge" without a file extension (scripts/dev/saveApi.ts:11:42). Add the file extension
+  - import "../../src/platform/web/devSaveApi" without a file extension (scripts/dev/saveApi.ts:12:63). Add the file extension
+  - import "./importExport" without a file extension (electron/saveFiles.ts:7:49). Add the file extension
+  - import "./saveWatcher" without a file extension (electron/saveFiles.ts:8:51). Add the file extension
+  - import "../src/platform/desktop/bridge" without a file extension (electron/saveFiles.ts:13:8). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+
+ RUN  v5.0.3 E:/AI_Project/Sobi_World/Sobi_World
+
+ ❯ tests/unit/forestDeepLayout.test.ts (5 tests | 1 failed) 23ms
+   ❯ Deep Forest layout (5)
+     × matches the painting: footings and the stream block, the painted ground is walked, two objects stand where the picture has them 8ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/unit/forestDeepLayout.test.ts > Deep Forest layout > matches the painting: footings and the stream block, the painted ground is walked, two objects stand where the picture has them
+AssertionError: expected [ Array(18) ] to deeply equal []
+
+- Expected
++ Received
+
+- []
++ [
++   "10,2",
++   "12,2",
++   "13,2",
++   "9,3",
++   "9,4",
++   "13,4",
++   "10,5",
++   "12,5",
++   "13,5",
++   "47,16",
++   "30,24",
++   "6,25",
++   "7,25",
++   "10,25",
++   "30,25",
++   "9,26",
++   "10,26",
++   "10,32",
++ ]
+
+ ❯ tests/unit/forestDeepLayout.test.ts:79:39
+     77|     // Trunk and stone footings of the picture (the pinned tiles of te…
+     78|     const footings = '10,2 12,2 13,2 9,3 9,4 13,4 10,5 12,5 13,5 47,16…
+     79|     expect(footings.filter(walkable)).toEqual([]);
+       |                                       ^
+     80|     // Painted water that the older layout let the walker cross, and p…
+     81|     expect('20,23 21,23 22,23 28,23 23,29 23,32'.split(' ').filter(wal…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 4 passed (5)
+   Start at  17:08:41
+   Duration  2.31s (transform 56%, import 43%, tests 1%, worker 1%)
+

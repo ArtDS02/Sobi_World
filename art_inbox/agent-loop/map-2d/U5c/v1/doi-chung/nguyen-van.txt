@@ -1,0 +1,16 @@
+node:internal/process/promises:394
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+locator.waitFor: Timeout 15000ms exceeded.
+Call log:
+[2m  - waiting for getByRole('button', { name: 'Bỏ chạy' }).first() to be visible[22m
+
+    at main (E:\AI_Project\Sobi_World\Sobi_World\art_inbox\agent-loop\map-2d\U5c\v1\doi-chung\script\gameForest.ts:92:67) {
+  log: [
+    "  - waiting for getByRole('button', { name: 'Bỏ chạy' }).first() to be visible"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v22.20.0

@@ -1,0 +1,36 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 64 × 36 tiles. Exact proportions 64:36, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges. Reference 2: This is the actual six tile strip from the approved-for-export self-scored neighboring Gate EAST edge, from y0–36. Hall's left picture boundary touches this strip's right edge at identical heights. It supplies exact dusty warm rose/plum colors and surface detail, not geometry away from the Hall edge. The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,12,[104,92,84]],[12,17.09,[206,178,140]],[17.09,36,[104,92,84]]],"E":[[0,16.06,[104,92,84]],[16.06,21.09,[206,178,140]],[21.09,36,[104,92,84]]],"N":[[0,24.5,[104,92,84]],[24.5,29.91,[206,178,140]],[29.91,64,[104,92,84]]],"S":[[0,31.06,[104,92,84]],[31.06,35.81,[206,178,140]],[35.81,54.88,[104,92,84]],[54.88,59.91,[206,178,140]],[59.91,64,[104,92,84]]]}. 
+# Hành Lang Rune (`map_ruins_hall`)
+
+Khu **Tàn Tích Cổ** · 64 × 36 ô · tha hóa 70% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Hành Lang Rune: các sân và hành lang lộ thiên giữa khối đền đổ. Vật mốc: bức tường cổ.
+
+**Không khí khu:** đền đá cổ màu sa thạch hồng xám, nền lát đá vỡ, rêu khô, cát bụi; trang nghiêm và đang suy tàn.
+
+
+- **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối đống đá đổ, nền đá vỡ chất cao, chân tường đổ thấp kín, trừ lối ra ghi ở dưới.
+- **mép đông, hàng 4–30:** giáp **Điện Phong Ấn** (`map_ruins_sanctum`). Lối nối ở hàng 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 0–63:** giáp **Xưởng Tượng** (`map_ruins_workshop`). Lối nối ở cột 31–34: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–35:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Lối nối ở hàng 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_ruins_gate` (trail) | 0, 12 (1×4) | đường đất chạm mép |
+| lối ra → `map_ruins_sanctum` (trail, khóa sau trùm) | 63, 16 (1×4) | đường đất chạm mép |
+| lối ra → `map_ruins_crypt` (trail) | 56, 35 (2×1) | đường đất chạm mép |
+| lối ra → `map_mountain_tunnels` (tunnel) | 26, 0 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_ruins_workshop` (stairs) | 31, 35 (4×1) | đầu bậc xuống: nền phẳng quanh, bậc là ảnh riêng |
+| cổng nguyên tố LIGHTNING | 40, 13 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố DARK | 11, 25 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (roof) | 20, 22 (12×13) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Bức tường cổ | 50, 8 (4×2) | nền phẳng, chừa chỗ |
+| cổng dịch chuyển | 3, 17 | nền phẳng |
+| suối hồi | 6, 20 | nền phẳng 1 ô quanh |
+| NPC | 27, 9 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 12, 8 | nền phẳng 1 ô quanh |
+
+
+Rendering: Match attached Gate east neighbor and keep warm antique blush-buff sandstone. Continue the same muted plum blocked rubble and dusty rose walkable floors. Both pale path pigment and matte medium tan background are level navigable sandstone, with unobtrusive fine fissures and worn paving. No visible blue colors or vegetation.. 64 by 36. Trace the exact dark gray blocked floor masses, broad ochre central spine, and light road shapes in Dec 8 schematic. The pale shoulders and mid-tone area are one continuous equally walkable floor. Main west edge x=0 has the real opening y12.0–17.09 continuation of Gate northern part; keep all other Hall west edge closed dark. Gate has an additional opening on its own edge y17.09–22.06, absent on this Hall schematic. Preserve the Hall route rules but use rose-gray masonry and dust soft transition right on this portion of the shared edge, so it reads like the Gate stone continuing, with an unmistakable shallow jam of stones behind the edge preventing a false route. Hall east x64 open only y16.06–21.09. North x24.50–29.91 is a dry tunnel recessed into cropped rock with flat open apron, no freestanding door or structure. South x31.06–35.81 and x54.88–59.91 have walkable floor flush with frame. The schematic rectangles of buried floor are not real map walls, soften their edge contours within half tile. Keep the southwest hidden area and mid-east gate target clear.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. No stairs, symbols, letters, upright walls, decoration, runes, statues or objects. Low rubble banks only. Keep all exits equally readable in grayscale. Earth or stone is continuous up to the frame edge, no extra border.

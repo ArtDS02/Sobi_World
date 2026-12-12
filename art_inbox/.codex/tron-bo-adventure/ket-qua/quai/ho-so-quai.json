@@ -1,0 +1,52 @@
+[
+  {
+    "id": "stone_sentinel",
+    "file": "quai/stone_sentinel_map.png",
+    "huong": "phai",
+    "chan": [
+      304,
+      459
+    ],
+    "be_ngang_chan": 190
+  },
+  {
+    "id": "chimera_thornfang",
+    "file": "quai/chimera_thornfang_map.png",
+    "huong": "phai",
+    "chan": [
+      535,
+      710
+    ],
+    "be_ngang_chan": 790
+  },
+  {
+    "id": "tide_wraith",
+    "file": "quai/tide_wraith_map.png",
+    "huong": "phai",
+    "chan": [
+      142,
+      632
+    ],
+    "be_ngang_chan": 0
+  },
+  {
+    "id": "rune_wisp",
+    "file": "quai/rune_wisp_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      494
+    ],
+    "be_ngang_chan": 0
+  },
+  {
+    "id": "ember_idol",
+    "file": "quai/ember_idol_map.png",
+    "huong": "phai",
+    "chan": [
+      277,
+      630
+    ],
+    "be_ngang_chan": 396
+  }
+]

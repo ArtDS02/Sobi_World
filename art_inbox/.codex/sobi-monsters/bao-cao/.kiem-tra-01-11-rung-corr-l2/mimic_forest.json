@@ -1,0 +1,215 @@
+{
+  "sharedScale": 0.79896235026733,
+  "normalizedMetric": 278.0388978930308,
+  "flightY": null,
+  "poses": {
+    "idle": {
+      "source": "mimic_forest_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        474,
+        375
+      ],
+      "metric": 330,
+      "factor": 0.84254,
+      "anchorY": 492,
+      "bounds": [
+        51,
+        176,
+        450,
+        492
+      ]
+    },
+    "attack": {
+      "source": "mimic_forest_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        605,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        617,
+        393
+      ],
+      "metric": 365,
+      "factor": 0.76175,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        193,
+        490,
+        492
+      ]
+    },
+    "cast": {
+      "source": "mimic_forest_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        448,
+        485
+      ],
+      "metric": 320,
+      "factor": 0.86887,
+      "anchorY": 492,
+      "bounds": [
+        54,
+        71,
+        443,
+        492
+      ]
+    },
+    "hurt": {
+      "source": "mimic_forest_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        453,
+        461
+      ],
+      "metric": 310,
+      "factor": 0.8969,
+      "anchorY": 492,
+      "bounds": [
+        52,
+        79,
+        458,
+        492
+      ]
+    },
+    "ko": {
+      "source": "mimic_forest_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        582,
+        371
+      ],
+      "metric": 348,
+      "factor": 0.79896,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        196,
+        485,
+        492
+      ]
+    },
+    "victory": {
+      "source": "mimic_forest_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        540,
+        460
+      ],
+      "metric": 355,
+      "factor": 0.78321,
+      "anchorY": 492,
+      "bounds": [
+        45,
+        132,
+        468,
+        492
+      ]
+    },
+    "prowl": {
+      "source": "mimic_forest_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        558,
+        367
+      ],
+      "metric": 348,
+      "factor": 0.79896,
+      "anchorY": 492,
+      "bounds": [
+        21,
+        199,
+        467,
+        492
+      ]
+    },
+    "sleep": {
+      "source": "mimic_forest_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        444,
+        334
+      ],
+      "metric": 349,
+      "factor": 0.79667,
+      "anchorY": 492,
+      "bounds": [
+        74,
+        226,
+        428,
+        492
+      ]
+    }
+  }
+}

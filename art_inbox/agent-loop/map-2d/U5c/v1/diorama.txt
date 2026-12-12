@@ -1,0 +1,14 @@
+PASS diorama chest {"chest":"chest_f2_boulder","spot":{"x":8,"y":32},"openedInState":true,"openedChests":["chest_f2_boulder"],"pictureChange":0.0948,"noise":0.0573,"fps":144.04248257550614}
+PASS diorama reload {"map":["map_forest_deep","map_forest_deep","map_forest_deep"],"tile1":[10.3,21.5],"tile2":[10.3,21.5],"tile3":[3.7,21.5],"openedChestsKept":true,"openedChests":["chest_f2_boulder"],"pictureDiff":0.022,"fps":144.19562761646185}
+{
+  "view": "diorama",
+  "gpu": "gpu/chrome",
+  "fps": {
+    "idle": 144.1123610464022
+  },
+  "errors": [],
+  "steps": [
+    "chest:PASS",
+    "reload:PASS"
+  ]
+}

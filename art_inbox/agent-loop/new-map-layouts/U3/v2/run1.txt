@@ -1,0 +1,22 @@
+map_forest_hollow {'changed_tiles': 7}
+map_forest_falls {'changed_tiles': 53}
+map_forest_marsh {'changed_tiles': 12}
+map_coast_beach {'changed_tiles': 27}
+map_coast_reef {'changed_tiles': 22}
+map_coast_cove {'changed_tiles': 66}
+map_forest_edge {'changed_tiles': 17}
+map_forest_heart {'changed_tiles': 57}
+map_mountain_foot {'changed_tiles': 35}
+map_mountain_pass {'changed_tiles': 38}
+map_mountain_peak {'changed_tiles': 31}
+map_ruins_gate {'changed_tiles': 41}
+map_ruins_hall {'changed_tiles': 9}
+map_ruins_sanctum {'changed_tiles': 0}
+map_turtle_crown exit e -> map_darklamp_clock: target not drawn yet
+map_sleepless_loom chest b: moved 1 (small)
+map_sleepless_loom node a: moved 1 (small)
+map_sleepless_hill chest hidden: moved 1 (small)
+map_storm_landing chest c: moved 2 (small)
+map_storm_nest chest hidden: moved 1 (small)
+15 new maps, 15 new links, 3 old maps edited
+no new problems

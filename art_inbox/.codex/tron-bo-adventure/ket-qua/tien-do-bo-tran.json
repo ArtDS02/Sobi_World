@@ -1,0 +1,918 @@
+[
+  {
+    "id": "mushroom_lurker",
+    "ten": "Nấm Rình Mồi",
+    "goi": "01",
+    "so_anh_goc": 21,
+    "so_anh_thanh_tay": 4,
+    "master": "mushroom_lurker_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 46,
+    "luot_tao": {
+      "corr_attack_sheet": 2,
+      "corr_cast_sheet": 2,
+      "corr_dodge_sheet": 2,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_idle_sheet": 2,
+      "corr_ko_sheet": 1,
+      "corr_master": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_sleep": 1,
+      "corr_stun_sheet": 1,
+      "corr_ultimate_sheet": 2,
+      "corr_victory_sheet": 1,
+      "pure_sheet": 2,
+      "corr_prowl": 1
+    }
+  },
+  {
+    "id": "cinder_vulture",
+    "ten": "Kền Kền Tro",
+    "goi": "02",
+    "so_anh_goc": 23,
+    "so_anh_thanh_tay": 4,
+    "master": "cinder_vulture_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 46,
+    "luot_tao": {
+      "corr_master": 2,
+      "pure_sheet": 2,
+      "corr_attack_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_guard_sheet": 3,
+      "corr_hurt_sheet": 2,
+      "corr_ko_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_prowl": 1,
+      "corr_sleep": 1,
+      "corr_dodge_sheet": 2,
+      "corr_ultimate_sheet": 1,
+      "corr_sacrifice_sheet": 3
+    }
+  },
+  {
+    "id": "bell_angler",
+    "ten": "Cá Chuông Chìm",
+    "goi": "03",
+    "so_anh_goc": 19,
+    "so_anh_thanh_tay": 4,
+    "master": "bell_angler_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 46,
+    "luot_tao": {
+      "corr_attack_sheet": 2,
+      "corr_cast_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 2,
+      "corr_idle_sheet": 2,
+      "corr_ko_sheet": 2,
+      "corr_master": 1,
+      "corr_stun_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 1,
+      "pure_sheet": 1,
+      "corr_sleep": 1,
+      "corr_prowl": 1,
+      "corr_sacrifice_sheet": 1
+    }
+  },
+  {
+    "id": "chain_censer",
+    "ten": "Lư Xích",
+    "goi": "04",
+    "so_anh_goc": 21,
+    "so_anh_thanh_tay": 4,
+    "master": "chain_censer_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 46,
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_idle_sheet": 2,
+      "corr_master": 3,
+      "corr_stun_sheet": 1,
+      "corr_ultimate_sheet": 2,
+      "pure_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_dodge_sheet": 2,
+      "corr_sleep": 1,
+      "corr_prowl": 1,
+      "corr_victory_sheet": 1,
+      "corr_sacrifice_sheet": 2
+    }
+  },
+  {
+    "id": "mossling",
+    "ten": "Rêu Con",
+    "goi": "01",
+    "master": "mossling_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 2,
+      "corr_ko_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 12,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "thorn_sprout",
+    "ten": "Mầm Gai",
+    "goi": "01",
+    "master": "thorn_sprout_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 2,
+      "corr_ko_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 12,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "gale_sparrow",
+    "ten": "Chim Sẻ Sấm",
+    "goi": "01",
+    "master": "gale_sparrow_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_idle_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_attack_sheet": 2,
+      "corr_hurt_sheet": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_ko_sheet": 1
+    },
+    "so_anh_goc": 12,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "ember_fox",
+    "ten": "Cáo Lửa",
+    "goi": "01",
+    "master": "ember_fox_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_idle_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 11,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "dew_frog",
+    "ten": "Ếch Sương",
+    "goi": "01",
+    "master": "dew_frog_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_guard_sheet": 1,
+      "corr_cast_sheet": 2,
+      "corr_hurt_sheet": 1,
+      "corr_attack_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_dodge_sheet": 1
+    },
+    "so_anh_goc": 12,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "forest_wolf",
+    "ten": "Sói Đêm",
+    "goi": "00",
+    "master": "forest_wolf_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_idle_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_attack_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 11,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "bramble_boar",
+    "ten": "Heo Rừng Gai",
+    "goi": "01",
+    "master": "bramble_boar_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_idle_sheet": 1,
+      "corr_attack_sheet": 1,
+      "corr_guard_sheet": 2,
+      "corr_stun_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_ko_sheet": 1
+    },
+    "so_anh_goc": 12,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "wolf_alpha",
+    "ten": "Sói Đầu Đàn",
+    "goi": "01",
+    "master": "wolf_alpha_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_ko_sheet": 1
+    },
+    "so_anh_goc": 11,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "old_treant",
+    "ten": "Cổ Thụ Giận Dữ",
+    "goi": "00",
+    "master": "old_treant_corr_p1_master.png",
+    "hanh_dong_dat": [
+      "p1_attack",
+      "p1_idle",
+      "p1_cast",
+      "p1_stun",
+      "p1_hurt",
+      "p1_guard",
+      "p1_intro",
+      "p1_dodge",
+      "p1_ko",
+      "p1_victory",
+      "p2_guard",
+      "p2_idle",
+      "p1_ultimate",
+      "p2_cast",
+      "p2_ko",
+      "p2_transform",
+      "p2_hurt",
+      "p2_stun",
+      "p2_attack",
+      "p2_ultimate"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "p1_map"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_p1_attack_sheet": 1,
+      "corr_p1_idle_sheet": 1,
+      "corr_p1_cast_sheet": 1,
+      "corr_p1_stun_sheet": 1,
+      "corr_p1_hurt_sheet": 1,
+      "corr_p1_guard_sheet": 1,
+      "corr_p1_intro_sheet": 1,
+      "corr_p1_dodge_sheet": 1,
+      "corr_p1_ko_sheet": 1,
+      "corr_p1_victory_sheet": 1,
+      "corr_p2_guard_sheet": 1,
+      "corr_p2_transform_sheet": 2,
+      "corr_p1_ultimate_sheet": 2,
+      "corr_p2_idle_sheet": 1,
+      "corr_p2_cast_sheet": 1,
+      "corr_p2_attack_sheet": 2,
+      "corr_p2_ko_sheet": 1,
+      "corr_p2_hurt_sheet": 1,
+      "corr_p2_stun_sheet": 1,
+      "corr_p2_ultimate_sheet": 2
+    },
+    "so_anh_goc": 24,
+    "so_anh_cat_tran": 81
+  },
+  {
+    "id": "chimera_thornfang",
+    "ten": "Nanh Gai",
+    "goi": "09",
+    "master": "chimera_thornfang_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_guard_sheet": 1,
+      "corr_attack_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_prowl": 1,
+      "corr_sleep": 1,
+      "corr_victory_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_ko_sheet": 1
+    },
+    "so_anh_goc": 12,
+    "so_anh_cat_tran": 42
+  },
+  {
+    "id": "mimic_forest",
+    "ten": "Rương Giả (Rừng)",
+    "goi": "11",
+    "master": "mimic_forest_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_ultimate_sheet": 1
+    },
+    "so_anh_goc": 10,
+    "so_anh_cat_tran": 42
+  },
+  {
+    "id": "rock_beetle",
+    "ten": "Bọ Giáp Thép",
+    "goi": "02",
+    "master": "rock_beetle_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_stun_sheet": 1
+    },
+    "so_anh_goc": 11,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "cliff_hawk",
+    "ten": "Ưng Vách Đá",
+    "goi": "02",
+    "master": "cliff_hawk_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_guard_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_attack_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 11,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "lava_newt",
+    "ten": "Kỳ Nhông Dung Nham",
+    "goi": "02",
+    "master": "lava_newt_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_idle_sheet": 1,
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 11,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "snow_goat",
+    "ten": "Dê Tuyết",
+    "goi": "02",
+    "master": "snow_goat_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_guard_sheet": 2,
+      "corr_stun_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_hurt_sheet": 2,
+      "corr_idle_sheet": 1,
+      "corr_attack_sheet": 2,
+      "corr_ko_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 15,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "ore_golem",
+    "ten": "Người Đá Quặng",
+    "goi": "02",
+    "master": "ore_golem_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "sacrifice",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 1,
+      "corr_sacrifice_sheet": 1
+    },
+    "so_anh_goc": 11,
+    "so_anh_cat_tran": 46
+  },
+  {
+    "id": "thunder_ram",
+    "ten": "Cừu Sừng Sấm",
+    "goi": "02",
+    "master": "thunder_ram_corr_idle_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko"
+    ],
+    "hanh_dong_thieu": [
+      "sacrifice",
+      "victory"
+    ],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_idle_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_stun_sheet": 2,
+      "corr_attack_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_victory_sheet": 1
+    },
+    "so_anh_goc": 12,
+    "so_anh_cat_tran": 38
+  },
+  {
+    "id": "magma_drake",
+    "ten": "Rồng Dung Nham",
+    "goi": "02",
+    "master": "magma_drake_corr_p1_master.png",
+    "hanh_dong_dat": [
+      "p1_cast",
+      "p1_attack"
+    ],
+    "hanh_dong_thieu": [
+      "p1_idle",
+      "p1_guard",
+      "p1_hurt",
+      "p1_stun",
+      "p1_dodge",
+      "p1_ultimate",
+      "p1_ko",
+      "p1_victory",
+      "p1_intro",
+      "p2_transform",
+      "p2_idle",
+      "p2_attack",
+      "p2_guard",
+      "p2_cast",
+      "p2_hurt",
+      "p2_stun",
+      "p2_ultimate",
+      "p2_ko"
+    ],
+    "ngoai_tran_dat": [
+      "p1_map"
+    ],
+    "ngoai_tran_thieu": [],
+    "luot_tao": {
+      "corr_p1_cast_sheet": 1,
+      "corr_p1_attack_sheet": 1,
+      "corr_p1_guard_sheet": 1
+    },
+    "so_anh_goc": 7,
+    "so_anh_cat_tran": 9
+  }
+]

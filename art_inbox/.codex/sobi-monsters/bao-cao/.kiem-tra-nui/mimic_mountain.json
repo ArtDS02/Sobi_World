@@ -1,0 +1,200 @@
+{
+  "corr_master": {
+    "image": "mimic_mountain_corr_master.png",
+    "size": [
+      1312,
+      1199
+    ],
+    "crop": [
+      0,
+      0,
+      1312,
+      1199
+    ],
+    "bounds": [
+      41,
+      143,
+      448,
+      492
+    ],
+    "gain": 0.3299,
+    "metric": 862,
+    "y": 492
+  },
+  "corr_idle": {
+    "image": "mimic_mountain_corr_sheet_a.png",
+    "size": [
+      1312,
+      1199
+    ],
+    "crop": [
+      0,
+      0,
+      656,
+      599
+    ],
+    "bounds": [
+      57,
+      175,
+      454,
+      492
+    ],
+    "gain": 0.78557,
+    "metric": 362,
+    "y": 492
+  },
+  "corr_attack": {
+    "image": "mimic_mountain_corr_sheet_a.png",
+    "size": [
+      1312,
+      1199
+    ],
+    "crop": [
+      656,
+      0,
+      1312,
+      599
+    ],
+    "bounds": [
+      20,
+      206,
+      490,
+      492
+    ],
+    "gain": 0.7425,
+    "metric": 383,
+    "y": 492
+  },
+  "corr_cast": {
+    "image": "mimic_mountain_corr_sheet_a.png",
+    "size": [
+      1312,
+      1199
+    ],
+    "crop": [
+      0,
+      599,
+      656,
+      1199
+    ],
+    "bounds": [
+      57,
+      117,
+      467,
+      492
+    ],
+    "gain": 0.83887,
+    "metric": 339,
+    "y": 492
+  },
+  "corr_hurt": {
+    "image": "mimic_mountain_corr_sheet_a.png",
+    "size": [
+      1312,
+      1199
+    ],
+    "crop": [
+      656,
+      599,
+      1312,
+      1199
+    ],
+    "bounds": [
+      63,
+      134,
+      461,
+      492
+    ],
+    "gain": 0.83887,
+    "metric": 339,
+    "y": 492
+  },
+  "corr_ko": {
+    "image": "mimic_mountain_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      627,
+      627
+    ],
+    "bounds": [
+      26,
+      208,
+      466,
+      492
+    ],
+    "gain": 0.7425,
+    "metric": 383,
+    "y": 492
+  },
+  "corr_victory": {
+    "image": "mimic_mountain_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      627,
+      0,
+      1254,
+      627
+    ],
+    "bounds": [
+      49,
+      127,
+      460,
+      492
+    ],
+    "gain": 0.73864,
+    "metric": 385,
+    "y": 492
+  },
+  "corr_prowl": {
+    "image": "mimic_mountain_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      627,
+      627,
+      1254
+    ],
+    "bounds": [
+      51,
+      187,
+      473,
+      492
+    ],
+    "gain": 0.75033,
+    "metric": 379,
+    "y": 492
+  },
+  "corr_sleep": {
+    "image": "mimic_mountain_corr_sheet_b.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      627,
+      627,
+      1254,
+      1254
+    ],
+    "bounds": [
+      68,
+      222,
+      446,
+      492
+    ],
+    "gain": 0.77911,
+    "metric": 365,
+    "y": 492
+  }
+}

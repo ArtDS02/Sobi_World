@@ -1,0 +1,101 @@
+GPU adapter: ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F15) Direct3D11 vs_5_0 ps_5_0, D3D11)
+PASS P1_open {"litShare":1,"followers":3,"frame":{"left":0,"top":52,"right":1600,"bottom":900},"leaderScreen":{"x":199,"y":642},"party":[{"left":12,"top":516,"right":102,"bottom":607},{"left":59,"top":531,"right":149,"bottom":620},{"left":106,"top":545,"right":196,"bottom":633},{"left":167,"top":552,"right":231,"bottom":647}],"wholePartyInFrame":true,"packStart":{"x":120,"y":806},"opening":{"x":211,"y":806},"hudHidden":true,"m2dTextures":162,"packError":""}
+PASS P2_behind {"trunk":"v057","file":"cay_lon_a_than.png","height":208,"shareOfFrame":0.231,"at":{"x":385,"y":475},"fadedAfterMs":30,"faded":["cay_lon_a_than.png","cay_nho_b.png","cay_lon_a_than.png","cay_lon_a_tan.png"]}
+PASS P2_party_readable {"solidShareOfBody_leaderThenPigs":[0,0,0,0],"followerSpots":[{"x":335,"y":462},{"x":285,"y":448},{"x":234,"y":435}],"fading":{"v057":0.422,"v059":0.422,"v066":0.422,"v132":0.422}}
+PASS P3_front {"at":{"x":384,"y":546},"trunkFootY":516,"faded":["cay_nho_b.png","cay_lon_a_than.png"],"fading":{"v059":0.42,"v066":0.42},"followerSpots":[{"x":334,"y":533},{"x":284,"y":519},{"x":233,"y":506}],"solidShareOfBody_leaderThenPigs":[0,0,0,0]}
+PASS P4_hidden {"at":{"x":285,"y":247.69515021241048},"way":{"from":{"x":285,"y":75},"heading":"down from above","tried":["up from below: ends 73 px off, clear","left from the right: ends 40 px off, clear","right from the left: ends 7 px off, party over a hidden piece","down from above: ends 24 px off, clear"]},"revealed":1,"onlyOpen":[1],"inPack":["kiem-game/ruong-dong.png"],"cover":[0,0],"onlyOpenOnScreen":[{"left":113,"top":140,"right":173,"bottom":190}],"party":[{"left":224,"top":52,"right":314,"bottom":141},{"left":224,"top":101,"right":314,"bottom":190},{"left":224,"top":149,"right":314,"bottom":239},{"left":237,"top":196,"right":301,"bottom":291}],"partyOffThem":true,"hudHidden":true,"faded":["cay_lon_b_than.png","cay_lon_b_tan.png"]}
+PASS P5_seal_closed {"from":{"x":1520,"y":325},"end":{"x":1520,"y":297.10167608470846},"sealLineY":265}
+PASS P6_seal_open {"end":{"x":1520,"y":107.38910942272351},"sealLineY":265,"diffCell_p5_p6":0.231,"diffCell_sealOnly":0.097,"meanDiff_p5_p6":0.005}
+PASS P7_overview {"litShare":1,"outsidePack":{"checked":1254,"other":0,"packLeft":46,"packRight":1554}}
+strip_walk f00 t=0ms at (120, 806) revealed 0 cover [1,1] fading {}
+strip_walk f01 t=100ms at (136, 804) revealed 0 cover [1,1] fading {}
+strip_walk f02 t=200ms at (155, 788) revealed 0 cover [1,1] fading {}
+strip_walk f03 t=300ms at (173, 766) revealed 0 cover [1,1] fading {}
+strip_walk f04 t=400ms at (194, 746) revealed 0 cover [1,1] fading {}
+strip_walk f05 t=500ms at (214, 726) revealed 0 cover [1,1] fading {}
+strip_walk f06 t=600ms at (235, 705) revealed 0 cover [1,1] fading {}
+strip_walk f07 t=700ms at (256, 684) revealed 0 cover [1,1] fading {}
+strip_walk f08 t=800ms at (269, 664) revealed 0 cover [1,1] fading {}
+strip_walk f09 t=900ms at (266, 638) revealed 0 cover [1,1] fading {}
+strip_walk f10 t=1000ms at (264, 609) revealed 0 cover [1,1] fading {}
+strip_walk f11 t=1100ms at (277, 587) revealed 0 cover [1,1] fading {}
+strip_walk f12 t=1200ms at (299, 571) revealed 0 cover [1,1] fading {}
+strip_walk f13 t=1300ms at (320, 551) revealed 0 cover [1,1] fading {}
+strip_walk f14 t=1400ms at (337, 532) revealed 0 cover [1,1] fading {}
+strip_walk f15 t=1500ms at (338, 506) revealed 0 cover [1,1] fading {"v057":0.85,"v059":0.708}
+strip_walk f16 t=1600ms at (350, 484) revealed 0 cover [1,1] fading {"v057":0.633,"v059":0.563}
+strip_walk f17 t=1700ms at (373, 472) revealed 0 cover [1,1] fading {"v057":0.526,"v059":0.491}
+strip_walk f18 t=1800ms at (401, 474) revealed 0 cover [1,1] fading {"v057":0.473,"v059":0.455}
+strip_walk f19 t=1900ms at (424, 488) revealed 0 cover [1,1] fading {"v057":0.446,"v059":0.438}
+strip_walk f20 t=2000ms at (429, 513) revealed 0 cover [1,1] fading {"v057":0.433,"v059":0.429}
+strip_walk f21 t=2100ms at (417, 522) revealed 0 cover [1,1] fading {"v057":0.426,"v059":0.424}
+strip_walk f22 t=2200ms at (398, 539) revealed 0 cover [1,1] fading {"v057":0.423,"v059":0.422}
+strip_walk f23 t=2300ms at (379, 548) revealed 0 cover [1,1] fading {"v057":0.422,"v059":0.421}
+strip_walk f24 t=2400ms at (386, 545) revealed 0 cover [1,1] fading {"v057":0.421,"v059":0.421}
+strip_walk f25 t=2500ms at (385, 545) revealed 0 cover [1,1] fading {"v057":0.42,"v059":0.42}
+strip_walk f26 t=2600ms at (385, 545) revealed 0 cover [1,1] fading {"v057":0.42,"v059":0.42}
+strip_walk f27 t=2700ms at (385, 545) revealed 0 cover [1,1] fading {"v057":0.42,"v059":0.42}
+strip_walk f28 t=2800ms at (385, 545) revealed 0 cover [1,1] fading {"v057":0.42,"v059":0.42}
+PASS V3_strip_walk {"frames":29,"everyMs":100,"end":{"x":385,"y":545},"front":{"x":384,"y":546},"trunk":"v057","trunkFadedOnTheWay":true,"followersAtEnd":[{"x":418,"y":522},{"x":417,"y":482},{"x":367,"y":473}],"fadingAtEnd":{"v057":0.42,"v059":0.42},"solidShareOfBodyAtEnd_leaderThenPigs":[0,0,0,0],"alphaTurnsPerPiece":{"v057":0,"v059":0}}
+strip_hidden f00 t=0ms at (329, 351) revealed 0 cover [1,1] fading {"v058":0.961,"v066":0.42,"v130":0.491,"v132":0.426}
+strip_hidden f01 t=100ms at (349, 333) revealed 0 cover [1,1] fading {"v058":0.981,"v066":0.42,"v130":0.455,"v132":0.423}
+strip_hidden f02 t=200ms at (359, 308) revealed 0 cover [1,1] fading {"v038":0.772,"v058":0.99,"v066":0.42,"v130":0.438,"v132":0.421}
+strip_hidden f03 t=300ms at (347, 293) revealed 0.16 cover [0.84,0.84] fading {"v038":0.595,"v058":0.995,"v066":0.611,"v130":0.429,"v132":0.421}
+strip_hidden f04 t=400ms at (324, 279) revealed 0.38 cover [0.616,0.616] fading {"v038":0.507,"v058":0.998,"v066":0.807,"v130":0.424,"v132":0.42}
+strip_hidden f05 t=500ms at (301, 264) revealed 0.61 cover [0.392,0.392] fading {"v038":0.463,"v058":0.999,"v066":0.904,"v130":0.422,"v132":0.42}
+strip_hidden f06 t=600ms at (283, 246) revealed 0.83 cover [0.168,0.168] fading {"v038":0.441,"v066":0.952,"v128":0.708,"v130":0.421,"v132":0.611}
+strip_hidden f07 t=700ms at (286, 248) revealed 1 cover [0,0] fading {"v038":0.431,"v066":0.976,"v128":0.563,"v130":0.421,"v132":0.807}
+strip_hidden f08 t=800ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.425,"v066":0.988,"v128":0.491,"v130":0.42,"v132":0.904}
+strip_hidden f09 t=900ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.423,"v066":0.994,"v128":0.455,"v130":0.42,"v132":0.952}
+strip_hidden f10 t=1000ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.421,"v066":0.997,"v128":0.438,"v130":0.42,"v132":0.976}
+strip_hidden f11 t=1100ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.421,"v066":0.999,"v128":0.429,"v130":0.42,"v132":0.988}
+strip_hidden f12 t=1200ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.42,"v128":0.424,"v130":0.42,"v132":0.994}
+strip_hidden f13 t=1300ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.42,"v128":0.422,"v130":0.42,"v132":0.997}
+strip_hidden f14 t=1400ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.42,"v128":0.421,"v130":0.42,"v132":0.999}
+strip_hidden f15 t=1500ms at (286, 249) revealed 1 cover [0,0] fading {"v038":0.42,"v128":0.421,"v130":0.42}
+PASS V3_strip_hidden {"frames":16,"everyMs":100,"partyOutsideAtStart":true,"startAt":{"leader":{"x":329,"y":351},"followers":[{"x":292,"y":388},{"x":255,"y":425},{"x":219,"y":461}]},"shutAtStart":true,"framesBetween":4,"opensOneWay":true,"openAtEnd":true,"revealedPerFrame":[0,0,0,0.16,0.38,0.61,0.83,1,1,1,1,1,1,1,1,1],"coverPerFrame":[[1,1],[1,1],[1,1],[0.84,0.84],[0.616,0.616],[0.392,0.392],[0.168,0.168],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0],[0,0]],"onlyOpenAtEnd":[1],"alphaTurnsPerPiece":{"v058":0,"v066":0,"v130":0,"v132":0,"v038":0,"v128":0}}
+PASS V3_panel_over_pilot {"panel":{"left":288,"top":75,"right":1312,"bottom":849},"frame":{"left":0,"top":52,"right":1600,"bottom":900},"panelOnTop":true,"partyStillWhileOpen":true,"movedWhileOpenPx":0,"closedByEscape":true,"movedAfterClosePx":221,"pilotStillOpen":true}
+PASS B2_6_faded_equals_trial_t2_behind {"pilot":["cay_lon_a_tan.png","cay_lon_a_than.png","cay_lon_a_than.png","cay_nho_b.png"],"trial":["cay_lon_a_tan.png","cay_lon_a_than.png","cay_lon_a_than.png","cay_nho_b.png"]}
+PASS B2_6_faded_equals_trial_t3_front {"pilot":["cay_lon_a_than.png","cay_nho_b.png"],"trial":["cay_lon_a_than.png","cay_nho_b.png"]}
+PASS B2_6_faded_equals_trial_t4_hidden {"pilot":["cay_lon_b_tan.png","cay_lon_b_than.png"],"trial":["cay_lon_b_tan.png","cay_lon_b_than.png"]}
+PASS HUD_hidden_and_restored {"shownBefore":true,"hiddenWhenOpen":true,"hShowsIt":true,"hHidesItAgain":true,"backAfterF8":true,"backAfterHookClose":true,"hiddenAgain":true,"backAfterLeavingArea":true,"localStorageUntouched":true}
+PASS C2_save_while_walking {"before":{"mapId":"map_forest_edge","x":294.6052801901417,"y":740},"during":{"mapId":"map_forest_edge","x":294.6052801901417,"y":740},"pilotMovedPx":754}
+PASS C8_textures_after_close {"openTextures":162,"afterClose":0}
+PASS C5_local_storage {"bytes":88,"identical":true}
+PASS C4_close_then_reload {"before":{"mapId":"map_forest_edge","x":294.6052801901417,"y":740},"reloaded":{"mapId":"map_forest_edge","x":294.6052801901417,"y":740},"mapPictureDiffCellAfterClose":0.057}
+PASS C8_open_close_3x {"texturesAfterEach":[0,0,0],"newErrors":0}
+PASS C3_close_page_with_pilot_open {"before":{"mapId":"map_forest_edge","x":294.6052801901417,"y":740},"afterQuit":{"mapId":"map_forest_edge","x":294.6052801901417,"y":740},"pilotMovedPx":374}
+PASS C7_space_next_to_real_chest {"chest":"chest_f1_grove","prompt":"Space / EMở rương báu","openedBefore":[],"openedInPilot":[],"openedBySpaceAfterClose":["chest_f1_grove"]}
+GPU adapter: ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F15) Direct3D11 vs_5_0 ps_5_0, D3D11) · order: pilot then trial
+PASS C11_fps_floor {"tier":"high","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F15) Direct3D11 vs_5_0 ps_5_0, D3D11)","order":"pilot then trial","pilot":{"idle":{"fps":144.2,"worstMs":7.4,"over25":[]},"walk":{"fps":144.2,"worstMs":7.4,"over25":[]},"movedPx":373}}
+PASS C11_fps_vs_trial {"tier":"high","adapter":"ANGLE (NVIDIA, NVIDIA GeForce RTX 2060 (0x00001F15) Direct3D11 vs_5_0 ps_5_0, D3D11)","order":"pilot then trial","pilot":{"idle":{"fps":144.2,"worstMs":7.4,"over25":[]},"walk":{"fps":144.2,"worstMs":7.4,"over25":[]},"movedPx":373},"trial":{"idle":{"fps":144.1,"worstMs":7.5,"over25":[]},"walk":{"fps":144.1,"worstMs":7.2,"over25":[]},"movedPx":373}}
+{
+  "gpu": "gpu/chrome",
+  "errors": [],
+  "steps": [
+    "P1_open:PASS",
+    "P2_behind:PASS",
+    "P2_party_readable:PASS",
+    "P3_front:PASS",
+    "P4_hidden:PASS",
+    "P5_seal_closed:PASS",
+    "P6_seal_open:PASS",
+    "P7_overview:PASS",
+    "V3_strip_walk:PASS",
+    "V3_strip_hidden:PASS",
+    "V3_panel_over_pilot:PASS",
+    "B2_6_faded_equals_trial_t2_behind:PASS",
+    "B2_6_faded_equals_trial_t3_front:PASS",
+    "B2_6_faded_equals_trial_t4_hidden:PASS",
+    "HUD_hidden_and_restored:PASS",
+    "C2_save_while_walking:PASS",
+    "C8_textures_after_close:PASS",
+    "C5_local_storage:PASS",
+    "C4_close_then_reload:PASS",
+    "C8_open_close_3x:PASS",
+    "C3_close_page_with_pilot_open:PASS",
+    "C7_space_next_to_real_chest:PASS",
+    "C11_fps_floor:PASS",
+    "C11_fps_vs_trial:PASS"
+  ]
+}

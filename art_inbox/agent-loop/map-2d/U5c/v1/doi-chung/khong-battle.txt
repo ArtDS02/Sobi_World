@@ -1,0 +1,18 @@
+PASS classic chest {"chest":"chest_f2_boulder","spot":{"x":8,"y":32},"openedInState":true,"openedChests":["chest_f2_boulder"],"pictureChange":0.0895,"noise":0.0629,"fps":143.95201599466844}
+PASS classic exit {"from":"map_forest_deep","to":"map_forest_edge","at":[62.5,20.5],"expectedAt":[62,20],"litShare":0.99,"explore":true,"fps":142.79072856479155}
+FAIL classic exit_back {"map":"map_forest_edge","at":[62.6,20.5],"litShare":0.99}
+PASS classic reload {"map":["map_forest_deep","map_forest_deep","map_forest_deep"],"tile1":[10.2,21.5],"tile2":[10.2,21.5],"tile3":[3.7,21.5],"openedChestsKept":true,"openedChests":["chest_f2_boulder"],"pictureDiff":0.008,"fps":144.01380408812935}
+{
+  "view": "classic",
+  "gpu": "gpu/chrome",
+  "fps": {
+    "idle": 144.15554149880919
+  },
+  "errors": [],
+  "steps": [
+    "chest:PASS",
+    "exit:PASS",
+    "exit_back:FAIL",
+    "reload:PASS"
+  ]
+}

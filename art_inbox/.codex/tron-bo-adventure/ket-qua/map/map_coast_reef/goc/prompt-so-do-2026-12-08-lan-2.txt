@@ -1,0 +1,57 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 72 × 40 tiles. Exact proportions 72:40, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,14.16,[66,108,160]],[14.16,17.09,[206,178,140]],[17.09,20.19,[66,108,160]],[20.19,21.78,[60,96,92]],[21.78,40,[66,108,160]]],"E":[[0,12.84,[60,96,92]],[12.84,18.03,[206,178,140]],[18.03,40,[66,108,160]]],"N":[[0,45.94,[66,108,160]],[45.94,72,[60,96,92]]],"S":[[0,16.94,[66,108,160]],[16.94,19.94,[206,178,140]],[19.94,21.31,[66,108,160]],[21.31,21.81,[206,178,140]],[21.81,35.28,[66,108,160]],[35.28,37.81,[60,96,92]],[37.81,72,[66,108,160]]]}. 
+# Rạn San Hô (`map_coast_reef`)
+
+Khu **Bờ Biển Muối** · 72 × 40 ô · tha hóa 50% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Rạn San Hô: các đảo rạn giữa biển, nối bằng cầu ván (cầu là ảnh riêng). Vật mốc: vòm mai rùa. Trai đố (đặt sau).
+
+**Không khí khu:** cát ấm, đá bờ, rong khô, nước biển xanh xám dưới trời bão nhẹ; muối và gió.
+
+
+- **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
+- **mép đông, hàng 0–39:** giáp **Thành Chìm** (`map_coast_sunken`). Lối nối ở hàng 13–16: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 0–27:** giáp **Vịnh Đắm Tàu** (`map_coast_cove`). Lối nối ở cột 17–20: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 28–71:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+- **mép tây, hàng 0–39:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Lối nối ở hàng 14–17: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_coast_beach` (shore) | 0, 14 (1×4) | bờ cát / bến chạm mép |
+| lối ra → `map_coast_cove` (shore) | 17, 39 (4×1) | bờ cát / bến chạm mép |
+| lối ra → `map_coast_sunken` (shore) | 71, 13 (1×4) | bờ cát / bến chạm mép |
+| chỗ đặt cầu | 17–20, 9–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 8–20, 10–18 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 17–17, 11–11 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 28–37, 11–28 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 42–56, 11–18 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 3–3, 14–16 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 38–38, 15–17 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 58–65, 15–18 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 0–1, 17–17 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 1–1, 20–22 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 45–52, 20–25 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 12–21, 21–29 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 39–40, 25–25 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 43–43, 25–25 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 33–33, 30–30 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 35–36, 31–31 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 38–38, 31–32 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 41–42, 32–33 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 17–24, 34–39 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 34–35, 36–38 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 37–37, 36–38 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố EARTH | 48, 22 (1×2) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (rock) | 56, 4 (12×10) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Vòm mai rùa | 39, 20 (3×3) | nền phẳng, chừa chỗ |
+| sân subboss | quanh 58, 25 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| sân mutant | quanh 60, 8 (bán kính 2 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 1, 18 | nền phẳng |
+| suối hồi | 8, 20 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 25, 28 | nền phẳng 1 ô quanh |
+| vật đố | 40, 19 | nền phẳng 1 ô quanh |
+
+
+Rendering: Calm low contrast blue-gray salt water with no glitter and no white lines, brown low damp-sand islands with dark shaded olive coastal rock patches, light muted sand only where dry traversal is intended. Keep isolation and exact arrangement of land shapes. East mouth y12.84–18.03. In one redraw correct the west and south tips to have dark latte-colored level sand shoulders inside one tile of each existing border. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. Widen and flatten the two coastal lips: on west x=0 the dry opening exactly spans rows 13.35–18.05 (4.70 tiles), elsewhere preserve actual blue water. Widen each visible edge shoulder about 0.8 tile while keeping all river channels between separate islands. South tip x16.10–20.83 at y=40 has a flat sand edge continuous 4.73 tiles wide with no groove of water between x16.10 and 20.83 (specifically do not paint dark triangular notch around x20). Its low shoulders preserve continuity at y36.8–40. Standard atlas water remains right outside these lips. Keep bores visibly passable. Never build a bridge or place any rock in the gaps.

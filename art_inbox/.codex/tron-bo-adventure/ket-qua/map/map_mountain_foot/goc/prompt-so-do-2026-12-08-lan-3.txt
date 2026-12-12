@@ -1,0 +1,39 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 64 × 36 tiles. Exact proportions 64:36, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges. Reference 2: Đầm Sương south shares x0–39 along this north edge. Match its darkest low dense impassable moss. No exits or water along that partial shared segment. The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,20,[92,84,100]],[20,25.09,[206,178,140]],[25.09,36,[92,84,100]]],"E":[[0,6.91,[92,84,100]],[6.91,12.03,[206,178,140]],[12.03,36,[92,84,100]]],"N":[[0,40.25,[92,84,100]],[40.25,40.75,[214,84,40]],[40.75,64,[92,84,100]]],"S":[[0,20.09,[92,84,100]],[20.09,22,[214,84,40]],[22,34.06,[92,84,100]],[34.06,37.88,[214,84,40]],[37.88,44.19,[92,84,100]],[44.19,49.28,[206,178,140]],[49.28,64,[92,84,100]]]}. 
+# Chân Núi (`map_mountain_foot`)
+
+Khu **Núi Đá Vọng** · 64 × 36 ô · tha hóa 30% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Chân Núi, map đầu của Núi: đường mòn đá dưới chân vách, cao nguyên, vài rạch dung nham nhỏ. Mép tây chuyển từ rừng sang núi. Vật mốc: lán thợ mỏ.
+
+**Không khí khu:** núi đá xám tím, đá phiến, sỏi, bụi tro mỏng, ánh ấm hắt từ dung nham; khô, gió, không có cỏ xanh tươi.
+
+
+- **mép bắc, cột 0–39:** giáp **Đầm Sương** (`map_forest_marsh`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+- **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá núi, sườn đá lởm chởm không đi được kín, trừ lối ra ghi ở dưới.
+- **mép nam, cột 0–63:** giáp **Đèo Gió** (`map_mountain_pass`). Lối nối ở cột 44–47: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–26:** giáp **Lõi Rừng** (`map_forest_heart`). Lối nối ở hàng 20–23: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_forest_heart` (trail) | 0, 20 (1×4) | đường đất chạm mép |
+| lối ra → `map_mountain_mine` (trail, khóa sau trùm) | 63, 8 (1×2) | đường đất chạm mép |
+| lối ra → `map_mountain_pass` (trail) | 44, 35 (4×1) | đường đất chạm mép |
+| chỗ đặt cầu | 38–39, 7–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 32–35, 10–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 37–37, 17–18 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 22–26, 24–25 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 24–25, 27–27 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 27–27, 27–28 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố METAL | 6, 7 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (rock) | 25, 30 (8×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Lán thợ mỏ | 27, 14 (3×3) | nền phẳng, chừa chỗ |
+| cổng dịch chuyển | 3, 27 | nền phẳng |
+| suối hồi | 8, 32 | nền phẳng 1 ô quanh |
+| NPC | 16, 24 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 49, 17 | nền phẳng 1 ô quanh |
+
+
+Rendering: Matte gray violet slate compact base, grayed-brown walkable roads, soft warm upper-left light, dark lava orange only where mapped. North border moss forest shade as reference on x0–39. Follow plan exactly for three outer mouths and lava fingers. Along hand-painted walkable surfaces no stones larger than half a tile or high shelves beyond coded dark cliff.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. Geometric correction to one bottleneck: on the central main road at x22–25, around row 22.8 just NORTH of the isolated small lava oval around (24.5,25), use dark level walkable shoulders to maintain a consistent passage about 4.5 tiles wide along the curve. Soften and gently retire the south lip of the plateau by at most one tile and edge of the adjacent small pool by ≤1 tile without removing pool or marking an extra bridge. Keep all other shapes and seams unchanged in a new full painting.

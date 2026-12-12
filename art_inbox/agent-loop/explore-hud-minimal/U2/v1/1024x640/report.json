@@ -1,0 +1,586 @@
+{
+  "view": "diorama",
+  "gpu": "swiftshader/chrome",
+  "baseline": false,
+  "states": {
+    "s-idle": {
+      "tile": [
+        3,
+        18
+      ],
+      "frame": {
+        "w": 1024,
+        "h": 640
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 768,
+          "bottom": 548
+        },
+        "where": {
+          "left": 750,
+          "top": 12,
+          "right": 12,
+          "bottom": 456.4
+        },
+        "menu": null,
+        "hint": {
+          "left": 291.5,
+          "top": 597.3,
+          "right": 291.5,
+          "bottom": 12
+        },
+        "npc": {
+          "left": 12,
+          "top": 468,
+          "right": 880.6,
+          "bottom": 88
+        },
+        "bell": {
+          "left": 708,
+          "top": 12,
+          "right": 278,
+          "bottom": 590
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 244,
+          "h": 80
+        },
+        "where": {
+          "x": 750,
+          "y": 12,
+          "w": 262,
+          "h": 171.6
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": {
+          "x": 291.5,
+          "y": 597.3,
+          "w": 440.9,
+          "h": 30.7
+        },
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 708,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 468,
+          "w": 131.4,
+          "h": 84
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 759,
+          "y": 44.6,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 759,
+          "y": 44.6,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 807,
+          "y": 44.6,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 759,
+          "y": 136.6,
+          "w": 40,
+          "h": 40
+        }
+      },
+      "hudShare": 14.03,
+      "shareTop": 2.98,
+      "shareTeamRight": 10.15,
+      "centerHits": 1,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "SMALL",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null
+      },
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-high",
+          "aria": "Chè Đỗ: 5.499/9.999",
+          "rect": {
+            "x": 145,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-low",
+          "aria": "Chè Đỗ: 2.000/9.999",
+          "rect": {
+            "x": 199,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        }
+      ]
+    },
+    "s-menu": {
+      "tile": [
+        3,
+        18
+      ],
+      "frame": {
+        "w": 1024,
+        "h": 640
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 876,
+          "bottom": 548
+        },
+        "where": {
+          "left": 750,
+          "top": 12,
+          "right": 12,
+          "bottom": 456.4
+        },
+        "menu": {
+          "left": 821,
+          "top": 188.6,
+          "right": 13,
+          "bottom": 335.4
+        },
+        "hint": {
+          "left": 291.5,
+          "top": 597.3,
+          "right": 291.5,
+          "bottom": 12
+        },
+        "npc": {
+          "left": 12,
+          "top": 468,
+          "right": 880.6,
+          "bottom": 88
+        },
+        "bell": {
+          "left": 708,
+          "top": 12,
+          "right": 278,
+          "bottom": 590
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 750,
+          "y": 12,
+          "w": 262,
+          "h": 171.6
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": {
+          "x": 291.5,
+          "y": 597.3,
+          "w": 440.9,
+          "h": 30.7
+        },
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 708,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 468,
+          "w": 131.4,
+          "h": 84
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 759,
+          "y": 44.6,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 759,
+          "y": 44.6,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 807,
+          "y": 44.6,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": {
+          "x": 821,
+          "y": 188.6,
+          "w": 190,
+          "h": 116
+        },
+        "menuBtn": {
+          "x": 759,
+          "y": 136.6,
+          "w": 40,
+          "h": 40
+        }
+      },
+      "hudShare": 12.71,
+      "shareTop": 1.66,
+      "shareTeamRight": 8.83,
+      "centerHits": 1,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "SMALL",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": {
+          "bg": "rgba(28, 22, 36, 0.78)",
+          "alpha": 0.78,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        }
+      },
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "true",
+        "haspopup": "menu",
+        "role": "menu",
+        "items": [
+          "Vật phẩmI",
+          "Ra Sảnh",
+          "Cài đặt / LưuEsc"
+        ]
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "idle-top-size",
+      "pass": true,
+      "detail": {
+        "x": 12,
+        "y": 12,
+        "w": 244,
+        "h": 80
+      }
+    },
+    {
+      "id": "idle-top-corner",
+      "pass": true,
+      "detail": {
+        "x": 12,
+        "y": 12,
+        "w": 244,
+        "h": 80
+      }
+    },
+    {
+      "id": "idle-top-share",
+      "pass": true,
+      "detail": {
+        "shareTop": 2.98,
+        "note": "the 2.0% ceiling is of the 1600 x 900 frame"
+      }
+    },
+    {
+      "id": "idle-no-pills",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "idle-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.58)",
+        "alpha": 0.58,
+        "lum": 0.095,
+        "color": "rgb(255, 243, 220)"
+      }
+    },
+    {
+      "id": "idle-where-size",
+      "pass": true,
+      "detail": {
+        "x": 750,
+        "y": 12,
+        "w": 262,
+        "h": 171.6
+      }
+    },
+    {
+      "id": "idle-where-corner",
+      "pass": true,
+      "detail": {
+        "left": 750,
+        "top": 12,
+        "right": 12,
+        "bottom": 456.4
+      }
+    },
+    {
+      "id": "idle-no-nav",
+      "pass": true,
+      "detail": {
+        "navCount": 0
+      }
+    },
+    {
+      "id": "idle-where-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.58)",
+        "alpha": 0.58,
+        "lum": 0.095,
+        "color": "rgb(255, 243, 220)"
+      }
+    },
+    {
+      "id": "idle-quick-pressed",
+      "pass": true,
+      "detail": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      }
+    },
+    {
+      "id": "idle-margins-16",
+      "pass": true,
+      "detail": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 768,
+          "bottom": 548
+        },
+        "where": {
+          "left": 750,
+          "top": 12,
+          "right": 12,
+          "bottom": 456.4
+        }
+      }
+    },
+    {
+      "id": "idle-not-cut",
+      "pass": true,
+      "detail": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 768,
+          "bottom": 548
+        },
+        "where": {
+          "left": 750,
+          "top": 12,
+          "right": 12,
+          "bottom": 456.4
+        },
+        "hint": {
+          "left": 291.5,
+          "top": 597.3,
+          "right": 291.5,
+          "bottom": 12
+        }
+      }
+    },
+    {
+      "id": "idle-center-0",
+      "pass": true,
+      "detail": {
+        "centerHits": 1,
+        "fixed": [
+          "adventure-explore__top",
+          "adventure-explore__where",
+          "SMALL",
+          "notices__bell",
+          "npc-button"
+        ],
+        "note": "measured only"
+      }
+    },
+    {
+      "id": "menu-aria",
+      "pass": true,
+      "detail": {
+        "expanded": "true",
+        "haspopup": "menu",
+        "role": "menu",
+        "items": [
+          "Vật phẩmI",
+          "Ra Sảnh",
+          "Cài đặt / LưuEsc"
+        ]
+      }
+    },
+    {
+      "id": "menu-inside-frame",
+      "pass": true,
+      "detail": {
+        "left": 821,
+        "top": 188.6,
+        "right": 13,
+        "bottom": 335.4
+      }
+    },
+    {
+      "id": "menu-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.78)",
+        "alpha": 0.78,
+        "lum": 0.095,
+        "color": "rgb(255, 243, 220)"
+      }
+    },
+    {
+      "id": "menu-closes-esc",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "menu-closes-outside",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "menu-pick-opens-bag-and-closes",
+      "pass": true,
+      "detail": {}
+    }
+  ],
+  "errors": []
+}

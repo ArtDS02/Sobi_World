@@ -1,0 +1,222 @@
+{
+  "pure_calm_idle": {
+    "image": "snow_goat_pure_calm_idle.png",
+    "size": [
+      1254,
+      1254
+    ],
+    "crop": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "bounds": [
+      80,
+      109,
+      433,
+      492
+    ],
+    "gain": 0.35841,
+    "metric": 530,
+    "y": 492
+  },
+  "corr_master": {
+    "image": "snow_goat_corr_master.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      1536,
+      1024
+    ],
+    "bounds": [
+      27,
+      189,
+      492,
+      492
+    ],
+    "gain": 0.32865,
+    "metric": 578,
+    "y": 492
+  },
+  "corr_idle": {
+    "image": "snow_goat_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      768,
+      512
+    ],
+    "bounds": [
+      46,
+      206,
+      481,
+      492
+    ],
+    "gain": 0.73914,
+    "metric": 257,
+    "y": 492
+  },
+  "corr_attack": {
+    "image": "snow_goat_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      0,
+      1536,
+      512
+    ],
+    "bounds": [
+      20,
+      297,
+      490,
+      492
+    ],
+    "gain": 0.65278,
+    "metric": 291,
+    "y": 492
+  },
+  "corr_cast": {
+    "image": "snow_goat_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      451,
+      768,
+      1024
+    ],
+    "bounds": [
+      31,
+      132,
+      445,
+      492
+    ],
+    "gain": 0.74787,
+    "metric": 254,
+    "y": 492
+  },
+  "corr_hurt": {
+    "image": "snow_goat_corr_sheet_a.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      451,
+      1536,
+      1024
+    ],
+    "bounds": [
+      40,
+      154,
+      445,
+      492
+    ],
+    "gain": 0.71682,
+    "metric": 265,
+    "y": 492
+  },
+  "corr_ko": {
+    "image": "snow_goat_corr_sheet_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      0,
+      768,
+      512
+    ],
+    "bounds": [
+      30,
+      314,
+      492,
+      492
+    ],
+    "gain": 0.68577,
+    "metric": 277,
+    "y": 492
+  },
+  "corr_victory": {
+    "image": "snow_goat_corr_sheet_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      0,
+      1536,
+      512
+    ],
+    "bounds": [
+      46,
+      156,
+      469,
+      492
+    ],
+    "gain": 0.70355,
+    "metric": 270,
+    "y": 492
+  },
+  "corr_prowl": {
+    "image": "snow_goat_corr_sheet_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      0,
+      512,
+      768,
+      1024
+    ],
+    "bounds": [
+      23,
+      256,
+      471,
+      492
+    ],
+    "gain": 0.67123,
+    "metric": 283,
+    "y": 492
+  },
+  "corr_sleep": {
+    "image": "snow_goat_corr_sheet_b.png",
+    "size": [
+      1536,
+      1024
+    ],
+    "crop": [
+      768,
+      512,
+      1536,
+      1024
+    ],
+    "bounds": [
+      49,
+      281,
+      477,
+      492
+    ],
+    "gain": 0.70355,
+    "metric": 270,
+    "y": 492
+  }
+}

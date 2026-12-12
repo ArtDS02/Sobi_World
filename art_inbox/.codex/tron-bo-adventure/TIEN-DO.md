@@ -1,0 +1,816 @@
+# Tiến độ
+
+| Giai đoạn | Ảnh | Trạng thái | Điểm tự chấm | Ghi chú |
+|---|---|---|---|---|
+| 1 | `map_forest_falls` – Thác Rêu | BỊ CHẶN: mép nước mâu thuẫn với tranh Rừng Sâu đã chốt | — | 0 lần tạo. Mép nam sơ đồ có nước ở tâm ô 56–58, mép bắc tranh Rừng Sâu có nước ở tâm ô 38–40. Hai map có cùng tọa độ x=64 trên atlas, chênh 18 ô. |
+| 1 | `map_forest_edge` – nền lần 1 | CHƯA ĐẠT | — | 1672 × 941 px. Thừa vách ở tây bắc, luồng nước ở giữa phình về bên trái so với sơ đồ, đường ở mép đông thấp hơn dải nối Rừng Sâu. |
+| 1 | `map_forest_edge` – nền lần 2 | CHƯA ĐẠT | — | 1672 × 941 px. Vẫn thêm hai mặt vách ở tây bắc. Đường mép đông chưa rộng 4,5 ô. Nhánh nước và bờ ở hai vị trí cầu lệch sơ đồ. |
+| 1 | `map_forest_edge` – nền lần 3 | BỊ CHẶN: lệch sơ đồ sau 3 lần | — | 1672 × 941 px. Lần 3 gần nhất. Đông ra Rừng Sâu vẫn hẹp; suối phình sai gần hai chỗ cầu, vệt đất và mảng cỏ góc tây bắc lệch. Giữ ảnh lần 3 để đối chiếu. |
+| 1 | `map_forest_heart` – Lõi Rừng | BỊ CHẶN: sơ đồ mép đông không đủ bề rộng | — | 0 lần tạo. Lối sang Chân Núi chỉ 1,625 ô (hàng 21,0625–22,6875). Dịch mỗi bờ tối đa 1 ô vẫn chỉ được 3,625 ô, dưới 4 ô theo brief. |
+| 1 | `map_forest_hollow` – nền lần 1 | CHƯA ĐẠT | — | 1672 × 941 px. Hai lối mép chưa đủ 4 ô; lối nam loe lên phía trong, mép vách khu cao nguyên và chỗ cầu khác sơ đồ. |
+| 1 | `map_forest_hollow` – nền lần 2 | CHƯA ĐẠT | — | 1672 × 941 px. Lối nam đã chuyển đúng phía nhưng bờ đông đường chạm mép nam vẫn hẹp; lối đông và đoạn đất ở chỗ đặt cầu chưa đạt. |
+| 1 | `map_forest_hollow` – nền lần 3 | BỊ CHẶN: lệch sơ đồ sau 3 lần | — | 1672 × 941 px. Lần 3 gần nhất. Lối nam cong đúng hướng nhưng chỗ mở lên rõ ở mép vẫn dưới 4 ô; chỗ cầu khoảng hàng 18–22 còn hẹp lệch bờ. |
+| 1 | `map_forest_marsh` – Đầm Sương | BỊ CHẶN: sơ đồ mép tây không đủ bề rộng | — | 0 lần tạo. Lối sang Thác Rêu chỉ 1,594 ô (hàng 30,15625–31,75); dung sai 1 ô mỗi bờ cho tối đa 3,594 ô, dưới 4 ô. |
+| 1 | `map_mountain_foot` – nền lần 1 | CHƯA ĐẠT | — | 1672 × 941 px. Đá phiến lặp cùng hướng trên phần lớn khung. Dung nham đọc như đất sét khô; vệt dung nham ở mép bắc còn mở sang Đầm Sương. Các lối nam và tây còn hẹp. |
+| 1 | `map_mountain_foot` – nền lần 2 | CHƯA ĐẠT | — | 1672 × 941 px. Yêu cầu thu miệng dung nham ở mép bắc chưa được áp dụng. Mép nam và tây còn hẹp, địa hình vẫn lặp nét đá chéo. |
+| 1 | `map_mountain_foot` – nền lần 3 | BỊ CHẶN: lệch sơ đồ sau 3 lần | — | 1672 × 941 px. Lần 3 đọc rõ dung nham nhất; dung nham vẫn chạm mép bắc giáp Đầm Sương và đường nam không đạt 4 ô. |
+| 1 | `map_mountain_pass` – nền lần 1 | CHƯA ĐẠT | — | 1683 × 935 px. Cả ba lối ở mép bắc, đông, nam còn hẹp; dung nham sáng gắt và bờ tây ở các chỗ đặt cầu lệch. |
+| 1 | `map_mountain_pass` – nền lần 2 | CHƯA ĐẠT | — | 1683 × 935 px. Lối đông và nam mở rộng nhưng lối bắc vẫn hẹp; dung nham đè bờ tây gần khoảng hàng 17–24. |
+| 1 | `map_mountain_pass` – nền lần 3 | BỊ CHẶN: lệch sơ đồ sau 3 lần | — | 1683 × 935 px. Lần 3 mở rộng lối bắc nhưng đẩy bờ tây lối này quá dung sai; đường ở mép nam vẫn hẹp. Giữ lần 2 để đối chiếu. |
+| 1 | `map_coast_beach` – Bãi Vỏ Sò | BỊ CHẶN: lối mép tây quá hẹp | — | 0 lần tạo. Lối sang Đầm Sương rộng 1,594 ô ở hàng 16,15625–17,75; trong dung sai tối đa chỉ 3,594 ô. Mép nam sang Vịnh Đắm Tàu cũng chỉ có 0,625 ô đất. |
+| 1 | `map_mountain_peak` – Đỉnh Dung Nham | BỊ CHẶN: lối mép nam quá hẹp | — | 0 lần tạo. Lối sang Cổng Tàn Tích rộng 1,469 ô ở cột 40,125–41,59375; trong dung sai tối đa chỉ 3,469 ô. |
+| 1 | `map_coast_reef` – Rạn San Hô | BỊ CHẶN: sơ đồ để biển ở hai miệng lối | — | 0 lần tạo. Ô lối sang Bãi Vỏ Sò (tây, hàng 14–15) và Vịnh Đắm Tàu (nam, cột 18–19) nằm trong biển. Vẽ dải bờ rộng 4 ô sẽ lệch sơ đồ; cầu ở hai mép là vật rời. |
+| 1 | `map_coast_cove` – Vịnh Đắm Tàu | BỊ CHẶN: lối mép bắc quá hẹp | — | 0 lần tạo. Lối sang Bãi Vỏ Sò rộng 1,906 ô ở cột 17,0625–18,96875; trong dung sai tối đa chỉ 3,906 ô. |
+| 1 | `map_ruins_gate` – Cổng Tàn Tích | BỊ CHẶN: lối mép bắc quá hẹp | — | 0 lần tạo. Lối sang Đèo Gió rộng 1,906 ô ở cột 11,21875–13,125; trong dung sai tối đa chỉ 3,906 ô. |
+| 1 | `map_ruins_hall` – nền lần 1 | CHƯA ĐẠT | — | 1672 × 941 px. Hai lối đông và tây hẹp. Vết nứt, vân phiến và tương phản rìa trên lối tây bắc quá mạnh, thiếu hõm cửa hầm phía bắc. |
+| 1 | `map_ruins_hall` – nền lần 2 | CHƯA ĐẠT | — | 1672 × 941 px. Lối tây bị nhập vào đầu hành lang chính, làm vùng chặn ở hàng 16–20 trông đi được. Mép đông còn dưới 4 ô. |
+| 1 | `map_ruins_hall` – nền lần 3 | BỊ CHẶN: lệch sơ đồ sau 3 lần | — | 1672 × 941 px. Lần 3 tốt nhất. Lối tây đã tách khỏi hành lang giữa nhưng hai cửa mép vẫn chưa đủ 4 ô; cửa hầm bắc chưa đọc được. |
+| 1 | `map_ruins_sanctum` – Điện Phong Ấn | BỊ CHẶN: lối mép tây quá hẹp | — | 0 lần tạo. Lối sang Hành Lang Rune rộng 1,5625 ô ở hàng 13,15625–14,71875; trong dung sai tối đa chỉ 3,5625 ô. |
+| 1 | `map_mountain_mine` – nền lần 1 | CHƯA ĐẠT | — | 1672 × 941 px. Mở thêm vùng đất ở tây bắc, tây nam và đông so với sơ đồ; chưa có 3 hõm cửa đúng vị trí. |
+| 1 | `map_mountain_mine` – nền lần 2 | CHƯA ĐẠT | — | 1672 × 941 px. Đã bỏ các mảng đất thừa. Hõm cửa tây và đông nằm ở cạnh dưới đường, lệch khỏi cửa tại mép; kiểm lưới để định vị bờ dung nham. |
+| 1 | `map_mountain_mine` – nền lần 3 | BỊ CHẶN: đường hẹp sau 3 lần | — | 1672 × 941 px. Giữ lần 3. Đường chính phía tây có lát cắt 1,57 và 3,87 ô; nhánh nam từ hàng 24–29 rộng 2,43 / 2,20 / 1,97 / 2,50 / 3,40 / 1,87 ô, dưới 4 ô. |
+| 1 | `map_mountain_tunnels` – Đường Hầm Cổ | BỊ CHẶN: hành lang chính thắt dưới ngưỡng | — | 0 lần tạo. Tại cột 18,5, hành lang từ cửa tây chỉ rộng 0,78125 ô (hàng 17,28125–18,0625). Mở 1 ô mỗi phía vẫn dưới 4,5 ô. |
+| 1 | `map_ruins_crypt` – Hầm Mộ Rune | BỊ CHẶN: nhánh xuống phòng phía nam thắt dưới ngưỡng | — | 0 lần tạo. Tại hàng 27, lối nhánh cột 38,0625–39,90625 rộng 1,84375 ô; mở 1 ô mỗi phía vẫn dưới 4 ô. |
+| 2 | `stone__vat_moc_f2` – Vòng đá rêu, lần 1 | CHƯA ĐẠT | — | Gốc 1374 × 1145 px. Alpha đọc sạch ở 400%; tông nguồn 101 / 151 / 58 so với nền 85 / 123 / 79, sáng quá dung sai. |
+| 2 | `stone__vat_moc_f2.png` – Vòng đá rêu, lần 2 | ĐẠT riêng ảnh | ĐẠT | Nguồn 1374 × 1145 px; xuất RGBA 304 × 256. Tông 86 / 117 / 56; nền 85 / 123 / 79. Đã soi alpha 400% và ghép kích thước chơi (120 px cao). Cỡ hình 3,6 × 3 ô, chân chiếm 3 × 2 ô. |
+| 2 | `foliage__phu_f2_a` – Phủ khu ẩn Rừng Sâu, lần 1 | CHƯA ĐẠT | — | Gốc 1402 × 1122 px. Tông 70 / 108 / 47 đạt, đã che được rương. Viền ghép thành hình chữ nhật rõ và cụm lá lặp gần đều. |
+| 2 | `foliage__phu_f2_a.png` – Phủ khu ẩn Rừng Sâu, lần 2 | ĐẠT riêng ảnh | ĐẠT | Gốc 1402 × 1122 px; xuất RGBA 816 × 656. Tông 74 / 108 / 43; nền 85 / 123 / 79. Ghép đúng vùng 51,24, rương bị che ở bản đóng và hiện ở bản mở. |
+| 2 | Cảnh quan Rừng · phần còn lại | BỊ CHẶN: thiếu nền chuẩn màu | — | Thiếu nền đã qua tự chấm của Bìa Rừng, Lõi Rừng, Thung Nấm, Thác Rêu và Đầm Sương theo RUNG.md. |
+| 2 | Cảnh quan Núi | BỊ CHẶN: thiếu nền chuẩn màu | — | Thiếu nền Chân Núi và các nền chỉ định theo NUI.md. |
+| 2 | Cảnh quan Tàn Tích | BỊ CHẶN: thiếu nền chuẩn màu | — | Thiếu nền Cổng Tàn Tích và các nền chỉ định theo TAN-TICH.md. |
+| 2 | Cảnh quan Biển | BỊ CHẶN: thiếu nền chuẩn màu | — | Thiếu nền Bãi Vỏ Sò và các nền chỉ định theo BIEN.md. |
+| 2 | `wood__ruong_go` – Rương gỗ đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1354 × 1161 px; bản kiểm RGBA 128 × 112. Tông 81 / 114 / 76, nền 85 / 123 / 79. Đã soi alpha và ở 56 px; đã xuất cùng cặp, chân y=104. |
+| 2 | `wood__ruong_go_mo.png` – Rương gỗ mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1354 × 1161 px; RGBA 128 × 112. Tông 76 / 110 / 81. Khung và tỷ lệ chung, chân cùng y=104, lệch cạnh chân tối đa 1 px. Kiểm thêm ở ba khu cũ chưa có nền đạt. |
+| 2 | `wood__ruong_bac.png` – Rương bạc đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1327 × 1185 px; tông 76 / 106 / 27, nền 85 / 123 / 79. Đã soi mép alpha. |
+| 2 | `wood__ruong_bac_mo.png` – Rương bạc mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1327 × 1185 px. Xuất RGBA 128 × 116. Tông 74 / 109 / 25, cùng chân y=108, cạnh chân chênh tối đa 2 px ở ảnh xuất (1 px cỡ chơi). Kiểm thêm ba khu cũ khi có nền đạt. |
+| 2 | `wood__ruong_vang` – Rương vàng đóng, lần 1 | CHƯA ĐẠT | — | Gốc 1347 × 1167 px. Tông 94 / 133 / 94, nền 85 / 123 / 79. Mảng sáng 133 vượt ngưỡng gỗ sau dung sai 5% (131,73). |
+| 2 | `wood__ruong_vang.png` – Rương vàng đóng, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1347 × 1167 px; tông 81 / 113 / 89, đã soi mép alpha. |
+| 2 | `wood__ruong_vang_mo` – Rương vàng mở, lần 1 | CHƯA ĐẠT | — | Gốc 1347 × 1168 px, tông đạt 75 / 110 / 93. Sau khi ghép chung khung, cạnh chân chênh tới 5 px ở lát cắt sát đáy. |
+| 2 | `wood__ruong_vang_mo.png` – Rương vàng mở, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1347 × 1168 px. Xuất RGBA 136 × 120. Tông 75 / 112 / 89, đăng ký lại vị trí ảnh mở từ điểm chân nguồn; y=112, chênh cạnh chân tối đa 1 px. Kiểm thêm ba khu cũ khi có nền đạt. |
+| 2 | `magic__ruong_an.png` – Rương bí mật đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1341 × 1173 px; tông 78 / 116 / 59, đã soi khe dây leo và mép alpha. |
+| 2 | `magic__ruong_an_mo.png` – Rương bí mật mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1341 × 1173 px. Xuất RGBA 128 × 116. Tông 74 / 118 / 58, cùng y=108, hai đầu lát cắt sát đáy trùng nhau. Kiểm thêm ba khu cũ khi có nền đạt. |
+| 2 | `wood__ruong_gia_nguy_trang.png` – Rương giả ngụy trang, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1354 × 1161 px; RGBA 128 × 112. Tông 82 / 109 / 73; một răng nhỏ ở khe cạnh trái chốt. |
+| 2 | `stone__cong_dich_chuyen_tat` – Cổng dịch chuyển tắt, lần 1 | CHƯA ĐẠT | — | Vòm bè ngang, cao khoảng 1,8 ô khi thu vừa bề ngang 2 ô, dưới yêu cầu 2,5 ô. |
+| 2 | `stone__cong_dich_chuyen_tat` – Cổng dịch chuyển tắt, lần 2 | CHƯA ĐẠT | — | Gốc 1122 × 1402 px. Dáng vòng dọc đã đúng; tông 96 / 135 / 51, trung vị và vùng sáng vẫn vượt dung sai. |
+| 2 | `stone__cong_dich_chuyen_tat.png` – Cổng dịch chuyển tắt, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1122 × 1402 px; tông 71 / 101 / 39. Đã soi mép và lòng vòng alpha; cao 2,5 ô trong khung 2 × 2,5 ô. |
+| 2 | `magic__cong_dich_chuyen_bat` – Cổng dịch chuyển bật, lần 1 | CHƯA ĐẠT | — | Gốc 1122 × 1402 px; chân khớp trong 1 px, nhưng trung vị 95 vượt ngưỡng 93,71 sau dung sai. Tông 95 / 107 / 53. |
+| 2 | `magic__cong_dich_chuyen_bat.png` – Cổng dịch chuyển bật, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1122 × 1402 px; cặp RGBA 176 × 216. Tông 77 / 100 / 59. Chân tắt và bật y=208, chênh cạnh tối đa 1 px. |
+| 2 | `sapling__cong_thien_nhien_doan_ngang` – Cổng Thiên nhiên ngang đóng, lần 1 | CHƯA ĐẠT | — | Gốc 793 × 1983 px; tông 68 / 105 / 48. Ảnh ghép 3 đoạn lộ khe dọc ở giữa các dải dây nối và gần chân. |
+| 2 | `sapling__cong_thien_nhien_doan_ngang` – Cổng Thiên nhiên ngang đóng, lần 2 | CHƯA ĐẠT | — | Gốc 793 × 1983 px. Tông 62 / 96 / 53 đạt. Khi ghép, ba dải dây không thẳng nhau và đường nối tối chạy dọc thấy rõ. |
+| 2 | `sapling__cong_thien_nhien_doan_ngang.png` – Cổng Thiên nhiên ngang đóng, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 59 / 100 / 59. Sai lệch trung vị dưới 5%. Ghép 1, 3, 6 đoạn, bước 80 px, không hở ở thân và chân. |
+| 2 | `sapling__cong_thien_nhien_doan_doc.png` – Cổng Thiên nhiên dọc đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 59 / 101 / 60. Sai lệch trung vị dưới 5%. Ghép 1, 3, 6 đoạn theo chiều sâu, bước 80 px, không hở. |
+| 2 | `sapling__cong_thien_nhien_mo_ngang.png` – Cổng Thiên nhiên ngang mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 2172 × 724 px; RGBA 96 × 216. Tông 71 / 92 / 68. Cùng khung và đường chân y=208, dải rễ thấp hai bên để hở giữa. |
+| 2 | `sapling__cong_thien_nhien_mo_doc` – Cổng Thiên nhiên dọc mở, lần 1 | CHƯA ĐẠT | — | Gốc 2172 × 724 px. Tông 76 / 104 / 63 đạt. Hai cụm rễ vẫn trải ngang, góc chưa khớp hướng dọc. |
+| 2 | `sapling__cong_thien_nhien_mo_doc.png` – Cổng Thiên nhiên dọc mở, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1254 × 1254 px; RGBA 96 × 216. Tông 84 / 121 / 69 trong dung sai 5%. Hai cụm thấp so le theo chiều sâu, giữ khung và chân y=208. |
+| 2 | `stone__cong_dat_doan_ngang` – Cổng Đất ngang đóng, lần 1 | CHƯA ĐẠT | — | Gốc 2172 × 724 px. Vẽ thành một dải dài ngang thay vì một đoạn hẹp dọc 1 × 2,5 ô. |
+| 2 | `foliage__cong_lua_doan_ngang` – Cổng Lửa ngang đóng, lần 1 | CHƯA ĐẠT | — | Gốc 2172 × 724 px. Vẽ thành một dải dài ngang thay vì một đoạn hẹp dọc 1 × 2,5 ô. |
+| 2 | `magic__cong_nuoc_doan_ngang` – Cổng Nước ngang đóng, lần 1 | CHƯA ĐẠT | — | Gốc 2172 × 724 px. Vẽ thành một dải dài ngang thay vì một đoạn hẹp dọc 1 × 2,5 ô. |
+| 2 | `stone__cong_dat_doan_ngang.png` – Cổng Đất ngang đóng, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 86 / 112 / 38. Đã soi alpha, ghép 1, 3, 6 đoạn bước 80 px, mặt và đế nối liền. |
+| 2 | `stone__cong_dat_doan_doc.png` – Cổng Đất dọc đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1024 × 1536 px; RGBA 96 × 216. Tông 82 / 130 / 38, p90 trong dung sai. Ghép 1, 3, 6 đoạn bước 80 px theo chiều sâu; thân liên tục. |
+| 2 | `foliage__cong_lua_doan_ngang` – Cổng Lửa ngang đóng, lần 2 | CHƯA ĐẠT | — | Gốc 793 × 1983 px. Tông 61 / 105 / 83 đạt. Dáng dây leo bện và các cụm lá quá gần mẫu Thiên nhiên. |
+| 2 | `magic__cong_nuoc_doan_ngang` – Cổng Nước ngang đóng, lần 2 | CHƯA ĐẠT | — | Gốc 793 × 1983 px. Tông 96 / 117 / 67, trung vị vượt dung sai. Trụ hai mép chia màn nước thành nhiều ô khi ghép. |
+| 2 | `stone__cong_dat_mo_ngang.png` – Cổng Đất ngang mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1774 × 887 px; RGBA 96 × 216. Tông 90 / 122 / 30; cùng khung và chân y=208, đá vỡ chỉ còn ở hai bên. |
+| 2 | `foliage__cong_lua_doan_ngang.png` – Cổng Lửa ngang đóng, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 69 / 104 / 58. Các gai mảnh và thân khô có dáng riêng. Ghép bước 80 px, thân kín. |
+| 2 | `magic__cong_nuoc_doan_ngang.png` – Cổng Nước ngang đóng, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 69 / 79 / 83. Màn nước liền qua hai mép khi ghép 1, 3, 6 đoạn; không chia ô bởi trụ. |
+| 2 | `stone__cong_dat_mo_doc` – Cổng Đất dọc mở, lần 1 | CHƯA ĐẠT | — | Gốc 1536 × 1024 px; tông 99 / 147 / 32 vượt dung sai. Hai cụm đá còn quầng sáng rộng ở gốc trên ảnh nguồn. |
+| 2 | `stone__cong_dat_mo_doc.png` – Cổng Đất dọc mở, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1536 × 1024 px; RGBA 96 × 216. Tông 79 / 117 / 36. Đã soi alpha trên hai nền, hai cụm đá so le và cùng đường chân y=208 với bản đóng. |
+| 2 | `foliage__cong_lua_doan_doc.png` – Cổng Lửa dọc đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 73 / 106 / 55, ghép bước 80 px theo chiều sâu, thân liền. |
+| 2 | `foliage__cong_lua_mo_ngang` – Cổng Lửa ngang mở, lần 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Ảnh thêm vòm và trụ đá dựng cao. Trung vị 86 vượt dung sai lá. |
+| 2 | `magic__cong_nuoc_doan_doc` – Cổng Nước dọc đóng, lần 1 | CHƯA ĐẠT | — | Gốc 793 × 1983 px. Tông 73 / 82 / 75 đạt, nhưng mặt và mái vẫn nhìn thẳng. Ghép theo chiều sâu lộ các dải đá ngang lặp lại. |
+| 2 | `foliage__cong_lua_mo_ngang` – Cổng Lửa ngang mở, lần 2 | CHƯA ĐẠT | — | Gốc 1672 × 941 px, dáng đúng. Tông 87 / 95 / 70, trung vị trên ngưỡng 84,79. |
+| 2 | `foliage__cong_lua_mo_doc` – Cổng Lửa dọc mở, lần 1 | CHƯA ĐẠT | — | Gốc 1195 × 1316 px, bố cục đúng. Tông 96 / 123 / 64, trung vị vượt ngưỡng. |
+| 2 | `magic__cong_nuoc_doan_doc` – Cổng Nước dọc đóng, lần 2 | CHƯA ĐẠT | — | Gốc 793 × 1984 px. Góc dọc đã đúng, tông 72 / 82 / 76 đạt. Ghép 3 hoặc 6 đoạn, nẹp đá chia màn nước thành nhiều tầng. |
+| 2 | `magic__cong_nuoc_mo_ngang` – Cổng Nước ngang mở, lần 1 | CHƯA ĐẠT | — | Gốc 2172 × 724 px. Rãnh thu nhỏ còn khoảng 2 px cao, không đọc được vũng nước; tông 92 / 143 / 38 vượt p90 sau dung sai. |
+| 2 | `foliage__cong_lua_mo_ngang.png` – Cổng Lửa ngang mở, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1672 × 941 px; RGBA 96 × 216. Tông 65 / 71 / 49. Hai gốc gai cháy sém thấp để hở đường và giữ y=208. |
+| 2 | `foliage__cong_lua_mo_doc.png` – Cổng Lửa dọc mở, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1195 × 1316 px; RGBA 96 × 216. Tông 74 / 102 / 45. Hai gốc so le đúng hướng dọc, có hành lang trống và giữ y=208. |
+| 2 | `magic__cong_nuoc_doan_doc.png` – Cổng Nước dọc đóng, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 76 / 85 / 74. Góc nghiêng, nước liền khi ghép theo chiều sâu; còn vệt tối mảnh trong nước ở đường chồng lấp, không hở. |
+| 2 | `magic__cong_nuoc_mo_ngang` – Cổng Nước ngang mở, lần 2 | CHƯA ĐẠT | — | Gốc 2172 × 724 px. Tông 80 / 120 / 8 đạt nhưng rãnh vẫn chỉ cao 3 px ở ảnh xuất, dưới 2 px cỡ chơi; không đọc được vũng nước. |
+| 2 | `magic__cong_nuoc_mo_doc.png` – Cổng Nước dọc mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1536 × 1024 px; RGBA 96 × 216. Tông 91 / 136 / 34 trong dung sai. Rãnh nước đọc được ở cỡ chơi, hình nghiêng và chân y=208. |
+| 2 | `magic__cong_nuoc_mo_ngang` – Cổng Nước ngang mở, lần 3 | BỊ CHẶN | — | Gốc 2172 × 724 px. Dáng ngắn hơn, nhưng tông 110 / 134 / 35 vượt trung vị 93,71. Vũng chỉ dày vài điểm ảnh. Giữ nguồn lần 3 để đối chiếu. |
+| 2 | `magic__cong_bong_toi_doan_ngang` – Cổng Bóng tối ngang đóng, lần 1 | CHƯA ĐẠT | — | Gốc 793 × 1983 px. Tông 70 / 95 / 70 đạt. Chân nối được nhưng hai trụ lượn tạo đường hở dọc khi ghép 3 hoặc 6 đoạn. |
+| 2 | `magic__cong_anh_sang_doan_ngang` – Cổng Ánh sáng ngang đóng, lần 1 | CHƯA ĐẠT | — | Gốc 1983 × 793 px. Tỷ lệ thân 592:723 thay vì 2:5; tranh chừa nhiều khoảng trống hai bên. |
+| 2 | Lối ra Núi · đường mòn và miệng hầm (8 ảnh) | BỊ CHẶN | — | Chưa có tranh nền Núi qua tự chấm để khóa tông. |
+| 2 | Lối ra Tàn Tích · đường, bậc xuống và miệng hầm (12 ảnh) | BỊ CHẶN | — | Chưa có tranh nền Tàn Tích qua tự chấm để khóa tông. |
+| 2 | Lối ra Biển · đường và bến bờ (8 ảnh) | BỊ CHẶN | — | Chưa có tranh nền Biển qua tự chấm để khóa tông. |
+| 2 | Suối hồi, bia, gợi ý lối ẩn Núi, Tàn Tích và Biển (9 ảnh) | BỊ CHẶN | — | Mỗi ảnh cần nền đúng khu để khóa tông. |
+| 2 | Thung Nấm · lò lửa (2 trạng thái) | BỊ CHẶN | — | Tranh nền của map trong brief chưa qua tự chấm. |
+| 2 | Đầm Sương · guồng nước (2 trạng thái) | BỊ CHẶN | — | Tranh nền của map trong brief chưa qua tự chấm. |
+| 2 | Đèo Gió · cột thu lôi (2 trạng thái) | BỊ CHẶN | — | Tranh nền của map trong brief chưa qua tự chấm. |
+| 2 | Đường Hầm Cổ · bánh răng (2 trạng thái) | BỊ CHẶN | — | Tranh nền của map trong brief chưa qua tự chấm. |
+| 2 | Hầm Mộ Rune · phiến sáng (2 trạng thái) | BỊ CHẶN | — | Tranh nền của map trong brief chưa qua tự chấm. |
+| 2 | Rạn San Hô · trai đá (2 trạng thái) | BỊ CHẶN | — | Tranh nền của map trong brief chưa qua tự chấm. |
+| 2 | `magic__cong_sam_doan_ngang.png` – Cổng Sấm ngang đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 88 / 109 / 31. Mặt ghép kín và vệt vàng nhỏ liền giữa các cọc. Chân y=208. |
+| 2 | `magic__cong_bong_toi_doan_doc.png` – Cổng Bóng tối dọc đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 67 / 96 / 63. Mặt nghiêng và màn tím che kín dọc khi ghép 1, 3, 6 đoạn. Vệt viền chéo vẫn thấy trong phần chồng. |
+| 2 | `magic__cong_bong_toi_mo_ngang` – Cổng Bóng tối ngang mở, lần 1 | CHƯA ĐẠT | — | Gốc 793 × 1984 px, tông 84 / 107 / 46 đạt. Hai trụ quá cao so với bề rộng, khi khớp cỡ mở chân bị kéo hẹp vào giữa. |
+| 2 | `magic__cong_bong_toi_doan_ngang` – Cổng Bóng tối ngang đóng, lần 2 | CHƯA ĐẠT | — | Gốc 793 × 1983 px, tông 70 / 97 / 62 đạt. Mép nối kín nhưng mảng tím chạy cả dưới chân đá và choán kín bìa, thành tấm nền hình chữ nhật. |
+| 2 | `stone__cong_kim_loai_doan_ngang.png` – Cổng Kim loại ngang đóng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 89 / 103 / 36. Song sắt, bánh răng chân và ray thấp đọc được ở cỡ chơi. Ray khép kín khi ghép. |
+| 2 | `magic__cong_bong_toi_doan_ngang.png` – Cổng Bóng tối ngang đóng, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 73 / 112 / 57. Màn tím kín khi ghép bước 80 px. Chân trụ chạm đáy màn; cả hai kết thúc cùng y=208. |
+| 2 | `wood__loi_rung_duong_mo_ngang` – Lối Rừng đường mòn mở ngang, lần 1 | CHỜ KIỂM CẶP | — | Gốc 1536 × 1024 px, tông 82 / 119 / 82. Đang kiểm chân cột với trạng thái khóa và tách phần vòm. |
+| 2 | `stone__loi_rung_ham_mo_ngang` – Lối Rừng miệng hầm mở ngang, lần 1 | CHƯA ĐẠT | — | Gốc 1512 × 1040 px, tông 62 / 113 / 82. Thân cao 174 px ở bề ngang 360 px (2,17 ô; yêu cầu 3–4). |
+| 2 | `stone__diem_quang` – Điểm quặng còn, lần 1 | CHƯA ĐẠT | — | Gốc 1374 × 1145 px, tông 107 / 136 / 53. Đá quá sáng, vân hổ phách khó đọc ở cỡ chơi. |
+| 2 | `magic__cong_anh_sang_doan_ngang` – Cổng Ánh sáng ngang đóng, lần 2 | CHƯA ĐẠT | — | Gốc 793 × 1983 px. Dáng và nối đạt; tông 108 / 116 / 104 vượt trung vị 93,71. |
+| 2 | `stone__bia_rung.png` – Bia Rừng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1254 × 1254 px; RGBA 96 × 144. Tông 92 / 122 / 25. Hình khắc lá đơn, không chữ, chân đá đọc rõ. |
+| 2 | `accent__goi_y_loi_an_rung.png` – Gợi ý lối ẩn Rừng, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1536 × 1024 px; RGBA 176 × 176. Tông 116 / 148 / 41. |
+| 2 | `wood__loi_rung_duong_khoa_ngang` – Lối Rừng đường mòn khóa ngang, lần 1 | CHỜ KIỂM CẶP | — | Gốc 1536 × 1024 px, tông 74 / 121 / 93 đạt. Vòm và chân cột tương ứng với bản mở, giữ để so ảnh sau khi tách vòm. |
+| 2 | `foliage__diem_thao_moc` – Điểm thảo mộc còn, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254 px, tông 85 / 134 / 103. Lá và bông sáng, p90 vượt 129,15, bão hòa vượt 91,25. |
+| 2 | `magic__cong_sam_mo_ngang.png` – Cổng Sấm ngang mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 2172 × 724 px; RGBA 96 × 216. Tông 73 / 111 / 39. Cọc cụt còn thanh đế, không có điện; chân y=208. |
+| 2 | `magic__cong_bong_toi_mo_ngang` – Cổng Bóng tối ngang mở, lần 2 | CHƯA ĐẠT | — | Gốc 2172 × 724 px, tông 83 / 125 / 42 đạt. Hai chân đá quá nhỏ và quá xa nhau so với chân trụ ở ảnh đóng. |
+| 2 | `magic__cong_anh_sang_mo_doc` – Cổng Ánh sáng dọc mở, lần 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Vẽ nhầm thành một tranh địa hình, không có alpha và cụm chân trụ bị khuất. |
+| 2 | `stone__loi_rung_ham_khoa_ngang` – Lối Rừng miệng hầm khóa ngang, lần 1 | CHƯA ĐẠT | — | Gốc 1513 × 1040 px. Cùng dáng bẹt với bản mở lần 1, thân cao 178 px thay vì 240–320 px. |
+| 2 | `stone__loi_rung_ham_mo_ngang` – Lối Rừng miệng hầm mở ngang, lần 2 | CHỜ KIỂM CẶP | — | Gốc 1512 × 1040 px, thân 360 × 271 px đạt, tông 60 / 122 / 83. Giữ để kiểm với trạng thái khóa cùng hình. |
+| 2 | `magic__suoi_hoi_rung` – Suối hồi Rừng, lần 1 | CHƯA ĐẠT | — | Gốc 1341 × 1173 px. Tông 96 / 134 / 46, trung vị vượt ngưỡng 93,71. |
+| 2 | `magic__cong_sam_doan_doc` – Cổng Sấm dọc đóng, lần 1 | CHƯA ĐẠT | — | Gốc 793 × 1983 px, tông 75 / 103 / 36. Hàng mũi cọc và vệt vàng trên đỉnh chia mảng thành 3 tầng khi ghép dọc. |
+| 2 | `wood__loi_rung_duong_mo_doc` – Lối Rừng đường mòn mở dọc, lần 1 | CHƯA ĐẠT | — | Gốc 1536 × 1024 px, tông 74 / 120 / 105, bão hòa vượt ngưỡng 95,39. |
+| 2 | `foliage__diem_thao_moc` – Điểm thảo mộc còn, lần 2 | CHỜ KIỂM CẶP | — | Gốc 1254 × 1254 px, tông 63 / 88 / 79. Dáng lá và cụm hoa hồng sậm đọc được; giữ để so với ảnh đã hái. |
+| 2 | `stone__diem_quang` – Điểm quặng còn, lần 2 | CHỜ KIỂM CẶP | — | Gốc 1374 × 1145 px, tông 67 / 92 / 24. Vân hổ phách tách khỏi đá, giữ để so với ảnh hết. |
+| 2 | `stone__loi_rung_ham_mo_doc` – Lối Rừng miệng hầm mở dọc, lần 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px, tông 67 / 108 / 102 vượt bão hòa. Mái đất dài phía sau kéo miệng hầm thấp, toàn thân cao 189 px (2,36 ô). |
+| 2 | `foliage__diem_thao_moc.png` – Điểm thảo mộc còn, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1254 × 1254 px; RGBA 96 × 96. Tông 63 / 88 / 79. Hoa còn đọc được ở cỡ chơi, tâm chân y=88 khớp bản đã hái. |
+| 2 | `foliage__diem_thao_moc_het.png` – Điểm thảo mộc đã hái, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1254 × 1254 px; RGBA 96 × 96. Tông 70 / 101 / 90 trong dung sai. Giữ hình nhóm lá của ảnh còn, không có hoa. |
+| 2 | `magic__cong_anh_sang_mo_ngang` – Cổng Ánh sáng ngang mở, lần 1 | CHƯA ĐẠT | — | Gốc 2172 × 724 px, tông 99 / 136 / 80 vượt trung vị. Hai bẹ trụ còn thấp nhưng đá quá nhỏ và quá cách nhau. |
+| 2 | `stone__cong_kim_loai_mo_ngang.png` – Cổng Kim loại ngang mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 2172 × 724 px; RGBA 96 × 216. Tông 81 / 128 / 48. Còn ray nằm sát đất, kết thúc y=208 như bản đóng. |
+| 2 | `stone__cong_kim_loai_mo_doc.png` – Cổng Kim loại dọc mở, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1774 × 887 px; RGBA 96 × 216. Tông 77 / 110 / 30. Rãnh kim loại theo chiều sâu, vùng trên thông thoáng, cùng khung và điểm chân chuẩn. |
+| 2 | `magic__cong_sam_doan_doc.png` – Cổng Sấm dọc đóng, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 79 / 107 / 36. Mặt nghiêng liền, không còn dải vàng ngang khi ghép. Cọc chồng lên nhau vẫn đọc được ở cỡ chơi. |
+| 2 | `magic__cong_anh_sang_doan_ngang` – Cổng Ánh sáng ngang đóng, lần 3 | BỊ CHẶN | — | Gốc 793 × 1983 px. Tông 54 / 60 / 105 quá tối và quá bão hòa; giữ bản 2 có dáng và đường ghép tốt để đối chiếu. |
+| 2 | `wood__loi_rung_duong_mo_doc` – Lối Rừng đường mòn mở dọc, lần 2 | CHƯA ĐẠT | — | Tông 80 / 121 / 71 đạt, nhưng có vùng xám đặc phía trên vòm và chạm viền ảnh. |
+| 2 | `wood__loi_rung_duong_khoa_doc` – Lối Rừng đường mòn khóa dọc, lần 1 | CHỜ KIỂM CẶP | — | Tông 62 / 105 / 75, gai kín. Ảnh rộng hơn bản mở lần 1 khoảng 22 px; sẽ so vị trí chân với bản mở qua tự chấm. |
+| 2 | `stone__cong_kim_loai_doan_doc` – Cổng Kim loại dọc đóng, lần 1 | CHƯA ĐẠT | — | Gốc 793 × 1983 px. Tông 100 / 118 / 58, trung vị vượt 93,71. |
+| 2 | `magic__cong_bong_toi_mo_doc` – Cổng Bóng tối dọc mở, lần 1 | CHƯA ĐẠT | — | Gốc 1774 × 887 px. Tông 105 / 136 / 39, trung vị vượt ngưỡng; hai chân gần giống sỏi rời. |
+| 2 | `magic__cong_anh_sang_mo_doc` – Cổng Ánh sáng dọc mở, lần 2 | CHƯA ĐẠT | — | Gốc 1774 × 887 px. Tông 106 / 133 / 77, trung vị vượt 93,71. |
+| 2 | `magic__cong_anh_sang_doan_doc` – Cổng Ánh sáng dọc đóng, lần 1 | CHƯA ĐẠT | — | Gốc 1090 × 1443 px. Tông 101 / 118 / 102, trung vị và bão hòa vượt. |
+| 2 | `wood__loi_rung_duong_mo_ngang.png` và `wood__loi_rung_duong_mo_ngang_vom.png`, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1536 × 1024 px; RGBA 376 × 296 từng lớp. Cột lớp 2, vòm lớp 3, cùng chân y=288; cặp ảnh khác mép chân 0–3 px. Tông 82 / 119 / 82. |
+| 2 | `wood__loi_rung_duong_khoa_ngang.png` và `wood__loi_rung_duong_khoa_ngang_vom.png`, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1536 × 1024 px; RGBA 376 × 296 từng lớp. Cột lớp 2, vòm lớp 3, cùng chân y=288; cặp ảnh khác mép chân 0–3 px. Tông 74 / 121 / 93. |
+| 2 | `stone__cong_kim_loai_doan_doc.png` – Cổng Kim loại dọc đóng, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1983 px; RGBA 96 × 216. Tông 65 / 80 / 30. Ray và thanh đứng theo góc dọc; bánh răng lặp sau mỗi đoạn, liên kết không hở. |
+| 2 | `magic__cong_bong_toi_mo_ngang.png` – Cổng Bóng tối ngang mở, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 2172 × 724 px; RGBA 96 × 216. Tông 79 / 115 / 32. Hai bệ trụ thấp lộ rõ, chân y=208 và có lối trống giữa. |
+| 2 | `magic__cong_bong_toi_mo_doc.png` – Cổng Bóng tối dọc mở, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1774 × 887 px; RGBA 96 × 216. Tông 73 / 103 / 32. Hai chân trụ tắt so le theo chiều sâu; cùng khung và điểm chân của ảnh đóng. |
+| 2 | `magic__cong_anh_sang_mo_ngang.png` – Cổng Ánh sáng ngang mở, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 2172 × 724 px; RGBA 96 × 216. Tông 84 / 109 / 75. Còn hai đế trụ thấp, không còn ánh sáng. Ghép chuyển trạng thái còn thiếu bản đóng đạt. |
+| 2 | `magic__suoi_hoi_rung.png` – Suối hồi Rừng, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1341 × 1173 px; RGBA 176 × 160. Tông 62 / 87 / 37. Mảng nước xanh trầm và đá rêu cùng tông đất. |
+| 2 | `stone__loi_rung_ham_mo_ngang.png` – Lối Rừng miệng hầm mở ngang, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1512 × 1040 px; RGBA 376 × 296. Tông 60 / 122 / 83 gần ngưỡng thấp, trong dung sai. Miệng hầm rõ và chân tương ứng bản khóa. |
+| 2 | `stone__loi_rung_ham_khoa_ngang.png` – Lối Rừng miệng hầm khóa ngang, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1512 × 1040 px; RGBA 376 × 296. Tông 77 / 133 / 86 trong dung sai. Đá lấp phần miệng, mép ngoài, rễ và vị trí chân theo bản mở. |
+| 2 | `magic__cong_sam_mo_doc` – Cổng Sấm dọc mở, lần 1 | CHƯA ĐẠT | — | Gốc 1774 × 887, tông 86 / 114 / 22. Gần như một đường ngang, sai hướng của hàng cọc bản đóng dọc. |
+| 2 | `stone__loi_rung_ham_mo_doc` – Lối Rừng miệng hầm mở dọc, lần 2 | CHƯA ĐẠT | — | Gốc 1536 × 1024 px, chiều cao 267 px đạt. Tông 47 / 101 / 45 quá tối trung vị. |
+| 2 | `magic__cong_anh_sang_mo_doc.png` – Cổng Ánh sáng dọc mở, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1774 × 887 px; RGBA 96 × 216. Tông 82 / 101 / 68. Hai chân thấp dọc theo chiều sâu, vùng đi qua trong suốt; còn kiểm cùng bản đóng. |
+| 2 | `stone__diem_quang.png` – Điểm quặng còn, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1374 × 1145 px; RGBA 112 × 96. Tông 67 / 92 / 24. Các vân hổ phách hiện trên đá, diện tích chân khớp trạng thái hết. |
+| 2 | `stone__diem_quang_het.png` – Điểm quặng hết, lần 1 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1374 × 1145 px; RGBA 112 × 96. Tông 77 / 95 / 35. Phiến đã đục vẫn nhận ra cùng tảng và giữ khuôn 112 × 96. |
+| 2 | `wood__loi_rung_duong_mo_doc` – Lối Rừng đường mòn mở dọc, lần 3 | BỊ CHẶN | — | Gốc 1536 × 1024 px. Alpha lần 3 sạch, tông 93 / 141 / 74 vượt p90 131,73. Giữ lần 3. |
+| 2 | `wood__loi_rung_duong_khoa_doc` – Lối Rừng đường mòn khóa dọc | BỊ CHẶN | — | Bản khóa lần 1 đủ tông, nhưng thiếu bản mở đạt để xác nhận cùng chân. Giữ ảnh nguồn. |
+| 2 | `magic__cong_anh_sang_doan_doc` – Cổng Ánh sáng dọc đóng, lần 2 | CHƯA ĐẠT | — | Gốc 793 × 1983 px, tông 79 / 99 / 121. Độ sáng đạt, bão hòa vượt ngưỡng 91,25. |
+| 2 | `magic__cong_sam_mo_doc.png` – Cổng Sấm dọc mở, lần 2 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1774 × 887 px; RGBA 96 × 216. Tông 87 / 118 / 20. Cọc cụt theo đúng đường chéo, không còn điện và không chắn trên mặt nền. |
+| 2 | `magic__cong_anh_sang_doan_doc.png` – Cổng Ánh sáng dọc đóng, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 793 × 1984 px; RGBA 96 × 216. Tông 74 / 93 / 55. Màn vàng nhạt trầm, giữ độ liền theo chiều sâu; gờ trụ nhìn thấy khi nối 3, 6 đoạn. |
+| 2 | `stone__loi_rung_ham_mo_doc` – Lối Rừng miệng hầm mở dọc, lần 3 | CHỜ KIỂM CẶP | — | Gốc 1536 × 1024 px; tông 71 / 124 / 86 trong dung sai. Thân 360 × 268 px, chờ đối chiếu chân bản khóa. |
+| 2 | `stone__loi_rung_ham_khoa_doc` – Lối Rừng miệng hầm khóa dọc, lần 1 | CHƯA ĐẠT | — | Gốc 1536 × 1024 px, tông 82 / 145 / 83 vượt p90 134,32. Hình và chân đã khớp bản mở. |
+| 2 | Thành Chìm – tranh khóa phong cách, lần 1 | CHƯA ĐẠT | — | Gốc 1654 × 951 px. Sơ đồ lối tây, lối đông và vũng triều gần khớp. Sàn đi vẫn giống đất đá liền, chưa đọc được mặt lát đá phủ cát; mảng giữa dày vân. |
+| 2 | Xưởng Tượng – tranh khóa phong cách, lần 1 | CHƯA ĐẠT | — | Gốc 1654 × 951 px. Kênh, bờ cầu và bậc đông đúng vị trí gần sơ đồ. Tự thêm hai gờ ở sân phía tây vốn phẳng; chất nền còn giống đất gồ hơn sa thạch phủ bụi. |
+| 2 | Thành Chìm – tranh khóa phong cách, lần 2 | ĐẠT | ĐẠT | Gốc 1654 × 951 px, xuất 1920 × 1104 px. Tông nền 90 / 132 / 51. So lưới, bản xám và đặt đội, bụi, quái. Bờ tây vũng có đoạn lệch gần 1 ô. |
+| 2 | Hang Xoáy Nước – tranh khóa phong cách, lần 1 | CHƯA ĐẠT | — | Gốc 1654 × 951 px. Có nhánh đi và khoảng sân giả ở tây bắc, thêm hai khoảng đá phẳng ở vùng chặn giáp mép nam. |
+| 2 | Xưởng Tượng – tranh khóa phong cách, lần 2 | ĐẠT | ĐẠT | Gốc 1654 × 951 px, xuất 1920 × 1104 px. Tông nền 136 / 173 / 107. Hai bờ kênh, bậc đông và sân phẳng khớp sơ đồ trong dung sai. |
+| 2 | `stone__loi_rung_ham_mo_doc.png` – Lối Rừng miệng hầm mở dọc, lần 3 | ĐẠT trên nền Rừng Sâu | ĐẠT | Gốc 1536 × 1024 px; RGBA 376 × 296. Tông 71 / 124 / 86. Miệng hầm và chân đạt trong cùng khuôn; chưa kiểm chuyển cùng trạng thái khóa đạt. |
+| 2 | `stone__loi_rung_ham_khoa_doc` – Lối Rừng miệng hầm khóa dọc, lần 2 | CHƯA ĐẠT | — | Gốc 1536 × 1024 px, tông 55 / 85 / 86. Tông trung vị quá tối và bão hòa hơi quá; chân khớp. |
+| 2 | `stone__loi_rung_ham_khoa_doc` – Lối Rừng miệng hầm khóa dọc, lần 3 | BỊ CHẶN | — | Gốc 1536 × 1024 px, tông 87 / 128 / 118; trung vị và p90 đạt nhưng bão hòa vượt 82,95. Giữ lần 3 để đối chiếu. |
+| 2 | Hang Xoáy Nước – tranh khóa phong cách, lần 2 | CHƯA ĐẠT | — | Gốc 1654 × 951 px. Sơ đồ đã gần khớp, sân giả bị bỏ. Đá chặn lặp thành hàng chéo gần đều khắp ảnh, phạm chuẩn nền không hoa văn lặp. |
+| 2 | Hang Xoáy Nước – tranh khóa phong cách, lần 3 | ĐẠT | ĐẠT | Gốc 1654 × 951 px, xuất 1920 × 1104 px. Tông nền 69 / 127 / 59. Gờ đá không lặp, hai lối rõ; bờ tây hồ và viền lối đông lệch khoảng 1 ô. |
+| 2 | `stone__cot_hau_b.png` – Thành Chìm, cột phủ hà dáng b, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1086 × 1448 px; RGBA 144 × 184. Tông 94 / 138 / 24. Chân cổ cột và ngọn vỡ phân biệt ở cỡ chơi. |
+| 2 | `stone__vom_do_a.png` – Thành Chìm, vòm đổ dáng a, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1300 × 1209 px; RGBA 256 × 240. Tông 99 / 141 / 28 trong dung sai. Vòm đã đứt, khe alpha sạch. |
+| 2 | `stone__bia_thanh_chim.png` – Bia Thành Chìm, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1024 × 1536 px; RGBA 96 × 144. Tông 94 / 120 / 30. Chạm hình vỏ sò, không chữ. |
+| 2 | `stone__tuong_khoi_tho.png` – Xưởng Tượng, khối tượng thô, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1086 × 1448 px; RGBA 176 × 224. Tông 148 / 177 / 99 trong dung sai. Khối nguyên và một nhát đẽo đầu tiên. |
+| 2 | `stone__tuong_nua_deo.png` – Xưởng Tượng, tượng nửa đẽo, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1060 × 1484 px; RGBA 176 × 240. Tông 133 / 169 / 102. Một phần nét cong đã thành khối; vết đục giữ trong hình. |
+| 2 | `stone__cot_hau_a` – Cột phủ hà Thành Chìm dáng a, lần 1 | CHƯA ĐẠT | — | Tông 98 / 154 / 32 trên nền khóa Thành Chìm 90 / 132 / 51; p90 vượt 144,14. |
+| 2 | `stone__tuong_rong_a` – Tường rong Thành Chìm dáng a, lần 1 | CHỜ KIỂM GHÉP | — | Tông 90 / 129 / 17. Tiếp tục kiểm đầu ghép ở kích thước đúng. |
+| 2 | `stone__tuong_rong_b` – Tường rong Thành Chìm dáng b, lần 1 | CHỜ KIỂM GHÉP | — | Tông 99 / 134 / 30 trong dung sai. Tiếp tục kiểm đầu ghép ở kích thước đúng. |
+| 2 | `stone__tuong_rong_a.png` – Thành Chìm, tường phủ rong dáng a, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 2172 × 724 px; RGBA 256 × 128. Tông 90 / 129 / 17. Ghép 3 đoạn với bước 237 px, chân liền và có thể phối hợp cạnh đường. |
+| 2 | `stone__tuong_rong_b.png` – Thành Chìm, tường phủ rong dáng b, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1774 × 887 px; RGBA 256 × 144. Tông 99 / 134 / 30 trong dung sai. Chỗ sứt ở giữa tường, ba đoạn ghép trên cùng hàng chân. |
+| 2 | `magic__suoi_hoi_thanh_chim` – Suối hồi Thành Chìm, lần 1 | CHƯA ĐẠT | — | Tông 110 / 141 / 45, trung vị vượt 99,23. |
+| 2 | `stone__vom_do_b` – Vòm cửa đổ Thành Chìm dáng b, lần 1 | CHƯA ĐẠT | — | Tông 101 / 149 / 34, trung vị và p90 vượt dung sai. |
+| 2 | `accent__goi_y_loi_an_thanh_chim` – Gợi ý lối ẩn Thành Chìm, lần 1 | CHƯA ĐẠT | — | Tông 110 / 140 / 41, trung vị vượt 108,68. |
+| 2 | `wood__gian_giao_a` – Giàn giáo Xưởng Tượng dáng a, lần 1 | CHƯA ĐẠT | — | Tông 134 / 192 / 115. P90 vượt 185,28. |
+| 2 | `stone__nhu_ru_a` – Nhũ rủ Hang Xoáy Nước dáng a, lần 1 | CHƯA ĐẠT | — | Tông 90 / 145 / 35 trên nền 69 / 127 / 59, trung vị và p90 quá sáng. |
+| 2 | `stone__cot_hau_a.png` – Thành Chìm, cột phủ hà dáng a, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1024 × 1536 px; RGBA 136 × 256. Tông 80 / 106 / 31. Cột tròn cao, chân và mảng hà thấp đọc rõ. |
+| 2 | `stone__mang_da_a.png` – Hang Xoáy Nước, măng đá dáng a, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1161 × 1354 px; RGBA 160 × 184. Tông 75 / 128 / 59 trong dung sai. Hai măng vuốt lên, chân thấp và liền. |
+| 2 | `wood__gian_giao_b.png` – Xưởng Tượng, giàn giáo dáng b, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 980 × 1604 px; RGBA 192 × 304. Tông 123 / 184 / 117 trong dung sai. Có thang, sàn thao tác, tấm phủ và khối đang làm; các khe giữa giằng trong suốt. |
+| 2 | `stone__tuong_chim_a` – Tượng chìm dáng a, lần 1 | CHƯA ĐẠT | — | Tông 104 / 148 / 28, trung vị và p90 vượt. |
+| 2 | `stone__nhu_ru_b` – Nhũ rủ Hang Xoáy Nước dáng b, lần 1 | CHƯA ĐẠT | — | Tông 95 / 157 / 35, trung vị và p90 vượt. |
+| 2 | `stone__loi_thanh_chim_mo_doc` – Lối Thành Chìm mở dọc, lần 1 | CHƯA ĐẠT | — | Tông 101 / 150 / 29, trung vị và p90 vượt. |
+| 2 | `stone__tuong_gan_xong` – Tượng Xưởng Tượng gần xong, lần 1 | CHƯA ĐẠT | — | Tông 148 / 189 / 99. P90 sát ngoài ngưỡng 188,92; giữ dáng nét đẽo, vẽ lại giảm vùng sáng. |
+| 3 | Nanh Gai – `chimera_thornfang_map.png` | BỊ CHẶN | — | Thiếu nền `map_forest_edge` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Rương Giả (Rừng) – `mimic_forest_map.png` | BỊ CHẶN | — | Thiếu nền `map_forest_hollow` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Bọ Giáp Thép – `rock_beetle_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_foot` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Ưng Vách Đá – `cliff_hawk_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_foot` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Kỳ Nhông Dung Nham – `lava_newt_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_foot` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Dê Tuyết – `snow_goat_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_foot` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Người Đá Quặng – `ore_golem_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_foot` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Cừu Sừng Sấm – `thunder_ram_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_mine` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Rồng Dung Nham – `magma_drake_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_peak` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Rương Giả (Núi) – `mimic_mountain_map.png` | BỊ CHẶN | — | Thiếu nền `map_mountain_pass` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Cua Rạn – `reef_crab_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_beach` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Mòng Biển Muối – `salt_gull_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_beach` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Lươn San Hô – `coral_eel_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_beach` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Sứa Trôi – `drift_jelly_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_beach` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Hồn Nước Mặn – `brine_wraith_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_beach` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Hiệp Sĩ Vỏ Ốc – `shell_knight_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_beach` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Bạch Tuộc Vực Thẳm – `abyss_kraken_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_cove` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Rương Giả (Biển) – `mimic_coast_map.png` | BỊ CHẶN | — | Thiếu nền `map_coast_reef` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Lính Gác Đá – `stone_sentinel_map.png` | BỊ CHẶN | — | Thiếu nền `map_ruins_gate` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Hồn Rune – `rune_wisp_map.png` | BỊ CHẶN | — | Thiếu nền `map_ruins_gate` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Hồn Ma Thủy Triều – `tide_wraith_map.png` | BỊ CHẶN | — | Thiếu nền `map_ruins_gate` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Tượng Lửa – `ember_idol_map.png` | BỊ CHẶN | — | Thiếu nền `map_ruins_gate` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Thầy Tế Bóng Tối – `shadow_priest_map.png` | BỊ CHẶN | — | Thiếu nền `map_ruins_hall` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Hộ Pháp Cổ Đại – `ancient_guardian_map.png` | BỊ CHẶN | — | Thiếu nền `map_ruins_sanctum` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 3 | Rương Giả (Tàn Tích) – `mimic_ruins_map.png` | BỊ CHẶN | — | Thiếu nền `map_ruins_crypt` qua tự chấm để đo tông và kiểm dáng map đúng khu. |
+| 2 | `stone__tuong_chim_b.png` – Thành Chìm, tượng chìm dáng b, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1049 × 1499 px; RGBA 184 × 256. Tông 92 / 133 / 33. Dáng tượng đá gốc có ba phiến uốn và khe alpha. |
+| 2 | `magic__suoi_hoi_thanh_chim.png` – Suối hồi Thành Chìm, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1312 × 1199 px; RGBA 176 × 160. Tông 84 / 108 / 27. Nước xanh tĩnh, đá viền thấp. |
+| 2 | `foliage__phu_khu_an.png` – Thành Chìm, phủ khu ẩn, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1448 × 1086 px; RGBA 656 × 496. Tông 72 / 98 / 38. Lõi rong liền, viền lượn. Ảnh mở dùng trạng thái ẩn lớp phủ. |
+| 2 | `stone__be_duc_bua_a.png` – Xưởng Tượng, bệ đục búa dáng a, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1322 × 1190 px; RGBA 160 × 144. Tông 133 / 172 / 101. Đục và đầu búa đọc được trên bệ. |
+| 2 | `stone__da_uot_a` – Đá ướt Hang Xoáy Nước dáng a, lần 1 | CHƯA ĐẠT | — | Tông 91 / 140 / 38, trung vị 91 vượt 76,07 và vỏ sò chưa đọc được. |
+| 2 | `magic__suoi_hoi_xuong_tuong.png` – Suối hồi Xưởng Tượng, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1326 × 1187 px; RGBA 176 × 160. Tông 125 / 185 / 97. Viền đá nhạt và nước tĩnh. P90 trong dung sai. |
+| 2 | `accent__goi_y_loi_an_thanh_chim.png` – Gợi ý lối ẩn Thành Chìm, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1774 × 887 px; RGBA 176 × 176. Tông 94 / 114 / 13. Đá lát mẻ và mẩu rong, không có chỉ dẫn chữ. |
+| 2 | `stone__vat_moc_vom_xoay_oc.png` – Hang Xoáy Nước, vòm xoáy ốc, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1335 × 1178 px; RGBA 360 × 320. Tông 74 / 137 / 48 trong dung sai. Dáng mái đá nghiêng lượn, cao 304 px nhìn thấy và có khẩu độ mở. |
+| 2 | `stone__vom_do_b` – Vòm đổ Thành Chìm dáng b, lần 2 | CHƯA ĐẠT | — | Tông 63 / 99 / 22, trung vị thấp hơn dung sai 64,13. |
+| 2 | `stone__mang_da_b` – Măng đá Hang Xoáy Nước dáng b, lần 1 | CHƯA ĐẠT | — | Tông 80 / 139 / 61, trung vị và p90 quá sáng. |
+| 2 | `stone__vat_moc_cong_thanh_chim` – Vật mốc cổng thành chìm, lần 1 | CHƯA ĐẠT | — | Tông 107 / 152 / 30, trung vị và p90 vượt nền khóa. |
+| 2 | `stone__loi_thanh_chim_mo_ngang` – Lối Thành Chìm mở ngang, lần 1 | CHỜ KIỂM CẶP | — | Tông 97 / 140 / 29 trong dung sai. Ảnh dáng đạt, đang so chân với bản khóa. |
+| 2 | `stone__loi_thanh_chim_mo_ngang.png` và `stone__loi_thanh_chim_mo_ngang_vom.png`, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 97 / 140 / 29. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__loi_thanh_chim_khoa_ngang.png` và `stone__loi_thanh_chim_khoa_ngang_vom.png`, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 90 / 141 / 25. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__tuong_gan_xong.png` – Xưởng Tượng, tượng gần xong, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1067 × 1474 px; RGBA 184 × 248. Tông 140 / 174 / 94, bề mặt sáng mềm, vết đục còn ở phần chân. |
+| 2 | `stone__khoi_chong_a.png` – Xưởng Tượng, khối đá chồng dáng a, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1458 × 1079 px; RGBA 200 × 152. Tông 148 / 182 / 107 trong dung sai. Hai khối đè lệch tâm, đế liền. |
+| 2 | `stone__be_duc_bua_b.png` – Xưởng Tượng, đục búa dáng b, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1151 × 1367 px; RGBA 144 × 168. Tông 132 / 176 / 109. Đầu búa và đục khác dáng a, chi tiết bệ đọc rõ. |
+| 2 | `wood__phu_khu_an.png` – Xưởng Tượng, phủ khu ẩn, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1448 × 1086 px; RGBA 656 × 496. Tông 105 / 144 / 76 trong dung sai. Mảng đá và gỗ kín giữa, rìa không thành hình chữ nhật. |
+| 2 | `stone__vat_moc_cong_thanh_chim.png` – Thành Chìm, vật mốc cổng thành chìm, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1402 × 1122 px; RGBA 376 × 304. Tông 80 / 117 / 32. Cổng đứng cao 287 px, khẩu độ trong suốt. |
+| 2 | `stone__mang_da_b.png` – Hang Xoáy Nước, măng đá dáng b, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 984 × 1599 px; RGBA 144 × 224. Tông 68 / 109 / 55. Dáng thanh cao, khác cụm măng đá dáng a. |
+| 2 | `wood__gian_giao_a` – Giàn giáo Xưởng Tượng dáng a, lần 2 | CHƯA ĐẠT | — | Tông 131 / 182 / 102 đạt nhưng ảnh biến thành một khối nhà đá. |
+| 2 | `stone__bia_xuong_tuong` – Bia Xưởng Tượng, lần 1 | CHƯA ĐẠT | — | Tông 150 / 170 / 109. Trung vị sát ngoài ngưỡng 149,94. |
+| 2 | `stone__bia_hang_xoay_nuoc` – Bia Hang Xoáy Nước, lần 1 | CHƯA ĐẠT | — | Tông 93 / 125 / 36. Trung vị vượt ngưỡng 76,07. |
+| 2 | `stone__bia_hang_xoay_nuoc` – Bia Hang Xoáy Nước, lần 2 | CHƯA ĐẠT | — | Tông 38 / 57 / 85. Trung vị dưới ngưỡng 49,16 và bão hòa quá cao. |
+| 2 | `stone__nhu_ru_a` – Nhũ rủ Hang Xoáy Nước dáng a, lần 2 | CHƯA ĐẠT | — | Tông 48 / 92 / 106, quá tối và quá bão hòa lam. |
+| 2 | `stone__nhu_ru_b` – Nhũ rủ Hang Xoáy Nước dáng b, lần 2 | CHƯA ĐẠT | — | Tông 58 / 94 / 68, bão hòa vượt 61,95. |
+| 2 | `stone__da_uot_a` – Đá ướt Hang Xoáy Nước dáng a, lần 2 | CHƯA ĐẠT | — | Tông 54 / 90 / 102, độ sáng đạt nhưng bão hòa vượt 61,95. |
+| 2 | `stone__loi_thanh_chim_mo_doc` – Lối Thành Chìm mở dọc, lần 2 | CHỜ KIỂM CẶP | — | Tông 72 / 112 / 13, hình và góc đạt; chờ so chân với trạng thái khóa. |
+| 2 | `stone__loi_xuong_tuong_mo_ngang` – Lối Xưởng Tượng mở ngang, lần 1 | CHỜ KIỂM CẶP | — | Tông 133 / 172 / 96; dáng sẵn, chờ trạng thái khóa. |
+| 2 | `stone__loi_xuong_tuong_mo_doc` – Lối Xưởng Tượng mở dọc, lần 1 | CHỜ KIỂM CẶP | — | Tông 122 / 173 / 79; dáng sẵn, chờ trạng thái khóa. |
+| 2 | `stone__go_da_tron_a` – Gờ đá Hang Xoáy Nước dáng a, lần 1 | CHỜ KIỂM GHÉP | — | Tông 75 / 119 / 42 trong dung sai, đang thử bước ghép giữa các đoạn. |
+| 2 | `stone__bia_xuong_tuong.png` – Bia Xưởng Tượng, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 992 × 1585 px; RGBA 96 × 144. Tông 131 / 149 / 107. Vết khắc chìm không có chữ. |
+| 2 | `stone__vat_moc_tuong_dang_do.png` – Vật mốc tượng dang dở Xưởng Tượng, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1187 × 1326 px; RGBA 352 × 392. Tông 142 / 181 / 103. Dáng xoắn gốc, vết đục và phần thô đọc được, cao 376 px. |
+| 2 | `accent__goi_y_loi_an_hang_xoay_nuoc.png` – Gợi ý lối ẩn Hang Xoáy Nước, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1536 × 1024 px; RGBA 176 × 176. Tông 79 / 134 / 49. Khe nhỏ tối dưới đá thấp, mép rõ trên nền xám lam. |
+| 2 | `stone__tuong_chim_a.png` – Thành Chìm, tượng chìm dáng a, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1060 × 1484 px; RGBA 176 × 240. Tông 76 / 112 / 30, tượng khối tròn có mảng hà, khác dáng b. |
+| 2 | `stone__loi_xuong_tuong_mo_ngang.png` và `stone__loi_xuong_tuong_mo_ngang_vom.png`, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 133 / 172 / 96. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__loi_xuong_tuong_khoa_ngang.png` và `stone__loi_xuong_tuong_khoa_ngang_vom.png`, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 142 / 176 / 106. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `wood__gian_giao_a` – Giàn giáo Xưởng Tượng dáng a, lần 3 | BỊ CHẶN | — | Bố cục cuối quay về giàn gỗ, nhưng tông 82 / 115 / 140 quá tối và bão hòa. Giữ bản gốc lần 1 để đối chiếu. |
+| 2 | `stone__vom_do_b` – Vòm đổ Thành Chìm dáng b, lần 3 | BỊ CHẶN | — | Tông 101 / 157 / 10 quá sáng. Giữ lần 2 vì chỉ vượt nhẹ ngưỡng trung vị phía tối. |
+| 2 | `stone__loi_hang_xoay_nuoc_mo_ngang` – Lối Hang Xoáy Nước mở ngang, lần 1 | CHƯA ĐẠT | — | Tông 80 / 139 / 43 vượt nhẹ cả trung vị và p90. |
+| 2 | `stone__khoi_chong_b.png` – Xưởng Tượng, khối đá chồng dáng b, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1154 × 1363 px; RGBA 192 × 224. Tông 139 / 177 / 107. Ba khối tách rõ, chân cùng mặt phẳng. |
+| 2 | `accent__goi_y_loi_an_xuong_tuong.png` – Gợi ý lối ẩn Xưởng Tượng, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1312 × 1199 px; RGBA 176 × 176. Tông 162 / 190 / 106 trong dung sai. Mạt đá thành nhóm ba, khe giữa trong suốt. |
+| 2 | `magic__suoi_hoi_hang_xoay_nuoc.png` – Suối hồi Hang Xoáy Nước, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1322 × 1190 px; RGBA 176 × 160. Tông 71 / 125 / 64 trong dung sai. Vũng nước xanh thấp nằm trong bờ đá. |
+| 2 | `stone__nhu_ru_a` – Nhũ rủ Hang Xoáy Nước dáng a, lần 3 | BỊ CHẶN | — | Tông 84 / 130 / 7; đã giảm bão hòa nhưng trung vị vượt 76,07. Giữ lần 3. |
+| 2 | `stone__loi_xuong_tuong_khoa_doc` – Lối Xưởng Tượng khóa dọc, lần 1 | CHƯA ĐẠT | — | Chân khớp bản mở. Tông 144 / 189 / 82, p90 sát ngoài ngưỡng 188,92. |
+| 2 | `stone__loi_thanh_chim_khoa_doc` – Lối Thành Chìm khóa dọc, lần 1 | CHƯA ĐẠT | — | Tông 71 / 111 / 14 đạt, nhưng viền có mảng nền xám đen đặc và không xóa sạch ở các góc. |
+| 2 | `stone__phu_khu_an` – Phủ khu ẩn Hang Xoáy Nước, lần 1 | CHƯA ĐẠT | — | Tông 68 / 123 / 42 đạt. Mảng đá giữa trông như một cửa hang mở, làm dấu kín bị đọc nhầm. |
+| 2 | `stone__loi_xuong_tuong_mo_doc.png` và `stone__loi_xuong_tuong_mo_doc_vom.png`, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 122 / 173 / 79. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__loi_xuong_tuong_khoa_doc.png` và `stone__loi_xuong_tuong_khoa_doc_vom.png`, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 137 / 171 / 78. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__go_da_tron_b` – Gờ đá Hang Xoáy Nước dáng b, lần 1 | CHƯA ĐẠT | — | Tông 77 / 118 / 54, trung vị vượt 76,07. |
+| 2 | `stone__da_uot_b` – Đá ướt Hang Xoáy Nước dáng b, lần 1 | CHƯA ĐẠT | — | Tông 85 / 132 / 42, trung vị vượt. Vỏ sò đọc chưa rõ ở kích thước dùng. |
+| 2 | `stone__nhu_ru_b` – Nhũ rủ Hang Xoáy Nước dáng b, lần 3 | BỊ CHẶN | — | Tông 84 / 137 / 30; bão hòa đã đúng, trung vị vượt. Giữ lần 2 để đối chiếu. |
+| 2 | `stone__bia_hang_xoay_nuoc` – Bia Hang Xoáy Nước, lần 3 | BỊ CHẶN | — | Tông 112 / 140 / 9, đá quá sáng. Giữ nguồn lần 1 vì gần tông hơn. |
+| 2 | `stone__go_da_tron_b` – Gờ đá Hang Xoáy Nước dáng b, lần 2 | CHƯA ĐẠT | — | Tông 71 / 103 / 63; độ sáng đạt, bão hòa vượt 61,95. |
+| 2 | `stone__da_uot_b` – Đá ướt Hang Xoáy Nước dáng b, lần 2 | CHƯA ĐẠT | — | Tông 64 / 94 / 38 đạt. Vỏ sò gần như biến mất khi nhìn ở cỡ chơi. |
+| 2 | `stone__loi_hang_xoay_nuoc_mo_ngang` – Lối Hang Xoáy Nước mở ngang, lần 2 | CHỜ KIỂM CẶP | — | Tông 75 / 127 / 38 và hình đạt; đang so chân với bản khóa. |
+| 2 | `stone__loi_hang_xoay_nuoc_mo_doc` – Lối Hang Xoáy Nước mở dọc, lần 1 | CHƯA ĐẠT | — | Tông 81 / 147 / 44, vượt ngưỡng trung vị và p90. |
+| 2 | `stone__go_da_tron_a.png` – Hang Xoáy Nước, gờ đá trơn dáng a, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1870 × 841 px; RGBA 256 × 124. Tông 75 / 119 / 42 trong dung sai. Ba đoạn ghép ở bước 237 px, đường chân cùng cao độ. |
+| 2 | `stone__loi_thanh_chim_mo_doc.png` và `stone__loi_thanh_chim_mo_doc_vom.png`, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 72 / 112 / 13. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__loi_thanh_chim_khoa_doc.png` và `stone__loi_thanh_chim_khoa_doc_vom.png`, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 84 / 132 / 16. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__loi_hang_xoay_nuoc_mo_doc.png` và `stone__loi_hang_xoay_nuoc_mo_doc_vom.png`, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 76 / 126 / 43. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__loi_hang_xoay_nuoc_khoa_doc.png` và `stone__loi_hang_xoay_nuoc_khoa_doc_vom.png`, lần 1 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 74 / 130 / 37. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__da_uot_a` – Đá ướt Hang Xoáy Nước dáng a, lần 3 | BỊ CHẶN | — | Tông 77 / 123 / 15, trung vị vượt 76,07. Vỏ sò đã thấy rõ; giữ lần 3. |
+| 2 | `stone__phu_khu_an` – Phủ khu ẩn Hang Xoáy Nước, lần 2 | CHƯA ĐẠT | — | Mảng giữa đã kín nhưng tông 81 / 139 / 33, trung vị và p90 vượt. |
+| 2 | `stone__loi_hang_xoay_nuoc_khoa_ngang` – Lối Hang Xoáy Nước khóa ngang, lần 1 | CHƯA ĐẠT | — | Tông 85 / 135 / 28. Khớp chân bản mở nhưng trung vị quá sáng. |
+| 2 | `stone__go_da_tron_b` – Gờ đá Hang Xoáy Nước dáng b, lần 3 | BỊ CHẶN | — | Tông 91 / 129 / 45; trung vị vượt. Giữ lần 2 vì gần tông hơn. |
+| 2 | `stone__da_uot_b.png` – Hang Xoáy Nước, đá ướt bám sò dáng b, lần 3 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1659 × 948 px; RGBA 184 × 112. Tông 65 / 98 / 36. Hai vỏ sò đã đọc được trên vai đá. |
+| 2 | `stone__phu_khu_an.png` – Hang Xoáy Nước, phủ khu ẩn, lần 3 | ĐẠT trên nền khóa riêng | ĐẠT | Gốc 1448 × 1086 px; RGBA 656 × 496. Tông 62 / 92 / 19. Mảng giữa kín và không còn hình cửa hầm. |
+| 2 | `stone__loi_hang_xoay_nuoc_khoa_ngang` – Lối Hang Xoáy Nước khóa ngang, lần 2 | CHƯA ĐẠT | — | Tông 79 / 114 / 28. P90 đã đạt, trung vị vẫn vượt 76,07. |
+| 2 | `stone__loi_hang_xoay_nuoc_mo_ngang.png` và `stone__loi_hang_xoay_nuoc_mo_ngang_vom.png`, lần 2 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 75 / 127 / 38. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 2 | `stone__loi_hang_xoay_nuoc_khoa_ngang.png` và `stone__loi_hang_xoay_nuoc_khoa_ngang_vom.png`, lần 3 | ĐẠT trên nền khóa riêng | ĐẠT | Tông 64 / 95 / 18. Cùng khuôn 376 × 296; cột lớp 2, vòm lớp 3, chân y=288. |
+| 4 | Kền Kền Tro – thanh tẩy, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254, đủ bốn dáng hướng phải. Nền đo quanh RGB 193–195, có chênh sắc; đầu còn giống chim ưng do cổ phủ lông. |
+| 4 | Lư Xích – thanh tẩy, lần 1 | CHỜ KIỂM ALPHA | — | Gốc 1254 × 1254, đủ bốn dáng hướng phải. Nền gốc RGB khoảng 191–194, chưa đúng #C8C8C8; giữ ảnh gốc, kiểm tách trong khe dây xích. |
+| 4 | Cá Chuông Chìm – thanh tẩy, lần 1 | CHỜ KIỂM ALPHA | — | Gốc 1254 × 1254, đủ bốn dáng hướng phải. Nền gốc RGB khoảng 193–195; bản tách thử còn điểm hở trên bụng cá ở nền hồng tím. |
+| 4 | Kền Kền Tro – thanh tẩy, lần 2 | CHỜ KIỂM ALPHA | — | Gốc 1254 × 1254. Dáng cổ kền kền rõ hơn, nền gốc RGB 193–195; kiểm tách sạch lông viền và khe giữa các móng. |
+| 4 | `cinder_vulture_pure_sheet` – thanh tẩy, lần 2 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+| 4 | `chain_censer_pure_sheet` – thanh tẩy, lần 1 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+| 4 | `bell_angler_pure_sheet` – thanh tẩy, lần 1 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+| 4 | Nấm Rình Mồi – thanh tẩy, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Mũ nấm thành vật đội đầu trên một con có lông và mõm, lệch brief thân nấm rình mồi. |
+| 4 | `mushroom_lurker_pure_sheet` – thanh tẩy, lần 2 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+| 4 | `mushroom_lurker_corr_idle_master.png` – MASTER tha hóa, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Mũ đốm và nấm con nhận ra cùng sinh vật. Rễ dài, gập thân và miệng dưới tán làm đổi bóng đen, hướng phải. Ánh chỉ trên khe nấm, không có vòng phép. Đã tách thử và ghép nền #C8C8C8, giữ ảnh gốc. |
+| 4 | Lư Xích – MASTER tha hóa, lần 1 | CHƯA ĐẠT | — | Gốc 1536 × 1024. Thân lư và dây xích nhận dạng rõ, nhưng vuốt khói tím kéo khỏi miệng là hiệu ứng phải do game vẽ. |
+| 4 | `bell_angler_corr_idle_master.png` – MASTER tha hóa, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Cá vẫn có vây lớn và đèn chuông, hàm lệch kéo dài, vây rách và mắt magenta. Hiệu ứng nằm trong các khe; không vòng phép. Viền ngoài đã thử alpha trên nền hồng tím và tối. |
+| 4 | Kền Kền Tro – MASTER tha hóa, lần 1 | CHƯA ĐẠT | — | Gốc 1536 × 1024. Có mảnh đá đen rời giữa hai cánh (sau cắt chiếm khoảng 11 × 26 px); yêu cầu đá mọc từ thân. |
+| 4 | mushroom_lurker_corr_cast_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | `cinder_vulture_corr_idle_master.png` – MASTER tha hóa, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Mỏ móc, cổ trụi, bờm cam và cánh rách đọc được. Mắt magenta và đá gắn vai; phép tô đen kiểm thành một khối chính. Không có mảnh rời hoặc vòng phép. |
+| 4 | Lư Xích – MASTER tha hóa, lần 2 | CHƯA ĐẠT | — | Gốc 1536 × 1024. Đã bỏ khói tím, nhưng đầu chùy và một đoạn dây phía dưới hở khỏi mắt xích gần hàm. Hai khối tách nhau rõ ở alpha. |
+| 4 | mushroom_lurker_corr_idle_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | bell_angler_corr_idle_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | mushroom_lurker_corr_dodge_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | Nấm Rình Mồi – cast, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Rễ phóng phép ở ô 3 cắt qua trục dọc và lọt sang ô 4. Không có vòng phép vẽ sẵn. |
+| 4 | `chain_censer_corr_idle_master.png` – MASTER tha hóa, lần 3 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Hình lư đồng, dây xích và tay cầm còn đúng nhận dạng; miệng mở, đá nhọn mọc lệch. Hai chùy nối vào mắt xích, không có khói, vòng phép hoặc mảnh rời. |
+| 4 | bell_angler_corr_cast_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | mushroom_lurker_corr_ko_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | mushroom_lurker_corr_cast_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | Nấm Rình Mồi – idle, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Ô 3 chưa thấy chớp mắt, ô 3 và 4 dáng gần như giống ô 1. |
+| 4 | Nấm Rình Mồi – dodge, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Rễ khuất ở mép ô 2, một phần lọt sang ô 1; cắt không tách được trọn. |
+| 4 | Cá Chuông Chìm – idle, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Ô 1, 3, 4 cùng dáng gần như nguyên bản; thiếu chớp mắt và pha thở ra. |
+| 4 | bell_angler_corr_guard_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | mushroom_lurker_corr_stun_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | chain_censer_corr_guard_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | bell_angler_corr_attack_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `mushroom_lurker_corr_ko_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thân mất thăng bằng, rễ khuỵu rồi tán hạ và giữ gục. Không hiệu ứng ngoài thân. |
+| 4 | `bell_angler_corr_cast_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 1 co vây rõ, ô 3 vươn hàm về mục tiêu; đầu chuông vẫn nối thân. Tâm thân chuẩn hóa, không vòng phép. |
+| 4 | mushroom_lurker_corr_idle_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | chain_censer_corr_attack_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `mushroom_lurker_corr_cast_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 1 hạ thân, ô 2 giữ thế, ô 3 đưa rễ, ô 4 thu. Lề các ô đủ, ánh ở thân nấm, không vòng phép. |
+| 4 | `mushroom_lurker_corr_stun_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 chao xuống và ô 3 rướn lên khác rõ. Không hình sao, vòng hoặc hiệu ứng rời. |
+| 4 | `chain_censer_corr_guard_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Hạ nắp che hàm ở ô 2, lùi thế ở ô 3 rồi mở. Dây bám thân, giữ chân trên đường neo. |
+| 4 | Cá Chuông Chìm – attack, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Ảnh có đường viền kẻ ô, đầu đuôi ô 2 và 3 sát mép trái, không đủ lề cho cả vây. |
+| 4 | mushroom_lurker_corr_hurt_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | mushroom_lurker_corr_dodge_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `mushroom_lurker_corr_idle_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thân vươn khi hít, ô 3 mí khép dưới tán, ô 4 hạ tán về vòng lặp. Chân chỉnh cùng y=492. |
+| 4 | bell_angler_corr_hurt_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `chain_censer_corr_attack_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thấy rõ chùy kéo về, lao, kéo căng dây chạm và hạ dây. Chùy không rời và không có vệt kỹ năng. |
+| 4 | bell_angler_corr_attack_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | mushroom_lurker_corr_ultimate_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | chain_censer_corr_idle_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | bell_angler_corr_ko_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `mushroom_lurker_corr_hurt_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 giật lùi và nhấc rễ, ô 3 chống rễ trước, ô 4 phục hồi; không huyết hoặc VFX. |
+| 4 | `mushroom_lurker_corr_dodge_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Rễ thu khi hạ thân, ô 2 lệch trái, ô 3 chống lại. Rễ trọn trong ô và không đổi hướng. |
+| 4 | `bell_angler_corr_guard_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Mõm hạ, vây gập che thân, co chịu lực và trở lại. Chuông luôn nối với cuống. |
+| 4 | Cá Chuông Chìm – hurt, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Vây đuôi ở ô 4 bị cắt tại cạnh trái, ô 2 cũng chỉ còn khoảng 4 px lề. |
+| 4 | bell_angler_corr_idle_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | mushroom_lurker_corr_victory_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | bell_angler_corr_hurt_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | bell_angler_corr_stun_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | chain_censer_corr_cast_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | mushroom_lurker_corr_attack_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | `bell_angler_corr_attack_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Đủ bốn nhịp rút thân, lao, mở hàm chạm và ghìm đà. Lề nhỏ nhất 8 px, vây đầy đủ, không đường kẻ ô. |
+| 4 | `bell_angler_corr_idle_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 nâng mang, ô 3 khép mắt, ô 4 thả vây. Tâm thân giữ thăng bằng khi lặp. |
+| 4 | Nấm Rình Mồi – ultimate, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Mũ và rễ ô 3 lấn sang ô 4; thân bị cắt ở đường chia. |
+| 4 | Cá Chuông Chìm – ko, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Ảnh có đường khung giấy trắng bao quanh từng ô, nền không đồng nhất. |
+| 4 | Lư Xích – idle, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Ô 3 chưa đóng mí, ô 4 chưa hạ nắp và thả dây rõ khi so với ô đầu. |
+| 4 | bell_angler_corr_ultimate_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | chain_censer_corr_stun_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `mushroom_lurker_corr_victory_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Có hạ thân, chân rời ở ô 2 và 3, đáp ở ô 4. Mũ trọn, đủ góc mặt và chân rễ. |
+| 4 | `bell_angler_corr_stun_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Tâm thân ổn định, nghiêng tới và nghiêng lùi nhìn rõ; không sao hoặc hiệu ứng ngoài thân. |
+| 4 | bell_angler_corr_ko_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `chain_censer_corr_cast_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 1 hạ nắp và ghìm xích, ô 2 nhấc nắp, ô 3 vươn xích, ô 4 thu lại. Không vẽ vòng, tia, khói. |
+| 4 | Nấm Rình Mồi – attack, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Rễ lấn qua trục dọc ở cả hai hàng; không đủ bốn khung nguyên vẹn. |
+| 4 | mushroom_lurker_corr_guard_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | mushroom_lurker_corr_attack_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `bell_angler_corr_hurt_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Vây giữ đủ, ô 2 giật lùi và há hàm. Đã bỏ viền nền ngoài 4 px ở bước tách alpha; không chạm hình cá. Gốc được giữ nguyên. |
+| 4 | chain_censer_corr_hurt_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | bell_angler_corr_dodge_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | mushroom_lurker_corr_sacrifice_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | mushroom_lurker_corr_ultimate_sheet-lan-2.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `mushroom_lurker_corr_guard_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Mũ hạ che miệng ở ô 2, thân nghiêng chịu lực ở ô 3, ô 4 trở về. Không hiệu ứng vẽ sẵn. |
+| 4 | `bell_angler_corr_ko_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Từ mất thăng bằng, hạ vây tới áp bụng, ô 4 khép mắt. Nền giấy kẻ đã biến mất trong lần vẽ này. |
+| 4 | `bell_angler_corr_ultimate_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Tư thế từ co thấp tới vươn mình và bung hàm lớn; không vòng phép. Bỏ 4 px viền nền khi tách alpha; thân cá không bị cắt. |
+| 4 | `chain_censer_corr_stun_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 thấp nghiêng tới, ô 3 nâng nắp và nghiêng lùi, ô 4 ổn định. Bỏ 4 px viền nền khi tách alpha. |
+| 4 | mushroom_lurker_corr_sleep-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc, tiếp tục kiểm nhịp, alpha, chân và cỡ. |
+| 4 | chain_censer_corr_ultimate_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | bell_angler_corr_victory_sheet-lan-1.png | CHỜ TỰ CHẤM | — | Đã lưu PNG gốc để kiểm từng khung, hình cắt và nhịp. |
+| 4 | `mushroom_lurker_corr_attack_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Rễ thu, thân lao rồi rễ trước vươn cách nền rõ ở ô chạm, ô 4 ghìm. Các rễ nằm trọn trong ô. |
+| 4 | `mushroom_lurker_corr_sacrifice_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thân hạ, rễ co rồi vươn một rễ cao hơn để trao lực; tiếp theo yếu và chùng. Không vẽ lực phát ra. |
+| 4 | `mushroom_lurker_corr_sleep.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024; 1 PNG RGBA 512 × 512. Bốn nhánh rễ thu quanh thân, mũ sụp xuống, mắt/mặt giấu trong tư thế ngủ. |
+| 4 | `mushroom_lurker_corr_ultimate_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Mở bằng dáng nén sâu hơn cast, vươn thân và bung rễ dài, rồi trở lại. Không có vòng phép. |
+| 4 | `bell_angler_corr_dodge_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Co thân, lùi sang trái với đuôi duỗi, ghìm vây và ổn định. Bỏ viền nền khi tách, giữ độ dịch ngang. |
+| 4 | `bell_angler_corr_victory_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Co thấp, bật lên, đạt đỉnh và hạ vây đáp. Bỏ 4 px viền nền ngoài khi tách ở mỗi ô. |
+| 4 | `chain_censer_corr_hurt_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thấy nắp sụp khi chạm đòn, thân giật lùi, chân đỡ rồi trở lại. Tất cả mắt xích còn đúng liên kết. |
+| 4 | Lư Xích – ultimate, lần 1 | CHƯA ĐẠT | — | Gốc 1254 × 1254. Đầu chùy ở ô 3 chạm mép phải và bị cụt. Ảnh vẽ lại chưa tạo do hạn mức. |
+| 4 | Nấm Rình Mồi – ngoài trận `prowl` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Kền Kền Tro – idle, attack, guard, cast, hurt, stun, dodge, ultimate, ko, sacrifice, victory | BỊ CHẶN DO HẠN MỨC | — | Chưa có PNG nguồn cho các hành động này, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Kền Kền Tro – ngoài trận `prowl, sleep` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Cá Chuông Chìm – sacrifice | BỊ CHẶN DO HẠN MỨC | — | Chưa có PNG nguồn cho các hành động này, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Cá Chuông Chìm – ngoài trận `prowl, sleep` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Lư Xích – dodge, ko, sacrifice, victory | BỊ CHẶN DO HẠN MỨC | — | Chưa có PNG nguồn cho các hành động này, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Lư Xích – ngoài trận `prowl, sleep` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Lư Xích – idle lần 2 và ultimate lần 2 | BỊ CHẶN DO HẠN MỨC | — | Idle lần 1 thiếu nhịp chớp mắt. Ultimate lần 1 cụt đầu chùy ở ô 3. Lần 2 chưa có PNG ở cả hai hành động. |
+| 4 | Bổ sung chuyển động cho 34 quái đã có 8 tư thế | CHƯA TẠO | — | Lượt dừng ở bốn con khu cũ đầu tiên do ImageGen HTTP 429. |
+| 5 | Đảo Mai Rùa, Đỉnh Giông Trôi, Thung Lũng Không Ngủ, Thành Đèn Tắt và nền trận E | CHƯA TẠO | — | Chưa đến giai đoạn này trước khi hết hạn mức. |
+| 6 | Khoảng Lặng, The Hollow, nền trận F, các chimera, cận vệ và trùm cuối | CHƯA TẠO | — | Chưa đến giai đoạn này trước khi hết hạn mức. |
+
+## Điểm tiếp tục
+
+ImageGen báo hết hạn mức HTTP 429, thời điểm đặt lại do công cụ trả về là 21:37:45 ngày 06/12/2026 giờ Việt Nam. Các ảnh gốc đã sinh trước khi công cụ khóa đều đã kiểm. Tiếp tục phần giai đoạn 4 theo [tình trạng từng con](ket-qua/tien-do-bo-tran.json) và các dòng thiếu bên trên. Giữ toàn bộ ảnh ĐẠT. Dáng map giai đoạn 3 chỉ hoàn tất kiểm khi có nền đúng khu trong bảng gói.
+
+## Lượt theo sơ đồ ngày 08/12/2026
+
+| Giai đoạn | Ảnh | Trạng thái | Điểm tự chấm | Ghi chú |
+|---|---|---|---|---|
+| 1 | Thác Rêu – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Khẩu tây 5,36, đông 5,20, nam 4,96 ô. Suối đã chạm nam nhưng ăn sang cột 41 (khoảng 38,80–41,68), mép phải gãy khi ghép Rừng Sâu. Nhánh tây nam tại hàng 29 ước 3,52 ô, dưới 4. Có lưới, 6 lát cắt mỗi lối và ảnh ghép mép trong thư mục kiểm. |
+| 1 | Thác Rêu – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Khẩu tây 5,12, đông 5,20, nam 4,96 ô. Suối nam khoảng 38,56–40,72, đã liền qua mép rõ hơn. Lộ đất trống ngoài sơ đồ gần mép nam và nhánh tây nam tại hàng 28–29 chỉ khoảng 3,52 ô. |
+| 1 | Thác Rêu – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1683 × 935 px. Khẩu tây 5,76, đông 5,28, nam 4,96 ô. Suối tới mép nhưng tại cột 39,04–41,44 (nhô sang cột 41), lệch bờ trái với Rừng Sâu. Nhánh tây nam tại hàng 29 khoảng 3,36 ô. Giữ lần 2 làm đối chiếu vì mép suối gần khớp nhất. |
+| 1 | Bìa Rừng – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Khẩu bắc 5,55 ô, đông 5,12 ô. Nền biến phần lớn vùng chặn đông nam thành bãi đất có vẻ đi được; đường đông vàng và dày vân hơn Rừng Sâu tại đường ghép. |
+| 1 | Bìa Rừng – sơ đồ 08/12, lần mới 2 | ĐẠT | ĐẠT | Gốc 1672 × 941 px, cắt 1 px chiều cao, xuất 4096 × 2304. Khẩu bắc 5,83 ô, đông 4,62 ô. Khớp lối đông Rừng Sâu qua ảnh ghép; còn chênh nhẹ hạt đất. Có lưới, lát cắt, ảnh đội và ảnh cận cảnh. |
+| 1 | Lõi Rừng – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Khẩu bắc 5,76, đông 4,91 ô; khẩu tây mở rộng 9,76 ô (hàng 5,01–14,77), tạo đất sát mép ngoài lối đã khóa. Nhánh tây nam hàng 18 chỉ 2,51 ô. |
+| 1 | Lõi Rừng – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Lối bắc 5,17, đông 4,64, tây 5,07 ô. Mép tây đã nối đúng hướng Rừng Sâu. Cổ nhánh tây nam hàng 18 chỉ 2,35 ô, chưa đủ 4. |
+| 1 | Lõi Rừng – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1672 × 941 px. Lối bắc 5,07, đông 5,17, tây 5,01 ô. Cổ nhánh tây nam hàng 18 chỉ 2,93 ô; từ sơ đồ gốc, tại hàng 18,5 cổ khoảng 0,78 ô. Kiểm ghép tây Rừng Sâu đã làm. Giữ lần 3 để đối chiếu. |
+| 1 | Thung Nấm – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Lối đông 5,48 ô, nam 8,04 ô. Lối nam lấn tới cột 45,01 trong khi đất bên Bìa Rừng tới 42,10. Nước nam 18,84–24,04, có đường ghép nước gần khớp. |
+| 1 | Thung Nấm – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Lối đông 5,55 ô, nam 5,83 ô. Lối nam giao Bìa Rừng khoảng 4,98 ô, nước gần liền. Đầu đường bên đông chỗ đặt cầu tại cột 27 chỉ 3,13 ô và nhọn, chưa đủ mặt bằng. |
+| 1 | Thung Nấm – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1672 × 941 px. Miệng đông 5,19, nam 8,18 ô. Đầu cầu rộng hơn, nhưng lối nam lại lấn đến cột 44,66 (Bìa Rừng kết thúc ở 42,10), nước nam 18,77–23,75. Giữ nguồn lần 2 để đối chiếu mép. |
+| 1 | Đầm Sương – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Lối tây 5,24, đông 5,33 ô. Nước sát đông 36,09–40,00 đúng gần sơ đồ. Mảng chặn ngay đông bắc hồ tây (quanh cột 24–33 hàng 10–15) bị đọc thành bãi bùn mới. |
+| 1 | Đầm Sương – sơ đồ 08/12, lần mới 2 | ĐẠT | ĐẠT | Gốc 1672 × 941 px, cắt còn 1672 × 940, xuất 5120 × 2880. Lối tây 5,33, đông 5,96 ô; nước đông 36,36–40,00. Mảng chặn cạnh hồ tây đã rõ. Chờ ghép với map hàng xóm khi có ảnh đạt. |
+| 1 | Chân Núi – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Lối tây 5,12, đông 5,12, nam 5,62 ô. Hai nhánh dung nham nam đúng vị trí gần sơ đồ. Có đá rời lớn trên lối vùng cột 16–18, hàng 23–24 và gờ đá làm mặt đất tây bắc nhìn bị chia tầng ngoài sơ đồ. |
+| 1 | Chân Núi – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Lối tây 5,62, đông 5,48, nam 5,12 ô. Mặt lối sạch đá rời; cổ đường phía bắc vũng dung nham ở cột 23 khoảng 2,13 ô, chưa đủ 4,5. |
+| 1 | Chân Núi – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1672 × 941 px. Lối tây 5,05, đông 4,84, nam 5,48 ô. Lát cắt chính ngay phía bắc vũng dung nham cột 23 đạt khoảng 2,70 ô, còn dưới 4,5. Sơ đồ tại cùng cột có khoảng 2,03 ô trước dung sai. Có ảnh ghép bắc với Đầm Sương. |
+| 1 | Đèo Gió – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Lối bắc 4,80, tây 5,12, nam 4,88 ô. Lối đông mở từ hàng 26,48, rộng 8,56 ô; sai dải 29,66–35,09. Ảnh còn tô hai dải đất bắc qua dung nham ở vị trí cầu rời. |
+| 1 | Đèo Gió – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Lối bắc 5,20, tây 5,28, đông 5,68, nam 5,04 ô. Dung nham giữa giữ liền, nhưng các đoạn dốc cam ở vách cao nguyên phía tây bị vẽ thành dung nham chặn đường. |
+| 1 | Đèo Gió – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1683 × 935 px. Dốc đã thành bậc đá và kênh dung nham liền. Bốn lối mép đủ ≥4,5 ô; nhánh đông bắc tại cột 58 còn rộng khoảng 2,91 ô đo trên gốc ở vùng cổ. Giữ lần 3 đối chiếu. |
+| 1 | Bãi Vỏ Sò – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Lối tây 5,20, đông 5,60, nam 4,96 ô. Lối đông kéo tới hàng 19,20, khó khớp Rạn San Hô trong dung sai. Bờ nước có dải bọt dày, gãy ở mép Đầm Sương. |
+| 1 | Bãi Vỏ Sò – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Lối tây 5,28, đông 4,96, nam 4,56 ô. Cổ lối nam tại hàng 37 chỉ 4,24 ô. Mép đông vẫn kéo đất tới hàng 18,72; nước tây liền hơn, sạn màu vàng đất còn lộ tại mép Đầm Sương. |
+| 1 | Bãi Vỏ Sò – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1683 × 935 px. Lối tây 4,96, đông 5,52, nam 4,88 ô. Cổng đông tới hàng 19,28. Mảng đá chặn phía đông ở cột 43–68, hàng 15–23 bị vẽ thành vũng nước lớn; còn vệt lệch màu ở mép Đầm Sương. Giữ nguồn lần 2 để đối chiếu. |
+| 1 | Đỉnh Dung Nham – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Miệng tây chung 10,19 ô, nam 5,92 ô. Tranh nối đất tây bắc ra mép bắc và thêm bãi đất sát bắc giữa map. Lối nam bắt đầu cột 38,88, lệch hơn 1 ô. Nhánh vòng hồ bắc có lát khoảng 3,09 ô. |
+| 1 | Đỉnh Dung Nham – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1672 × 941 px. Mép bắc đã kín. Lối nam rộng 6,56 ô do bờ trái chạm từ cột 38,45 thay vì 40,12. Hồ dung nham phình về nam, lát cắt đường vòng tại cột 25 khoảng 2,40 ô. |
+| 1 | Đỉnh Dung Nham – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1672 × 941 px. Tây chung 10,51 ô, lối nam rộng 6,24 nhưng bắt đầu cột 38,83, lệch 1,29 ô. Tại cột 25, dung nham lấn làm dải vòng nam chỉ 2,56 ô. Giữ nguồn lần 3 để đối chiếu. |
+| 1 | Rạn San Hô – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Lối tây 3,04 ô, nam 2,88 ô; lối đông đủ 5,28 ô. Đầu cát quá hẹp, mặt biển có vệt sáng lớn góc tây bắc. |
+| 1 | Rạn San Hô – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Gốc 1683 × 935 px. Vẽ thêm viền đá liền dọc mép tây, đông và nam trên vùng ký hiệu biển. Lối tây hóa 6,16 ô và đông 8,96 ô; phép đo nam dính viền giả. |
+| 1 | Rạn San Hô – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Gốc 1683 × 935 px. Đã bỏ viền giả; lối tây 2,80 ô, lối nam 3,92 ô, đông 4,96 ô. Giữ lần 3 để đối chiếu, cả hai lối vẫn dưới 4,5 ô. |
+| 1 | Vịnh Đắm Tàu – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Lối bắc tây 4,55, bắc đông 5,05, đông 5,55 ô. Ở hàng 1, bờ tây của lối bắc đông lấn gần 2 ô. Cổ trước hầm tây nam tại hàng 29 mất khoảng 2 ô bên phải so với sơ đồ. |
+| 1 | Vịnh Đắm Tàu – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Lối bắc tây 4,76, bắc đông 4,91, đông 5,12 ô; cổ trước hầm đã rộng 5,62 ô. Vệt nước nằm sát mép tây từ khoảng hàng 5,4 xuống nam thay cho bãi đá chặn. |
+| 1 | Vịnh Đắm Tàu – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Lối bắc tây 4,55, bắc đông 4,62, đông 5,33 ô. Mép tây đã trả về bãi đá. Tại hàng 29, gờ miệng hầm ăn tới cột 14,01 thay vì 15,93, làm nền trước hầm hẹp hơn sơ đồ khoảng 1,92 ô về bên phải. Giữ nguồn lần 3 để đối chiếu. |
+| 1 | Cổng Tàn Tích – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Miệng bắc tây 5,05, bắc đông 5,83, đông chung 10,88 ô. Bờ đá làm mất hơn 7 ô đất nối ngang ở hàng 2 gần lối bắc tây, tách tuyến đi bên dưới cửa bắc đông ở hàng 5. |
+| 1 | Cổng Tàn Tích – sơ đồ 08/12, lần mới 2 | ĐẠT | `ket-qua/map/map_ruins_gate/chon/nen-4096.png` | Gốc 1672 × 941, cắt 1672 × 940, xuất 4096 × 2304 px. Miệng bắc tây 5,05, bắc đông 5,97, đông chung 10,52 ô. Giữ địa hình phẳng ở các nhánh vừa mở và vùng đặt vật. Kiểm đội nổi rõ. Đèo Gió và Đỉnh Dung Nham chưa có nền đạt để kiểm ghép. |
+| 1 | Hành Lang Rune – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Các miệng tây, đông, bắc, nam tây, nam đông lần lượt 5,12 / 5,05 / 5,12 / 4,84 / 4,98 ô. Bóng hõm hầm cắt lối bắc ở hàng 1 còn 2,92 ô. Hành lang chính tại cột 16 chỉ 3,63 ô. |
+| 1 | Hành Lang Rune – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Miệng bắc 5,33 ô, nền sau hầm đã liền. Hành lang chính tại cột 16 chỉ 4,05 ô và nhánh tây nam tại hàng 26 còn 3,84 ô. Mép tây đủ 4,62 ô trên tranh, phần trùng đất với Cổng Tàn Tích đã được kiểm ghép. |
+| 1 | Hành Lang Rune – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Cả năm miệng từ 4,84 đến 5,62 ô. Cổ hành lang chính cột 16 chỉ 3,70 ô. Nhánh tây nam tại hàng 26 còn 3,27 ô. Giữ nguồn lần 2 có đường trong map rộng hơn. Mép chung đã chồng kiểm. Sơ đồ Cổng Tàn Tích mở thêm hàng 17,09–22,06 dẫn Hầm Mộ Rune, còn sơ đồ tây Hành Lang Rune chặn đoạn đó. |
+| 1 | Điện Phong Ấn – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Lối tây 4,69, đông 5,17, nam 5,01 ô. Mức trùng đất lối tây với mép đông Hành Lang Rune chỉ khoảng 4,02 ô do lệch gần 1 ô về bắc. Dải vòng phía đông tại hàng 15 còn 3,73 ô. |
+| 1 | Điện Phong Ấn – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Mép tây chỉ 4,00 ô, đông 5,23, nam 5,44 ô. Lần này xuất hiện dải đá lát rộng ngang chân nam bệ cao quanh hàng 17–19, nơi sơ đồ yêu cầu đá chặn. |
+| 1 | Điện Phong Ấn – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Đã bỏ lối giả dưới bệ. Miệng tây 4,43 ô, đông 4,69, nam 4,96 ô. Miệng tây chưa đủ 4,5 ô và chỗ trùng với Hành Lang Rune khoảng 4,02 ô. Hành lang vòng đông hàng 15 chỉ 3,63 ô. Giữ nguồn lần 1 để đối chiếu. |
+| 1 | Mỏ Quặng Bỏ Hoang – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Miệng tây 4,62, đông 4,91, nam 4,69 ô. Lát đường hầm tây cách mép 1 ô còn 4,12 ô. Vẽ thêm nền nâu đi được ở cột 7–23, hàng 1–8 trong khối đá chặn tây bắc. Dung nham chạy liền dưới hai chỗ cầu. |
+| 1 | Mỏ Quặng Bỏ Hoang – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Miệng tây 4,55, đông 5,40, nam 4,91 ô. Đã bỏ bãi đất giả lớn tây bắc nhưng còn bãi nâu ở hàng 1–4, cột 26–36, trên vùng chặn. Hai bờ dung nham gần sơ đồ hơn. |
+| 1 | Mỏ Quặng Bỏ Hoang – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Miệng tây 4,76, đông 5,33, nam 5,33 ô. Hai vị trí đặt cầu lại có băng đá ngang cắt đứt dung nham. Xuất hiện thêm bãi nâu nối lên vùng đá tây bắc. Giữ nguồn lần 2 có lòng dung nham liền. |
+| 1 | Đường Hầm Cổ – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Miệng tây 5,20, đông 5,36, bắc 5,04 ô, sáu lát sát mỗi mép đều qua 4,5 ô. Phía tây nam có thêm bãi nâu rộng quanh cột 4–22, hàng 26–35, nối vào ngách hẹp trên sơ đồ. |
+| 1 | Đường Hầm Cổ – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Miệng tây 5,12, đông 5,12, bắc 5,20 ô. Đã bỏ bãi nâu giả tây nam. Cổ nhánh tây nam tại hàng 21 còn 2,56 ô. Mép đông bắt đầu ở hàng 22,08, sớm 0,92 ô, và tuyến kề mép cũng nhích về bắc. |
+| 1 | Đường Hầm Cổ – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Miệng tây 5,36, đông 5,20, bắc 5,20 ô. Bắc và đông trở về gần đúng tọa độ. Hai hố dung nham tách riêng. Nhánh tây nam tại hàng 21 và 22 chỉ 2,24 và 2,48 ô. Giữ nguồn lần 3 để đối chiếu. |
+| 1 | Hầm Mộ Rune – sơ đồ 08/12, lần mới 1 | CHƯA ĐẠT | — | Miệng tây 4,80, đông 5,20, bắc 4,88 ô. Nhánh xuống tây nam tại hàng 27 và nhánh giữa tại hàng 26 còn 3,68 ô. Có bãi nâu nhìn đi được dưới sân tây và ở đông bắc, trong vùng sơ đồ chặn. |
+| 1 | Hầm Mộ Rune – sơ đồ 08/12, lần mới 2 | CHƯA ĐẠT | — | Miệng tây 4,56, đông 5,12, bắc 5,04 ô. Đã bỏ hai bãi đất giả. Cổ nhánh tây nam tại hàng 27 rộng 3,36 ô và nhánh giữa tại hàng 26 rộng 3,60 ô. |
+| 1 | Hầm Mộ Rune – sơ đồ 08/12, lần mới 3 | BỊ CHẶN | — | Miệng tây 4,72, đông 4,88, bắc 4,80 ô. Cổ nhánh tây nam tại hàng 27 còn 3,12 ô, nhánh giữa tại hàng 28 còn 2,64 ô. Giữ lần 2 có các nhánh rộng hơn. |
+
+## Cảnh quan tiếp tục với nền đạt của lượt 08/12/2026
+
+| Giai đoạn | Ảnh / lượt | Tự chấm | File xuất | Ghi chú |
+|---|---|---|---|---|
+| 2 | Thân cây lớn C – lần 1 | CHƯA ĐẠT | — | PNG RGBA 1109 × 1418. Dáng thân nghiêng đọc rõ, tông sáng hơn nền Bìa Rừng. Trung vị 93 so với trần 69,6 của nhóm bark, vượt 33,6%. |
+| 2 | Cầu gỗ ngắn Bìa Rừng – lần 1 | CHƯA ĐẠT | — | PNG RGBA 1774 × 887. Mặt cầu hiện rộng nhìn thấy 3,85 ô trong khung đích 4,5 × 2 ô. Trung vị 115 vượt 20,2% so với trần 95,7. |
+| 2 | Thân cây lớn C – lần 2 | CHƯA ĐẠT | — | Mảng gỗ tối hơn, nền alpha sạch. Trung vị 76 vẫn vượt 9,2% so với trần 69,6, quá mức cho phép 5%. |
+| 2 | Phủ khu ẩn Bìa Rừng – lần 1 | ĐẠT | `ket-qua/canh-quan/rung/foliage__phu_f1_a.png` | RGBA 816 × 656. Tông lá đo 68 / 97 / 45. Kiểm alpha trên đỏ và tối, ghép cảnh mở và đóng đúng vị trí trên nền Bìa Rừng. |
+| 2 | Cầu gỗ ngắn Bìa Rừng – lần 2 | ĐẠT | `ket-qua/canh-quan/rung/wood__cau_ngan.png` | RGBA 376 × 176. Bề rộng nhìn thấy 4,49 ô. Tông 99 / 112 / 89, trung vị vượt 3,4% trong dung sai 5%. Mặt cầu đặt thử trên đoạn nước Bìa Rừng, alpha sạch. |
+| 2 | Thân cây lớn C – lần 3 | ĐẠT | `ket-qua/canh-quan/rung/bark__cay_lon_c_than.png` | RGBA 288 × 364. Tông 60 / 81 / 66 trong giới hạn. Đã kiểm khoảng trống giữa rễ, và đội đứng trước/sau thân. Tán ghép ở ảnh riêng. |
+| 2 | Cói Đầm Sương dáng C – lần 1 | CHƯA ĐẠT | — | PNG RGBA 1402 × 1122. Tông lá 115 / 153 / 90, trung vị vượt 47,6% so với trần 77,9. |
+| 2 | Tán cây lớn C – lần 1 | ĐẠT | `ket-qua/canh-quan/rung/foliage__cay_lon_c_tan.png` | RGBA 480 × 304. Tông 75 / 113 / 43. Kiểm ghép tán phủ cả hai chạc, thân nghiêng đọc rõ. Điểm neo tán lệch [−7, −272] px so với chân thân, có ảnh ghép và cảnh trước/sau. |
+| 2 | Cói Đầm Sương dáng A – lần 1 | CHƯA ĐẠT | — | RGBA 1355 × 1161. Tông 95 / 123 / 92. Trung vị vượt 22% trần 77,9 của nền Đầm Sương. |
+| 2 | Cói Đầm Sương dáng B – lần 1 | CHƯA ĐẠT | — | RGBA 1377 × 1142. Tông 102 / 150 / 90. Trung vị vượt 30,9%, vùng sáng P90 vượt 23% so với chuẩn nền Đầm Sương. |
+| 2 | Phủ khu ẩn Đầm Sương – lần 1 | ĐẠT | `ket-qua/canh-quan/rung/foliage__phu_n3_a.png` | RGBA 656 × 576. Tông 73 / 111 / 45. Bản ghép dùng khu ẩn cột 28, hàng 8, có cảnh đóng/mở và kiểm alpha. |
+| 2 | Cói Đầm Sương dáng A – lần 2 | ĐẠT | `ket-qua/canh-quan/rung/foliage__co_dam_a.png` | RGBA 136 × 112. Tông 75 / 104 / 70, lá và bông cói đọc được ở cỡ chơi. Kiểm alpha, đặt thử trên bờ Đầm Sương. |
+| 2 | Cây ngập Đầm Sương dáng B – lần 1 | CHƯA ĐẠT | — | RGBA 1064 × 1478. Dáng rễ chống cân đối, tông 79 / 112 / 57. Trung vị vượt 20,4% trần 65,6. |
+| 2 | Cói Đầm Sương dáng B – lần 2 | CHƯA ĐẠT | — | Tông 93 / 127 / 77. Trung vị vẫn vượt 19,4% trần. Hai bông trên đầu còn sáng mạnh. |
+| 2 | Chòi đổ nát Đầm Sương – lần 1 | ĐẠT | `ket-qua/canh-quan/rung/wood__vat_moc_n3.png` | RGBA 360 × 352. Tông 93 / 129 / 72. Trung vị và P90 vượt trần lần lượt 3,1% và 3,7%, trong dung sai. Đã kiểm các khe gỗ và ghép đội trước/sau trên nền map. |
+| 2 | Thân sồi cổ thụ Bìa Rừng – lần 1 | CHƯA ĐẠT | — | RGBA 1240 × 1269. Tông 84 / 117 / 73. Trung vị vượt 20,7% trần 69,6. |
+| 2 | Cói Đầm Sương dáng C – lần 2 | CHƯA ĐẠT | — | Tông đã đạt 75 / 101 / 79. Tán bẹt, phần có lá chỉ cao 55 px ở khung nội dung 120 × 96 px, chưa đúng dáng cói cao. |
+| 2 | Cây ngập Đầm Sương dáng A – lần 1 | CHƯA ĐẠT | — | RGBA 971 × 1619. Tông 97 / 138 / 72. Trung vị vượt 47,9% trần 65,6. |
+| 2 | Cây ngập Đầm Sương dáng B – lần 2 | CHƯA ĐẠT | — | Tông 76 / 107 / 68. Trung vị giảm nhưng còn vượt 15,9% trần 65,6. |
+| 2 | Cói Đầm Sương dáng C – lần 3 | BỊ CHẶN | — | Dáng đã đủ tỷ lệ 1,5 × 1,2 ô. Tông 82 / 115 / 91, trung vị vượt 5,26% trần 77,9. Giữ lần 3 làm đối chiếu, lần 2 tối hơn nhưng quá thấp. |
+| 2 | Cói Đầm Sương dáng B – lần 3 | ĐẠT | `ket-qua/canh-quan/rung/foliage__co_dam_b.png` | RGBA 136 × 112. Tông 75 / 107 / 83. Bông cói tối hơn, thấy hai ngọn riêng. Kiểm alpha và ghép bờ Đầm Sương. |
+| 2 | Thân sồi cổ thụ Bìa Rừng – lần 2 | ĐẠT | `ket-qua/canh-quan/rung/bark__vat_moc_f1.png` | RGBA 400 × 408. Tông 69 / 95 / 66 trong giới hạn. Đã kiểm khe rễ, vân gỗ và điểm chân trên bệ Bìa Rừng. |
+| 2 | Cây ngập Đầm Sương dáng A – lần 2 | CHƯA ĐẠT | — | Tông 69 / 91 / 59. Trung vị vượt 5,18% trần 65,6, ngoài dung sai 5%. |
+| 2 | Cây ngập Đầm Sương dáng B – lần 3 | ĐẠT | `ket-qua/canh-quan/rung/bark__cay_ngap_b.png` | RGBA 304 × 416. Tông 67 / 91 / 52, trung vị vượt 2,1% trong dung sai. Khe rễ alpha sạch và thân đọc được cạnh nền nước. |
+| 2 | Tán sồi cổ thụ Bìa Rừng – lần 1 | ĐẠT | `ket-qua/canh-quan/rung/foliage__vat_moc_f1_tan.png` | RGBA 576 × 360. Tông 70 / 101 / 44. Kiểm alpha và ghép bệ Bìa Rừng. Neo tán lệch [−7, −295] px so với chân thân. |
+| 2 | Cây ngập Đầm Sương dáng A – lần 3 | ĐẠT | `ket-qua/canh-quan/rung/bark__cay_ngap_a.png` | RGBA 256 × 416. Tông 62 / 88 / 69 trong giới hạn. Có ảnh kiểm khe rễ và ghép mép đảo nhỏ. |
+| 2 | Cảnh quan Rừng · phần cần nền riêng – lần 0 | BỊ CHẶN | — | Lõi Rừng thiếu nền cho cây chết, rễ trồi, cây khô mốc và phủ khu ẩn. Thung Nấm thiếu nền cho nấm thấp/cao, nấm mốc và phủ. Thác Rêu thiếu nền cho đá rêu, bậc thác, gốc cây mốc và phủ. Không dùng ảnh trượt tự chấm làm chuẩn tông. |
+| 2 | Cảnh quan Núi Đá Vọng – lần 0 | BỊ CHẶN | — | Chân Núi và các nền chỉ định của NUI.md đều trượt tự chấm. Chưa có nền đúng khu để đo tông. |
+| 2 | Cột sa thạch nguyên dáng A – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__cot_dung_a.png` | RGBA 152 × 392. Tông 122 / 158 / 57. Kiểm mép alpha và lớp che đội ở Cổng Tàn Tích. |
+| 2 | Cột sa thạch nguyên dáng B – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__cot_dung_b.png` | RGBA 168 × 360. Tông 119 / 157 / 55. Chân và đai góc khác dáng A. Kiểm mép alpha và ghép cảnh đội. |
+| 2 | Mái phủ khu ẩn Cổng Tàn Tích – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__phu_r1_a.png` | RGBA 736 × 576. Tông 107 / 145 / 62. Mái che kín ở cảnh đóng, có bản mở kiểm lớp phủ. Đã kiểm mép ngói trên nền đỏ và tối. |
+| 2 | Cột gãy dáng C – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__cot_gay_c.png` | RGBA 108 × 232. Tông 121 / 160 / 58. Cột cụt dáng đứng thon, chân vừa mặt đá. Kiểm mép và đặt thử ở Cổng Tàn Tích. |
+| 2 | Tượng cổ Cổng Tàn Tích – lần 1 | CHƯA ĐẠT | — | Tông 115 / 159 / 60 đạt. Nét chạm mờ, mũ lớn và thân đọc như khối đá tự nhiên, chưa nhận ra rõ vật mốc tượng cổ khi thu nhỏ. |
+| 2 | Cột gãy dáng A – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__cot_gay_a.png` | RGBA 176 × 192. Tông 118 / 152 / 58. Thân thấp với đế liền và mặt gãy xiên. Kiểm alpha và ghép cảnh đội. |
+| 2 | Cột gãy dáng B – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__cot_gay_b.png` | RGBA 216 × 140. Tông 119 / 160 / 51. Đoạn thân nằm nghiêng, có mặt gãy và rãnh. Kiểm alpha và ghép cảnh đội. |
+| 2 | Bệ thờ thấp Tàn Tích – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__be_tho.png` | RGBA 176 × 136. Tông 125 / 155 / 58. Bệ thấp với mặt trống. Kiểm alpha, đặt cạnh đội ở Cổng Tàn Tích. |
+| 2 | Tường ghép ngang đoạn A – lần 1 | CHƯA ĐẠT | — | Tông 117 / 151 / 51. Chiều rộng đạt 4 ô nhưng khối tường chỉ cao 142 px, khoảng 1,78 ô trong khung 3 ô. Hai mép ghép thẳng. |
+| 2 | Tượng cổ Cổng Tàn Tích – lần 2 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__vat_moc_r1.png` | RGBA 272 × 440. Tông 121 / 160 / 60. Mặt chạm rõ, vai phải vỡ và bệ chiếm 3 × 3 ô. Kiểm alpha, đặt thử tại dấu mốc cột 34, hàng 6. |
+| 2 | Tường chạy dọc dáng B – lần 1 | CHƯA ĐẠT | — | Tông 115 / 143 / 57 đạt. Khối đọc như cột đứng vì chỉ thấy một mặt đỉnh nhỏ ở đầu, chưa thấy rãnh mặt tường chạy dọc đất. |
+| 2 | Tường ghép ngang đoạn A – lần 2 | CHƯA ĐẠT | — | Tông 120 / 149 / 58. Hai đầu và chân phẳng. Chiều cao phần đá 204 px, khoảng 2,55 ô trong khung 3 ô. |
+| 2 | Tường chạy dọc dáng A – lần 1 | CHƯA ĐẠT | — | Tông 120 / 147 / 50 đạt. Khối đá xếp chồng đọc như cột cao, thiếu mặt trên kéo dài theo trục dọc đất. |
+| 2 | Tượng nhỏ canh đền dáng A – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_nho_a.png` | RGBA 136 × 176. Tông 123 / 163 / 64. Tượng chim có mỏ cụp và cánh gập chạm khối. Mép trong suốt và tông đặt thử đạt. |
+| 2 | Đèn rune dáng A – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/magic__den_rune_a.png` | RGBA 112 × 176. Tông 116 / 153 / 63. Ánh vàng vừa đủ đọc trong hốc nhỏ. Kiểm alpha và ghép nền. |
+| 2 | Đèn rune dáng B – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/magic__den_rune_b.png` | RGBA 124 × 176. Tông 118 / 155 / 59. Thân bầu và chóp cụt, sáng dịu trong rãnh. Kiểm alpha và ghép nền. |
+| 2 | Đá lát vỡ dáng A – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__da_lat_vo_a.png` | RGBA 128 × 92. Tông 144 / 160 / 59, trung vị vượt 3,9% trong dung sai. Lát mỏng, kiểm mép và ghép nền. |
+| 2 | Đá lát vỡ dáng B – lần 1 | CHƯA ĐẠT | — | Tông 146 / 161 / 62. Trung vị vượt 5,34% trần 138,6. |
+| 2 | Đá lát vỡ dáng C – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__da_lat_vo_c.png` | RGBA 160 × 112. Tông 141 / 163 / 61, trung vị vượt 1,7% trong dung sai. Mảnh dẹt hình dài, alpha sạch. |
+| 2 | Dây leo tường dáng A – lần 1 | CHƯA ĐẠT | — | Tông 126 / 151 / 54, nhưng vật kèm dải nền xám mờ ở phía trên, alpha chạm 105 ở cạnh nguồn. |
+| 2 | Dây leo tường dáng B – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/foliage__day_leo_tuong_b.png` | RGBA 176 × 216. Tông 116 / 144 / 49. Dây gỗ khô lệch phải, lá rời. Khe lá trong suốt và kiểm ghép nền. |
+| 2 | Tượng nhỏ canh đền dáng B – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_nho_b.png` | RGBA 176 × 184. Tông 123 / 164 / 58. Thú sừng cúi đầu chạm khối đặt trên đế thấp. Kiểm alpha và ghép nền. |
+| 2 | Tường chạy dọc dáng A – lần 2 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_doc_a.png` | RGBA 112 × 336. Tông 138 / 158 / 56. Thấy mặt trên kéo dài và thành bên. Đã ghép thử ba đoạn dọc trong ảnh kiểm. |
+| 2 | Tường chạy dọc dáng B – lần 2 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_doc_b.png` | RGBA 112 × 336. Tông 129 / 147 / 58. Mặt đá thấp và gãy lệch khác dáng A. Đã ghép thử ba đoạn dọc trong ảnh kiểm. |
+| 2 | Tường ghép ngang đoạn A – lần 3 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_doan_a.png` | RGBA 336 × 256. Tông 124 / 156 / 54. Cao nhìn thấy 2,79 ô trong khung 4 × 3 ô. Ba đoạn ghép cách 318 px, chân thẳng và hai mép chạm nhau. |
+| 2 | Cỏ khe đá Tàn Tích dáng A – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/foliage__bui_tan_tich_a.png` | RGBA 108 × 96. Tông 123 / 157 / 71. Dáng lá rủ nghiêng phải. Mép sạch khi thử trên nền đỏ và tối. |
+| 2 | Cỏ khe đá Tàn Tích dáng B – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/foliage__bui_tan_tich_b.png` | RGBA 120 × 108. Tông 106 / 142 / 63. Dáng rẽ hai bụi thấp đối nhau. Mép trong suốt sạch. |
+| 2 | Cỏ khe đá Tàn Tích dáng C – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/foliage__bui_tan_tich_c.png` | RGBA 128 × 116. Tông 112 / 145 / 61. Cụm cao hơn, bông mảnh. Kiểm nền và mép alpha. |
+| 2 | Đá lát vỡ dáng B – lần 2 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__da_lat_vo_b.png` | RGBA 152 × 108. Tông 125 / 147 / 57. Mảnh vuông vát góc, nền alpha và độ đọc đạt. |
+| 2 | Dây leo tường dáng A – lần 2 | CHƯA ĐẠT | — | Bỏ được dải xám và mép PNG sạch. Tông 143 / 173 / 78, trung vị vượt 14% trần 125,4. |
+| 2 | Tường ghép ngang đoạn C – lần 1 | CHƯA ĐẠT | — | Tông 123 / 150 / 55 đạt. Phần đá cao 201 px, thấp hơn đoạn A 22 px ở hai đầu ghép. |
+| 2 | Tường ghép ngang đoạn B – lần 1 | CHƯA ĐẠT | — | Tông 130 / 157 / 52. Đỉnh giữa cao 215 px nhưng hai đầu thấp hơn đoạn A khoảng 17 px tại đường nối. |
+| 2 | Tường ghép ngang đầu trái – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_dau_trai.png` | RGBA 336 × 256. Tông 121 / 153 / 52. Chân nối ngang với đoạn A. Đỉnh thấp khoảng 12 px ở mép nối, đọc như đá sứt dần. |
+| 2 | Tường ghép ngang đầu phải – lần 1 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_dau_phai.png` | RGBA 336 × 256. Tông 128 / 160 / 53. Chân và mép nối với A khít. Độ dốc vỡ bậc khác đầu trái. Có ảnh ghép ba đoạn. |
+| 2 | Dây leo tường dáng A – lần 3 | ĐẠT | `ket-qua/canh-quan/tan-tich/foliage__day_leo_tuong_a.png` | RGBA 176 × 216. Tông 117 / 143 / 50. Dải nền xám đã hết, khe các nhánh và lá sạch trên nền kiểm. |
+| 2 | Tường ghép ngang đoạn C – lần 2 | CHƯA ĐẠT | — | Tông 125 / 153 / 52. Đầu hai bên vẫn thấp hơn A khoảng 18 px, chưa khớp hàng trên. |
+| 2 | Tường ghép ngang đoạn B – lần 2 | CHƯA ĐẠT | — | Tông 124 / 154 / 56. Hai mép thẳng và cao đều nhau, nhưng phần đá cao 209 px, thấp hơn đoạn A 14 px. |
+| 2 | Tường ghép ngang đoạn C – lần 3 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_doan_c.png` | RGBA 336 × 256. Tông 126 / 162 / 57. Hai đầu thấp khoảng 9 px so với A. Ghép A–C–A không hở chân, bậc trên nhỏ đọc như đá sứt. |
+| 2 | Tường ghép ngang đoạn B – lần 3 | ĐẠT | `ket-qua/canh-quan/tan-tich/stone__tuong_doan_b.png` | RGBA 336 × 256. Tông 117 / 150 / 56. Ghép A–B–A với đỉnh lệch khoảng 2 px, chân liền, ảnh kiểm alpha sạch. |
+| 2 | Cảnh quan Tàn Tích · phần cần nền riêng – lần 0 | BỊ CHẶN | — | Bậc đá, vật mốc và phủ Điện Phong Ấn, vật mốc và phủ Hành Lang Rune, vật mốc và phủ Hầm Mộ Rune cần nền riêng từng map. Các nền này chưa qua tự chấm. |
+| 2 | Cảnh quan Bờ Biển Muối – lần 0 | BỊ CHẶN | — | Bãi Vỏ Sò, Rạn San Hô và Vịnh Đắm Tàu chưa có bản nền đạt để khóa tông. |
+| 2 | Bia kể chuyện Tàn Tích – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__bia_tan_tich.png` | RGBA 96 × 144. Tông 119 / 146 / 61. Chạm dấu ba thùy gốc, không có chữ. Đã kiểm alpha và vị trí. |
+| 2 | Guồng nước Đầm Sương · dừng – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/wood__guong_nuoc_dung.png` | RGBA 176 × 176. Tông 76 / 103 / 75. Khe giữa sáu nan thông, chân và trục cố định để ghép trạng thái tiếp. |
+| 2 | Suối hồi Tàn Tích – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/magic__suoi_hoi_tan_tich.png` | RGBA 176 × 160. Tông 109 / 160 / 57. Bồn đá chạm với nước lặng trong lòng. Đã kiểm mép alpha và ghép nền. |
+| 2 | Gợi ý lối ẩn Tàn Tích – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/accent__goi_y_loi_an_tan_tich.png` | RGBA 176 × 176. Tông 131 / 155 / 57. Hai phiến đá mòn chồng khe tối. Đã kiểm alpha và vùng đặt thử cạnh khu ẩn. |
+| 2 | Guồng nước Đầm Sương · quay – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/wood__guong_nuoc_quay.png` | RGBA 176 × 176. Tông 86 / 121 / 76. Vệt nước xanh xám bám vành. Hộp alpha của hai chân trùng trên dải 10 px dưới cùng ở hai trạng thái. Đã ghép so. |
+| 2 | Lối đường Tàn Tích mở ngang – lần 1 | CHỜ KIỂM CẶP | — | Tông 119 / 158 / 57. Hai trụ rời, nền qua trong, đang dùng bản này để kiểm với trạng thái khóa và vòm. |
+| 2 | Lối đường Tàn Tích mở dọc – lần 1 | CHƯA ĐẠT | — | Tông 114 / 155 / 59 đạt. Hai trụ cùng chân và phối cảnh gần như ảnh ngang, thiếu hướng nhìn nghiêng rõ. |
+| 2 | Miệng hầm Tàn Tích mở ngang – lần 1 | CHỜ KIỂM CẶP | — | Tông 118 / 155 / 56. Hai trụ và ngưỡng đi ngang đạt. Dùng bản này để so chân với cửa đóng và ghép vòm. |
+| 2 | Lối bậc xuống Tàn Tích mở dọc – lần 1 | CHỜ KIỂM CẶP | — | Tông 117 / 173 / 64, P90 vượt khoảng 0,2% trong dung sai. Bậc xuống đọc đúng hướng nghiêng. Chờ so chân trạng thái đậy. |
+| 2 | Miệng hầm Tàn Tích mở dọc – lần 1 | CHƯA ĐẠT | — | Tông 122 / 165 / 60. Trụ có lệch chân nhẹ nhưng thanh ngưỡng vẫn gần ngang và hình đọc như cổng nhìn thẳng. Cần góc nghiêng rõ hơn. |
+| 2 | Lối bậc xuống Tàn Tích mở ngang – lần 1 | CHƯA ĐẠT | — | Tông 106 / 153 / 61. Vẽ thêm vòm đá lớn. Hai trụ cao và hình giống cửa hầm, chưa đúng đầu bậc xuống có trụ thấp. |
+| 2 | Lối đường Tàn Tích mở ngang – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_duong_mo_ngang.png` | RGBA 376 × 336. Tông 119 / 158 / 57. Chân trụ so với bản khóa lệch tối đa 1 px ở bao tiếp đất. Vòm layer 3 dùng chung. |
+| 2 | Lối đường Tàn Tích khóa ngang – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_duong_khoa_ngang.png` | RGBA 376 × 336. Tông 126 / 168 / 68. Sáu song đá chặn lối, chân hai trụ giữ vị trí. Dùng chung vòm với trạng thái mở. |
+| 2 | Vòm lối đường Tàn Tích ngang – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_duong_mo_ngang_vom.png` | RGBA 376 × 152. Tông 126 / 167 / 56. Vòm đặt tại neo [0, −194] px. Ghép cùng hai trụ ở cả hai trạng thái. |
+| 2 | Lối đường Tàn Tích mở dọc – lần 2 | CHỜ KIỂM CẶP | — | Tông 129 / 170 / 59. Hai chân có cao độ khác rõ trong hướng nghiêng. Chờ kiểm chân trụ trạng thái khóa và ghép vòm. |
+| 2 | Lối bậc xuống Tàn Tích mở dọc – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_bac_mo_doc.png` | RGBA 376 × 264. Tông 117 / 173 / 64. Khung và điểm chân trùng bản đậy, biên tiếp đất chênh 3 px khi chồng. |
+| 2 | Lối bậc xuống Tàn Tích khóa dọc – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_bac_khoa_doc.png` | RGBA 376 × 264. Tông 142 / 173 / 62 trong dung sai 5%. Tấm đậy cùng viền bậc và neo. |
+| 2 | Miệng hầm Tàn Tích mở ngang – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_ham_mo_ngang.png` | RGBA 376 × 320. Tông 118 / 155 / 56. So với cửa đóng trùng bao chân, dùng vòm riêng. |
+| 2 | Miệng hầm Tàn Tích khóa ngang – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_ham_khoa_ngang.png` | RGBA 376 × 320. Tông 126 / 152 / 56. Cửa gài sau hai trụ, giữ nguyên phần chân trong ảnh ghép. |
+| 2 | Vòm miệng hầm Tàn Tích ngang – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_ham_mo_ngang_vom.png` | RGBA 376 × 128. Tông 126 / 167 / 58. Vòm thấp dùng chung, kiểm hai trạng thái, lệch neo [0, −241] px. |
+| 2 | Vòm miệng hầm Tàn Tích dọc – lần 1 | CHƯA ĐẠT | — | Tông 133 / 187 / 61. P90 vượt 8,3% trần 172,64. Có nền xám mờ trên vòm và độ chênh hai chân vòm lớn hơn chênh trụ. |
+| 2 | Lối bậc xuống Tàn Tích mở ngang – lần 2 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_bac_mo_ngang.png` | RGBA 376 × 264. Tông 113 / 168 / 62. Đã bỏ vòm và dùng hai trụ thấp. Ảnh ghép cho thấy bao chân trùng bản khóa. |
+| 2 | Lối bậc xuống Tàn Tích khóa ngang – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_bac_khoa_ngang.png` | RGBA 376 × 264. Tông 142 / 166 / 64 trong dung sai. Phiến đá đậy lòng bậc, neo và viền tiếp đất trùng bản mở. |
+| 2 | Miệng hầm Tàn Tích mở dọc – lần 2 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_ham_mo_doc.png` | RGBA 376 × 320. Tông 126 / 169 / 56. Hai trụ cách nhau theo đường chéo, dùng vòm chung. Chân so bản khóa chênh 4 px ở mép ngang. |
+| 2 | Miệng hầm Tàn Tích khóa dọc – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_ham_khoa_doc.png` | RGBA 376 × 320. Tông 132 / 166 / 63. Cửa đá theo góc nghiêng, trụ và chân khớp ảnh mở khi chồng. |
+| 2 | Vòm miệng hầm Tàn Tích dọc – lần 2 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_ham_mo_doc_vom.png` | RGBA 376 × 208. Tông 128 / 154 / 56. Alpha sạch. Neo [0, −212] px, hai đầu vòm tựa hai chỏm trụ trong ảnh ghép. |
+| 2 | Lối đường Tàn Tích mở dọc – lần 2 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_duong_mo_doc.png` | RGBA 376 × 336. Tông 129 / 170 / 59. Đường chéo hai chân rõ ở góc nhìn nghiêng. Chồng bản khóa lệch tối đa 1 px ở mép chân. |
+| 2 | Lối đường Tàn Tích khóa dọc – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_duong_khoa_doc.png` | RGBA 376 × 336. Tông 129 / 172 / 72 trong dung sai. Song đá theo đường chéo, hai chân khớp trạng thái mở. |
+| 2 | Vòm lối đường Tàn Tích dọc – lần 1 | ĐẠT | `ket-qua/canh-quan/chung/stone__loi_tan_tich_duong_mo_doc_vom.png` | RGBA 376 × 208. Tông 138 / 181 / 60. P90 vượt 4,84%, trong dung sai. Neo [4, −185] px, đã ghép cùng hai trạng thái. |
+| 2 | Vật dùng chung · phần cần nền riêng – lần 0 | BỊ CHẶN | — | Lối ra, suối hồi, bia và gợi ý lối ẩn Núi và Biển thiếu nền chuẩn màu. Lò lửa Thung Nấm, cột thu lôi Đèo Gió, bánh răng Đường Hầm Cổ, phiến sáng Hầm Mộ Rune và trai đá Rạn San Hô chưa có nền yêu cầu. |
+| 2 | Thành Chìm, Hang Xoáy Nước, Xưởng Tượng · giữ kết quả cũ – lần 0 | GIỮ KẾT QUẢ | — | Ba tranh khóa đã đạt. Giữ các vật đã đạt và các lượt đã đủ ba lần, xem phần kết quả lượt trước trong báo cáo. |
+
+## Dáng map quái theo nền đạt của lượt 08/12/2026
+
+| Giai đoạn | Ảnh / lượt | Tự chấm | File xuất | Ghi chú |
+|---|---|---|---|---|
+| 3 | 20 dáng map cần nền riêng | BỊ CHẶN | — | 1 rương giả Rừng, 8 quái Núi, 8 quái Biển và Thầy Tế Bóng Tối, Hộ Pháp Cổ Đại, Rương Giả Tàn Tích thiếu nền đúng map theo C-quai/QUAI.md. Các dòng cá thể ở phần tiến độ cũ vẫn áp dụng. |
+| 3 | Lính Gác Đá – lần 1 | ĐẠT | `ket-qua/quai/stone_sentinel_map.png` | RGBA 640 × 467. Tông 121 / 176 / 91. Khiên dính tay, mũi rìu đen và khe mắt thấy ở 960 px. Có ảnh bóng đen và alpha. |
+| 3 | Nanh Gai – lần 1 | ĐẠT | `ket-qua/quai/chimera_thornfang_map.png` | RGBA 1024 × 734. Tông 77 / 142 / 95. Giữ chân rễ, gạc và mảng gai trên sống lưng. Mắt thấy ở bản 960 px, mép alpha sạch. |
+| 3 | Hồn Ma Thủy Triều – lần 1 | ĐẠT | `ket-qua/quai/tide_wraith_map.png` | RGBA 283 × 640. Tông 85 / 136 / 78. Dải thân xanh tím, chòm đá vai và mắt hướng phải. Mắt còn một điểm magenta ở ảnh 960 px, có cắt cận để kiểm. |
+| 3 | Tượng Lửa – lần 1 | CHƯA ĐẠT | — | Hình xoắn đá và mắt đọc được ở 960 px. Tông 79 / 122 / 119. Độ bão hòa cả thân vượt 7,8% chuẩn 110,4, nên thử giảm độ rực của nền đá thân. |
+| 3 | Hồn Rune – lần 1 | ĐẠT | `ket-qua/quai/rune_wisp_map.png` | RGBA 640 × 502. Tông 117 / 168 / 94. Bó dải lửa và cụm đá bám thân giữ hình nhận dạng, mắt hướng phải. Đã kiểm bản 960 px và các khe alpha. |
+| 3 | Tượng Lửa – lần 2 | ĐẠT | `ket-qua/quai/ember_idol_map.png` | RGBA 561 × 640. Tông 85 / 127 / 71, màu đá đã trầm. Giữ lửa trong lòng, chạm xoắn và mắt magenta còn thấy ở cỡ kiểm. |
+
+## Bộ trận khu cũ tiếp tục sau dáng map
+
+| Giai đoạn | Ảnh / lượt | Tự chấm | File xuất | Ghi chú |
+|---|---|---|---|---|
+| 4 | Nấm Rình Mồi · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mushroom_lurker/cat/mushroom_lurker_corr_prowl.png` | RGBA 512 × 512. Một chân rễ bước tới, mũ nấm hạ khi rình, còn đủ chân và giữ mẫu. Nền phẳng gốc đo 195 / 195 / 194, ảnh kiểm alpha sạch. Đã đủ 11 hành động và 2 dáng ngoài trận. |
+| 4 | Kền Kền Tro · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_attack_1.png` | Bốn khung RGBA 512 × 512, co chân → tiến → vươn cổ chạm → ghìm. Giữ cùng tỷ lệ trong dải và chân y492. Nguồn 1536 × 1024, hở mép cả bốn ô. Không có hiệu ứng rời thân. |
+| 4 | Kền Kền Tro · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Cánh đổi nhẹ lúc hít, ô 3 chớp mắt, ô 4 chùng. Chân y492 và nối vòng về ô đầu. |
+| 4 | Kền Kền Tro · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_cast_1.png` | Bốn khung RGBA 512 × 512. Ô 1 cúi thấp khác idle, ô 3 mở mỏ. Neo mỏ [486, 311] ở ô 3. Không có vòng phép hay tia vẽ sẵn. |
+| 4 | Kền Kền Tro · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_stun_1.png` | Bốn khung RGBA 512 × 512. Đầu chao và hai ô lặp 2 ↔ 3 đối hướng. Cùng chân y492. Mép cánh vẫn nằm trọn trong từng ô. |
+| 4 | Kền Kền Tro · guard – lần 1 | CHƯA ĐẠT | — | Ô 2 và 3 mọc thêm một cánh phủ ngực trong khi vẫn thấy hai cánh sau. Cần giữ đúng hai cánh MASTER. |
+| 4 | Kền Kền Tro · hurt – lần 1 | CHƯA ĐẠT | — | Ô 1 và 2 có giật nhẹ. Ô 3 và 4 gần trùng dáng chân lẫn cổ, chưa đọc được chống chân rồi hồi thế. |
+| 4 | Kền Kền Tro · hurt – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_hurt_1.png` | Bốn khung RGBA 512 × 512. Cổ giật lên rồi gập lùi, ô 3 bấu chân trước rộng, ô 4 trở về thế. Giữ hai cánh và chân neo y492. |
+| 4 | Kền Kền Tro · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Chân khuỵu, thân hạ sát đất, cuối buông cổ và tắt mắt. Không dấu thương tích hay hạt rời. |
+| 4 | Kền Kền Tro · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Ô 2, 3 nâng chân lần lượt 18 và 26 px so với sàn neo y492. Ô 4 đáp đất. |
+| 4 | Kền Kền Tro · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_prowl.png` | RGBA 512 × 512. Đầu hạ, chân tiến về phải, đủ hai cánh. Nền tách sạch giữa lông và chân. |
+| 4 | Kền Kền Tro · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_sleep.png` | RGBA 512 × 512. Cổ cuộn, mắt nhắm, hai chân thu về, không có ký hiệu hay hạt rời. |
+| 4 | Kền Kền Tro · guard – lần 2 | CHƯA ĐẠT | — | Ô 2 đến 4 vẫn có cánh phủ thân ngoài hai cánh giương sau. Đổi động tác đỡ bằng nghiêng cánh sẵn có và rúc cổ. |
+| 4 | Kền Kền Tro · dodge – lần 1 | CHƯA ĐẠT | — | Ô 2 đã có chân lùi và thân dời trái. Ô 3 và 4 gần trùng dáng cổ, cánh và chân. |
+| 4 | Kền Kền Tro · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ trọng tâm rõ, ô 2 dâng và ô 3 sải cánh mở mỏ. Neo phát [452, 313]. Giữ khoảng dưới chân cho vòng phép game. |
+| 4 | Kền Kền Tro · guard – lần 3 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_guard_1.png` | Bốn khung RGBA 512 × 512. Gập hai cánh sẵn có và rúc cổ, ô 3 lùi 12 px với dáng co, ô 4 nhả thế. Đủ đúng hai cánh, không thêm mảng che. |
+| 4 | Kền Kền Tro · dodge – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Ô 2 lùi 23 px so với ô 1, ô 3 chống chân trước thấp, ô 4 dựng lại cổ và cánh. Cùng neo sàn y492. |
+| 4 | Kền Kền Tro · sacrifice – lần 1 | CHƯA ĐẠT | — | Ô 2 có thêm mảng cánh trước ngực trong khi hai cánh sau vẫn nguyên. Ô 4 gục gần như lặp ô 1. |
+| 4 | Kền Kền Tro · sacrifice – lần 2 | CHƯA ĐẠT | — | Các dáng đã đủ rõ và đúng số cánh. Mỏ ô 3 vượt vạch giữa, một mảnh mỏ dính vào ô 4, nên chưa đủ bốn khung trọn. |
+| 4 | Kền Kền Tro · sacrifice – lần 3 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Đã tách rõ cúi, ngẩng, vươn và chùng gối. Hai cánh giữ đúng bên, ô 3 hở mép phải 69 px ở nguồn. Đã đủ 11 hành động và 2 dáng ngoài trận. |
+| 4 | Cá Chuông Chìm · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/03/bell_angler/cat/bell_angler_corr_sleep.png` | RGBA 512 × 512. Mắt nhắm, vây chân thu, đuôi cong quanh thân và chuông hạ theo đầu. Giữ chuông trên cuống và kiểm khe alpha. |
+| 4 | Cá Chuông Chìm · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/03/bell_angler/cat/bell_angler_corr_prowl.png` | RGBA 512 × 512. Bước rình thấp về phải, một vây chân vươn, chuông còn trên cuống. Giữ toàn bộ đuôi và vây trong khung. |
+| 4 | Cá Chuông Chìm · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/03/bell_angler/cat/bell_angler_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Cúi → nén thân → ngẩng đầu trao lực → chùng, chuông và đuôi còn nguyên. Tâm thân ghi y300, không có vật bay ra hay vòng phép. Đã đủ 11 hành động và hai dáng ngoài trận. |
+| 4 | Lư Xích · idle – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Ô 3 mắt khép rõ, ô 4 trở lại thế. Chân y492, giữ đủ hai quả lư, tay xích và quai đồng. |
+| 4 | Lư Xích · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Thân nặng hạ dần, chân khuỵu và quai nghiêng, ô 4 nằm thấp và mắt tối dần. Hai lư giữ đủ. |
+| 4 | Lư Xích · dodge – lần 1 | CHƯA ĐẠT | — | Có nhịp bật lùi ở ô 2 nhưng ô 3 và 4 gần trùng góc chân và nắp. Chưa rõ nhịp chạm đất rồi hồi thế. |
+| 4 | Lư Xích · ultimate – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ thân, ô 3 nhấc chân trước và vung lư. Hai quả lư nguyên vẹn, mốc [460, 451] trên quả lư phía trước. Không vẽ vòng hoặc tia. |
+| 4 | Lư Xích · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_sleep.png` | RGBA 512 × 512. Nắp hạ, mắt nhắm và chân thu dưới thân. Cả hai quả lư còn gắn xích, khe alpha kiểm sạch. |
+| 4 | Lư Xích · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_prowl.png` | RGBA 512 × 512. Thân thấp về phải, hàm khép bớt và ba chân chống lệch. Hai quả lư và tua vải nguyên. |
+| 4 | Lư Xích · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Ô 1 nén thân, ô 2 và 3 nâng chân 14 và 39 px, ô 4 đáp. Không có hiệu ứng rời thân. |
+| 4 | Lư Xích · dodge – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Ô 2 lùi 22 px và nâng 27 px, ô 3 chạm bằng chân trước, ô 4 dựng thân. Cả hai quả lư giữ trọn trong ô. |
+| 4 | Lư Xích · sacrifice – lần 1 | CHƯA ĐẠT | — | Quả lư trước ở ô 3 chạm mép chia đôi và bị cắt ở biên. Ô cúi và gom lực còn gần giống nhau. |
+| 4 | Lư Xích · sacrifice – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Nắp cúi → dựng giữ lực → mở khi trao → hạ cùng gối. Quả lư ô 3 cách mép phải nguồn 91 px. Đã đủ 11 hành động và hai dáng ngoài trận. |
+| 4 | Rêu Con · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_attack_1.png` | Bốn khung RGBA 512 × 512. Hạ tán, lao phải, há miệng chạm, ghìm; dáng chạm mới khác tư thế cũ ở chân trụ nên giữ cả hai ảnh. Mép gần nhất ở nguồn còn 4 px, không bị cắt. |
+| 4 | Rêu Con · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Ô 1 dùng lại idle cũ cùng góc, nét và chân y492, ghi dung_lai. Ô 2 nâng thân nhẹ, ô 3 chớp mắt, ô 4 trở lại. |
+| 4 | Rêu Con · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_guard_1.png` | Bốn khung RGBA 512 × 512. Tán hạ che cổ và miệng, ô 3 thu thấp và lùi 12 px, ô 4 nhả thế. Cây không mọc thêm tay, chân cùng y492. |
+| 4 | Rêu Con · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_hurt_1.png` | Bốn khung RGBA 512 × 512. Giật lùi kèm co chân ở ô 2, chống chân ở ô 3 rồi đứng lại. Dáng cũ khác hướng bật đầu nên giữ nguyên ảnh cũ. |
+| 4 | Rêu Con · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_stun_1.png` | Bốn khung RGBA 512 × 512. Tán nghiêng trước ở ô 2, bật ngược ở ô 3 để lặp. Không sao choáng hay hiệu ứng vẽ sẵn. |
+| 4 | Rêu Con · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_cast_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ thấp khác idle. Ô 3 há miệng, mốc phát [397, 350]. Chóp gạc còn đủ ở nguồn, không có vòng hay tia. |
+| 4 | Rêu Con · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Ô 2 lùi 24 px và nhấc 18 px, ô 3 chống chân, ô 4 lấy lại thăng bằng. Hai mầm trên đầu và chân giữ mẫu. |
+| 4 | Rêu Con · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ô 1 ép sát đất, ô 3 vươn cao và mở miệng hơn cast. Neo phát [420, 329]. Vòng phép không có trong nguồn. |
+| 4 | Rêu Con · victory – lần 1 | CHƯA ĐẠT | — | Đỉnh mầm ô 3 vượt qua đường chia, vướng vào đáy ô 1. Không thể cắt thành đủ bốn dáng. |
+| 4 | Rêu Con · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Mất trụ, khuỵu, chạm đất rồi nằm thấp với mắt tối. Dáng gục cũ khác bề ngang chân, giữ nguyên song song. |
+| 4 | Rêu Con · victory – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Hai ô bật và đỉnh dáng nhấc chân 18 và 30 px, gạc không dính ô bên. Giữ thế ăn mừng cũ có miệng mở khác với dải nhảy mới. |
+| 4 | Rêu Con · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Tán cúi, thân gom lực, vươn rồi hạ. Không có tác động rời thân. Đã bổ sung đủ 11 dải khung, giữ hai dáng ngoài trận cũ. |
+| 4 | Mầm Gai · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_attack_1.png` | Bốn khung RGBA 512 × 512. Cụp tán, lấy đà, vươn dây gai phải, rồi thu. Giữ đủ hai dây gai và hai chân. Mép nguồn gần nhất 12 px. |
+| 4 | Mầm Gai · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_cast_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ tán, ô 3 vươn dây gai. Neo phát [421, 303] trên móc dây. Không có vòng, rune hay tia. |
+| 4 | Mầm Gai · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_guard_1.png` | Bốn khung RGBA 512 × 512. Hai dây gai cuộn vào che mặt và thân, ô 3 lùi 10 px, ô 4 lại mở. Không mọc thêm dây. |
+| 4 | Mầm Gai · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Ô 1 dùng lại ảnh idle cũ đã khớp, ghi dung_lai. Ô 3 khép cả hai mắt, ô 4 trở lại. |
+| 4 | Mầm Gai · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_stun_1.png` | Bốn khung RGBA 512 × 512. Chao thân, cúi ở ô 2 và nghiêng ngược ở ô 3, đứng lại ở ô 4. Giữ gốc dây gai và chân y492. |
+| 4 | Mầm Gai · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_hurt_1.png` | Bốn khung RGBA 512 × 512. Tán ngẩng khi trúng, nhấc chân lùi, chống hai chân rồi hạ dây. Độ lùi lớn nhất 14 px, không có hiệu ứng. |
+| 4 | Mầm Gai · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Thu thấp, ô 2 lùi 20 px và nhón 16 px, ô 3 chạm đất, ô 4 đứng lại. Dây không cắt mép. |
+| 4 | Mầm Gai · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ép thân xuống rõ hơn cast, vươn thân và mở hàm ở ô 3. Neo phát [403, 301] trên móc gai. Game vẽ vòng phép. |
+| 4 | Mầm Gai · victory – lần 1 | CHƯA ĐẠT | — | Mầm trên đỉnh ô 3 cắt qua vạch giữa và dính đáy ô 1. Chưa thể cắt sạch theo đúng bốn ô. |
+| 4 | Mầm Gai · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Mất thăng bằng, khuỵu, chạm rồi nằm với mắt giảm sáng, giữ hai dây gai. Không có chi tiết vỡ rời. |
+| 4 | Mầm Gai · victory – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Ô 2 và 3 nhấc chân 17 và 30 px, vung đúng hai tay dây. Các đỉnh lá đã tách khỏi vạch giữa. |
+| 4 | Mầm Gai · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Dây thu, tán nâng, dây phải vươn rồi cả thân hạ. Giữ hai chân và hai dây, không hiệu ứng. Đã đủ 11 dải khung mới. |
+| 4 | Chim Sẻ Sấm · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_idle_1.png` | Đủ bốn khung. Giữ khung đứng đã đạt làm khung 1, ba khung mới nhịp thở nhẹ và khép mắt. Giữ mỏ, hai cánh, vân lông vàng và mỏm tinh thể lưng; mốc thân theo dáng lơ lửng cũ. |
+| 4 | Chim Sẻ Sấm · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_guard_1.png` | Cánh gập vào ngực rõ ở nhịp 2–3 rồi mở lại. Chỉ dùng hai cánh gốc, còn đủ đầu và chân. |
+| 4 | Chim Sẻ Sấm · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_stun_1.png` | Đầu lần lượt ngẩng, chùng về trước rồi nghiêng ngược về sau. Khung 2–3 chung tâm lơ lửng để lặp; không có biểu tượng. |
+| 4 | Chim Sẻ Sấm · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_cast_1.png` | Thân hạ, nâng đầu, há mỏ hướng phải để phát phép rồi thu lại. Vân lông vàng và tinh thể vẫn gắn trên thân; không có vòng hoặc tia. |
+| 4 | Chim Sẻ Sấm · attack – lần 1 | CHƯA ĐẠT | — | Cánh khung 3 chạm cạnh phải ô, phần lông rời lọt vào cạnh trái khung 4. Lần sau yêu cầu khoảng xám rộng quanh từng cánh. |
+| 4 | Chim Sẻ Sấm · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_hurt_1.png` | Hoảng rồi lùi theo vai ở nhịp 2, thu chân, ổn định và nhìn lại sang phải. Giữ mốc thân theo MASTER đang lơ lửng. |
+| 4 | Chim Sẻ Sấm · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_sacrifice_1.png` | Cúi đầu, nhấc ngực, vươn cổ rồi rũ cánh và khuỵu. Cả bốn dáng đều nhìn phải, đủ lông trên mào và hai cánh. Không có chi tiết rời thân. |
+| 4 | Chim Sẻ Sấm · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_dodge_1.png` | Hạ thân, rút chân và lùi 22 px ở nhịp 2, trở lại mốc lơ lửng ở nhịp 3–4. Giữ đủ hai cánh và vân lông. |
+| 4 | Chim Sẻ Sấm · attack – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_attack_1.png` | Thu cánh thấp, phóng thân, mổ ra trước ở ô 3 rồi hãm. Khung 3 có khoảng xám 48 px tới mép ô; vùng giữa hai ô dưới đã sạch. |
+| 4 | Chim Sẻ Sấm · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_victory_1.png` | Hạ thân, bật lên với chân co ở ô 2, ngẩng mỏ ở đỉnh rồi trở lại mốc lơ lửng. Mức nâng 17 và 29 px. Giữ hai cánh và không có biểu tượng. |
+| 4 | Chim Sẻ Sấm · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_ultimate_1.png` | Ép thân sâu hơn cast, nâng ngực, mở mỏ rộng về phải ở ô 3 rồi hạ. Hai chóp cánh sát vạch nguồn còn viền xám 2 px, kiểm ảnh gốc thấy đủ đầu lông, các ô tách rời. Không có hiệu ứng vẽ sẵn. |
+| 4 | Chim Sẻ Sấm · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_ko_1.png` | Bắt đầu ở độ cao lơ lửng, hạ dần khi chân khuỵu, hai khung cuối chạm y492. Mắt yếu dần, lông gập đủ, không có vết thương. Hoàn tất 11 dải khung; giữ hai dáng ngoài trận đã đạt. |
+| 4 | Cáo Lửa · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_idle_1.png` | Giữ nguyên dáng đứng cũ ở ô 1. Ô 2 nhấc ngực, ô 3 chớp mắt, ô 4 thở ra. Tỷ lệ và mốc chân khớp với ảnh cũ; so khung xấp xỉ chênh 3 px mỗi bên. |
+| 4 | Cáo Lửa · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_guard_1.png` | Cằm hạ sau hai vai và hai chân trước, lùi nhẹ khi đỡ, rồi mở thế. Chân cùng y492, giữ đuôi là một khối lông. |
+| 4 | Cáo Lửa · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_stun_1.png` | Đầu lắc ngược nhau rõ ở nhịp 2–3. Bốn chân không mọc thêm chi, điểm chạm đất ổn định, không ký hiệu choáng. |
+| 4 | Cáo Lửa · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_hurt_1.png` | Bật đầu và nhấc chân trước, giật thân lùi 18 px, chống chân rồi trở về. Đuôi liền thân và không có dấu va đập. |
+| 4 | Cáo Lửa · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_dodge_1.png` | Ép thấp, lùi và thu chân tại ô 2, tiếp đất bằng chân trước rồi hồi thế. Đỉnh bước né nâng 16 px, lùi 21 px so với mốc. |
+| 4 | Cáo Lửa · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_ultimate_1.png` | Vào thế ép ngực sát đất, nâng thân, vươn một chân và gầm rõ ở ô 3. Đặt mốc phát ở mõm. Không có vòng hoặc đốm sáng rời thân. |
+| 4 | Cáo Lửa · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_attack_1.png` | Dồn trọng lượng về chân sau, lao bằng vai, vươn chân trước đến đích rồi ghìm đà. Đuôi không vượt ô và mỗi khung giữ bốn chân. |
+| 4 | Cáo Lửa · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_cast_1.png` | Hạ ngực để vào thế, nhấc dần, há mõm ở nhịp 3 rồi trở về. Mốc phát gắn vào mõm. Không vẽ vòng hay hạt. |
+| 4 | Cáo Lửa · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_ko_1.png` | Một chân trước mất trụ, thân khuỵu rồi chạm đất và nằm thấp ở khung cuối. Giữ đuôi và cụm đá vai liền thân. |
+| 4 | Cáo Lửa · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_victory_1.png` | Chuẩn bị bằng cách co chân, bật thấp, vươn một chân trước ở đỉnh rồi về lại mốc đất. Hai khung giữa nâng 18 và 31 px, toàn bộ vành đuôi còn đủ. |
+| 4 | Ếch Sương · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_guard_1.png` | Hạ đầu, dùng hai chân trước che cổ, lùi ở khung 3 và hạ chân ở khung 4. Giữ bốn chân, hai chóp đá trên đầu và mốc đất. |
+| 4 | Ếch Sương · cast – lần 1 | CHƯA ĐẠT | — | Bàn chân trước ở ô 3 vượt vạch giữa; phần đầu ngón lọt sang ô 4. Cần vẽ lại với chân khép vào và khoảng xám rộng ở vạch chia. |
+| 4 | Cáo Lửa · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_sacrifice_1.png` | Cúi mõm, gom sức, vươn đầu trao lực rồi rũ người. Bốn chân và một đuôi liền thân ở mọi ô. Đủ 11 hành động; hai dáng ngoài trận cũ được giữ. |
+| 4 | Ếch Sương · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_hurt_1.png` | Mở mắt và bật thân khi trúng, lùi 19 px khi co bàn chân, chống chân ở nhịp 3 rồi nghỉ. Giữ đúng bốn chân và hai chóp đá, không có vết va đập. |
+| 4 | Ếch Sương · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_attack_1.png` | Nén hai đùi sau, đạp thân sang phải, há miệng lao tới rồi thu đầu. Không thêm lưỡi, nước hay hiệu ứng. Ô 3 còn 19 px khoảng xám tới mép nguồn. |
+| 4 | Ếch Sương · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_stun_1.png` | Mất thăng bằng và nhấc tay, chùng đầu ở ô 2 rồi ngả đầu ở ô 3. Bàn chân trụ giữ mốc y492, dùng cặp 2–3 để lặp. |
+| 4 | Ếch Sương · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_idle_1.png` | Nhịp thở và mí mắt rõ. Dáng gốc 8 tư thế được giữ riêng; dải mới theo tỉ lệ của MASTER và đồng bộ các hành động mới. Giữ các đốm lưng và hai chóp đá, không chuyển hình khi chớp. |
+| 4 | Ếch Sương · cast – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_cast_1.png` | Khung 1 hạ thấp họng để mở vòng do game vẽ; nhấc ngực, há miệng rồi thu. Hai bàn chân trước đã nằm trọn trong ô; không có sót chân sang ô bên. |
+| 4 | Ếch Sương · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_ultimate_1.png` | Nén thấp hơn cast, phồng họng, vươn lên mở miệng rồi hạ về mốc đất. Không vẽ nước, vòng hay hạt quanh miệng. |
+| 4 | Ếch Sương · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_ko_1.png` | Mất trụ, khuỵu chân, hạ bụng xuống sàn và nhắm mắt hẳn khi gục. Không có thương tích hay mảnh rời. |
+| 4 | Ếch Sương · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_victory_1.png` | Thu đùi sau, bật lên co chân, vươn ngực ở đỉnh rồi chống chân. Độ cao ô 2 và 3 tăng 19 và 33 px; đủ bàn chân. |
+| 4 | Ếch Sương · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_sacrifice_1.png` | Cúi đầu, gom lực ở họng, nhấc ngực và duỗi lưng rồi rũ xuống. Chuyển động thấy rõ dù tắt hiệu ứng; không có thứ gì rời thân. |
+| 4 | Ếch Sương · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_dodge_1.png` | Hạ thấp, lùi 20 px và nhấc 17 px để né, chân trước chạm đất rồi ổn định. Các ô tách rõ, hướng phải. Đủ 11 hành động và giữ hai dáng ngoài trận cũ. |
+| 4 | Sói Đêm · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_idle_1.png` | Dùng lại dáng đứng đủ khớp làm ô 1. Mắt nhắm ở ô 3, sóng lông và ngực nhích giữa các nhịp, cả bốn chân theo mẫu gốc gói 00. Giữ dấu trán nằm trong lông. |
+| 4 | Sói Đêm · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_guard_1.png` | Cằm hạ sau vai và chân trước, thân lùi 10 px ở ô chịu lực. Cả bốn chân và cụm đá vai giữ thiết kế gói 00. |
+| 4 | Sói Đêm · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_attack_1.png` | Dồn hông, đẩy bằng chân sau, vươn thân và bàn trước để chạm rồi thu. Không có hiệu ứng; đầu ngón còn cách vạch ô 12 px. |
+| 4 | Sói Đêm · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_hurt_1.png` | Giật đầu và mắt mở, thân lùi 20 px rồi chống lại bằng chân trước. Cụm đá không xê dịch khỏi vai, không có vệt va chạm. |
+| 4 | Sói Đêm · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_ko_1.png` | Chân trước mất trụ, hạ hông và ngực, nằm bệt ở nhịp cuối. Mắt giảm sáng và không có thương tích. |
+| 4 | Sói Đêm · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_victory_1.png` | Co chân, bật, ngẩng ngực ở đỉnh rồi hạ về đất. Hai nhịp trên không cao hơn mốc 19 và 31 px. Chùm đuôi nằm trọn trong ô. |
+| 4 | Sói Đêm · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_dodge_1.png` | Hạ thấp, lùi 26 px khi thu chân, duỗi hai chân trước xuống rồi ổn định. Khung né nâng 19 px, không có vệt tốc độ. |
+| 4 | Sói Đêm · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_ultimate_1.png` | Hạ mõm sát đất trước khi ngẩng đầu, vươn chân phát và há mõm rõ hơn cast. Mốc phát ở miệng, không có hiệu ứng vẽ vào ảnh. |
+| 4 | Sói Đêm · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_cast_1.png` | Hạ vai và dồn chân, giữ lực, gầm hướng phải rồi nhả thế. Mõm sát vạch chia nguồn nhất ở ô 3 vẫn còn 6 px nền, không cắt chi. Vòng phép do game vẽ. |
+| 4 | Sói Đêm · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_stun_1.png` | Chao nhấc một chân, chùng đầu và đẩy ngược lên ở hai ô lặp, sau đó về thế đứng. Không vẽ biểu tượng. |
+| 4 | Sói Đêm · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_sacrifice_1.png` | Cúi đầu, nén thân, dâng ngực trao lực rồi hạ hông và đầu. Giữ dáng lông, dấu trán và đá vai gắn trên thân. Đã đủ 11 hành động. |
+| 4 | Heo Rừng Gai · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_idle_1.png` | Dáng đứng đã đạt làm ô 1, ngực nâng, mắt khép, rồi trở về. So với ảnh cũ, điểm chạm và dáng ngà khớp; giữ gai lưng và móng. |
+| 4 | Heo Rừng Gai · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_attack_1.png` | Dồn vào chân sau, lao thấp và đẩy ngà khi tiếp xúc rồi giảm đà. Kiểm ảnh gốc thấy đầu ngà ô 3 còn nguyên; chỗ sát trục còn 2 px nền xám. |
+| 4 | Heo Rừng Gai · guard – lần 1 | CHƯA ĐẠT | — | Ô 2 và 3 biến các mảng đá lưng thành một phiến chụp đầu dài, đổi hình thể so với MASTER. Lần kế chỉ che đầu bằng chân trước và vai. |
+| 4 | Heo Rừng Gai · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_stun_1.png` | Nhấc chân trước vì chao, cúi đầu rồi ngẩng ngược để lặp, về thế chống chân. Giữ gai nguyên dạng và không vẽ dấu choáng. |
+| 4 | Heo Rừng Gai · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_dodge_1.png` | Hạ thấp vai, nhấc hai chân trước và lùi 23 px, đặt lại móng rồi đứng vững. Ngà và lưng đều cách vạch chia. |
+| 4 | Heo Rừng Gai · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_hurt_1.png` | Trúng đòn làm ngẩng đầu, thân lùi 17 px rồi chống hai chân trước và thu. Ngà, đuôi và gai vẫn liền thân. |
+| 4 | Heo Rừng Gai · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_cast_1.png` | Hạ ức và đầu, dồn vai, ngẩng mõm há miệng rồi hạ chân. Đặt mốc phát ở dưới mõm, không vẽ vòng, tia hay hạt. |
+| 4 | Heo Rừng Gai · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_sacrifice_1.png` | Cúi mõm, nén vai, nâng ngực và duỗi chân rồi chùng thân. Gai vẫn đúng nhóm theo MASTER, không vẽ hiệu ứng trao lực. |
+| 4 | Heo Rừng Gai · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_victory_1.png` | Hạ vai, bật nhẹ, nâng ngà và ngực ở đỉnh rồi chạm đất. Hai ô giữa nâng 17 và 30 px, không mất móng hay ngà. |
+| 4 | Heo Rừng Gai · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_ultimate_1.png` | Ép ngực và mũi sâu hơn cast, nâng vai, gầm với miệng mở rộng rồi chống chân. Cả hai ngà và gai lưng ở trong ô; không có vòng phép. |
+| 4 | Heo Rừng Gai · guard – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_guard_1.png` | Chùng gối và đưa vai che mõm, lùi 11 px ở ô chịu lực rồi thả thế. Các phiến đá và dây gai giữ kích thước MASTER, hai ngà vẫn đúng vị trí. |
+| 4 | Heo Rừng Gai · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_ko_1.png` | Nhấc chân mất trụ, khuỵu dần, bụng chạm đất và gục với mắt khép. Lưng, cả hai ngà, chân và đuôi giữ nguyên cấu tạo. Đã đủ 11 hành động. |
+| 4 | Sói Đầu Đàn · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_attack_1.png` | Hạ vai và dồn hông, dùng chân sau đẩy tới, tung chân đá ở ô 3 rồi thu. Chỉ chân trước gần máy có đá, đuôi đủ và còn khoảng xám. |
+| 4 | Sói Đầu Đàn · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_idle_1.png` | Giữ dáng đứng cũ cho ô 1 sau khi đối chiếu chân đá và mõm, ô 2 nâng ngực, ô 3 nhắm mắt, ô 4 về thế. Một chân đá lớn và chân lông bên kia giữ đúng mẫu. |
+| 4 | Sói Đầu Đàn · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_hurt_1.png` | Giật đầu, lùi 20 px và co chân đá ở ô 2, đặt lại chân và hồi thế. Giữ vai đá bên gần, không có hiệu ứng. |
+| 4 | Sói Đầu Đàn · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_stun_1.png` | Đầu chao lên, chùng về trước rồi nghiêng ngược ở hai ô lặp. Chân đá giữ vị trí và lông đuôi không vượt ô. |
+| 4 | Sói Đầu Đàn · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_sacrifice_1.png` | Cúi mõm, gom lực, nâng ngực và đầu để trao rồi lại chùng. Cụm đá giữ nguyên, không phát ra chi tiết rời. |
+| 4 | Sói Đầu Đàn · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_cast_1.png` | Dồn thấp, nâng vai, há miệng và rướn ngực hướng phải rồi thu. Điểm phát trên mõm, không có vật hoặc hiệu ứng rời thân. |
+| 4 | Sói Đầu Đàn · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_guard_1.png` | Chân đá đưa lên che hàm ở hai nhịp giữa, lùi khi chịu lực rồi hạ. Chân lông trụ y492; đá giữ gắn ở vai và chân. |
+| 4 | Sói Đầu Đàn · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_dodge_1.png` | Ép hông, bật lùi 20 px, nâng khỏi đất 18 px, đặt chân và cân lại. Đuôi liền thân, đủ hai chân trước. |
+| 4 | Cổ Thụ Giận Dữ · p1_attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_attack_1.png` | Dồn thân cây, kéo vuốt phải tới trước, đè xuống khi chạm rồi thu lực. Hai tán và hai tay giữ cấu trúc pha 1, không vệt đòn; các đầu cành cách mép nguồn. |
+| 4 | Sói Đầu Đàn · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_victory_1.png` | Dồn chân, bật nhẹ, ngẩng đầu ở đỉnh rồi chạm đất. Giữ bốn chân, một chân đá và mốc đá vai. Nâng 18 và 30 px ở hai ô giữa. |
+| 4 | Sói Đầu Đàn · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_ultimate_1.png` | Hạ cả ngực và mõm sát sàn trước khi dâng vai. Ô 3 mở hàm và vươn chân đá. Mốc phát ở hàm, không có hiệu ứng vẽ sẵn. |
+| 4 | Cổ Thụ Giận Dữ · p1_idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_idle_1.png` | Giữ hai tán, hai tay, mặt gỗ và cụm sáng trong thân. So mắt đã khép ở ô 3. Dải khung mới đặt rễ ở y960; ảnh đứng gốc gói 00 còn nguyên. |
+| 4 | Sói Đầu Đàn · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_ko_1.png` | Chân mất trụ, vai khuỵu, thân chạm đất và nằm im ở ô 4. Mõm và mắt hạ thấp, không có VFX hoặc vết thương. Đã đủ 11 hành động. |
+| 4 | Cổ Thụ Giận Dữ · p1_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_cast_1.png` | Gập hai thân xuống mở thế, nhấc ngực và vươn vuốt phải, thu lại. Mốc phát đặt trên vuốt, rễ giữ mốc y960. Không có vòng, tia hoặc hạt. |
+| 4 | Cổ Thụ Giận Dữ · p1_stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_stun_1.png` | Hai tán chao theo thân, ô 2 cúi trái còn ô 3 ngả lại. Cặp lặp giữ rễ y960 và hai tay, không có dấu choáng. |
+| 4 | Cổ Thụ Giận Dữ · p1_hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_hurt_1.png` | Giật tay, thân co và lùi 37 px ở nhịp 2, chống rễ rồi hạ vuốt. Các chạc giữ đủ đầu cành. |
+| 4 | Cổ Thụ Giận Dữ · p1_guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_guard_1.png` | Vuốt lớn co trước ngực, thân lùi khi đỡ rồi mở. Vuốt nhỏ gập ở bên trái, còn nguyên chạc và chân rễ. Không có khiên hay tia. |
+| 4 | Cổ Thụ Giận Dữ · p1_intro – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_intro_1.png` | Hiện thấp, dựng hai tán, há miệng gầm, rồi mở thế rễ chờ. Chỉ hai tay pha 1, không thêm nền. |
+| 4 | Cổ Thụ Giận Dữ · p1_dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_dodge_1.png` | Hạ thân, nhấc phần rễ và lùi 36 px khỏi mốc, đặt rễ rồi trở về thế. Không gãy nhánh hoặc thêm tay. |
+| 4 | Cổ Thụ Giận Dữ · p1_ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_ko_1.png` | Thân chao, hai tán hạ dần, vuốt lớn chạm đất rồi cả thân nằm thấp. Giữ chân rễ đứng yên và không văng mảnh gỗ. |
+| 4 | Cổ Thụ Giận Dữ · p1_victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_victory_1.png` | Vòm cành hạ lấy đà, rễ bật lên nhẹ, hai tán mở ở đỉnh rồi bám đất. Hai khung giữa nhấc 22 và 40 px, đầu cành và vuốt nằm trọn ô. |
+| 4 | Cổ Thụ Giận Dữ · p2_guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_guard_1.png` | Vuốt lớn cuộn trước lõi và đầu, giữ vuốt dưới bên phải và tay trái. Hai nhịp giữa giữ số tay, ô 4 mở lại. Các mảng phát sáng bám trong lõi. |
+| 4 | Cổ Thụ Giận Dữ · p2_transform – lần 1 | CHƯA ĐẠT | — | Ô 1–2 làm mất vuốt lớn pha 1, thay bằng đầu nhánh cùn. Chuỗi biến đổi cần giữ đủ vuốt lớn ở cả bốn nhịp. |
+| 4 | Cổ Thụ Giận Dữ · p1_ultimate – lần 1 | CHƯA ĐẠT | — | Đầu vuốt phải ô 3 chạm vạch, một mảnh lọt sang ô 4. Lượt sau thu cả bốn dáng và giữ vuốt trong góc nâng chéo. |
+| 4 | Cổ Thụ Giận Dữ · p2_idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_idle_1.png` | Giữ hai tán và ba tay pha 2, lõi lớn và rễ bám. So cận mặt thấy mắt khép ở ô 3. Màu sáng nằm trong khe gỗ và tinh thể, không phát ra ngoài. |
+| 4 | Cổ Thụ Giận Dữ · p1_ultimate – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_ultimate_1.png` | Gập vuốt lớn vào thân sâu hơn cast, thu lực, vung vuốt chéo lên rồi hạ. Lần này đầu vuốt ô 3 cách vạch 65 px, đủ hai cánh tay và hai tán. Pha 1 đã đủ 11 dải kể cả intro. |
+| 4 | Cổ Thụ Giận Dữ · p2_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_cast_1.png` | Hạ thân lúc mở thế, vuốt dưới cuộn giữ lực, vươn sang phải khi phát rồi thu. Có đủ ba tay; mốc phát ở vuốt nhỏ bên dưới. |
+| 4 | Cổ Thụ Giận Dữ · p2_attack – lần 1 | CHƯA ĐẠT | — | Vuốt lớn ô chạm vượt vạch dọc và vướng sang ô 4. Thu khoảng bao và cho đòn đi chéo xuống ngay trước thân ở lượt mới. |
+| 4 | Cổ Thụ Giận Dữ · p2_ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_ko_1.png` | Lõi giảm sáng từng nhịp, thân khuỵu, vuốt lớn và vuốt dưới hạ tới sàn rồi giữ dáng gục. Còn hai ngọn cây, mắt dịu và không có mảnh lìa thân. |
+| 4 | Cổ Thụ Giận Dữ · p2_transform – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_transform_1.png` | Giữ vuốt lớn và tay trái cả bốn ô. Khe giữa mở, vuốt nhỏ bên dưới mọc liền từ thân, lõi pha 2 lộ rồi ổn định. Không có vệt sáng rời thân. |
+| 4 | Cổ Thụ Giận Dữ · p2_hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_hurt_1.png` | Tán và vai giật lùi 37 px, vuốt co rồi chống rễ và ổn định. Giữ cả ba tay, không có dấu va đập. |
+| 4 | Cổ Thụ Giận Dữ · p2_stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_stun_1.png` | Tán nghiêng tới và chùng ở ô 2, nghiêng ngược ở ô 3, mở lại ở ô 4. Giữ cả ba tay và rễ, không có ký hiệu. |
+| 4 | Cổ Thụ Giận Dữ · p2_attack – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_attack_1.png` | Tay trên co, duỗi lấy đà, quật chéo xuống rồi hãm. Vuốt lớn cách mép nguồn 49 px ở ô chạm. Tay nhỏ và tay trái giữ gốc, không vướng ô bên. |
+| 4 | Nanh Gai · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_guard_1.png` | Vuốt gỗ gập che mõm rồi thân lùi 18 px trong nhịp chịu lực. Giữ một ngà lớn, ba chân lông và một chân gỗ đúng mẫu. |
+| 4 | Nanh Gai · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_attack_1.png` | Nén chân sau, nhấc vuốt, quật vuốt gỗ về phải rồi thu. Không mọc thêm chân; ô 3 cách mép nguồn 12 px. |
+| 4 | Cổ Thụ Giận Dữ · p2_ultimate – lần 1 | CHƯA ĐẠT | — | Dáng hạ thấp ô 1 có vuốt phải chạm đường chia. Lần sau thu hai vuốt vào cạnh thân khi vào thế và chừa lề cả bốn ô. |
+| 4 | Nanh Gai · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_idle_1.png` | Nâng vai, chớp mắt rồi trở lại. So cận mặt cho thấy hai mí khép hoàn toàn ở ô 3. Giữ một ngà, vai pha lợn và vuốt gỗ bất đối xứng. |
+| 4 | Nanh Gai · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_stun_1.png` | Mất thăng bằng, cúi mõm ở ô 2, ngả ngược ở ô 3 rồi ổn định. Ngà không thay vị trí và không có dấu choáng. |
+| 4 | Nanh Gai · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_cast_1.png` | Hạ thân và vuốt để mở thế, gom lực, vươn vuốt và há hàm rồi về chờ. Đặt mốc phát ở đầu vuốt, không vẽ vòng hay tia. |
+| 4 | Cổ Thụ Giận Dữ · p2_ultimate – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_ultimate_1.png` | Gập hai vuốt phải che ngực khi vào thế, nâng, bung chéo ở ô 3 rồi hồi. Ba tay nguyên vẹn và có lề nguồn. Hoàn tất 9 dải pha 2, tính cả transform. |
+| 4 | Nanh Gai · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_dodge_1.png` | Hạ vai, thu bàn chân và bật lùi 40 px, chống vuốt rồi ổn định. Nâng 27 px ở nhịp né; ngà và đuôi đủ. |
+| 4 | Nanh Gai · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_ultimate_1.png` | Thân ép thấp, vuốt cuốn gần ngực, ngoác mõm và vươn vuốt cao hơn cast rồi thu. Không có vòng phép, neo phát trên vuốt. |
+| 4 | Nanh Gai · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_prowl.png` | Dáng rình thả đầu thấp, chân lông bước và vuốt gỗ chống, đuôi và một ngà rõ ở cỡ nhỏ; giữ nguyên dáng map đã đạt trong bộ Adventure. |
+| 4 | Nanh Gai · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_sleep.png` | Mắt nhắm hẳn, đầu gác trên chân và đuôi cuộn cạnh hông. Vuốt gỗ, một ngà và cụm gai còn đọc được; không vẽ dấu ngủ. |
+| 4 | Nanh Gai · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_victory_1.png` | Co chân, bật, ưỡn ngực ở đỉnh, hạ chân gỗ và thu thế. Ô 2–3 nâng 29 và 49 px. Giữ ngà, đuôi và vai gốc. |
+| 4 | Nanh Gai · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_hurt_1.png` | Mắt mở và đầu giật khi trúng, hông lùi 35 px trong ô 2, thu vuốt rồi hồi. Giữ một ngà và một chân gỗ đúng phía. |
+| 4 | Nanh Gai · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_ko_1.png` | Mất trụ, gập chân, ngà và vuốt hạ sát đất rồi nằm im. Mắt dịu đi; giữ hình thể nguyên vẹn. Hoàn tất 10 hành động theo hạng chimera và hai dáng ngoài trận. |
+| 4 | Rương Giả (Rừng) · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_attack_1.png` | Nắp hạ lấy đà, chân rễ đạp, lưỡi bật sang phải ở ô chạm rồi thu. Lưỡi và chân đủ trong từng ô, không có vệt đòn. |
+| 4 | Rương Giả (Rừng) · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_idle_1.png` | Cùng góc nắp, mốc chân và nhịp mở của dáng cũ nên giữ nó làm ô 1. Ba khung mới mở nhẹ, khép mắt rồi trở lại, gỗ và lưỡi cùng thiết kế. |
+| 4 | Rương Giả (Rừng) · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_guard_1.png` | Nắp gập che mặt và rễ gồng, thân lùi 12 px lúc đỡ rồi mở. Bản lề và đá bên trái cùng vị trí, không thêm vật. |
+| 4 | Rương Giả (Rừng) · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_stun_1.png` | Rễ nghiêng và nắp chao, ô 2 gập về trước, ô 3 mở ngược lại để lặp, ô 4 từ từ về ổn định. Giữ bản lề và ba rễ thấy được. |
+| 4 | Rương Giả (Rừng) · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_dodge_1.png` | Hạ nắp, co chân rễ và bật lùi 23 px, hạ rễ ở ô 3 rồi mở. Mốc nâng ở nhịp né 15 px. Không vẽ đường tốc độ. |
+| 4 | Rương Giả (Rừng) · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_victory_1.png` | Co rễ, bật nhịp nhẹ, mở nắp lớn ở đỉnh rồi chống rễ trở lại. Hai ô giữa nâng 17 và 31 px, không có ký hiệu hay hiệu ứng. |
+| 4 | Rương Giả (Rừng) · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_cast_1.png` | Thân hạ sát rễ, nắp nâng, lưỡi nhô chếch lên ở ô phát rồi rút. Mốc phát trên đầu lưỡi. Không vẽ vòng và ký hiệu. |
+| 4 | Rương Giả (Rừng) · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_ko_1.png` | Mất trụ, các chân rễ gập, thân chạm sàn và nắp hạ kín ở ô cuối. Không làm rơi mảnh gỗ hay đá. |
+| 4 | Rương Giả (Rừng) · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_hurt_1.png` | Nắp bật khi trúng, thân giật lùi 19 px và nhấc một chân, sau đó rễ chống lại và mở về thế. Không vẽ vệt va đập. |
+| 4 | Rương Giả (Rừng) · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_ultimate_1.png` | Hạ thùng sâu, đẩy nắp lên, mở miệng lớn hơn cast và bật lưỡi rồi thu. Mốc phát ở đầu lưỡi, vẫn còn khoảng nền dưới chân trước. Đủ 10 hành động theo hạng rương giả. |
+| 4 | Bọ Giáp Thép · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_attack_1.png` | Hạ đầu và nén chân, lao tới, hất càng sừng ở ô chạm rồi hãm. Các tấm giáp và sừng hai chấu giữ cấu tạo mẫu; còn 21 px tại mép nguồn gần nhất. |
+| 4 | Bọ Giáp Thép · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_ultimate_1.png` | Hạ sừng sát sàn, gom, nâng đầu và chĩa cao hơn cast rồi hạ xuống. Hai móc sừng nằm nguyên trong ô; giáp không xòe cánh. Mốc phát trên đầu sừng. |
+| 4 | Bọ Giáp Thép · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_dodge_1.png` | Hạ trọng tâm, rút các khớp chân và nhấc 12 px, lùi 22 px rồi tiếp đất. Các phiến mai và sừng giữ nguyên. |
+| 4 | Bọ Giáp Thép · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_ko_1.png` | Chân mất trụ, phiến mai hạ dần, bụng chạm sàn rồi mắt tắt. Vỏ không bật mở, các chân gập đúng vị trí. |
+| 4 | Bọ Giáp Thép · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_idle_1.png` | Ô 1 dùng dáng đứng cũ sau khi so sừng, mai và chân. Nhịp nâng đầu nhẹ, ô 3 nhắm mắt, ô 4 về thế. Không thay đổi cấu trúc mai cứng. |
+| 4 | Bọ Giáp Thép · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_guard_1.png` | Hạ đầu và thu sừng dưới mép mai đang có, gập chân, lùi 11 px ở khung chịu lực rồi nhả. Không mọc thêm giáp hay chi. |
+| 4 | Bọ Giáp Thép · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_hurt_1.png` | Đầu bật lên khi trúng, thân lùi 21 px rồi chống chân và cân lại. Xem khung sát mép, còn chân đủ với 5 px nền ở mép trái. |
+| 4 | Bọ Giáp Thép · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_sacrifice_1.png` | Hạ đầu, thu chân, nâng sừng và thân để trao lực rồi chùng. Các phiến mai giữ cứng, không có dấu sáng tách khỏi thân. |
+| 4 | Bọ Giáp Thép · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_victory_1.png` | Nén chân, bật lên, sừng hướng cao nhất rồi hạ. Nâng 17 và 28 px ở hai ô giữa; giữ cánh đóng dưới mai. |
+| 4 | Bọ Giáp Thép · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_cast_1.png` | Hạ đầu tạo dáng mở thế, nâng cổ, hướng sừng sang phải để phát rồi thu. Có chỗ dưới chân cho vòng do game vẽ. Không vẽ tia, hạt hay đồ vật. |
+| 4 | Ưng Vách Đá · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_guard_1.png` | Hai cánh sẵn có gập xuống và quấn trước ngực, thân lùi nhẹ ở ô 3 rồi mở. Không nảy cánh thứ ba, mốc lơ lửng giữ ở y237. |
+| 4 | Ưng Vách Đá · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_stun_1.png` | Ngực chao, đầu chùng tới rồi bật ngược ở ô 2–3. Giữ hai cánh, chân và tâm bay, không có biểu tượng choáng. |
+| 4 | Bọ Giáp Thép · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_stun_1.png` | Khớp đầu nghiêng tới và giật ngược ở hai khung lặp, mai chao nhẹ trên sáu chân, rồi về thế. Không vẽ sao choáng. Đã đủ 11 hành động. |
+| 4 | Ưng Vách Đá · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_idle_1.png` | Dùng dáng đôi cánh cũ ở ô 1, nâng ngực, chớp mắt và trở lại. Hai chùm móng y385 khớp; neo tâm ở y237. Giữ màu các hạt vàng bám ở cánh. |
+| 4 | Ưng Vách Đá · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_cast_1.png` | Thu cả hai cánh xuống khi vào thế, cánh nâng dần, mỏ hướng phải ở ô phát rồi thu. Neo tại mỏ, không vẽ vòng hay tia. |
+| 4 | Ưng Vách Đá · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_attack_1.png` | Thu chân, phóng ngực tới, vươn móng và mỏ làm điểm chạm rồi kéo về. Cánh xa khuất một phần khi lao nhưng vẫn rõ gốc; không vướng ô bên. |
+| 4 | Ưng Vách Đá · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_hurt_1.png` | Giật ngực và đầu, lùi 19 px rồi lấy lại mốc bay. Giữ đá bám ở cánh gần, không có dấu trúng đòn. |
+| 4 | Ưng Vách Đá · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_ko_1.png` | Rơi từ mốc lơ lửng, co cánh, chạm sàn ở ô 3 rồi gục. Giữ lông và hai chân, khe cánh giảm sáng, không có thương tích. |
+| 4 | Kỳ Nhông Dung Nham · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_idle_1.png` | Giữ dáng cũ ở ô 1 vì hai biên ngang và đỉnh chênh không quá 1 px sau căn. Các khung sau nâng ngực, chớp mắt rồi thở ra. Vệt nóng luôn bám thân. |
+| 4 | Ưng Vách Đá · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_ultimate_1.png` | Hạ mỏ và cụp cả hai cánh, nâng cánh gom sức, vươn tại đỉnh và há mỏ về phải rồi ổn định. Có đủ cánh, neo phát ở mỏ và không vẽ vòng. |
+| 4 | Kỳ Nhông Dung Nham · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_attack_1.png` | Nén chân, phóng đầu, ngoác hàm và chống chân ở ô chạm rồi thu. Kiểm đầu mõm còn nguyên với lề nguồn 5 px, đuôi và vân nóng gắn thân. |
+| 4 | Kỳ Nhông Dung Nham · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_cast_1.png` | Ép ngực, dâng đầu khi giữ lực, há hàm về phải rồi trở lại. Mốc phát ở miệng; không có lửa phun, tia hoặc vòng. |
+| 4 | Ưng Vách Đá · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_victory_1.png` | Hạ thân, nâng cánh lên, ngẩng mỏ tại đỉnh, hạ về mốc. Nâng lần lượt 17 và 29 px, đủ hai cánh và hai chân. |
+| 4 | Ưng Vách Đá · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_dodge_1.png` | Hạ trọng tâm, cụp cánh gần người để lùi 21 px và nhấc 16 px, mở lại rồi ổn định. Mỏ luôn nhìn phải, cánh xa hiện lại khi cân. |
+| 4 | Kỳ Nhông Dung Nham · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_stun_1.png` | Ngẩng do chao, ô 2 chùng đầu, ô 3 ngẩng ngược để lặp rồi về thế. Đuôi còn một và các vân nóng vẫn trên da. |
+| 4 | Kỳ Nhông Dung Nham · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_guard_1.png` | Mõm thấp và chân trước gập che đầu dưới dãy đá, ô 3 lùi 10 px rồi thu thế. Không thêm giáp hoặc hiệu ứng. |
+| 4 | Ưng Vách Đá · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_sacrifice_1.png` | Cúi mỏ, hai cánh thu gom, nâng ngực và xòe cánh để trao, cuối cùng rũ. Không có chi tiết bay rời thân. Đủ 11 dải khung. |
+| 4 | Kỳ Nhông Dung Nham · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_hurt_1.png` | Giật đầu, thân rút về sau 21 px, chống một chân trước rồi ổn định. Họa tiết nóng và tinh thể cùng vị trí, không có hiệu ứng. |
+| 4 | Kỳ Nhông Dung Nham · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_dodge_1.png` | Hạ thân, thu bốn chân khi bật lùi 19 px, chống chân rồi cân lại. Đuôi cong theo nhịp thân, không có vệt chuyển động. |
+| 4 | Kỳ Nhông Dung Nham · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_ultimate_1.png` | Hạ sát ngực sâu hơn cast, gom, dâng đầu và mở rộng hàm rồi hạ về thế. Có điểm phát miệng và không vẽ lửa hoặc hiệu ứng. |
+| 4 | Kỳ Nhông Dung Nham · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_ko_1.png` | Chân khuỵu, cả bụng chạm đất, ô 4 nhắm mắt và giảm màu ở vệt da. Đuôi và các thớ đá vẫn liền thân. |
+| 4 | Kỳ Nhông Dung Nham · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_victory_1.png` | Nén chân, bật nhẹ, nâng đầu ở đỉnh và chạm đất. Nhấc 17 và 28 px ở ô giữa; còn đủ chân, gáy và đuôi. |
+| 4 | Dê Tuyết · guard – lần 1 | CHƯA ĐẠT | — | Nguồn vẽ theo hơi lạnh quanh mõm MASTER và lặp vệt trắng ở các ô. Lượt mới dùng ảnh tham chiếu đã bỏ hơi và giữ mõm khép. |
+| 4 | Dê Tuyết · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_stun_1.png` | Chao, cúi sâu ở ô 2, nghiêng ngược ở ô 3 rồi hồi thế. Giữ hai sừng, bốn móng và má sạch, không có hơi lạnh hay dấu choáng. |
+| 4 | Kỳ Nhông Dung Nham · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_sacrifice_1.png` | Hạ hàm, thu chân, vươn thân và đầu ở lúc trao lực rồi chùng. Không phun lửa. Đã đủ 11 hành động và giữ hai dáng ngoài trận cũ. |
+| 4 | Dê Tuyết · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_cast_1.png` | Hạ ngực, nâng đầu và mở miệng khi phát rồi thu. Không thấy hơi quanh miệng, tia, vòng hoặc hạt khi soi bốn ô. Giữ dáng sừng cong và sừng băng. |
+| 4 | Dê Tuyết · mẫu đứng dùng trong trận – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_idle_master.png` | Giữ hai sừng, bốn móng, cụm vai và màu lông. Mẫu trận bỏ hơi lạnh ở mõm. Ảnh MASTER gốc và dáng cũ vẫn nguyên. |
+| 4 | Dê Tuyết · hurt – lần 1 | CHƯA ĐẠT | — | Cả bốn ô còn hơi trắng vòng trước mõm. Dùng mẫu trận sạch hơi ở lượt kế. |
+| 4 | Dê Tuyết · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_idle_1.png` | Nâng ngực, đổi góc nhẹ, mắt nhắm ở ô 3 rồi hồi. Dải mới sạch hơi ở miệng và giữ dáng chân y492. Dáng cũ có vệt hơi nên ô 1 dùng ảnh mới khớp MASTER. |
+| 4 | Dê Tuyết · attack – lần 1 | CHƯA ĐẠT | — | Bốn ô có thêm hơi lạnh trắng trước mõm. Dùng mẫu sạch và đòn húc với hàm khép ở lượt mới. |
+| 4 | Dê Tuyết · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_ko_1.png` | Chân mất trụ, hai gối hạ, ức chạm đất rồi mắt khép. Hai sừng và râu còn nguyên, không mảnh băng và không có hơi lạnh. |
+| 4 | Dê Tuyết · hurt – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_hurt_1.png` | Giật đầu, dựng ngực và lùi 20 px khi co chân, chống móng rồi cân lại. Cả bốn ô giữ viền mõm rõ và sạch hơi lạnh. |
+| 4 | Người Đá Quặng · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_attack_1.png` | Thu vai, đẩy trọng lượng qua chân rồi đấm bằng nắm đá đen; thu tay sau tiếp xúc. Giữ nắm nhỏ màu quặng và chân trụ, không văng mảnh. |
+| 4 | Dê Tuyết · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_dodge_1.png` | Thu hông, bật lùi 23 px, nhấc 15 px, đặt chân rồi về thế. Sừng đủ, mõm sạch hơi lạnh. |
+| 4 | Dê Tuyết · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_ultimate_1.png` | Ép ngực thấp hơn cast, nâng sừng và dồn sức, há hàm và dâng đầu rồi thu. Hai sừng trong ô và mõm sạch, mốc phát gắn vào miệng. |
+| 4 | Dê Tuyết · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_victory_1.png` | Hạ hông lấy đà, nhấc 18 px, vươn cổ ở đỉnh 30 px rồi chống móng. Giữ năm điểm nhận diện gồm sừng, râu, cụm vai, đuôi và bốn móng. |
+| 4 | Dê Tuyết · guard – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_guard_1.png` | Cúi đầu sau vai, xoay sừng băng xuống theo cổ, chịu lực và lùi rồi nhả. Hai sừng nguyên dạng; mẫu mới loại được hơi quanh mõm. |
+| 4 | Dê Tuyết · attack – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_attack_1.png` | Lấy đà, tiến bằng chân, húc lên bằng sừng lớn rồi thu. Hàm khép, giữ cả hai sừng và đầu mũi sạch hơi. Ô chạm đủ sừng và móng. |
+| 4 | Người Đá Quặng · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_cast_1.png` | Hạ nắm đen trước đất để mở thế, nâng vai, đẩy nắm lớn đi lên rồi thu. Neo trên nắm đá; không vẽ vòng và không thêm mảnh quặng rời. |
+| 4 | Người Đá Quặng · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_hurt_1.png` | Bật thân khi trúng, lùi 22 px và nhấc một chân, chống lại rồi hạ. Không đổi cấu tạo khớp hoặc số tay. |
+| 4 | Người Đá Quặng · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_guard_1.png` | Đưa đúng nắm đá đen che ngang đầu và ngực, lùi khi chịu lực, rồi hạ. Nắm quặng nhỏ vẫn còn đúng bên, không thêm khiên. |
+| 4 | Người Đá Quặng · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_stun_1.png` | Đầu gục và nhấc ngược trong cặp 2–3, hai tay chao theo vai. Hai chân vẫn bám đất, không có dấu choáng. |
+| 4 | Người Đá Quặng · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_idle_1.png` | Ô 1 dùng dáng cũ đã khớp nắm tay, bả vai và chân. Ba ô mới nâng ngực, mắt tối hẳn khi chớp rồi nghỉ. Các khớp đá giữ cấu tạo. |
+| 4 | Dê Tuyết · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_sacrifice_1.png` | Cúi mõm, gom lực bằng vai, ngẩng sừng và vươn ngực rồi chùng. Hàm khép sạch hơi, không rời mảnh băng. Đủ 11 hành động. |
+| 4 | Cừu Sừng Sấm · mẫu đứng dùng trong trận – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_idle_master.png` | Bỏ tia điện giữa hai sừng. Giữ sừng vàng, bốn móng, lông và cụm đá vai. MASTER gốc giữ nguyên. |
+| 4 | Người Đá Quặng · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_ko_1.png` | Chân mất trụ, khuỵu rồi hai nắm và ngực cùng hạ sát sàn. Giảm mắt, giữ các mảng đá gắn thân liên tục. |
+| 4 | Người Đá Quặng · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_dodge_1.png` | Nén thân, bật lùi 24 px và nâng 14 px, hạ chân rồi hồi. Hai nắm và hai bàn chân giữ khối. |
+| 4 | Người Đá Quặng · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_ultimate_1.png` | Ép ngực và nắm xuống sâu hơn cast, duỗi mạnh tay đá lên đỉnh rồi thu, giữ nắm nhỏ hướng phải. Khoảng xám trên ô 3 còn 10 px; neo trên nắm đá không có hiệu ứng. |
+| 4 | Người Đá Quặng · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_victory_1.png` | Thu chân, bật nhẹ, ngẩng thân và nâng tay tại đỉnh rồi chạm đất. Hai khung giữa nâng 18 và 31 px, không có đá rời. |
+| 4 | Người Đá Quặng · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_sacrifice_1.png` | Cúi đầu, nén gối, dâng ngực và mở nắm nhỏ ra trước rồi chùng. Hai nắm gắn thân, không có đá vụn. Đã đủ 11 hành động. |
+| 4 | Cừu Sừng Sấm · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_idle_1.png` | Mở mắt, nâng ngực, khép mí ở ô 3 rồi thở xuống. Sừng vàng giữ màu vật liệu và khoảng trống giữa hai sừng sạch tia. Dùng ô đứng mới vì ảnh cũ còn hiệu ứng. |
+| 4 | Cừu Sừng Sấm · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_hurt_1.png` | Giật đầu và nhấc chân, lùi 22 px rồi chống móng và ổn định. Cả hai sừng nguyên vẹn, khe quanh sừng không có tia hoặc hạt. |
+| 4 | Cừu Sừng Sấm · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_cast_1.png` | Hạ ngực, nâng cặp sừng và mở miệng lúc phát rồi hạ. Kiểm cận thấy đầu sừng là vật liệu liền khối, khoảng giữa sạch tia. Mốc phát ở mõm. |
+| 4 | Cừu Sừng Sấm · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_guard_1.png` | Xoay đầu và dùng sừng chắn, nén hai chân trước ở ô 3 rồi trở lại. Hooves vẫn bám đất. Các sừng giữ vật liệu vàng, không tia. |
+| 4 | Cừu Sừng Sấm · stun – lần 1 | CHƯA ĐẠT | — | Ô 2 và 3 đều hướng thân lao tới, thiếu nhịp ngả ngược rõ để lặp. Lượt mới khóa chân, tách chuyển động cổ sang trước và sau. |
+| 4 | Cừu Sừng Sấm · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_attack_1.png` | Nén chân, bước, hạ hai sừng húc ngang ở ô chạm rồi ghìm. Giữ bốn móng, hai sừng và cụm đá, không có tia hoặc mảnh rời. |
+| 4 | Cừu Sừng Sấm · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_dodge_1.png` | Co hông, rút bốn chân khỏi đất, lùi 23 px, chạm rồi đứng lại. Mức nhấc 13 px, không có đường tốc độ. |
+| 4 | Cừu Sừng Sấm · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_ultimate_1.png` | Cúi đầu sát sàn hơn cast, giữ lực rồi nâng cặp sừng thật cao và gầm; trở lại mốc đất. Khoảng giữa sừng sạch tia, mốc phát ở miệng. |
+| 4 | Cừu Sừng Sấm · stun – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_stun_1.png` | Ô 2 cúi rõ, ô 3 ngẩng cổ ngược, giữ bốn móng và lặp được. Chóp sừng gần vạch ô 3 còn 2 px nền, đủ chóp trên ảnh kiểm. Không vẽ tia. |
+| 4 | Cừu Sừng Sấm · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_ko_1.png` | Mất thăng bằng, khuỵu, thân chạm đất rồi gục yên. Mắt giảm sáng, sừng và đá giữ liền thân. |
+| 4 | Cừu Sừng Sấm · victory – lần 1 | CHƯA ĐẠT | — | Chóp sừng ô 3 vượt vạch ngang và sót một mảnh ở đáy ô 1. Lượt mới đặt cả bốn dáng nhỏ hơn. |
+| 4 | Rồng Dung Nham · p1_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_cast_1.png` | Hạ cổ để vào thế, dâng và gầm trong ô 3 rồi hạ tay chân về đất. Giữ lõi nhỏ pha 1 và đầu đuôi liền thân. Không phun lửa, mốc phát ở miệng. |
+| 4 | Rồng Dung Nham · p1_attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_attack_1.png` | Nén chân và cổ, đạp tới, hàm chạm theo hướng phải rồi ghìm bằng chân trước. Hai cánh cụp theo đà, giữ đuôi và mỏm lửa gắn liền. Không vẽ lửa phun. |
+| 4 | Rồng Dung Nham · p1_guard – lần 1 | CHƯA ĐẠT | — | Hai cánh vẫn xòe trên lưng, đồng thời xuất hiện thêm màng cánh che ngực ở ô 2–3. Lượt mới giữ cánh như MASTER và phòng thủ bằng chân trước. |

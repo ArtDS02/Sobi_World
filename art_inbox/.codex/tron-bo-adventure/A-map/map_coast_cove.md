@@ -1,0 +1,57 @@
+# Vịnh Đắm Tàu (`map_coast_cove`)
+
+Khu **Bờ Biển Muối** · 64 × 36 ô · tha hóa 60% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Vịnh Đắm Tàu, hang ổ trùm Bạch Tuộc Vực Thẳm: vịnh đá ôm mặt nước rộng, bãi đá đi được ven vịnh. Vật mốc: xác tàu đắm.
+
+**Không khí khu:** cát ấm, đá bờ, rong khô, nước biển xanh xám dưới trời bão nhẹ; muối và gió.
+
+## Ảnh đính kèm khi vẽ
+
+| File | Lấy gì | KHÔNG lấy gì |
+|---|---|---|
+| `A-map/so-do/map_coast_cove.png` | **bố cục bắt buộc**: hình và chỗ của từng loại địa hình | không lấy màu phẳng, không chép mép lượn đều |
+| `tham-chieu/nen-rung-sau.png` | **chất vẽ đã duyệt**: nét, độ chi tiết, chuyển tiếp mép, bờ nước, gờ đất | không lấy bố cục, không lấy màu nếu khác khu |
+| `tham-chieu/nen-tran-coast.png` | **bảng màu và không khí** của khu (map sáng hơn nền trận, cùng tông) | không lấy góc nhìn (nền trận nhìn ngang), không vẽ tha hóa |
+| `ghep-mep/` dải mép của map hàng xóm đã vẽ (mục Mép) | màu, chất đất, nước tại đường mép chung | không chép vật, không chép bố cục bên trong |
+
+## Bảng màu của sơ đồ (chỉ là ký hiệu)
+
+| Màu | Là gì | Đội đi được? |
+|---|---|---|
+| vàng nhạt | đất nện: đường chính, lối mòn | được |
+| nâu vàng sẫm | nền thường của khu | được |
+| xanh rêu xám | bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được (cọ, đá cao đặt sau thành ảnh riêng) | không |
+| xanh dương | biển | không |
+
+## Mép map và map hàng xóm
+
+- **mép bắc, cột 0–35:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Lối nối ở cột 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép bắc, cột 36–63:** giáp **Rạn San Hô** (`map_coast_reef`). Lối nối ở cột 53–56: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–35:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Lối nối ở hàng 15–18: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
+- **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+
+## Chỗ phải để phẳng, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_coast_beach` (shore) | 16, 0 (4×1) | bờ cát / bến chạm mép |
+| lối ra → `map_coast_reef` (shore) | 53, 0 (4×1) | bờ cát / bến chạm mép |
+| lối ra → `map_coast_whirl` (tunnel) | 12, 31 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_turtle_shore` (trail, khóa sau trùm) | 63, 15 (1×4) | đường đất chạm mép |
+| khu ẩn (rock) | 2, 2 (7×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Xác tàu đắm | 42, 21 (4×3) | nền phẳng, chừa chỗ |
+| sân boss | quanh 40, 23 (bán kính 5 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 4, 8 | nền phẳng |
+| suối hồi | 36, 6 | nền phẳng 1 ô quanh |
+| NPC | 34, 10 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 47, 25 | nền phẳng 1 ô quanh |
+
+## Xuất
+
+- Tranh gốc tỷ lệ 64:36 (cắt từ ảnh 16:9 nếu công cụ chỉ cho 16:9, không kéo méo), cỡ lớn nhất công cụ cho; phóng về **4096 × 2304** (64 px mỗi ô) theo `CHUAN-CHUNG.md` §3.
+- Lưu: `ket-qua/map/map_coast_cove/goc/` (mọi lần), `chon/nen-goc.png`, `chon/nen-4096.png`, `kiem/`, `bao-cao.md`.
+- Ảnh kiểm và tự chấm: `CHUAN-CHUNG.md` §4 và §5, thêm `ghep-mep.png` cho từng mép có hàng xóm đã vẽ.

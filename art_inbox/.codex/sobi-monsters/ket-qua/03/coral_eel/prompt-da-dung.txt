@@ -1,0 +1,33 @@
+
+coral_eel_pure_calm_idle · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/public/assets/props/enemy_coral_eel.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Absolutely flat uniform #C8C8C8 behind it, including gaps. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. One image only: A turquoise eel with coral-pink frills and a gentle face, quietly floating as a loose vertical S. Healthy and gentle, clean colours without corruption. Reference 1 identifies species and colors; reference 2 gives painted finish only.
+
+
+coral_eel_corr_master · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/coral_eel/goc/coral_eel_pure_calm_idle.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+D:/Local/Sobi_World/public/assets/props/enemy_coral_eel.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Absolutely flat uniform #C8C8C8 behind it, including gaps. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. One large threatening master: a thick coiled turquoise eel with pink-derived barbed fins, extended needle-toothed jaw and black coral growths along one side, dark muted cold cyan-blue accent. Solid narrowed eyes glowing magenta, without friendly highlights. One asymmetrical cluster of jagged black stone with a few fine violet-magenta cracks from it. Sharper more hostile silhouette, no cute smile or blush. Reference 1 is identity only; reference 2 indicates painted finish, never its species traits. Read as a normal enemy with one main mutation.
+
+
+coral_eel_corr_sheet_a · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/coral_eel/goc/coral_eel_corr_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Absolutely flat uniform #C8C8C8 behind it, including gaps. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. First reference is the exact design MASTER. Keep exact body proportions, colors, limb count, markings and corruption locations. Second ref is brushwork only. All subjects face RIGHT, same core-body scale in all cells, wide outer margins and gutters, no labels, dividers or objects crossing cells. Exactly 2x2 poses: top left IDLE: compact S-curve hover, low head and readable coiled body; top right ATTACK: uncoil slightly for a rightward strike with jaw open; bottom left CAST: draw its head back and gather a tight cyan glimmer against the jaw; bottom right HURT: coil sharply away, head recoiling left while still looking right. 
+
+
+coral_eel_corr_sheet_b · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/coral_eel/goc/coral_eel_corr_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Absolutely flat uniform #C8C8C8 behind it, including gaps. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. First reference is the exact design MASTER. Keep exact body proportions, colors, limb count, markings and corruption locations. Second ref is brushwork only. All subjects face RIGHT, same core-body scale in all cells, wide outer margins and gutters, no labels, dividers or objects crossing cells. Exactly two figures side-by-side, with an empty center gutter: left KO: slump on the bottom in a loose horizontal coil, eyes dim; right VICTORY: lift head high while keeping a strong compact S silhouette. 
+

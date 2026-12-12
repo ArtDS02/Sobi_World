@@ -1,0 +1,1361 @@
+{
+ "maps": {
+  "map_darklamp_clock": {
+   "C4": {
+    "ok": true,
+    "things": 28,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.549,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.064,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.059
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 13,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_darklamp_fountain": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.477,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.043,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.01
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_darklamp_citadel": {
+   "C4": {
+    "ok": true,
+    "things": 17,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.486,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.083,
+    "high": 0.0,
+    "cliff": 0.031,
+    "bridge": 0.008
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_darklamp_library": {
+   "C4": {
+    "ok": true,
+    "things": 29,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.454,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.283,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.142
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_darklamp_lighthouse": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.277,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.358,
+    "high": 0.125,
+    "cliff": 0.046,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_coast_sunken": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.378,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.197,
+    "high": 0.0,
+    "cliff": 0.228,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_coast_whirl": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.422,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.083,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.012
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_ruins_workshop": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.493,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.043,
+    "high": 0.023,
+    "cliff": 0.031,
+    "bridge": 0.007
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     6
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_sleepless_gate": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.442,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.089,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.052
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 13,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     5
+    ],
+    "gap_to_road": 3,
+    "props": 0
+   }
+  },
+  "map_sleepless_loom": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.436,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.051,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.009
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     3
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_sleepless_hill": {
+   "C4": {
+    "ok": true,
+    "things": 15,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.482,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.098,
+    "high": 0.396,
+    "cliff": 0.173,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 0
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_sleepless_village": {
+   "C4": {
+    "ok": true,
+    "things": 31,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.39,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.331,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.071
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 3,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 2,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     5,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_sleepless_shade": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.424,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.053,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.035
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 3,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     3
+    ],
+    "gap_to_road": 2,
+    "props": 0
+   }
+  },
+  "map_storm_landing": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.441,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.134,
+    "high": 0.0,
+    "cliff": 0.02,
+    "bridge": 0.026
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     6
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_storm_isles": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.362,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.628,
+    "high": 0.0,
+    "cliff": 0.0,
+    "bridge": 0.1
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 13,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_storm_eyrie": {
+   "C4": {
+    "ok": true,
+    "things": 15,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.477,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.156,
+    "high": 0.104,
+    "cliff": 0.09,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 0
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_storm_nest": {
+   "C4": {
+    "ok": true,
+    "things": 29,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.379,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.601,
+    "high": 0.0,
+    "cliff": 0.009,
+    "bridge": 0.008
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 2,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_storm_rods": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.348,
+    "range": [
+     0.22,
+     0.45
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.575,
+    "high": 0.157,
+    "cliff": 0.027,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     3
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_turtle_shore": {
+   "C4": {
+    "ok": true,
+    "things": 26,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.443,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.185,
+    "high": 0.0,
+    "cliff": 0.03,
+    "bridge": 0.022
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 1,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     4,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_turtle_ridge": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.441,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.116,
+    "high": 0.122,
+    "cliff": 0.048,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 14,
+     "elite": 1,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 0,
+     "special": 0,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     7,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_turtle_crown": {
+   "C4": {
+    "ok": true,
+    "things": 16,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.465,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.29,
+    "high": 0.132,
+    "cliff": 0.02,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 8,
+     "elite": 0,
+     "mutant": 0,
+     "subboss": 0,
+     "boss": 1,
+     "special": 0,
+     "chests": 3,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 1,
+     "nodes": 0
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     6,
+     5
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_turtle_fossil": {
+   "C4": {
+    "ok": true,
+    "things": 29,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.378,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.0,
+    "high": 0.032,
+    "cliff": 0.06,
+    "bridge": 0.0
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 1,
+     "puzzles": 2,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     12,
+     4
+    ],
+    "gap_to_road": 1,
+    "props": 0
+   }
+  },
+  "map_turtle_slide": {
+   "C4": {
+    "ok": true,
+    "things": 27,
+    "problems": []
+   },
+   "C5": {
+    "ok": true,
+    "unreached": []
+   },
+   "C6": {
+    "ok": true,
+    "walkable": 0.393,
+    "range": [
+     0.3,
+     0.55
+    ]
+   },
+   "C7": {
+    "ok": true,
+    "water": 0.007,
+    "high": 0.17,
+    "cliff": 0.172,
+    "bridge": 0.009
+   },
+   "C8": {
+    "ok": true,
+    "counts": {
+     "normal": 12,
+     "elite": 1,
+     "mutant": 1,
+     "subboss": 1,
+     "boss": 0,
+     "special": 1,
+     "chests": 5,
+     "covers": 1,
+     "gates": 0,
+     "puzzles": 0,
+     "springs": 1,
+     "npcs": 0,
+     "lore": 2,
+     "nodes": 2
+    },
+    "problems": [],
+    "moved_over_2": 0
+   },
+   "C11": {
+    "ok": true,
+    "solid": true,
+    "size": [
+     3,
+     5
+    ],
+    "gap_to_road": 2,
+    "props": 0
+   }
+  }
+ },
+ "C9": {
+  "ok": true,
+  "max_pair": [
+   "map_storm_eyrie",
+   "map_coast_beach",
+   0.486
+  ],
+  "problems": []
+ },
+ "C2_C3": {
+  "ok": true,
+  "problems": []
+ },
+ "under": {
+  "ok": true,
+  "maps": [
+   "map_coast_whirl"
+  ],
+  "problems": []
+ },
+ "forest_deep_walkable": 0.497,
+ "C1": {
+  "ok": true,
+  "atlasCheck_last_line": "no new problems"
+ },
+ "C10": {
+  "ok": true,
+  "content_diff": "",
+  "files_over_300": {},
+  "lines": {
+   "scripts/art/map2d/newmaps.py": 219,
+   "scripts/art/map2d/newmaps_checks.py": 178,
+   "scripts/art/map2d/newmaps_metrics.py": 187,
+   "scripts/art/map2d/newmaps_paint.py": 115,
+   "scripts/art/map2d/newmaps_place.py": 148,
+   "docs/maps/atlas/plans/zone_darklamp.json": 218,
+   "docs/maps/atlas/plans/zone_oldnew.json": 184,
+   "docs/maps/atlas/plans/zone_sleepless.json": 205,
+   "docs/maps/atlas/plans/zone_storm.json": 277,
+   "docs/maps/atlas/plans/zone_turtle.json": 288,
+   "scripts/maps/atlasCheck.ts": 41,
+   "scripts/art/map2d/blockout.py": 237,
+   "scripts/art/map2d/blockout_compose.py": 79,
+   "scripts/art/map2d/atomic_io.py": 35
+  }
+ }
+}

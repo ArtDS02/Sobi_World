@@ -1,0 +1,25 @@
+Dạng thanh tẩy · chuẩn gói 01
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: mushroom lurker. Element accent: toxic yellow-green.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: a shy mushroom creature with a wide spotted cap and little legs.
+2x2 grid, four equal cells, same scale, wide gaps:
+1 CALM IDLE: relaxed, gentle
+2 JOYFUL: happy, freed
+3 RESTING: lying down or sleeping peacefully
+4 WAKING: just freed, dazed and relieved, a last black stone flake falling away
+Yêu cầu bổ sung: sheet vuông 2 × 2, bốn dáng cùng tỷ lệ và hướng phải, vùng trống màu #C8C8C8.
+
+MASTER tha hóa · gói 01
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: mushroom lurker. Element accent: toxic yellow-green.
+NORMAL foe: 1 black stone cluster, a few magenta cracks, one clearly mutated feature. In-game height about 1x a party pig.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: the cap hangs low like a hood over a hidden toothy mouth, long thin grabbing roots, gill folds leaking violet spores.
+ONE single large image of this creature in a threatening idle stance, long side at least 1024 px.
+Không vòng phép, rune, tia hoặc hiệu ứng rời thân. So vị trí mắt, tinh thể và giải phẫu với ảnh thanh tẩy.
+
+
+
+prowl · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. ONE single high-native-resolution pose only, generous blank margins. Original mushroom lurker PROWL. Keep exactly the rose brown broad mushroom cap, gnarly wooden torso, side-facing magenta cleft and teeth, two small satellite caps on upper left, natural pale cap flecks, jagged black corruption from same upper cap areas, and five root shapes of the first master. Creature is cautiously creeping to the right: head cap dips forward, one visible front branched root advances, far root tips carry the weight, woody belly subtly angles forward. Quiet stalking only, hostile lowered brow, no running or attack. Keep all visible toes; generous #C8C8C8 spacing.

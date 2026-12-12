@@ -16,6 +16,11 @@
 
 ## Nhật ký
 
+### 2026-12-12 — Bàn giao art Adventure sang máy khác (Codex hết hạn mức giữa lượt)
+✅ Kiểm `TIEN-DO.md` của Codex: tranh nền map cũ ĐẠT 3/17 (Bìa Rừng, Đầm Sương, Cổng Tàn Tích) + Rừng Sâu; 14 map BỊ CHẶN, 9 trong số đó vì cổ đường trên sơ đồ hẹp hơn 4–4,5 ô. Bộ trận đủ 20 con; Rồng Dung Nham, Cừu Sừng Sấm đang dở. Giai đoạn 5–7 chưa làm.
+✅ Đưa phần cần mang theo của `art_inbox/.codex` (brief, sơ đồ, tham chiếu, ảnh ĐẠT, file chữ; 2.930 file, 619 MB) vào git bằng `scripts/art/save_art_inbox.sh` (bỏ ảnh thử `goc/`, ảnh kiểm `kiem/`). `art_inbox/` vẫn gitignore.
+📄 Bàn giao + prompt máy mới: `docs/BAN_GIAO_ART_ADVENTURE.md`. Bước tiếp: U7 nới cổ đường trên sơ đồ (agent-loop `new-map-layouts`), rồi Codex vẽ lại 14 map.
+
 ### 2026-12-08 — Bố cục nháp 23 map mới Adventure + sơ đồ vẽ được cho mọi map (agent-loop `new-map-layouts`, U1–U6)
 ✅ 23 map mới trên đại bản đồ chung: Đảo Mai Rùa, Đỉnh Giông Trôi, Thung Lũng Không Ngủ, Thành Đèn Tắt (mỗi khu 5 map), Thành Chìm, Hang Xoáy Nước (tầng dưới đất, miệng ở Vịnh Đắm Tàu), Xưởng Tượng; đầu vào `docs/maps/atlas/plans/*.json`, công cụ `scripts/art/map2d/newmaps*.py`. U6: mọi map trừ Rừng Sâu (cả map cũ và 3 map dưới đất) nở thành sơ đồ vẽ được: miệng lối ra ≥ 5 ô, đường ≥ 4–5 ô, cầu ≥ 4, nước hai map kề trùng ở mép chung (`widen.py`, `widen_water.py`, `seams.py`, kiểm C12–C14). Điểm reviewer 8,0 · 7,5 · 8,0 · 7,5 · 8,0 · 8,0 · 8,0. Bộ Codex (`art_inbox/.codex/tron-bo-adventure/`): `A-map/` sinh lại cho 39 map, PROMPT có giai đoạn 6 tranh nền map mới và mục làm lại ảnh BỊ CHẶN.
 ⚠️ `content/adventure/maps.json` chưa đổi: bản nháp áp từng map khi dựng 2D. Tên map, zone id mới, điều kiện mở khu là tạm (design.md §F). Lỗi nhỏ còn: Chân Núi chỗ nối dung nham hẹp, Rạn San Hô vài bãi ván 6–8 ô.

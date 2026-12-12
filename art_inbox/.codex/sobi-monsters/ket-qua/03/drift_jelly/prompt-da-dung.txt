@@ -1,0 +1,47 @@
+
+drift_jelly_pure_calm_idle · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/public/assets/props/enemy_drift_jelly.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Actual transparent RGBA, retain partial transparency, no matte. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. One image only: A softly glowing cream jellyfish with a translucent bell, warm clear eyes if any, natural soft threads, calmly floating, cream and pale gold. Healthy and gentle, clean colours without corruption. Reference 1 identifies species and colors; reference 2 gives painted finish only.
+
+
+drift_jelly_pure_calm_idle · lần 2
+Tham chiếu:
+D:/Local/Sobi_World/public/assets/props/enemy_drift_jelly.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Actual transparent RGBA, retain partial transparency, no matte. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. One image only: A softly glowing cream jellyfish with a translucent bell, warm clear eyes if any, natural soft threads, calmly floating, cream and pale gold. Healthy and gentle, clean colours without corruption. Reference 1 identifies species and colors; reference 2 gives painted finish only. Treat the bell and the broad ribbon tentacles as translucent actual RGBA: the background underneath should remain clearly visible through body midtones when composited. Cream-only pale outlines, no bright exterior glow, no detached dots, sparkle or translucent haze outside the contour.
+
+
+drift_jelly_corr_master · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/drift_jelly/goc/drift_jelly_pure_calm_idle-lan-2.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+D:/Local/Sobi_World/public/assets/props/enemy_drift_jelly.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Actual transparent RGBA, retain partial transparency, no matte. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. One large threatening master: a translucent torn veined cream jellyfish with harsh pale gold bell and a dark core like a staring eye, long barbed tentacles with some knotted hooks and ONE dark asymmetrical shard cluster. True soft translucency in the bell and unlit tentacles; eyes/subtle cracks magenta, clean pearly edges. Solid narrowed eyes glowing magenta, without friendly highlights. One asymmetrical cluster of jagged black stone with a few fine violet-magenta cracks from it. Sharper more hostile silhouette, no cute smile or blush. Reference 1 is identity only; reference 2 indicates painted finish, never its species traits. Read as a normal enemy with one main mutation. The pale gold gelatin is semitransparent in the bell away from opaque dark core; establish a clear compact silhouette and preserve negative spaces between hooked ribbons. Keep the glow under the painted contour, with no halo or particles.
+
+
+drift_jelly_corr_sheet_a · lần 1
+Tham chiếu:
+D:/Local/Sobi_World/art_inbox/.codex/monsters/ket-qua/03/drift_jelly/goc/drift_jelly_corr_master.png
+D:/Local/Sobi_World/art_inbox/.codex/monsters/chuan/forest_wolf_corr_master.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Entire creature fits with wide margins. Actual transparent RGBA, retain partial transparency, no matte. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. Original design only. First reference is the exact design MASTER. Keep exact body proportions, colors, limb count, markings and corruption locations. Second ref is brushwork only. All subjects face RIGHT, same core-body scale in all cells, wide outer margins and gutters, no labels, dividers or objects crossing cells. Exactly 2x2 poses: top left IDLE: hover, long tentacles trailing neatly down; top right ATTACK: jolt to the right and extend a few long hooked tentacles compactly; bottom left CAST: raise and contract bell with pale gold light tightly inside the core; bottom right HURT: tilt left and pull back the tentacles. 
+
+
+drift_jelly_corr_sheet_b · lần 1
+Tham chiếu
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\ket-qua\03\drift_jelly\goc\drift_jelly_corr_master.png
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\chuan\forest_wolf_corr_master.png
+
+Use case: stylized-concept. Original full-body 2D hand-painted game sprite sheet, fine soft outlines in dark local hues, richly brushed natural details, soft upper-left lit volume, 3/4 from side FACING RIGHT. Actual transparent RGBA, retain partial transparency in the bell and the pale ribbon tentacles, no matte or haze. No floor, ground, shadow, base, frame, lettering, UI, watermark, gore, violence marks or far-reaching effects. First reference is the exact Drift Jelly design MASTER. Keep exact pale gold torn bell, dark eye core, the one left-hand jagged black stone cluster, magenta crack layout and long hooked knotted ribbon tentacles. Second reference is brushwork only. Exactly two equally sized cells side by side, landscape 2:1 sheet, with wide transparent gutters and wide outside margins. Each complete jellyfish contained within its own cell, same bell scale, both facing right. LEFT: KNOCKED OUT, bell collapsed low and drooping sideways toward the right, eyes almost dark, cracks fading, limp tentacles piled beneath, fragments stay against the dark stone cluster, calm and non-graphic. RIGHT: VICTORY, dominant raised bell and sharply flared hooked ribbons held compactly, intense narrow magenta eyes, threatening triumph with the same face and anatomy. Make the two silhouettes clearly different. No extra poses, labels, text, lines, detached particles, or effects.
+
+drift_jelly_corr_victory · lần 1 lẻ, sau sheet B
+Tham chiếu
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\ket-qua\03\drift_jelly\goc\drift_jelly_corr_master.png
+E:\AI_Project\Sobi_World\Sobi_World\art_inbox\.codex\sobi-monsters\chuan\forest_wolf_corr_master.png
+
+Original full-body 2D hand-painted game sprite, fine soft outlines in dark local hues, richly brushed detail, soft upper-left lit volume, 3/4 from side FACING RIGHT. True transparent PNG RGBA, partial transparency through pale gold jelly and ribbon tentacles and open gaps. First reference supplies exact Drift Jelly species design: translucent torn cream-gold dome, narrowed bright magenta eyes sunk into the dark core, single left flank jagged black shard cluster and fine cracks, long hooked knotted ribbon tentacles. Second reference for brushwork only. One full-body VICTORY pose with wide transparent margins: rear upward triumphantly and tilt the bell hard backward, hold two of the SAME existing hooked ribbon tips above the bell like raised pennants with a visible transparent gap between the hooks and the bell; curl the remaining tentacles into a short compact fan below. The new silhouette must clearly read as this raised taunt, retaining the same original core scale and exact anatomy. Keep the face and its eyes visible on the right. No ground, shadow, falling fragments, glow beyond the outline, text, frame or watermark.

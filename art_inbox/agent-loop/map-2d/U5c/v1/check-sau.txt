@@ -1,0 +1,30 @@
+terrain of map_forest_deep (64x36 tiles) from scene walk block
+[1] painting colour classes (earth: red-green > 9, water: blue-red > 18); bridge decks left out
+  PASS traced areas               walk area is earth                 99.1 % (1853422 / 1871119 px)
+  PASS traced areas               blocked, outside water, is earth    4.0 % (61225 / 1539999 px)
+  PASS 10 px grid after footings  walk area is earth                 98.9 % (1816626 / 1836023 px)
+  PASS 10 px grid after footings  blocked, outside water, is earth    6.2 % (98021 / 1575367 px)
+[2] road widths in tiles
+  PASS north         40 px terrain: a 3x3 block passes end to end; 10 px grid: narrowest 3.25 tiles at game px (1420, 348) (needs >= 3)
+  PASS south_branch  40 px terrain: a 3x3 block passes end to end; 10 px grid: narrowest 4.10 tiles at game px (1791, 1328) (needs >= 3)
+[tiles] blocked -> walkable: 0 ; walkable -> blocked: 0 ; any character changed: 0 ; walkable now: 1144
+  blocked -> walkable (x per row) 
+  walkable -> blocked (x per row) 
+[rules] tiles blocked by a solid footing (pin): 18: 10,2 12,2 13,2 9,3 9,4 13,4 10,5 12,5 13,5 47,16 30,24 6,25 7,25 10,25 30,25 9,26 10,26 10,32
+  spurs blocked: 11: 12,1 15,1 9,2 11,2 22,3 58,4 9,5 10,6 47,24 47,26 10,33
+  footing centres on a walkable tile: 17 of 511 ; of the solid ones: 1 of 205
+  characters kept by the keep-old rule that do not match the painting: '=' off a deck 3, '~' on a tile that is mostly not water 13, mostly water but not '~' 19; deck tiles '=' 50
+  scene gate band gate_f2_vines: matches maps.json
+  scene gate band gate_f2_boulder: matches maps.json
+[objects] to move: 0 of 32
+[reach] objects where maps.json has them today, new terrain:
+  ok   open gate_f2_vines only -> chest_f2_vines reachable
+  ok   open gate_f2_boulder only -> chest_f2_boulder reachable
+  reach: 32 objects checked with the gates closed, 0 failing (chest_f2_vines, chest_f2_boulder must be locked)
+[orphans] walkable tiles nobody reaches with every gate open (proposed layout): 0: none
+[reach] with the proposed tiles applied, new terrain:
+  ok   open gate_f2_vines only -> chest_f2_vines reachable
+  ok   open gate_f2_boulder only -> chest_f2_boulder reachable
+  reach: 32 objects checked with the gates closed, 0 failing (chest_f2_vines, chest_f2_boulder must be locked)
+  ok   chest_f2_hidden under cover_f2_a
+check: maps.json equals the generated terrain -> exit 0

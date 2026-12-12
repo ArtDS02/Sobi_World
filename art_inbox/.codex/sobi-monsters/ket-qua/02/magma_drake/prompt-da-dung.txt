@@ -1,0 +1,243 @@
+
+
+magma_drake_silhouettes.png
+Tham chiếu theo thứ tự:
+public/assets/props/enemy_magma_drake.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Four distinct full body opaque black silhouettes only, 2x2 reading order, on solid #C8C8C8. Original adult red mountain dragon from the attached identity image, little head on a giant torso, four legs and two independent wings, flame-tipped tail. Four alternate body outlines rather than poses of one design. TL broad low plated quadruped with one blade wing raised and the other swept down, thick forequarters. TR massive upright long-necked quadruped with tall asymmetrical triangular wings, pronounced chest. BL low serpentine dragon with a winding neck and wide mantling bat-like wings, thick low head and shoulder profile. BR jagged mountain-like wing mantle, stocky stance, wide neck zigzag with curved horns. Strong negative spaces through the limbs and silhouette. Each silhouette full body, all facing right, no labels, highlights, words, borders, landscape, or gradients. Reference 2 is a precedent for adult boss weight and distinct contour only.
+The four designs must be compositionally and structurally different enough to read at thumbnail size. Prioritize a threatening adult dragon with controlled shape language. Use up to a 1536×1024 landscape raster, wide blank gutters, the entire tail tip, wing tips and all silhouette elements in every cell.
+
+
+magma_drake_silhouettes.png
+Tham chiếu theo thứ tự:
+public/assets/props/enemy_magma_drake.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Four distinct full body opaque black silhouettes only, 2x2 reading order, on solid #C8C8C8. Original adult red mountain dragon from the attached identity image, little head on a giant torso, four legs and two independent wings, flame-tipped tail. Four alternate body outlines rather than poses of one design. TL broad low plated quadruped with one blade wing raised and the other swept down, thick forequarters. TR massive upright long-necked quadruped with tall asymmetrical triangular wings, pronounced chest. BL low serpentine dragon with a winding neck and wide mantling bat-like wings, thick low head and shoulder profile. BR jagged mountain-like wing mantle, stocky stance, wide neck zigzag with curved horns. Strong negative spaces through the limbs and silhouette. Each silhouette full body, all facing right, no labels, highlights, words, borders, landscape, or gradients. Reference 2 is a precedent for adult boss weight and distinct contour only.
+Important: on-screen orientation is MANDATORY RIGHT. The attached anatomy reference's direction is reversed from what is needed. For ALL four cells place the dragon face and snout on the RIGHT side of that cell and the flame-shaped tail tip on the LEFT. It should read as attacking something on the right. Show only four distinct flat silhouettes on gray in an exact 2×2. A: low horizontal crawler with a single tall sail and other wing down. B: towering long-necked heavy guardian, huge upright bat wing, flame tail left. C: low belly with serpentine long S-neck and two symmetrical spread ragged wings. D: broad, muscular mountain-wing predator with wide heavy chest and low zigzag neck, two uneven sharp wing stacks. Keep all four unique, adult, direction right. Generous margins and no captions.
+
+
+magma_drake_pure_calm_idle.png
+Tham chiếu theo thứ tự:
+public/assets/props/enemy_magma_drake.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: magma drake. Element accent: molten orange-red.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: an adult red mountain dragon, calm and dignified, same dark pebble scales and flame tail tip.
+It is a dignified, huge adult guardian, majestic rather than cute.
+ONE large illustration only, calm idle, gently resting weight, 3/4 view facing right. Detailed material rendering. Aim for maximum raster fidelity. Reference 1 preserves identity. Reference 2 supplies brushwork only. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Exactly one calm, dignified mature giant mountain dragon with the SAME reddish orange pebbled scale identity and restrained attached flame tail of ref 1. Facing RIGHT: put the snout and face on the right and the tail tip on the left. Four massive grounded clawed feet and two separate membranous bat-like wings. Thick medium-long neck and relatively small head with amber eyes, no corruption. Near wing half extended and far wing partly raised, leave generous margins all around. Painted scales and clothlike fine membrane texture matching reference 2's adult craft, never juvenile. Landscape 1536px or larger.
+
+
+magma_drake_corr_p1_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_pure_calm_idle.png
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_silhouette-chon.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: magma drake. Element accent: molten orange-red.
+ZONE BOSS: colossal, 2.5-3x the height of a party pig, adult proportions (small head and small deep-set eyes on a massive body), heavy corruption, exposed corruption core, mid-roar or mid-threat. It must NOT look like a mascot, a baby or a mini-boss.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: a fully grown dragon, NOT a hatchling: long thick neck, small head relative to the huge body, narrow burning eyes, jaws wide showing molten light deep in the throat, wings fully spread, one wing torn with black crystals growing through the membrane, a ridge of black stone blades down the spine, molten fissures on the chest around an exposed core.
+ONE single large image of this creature in a threatening idle stance, long side at least 1536 px.
+
+Reference 1 is the source anatomy, and the last reference supplies painted craft only. Ref 2 is the chosen exact black silhouette. Match its major outline and wing angles in the idle stance. The creature remains recognizably the adult dragon in reference 1. Four distinct limb roots and two asymmetric wings. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Landscape graphic at least 1536 pixels on longest axis. Single intact body. Face and nose on RIGHT and tail on LEFT. Chosen silhouette D in reference 2 has two unequal sharply tipped open wings sweeping back across the left half, a thick zigzag-shaped neck with curved horns and small narrow head rising on the right, huge chest bent forward, four wide-set heavy claws, curled tail with attached flame. Follow it closely: wide shoulder and spread feet that look like powerful grounded adult dragon. Near front wing membrane torn into a clean gap and obsidian crystals piercing it, and far wing remains notably smoother dark red membrane. Dense red basalt dragon scales on truly massive torso, many dark stone scales and muted cold magenta fissures, orange exposed core inside a single angular chest split, furthest face readable. Keep all feet, wing tips and tail intact and generous margins. No sky or lava ground.
+
+
+magma_drake_corr_p1_idle.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: IDLE: looming, heavy breathing, weight forward.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Same dragon with enormous solid torso and all four feet grounded, weight tipped toward the right. Tail left. Both wings asymmetrical like MASTER, head reflects contained chest light. No flames outside tail tip. All tips within margin.
+
+
+magma_drake_corr_p1_intro.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: ENTRANCE ROAR: rearing to full size, the most intimidating pose of all.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Entrance roar: weight drops into hind limbs and the near foreclaw braces in front while the front and thick neck rise. Push energetic vertical posture and high wings, jaws open to the right. Keep at least one hind foot visibly grounded. No projected breath.
+
+
+magma_drake_corr_p1_attack.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: ATTACK: huge strike toward the right.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Explosive melee swipe, weight pitched forward and down to the RIGHT. One foreclaw strikes down and forward while other feet support at full extents. Snout right, tail left. One wing angled back to balance weight, no impact streaks.
+
+
+magma_drake_corr_p1_cast.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: CAST: charging a devastating power, core blazing.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Gathering energy, four feet braced and torso raised slightly, chest opened enough for bright contained molten core and magenta cracks. Both wings held like asymmetric shields, jaws tense. No projected fire or floating bursts.
+
+
+magma_drake_corr_p1_hurt.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: HURT: staggering, enraged rather than weak.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Adult dragon staggers back toward the left, head jerked away and kept facing right, one foreclaw curls up protectively, a banked wing dipped as balance breaks. Angry squint. Weight shift and head tilt clearly distinct from cast.
+
+
+magma_drake_corr_p1_ko.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: DEFEATED: collapsing, core going dark, black stone crumbling off (calm, no gore).
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Adult dragon drops limp onto one flank and belly, foreleg splayed, snout to right resting low, jaws slack, wings dropped unevenly but both stay inside frame. Dull core, closed dark eyes. Only a few close stone flakes, no injuries.
+
+
+magma_drake_corr_p1_map.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: WORLD MAP: dormant but ominous lair pose, readable at small size.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Dormant ominous world-map idle on all four legs gathered inward and wings folded high, tail curls around its rear only, heavy body crouches at rest; low head to right and eyes dim, small chest glow. The whole silhouette is readable in miniature without scenery.
+
+
+magma_drake_corr_p2_master.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p1_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: magma drake. Element accent: molten orange-red.
+ZONE BOSS: colossal, 2.5-3x the height of a party pig, adult proportions (small head and small deep-set eyes on a massive body), heavy corruption, exposed corruption core, mid-roar or mid-threat. It must NOT look like a mascot, a baby or a mini-boss.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: a fully grown dragon, NOT a hatchling: long thick neck, small head relative to the huge body, narrow burning eyes, jaws wide showing molten light deep in the throat, wings fully spread, one wing torn with black crystals growing through the membrane, a ridge of black stone blades down the spine, molten fissures on the chest around an exposed core.
+PHASE 2, clearly more monstrous than before: chest plates blow apart around a white-hot core, the torn wing regrows as a jagged blade of black crystal and magma, horns lengthen, lava pours from the jaws.
+ONE single large image, threatening idle stance.
+
+Reference 1 is the source anatomy, and the last reference supplies painted craft only. Keep the same adult anatomy and color identity at both phases. A jagged black-magma wing replaces the near torn wing, the intact far wing remains unchanged. The chest opens around a single white-hot rocky core, horns lengthen and molten light clings to the lips and throat. No new limbs; same thick torso scale. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. One single full-body landscape artwork, facing RIGHT, black basalt and red scale identity. Preserve the same flame-tipped tail, four massive feet and underlying body proportions from first phase. The previous near torn wing has physically regrown as a gigantic sharp fan of separated asymmetrical black basalt crystal blades with glowing orange magma seams. The far wing remains burgundy organic membrane. Adult face stays small with lengthened earscale horns. Push a dramatic stone rib cage opening with large white-orange oval suspended mineral core centered inside its own chest, scarlet and magenta lit only between plates, no gore. Clinging molten orange lip detail, never an outward fire beam or drips that reach distant ground. Front feet on the same line and torso heavy. Both tips of wings and tail separated from the canvas edge. Background even cool gray. Detailed semi-real painted texture like accepted references.
+
+
+magma_drake_corr_p2_transform.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p2_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: TRANSFORMATION: the exact moment of breaking into this form.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. The exact rupture moment: plates of the chest hinging angularly outward around white-hot core, one near wing visibly splitting from torn membrane into BLADES with half-regrown surfaces, torso twists and neck jerks up, root of tail sweeps left but remains readable, all legs and one foot planted. Small attached amber and magenta wisps hugging core, no independent or outward-projecting effect. Transform contour is a clear departure from idle.
+
+
+magma_drake_corr_p2_idle.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p2_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: IDLE in this form.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Threatening right-facing stance, colossal body crouched weighted forward. Same near crystalline blade wing and far torn membrane from phase 2 reference. Visible hot core in chest with contained glow. Four feet anchored as a stable baseline.
+
+
+magma_drake_corr_p2_attack.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p2_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: ATTACK in this form.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. A heavy MELEE blow to the RIGHT, nearest foreclaw swings down low almost to the ground, neck and torso pitch forward with the blow, blade wing sweeps rear to counterweight; opposite leg planted. Keep open core, no projectile, no slash graphics, no floor.
+
+
+magma_drake_corr_p2_cast.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p2_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: CAST in this form.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Chest opened and internally incandescent in a wide grounded brace. Near crystal wing raised like a mineral blade, other wing open as counterweight. Source glow hugs shell seam and lips only, no beams or cast shadows.
+
+
+magma_drake_corr_p2_transform.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p2_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: TRANSFORMATION: the exact moment of breaking into this form.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. A SINGLE exact transitional frame with a dramatically different pose from the idle example. Face stays to the right. The dragon pitches UP and BACK over the rear two feet as if buffeted by the surge inside its chest: forelegs BOTH lift and claw inward at different heights, rear feet stay braced, belly visibly tilted upward, head thrown back high toward the right. One giant near wing is raised near-vertically while the other dips left and fans wide. The near wing is only halfway remodeled: torn dark-red patches remain on the lower half while new jointed basalt blades visibly separate from its upper arm. Mineral chest plates hinging outward around the white fire, energy attached closely to each broken seam. Keep all four identifiable legs, two wings, tail and muzzle fully inside a landscape frame with safe margins. No extra wing, detached flame plume, floating boulders, or effects long-range. Maintain the body proportions of reference but DO NOT repeat its idle silhouette or reproduce its feet positions.
+
+
+magma_drake_corr_p2_hurt.png
+Tham chiếu theo thứ tự:
+art_inbox/.codex/monsters/ket-qua/02/magma_drake/goc/magma_drake_corr_p2_master.png
+art_inbox/.codex/monsters/chuan/old_treant_corr_p1_master.png
+
+Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Same creature as the attached MASTER: identical anatomy, colours, shards and cracks.
+ONE single large image. Pose: HURT in this form.
+
+Reference 1 is the exact model sheet. Reference 2 is the painting style only. Do not change the anatomy, direction, palette, silhouette-defining armor, number of legs and wings, eye shape, or markings. All markings and materials stay on their original sides. One full figure only, 1536 pixels or more on the longest side. Use a broad canvas and leave wide clear margin around the wings and tail. 
+Maintain the fiber, scale, feather and mineral surface complexity of the style reference. Full uninterrupted silhouette facing RIGHT, including extremities. No projecting flames, beams, rings detached from the body or long-range effect. Perfectly even untextured #C8C8C8 matte including interior openings. No ground or cast shadows. Violent recoil to left with head drawn back, magenta eyes narrowed, a foreclaw raised defensively and far wing buckled. Existing phase 2 chest core and asymmetric wings remain recognizable. Define a separate off-balance silhouette from the other four phases.
+
+
+p1_cast · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Cast 2×2. 1 clearly different active cast-ready pose with head aimed at target right and body low, clean free space under body. 2 holds gathering posture, intensity only a mild integrated material sheen. 3 open attack release gesture with face/beak clearly aimed right, no drawn emitted effects of any kind. 4 folds limbs and returns to ready. No symbols or ring. Lower neck in first pose, second holds and lifts, third roars open toward right and fourth rests. There is nothing emitted from the mouth; red inside mouth is flush with teeth.
+
+
+p1_attack · lần 1
+Original hand-painted digital bitmap art for an isolated 2D game creature. Exact strict model-sheet identity and anatomy of the first supplied in-project master. Entire subject fully inside each pose. FACING RIGHT with three-quarter side view. Plain uniform flat #C8C8C8 neutral gray surrounds all creatures and fills all holes. No floor, markers, numbers, background gradients, ground shadow, platform, border, labels, text, rune, VFX, sparks, magic circle, particles or flying pieces. No gore or wound. Preserve same magenta eyes, exact number of limbs, all biologically organic dark jagged stone corruption positions, skin/plum material and element colors as image 1 throughout. No mirror. Exactly 2×2 evenly spaced unmarked cells, four frames chronological left-to-right, TP row then lower row. Same body scale, each complete with wide margins and silent flat gray separator, consistent base-height/center. The latter reference determines movement rhythm ONLY, never visual identity. Attack 2×2, facing right. 1 coils for launch with weight on back, 2 thrusts forward, 3 body commits to clearly readable contact with target, 4 stops momentum while staying angled right. Keep exact anatomy, no effect marks. Motion visible through shoulder, neck and grip. Lunge on the ground with one neck bite and claw motion at contact, keep complete wing tips low and pointed back. No flame outside mouth.

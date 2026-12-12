@@ -1,0 +1,215 @@
+{
+  "sharedScale": 0.7768817204301076,
+  "normalizedMetric": 219.08064516129033,
+  "flightY": null,
+  "poses": {
+    "idle": {
+      "source": "bramble_boar_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        515,
+        377
+      ],
+      "metric": 276,
+      "factor": 0.79377,
+      "anchorY": 492,
+      "bounds": [
+        50,
+        193,
+        459,
+        492
+      ]
+    },
+    "attack": {
+      "source": "bramble_boar_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        601,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        620,
+        335
+      ],
+      "metric": 289,
+      "factor": 0.75806,
+      "anchorY": 492,
+      "bounds": [
+        20,
+        238,
+        490,
+        492
+      ]
+    },
+    "cast": {
+      "source": "bramble_boar_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        496,
+        445
+      ],
+      "metric": 274,
+      "factor": 0.79956,
+      "anchorY": 492,
+      "bounds": [
+        44,
+        136,
+        441,
+        492
+      ]
+    },
+    "hurt": {
+      "source": "bramble_boar_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        504,
+        447
+      ],
+      "metric": 276,
+      "factor": 0.79377,
+      "anchorY": 492,
+      "bounds": [
+        39,
+        137,
+        439,
+        492
+      ]
+    },
+    "ko": {
+      "source": "bramble_boar_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        578,
+        301
+      ],
+      "metric": 282,
+      "factor": 0.77688,
+      "anchorY": 492,
+      "bounds": [
+        33,
+        258,
+        482,
+        492
+      ]
+    },
+    "victory": {
+      "source": "bramble_boar_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        548,
+        434
+      ],
+      "metric": 291,
+      "factor": 0.75285,
+      "anchorY": 492,
+      "bounds": [
+        44,
+        165,
+        457,
+        492
+      ]
+    },
+    "prowl": {
+      "source": "bramble_boar_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        556,
+        400
+      ],
+      "metric": 287,
+      "factor": 0.76335,
+      "anchorY": 492,
+      "bounds": [
+        39,
+        187,
+        463,
+        492
+      ]
+    },
+    "sleep": {
+      "source": "bramble_boar_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        536,
+        336
+      ],
+      "metric": 282,
+      "factor": 0.77688,
+      "anchorY": 492,
+      "bounds": [
+        54,
+        231,
+        470,
+        492
+      ]
+    }
+  }
+}

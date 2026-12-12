@@ -1,0 +1,35 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 64 × 36 tiles. Exact proportions 64:36, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,4.09,[66,108,160]],[4.09,36,[60,96,92]]],"E":[[0,3.88,[66,108,160]],[3.88,14.78,[60,96,92]],[14.78,20.06,[206,178,140]],[20.06,32.84,[60,96,92]],[32.84,34.12,[66,108,160]],[34.12,36,[60,96,92]]],"N":[[0,16.03,[66,108,160]],[16.03,20.78,[206,178,140]],[20.78,53.09,[66,108,160]],[53.09,58,[206,178,140]],[58,64,[66,108,160]]],"S":[[0,18.16,[60,96,92]],[18.16,63.03,[66,108,160]],[63.03,64,[60,96,92]]]}. 
+# Vịnh Đắm Tàu (`map_coast_cove`)
+
+Khu **Bờ Biển Muối** · 64 × 36 ô · tha hóa 60% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Vịnh Đắm Tàu, hang ổ trùm Bạch Tuộc Vực Thẳm: vịnh đá ôm mặt nước rộng, bãi đá đi được ven vịnh. Vật mốc: xác tàu đắm.
+
+**Không khí khu:** cát ấm, đá bờ, rong khô, nước biển xanh xám dưới trời bão nhẹ; muối và gió.
+
+
+- **mép bắc, cột 0–35:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Lối nối ở cột 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép bắc, cột 36–63:** giáp **Rạn San Hô** (`map_coast_reef`). Lối nối ở cột 53–56: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–35:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Lối nối ở hàng 15–18: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
+- **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_coast_beach` (shore) | 16, 0 (4×1) | bờ cát / bến chạm mép |
+| lối ra → `map_coast_reef` (shore) | 53, 0 (4×1) | bờ cát / bến chạm mép |
+| lối ra → `map_coast_whirl` (tunnel) | 12, 31 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_turtle_shore` (trail, khóa sau trùm) | 63, 15 (1×4) | đường đất chạm mép |
+| khu ẩn (rock) | 2, 2 (7×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Xác tàu đắm | 42, 21 (4×3) | nền phẳng, chừa chỗ |
+| sân boss | quanh 40, 23 (bán kính 5 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 4, 8 | nền phẳng |
+| suối hồi | 36, 6 | nền phẳng 1 ô quanh |
+| NPC | 34, 10 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 47, 25 | nền phẳng 1 ô quanh |
+
+
+Rendering: Muted dusty warm coastal sand and darker clay flats, wet rocky green-gray coastal lip only where color coded, calm open desaturated slate-blue ocean in every blue region, no white foam, warm diffuse upper-left light. The two cut-off north trail mouths are distinct sand flats exactly x16.03–20.78 and x53.09–58.00; each dry and at least 4.5 tiles between water banks at final top pixels. East land exit exactly y14.78–20.06 over same threshold. West, south other outer edges are water or dark rocky blocked only where coded. Preserve center broad main land and distinct long flooded U-shaped channel, the little southeastern and west shore tongues and two small tidal inlets. Bare traversable low quiet floor, no big debris, no actual ship wreck, mast or pier, cluster of giant seashells, bridge, waves or symbols.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. 

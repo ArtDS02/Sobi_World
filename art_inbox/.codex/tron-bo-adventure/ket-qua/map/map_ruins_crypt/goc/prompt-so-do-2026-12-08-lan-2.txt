@@ -1,0 +1,31 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 72 × 40 tiles. Exact proportions 72:40, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,19.06,[104,92,84]],[19.06,23.62,[206,178,140]],[23.62,40,[104,92,84]]],"E":[[0,29.09,[104,92,84]],[29.09,34.19,[206,178,140]],[34.19,40,[104,92,84]]],"N":[[0,29.09,[104,92,84]],[29.09,33.91,[206,178,140]],[33.91,72,[104,92,84]]],"S":[[0,72,[104,92,84]]]}. 
+# Hầm Mộ Rune (`map_ruins_crypt`)
+
+Khu **Tàn Tích Cổ** · 72 × 40 ô · tha hóa 80% · **map ngầm** (không nằm trên đại bản đồ mặt đất)
+
+Hầm Mộ Rune, MAP NGẦM, khu bí mật của Tàn Tích: hầm mộ dưới đền, hành lang và phòng mộ. Hai phiến sáng đố (đặt sau). Vật mốc: bức tường cổ.
+
+**Không khí khu:** đền đá cổ màu sa thạch hồng xám, nền lát đá vỡ, rêu khô, cát bụi; trang nghiêm và đang suy tàn.
+
+
+Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_ruins_gate` (trail) | 0, 20 (1×2) | đường đất chạm mép |
+| lối ra → `map_ruins_hall` (stairs) | 30, 0 (2×1) | đầu bậc xuống: nền phẳng quanh, bậc là ảnh riêng |
+| lối ra → `map_ruins_sanctum` (stairs) | 71, 30 (1×2) | đầu bậc xuống: nền phẳng quanh, bậc là ảnh riêng |
+| cổng nguyên tố LIGHT | 17, 30 (1×6) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (roof) | 7, 27 (13×11) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Bức tường cổ | 29, 19 (4×3) | nền phẳng, chừa chỗ |
+| sân subboss | quanh 20, 31 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| sân mutant | quanh 56, 26 (bán kính 2 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 3, 19 | nền phẳng |
+| suối hồi | 30, 8 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 27, 21 | nền phẳng 1 ô quanh |
+| vật đố | 30, 17 | nền phẳng 1 ô quanh |
+| vật đố | 59, 31 | nền phẳng 1 ô quanh |
+
+
+Rendering: Warm pink-gray fine sandstone weathering, floors softly lit from upper left. Both sandy beige and mid rosy taupe in legend are level passable floor in the rendering. All dark gray-brown areas of plan become dark plum slate contiguous rough stone texture, never brown floor. No reflective light or imposed ceiling shadow.. 72×40 full crop. Correct three flush openings W y19.06–23.62, N x29.09–33.91, E y29.09–34.19. Main hall and diagonal path, no new floor. Under NW plaza, the region x16–35 y23–30 in dark plan is uniformly closed rough stone. No isolated reddish depression there. East right x54–70 y17–24 is likewise contiguous closed rough stone, outside the EXACT isolated northern ochre patch. No additional brown room in that area. At y27 the southwest neck into the genuine chamber stays open four full tiles, centered x12–13; at y26 central downward arm stays at least four tiles centered x39. For both necks extend at most half a tile from the schematic as needed. Low abrupt terrain and no shadows across the W/N/E threshold. Keep all four blocked small circles in NW floor rough texture. Keep southern outer rim rough all the way across.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. No drawn boulders above half a tile, no actual stairs, tomb marker, sarcophagus, statuary, pillars, runes, visible high walls, text, effects, water or lava. Copy all closed region extents exactly rather than varying between raster shades that look passable.

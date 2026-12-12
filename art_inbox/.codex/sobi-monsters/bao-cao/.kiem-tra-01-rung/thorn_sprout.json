@@ -1,0 +1,215 @@
+{
+  "sharedScale": 0.8540860373941667,
+  "normalizedMetric": 242.98747763864043,
+  "flightY": null,
+  "poses": {
+    "idle": {
+      "source": "thorn_sprout_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        491,
+        475
+      ],
+      "metric": 282,
+      "factor": 0.86166,
+      "anchorY": 492,
+      "bounds": [
+        54,
+        83,
+        477,
+        492
+      ]
+    },
+    "attack": {
+      "source": "thorn_sprout_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        559,
+        433
+      ],
+      "metric": 289,
+      "factor": 0.84079,
+      "anchorY": 492,
+      "bounds": [
+        22,
+        128,
+        492,
+        492
+      ]
+    },
+    "cast": {
+      "source": "thorn_sprout_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        510,
+        473
+      ],
+      "metric": 293,
+      "factor": 0.82931,
+      "anchorY": 492,
+      "bounds": [
+        44,
+        100,
+        467,
+        492
+      ]
+    },
+    "hurt": {
+      "source": "thorn_sprout_corr_sheet_a.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        452,
+        438
+      ],
+      "metric": 267,
+      "factor": 0.91007,
+      "anchorY": 492,
+      "bounds": [
+        56,
+        93,
+        467,
+        492
+      ]
+    },
+    "ko": {
+      "source": "thorn_sprout_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "matteSize": [
+        461,
+        368
+      ],
+      "metric": 277,
+      "factor": 0.87721,
+      "anchorY": 492,
+      "bounds": [
+        75,
+        169,
+        479,
+        492
+      ]
+    },
+    "victory": {
+      "source": "thorn_sprout_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "matteSize": [
+        504,
+        496
+      ],
+      "metric": 293,
+      "factor": 0.82931,
+      "anchorY": 492,
+      "bounds": [
+        54,
+        81,
+        472,
+        492
+      ]
+    },
+    "prowl": {
+      "source": "thorn_sprout_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "matteSize": [
+        496,
+        466
+      ],
+      "metric": 287,
+      "factor": 0.84665,
+      "anchorY": 492,
+      "bounds": [
+        54,
+        97,
+        474,
+        492
+      ]
+    },
+    "sleep": {
+      "source": "thorn_sprout_corr_sheet_b.png",
+      "rawSize": [
+        1254,
+        1254
+      ],
+      "rawBox": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "matteSize": [
+        378,
+        393
+      ],
+      "metric": 282,
+      "factor": 0.86166,
+      "anchorY": 492,
+      "bounds": [
+        92,
+        153,
+        418,
+        492
+      ]
+    }
+  }
+}

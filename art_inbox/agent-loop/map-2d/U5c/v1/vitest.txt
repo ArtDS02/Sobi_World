@@ -1,0 +1,23 @@
+[33m(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - import "./scripts/dev/saveApi" without a file extension (vite.config.ts:2:28). Add the file extension
+  - import "../../electron/dataDir" without a file extension (scripts/dev/saveApi.ts:9:72). Add the file extension
+  - import "../../electron/saveFiles" without a file extension (scripts/dev/saveApi.ts:10:58). Add the file extension
+  - import "../../src/platform/desktop/bridge" without a file extension (scripts/dev/saveApi.ts:11:42). Add the file extension
+  - import "../../src/platform/web/devSaveApi" without a file extension (scripts/dev/saveApi.ts:12:63). Add the file extension
+  - import "./importExport" without a file extension (electron/saveFiles.ts:7:49). Add the file extension
+  - import "./saveWatcher" without a file extension (electron/saveFiles.ts:8:51). Add the file extension
+  - import "../src/platform/desktop/bridge" without a file extension (electron/saveFiles.ts:13:8). Add the file extension
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.[39m
+
+ RUN  v5.0.3 E:/AI_Project/Sobi_World/Sobi_World
+
+
+ Test Files  19 passed (19)
+      Tests  217 passed (217)
+   Start at  17:09:59
+   Duration  14.73s (import 50%, transform 34%, tests 16%)
+
+  Transform  transforming modules took 30.77s · 34% of tracked time, re-done on every run
+             persist transforms across runs with fsModuleCache: true
+             learn more: https://vitest.dev/guide/improving-performance#caching-between-reruns
+

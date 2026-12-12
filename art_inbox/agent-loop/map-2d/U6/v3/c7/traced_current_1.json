@@ -1,0 +1,24 @@
+[
+ {
+  "point": "P1_to_P3_walk",
+  "ms": 28.7,
+  "atMs": 82.8,
+  "gcMs": 0,
+  "busyMs": 1.9,
+  "idleMs": 26.8,
+  "kinds": [],
+  "game": [],
+  "leaf": [
+   "(program)@:1 0.5ms"
+  ],
+  "gpuProcess": [
+   "RunTask 57.7ms",
+   "ThreadControllerImpl::RunTask 57.7ms",
+   "Scheduler::RunTask 28.6ms",
+   "GpuChannel::ExecuteDeferredRequest 25.3ms",
+   "GPUTask 25.3ms",
+   "RendererRasterWorker 25.2ms"
+  ],
+  "gcKinds": []
+ }
+]

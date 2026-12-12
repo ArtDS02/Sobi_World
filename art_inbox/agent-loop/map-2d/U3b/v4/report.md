@@ -1,0 +1,2 @@
+# U3b v4 (Chỉ đạo ghi từ hand-back coder)
+Chỉ sửa scripts/maps/map2dPilotStrip.ts. RTX 2060: 24/24 PASS. strip_hidden revealed f00-f15: 0 0 0 0,16 0,38 0,61 0,83 rồi 1; alpha tán phủ 1 1 1 0,84 0,616 0,392 0,168 rồi 0. Đỏ khi xuất phát trong đa giác (red_old_start.log), đã khôi phục (sha256 khớp). typecheck, eslint, guard xanh. Không chạy lại low/classic/noflag/badpack. Ghi chú: khung ghi 100 ms thực là 112 ms giờ game.

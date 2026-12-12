@@ -1,0 +1,435 @@
+# Tiến độ vẽ quái
+
+## Quái cũ khu Rừng · gói 01 và phần Rừng của gói 11
+
+Đang ở cổng duyệt mẫu thanh tẩy và MASTER. Gói 00 đã được chủ dự án duyệt. Dùng MASTER Sói Đêm lượt đầu trong `chuan/` làm chuẩn chi tiết cho các con ở lượt này.
+
+- Rêu Con (`mossling`), Mầm Gai (`thorn_sprout`) và Heo Rừng Gai (`bramble_boar`) dùng lại cả mẫu thanh tẩy và MASTER đã duyệt từ `ket-qua/00/`.
+- Bộ Sói Đêm (`forest_wolf`) và Cổ Thụ (`old_treant`) giữ theo gói 00.
+- Nấm Rình Mồi (`mushroom_lurker`) và Nanh Gai (`chimera_thornfang`) ngoài phạm vi lượt này.
+- Rương Giả Rừng (`mimic_forest`) đã có MASTER chờ duyệt. Loài này chỉ có dạng tha hóa.
+- Chim Sẻ Sấm (`gale_sparrow`) đã có mẫu thanh tẩy và MASTER chờ duyệt. Sẻ giữ vệt sét vàng ở cánh, với một cụm đá trên cánh gần.
+- Sói Đầu Đàn (`wolf_alpha`) đã có mẫu thanh tẩy và MASTER chờ duyệt. Giữ bờm bạc và đuôi thấp, chân trước gần phình và bọc đá.
+- Cáo Lửa (`ember_fox`) đã có mẫu thanh tẩy và MASTER chờ duyệt. Dùng MASTER lượt 2 với mõm hẹp, chân thon và chóp đuôi rách ba nhánh.
+- Ếch Sương (`dew_frog`) đã có mẫu thanh tẩy và MASTER chờ duyệt. Dùng MASTER lượt 2 với một cụm sừng đá thay giọt sương, túi họng cyan.
+- Dừng ở cổng duyệt mẫu. Các tư thế còn lại chờ chủ dự án duyệt.
+
+
+## Gói 01 · Tư thế tha hóa lượt 1
+
+Chủ dự án đã duyệt toàn bộ mẫu trong `bao-cao/01-11-rung`.
+
+- Rêu Con (`mossling`) · đủ 8 tư thế tha hóa trong `ket-qua/01/mossling/cat/`. Dùng ảnh lẻ cho `sleep`, giữ cả hai sheet gốc.
+- Mầm Gai (`thorn_sprout`) · đủ 8 tư thế tha hóa trong `ket-qua/01/thorn_sprout/cat/`.
+- Chim Sẻ Sấm (`gale_sparrow`) · đủ 8 tư thế tha hóa trong `ket-qua/01/gale_sparrow/cat/`. Sáu tư thế bay đồng mốc tâm thân.
+- Sói Đầu Đàn (`wolf_alpha`) · đủ 8 tư thế tha hóa trong `ket-qua/01/wolf_alpha/cat/`.
+
+Đã xuất PNG trong suốt 512 × 512 và kiểm trên nền tối. Báo cáo tại `bao-cao/01-rung-corr-tu-the.md`. Dừng chờ duyệt bộ tha hóa. Chưa vẽ thêm tư thế thanh tẩy.
+
+
+## Gói 01 và phần Rừng gói 11 · Tư thế tha hóa lượt 2
+
+Chủ dự án đã duyệt 32 khung trong `bao-cao/01-rung-corr-tu-the`.
+
+- Cáo Lửa (`ember_fox`) · đủ 8 khung PNG trong `ket-qua/01/ember_fox/cat/`.
+- Ếch Sương (`dew_frog`) · đủ 8 khung PNG trong `ket-qua/01/dew_frog/cat/`.
+- Heo Rừng Gai (`bramble_boar`) · đủ 8 khung PNG trong `ket-qua/01/bramble_boar/cat/`, theo MASTER đã duyệt gói 00.
+- Rương Giả Rừng (`mimic_forest`) · đủ 8 khung PNG trong `ket-qua/11/mimic_forest/cat/`.
+
+Đã kiểm đủ 32 khung trong suốt 512 × 512, đường chân y = 492. Báo cáo tại `bao-cao/01-11-rung-corr-l2-tu-the.md`. Dừng chờ chủ dự án duyệt. Chưa vẽ thêm tư thế thanh tẩy.
+
+
+## Gói B và gói 02 · Núi
+
+Lượt trọn gói theo lệnh chủ dự án, dùng cổng tự chấm giữa các bước.
+
+- Nền Núi thường · Tự chấm ĐẠT. Nguồn 1672 × 941, 1 lượt tạo. Bản cắt 1600 × 900 tại `nen/chon/nen_mountain_thuong.png`, mép sân khoảng y = 416. Đã ghép 1600 × 900 và 640 × 360.
+- Nền Núi trùm · Tự chấm ĐẠT. Nguồn 1672 × 941, 1 lượt tạo. Bản cắt 1600 × 900 tại `nen/chon/nen_mountain_trum.png`, mép sân khoảng y = 393. Đã ghép 1600 × 900 và 640 × 360.
+- Bọ Giáp Thép (`rock_beetle`) · Tự chấm ĐẠT. Đủ calm idle, MASTER và 8 tư thế, trong `ket-qua/02/rock_beetle/cat/`. Bốn ảnh nguồn 1536 × 1024, mỗi ảnh tạo 1 lần. Đường chân y = 492.
+- Ưng Vách Đá (`cliff_hawk`) · Tự chấm ĐẠT. Đủ calm idle, MASTER và 8 tư thế trong `ket-qua/02/cliff_hawk/cat/`. Dùng ảnh lẻ cho `ko` do ô đầu sheet B thừa chân. Tâm thân bay y = 285, dáng chạm đất y = 492.
+- Kỳ Nhông Dung Nham (`lava_newt`) · Tự chấm ĐẠT. Đủ calm idle, MASTER và 8 tư thế trong `ket-qua/02/lava_newt/cat/`. Giữ đuôi chùy đá, 4 chân và lửa bám trong hàm. Đường chân y = 492.
+- Dê Tuyết (`snow_goat`) · Tự chấm ĐẠT. Đủ calm idle, MASTER và 8 tư thế trong `ket-qua/02/snow_goat/cat/`. Cắt rộng hơn đường chia giữa hai hàng để giữ trọn sừng trong `cast` và `hurt`. Đường chân y = 492.
+- Người Đá Quặng (`ore_golem`) · Tự chấm ĐẠT. Đủ calm idle, MASTER và 8 tư thế trong `ket-qua/02/ore_golem/cat/`. Giữ nắm đấm gần phình to phủ tinh thể và vân quặng hổ phách. Đường chân y = 492.
+- Cừu Sừng Sấm (`thunder_ram`) · Tự chấm ĐẠT. Đủ calm idle, MASTER và 8 tư thế trong `ket-qua/02/thunder_ram/cat/`. Chọn MASTER lượt 2 vì lượt đầu có vết nứt ngoài móng. Hiệu ứng vàng bám giữa sừng, đường chân y = 492.
+- Rương Giả (Núi) (`mimic_mountain`) · Tự chấm ĐẠT. Đủ MASTER và 8 tư thế trong `ket-qua/11/mimic_mountain/cat/`. Giữ lưỡi xích, răng quặng, chân đá và dáng rương đóng nắp khi ngủ. Đường chân y = 492.
+- Rồng Dung Nham (`magma_drake`) · Bóng đen tự chấm ĐẠT ở lượt 2. Chọn D, ô dưới phải, vì ngực nặng, cổ gấp và hai cánh lệch tạo dáng áp đảo. Khoảng trống giữa đầu và cánh giữ đầu, sừng và lưng đọc được khi thu nhỏ. Lượt đầu quay trái, giữ file trong `goc/`.
+  - Pha 1 · Thanh tẩy, MASTER và 7 ảnh gốc tư thế đã qua tự chấm. Sẽ cắt cùng pha 2 để giữ chung tỷ lệ thân.
+  - Pha 2 · MASTER và 5 tư thế đã qua tự chấm. Dùng `transform` lượt 2 để tách rõ dáng biến hình khỏi dáng đứng yên.
+  - Rồng Dung Nham · Tự chấm ĐẠT. Đủ 15 PNG trong `ket-qua/02/magma_drake/cat/`, hai pha dùng chung tỷ lệ thân và đường chân y = 960.
+
+Đã hoàn tất tự chấm 2 nền và 84 PNG của 8 quái. Xem `bao-cao/02-nui.md`. Dừng sau khu Núi.
+
+
+## Gói 03 và phần Biển gói 11 · Bờ Biển Muối
+
+- Nền Biển thường · Tự chấm ĐẠT. Hai lượt tạo, cả hai 1672 × 941. Lượt 1 có mép cát quá thấp. Chọn lượt 2, xuất 1600 × 900 tại `nen/chon/nen_coast_thuong.png`, mép sân khoảng y = 402. Đã ghép 1600 × 900 và 640 × 360.
+- Nền Biển trùm · Tự chấm ĐẠT. Một lượt tạo 1672 × 941, xuất 1600 × 900 tại `nen/chon/nen_coast_trum.png`, mép sân khoảng y = 423. Đã ghép 1600 × 900 và 640 × 360. Mốc vịnh nằm sát rìa phải, khoảng sau trùm là sương ít chi tiết.
+
+- Cua Rạn (`reef_crab`) · Tự chấm ĐẠT. Thanh tẩy chọn lượt 2 vì nhánh san hô lượt đầu quá lớn. MASTER và hai sheet tha hóa đều lấy lượt 1. Nguồn 1254 × 1254 (thanh tẩy, MASTER, sheet A) và 1774 × 887 (sheet B). Đủ 8 PNG RGBA tại `ket-qua/03/reef_crab/cat/`, đã so trên nền tối, đỏ và 96 px. Không thấy dấu hiệu trùng IP khi kiểm bằng mắt.
+- Mòng Biển Muối (`salt_gull`) · Tự chấm ĐẠT. Một lượt cho thanh tẩy (1254 × 1254), MASTER (1248 × 1248), sheet A (1312 × 1199), sheet B (1774 × 887). Dùng ảnh lẻ `cast` (1254 × 1254, một lượt) vì ô `cast` của sheet A có tia tách khỏi cánh. Đủ 8 PNG RGBA. Đặt tâm thân bay y = 280 và KO trên đường chân y = 492. Đã sửa mặt nạ lông sau khi soi nền đỏ. Không thấy dấu hiệu trùng IP khi kiểm bằng mắt.
+- Lươn San Hô (`coral_eel`) · Tự chấm ĐẠT. Mỗi ảnh một lượt. Nguồn 1254 × 1254 (thanh tẩy và MASTER), 1312 × 1199 (sheet A), 1774 × 887 (sheet B). Đủ 8 PNG RGBA. Tâm thân lơ lửng chung y = 280, KO đặt ở y = 492. Đã kiểm nền tối, đỏ và 96 px. Không thấy dấu hiệu trùng IP khi kiểm bằng mắt.
+- Sứa Trôi (`drift_jelly`) · Tự chấm ĐẠT. Giữ thanh tẩy lượt 2, MASTER và sheet A đã tự chấm trước. Sheet B 1774 × 887 cung cấp KO. Dùng victory lẻ 1254 × 1254 vì victory trên sheet B quá gần dáng MASTER. Đã xuất đủ 8 PNG RGBA 512 × 512 trong `ket-qua/03/drift_jelly/cat/`. Giữ mốc chuông y = 215 khi lơ lửng và đường chân y = 492 cho KO. Đã kiểm nền tối, nền đỏ và 96 px. Chưa thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+
+- Hồn Nước Mặn (`brine_wraith`) · Tự chấm ĐẠT. Một lượt cho thanh tẩy (1254 × 1254), MASTER (1536 × 1024), sheet A (1261 × 1247) và B (1774 × 887). Đủ 8 PNG trong suốt 512 × 512. Căn tâm thân lơ lửng y = 254 và KO y = 492. Đã soi nền tối, nền đỏ và 96 px. Chưa thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+
+- Hiệp Sĩ Vỏ Ốc (`shell_knight`) · Tự chấm ĐẠT. Một lượt cho mỗi ảnh. Thanh tẩy 1254 × 1254, MASTER và A 1536 × 1024, B 1774 × 887. Đủ 8 PNG RGBA 512 × 512, đường chân y = 492. Giữ cùng mốc kích thước mũ giữa các tư thế. Đã soi màu kim loại, khe chân và khiên trên nền tối, nền đỏ và 96 px. Chưa thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+
+- Rương Giả Biển (`mimic_coast`) · Tự chấm ĐẠT. MASTER và A 1448 × 1086, B 1774 × 887, mỗi ảnh 1 lượt. Đủ 7 PNG RGBA 512 × 512 trong `ket-qua/11/mimic_coast/cat/`. Tách cả khe răng, rong và chân. Đã soi nền tối, nền đỏ và 96 px. Chưa thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+
+- Bạch Tuộc Vực Thẳm (`abyss_kraken`) · Bốn bóng gốc tự chấm ĐẠT, 1254 × 1254, một lượt. Chọn D (ô dưới phải) cho pha 1 vì một móc xúc tu lớn và đầu thấp quay phải tạo dáng áp đảo, khoảng trống dưới móc vẫn đọc rõ khi thu nhỏ. Pha 2 phát triển hai trụ xúc tu lệch cao theo bố cục B để đổi bóng dáng. Giữ cả bốn phương án trong `ket-qua/03/abyss_kraken/goc/abyss_kraken_silhouettes.png`. Bản thanh tẩy gốc 1373 × 1145, MASTER và sáu tư thế pha 1 gốc 1536 × 1024, mỗi ảnh một lượt, đã qua tự chấm ảnh gốc. MASTER pha 2 gốc 1536 × 1024 tự chấm ĐẠT ở lượt 1. Hai xúc tu mới tạo khe chữ U, mặt thấp và thân co giữa hai trụ. Đã tự chấm ĐẠT cả bộ 14 PNG RGBA 1024 × 1024. Chung tỷ lệ thân và đường chân y = 960. Dáng hai pha khác rõ khi tô đen. Đã soi nền tối, nền đỏ và ở 256 px. Chưa thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+
+Báo cáo [03-bien.md](bao-cao/03-bien.md). Đã xuất 2 nền và 69 PNG RGBA của 8 quái. Giữ toàn bộ ảnh gốc đã tạo.
+
+- Vẽ lại riêng `shell_knight_corr_ko` và `abyss_kraken_corr_p2_cast`. Tự chấm ĐẠT cả hai sau một lượt mỗi ảnh. Bản trước lưu trong `goc/` với hậu tố `-cat-cu`. Bản mới thay đúng hai tên trong `cat/`, cùng tỷ lệ thân và đường chân. [Ảnh kiểm và chi tiết](bao-cao/03-bien.md#vẽ-lại-hai-khung)
+
+## Gói 04 và phần Tàn Tích gói 11 · Tàn Tích Cổ
+
+- Nền Tàn Tích thường · Tự chấm ĐẠT lượt 1. Gốc 1672 × 941, xuất 1600 × 900 trong `nen/chon/nen_ruins_thuong.png`. Mép sân khoảng y = 414. Đã ghép thử 1600 × 900 và 640 × 360.
+- Nền Tàn Tích trùm · Tự chấm ĐẠT lượt 1. Gốc 1672 × 941, cắt về 16:9 để đưa mép sân lên khoảng y = 428, xuất 1600 × 900 trong `nen/chon/nen_ruins_trum.png`. Đã ghép thử 1600 × 900 và 640 × 360. Sẽ ghép lại khi có MASTER Hộ Pháp mới.
+- Lính Gác Đá (`stone_sentinel`) · Tự chấm ĐẠT. 8 PNG RGBA. Đá vôi màu hổ phách, một khiên liền tay và một kích. Giữ chân đế quanh x = 256. KO nằm nghiêng sát đất, kích nằm ngang và khe mắt tắt. Đã kiểm khe giữa chân và tay–kích, mép ở 400% trên nền đỏ. Chưa thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+- Hồn Rune (`rune_wisp`) · Tự chấm ĐẠT. 8 PNG RGBA. Tâm lơ lửng y = 232, KO chạm y = 492. Phần mép lửa còn alpha, khe mở sạch. Dùng victory lẻ lượt 3 với đầu ngẩng và đuôi quét lên; lần 1 quá giống MASTER, lần 2 thừa chân. Không thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+- Hồn Ma Thủy Triều (`tide_wraith`) · Tự chấm ĐẠT. 8 PNG RGBA. Cột nước chàm tím thẳng, mũ hẹp và tay dài buông thấp, khác rõ dáng ngang và tán rong của Hồn Nước Mặn khi so bóng 96 px. Tâm ngực lơ lửng y = 181, KO rơi xuống y = 492. Giữ viền nước bán trong suốt và khe ngón sạch. Không thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+- Tượng Lửa (`ember_idol`) · Tự chấm ĐẠT. 8 PNG RGBA. Thanh tẩy dùng lượt 2 với hai khe lò, loại bản đầu vì có họa tiết tim và miệng cười. Ba chân vuốt, cụm đá lệch và hoa văn xoắn đất nung bám thân qua các tư thế; lửa có mép trong và vụn nằm sát thành bình. KO lật ngang và tắt lửa. Không thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+- Thầy Tế Bóng Tối (`shadow_priest`) · Tự chấm ĐẠT. 8 PNG RGBA. Giữ mặt nạ đá gãy lệch, mỏ, hai chân chim và móng tay gần quá khổ. Chỉnh mặt nạ alpha để bỏ viền xám trong các khe lông trên nền đỏ ở 400%. KO úp sát đất, mắt tắt. Không thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+- Rương Giả Tàn Tích (`mimic_ruins`) · Tự chấm ĐẠT. 7 PNG RGBA. Nắp hai chóp bậc, chân cột có góc vuông, răng phiến dày và lưỡi dải đá tím. Các đặc điểm này khác ba mẫu Rương Giả đã dùng để đối chiếu. KO nắp sập, chân gập và mắt tắt. Không thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+- Hộ Pháp Cổ Đại (`ancient_guardian`) · Đã có bóng đen 4 phương án lượt 1, gốc 1536 × 1024. Giữ cả bốn. Chọn D (dưới phải) cho pha 1 vì khiên trái, vai rộng và tay nện lệch tạo dáng khác Lính Gác Đá; phát triển pha 2 theo hướng bốn tay của B. Đang tạo bản thanh tẩy.
+- Hộ Pháp · Bản thanh tẩy 1536 × 1024 và MASTER pha 1 1631 × 964 tự chấm ĐẠT, mỗi ảnh 1 lượt. Đang tạo sáu tư thế pha 1.
+- Hộ Pháp · Đã có 6 tư thế pha 1. KO dùng lượt 3, hai lượt đầu quá bè hoặc quá cao. MASTER pha 2 dùng lượt 2 với đầu và mắt rõ, bốn tay nối khớp vào thân. Đang tạo năm tư thế pha 2 trước khi xuất khung chung.
+- Hộ Pháp Cổ Đại (`ancient_guardian`) · Tự chấm ĐẠT. 14 PNG RGBA. Pha 1 có vai đồ sộ lệch, khiên tròn vỡ và một tay nện. Pha 2 lộ xương đá và bốn tay có khớp, giữ mặt nạ và hai khe mắt rõ ở 256 px. Chọn KO lượt 3 vì hai bản trước rộng trên 1,8 lần chiều cao. Chọn MASTER pha 2 lượt 2 vì bản đầu có tay rời và mặt nhỏ. Chọn transform và hurt pha 2 lượt 2 để rõ động tác và mặt. Tỷ lệ thân cả hai pha căn theo chi tiết giáp và khối chân; đường chân y = 960. Không thấy dấu hiệu trùng thiết kế bên thứ ba khi kiểm bằng mắt.
+
+Đã tự chấm xong 2 nền và 61 PNG RGBA của 7 quái. Xem [báo cáo Tàn Tích](bao-cao/04-tan-tich.md).
+
+| 4 | `cinder_vulture_pure_sheet` – thanh tẩy, lần 2 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+
+| 4 | `chain_censer_pure_sheet` – thanh tẩy, lần 1 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+
+| 4 | `bell_angler_pure_sheet` – thanh tẩy, lần 1 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+
+| 4 | `mushroom_lurker_pure_sheet` – thanh tẩy, lần 2 | ĐẠT sau khi tách nền | ĐẠT | Gốc 1254 × 1254 px, 4 PNG RGBA 512 × 512. Nền sinh lệch giá trị xám; giữ nguyên nguồn và ghép bốn khung lên #C8C8C8 trong ảnh kiểm. Chủ thể qua kiểm trên nền tối và hồng tím. |
+
+| 4 | `mushroom_lurker_corr_idle_master.png` – MASTER tha hóa, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Mũ đốm và nấm con nhận ra cùng sinh vật. Rễ dài, gập thân và miệng dưới tán làm đổi bóng đen, hướng phải. Ánh chỉ trên khe nấm, không có vòng phép. Đã tách thử và ghép nền #C8C8C8, giữ ảnh gốc. |
+
+| 4 | `bell_angler_corr_idle_master.png` – MASTER tha hóa, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Cá vẫn có vây lớn và đèn chuông, hàm lệch kéo dài, vây rách và mắt magenta. Hiệu ứng nằm trong các khe; không vòng phép. Viền ngoài đã thử alpha trên nền hồng tím và tối. |
+
+| 4 | `cinder_vulture_corr_idle_master.png` – MASTER tha hóa, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Mỏ móc, cổ trụi, bờm cam và cánh rách đọc được. Mắt magenta và đá gắn vai; phép tô đen kiểm thành một khối chính. Không có mảnh rời hoặc vòng phép. |
+
+| 4 | `chain_censer_corr_idle_master.png` – MASTER tha hóa, lần 3 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024 px. Hình lư đồng, dây xích và tay cầm còn đúng nhận dạng; miệng mở, đá nhọn mọc lệch. Hai chùy nối vào mắt xích, không có khói, vòng phép hoặc mảnh rời. |
+
+| 4 | `mushroom_lurker_corr_ko_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thân mất thăng bằng, rễ khuỵu rồi tán hạ và giữ gục. Không hiệu ứng ngoài thân. |
+
+| 4 | `bell_angler_corr_cast_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 1 co vây rõ, ô 3 vươn hàm về mục tiêu; đầu chuông vẫn nối thân. Tâm thân chuẩn hóa, không vòng phép. |
+
+| 4 | `mushroom_lurker_corr_cast_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 1 hạ thân, ô 2 giữ thế, ô 3 đưa rễ, ô 4 thu. Lề các ô đủ, ánh ở thân nấm, không vòng phép. |
+
+| 4 | `mushroom_lurker_corr_stun_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 chao xuống và ô 3 rướn lên khác rõ. Không hình sao, vòng hoặc hiệu ứng rời. |
+
+| 4 | `chain_censer_corr_guard_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Hạ nắp che hàm ở ô 2, lùi thế ở ô 3 rồi mở. Dây bám thân, giữ chân trên đường neo. |
+
+| 4 | `mushroom_lurker_corr_idle_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thân vươn khi hít, ô 3 mí khép dưới tán, ô 4 hạ tán về vòng lặp. Chân chỉnh cùng y=492. |
+
+| 4 | `chain_censer_corr_attack_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thấy rõ chùy kéo về, lao, kéo căng dây chạm và hạ dây. Chùy không rời và không có vệt kỹ năng. |
+
+| 4 | `mushroom_lurker_corr_hurt_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 giật lùi và nhấc rễ, ô 3 chống rễ trước, ô 4 phục hồi; không huyết hoặc VFX. |
+
+| 4 | `mushroom_lurker_corr_dodge_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Rễ thu khi hạ thân, ô 2 lệch trái, ô 3 chống lại. Rễ trọn trong ô và không đổi hướng. |
+
+| 4 | `bell_angler_corr_guard_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Mõm hạ, vây gập che thân, co chịu lực và trở lại. Chuông luôn nối với cuống. |
+
+| 4 | `bell_angler_corr_attack_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Đủ bốn nhịp rút thân, lao, mở hàm chạm và ghìm đà. Lề nhỏ nhất 8 px, vây đầy đủ, không đường kẻ ô. |
+
+| 4 | `bell_angler_corr_idle_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 nâng mang, ô 3 khép mắt, ô 4 thả vây. Tâm thân giữ thăng bằng khi lặp. |
+
+| 4 | `mushroom_lurker_corr_victory_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Có hạ thân, chân rời ở ô 2 và 3, đáp ở ô 4. Mũ trọn, đủ góc mặt và chân rễ. |
+
+| 4 | `bell_angler_corr_stun_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Tâm thân ổn định, nghiêng tới và nghiêng lùi nhìn rõ; không sao hoặc hiệu ứng ngoài thân. |
+
+| 4 | `chain_censer_corr_cast_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 1 hạ nắp và ghìm xích, ô 2 nhấc nắp, ô 3 vươn xích, ô 4 thu lại. Không vẽ vòng, tia, khói. |
+
+| 4 | `bell_angler_corr_hurt_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Vây giữ đủ, ô 2 giật lùi và há hàm. Đã bỏ viền nền ngoài 4 px ở bước tách alpha; không chạm hình cá. Gốc được giữ nguyên. |
+
+| 4 | `mushroom_lurker_corr_guard_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Mũ hạ che miệng ở ô 2, thân nghiêng chịu lực ở ô 3, ô 4 trở về. Không hiệu ứng vẽ sẵn. |
+
+| 4 | `bell_angler_corr_ko_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Từ mất thăng bằng, hạ vây tới áp bụng, ô 4 khép mắt. Nền giấy kẻ đã biến mất trong lần vẽ này. |
+
+| 4 | `bell_angler_corr_ultimate_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Tư thế từ co thấp tới vươn mình và bung hàm lớn; không vòng phép. Bỏ 4 px viền nền khi tách alpha; thân cá không bị cắt. |
+
+| 4 | `chain_censer_corr_stun_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Ô 2 thấp nghiêng tới, ô 3 nâng nắp và nghiêng lùi, ô 4 ổn định. Bỏ 4 px viền nền khi tách alpha. |
+
+| 4 | `mushroom_lurker_corr_attack_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Rễ thu, thân lao rồi rễ trước vươn cách nền rõ ở ô chạm, ô 4 ghìm. Các rễ nằm trọn trong ô. |
+
+| 4 | `mushroom_lurker_corr_sacrifice_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thân hạ, rễ co rồi vươn một rễ cao hơn để trao lực; tiếp theo yếu và chùng. Không vẽ lực phát ra. |
+
+| 4 | `mushroom_lurker_corr_sleep.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1536 × 1024; 1 PNG RGBA 512 × 512. Bốn nhánh rễ thu quanh thân, mũ sụp xuống, mắt/mặt giấu trong tư thế ngủ. |
+
+| 4 | `mushroom_lurker_corr_ultimate_sheet.png`, lần 2 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Mở bằng dáng nén sâu hơn cast, vươn thân và bung rễ dài, rồi trở lại. Không có vòng phép. |
+
+| 4 | `bell_angler_corr_dodge_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Co thân, lùi sang trái với đuôi duỗi, ghìm vây và ổn định. Bỏ viền nền khi tách, giữ độ dịch ngang. |
+
+| 4 | `bell_angler_corr_victory_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Co thấp, bật lên, đạt đỉnh và hạ vây đáp. Bỏ 4 px viền nền ngoài khi tách ở mỗi ô. |
+
+| 4 | `chain_censer_corr_hurt_sheet.png`, lần 1 | ĐẠT qua tự chấm | ĐẠT | Gốc 1254 × 1254; 4 PNG RGBA 512 × 512. Thấy nắp sụp khi chạm đòn, thân giật lùi, chân đỡ rồi trở lại. Tất cả mắt xích còn đúng liên kết. |
+
+## Lượt trọn bộ Adventure · điểm tiếp tục bộ trận
+
+| 4 | Nấm Rình Mồi – ngoài trận `prowl` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Kền Kền Tro – idle, attack, guard, cast, hurt, stun, dodge, ultimate, ko, sacrifice, victory | BỊ CHẶN DO HẠN MỨC | — | Chưa có PNG nguồn cho các hành động này, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Kền Kền Tro – ngoài trận `prowl, sleep` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Cá Chuông Chìm – sacrifice | BỊ CHẶN DO HẠN MỨC | — | Chưa có PNG nguồn cho các hành động này, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Cá Chuông Chìm – ngoài trận `prowl, sleep` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Lư Xích – dodge, ko, sacrifice, victory | BỊ CHẶN DO HẠN MỨC | — | Chưa có PNG nguồn cho các hành động này, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Lư Xích – ngoài trận `prowl, sleep` | BỊ CHẶN DO HẠN MỨC | — | ImageGen không tạo được PNG nguồn, lỗi 429. Không tính là một lần vẽ. |
+| 4 | Lư Xích – idle lần 2 và ultimate lần 2 | BỊ CHẶN DO HẠN MỨC | — | Idle lần 1 thiếu nhịp chớp mắt. Ultimate lần 1 cụt đầu chùy ở ô 3. Lần 2 chưa có PNG ở cả hai hành động. |
+| 4 | Bổ sung chuyển động cho 34 quái đã có 8 tư thế | CHƯA TẠO | — | Lượt dừng ở bốn con khu cũ đầu tiên do ImageGen HTTP 429. |
+| 5 | Đảo Mai Rùa, Đỉnh Giông Trôi, Thung Lũng Không Ngủ, Thành Đèn Tắt và nền trận E | CHƯA TẠO | — | Chưa đến giai đoạn này trước khi hết hạn mức. |
+| 6 | Khoảng Lặng, The Hollow, nền trận F, các chimera, cận vệ và trùm cuối | CHƯA TẠO | — | Chưa đến giai đoạn này trước khi hết hạn mức. |
+
+## Bộ trận Adventure tiếp tục
+
+| Giai đoạn | Ảnh / lượt | Tự chấm | File xuất | Ghi chú |
+|---|---|---|---|---|
+| 4 | Nấm Rình Mồi · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mushroom_lurker/cat/mushroom_lurker_corr_prowl.png` | RGBA 512 × 512. Một chân rễ bước tới, mũ nấm hạ khi rình, còn đủ chân và giữ mẫu. Nền phẳng gốc đo 195 / 195 / 194, ảnh kiểm alpha sạch. Đã đủ 11 hành động và 2 dáng ngoài trận. |
+| 4 | Kền Kền Tro · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_attack_1.png` | Bốn khung RGBA 512 × 512, co chân → tiến → vươn cổ chạm → ghìm. Giữ cùng tỷ lệ trong dải và chân y492. Nguồn 1536 × 1024, hở mép cả bốn ô. Không có hiệu ứng rời thân. |
+| 4 | Kền Kền Tro · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Cánh đổi nhẹ lúc hít, ô 3 chớp mắt, ô 4 chùng. Chân y492 và nối vòng về ô đầu. |
+| 4 | Kền Kền Tro · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_cast_1.png` | Bốn khung RGBA 512 × 512. Ô 1 cúi thấp khác idle, ô 3 mở mỏ. Neo mỏ [486, 311] ở ô 3. Không có vòng phép hay tia vẽ sẵn. |
+| 4 | Kền Kền Tro · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_stun_1.png` | Bốn khung RGBA 512 × 512. Đầu chao và hai ô lặp 2 ↔ 3 đối hướng. Cùng chân y492. Mép cánh vẫn nằm trọn trong từng ô. |
+| 4 | Kền Kền Tro · guard – lần 1 | CHƯA ĐẠT | — | Ô 2 và 3 mọc thêm một cánh phủ ngực trong khi vẫn thấy hai cánh sau. Cần giữ đúng hai cánh MASTER. |
+| 4 | Kền Kền Tro · hurt – lần 1 | CHƯA ĐẠT | — | Ô 1 và 2 có giật nhẹ. Ô 3 và 4 gần trùng dáng chân lẫn cổ, chưa đọc được chống chân rồi hồi thế. |
+| 4 | Kền Kền Tro · hurt – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_hurt_1.png` | Bốn khung RGBA 512 × 512. Cổ giật lên rồi gập lùi, ô 3 bấu chân trước rộng, ô 4 trở về thế. Giữ hai cánh và chân neo y492. |
+| 4 | Kền Kền Tro · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Chân khuỵu, thân hạ sát đất, cuối buông cổ và tắt mắt. Không dấu thương tích hay hạt rời. |
+| 4 | Kền Kền Tro · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Ô 2, 3 nâng chân lần lượt 18 và 26 px so với sàn neo y492. Ô 4 đáp đất. |
+| 4 | Kền Kền Tro · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_prowl.png` | RGBA 512 × 512. Đầu hạ, chân tiến về phải, đủ hai cánh. Nền tách sạch giữa lông và chân. |
+| 4 | Kền Kền Tro · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_sleep.png` | RGBA 512 × 512. Cổ cuộn, mắt nhắm, hai chân thu về, không có ký hiệu hay hạt rời. |
+| 4 | Kền Kền Tro · guard – lần 2 | CHƯA ĐẠT | — | Ô 2 đến 4 vẫn có cánh phủ thân ngoài hai cánh giương sau. Đổi động tác đỡ bằng nghiêng cánh sẵn có và rúc cổ. |
+| 4 | Kền Kền Tro · dodge – lần 1 | CHƯA ĐẠT | — | Ô 2 đã có chân lùi và thân dời trái. Ô 3 và 4 gần trùng dáng cổ, cánh và chân. |
+| 4 | Kền Kền Tro · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ trọng tâm rõ, ô 2 dâng và ô 3 sải cánh mở mỏ. Neo phát [452, 313]. Giữ khoảng dưới chân cho vòng phép game. |
+| 4 | Kền Kền Tro · guard – lần 3 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_guard_1.png` | Bốn khung RGBA 512 × 512. Gập hai cánh sẵn có và rúc cổ, ô 3 lùi 12 px với dáng co, ô 4 nhả thế. Đủ đúng hai cánh, không thêm mảng che. |
+| 4 | Kền Kền Tro · dodge – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Ô 2 lùi 23 px so với ô 1, ô 3 chống chân trước thấp, ô 4 dựng lại cổ và cánh. Cùng neo sàn y492. |
+| 4 | Kền Kền Tro · sacrifice – lần 1 | CHƯA ĐẠT | — | Ô 2 có thêm mảng cánh trước ngực trong khi hai cánh sau vẫn nguyên. Ô 4 gục gần như lặp ô 1. |
+| 4 | Kền Kền Tro · sacrifice – lần 2 | CHƯA ĐẠT | — | Các dáng đã đủ rõ và đúng số cánh. Mỏ ô 3 vượt vạch giữa, một mảnh mỏ dính vào ô 4, nên chưa đủ bốn khung trọn. |
+| 4 | Kền Kền Tro · sacrifice – lần 3 | ĐẠT | `sobi-monsters/ket-qua/02/cinder_vulture/cat/cinder_vulture_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Đã tách rõ cúi, ngẩng, vươn và chùng gối. Hai cánh giữ đúng bên, ô 3 hở mép phải 69 px ở nguồn. Đã đủ 11 hành động và 2 dáng ngoài trận. |
+| 4 | Cá Chuông Chìm · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/03/bell_angler/cat/bell_angler_corr_sleep.png` | RGBA 512 × 512. Mắt nhắm, vây chân thu, đuôi cong quanh thân và chuông hạ theo đầu. Giữ chuông trên cuống và kiểm khe alpha. |
+| 4 | Cá Chuông Chìm · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/03/bell_angler/cat/bell_angler_corr_prowl.png` | RGBA 512 × 512. Bước rình thấp về phải, một vây chân vươn, chuông còn trên cuống. Giữ toàn bộ đuôi và vây trong khung. |
+| 4 | Cá Chuông Chìm · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/03/bell_angler/cat/bell_angler_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Cúi → nén thân → ngẩng đầu trao lực → chùng, chuông và đuôi còn nguyên. Tâm thân ghi y300, không có vật bay ra hay vòng phép. Đã đủ 11 hành động và hai dáng ngoài trận. |
+| 4 | Lư Xích · idle – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Ô 3 mắt khép rõ, ô 4 trở lại thế. Chân y492, giữ đủ hai quả lư, tay xích và quai đồng. |
+| 4 | Lư Xích · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Thân nặng hạ dần, chân khuỵu và quai nghiêng, ô 4 nằm thấp và mắt tối dần. Hai lư giữ đủ. |
+| 4 | Lư Xích · dodge – lần 1 | CHƯA ĐẠT | — | Có nhịp bật lùi ở ô 2 nhưng ô 3 và 4 gần trùng góc chân và nắp. Chưa rõ nhịp chạm đất rồi hồi thế. |
+| 4 | Lư Xích · ultimate – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ thân, ô 3 nhấc chân trước và vung lư. Hai quả lư nguyên vẹn, mốc [460, 451] trên quả lư phía trước. Không vẽ vòng hoặc tia. |
+| 4 | Lư Xích · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_sleep.png` | RGBA 512 × 512. Nắp hạ, mắt nhắm và chân thu dưới thân. Cả hai quả lư còn gắn xích, khe alpha kiểm sạch. |
+| 4 | Lư Xích · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_prowl.png` | RGBA 512 × 512. Thân thấp về phải, hàm khép bớt và ba chân chống lệch. Hai quả lư và tua vải nguyên. |
+| 4 | Lư Xích · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Ô 1 nén thân, ô 2 và 3 nâng chân 14 và 39 px, ô 4 đáp. Không có hiệu ứng rời thân. |
+| 4 | Lư Xích · dodge – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Ô 2 lùi 22 px và nâng 27 px, ô 3 chạm bằng chân trước, ô 4 dựng thân. Cả hai quả lư giữ trọn trong ô. |
+| 4 | Lư Xích · sacrifice – lần 1 | CHƯA ĐẠT | — | Quả lư trước ở ô 3 chạm mép chia đôi và bị cắt ở biên. Ô cúi và gom lực còn gần giống nhau. |
+| 4 | Lư Xích · sacrifice – lần 2 | ĐẠT | `sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Nắp cúi → dựng giữ lực → mở khi trao → hạ cùng gối. Quả lư ô 3 cách mép phải nguồn 91 px. Đã đủ 11 hành động và hai dáng ngoài trận. |
+| 4 | Rêu Con · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_attack_1.png` | Bốn khung RGBA 512 × 512. Hạ tán, lao phải, há miệng chạm, ghìm; dáng chạm mới khác tư thế cũ ở chân trụ nên giữ cả hai ảnh. Mép gần nhất ở nguồn còn 4 px, không bị cắt. |
+| 4 | Rêu Con · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Ô 1 dùng lại idle cũ cùng góc, nét và chân y492, ghi dung_lai. Ô 2 nâng thân nhẹ, ô 3 chớp mắt, ô 4 trở lại. |
+| 4 | Rêu Con · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_guard_1.png` | Bốn khung RGBA 512 × 512. Tán hạ che cổ và miệng, ô 3 thu thấp và lùi 12 px, ô 4 nhả thế. Cây không mọc thêm tay, chân cùng y492. |
+| 4 | Rêu Con · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_hurt_1.png` | Bốn khung RGBA 512 × 512. Giật lùi kèm co chân ở ô 2, chống chân ở ô 3 rồi đứng lại. Dáng cũ khác hướng bật đầu nên giữ nguyên ảnh cũ. |
+| 4 | Rêu Con · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_stun_1.png` | Bốn khung RGBA 512 × 512. Tán nghiêng trước ở ô 2, bật ngược ở ô 3 để lặp. Không sao choáng hay hiệu ứng vẽ sẵn. |
+| 4 | Rêu Con · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_cast_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ thấp khác idle. Ô 3 há miệng, mốc phát [397, 350]. Chóp gạc còn đủ ở nguồn, không có vòng hay tia. |
+| 4 | Rêu Con · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Ô 2 lùi 24 px và nhấc 18 px, ô 3 chống chân, ô 4 lấy lại thăng bằng. Hai mầm trên đầu và chân giữ mẫu. |
+| 4 | Rêu Con · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ô 1 ép sát đất, ô 3 vươn cao và mở miệng hơn cast. Neo phát [420, 329]. Vòng phép không có trong nguồn. |
+| 4 | Rêu Con · victory – lần 1 | CHƯA ĐẠT | — | Đỉnh mầm ô 3 vượt qua đường chia, vướng vào đáy ô 1. Không thể cắt thành đủ bốn dáng. |
+| 4 | Rêu Con · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Mất trụ, khuỵu, chạm đất rồi nằm thấp với mắt tối. Dáng gục cũ khác bề ngang chân, giữ nguyên song song. |
+| 4 | Rêu Con · victory – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Hai ô bật và đỉnh dáng nhấc chân 18 và 30 px, gạc không dính ô bên. Giữ thế ăn mừng cũ có miệng mở khác với dải nhảy mới. |
+| 4 | Rêu Con · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/mossling/cat/mossling_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Tán cúi, thân gom lực, vươn rồi hạ. Không có tác động rời thân. Đã bổ sung đủ 11 dải khung, giữ hai dáng ngoài trận cũ. |
+| 4 | Mầm Gai · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_attack_1.png` | Bốn khung RGBA 512 × 512. Cụp tán, lấy đà, vươn dây gai phải, rồi thu. Giữ đủ hai dây gai và hai chân. Mép nguồn gần nhất 12 px. |
+| 4 | Mầm Gai · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_cast_1.png` | Bốn khung RGBA 512 × 512. Ô 1 hạ tán, ô 3 vươn dây gai. Neo phát [421, 303] trên móc dây. Không có vòng, rune hay tia. |
+| 4 | Mầm Gai · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_guard_1.png` | Bốn khung RGBA 512 × 512. Hai dây gai cuộn vào che mặt và thân, ô 3 lùi 10 px, ô 4 lại mở. Không mọc thêm dây. |
+| 4 | Mầm Gai · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_idle_1.png` | Bốn khung RGBA 512 × 512. Ô 1 dùng lại ảnh idle cũ đã khớp, ghi dung_lai. Ô 3 khép cả hai mắt, ô 4 trở lại. |
+| 4 | Mầm Gai · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_stun_1.png` | Bốn khung RGBA 512 × 512. Chao thân, cúi ở ô 2 và nghiêng ngược ở ô 3, đứng lại ở ô 4. Giữ gốc dây gai và chân y492. |
+| 4 | Mầm Gai · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_hurt_1.png` | Bốn khung RGBA 512 × 512. Tán ngẩng khi trúng, nhấc chân lùi, chống hai chân rồi hạ dây. Độ lùi lớn nhất 14 px, không có hiệu ứng. |
+| 4 | Mầm Gai · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_dodge_1.png` | Bốn khung RGBA 512 × 512. Thu thấp, ô 2 lùi 20 px và nhón 16 px, ô 3 chạm đất, ô 4 đứng lại. Dây không cắt mép. |
+| 4 | Mầm Gai · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_ultimate_1.png` | Bốn khung RGBA 512 × 512. Ép thân xuống rõ hơn cast, vươn thân và mở hàm ở ô 3. Neo phát [403, 301] trên móc gai. Game vẽ vòng phép. |
+| 4 | Mầm Gai · victory – lần 1 | CHƯA ĐẠT | — | Mầm trên đỉnh ô 3 cắt qua vạch giữa và dính đáy ô 1. Chưa thể cắt sạch theo đúng bốn ô. |
+| 4 | Mầm Gai · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_ko_1.png` | Bốn khung RGBA 512 × 512. Mất thăng bằng, khuỵu, chạm rồi nằm với mắt giảm sáng, giữ hai dây gai. Không có chi tiết vỡ rời. |
+| 4 | Mầm Gai · victory – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_victory_1.png` | Bốn khung RGBA 512 × 512. Ô 2 và 3 nhấc chân 17 và 30 px, vung đúng hai tay dây. Các đỉnh lá đã tách khỏi vạch giữa. |
+| 4 | Mầm Gai · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/thorn_sprout/cat/thorn_sprout_corr_sacrifice_1.png` | Bốn khung RGBA 512 × 512. Dây thu, tán nâng, dây phải vươn rồi cả thân hạ. Giữ hai chân và hai dây, không hiệu ứng. Đã đủ 11 dải khung mới. |
+| 4 | Chim Sẻ Sấm · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_idle_1.png` | Đủ bốn khung. Giữ khung đứng đã đạt làm khung 1, ba khung mới nhịp thở nhẹ và khép mắt. Giữ mỏ, hai cánh, vân lông vàng và mỏm tinh thể lưng; mốc thân theo dáng lơ lửng cũ. |
+| 4 | Chim Sẻ Sấm · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_guard_1.png` | Cánh gập vào ngực rõ ở nhịp 2–3 rồi mở lại. Chỉ dùng hai cánh gốc, còn đủ đầu và chân. |
+| 4 | Chim Sẻ Sấm · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_stun_1.png` | Đầu lần lượt ngẩng, chùng về trước rồi nghiêng ngược về sau. Khung 2–3 chung tâm lơ lửng để lặp; không có biểu tượng. |
+| 4 | Chim Sẻ Sấm · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_cast_1.png` | Thân hạ, nâng đầu, há mỏ hướng phải để phát phép rồi thu lại. Vân lông vàng và tinh thể vẫn gắn trên thân; không có vòng hoặc tia. |
+| 4 | Chim Sẻ Sấm · attack – lần 1 | CHƯA ĐẠT | — | Cánh khung 3 chạm cạnh phải ô, phần lông rời lọt vào cạnh trái khung 4. Lần sau yêu cầu khoảng xám rộng quanh từng cánh. |
+| 4 | Chim Sẻ Sấm · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_hurt_1.png` | Hoảng rồi lùi theo vai ở nhịp 2, thu chân, ổn định và nhìn lại sang phải. Giữ mốc thân theo MASTER đang lơ lửng. |
+| 4 | Chim Sẻ Sấm · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_sacrifice_1.png` | Cúi đầu, nhấc ngực, vươn cổ rồi rũ cánh và khuỵu. Cả bốn dáng đều nhìn phải, đủ lông trên mào và hai cánh. Không có chi tiết rời thân. |
+| 4 | Chim Sẻ Sấm · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_dodge_1.png` | Hạ thân, rút chân và lùi 22 px ở nhịp 2, trở lại mốc lơ lửng ở nhịp 3–4. Giữ đủ hai cánh và vân lông. |
+| 4 | Chim Sẻ Sấm · attack – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_attack_1.png` | Thu cánh thấp, phóng thân, mổ ra trước ở ô 3 rồi hãm. Khung 3 có khoảng xám 48 px tới mép ô; vùng giữa hai ô dưới đã sạch. |
+| 4 | Chim Sẻ Sấm · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_victory_1.png` | Hạ thân, bật lên với chân co ở ô 2, ngẩng mỏ ở đỉnh rồi trở lại mốc lơ lửng. Mức nâng 17 và 29 px. Giữ hai cánh và không có biểu tượng. |
+| 4 | Chim Sẻ Sấm · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_ultimate_1.png` | Ép thân sâu hơn cast, nâng ngực, mở mỏ rộng về phải ở ô 3 rồi hạ. Hai chóp cánh sát vạch nguồn còn viền xám 2 px, kiểm ảnh gốc thấy đủ đầu lông, các ô tách rời. Không có hiệu ứng vẽ sẵn. |
+| 4 | Chim Sẻ Sấm · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/gale_sparrow/cat/gale_sparrow_corr_ko_1.png` | Bắt đầu ở độ cao lơ lửng, hạ dần khi chân khuỵu, hai khung cuối chạm y492. Mắt yếu dần, lông gập đủ, không có vết thương. Hoàn tất 11 dải khung; giữ hai dáng ngoài trận đã đạt. |
+| 4 | Cáo Lửa · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_idle_1.png` | Giữ nguyên dáng đứng cũ ở ô 1. Ô 2 nhấc ngực, ô 3 chớp mắt, ô 4 thở ra. Tỷ lệ và mốc chân khớp với ảnh cũ; so khung xấp xỉ chênh 3 px mỗi bên. |
+| 4 | Cáo Lửa · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_guard_1.png` | Cằm hạ sau hai vai và hai chân trước, lùi nhẹ khi đỡ, rồi mở thế. Chân cùng y492, giữ đuôi là một khối lông. |
+| 4 | Cáo Lửa · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_stun_1.png` | Đầu lắc ngược nhau rõ ở nhịp 2–3. Bốn chân không mọc thêm chi, điểm chạm đất ổn định, không ký hiệu choáng. |
+| 4 | Cáo Lửa · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_hurt_1.png` | Bật đầu và nhấc chân trước, giật thân lùi 18 px, chống chân rồi trở về. Đuôi liền thân và không có dấu va đập. |
+| 4 | Cáo Lửa · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_dodge_1.png` | Ép thấp, lùi và thu chân tại ô 2, tiếp đất bằng chân trước rồi hồi thế. Đỉnh bước né nâng 16 px, lùi 21 px so với mốc. |
+| 4 | Cáo Lửa · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_ultimate_1.png` | Vào thế ép ngực sát đất, nâng thân, vươn một chân và gầm rõ ở ô 3. Đặt mốc phát ở mõm. Không có vòng hoặc đốm sáng rời thân. |
+| 4 | Cáo Lửa · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_attack_1.png` | Dồn trọng lượng về chân sau, lao bằng vai, vươn chân trước đến đích rồi ghìm đà. Đuôi không vượt ô và mỗi khung giữ bốn chân. |
+| 4 | Cáo Lửa · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_cast_1.png` | Hạ ngực để vào thế, nhấc dần, há mõm ở nhịp 3 rồi trở về. Mốc phát gắn vào mõm. Không vẽ vòng hay hạt. |
+| 4 | Cáo Lửa · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_ko_1.png` | Một chân trước mất trụ, thân khuỵu rồi chạm đất và nằm thấp ở khung cuối. Giữ đuôi và cụm đá vai liền thân. |
+| 4 | Cáo Lửa · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_victory_1.png` | Chuẩn bị bằng cách co chân, bật thấp, vươn một chân trước ở đỉnh rồi về lại mốc đất. Hai khung giữa nâng 18 và 31 px, toàn bộ vành đuôi còn đủ. |
+| 4 | Ếch Sương · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_guard_1.png` | Hạ đầu, dùng hai chân trước che cổ, lùi ở khung 3 và hạ chân ở khung 4. Giữ bốn chân, hai chóp đá trên đầu và mốc đất. |
+| 4 | Ếch Sương · cast – lần 1 | CHƯA ĐẠT | — | Bàn chân trước ở ô 3 vượt vạch giữa; phần đầu ngón lọt sang ô 4. Cần vẽ lại với chân khép vào và khoảng xám rộng ở vạch chia. |
+| 4 | Cáo Lửa · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/ember_fox/cat/ember_fox_corr_sacrifice_1.png` | Cúi mõm, gom sức, vươn đầu trao lực rồi rũ người. Bốn chân và một đuôi liền thân ở mọi ô. Đủ 11 hành động; hai dáng ngoài trận cũ được giữ. |
+| 4 | Ếch Sương · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_hurt_1.png` | Mở mắt và bật thân khi trúng, lùi 19 px khi co bàn chân, chống chân ở nhịp 3 rồi nghỉ. Giữ đúng bốn chân và hai chóp đá, không có vết va đập. |
+| 4 | Ếch Sương · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_attack_1.png` | Nén hai đùi sau, đạp thân sang phải, há miệng lao tới rồi thu đầu. Không thêm lưỡi, nước hay hiệu ứng. Ô 3 còn 19 px khoảng xám tới mép nguồn. |
+| 4 | Ếch Sương · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_stun_1.png` | Mất thăng bằng và nhấc tay, chùng đầu ở ô 2 rồi ngả đầu ở ô 3. Bàn chân trụ giữ mốc y492, dùng cặp 2–3 để lặp. |
+| 4 | Ếch Sương · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_idle_1.png` | Nhịp thở và mí mắt rõ. Dáng gốc 8 tư thế được giữ riêng; dải mới theo tỉ lệ của MASTER và đồng bộ các hành động mới. Giữ các đốm lưng và hai chóp đá, không chuyển hình khi chớp. |
+| 4 | Ếch Sương · cast – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_cast_1.png` | Khung 1 hạ thấp họng để mở vòng do game vẽ; nhấc ngực, há miệng rồi thu. Hai bàn chân trước đã nằm trọn trong ô; không có sót chân sang ô bên. |
+| 4 | Ếch Sương · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_ultimate_1.png` | Nén thấp hơn cast, phồng họng, vươn lên mở miệng rồi hạ về mốc đất. Không vẽ nước, vòng hay hạt quanh miệng. |
+| 4 | Ếch Sương · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_ko_1.png` | Mất trụ, khuỵu chân, hạ bụng xuống sàn và nhắm mắt hẳn khi gục. Không có thương tích hay mảnh rời. |
+| 4 | Ếch Sương · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_victory_1.png` | Thu đùi sau, bật lên co chân, vươn ngực ở đỉnh rồi chống chân. Độ cao ô 2 và 3 tăng 19 và 33 px; đủ bàn chân. |
+| 4 | Ếch Sương · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_sacrifice_1.png` | Cúi đầu, gom lực ở họng, nhấc ngực và duỗi lưng rồi rũ xuống. Chuyển động thấy rõ dù tắt hiệu ứng; không có thứ gì rời thân. |
+| 4 | Ếch Sương · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/dew_frog/cat/dew_frog_corr_dodge_1.png` | Hạ thấp, lùi 20 px và nhấc 17 px để né, chân trước chạm đất rồi ổn định. Các ô tách rõ, hướng phải. Đủ 11 hành động và giữ hai dáng ngoài trận cũ. |
+| 4 | Sói Đêm · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_idle_1.png` | Dùng lại dáng đứng đủ khớp làm ô 1. Mắt nhắm ở ô 3, sóng lông và ngực nhích giữa các nhịp, cả bốn chân theo mẫu gốc gói 00. Giữ dấu trán nằm trong lông. |
+| 4 | Sói Đêm · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_guard_1.png` | Cằm hạ sau vai và chân trước, thân lùi 10 px ở ô chịu lực. Cả bốn chân và cụm đá vai giữ thiết kế gói 00. |
+| 4 | Sói Đêm · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_attack_1.png` | Dồn hông, đẩy bằng chân sau, vươn thân và bàn trước để chạm rồi thu. Không có hiệu ứng; đầu ngón còn cách vạch ô 12 px. |
+| 4 | Sói Đêm · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_hurt_1.png` | Giật đầu và mắt mở, thân lùi 20 px rồi chống lại bằng chân trước. Cụm đá không xê dịch khỏi vai, không có vệt va chạm. |
+| 4 | Sói Đêm · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_ko_1.png` | Chân trước mất trụ, hạ hông và ngực, nằm bệt ở nhịp cuối. Mắt giảm sáng và không có thương tích. |
+| 4 | Sói Đêm · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_victory_1.png` | Co chân, bật, ngẩng ngực ở đỉnh rồi hạ về đất. Hai nhịp trên không cao hơn mốc 19 và 31 px. Chùm đuôi nằm trọn trong ô. |
+| 4 | Sói Đêm · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_dodge_1.png` | Hạ thấp, lùi 26 px khi thu chân, duỗi hai chân trước xuống rồi ổn định. Khung né nâng 19 px, không có vệt tốc độ. |
+| 4 | Sói Đêm · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_ultimate_1.png` | Hạ mõm sát đất trước khi ngẩng đầu, vươn chân phát và há mõm rõ hơn cast. Mốc phát ở miệng, không có hiệu ứng vẽ vào ảnh. |
+| 4 | Sói Đêm · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_cast_1.png` | Hạ vai và dồn chân, giữ lực, gầm hướng phải rồi nhả thế. Mõm sát vạch chia nguồn nhất ở ô 3 vẫn còn 6 px nền, không cắt chi. Vòng phép do game vẽ. |
+| 4 | Sói Đêm · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_stun_1.png` | Chao nhấc một chân, chùng đầu và đẩy ngược lên ở hai ô lặp, sau đó về thế đứng. Không vẽ biểu tượng. |
+| 4 | Sói Đêm · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/forest_wolf/cat/forest_wolf_corr_sacrifice_1.png` | Cúi đầu, nén thân, dâng ngực trao lực rồi hạ hông và đầu. Giữ dáng lông, dấu trán và đá vai gắn trên thân. Đã đủ 11 hành động. |
+| 4 | Heo Rừng Gai · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_idle_1.png` | Dáng đứng đã đạt làm ô 1, ngực nâng, mắt khép, rồi trở về. So với ảnh cũ, điểm chạm và dáng ngà khớp; giữ gai lưng và móng. |
+| 4 | Heo Rừng Gai · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_attack_1.png` | Dồn vào chân sau, lao thấp và đẩy ngà khi tiếp xúc rồi giảm đà. Kiểm ảnh gốc thấy đầu ngà ô 3 còn nguyên; chỗ sát trục còn 2 px nền xám. |
+| 4 | Heo Rừng Gai · guard – lần 1 | CHƯA ĐẠT | — | Ô 2 và 3 biến các mảng đá lưng thành một phiến chụp đầu dài, đổi hình thể so với MASTER. Lần kế chỉ che đầu bằng chân trước và vai. |
+| 4 | Heo Rừng Gai · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_stun_1.png` | Nhấc chân trước vì chao, cúi đầu rồi ngẩng ngược để lặp, về thế chống chân. Giữ gai nguyên dạng và không vẽ dấu choáng. |
+| 4 | Heo Rừng Gai · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_dodge_1.png` | Hạ thấp vai, nhấc hai chân trước và lùi 23 px, đặt lại móng rồi đứng vững. Ngà và lưng đều cách vạch chia. |
+| 4 | Heo Rừng Gai · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_hurt_1.png` | Trúng đòn làm ngẩng đầu, thân lùi 17 px rồi chống hai chân trước và thu. Ngà, đuôi và gai vẫn liền thân. |
+| 4 | Heo Rừng Gai · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_cast_1.png` | Hạ ức và đầu, dồn vai, ngẩng mõm há miệng rồi hạ chân. Đặt mốc phát ở dưới mõm, không vẽ vòng, tia hay hạt. |
+| 4 | Heo Rừng Gai · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_sacrifice_1.png` | Cúi mõm, nén vai, nâng ngực và duỗi chân rồi chùng thân. Gai vẫn đúng nhóm theo MASTER, không vẽ hiệu ứng trao lực. |
+| 4 | Heo Rừng Gai · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_victory_1.png` | Hạ vai, bật nhẹ, nâng ngà và ngực ở đỉnh rồi chạm đất. Hai ô giữa nâng 17 và 30 px, không mất móng hay ngà. |
+| 4 | Heo Rừng Gai · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_ultimate_1.png` | Ép ngực và mũi sâu hơn cast, nâng vai, gầm với miệng mở rộng rồi chống chân. Cả hai ngà và gai lưng ở trong ô; không có vòng phép. |
+| 4 | Heo Rừng Gai · guard – lần 2 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_guard_1.png` | Chùng gối và đưa vai che mõm, lùi 11 px ở ô chịu lực rồi thả thế. Các phiến đá và dây gai giữ kích thước MASTER, hai ngà vẫn đúng vị trí. |
+| 4 | Heo Rừng Gai · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/bramble_boar/cat/bramble_boar_corr_ko_1.png` | Nhấc chân mất trụ, khuỵu dần, bụng chạm đất và gục với mắt khép. Lưng, cả hai ngà, chân và đuôi giữ nguyên cấu tạo. Đã đủ 11 hành động. |
+| 4 | Sói Đầu Đàn · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_attack_1.png` | Hạ vai và dồn hông, dùng chân sau đẩy tới, tung chân đá ở ô 3 rồi thu. Chỉ chân trước gần máy có đá, đuôi đủ và còn khoảng xám. |
+| 4 | Sói Đầu Đàn · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_idle_1.png` | Giữ dáng đứng cũ cho ô 1 sau khi đối chiếu chân đá và mõm, ô 2 nâng ngực, ô 3 nhắm mắt, ô 4 về thế. Một chân đá lớn và chân lông bên kia giữ đúng mẫu. |
+| 4 | Sói Đầu Đàn · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_hurt_1.png` | Giật đầu, lùi 20 px và co chân đá ở ô 2, đặt lại chân và hồi thế. Giữ vai đá bên gần, không có hiệu ứng. |
+| 4 | Sói Đầu Đàn · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_stun_1.png` | Đầu chao lên, chùng về trước rồi nghiêng ngược ở hai ô lặp. Chân đá giữ vị trí và lông đuôi không vượt ô. |
+| 4 | Sói Đầu Đàn · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_sacrifice_1.png` | Cúi mõm, gom lực, nâng ngực và đầu để trao rồi lại chùng. Cụm đá giữ nguyên, không phát ra chi tiết rời. |
+| 4 | Sói Đầu Đàn · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_cast_1.png` | Dồn thấp, nâng vai, há miệng và rướn ngực hướng phải rồi thu. Điểm phát trên mõm, không có vật hoặc hiệu ứng rời thân. |
+| 4 | Sói Đầu Đàn · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_guard_1.png` | Chân đá đưa lên che hàm ở hai nhịp giữa, lùi khi chịu lực rồi hạ. Chân lông trụ y492; đá giữ gắn ở vai và chân. |
+| 4 | Sói Đầu Đàn · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_dodge_1.png` | Ép hông, bật lùi 20 px, nâng khỏi đất 18 px, đặt chân và cân lại. Đuôi liền thân, đủ hai chân trước. |
+| 4 | Cổ Thụ Giận Dữ · p1_attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_attack_1.png` | Dồn thân cây, kéo vuốt phải tới trước, đè xuống khi chạm rồi thu lực. Hai tán và hai tay giữ cấu trúc pha 1, không vệt đòn; các đầu cành cách mép nguồn. |
+| 4 | Sói Đầu Đàn · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_victory_1.png` | Dồn chân, bật nhẹ, ngẩng đầu ở đỉnh rồi chạm đất. Giữ bốn chân, một chân đá và mốc đá vai. Nâng 18 và 30 px ở hai ô giữa. |
+| 4 | Sói Đầu Đàn · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_ultimate_1.png` | Hạ cả ngực và mõm sát sàn trước khi dâng vai. Ô 3 mở hàm và vươn chân đá. Mốc phát ở hàm, không có hiệu ứng vẽ sẵn. |
+| 4 | Cổ Thụ Giận Dữ · p1_idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_idle_1.png` | Giữ hai tán, hai tay, mặt gỗ và cụm sáng trong thân. So mắt đã khép ở ô 3. Dải khung mới đặt rễ ở y960; ảnh đứng gốc gói 00 còn nguyên. |
+| 4 | Sói Đầu Đàn · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/01/wolf_alpha/cat/wolf_alpha_corr_ko_1.png` | Chân mất trụ, vai khuỵu, thân chạm đất và nằm im ở ô 4. Mõm và mắt hạ thấp, không có VFX hoặc vết thương. Đã đủ 11 hành động. |
+| 4 | Cổ Thụ Giận Dữ · p1_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_cast_1.png` | Gập hai thân xuống mở thế, nhấc ngực và vươn vuốt phải, thu lại. Mốc phát đặt trên vuốt, rễ giữ mốc y960. Không có vòng, tia hoặc hạt. |
+| 4 | Cổ Thụ Giận Dữ · p1_stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_stun_1.png` | Hai tán chao theo thân, ô 2 cúi trái còn ô 3 ngả lại. Cặp lặp giữ rễ y960 và hai tay, không có dấu choáng. |
+| 4 | Cổ Thụ Giận Dữ · p1_hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_hurt_1.png` | Giật tay, thân co và lùi 37 px ở nhịp 2, chống rễ rồi hạ vuốt. Các chạc giữ đủ đầu cành. |
+| 4 | Cổ Thụ Giận Dữ · p1_guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_guard_1.png` | Vuốt lớn co trước ngực, thân lùi khi đỡ rồi mở. Vuốt nhỏ gập ở bên trái, còn nguyên chạc và chân rễ. Không có khiên hay tia. |
+| 4 | Cổ Thụ Giận Dữ · p1_intro – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_intro_1.png` | Hiện thấp, dựng hai tán, há miệng gầm, rồi mở thế rễ chờ. Chỉ hai tay pha 1, không thêm nền. |
+| 4 | Cổ Thụ Giận Dữ · p1_dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_dodge_1.png` | Hạ thân, nhấc phần rễ và lùi 36 px khỏi mốc, đặt rễ rồi trở về thế. Không gãy nhánh hoặc thêm tay. |
+| 4 | Cổ Thụ Giận Dữ · p1_ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_ko_1.png` | Thân chao, hai tán hạ dần, vuốt lớn chạm đất rồi cả thân nằm thấp. Giữ chân rễ đứng yên và không văng mảnh gỗ. |
+| 4 | Cổ Thụ Giận Dữ · p1_victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_victory_1.png` | Vòm cành hạ lấy đà, rễ bật lên nhẹ, hai tán mở ở đỉnh rồi bám đất. Hai khung giữa nhấc 22 và 40 px, đầu cành và vuốt nằm trọn ô. |
+| 4 | Cổ Thụ Giận Dữ · p2_guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_guard_1.png` | Vuốt lớn cuộn trước lõi và đầu, giữ vuốt dưới bên phải và tay trái. Hai nhịp giữa giữ số tay, ô 4 mở lại. Các mảng phát sáng bám trong lõi. |
+| 4 | Cổ Thụ Giận Dữ · p2_transform – lần 1 | CHƯA ĐẠT | — | Ô 1–2 làm mất vuốt lớn pha 1, thay bằng đầu nhánh cùn. Chuỗi biến đổi cần giữ đủ vuốt lớn ở cả bốn nhịp. |
+| 4 | Cổ Thụ Giận Dữ · p1_ultimate – lần 1 | CHƯA ĐẠT | — | Đầu vuốt phải ô 3 chạm vạch, một mảnh lọt sang ô 4. Lượt sau thu cả bốn dáng và giữ vuốt trong góc nâng chéo. |
+| 4 | Cổ Thụ Giận Dữ · p2_idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_idle_1.png` | Giữ hai tán và ba tay pha 2, lõi lớn và rễ bám. So cận mặt thấy mắt khép ở ô 3. Màu sáng nằm trong khe gỗ và tinh thể, không phát ra ngoài. |
+| 4 | Cổ Thụ Giận Dữ · p1_ultimate – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p1_ultimate_1.png` | Gập vuốt lớn vào thân sâu hơn cast, thu lực, vung vuốt chéo lên rồi hạ. Lần này đầu vuốt ô 3 cách vạch 65 px, đủ hai cánh tay và hai tán. Pha 1 đã đủ 11 dải kể cả intro. |
+| 4 | Cổ Thụ Giận Dữ · p2_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_cast_1.png` | Hạ thân lúc mở thế, vuốt dưới cuộn giữ lực, vươn sang phải khi phát rồi thu. Có đủ ba tay; mốc phát ở vuốt nhỏ bên dưới. |
+| 4 | Cổ Thụ Giận Dữ · p2_attack – lần 1 | CHƯA ĐẠT | — | Vuốt lớn ô chạm vượt vạch dọc và vướng sang ô 4. Thu khoảng bao và cho đòn đi chéo xuống ngay trước thân ở lượt mới. |
+| 4 | Cổ Thụ Giận Dữ · p2_ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_ko_1.png` | Lõi giảm sáng từng nhịp, thân khuỵu, vuốt lớn và vuốt dưới hạ tới sàn rồi giữ dáng gục. Còn hai ngọn cây, mắt dịu và không có mảnh lìa thân. |
+| 4 | Cổ Thụ Giận Dữ · p2_transform – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_transform_1.png` | Giữ vuốt lớn và tay trái cả bốn ô. Khe giữa mở, vuốt nhỏ bên dưới mọc liền từ thân, lõi pha 2 lộ rồi ổn định. Không có vệt sáng rời thân. |
+| 4 | Cổ Thụ Giận Dữ · p2_hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_hurt_1.png` | Tán và vai giật lùi 37 px, vuốt co rồi chống rễ và ổn định. Giữ cả ba tay, không có dấu va đập. |
+| 4 | Cổ Thụ Giận Dữ · p2_stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_stun_1.png` | Tán nghiêng tới và chùng ở ô 2, nghiêng ngược ở ô 3, mở lại ở ô 4. Giữ cả ba tay và rễ, không có ký hiệu. |
+| 4 | Cổ Thụ Giận Dữ · p2_attack – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_attack_1.png` | Tay trên co, duỗi lấy đà, quật chéo xuống rồi hãm. Vuốt lớn cách mép nguồn 49 px ở ô chạm. Tay nhỏ và tay trái giữ gốc, không vướng ô bên. |
+| 4 | Nanh Gai · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_guard_1.png` | Vuốt gỗ gập che mõm rồi thân lùi 18 px trong nhịp chịu lực. Giữ một ngà lớn, ba chân lông và một chân gỗ đúng mẫu. |
+| 4 | Nanh Gai · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_attack_1.png` | Nén chân sau, nhấc vuốt, quật vuốt gỗ về phải rồi thu. Không mọc thêm chân; ô 3 cách mép nguồn 12 px. |
+| 4 | Cổ Thụ Giận Dữ · p2_ultimate – lần 1 | CHƯA ĐẠT | — | Dáng hạ thấp ô 1 có vuốt phải chạm đường chia. Lần sau thu hai vuốt vào cạnh thân khi vào thế và chừa lề cả bốn ô. |
+| 4 | Nanh Gai · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_idle_1.png` | Nâng vai, chớp mắt rồi trở lại. So cận mặt cho thấy hai mí khép hoàn toàn ở ô 3. Giữ một ngà, vai pha lợn và vuốt gỗ bất đối xứng. |
+| 4 | Nanh Gai · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_stun_1.png` | Mất thăng bằng, cúi mõm ở ô 2, ngả ngược ở ô 3 rồi ổn định. Ngà không thay vị trí và không có dấu choáng. |
+| 4 | Nanh Gai · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_cast_1.png` | Hạ thân và vuốt để mở thế, gom lực, vươn vuốt và há hàm rồi về chờ. Đặt mốc phát ở đầu vuốt, không vẽ vòng hay tia. |
+| 4 | Cổ Thụ Giận Dữ · p2_ultimate – lần 2 | ĐẠT | `sobi-monsters/ket-qua/00/old_treant/cat/old_treant_corr_p2_ultimate_1.png` | Gập hai vuốt phải che ngực khi vào thế, nâng, bung chéo ở ô 3 rồi hồi. Ba tay nguyên vẹn và có lề nguồn. Hoàn tất 9 dải pha 2, tính cả transform. |
+| 4 | Nanh Gai · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_dodge_1.png` | Hạ vai, thu bàn chân và bật lùi 40 px, chống vuốt rồi ổn định. Nâng 27 px ở nhịp né; ngà và đuôi đủ. |
+| 4 | Nanh Gai · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_ultimate_1.png` | Thân ép thấp, vuốt cuốn gần ngực, ngoác mõm và vươn vuốt cao hơn cast rồi thu. Không có vòng phép, neo phát trên vuốt. |
+| 4 | Nanh Gai · prowl – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_prowl.png` | Dáng rình thả đầu thấp, chân lông bước và vuốt gỗ chống, đuôi và một ngà rõ ở cỡ nhỏ; giữ nguyên dáng map đã đạt trong bộ Adventure. |
+| 4 | Nanh Gai · sleep – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_sleep.png` | Mắt nhắm hẳn, đầu gác trên chân và đuôi cuộn cạnh hông. Vuốt gỗ, một ngà và cụm gai còn đọc được; không vẽ dấu ngủ. |
+| 4 | Nanh Gai · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_victory_1.png` | Co chân, bật, ưỡn ngực ở đỉnh, hạ chân gỗ và thu thế. Ô 2–3 nâng 29 và 49 px. Giữ ngà, đuôi và vai gốc. |
+| 4 | Nanh Gai · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_hurt_1.png` | Mắt mở và đầu giật khi trúng, hông lùi 35 px trong ô 2, thu vuốt rồi hồi. Giữ một ngà và một chân gỗ đúng phía. |
+| 4 | Nanh Gai · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/09/chimera_thornfang/cat/chimera_thornfang_corr_ko_1.png` | Mất trụ, gập chân, ngà và vuốt hạ sát đất rồi nằm im. Mắt dịu đi; giữ hình thể nguyên vẹn. Hoàn tất 10 hành động theo hạng chimera và hai dáng ngoài trận. |
+| 4 | Rương Giả (Rừng) · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_attack_1.png` | Nắp hạ lấy đà, chân rễ đạp, lưỡi bật sang phải ở ô chạm rồi thu. Lưỡi và chân đủ trong từng ô, không có vệt đòn. |
+| 4 | Rương Giả (Rừng) · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_idle_1.png` | Cùng góc nắp, mốc chân và nhịp mở của dáng cũ nên giữ nó làm ô 1. Ba khung mới mở nhẹ, khép mắt rồi trở lại, gỗ và lưỡi cùng thiết kế. |
+| 4 | Rương Giả (Rừng) · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_guard_1.png` | Nắp gập che mặt và rễ gồng, thân lùi 12 px lúc đỡ rồi mở. Bản lề và đá bên trái cùng vị trí, không thêm vật. |
+| 4 | Rương Giả (Rừng) · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_stun_1.png` | Rễ nghiêng và nắp chao, ô 2 gập về trước, ô 3 mở ngược lại để lặp, ô 4 từ từ về ổn định. Giữ bản lề và ba rễ thấy được. |
+| 4 | Rương Giả (Rừng) · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_dodge_1.png` | Hạ nắp, co chân rễ và bật lùi 23 px, hạ rễ ở ô 3 rồi mở. Mốc nâng ở nhịp né 15 px. Không vẽ đường tốc độ. |
+| 4 | Rương Giả (Rừng) · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_victory_1.png` | Co rễ, bật nhịp nhẹ, mở nắp lớn ở đỉnh rồi chống rễ trở lại. Hai ô giữa nâng 17 và 31 px, không có ký hiệu hay hiệu ứng. |
+| 4 | Rương Giả (Rừng) · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_cast_1.png` | Thân hạ sát rễ, nắp nâng, lưỡi nhô chếch lên ở ô phát rồi rút. Mốc phát trên đầu lưỡi. Không vẽ vòng và ký hiệu. |
+| 4 | Rương Giả (Rừng) · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_ko_1.png` | Mất trụ, các chân rễ gập, thân chạm sàn và nắp hạ kín ở ô cuối. Không làm rơi mảnh gỗ hay đá. |
+| 4 | Rương Giả (Rừng) · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_hurt_1.png` | Nắp bật khi trúng, thân giật lùi 19 px và nhấc một chân, sau đó rễ chống lại và mở về thế. Không vẽ vệt va đập. |
+| 4 | Rương Giả (Rừng) · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/11/mimic_forest/cat/mimic_forest_corr_ultimate_1.png` | Hạ thùng sâu, đẩy nắp lên, mở miệng lớn hơn cast và bật lưỡi rồi thu. Mốc phát ở đầu lưỡi, vẫn còn khoảng nền dưới chân trước. Đủ 10 hành động theo hạng rương giả. |
+| 4 | Bọ Giáp Thép · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_attack_1.png` | Hạ đầu và nén chân, lao tới, hất càng sừng ở ô chạm rồi hãm. Các tấm giáp và sừng hai chấu giữ cấu tạo mẫu; còn 21 px tại mép nguồn gần nhất. |
+| 4 | Bọ Giáp Thép · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_ultimate_1.png` | Hạ sừng sát sàn, gom, nâng đầu và chĩa cao hơn cast rồi hạ xuống. Hai móc sừng nằm nguyên trong ô; giáp không xòe cánh. Mốc phát trên đầu sừng. |
+| 4 | Bọ Giáp Thép · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_dodge_1.png` | Hạ trọng tâm, rút các khớp chân và nhấc 12 px, lùi 22 px rồi tiếp đất. Các phiến mai và sừng giữ nguyên. |
+| 4 | Bọ Giáp Thép · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_ko_1.png` | Chân mất trụ, phiến mai hạ dần, bụng chạm sàn rồi mắt tắt. Vỏ không bật mở, các chân gập đúng vị trí. |
+| 4 | Bọ Giáp Thép · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_idle_1.png` | Ô 1 dùng dáng đứng cũ sau khi so sừng, mai và chân. Nhịp nâng đầu nhẹ, ô 3 nhắm mắt, ô 4 về thế. Không thay đổi cấu trúc mai cứng. |
+| 4 | Bọ Giáp Thép · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_guard_1.png` | Hạ đầu và thu sừng dưới mép mai đang có, gập chân, lùi 11 px ở khung chịu lực rồi nhả. Không mọc thêm giáp hay chi. |
+| 4 | Bọ Giáp Thép · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_hurt_1.png` | Đầu bật lên khi trúng, thân lùi 21 px rồi chống chân và cân lại. Xem khung sát mép, còn chân đủ với 5 px nền ở mép trái. |
+| 4 | Bọ Giáp Thép · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_sacrifice_1.png` | Hạ đầu, thu chân, nâng sừng và thân để trao lực rồi chùng. Các phiến mai giữ cứng, không có dấu sáng tách khỏi thân. |
+| 4 | Bọ Giáp Thép · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_victory_1.png` | Nén chân, bật lên, sừng hướng cao nhất rồi hạ. Nâng 17 và 28 px ở hai ô giữa; giữ cánh đóng dưới mai. |
+| 4 | Bọ Giáp Thép · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_cast_1.png` | Hạ đầu tạo dáng mở thế, nâng cổ, hướng sừng sang phải để phát rồi thu. Có chỗ dưới chân cho vòng do game vẽ. Không vẽ tia, hạt hay đồ vật. |
+| 4 | Ưng Vách Đá · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_guard_1.png` | Hai cánh sẵn có gập xuống và quấn trước ngực, thân lùi nhẹ ở ô 3 rồi mở. Không nảy cánh thứ ba, mốc lơ lửng giữ ở y237. |
+| 4 | Ưng Vách Đá · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_stun_1.png` | Ngực chao, đầu chùng tới rồi bật ngược ở ô 2–3. Giữ hai cánh, chân và tâm bay, không có biểu tượng choáng. |
+| 4 | Bọ Giáp Thép · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/rock_beetle/cat/rock_beetle_corr_stun_1.png` | Khớp đầu nghiêng tới và giật ngược ở hai khung lặp, mai chao nhẹ trên sáu chân, rồi về thế. Không vẽ sao choáng. Đã đủ 11 hành động. |
+| 4 | Ưng Vách Đá · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_idle_1.png` | Dùng dáng đôi cánh cũ ở ô 1, nâng ngực, chớp mắt và trở lại. Hai chùm móng y385 khớp; neo tâm ở y237. Giữ màu các hạt vàng bám ở cánh. |
+| 4 | Ưng Vách Đá · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_cast_1.png` | Thu cả hai cánh xuống khi vào thế, cánh nâng dần, mỏ hướng phải ở ô phát rồi thu. Neo tại mỏ, không vẽ vòng hay tia. |
+| 4 | Ưng Vách Đá · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_attack_1.png` | Thu chân, phóng ngực tới, vươn móng và mỏ làm điểm chạm rồi kéo về. Cánh xa khuất một phần khi lao nhưng vẫn rõ gốc; không vướng ô bên. |
+| 4 | Ưng Vách Đá · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_hurt_1.png` | Giật ngực và đầu, lùi 19 px rồi lấy lại mốc bay. Giữ đá bám ở cánh gần, không có dấu trúng đòn. |
+| 4 | Ưng Vách Đá · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_ko_1.png` | Rơi từ mốc lơ lửng, co cánh, chạm sàn ở ô 3 rồi gục. Giữ lông và hai chân, khe cánh giảm sáng, không có thương tích. |
+| 4 | Kỳ Nhông Dung Nham · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_idle_1.png` | Giữ dáng cũ ở ô 1 vì hai biên ngang và đỉnh chênh không quá 1 px sau căn. Các khung sau nâng ngực, chớp mắt rồi thở ra. Vệt nóng luôn bám thân. |
+| 4 | Ưng Vách Đá · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_ultimate_1.png` | Hạ mỏ và cụp cả hai cánh, nâng cánh gom sức, vươn tại đỉnh và há mỏ về phải rồi ổn định. Có đủ cánh, neo phát ở mỏ và không vẽ vòng. |
+| 4 | Kỳ Nhông Dung Nham · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_attack_1.png` | Nén chân, phóng đầu, ngoác hàm và chống chân ở ô chạm rồi thu. Kiểm đầu mõm còn nguyên với lề nguồn 5 px, đuôi và vân nóng gắn thân. |
+| 4 | Kỳ Nhông Dung Nham · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_cast_1.png` | Ép ngực, dâng đầu khi giữ lực, há hàm về phải rồi trở lại. Mốc phát ở miệng; không có lửa phun, tia hoặc vòng. |
+| 4 | Ưng Vách Đá · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_victory_1.png` | Hạ thân, nâng cánh lên, ngẩng mỏ tại đỉnh, hạ về mốc. Nâng lần lượt 17 và 29 px, đủ hai cánh và hai chân. |
+| 4 | Ưng Vách Đá · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_dodge_1.png` | Hạ trọng tâm, cụp cánh gần người để lùi 21 px và nhấc 16 px, mở lại rồi ổn định. Mỏ luôn nhìn phải, cánh xa hiện lại khi cân. |
+| 4 | Kỳ Nhông Dung Nham · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_stun_1.png` | Ngẩng do chao, ô 2 chùng đầu, ô 3 ngẩng ngược để lặp rồi về thế. Đuôi còn một và các vân nóng vẫn trên da. |
+| 4 | Kỳ Nhông Dung Nham · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_guard_1.png` | Mõm thấp và chân trước gập che đầu dưới dãy đá, ô 3 lùi 10 px rồi thu thế. Không thêm giáp hoặc hiệu ứng. |
+| 4 | Ưng Vách Đá · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/cliff_hawk/cat/cliff_hawk_corr_sacrifice_1.png` | Cúi mỏ, hai cánh thu gom, nâng ngực và xòe cánh để trao, cuối cùng rũ. Không có chi tiết bay rời thân. Đủ 11 dải khung. |
+| 4 | Kỳ Nhông Dung Nham · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_hurt_1.png` | Giật đầu, thân rút về sau 21 px, chống một chân trước rồi ổn định. Họa tiết nóng và tinh thể cùng vị trí, không có hiệu ứng. |
+| 4 | Kỳ Nhông Dung Nham · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_dodge_1.png` | Hạ thân, thu bốn chân khi bật lùi 19 px, chống chân rồi cân lại. Đuôi cong theo nhịp thân, không có vệt chuyển động. |
+| 4 | Kỳ Nhông Dung Nham · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_ultimate_1.png` | Hạ sát ngực sâu hơn cast, gom, dâng đầu và mở rộng hàm rồi hạ về thế. Có điểm phát miệng và không vẽ lửa hoặc hiệu ứng. |
+| 4 | Kỳ Nhông Dung Nham · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_ko_1.png` | Chân khuỵu, cả bụng chạm đất, ô 4 nhắm mắt và giảm màu ở vệt da. Đuôi và các thớ đá vẫn liền thân. |
+| 4 | Kỳ Nhông Dung Nham · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_victory_1.png` | Nén chân, bật nhẹ, nâng đầu ở đỉnh và chạm đất. Nhấc 17 và 28 px ở ô giữa; còn đủ chân, gáy và đuôi. |
+| 4 | Dê Tuyết · guard – lần 1 | CHƯA ĐẠT | — | Nguồn vẽ theo hơi lạnh quanh mõm MASTER và lặp vệt trắng ở các ô. Lượt mới dùng ảnh tham chiếu đã bỏ hơi và giữ mõm khép. |
+| 4 | Dê Tuyết · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_stun_1.png` | Chao, cúi sâu ở ô 2, nghiêng ngược ở ô 3 rồi hồi thế. Giữ hai sừng, bốn móng và má sạch, không có hơi lạnh hay dấu choáng. |
+| 4 | Kỳ Nhông Dung Nham · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/lava_newt/cat/lava_newt_corr_sacrifice_1.png` | Hạ hàm, thu chân, vươn thân và đầu ở lúc trao lực rồi chùng. Không phun lửa. Đã đủ 11 hành động và giữ hai dáng ngoài trận cũ. |
+| 4 | Dê Tuyết · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_cast_1.png` | Hạ ngực, nâng đầu và mở miệng khi phát rồi thu. Không thấy hơi quanh miệng, tia, vòng hoặc hạt khi soi bốn ô. Giữ dáng sừng cong và sừng băng. |
+| 4 | Dê Tuyết · mẫu đứng dùng trong trận – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_idle_master.png` | Giữ hai sừng, bốn móng, cụm vai và màu lông. Mẫu trận bỏ hơi lạnh ở mõm. Ảnh MASTER gốc và dáng cũ vẫn nguyên. |
+| 4 | Dê Tuyết · hurt – lần 1 | CHƯA ĐẠT | — | Cả bốn ô còn hơi trắng vòng trước mõm. Dùng mẫu trận sạch hơi ở lượt kế. |
+| 4 | Dê Tuyết · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_idle_1.png` | Nâng ngực, đổi góc nhẹ, mắt nhắm ở ô 3 rồi hồi. Dải mới sạch hơi ở miệng và giữ dáng chân y492. Dáng cũ có vệt hơi nên ô 1 dùng ảnh mới khớp MASTER. |
+| 4 | Dê Tuyết · attack – lần 1 | CHƯA ĐẠT | — | Bốn ô có thêm hơi lạnh trắng trước mõm. Dùng mẫu sạch và đòn húc với hàm khép ở lượt mới. |
+| 4 | Dê Tuyết · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_ko_1.png` | Chân mất trụ, hai gối hạ, ức chạm đất rồi mắt khép. Hai sừng và râu còn nguyên, không mảnh băng và không có hơi lạnh. |
+| 4 | Dê Tuyết · hurt – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_hurt_1.png` | Giật đầu, dựng ngực và lùi 20 px khi co chân, chống móng rồi cân lại. Cả bốn ô giữ viền mõm rõ và sạch hơi lạnh. |
+| 4 | Người Đá Quặng · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_attack_1.png` | Thu vai, đẩy trọng lượng qua chân rồi đấm bằng nắm đá đen; thu tay sau tiếp xúc. Giữ nắm nhỏ màu quặng và chân trụ, không văng mảnh. |
+| 4 | Dê Tuyết · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_dodge_1.png` | Thu hông, bật lùi 23 px, nhấc 15 px, đặt chân rồi về thế. Sừng đủ, mõm sạch hơi lạnh. |
+| 4 | Dê Tuyết · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_ultimate_1.png` | Ép ngực thấp hơn cast, nâng sừng và dồn sức, há hàm và dâng đầu rồi thu. Hai sừng trong ô và mõm sạch, mốc phát gắn vào miệng. |
+| 4 | Dê Tuyết · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_victory_1.png` | Hạ hông lấy đà, nhấc 18 px, vươn cổ ở đỉnh 30 px rồi chống móng. Giữ năm điểm nhận diện gồm sừng, râu, cụm vai, đuôi và bốn móng. |
+| 4 | Dê Tuyết · guard – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_guard_1.png` | Cúi đầu sau vai, xoay sừng băng xuống theo cổ, chịu lực và lùi rồi nhả. Hai sừng nguyên dạng; mẫu mới loại được hơi quanh mõm. |
+| 4 | Dê Tuyết · attack – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_attack_1.png` | Lấy đà, tiến bằng chân, húc lên bằng sừng lớn rồi thu. Hàm khép, giữ cả hai sừng và đầu mũi sạch hơi. Ô chạm đủ sừng và móng. |
+| 4 | Người Đá Quặng · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_cast_1.png` | Hạ nắm đen trước đất để mở thế, nâng vai, đẩy nắm lớn đi lên rồi thu. Neo trên nắm đá; không vẽ vòng và không thêm mảnh quặng rời. |
+| 4 | Người Đá Quặng · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_hurt_1.png` | Bật thân khi trúng, lùi 22 px và nhấc một chân, chống lại rồi hạ. Không đổi cấu tạo khớp hoặc số tay. |
+| 4 | Người Đá Quặng · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_guard_1.png` | Đưa đúng nắm đá đen che ngang đầu và ngực, lùi khi chịu lực, rồi hạ. Nắm quặng nhỏ vẫn còn đúng bên, không thêm khiên. |
+| 4 | Người Đá Quặng · stun – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_stun_1.png` | Đầu gục và nhấc ngược trong cặp 2–3, hai tay chao theo vai. Hai chân vẫn bám đất, không có dấu choáng. |
+| 4 | Người Đá Quặng · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_idle_1.png` | Ô 1 dùng dáng cũ đã khớp nắm tay, bả vai và chân. Ba ô mới nâng ngực, mắt tối hẳn khi chớp rồi nghỉ. Các khớp đá giữ cấu tạo. |
+| 4 | Dê Tuyết · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/snow_goat/cat/snow_goat_corr_sacrifice_1.png` | Cúi mõm, gom lực bằng vai, ngẩng sừng và vươn ngực rồi chùng. Hàm khép sạch hơi, không rời mảnh băng. Đủ 11 hành động. |
+| 4 | Cừu Sừng Sấm · mẫu đứng dùng trong trận – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_idle_master.png` | Bỏ tia điện giữa hai sừng. Giữ sừng vàng, bốn móng, lông và cụm đá vai. MASTER gốc giữ nguyên. |
+| 4 | Người Đá Quặng · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_ko_1.png` | Chân mất trụ, khuỵu rồi hai nắm và ngực cùng hạ sát sàn. Giảm mắt, giữ các mảng đá gắn thân liên tục. |
+| 4 | Người Đá Quặng · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_dodge_1.png` | Nén thân, bật lùi 24 px và nâng 14 px, hạ chân rồi hồi. Hai nắm và hai bàn chân giữ khối. |
+| 4 | Người Đá Quặng · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_ultimate_1.png` | Ép ngực và nắm xuống sâu hơn cast, duỗi mạnh tay đá lên đỉnh rồi thu, giữ nắm nhỏ hướng phải. Khoảng xám trên ô 3 còn 10 px; neo trên nắm đá không có hiệu ứng. |
+| 4 | Người Đá Quặng · victory – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_victory_1.png` | Thu chân, bật nhẹ, ngẩng thân và nâng tay tại đỉnh rồi chạm đất. Hai khung giữa nâng 18 và 31 px, không có đá rời. |
+| 4 | Người Đá Quặng · sacrifice – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/ore_golem/cat/ore_golem_corr_sacrifice_1.png` | Cúi đầu, nén gối, dâng ngực và mở nắm nhỏ ra trước rồi chùng. Hai nắm gắn thân, không có đá vụn. Đã đủ 11 hành động. |
+| 4 | Cừu Sừng Sấm · idle – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_idle_1.png` | Mở mắt, nâng ngực, khép mí ở ô 3 rồi thở xuống. Sừng vàng giữ màu vật liệu và khoảng trống giữa hai sừng sạch tia. Dùng ô đứng mới vì ảnh cũ còn hiệu ứng. |
+| 4 | Cừu Sừng Sấm · hurt – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_hurt_1.png` | Giật đầu và nhấc chân, lùi 22 px rồi chống móng và ổn định. Cả hai sừng nguyên vẹn, khe quanh sừng không có tia hoặc hạt. |
+| 4 | Cừu Sừng Sấm · cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_cast_1.png` | Hạ ngực, nâng cặp sừng và mở miệng lúc phát rồi hạ. Kiểm cận thấy đầu sừng là vật liệu liền khối, khoảng giữa sạch tia. Mốc phát ở mõm. |
+| 4 | Cừu Sừng Sấm · guard – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_guard_1.png` | Xoay đầu và dùng sừng chắn, nén hai chân trước ở ô 3 rồi trở lại. Hooves vẫn bám đất. Các sừng giữ vật liệu vàng, không tia. |
+| 4 | Cừu Sừng Sấm · stun – lần 1 | CHƯA ĐẠT | — | Ô 2 và 3 đều hướng thân lao tới, thiếu nhịp ngả ngược rõ để lặp. Lượt mới khóa chân, tách chuyển động cổ sang trước và sau. |
+| 4 | Cừu Sừng Sấm · attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_attack_1.png` | Nén chân, bước, hạ hai sừng húc ngang ở ô chạm rồi ghìm. Giữ bốn móng, hai sừng và cụm đá, không có tia hoặc mảnh rời. |
+| 4 | Cừu Sừng Sấm · dodge – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_dodge_1.png` | Co hông, rút bốn chân khỏi đất, lùi 23 px, chạm rồi đứng lại. Mức nhấc 13 px, không có đường tốc độ. |
+| 4 | Cừu Sừng Sấm · ultimate – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_ultimate_1.png` | Cúi đầu sát sàn hơn cast, giữ lực rồi nâng cặp sừng thật cao và gầm; trở lại mốc đất. Khoảng giữa sừng sạch tia, mốc phát ở miệng. |
+| 4 | Cừu Sừng Sấm · stun – lần 2 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_stun_1.png` | Ô 2 cúi rõ, ô 3 ngẩng cổ ngược, giữ bốn móng và lặp được. Chóp sừng gần vạch ô 3 còn 2 px nền, đủ chóp trên ảnh kiểm. Không vẽ tia. |
+| 4 | Cừu Sừng Sấm · ko – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_ko_1.png` | Mất thăng bằng, khuỵu, thân chạm đất rồi gục yên. Mắt giảm sáng, sừng và đá giữ liền thân. |
+| 4 | Cừu Sừng Sấm · victory – lần 1 | CHƯA ĐẠT | — | Chóp sừng ô 3 vượt vạch ngang và sót một mảnh ở đáy ô 1. Lượt mới đặt cả bốn dáng nhỏ hơn. |
+| 4 | Rồng Dung Nham · p1_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_cast_1.png` | Hạ cổ để vào thế, dâng và gầm trong ô 3 rồi hạ tay chân về đất. Giữ lõi nhỏ pha 1 và đầu đuôi liền thân. Không phun lửa, mốc phát ở miệng. |
+| 4 | Rồng Dung Nham · p1_attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_attack_1.png` | Nén chân và cổ, đạp tới, hàm chạm theo hướng phải rồi ghìm bằng chân trước. Hai cánh cụp theo đà, giữ đuôi và mỏm lửa gắn liền. Không vẽ lửa phun. |
+| 4 | Rồng Dung Nham · p1_guard – lần 1 | CHƯA ĐẠT | — | Hai cánh vẫn xòe trên lưng, đồng thời xuất hiện thêm màng cánh che ngực ở ô 2–3. Lượt mới giữ cánh như MASTER và phòng thủ bằng chân trước. |

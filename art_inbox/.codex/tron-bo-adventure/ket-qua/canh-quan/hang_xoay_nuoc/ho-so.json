@@ -1,0 +1,394 @@
+[
+  {
+    "lop": 2,
+    "co_o": [
+      1.8,
+      2.1
+    ],
+    "chan": [
+      80,
+      176
+    ],
+    "o_chiem": [
+      1.35,
+      0.63
+    ],
+    "nhom_cao": "trung",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "stone__mang_da_a.png"
+  },
+  {
+    "lop": 2,
+    "co_o": [
+      4.3,
+      3.8
+    ],
+    "chan": [
+      180,
+      312
+    ],
+    "o_chiem": [
+      3,
+      1.3
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "stone__vat_moc_vom_xoay_oc.png"
+  },
+  {
+    "lop": 2,
+    "co_o": [
+      1.6,
+      2.6
+    ],
+    "chan": [
+      72,
+      216
+    ],
+    "o_chiem": [
+      1.2000000000000002,
+      0.78
+    ],
+    "nhom_cao": "trung",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "stone__mang_da_b.png"
+  },
+  {
+    "lop": 2,
+    "co_o": [
+      2,
+      2
+    ],
+    "chan": [
+      88,
+      168
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "trung",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "accent__goi_y_loi_an_hang_xoay_nuoc.png"
+  },
+  {
+    "lop": 2,
+    "co_o": [
+      2,
+      1.8
+    ],
+    "chan": [
+      88,
+      152
+    ],
+    "o_chiem": [
+      1.6,
+      1.1
+    ],
+    "nhom_cao": "trung",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "magic__suoi_hoi_hang_xoay_nuoc.png"
+  },
+  {
+    "lop": 2,
+    "co_o": [
+      3,
+      1.35
+    ],
+    "chan": [
+      128,
+      116
+    ],
+    "o_chiem": [
+      3,
+      0.6
+    ],
+    "nhom_cao": "thap",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      237,
+      0
+    ],
+    "file": "stone__go_da_tron_a.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_doc",
+    "file": "stone__loi_hang_xoay_nuoc_mo_doc.png",
+    "lop": 2,
+    "o_chiem": [
+      0,
+      0
+    ],
+    "bong": "dai",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_mo_doc_vom.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_doc",
+    "file": "stone__loi_hang_xoay_nuoc_mo_doc_vom.png",
+    "lop": 3,
+    "o_chiem": [
+      0,
+      0
+    ],
+    "bong": "khong",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_mo_doc.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_doc",
+    "file": "stone__loi_hang_xoay_nuoc_khoa_doc.png",
+    "lop": 2,
+    "o_chiem": [
+      4.5,
+      0.7
+    ],
+    "bong": "dai",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_khoa_doc_vom.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_doc",
+    "file": "stone__loi_hang_xoay_nuoc_khoa_doc_vom.png",
+    "lop": 3,
+    "o_chiem": [
+      0,
+      0
+    ],
+    "bong": "khong",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_khoa_doc.png"
+  },
+  {
+    "lop": 2,
+    "co_o": [
+      2.1,
+      1.2
+    ],
+    "chan": [
+      92,
+      104
+    ],
+    "o_chiem": [
+      1.5750000000000002,
+      0.36
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "stone__da_uot_b.png"
+  },
+  {
+    "lop": 4,
+    "co_o": [
+      8,
+      6
+    ],
+    "chan": [
+      328,
+      488
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cao",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "file": "stone__phu_khu_an.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_ngang",
+    "file": "stone__loi_hang_xoay_nuoc_mo_ngang.png",
+    "lop": 2,
+    "o_chiem": [
+      0,
+      0
+    ],
+    "bong": "dai",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_mo_ngang_vom.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_ngang",
+    "file": "stone__loi_hang_xoay_nuoc_mo_ngang_vom.png",
+    "lop": 3,
+    "o_chiem": [
+      0,
+      0
+    ],
+    "bong": "khong",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_mo_ngang.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_ngang",
+    "file": "stone__loi_hang_xoay_nuoc_khoa_ngang.png",
+    "lop": 2,
+    "o_chiem": [
+      4.5,
+      0.7
+    ],
+    "bong": "dai",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_khoa_ngang_vom.png"
+  },
+  {
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "nhom_cao": "cao",
+    "lay": false,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_ngang",
+    "file": "stone__loi_hang_xoay_nuoc_khoa_ngang_vom.png",
+    "lop": 3,
+    "o_chiem": [
+      0,
+      0
+    ],
+    "bong": "khong",
+    "ghep_voi": "stone__loi_hang_xoay_nuoc_khoa_ngang.png"
+  }
+]

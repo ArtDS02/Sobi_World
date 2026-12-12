@@ -1,0 +1,30 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 64 × 36 tiles. Exact proportions 64:36, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges.  The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,9.31,[92,84,100]],[9.31,13.91,[206,178,140]],[13.91,36,[92,84,100]]],"E":[[0,18.91,[92,84,100]],[18.91,23.91,[206,178,140]],[23.91,36,[92,84,100]]],"N":[[0,42.66,[92,84,100]],[42.66,44.84,[214,84,40]],[44.84,64,[92,84,100]]],"S":[[0,33.16,[92,84,100]],[33.16,37.91,[206,178,140]],[37.91,40,[92,84,100]],[40,42,[214,84,40]],[42,64,[92,84,100]]]}. 
+# Mỏ Quặng Bỏ Hoang (`map_mountain_mine`)
+
+Khu **Núi Đá Vọng** · 64 × 36 ô · tha hóa 40% · **map ngầm** (không nằm trên đại bản đồ mặt đất)
+
+Mỏ Quặng Bỏ Hoang, MAP NGẦM: lòng mỏ trong núi nhìn từ trên, khối đá hang tối, kênh dung nham chảy qua có cầu. Vật mốc: tháp nâng mỏ.
+
+**Không khí khu:** núi đá xám tím, đá phiến, sỏi, bụi tro mỏng, ánh ấm hắt từ dung nham; khô, gió, không có cỏ xanh tươi.
+
+
+Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_mountain_foot` (tunnel) | 0, 10 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_mountain_peak` (tunnel, khóa sau trùm) | 63, 20 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| lối ra → `map_mountain_tunnels` (tunnel) | 34, 35 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
+| chỗ đặt cầu | 40–45, 2–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 38–43, 16–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố LIGHTNING | 56, 30 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố WATER | 11, 22 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (rock) | 27, 2 (8×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Tháp nâng mỏ | 24, 20 (3×3) | nền phẳng, chừa chỗ |
+| cổng dịch chuyển | 5, 11 | nền phẳng |
+| suối hồi | 51, 7 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 35, 27 | nền phẳng 1 ô quanh |
+
+
+Rendering: quiet dusty gold-buff old stone trails, medium taupe walkable level plain, cold opaque dark slate-plum bedrock with small shallow crag texture, old rusty-orange slow lava with gently dull surface. Low relief only, front faces below 1.5 tiles.. 64×36. Trace exact ground plan geometry. THE ENTIRE TOP LEFT AREA (x0 to x26 y0 to y8) is a closed uninterrupted solid mass of dark violet gray bedrock, no brown visible flat ground pocket or raised road in that area. The main rectangle's dark slate symbols are identical solid rough dark rock on all sides, no embankment around hidden extra terrain. Only literal bright and mid-tone plan colors are navigable flat bare ochre and taupe stone. W y9.24–14.0, keep straight for 5 tiles inward, erase large shadows; E y18.91–23.91, S x33.16–37.91. In every bridge location the lava remains one unbroken stream; leave exact flat bare landings on each side. Only lava where schematic is red-orange, north edge x42.66–44.84, south edge x40–42. Keep the disconnected visible swatches where plan has them, no new connecting paths, and no holes invented.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. The prior version invented lightly browned floors in the rock mass upper-left. There are no floor openings inside that gray area; uniformly rough solid stone stops traversal. The actual traversable earth changes pale to medium brown in a subtle soft way. Preserve uninterrupted y9.15–14.1 floor from x0 through x5. No tunnel arch in the path, bridge, tracks, doorway, machinery, glow effects, columns or large props.

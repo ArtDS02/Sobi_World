@@ -1,0 +1,3533 @@
+{
+  "view": "diorama",
+  "gpu": "gpu/chrome",
+  "baseline": false,
+  "states": {
+    "s-walk": {
+      "at03": {
+        "ms": 321.3999999994412,
+        "opacity": 1,
+        "walking": false
+      },
+      "at10": {
+        "ms": 1006.2000000001863,
+        "opacity": 0.45,
+        "walking": true
+      },
+      "hover": 1,
+      "backMs": 119,
+      "markStats": {
+        "n": 60,
+        "maxGap": 418,
+        "over90": 4
+      },
+      "flips": [
+        [
+          604,
+          true
+        ],
+        [
+          2779,
+          false
+        ]
+      ],
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1344,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        },
+        "mini": {
+          "left": 1379,
+          "top": 43.2,
+          "right": 25,
+          "bottom": 745.7
+        },
+        "menu": null,
+        "hint": null,
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1274,
+          "top": 12,
+          "right": 288,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 244,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1384.7,
+          "y": 92.5,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "hudShare": 4.95,
+      "shareTop": 1.36,
+      "shareTeamRight": 4.67,
+      "centerHits": 0,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": null,
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 15.4,
+        "h": 15.4,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 0.45,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.25s",
+          "ow": 244,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 0.45,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.25s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__bubble",
+          "td": "0s",
+          "ow": 40,
+          "oh": 12,
+          "vis": "hidden"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active is-walking",
+        "hudScale": "100"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-high",
+          "aria": "Chè Đỗ: 5.499/9.999",
+          "rect": {
+            "x": 145,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-low",
+          "aria": "Chè Đỗ: 2.000/9.999",
+          "rect": {
+            "x": 199,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        }
+      ]
+    },
+    "s-dodge": [
+      {
+        "tile": {
+          "x": 4,
+          "y": 5
+        },
+        "leader": {
+          "x": 339.8,
+          "y": 52.8,
+          "w": 19.2,
+          "h": 30.3
+        },
+        "expect": {
+          "top": false,
+          "where": false
+        },
+        "got": {
+          "top": false,
+          "where": false
+        },
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 244,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "hudShare": 18.57
+      },
+      {
+        "tile": {
+          "x": 63,
+          "y": 19
+        },
+        "leader": {
+          "x": 853.3,
+          "y": 81.2,
+          "w": 20.6,
+          "h": 32.5
+        },
+        "expect": {
+          "top": false,
+          "where": false
+        },
+        "got": {
+          "top": false,
+          "where": false
+        },
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 244,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "hudShare": 18.57
+      }
+    ],
+    "s-hidden": {
+      "npc": [
+        {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        null,
+        {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "before": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1384.7,
+          "y": 92.5,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "off": {
+        "top": null,
+        "where": null,
+        "level": null,
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": null,
+        "members": null,
+        "buttons": null,
+        "quick": null,
+        "mini": null,
+        "menu": null,
+        "menuBtn": null,
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": null
+      },
+      "on": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1384.7,
+          "y": 92.5,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "hudShares": [
+        4.35,
+        0.11,
+        4.35
+      ],
+      "settingsSame": true,
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": null,
+        "where": null,
+        "mini": null,
+        "menu": null,
+        "hint": null,
+        "npc": null,
+        "bell": {
+          "left": 1274,
+          "top": 12,
+          "right": 288,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": null,
+        "where": null,
+        "level": null,
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": null,
+        "members": null,
+        "buttons": null,
+        "quick": null,
+        "mini": null,
+        "menu": null,
+        "menuBtn": null,
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": null
+      },
+      "hudShare": 0.11,
+      "shareTop": 0,
+      "shareTeamRight": 0.11,
+      "centerHits": 0,
+      "fixed": [
+        "notices__bell"
+      ],
+      "glass": {
+        "top": null,
+        "where": null,
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": null,
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": null,
+      "quick": null,
+      "menuState": null,
+      "npcInfo": null,
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": null,
+        "pct": null,
+        "badge": null
+      },
+      "miniDot": null,
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "none",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 136,
+          "oh": 80,
+          "vis": "hidden"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "none",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "hidden"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__bubble",
+          "td": "0s",
+          "ow": 40,
+          "oh": 12,
+          "vis": "hidden"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "none",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "hidden"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active is-hud-hidden",
+        "hudScale": "100"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        }
+      ]
+    },
+    "s-scale80": {
+      "pct": 80,
+      "ratio": 0.8,
+      "whereRatio": 0.8,
+      "inside": true,
+      "topW": 195.2,
+      "layoutW": 244,
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1392.8,
+          "bottom": 824
+        },
+        "where": {
+          "left": 1375.2,
+          "top": 12,
+          "right": 12,
+          "bottom": 751.8
+        },
+        "mini": {
+          "left": 1420.8,
+          "top": 37,
+          "right": 22.4,
+          "bottom": 774.2
+        },
+        "menu": null,
+        "hint": null,
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1327.2,
+          "top": 12,
+          "right": 234.8,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 195.2,
+          "h": 64
+        },
+        "where": {
+          "x": 1375.2,
+          "y": 12,
+          "w": 212.8,
+          "h": 136.2
+        },
+        "level": {
+          "x": 19.2,
+          "y": 17.6,
+          "w": 44.8,
+          "h": 44.8
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1327.2,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 68.8,
+          "y": 17.6,
+          "w": 44.8,
+          "h": 52.8
+        },
+        "buttons": {
+          "x": 1382.4,
+          "y": 37,
+          "w": 32,
+          "h": 105.6
+        },
+        "quick": {
+          "x": 1382.4,
+          "y": 37,
+          "w": 32,
+          "h": 32
+        },
+        "mini": {
+          "x": 1420.8,
+          "y": 37,
+          "w": 156.8,
+          "h": 88.9
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1382.4,
+          "y": 110.6,
+          "w": 32,
+          "h": 32
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1425.4,
+          "y": 76.4,
+          "w": 12.3,
+          "h": 12.3
+        }
+      },
+      "hudShare": 3.38,
+      "shareTop": 0.87,
+      "shareTeamRight": 3.09,
+      "centerHits": 0,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": null,
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 12.3,
+        "h": 12.3,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 244,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__bubble",
+          "td": "0s",
+          "ow": 40,
+          "oh": 12,
+          "vis": "hidden"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active",
+        "hudScale": "80"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 68.8,
+            "y": 17.6,
+            "w": 44.8,
+            "h": 52.8
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-high",
+          "aria": "Chè Đỗ: 5.499/9.999",
+          "rect": {
+            "x": 118.4,
+            "y": 17.6,
+            "w": 38.4,
+            "h": 46.4
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-low",
+          "aria": "Chè Đỗ: 2.000/9.999",
+          "rect": {
+            "x": 161.6,
+            "y": 17.6,
+            "w": 38.4,
+            "h": 46.4
+          }
+        }
+      ]
+    },
+    "s-scale120": {
+      "pct": 120,
+      "ratio": 1.2,
+      "whereRatio": 1.2,
+      "inside": true,
+      "topW": 292.8,
+      "layoutW": 244,
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1295.2,
+          "bottom": 792
+        },
+        "where": {
+          "left": 1268.8,
+          "top": 12,
+          "right": 12,
+          "bottom": 683.8
+        },
+        "mini": {
+          "left": 1337.2,
+          "top": 49.4,
+          "right": 27.6,
+          "bottom": 717.2
+        },
+        "menu": null,
+        "hint": null,
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1220.8,
+          "top": 12,
+          "right": 341.2,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 292.8,
+          "h": 96
+        },
+        "where": {
+          "x": 1268.8,
+          "y": 12,
+          "w": 319.2,
+          "h": 204.2
+        },
+        "level": {
+          "x": 22.8,
+          "y": 20.4,
+          "w": 67.2,
+          "h": 67.2
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1220.8,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 97.2,
+          "y": 20.4,
+          "w": 67.2,
+          "h": 79.2
+        },
+        "buttons": {
+          "x": 1279.6,
+          "y": 49.4,
+          "w": 48,
+          "h": 158.4
+        },
+        "quick": {
+          "x": 1279.6,
+          "y": 49.4,
+          "w": 48,
+          "h": 48
+        },
+        "mini": {
+          "x": 1337.2,
+          "y": 49.4,
+          "w": 235.2,
+          "h": 133.4
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1279.6,
+          "y": 159.8,
+          "w": 48,
+          "h": 48
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1344,
+          "y": 108.6,
+          "w": 18.5,
+          "h": 18.5
+        }
+      },
+      "hudShare": 6.99,
+      "shareTop": 1.97,
+      "shareTeamRight": 6.71,
+      "centerHits": 1,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": null,
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 18.5,
+        "h": 18.5,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 244,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__bubble",
+          "td": "0s",
+          "ow": 40,
+          "oh": 12,
+          "vis": "hidden"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active",
+        "hudScale": "120"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 97.2,
+            "y": 20.4,
+            "w": 67.2,
+            "h": 79.2
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-high",
+          "aria": "Chè Đỗ: 5.499/9.999",
+          "rect": {
+            "x": 171.6,
+            "y": 20.4,
+            "w": 57.6,
+            "h": 69.6
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-low",
+          "aria": "Chè Đỗ: 2.000/9.999",
+          "rect": {
+            "x": 236.4,
+            "y": 20.4,
+            "w": 57.6,
+            "h": 69.6
+          }
+        }
+      ]
+    },
+    "s-reduce": {
+      "host": "adventure-host adventure-ui has-stage is-exploring is-reduce is-active",
+      "top": "0s",
+      "where": "0s",
+      "chip": "0s",
+      "event": "0s",
+      "bubble": "0s",
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1452,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        },
+        "mini": {
+          "left": 1379,
+          "top": 43.2,
+          "right": 25,
+          "bottom": 745.7
+        },
+        "menu": null,
+        "hint": {
+          "left": 693.6,
+          "top": 851.4,
+          "right": 693.6,
+          "bottom": 12
+        },
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1274,
+          "top": 12,
+          "right": 288,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": {
+          "x": 693.6,
+          "y": 851.4,
+          "w": 212.9,
+          "h": 34.4
+        },
+        "hint": {
+          "x": 693.6,
+          "y": 851.4,
+          "w": 212.9,
+          "h": 36.6
+        },
+        "event": {
+          "x": 528,
+          "y": 738.8,
+          "w": 544,
+          "h": 85.2
+        },
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1461.9,
+          "y": 121.7,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "hudShare": 4.35,
+      "shareTop": 0.76,
+      "shareTeamRight": 4.07,
+      "centerHits": 0,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": {
+          "bg": "rgba(28, 22, 36, 0.78)",
+          "alpha": 0.78,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": {
+        "rect": {
+          "x": 528,
+          "y": 738.8,
+          "w": 544,
+          "h": 85.2
+        },
+        "bg": "rgba(28, 22, 36, 0.78)"
+      },
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 15.4,
+        "h": 15.4,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0s",
+          "ow": 136,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__event",
+          "td": "0s",
+          "ow": 544,
+          "oh": 85,
+          "vis": "visible"
+        },
+        "bubble": {
+          "opacity": 1,
+          "pe": "none",
+          "cls": "adventure-ui__bubble is-on",
+          "td": "0s",
+          "ow": 152,
+          "oh": 30,
+          "vis": "visible"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-reduce is-active",
+        "hudScale": "100"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        }
+      ]
+    },
+    "s-idle": {
+      "tile": [
+        3,
+        18
+      ],
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1344,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        },
+        "mini": {
+          "left": 1379,
+          "top": 43.2,
+          "right": 25,
+          "bottom": 745.7
+        },
+        "menu": null,
+        "hint": null,
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1274,
+          "top": 12,
+          "right": 288,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 244,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1384.7,
+          "y": 92.5,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "hudShare": 4.95,
+      "shareTop": 1.36,
+      "shareTeamRight": 4.67,
+      "centerHits": 0,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": null,
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 15.4,
+        "h": 15.4,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 244,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__bubble",
+          "td": "0s",
+          "ow": 40,
+          "oh": 12,
+          "vis": "hidden"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active",
+        "hudScale": "100"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-high",
+          "aria": "Chè Đỗ: 5.499/9.999",
+          "rect": {
+            "x": 145,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        },
+        {
+          "cls": "adventure-explore__dot is-hp-low",
+          "aria": "Chè Đỗ: 2.000/9.999",
+          "rect": {
+            "x": 199,
+            "y": 19,
+            "w": 48,
+            "h": 58
+          }
+        }
+      ]
+    },
+    "s-focus-foe": {
+      "shown": true,
+      "on": true,
+      "text": "Space / EGiao chiến: Rêu Con",
+      "tag": "×1◆◇◇◇◇",
+      "pill": "Space / EGiao chiến: Rêu Con",
+      "rect": {
+        "x": 632.3,
+        "y": 273.2,
+        "w": 322.4,
+        "h": 29.6
+      },
+      "canvas": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 900
+      },
+      "host": {
+        "x": 0,
+        "y": 0,
+        "w": 1600,
+        "h": 900
+      },
+      "anchor": {
+        "x": 793.3,
+        "y": 311.2
+      },
+      "dx": 0.2,
+      "bottomToAnchor": 8.4,
+      "leader": {
+        "x": 775.2,
+        "y": 309.7,
+        "w": 75,
+        "h": 118.4
+      },
+      "leaderHit": 0,
+      "marks": 49,
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": {
+          "bg": "rgba(28, 22, 36, 0.78)",
+          "alpha": 0.78,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "fold": null,
+        "tipOk": null
+      },
+      "pillOk": true,
+      "goneMs": 0,
+      "at100": {
+        "ms": 115,
+        "on": false,
+        "opacity": 0,
+        "visibility": "hidden"
+      },
+      "pair": {
+        "key": "KeyD",
+        "before": {
+          "on": true,
+          "pill": true
+        },
+        "afterMs": 105,
+        "after": {
+          "on": false,
+          "pill": false
+        }
+      },
+      "chestAt": null,
+      "marksPerS": 33.6,
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1452,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        },
+        "mini": {
+          "left": 1379,
+          "top": 43.2,
+          "right": 25,
+          "bottom": 745.7
+        },
+        "menu": null,
+        "hint": {
+          "left": 660.4,
+          "top": 851.4,
+          "right": 660.4,
+          "bottom": 12
+        },
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1274,
+          "top": 12,
+          "right": 288,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": {
+          "x": 660.4,
+          "y": 851.4,
+          "w": 279.2,
+          "h": 34.4
+        },
+        "hint": {
+          "x": 660.4,
+          "y": 851.4,
+          "w": 279.2,
+          "h": 36.6
+        },
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1453,
+          "y": 72.1,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "hudShare": 4.35,
+      "shareTop": 0.76,
+      "shareTeamRight": 4.07,
+      "centerHits": 0,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 15.4,
+        "h": 15.4,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 136,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 1,
+          "pe": "none",
+          "cls": "adventure-ui__bubble is-on",
+          "td": "0.06s",
+          "ow": 322,
+          "oh": 30,
+          "vis": "visible"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active",
+        "hudScale": "100"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        }
+      ]
+    },
+    "s-lore": {
+      "at1": true,
+      "at7": false,
+      "life": 6000.200000000186,
+      "card": null,
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1452,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        },
+        "mini": {
+          "left": 1379,
+          "top": 43.2,
+          "right": 25,
+          "bottom": 745.7
+        },
+        "menu": null,
+        "hint": {
+          "left": 693.6,
+          "top": 851.4,
+          "right": 693.6,
+          "bottom": 12
+        },
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1274,
+          "top": 12,
+          "right": 288,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": {
+          "x": 693.6,
+          "y": 851.4,
+          "w": 212.9,
+          "h": 34.4
+        },
+        "hint": {
+          "x": 693.6,
+          "y": 851.4,
+          "w": 212.9,
+          "h": 36.6
+        },
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": null,
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1461.9,
+          "y": 121.7,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "hudShare": 4.35,
+      "shareTop": 0.76,
+      "shareTeamRight": 4.07,
+      "centerHits": 0,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": null,
+        "keys": null,
+        "prompt": {
+          "bg": "rgba(28, 22, 36, 0.78)",
+          "alpha": 0.78,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "false",
+        "haspopup": "menu",
+        "role": null,
+        "items": []
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 15.4,
+        "h": 15.4,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 136,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 1,
+          "pe": "none",
+          "cls": "adventure-ui__bubble is-on",
+          "td": "0.06s",
+          "ow": 152,
+          "oh": 30,
+          "vis": "visible"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active",
+        "hudScale": "100"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        }
+      ]
+    },
+    "s-menu": {
+      "tile": [
+        3,
+        18
+      ],
+      "frame": {
+        "w": 1600,
+        "h": 900
+      },
+      "edges": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1452,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        },
+        "mini": {
+          "left": 1379,
+          "top": 43.2,
+          "right": 25,
+          "bottom": 745.7
+        },
+        "menu": {
+          "left": 1397,
+          "top": 187.2,
+          "right": 13,
+          "bottom": 596.8
+        },
+        "hint": null,
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1274,
+          "top": 12,
+          "right": 288,
+          "bottom": 850
+        },
+        "chip": null
+      },
+      "rects": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "level": {
+          "x": 21,
+          "y": 19,
+          "w": 56,
+          "h": 56
+        },
+        "pills": null,
+        "nav": null,
+        "chip": null,
+        "prompt": null,
+        "hint": null,
+        "event": null,
+        "map": null,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "npc": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "members": {
+          "x": 83,
+          "y": 19,
+          "w": 56,
+          "h": 66
+        },
+        "buttons": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 132
+        },
+        "quick": {
+          "x": 1331,
+          "y": 43.2,
+          "w": 40,
+          "h": 40
+        },
+        "mini": {
+          "x": 1379,
+          "y": 43.2,
+          "w": 196,
+          "h": 111.1
+        },
+        "menu": {
+          "x": 1397,
+          "y": 187.2,
+          "w": 190,
+          "h": 116
+        },
+        "menuBtn": {
+          "x": 1331,
+          "y": 135.2,
+          "w": 40,
+          "h": 40
+        },
+        "keys": null,
+        "tip": null,
+        "dev": null,
+        "fold": null,
+        "meDot": {
+          "x": 1384.7,
+          "y": 92.5,
+          "w": 15.4,
+          "h": 15.4
+        }
+      },
+      "hudShare": 4.35,
+      "shareTop": 0.76,
+      "shareTeamRight": 4.07,
+      "centerHits": 0,
+      "fixed": [
+        "adventure-explore__top",
+        "adventure-explore__where",
+        "notices__bell",
+        "npc-button"
+      ],
+      "glass": {
+        "top": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "where": {
+          "bg": "rgba(28, 22, 36, 0.58)",
+          "alpha": 0.58,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "chip": null,
+        "menu": {
+          "bg": "rgba(28, 22, 36, 0.78)",
+          "alpha": 0.78,
+          "lum": 0.095,
+          "color": "rgb(255, 243, 220)"
+        },
+        "keys": null,
+        "prompt": null,
+        "fold": null,
+        "tipOk": null
+      },
+      "bellGap": 10,
+      "quick": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      },
+      "menuState": {
+        "expanded": "true",
+        "haspopup": "menu",
+        "role": "menu",
+        "items": [
+          "Vật phẩmI",
+          "Ra Sảnh",
+          "Cài đặt / LưuEsc"
+        ]
+      },
+      "npcInfo": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      },
+      "devBars": 0,
+      "eventCard": null,
+      "fonts": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      },
+      "miniDot": {
+        "w": 15.4,
+        "h": 15.4,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      },
+      "u5": {
+        "top": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__top",
+          "td": "0.07s",
+          "ow": 136,
+          "oh": 80,
+          "vis": "visible"
+        },
+        "where": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__where",
+          "td": "0.07s",
+          "ow": 266,
+          "oh": 170,
+          "vis": "visible"
+        },
+        "chip": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__coin-chip",
+          "td": "0.2s, 0.2s, 0s",
+          "ow": 28,
+          "oh": 8,
+          "vis": "hidden"
+        },
+        "event": null,
+        "bubble": {
+          "opacity": 0,
+          "pe": "none",
+          "cls": "adventure-ui__bubble",
+          "td": "0s",
+          "ow": 40,
+          "oh": 12,
+          "vis": "hidden"
+        },
+        "mini": {
+          "opacity": 1,
+          "pe": "auto",
+          "cls": "adventure-explore__mini",
+          "td": "0s",
+          "ow": 196,
+          "oh": 111,
+          "vis": "visible"
+        },
+        "host": "adventure-host adventure-ui has-stage is-exploring is-active",
+        "hudScale": "100"
+      },
+      "navCount": 0,
+      "pills": 3,
+      "members": [
+        {
+          "cls": "adventure-explore__dot is-hp-high is-leader",
+          "aria": "Chè Đỗ: 9.999/9.999",
+          "rect": {
+            "x": 83,
+            "y": 19,
+            "w": 56,
+            "h": 66
+          }
+        }
+      ]
+    }
+  },
+  "checks": [
+    {
+      "id": "walk-0.3s-full",
+      "pass": true,
+      "detail": {
+        "ms": 321.3999999994412,
+        "opacity": 1,
+        "walking": false
+      }
+    },
+    {
+      "id": "walk-1.0s-0.45",
+      "pass": true,
+      "detail": {
+        "ms": 1006.2000000001863,
+        "opacity": 0.45,
+        "walking": true,
+        "markStats": {
+          "n": 60,
+          "maxGap": 418,
+          "over90": 4
+        }
+      }
+    },
+    {
+      "id": "walk-hover-lights",
+      "pass": true,
+      "detail": {
+        "hover": 1
+      }
+    },
+    {
+      "id": "walk-stop-200ms",
+      "pass": true,
+      "detail": {
+        "backMs": 119
+      }
+    },
+    {
+      "id": "dodge-matches-geometry@50,3",
+      "pass": true,
+      "detail": {
+        "expect": {
+          "top": false,
+          "where": false
+        },
+        "got": {
+          "top": false,
+          "where": false
+        },
+        "leader": {
+          "x": 861.1,
+          "y": 132.3,
+          "w": 76.5,
+          "h": 120.8
+        }
+      }
+    },
+    {
+      "id": "s-scale80-data-attr",
+      "pass": true,
+      "detail": {
+        "hudScale": "80"
+      }
+    },
+    {
+      "id": "s-scale80-top-width",
+      "pass": true,
+      "detail": {
+        "rect": 195.2,
+        "layout": 244,
+        "expect": 195.2
+      }
+    },
+    {
+      "id": "s-scale80-inside-frame",
+      "pass": true,
+      "detail": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1392.8,
+          "bottom": 824
+        },
+        "where": {
+          "left": 1375.2,
+          "top": 12,
+          "right": 12,
+          "bottom": 751.8
+        },
+        "mini": {
+          "left": 1420.8,
+          "top": 37,
+          "right": 22.4,
+          "bottom": 774.2
+        },
+        "menu": null,
+        "hint": null,
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1327.2,
+          "top": 12,
+          "right": 234.8,
+          "bottom": 850
+        },
+        "chip": null
+      }
+    },
+    {
+      "id": "s-scale80-hudShare",
+      "pass": true,
+      "detail": {
+        "hudShare": 3.38,
+        "ceiling": 4
+      }
+    },
+    {
+      "id": "s-scale120-data-attr",
+      "pass": true,
+      "detail": {
+        "hudScale": "120"
+      }
+    },
+    {
+      "id": "s-scale120-top-width",
+      "pass": true,
+      "detail": {
+        "rect": 292.8,
+        "layout": 244,
+        "expect": 292.8
+      }
+    },
+    {
+      "id": "s-scale120-inside-frame",
+      "pass": true,
+      "detail": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1295.2,
+          "bottom": 792
+        },
+        "where": {
+          "left": 1268.8,
+          "top": 12,
+          "right": 12,
+          "bottom": 683.8
+        },
+        "mini": {
+          "left": 1337.2,
+          "top": 49.4,
+          "right": 27.6,
+          "bottom": 717.2
+        },
+        "menu": null,
+        "hint": null,
+        "npc": {
+          "left": 12,
+          "top": 824,
+          "right": 1524,
+          "bottom": 12
+        },
+        "bell": {
+          "left": 1220.8,
+          "top": 12,
+          "right": 341.2,
+          "bottom": 850
+        },
+        "chip": null
+      }
+    },
+    {
+      "id": "s-scale120-hudShare",
+      "pass": true,
+      "detail": {
+        "hudShare": 6.99,
+        "ceiling": 8.7
+      }
+    },
+    {
+      "id": "hidden-clusters-gone",
+      "pass": true,
+      "detail": {
+        "top": null,
+        "where": null
+      }
+    },
+    {
+      "id": "hidden-npc-gone",
+      "pass": true,
+      "detail": {
+        "npc": [
+          {
+            "x": 12,
+            "y": 824,
+            "w": 64,
+            "h": 64
+          },
+          null
+        ]
+      }
+    },
+    {
+      "id": "hidden-again-shows",
+      "pass": true,
+      "detail": {
+        "top": {
+          "x": 12,
+          "y": 12,
+          "w": 136,
+          "h": 80
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        },
+        "npc2": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        }
+      }
+    },
+    {
+      "id": "hidden-settings-same",
+      "pass": true,
+      "detail": {
+        "s0": "{\"mapView\":\"diorama\"}",
+        "s1": "{\"mapView\":\"diorama\"}"
+      }
+    },
+    {
+      "id": "reduce-host-class",
+      "pass": true,
+      "detail": {
+        "host": "adventure-host adventure-ui has-stage is-exploring is-reduce is-active"
+      }
+    },
+    {
+      "id": "reduce-top-0s",
+      "pass": true,
+      "detail": {
+        "td": "0s"
+      }
+    },
+    {
+      "id": "reduce-where-0s",
+      "pass": true,
+      "detail": {
+        "td": "0s"
+      }
+    },
+    {
+      "id": "reduce-chip-0s",
+      "pass": true,
+      "detail": {
+        "td": "0s"
+      }
+    },
+    {
+      "id": "reduce-event-0s",
+      "pass": true,
+      "detail": {
+        "td": "0s"
+      }
+    },
+    {
+      "id": "reduce-bubble-0s",
+      "pass": true,
+      "detail": {
+        "td": "0s"
+      }
+    },
+    {
+      "id": "idle-top-size",
+      "pass": true,
+      "detail": {
+        "x": 12,
+        "y": 12,
+        "w": 244,
+        "h": 80
+      }
+    },
+    {
+      "id": "idle-top-corner",
+      "pass": true,
+      "detail": {
+        "x": 12,
+        "y": 12,
+        "w": 244,
+        "h": 80
+      }
+    },
+    {
+      "id": "idle-top-share",
+      "pass": true,
+      "detail": {
+        "shareTop": 1.36
+      }
+    },
+    {
+      "id": "idle-no-pills",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "idle-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.58)",
+        "alpha": 0.58,
+        "lum": 0.095,
+        "color": "rgb(255, 243, 220)"
+      }
+    },
+    {
+      "id": "idle-where-size",
+      "pass": true,
+      "detail": {
+        "x": 1322,
+        "y": 12,
+        "w": 266,
+        "h": 170.2
+      }
+    },
+    {
+      "id": "idle-where-corner",
+      "pass": true,
+      "detail": {
+        "left": 1322,
+        "top": 12,
+        "right": 12,
+        "bottom": 717.8
+      }
+    },
+    {
+      "id": "idle-no-nav",
+      "pass": true,
+      "detail": {
+        "navCount": 0
+      }
+    },
+    {
+      "id": "idle-where-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.58)",
+        "alpha": 0.58,
+        "lum": 0.095,
+        "color": "rgb(255, 243, 220)"
+      }
+    },
+    {
+      "id": "idle-quick-pressed",
+      "pass": true,
+      "detail": {
+        "pressed": "true",
+        "border": "rgb(242, 193, 78)",
+        "badge": "BẬT"
+      }
+    },
+    {
+      "id": "idle-margins-16",
+      "pass": true,
+      "detail": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1344,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        }
+      }
+    },
+    {
+      "id": "idle-not-cut",
+      "pass": true,
+      "detail": {
+        "top": {
+          "left": 12,
+          "top": 12,
+          "right": 1344,
+          "bottom": 808
+        },
+        "where": {
+          "left": 1322,
+          "top": 12,
+          "right": 12,
+          "bottom": 717.8
+        },
+        "hint": null
+      }
+    },
+    {
+      "id": "idle-share-5.7",
+      "pass": true,
+      "detail": {
+        "shareTeamRight": 4.67,
+        "hudShareAll": 4.95
+      }
+    },
+    {
+      "id": "idle-center-0",
+      "pass": true,
+      "detail": {
+        "centerHits": 0,
+        "fixed": [
+          "adventure-explore__top",
+          "adventure-explore__where",
+          "notices__bell",
+          "npc-button"
+        ]
+      }
+    },
+    {
+      "id": "idle-bell-gap-8",
+      "pass": true,
+      "detail": {
+        "bellGap": 10,
+        "bell": {
+          "x": 1274,
+          "y": 12,
+          "w": 38,
+          "h": 38
+        },
+        "where": {
+          "x": 1322,
+          "y": 12,
+          "w": 266,
+          "h": 170.2
+        }
+      }
+    },
+    {
+      "id": "npc-compact-64",
+      "pass": true,
+      "detail": {
+        "rect": {
+          "x": 12,
+          "y": 824,
+          "w": 64,
+          "h": 64
+        },
+        "info": {
+          "cls": "npc-button is-compact",
+          "title": "Hiệp Sĩ Heo Dũng Cảm",
+          "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+          "news": "!",
+          "name": false,
+          "radius": "50%"
+        }
+      }
+    },
+    {
+      "id": "npc-name-in-title",
+      "pass": true,
+      "detail": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      }
+    },
+    {
+      "id": "npc-news-only-with-task",
+      "pass": true,
+      "detail": {
+        "cls": "npc-button is-compact",
+        "title": "Hiệp Sĩ Heo Dũng Cảm",
+        "aria": "Hiệp Sĩ Heo Dũng Cảm · có điều mới",
+        "news": "!",
+        "name": false,
+        "radius": "50%"
+      }
+    },
+    {
+      "id": "idle-share-6.0",
+      "pass": true,
+      "detail": {
+        "hudShare": 4.95,
+        "centerHits": 0,
+        "fixed": [
+          "adventure-explore__top",
+          "adventure-explore__where",
+          "notices__bell",
+          "npc-button"
+        ]
+      }
+    },
+    {
+      "id": "idle-no-devbar",
+      "pass": true,
+      "detail": {
+        "devBars": 0
+      }
+    },
+    {
+      "id": "fix-fonts",
+      "pass": true,
+      "detail": {
+        "name": 13,
+        "pct": 13,
+        "badge": 10
+      }
+    },
+    {
+      "id": "fix-mini-dot-7px",
+      "pass": true,
+      "detail": {
+        "w": 15.4,
+        "h": 15.4,
+        "scale": 2.2,
+        "border": "rgb(255, 246, 216) 1px",
+        "fog": "rgb(74, 68, 104)",
+        "glass": "rgba(28, 22, 36, 0.4)"
+      }
+    },
+    {
+      "id": "foe-bubble-on",
+      "pass": true,
+      "detail": {
+        "on": true,
+        "shown": true
+      }
+    },
+    {
+      "id": "foe-bubble-words",
+      "pass": true,
+      "detail": {
+        "bubble": "Space / EGiao chiến: Rêu Con",
+        "pill": "Space / EGiao chiến: Rêu Con"
+      }
+    },
+    {
+      "id": "foe-bubble-centre-4px",
+      "pass": true,
+      "detail": {
+        "dx": 0.2,
+        "anchor": {
+          "x": 793.3,
+          "y": 311.2
+        },
+        "rect": {
+          "x": 632.3,
+          "y": 273.2,
+          "w": 322.4,
+          "h": 29.6
+        }
+      }
+    },
+    {
+      "id": "foe-bubble-over-thing-80",
+      "pass": true,
+      "detail": {
+        "bottomToAnchor": 8.4,
+        "chestAt": null
+      }
+    },
+    {
+      "id": "foe-tag-in-bubble",
+      "pass": true,
+      "detail": {
+        "tag": "×1◆◇◇◇◇"
+      }
+    },
+    {
+      "id": "foe-leader-clear",
+      "pass": true,
+      "detail": {
+        "leaderHit": 0,
+        "leader": {
+          "x": 775.2,
+          "y": 309.7,
+          "w": 75,
+          "h": 118.4
+        },
+        "rect": {
+          "x": 632.3,
+          "y": 273.2,
+          "w": 322.4,
+          "h": 29.6
+        }
+      }
+    },
+    {
+      "id": "foe-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.78)",
+        "alpha": 0.78,
+        "lum": 0.095
+      }
+    },
+    {
+      "id": "foe-gone-100ms",
+      "pass": true,
+      "detail": {
+        "lateMs": 0,
+        "at100": {
+          "ms": 115,
+          "on": false,
+          "opacity": 0,
+          "visibility": "hidden"
+        }
+      }
+    },
+    {
+      "id": "foe-leave-pair",
+      "pass": true,
+      "detail": {
+        "key": "KeyD",
+        "before": {
+          "on": true,
+          "pill": true
+        },
+        "afterMs": 105,
+        "after": {
+          "on": false,
+          "pill": false
+        }
+      }
+    },
+    {
+      "id": "foe-marks-30s",
+      "pass": false,
+      "detail": {
+        "marksPerS": 33.6
+      }
+    },
+    {
+      "id": "foe-canvas-is-frame",
+      "pass": true,
+      "detail": {
+        "canvas": {
+          "x": 0,
+          "y": 0,
+          "w": 1600,
+          "h": 900
+        },
+        "host": {
+          "x": 0,
+          "y": 0,
+          "w": 1600,
+          "h": 900
+        }
+      }
+    },
+    {
+      "id": "lore-card-1s",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "lore-card-7s-gone",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "lore-card-6000ms",
+      "pass": true,
+      "detail": {
+        "span": 6000.2,
+        "on": 12723,
+        "off": 18723.200000000186,
+        "shows": 1,
+        "live": false,
+        "at": {
+          "1000": true,
+          "7000": false
+        },
+        "lastOff": 18723.200000000186
+      }
+    },
+    {
+      "id": "lore-card-le-6300",
+      "pass": true,
+      "detail": {
+        "span": 6000.2
+      }
+    },
+    {
+      "id": "menu-aria",
+      "pass": true,
+      "detail": {
+        "expanded": "true",
+        "haspopup": "menu",
+        "role": "menu",
+        "items": [
+          "Vật phẩmI",
+          "Ra Sảnh",
+          "Cài đặt / LưuEsc"
+        ]
+      }
+    },
+    {
+      "id": "menu-inside-frame",
+      "pass": true,
+      "detail": {
+        "left": 1397,
+        "top": 187.2,
+        "right": 13,
+        "bottom": 596.8
+      }
+    },
+    {
+      "id": "menu-glass",
+      "pass": true,
+      "detail": {
+        "bg": "rgba(28, 22, 36, 0.78)",
+        "alpha": 0.78,
+        "lum": 0.095,
+        "color": "rgb(255, 243, 220)"
+      }
+    },
+    {
+      "id": "menu-closes-esc",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "menu-closes-outside",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "menu-pick-opens-bag-and-closes",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "id": "dodge-matches-geometry@4,5",
+      "pass": true,
+      "detail": {
+        "expect": {
+          "top": false,
+          "where": false
+        },
+        "got": {
+          "top": false,
+          "where": false
+        },
+        "leader": {
+          "x": 339.8,
+          "y": 52.8,
+          "w": 19.2,
+          "h": 30.3
+        }
+      }
+    },
+    {
+      "id": "dodge-matches-geometry@63,19",
+      "pass": true,
+      "detail": {
+        "expect": {
+          "top": false,
+          "where": false
+        },
+        "got": {
+          "top": false,
+          "where": false
+        },
+        "leader": {
+          "x": 853.3,
+          "y": 81.2,
+          "w": 20.6,
+          "h": 32.5
+        }
+      }
+    },
+    {
+      "id": "dodge-engaged",
+      "pass": true,
+      "detail": {
+        "engaged": false,
+        "tried": 2,
+        "view": "diorama"
+      }
+    }
+  ],
+  "errors": []
+}

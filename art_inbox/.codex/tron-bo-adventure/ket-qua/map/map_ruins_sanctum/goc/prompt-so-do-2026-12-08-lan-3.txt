@@ -1,0 +1,33 @@
+One original single full-bleed wide adventure terrain painting for a 2D overhead 3/4 game. Map footprint 48 × 27 tiles. Exact proportions 48:27, no perspective vanishing point. IMAGE 1 is the locked 08 December ground plan. Render the plan directly using its exact terrain outlines: align every terrain boundary to within one tile. Map legend is symbolic, flat colors must be replaced by physically distinct hand-painted natural materials. All exits fully touch the correct outermost edge with uninterrupted flat traversable surface ≥4.5 tiles wide. Complete connected roads ≥4.5 tiles wide and secondary routes ≥4; include clearly walkable darker flat shoulders where available. No off-layout floor pockets, corridors, or bridges. The light beige zone is the primary traversal soil/stone; medium brown means secondary but flat walkable ground; other coded materials identified by the attached written brief. Adjacent approved areas attached as six-tile strips are locked samples of their own common edges. Reference 2: Hall actual east rim only. Match Hall south-north alignment by placing west light pavement band at y12.08 to 17.28. Old sandstone hues and gentle weathering only elsewhere. The remaining images define approved overhead ground textures, visual readability and locale palette only; do not copy their landscapes. Key layout data below in tiles from top left (column/row 0). Plan edge runs: {"W":[[0,12.06,[104,92,84]],[12.06,17.09,[206,178,140]],[17.09,27,[104,92,84]]],"E":[[0,11.94,[104,92,84]],[11.94,17.34,[206,178,140]],[17.34,27,[104,92,84]]],"N":[[0,48,[104,92,84]]],"S":[[0,23,[104,92,84]],[23,28.09,[206,178,140]],[28.09,48,[104,92,84]]]}. 
+# Điện Phong Ấn (`map_ruins_sanctum`)
+
+Khu **Tàn Tích Cổ** · 48 × 27 ô · tha hóa 85% · nằm trên đại bản đồ (`../A-map/atlas.png`)
+
+Điện Phong Ấn, hang ổ trùm Hộ Pháp Cổ Đại, tha hóa nặng nhất khu cũ (85%): bệ cao giữa điện, bậc đá hai bên. Vật mốc: đại phong ấn vỡ.
+
+**Không khí khu:** đền đá cổ màu sa thạch hồng xám, nền lát đá vỡ, rêu khô, cát bụi; trang nghiêm và đang suy tàn.
+
+
+- **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối đống đá đổ, nền đá vỡ chất cao, chân tường đổ thấp kín, trừ lối ra ghi ở dưới.
+- **mép đông, hàng 0–26:** giáp **Cửa Thung Mộng** (`map_sleepless_gate`). Lối nối ở hàng 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối đống đá đổ, nền đá vỡ chất cao, chân tường đổ thấp kín, trừ lối ra ghi ở dưới.
+- **mép tây, hàng 0–26:** giáp **Hành Lang Rune** (`map_ruins_hall`). Lối nối ở hàng 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+
+Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
+, thoáng (vật đặt sau, không vẽ vào nền)
+
+| Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
+|---|---|---|
+| lối ra → `map_ruins_hall` (trail) | 0, 12 (1×4) | đường đất chạm mép |
+| lối ra → `map_ruins_crypt` (stairs) | 24, 26 (2×1) | đầu bậc xuống: nền phẳng quanh, bậc là ảnh riêng |
+| lối ra → `map_sleepless_gate` (trail, khóa sau trùm) | 47, 12 (1×4) | đường đất chạm mép |
+| cổng nguyên tố METAL | 4, 5 (3×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| khu ẩn (roof) | 2, 19 (6×5) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
+| vật mốc: Đại phong ấn | 35, 11 (4×3) | nền phẳng, chừa chỗ |
+| sân boss | quanh 35, 10 (bán kính 5 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |
+| cổng dịch chuyển | 1, 15 | nền phẳng |
+| suối hồi | 31, 21 | nền phẳng 1 ô quanh |
+| bia kể chuyện | 12, 13 | nền phẳng 1 ô quanh |
+
+
+Rendering: muted old rose-buff sandstone with two varieties of the SAME flat worn ground: tan light trail, rose-brown secondary ground. Darker slate taupe rubble is rough and matte. Boss mesa floor is muted olive-taupe dry stone. Continue Hall material at west seam.. 48 by 27. Follow symbolic shape meticulously. The WEST light ground band starts y12.08, ends y17.28 and reaches the left edge x0 the whole width. This is the absolute first constraint, it has comfortable ~5.2 tiles of flat sandstone. East x48 width y11.94–17.34, south y27 width x23.0–28.09. Only mark flat ground where the plan indicates flat ground. Do not paint a horizontal path beneath the south escarpment. The crescent under the main terrace, x22–43 and y15–21, is ROUGH LOW NONTRAVERSABLE STONE for its entire exact extent, dark warm slate-taupe. Passages curve around this at the west, south and east only. Bright paths must run toward south edge and east edge around this deep rough crescent without cutting it through. Keep the W mouth color matched in all 5+ tiles to the actual neighbor cut and keep the irregular banks out of that mouth. Preserve the three shallow earthen ramps marked by orange as dry stone and precise terrain footprint. The olive boss area remains fully open.. Original soft hand-painted matte volume, lighting from upper left, calm walkable middle terrain, irregular natural soft boundary, standing faces no more than 1.5 tiles. Only ground, low grasses, terrain relief, shallow terrain-built steps, water/lava and stones smaller than half a tile blended into terrain. No tree, bush, root, mushroom, boulder, conspicuous glow, ground fog, wall, gate, bridge, monument, building, object, living creature, person, line grid, border, label, numbers or visual effects. Very quiet subtle fixed water ripple or lava color. Fill canvas to every edge. Do not add stones to mouth, no floating passage, no bridge, no transverse passage at base of the mesa, no visible separate props. Precise connected edge geometry takes priority when adding subtle organic detail. Retain no bright line along the raised lip, shade locally in dry sandstone.

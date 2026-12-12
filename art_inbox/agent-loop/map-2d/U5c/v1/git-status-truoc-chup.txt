@@ -1,0 +1,14 @@
+ M content/adventure/maps.json
+ M docs/agent-loop/map-2d/STATE.md
+ M src/areas/aquarium/README.md
+ M src/areas/aquarium/scene/fishBody.ts
+ M src/areas/aquarium/scene/fishSwim.ts
+ M src/areas/aquarium/scene/swimStyles.ts
+ M tools/admin/README.md
+ M tools/admin/fishArticulation.ts
+ M tools/admin/fishSwimChoreography.ts
+ M tools/admin/fishSwimLab.ts
+ M tools/admin/fishSwimTrial.ts
+?? src/areas/aquarium/scene/fishMesh.ts
+?? src/areas/aquarium/scene/fishSwimRigMotion.ts
+?? tests/unit/forestDeepLayout.test.ts

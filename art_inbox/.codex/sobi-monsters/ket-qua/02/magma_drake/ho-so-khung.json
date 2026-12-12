@@ -1,0 +1,78 @@
+[
+  {
+    "file": "magma_drake_corr_p1_cast_1.png",
+    "hanh_dong": "p1_cast",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "magma_drake_corr_p1_cast_2.png",
+    "hanh_dong": "p1_cast",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "magma_drake_corr_p1_cast_3.png",
+    "hanh_dong": "p1_cast",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      895,
+      505
+    ]
+  },
+  {
+    "file": "magma_drake_corr_p1_cast_4.png",
+    "hanh_dong": "p1_cast",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "magma_drake_corr_p1_attack_1.png",
+    "hanh_dong": "p1_attack",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "magma_drake_corr_p1_attack_2.png",
+    "hanh_dong": "p1_attack",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "magma_drake_corr_p1_attack_3.png",
+    "hanh_dong": "p1_attack",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "magma_drake_corr_p1_attack_4.png",
+    "hanh_dong": "p1_attack",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  }
+]
