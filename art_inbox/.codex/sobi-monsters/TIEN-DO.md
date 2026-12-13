@@ -630,3 +630,26 @@ Sóc Tĩnh Điện tự chấm đạt 44 khung khác nhau, 4 dáng thanh tẩy, 
 | 06 | cloud_puffer_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Lần 2. Mắt tắt hoàn toàn khi ngủ và đầu cúi. Hai dáng phân biệt ở 96 px. |
 ## Điểm tiếp tục · 2026-12-14
 Mây Phồng đủ 44 khung trận riêng biệt, 4 thanh tẩy, MASTER, 2 ngoài trận. 19 lượt gồm 5 bị loại. Tách lại 28 khung từ gốc để giữ răng xám, không đổi vị trí khung. Tâm thân y=213 ngoại trừ lúc gục, 16 điểm phát. Tiếp gói 06 từ Đuối Diều, chưa tạo lần nào.
+## 2026-12-14 · Đuối Diều (kite_ray)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 06 | kite_ray_pure_sheet.png | ĐẠT | 8.7/10. Đủ bốn nét mặt, dải vàng theo cánh, một mảnh đá ở ô 4. Đã kiểm lại nền xám sau khi tách. |
+| 06 | kite_ray_corr_master.png | ĐẠT | 8.9/10. Thân dài 1428 px. Ba đá nối bằng khe tím trên cánh gần, hai đuôi ngạnh vàng tách rõ, mắt gắt. |
+| 06 | kite_ray_corr_idle_sheet.png | ĐẠT | 8.6/10. Tâm [332,256] cả bốn ô, ngẩng, nhắm mắt rồi mở mắt. Nhịp đuôi tiếp nối. |
+| 06 | kite_ray_corr_attack_sheet.png | ĐẠT | 8.4/10. Cuộn cánh, lao thẳng, ép mỏng khi chạm bằng trán và hất đầu ghìm lại. Hai đuôi đủ ngạnh. |
+| 06 | kite_ray_corr_guard_sheet-1.png | CHƯA ĐẠT | Đầu cánh xa ô 1 vượt cột giữa khoảng 4 px, để lại vệt ở ô 2. |
+| 06 | kite_ray_corr_guard_sheet.png | ĐẠT | 8.7/10. Lần 2. Cánh che mặt, lùi chịu lực rồi mở ra. Chóp không lấn ô, ba đá trên cánh gần. |
+| 06 | kite_ray_corr_cast_sheet-1.png | CHƯA ĐẠT | Ô 2 vẽ sẵn vòng vàng có khía trên trán, vi phạm quy ước để game vẽ vòng. |
+| 06 | kite_ray_corr_cast_sheet.png | ĐẠT | 8.4/10. Lần 2. Cánh cong lên, ánh vàng bám trán ở ô 2, ô 3 duỗi cánh chúi đầu. Giữ trọn hai ngạnh. |
+| 06 | kite_ray_corr_hurt_sheet-1.png | CHƯA ĐẠT | Ô 1 và 2 có thêm mũi thú đen nhô trên mặt khi ngửa đầu. |
+| 06 | kite_ray_corr_hurt_sheet.png | ĐẠT | 8.5/10. Lần 2. Mặt phẳng khi giật ngửa, bụng lộ lúc bật lùi, gập xuống rồi cân bằng. |
+| 06 | kite_ray_corr_stun_sheet.png | ĐẠT | 8.7/10. Hai nhịp chúi và ngửa đọc rõ. Chuyển đồng bộ 20 khung trước và mốc phát xuống 43 px để giữ đuôi cao, tâm bay y=256. |
+| 06 | kite_ray_corr_dodge_sheet.png | ĐẠT | 8.2/10. Ngẩng lùi, hai đuôi gần chạm nhau nhưng tách biệt, ép cánh hãm rồi lấy lại thăng bằng. |
+| 06 | kite_ray_corr_ultimate_sheet.png | ĐẠT | 8.7/10. Dựng cánh cao, ánh trán mạnh hơn phép thường khi ngửa đầu, lao bổ chéo rồi rũ cánh. |
+| 06 | kite_ray_corr_ko_sheet.png | ĐẠT | 8.6/10. Tâm rơi 256 → 330 → 411 → 434. Mắt tối, đuôi rũ, hai khung cuối chạm đất y=492. |
+| 06 | kite_ray_corr_victory_sheet.png | ĐẠT | 8.1/10. Ép mình, vỗ cánh, ngẩng đầu ở đỉnh rồi trở lại tư thế lướt ngang. Ô 2 và 3 khác ở đầu và đuôi. |
+| 06 | kite_ray_corr_sacrifice_sheet.png | ĐẠT | 8.4/10. Cúi, nâng trán nhắm mắt, trao lực mở mắt, hai cánh và hai đuôi cùng rũ. Không hiệu ứng. |
+| 06 | kite_ray_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. Cánh vươn, đuôi nâng khi đi tuần. Cánh hạ, mắt nhắm tắt sáng khi ngủ, hai hình bóng khác rõ. |
+## Điểm tiếp tục · 2026-12-14
+Đuối Diều đủ 44 khung trận riêng biệt, 4 thanh tẩy, MASTER, 2 ngoài trận. 17 lượt tạo gồm 3 bản loại. Tâm bay y=256 ngoài động tác gục. Cả 16 điểm phát trán đều có alpha 255. Tiếp gói 06 từ Hạc Cột Thu Lôi, chưa tạo lần nào.
