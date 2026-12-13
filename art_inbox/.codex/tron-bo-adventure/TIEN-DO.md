@@ -1159,3 +1159,35 @@ Thác Rêu, Lõi Rừng, Thung Nấm BỊ CHẶN sau 3 lượt mới mỗi map. 
 | 1 | Hầm Mộ Rune · U7-3 | BỊ CHẶN | — | (1683, 935) · Ba cửa khớp, sơ đồ sát. Lối tây bắc y=17 còn 3,97 ô. Cua tây nam quanh (12,5 / 28,5) còn 3,88 ô và cua nam (39,5 / 29,5) còn 4,30. Không đạt bước đo ảnh. |
 ## Điểm tiếp tục · U7
 Đã thử 14/14 map U7, 42 tranh, 14 BỊ CHẶN. Không vẽ thêm lượt thứ tư. Lưu mọi prompt thật ở ket-qua/map/<id>/prompt-U7.txt, số đo ở kiem/U7-*/do-lat-cat.json, ảnh gốc và ảnh kiểm chỉ trên máy này. Tiếp kiểm ảnh Bìa Rừng, Đầm Sương, Cổng Tàn Tích theo N1–N16 trong phạm vi tĩnh. Chưa dựng game. Lưu ý Core5 trên lưới chỉ xác nhận từng ô nằm trong một hình vuông 5×5, không bảo đảm mặt cắt chéo ở chỗ hai khối nối nhau hay bề rộng sau làm mềm biên.
+## 2026-12-13 · Kiểm kỹ thuật Bìa Rừng · CHƯA ĐẠT
+
+Đường tới rương ẩn tại y=26 chỉ còn 1,58 ô (x=54,25–55,83, sơ đồ 54,09–56,00), y=27 còn 1,52. Nước bắc cột 19–23. Cửa bắc x=36,42–42,14, vai trái chớm sang cột 36. Đường đông y=19,12–23,67 khớp Rừng Sâu trên ảnh ghép 12+12, chênh nhẹ màu đất.
+
+N1 đã chạy check cho U7. N3 phần tĩnh không đạt bề rộng dù biên tại lát hẹp lệch dưới 1 ô. N12 có ảnh toàn cảnh, điểm đầu và cầu hoặc lối chính, đọc được đường sáng, các bãi đất sẫm ít tương phản hơn. Đội rõ trên ảnh ghép 1600×900. Không kết luận các phép đo cần dựng game, trạng thái vật, camera, save, FPS. Giữ chon/ cũ, còn lượt 3 trên sơ đồ khóa. Ảnh kiểm ở kiem/U7-kiem-cu/.
+## 2026-12-13 · Kiểm kỹ thuật Đầm Sương · CHƯA ĐẠT
+
+Bờ nam hồ, cột 42 từ y=39,02 đến 42,50 chỉ 3,48 ô, sơ đồ 38,47–42,84. Đảo trong hồ hàng 30 có 3,11 ô đất. Tây mở y=28,86–34,22, đông 14,70–20,58. Nước đông 36,30–40,03. Chưa có hàng xóm đạt để ghép.
+
+N1 đã chạy check cho U7. N3 phần tĩnh không đạt bề rộng dù biên tại lát hẹp lệch dưới 1 ô. N12 có ảnh toàn cảnh, điểm đầu và cầu hoặc lối chính, đọc được đường sáng, các bãi đất sẫm ít tương phản hơn. Đội rõ trên ảnh ghép 1600×900. Không kết luận các phép đo cần dựng game, trạng thái vật, camera, save, FPS. Giữ chon/ cũ, còn lượt 3 trên sơ đồ khóa. Ảnh kiểm ở kiem/U7-kiem-cu/.
+## 2026-12-13 · Kiểm kỹ thuật Cổng Tàn Tích · CHƯA ĐẠT
+
+Đường nối phía tây ở y=24,5 từ x=10,86 tới 12,25 chỉ 1,39 ô. Sơ đồ x=10,81–12,25. Dù mỗi bên nới 1 ô theo lát ngang cũng chỉ được 3,44 ô. Hai lối bắc mở x=9,19–14,23 và 55,47–61,39. Đông mở y=11,80–22,20. Chưa có hàng xóm đạt để ghép.
+
+N1 đã chạy check cho U7. N3 phần tĩnh không đạt bề rộng dù biên tại lát hẹp lệch dưới 1 ô. N12 có ảnh toàn cảnh, điểm đầu và cầu hoặc lối chính, đọc được đường sáng, các bãi đất sẫm ít tương phản hơn. Đội rõ trên ảnh ghép 1600×900. Không kết luận các phép đo cần dựng game, trạng thái vật, camera, save, FPS. Giữ chon/ cũ, còn lượt 3 trên sơ đồ khóa. Ảnh kiểm ở kiem/U7-kiem-cu/.
+## 2026-12-13 · Bìa Rừng · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Bìa Rừng · U7-3 | BỊ CHẶN | — | (1672, 941) · Nới được khu ẩn nhưng thêm cả bãi đất ở x≈52–61, y=28–32 thay vì cỏ kín, thêm gờ và lối trên cao ở x≈10–20, y=1–7. Hẹp tây bắc 3,69 ô. Không thay chon/ cũ. |
+## 2026-12-13 · Đầm Sương · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Đầm Sương · U7-3 | BỊ CHẶN | — | (1672, 941) · Đảo rộng hơn, nhưng đường chính phía nam hồ ở x=42 còn 4,37 ô (38,85–43,22) dưới ngưỡng 4,5. Nước đông y=36,11–40,05. Không thay chon/ cũ. |
+## 2026-12-13 · Cổng Tàn Tích · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Cổng Tàn Tích · U7-3 | BỊ CHẶN | — | (1672, 941) · Lối tây y=24,5 rộng 3,54 ô, trái x=9,15 lệch 1,66 ô so với sơ đồ. Cửa bắc và đông đúng hướng. Không thay chon/ cũ. |
+## Điểm tiếp tục · U7
+45 lượt tranh nền gồm 42 trên sơ đồ mới và 3 lượt cuối trên sơ đồ khóa. 17 map đều hết 3 lượt, chưa qua kiểm kỹ thuật. Giữ chon/ cũ, trạng thái mới thay thế đánh giá cũ. Rừng Sâu chốt riêng. Không có nền vừa đạt để mở bước 4. Tiếp giai đoạn 5 từ phần chưa xong theo từng khu, rồi 6–7. Những phần cần sửa địa hình khóa chờ chủ dự án quyết định.
