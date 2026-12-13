@@ -80,6 +80,7 @@ Chuỗi trên là chuỗi đầy đủ. Chạy hai lượt vào cùng thư mục
 - `newmaps_necks.py` đo C15–C19, tính cả ô cổng, kiểm đường qua hộp 5×5 đến lối ra, cổng dịch chuyển và nhóm chính,
   đo từng mặt cầu cùng hai bãi đất, so mọi đoạn mép và kiểm suối Thác Rêu liên tục. C14 và probe dùng tranh Rừng Sâu ở
   đúng ba cột 38–40 thay cho viền chặn hàng 0. C19 vẫn bắt buộc nước chạm cả ba cột ở Thác Rêu.
+- `blockout.py` kiểm tâm ô cầu và nước chạm mép trên cả hai bản xuất của 37 map mở. Nếu mất ô, tự giảm độ làm mềm cho nước và cầu rồi kiểm lại.
 - `blockout.py` chỉ đánh sọc và ghi “phụ” trên ảnh kiểm. Chép ảnh sinh ra vào `A-map/` trừ bốn map khóa,
   rồi chạy `py art_inbox/.codex/tron-bo-adventure/cong-cu/tao_map_md.py` để có số hàng/cột thực ở mỗi mép.
 

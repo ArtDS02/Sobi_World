@@ -1072,3 +1072,5 @@ Tê Giác Vách Đá đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), h
 | 1 | Thung Nấm · U7-3 | BỊ CHẶN | — | (1672, 941) · Đông 5,23, nam 5,19, nước 19,27–24,15. Túi bờ đông y=2,5 còn 3,81 và cao nguyên x=11,5 còn 4,27 ô. Hết lượt, giữ bản hai để so. |
 ## Điểm tiếp tục · U7
 Thác Rêu, Lõi Rừng, Thung Nấm BỊ CHẶN sau 3 lượt mới mỗi map. Tiếp tục Chân Núi, còn 11 map của danh sách 14. Chưa đến lượt kiểm kỹ lại ba tranh cũ. Phiếu mỗi lượt ở ket-qua/map/<id>/kiem/U7-<n>/do-lat-cat.json. Mỗi mẫu gồm vị trí lát, tâm chọn nhánh, hai biên và bề rộng tính theo ô. Quét màu đất liên thông bao gồm cả phần đất mở, có thể nhầm mép vách hoặc hạt cỏ, số 0 là không bắt được nền tại tâm. Đã soi kèm lưới và mép ghép. Không dùng tranh trượt để chuẩn màu.
+## Kiểm bổ sung U7 · trước Chân Núi
+Đã khôi phục dung nham dưới cầu và nước ở mép bị mất khi xuất ảnh. Đổi 4 sơ đồ sạch (Chân Núi, Đỉnh Dung Nham, Bến Gió Lên, Hốc Hóa Thạch), 7 ảnh kiểm, atlas. Không đổi terrain. C1–C19, atlasCheck, probe và 2.899 test qua, 89 MD5 trùng hai lần. Giữ số lượt thử.

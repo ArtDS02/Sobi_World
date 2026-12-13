@@ -2,6 +2,8 @@
 
 ## Cập nhật 2026-12-13 (sơ đồ U7)
 
+- Kiểm lại ảnh xuất U7 trước khi vẽ Chân Núi. Khôi phục rạch dưới cầu Chân Núi và Đỉnh Dung Nham, nước biên Bến Gió Lên và Hốc Hóa Thạch. Ảnh kiểm Rạn San Hô, Mỏ Quặng và Phố Đồng Hồ Tắt cũng hiện đủ mặt cầu. Không đổi terrain, không cộng lượt thử.
+
 - Chỉ dùng sơ đồ U7 ở `A-map/` cho lượt mới. Giữ nguyên tranh chuẩn Rừng Sâu và ba tranh ĐẠT Bìa Rừng, Đầm Sương, Cổng Tàn Tích. Không tạo lại ảnh ĐẠT.
 - Mỗi map BỊ CHẶN dưới đây có **3 lần thử mới** kể từ U7. Những lần ghi 20261213 trước mục này dùng sơ đồ cũ.
 - Đường chính ≥ 5 ô trên sơ đồ. Chỉ các túi cụt có sọc “phụ” trên ảnh kiểm được dùng 4 ô. Tranh vẫn theo CHUAN-CHUNG §3–5. Không vẽ sọc, nhãn, cầu hay màu ký hiệu vào nền.

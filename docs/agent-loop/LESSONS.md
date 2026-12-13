@@ -221,3 +221,4 @@ mọi vòng 2 dùng opus đều đạt. Coder sonnet 165–270k / lượt, opus 
 - Kiểm mọi ô kể cả cổng và lối hầm ở mép. So đường tới từng vật lúc cổng đóng và mở với bản gốc. Đếm bề rộng mặt cầu và hai bãi đất riêng.
 - Cặp map có tranh khóa phải so với mép tranh. Ghi chênh lệch với terrain trong brief và chỉ dùng ngoại lệ đúng tọa độ. Kiểm dòng nước liền từ nguồn đến mép, xem ảnh kiểm sau lần sửa cuối.
 - Đếm id trực tiếp từ tập gộp trước khi giao. Phân biệt bản nháp, ảnh đã tự chấm và bản chủ dự án đã duyệt.
+- Khi làm mềm sơ đồ, ba ô cầu (39,6–8) của Chân Núi và (24,17) của Đỉnh Dung Nham bị đất lấp. Kiểm tâm ô trên cả hai bản xuất. Nếu thiếu cầu hoặc nước chạm mép, giảm bán kính làm mềm lớp nước và cầu, kiểm lại rồi mới giao.

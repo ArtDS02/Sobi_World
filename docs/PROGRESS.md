@@ -17,6 +17,7 @@
 ## Nhật ký
 
 ### 2026-12-13 — Sơ đồ Adventure U7 trên ui-popup-standard
+- Khi làm mềm sơ đồ, ba ô cầu (39,6–8) của Chân Núi và (24,17) của Đỉnh Dung Nham bị đất lấp. Kiểm tâm ô trên cả hai bản xuất. Nếu thiếu cầu hoặc nước chạm mép, giảm bán kính làm mềm lớp nước và cầu, kiểm lại rồi mới giao.
 - Tập hiện hữu gồm 18 map cũ và 23 map nháp. Giữ terrain Rừng Sâu, Bìa Rừng, Đầm Sương, Cổng Tàn Tích. Sửa 37 sơ đồ còn lại, không thêm map. Đã sinh lại A-map và 40 brief ngoài Rừng Sâu.
 - Đo cả cổng, giữ khả năng tiếp cận khi đóng/mở. Dịch miệng Thác Rêu–Lõi Rừng và Bãi Vỏ Sò–Rạn San Hô một ô. Hai bờ chung khớp cả chỗ có lối ngầm. Riêng nước phía bắc Rừng Sâu đối chiếu theo tranh ở cột 38–40.
 - C1–C19, atlasCheck, probe, 2.899 test qua. Tự chấm 8,0/10 cho sơ đồ. Có 48 cầu chính và một cầu phụ. Xem `art_inbox/agent-loop/new-map-layouts/U7/v1/report.md`. Chưa đưa địa hình vào game, không đổi content hay save. Chủ dự án còn duyệt bố cục và tranh.

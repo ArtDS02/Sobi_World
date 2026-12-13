@@ -85,7 +85,7 @@ def classes(m, lm, review):
     return out
 
 
-def guide(m, px, lm=None, review=False):
+def guide(m, px, lm=None, review=False, sharp=False):
     cols, rows, zone = m["cols"], m["rows"], zone_of(m)
     w, h = cols * px, rows * px
     masks = {}
@@ -95,7 +95,10 @@ def guide(m, px, lm=None, review=False):
         tile.putdata([255 if k == cls else 0 for k in cls_of])
         if tile.getbbox() is None:
             continue
-        masks[cls] = tile.resize((w, h), Image.NEAREST).filter(ImageFilter.GaussianBlur(px * (0.3 if cls in THIN else 0.7)))
+        radius = 0.3 if cls in THIN else 0.7
+        if sharp and cls in ("water", "bridge"):
+            radius = 0.19
+        masks[cls] = tile.resize((w, h), Image.NEAREST).filter(ImageFilter.GaussianBlur(px * radius))
     seed = sum(ord(ch) for ch in m["id"])
     out = Image.new("RGB", (w, h), colour("blocked", zone))
     best = Image.new("L", (w, h), 0)
@@ -110,6 +113,21 @@ def guide(m, px, lm=None, review=False):
         best = ImageChops.lighter(best, score)
     # drop specks smaller than about half a tile
     out = out.filter(ImageFilter.ModeFilter(px // 3 | 1))
+    if m["id"] not in LOCKED:
+        # A one-tile channel can lose the mask vote to dry land. Preserve the full span
+        # under bridges and each shared water outlet on both guides, before labels.
+        for y, row in enumerate(m["terrain"]):
+            for x, cell in enumerate(row):
+                edge = x in (0, cols - 1) or y in (0, rows - 1)
+                if cell != "=" and not (edge and cell == "~"):
+                    continue
+                cls = cls_of[y * cols + x]
+                mid = (x * px + px // 2, y * px + px // 2)
+                if out.getpixel(mid) != colour(cls, zone):
+                    # Use the sharp mask for this layer, retaining irregular shorelines.
+                    if sharp:
+                        raise ValueError(f"{m['id']}: missing {cls} at ({x},{y})")
+                    return guide(m, px, lm, review, sharp=True)
     if review and lm:  # the landmark as a crisp bright block, outlined
         ImageDraw.Draw(out).rectangle([lm["x"] * px, lm["y"] * px, (lm["x"] + lm["w"]) * px - 1, (lm["y"] + lm["h"]) * px - 1],
                                       fill=LANDMARK, outline=(40, 0, 30), width=max(2, px // 8))

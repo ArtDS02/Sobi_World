@@ -3276,7 +3276,7 @@
    "docs/maps/atlas/plans/zone_storm.json": 277,
    "docs/maps/atlas/plans/zone_turtle.json": 288,
    "scripts/maps/atlasCheck.ts": 41,
-   "scripts/art/map2d/blockout.py": 273,
+   "scripts/art/map2d/blockout.py": 291,
    "scripts/art/map2d/blockout_compose.py": 81,
    "scripts/art/map2d/atomic_io.py": 35,
    "scripts/art/map2d/widen.py": 297,

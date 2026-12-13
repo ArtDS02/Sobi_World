@@ -15,5 +15,6 @@ MD5 terrain khóa (LF, không LF cuối) map_forest_edge f97af9a34ce2712fae8332e
 - turtle · shore 81, ridge 77, crown 25, fossil 90, slide 100
 - storm · landing 7, isles 125, eyrie 14, nest 134, rods 99
 - sleepless · gate 103, loom 96, hill 2, village 218, shade 82
-Số dòng công cụ · newmaps.py 219, newmaps_checks.py 178, newmaps_finish.py 147, newmaps_metrics.py 266, newmaps_necks.py 259, newmaps_paint.py 115, newmaps_paintable.py 146, newmaps_place.py 150, atlasCheck.ts 41, blockout.py 273, blockout_compose.py 81, atomic_io.py 35, widen.py 297, widen_water.py 158, seams.py 123, atlas.py 252, necks.py 293, paintable_probe.py 69, tao_map_md.py 241
+Số dòng công cụ · newmaps.py 219, newmaps_checks.py 178, newmaps_finish.py 147, newmaps_metrics.py 266, newmaps_necks.py 259, newmaps_paint.py 115, newmaps_paintable.py 146, newmaps_place.py 150, atlasCheck.ts 41, blockout.py 291, blockout_compose.py 81, atomic_io.py 35, widen.py 297, widen_water.py 158, seams.py 123, atlas.py 252, necks.py 293, paintable_probe.py 69, tao_map_md.py 241
 Dữ liệu đổi · landmarks_new.json 188, locked_terrain.json 128, maps_draft.json 1974, maps_new.json 12310, world_atlas.json 734. Đã làm lại 37 cặp ảnh, atlas và 40 brief.
+Bổ sung U7 · Khi làm mềm sơ đồ, ba ô cầu (39,6–8) của Chân Núi và (24,17) của Đỉnh Dung Nham bị đất lấp. Kiểm tâm ô trên cả hai bản xuất. Nếu thiếu cầu hoặc nước chạm mép, giảm bán kính làm mềm lớp nước và cầu, kiểm lại rồi mới giao. Đổi 4 sơ đồ sạch và 7 ảnh kiểm, không đổi ô terrain nào so với efcea017.
