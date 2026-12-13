@@ -35,3 +35,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-1/ghep-mep-dam-suong.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-2/ghep-mep-dam-suong.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-3/ghep-mep-dam-suong.png)
+## 2026-12-13 · Bãi Vỏ Sò · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Bãi Vỏ Sò · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Khớp dải đá mép đông, cửa tây 4,87, đông 5,17, nam 5,05. Cổ đường chính phía bắc x=47 khoảng 4,24, x=55 chỉ 3,76. Lối tây nối Đầm Sương đúng vị trí. |
+| 1 | Bãi Vỏ Sò · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Lối phía bắc đã rộng 5,56 ô trở lên nhưng cửa tây chỉ rộng 4,49 ô, tại x=0,2 còn 4,44. Nước phía tây bắt đầu muộn y=36,88. |
+| 1 | Bãi Vỏ Sò · U7-3 | BỊ CHẶN | — | (1683, 935) · Cả ba cửa đủ rộng, ghép Đầm Sương đúng vị trí. Biên bắc nhánh đông bị đẩy lên quá xa tại x=54 (y=7,06 thay vì 10,03, lệch 2,97 ô). |

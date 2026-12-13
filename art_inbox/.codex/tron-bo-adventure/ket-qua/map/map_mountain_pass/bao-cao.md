@@ -47,3 +47,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png)
+## 2026-12-13 · Đèo Gió · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Đèo Gió · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Cửa tây 5,21, đông 10,48, bắc 5,35, nam 5,17. Hẹp ở nhánh phụ ngay đông cầu trên y=7,5 khoảng 3,68, y=10,5 khoảng 3,80. Nhánh cổng x=62 khoảng 3,98 ô. |
+| 1 | Đèo Gió · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Tây 5,26, đông 10,31, nam 5,05, bắc 4,92. Kiểm lại sau khi tách màu đất hồng khỏi dung nham. Cổng đủ 4 ô nhưng đất dọc bờ đông cầu trên hẹp, y=11 khoảng 3,51 ô. |
+| 1 | Đèo Gió · U7-3 | BỊ CHẶN | — | (1683, 935) · Tây 5,13, đông 10,40, bắc 5,00, nam 5,22. Cổng x=58 chỉ 3,94 và đất bên phải cầu trên y=11 chỉ 3,42. Giữ lần hai để đối chiếu, không chọn. |

@@ -41,3 +41,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-1/ghep-mep-dam-suong.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-2/ghep-mep-dam-suong.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-3/ghep-mep-dam-suong.png)
+## 2026-12-13 · Chân Núi · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Chân Núi · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Tây 5,04, đông 5,16, nam 5,27. Dung nham còn dưới cả hai cầu. Thừa đất phía bắc quanh (30,3), lối ngang nam x=42 còn 3,73 ô. |
+| 1 | Chân Núi · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đông 5,08, tây 5,38, nam 5,04, dung nham khớp hai miệng phía nam. Đường phụ ngang nam x=40 và 42 đo 3,89 ô, dưới 4. Lối lên giữa hai rạch y=16 còn 4,39. |
+| 1 | Chân Núi · U7-3 | BỊ CHẶN | — | (1672, 941) · Tây 4,88, đông 5,04, nam 5,12. Lối trên x=27 chỉ 4,39 và ngang nam x=42 chỉ 3,96. Mép bắc từ cột 14 đổi đột ngột từ thảm lá sang đá tím. Giữ lần hai để đối chiếu. Chưa dùng làm chuẩn tông. |

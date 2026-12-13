@@ -1074,3 +1074,26 @@ Tê Giác Vách Đá đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), h
 Thác Rêu, Lõi Rừng, Thung Nấm BỊ CHẶN sau 3 lượt mới mỗi map. Tiếp tục Chân Núi, còn 11 map của danh sách 14. Chưa đến lượt kiểm kỹ lại ba tranh cũ. Phiếu mỗi lượt ở ket-qua/map/<id>/kiem/U7-<n>/do-lat-cat.json. Mỗi mẫu gồm vị trí lát, tâm chọn nhánh, hai biên và bề rộng tính theo ô. Quét màu đất liên thông bao gồm cả phần đất mở, có thể nhầm mép vách hoặc hạt cỏ, số 0 là không bắt được nền tại tâm. Đã soi kèm lưới và mép ghép. Không dùng tranh trượt để chuẩn màu.
 ## Kiểm bổ sung U7 · trước Chân Núi
 Đã khôi phục dung nham dưới cầu và nước ở mép bị mất khi xuất ảnh. Đổi 4 sơ đồ sạch (Chân Núi, Đỉnh Dung Nham, Bến Gió Lên, Hốc Hóa Thạch), 7 ảnh kiểm, atlas. Không đổi terrain. C1–C19, atlasCheck, probe và 2.899 test qua, 89 MD5 trùng hai lần. Giữ số lượt thử.
+## 2026-12-13 · Chân Núi · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Chân Núi · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Tây 5,04, đông 5,16, nam 5,27. Dung nham còn dưới cả hai cầu. Thừa đất phía bắc quanh (30,3), lối ngang nam x=42 còn 3,73 ô. |
+| 1 | Chân Núi · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đông 5,08, tây 5,38, nam 5,04, dung nham khớp hai miệng phía nam. Đường phụ ngang nam x=40 và 42 đo 3,89 ô, dưới 4. Lối lên giữa hai rạch y=16 còn 4,39. |
+| 1 | Chân Núi · U7-3 | BỊ CHẶN | — | (1672, 941) · Tây 4,88, đông 5,04, nam 5,12. Lối trên x=27 chỉ 4,39 và ngang nam x=42 chỉ 3,96. Mép bắc từ cột 14 đổi đột ngột từ thảm lá sang đá tím. Giữ lần hai để đối chiếu. Chưa dùng làm chuẩn tông. |
+## 2026-12-13 · Đèo Gió · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Đèo Gió · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Cửa tây 5,21, đông 10,48, bắc 5,35, nam 5,17. Hẹp ở nhánh phụ ngay đông cầu trên y=7,5 khoảng 3,68, y=10,5 khoảng 3,80. Nhánh cổng x=62 khoảng 3,98 ô. |
+| 1 | Đèo Gió · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Tây 5,26, đông 10,31, nam 5,05, bắc 4,92. Kiểm lại sau khi tách màu đất hồng khỏi dung nham. Cổng đủ 4 ô nhưng đất dọc bờ đông cầu trên hẹp, y=11 khoảng 3,51 ô. |
+| 1 | Đèo Gió · U7-3 | BỊ CHẶN | — | (1683, 935) · Tây 5,13, đông 10,40, bắc 5,00, nam 5,22. Cổng x=58 chỉ 3,94 và đất bên phải cầu trên y=11 chỉ 3,42. Giữ lần hai để đối chiếu, không chọn. |
+## 2026-12-13 · Bãi Vỏ Sò · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Bãi Vỏ Sò · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Khớp dải đá mép đông, cửa tây 4,87, đông 5,17, nam 5,05. Cổ đường chính phía bắc x=47 khoảng 4,24, x=55 chỉ 3,76. Lối tây nối Đầm Sương đúng vị trí. |
+| 1 | Bãi Vỏ Sò · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Lối phía bắc đã rộng 5,56 ô trở lên nhưng cửa tây chỉ rộng 4,49 ô, tại x=0,2 còn 4,44. Nước phía tây bắt đầu muộn y=36,88. |
+| 1 | Bãi Vỏ Sò · U7-3 | BỊ CHẶN | — | (1683, 935) · Cả ba cửa đủ rộng, ghép Đầm Sương đúng vị trí. Biên bắc nhánh đông bị đẩy lên quá xa tại x=54 (y=7,06 thay vì 10,03, lệch 2,97 ô). |
+## Điểm tiếp tục · U7
+Đã kiểm 6/14 map sau U7. Thác Rêu, Lõi Rừng, Thung Nấm, Chân Núi, Đèo Gió, Bãi Vỏ Sò đã hết ba lượt mỗi map, đều BỊ CHẶN. Tiếp Đỉnh Dung Nham, kèm dải phía nam. Giữ nguyên ba tranh ĐẠT cũ để kiểm ảnh ở bước 3. Không đưa vào game.
