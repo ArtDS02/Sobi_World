@@ -605,3 +605,28 @@ Tê Giác Vách Đá đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), h
 | 06 | spark_squirrel_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Lần 2. Rình nhấc chân, ngủ nhắm mắt gác cằm, cùng ba móng. |
 ## Điểm tiếp tục · 2026-12-14
 Sóc Tĩnh Điện tự chấm đạt 44 khung khác nhau, 4 dáng thanh tẩy, MASTER và 2 dáng ngoài trận, 22 lượt gồm 8 lượt loại. Còn Mây Phồng từ dạng thanh tẩy. Thiếu ảnh bố cục co-thu-pha1-tran.png cho nền trận E/F và D03_cu_thach_moc_re.png cho Cự Thạch Mọc Rễ. Tranh khóa Đảo Mai Rùa và Đỉnh Giông Trôi đều hết 3 lượt. Chưa có màu nền đạt để ghép kiểm dáng map và vật cảnh ở hai khu. Chưa đưa vào game hay duyệt cuối.
+## 2026-12-14 · Mây Phồng (cloud_puffer)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 06 | cloud_puffer_pure_sheet-1.png | CHƯA ĐẠT | Ô 2 có mảnh mây tách khỏi đỉnh, ô 4 có hai vệt trắng kéo dài từ mây đến vụn đá, lộ khi tách nền. |
+| 06 | cloud_puffer_pure_sheet.png | ĐẠT | 8.6/10. Bốn nét mặt rõ ở 96 px. Giữ đúng ba giọt, chóp cong, mảnh đá rơi ở ô thức dậy. |
+| 06 | cloud_puffer_corr_master.png | ĐẠT | 8.7/10. Mây giông một chóp móc, cụm hai mảnh đá, hàm mưa đá và ba mũi băng. Gốc 1254², phần thấy 1037×1182. |
+| 06 | cloud_puffer_corr_idle_sheet-1.png | CHƯA ĐẠT | Chóp ô 3 tràn vào ô 1 khoảng 2 px, lộ đoạn tím nhỏ dưới mũi băng khi cắt. |
+| 06 | cloud_puffer_corr_idle_sheet.png | ĐẠT | 8.6/10. Lần 2. Mắt chớp ở ô 3, má xẹp khi thở ra. Tâm mây y=213, bỏ phần mũi băng mảnh khi đo. |
+| 06 | cloud_puffer_corr_attack_sheet.png | ĐẠT | 8.8/10. Nén, há miệng, cắn chạm rồi lấy lại thăng bằng. Ba mũi băng trễ theo thân. |
+| 06 | cloud_puffer_corr_guard_sheet.png | ĐẠT | 8.5/10. Xoay sườn đá ra trước che má, nén thân và nhắm mắt khi chịu lực rồi hé miệng. Đủ ba mũi. |
+| 06 | cloud_puffer_corr_cast_sheet.png | ĐẠT | 8.7/10. Cằm hất lên, phồng má, sáng hàm xanh khi nén, há miệng ở ô 3, khép lại ô 4. Không có hiệu ứng rời. |
+| 06 | cloud_puffer_corr_hurt_sheet.png | ĐẠT | 8.4/10. Nghiến răng và nhắm mắt, giật ngửa, nén người rồi hồi. Đá và ba mũi giữ cùng phía. |
+| 06 | cloud_puffer_corr_stun_sheet-1.png | CHƯA ĐẠT | Mọc mũi thú ở ba ô đầu, ô 3 xuất hiện tròng trắng, ô 4 chóp tách đôi. |
+| 06 | cloud_puffer_corr_stun_sheet.png | ĐẠT | 8.6/10. Lần 2. Không còn mũi hay tròng trắng. Nghiêng chúc và ngửa ở hai ô lặp, cả bốn tâm [256,213]. |
+| 06 | cloud_puffer_corr_dodge_sheet.png | ĐẠT | 8.1/10. Dẹt ngang, lùi ngửa, nở dọc rồi ổn định. Căn lùi ô 2 và 3, mắt nheo còn sáng. |
+| 06 | cloud_puffer_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Ô 1 và 4 thừa mũi đen trên miệng. Độ mở hàm ô 3 đúng. |
+| 06 | cloud_puffer_corr_ultimate_sheet.png | ĐẠT | 8.7/10. Lần 2. Cúi sâu và ngửa dồn lực, há rộng hơn cast, ánh xanh chỉ ở ô 2. Đã kiểm lại răng khi tách nền. |
+| 06 | cloud_puffer_corr_ko_sheet.png | ĐẠT | 8.7/10. Độ cao giảm dần, hai khung cuối chạm đất, mũi băng nghiêng sát đất, mắt tắt sáng rồi khe đá mờ hẳn. |
+| 06 | cloud_puffer_corr_victory_sheet.png | ĐẠT | 8.1/10. Ép dẹt, nhô chóp, há miệng gầm và thu lại. Không vẽ hiệu ứng. |
+| 06 | cloud_puffer_corr_sacrifice_sheet.png | ĐẠT | 8.3/10. Nhắm mắt cúi, khép miệng phồng má, trao lực qua miệng và rũ chóp mây. |
+| 06 | cloud_puffer_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Mắt bên ngủ vẫn là khe sáng tím rõ, khó phân biệt rình và ngủ ở 96 px. |
+| 06 | cloud_puffer_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Lần 2. Mắt tắt hoàn toàn khi ngủ và đầu cúi. Hai dáng phân biệt ở 96 px. |
+## Điểm tiếp tục · 2026-12-14
+Mây Phồng đủ 44 khung trận riêng biệt, 4 thanh tẩy, MASTER, 2 ngoài trận. 19 lượt gồm 5 bị loại. Tách lại 28 khung từ gốc để giữ răng xám, không đổi vị trí khung. Tâm thân y=213 ngoại trừ lúc gục, 16 điểm phát. Tiếp gói 06 từ Đuối Diều, chưa tạo lần nào.
