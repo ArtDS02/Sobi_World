@@ -699,3 +699,27 @@ Hạc Cột Thu Lôi đủ 44 khung riêng biệt y=492, 16 mốc mỏ, 4 dáng 
 | 06 | floating_mantis_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình với mắt mở và càng tách rộng. Ngủ gác hai càng xuống đá, mắt nhắm. Hai dáng cùng độ cao. |
 ## Điểm tiếp tục · 2026-12-14
 Bọ Ngựa Đá Bay đủ 44 khung riêng biệt, 4 thanh tẩy, MASTER và 2 ngoài trận. 17 lượt gồm 3 bản loại. Cả 16 điểm phát trên càng xa alpha 255. Tâm bay y=296 tại chỗ bụng liền mặt đá, ngoại trừ khi gục. Tiếp gói 06 từ Bò Rừng Giông, chưa tạo lần nào.
+## 2026-12-14 · Bò Rừng Giông (storm_yak)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 06 | storm_yak_pure_sheet-1.png | CHƯA ĐẠT | Mõm thuôn và đuôi cuộn quá to như chó, thiếu u vai đặc trưng của bò yak. Lông sáng lẫn xám khi tách. |
+| 06 | storm_yak_pure_sheet.png | ĐẠT | 8.6/10. Lần 2. U vai cao, mõm rộng, đuôi dài chùm nhỏ. Đủ chân khi đứng, ngủ gập chân, ô cuối mảnh đá kèm ít bụi. |
+| 06 | storm_yak_corr_master.png | ĐẠT | 8.9/10. Dài 1399 px. Hai sừng ôm vòng hở, vân vàng nằm trong sừng, giáp vai đá lớn, một đuôi chùm và bốn móng chẻ đôi. |
+| 06 | storm_yak_corr_idle_sheet.png | ĐẠT | 8.8/10. Ngẩng và quẫy đuôi, cúi chớp mắt, thở ra. Bốn chân ổn định, sừng không dính. |
+| 06 | storm_yak_corr_attack_sheet.png | ĐẠT | 8.5/10. Dồn chân, nhấc đôi chân trước, lao ghì sát đất rồi hất đầu. Bốn chân nhìn rõ, lấy mép sừng xa làm mốc chạm. |
+| 06 | storm_yak_corr_guard_sheet.png | ĐẠT | 8.1/10. Hạ sừng và xoay vai, nhắm mắt nhún chịu lực rồi ngẩng dậy. Chân trước gần trụ ở x=285, các chân còn lại mở thế. |
+| 06 | storm_yak_corr_cast_sheet.png | ĐẠT | 8.4/10. Cúi lấy đà, ngửa sừng, gầm hướng phải rồi hạ đầu. Ba chân trụ, móng trước xa dịch nhẹ. Mốc phát theo vân vàng sừng xa. |
+| 06 | storm_yak_corr_hurt_sheet.png | ĐẠT | 8.5/10. Giật mõm lên, gầm nhấc chân trước xa, khuỵu rồi lấy lại thế. Đủ bốn móng và chùm đuôi. |
+| 06 | storm_yak_corr_stun_sheet.png | ĐẠT | 8.6/10. Lịm mắt và chúi sát chân, lắc ngược ra sau rồi tỉnh. Móng trụ trước gần giữ x≈280. |
+| 06 | storm_yak_corr_dodge_sheet.png | ĐẠT | 8.2/10. Nhún thấp, lùi co cả hai chân trước rồi tiếp đất và đứng lên. Chân sau xa khuất phần lớn sau bụng ở ô 3. |
+| 06 | storm_yak_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Ô 2 quầng sáng trắng tràn ra nền ngoài sừng. Ô 3 móng sát đuôi và chân trước kéo lùi quá xa, khó đọc thế giậm. |
+| 06 | storm_yak_corr_ultimate_sheet.png | ĐẠT | 8.5/10. Lần 2. Cúi gập, chồm cao, giậm gầm rồi kiệt sức. Chân trước xa ẩn sau đầu lúc quỳ. Tách sạch viền sừng. |
+| 06 | storm_yak_corr_ko_sheet.png | ĐẠT | 8.9/10. Chân trước hụt bước, quỳ rồi sụp bụng, cuối cùng má chạm đất. Sừng tắt sáng, mắt khép và đuôi buông. |
+| 06 | storm_yak_corr_victory_sheet-1.png | CHƯA ĐẠT | Hai mũi sừng ô 3 vượt đường chia y=627 sang đáy ô 1, cắt lưới sẽ mất chóp. |
+| 06 | storm_yak_corr_victory_sheet.png | ĐẠT | 8.7/10. Lần 2. Thu mình, chồm, ngửa mặt rống, đáp xuống. Chóp sừng nguyên và chân trụ sau gần ở x≈116. |
+| 06 | storm_yak_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. Cúi nhắm mắt, vươn cổ căng ngực, tiến chân mở mắt rồi gục hẳn. Lấy điểm phát trên sừng xa. |
+| 06 | storm_yak_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Rình bước chân trước gần, ngủ gác cằm lên chân, mắt tắt sáng, đuôi chạm đất. |
+| 06 | blind_stormbird | BỊ CHẶN | 0 lần. Thiếu ảnh nhận diện bắt buộc art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D04_chim_bao_mu.png nên chưa tạo thanh tẩy, MASTER hay khung trận. |
+## Điểm tiếp tục · 2026-12-14
+Bò Rừng Giông đủ 44 khung khác nhau, 2 ngoài trận, 4 thanh tẩy và MASTER trong 17 lượt, loại 3 bản. Cả 16 điểm trên sừng có alpha 250–255. Chim Bão Mù thiếu D04. Khu 06 thiếu tranh khóa đạt, tạm gác dáng map và cảnh quan. Tiếp theo tổng hợp gói 05–06 rồi khóa phong cách Thung Lũng Không Ngủ.
