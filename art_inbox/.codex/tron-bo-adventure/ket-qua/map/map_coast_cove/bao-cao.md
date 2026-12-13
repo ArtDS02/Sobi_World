@@ -38,3 +38,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png)
+## 2026-12-13 · Vịnh Đắm Tàu · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Vịnh Đắm Tàu · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Biển lấn hết góc tây nam từ hàng 26, thay bãi đá kéo dài đến mép dưới. Đường tới hầm tại y=31 chỉ 4,31 ô. Có gờ đá cắt ngang bãi đi được phía tây bắc. |
+| 1 | Vịnh Đắm Tàu · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đã khớp góc tây nam và hõm đá. Lối chính trước hầm y=30,5 còn 4,26 ô, y=31 còn 4,46. Gờ đứng trên bãi cát gần x=9, y=7 khiến lối mở trông như bị chặn. |
+| 1 | Vịnh Đắm Tàu · U7-3 | BỊ CHẶN | — | (1672, 941) · Cả cửa bắc sang Bãi Vỏ Sò (y=0,5–1) và lối vào hầm (y=31) chỉ 4,35 ô. Mép đông khớp nhưng phía tây bắc vẫn có gờ nhô sang trái. |

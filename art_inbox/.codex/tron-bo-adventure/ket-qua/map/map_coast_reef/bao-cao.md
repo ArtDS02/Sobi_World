@@ -41,3 +41,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png)
+## 2026-12-13 · Rạn San Hô · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Rạn San Hô · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Bốn khe nước liền, các cửa cát đủ rộng. Lát cắt vuông góc với hai đường chéo qua (32,8 / 25) và (20,5 / 35) còn 3,42 và 3,85 ô. Hai góc gập bị thắt dù bề rộng theo từng hàng, cột đủ. Xem do-cheo.json. |
+| 1 | Rạn San Hô · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Cua nam rộng 5,10 ô trở lên. Cua giữa gần (32,8 / 25) còn 4,35 ô, đo lại với làm mịn nhẹ hơn còn 4,25. Chưa đủ 4,5. |
+| 1 | Rạn San Hô · U7-3 | BỊ CHẶN | — | (1683, 935) · Hai cua rộng nhưng đảo bắc biến dạng nhiều ô, mất bãi đất đầu cầu thứ hai tại x=34–38 hàng 12–16 và thêm đường giả mép đông hàng 7–9. U7-2 gần nhất, chưa đạt. |

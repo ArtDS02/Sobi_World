@@ -1097,3 +1097,26 @@ Thác Rêu, Lõi Rừng, Thung Nấm BỊ CHẶN sau 3 lượt mới mỗi map. 
 | 1 | Bãi Vỏ Sò · U7-3 | BỊ CHẶN | — | (1683, 935) · Cả ba cửa đủ rộng, ghép Đầm Sương đúng vị trí. Biên bắc nhánh đông bị đẩy lên quá xa tại x=54 (y=7,06 thay vì 10,03, lệch 2,97 ô). |
 ## Điểm tiếp tục · U7
 Đã kiểm 6/14 map sau U7. Thác Rêu, Lõi Rừng, Thung Nấm, Chân Núi, Đèo Gió, Bãi Vỏ Sò đã hết ba lượt mỗi map, đều BỊ CHẶN. Tiếp Đỉnh Dung Nham, kèm dải phía nam. Giữ nguyên ba tranh ĐẠT cũ để kiểm ảnh ở bước 3. Không đưa vào game.
+## 2026-12-13 · Đỉnh Dung Nham · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Đỉnh Dung Nham · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Hồ dung nham liền dải dưới cầu, cửa nam đúng vị trí. Nhánh phụ phía tây bắc tại y=6 chỉ rộng 3,72 ô, từ x≈0,98 đến 4,70, thiếu so với 4 ô. |
+| 1 | Đỉnh Dung Nham · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Nhánh phụ tại y=6 vẫn chỉ 3,75 ô. Dung nham tại x=22 chạy từ y≈16,36 đến 17,40, lấn tâm hàng đặt cổng 16 và hụt tâm hàng cầu 17. |
+| 1 | Đỉnh Dung Nham · U7-3 | BỊ CHẶN | — | (1672, 941) · Nhánh phụ đủ rộng nhưng tạo lối ra giả ở mép bắc, x≈0,49–5,31 thay vì đá kín. Thêm hốc đất phía bắc x≈22–26. |
+## 2026-12-13 · Rạn San Hô · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Rạn San Hô · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Bốn khe nước liền, các cửa cát đủ rộng. Lát cắt vuông góc với hai đường chéo qua (32,8 / 25) và (20,5 / 35) còn 3,42 và 3,85 ô. Hai góc gập bị thắt dù bề rộng theo từng hàng, cột đủ. Xem do-cheo.json. |
+| 1 | Rạn San Hô · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Cua nam rộng 5,10 ô trở lên. Cua giữa gần (32,8 / 25) còn 4,35 ô, đo lại với làm mịn nhẹ hơn còn 4,25. Chưa đủ 4,5. |
+| 1 | Rạn San Hô · U7-3 | BỊ CHẶN | — | (1683, 935) · Hai cua rộng nhưng đảo bắc biến dạng nhiều ô, mất bãi đất đầu cầu thứ hai tại x=34–38 hàng 12–16 và thêm đường giả mép đông hàng 7–9. U7-2 gần nhất, chưa đạt. |
+## 2026-12-13 · Vịnh Đắm Tàu · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Vịnh Đắm Tàu · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Biển lấn hết góc tây nam từ hàng 26, thay bãi đá kéo dài đến mép dưới. Đường tới hầm tại y=31 chỉ 4,31 ô. Có gờ đá cắt ngang bãi đi được phía tây bắc. |
+| 1 | Vịnh Đắm Tàu · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đã khớp góc tây nam và hõm đá. Lối chính trước hầm y=30,5 còn 4,26 ô, y=31 còn 4,46. Gờ đứng trên bãi cát gần x=9, y=7 khiến lối mở trông như bị chặn. |
+| 1 | Vịnh Đắm Tàu · U7-3 | BỊ CHẶN | — | (1672, 941) · Cả cửa bắc sang Bãi Vỏ Sò (y=0,5–1) và lối vào hầm (y=31) chỉ 4,35 ô. Mép đông khớp nhưng phía tây bắc vẫn có gờ nhô sang trái. |
+## Điểm tiếp tục · U7
+9/14 tranh nền U7 đã thử đủ ba lượt, chưa có tranh mới qua toàn bộ tiêu chí. Rạn San Hô U7-2 sát nhất, vẫn thiếu 0,15 ô ở lát chéo. Tiếp Hành Lang Rune kèm dải Cổng Tàn Tích, sau đó ba hầm và điện thờ theo danh sách trong PROMPT. Cần kiểm ảnh ba nền ĐẠT cũ.

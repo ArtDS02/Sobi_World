@@ -35,3 +35,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png)
+## 2026-12-13 · Đỉnh Dung Nham · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Đỉnh Dung Nham · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Hồ dung nham liền dải dưới cầu, cửa nam đúng vị trí. Nhánh phụ phía tây bắc tại y=6 chỉ rộng 3,72 ô, từ x≈0,98 đến 4,70, thiếu so với 4 ô. |
+| 1 | Đỉnh Dung Nham · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Nhánh phụ tại y=6 vẫn chỉ 3,75 ô. Dung nham tại x=22 chạy từ y≈16,36 đến 17,40, lấn tâm hàng đặt cổng 16 và hụt tâm hàng cầu 17. |
+| 1 | Đỉnh Dung Nham · U7-3 | BỊ CHẶN | — | (1672, 941) · Nhánh phụ đủ rộng nhưng tạo lối ra giả ở mép bắc, x≈0,49–5,31 thay vì đá kín. Thêm hốc đất phía bắc x≈22–26. |
