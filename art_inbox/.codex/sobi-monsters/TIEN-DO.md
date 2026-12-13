@@ -577,3 +577,31 @@ Hồn Đá Chồng có 40 khung khác nhau (10 × 4, 512 RGBA, chân 492), hai d
 ## Điểm tiếp tục — gói 05, sau Tê Giác Vách Đá
 Tê Giác Vách Đá đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 13 lượt mới gồm 1 lượt loại. Còn thiếu attack Hồn Đá Chồng sau ba lượt. Tiếp theo tranh nền U7.
 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
+## 2026-12-14 · Sóc Tĩnh Điện (spark_squirrel)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 06 | spark_squirrel_pure_sheet-1.png | CHƯA ĐẠT | Đuôi và hai sọc nhất quán, nhưng chân dài, mõm và lưng đứng ở ô 1 giống chó con, chưa ra dáng sóc. |
+| 06 | spark_squirrel_pure_sheet.png | ĐẠT | 8.6/10. Lần 2. Thế ngồi chân sau dài, ô 2 giang tay, ô 3 cuộn đuôi, ô 4 dụi mắt. Đã tách và soi bốn dáng ở 96 px. |
+| 06 | spark_squirrel_corr_master.png | ĐẠT | 8.6/10. Gốc 1254², phần thấy 1222×1171. Đuôi cong nhọn màu vàng, hai sọc đồng, hai răng cửa, cụm đá trên vai gần và mắt tím. Đọc được ở 96 px. |
+| 06 | spark_squirrel_corr_idle_sheet.png | ĐẠT | 8.8/10. Nâng ngực và đuôi, nhắm mắt ở ô 3, hạ thân ở ô 4. Căn bàn chân sau với x=64 ở cả bốn ô. |
+| 06 | spark_squirrel_corr_attack_sheet.png | ĐẠT | 8.1/10. Co sát, đạp chân, cắn vươn ngang rồi ghìm bằng chân trước. Chân sau xa bị che khi co. Râu ô 3 gần biên nhưng không cụt. |
+| 06 | spark_squirrel_corr_guard_sheet-1.png | CHƯA ĐẠT | Ô 2 mất bàn chân trước gần khi co khuỷu lên che cằm. |
+| 06 | spark_squirrel_corr_guard_sheet.png | ĐẠT | 8.5/10. Lần 2 thấy rõ bốn chân, gồng vai che cằm, trụ hai chân trước rồi lùi hông ở ô 3. |
+| 06 | spark_squirrel_corr_cast_sheet.png | ĐẠT | 8.7/10. Ô 1 ngẩng đầu và nhấc chân. Vệt vàng chỉ trong miệng ô 2. Ô 3 vươn mõm về phải, hạ đầu ở ô 4. |
+| 06 | spark_squirrel_corr_hurt_sheet-1.png | CHƯA ĐẠT | Ô 1 thêm con ngươi đen, ô 2 hai bàn chân trước co lại làm biến mất phần móng dài màu đồng. |
+| 06 | spark_squirrel_corr_hurt_sheet-2.png | CHƯA ĐẠT | Móng đúng ba ở bàn trước co lại nhưng ô đầu còn mắt tròn có con ngươi đen, lệch MASTER. |
+| 06 | spark_squirrel_corr_hurt_sheet.png | ĐẠT | 8.5/10. Lần 3. Nhắm mắt, cụp tai, lùi ôm ngực, chống chân và mở lại mắt. Thấy rõ ba móng. |
+| 06 | spark_squirrel_corr_stun_sheet.png | ĐẠT | 8.4/10. Chao tới sát đất và ngả về sau ở ô 2–3. Căn gót sau gần x≈72 trước khi mở mắt. |
+| 06 | spark_squirrel_corr_dodge_sheet-1.png | CHƯA ĐẠT | Ô 2 chân sau duỗi về trái nên giống bật tới. Hai bàn trước nắm kín, không đọc được móng. |
+| 06 | spark_squirrel_corr_dodge_sheet.png | ĐẠT | 8.3/10. Lần 2. Ép sát, co hai chân sau và thu đầu, chạm chân sau rồi trở lại thế canh. Căn lùi ô 2–3. |
+| 06 | spark_squirrel_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Chót đuôi ô 3 vượt sang ô 4 khoảng 15 px. Loại dù hai dáng vẫn tách nhau. |
+| 06 | spark_squirrel_corr_ultimate_sheet.png | ĐẠT | 8.4/10. Lần 2. Co sâu, dựng thân, quất đuôi ra trước rõ nét rồi khép miệng thu thế. Điểm phát ở chót đuôi. |
+| 06 | spark_squirrel_corr_ko_sheet.png | ĐẠT | 8.2/10. Khuỵu, hạ cằm, nằm nghiêng và đuôi đổ theo. Chân trước xa khuất sau thân ở ô 4. |
+| 06 | spark_squirrel_corr_victory_sheet-1.png | CHƯA ĐẠT | Đuôi ô 3 tràn lên ô 1 và chân trước gần mọc thêm móng thứ tư. |
+| 06 | spark_squirrel_corr_victory_sheet.png | ĐẠT | 8.3/10. Lần 2. Hạ thấp, nhấc chân trước, gầm co chân rồi đáp. Ô 3 gốc nhỏ hơn nên căn tỷ lệ theo đầu. |
+| 06 | spark_squirrel_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi chào, chắp hai bàn chân trước, vươn trao lực, yếu đi. Mốc giữa hai bàn chân ở ô 3. |
+| 06 | spark_squirrel_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Soi cận bàn trước giơ lên ở dáng rình thấy năm móng thay vì ba. |
+| 06 | spark_squirrel_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Lần 2. Rình nhấc chân, ngủ nhắm mắt gác cằm, cùng ba móng. |
+## Điểm tiếp tục · 2026-12-14
+Sóc Tĩnh Điện tự chấm đạt 44 khung khác nhau, 4 dáng thanh tẩy, MASTER và 2 dáng ngoài trận, 22 lượt gồm 8 lượt loại. Còn Mây Phồng từ dạng thanh tẩy. Thiếu ảnh bố cục co-thu-pha1-tran.png cho nền trận E/F và D03_cu_thach_moc_re.png cho Cự Thạch Mọc Rễ. Tranh khóa Đảo Mai Rùa và Đỉnh Giông Trôi đều hết 3 lượt. Chưa có màu nền đạt để ghép kiểm dáng map và vật cảnh ở hai khu. Chưa đưa vào game hay duyệt cuối.
