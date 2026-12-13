@@ -797,3 +797,26 @@ Hồn Đá Chồng có 40 khung khác nhau (10 × 4, 512 RGBA, chân 492), hai d
 ## Điểm tiếp tục — gói 05, sau Tê Giác Vách Đá
 Tê Giác Vách Đá đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 13 lượt mới gồm 1 lượt loại. Còn thiếu attack Hồn Đá Chồng sau ba lượt. Tiếp theo tranh nền U7.
 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
+## 2026-12-13 · Thác Rêu · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Thác Rêu · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Cửa tây 4,91, đông 4,92 và nam 4,96 ô. Suối 38,29–41,20 sát Rừng Sâu 38,38–41,23 nhưng bờ ăn vào phần đầu ô 41. Trước cổng tây nam y=28,5 chỉ 4,02 ô. Đất đông lệch tông vàng của Đầm Sương. |
+| 1 | Thác Rêu · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Cửa tây 4,88, đông 4,83, nam 5,09. Hai mép liền màu hơn. Suối 38,37–41,03. Nhánh trước cổng y=28,5 còn 4,28. Vào khu ẩn phía đông bắc x=57 còn khoảng 3,38 ô. |
+| 1 | Thác Rêu · U7-3 | BỊ CHẶN | — | (1683, 935) · Giữ lượt 3 đối chiếu. Suối 38,12–40,98, cửa tây 5,09, đông 5,22, nam 5,26. Cổ khu ẩn x=57 chỉ khoảng 3,25 ô, dốc tây y=16 khoảng 4,45. Không chọn dù đúng mép suối. Đủ 3 lượt. |
+## 2026-12-13 · Lõi Rừng · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Lõi Rừng · U7-1 | CHƯA ĐẠT | — | (1717, 916) · Gốc 1717 × 916 quá ngang. Cắt giữa đúng 16:9 làm cửa tây tràn từ y=1,07 đến 12,45 thay vì 5–10 và lệch bắc sang trái. Không kéo méo. |
+| 1 | Lõi Rừng · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Cửa tây 5,46, bắc 5,02, đông 4,88 ô. Phát sinh suối ngoài sơ đồ tại bắc x=30,40–32,13 và nam x=15,06–17,57, thêm vách tây bắc. |
+| 1 | Lõi Rừng · U7-3 | BỊ CHẶN | — | (1672, 941) · Tây 5,40, đông 5,16, bắc 5,23. Hết suối thừa nhưng nhánh tây bắc chuyển từ x=16 về x≈12 ở y=6–7, lệch trên 1 ô và tạo bãi đất giả. Giữ lần 3 để đối chiếu, không chọn. |
+## 2026-12-13 · Thung Nấm · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Thung Nấm · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Đông 5,19, nam 5,34, nước nam 19,00–24,04 nối Bìa Rừng. Cổng x=52–56 qua sát ngưỡng. Túi phụ bờ đông y=3 chỉ 3,59 ô, cao nguyên x=10,5 chỉ 3,87. Chưa đạt. |
+| 1 | Thung Nấm · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đông 5,47, nam 5,62, suối 19,15–24,00. Dốc 4,81 trở lên. Sát vách tây ở y=5 đất cao nguyên bắt đầu khoảng x=7,73 thay vì 8,84 trên sơ đồ, lệch 1,11 ô. Không chọn. |
+| 1 | Thung Nấm · U7-3 | BỊ CHẶN | — | (1672, 941) · Đông 5,23, nam 5,19, nước 19,27–24,15. Túi bờ đông y=2,5 còn 3,81 và cao nguyên x=11,5 còn 4,27 ô. Hết lượt, giữ bản hai để so. |
+## Điểm tiếp tục · U7
+Thác Rêu, Lõi Rừng, Thung Nấm BỊ CHẶN sau 3 lượt mới mỗi map. Tiếp tục Chân Núi, còn 11 map của danh sách 14. Chưa đến lượt kiểm kỹ lại ba tranh cũ. Phiếu mỗi lượt ở ket-qua/map/<id>/kiem/U7-<n>/do-lat-cat.json. Mỗi mẫu gồm vị trí lát, tâm chọn nhánh, hai biên và bề rộng tính theo ô. Quét màu đất liên thông bao gồm cả phần đất mở, có thể nhầm mép vách hoặc hạt cỏ, số 0 là không bắt được nền tại tâm. Đã soi kèm lưới và mép ghép. Không dùng tranh trượt để chuẩn màu.

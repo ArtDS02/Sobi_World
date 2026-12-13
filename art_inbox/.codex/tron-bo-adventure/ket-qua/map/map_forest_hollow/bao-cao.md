@@ -41,3 +41,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-1/ghep-mep-bia-rung.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-2/ghep-mep-bia-rung.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-3/ghep-mep-bia-rung.png)
+## 2026-12-13 · Thung Nấm · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Thung Nấm · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Đông 5,19, nam 5,34, nước nam 19,00–24,04 nối Bìa Rừng. Cổng x=52–56 qua sát ngưỡng. Túi phụ bờ đông y=3 chỉ 3,59 ô, cao nguyên x=10,5 chỉ 3,87. Chưa đạt. |
+| 1 | Thung Nấm · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đông 5,47, nam 5,62, suối 19,15–24,00. Dốc 4,81 trở lên. Sát vách tây ở y=5 đất cao nguyên bắt đầu khoảng x=7,73 thay vì 8,84 trên sơ đồ, lệch 1,11 ô. Không chọn. |
+| 1 | Thung Nấm · U7-3 | BỊ CHẶN | — | (1672, 941) · Đông 5,23, nam 5,19, nước 19,27–24,15. Túi bờ đông y=2,5 còn 3,81 và cao nguyên x=11,5 còn 4,27 ô. Hết lượt, giữ bản hai để so. |

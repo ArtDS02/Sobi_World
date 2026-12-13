@@ -38,3 +38,10 @@ Số đo lấy tại lát cắt ô của ảnh mới, ước lượng bề rộn
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Đo](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png) · [Ghép với Rừng Sâu](kiem/so-do-2026-12-08-lan-1/ghep-mep.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Đo](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png) · [Ghép với Rừng Sâu](kiem/so-do-2026-12-08-lan-2/ghep-mep.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Đo](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png) · [Ghép với Rừng Sâu](kiem/so-do-2026-12-08-lan-3/ghep-mep.png)
+## 2026-12-13 · Thác Rêu · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Thác Rêu · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Cửa tây 4,91, đông 4,92 và nam 4,96 ô. Suối 38,29–41,20 sát Rừng Sâu 38,38–41,23 nhưng bờ ăn vào phần đầu ô 41. Trước cổng tây nam y=28,5 chỉ 4,02 ô. Đất đông lệch tông vàng của Đầm Sương. |
+| 1 | Thác Rêu · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Cửa tây 4,88, đông 4,83, nam 5,09. Hai mép liền màu hơn. Suối 38,37–41,03. Nhánh trước cổng y=28,5 còn 4,28. Vào khu ẩn phía đông bắc x=57 còn khoảng 3,38 ô. |
+| 1 | Thác Rêu · U7-3 | BỊ CHẶN | — | (1683, 935) · Giữ lượt 3 đối chiếu. Suối 38,12–40,98, cửa tây 5,09, đông 5,22, nam 5,26. Cổ khu ẩn x=57 chỉ khoảng 3,25 ô, dốc tây y=16 khoảng 4,45. Không chọn dù đúng mép suối. Đủ 3 lượt. |
