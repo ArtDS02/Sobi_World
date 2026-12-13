@@ -505,3 +505,28 @@ Chuột Chũi Sỏi và Thằn Lằn Phiến đủ 44 khung mỗi con, đã ki�
 ## Điểm tiếp tục — gói 05, sau Ốc Hóa Thạch
 Ốc Hóa Thạch đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. 15 lượt mới gồm 3 lượt loại. Đã ghi điểm phát, dải kiểm đầy đủ và bản 245. Đã đối chiếu và bổ sung vào JSON cả Chuột Chũi Sỏi, Thằn Lằn Phiến.
 Tiếp từ root_crawler idle, rồi cairn_spirit, cliff_rhino. Giữ nguyên MASTER và thanh tẩy. 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
+## 2026-12-13 · Rễ Bò (root_crawler)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 5 | root_crawler_corr_idle_sheet.png | ĐẠT | 8.5/10. Đủ sáu chân rễ cùng vị trí, hạt nâng theo hơi thở, khép mắt ô 3, mở mắt ô 4. |
+| 5 | root_crawler_corr_attack_sheet-1.png | CHƯA ĐẠT | Ô 2–3 chỉ thấy bốn chân, thiếu cặp giữa khi lao. |
+| 5 | root_crawler_corr_attack_sheet.png | ĐẠT | 8.5/10. Lần 2 đủ sáu chân trụ, dồn lực thân trên, mặt vươn quá chân trước ô 3 rồi hãm. |
+| 5 | root_crawler_corr_guard_sheet.png | ĐẠT | 8.5/10. Sáu chân trụ nguyên, hai lá úp che mặt, chùng người chịu lực rồi bật lá lên. |
+| 5 | root_crawler_corr_cast_sheet-1.png | CHƯA ĐẠT | Ô 2–4 thêm một chân ở xa, thành bảy chân. Chóp lá ô 1 quá sát biên. |
+| 5 | root_crawler_corr_cast_sheet.png | ĐẠT | 8.5/10. Lần 2 đủ sáu chân, hạ lá rồi dựng đứng, hạt lộ rõ khi bung chiêu và thu lại. |
+| 5 | root_crawler_corr_hurt_sheet.png | ĐẠT | 8/10. Sáu chân giữ nguyên, đầu giật ngửa, lá quật ra sau rồi rũ trước mặt, hồi thế. |
+| 5 | root_crawler_corr_stun_sheet.png | ĐẠT | 8.5/10. Ô 2–3 chao trước sau với mắt khép, lá rũ theo chuyển động, sáu chân giữ nền. |
+| 5 | root_crawler_corr_dodge_sheet.png | ĐẠT | 8/10. Hạ sát đất, cuộn sáu rễ dưới thân khi né, mở chân đáp rồi nâng người. |
+| 5 | root_crawler_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Ô 2–3 chỉ còn ba chân trụ và hai chân nhấc. Ô 4 chạm ranh giữa. |
+| 5 | root_crawler_corr_ultimate_sheet-2.png | CHƯA ĐẠT | Đủ sáu chân, nhưng lá ô 3 lấn hàng 598 vào ô 1 khi chia đôi sheet. |
+| 5 | root_crawler_corr_ultimate_sheet.png | ĐẠT | 8.5/10. Lần 3 đủ lề và sáu chân. Lá bắt chéo, vươn cao hạt sáng, ngửa hết thân rồi chùng xuống. |
+| 5 | root_crawler_corr_ko_sheet.png | ĐẠT | 8.5/10. Khuỵu chân, mặt chạm nền, mắt tắt, hai lá phủ mặt ở ô cuối. |
+| 5 | root_crawler_corr_victory_sheet.png | ĐẠT | 8/10. Lấy đà, duỗi chân, nhảy co sáu rễ ô 3, xòe chân đáp. Đỉnh lá sát đường chia nhưng còn nguyên. |
+| 5 | root_crawler_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | Ô 4 hai lá mọc ở má thay vì đỉnh đầu. |
+| 5 | root_crawler_corr_sacrifice_sheet-2.png | CHƯA ĐẠT | Ô 3 chạm sang cột 656 của ô 4 ở hàng 820–827. |
+| 5 | root_crawler_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. Lần 3 cúi, khép lá thành búp, mở hai lá trao lực rồi rũ gối, đủ sáu chân và lề. |
+| 5 | root_crawler_corr_prowl_sleep_sheet.png | ĐẠT | 8,5/10. Rình nhấc một chân trước, ngủ cuộn rễ và cụp lá. |
+## Điểm tiếp tục — gói 05, sau Rễ Bò
+Rễ Bò đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 18 lượt mới gồm 6 lượt loại. Lỗi ghi prompt tạm thời ở ultimate lần 2 đã được khôi phục. Tiếp từ cairn_spirit idle rồi cliff_rhino. Giữ MASTER và thanh tẩy.
+14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
