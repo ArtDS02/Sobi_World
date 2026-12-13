@@ -777,3 +777,23 @@ Rễ Bò đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rì
 ## Điểm tiếp tục — gói 05, sau Hồn Đá Chồng
 Hồn Đá Chồng có 40 khung khác nhau (10 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 20 lượt mới, 11 sheet đạt. BỊ CHẶN duy nhất attack (3/3, thiếu móng ở ô 2 và 4 bản ba). Không tự thử tiếp. Tiếp từ cliff_rhino idle. Giữ MASTER và thanh tẩy.
 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
+## 2026-12-13 · Tê Giác Vách Đá (cliff_rhino)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 5 | cliff_rhino_corr_idle_sheet.png | ĐẠT | 8.5/10. Nâng ngực, mắt nhắm ô 3 rồi mở. Giáp chân gần, đuôi và hai mũi sừng đúng mẫu. |
+| 5 | cliff_rhino_corr_attack_sheet.png | ĐẠT | 8.5/10. Chân sau đẩy rõ ở ô 2, lao dài và chạm sừng ô 3, chân trước ghìm ở ô 4. |
+| 5 | cliff_rhino_corr_guard_sheet.png | ĐẠT | 8.5/10. Hạ sừng, che mặt bằng chân giáp, ghì lùi rồi ngẩng đầu. Chân xa bị che một phần đúng phối cảnh. |
+| 5 | cliff_rhino_corr_cast_sheet.png | ĐẠT | 8.5/10. Chân giáp nhấc hai nhịp rồi giậm, gầm ở ô 3. Chọn miệng làm điểm phát, không vẽ hiệu ứng. |
+| 5 | cliff_rhino_corr_hurt_sheet.png | ĐẠT | 8.5/10. Mắt nhắm, thân giật ngửa, chân trước chống xuống rồi hồi thế. Cả hai nhánh sừng còn rõ. |
+| 5 | cliff_rhino_corr_stun_sheet.png | ĐẠT | 8/10. Cúi sát đất và ngả ra sau, hai ô giữa giữ chân trụ khi lặp. Canh ô 3 sang trái 21 px khi cắt. |
+| 5 | cliff_rhino_corr_dodge_sheet.png | ĐẠT | 8/10. Co gối, bật né với bốn chân co, chống hai chân trước và lấy lại thế. Cần chuyển vị khi phát trong trận. |
+| 5 | cliff_rhino_corr_ultimate_sheet.png | ĐẠT | 8/10. Nén thấp, dựng cả thân lên hai chân sau rồi nện sừng chạm đất ô 3. Lề trên ô 2 hẹp nhưng không cụt. |
+| 5 | cliff_rhino_corr_ko_sheet.png | ĐẠT | 8.5/10. Khuỵu trước, cằm chạm đất ô 3, tai và đuôi rũ ở ô 4. Mắt khép suốt hai ô cuối. |
+| 5 | cliff_rhino_corr_victory_sheet.png | ĐẠT | 8/10. Nén chân, lấy đà trên chân sau, gầm giữa không rồi đáp. Sừng ô 3 còn đủ nét dù gần đường chia ngang, khung cắt có lề. |
+| 5 | cliff_rhino_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. Cúi, nhấc chân ôm ngực, vươn sừng, sụp đầu gối và hạ đuôi. Điểm trao ở sừng. |
+| 5 | cliff_rhino_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Dáng rình chỉ thấy ba chân. Chân trước phía xa khuất hẳn. |
+| 5 | cliff_rhino_corr_prowl_sleep_sheet.png | ĐẠT | 8,5/10. Lần 2 tách rõ bốn chân khi rình, dáng ngủ nhắm mắt và gác cằm. |
+## Điểm tiếp tục — gói 05, sau Tê Giác Vách Đá
+Tê Giác Vách Đá đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 13 lượt mới gồm 1 lượt loại. Còn thiếu attack Hồn Đá Chồng sau ba lượt. Tiếp theo tranh nền U7.
+14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
