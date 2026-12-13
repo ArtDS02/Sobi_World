@@ -530,3 +530,30 @@ Tiếp từ root_crawler idle, rồi cairn_spirit, cliff_rhino. Giữ nguyên MA
 ## Điểm tiếp tục — gói 05, sau Rễ Bò
 Rễ Bò đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 18 lượt mới gồm 6 lượt loại. Lỗi ghi prompt tạm thời ở ultimate lần 2 đã được khôi phục. Tiếp từ cairn_spirit idle rồi cliff_rhino. Giữ MASTER và thanh tẩy.
 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
+## 2026-12-13 · Rễ Bò (cairn_spirit)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 5 | cairn_spirit_corr_idle_sheet.png | ĐẠT | 8.5/10. Bốn phiến chính, tay bên trái ảnh lộ ba móng, bên phải có thêm móng ngắn, khe sáng mở rồi khép, chớp mắt khung 3. |
+| 5 | cairn_spirit_corr_attack_sheet.png | CHƯA ĐẠT | Móng giữa ô 3 lấn 13 px vào ô 4. |
+| 5 | cairn_spirit_corr_attack_sheet-2.png | CHƯA ĐẠT | Tay phải đổi từ bốn đầu móng sang ba khi vươn ngang rồi trở lại bốn. |
+| 5 | cairn_spirit_corr_attack_sheet-3.png | BỊ CHẶN | Hết 3 lượt. Giữ bản 3 để xem. Chỉ thấy ba móng tay phải ô 2, 4 so với bốn ở ô 1, 3. Không xuất khung. |
+| 5 | cairn_spirit_corr_guard_sheet-1.png | CHƯA ĐẠT | Khi xoay tay vào mặt ô 3, tay phải không còn tách đủ móng. |
+| 5 | cairn_spirit_corr_guard_sheet.png | ĐẠT | 8/10. Lần 2 nâng hai tay giữ hướng móng, nén bốn phiến và nhắm mắt khi chịu lực. |
+| 5 | cairn_spirit_corr_cast_sheet.png | ĐẠT | 8.5/10. Hạ đầu, nâng hai tay, phóng từ vòng vàng trên trán, thu tay. Đúng móng và các phiến. |
+| 5 | cairn_spirit_corr_hurt_sheet-1.png | CHƯA ĐẠT | Mảnh đá nhỏ ở cạnh tay trái ô 2 lấn sang ô 1. |
+| 5 | cairn_spirit_corr_hurt_sheet.png | ĐẠT | 8.5/10. Lần 2 không lấn ô. Đầu giật ngửa, nén phiến và rũ tay, mở mắt hồi thế. |
+| 5 | cairn_spirit_corr_stun_sheet.png | ĐẠT | 8.5/10. Hai mắt khép khi chao qua lại, tay rũ. Vòng lặp ô 2–3 giữ đế. |
+| 5 | cairn_spirit_corr_dodge_sheet-1.png | CHƯA ĐẠT | Móng phải ô 3 lấn vào ô 4, có vệt rời khi tách. |
+| 5 | cairn_spirit_corr_dodge_sheet.png | ĐẠT | 8/10. Lần 2 ngả đầu sang trái, nén thấp, dang tay rồi hồi thế, không tràn ô. |
+| 5 | cairn_spirit_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Ô 1 hai tay chồng vào thân, ô 2–3 khớp tay trái trông như móng thứ tư. |
+| 5 | cairn_spirit_corr_ultimate_sheet.png | ĐẠT | 8/10. Lần 2 cúi thấp, nâng tay, mở rộng khe vàng khi ngửa đầu, nén mạnh hơn cast. |
+| 5 | cairn_spirit_corr_ko_sheet.png | ĐẠT | 8/10. Các phiến hạ dần, mắt tắt, cả hai bàn tay chạm đất, đầu tựa thân ở ô cuối. |
+| 5 | cairn_spirit_corr_victory_sheet-1.png | CHƯA ĐẠT | Ô 1 gần mất phiến mỏng. Ô 3 tay trái khó tách khớp với móng. |
+| 5 | cairn_spirit_corr_victory_sheet.png | ĐẠT | 8.5/10. Lần 2 đủ bốn phiến, hai tay nâng rõ, ngẩng đầu rồi hạ về thế nghỉ. |
+| 5 | cairn_spirit_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | Bàn tay xoay, hai ô 2 và 4 thiếu móng ngắn tay bên phải. |
+| 5 | cairn_spirit_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. Lần 2 nâng tay, nhắm mắt trao lực qua dấu vàng rồi gục đầu. Giữ đủ móng. |
+| 5 | cairn_spirit_corr_prowl_sleep_sheet.png | ĐẠT | 8/10. Nghiêng đầu khi rình, khép mắt và buông tay khi ngủ. |
+## Điểm tiếp tục — gói 05, sau Hồn Đá Chồng
+Hồn Đá Chồng có 40 khung khác nhau (10 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 20 lượt mới, 11 sheet đạt. BỊ CHẶN duy nhất attack (3/3, thiếu móng ở ô 2 và 4 bản ba). Không tự thử tiếp. Tiếp từ cliff_rhino idle. Giữ MASTER và thanh tẩy.
+14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
