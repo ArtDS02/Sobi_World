@@ -42,3 +42,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-1/ghep-mep-w-map_ruins_hall.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-1/ghep-mep.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-2/ghep-mep-w-map_ruins_hall.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-2/ghep-mep.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-3/ghep-mep-w-map_ruins_hall.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-3/ghep-mep.png)
+## 2026-12-13 · Điện Phong Ấn · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Điện Phong Ấn · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Nhánh phụ cổng Kim Loại tại y=3,5 chỉ rộng 3,84 ô. Hốc bắc x=12 còn 3,55 ô. Bệ có hai dốc đúng hướng nhưng gờ phía nam hơi cao. |
+| 1 | Điện Phong Ấn · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đường nam và hai cửa ngang đủ rộng. Nhánh qua cổng tại y=3,5 còn 3,76 ô. Tại x=13 hốc bắc chỉ 3,52 ô. Mặt đứng bệ gần x=35 cao khoảng 2 ô. |
+| 1 | Điện Phong Ấn · U7-3 | BỊ CHẶN | — | (1672, 941) · Qua cổng đủ rộng nhưng góc rẽ đông nam gần (41 / 22) chỉ còn 2,85 ô khi đo chéo. Vách đông tại x=46 từ y≈9,07 đến 11,6 cao 2,53 ô, quá mức 1,5. Hốc trên x=12 còn 3,93 ô. |

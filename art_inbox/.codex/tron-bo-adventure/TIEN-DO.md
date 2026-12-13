@@ -1120,3 +1120,26 @@ Thác Rêu, Lõi Rừng, Thung Nấm BỊ CHẶN sau 3 lượt mới mỗi map. 
 | 1 | Vịnh Đắm Tàu · U7-3 | BỊ CHẶN | — | (1672, 941) · Cả cửa bắc sang Bãi Vỏ Sò (y=0,5–1) và lối vào hầm (y=31) chỉ 4,35 ô. Mép đông khớp nhưng phía tây bắc vẫn có gờ nhô sang trái. |
 ## Điểm tiếp tục · U7
 9/14 tranh nền U7 đã thử đủ ba lượt, chưa có tranh mới qua toàn bộ tiêu chí. Rạn San Hô U7-2 sát nhất, vẫn thiếu 0,15 ô ở lát chéo. Tiếp Hành Lang Rune kèm dải Cổng Tàn Tích, sau đó ba hầm và điện thờ theo danh sách trong PROMPT. Cần kiểm ảnh ba nền ĐẠT cũ.
+## 2026-12-13 · Hành Lang Rune · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Hành Lang Rune · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Xuất hiện lối giả ở mép đông y=4,96–10,12. Hai phòng đông bắc nối nhau sai sơ đồ. Miệng hầm đặt lệch trái khoảng hai ô. |
+| 1 | Hành Lang Rune · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Hai ngách đông bắc và mép tây đã khớp, nhưng miệng hầm giữa x≈24,4 thay vì 27. Đường ngang phía trên tại x=22–23 chỉ 4,19 ô. |
+| 1 | Hành Lang Rune · U7-3 | BỊ CHẶN | — | (1672, 941) · Hầm đúng x≈27, mép tây nối đúng. Kiểm cận cảnh và tách đá sáng khỏi đường (kênh G ≥105, R–B ≥30) thấy mỏm đá cắt đường ngang tại x=23, y=16,38–20,69 còn 4,31 ô. Nhánh ngang trên tại x=21 còn 4,42. Xem do-chitiet.png. |
+## 2026-12-13 · Điện Phong Ấn · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Điện Phong Ấn · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Nhánh phụ cổng Kim Loại tại y=3,5 chỉ rộng 3,84 ô. Hốc bắc x=12 còn 3,55 ô. Bệ có hai dốc đúng hướng nhưng gờ phía nam hơi cao. |
+| 1 | Điện Phong Ấn · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Đường nam và hai cửa ngang đủ rộng. Nhánh qua cổng tại y=3,5 còn 3,76 ô. Tại x=13 hốc bắc chỉ 3,52 ô. Mặt đứng bệ gần x=35 cao khoảng 2 ô. |
+| 1 | Điện Phong Ấn · U7-3 | BỊ CHẶN | — | (1672, 941) · Qua cổng đủ rộng nhưng góc rẽ đông nam gần (41 / 22) chỉ còn 2,85 ô khi đo chéo. Vách đông tại x=46 từ y≈9,07 đến 11,6 cao 2,53 ô, quá mức 1,5. Hốc trên x=12 còn 3,93 ô. |
+## 2026-12-13 · Mỏ Quặng Bỏ Hoang · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Mỏ Quặng Bỏ Hoang · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Thêm cả phòng lớn x≈8–23, y≈1–7 và nhánh nối ở góc tây bắc thay vì đá kín. Nhánh này lệch xa giới hạn một ô. |
+| 1 | Mỏ Quặng Bỏ Hoang · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Hết phòng thừa, dòng dung nham đi qua đúng mép. Đường chéo lên cầu trên quanh (28,5 / 12) chỉ rộng 3,20 ô, cổng nước tại hàng 22 còn 4,42 ô. Thiếu hõm hầm rõ nét. |
+| 1 | Mỏ Quặng Bỏ Hoang · U7-3 | BỊ CHẶN | — | (1672, 941) · Cua lên cầu bắc quanh (28,5 / 12) còn 3,50 ô. Hõm cửa tây xuất hiện tại khoảng (4 / 8) thay vì sát mép x=0 hàng 10–11, cửa nam thiếu hõm. Màu phản chiếu nóng trên bờ cầu gây vài mẫu 0, không dùng các mẫu này để kết luận. |
+## Điểm tiếp tục · U7
+12/14 map đã thử đủ ba lượt. Hành Lang Rune U7-3 gần nhất, mỏm đá ở x=23 làm đường chính còn 4,31 ô. Điện Phong Ấn và Mỏ Quặng bị hẹp ở góc chéo. Tiếp Đường Hầm Cổ và Hầm Mộ, rồi nghiệm thu ảnh tĩnh ba nền ĐẠT cũ. Số 0 trong do-lat-cat là mẫu không nhận diện được màu đường tại điểm dò, không mặc định là đường bị đứt.

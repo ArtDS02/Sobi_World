@@ -45,3 +45,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-1/ghep-mep-w-map_ruins_gate.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-1/ghep-mep.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-2/ghep-mep-w-map_ruins_gate.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-2/ghep-mep.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-3/ghep-mep-w-map_ruins_gate.png) · [Ghép mép](kiem/so-do-2026-12-08-lan-3/ghep-mep.png)
+## 2026-12-13 · Hành Lang Rune · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Hành Lang Rune · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Xuất hiện lối giả ở mép đông y=4,96–10,12. Hai phòng đông bắc nối nhau sai sơ đồ. Miệng hầm đặt lệch trái khoảng hai ô. |
+| 1 | Hành Lang Rune · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Hai ngách đông bắc và mép tây đã khớp, nhưng miệng hầm giữa x≈24,4 thay vì 27. Đường ngang phía trên tại x=22–23 chỉ 4,19 ô. |
+| 1 | Hành Lang Rune · U7-3 | BỊ CHẶN | — | (1672, 941) · Hầm đúng x≈27, mép tây nối đúng. Kiểm cận cảnh và tách đá sáng khỏi đường (kênh G ≥105, R–B ≥30) thấy mỏm đá cắt đường ngang tại x=23, y=16,38–20,69 còn 4,31 ô. Nhánh ngang trên tại x=21 còn 4,42. Xem do-chitiet.png. |

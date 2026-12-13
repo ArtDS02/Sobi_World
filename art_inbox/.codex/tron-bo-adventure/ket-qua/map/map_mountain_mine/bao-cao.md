@@ -45,3 +45,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png)
+## 2026-12-13 · Mỏ Quặng Bỏ Hoang · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Mỏ Quặng Bỏ Hoang · U7-1 | CHƯA ĐẠT | — | (1672, 941) · Thêm cả phòng lớn x≈8–23, y≈1–7 và nhánh nối ở góc tây bắc thay vì đá kín. Nhánh này lệch xa giới hạn một ô. |
+| 1 | Mỏ Quặng Bỏ Hoang · U7-2 | CHƯA ĐẠT | — | (1672, 941) · Hết phòng thừa, dòng dung nham đi qua đúng mép. Đường chéo lên cầu trên quanh (28,5 / 12) chỉ rộng 3,20 ô, cổng nước tại hàng 22 còn 4,42 ô. Thiếu hõm hầm rõ nét. |
+| 1 | Mỏ Quặng Bỏ Hoang · U7-3 | BỊ CHẶN | — | (1672, 941) · Cua lên cầu bắc quanh (28,5 / 12) còn 3,50 ô. Hõm cửa tây xuất hiện tại khoảng (4 / 8) thay vì sát mép x=0 hàng 10–11, cửa nam thiếu hõm. Màu phản chiếu nóng trên bờ cầu gây vài mẫu 0, không dùng các mẫu này để kết luận. |
