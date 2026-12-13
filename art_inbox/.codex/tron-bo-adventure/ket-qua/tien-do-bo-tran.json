@@ -1371,5 +1371,49 @@
       "corr_victory_sheet": 1,
       "pure_sheet": 1
     }
+  },
+  {
+    "id": "floating_mantis",
+    "ten": "Bọ Ngựa Đá Bay",
+    "goi": "06",
+    "so_anh_goc": 17,
+    "so_anh_thanh_tay": 4,
+    "master": "floating_mantis_corr_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "victory",
+      "sacrifice"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 46,
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 2,
+      "corr_dodge_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_ko_sheet": 2,
+      "corr_master": 1,
+      "corr_prowl_sleep_sheet": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 2,
+      "pure_sheet": 1
+    }
   }
 ]

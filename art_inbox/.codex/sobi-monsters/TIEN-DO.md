@@ -676,3 +676,26 @@ Mây Phồng đủ 44 khung trận riêng biệt, 4 thanh tẩy, MASTER, 2 ngoà
 | 06 | rod_crane_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. Lần 2. Mỏ và đuôi trọn ô, chân nâng lúc đi tuần có đủ ba móng trước. Tư thế ngủ gập chân dưới bụng. |
 ## Điểm tiếp tục · 2026-12-14
 Hạc Cột Thu Lôi đủ 44 khung riêng biệt y=492, 16 mốc mỏ, 4 dáng thanh tẩy, MASTER và 2 ngoài trận. 17 lượt gồm 3 bản loại. Chân trụ gần căn theo x=190 ở động tác tại chỗ, chân xa dịch khi đổi thế, ô 3 tuyệt kỹ thu nhẹ. Tiếp gói 06 từ Bọ Ngựa Đá Bay, chưa tạo lần nào.
+## 2026-12-14 · Bọ Ngựa Đá Bay (floating_mantis)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 06 | floating_mantis_pure_sheet.png | ĐẠT | 8.5/10. Đủ bốn dáng. Bốn chân tựa đá khi đứng, cặp chân khuất lúc nằm. Tách lại nền giữa chân và mặt đá, một mảnh rơi ô cuối. |
+| 06 | floating_mantis_corr_master.png | ĐẠT | 8.7/10. Dài 1033 px. Bụng liền đá, râu đôi, hai càng đá tách rõ. Một cụm đá đen trên cánh lá với khe tím. |
+| 06 | floating_mantis_corr_idle_sheet.png | ĐẠT | 8.7/10. Khóa đáy khối đá y=430 và tâm chân bụng [202,296]. Mép dưới dải vàng y=325–326. Chớp mắt ô 3, cả hai râu nguyên. |
+| 06 | floating_mantis_corr_attack_sheet.png | ĐẠT | 8.5/10. Càng xa nâng rồi vươn phải chạm đòn, càng gần co trước ngực. Mốc đặt dọc mũi càng xa. Tâm [202,296]. |
+| 06 | floating_mantis_corr_guard_sheet.png | ĐẠT | 8.4/10. Càng bắt chéo trước mặt, ngả lùi nhắm mắt chịu lực rồi mở. Giữ tâm [202,296]. |
+| 06 | floating_mantis_corr_cast_sheet-1.png | CHƯA ĐẠT | Ô 1 càng xa có hai đầu nhọn trên và dưới cùng lúc. Ô 2 có viền xám quanh hai mũi sáng khi tách. |
+| 06 | floating_mantis_corr_cast_sheet.png | ĐẠT | 8.4/10. Lần 2. Hai càng nâng rồi duỗi, mỗi càng một mũi, ánh vàng bám ô 2. Kiểm lại nền sát mũi và mắt. Điểm phát ở càng xa. |
+| 06 | floating_mantis_corr_hurt_sheet.png | ĐẠT | 8.5/10. Giật ngửa, buông càng xuống thấp khi chúi rồi thu lại. Đã loại ảnh hưởng của mũi càng sát đáy khi đo tâm ô 3. |
+| 06 | floating_mantis_corr_stun_sheet.png | ĐẠT | 8.6/10. Mắt lờ đờ, đầu gục, ngửa ra sau rồi mở mắt. Hai nhịp choáng cùng mốc đá. |
+| 06 | floating_mantis_corr_dodge_sheet.png | ĐẠT | 8.4/10. Lùi cả khối đá lúc ngả người, cúi ghìm rồi trở lại. Mép vàng ổn định y=326. |
+| 06 | floating_mantis_corr_ultimate_sheet.png | ĐẠT | 8.7/10. Hai càng vòng trên đầu, mở rộng dồn lực rồi bổ xuống sâu hơn phép thường. Căn đáy đá riêng hai ô cuối vì mũi càng xuống thấp hơn. Mốc càng xa. |
+| 06 | floating_mantis_corr_ko_sheet-1.png | CHƯA ĐẠT | Hai mũi càng ô 4 thòng dưới đáy đá 45 px, đá phải nổi trở lại sau khi đáp ở ô 3. |
+| 06 | floating_mantis_corr_ko_sheet.png | ĐẠT | 8.6/10. Lần 2. Đá hạ y=430 → 452 → 492 → 492. Gục lên mặt đá, hai càng gác mép, râu rủ và khe tím tắt dần. |
+| 06 | floating_mantis_corr_victory_sheet-1.png | CHƯA ĐẠT | Ô 3 xuất hiện nanh thú khi há miệng khác ô kêu của tuyệt kỹ, râu chỉ còn 1–2 px tới ranh trên. |
+| 06 | floating_mantis_corr_victory_sheet.png | ĐẠT | 8.4/10. Lần 2. Hai râu có lề, miệng nhỏ còn chấm sáng, không lộ nanh dài. Vươn thân, nâng càng rồi hạ. |
+| 06 | floating_mantis_corr_sacrifice_sheet.png | ĐẠT | 8.4/10. Cúi đầu, gom càng, trao lực ra trước, sau đó rũ tay và nhắm mắt. Điểm phát ở càng xa. |
+| 06 | floating_mantis_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình với mắt mở và càng tách rộng. Ngủ gác hai càng xuống đá, mắt nhắm. Hai dáng cùng độ cao. |
+## Điểm tiếp tục · 2026-12-14
+Bọ Ngựa Đá Bay đủ 44 khung riêng biệt, 4 thanh tẩy, MASTER và 2 ngoài trận. 17 lượt gồm 3 bản loại. Cả 16 điểm phát trên càng xa alpha 255. Tâm bay y=296 tại chỗ bụng liền mặt đá, ngoại trừ khi gục. Tiếp gói 06 từ Bò Rừng Giông, chưa tạo lần nào.
