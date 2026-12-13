@@ -23,6 +23,7 @@ Map đầu của Đảo Mai Rùa, vào từ Vịnh Đắm Tàu. Đường W→E 
 |---|---|---|
 | vàng nhạt | đất nện: đường chính, lối mòn | được |
 | nâu vàng sẫm | nền thường của khu | được |
+| cam | dốc / bậc đất đá lên xuống cao nguyên | được |
 | nâu đậm | vách, mép đứng của cao nguyên (mặt đứng thấy được) | không |
 | nâu đỏ sẫm | gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy (vật cao đặt sau thành ảnh riêng) | không |
 | xanh ngọc | biển nông xanh ngọc giữa các mảng đảo | không |
@@ -30,11 +31,13 @@ Map đầu của Đảo Mai Rùa, vào từ Vịnh Đắm Tàu. Đường W→E 
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–43:** giáp **Rạn San Hô** (`map_coast_reef`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép bắc, cột 44–63:** giáp **Thành Chìm** (`map_coast_sunken`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép đông, hàng 0–35:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Lối nối ở hàng 8–11: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–63:** giáp **Hốc Hóa Thạch** (`map_turtle_fossil`). Lối nối ở cột 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–35:** giáp **Vịnh Đắm Tàu** (`map_coast_cove`). Lối nối ở hàng 15–18: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–43:** giáp **Rạn San Hô** (`map_coast_reef`). Ô nước (cột) 0–6, 10–43. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép bắc, cột 44–63:** giáp **Thành Chìm** (`map_coast_sunken`). Ô nước (cột) 44–46, 49–63. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép đông, hàng 0–35:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Ô nước (hàng) 0–4. Ô đường (hàng) 8–12. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–63:** giáp **Hốc Hóa Thạch** (`map_turtle_fossil`). Ô nước (cột) 5, 17–20, 43–46. Ô đường (cột) 12–16. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–35:** giáp **Vịnh Đắm Tàu** (`map_coast_cove`). Ô nước (hàng) 0–3, 33. Ô đường (hàng) 15–19. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -47,7 +50,7 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_turtle_fossil` (trail) | 12, 35 (4×1) | đường đất chạm mép |
 | chỗ đặt cầu | 40–44, 8–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | chỗ đặt cầu | 16–20, 15–19 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố WATER | 30, 28 (4×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố WATER | 30, 28 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (rock) | 52, 21 (7×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Mảng mai nứt | 31, 6 (4×5) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |
 | cổng dịch chuyển | 5, 21 | nền phẳng |

@@ -29,11 +29,13 @@ Thành Chìm, khu bí mật của Biển, vào từ Rạn San Hô: lưới sân 
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối tường thành chìm phủ hà kín, trừ lối ra ghi ở dưới.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối tường thành chìm phủ hà kín, trừ lối ra ghi ở dưới.
-- **mép nam, cột 0–19:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép nam, cột 20–71:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép tây, hàng 0–39:** giáp **Rạn San Hô** (`map_coast_reef`). Lối nối ở hàng 13–16: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 0–19:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Ô nước (cột) 0–2, 5–19. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép nam, cột 20–71:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Ô nước (cột) 20. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép tây, hàng 0–39:** giáp **Rạn San Hô** (`map_coast_reef`). Ô nước (hàng) 19–39. Ô đường (hàng) 13–18. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 

@@ -165,3 +165,44 @@ lối ra 2 ô (map cũ) / 3 ô (map mới), hầm hẹp 1–2 ô, nước ở m�
   `A-map/so-do/` cũ (sông, cao nguyên, hồ dung nham ở đúng chỗ); 4. atlas: nước liền qua mép chung, Thác Rêu ↔ Rừng Sâu khớp.
 - Sau U6: Chỉ đạo sinh lại `A-map/so-do/`, `A-map/so-do-kiem/`, `A-map/atlas.png`, `A-map/<map>.md` cho 39 map (16 cũ + 23 mới) và
   báo Codex làm lại các ảnh BỊ CHẶN.
+
+## H. U7 — cổ đường trên sơ đồ (thêm 2026-12-13, Chỉ đạo viết)
+Lý do: Codex vẽ lại 14 map cũ theo sơ đồ U6 (`TIEN-DO.md`, lượt 08/12): ĐẠT 3 (Bìa Rừng, Đầm Sương, Cổng Tàn Tích), BỊ CHẶN 14;
+9 map chặn vì cổ đường trên sơ đồ hẹp hơn chuẩn vẽ (CHUAN-CHUNG §3.6: đường chính ≥ 4,5 ô, phụ ≥ 4 ô, tranh lệch sơ đồ ≤ 1 ô).
+U6 cho phép tới 10 % ô "mảnh" (thin4) và nhiều hành lang 4 ô; Codex đo mọi cổ, không biết đâu là chính, đâu là phụ.
+Khóa (không sửa, như Rừng Sâu): `map_forest_deep` + 3 map tranh đã ĐẠT `map_forest_edge`, `map_forest_marsh`, `map_ruins_gate`.
+Map kề sửa theo map khóa. Áp cho mọi map còn lại (13 map cũ gồm 3 map dưới đất, 23 map mới). `content/` không đổi.
+Định nghĩa: Core5 / Core4 = hợp mọi hộp 5×5 / 4×4 toàn ô đi được (`. , = ^ s c`).
+- H1 Không ô mảnh: mọi ô đi được nằm trong Core4 (thin4 = 0). Dải mảnh cụt không dẫn đi đâu → khối chặn `#`; dải mảnh nối hai
+  nơi → nở tới ≥ 5 (hoặc ≥ 4 nếu là túi phụ theo H2).
+- H2 Đường chính ≥ 5: ô đi được ngoài Core5 chỉ được nằm trong **túi phụ**: một thành phần liền (4 hướng) của các ô ngoài Core5
+  mà (a) chạm Core5 ở đúng một đoạn biên liền (ngõ cụt, không phải lối tắt/vòng nối hai chỗ), và (b) sâu ≤ 8 ô tính từ Core5,
+  hoặc chứa rương / lối vào khu ẩn / lối ra bí mật (khi đó không giới hạn sâu). Số ô vi phạm (thin5_main) = 0 mọi map.
+  C5 (spawn → mọi lối ra, portal, nhóm boss / subboss / elite qua Core5) giữ nguyên.
+- H3 Cầu: dải `=` trên đường chính (thuộc Core5) rộng ≥ 5 theo chiều ngang đường; ở túi phụ ≥ 4; dài ≤ 6 (luật U6). Hai đầu cầu
+  là đất đi được ≥ 5×5 (chính) / 4×4 (phụ).
+- H4 Mép chung: mọi cặp map mặt đất kề nhau: tập ô đi được ở hai hàng/cột mép chung **trùng từng ô** (như nước ở C14). Miệng lối
+  ra mép: ≥ 5 ô liền, mọi ô miệng là đất (không `= ~ w`), hộp 5×5 sát miệng phía trong toàn đất đi được (không nằm trong biển).
+  Lối trong lòng map (hầm, cầu thang): nền trước miệng ≥ 5×5 đất đi được.
+- H5 Giữ luật U6: mỗi khối nước ≥ 60 % ô nước gốc; cầu mới ≤ 6 ô; mỗi sông còn quãng ≥ 6 ô không cầu; nước khớp qua mép (C14);
+  không dời đối tượng > 2 ô (C8); vật mốc, cover, `F` (vách), `^` cao nguyên giữ dáng; C1–C14 vẫn ✅; C9 Jaccard map mới < 0,5.
+- H6 Sửa riêng (đo trong tọa độ map): Thác Rêu nước mép nam đúng ô của mép bắc Rừng Sâu (cột 38–40; không ô nước nào ở cột ≥ 41
+  hay ≤ 37 sát mép, kể cả hàng trong mép 2 hàng); Thung Nấm lối nam nằm trọn trong miệng lối của Bìa Rừng (H4, Bìa Rừng khóa);
+  Rạn San Hô lối tây và nam: miệng đất ≥ 5 ô, không nằm trong biển (H4); Điện Phong Ấn miệng tây ≥ 5 ô và trùng từng ô với mép
+  đông Hành Lang Rune (H4). Các cổ Codex đã đo hẹp (phải hết sau U7): Lõi Rừng nhánh tây nam hàng 18; Chân Núi cổ bắc vũng dung
+  nham cột 23 + chỗ nối lưỡi dung nham (38–41, 8–11); Đèo Gió nhánh đông bắc cột 58; Đỉnh Dung Nham đường vòng cột 25 + lối nam;
+  Vịnh Đắm Tàu nền trước miệng hầm hàng 29; Hành Lang Rune hành lang chính cột 16, nhánh tây nam hàng 26; Điện Phong Ấn vòng
+  đông hàng 15; Đường Hầm Cổ nhánh tây nam hàng 21–22; Hầm Mộ Rune nhánh tây nam hàng 27, nhánh giữa hàng 28; Thác Rêu nhánh tây
+  nam hàng 29; Thung Nấm đầu cầu cột 27.
+- H7 Ảnh kiểm: `so-do-kiem` (không phải `so-do` sạch) tô túi phụ bằng lớp sọc mảnh + nhãn "phụ" để người vẽ biết đâu là đường
+  phụ 4 ô; `so-do` giữ sạch như cũ.
+- H8 Kiểm (thêm vào `newmaps_metrics.py` hoặc file tách, mọi map trừ 4 map khóa): C15 thin4 = 0 (H1); C16 thin5_main = 0 (H2);
+  C17 cầu chính ≥ 5 / phụ ≥ 4 (H3); C18 mép chung ô đi được trùng + miệng đất 5×5 (H4); C19 Thác Rêu cột 38–40 (H6). In số theo
+  map. atlasCheck vẫn "no new problems"; chuỗi lệnh chạy 2 lần md5 y hệt; 4 map khóa md5 terrain không đổi so với HEAD.
+- PHẢI THẤY (reviewer, `so-do-kiem` + `atlas.png` + `sheet.png`): 1. không còn khe/eo 1–3 ô nào trên đường đi ở 36 map; 2. dáng chính
+  map cũ còn nhận ra so với sơ đồ U6 (sông, hồ dung nham, cao nguyên, hầm ở đúng chỗ); 3. túi phụ có sọc trên so-do-kiem, ít và là
+  ngõ cụt; 4. atlas: đường và nước liền qua mép chung, Thác Rêu ↔ Rừng Sâu, Thung Nấm ↔ Bìa Rừng, Điện Phong Ấn ↔ Hành Lang Rune
+  khớp; Rạn San Hô lối tây/nam là bãi đất.
+- Ngưỡng: mọi kiểm H8 ✅ + reviewer ≥ 7,5 (như U6), không PHẢI SỬA.
+- Sau U7: Chỉ đạo sinh lại `A-map/` (so-do, so-do-kiem, atlas, md: thêm dòng ô nước/ô đường ở mép chung và ghi chú "đường chính
+  ≥ 5 ô, sọc = phụ 4 ô"), ghi mục "Cập nhật 2026-12-13" vào PROMPT.md (map có sơ đồ đổi, mỗi map BỊ CHẶN được 3 lần thử mới).

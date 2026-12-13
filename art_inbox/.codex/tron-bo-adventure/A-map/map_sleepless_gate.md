@@ -29,10 +29,12 @@ Cửa Thung Mộng, map đầu của Thung Lũng Không Ngủ, vào từ Điện
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 0–35:** giáp **Làng Mộng** (`map_sleepless_village`). Lối nối ở hàng 6–9: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–63:** giáp **Bãi Khung Dệt** (`map_sleepless_loom`). Lối nối ở cột 28–31: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 4–30:** giáp **Điện Phong Ấn** (`map_ruins_sanctum`). Lối nối ở hàng 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–35:** giáp **Làng Mộng** (`map_sleepless_village`). Ô nước (hàng) không. Ô đường (hàng) 6–10. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–63:** giáp **Bãi Khung Dệt** (`map_sleepless_loom`). Ô nước (cột) 37–42. Ô đường (cột) 28–32. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 4–30:** giáp **Điện Phong Ấn** (`map_ruins_sanctum`). Ô nước (hàng) không. Ô đường (hàng) 16–20. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -43,9 +45,9 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_ruins_sanctum` (trail) | 0, 16 (1×4) | đường đất chạm mép |
 | lối ra → `map_sleepless_loom` (trail, khóa sau trùm) | 28, 35 (4×1) | đường đất chạm mép |
 | lối ra → `map_sleepless_village` (trail) | 63, 6 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 31–42, 4–8 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 24–35, 15–19 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố DARK | 51, 28 (4×2) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 34–39, 4–8 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 27–32, 15–19 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố DARK | 51, 28 (5×2) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 10, 21 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (canopy) | 42, 26 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Gốc cây mộng rỗng | 44, 20 (5×5) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |

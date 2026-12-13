@@ -31,8 +31,10 @@ Khu **Đỉnh Giông Trôi** · 48 × 27 ô · tha hóa 55% · nằm trên đạ
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–47:** giáp **Tổ Mây** (`map_storm_nest`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép đông, hàng 0–26:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Lối nối ở hàng 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–47:** giáp **Tổ Mây** (`map_storm_nest`). Ô nước (cột) 25–47. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép đông, hàng 0–26:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Ô nước (hàng) 0–15, 21–26. Ô đường (hàng) 16–20. Nối đường sang đúng dải ô trên.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối vách mảnh núi, mép gãy lởm chởm kín, trừ lối ra ghi ở dưới.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối vách mảnh núi, mép gãy lởm chởm kín, trừ lối ra ghi ở dưới.
 

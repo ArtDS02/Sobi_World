@@ -30,10 +30,12 @@ Bến Gió Lên, map đầu của Đỉnh Giông Trôi, vào từ Đèo Gió: đ
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–15:** giáp **Rừng Sâu** (`map_forest_deep`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép đông, hàng 0–35:** giáp **Đèo Gió** (`map_mountain_pass`). Lối nối ở hàng 18–21: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–63:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Lối nối ở cột 32–35: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–35:** giáp **Tổ Mây** (`map_storm_nest`). Lối nối ở hàng 6–9: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–15:** giáp **Rừng Sâu** (`map_forest_deep`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép đông, hàng 0–35:** giáp **Đèo Gió** (`map_mountain_pass`). Ô nước (hàng) không. Ô đường (hàng) 18–22. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–63:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Ô nước (cột) 0–31, 37–62. Ô đường (cột) 32–36. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–35:** giáp **Tổ Mây** (`map_storm_nest`). Ô nước (hàng) 1–5, 11–12, 14–35. Ô đường (hàng) 6–10. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 

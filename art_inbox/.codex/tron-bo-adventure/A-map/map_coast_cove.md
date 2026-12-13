@@ -26,9 +26,11 @@ Vịnh Đắm Tàu, hang ổ trùm Bạch Tuộc Vực Thẳm: vịnh đá ôm m
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–35:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Lối nối ở cột 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép bắc, cột 36–63:** giáp **Rạn San Hô** (`map_coast_reef`). Lối nối ở cột 53–56: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 0–35:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Lối nối ở hàng 15–18: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–35:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Ô nước (cột) 0–15, 21–35. Ô đường (cột) 16–20. Nối đường sang đúng dải ô trên.
+- **mép bắc, cột 36–63:** giáp **Rạn San Hô** (`map_coast_reef`). Ô nước (cột) 36–52, 58–63. Ô đường (cột) 53–57. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 0–35:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Ô nước (hàng) 0–3, 33. Ô đường (hàng) 15–19. Nối đường sang đúng dải ô trên.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
 

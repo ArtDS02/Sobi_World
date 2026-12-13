@@ -27,11 +27,15 @@ Khu **Rừng Thì Thầm** · 80 × 45 ô · tha hóa 35% · nằm trên đại 
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+**Giữ tranh ĐẠT và địa hình khóa U6.** Quy ước bề rộng và sọc U7 chỉ áp dụng phía map chưa khóa.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối cỏ dày, thảm cây thấp sát đất kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 0–39:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Lối nối ở hàng 15–18: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–39:** giáp **Lõi Rừng** (`map_forest_heart`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép nam, cột 40–79:** giáp **Chân Núi** (`map_mountain_foot`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép tây, hàng 5–44:** giáp **Thác Rêu** (`map_forest_falls`). Lối nối ở hàng 29–32: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–39:** giáp **Bãi Vỏ Sò** (`map_coast_beach`). Ô nước (hàng) 36–39. Ô đường (hàng) 15–19. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–39:** giáp **Lõi Rừng** (`map_forest_heart`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép nam, cột 40–79:** giáp **Chân Núi** (`map_mountain_foot`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép tây, hàng 5–44:** giáp **Thác Rêu** (`map_forest_falls`). Ô nước (hàng) không. Ô đường (hàng) 29–33. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 

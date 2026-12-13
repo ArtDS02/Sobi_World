@@ -30,9 +30,13 @@ Map đầu của Rừng, sáng nhất khu (tha hóa 10%). Bìa rừng giáp thun
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Thung Nấm** (`map_forest_hollow`). Lối nối ở cột 37–40: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 0–35:** giáp **Rừng Sâu** (`map_forest_deep`). Lối nối ở hàng 20–22: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 40–63:** giáp **Tổ Mây** (`map_storm_nest`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+**Giữ tranh ĐẠT và địa hình khóa U6.** Quy ước bề rộng và sọc U7 chỉ áp dụng phía map chưa khóa.
+
+- **mép bắc, cột 0–63:** giáp **Thung Nấm** (`map_forest_hollow`). Ô nước (cột) 19–23. Ô đường (cột) 37–41. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 0–35:** giáp **Rừng Sâu** (`map_forest_deep`). Ô nước (hàng) không. Ô đường (hàng) 19–23. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 40–63:** giáp **Tổ Mây** (`map_storm_nest`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối cỏ dày, thảm cây thấp sát đất kín, trừ lối ra ghi ở dưới.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.

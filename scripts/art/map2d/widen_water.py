@@ -15,19 +15,23 @@ WALK = set(".,=^sc")
 KEEP_SHARE, MAX_BRIDGE, CLEAR = 0.6, 6, 6
 RIVER_W = 6  # a body wider than this on average along its long axis is a sea or a lake
 # old map -> edits: ("block", x, y, w, h) blocked ground; ("water", points, width) stream ('~' over ground, '=' over walkable);
-# ("dry", x, y, w, h) water becomes blocked ground; ("keep", x, y, w, h) its water never changes and its plank walks go (a channel stays open)
+# ("dry", x, y, w, h) water becomes blocked ground; ("floor", x, y, w, h) plain ground; ("keep", x, y, w, h) its water never changes and its plank walks go (a channel stays open)
 EDITS = {
     # the stream leaves the pond under the road and reaches the south edge on the Deep Forest's river (its columns 39-40);
     # the old south-east tail that ran into the Deep Forest's dry edge becomes a small pool
-    "map_forest_falls": [("water", [(40, 25), (40, 38)], 2), ("dry", 50, 33, 11, 7)],
+    # U7 (§H6): its last rows carry the stream 3 wide on columns 38-40, where the Deep Forest painting's stream meets the edge
+    "map_forest_falls": [("water", [(40, 25), (40, 38)], 2), ("dry", 50, 33, 11, 7), ("water", [(39, 37), (39, 38)], 3)],
     # 4 x 4 pillars split the crypt's great hall into aisles (rooms + corridors), off the main roads
     # the lava tongue from the north edge flows on under the road (a 4-row bridge) into the lava field below
     "map_mountain_foot": [("water", [(39, 7), (39, 10)], 1)],
     # the lava flows open next to its two crossings, as in the old mine
-    "map_mountain_mine": [("keep", 40, 8, 4, 3), ("keep", 40, 16, 2, 2), ("keep", 39, 23, 3, 7)],
+    # (U7: the north crossing takes the row under it so it is 5 rows wide; the small pool above it keeps its 60 %)
+    "map_mountain_mine": [("keep", 40, 9, 4, 2), ("keep", 40, 16, 2, 2), ("keep", 39, 23, 3, 7)],
     # two channels cut the reef: the lagoon (west island + north reef | south reef) and the east channel (| boss island);
     # roads cross them only at their ends, where the old boardwalks were
     "map_coast_reef": [("keep", 18, 17, 14, 7), ("keep", 34, 26, 13, 5), ("keep", 49, 15, 9, 7)],
+    # U7: the chest vault behind the metal gate becomes a 4 x 4 room (the corridor that ran round it above is closed)
+    "map_ruins_sanctum": [("block", 1, 1, 3, 4), ("block", 8, 1, 1, 4), ("floor", 4, 1, 4, 3)],
     "map_ruins_crypt": [("block", 7, 5, 4, 4), ("block", 16, 5, 4, 4), ("block", 7, 13, 4, 4), ("block", 16, 13, 4, 4)],
 }
 
@@ -45,8 +49,8 @@ def edit(mid, terrain):
             _, x0, y0, w, h = op
             for y in range(y0, y0 + h):
                 for x in range(x0, x0 + w):
-                    if op[0] == "block":
-                        g[y][x] = "#"
+                    if op[0] in ("block", "floor"):
+                        g[y][x] = "#" if op[0] == "block" else "."
                         fixed.add((x, y))
                     elif op[0] == "keep" and g[y][x] in WATER | {"="}:
                         g[y][x] = "~" if g[y][x] == "=" else g[y][x]

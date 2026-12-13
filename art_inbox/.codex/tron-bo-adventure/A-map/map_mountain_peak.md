@@ -30,10 +30,12 @@ Khu **Núi Đá Vọng** · 48 × 27 ô · tha hóa 50% · nằm trên đại b�
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá núi, sườn đá lởm chởm không đi được kín, trừ lối ra ghi ở dưới.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá núi, sườn đá lởm chởm không đi được kín, trừ lối ra ghi ở dưới.
-- **mép nam, cột 0–47:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Lối nối ở cột 40–43: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–26:** giáp **Đèo Gió** (`map_mountain_pass`). Lối nối ở hàng 17–20: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép nam, cột 0–47:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Ô nước (cột) không. Ô đường (cột) 40–44. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–26:** giáp **Đèo Gió** (`map_mountain_pass`). Ô nước (hàng) không. Ô đường (hàng) 12–21. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -44,12 +46,8 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_mountain_mine` (trail) | 0, 13 (1×2) | đường đất chạm mép |
 | lối ra → `map_mountain_pass` (trail) | 0, 17 (1×4) | đường đất chạm mép |
 | lối ra → `map_ruins_gate` (trail, khóa sau trùm) | 40, 26 (4×1) | đường đất chạm mép |
-| chỗ đặt cầu | 20–20, 12–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 24–24, 12–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 30–30, 13–15 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 13–14, 14–15 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 18–25, 14–20 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố EARTH | 21, 16 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 20–24, 17–17 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố EARTH | 20, 16 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (rock) | 6, 0 (7×5) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Sọ rồng cổ | 27, 8 (3×2) | nền phẳng, chừa chỗ |
 | sân boss | quanh 41, 11 (bán kính 5 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

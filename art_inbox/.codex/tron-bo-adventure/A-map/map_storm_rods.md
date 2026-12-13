@@ -31,7 +31,9 @@ Cột Thu Lôi, khu thử thách: quảng trường tròn cao giữa biển mây
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Lối nối ở cột 48–51: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–63:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Ô nước (cột) 0–47, 53–63. Ô đường (cột) 48–52. Nối đường sang đúng dải ô trên.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối vách mảnh núi, mép gãy lởm chởm kín, trừ lối ra ghi ở dưới.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối vách mảnh núi, mép gãy lởm chởm kín, trừ lối ra ghi ở dưới.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối vách mảnh núi, mép gãy lởm chởm kín, trừ lối ra ghi ở dưới.

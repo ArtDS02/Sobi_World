@@ -31,7 +31,9 @@ Xưởng Tượng, khu thử thách của Tàn Tích, xuống bậc từ Hành L
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Hành Lang Rune** (`map_ruins_hall`). Lối nối ở cột 31–34: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–63:** giáp **Hành Lang Rune** (`map_ruins_hall`). Ô nước (cột) không. Ô đường (cột) 31–36, 55–59. Nối đường sang đúng dải ô trên.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá thô chưa đẽo, tường xưởng đổ kín, trừ lối ra ghi ở dưới.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá thô chưa đẽo, tường xưởng đổ kín, trừ lối ra ghi ở dưới.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối đá thô chưa đẽo, tường xưởng đổ kín, trừ lối ra ghi ở dưới.

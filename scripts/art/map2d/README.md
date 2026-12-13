@@ -4,6 +4,8 @@
 
 ## Lệnh
 
+Sơ đồ U7 dùng chuỗi đầy đủ trong [README đại bản đồ](../../../docs/maps/atlas/README.md#u7--kiểm-cổ-đường-trước-khi-vẽ). Ảnh kiểm có sọc cho túi phụ, ảnh sạch dùng làm tham chiếu.
+
 | Lệnh | Việc | Mã thoát |
 |---|---|---|
 | `py scripts/art/map2d/export.py --scene <cảnh.json> --out <thư mục>` | xuất gói (tông → lật → tô khối → chỉnh chung, mọi trạng thái của vật), rồi kiểm đường đi; góc thử mất khoảng 70 s | 0 xong · 1 đã xuất nhưng đường đi sai · 2 lỗi hồ sơ / thiếu nguồn (không ghi gì) |

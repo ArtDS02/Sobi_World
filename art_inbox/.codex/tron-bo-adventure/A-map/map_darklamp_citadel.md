@@ -30,10 +30,12 @@ Cổng Thành Lớn, hang ổ trùm khu: tường thành chắn suốt chiều c
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
-- **mép tây, hàng 0–26:** giáp **Quảng Trường Đài Cạn** (`map_darklamp_fountain`). Lối nối ở hàng 8–11: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–26:** giáp **Quảng Trường Đài Cạn** (`map_darklamp_fountain`). Ô nước (hàng) không. Ô đường (hàng) 8–12. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -42,7 +44,7 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_darklamp_fountain` (trail) | 0, 8 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 24–25, 8–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 24–27, 8–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | khu ẩn (rock) | 15, 19 (5×3) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Tháp cổng thành lớn | 32, 4 (4×4) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |
 | sân boss | quanh 38, 13 (bán kính 5 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

@@ -2,7 +2,7 @@
 
 Khu **Núi Đá Vọng** · 72 × 40 ô · tha hóa 45% · **map ngầm** (không nằm trên đại bản đồ mặt đất)
 
-Đường Hầm Cổ, MAP NGẦM, khu bí mật của Núi: hầm đá cổ có lò rèn bỏ hoang, lối hẹp nối các phòng. Bánh răng đố (đặt sau). Vật mốc: cửa đá phong ấn.
+Đường Hầm Cổ, MAP NGẦM, khu bí mật của Núi: hầm đá cổ có lò rèn bỏ hoang, hành lang rộng nối các phòng. Bánh răng đố (đặt sau). Vật mốc: cửa đá phong ấn.
 
 **Không khí khu:** núi đá xám tím, đá phiến, sỏi, bụi tro mỏng, ánh ấm hắt từ dung nham; khô, gió, không có cỏ xanh tươi.
 
@@ -25,7 +25,13 @@ Khu **Núi Đá Vọng** · 72 × 40 ô · tha hóa 45% · **map ngầm** (khôn
 
 ## Mép map và map hàng xóm
 
-Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+Map ngầm không có mép chung trên đại bản đồ. Giữ các miệng hầm và địa hình sát mép theo sơ đồ.
+- **mép bắc** Ô nước (cột) không. Ô đường (cột) 35–39.
+- **mép đông** Ô nước (hàng) không. Ô đường (hàng) 23–27.
+- **mép nam** Ô nước (cột) không. Ô đường (cột) không.
+- **mép tây** Ô nước (hàng) không. Ô đường (hàng) 19–23.
 
 ## Chỗ phải để phẳng, thoáng (vật đặt sau, không vẽ vào nền)
 
@@ -34,8 +40,8 @@ Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần 
 | lối ra → `map_forest_deep` (tunnel) | 0, 20 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
 | lối ra → `map_mountain_mine` (tunnel) | 36, 0 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
 | lối ra → `map_ruins_hall` (tunnel) | 71, 24 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
-| cổng nguyên tố EARTH | 55, 26 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
-| cổng nguyên tố METAL | 56, 14 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố EARTH | 54, 26 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố METAL | 56, 12 (1×5) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (rock) | 10, 20 (14×11) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Cửa đá phong ấn | 51, 21 (3×3) | nền phẳng, chừa chỗ |
 | sân subboss | quanh 60, 12 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

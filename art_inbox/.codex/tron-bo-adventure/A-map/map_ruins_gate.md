@@ -25,9 +25,13 @@ Cổng Tàn Tích, map đầu của Tàn Tích: sân đền lát đá rộng, l�
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–15:** giáp **Đèo Gió** (`map_mountain_pass`). Lối nối ở cột 9–12: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép bắc, cột 16–63:** giáp **Đỉnh Dung Nham** (`map_mountain_peak`). Lối nối ở cột 56–59: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 0–35:** giáp **Hành Lang Rune** (`map_ruins_hall`). Lối nối ở hàng 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+**Giữ tranh ĐẠT và địa hình khóa U6.** Quy ước bề rộng và sọc U7 chỉ áp dụng phía map chưa khóa.
+
+- **mép bắc, cột 0–15:** giáp **Đèo Gió** (`map_mountain_pass`). Ô nước (cột) không. Ô đường (cột) 9–13. Nối đường sang đúng dải ô trên.
+- **mép bắc, cột 16–63:** giáp **Đỉnh Dung Nham** (`map_mountain_peak`). Ô nước (cột) không. Ô đường (cột) 56–60. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 0–35:** giáp **Hành Lang Rune** (`map_ruins_hall`). Ô nước (hàng) không. Ô đường (hàng) 12–21. Nối đường sang đúng dải ô trên.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối đống đá đổ, nền đá vỡ chất cao, chân tường đổ thấp kín, trừ lối ra ghi ở dưới.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối đống đá đổ, nền đá vỡ chất cao, chân tường đổ thấp kín, trừ lối ra ghi ở dưới.
 

@@ -29,10 +29,12 @@ Phố Đồng Hồ Tắt, map đầu của Thành Đèn Tắt, vào từ Ngọn 
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Quảng Trường Đài Cạn** (`map_darklamp_fountain`). Lối nối ở cột 38–41: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 0–35:** giáp **Thư Viện Chìm** (`map_darklamp_library`). Lối nối ở hàng 22–25: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–59:** giáp **Tháp Hải Đăng** (`map_darklamp_lighthouse`). Lối nối ở cột 10–13: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 4–30:** giáp **Ngọn Cây Mai** (`map_turtle_crown`). Lối nối ở hàng 10–13: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–63:** giáp **Quảng Trường Đài Cạn** (`map_darklamp_fountain`). Ô nước (cột) không. Ô đường (cột) 38–42. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 0–35:** giáp **Thư Viện Chìm** (`map_darklamp_library`). Ô nước (hàng) 18–20. Ô đường (hàng) 22–26. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–59:** giáp **Tháp Hải Đăng** (`map_darklamp_lighthouse`). Ô nước (cột) 26–58. Ô đường (cột) 10–14. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 4–30:** giáp **Ngọn Cây Mai** (`map_turtle_crown`). Ô nước (hàng) 4–9, 18–20, 22–30. Ô đường (hàng) 10–14. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -44,10 +46,10 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_darklamp_library` (trail) | 63, 22 (1×4) | đường đất chạm mép |
 | lối ra → `map_darklamp_lighthouse` (trail) | 10, 35 (4×1) | đường đất chạm mép |
 | lối ra → `map_turtle_crown` (trail) | 0, 10 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 10–14, 15–23 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 28–32, 15–23 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 38–42, 15–23 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố LIGHT | 52, 6 (3×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 10–14, 19–21 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 28–32, 19–21 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 38–42, 19–21 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố LIGHT | 51, 6 (4×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (roof) | 16, 22 (6×3) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (roof) | 46, 22 (6×3) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Tháp đồng hồ tắt | 30, 9 (3×5) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |

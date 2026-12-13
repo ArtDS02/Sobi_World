@@ -31,9 +31,11 @@ Hốc Hóa Thạch, khu bí mật: dốc bậc từ bắc xuống lòng một mi
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Lối nối ở cột 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép bắc, cột 64–71:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép đông, hàng 0–39:** giáp **Vực Sạt Lở** (`map_turtle_slide`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–63:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Ô nước (cột) 5, 17–20, 43–46. Ô đường (cột) 12–16. Nối đường sang đúng dải ô trên.
+- **mép bắc, cột 64–71:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép đông, hàng 0–39:** giáp **Vực Sạt Lở** (`map_turtle_slide`). Ô nước (hàng) không. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy kín, trừ lối ra ghi ở dưới.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy kín, trừ lối ra ghi ở dưới.
 
@@ -44,7 +46,7 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_turtle_shore` (trail) | 12, 0 (4×1) | đường đất chạm mép |
-| cổng nguyên tố EARTH | 47, 25 (3×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố EARTH | 46, 25 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (rock) | 20, 26 (6×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Bộ xương đá vảy | 30, 18 (12×4) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |
 | sân subboss | quanh 40, 32 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

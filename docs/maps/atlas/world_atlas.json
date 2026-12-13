@@ -377,7 +377,7 @@
    "b": "map_coast_reef",
    "side_a": "E",
    "side_b": "W",
-   "world_start": 14,
+   "world_start": 13,
    "w": 4
   },
   {
@@ -425,7 +425,7 @@
    "b": "map_forest_heart",
    "side_a": "S",
    "side_b": "N",
-   "world_start": 131,
+   "world_start": 130,
    "w": 4
   },
   {
@@ -682,16 +682,16 @@
    "changed_tiles": 14
   },
   "map_forest_falls": {
-   "changed_tiles": 56
+   "changed_tiles": 54
   },
   "map_forest_marsh": {
    "changed_tiles": 14
   },
   "map_coast_beach": {
-   "changed_tiles": 39
+   "changed_tiles": 37
   },
   "map_coast_reef": {
-   "changed_tiles": 30
+   "changed_tiles": 32
   },
   "map_coast_cove": {
    "changed_tiles": 74
@@ -700,7 +700,7 @@
    "changed_tiles": 19
   },
   "map_forest_heart": {
-   "changed_tiles": 63
+   "changed_tiles": 61
   },
   "map_mountain_foot": {
    "changed_tiles": 38

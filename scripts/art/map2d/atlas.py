@@ -26,7 +26,8 @@ POS = {
 }
 # Hand-picked link starts (world tiles) where the automatic choice breaks a rule: the peak's way on must stay behind its
 # boss, the gate's north-west corner is a closed-off pocket, and the sanctum's portal sits just south of its west mouth.
-OVERRIDE = {("map_mountain_peak", "map_ruins_gate"): 288, ("map_mountain_pass", "map_ruins_gate"): 243,
+OVERRIDE = {("map_coast_beach", "map_coast_reef"): 13,
+            ("map_mountain_peak", "map_ruins_gate"): 288, ("map_mountain_pass", "map_ruins_gate"): 243,
             ("map_ruins_hall", "map_ruins_sanctum"): 137}  # 4-wide exit: its arrival stays off the sanctum portal
 FACING = {"E": "right", "W": "left", "N": "up", "S": "down"}
 EXIT_W = 4
@@ -133,6 +134,8 @@ def main():
         # candidates are old exit middles: the new (wider) exit keeps the same middle tile
         start = int(sum(cands) / len(cands) - w / 2 + 0.5) if cands else (lo + hi - w) // 2
         start = free_start(M, new_exits, ((a, sa, ea), (b, sb, eb)), lo, hi, w, OVERRIDE.get((a, b), start))
+        if (a, b) == ("map_forest_falls", "map_forest_heart"):
+            start = lo + 2  # eight shared tiles: leave room for the centred 5-wide funnel and both corners
         links.append({"a": a, "b": b, "side_a": sa, "side_b": sb, "world_start": start, "w": w})
         for mid, e, sd, other in ((a, ea, sa, b), (b, eb, sb, a)):
             x0, y0 = POS[mid]

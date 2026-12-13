@@ -26,7 +26,13 @@ Mỏ Quặng Bỏ Hoang, MAP NGẦM: lòng mỏ trong núi nhìn từ trên, kh�
 
 ## Mép map và map hàng xóm
 
-Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+Map ngầm không có mép chung trên đại bản đồ. Giữ các miệng hầm và địa hình sát mép theo sơ đồ.
+- **mép bắc** Ô nước (cột) 43–44. Ô đường (cột) không.
+- **mép đông** Ô nước (hàng) không. Ô đường (hàng) 19–23.
+- **mép nam** Ô nước (cột) 40–41. Ô đường (cột) 33–37.
+- **mép tây** Ô nước (hàng) không. Ô đường (hàng) 9–13.
 
 ## Chỗ phải để phẳng, thoáng (vật đặt sau, không vẽ vào nền)
 
@@ -35,10 +41,10 @@ Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần 
 | lối ra → `map_mountain_foot` (tunnel) | 0, 10 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
 | lối ra → `map_mountain_peak` (tunnel, khóa sau trùm) | 63, 20 (1×2) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
 | lối ra → `map_mountain_tunnels` (tunnel) | 34, 35 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
-| chỗ đặt cầu | 40–45, 2–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 38–43, 16–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố LIGHTNING | 56, 30 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
-| cổng nguyên tố WATER | 11, 22 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 40–44, 4–8 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 38–41, 18–22 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố LIGHTNING | 54, 30 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố WATER | 10, 22 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (rock) | 27, 2 (8×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Tháp nâng mỏ | 24, 20 (3×3) | nền phẳng, chừa chỗ |
 | cổng dịch chuyển | 5, 11 | nền phẳng |

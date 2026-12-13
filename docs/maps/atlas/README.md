@@ -7,7 +7,7 @@ Chủ dự án yêu cầu ngày 2026-12-05: ghép các map thành một tấm b�
 | File | Nội dung |
 |---|---|
 | `world_atlas.json` | vị trí từng map trên lưới chung (`maps`), các cặp nối và dải ô chung (`links`), tầng dưới đất (`underground`), báo cáo số ô đổi |
-| `maps_draft.json` | terrain, lối ra, điểm xuất hiện **đề xuất** của 14 map mặt đất đã nắn (+ lối ra thêm vào map cũ cho map mới) |
+| `maps_draft.json` | terrain, lối ra, điểm xuất hiện **đề xuất** và cổng nháp của map cũ đã nắn (+ lối ra thêm vào map cũ cho map mới) |
 | `maps_new.json` | các **map mới** (đủ trường `mapSchema`), sinh từ `plans/*.json` bằng `newmaps.py` |
 | `landmarks_new.json` | vật mốc (khối `#` có nhãn) của từng map mới |
 | `plans/<khu>.json` | **đầu vào viết tay**: hình, lối ra và đối tượng từng map mới (đổi ở đây, không sửa `maps_new.json`) |
@@ -35,8 +35,7 @@ py scripts/art/map2d/blockout.py --out <thư mục> --draft docs/maps/atlas/maps
 
 ## Map mới (đang dựng theo đơn vị, `docs/agent-loop/new-map-layouts/design.md`)
 
-Bố cục nháp của 23 map mới (4 khu mới + 3 map khu cũ). Đến nay có **Thung Lũng Không Ngủ** (`plans/zone_sleepless.json`, 5 map, đông của Điện Phong Ấn) và **Đảo Mai Rùa** (`plans/zone_turtle.json`, 5 map, đông của
-Vịnh Đắm Tàu). Không đổi `content/`; áp vào game là việc sau, từng map.
+Bố cục nháp của 23 map mới (4 khu mới + 3 map khu cũ). Không đổi `content/`. Chỉ áp vào game sau khi chủ dự án duyệt từng map.
 
 ```
 py scripts/art/map2d/atlas.py && py scripts/art/map2d/newmaps.py && py scripts/art/map2d/widen.py && npx tsx scripts/maps/atlasCheck.ts
@@ -68,6 +67,21 @@ py scripts/art/map2d/blockout.py --out <thư mục> --draft docs/maps/atlas/maps
   là đất phẳng, ô cầu `=` vẽ là nước, không nhãn, không khung. Ảnh duyệt (`so-do-kiem/`, `sheet.png`, `atlas.png`): cầu màu gỗ,
   vật mốc khối hồng có nhãn tên, dấu vàng ở lối nối; `atlas.png` có thêm map mới (viền màu riêng mỗi khu mới), `--sheet` ghép
   `sheet.png`. `plateau` nhận `regs` (hợp nhiều ellipse / rect, viền `F` gấp khúc).
+
+## U7 — kiểm cổ đường trước khi vẽ
+
+Chuỗi trên là chuỗi đầy đủ. Chạy hai lượt vào cùng thư mục và so MD5 cả JSON lẫn PNG. Chạy thêm
+`py art_inbox/agent-loop/new-map-layouts/paintable_probe.py .` và `npm run check`.
+
+- Có 41 id sẵn có. Rừng Sâu lấy từ content, ba địa hình khóa còn lại lấy từ `locked_terrain.json` (mốc U6).
+  Không chép đè tranh hoặc ảnh tham chiếu đã chốt. 37 map còn lại chạy U7 ngay trong `widen.py`.
+- `necks.py` nắn miệng lối, khép dải cụt và nở các nhánh nối. `newmaps_finish.py` đặt bãi đất hai đầu cầu, khớp
+  mép trước cửa hầm, nắn cổng theo cổ đường và kiểm lại nước sau toàn bộ thay đổi. `atlasCheck.ts` đọc cả cổng nháp.
+- `newmaps_necks.py` đo C15–C19, tính cả ô cổng, kiểm đường qua hộp 5×5 đến lối ra, cổng dịch chuyển và nhóm chính,
+  đo từng mặt cầu cùng hai bãi đất, so mọi đoạn mép và kiểm suối Thác Rêu liên tục. C14 và probe dùng tranh Rừng Sâu ở
+  đúng ba cột 38–40 thay cho viền chặn hàng 0. C19 vẫn bắt buộc nước chạm cả ba cột ở Thác Rêu.
+- `blockout.py` chỉ đánh sọc và ghi “phụ” trên ảnh kiểm. Chép ảnh sinh ra vào `A-map/` trừ bốn map khóa,
+  rồi chạy `py art_inbox/.codex/tron-bo-adventure/cong-cu/tao_map_md.py` để có số hàng/cột thực ở mỗi mép.
 
 ## Thêm map vào đại bản đồ
 

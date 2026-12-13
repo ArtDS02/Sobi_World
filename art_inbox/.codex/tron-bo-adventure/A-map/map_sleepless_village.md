@@ -29,11 +29,13 @@ Làng Mộng, khu bí mật: hồ gương phủ giữa-nam, các đảo chòi n�
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
-- **mép tây, hàng 0–35:** giáp **Cửa Thung Mộng** (`map_sleepless_gate`). Lối nối ở hàng 6–9: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 36–39:** giáp **Bãi Khung Dệt** (`map_sleepless_loom`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+- **mép tây, hàng 0–35:** giáp **Cửa Thung Mộng** (`map_sleepless_gate`). Ô nước (hàng) không. Ô đường (hàng) 6–10. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 36–39:** giáp **Bãi Khung Dệt** (`map_sleepless_loom`). Ô nước (hàng) không. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -42,11 +44,11 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_sleepless_gate` (trail) | 0, 6 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 34–38, 12–19 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 23–33, 22–26 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 39–49, 23–27 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 6–16, 25–29 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố DARK | 35, 27 (3×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 34–38, 16–19 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 26–31, 22–26 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 41–46, 23–27 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 11–15, 25–29 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố DARK | 34, 27 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 22, 3 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (canopy) | 44, 3 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (canopy) | 52, 8 (6×3) | vẽ đầy đủ nền bên trong dù sau này bị phủ |

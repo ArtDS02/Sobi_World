@@ -31,10 +31,12 @@ Ngọn Cây Mai, hang ổ trùm khu: sân tròn trên vòm mai, bốn bậc quan
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 0–26:** giáp **Phố Đồng Hồ Tắt** (`map_darklamp_clock`). Lối nối ở hàng 6–9: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–26:** giáp **Phố Đồng Hồ Tắt** (`map_darklamp_clock`). Ô nước (hàng) 0–5, 14–16, 18–26. Ô đường (hàng) 6–10. Nối đường sang đúng dải ô trên.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy kín, trừ lối ra ghi ở dưới.
-- **mép tây, hàng 0–26:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Lối nối ở hàng 14–17: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–26:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Ô nước (hàng) 0–8, 19–26. Ô đường (hàng) 14–18. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 

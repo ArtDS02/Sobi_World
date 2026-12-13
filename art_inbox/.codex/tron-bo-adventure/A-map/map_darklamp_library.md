@@ -29,10 +29,12 @@ Thư Viện Chìm, khu bí mật: nửa tây dãy kệ dài song song, nửa đ�
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
-- **mép tây, hàng 0–35:** giáp **Phố Đồng Hồ Tắt** (`map_darklamp_clock`). Lối nối ở hàng 22–25: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–35:** giáp **Phố Đồng Hồ Tắt** (`map_darklamp_clock`). Ô nước (hàng) 18–20. Ô đường (hàng) 22–26. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -41,7 +43,11 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_darklamp_clock` (trail) | 0, 22 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 33–68, 1–37 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 56–61, 7–11 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 50–54, 12–16 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 39–44, 22–26 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 56–61, 22–26 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 50–54, 27–30 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | cổng nguyên tố LIGHT | 57, 22 (2×5) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (roof) | 22, 22 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Cửa thư viện chạm khắc | 66, 3 (4×4) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |

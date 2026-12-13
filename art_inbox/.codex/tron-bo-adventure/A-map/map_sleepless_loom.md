@@ -29,10 +29,12 @@ Bãi Khung Dệt: trảng bầu dục lớn, hồ gương giữa, đường vòn
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Cửa Thung Mộng** (`map_sleepless_gate`). Lối nối ở cột 28–31: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 9–35:** giáp **Đồi Đồng Hồ Cát** (`map_sleepless_hill`). Lối nối ở hàng 24–27: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 0–3:** giáp **Làng Mộng** (`map_sleepless_village`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép nam, cột 0–63:** giáp **Rừng Bóng** (`map_sleepless_shade`). Lối nối ở cột 14–17: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–63:** giáp **Cửa Thung Mộng** (`map_sleepless_gate`). Ô nước (cột) 37–42. Ô đường (cột) 28–32. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 9–35:** giáp **Đồi Đồng Hồ Cát** (`map_sleepless_hill`). Ô nước (hàng) 32–35. Ô đường (hàng) 23–28. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 0–3:** giáp **Làng Mộng** (`map_sleepless_village`). Ô nước (hàng) không. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép nam, cột 0–63:** giáp **Rừng Bóng** (`map_sleepless_shade`). Ô nước (cột) 63. Ô đường (cột) 14–18. Nối đường sang đúng dải ô trên.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
@@ -44,7 +46,7 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_sleepless_gate` (trail) | 28, 0 (4×1) | đường đất chạm mép |
 | lối ra → `map_sleepless_hill` (trail, khóa sau trùm) | 63, 24 (1×4) | đường đất chạm mép |
 | lối ra → `map_sleepless_shade` (trail) | 14, 35 (4×1) | đường đất chạm mép |
-| chỗ đặt cầu | 30–34, 17–20 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 30–34, 19–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | cổng nguyên tố DARK | 44, 28 (4×2) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 6, 14 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (canopy) | 50, 15 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |

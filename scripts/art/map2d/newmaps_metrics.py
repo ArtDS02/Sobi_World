@@ -1,5 +1,6 @@
 # Prints and records the acceptance numbers of design.md §C for every new map (and the links around them) and the paintable-map
-# checks of §G (C5 on old maps, C12-C14 on every map but the locked Deep Forest); exit code 1 when a check fails. Reads the files
+# checks of §G (C5 on old maps, C12-C14 on every map but the locked Deep Forest) and the road-neck checks of §H (C15-C19 on every
+# map but the four locked ones, newmaps_necks.py); exit code 1 when a check fails. Reads the files
 # newmaps.py / widen.py wrote plus content/ and the plans; changes nothing.
 # Run: py scripts/art/map2d/newmaps_metrics.py --report <dir>/metrics.json [--no-ts]
 import argparse
@@ -10,13 +11,15 @@ import subprocess
 import sys
 
 import newmaps_checks as C
+import newmaps_necks as K
 import newmaps_paintable as P
 from atomic_io import write_json
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 ATLAS = os.path.join(ROOT, "docs", "maps", "atlas")
 OWN_FILES = ["scripts/art/map2d/newmaps*.py", "docs/maps/atlas/plans/*.json", "scripts/maps/atlasCheck.ts", "scripts/art/map2d/blockout.py", "scripts/art/map2d/blockout_compose.py", "scripts/art/map2d/atomic_io.py",
-             "scripts/art/map2d/widen.py", "scripts/art/map2d/widen_water.py", "scripts/art/map2d/seams.py", "scripts/art/map2d/atlas.py"]
+             "scripts/art/map2d/widen.py", "scripts/art/map2d/widen_water.py", "scripts/art/map2d/seams.py", "scripts/art/map2d/atlas.py",
+             "scripts/art/map2d/necks.py"]
 
 
 def read(*p):
@@ -153,6 +156,44 @@ def paintable(report, maps, new, world):
     return fails + ([] if ok14 else ["C14"])
 
 
+def gate_access(original, draft):
+    """Keep the open/closed accessibility of existing objects even when the draft widens a gate."""
+    bad = []
+    for opened in (False, True):
+        before, after = (C.reach(m, opened) for m in (original, draft))
+        for name, x, y, w, h in C.things(original):
+            if name.startswith("exit_"):
+                continue
+            def available(reached):
+                return (x, y) in reached if name.startswith("g_") else C.touches(reached, x, y, w, h)
+            if available(before) != available(after):
+                bad.append((name, x, y, opened))
+    return not bad, {"changed": bad}
+
+
+def necks(report, maps, world):
+    """§H (U7): C15-C17 per map and C18, C19 over the world grid, for every map but the four locked ones."""
+    fails, per, worst = [], {}, {"thin4": (0, ""), "thin5_main": (0, ""), "largest_pocket": (0, "")}
+    originals = {m["id"]: m for m in read(ROOT, "content", "adventure", "maps.json")["maps"]}
+    for mid in sorted(maps):
+        if mid in K.LOCKED:
+            continue
+        r = K.checks(maps[mid])
+        if mid in originals:
+            r["gate_access"] = gate_access(originals[mid], maps[mid])
+        per[mid] = {k: {"ok": ok, **num} for k, (ok, num) in r.items()}
+        fails += [f"{mid} {k}" for k, (ok, _) in r.items() if not ok]
+        worst["thin4"] = max(worst["thin4"], (r["C15"][1]["thin4"], mid))
+        worst["thin5_main"] = max(worst["thin5_main"], (r["C16"][1]["thin5_main"], mid))
+        worst["largest_pocket"] = max(worst["largest_pocket"], (r["C16"][1]["largest_pocket"], mid))
+    ok18, n18 = K.c18_edges(maps, world["maps"], K.LOCKED)
+    ok19, n19 = K.c19_falls(maps)
+    report["necks"] = {"maps": per, "worst": worst, "C18": {"ok": ok18, **n18}, "C19": {"ok": ok19, **n19}}
+    print("C15-C17", "ok" if not fails else fails, "worst", worst)
+    print("C18", "ok" if ok18 else n18["problems"], "C19", "ok" if ok19 else n19)
+    return fails + ([] if ok18 else ["C18"]) + ([] if ok19 else ["C19"])
+
+
 def run_ts():
     r = subprocess.run("npx tsx scripts/maps/atlasCheck.ts", cwd=ROOT, shell=True, capture_output=True, text=True, encoding="utf-8")
     lines = (r.stdout + r.stderr).strip().splitlines()
@@ -194,7 +235,7 @@ def main():
         report["maps"][mid] = {k: {"ok": ok, **num} for k, (ok, num) in r.items()}
         fails += [f"{mid} {k}" for k, (ok, _) in r.items() if not ok]
     paint_fails = paintable(report, maps, new, world)
-    fails += paint_fails
+    fails += paint_fails + necks(report, maps, world)
     ok9, n9 = C.c9_differ(set(new), maps)
     report["C9"] = {"ok": ok9, **n9}
     link_bad = links_check(world, maps)

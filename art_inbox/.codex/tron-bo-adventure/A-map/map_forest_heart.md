@@ -25,11 +25,13 @@ Lõi Rừng, hang ổ trùm Cổ Thụ Giận Dữ. Tán cây chết khép vòng
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–7:** giáp **Thác Rêu** (`map_forest_falls`). Lối nối ở cột 3–6: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép bắc, cột 8–47:** giáp **Đầm Sương** (`map_forest_marsh`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép đông, hàng 0–26:** giáp **Chân Núi** (`map_mountain_foot`). Lối nối ở hàng 20–23: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–7:** giáp **Thác Rêu** (`map_forest_falls`). Ô nước (cột) không. Ô đường (cột) 2–6. Nối đường sang đúng dải ô trên.
+- **mép bắc, cột 8–47:** giáp **Đầm Sương** (`map_forest_marsh`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép đông, hàng 0–26:** giáp **Chân Núi** (`map_mountain_foot`). Ô nước (hàng) không. Ô đường (hàng) 20–24. Nối đường sang đúng dải ô trên.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối cỏ dày, thảm cây thấp sát đất kín, trừ lối ra ghi ở dưới.
-- **mép tây, hàng 0–26:** giáp **Rừng Sâu** (`map_forest_deep`). Lối nối ở hàng 6–8: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép tây, hàng 0–26:** giáp **Rừng Sâu** (`map_forest_deep`). Ô nước (hàng) không. Ô đường (hàng) 5–9. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -38,9 +40,9 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_forest_deep` (trail) | 0, 6 (1×3) | đường đất chạm mép |
-| lối ra → `map_forest_falls` (trail) | 3, 0 (4×1) | đường đất chạm mép |
+| lối ra → `map_forest_falls` (trail) | 2, 0 (4×1) | đường đất chạm mép |
 | lối ra → `map_mountain_foot` (trail, khóa sau trùm) | 47, 20 (1×4) | đường đất chạm mép |
-| cổng nguyên tố DARK | 9, 18 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố DARK | 7, 18 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 28, 3 (9×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Cây khô khổng lồ | 21, 12 (4×4) | nền phẳng, chừa chỗ |
 | sân boss | quanh 41, 14 (bán kính 5 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

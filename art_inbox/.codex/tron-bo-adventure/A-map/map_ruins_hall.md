@@ -25,10 +25,12 @@ Hành Lang Rune: các sân và hành lang lộ thiên giữa khối đền đổ
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối đống đá đổ, nền đá vỡ chất cao, chân tường đổ thấp kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 4–30:** giáp **Điện Phong Ấn** (`map_ruins_sanctum`). Lối nối ở hàng 16–19: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–63:** giáp **Xưởng Tượng** (`map_ruins_workshop`). Lối nối ở cột 31–34: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–35:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Lối nối ở hàng 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 4–30:** giáp **Điện Phong Ấn** (`map_ruins_sanctum`). Ô nước (hàng) không. Ô đường (hàng) 16–20. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–63:** giáp **Xưởng Tượng** (`map_ruins_workshop`). Ô nước (cột) không. Ô đường (cột) 31–36, 55–59. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–35:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Ô nước (hàng) không. Ô đường (hàng) 12–21. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -41,8 +43,8 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_ruins_crypt` (trail) | 56, 35 (2×1) | đường đất chạm mép |
 | lối ra → `map_mountain_tunnels` (tunnel) | 26, 0 (2×1) | miệng hầm: nền đá có hõm tối trong vách, nền trước miệng phẳng |
 | lối ra → `map_ruins_workshop` (stairs) | 31, 35 (4×1) | đầu bậc xuống: nền phẳng quanh, bậc là ảnh riêng |
-| cổng nguyên tố LIGHTNING | 40, 13 (1×1) | dải đất phẳng đi được; cổng là ảnh riêng |
-| cổng nguyên tố DARK | 11, 25 (2×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố LIGHTNING | 38, 13 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố DARK | 10, 25 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (roof) | 20, 22 (12×13) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Bức tường cổ | 50, 8 (4×2) | nền phẳng, chừa chỗ |
 | cổng dịch chuyển | 3, 17 | nền phẳng |

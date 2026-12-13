@@ -2,7 +2,7 @@
 
 Khu **Rừng Thì Thầm** · 72 × 40 ô · tha hóa 20% · nằm trên đại bản đồ (`../A-map/atlas.png`)
 
-Thác Rêu, khu thử thách của Rừng: cao nguyên giữa map có thác đổ xuống ao, hang sau thác. Bậc đá hai bên thác. Vật mốc: gốc cây cổ. **Suối từ hồ chảy xuống mép nam và chạm mép ở cột 38–40, nối liền suối của tranh Rừng Sâu đã chốt** (trên sơ đồ suối dừng cách mép 1–2 ô vì viền khối chặn của dữ liệu; tranh vẽ suối chạm hẳn mép, khớp `tham-chieu/nen-rung-sau.png`).
+Thác Rêu, khu thử thách của Rừng: cao nguyên giữa map có thác đổ xuống ao, hang sau thác. Bậc đá hai bên thác. Vật mốc: gốc cây cổ. **Suối từ hồ chảy xuống mép nam và chạm mép ở cột 38–40, nối liền suối của tranh Rừng Sâu đã chốt** (giữ nước trong đúng ba cột ở hai hàng cuối, không lấn cột 41, khớp `tham-chieu/nen-rung-sau.png`).
 
 **Không khí khu:** rừng đang bị Umbraflux đe dọa: đất mùn, lá mục, rêu, cỏ dày; không phải đồng cỏ nắng vui, không phải đêm.
 
@@ -31,11 +31,13 @@ Thác Rêu, khu thử thách của Rừng: cao nguyên giữa map có thác đ�
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối cỏ dày, thảm cây thấp sát đất kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 0–39:** giáp **Đầm Sương** (`map_forest_marsh`). Lối nối ở hàng 24–27: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–63:** giáp **Rừng Sâu** (`map_forest_deep`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép nam, cột 64–71:** giáp **Lõi Rừng** (`map_forest_heart`). Lối nối ở cột 67–70: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 4–39:** giáp **Thung Nấm** (`map_forest_hollow`). Lối nối ở hàng 17–20: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–39:** giáp **Đầm Sương** (`map_forest_marsh`). Ô nước (hàng) không. Ô đường (hàng) 24–28. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–63:** giáp **Rừng Sâu** (`map_forest_deep`). Ô nước (cột) 38–40. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép nam, cột 64–71:** giáp **Lõi Rừng** (`map_forest_heart`). Ô nước (cột) không. Ô đường (cột) 66–70. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 4–39:** giáp **Thung Nấm** (`map_forest_hollow`). Ô nước (hàng) không. Ô đường (hàng) 17–21. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -44,14 +46,12 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_forest_hollow` (trail) | 0, 17 (1×4) | đường đất chạm mép |
-| lối ra → `map_forest_heart` (trail) | 67, 39 (4×1) | đường đất chạm mép |
+| lối ra → `map_forest_heart` (trail) | 66, 39 (4×1) | đường đất chạm mép |
 | lối ra → `map_forest_marsh` (trail) | 71, 24 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 37–38, 6–6 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 37–38, 8–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 39–44, 23–29 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 43–47, 27–29 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 37–38, 6–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 39–40, 24–28 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | thác | 37–38, 12–16 | đỉnh thác, mặt nước rơi xuống, vùng bọt ở chân thác nối liền ao bên dưới; nước đổ từ trên xuống |
-| cổng nguyên tố EARTH | 8, 29 (3×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố EARTH | 7, 29 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 53, 5 (13×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Gốc cây cổ | 26, 31 (3×3) | nền phẳng, chừa chỗ |
 | sân subboss | quanh 45, 7 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

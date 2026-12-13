@@ -6,6 +6,10 @@
 #     locked map has water at its edge: the neighbour then shows water on the same tiles (a stream falling into the cloud sea).
 # The locked map is never edited, walkable tiles are never touched, protected tiles (landmark blocks) stay '#'. Deterministic.
 WATER = set("~w")
+# (map, side) -> local tiles along that edge where the map shows water although the locked map beyond is dry on its edge row:
+# the Deep Forest's approved painting has its stream touching the north edge on columns 38-40 (its edge row is '#'), so Moss Falls
+# brings its stream down to the south edge exactly there (design §H6). seams leaves these tiles alone and C14 accepts them.
+EDGE_WATER = {("map_forest_falls", "S"): (38, 39, 40)}
 KIND = {"zone_storm": "cloud", "zone_mountain": "lava"}  # every other zone's '~' is water
 
 
@@ -48,6 +52,12 @@ def cell(v, side, t, depth):
     return t - v["x"], depth
 
 
+def edge_water(mid, side, v, t):
+    """Is world tile t on `mid`'s `side` edge one of the EDGE_WATER tiles?"""
+    x, y = cell(v, side, t, 0)
+    return (x if side in "NS" else y) in EDGE_WATER.get((mid, side), ())
+
+
 def seam_all(grids, A, zones, locked, protect):
     notes = set()
     A = {k: v for k, v in A.items() if k in grids}
@@ -72,6 +82,8 @@ def seam_all(grids, A, zones, locked, protect):
         same = kind_of(zones[a]) == kind_of(zones[b])
         for t in ts:
             wa, wb = get(a, sa, t, 0) in WATER, get(b, sb, t, 0) in WATER
+            if edge_water(a, sa, A[a], t) or edge_water(b, sb, A[b], t):
+                continue
             if same:
                 if wa == wb:
                     continue

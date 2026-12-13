@@ -30,11 +30,13 @@ Khu **Núi Đá Vọng** · 72 × 40 ô · tha hóa 35% · nằm trên đại b�
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Chân Núi** (`map_mountain_foot`). Lối nối ở cột 44–47: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 13–39:** giáp **Đỉnh Dung Nham** (`map_mountain_peak`). Lối nối ở hàng 30–33: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 56–71:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Lối nối ở cột 65–68: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–35:** giáp **Bến Gió Lên** (`map_storm_landing`). Lối nối ở hàng 18–21: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 36–39:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–63:** giáp **Chân Núi** (`map_mountain_foot`). Ô nước (cột) 20–21, 34–37. Ô đường (cột) 44–48. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 13–39:** giáp **Đỉnh Dung Nham** (`map_mountain_peak`). Ô nước (hàng) không. Ô đường (hàng) 25–34. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 56–71:** giáp **Cổng Tàn Tích** (`map_ruins_gate`). Ô nước (cột) không. Ô đường (cột) 65–69. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–35:** giáp **Bến Gió Lên** (`map_storm_landing`). Ô nước (hàng) không. Ô đường (hàng) 18–22. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 36–39:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Ô nước (hàng) không. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -46,10 +48,9 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_mountain_peak` (trail) | 71, 30 (1×4) | đường đất chạm mép |
 | lối ra → `map_ruins_gate` (trail) | 65, 39 (4×1) | đường đất chạm mép |
 | lối ra → `map_storm_landing` (trail) | 0, 18 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 32–38, 7–17 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 31–37, 21–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 33–37, 26–30 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố LIGHTNING | 58, 10 (1×2) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 34–35, 12–16 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 33–36, 24–28 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố LIGHTNING | 58, 9 (1×4) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (rock) | 62, 19 (9×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Tượng cổ | 17, 11 (3×3) | nền phẳng, chừa chỗ |
 | sân subboss | quanh 16, 9 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

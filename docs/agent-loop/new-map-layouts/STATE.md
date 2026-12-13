@@ -1,8 +1,8 @@
 # STATE — new-map-layouts (bố cục nháp 23 map mới, xếp lên đại bản đồ, sơ đồ + mô tả cho Codex)
-Nhánh: ui-popup-standard   Commit xanh gần nhất: 460f618f (đại bản đồ map cũ)
-Mốc hiện tại: U6 — sơ đồ vẽ được   Vòng: 1/3   Model coder: opus (việc công cụ mới, Chỉ đạo chọn opus ngay vòng 1)
-Đang làm: — (VIỆC XONG 2026-12-08)
-Brief đang chạy: F U1 v2 (coder opus mới + brief C + 7 lỗi reviewer, chỉnh 1–2: so-do giữ sạch, đánh dấu ở sheet/atlas, nền vật mốc là đất); trước đó C U1 v1: design.md §A + §B1; R = art_inbox/agent-loop/new-map-layouts/U1/v1 (ảnh, metrics, report thay cho docs/agent-loop/.../shots)
+Nhánh: ui-popup-standard   Mốc đối chiếu U6: 8b45fa40
+Mốc hiện tại: U7 — cổ đường trên sơ đồ (design §H)   Vòng: 1/3
+Đang làm: đã kiểm sơ đồ, tiếp tục art theo TIEN-DO.md của tron-bo-adventure.
+Báo cáo: art_inbox/agent-loop/new-map-layouts/U7/v1/report.md
 Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (design.md §C)   Pilot: U1 Đảo Mai Rùa 8,0 (tham khảo)
 
 ## Đơn vị
@@ -15,6 +15,7 @@ Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (desi
 | U5 | Thành Chìm, Hang Xoáy Nước, Xưởng Tượng + tầng dưới đất + ghi file chắc | ✅ | 1 | 8,0 | 9f277f0c |
 | U5b | Chỉnh lỗi nhỏ 17 mục (U1–U5) | ✅ | 1 | 8,0 | bc4e94ad |
 | U6 | Sơ đồ vẽ được: lối ra ≥ 5 ô, đường ≥ 4–5 ô, cầu ≥ 4, nước khớp mép chung (design §G), map cũ + mới | ✅ | 2 | 8,0 | 78947062 |
+| U7 | Cổ đường trên sơ đồ: thin4 = 0, đường chính ≥ 5, túi phụ, mép chung khớp ô đi được, 4 map khóa (design §H) | ✅ | 1 | 8,0 | (commit này) |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 19:40 Chỉ đạo P/R: kế hoạch 5 đơn vị; research.md tự soạn từ số liệu maps.json + world_atlas.json (không gọi agent R). Baseline: lấy lượt npm run check 19:14 hôm nay.
@@ -61,6 +62,10 @@ Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (desi
 - reviewer U6 v2: 8,0 ĐẠT; lỗi nhỏ để lại: foot chỗ nối dung nham hẹp, reef vài bãi ván 6–8 ô (97k)
 - checker U6 v2: XANH, npm run check 2899/2899 → commit U6 78947062
 - Chỉ đạo: sinh lại A-map (so-do, so-do-kiem, atlas.png cho 39 map; giữ ảnh Rừng Sâu đã duyệt), tao_map_md.py + ghi_chu_map_moi.py viết A-map md cho 23 map mới (+ 16 map cũ theo bố cục mới), PROMPT/DANH-SACH/KHU-MOI cập nhật; retro LESSONS §14, MAP_2D_LESSONS, PROGRESS.
+
+- 14:28 Chỉ đạo (máy mới, 2026-12-13): theo BAN_GIAO_ART_ADVENTURE §4.1 thêm U7 (design §H, tự viết như §G, không gọi designer). Quyết: khóa thêm 3 map tranh ĐẠT (edge, marsh, gate); đường chính ≥ 5 (Core5), ô ngoài Core5 chỉ trong túi phụ cụt ≤ 8 sâu; mép chung ô đi được trùng từng ô. Máy chưa có Node: atlasCheck / npm run check chờ.
+
+- 2026-12-13 U7 ✅ 8,0/10. C1–C19, probe, atlasCheck, 2.899 test. Tập gộp có sẵn 41 map, khóa 4, chỉnh 37. Đã đo cả ô cổng và bãi cầu. Giữ quyền tới từng vật khi đóng/mở, sửa suối Thác Rêu hàng 19 và ghi lại mép nước theo tranh chuẩn. Chỉ cập nhật bản nháp và A-map. Chủ dự án duyệt sau.
 
 Đỏ sẵn (baseline): khi máy bận, test tốc độ có thể quá giờ (simulation.test.ts 30 ngày < 3 s, breedingHeredity, breedingSim, assetsCheck.test.ts timeout); chạy riêng thì qua 40/40.
 Lỗi đang mở: lỗi nhỏ → U5: U1 (T5 đông trống, T1 vòng phụ, T2 hốc); U2 (S3 bo góc đường vòng, S1 tách 2 cầu + mỏm đá góc trống, S5 lệch đê). U5: thêm ghi file có thử lại (OSError 22 tạm thời trên Windows) cho atlas.py / newmaps.py; U3 (village nước, hill bậc cung, shade túi trống). Guard đỏ do adventureUi.ts của việc khác (không sửa, không commit). newmaps_metrics C4 cho qua node bị vây (atlasCheck bắt) — sửa ở U2. U4: lỗi nhỏ fountain/clock/lighthouse → U5 polish.

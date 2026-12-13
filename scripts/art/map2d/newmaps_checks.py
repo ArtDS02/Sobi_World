@@ -156,7 +156,7 @@ def jaccard(a, b):
 def c9_differ(new_ids, maps):
     masks = {mid: mask32(m) for mid, m in maps.items()}
     worst, bad = ("", "", 0.0), []
-    for a in new_ids:
+    for a in sorted(new_ids):
         for b in masks:
             if a == b or (b in new_ids and b < a):
                 continue

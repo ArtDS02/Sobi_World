@@ -29,9 +29,11 @@ Quảng Trường Đài Cạn: một quảng trường tròn lớn, các đại 
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 4–30:** giáp **Cổng Thành Lớn** (`map_darklamp_citadel`). Lối nối ở hàng 12–15: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–63:** giáp **Phố Đồng Hồ Tắt** (`map_darklamp_clock`). Lối nối ở cột 38–41: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 4–30:** giáp **Cổng Thành Lớn** (`map_darklamp_citadel`). Ô nước (hàng) không. Ô đường (hàng) 12–16. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–63:** giáp **Phố Đồng Hồ Tắt** (`map_darklamp_clock`). Ô nước (cột) không. Ô đường (cột) 38–42. Nối đường sang đúng dải ô trên.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối khối nhà mái ngói, tường thành kín, trừ lối ra ghi ở dưới.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
@@ -42,8 +44,8 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 |---|---|---|
 | lối ra → `map_darklamp_clock` (trail) | 38, 35 (4×1) | đường đất chạm mép |
 | lối ra → `map_darklamp_citadel` (trail, khóa sau trùm) | 63, 12 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 13–21, 2–5 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố LIGHT | 55, 26 (3×2) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 15–20, 2–5 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố LIGHT | 54, 26 (5×2) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (roof) | 8, 16 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Đài phun nước cạn | 30, 16 (5×5) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |
 | cổng dịch chuyển | 37, 29 | nền phẳng |

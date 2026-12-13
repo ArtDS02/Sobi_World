@@ -30,9 +30,11 @@ Thung Nấm, khu bí mật của Rừng: theo dấu nấm phát sáng. Thung lũ
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối cỏ dày, thảm cây thấp sát đất kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 0–35:** giáp **Thác Rêu** (`map_forest_falls`). Lối nối ở hàng 13–16: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–63:** giáp **Bìa Rừng** (`map_forest_edge`). Lối nối ở cột 37–40: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–35:** giáp **Thác Rêu** (`map_forest_falls`). Ô nước (hàng) không. Ô đường (hàng) 13–17. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–63:** giáp **Bìa Rừng** (`map_forest_edge`). Ô nước (cột) 19–23. Ô đường (cột) 37–41. Nối đường sang đúng dải ô trên.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối cỏ dày, thảm cây thấp sát đất kín, trừ lối ra ghi ở dưới.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
@@ -43,10 +45,8 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 |---|---|---|
 | lối ra → `map_forest_edge` (trail) | 37, 35 (4×1) | đường đất chạm mép |
 | lối ra → `map_forest_falls` (trail) | 63, 13 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 20–26, 16–18 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 22–26, 20–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 21–21, 23–23 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố FIRE | 54, 27 (3×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| chỗ đặt cầu | 23–26, 17–21 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| cổng nguyên tố FIRE | 52, 27 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 6, 17 (14×9) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Nấm khổng lồ | 38, 18 (3×3) | nền phẳng, chừa chỗ |
 | sân subboss | quanh 17, 5 (bán kính 3 ô) | phẳng, thoáng; phía trên không có vách cắt đầu |

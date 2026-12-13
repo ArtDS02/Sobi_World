@@ -1,5 +1,38 @@
 # Prompt cho Codex: trọn bộ art Adventure (một lượt)
 
+## Cập nhật 2026-12-13 (sơ đồ U7)
+
+- Chỉ dùng sơ đồ U7 ở `A-map/` cho lượt mới. Giữ nguyên tranh chuẩn Rừng Sâu và ba tranh ĐẠT Bìa Rừng, Đầm Sương, Cổng Tàn Tích. Không tạo lại ảnh ĐẠT.
+- Mỗi map BỊ CHẶN dưới đây có **3 lần thử mới** kể từ U7. Những lần ghi 20261213 trước mục này dùng sơ đồ cũ.
+- Đường chính ≥ 5 ô trên sơ đồ. Chỉ các túi cụt có sọc “phụ” trên ảnh kiểm được dùng 4 ô. Tranh vẫn theo CHUAN-CHUNG §3–5. Không vẽ sọc, nhãn, cầu hay màu ký hiệu vào nền.
+- Dùng dải ô chạm mép trong từng brief, không lấy chiều dài khung kích hoạt. Đường và nước khớp từng ô. Cầu đã có hai bãi phẳng. Ghép với tranh kế bên đã ĐẠT trước khi tự chấm.
+
+| Map đổi | Chỗ cần chú ý |
+|---|---|
+| Thác Rêu | Suối nối liền qua hai cầu và ao, mép nam đúng cột 38–40. Lối sang Lõi Rừng cột 66–70. Mở nhánh hàng 29. |
+| Lõi Rừng | Dịch miệng bắc một ô, nở cổng tây nam hàng 18. |
+| Thung Nấm | Giữ đúng dải nam của Bìa Rừng, làm phẳng đầu cầu cột 27. |
+| Chân Núi | Nở lối lên cao nguyên và cổng, giữ lưỡi dung nham dưới cầu. |
+| Đèo Gió | Mở nhánh đông bắc cột 58, tách hai cầu, nối bãi mép đông. |
+| Bãi Vỏ Sò | Cửa đông hàng 13–17, tách hốc rương khỏi cửa để giữ cổng. |
+| Đỉnh Dung Nham | Nở vòng hồ, cổ qua cổng trên cầu và bãi đất tây. |
+| Rạn San Hô | Miệng tây và nam là đất. Bốn nhịp ván ngắn, giữ các kênh nước. |
+| Vịnh Đắm Tàu | Nền phẳng 5×5 trước hang về Hang Xoáy Nước. |
+| Hành Lang Rune | Nở đường ngang, nhánh tây nam, hai cổng và bãi sát Xưởng Tượng. |
+| Điện Phong Ấn | Cửa tây trùng Hành Lang Rune, mở vòng đông, giữ kho rương. |
+| Mỏ Quặng | Hai nhịp qua dung nham, hai phòng sau cổng. |
+| Đường Hầm Cổ | Nở ngách tây nam và cửa vào phòng trùm phụ. |
+| Hầm Mộ Rune | Mở nhánh tây nam và hành lang giữa. |
+
+**23 sơ đồ nháp còn lại cũng đổi** ở dải mảnh, túi phụ, cửa, bãi đầu cầu hoặc mép chung. Giữ thứ tự tranh khóa trước nền.
+
+- Thành Chìm (`map_coast_sunken`), Hang Xoáy Nước (`map_coast_whirl`)
+- Xưởng Tượng (`map_ruins_workshop`)
+- Bờ Mai Nứt (`map_turtle_shore`), Sống Lưng Rùa (`map_turtle_ridge`), Ngọn Cây Mai (`map_turtle_crown`), Hốc Hóa Thạch (`map_turtle_fossil`), Vực Sạt Lở (`map_turtle_slide`)
+- Bến Gió Lên (`map_storm_landing`), Quần Đảo Neo Xích (`map_storm_isles`), Đài Chim Gió (`map_storm_eyrie`), Tổ Mây (`map_storm_nest`), Cột Thu Lôi (`map_storm_rods`)
+- Cửa Thung Mộng (`map_sleepless_gate`), Bãi Khung Dệt (`map_sleepless_loom`), Đồi Đồng Hồ Cát (`map_sleepless_hill`), Làng Mộng (`map_sleepless_village`), Rừng Bóng (`map_sleepless_shade`)
+- Phố Đồng Hồ Tắt (`map_darklamp_clock`), Quảng Trường Đài Cạn (`map_darklamp_fountain`), Cổng Thành Lớn (`map_darklamp_citadel`), Thư Viện Chìm (`map_darklamp_library`), Tháp Hải Đăng (`map_darklamp_lighthouse`)
+
 Bạn là người vẽ art cho Sobi World. Trước khi vẽ bất cứ thứ gì, đọc hết các tài liệu sau (đường dẫn tính từ gốc dự án `E:/AI_Project/Sobi_World/Sobi_World/`):
 
 1. `art_inbox/.codex/tron-bo-adventure/DANH-SACH.md`: mục lục, số lượng.

@@ -30,11 +30,13 @@ Tổ Mây, khu bí mật: đồng cỏ gió rộng rải hồ mây tròn; tổ g
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–23:** giáp **Bìa Rừng** (`map_forest_edge`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép bắc, cột 24–71:** giáp **Rừng Sâu** (`map_forest_deep`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép đông, hàng 0–35:** giáp **Bến Gió Lên** (`map_storm_landing`). Lối nối ở hàng 6–9: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 36–39:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép nam, cột 24–71:** giáp **Đài Chim Gió** (`map_storm_eyrie`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–23:** giáp **Bìa Rừng** (`map_forest_edge`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép bắc, cột 24–71:** giáp **Rừng Sâu** (`map_forest_deep`). Ô nước (cột) 43–45. Ô đường (cột) 67–70. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép đông, hàng 0–35:** giáp **Bến Gió Lên** (`map_storm_landing`). Ô nước (hàng) 1–5, 11–12, 14–35. Ô đường (hàng) 6–10. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 36–39:** giáp **Quần Đảo Neo Xích** (`map_storm_isles`). Ô nước (hàng) 36–39. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép nam, cột 24–71:** giáp **Đài Chim Gió** (`map_storm_eyrie`). Ô nước (cột) 49–71. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối vách mảnh núi, mép gãy lởm chởm kín, trừ lối ra ghi ở dưới.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
@@ -44,7 +46,7 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_storm_landing` (trail) | 71, 6 (1×4) | đường đất chạm mép |
-| chỗ đặt cầu | 65–68, 6–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 65–66, 6–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | cổng nguyên tố LIGHTNING | 26, 26 (2×5) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 18, 28 (6×5) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (canopy) | 44, 8 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |

@@ -215,3 +215,9 @@ mọi vòng 2 dùng opus đều đạt. Coder sonnet 165–270k / lượt, opus 
    đơn vị chỉnh riêng (U5b) rẻ hơn sửa rải rác.
 6. **Mất mạng / giới hạn API giữa chừng** (U2, U6): SendMessage cho chính coder đó, nó đọc diff và làm tiếp, không mất vòng.
 7. `python` không có trên máy này, dùng `py` (lệnh sửa STATE bằng `python` lặng lẽ không chạy, commit thiếu STATE).
+
+## 15. Sơ đồ U7 — 2026-12-13
+
+- Kiểm mọi ô kể cả cổng và lối hầm ở mép. So đường tới từng vật lúc cổng đóng và mở với bản gốc. Đếm bề rộng mặt cầu và hai bãi đất riêng.
+- Cặp map có tranh khóa phải so với mép tranh. Ghi chênh lệch với terrain trong brief và chỉ dùng ngoại lệ đúng tọa độ. Kiểm dòng nước liền từ nguồn đến mép, xem ảnh kiểm sau lần sửa cuối.
+- Đếm id trực tiếp từ tập gộp trước khi giao. Phân biệt bản nháp, ảnh đã tự chấm và bản chủ dự án đã duyệt.

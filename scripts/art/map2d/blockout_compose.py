@@ -6,6 +6,8 @@ import os
 
 from PIL import Image, ImageDraw, ImageFont
 
+from newmaps_necks import LOCKED
+
 ZONE_EDGE = {"turtle": (255, 140, 60), "storm": (120, 200, 255), "sleepless": (190, 120, 255), "darklamp": (255, 235, 120)}
 MOUTH = (255, 140, 0)
 
@@ -51,7 +53,7 @@ def compose(atlas, by_id, small, marks, out, tp=8):
         x0, y0 = v["x"] * tp + tp, v["y"] * tp + tp
         edge = ZONE_EDGE.get(v["zone"].replace("zone_", "")) if v.get("new") else None
         d.rectangle([x0, y0, x0 + v["cols"] * tp - 1, y0 + v["rows"] * tp - 1], outline=edge or (255, 255, 255), width=4 if edge else 2)
-        d.text((x0 + 6, y0 + 4), v["name"] + (" (khoa)" if v["locked"] else ""), fill=(255, 255, 255), font=f,
+        d.text((x0 + 6, y0 + 4), v["name"] + (" (khoa)" if mid in LOCKED else ""), fill=(255, 255, 255), font=f,
                stroke_width=2, stroke_fill=(0, 0, 0))
     lf = font(11)
     for mid, lm in marks.items():  # landmark names where they fit inside the map

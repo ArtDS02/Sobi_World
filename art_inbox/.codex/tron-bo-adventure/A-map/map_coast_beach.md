@@ -26,14 +26,15 @@ Bãi Vỏ Sò, map đầu của Biển: bãi cát, đụn cát, vách thấp, bi
 | nâu đậm | vách, mép đứng của cao nguyên (mặt đứng thấy được) | không |
 | xanh rêu xám | bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được (cọ, đá cao đặt sau thành ảnh riêng) | không |
 | xanh dương | biển | không |
-| xanh dương (nằm trong nước) | chỗ đặt cầu (cầu là ảnh riêng, KHÔNG vẽ) | được |
 
 ## Mép map và map hàng xóm
 
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
 - **mép bắc:** ngoài đại bản đồ (vùng chưa khám phá). Khối bãi triều đá, gờ đá bờ, bụi cây bờ biển rậm không đi được kín, trừ lối ra ghi ở dưới.
-- **mép đông, hàng 0–39:** giáp **Rạn San Hô** (`map_coast_reef`). Lối nối ở hàng 14–17: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 36–71:** giáp **Vịnh Đắm Tàu** (`map_coast_cove`). Lối nối ở cột 52–55: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–39:** giáp **Đầm Sương** (`map_forest_marsh`). Lối nối ở hàng 15–18: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+- **mép đông, hàng 0–39:** giáp **Rạn San Hô** (`map_coast_reef`). Ô nước (hàng) 0–12, 18–19, 22–39. Ô đường (hàng) 13–17. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 36–71:** giáp **Vịnh Đắm Tàu** (`map_coast_cove`). Ô nước (cột) 36–51, 57–71. Ô đường (cột) 52–56. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–39:** giáp **Đầm Sương** (`map_forest_marsh`). Ô nước (hàng) 36–39. Ô đường (hàng) 15–19. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -42,10 +43,9 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_forest_marsh` (trail) | 0, 15 (1×4) | đường đất chạm mép |
-| lối ra → `map_coast_reef` (trail) | 71, 14 (1×4) | đường đất chạm mép |
+| lối ra → `map_coast_reef` (trail) | 71, 13 (1×4) | đường đất chạm mép |
 | lối ra → `map_coast_cove` (shore) | 52, 39 (4×1) | bờ cát / bến chạm mép |
-| chỗ đặt cầu | 52–58, 36–39 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| cổng nguyên tố EARTH | 61, 22 (7×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố EARTH | 61, 22 (8×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 3, 24 (12×8) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Hải đăng cũ | 13, 3 (3×4) | nền phẳng, chừa chỗ |
 | cổng dịch chuyển | 2, 12 | nền phẳng |

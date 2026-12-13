@@ -10,7 +10,7 @@
 #   C5 old    the 5-wide road of C5 on an old map; a guardian behind an element gate only needs a 5 x 5 arena round it.
 # Every check returns (ok, numbers) and never relaxes a threshold. Pure: no file access here.
 import newmaps_checks as C
-from seams import OPP, WATER, cell, edge_pairs, kind_of
+from seams import OPP, WATER, cell, edge_pairs, edge_water, kind_of
 
 WALK = C.WALK
 THIN_MAX = 0.10
@@ -114,6 +114,8 @@ def c14_seams(terrains, A, zones, locked):
         wrong = []
         for t in ts:
             wa, wb = get(a, sa, t, 0)[0] in WATER, get(b, sb, t, 0)[0] in WATER
+            if edge_water(a, sa, A[a], t) or edge_water(b, sb, A[b], t):  # the one allowed exception (seams.EDGE_WATER, design §H6)
+                continue
             if same:
                 if wa != wb:
                     wrong.append(t)

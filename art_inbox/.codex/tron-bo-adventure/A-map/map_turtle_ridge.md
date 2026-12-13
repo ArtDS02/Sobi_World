@@ -31,11 +31,13 @@ Sống Lưng Rùa: cao nguyên sống lưng chạy dọc map, lên xuống bằn
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–51:** giáp **Thành Chìm** (`map_coast_sunken`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép đông, hàng 4–30:** giáp **Ngọn Cây Mai** (`map_turtle_crown`). Lối nối ở hàng 18–21: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép nam, cột 0–7:** giáp **Hốc Hóa Thạch** (`map_turtle_fossil`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép nam, cột 8–63:** giáp **Vực Sạt Lở** (`map_turtle_slide`). Lối nối ở cột 38–41: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–35:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Lối nối ở hàng 8–11: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–51:** giáp **Thành Chìm** (`map_coast_sunken`). Ô nước (cột) 0. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép đông, hàng 4–30:** giáp **Ngọn Cây Mai** (`map_turtle_crown`). Ô nước (hàng) 4–12, 23–30. Ô đường (hàng) 18–22. Nối đường sang đúng dải ô trên.
+- **mép nam, cột 0–7:** giáp **Hốc Hóa Thạch** (`map_turtle_fossil`). Ô nước (cột) không. Ô đường (cột) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép nam, cột 8–63:** giáp **Vực Sạt Lở** (`map_turtle_slide`). Ô nước (cột) không. Ô đường (cột) 38–42. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–35:** giáp **Bờ Mai Nứt** (`map_turtle_shore`). Ô nước (hàng) 0–4. Ô đường (hàng) 8–12. Nối đường sang đúng dải ô trên.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -46,7 +48,7 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_turtle_shore` (trail) | 0, 8 (1×4) | đường đất chạm mép |
 | lối ra → `map_turtle_crown` (trail, khóa sau trùm) | 63, 18 (1×4) | đường đất chạm mép |
 | lối ra → `map_turtle_slide` (trail) | 38, 35 (4×1) | đường đất chạm mép |
-| cổng nguyên tố EARTH | 3, 23 (4×1) | dải đất phẳng đi được; cổng là ảnh riêng |
+| cổng nguyên tố EARTH | 3, 23 (5×1) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (canopy) | 8, 26 (8×6) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | vật mốc: Đầu rùa đá ngủ | 52, 2 (7×4) | nền phẳng, chừa chỗ (vật mốc là ảnh riêng) |
 | cổng dịch chuyển | 3, 13 | nền phẳng |

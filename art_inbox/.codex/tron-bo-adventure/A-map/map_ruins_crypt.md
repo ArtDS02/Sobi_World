@@ -24,7 +24,13 @@ Hầm Mộ Rune, MAP NGẦM, khu bí mật của Tàn Tích: hầm mộ dưới 
 
 ## Mép map và map hàng xóm
 
-Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+Map ngầm không có mép chung trên đại bản đồ. Giữ các miệng hầm và địa hình sát mép theo sơ đồ.
+- **mép bắc** Ô nước (cột) không. Ô đường (cột) 29–33.
+- **mép đông** Ô nước (hàng) không. Ô đường (hàng) 29–33.
+- **mép nam** Ô nước (cột) không. Ô đường (cột) không.
+- **mép tây** Ô nước (hàng) không. Ô đường (hàng) 19–23.
 
 ## Chỗ phải để phẳng, thoáng (vật đặt sau, không vẽ vào nền)
 

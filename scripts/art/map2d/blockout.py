@@ -9,6 +9,7 @@
 # block with its name, plus yellow marks at the exits that join a neighbour.
 # Run: py scripts/art/map2d/blockout.py --out <dir> [--maps id,id] [--px 32] [--draft f] [--new f] [--atlas f] [--sheet]
 import argparse
+from concurrent.futures import ProcessPoolExecutor
 import json
 import os
 import random
@@ -16,6 +17,7 @@ import random
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 from blockout_compose import compose, font, sheet
+from newmaps_necks import LOCKED, pockets
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 MAPS = os.path.join(ROOT, "content", "adventure", "maps.json")
@@ -125,6 +127,24 @@ def label(img, lm, scale, size):
     d.text((x, y), lm["nameVi"], fill=(255, 255, 255), font=f, stroke_width=2, stroke_fill=(60, 0, 40))
 
 
+def mark_pockets(m, d, px, face):
+    """Hatch only the exact side-pocket cells of the review overlay."""
+    if m["id"] in LOCKED:
+        return
+    for cells, _, _, _, _ in pockets(m):
+        for x, y in sorted(cells):
+            left, top = x * px, y * px
+            r = px - 1
+            for i in range(2, 2 * r, max(4, px // 4)):
+                a, b = max(1, i - r), min(r, i - 1)
+                d.line((left + a, top + i - a, left + b, top + i - b), fill=(75, 41, 119))
+        cx = sum(x for x, y in cells) / len(cells)
+        cy = sum(y for x, y in cells) / len(cells)
+        x, y = min(cells, key=lambda p: ((p[0] - cx)**2 + (p[1] - cy)**2, p))
+        d.text(((x + .5) * px, (y + .6) * px), "phụ", fill="white", stroke_width=2,
+               stroke_fill=(75, 41, 119), anchor="mm", font=face)
+
+
 def check(m, base, px, lm=None):
     cols, rows = m["cols"], m["rows"]
     img = Image.blend(base, Image.new("RGB", base.size, (255, 255, 255)), 0.35)
@@ -138,6 +158,8 @@ def check(m, base, px, lm=None):
         d.text((x * px + 2, 2), str(x), fill=(0, 0, 0), font=fs)
     for y in range(4, rows, 4):
         d.text((2, y * px + 2), str(y), fill=(0, 0, 0), font=fs)
+
+    mark_pockets(m, d, px, fs)
 
     def box(x, y, bw, bh, col, label, width=3):
         d.rectangle([x * px, y * px, (x + bw) * px - 1, (y + bh) * px - 1], outline=col, width=width)
@@ -187,6 +209,27 @@ def check(m, base, px, lm=None):
     return img
 
 
+def render_one(args):
+    m, lm, px, out = args
+    mid = m["id"]
+    g = guide(m, px, lm)
+    g.save(os.path.join(out, "so-do", mid + ".png"))
+    r = guide(m, px, lm, review=True) if lm or any("=" in row for row in m["terrain"]) else g
+    check(m, r, px, lm).save(os.path.join(out, "so-do-kiem", mid + ".png"))
+    atlas_view = r
+    if mid == "map_forest_deep":
+        # Atlas only: the approved painting carries the stream to its north edge (H6).
+        # Never change the locked terrain, its clean guide or its reference image.
+        terrain = m["terrain"].copy()
+        terrain[0] = terrain[0][:38] + "~~~" + terrain[0][41:]
+        atlas_view = guide(dict(m, terrain=terrain), px, review=True)
+    thumb = atlas_view.resize((m["cols"] * 8, m["rows"] * 8), Image.LANCZOS)
+    tile = r.resize((520, round(r.height * 520 / r.width)), Image.LANCZOS)
+    if lm:
+        label(tile, lm, 520 / m["cols"], 15)
+    return mid, g.size, thumb, tile
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", required=True)
@@ -212,21 +255,14 @@ def main():
     os.makedirs(os.path.join(a.out, "so-do"), exist_ok=True)
     os.makedirs(os.path.join(a.out, "so-do-kiem"), exist_ok=True)
     small, tiles = {}, {}  # review pictures scaled for atlas.png (8 px per tile) and for sheet.png (520 px wide)
-    for m in maps:
-        if want and m["id"] not in want:
-            continue
-        lm = marks.get(m["id"])
-        g = guide(m, a.px, lm)
-        g.save(os.path.join(a.out, "so-do", m["id"] + ".png"))
-        r = guide(m, a.px, lm, review=True)
-        check(m, r, a.px, lm).save(os.path.join(a.out, "so-do-kiem", m["id"] + ".png"))
-        small[m["id"]] = r.resize((m["cols"] * 8, m["rows"] * 8), Image.LANCZOS)
-        if m["id"] in new_ids:
-            t = r.resize((520, round(r.height * 520 / r.width)), Image.LANCZOS)
-            if lm:
-                label(t, lm, 520 / m["cols"], 15)
-            tiles[m["id"]] = t
-        print(m["id"], g.size)
+    jobs = [(m, marks.get(m["id"]), a.px, a.out) for m in maps if not want or m["id"] in want]
+    # Independent maps, stable input order for composition. Bound the workers to limit peak memory.
+    with ProcessPoolExecutor(max_workers=min(4, os.cpu_count() or 1)) as pool:
+        for mid, size, thumb, tile in pool.map(render_one, jobs):
+            small[mid] = thumb
+            if mid in new_ids:
+                tiles[mid] = tile
+            print(mid, size)
     if a.sheet and new_ids:
         sheet([m for m in maps if m["id"] in tiles], tiles, a.out)
     if a.atlas:

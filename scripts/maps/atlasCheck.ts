@@ -7,14 +7,14 @@ import { mapsFileSchema } from '../../content/schemas/adventure/maps';
 import { MAPS, type AreaMap } from '../../src/areas/adventure/logic/config/content';
 import { mapIssues } from '../../src/areas/adventure/logic/maps';
 
-type Draft = Pick<AreaMap, 'terrain' | 'exits' | 'spawns'>;
+type Draft = Pick<AreaMap, 'terrain' | 'exits' | 'spawns'> & Partial<Pick<AreaMap, 'gates'>>;
 const draft = JSON.parse(readFileSync('docs/maps/atlas/maps_draft.json', 'utf8')) as Record<string, Draft>;
 const newFile = 'docs/maps/atlas/maps_new.json';
 const added = (existsSync(newFile) ? (JSON.parse(readFileSync(newFile, 'utf8')) as { maps: AreaMap[] }).maps : []) as AreaMap[];
 const newIds = new Set(added.map((m) => m.id));
 const old: AreaMap[] = Object.values(MAPS).map((m) => {
   const d = draft[m.id];
-  return d ? ({ ...m, terrain: d.terrain, exits: d.exits, spawns: d.spawns } as AreaMap) : m;
+  return d ? ({ ...m, terrain: d.terrain, exits: d.exits, spawns: d.spawns, gates: d.gates ?? m.gates } as AreaMap) : m;
 });
 const all: AreaMap[] = [...old, ...added];
 let bad = 0;

@@ -29,7 +29,9 @@ Rừng Bóng, khu thử thách: mê cung rừng, đường chính chữ S ba kh�
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 8–71:** giáp **Bãi Khung Dệt** (`map_sleepless_loom`). Lối nối ở cột 22–25: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 8–71:** giáp **Bãi Khung Dệt** (`map_sleepless_loom`). Ô nước (cột) 71. Ô đường (cột) 22–26. Nối đường sang đúng dải ô trên.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
 - **mép tây:** ngoài đại bản đồ (vùng chưa khám phá). Khối rừng rậm tối, rễ trồi, đá phủ rêu kín, trừ lối ra ghi ở dưới.
@@ -41,8 +43,8 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | Thứ | Ô (cột, hàng) | Yêu cầu trên nền |
 |---|---|---|
 | lối ra → `map_sleepless_loom` (trail) | 22, 0 (4×1) | đường đất chạm mép |
-| chỗ đặt cầu | 36–45, 16–20 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 34–43, 31–35 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 38–42, 16–20 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 36–41, 31–35 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | khu ẩn (canopy) | 40, 6 (7×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (canopy) | 48, 18 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (canopy) | 30, 30 (7×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |

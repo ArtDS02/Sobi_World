@@ -29,11 +29,13 @@ Quần Đảo Neo Xích: sáu đảo nổi nối hình chữ Y bằng cầu, ít
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–63:** giáp **Bến Gió Lên** (`map_storm_landing`). Lối nối ở cột 32–35: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép đông, hàng 0–3:** giáp **Đèo Gió** (`map_mountain_pass`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
-- **mép nam, cột 0–63:** giáp **Cột Thu Lôi** (`map_storm_rods`). Lối nối ở cột 48–51: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 4–30:** giáp **Đài Chim Gió** (`map_storm_eyrie`). Lối nối ở hàng 20–23: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
-- **mép tây, hàng 0–3:** giáp **Tổ Mây** (`map_storm_nest`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–63:** giáp **Bến Gió Lên** (`map_storm_landing`). Ô nước (cột) 0–31, 37–62. Ô đường (cột) 32–36. Nối đường sang đúng dải ô trên.
+- **mép đông, hàng 0–3:** giáp **Đèo Gió** (`map_mountain_pass`). Ô nước (hàng) không. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
+- **mép nam, cột 0–63:** giáp **Cột Thu Lôi** (`map_storm_rods`). Ô nước (cột) 0–47, 53–63. Ô đường (cột) 48–52. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 4–30:** giáp **Đài Chim Gió** (`map_storm_eyrie`). Ô nước (hàng) 4–19, 25–30. Ô đường (hàng) 20–24. Nối đường sang đúng dải ô trên.
+- **mép tây, hàng 0–3:** giáp **Tổ Mây** (`map_storm_nest`). Ô nước (hàng) 0–3. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 
@@ -44,13 +46,13 @@ Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô 
 | lối ra → `map_storm_landing` (trail) | 32, 0 (4×1) | đường đất chạm mép |
 | lối ra → `map_storm_eyrie` (trail, khóa sau trùm) | 0, 20 (1×4) | đường đất chạm mép |
 | lối ra → `map_storm_rods` (trail) | 48, 35 (4×1) | đường đất chạm mép |
-| chỗ đặt cầu | 20–28, 4–8 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 48–52, 9–13 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 32–36, 10–14 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 52–56, 15–19 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 39–45, 17–21 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 17–26, 20–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
-| chỗ đặt cầu | 48–52, 21–25 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 22–26, 4–8 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 48–52, 9–12 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 32–36, 10–10 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 53–56, 15–19 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 39–41, 17–21 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 19–24, 20–24 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
+| chỗ đặt cầu | 48–52, 22–25 | vẽ nước liền bên dưới; hai bờ đầu cầu phẳng, thẳng hàng với đường, không đá nhô, không lau sậy |
 | cổng nguyên tố LIGHTNING | 54, 15 (1×5) | dải đất phẳng đi được; cổng là ảnh riêng |
 | khu ẩn (rock) | 44, 28 (6×5) | vẽ đầy đủ nền bên trong dù sau này bị phủ |
 | khu ẩn (rock) | 12, 3 (6×4) | vẽ đầy đủ nền bên trong dù sau này bị phủ |

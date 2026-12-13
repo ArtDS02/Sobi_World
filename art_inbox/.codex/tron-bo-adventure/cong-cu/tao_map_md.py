@@ -37,13 +37,13 @@ NOTE = {
     "map_forest_edge": "Map đầu của Rừng, sáng nhất khu (tha hóa 10%). Bìa rừng giáp thung: suối từ mép bắc chảy xuống mép nam, một cao nguyên có vách ở góc đông bắc. Vật mốc: sồi cổ thụ.",
     "map_forest_heart": "Lõi Rừng, hang ổ trùm Cổ Thụ Giận Dữ. Tán cây chết khép vòng, ánh sáng lọt yếu nhưng vẫn đọc rõ đường. Sân trùm rộng và phẳng. Vật mốc: cây khô khổng lồ.",
     "map_forest_hollow": "Thung Nấm, khu bí mật của Rừng: theo dấu nấm phát sáng. Thung lũng ẩm, nhiều nước và một cao nguyên. Hai lò lửa đố (đặt sau). Vật mốc: nấm khổng lồ.",
-    "map_forest_falls": "Thác Rêu, khu thử thách của Rừng: cao nguyên giữa map có thác đổ xuống ao, hang sau thác. Bậc đá hai bên thác. Vật mốc: gốc cây cổ. **Suối từ hồ chảy xuống mép nam và chạm mép ở cột 38–40, nối liền suối của tranh Rừng Sâu đã chốt** (trên sơ đồ suối dừng cách mép 1–2 ô vì viền khối chặn của dữ liệu; tranh vẽ suối chạm hẳn mép, khớp `tham-chieu/nen-rung-sau.png`).",
+    "map_forest_falls": "Thác Rêu, khu thử thách của Rừng: cao nguyên giữa map có thác đổ xuống ao, hang sau thác. Bậc đá hai bên thác. Vật mốc: gốc cây cổ. **Suối từ hồ chảy xuống mép nam và chạm mép ở cột 38–40, nối liền suối của tranh Rừng Sâu đã chốt** (giữ nước trong đúng ba cột ở hai hàng cuối, không lấn cột 41, khớp `tham-chieu/nen-rung-sau.png`).",
     "map_forest_marsh": "Đầm Sương, đường nối từ Rừng sang Biển: đầm lầy rộng, sương thấp, nhiều mặt nước nông và bãi bùn đi được. Mép đông chuyển dần sang cát bờ biển. Vật mốc: chòi đổ nát.",
     "map_mountain_foot": "Chân Núi, map đầu của Núi: đường mòn đá dưới chân vách, cao nguyên, vài rạch dung nham nhỏ. Mép tây chuyển từ rừng sang núi. Vật mốc: lán thợ mỏ.",
     "map_mountain_mine": "Mỏ Quặng Bỏ Hoang, MAP NGẦM: lòng mỏ trong núi nhìn từ trên, khối đá hang tối, kênh dung nham chảy qua có cầu. Vật mốc: tháp nâng mỏ.",
     "map_mountain_peak": "Đỉnh Dung Nham, hang ổ trùm Rồng Dung Nham: hồ dung nham giữa map có cầu, cao nguyên đá phía đông là sân trùm. Vật mốc: sọ rồng cổ.",
     "map_mountain_pass": "Đèo Gió, khu thử thách của Núi: đèo cao lộng gió, vách và cao nguyên nhiều tầng, rạch dung nham. Hai cột thu lôi đố (đặt sau). Vật mốc: tượng cổ.",
-    "map_mountain_tunnels": "Đường Hầm Cổ, MAP NGẦM, khu bí mật của Núi: hầm đá cổ có lò rèn bỏ hoang, lối hẹp nối các phòng. Bánh răng đố (đặt sau). Vật mốc: cửa đá phong ấn.",
+    "map_mountain_tunnels": "Đường Hầm Cổ, MAP NGẦM, khu bí mật của Núi: hầm đá cổ có lò rèn bỏ hoang, hành lang rộng nối các phòng. Bánh răng đố (đặt sau). Vật mốc: cửa đá phong ấn.",
     "map_ruins_gate": "Cổng Tàn Tích, map đầu của Tàn Tích: sân đền lát đá rộng, lối vào uy nghi. Mép tây bắc chuyển từ đá núi sang đá đền. Vật mốc: tượng cổ vỡ.",
     "map_ruins_hall": "Hành Lang Rune: các sân và hành lang lộ thiên giữa khối đền đổ. Vật mốc: bức tường cổ.",
     "map_ruins_sanctum": "Điện Phong Ấn, hang ổ trùm Hộ Pháp Cổ Đại, tha hóa nặng nhất khu cũ (85%): bệ cao giữa điện, bậc đá hai bên. Vật mốc: đại phong ấn vỡ.",
@@ -99,6 +99,24 @@ def neighbours(mid):
                 off = v["y"] if side in "EW" else v["x"]
                 out.setdefault(side, []).append((oid, o["name"], lo - off, hi - off))
     return out
+
+
+def runs(tiles):
+    spans = []
+    for i in tiles:
+        if not spans or i != spans[-1][1] + 1:
+            spans.append([i, i])
+        else:
+            spans[-1][1] = i
+    return ", ".join(str(a) if a == b else f"{a}–{b}" for a, b in spans) or "không"
+
+
+def edge_note(t, side, lo, hi):
+    edge = {"N": t[0], "S": t[-1], "E": [r[-1] for r in t], "W": [r[0] for r in t]}[side]
+    axis = "hàng" if side in "EW" else "cột"
+    water = runs(i for i in range(lo, hi) if edge[i] in "~w")
+    road = runs(i for i in range(lo, hi) if edge[i] in ".,=^sc")
+    return f" Ô nước ({axis}) {water}. Ô đường ({axis}) {road}."
 
 
 def zone_info(mid, m):
@@ -157,9 +175,15 @@ def write(mid):
         if ch == "~":
             what = "dung nham (chảy chậm, sáng cam đỏ, mép nguội sẫm)" if zkey == "mountain" else ("biển" if zkey == "coast" else "suối, ao, nước đầm")
         L.append(f"| {COLOUR[ch]} | {what} | {walk} |")
-    L += ["", "## Mép map và map hàng xóm", ""]
+    L += ["", "## Mép map và map hàng xóm", "",
+          "Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. "
+          "Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.", ""]
+    if mid in ("map_forest_edge", "map_forest_marsh", "map_ruins_gate"):
+        L += ["**Giữ tranh ĐẠT và địa hình khóa U6.** Quy ước bề rộng và sọc U7 chỉ áp dụng phía map chưa khóa.", ""]
     if under:
-        L.append("Map ngầm: bốn mép là khối đá kín, trừ chỗ lối ra. Không cần khớp với map khác.")
+        L.append("Map ngầm không có mép chung trên đại bản đồ. Giữ các miệng hầm và địa hình sát mép theo sơ đồ.")
+        for side in "NESW":
+            L.append(f"- **{SIDE[side]}**" + edge_note(t, side, 0, m["cols"] if side in "NS" else m["rows"]))
     else:
         for side in "NESW":
             if side not in nb:
@@ -169,12 +193,11 @@ def write(mid):
                 link = next((e for e in m["exits"] if e["to"] == oid), None)
                 axis = "hàng" if side in "EW" else "cột"
                 s = f"- **{SIDE[side]}, {axis} {lo}–{hi - 1}:** giáp **{name}** (`{oid}`)."
+                s += edge_note(t, side, lo, hi)
                 if link:
-                    a = link["y"] if side in "EW" else link["x"]
-                    b = a + (link["h"] if side in "EW" else link["w"]) - 1
-                    s += f" Lối nối ở {axis} {a}–{b}: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang."
+                    s += " Nối đường sang đúng dải ô trên."
                 else:
-                    s += " Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia."
+                    s += " Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm."
                 L.append(s)
         L.append("")
         L.append("Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.")

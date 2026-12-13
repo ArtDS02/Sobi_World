@@ -32,10 +32,12 @@ Vực Sạt Lở, khu thử thách: vực chéo chẻ đôi map, đường gấp
 
 ## Mép map và map hàng xóm
 
-- **mép bắc, cột 0–55:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Lối nối ở cột 30–33: đường chạm mép đúng chỗ này, rộng như sơ đồ (miệng ≈ 5 ô, ít nhất 4,5 ô), để bên kia nối thẳng sang.
+Đường chính ≥ 5 ô; vùng sọc trên so-do-kiem là đường phụ 4 ô. Tọa độ bắt đầu từ 0, tính cả hai đầu. Bám theo dải ô đường thực tế bên dưới khi vẽ mép. Khung lối ra chỉ đánh dấu vị trí kích hoạt.
+
+- **mép bắc, cột 0–55:** giáp **Sống Lưng Rùa** (`map_turtle_ridge`). Ô nước (cột) không. Ô đường (cột) 30–34. Nối đường sang đúng dải ô trên.
 - **mép đông:** ngoài đại bản đồ (vùng chưa khám phá). Khối gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy kín, trừ lối ra ghi ở dưới.
 - **mép nam:** ngoài đại bản đồ (vùng chưa khám phá). Khối gờ mai đá sẫm, khe nứt sâu giữa các mảng vảy kín, trừ lối ra ghi ở dưới.
-- **mép tây, hàng 0–39:** giáp **Hốc Hóa Thạch** (`map_turtle_fossil`). Không có lối qua: mép kín, nhưng chất đất, cây, đá ở dải mép phải liền với bên kia.
+- **mép tây, hàng 0–39:** giáp **Hốc Hóa Thạch** (`map_turtle_fossil`). Ô nước (hàng) không. Ô đường (hàng) không. Không mở lối liên map. Giữ địa hình nối tiếp, kể cả nền trước lối xuống hầm.
 
 Map nào vẽ sau thì **khớp theo map đã vẽ trước**: cắt dải 6 ô sát mép chung của tranh hàng xóm, đính kèm, nối liền màu, chất đất, mặt nước và đường. Nước chạm mép thì bên kia cũng có nước đúng chỗ đó.
 

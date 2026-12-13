@@ -61,6 +61,9 @@ for a in ids:
                 lo, hi = max(va["x"], vb["x"]), min(va["x"] + va["cols"], vb["x"] + vb["cols"])
                 pairs = [(ta[0][g - va["x"]], tb[-1][g - vb["x"]], g) for g in range(lo, hi)]
             else: continue
+            # H6 compares the approved painting of Deep Forest (north edge), never writes to its terrain.
+            if (a, b, side) == ("map_forest_deep", "map_forest_falls", "N"):
+                pairs = [("~" if 38 <= g - va["x"] <= 40 else ca, cb, g) for ca, cb, g in pairs]
             mis = [g for ca, cb, g in pairs if (cls(ca) == "w") != (cls(cb) == "w")]
             if mis: bad.append(f"{a[4:]}|{b[4:]} {side}: water mismatch at {len(mis)} cells {mis[:6]}")
 print("\n".join(bad) or "no edge water mismatch")
