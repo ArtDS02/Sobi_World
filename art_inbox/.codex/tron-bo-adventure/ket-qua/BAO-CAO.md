@@ -1094,3 +1094,12 @@ Bọ Ngựa Đá Bay đủ 44 khung riêng biệt, 4 thanh tẩy, MASTER và 2 n
 Bò Rừng Giông đủ 44 khung khác nhau, 2 ngoài trận, 4 thanh tẩy và MASTER trong 17 lượt, loại 3 bản. Cả 16 điểm trên sừng có alpha 250–255. Chim Bão Mù thiếu D04. Khu 06 thiếu tranh khóa đạt, tạm gác dáng map và cảnh quan. Tiếp theo tổng hợp gói 05–06 rồi khóa phong cách Thung Lũng Không Ngủ.
 ## Điểm tiếp tục · 2026-12-14
 Gói 05–06 có 524 khung trận, 24 ngoài trận, 48 thanh tẩy và 12 MASTER. Thiếu attack Hồn Đá Chồng và hai trùm cần D03, D04. Xem sobi-monsters/bao-cao/05-dao-mai-rua.md và 06-dinh-giong.md cùng PNG đối chiếu trên máy. Gói 05 dùng cat/khung-512 cho 4 thanh tẩy, MASTER, rình và ngủ mỗi con. Riêng Ốc Hóa Thạch dùng thêm 44 khung trận trong đó vì bản cũ thủng phần kim loại. Tách lại từ ảnh gốc, giữ bản cũ. Bổ sung 32 điểm phát trên móng Chuột Chũi Sỏi, miệng Thằn Lằn Phiến và dịch 19 mốc sát viền vào thân (tối đa 15 px). Đã kiểm 188/188 điểm alpha ≥230. Tiếp theo tranh khóa Thung Lũng Không Ngủ, chưa tạo lượt nào.
+## 2026-12-14 · Thung Lũng Không Ngủ · Tranh khóa
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 5 | Thung Lũng Không Ngủ · khoa-14-1 | CHƯA ĐẠT | — | (1654, 951) · Đầu suối lệch xuống hơn 4 ô, cong sang đông. Thừa nhánh đường và vách tây bắc. Đường đông x=21 còn 4,22 ô theo ngưỡng màu. |
+| 5 | Thung Lũng Không Ngủ · khoa-14-2 | CHƯA ĐẠT | — | (1654, 951) · Đường tây 16 lát ≥4,52 ô, nam 7 lát ≥5,42. Đông 10 lát, x=24 chỉ 4,44 ô. Đầu suối x=18 ở y≈1,4 thay vì 2,90, lấn biên bắc. |
+| 5 | Thung Lũng Không Ngủ · khoa-14-3 | BỊ CHẶN | — | (1717, 916) · Cắt đúng 40:23 làm mất vách chặn hai mép trái phải. Bờ tây x=15 chỉ còn đoạn sáng y=12,21–14,36 và x=11 rộng 4,48. Đông 10 lát ≥4,51, nam 7 lát ≥6,57. Giữ lần 2 để đối chiếu. |
+## Điểm tiếp tục · 2026-12-14
+Đã xuất 10 idle lớn từ MASTER gói 05–06, giữ màu kim loại và răng. Thung Lũng Không Ngủ chưa có tranh khóa đạt sau 3 lượt. Nền trận E thường và trùm của khu thiếu co-thu-pha1-tran.png, 0 lượt. Hoãn cảnh quan và dáng map phụ thuộc tông. Tiếp theo bộ trận Dơi Thức Đêm gói 07, chưa tạo lần nào.
