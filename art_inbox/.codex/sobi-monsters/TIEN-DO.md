@@ -483,3 +483,25 @@ Báo cáo [03-bien.md](bao-cao/03-bien.md). Đã xuất 2 nền và 69 PNG RGBA 
 | 5 | shale_lizard_corr_prowl_sleep_sheet.png | ĐẠT | Rình nâng chân, ngủ cuộn đuôi. |
 ## Điểm tiếp tục — gói 05, sau Thằn Lằn Phiến
 Chuột Chũi Sỏi và Thằn Lằn Phiến đủ 44 khung mỗi con, đã kiểm RGBA 512 và đường chân 492, có prowl/sleep. Tiếp từ fossil_snail idle, rồi root_crawler, cairn_spirit, cliff_rhino. Giữ các MASTER và thanh tẩy đã đạt. Thiếu D03_cu_thach_moc_re.png và co-thu-pha1-tran.png.
+## 2026-12-13 · Ốc Hóa Thạch (fossil_snail)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 5 | fossil_snail_corr_idle_sheet.png | ĐẠT | 8,5/10. Mai đứng vững, cổ vươn ô 2, mắt nhắm và râu rũ ô 3, ô 4 nối về đầu. |
+| 5 | fossil_snail_corr_attack_sheet.png | ĐẠT | 8.5/10. Co thấp, há miệng, ngoạm ngang rồi hãm. Râu ô 3 sát ranh nhưng còn đủ chóp và khoảng xám. |
+| 5 | fossil_snail_corr_guard_sheet.png | ĐẠT | 8.5/10. Rụt râu và cổ vào vỏ ô 2–3, mai nghiêng chịu lực rồi nhả thế. |
+| 5 | fossil_snail_corr_cast_sheet.png | ĐẠT | 8/10. Cằm hạ thấp, phồng họng, há miệng ô 3, thu cổ. Không kèm hiệu ứng. |
+| 5 | fossil_snail_corr_hurt_sheet-1.png | CHƯA ĐẠT | Ô 1 có đồng tử tròn và đốm sáng khác MASTER, ô 2 vươn về trước thay vì giật lùi. |
+| 5 | fossil_snail_corr_hurt_sheet.png | ĐẠT | 8/10. Lần 2 mắt liền màu, cổ giật cao và râu quật về sau, nghiến răng sát đất rồi hồi thế. |
+| 5 | fossil_snail_corr_stun_sheet.png | ĐẠT | 8/10. Mắt lim dim, râu rũ theo nhịp cúi và ngửa ô 2–3, ô 4 trở lại cảnh giác. |
+| 5 | fossil_snail_corr_dodge_sheet.png | ĐẠT | 8.5/10. Hạ người rồi cuộn chân bụng về sau, râu văng sang phải, xòe chân tiếp đất và ngẩng lên. |
+| 5 | fossil_snail_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Ô 1 và 4 mọc mũi thú đen, ô 1 râu lộ bên kia vành giáp. |
+| 5 | fossil_snail_corr_ultimate_sheet.png | ĐẠT | 8.5/10. Lần 2 râu không xuyên vành, mặt khớp MASTER. Nhấc chân bụng, ngửa cổ và gầm lớn hơn cast. |
+| 5 | fossil_snail_corr_ko_sheet.png | ĐẠT | 8.5/10. Chao đầu, khuỵu, cằm chạm đất rồi hai râu nằm xuống, mắt khép hẳn. |
+| 5 | fossil_snail_corr_victory_sheet.png | ĐẠT | 8/10. Hạ thân, nhấc phần trước, gầm cao thu chân bụng ô 3 rồi đáp. |
+| 5 | fossil_snail_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | Chóp râu ô 3 lấn 13 px sang ô 4. Không dùng các khung cắt. |
+| 5 | fossil_snail_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. Lần 2 không lấn ô. Cúi, cuộn râu, vươn hai râu trao lực rồi buông xuống. |
+| 5 | fossil_snail_corr_prowl_sleep_sheet.png | ĐẠT | 8/10. Rình với cổ thấp và râu đưa tới, ngủ gập râu trên chân. |
+## Điểm tiếp tục — gói 05, sau Ốc Hóa Thạch
+Ốc Hóa Thạch đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. 15 lượt mới gồm 3 lượt loại. Đã ghi điểm phát, dải kiểm đầy đủ và bản 245. Đã đối chiếu và bổ sung vào JSON cả Chuột Chũi Sỏi, Thằn Lằn Phiến.
+Tiếp từ root_crawler idle, rồi cairn_spirit, cliff_rhino. Giữ nguyên MASTER và thanh tẩy. 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
