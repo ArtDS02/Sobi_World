@@ -848,12 +848,11 @@
       "stun",
       "dodge",
       "ultimate",
-      "ko"
-    ],
-    "hanh_dong_thieu": [
+      "ko",
       "sacrifice",
       "victory"
     ],
+    "hanh_dong_thieu": [],
     "ngoai_tran_dat": [
       "prowl",
       "sleep"
@@ -869,10 +868,11 @@
       "corr_dodge_sheet": 1,
       "corr_ultimate_sheet": 1,
       "corr_ko_sheet": 1,
-      "corr_victory_sheet": 1
+      "corr_victory_sheet": 2,
+      "corr_sacrifice_sheet": 1
     },
-    "so_anh_goc": 12,
-    "so_anh_cat_tran": 38
+    "so_anh_goc": 14,
+    "so_anh_cat_tran": 46
   },
   {
     "id": "magma_drake",
@@ -881,10 +881,7 @@
     "master": "magma_drake_corr_p1_master.png",
     "hanh_dong_dat": [
       "p1_cast",
-      "p1_attack"
-    ],
-    "hanh_dong_thieu": [
-      "p1_idle",
+      "p1_attack",
       "p1_guard",
       "p1_hurt",
       "p1_stun",
@@ -892,6 +889,7 @@
       "p1_ultimate",
       "p1_ko",
       "p1_victory",
+      "p1_idle",
       "p1_intro",
       "p2_transform",
       "p2_idle",
@@ -903,6 +901,7 @@
       "p2_ultimate",
       "p2_ko"
     ],
+    "hanh_dong_thieu": [],
     "ngoai_tran_dat": [
       "p1_map"
     ],
@@ -910,9 +909,26 @@
     "luot_tao": {
       "corr_p1_cast_sheet": 1,
       "corr_p1_attack_sheet": 1,
-      "corr_p1_guard_sheet": 1
+      "corr_p1_guard_sheet": 2,
+      "corr_p1_hurt_sheet": 1,
+      "corr_p1_stun_sheet": 1,
+      "corr_p1_dodge_sheet": 1,
+      "corr_p1_ultimate_sheet": 1,
+      "corr_p1_ko_sheet": 1,
+      "corr_p1_victory_sheet": 1,
+      "corr_p1_idle_sheet": 1,
+      "corr_p1_intro_sheet": 1,
+      "corr_p2_transform_sheet": 1,
+      "corr_p2_idle_sheet": 1,
+      "corr_p2_attack_sheet": 1,
+      "corr_p2_guard_sheet": 1,
+      "corr_p2_cast_sheet": 1,
+      "corr_p2_hurt_sheet": 1,
+      "corr_p2_stun_sheet": 1,
+      "corr_p2_ultimate_sheet": 1,
+      "corr_p2_ko_sheet": 1
     },
-    "so_anh_goc": 7,
-    "so_anh_cat_tran": 9
+    "so_anh_goc": 25,
+    "so_anh_cat_tran": 81
   }
 ]

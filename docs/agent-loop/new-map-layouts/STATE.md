@@ -15,7 +15,7 @@ Ngưỡng: mọi kiểm của design.md ✅ + atlasCheck "no new problems" (desi
 | U5 | Thành Chìm, Hang Xoáy Nước, Xưởng Tượng + tầng dưới đất + ghi file chắc | ✅ | 1 | 8,0 | 9f277f0c |
 | U5b | Chỉnh lỗi nhỏ 17 mục (U1–U5) | ✅ | 1 | 8,0 | bc4e94ad |
 | U6 | Sơ đồ vẽ được: lối ra ≥ 5 ô, đường ≥ 4–5 ô, cầu ≥ 4, nước khớp mép chung (design §G), map cũ + mới | ✅ | 2 | 8,0 | 78947062 |
-| U7 | Cổ đường trên sơ đồ: thin4 = 0, đường chính ≥ 5, túi phụ, mép chung khớp ô đi được, 4 map khóa (design §H) | ✅ | 1 | 8,0 | (commit này) |
+| U7 | Cổ đường trên sơ đồ: thin4 = 0, đường chính ≥ 5, túi phụ, mép chung khớp ô đi được, 4 map khóa (design §H) | ✅ | 1 | 8,0 | efcea017 |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 19:40 Chỉ đạo P/R: kế hoạch 5 đơn vị; research.md tự soạn từ số liệu maps.json + world_atlas.json (không gọi agent R). Baseline: lấy lượt npm run check 19:14 hôm nay.

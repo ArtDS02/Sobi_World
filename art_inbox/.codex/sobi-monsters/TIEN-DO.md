@@ -433,3 +433,53 @@ Báo cáo [03-bien.md](bao-cao/03-bien.md). Đã xuất 2 nền và 69 PNG RGBA 
 | 4 | Rồng Dung Nham · p1_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_cast_1.png` | Hạ cổ để vào thế, dâng và gầm trong ô 3 rồi hạ tay chân về đất. Giữ lõi nhỏ pha 1 và đầu đuôi liền thân. Không phun lửa, mốc phát ở miệng. |
 | 4 | Rồng Dung Nham · p1_attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_attack_1.png` | Nén chân và cổ, đạp tới, hàm chạm theo hướng phải rồi ghìm bằng chân trước. Hai cánh cụp theo đà, giữ đuôi và mỏm lửa gắn liền. Không vẽ lửa phun. |
 | 4 | Rồng Dung Nham · p1_guard – lần 1 | CHƯA ĐẠT | — | Hai cánh vẫn xòe trên lưng, đồng thời xuất hiện thêm màng cánh che ngực ở ô 2–3. Lượt mới giữ cánh như MASTER và phòng thủ bằng chân trước. |
+| 5 | pebble_mole_pure_sheet-1.png | CHƯA ĐẠT | Đủ 4 dáng nhưng có ký hiệu vui và bong bóng bay rời. |
+| 5 | pebble_mole_pure_sheet-2.png | ĐẠT phần vẽ | Đúng 4 dáng nhìn phải, không còn ký hiệu. |
+| 5 | pebble_mole_corr_master-1.png | CHƯA ĐẠT | Hai mảnh đá lơ lửng, tai nhọn và đuôi xù giống sói. |
+| 5 | pebble_mole_corr_master-2.png | ĐẠT phần vẽ | Thân tròn thấp, mũi khoan, móng đá, đuôi ngắn, không mảnh rời. |
+| 5 | shale_lizard_pure_sheet-1.png | ĐẠT phần vẽ | Vảy phiến tím xám viền vàng, đuôi nguyên vẹn, đúng 4 dáng. |
+| 5 | shale_lizard_corr_master-1.png | CHƯA ĐẠT | Mõm sói, mất nhận diện bò sát. |
+| 5 | shale_lizard_corr_master-2.png | CHƯA ĐẠT | Đầu đã đúng, còn mảnh đá rời phía trên lưng. |
+| 5 | shale_lizard_corr_master-3.png | ĐẠT phần vẽ | Đầu bò sát, đuôi chẻ, cụm đá bám vai, vảy sắc phân biệt rõ. |
+| 5 | fossil_snail_pure_sheet-1.png | CHƯA ĐẠT | Dáng ngủ mọc thêm chân có ngón. |
+| 5 | fossil_snail_pure_sheet-2.png | ĐẠT phần vẽ | Thân ốc liền, vỏ xoắn rõ, đúng các tư thế. |
+| 5 | fossil_snail_corr_master-1.png | CHƯA ĐẠT | Nhiều cụm đá đen và nứt lan khắp thân, vượt hạng thường. |
+| 5 | fossil_snail_corr_master-2.png | ĐẠT phần vẽ | Đúng một cụm đá, vỏ có gân hóa thạch nhọn. |
+| 5 | root_crawler_pure_sheet-1.png | CHƯA ĐẠT | Dáng sói bốn chân, thiếu khối rễ cuộn. |
+| 5 | root_crawler_pure_sheet-2.png | ĐẠT phần vẽ | Khối rễ tròn, hai tai lá rõ ở cả bốn dáng. |
+| 5 | root_crawler_corr_master-1.png | ĐẠT phần vẽ | Rễ móc, lá thủng, lõi vàng xanh, cụm đá trên lưng. |
+| 5 | cairn_spirit_pure_sheet-1.png | CHƯA ĐẠT | Vẽ sói mang đá thay vì linh hồn đá. |
+| 5 | cairn_spirit_pure_sheet-2.png | ĐẠT phần vẽ | Ba viên đá xếp, ánh vàng giữa các lớp, bốn biểu cảm rõ. |
+| 5 | cairn_spirit_corr_master-1.png | ĐẠT phần vẽ | Cột đá vỡ lơ lửng, ngón đá và ánh vàng rõ. |
+| 5 | cliff_rhino_pure_sheet-1.png | CHƯA ĐẠT | Thân sói đuôi xù sai loài. |
+| 5 | cliff_rhino_pure_sheet-2.png | ĐẠT phần vẽ | Đúng tê giác, sừng đá bo tròn và giáp đất son. |
+| 5 | cliff_rhino_corr_master-1.png | ĐẠT phần vẽ | Đúng sừng đen chẻ, giáp vách đá và dáng dồn trước. |
+| 5 | rooted_colossus | BỊ CHẶN | 0 lần | Thiếu D03_cu_thach_moc_re.png. |
+| 5 | pebble_mole_corr_idle_sheet.png | ĐẠT | Hít vào, nhắm mắt ô 3, hạ thân ô 4. |
+| 5 | pebble_mole_corr_attack_sheet.png | ĐẠT | Co, lao, duỗi dài rồi ghìm chân. |
+| 5 | pebble_mole_corr_guard_sheet.png | ĐẠT | Hai móng che mặt, lùi, hạ thế. |
+| 5 | pebble_mole_corr_cast_sheet-1.png | CHƯA ĐẠT | Ô 1 chưa nâng móng, giống idle. |
+| 5 | pebble_mole_corr_cast_sheet-2.png | ĐẠT | Móng nâng ngay ô 1, duỗi ô 3. |
+| 5 | pebble_mole_corr_hurt_sheet.png | ĐẠT | Ngửa đầu, giật lùi, chống chân rồi hồi thế. |
+| 5 | pebble_mole_corr_dodge_sheet.png | ĐẠT | Hạ thấp, co chân, đáp rộng, cân bằng. |
+| 5 | pebble_mole_corr_stun_sheet.png | ĐẠT | Chân trụ, ô 2 cúi, ô 3 ngửa, ô 4 hồi. |
+| 5 | pebble_mole_corr_ultimate_sheet.png | ĐẠT | Nâng hai móng, vươn cao, bung cả hai, đáp. |
+| 5 | pebble_mole_corr_ko_sheet.png | ĐẠT | Khuỵu chân, mắt khép, giữ sát đất. |
+| 5 | pebble_mole_corr_victory_sheet.png | ĐẠT | Hạ, bật, dang móng, đáp. |
+| 5 | pebble_mole_corr_sacrifice_sheet.png | ĐẠT | Thu móng trước ngực, trao lực, cúi yếu. |
+| 5 | pebble_mole_corr_prowl_sleep.png | ĐẠT | Trái rình, phải ngủ. Prompt có sót chữ four cells nhưng chỉ vẽ 2 ô đúng yêu cầu. |
+| 5 | shale_lizard_corr_idle_sheet.png | ĐẠT | Ngực nâng, khép mắt rồi thở ra. |
+| 5 | shale_lizard_corr_attack_sheet.png | ĐẠT | Co, lao há miệng, khép hàm, ghìm đà. |
+| 5 | shale_lizard_corr_guard_sheet.png | ĐẠT | Khép giáp che đầu, chùng rồi nhả. |
+| 5 | shale_lizard_corr_cast_sheet.png | ĐẠT | Nâng chân, giữ, đẩy rồi thu. |
+| 5 | shale_lizard_corr_hurt_sheet.png | ĐẠT | Giật ngửa, chống chân, hồi. |
+| 5 | shale_lizard_corr_dodge_sheet.png | ĐẠT | Co chân khi bật, đáp rộng rồi hồi. |
+| 5 | shale_lizard_corr_stun_sheet.png | ĐẠT | Cúi và ngửa khép mắt, chân trụ. |
+| 5 | shale_lizard_corr_ultimate_sheet.png | ĐẠT | Đứng hai chân, dâng cao, gầm đẩy hai chân trước, đáp. |
+| 5 | shale_lizard_corr_ko_sheet.png | ĐẠT | Hạ chân, nằm gục, hạ đuôi ô 4. |
+| 5 | shale_lizard_corr_victory_sheet.png | ĐẠT | Gầm ô 3 rồi đáp. Một lượt ngắt không trả ảnh trước đó. |
+| 5 | shale_lizard_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | Đổi chân giữa ô 2 và 3. |
+| 5 | shale_lizard_corr_sacrifice_sheet.png | ĐẠT | Lần 2 cùng chân trước thu và trao lực. |
+| 5 | shale_lizard_corr_prowl_sleep_sheet.png | ĐẠT | Rình nâng chân, ngủ cuộn đuôi. |
+## Điểm tiếp tục — gói 05, sau Thằn Lằn Phiến
+Chuột Chũi Sỏi và Thằn Lằn Phiến đủ 44 khung mỗi con, đã kiểm RGBA 512 và đường chân 492, có prowl/sleep. Tiếp từ fossil_snail idle, rồi root_crawler, cairn_spirit, cliff_rhino. Giữ các MASTER và thanh tẩy đã đạt. Thiếu D03_cu_thach_moc_re.png và co-thu-pha1-tran.png.

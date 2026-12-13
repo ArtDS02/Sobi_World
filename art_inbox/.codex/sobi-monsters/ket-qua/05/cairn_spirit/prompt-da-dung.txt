@@ -1,0 +1,24 @@
+pure_sheet-1 Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: cairn spirit. Element accent: harsh pale gold.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: a stack of three smooth stones with a gentle glow between them.
+2x2 grid, four equal cells, same scale, wide gaps:
+1 CALM IDLE: relaxed, gentle
+2 JOYFUL: happy, freed
+3 RESTING: lying down or sleeping peacefully
+4 WAKING: just freed, dazed and relieved, a last black stone flake falling away Reference for brushwork only. No floating emotion symbols, bubbles or motion marks anywhere; express emotions with pose alone.
+pure_sheet-2 Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: cairn spirit. Element accent: harsh pale gold.
+PURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).
+Design: a stack of three smooth stones with a gentle glow between them.
+2x2 grid, four equal cells, same scale, wide gaps:
+1 CALM IDLE: relaxed, gentle
+2 JOYFUL: happy, freed
+3 RESTING: lying down or sleeping peacefully
+4 WAKING: just freed, dazed and relieved, a last black stone flake falling away Reference for brushwork only. No floating emotion symbols, bubbles or motion marks anywhere; express emotions with pose alone. Only three rounded river stones stacked vertically, top stone bears eyes turned right, no animals, fur or limbs whatsoever.
+corr_master-1 Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.
+Creature: cairn spirit. Element accent: harsh pale gold.
+NORMAL foe: 1 black stone cluster, a few magenta cracks, one clearly mutated feature. In-game height about 1x a party pig.
+Corrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.
+Design: stones split apart and hovering in a tall jagged column, shard fingers, harsh light from the gaps.
+ONE single large image of this creature in a threatening idle stance, long side at least 1024 px. Only stacked hovering stones of image one, no animal anatomy. Image two for painting technique only. One black crystal cluster.

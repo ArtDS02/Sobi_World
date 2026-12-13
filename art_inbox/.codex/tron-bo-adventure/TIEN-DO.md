@@ -814,3 +814,144 @@ ImageGen báo hết hạn mức HTTP 429, thời điểm đặt lại do công c
 | 4 | Rồng Dung Nham · p1_cast – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_cast_1.png` | Hạ cổ để vào thế, dâng và gầm trong ô 3 rồi hạ tay chân về đất. Giữ lõi nhỏ pha 1 và đầu đuôi liền thân. Không phun lửa, mốc phát ở miệng. |
 | 4 | Rồng Dung Nham · p1_attack – lần 1 | ĐẠT | `sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_attack_1.png` | Nén chân và cổ, đạp tới, hàm chạm theo hướng phải rồi ghìm bằng chân trước. Hai cánh cụp theo đà, giữ đuôi và mỏm lửa gắn liền. Không vẽ lửa phun. |
 | 4 | Rồng Dung Nham · p1_guard – lần 1 | CHƯA ĐẠT | — | Hai cánh vẫn xòe trên lưng, đồng thời xuất hiện thêm màng cánh che ngực ở ô 2–3. Lượt mới giữ cánh như MASTER và phòng thủ bằng chân trước. |
+
+| 4 | Rồng Dung Nham · p1_guard – lần 2 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_guard_1.png | Đỡ bằng chân trước, ô 3 nén thấp lùi cổ, ô 4 nhả. Hai cánh giữ trên lưng. |
+
+| 4 | Rồng Dung Nham · p1_hurt – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_hurt_1.png | Giật cổ ngược ở ô 2, cúi ghìm ở ô 3 rồi hồi thế. Chân trụ ổn định. |
+
+| 4 | Rồng Dung Nham · p1_stun – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_stun_1.png | Ô 2 chao sát đất, ô 3 ngửa cổ ngược, lặp hai chiều được. |
+
+| 4 | Rồng Dung Nham · p1_dodge – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_dodge_1.png | Co bốn chân nhấc 85 px, chân sau tiếp đất trước rồi đứng vững. |
+
+| 4 | Rồng Dung Nham · p1_ultimate – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_ultimate_1.png | Ép sát đất, dâng cổ rồi đứng hai chân gầm, mốc phát ở miệng. Không phun lửa. |
+
+| 4 | Rồng Dung Nham · p1_ko – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_ko_1.png | Khuỵu, bụng chạm đất, đầu gục và cánh hạ sát lưng. Mắt còn chút sắc hồng. |
+
+| 4 | Rồng Dung Nham · p1_victory – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_victory_1.png | Bật trên chân sau, ô 3 giương cánh nhấc 160 px, ô 4 tiếp đất. |
+
+| 4 | Rồng Dung Nham · p1_idle – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_idle_1.png | Ngực nâng, mắt khép ở ô 3, ô 4 mở lại. Bốn chân cố định, nối vòng được. |
+
+| 4 | Rồng Dung Nham · p1_intro – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p1_intro_1.png | Hạ cánh, vươn lên, gầm rồi về thế chiến. Đủ chóp cánh. |
+
+| 4 | Rồng Dung Nham · p2_transform – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_transform_1.png | Lõi ngực mở lớn, khe cam lan lên cánh ở ô 3, ô 4 hạ cổ về thế chiến. |
+
+| 4 | Rồng Dung Nham · p2_idle – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_idle_1.png | Ô 2 nâng ngực, ô 3 nhắm mắt, ô 4 thở ra. Chân giữ mốc. |
+
+| 4 | Rồng Dung Nham · p2_attack – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_attack_1.png | Nén, đạp, vươn hàm ngang và ghìm bằng chân trước. Mõm ô 3 sát vạch nhưng còn nguyên. |
+
+| 4 | Rồng Dung Nham · p2_guard – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_guard_1.png | Chân trước chắn cằm, lùi vai ở ô 3, nhả về thế đứng. Hai cánh trên lưng. |
+
+| 4 | Rồng Dung Nham · p2_cast – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_cast_1.png | Hạ cổ, ngẩng tích lực, mở hàm phát rồi thu. Không vẽ tia. |
+
+| 4 | Rồng Dung Nham · p2_hurt – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_hurt_1.png | Ngửa cổ giật lùi, ghìm đầu và nghiến răng ở ô 3 rồi hồi. Chân giữ vị trí. |
+
+| 4 | Rồng Dung Nham · p2_stun – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_stun_1.png | Cúi tới móng trước, chao ngược cổ rồi hồi. Bốn chân bám đất. |
+
+| 4 | Rồng Dung Nham · p2_ultimate – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_ultimate_1.png | Hạ sát đất rồi vươn hai chân sau và mở cánh gầm. Mốc phát ở miệng. |
+
+| 4 | Rồng Dung Nham · p2_ko – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/magma_drake/cat/magma_drake_corr_p2_ko_1.png | Loạng choạng rồi khuỵu, bụng xuống trước đầu. Ô cuối khép mắt, cánh xếp, lõi dịu. |
+
+| 4 | Cừu Sừng Sấm · sacrifice – lần 1 | ĐẠT | sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_sacrifice_1.png | Cúi, nhắm mắt, đưa móng trước trao lực rồi khuỵu. Không tia. |
+
+| 4 | Cừu Sừng Sấm · victory – lần 2 | ĐẠT | sobi-monsters/ket-qua/02/thunder_ram/cat/thunder_ram_corr_victory_1.png | Sừng nằm gọn từng ô, bật và nhấc 68 px rồi tiếp đất. |
+| 1 | map_forest_falls 20261213 #1 | CHƯA ĐẠT | 20261213-1.png | Suối trên cao nguyên bị đứt giữa hai đoạn ở hàng 7, dốc còn đốm cam ký hiệu. |
+| 1 | map_forest_falls 20261213 #2 | CHƯA ĐẠT | 20261213-2.png | Suối liền nhưng còn các mảng cam ký hiệu trên dốc và sát thác. |
+| 1 | map_forest_falls 20261213 #3 | BỊ CHẶN | 20261213-3.png | Hết đốm cam. Bề rộng phần đất sáng đo theo R>130 từ tây sang đông 3,98 / 4,15 / 5,09 / 3,81 / 3,51 / 4,02 và 3,38 / 3,29 / 4,28 / 3,93 / 4,15 / 3,76 ô. Hai miệng dưới 4,5 ô. |
+| 1 | map_forest_heart 20261213 | CHƯA ĐẠT | 20261213-1.png | Bắc 4,88 ô, tây 5,41, đông 4,69. Mép tây nối đúng đường nhưng đổi màu đột ngột từ hồng nâu sang cam sáng, thảm lá có đường ráp. |
+| 1 | map_forest_heart 20261213 | CHƯA ĐẠT | 20261213-2.png | Bắc 5,06, tây 5,25, đông 4,69 ô. Màu gần hơn nhưng đường phía trên sân cột 20 và 24 chỉ 3,44 và 3,47 ô, dưới sân cột 20 chỉ 3 ô. |
+| 1 | map_forest_heart 20261213 | BỊ CHẶN | 20261213-3.png | Cửa bắc 4,78, tây 5,59, đông 4,78 ô. Nhánh tây nam ở y=605–655 chỉ 3,56 / 2,81 / 2,50 / 2,33 / 1,89 / 2,47 ô, cả ba lần đều dưới 4 ô. |
+| 1 | map_forest_hollow 20261213 | CHƯA ĐẠT | 20261213-1.png | Cửa đông 6,72 ô vượt lên trên, nam 5,53 nhưng đoạn sát biên đổi hướng gấp, lệch màu với Bìa Rừng. |
+| 1 | map_forest_hollow 20261213 | CHƯA ĐẠT | 20261213-2.png | Đầu cầu đông thu nhọn, lối nam tràn sang trái so với mép Bìa Rừng. |
+| 1 | map_forest_hollow 20261213 | BỊ CHẶN | 20261213-3.png | Đầu cầu mở nhưng sinh thêm đường thẳng xuyên mép tây hàng 19–23, sơ đồ yêu cầu kín. |
+| 1 | map_mountain_foot 20261213 | CHƯA ĐẠT | 20261213-1.png | Vết nứt tím hồng rải khắp đá, trái quy tắc tách tha hóa. |
+| 1 | map_mountain_foot 20261213 | CHƯA ĐẠT | 20261213-2.png | Vũng dung nham ở cột 22–26 hàng 24–25 biến thành đất sỏi nâu cam. |
+| 1 | map_mountain_foot 20261213 | BỊ CHẶN | 20261213-3.png | Vũng đã đúng, nhưng lối giữa hai vách tại x25 y20 chỉ khoảng 2,3 ô và vách tây bắc cao quá 1,5 ô. |
+| 1 | map_mountain_pass 20261213 | CHƯA ĐẠT | 20261213-1.png | Mép đông rộng gần 8 ô, mở từ hàng 27 thay vì khoảng 30. Đá chặn phẳng như đường. |
+| 1 | map_mountain_pass 20261213 | CHƯA ĐẠT | 20261213-2.png | Mất nhánh dung nham bắc ở cột 20, cửa đông dịch lên hàng 27–32. |
+| 1 | map_mountain_pass 20261213 | BỊ CHẶN | 20261213-3.png | Cửa tây 5,06, đông 5,22, bắc 4,81, nam 4,72 ô. Cổ phía tây sông dung nham y235–285 rộng 1,88 / 1,24 / 1,80 / 2,35 / 2,70 / 2,70 ô. |
+| 1 | map_coast_beach 20261213 | CHƯA ĐẠT | 20261213-1.png | Bến nam chia hai mũi nhọn, còn dải cam ký hiệu trên cao nguyên tây bắc. |
+| 1 | map_coast_beach 20261213 | CHƯA ĐẠT | 20261213-2.png | Bến nam thành khối chữ nhật góc vuông, không có bờ chuyển tiếp tự nhiên. |
+| 1 | map_coast_beach 20261213 | BỊ CHẶN | 20261213-3.png | Tây 4,66, đông 4,81, nam 5,47 ô. Nước tây hàng 20–25 chạm đất Đầm Sương, sai mép chung. |
+| 1 | map_mountain_peak 20261213 | CHƯA ĐẠT | 20261213-1.png | Mép tây mở từ hàng 11,5 thay vì 16,5. Lối dưới hồ rất hẹp. |
+| 1 | map_mountain_peak 20261213 | CHƯA ĐẠT | 20261213-2.png | Cửa tây đã thu, đường dưới chóp hồ ở x24 rộng khoảng 2,4 ô. |
+| 1 | map_mountain_peak 20261213 | BỊ CHẶN | 20261213-3.png | Tây chỉ còn khoảng 3,9 ô, đường phía nam hồ vẫn dưới 4,5 ô. |
+| 1 | map_coast_reef 20261213 | CHƯA ĐẠT | 20261213-1.png | Cửa tây tràn xuống hàng 20,5, lệch hơn một ô. |
+| 1 | map_coast_reef 20261213 | CHƯA ĐẠT | 20261213-2.png | Mép tây vẫn kéo đến hàng 20,2. |
+| 1 | map_coast_reef 20261213 | BỊ CHẶN | 20261213-3.png | Đảo tây lệch lên 1,4–1,9 ô, ở x280 đáy đảo hàng 23,32 thay vì 25,20. |
+| 1 | map_coast_cove 20261213 | CHƯA ĐẠT | 20261213-1.png | Khe tím hồng nằm trên nhiều mảng đá ven vịnh. |
+| 1 | map_coast_cove 20261213 | CHƯA ĐẠT | 20261213-2.png | Bờ đông trong cửa hẹp khoảng 4 ô, đá lấn bãi cát góc tây bắc. |
+| 1 | map_coast_cove 20261213 | BỊ CHẶN | 20261213-3.png | Đã nới cửa đông nhưng đá nhô giữa đường phía bắc x37 y5 và chặn nhánh đông bắc x59 y9. |
+| 1 | map_ruins_hall 20261213 | CHƯA ĐẠT | 20261213-1.png | Mở sai lối góc tây bắc và đông bắc, cổ sân x26 chỉ khoảng 1,5 ô. |
+| 1 | map_ruins_hall 20261213 | CHƯA ĐẠT | 20261213-2.png | Đúng năm cửa nhưng cổ sân tròn phía nam x26 vẫn hẹp hơn 2 ô. |
+| 1 | map_ruins_hall 20261213 | BỊ CHẶN | 20261213-3.png | Đủ 5 cửa, cổ sân 4,12 / 4,09 / 4,00 / 3,94 / 3,97 / 3,94 ô. Miệng hầm bắc thiếu hõm tối, nền lát kéo thẳng ra ngoài. |
+| 1 | map_ruins_sanctum 20261213 | CHƯA ĐẠT | 20261213-1.png | Vùng chặn dưới bệ biến thành sân phẳng đi được. Chân hai cầu thang nằm trên vách đứng. |
+| 1 | map_ruins_sanctum 20261213 | CHƯA ĐẠT | 20261213-2.png | Đá chắn đúng nhưng hai thang vẫn kết thúc trên vách thay vì chạm nền, chân thang trái bị đá chặn. |
+| 1 | map_ruins_sanctum 20261213 | BỊ CHẶN | 20261213-3.png | Hai thang chạm đất nhưng đường lát phía nam bệ x30 y22 chỉ khoảng 2,7 ô, cửa tây có dải đá lấn vào. |
+| 1 | map_mountain_mine 20261213 | CHƯA ĐẠT | 20261213-1.png | Sinh thêm phòng lớn và lối nối tây bắc ngoài sơ đồ. |
+| 1 | map_mountain_mine 20261213 | CHƯA ĐẠT | 20261213-2.png | Miệng hầm tây, đông và nam chỉ khoảng 2,3 / 2,7 / 3,2 ô. Gờ đá cắt đường nhánh bắc. |
+| 1 | map_mountain_mine 20261213 | BỊ CHẶN | 20261213-3.png | Nhánh tây nam hẹp khoảng 2,5 ô ở hàng 22. Ba cửa thiếu hõm tối. |
+| 1 | map_mountain_tunnels 20261213 | CHƯA ĐẠT | 20261213-1.png | Cổ nhánh tây nam gần x19 chỉ hơn 2 ô. |
+| 1 | map_mountain_tunnels 20261213 | CHƯA ĐẠT | 20261213-2.png | Nhánh tây nam kéo tới hàng 28 và nuốt phòng rời ở cột 22, sai sơ đồ. |
+| 1 | map_mountain_tunnels 20261213 | BỊ CHẶN | 20261213-3.png | Phòng rời đã tách, nhưng x19,75 nhánh kéo đến hàng 27,15 thay vì 25,10. |
+| 1 | map_ruins_crypt 20261213 | CHƯA ĐẠT | 20261213-1.png | Hai vạch dọc gần cửa tây và đông, cổ nhánh tây nam thắt. |
+| 1 | map_ruins_crypt 20261213 | CHƯA ĐẠT | 20261213-2.png | Cổ dọc cải thiện nhưng hành lang ngang trong phòng tây nam bị khối tối chọc xuống còn khoảng 2 ô. Chất đá phẳng. |
+| 1 | map_ruins_crypt 20261213 | BỊ CHẶN | 20261213-3.png | Nhánh tây nam ở hàng 29 bắt đầu tại cột 9,95 thay vì 12,05. Phòng vuông hóa, đá chặn thiếu khối. |
+| 5 | dao_mai_rua khóa lần 1 | CHƯA ĐẠT | khoa-13-1.png | Thừa gờ và nhánh dọc tây bắc. Đường ngang chỉ rộng 3,6 ô. |
+| 5 | dao_mai_rua khóa lần 2 | CHƯA ĐẠT | khoa-13-2.png | Đường đủ rộng nhưng gờ đá ngang tây bắc vẫn chặn nền phẳng. |
+| 5 | dao_mai_rua khóa lần 3 | BỊ CHẶN | khoa-13-3.png | Dải chắn bắc chỉ dày khoảng 1 ô thay vì 3 ô, nước và đất lấn gần 2 ô. |
+| 5 | Nền trận Đảo Mai Rùa | BỊ CHẶN | 0 lần | Thiếu co-thu-pha1-tran.png theo PROMPT-NEN-TRAN §2, cũng cần cho các nền E và F. |
+| 5 | pebble_mole_pure_sheet-1.png | CHƯA ĐẠT | Đủ 4 dáng nhưng có ký hiệu vui và bong bóng bay rời. |
+| 5 | pebble_mole_pure_sheet-2.png | ĐẠT phần vẽ | Đúng 4 dáng nhìn phải, không còn ký hiệu. |
+| 5 | pebble_mole_corr_master-1.png | CHƯA ĐẠT | Hai mảnh đá lơ lửng, tai nhọn và đuôi xù giống sói. |
+| 5 | pebble_mole_corr_master-2.png | ĐẠT phần vẽ | Thân tròn thấp, mũi khoan, móng đá, đuôi ngắn, không mảnh rời. |
+| 5 | shale_lizard_pure_sheet-1.png | ĐẠT phần vẽ | Vảy phiến tím xám viền vàng, đuôi nguyên vẹn, đúng 4 dáng. |
+| 5 | shale_lizard pure | ĐẠT 96 px | Chọn cat/v2-* đã loại nhiễu xám ngoài dáng. |
+| 5 | shale_lizard_corr_master-1.png | CHƯA ĐẠT | Mõm sói, mất nhận diện bò sát. |
+| 5 | shale_lizard_corr_master-2.png | CHƯA ĐẠT | Đầu đã đúng, còn mảnh đá rời phía trên lưng. |
+| 5 | shale_lizard_corr_master-3.png | ĐẠT phần vẽ | Đầu bò sát, đuôi chẻ, cụm đá bám vai, vảy sắc phân biệt rõ. |
+| 5 | fossil_snail_pure_sheet-1.png | CHƯA ĐẠT | Dáng ngủ mọc thêm chân có ngón. |
+| 5 | fossil_snail_pure_sheet-2.png | ĐẠT phần vẽ | Thân ốc liền, vỏ xoắn rõ, đúng các tư thế. |
+| 5 | fossil_snail pure | ĐẠT 96 px | Chọn cat/v2-* giữ nguyên mảng bạc trên vỏ. |
+| 5 | fossil_snail_corr_master-1.png | CHƯA ĐẠT | Nhiều cụm đá đen và nứt lan khắp thân, vượt hạng thường. |
+| 5 | fossil_snail_corr_master-2.png | ĐẠT phần vẽ | Đúng một cụm đá, vỏ có gân hóa thạch nhọn. |
+| 5 | root_crawler_pure_sheet-1.png | CHƯA ĐẠT | Dáng sói bốn chân, thiếu khối rễ cuộn. |
+| 5 | root_crawler_pure_sheet-2.png | ĐẠT phần vẽ | Khối rễ tròn, hai tai lá rõ ở cả bốn dáng. |
+| 5 | root_crawler_corr_master-1.png | ĐẠT phần vẽ | Rễ móc, lá thủng, lõi vàng xanh, cụm đá trên lưng. |
+| 5 | cairn_spirit_pure_sheet-1.png | CHƯA ĐẠT | Vẽ sói mang đá thay vì linh hồn đá. |
+| 5 | cairn_spirit_pure_sheet-2.png | ĐẠT phần vẽ | Ba viên đá xếp, ánh vàng giữa các lớp, bốn biểu cảm rõ. |
+| 5 | cairn_spirit_corr_master-1.png | ĐẠT phần vẽ | Cột đá vỡ lơ lửng, ngón đá và ánh vàng rõ. |
+| 5 | cliff_rhino_pure_sheet-1.png | CHƯA ĐẠT | Thân sói đuôi xù sai loài. |
+| 5 | cliff_rhino_pure_sheet-2.png | ĐẠT phần vẽ | Đúng tê giác, sừng đá bo tròn và giáp đất son. |
+| 5 | cliff_rhino_corr_master-1.png | ĐẠT phần vẽ | Đúng sừng đen chẻ, giáp vách đá và dáng dồn trước. |
+| 5 | rooted_colossus | BỊ CHẶN | 0 lần | Thiếu D03_cu_thach_moc_re.png. |
+| 5 | pebble_mole_corr_idle_sheet.png | ĐẠT | Hít vào, nhắm mắt ô 3, hạ thân ô 4. |
+| 5 | pebble_mole_corr_attack_sheet.png | ĐẠT | Co, lao, duỗi dài rồi ghìm chân. |
+| 5 | pebble_mole_corr_guard_sheet.png | ĐẠT | Hai móng che mặt, lùi, hạ thế. |
+| 5 | pebble_mole_corr_cast_sheet-1.png | CHƯA ĐẠT | Ô 1 chưa nâng móng, giống idle. |
+| 5 | pebble_mole_corr_cast_sheet-2.png | ĐẠT | Móng nâng ngay ô 1, duỗi ô 3. |
+| 5 | pebble_mole_corr_hurt_sheet.png | ĐẠT | Ngửa đầu, giật lùi, chống chân rồi hồi thế. |
+| 5 | pebble_mole_corr_dodge_sheet.png | ĐẠT | Hạ thấp, co chân, đáp rộng, cân bằng. |
+| 5 | pebble_mole_corr_stun_sheet.png | ĐẠT | Chân trụ, ô 2 cúi, ô 3 ngửa, ô 4 hồi. |
+| 5 | pebble_mole_corr_ultimate_sheet.png | ĐẠT | Nâng hai móng, vươn cao, bung cả hai, đáp. |
+| 5 | pebble_mole_corr_ko_sheet.png | ĐẠT | Khuỵu chân, mắt khép, giữ sát đất. |
+| 5 | pebble_mole_corr_victory_sheet.png | ĐẠT | Hạ, bật, dang móng, đáp. |
+| 5 | pebble_mole_corr_sacrifice_sheet.png | ĐẠT | Thu móng trước ngực, trao lực, cúi yếu. |
+| 5 | pebble_mole_corr_prowl_sleep.png | ĐẠT | Trái rình, phải ngủ. Prompt có sót chữ four cells nhưng chỉ vẽ 2 ô đúng yêu cầu. |
+| 5 | shale_lizard_corr_idle_sheet.png | ĐẠT | Ngực nâng, khép mắt rồi thở ra. |
+| 5 | shale_lizard_corr_attack_sheet.png | ĐẠT | Co, lao há miệng, khép hàm, ghìm đà. |
+| 5 | shale_lizard_corr_guard_sheet.png | ĐẠT | Khép giáp che đầu, chùng rồi nhả. |
+| 5 | shale_lizard_corr_cast_sheet.png | ĐẠT | Nâng chân, giữ, đẩy rồi thu. |
+| 5 | shale_lizard_corr_hurt_sheet.png | ĐẠT | Giật ngửa, chống chân, hồi. |
+| 5 | shale_lizard_corr_dodge_sheet.png | ĐẠT | Co chân khi bật, đáp rộng rồi hồi. |
+| 5 | shale_lizard_corr_stun_sheet.png | ĐẠT | Cúi và ngửa khép mắt, chân trụ. |
+| 5 | shale_lizard_corr_ultimate_sheet.png | ĐẠT | Đứng hai chân, dâng cao, gầm đẩy hai chân trước, đáp. |
+| 5 | shale_lizard_corr_ko_sheet.png | ĐẠT | Hạ chân, nằm gục, hạ đuôi ô 4. |
+| 5 | shale_lizard_corr_victory_sheet.png | ĐẠT | Gầm ô 3 rồi đáp. Một lượt ngắt không trả ảnh trước đó. |
+| 5 | shale_lizard_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | Đổi chân giữa ô 2 và 3. |
+| 5 | shale_lizard_corr_sacrifice_sheet.png | ĐẠT | Lần 2 cùng chân trước thu và trao lực. |
+| 5 | shale_lizard_corr_prowl_sleep_sheet.png | ĐẠT | Rình nâng chân, ngủ cuộn đuôi. |
+## Điểm tiếp tục — gói 05, sau Thằn Lằn Phiến
+Chuột Chũi Sỏi và Thằn Lằn Phiến đủ 44 khung mỗi con, đã kiểm RGBA 512 và đường chân 492, có prowl/sleep. Tiếp từ fossil_snail idle, rồi root_crawler, cairn_spirit, cliff_rhino. Giữ các MASTER và thanh tẩy đã đạt. Thiếu D03_cu_thach_moc_re.png và co-thu-pha1-tran.png.
+## 2026-12-13 · U7 (efcea017) và đối soát bộ trận
+37/41 sơ đồ đổi, 4 khóa giữ nguyên. C1–C19 đạt, atlas và mép đạt, hai lượt trùng MD5. Xem `art_inbox/agent-loop/new-map-layouts/U7/v1/report.md`. 14 map BỊ CHẶN có 3 lượt mới/map, chưa dùng lượt U7 nào. Chưa kiểm lại N1–N16 trên tranh cũ.
+Đủ file cho các hành động ghi đạt trong 22 hồ sơ JSON, kể cả Rồng Dung Nham và Cừu Sừng Sấm. Lưu cả phần gói 05 có sẵn trên máy. Tiếp từ fossil_snail idle.

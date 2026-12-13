@@ -330,5 +330,81 @@
       256,
       492
     ]
+  },
+  {
+    "file": "thunder_ram_corr_sacrifice_1.png",
+    "hanh_dong": "sacrifice",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "thunder_ram_corr_sacrifice_2.png",
+    "hanh_dong": "sacrifice",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "thunder_ram_corr_sacrifice_3.png",
+    "hanh_dong": "sacrifice",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      446,
+      387
+    ]
+  },
+  {
+    "file": "thunder_ram_corr_sacrifice_4.png",
+    "hanh_dong": "sacrifice",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "thunder_ram_corr_victory_1.png",
+    "hanh_dong": "victory",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "thunder_ram_corr_victory_2.png",
+    "hanh_dong": "victory",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "thunder_ram_corr_victory_3.png",
+    "hanh_dong": "victory",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "thunder_ram_corr_victory_4.png",
+    "hanh_dong": "victory",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ]
   }
 ]
