@@ -891,3 +891,19 @@ Thác Rêu, Lõi Rừng, Thung Nấm BỊ CHẶN sau 3 lượt mới mỗi map. 
 | 1 | Mỏ Quặng Bỏ Hoang · U7-3 | BỊ CHẶN | — | (1672, 941) · Cua lên cầu bắc quanh (28,5 / 12) còn 3,50 ô. Hõm cửa tây xuất hiện tại khoảng (4 / 8) thay vì sát mép x=0 hàng 10–11, cửa nam thiếu hõm. Màu phản chiếu nóng trên bờ cầu gây vài mẫu 0, không dùng các mẫu này để kết luận. |
 ## Điểm tiếp tục · U7
 12/14 map đã thử đủ ba lượt. Hành Lang Rune U7-3 gần nhất, mỏm đá ở x=23 làm đường chính còn 4,31 ô. Điện Phong Ấn và Mỏ Quặng bị hẹp ở góc chéo. Tiếp Đường Hầm Cổ và Hầm Mộ, rồi nghiệm thu ảnh tĩnh ba nền ĐẠT cũ. Số 0 trong do-lat-cat là mẫu không nhận diện được màu đường tại điểm dò, không mặc định là đường bị đứt.
+## 2026-12-13 · Đường Hầm Cổ · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Đường Hầm Cổ · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Lát cắt các đường chính đủ rộng, mép và hai vũng đúng. Hõm tối xuất hiện nhầm trong sân tại (50,7 / 15) và (41,5 / 24,5), không nằm tại cửa bắc, đông. |
+| 1 | Đường Hầm Cổ · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Đủ ba hõm trên mép nhưng hõm đông nằm tại y≈27,2 thay vì y=25, lệch hơn hai ô. Đường phía trước ở x=71 vẫn rộng 5,22 ô, không tính bóng tối ngay trong miệng hầm là vật cản. |
+| 1 | Đường Hầm Cổ · U7-3 | BỊ CHẶN | — | (1683, 935) · Hõm đông vẫn lệch gần hai hàng, tâm y≈26,9 thay vì 25, ăn vào đường tại x=71 chỉ còn 3,68 ô. Cửa tây và bắc sát vị trí yêu cầu. Xem do-chitiet.png. |
+## 2026-12-13 · Hầm Mộ Rune · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Hầm Mộ Rune · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Thêm các phòng ngoài sơ đồ ở x≈3–10, 27–35 phía dưới và x≈56–69 bên phải. Nhánh thứ hai và thứ ba ở góc trên trái nhập nhau. |
+| 1 | Hầm Mộ Rune · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Đã bỏ phòng thừa. Cổ chéo giữa hai phòng tây nam tại (12,5 / 28,5) còn 3,05 ô. Nhánh tây bắc hàng 17 rộng 3,80 ô, nhánh nam lát chéo còn 4,17. |
+| 1 | Hầm Mộ Rune · U7-3 | BỊ CHẶN | — | (1683, 935) · Ba cửa khớp, sơ đồ sát. Lối tây bắc y=17 còn 3,97 ô. Cua tây nam quanh (12,5 / 28,5) còn 3,88 ô và cua nam (39,5 / 29,5) còn 4,30. Không đạt bước đo ảnh. |
+## Điểm tiếp tục · U7
+Đã thử 14/14 map U7, 42 tranh, 14 BỊ CHẶN. Không vẽ thêm lượt thứ tư. Lưu mọi prompt thật ở ket-qua/map/<id>/prompt-U7.txt, số đo ở kiem/U7-*/do-lat-cat.json, ảnh gốc và ảnh kiểm chỉ trên máy này. Tiếp kiểm ảnh Bìa Rừng, Đầm Sương, Cổng Tàn Tích theo N1–N16 trong phạm vi tĩnh. Chưa dựng game. Lưu ý Core5 trên lưới chỉ xác nhận từng ô nằm trong một hình vuông 5×5, không bảo đảm mặt cắt chéo ở chỗ hai khối nối nhau hay bề rộng sau làm mềm biên.

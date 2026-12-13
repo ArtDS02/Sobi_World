@@ -41,3 +41,10 @@ Các lát cắt đo từ mép chuyển màu của phần đất đi được tro
 - Lần 1. [Nguồn](goc/nen-so-do-2026-12-08-lan-1.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-1/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-1/do-lat-cat.png)
 - Lần 2. [Nguồn](goc/nen-so-do-2026-12-08-lan-2.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-2/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-2/do-lat-cat.png)
 - Lần 3. [Nguồn](goc/nen-so-do-2026-12-08-lan-3.png) · [Lưới sơ đồ](kiem/so-do-2026-12-08-lan-3/luoi-so-do.png) · [Lát cắt](kiem/so-do-2026-12-08-lan-3/do-lat-cat.png)
+## 2026-12-13 · Hầm Mộ Rune · U7
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 1 | Hầm Mộ Rune · U7-1 | CHƯA ĐẠT | — | (1683, 935) · Thêm các phòng ngoài sơ đồ ở x≈3–10, 27–35 phía dưới và x≈56–69 bên phải. Nhánh thứ hai và thứ ba ở góc trên trái nhập nhau. |
+| 1 | Hầm Mộ Rune · U7-2 | CHƯA ĐẠT | — | (1683, 935) · Đã bỏ phòng thừa. Cổ chéo giữa hai phòng tây nam tại (12,5 / 28,5) còn 3,05 ô. Nhánh tây bắc hàng 17 rộng 3,80 ô, nhánh nam lát chéo còn 4,17. |
+| 1 | Hầm Mộ Rune · U7-3 | BỊ CHẶN | — | (1683, 935) · Ba cửa khớp, sơ đồ sát. Lối tây bắc y=17 còn 3,97 ô. Cua tây nam quanh (12,5 / 28,5) còn 3,88 ô và cua nam (39,5 / 29,5) còn 4,30. Không đạt bước đo ảnh. |
