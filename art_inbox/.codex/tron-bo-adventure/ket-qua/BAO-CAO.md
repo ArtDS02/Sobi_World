@@ -1126,3 +1126,24 @@ Gói 05–06 có 524 khung trận, 24 ngoài trận, 48 thanh tẩy và 12 MASTE
 | 07 | insomnia_bat_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Lần 2. Rình tư thế bay nghiêng về trước, hai móc nguyên. Ngủ nhắm mắt quấn cánh kín thân. |
 ## Điểm tiếp tục · 2026-12-14
 Dơi Thức Đêm đủ 44 khung riêng, 4 thanh tẩy, MASTER lớn và 2 ngoài trận. 17 lượt gồm 3 bản loại. 16 điểm phát trên nanh alpha 252–255. Neo ngực y=276 trừ gục, chủ yếu x≈287, lùi khi đỡ đòn, bị thương và né, tiến khi tấn công. Tiếp gói 07 từ Ốc Đèn Mơ, chưa tạo lần nào.
+## 2026-12-14 · Ốc Đèn Mơ (lantern_snail)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 07 | lantern_snail_pure_sheet.png | ĐẠT | 8.6/10. Hai mắt trên cuống, vỏ đèn giọt vàng đỉnh xoắn. Ngủ gập cuống, khe dưới cuống xa sạch. Ô cuối mảnh đá rơi kèm hai nét nhỏ. |
+| 07 | lantern_snail_corr_master.png | ĐẠT | 8.6/10. Dài 1431 px. Khung đồng ôm vỏ đèn nứt, đá gai sau trái. Hai cuống cong mắt hồng nhìn xuống phải, nghiến răng. Không quầng ngoài. |
+| 07 | lantern_snail_corr_idle_sheet.png | ĐẠT | 8.5/10. Đèn giữ cỡ và trụ. Cổ vươn hơi cao lúc hít vào, mắt khép rõ rồi mở khi thở ra. |
+| 07 | lantern_snail_corr_attack_sheet-1.png | CHƯA ĐẠT | Ô 3 mắt trượt về giữa cuống, đầu cuống kéo dài nhọn ra phía sau như tai. |
+| 07 | lantern_snail_corr_attack_sheet.png | ĐẠT | 8.6/10. Lần 2. Thu cổ, nhích lên, vươn hàm tối đa rồi ngẩng hãm. Hai mắt còn trên đầu cuống. Điểm cắn trên hàm. |
+| 07 | lantern_snail_corr_guard_sheet.png | ĐẠT | 8.2/10. Cúi, rút hẳn cuống mắt vào trong, giật ngửa bật đầu ra khi nhận lực rồi thả lỏng. Vỏ nghiêng về sau ở ô 3. |
+| 07 | lantern_snail_corr_cast_sheet.png | ĐẠT | 8.7/10. Cằm hạ sát đất, nâng cổ và làm sáng vỏ, gọi về trước rồi thả hai cuống. Vỏ cố định, điểm phát ở miệng. |
+| 07 | lantern_snail_corr_hurt_sheet-1.png | CHƯA ĐẠT | Ô 1 và 3 xuất hiện thêm mí mắt ngay trên miệng bên cạnh hai mí trên cuống. |
+| 07 | lantern_snail_corr_hurt_sheet.png | ĐẠT | 8.5/10. Lần 2. Khép mắt, giật ngửa cổ, ép sát đất rồi hồi thế. Mắt chỉ nằm ở hai đầu cuống. |
+| 07 | lantern_snail_corr_stun_sheet.png | ĐẠT | 8.2/10. Cuống mắt chùng xuống sát đất và vươn ngược lên. Ô 2 đầu cuống thấp hơn phần chân sát đuôi khoảng 7 px ở góc nhìn 3/4. |
+| 07 | lantern_snail_corr_dodge_sheet.png | ĐẠT | 8.2/10. Hạ cổ, lật mép chân trước né cao, nghiêng vỏ rồi duỗi chân ép thân sát đất trước khi trở lại. |
+| 07 | lantern_snail_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Kính đèn ô 3 còn tăng sáng ngang ô 2, chưa trả về độ sáng nền của MASTER khi bung chiêu. |
+| 07 | lantern_snail_corr_ultimate_sheet.png | ĐẠT | 8.5/10. Lần 2. Bẹp sát đất, vàng sáng trong lồng chỉ lúc vận sức, vươn cổ gào rồi rũ hai cuống. Điểm phát tại hàm. |
+| 07 | lantern_snail_corr_ko_sheet.png | ĐẠT | 8.6/10. Cổ gập, hai mắt khép và cuống buông sát đất. Đèn tối dần còn màu hổ phách sẫm ở ô 4. |
+| 07 | lantern_snail_corr_victory_sheet.png | ĐẠT | 8.7/10. Từ tư thế bò sát, nhấc vành chân rồi vươn cổ gào cao hơn vỏ, hạ mình về thế đứng. |
+| 07 | lantern_snail_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi, ngửa lên nhắm mắt, thở ra rồi buông hai cuống. Điểm phát trên răng. |
+| 07 | lantern_snail_corr_prowl_sleep_sheet.png | ĐẠT | 8.4/10. Rình hạ thấp cổ và trườn về trước. Ngủ khép mắt, cuống cong lên và đèn vẫn ấm sáng, khác hẳn khi gục. |
