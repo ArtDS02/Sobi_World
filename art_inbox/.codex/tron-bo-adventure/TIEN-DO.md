@@ -1355,3 +1355,26 @@ Gói 05–06 có 524 khung trận, 24 ngoài trận, 48 thanh tẩy và 12 MASTE
 | 5 | Thung Lũng Không Ngủ · khoa-14-3 | BỊ CHẶN | — | (1717, 916) · Cắt đúng 40:23 làm mất vách chặn hai mép trái phải. Bờ tây x=15 chỉ còn đoạn sáng y=12,21–14,36 và x=11 rộng 4,48. Đông 10 lát ≥4,51, nam 7 lát ≥6,57. Giữ lần 2 để đối chiếu. |
 ## Điểm tiếp tục · 2026-12-14
 Đã xuất 10 idle lớn từ MASTER gói 05–06, giữ màu kim loại và răng. Thung Lũng Không Ngủ chưa có tranh khóa đạt sau 3 lượt. Nền trận E thường và trùm của khu thiếu co-thu-pha1-tran.png, 0 lượt. Hoãn cảnh quan và dáng map phụ thuộc tông. Tiếp theo bộ trận Dơi Thức Đêm gói 07, chưa tạo lần nào.
+## 2026-12-14 · Dơi Thức Đêm (insomnia_bat)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 07 | insomnia_bat_pure_sheet.png | ĐẠT | 8.6/10. Tai lá hồng, ngực mơ, hai cánh màng và chân nhỏ. Dáng ngủ cuộn cánh. Lúc tỉnh có một mảnh đá rơi. |
+| 07 | insomnia_bat_corr_master.png | ĐẠT | 8.9/10. Dài 1462 px. Màng cánh xé nhọn, mỗi cánh một móc, cặp nanh trên dài và đá lệch vai gần. Hai chân sau tách rõ. |
+| 07 | insomnia_bat_corr_idle_sheet-1.png | CHƯA ĐẠT | Ô 3 móc cánh gần biến thành phiến đá liền cụm giáp vai. |
+| 07 | insomnia_bat_corr_idle_sheet.png | ĐẠT | 8.6/10. Lần 2. Nhấc cánh, vỗ xuống lúc chớp mắt, mở mắt về dáng bay. Đủ hai móc cánh, neo ngực [287,276]. |
+| 07 | insomnia_bat_corr_attack_sheet-1.png | CHƯA ĐẠT | Dáng cắn hết tầm ở ô 4, ô 3 mới nhe nanh, thiếu nhịp ghìm sau chạm. |
+| 07 | insomnia_bat_corr_attack_sheet.png | ĐẠT | 8.7/10. Lần 2. Lấy đà, vỗ xuống, lao há miệng chạm đòn ở ô 3 rồi hãm. Điểm phát theo nanh trên xa. |
+| 07 | insomnia_bat_corr_guard_sheet.png | ĐẠT | 8.8/10. Hạ đầu, khép cánh chắn ngực, nhắm mắt lùi chịu lực rồi bung cánh. Mốc ô 3 tính sau cánh theo vị trí cổ. |
+| 07 | insomnia_bat_corr_cast_sheet.png | ĐẠT | 8.6/10. Thu cánh, ngẩng đầu nâng cánh rồi há miệng phát âm, hạ đầu thu thế. Điểm phát nanh xa. |
+| 07 | insomnia_bat_corr_hurt_sheet.png | ĐẠT | 8.5/10. Nhắm mắt giật cằm lên, lùi há miệng giương cánh, chúi đầu rồi nhìn lại phía phải. |
+| 07 | insomnia_bat_corr_stun_sheet.png | ĐẠT | 8.7/10. Mắt lịm, chao tới và ngửa ra sau nhắm mắt, mở mắt lấy lại thăng bằng. Hai nhịp giữa có hướng cánh đối nhau. |
+| 07 | insomnia_bat_corr_dodge_sheet.png | ĐẠT | 8.2/10. Co chân và cụp đầu cánh né lùi, hãm bằng nhịp vỗ lên. Ô 3 cổ cánh xa khuất sau tai, màng và đầu cánh còn rõ. |
+| 07 | insomnia_bat_corr_ultimate_sheet.png | ĐẠT | 8.8/10. Chúi đầu, vươn ngực, ánh tím chỉ trong tai ở ô 2. Há miệng rộng và quạt cánh xuống khi bung chiêu, khép mắt kiệt sức. |
+| 07 | insomnia_bat_corr_ko_sheet.png | ĐẠT | 8.7/10. Đầu cánh sà xuống trước, chân chạm đất rồi bụng và cằm. Tâm ngực ô cuối ước theo cổ do mặt che khuất. |
+| 07 | insomnia_bat_corr_victory_sheet.png | ĐẠT | 8.5/10. Vỗ xuống và vươn ngực, giơ cao cánh và kêu rồi hạ xuống. Căn lại ngực ô 1 vì màu mép tai gần giống lông ngực. |
+| 07 | insomnia_bat_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. Nhắm mắt cúi xuống, ngửa cằm gom lực rồi giang hết cánh, gục đầu. Đầu cánh xa ô 3 gần biên gốc, vẫn trọn sau khi tách. |
+| 07 | insomnia_bat_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Cánh xa dáng rình vượt x=887 sang ô ngủ. |
+| 07 | insomnia_bat_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Lần 2. Rình tư thế bay nghiêng về trước, hai móc nguyên. Ngủ nhắm mắt quấn cánh kín thân. |
+## Điểm tiếp tục · 2026-12-14
+Dơi Thức Đêm đủ 44 khung riêng, 4 thanh tẩy, MASTER lớn và 2 ngoài trận. 17 lượt gồm 3 bản loại. 16 điểm phát trên nanh alpha 252–255. Neo ngực y=276 trừ gục, chủ yếu x≈287, lùi khi đỡ đòn, bị thương và né, tiến khi tấn công. Tiếp gói 07 từ Ốc Đèn Mơ, chưa tạo lần nào.
