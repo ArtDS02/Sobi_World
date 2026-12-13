@@ -1022,3 +1022,26 @@ Mây Phồng đủ 44 khung trận riêng biệt, 4 thanh tẩy, MASTER, 2 ngoà
 | 06 | kite_ray_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. Cánh vươn, đuôi nâng khi đi tuần. Cánh hạ, mắt nhắm tắt sáng khi ngủ, hai hình bóng khác rõ. |
 ## Điểm tiếp tục · 2026-12-14
 Đuối Diều đủ 44 khung trận riêng biệt, 4 thanh tẩy, MASTER, 2 ngoài trận. 17 lượt tạo gồm 3 bản loại. Tâm bay y=256 ngoài động tác gục. Cả 16 điểm phát trán đều có alpha 255. Tiếp gói 06 từ Hạc Cột Thu Lôi, chưa tạo lần nào.
+## 2026-12-14 · Hạc Cột Thu Lôi (rod_crane)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 06 | rod_crane_pure_sheet.png | ĐẠT | 8.1/10. Cổ cong, mào đồng mảnh, viền cánh đồng. Ô 3 ngủ rúc mỏ vào vai, thân vẫn quay phải. Ô 4 có mảnh đá và hai nét rơi mờ. |
+| 06 | rod_crane_corr_master.png | ĐẠT | 8.9/10. Dài 1163 px. Mào đồng hai nhánh, mỏ thép sống đồng, ba đá trên vai, mỗi chân ba móng trước và một cựa sau. |
+| 06 | rod_crane_corr_idle_sheet.png | ĐẠT | 8.8/10. Căn cổ chân gần x=190, chân xa xấp xỉ 326. Cổ vươn rồi cúi chớp mắt và chùng, mào hai nhánh rõ. |
+| 06 | rod_crane_corr_attack_sheet.png | ĐẠT | 8.2/10. Thu cổ, nhấc chân xa, duỗi cổ chạm mỏ rồi rút. Ô 3 mỏ gần ranh nhưng nguyên, lề sau cắt 19 px. |
+| 06 | rod_crane_corr_guard_sheet-1.png | CHƯA ĐẠT | Ô 2 và 3 còn nguyên cánh gần gập sau vai đá trong khi cánh chắn mọc từ bụng, sai khớp cánh. |
+| 06 | rod_crane_corr_guard_sheet.png | ĐẠT | 8.5/10. Lần 2. Cánh xoay từ vai, nén người nhắm mắt, mở cánh về dáng thủ. Căn chân trụ gần x=190. |
+| 06 | rod_crane_corr_cast_sheet.png | ĐẠT | 8.1/10. Bung cánh lấy thế, ngẩng mỏ thép rồi gọi hướng phải. Chân trụ x=190, chân xa có dịch nhẹ khi vươn. Mốc ở mỏ trên. |
+| 06 | rod_crane_corr_hurt_sheet.png | ĐẠT | 8.4/10. Nhắm mắt giật ngửa, mở mỏ, chùng chân xòe cánh rồi đứng lại. Đủ hai nhánh đồng, cổ chân gần x=190. |
+| 06 | rod_crane_corr_stun_sheet.png | ĐẠT | 8.8/10. Hai pha cúi sâu và ngửa mỏ nhắm mắt, cả hai chân ổn định khi lặp. Ô 4 mắt sáng trở lại. |
+| 06 | rod_crane_corr_dodge_sheet.png | ĐẠT | 8.3/10. Chùng, lùi nhấc chân xa, bung cánh hãm rồi đứng vững. Chân gần đi theo x=190,134,156,190. |
+| 06 | rod_crane_corr_ultimate_sheet.png | ĐẠT | 8.1/10. Đầu hạ sát đất, ngẩng mỏ, xòe hai cánh kêu lớn rồi rũ xuống. Ô 3 thu nhẹ để đủ cánh và mỏ. Chân gần cố định x=190. |
+| 06 | rod_crane_corr_ko_sheet-1.png | CHƯA ĐẠT | Chóp đuôi ô 4 vượt sang ô 3 khoảng 10 px, thấy mảnh rời khi tách. |
+| 06 | rod_crane_corr_ko_sheet.png | ĐẠT | 8.2/10. Lần 2. Gối khuỵu, bụng chạm đất, gục hẳn. Mắt hé mờ một nhịp khi chạm rồi tắt. Đuôi đủ lề. |
+| 06 | rod_crane_corr_victory_sheet.png | ĐẠT | 8.3/10. Từ khuỵu đến vươn cao, xòe cánh cất tiếng ở đỉnh dáng rồi gập cánh, chân gần x=190. |
+| 06 | rod_crane_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi, vươn ngực, hé mỏ trao lực và rũ cánh. Hai chân giữ vị trí. Chấm mốc mỏ cả bốn ô. |
+| 06 | rod_crane_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Mỏ đi tuần vượt đường chia x=887 khoảng 19 px, mảnh nhọn lọt sang dáng ngủ. |
+| 06 | rod_crane_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. Lần 2. Mỏ và đuôi trọn ô, chân nâng lúc đi tuần có đủ ba móng trước. Tư thế ngủ gập chân dưới bụng. |
+## Điểm tiếp tục · 2026-12-14
+Hạc Cột Thu Lôi đủ 44 khung riêng biệt y=492, 16 mốc mỏ, 4 dáng thanh tẩy, MASTER và 2 ngoài trận. 17 lượt gồm 3 bản loại. Chân trụ gần căn theo x=190 ở động tác tại chỗ, chân xa dịch khi đổi thế, ô 3 tuyệt kỹ thu nhẹ. Tiếp gói 06 từ Bọ Ngựa Đá Bay, chưa tạo lần nào.
