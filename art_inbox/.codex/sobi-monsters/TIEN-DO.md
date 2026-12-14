@@ -923,3 +923,27 @@ Chuột Bấc có 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và id
 | 08 | glass_moth_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình bay thấp, cánh kéo dài ra sau, ngủ xếp cánh che chân, vòi sát đất. |
 ## Điểm tiếp tục · 2026-12-14
 Ngài Kính đủ 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 14 lượt. Tâm thân y=276 trừ khi gục. 16 điểm phát ở vòi có alpha 253–255. Tiếp Cò Cột Đèn.
+## 2026-12-14 · Cò Cột Đèn (lamp_post_stork)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 08 | lamp_post_stork_pure_sheet.png | ĐẠT | 8.6/10. Đèn quả lê ở khoen mỏ đủ bốn dáng, cánh xanh sọc vàng. Ngủ gập chân, ô 4 có vảy đá rơi. |
+| 08 | lamp_post_stork_corr_master.png | ĐẠT | 8.7/10. Cao 1239 px. Đèn nứt liền mỏ đồng, sọc vàng cánh xanh, cụm đá vai gần. Hai chân sắt ba ngón, cổ chân gần x162. |
+| 08 | lamp_post_stork_corr_idle_sheet.png | ĐẠT | 8.7/10. Chân giữ nguyên cả bốn ô, gần x162 và xa x278. Ngẩng mỏ, chớp mắt, cúi đầu thở. |
+| 08 | lamp_post_stork_corr_attack_sheet-1.png | CHƯA ĐẠT | Mỏ kéo qua cột giữa tới x711 ở ô 3, khi chia đôi bị cụt và ô 4 thừa đoạn mỏ. |
+| 08 | lamp_post_stork_corr_attack_sheet.png | ĐẠT | 8.1/10. Bản hai đủ lề, co cổ bước dài rồi duỗi hết tầm và ghìm lại. Ô 3 nhỏ hơn chút vì sải dài. Điểm phát ở chót mỏ. |
+| 08 | lamp_post_stork_corr_guard_sheet.png | ĐẠT | 8.6/10. Giương cánh che ngực và cổ, lùi đầu nhắm mắt chịu lực rồi mở thế. Hai bàn chân trụ ổn định. |
+| 08 | lamp_post_stork_corr_cast_sheet.png | ĐẠT | 8.7/10. Nhấc một chân và giữ chân gần ở x162. Đèn sáng trong kính ở ô 2, cúi mỏ bung phép rồi hạ chân. Điểm phát tại tâm đèn. |
+| 08 | lamp_post_stork_corr_hurt_sheet.png | ĐẠT | 8.7/10. Chân gần làm trụ x162. Giật đầu ngửa, nhấc chân xa, chống hai chân cúi rạp rồi mở mắt. |
+| 08 | lamp_post_stork_corr_stun_sheet-1.png | CHƯA ĐẠT | Mắt ô 1 chuyển sang tròng xanh xám có lòng trắng, mất nhận dạng tha hóa. |
+| 08 | lamp_post_stork_corr_stun_sheet.png | ĐẠT | 8.2/10. Mắt đúng màu bản hai, gục tới ngả sau khép mắt, rồi mở mắt tỉnh. Căn chân gần x162, chân xa x271–274. |
+| 08 | lamp_post_stork_corr_dodge_sheet.png | ĐẠT | 8.5/10. Chùng chân, rút đầu ngả sau co một chân, đáp thấp rồi đứng dậy. Trụ gần x162. |
+| 08 | lamp_post_stork_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Ô 3 chót mỏ cách biên cột khoảng 7 px. Cùng tỷ lệ 512 thì thân khi duỗi nhỏ rõ so với các ô đầu. |
+| 08 | lamp_post_stork_corr_ultimate_sheet.png | ĐẠT | 8.4/10. Chùng thấp giương cánh, vươn cao vận đèn, bổ chéo rồi khép cánh hãm. Bản hai đủ lề, giữ chân gần hai ô đầu, chân xa thu vào. Phát từ đèn. |
+| 08 | lamp_post_stork_corr_ko_sheet.png | ĐẠT | 8.3/10. Chân khuỵu, mắt còn sáng ở ô 2, nhắm từ ô 3 khi ngồi, ô 4 cổ và mỏ nằm sát đất. Bàn chân gấp khuất sau lông. |
+| 08 | lamp_post_stork_corr_victory_sheet.png | ĐẠT | 8.4/10. Chùng, giương cánh, đứng một chân ngửa mỏ lên rồi hạ xuống. Trụ x170 để chừa lề cánh gần. Mặt dưới cánh xa xanh trơn. |
+| 08 | lamp_post_stork_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi sâu, ngửa gom lực, mở mắt đưa đèn ngang rồi chùng hai chân. Trụ ổn định, phát từ tâm đèn. |
+| 08 | lamp_post_stork_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Chót mỏ dáng rình lấn sang ô ngủ khoảng 42 px. |
+| 08 | lamp_post_stork_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình nhấc chân xa, ngủ thu cổ tựa đèn vào ngực và gập chân. Bản hai hết lấn ô. |
+## Điểm tiếp tục · 2026-12-14
+Cò Cột Đèn đủ 44 khung chiến đấu, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 18 lượt. Loại 4 bản do lề mỏ hoặc màu mắt. 16 điểm phát ở mỏ và đèn đều alpha 255. Tiếp Mèo Muội.
