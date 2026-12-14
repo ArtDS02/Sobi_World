@@ -1501,3 +1501,42 @@ Tiếp GĐ6 theo A-map, bắt đầu Thành Chìm, Hang Xoáy Nước, Xưởng 
 | 6 | Xưởng Tượng · U7-3 | BỊ CHẶN | — | 1683×935 → 4608×2560 ×2.7380. Bắc 1 ≥6,03/36 lát, bắc 2 ≥4,56/17, dốc nam ≥4,625/81, 4 đầu cầu ≥4,75/19–29, kênh đúng 20–21. Sân phẳng. Bắc 2 bắt đầu x1299–1300 px = cột 55,57–55,61. Tâm cột 55 ở 1297 px còn trên đá, chỉ 56–59 đi được theo tâm, lệch mép ghép. Xem kiem/U7-3/bac.png. Góc đá 0–2 chỉ bắt nắng. Giữ lần 3, hết lượt. |
 ## Điểm tiếp tục · 2026-12-15
 GĐ6 đã thử đủ 3 lượt mỗi map Thành Chìm, Hang Xoáy Nước, Xưởng Tượng, cả ba BỊ CHẶN. Bản gốc và kiểm từng lượt ở goc/ và kiem/ trên máy, không chọn. Tiếp 5 map Thành Đèn Tắt từ map_darklamp_clock. 15 map của ba khu trước thiếu khóa đạt, không tự vượt điều kiện.
+## GĐ6 · Phố Đồng Hồ Tắt · map_darklamp_clock · 2026-12-15
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 6 | Phố Đồng Hồ Tắt · U7-1 | CHƯA ĐẠT | — | 1672×941 → 4096×2304 ×2.4498. Đúng dải nước ngoài bốn mép, nhưng ba đầu cầu nam mất nền lát xám hồng, nước lấn đến y23,2 thay vì 22, quá 1 ô. Trục trên 247 lát ≥4,41 đoạn x22,75–23, trục dưới 248 ≥4,66. Bắc/nam 41/44 ≥4,84/5,375. Mái hắt nắng bị nhận nhầm là đường theo màu. Chưa có hàng xóm đạt. |
+| 6 | Phố Đồng Hồ Tắt · U7-2 | CHƯA ĐẠT | — | 1672×941 → 4096×2304 ×2.4498. Đã đủ sáu bãi. Hai trục 247/248 lát ≥4,56/5,00, bắc/nam ≥4,97/4,94. Ngõ cổng LIGHT tại y8 còn 3,47 theo màu, kiểm hai chân mái x1341–1435 khoảng 3,60 ô <4. Tâm cột 58 nam đúng chỗ chuyển nước sang kè (x1528). Xem kiem/U7-2/ngo.png, nuoc.png. |
+| 6 | Phố Đồng Hồ Tắt · U7-3 | BỊ CHẶN | — | 1672×941 → 4096×2304 ×2.4498. Hai trục 247/248 lát ≥4,50/4,91, bắc/nam ≥5,00/5,22, ngõ LIGHT y8,75 vẫn khoảng 3,56. Nghiêm trọng nhất là sân tây nam x2–9 y30–33 bị vẽ thành mái. Giữ lần 2 đối chiếu, hết lượt. |
+## GĐ6 · Quảng Trường Đài Cạn · map_darklamp_fountain · 2026-12-15
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 6 | Quảng Trường Đài Cạn · U7-1 | CHƯA ĐẠT | — | 1672×941 → 4096×2304 ×2.4498. Tây 125 lát ≥5,31, đông 132 ≥4,875, nam 80 ≥5,28, cổng 33 ≥4,81. Mái phủ hết đường trên bên phải x50–56 y2–6, thay vì khối nhỏ x50–51 y6–11. Lối phụ bờ tây cầu và góc dưới trái theo màu lần lượt 3,34 và 3,78 ô. Chưa có hàng xóm đạt. |
+| 6 | Quảng Trường Đài Cạn · U7-2 | CHƯA ĐẠT | — | 1672×941 → 4096×2304 ×2.4498. Tây/đông/nam 125/132/80 lát ≥4,97/4,75/5,375. Đường vòng mái đông bắc đã thông nhưng tự mở sân hồng tại x30–35 y4–7 trong vùng mái. Dải dưới trái x4,75 khoảng 3,84, lối xuống cổng y19,25 khoảng 4,47, chỗ cuối đường cụt tây cầu tối. |
+| 6 | Quảng Trường Đài Cạn · U7-3 | BỊ CHẶN | — | 1672×941 → 4096×2304 ×2.4498. Tây/đông/nam 125/132/80 lát ≥5,28/4,75/5,28. Lối xuống cổng 29 lát ≥4,50. Sai công năng dải mái giữa bờ kênh và đường tây, thành sân hồng đi được, ví dụ x18 y12. Giữ lần 2, hết lượt. |
+## GĐ6 · Cổng Thành Lớn · map_darklamp_citadel · 2026-12-15
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 6 | Cổng Thành Lớn · U7-1 | CHƯA ĐẠT | — | 1672×941 → 3072×1728 ×1.8373. Tây 89 lát ≥4,53, đông 42 ≥4,72 kể cả kè, hốc phụ 19 mỗi nhánh ≥3,59/3,69/3,72. Cả bố cục co về góc trên trái. Hào x23–26 thay 24–27, cửa tây hàng 7–11 thay 8–12, sân trùm dừng y19,5 thay 21. Quảng Trường Đài Cạn chưa đạt nên chưa ghép. |
+| 6 | Cổng Thành Lớn · U7-2 | CHƯA ĐẠT | — | 1672×941 → 3072×1728 ×1.8373. Tham chiếu 1 phóng đều 4/3 bằng nearest để tránh co bố cục. Đúng cửa tây 8–12, hào 24–27, hai phía 89/42 lát ≥4,875/5,03, cửa đông 14 lát ≥4,66. Ba hốc phía trên 19 lát mỗi hốc ≥3,78/3,94/4,00. y226 chân mái từ x73 đến trước x206 chỉ 133 px ≈3,82 ô, xem kiem/U7-2/hoc.png. Chấm nước bắt nhầm đốm sáng, sân dưới bắt mép khối chặn y19. |
+| 6 | Cổng Thành Lớn · U7-3 | BỊ CHẶN | — | 1672×941 → 3072×1728 ×1.8373. Lần 3 giữ sơ đồ phóng đều 4/3. Cửa tây 8–12, hào 24–27. Trục hai bên 89/42 lát ≥5,22/4,94, ba hốc phụ 19 mỗi hốc ≥4,06/4,125/4,19. Giữa mái nhỏ, bờ hồ và góc mái x5 y19, hai lối xuống sân x5–9 chỉ khoảng 2,39 và 2,31 ô chéo (xem loi.png, do-lat-cat.json). Dải chặn cột 28–29 giống nền đá lát đi được dọc hào (ke.png). Giữ lần 3, hết lượt. |
+## GĐ6 · Thư Viện Chìm · map_darklamp_library · 2026-12-15
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 6 | Thư Viện Chìm · U7-1 | CHƯA ĐẠT | — | 1683×935 → 4608×2560 ×2.7380. Mép tây nước 18–20, đường 22–26. Đại lộ 153 lát ≥4,72, tuyến giữa hai dãy mái 121 ≥4,69, 4 ngõ ≥4,78, đảo giữa ≥4,91 ngang và 4,97 dọc. Hai tai nền xám hồng của đảo bắc x49 và 55–56 y4–6 biến thành hốc nước, mất cả khối chặn x48. Đường trên đảo thiếu đá cuội sáng. Không có tranh liền kề đạt. |
+| 6 | Thư Viện Chìm · U7-2 | CHƯA ĐẠT | — | 1683×935 → 4608×2560 ×2.7380. Mép tây đúng, hai sân ≥4,69/5,375, trục 153 lát ≥4,47, ngõ x31,5 y21,25 ≈4,44 theo màu (có bóng). Đảo giữa ≥4,84/4,91. Mất khe nước tại cột 69 hàng 7–9, tâm ô x1625 px y199,222 đều là đá cuội đi được sát tường. Xem p2.png. |
+| 6 | Thư Viện Chìm · U7-3 | BỊ CHẶN | — | 1683×935 → 4608×2560 ×2.7380. Khe nước cột 69 đúng. Tây 18–20 nước (18 tối dưới bóng), 21 là kè, 22–26 đường. Ngõ 15 lát mỗi nhánh ≥4,59, sân 121 lát mỗi sân ≥4,81 và 5,625, đảo giữa ≥5,16. Đại lộ 153 lát còn 4,469 ở x19,25. So gốc x450 px từ chân mái trên y520 đến trước hàng gạch viền của mái dưới khoảng y620, chỉ 100 px = 4,28 ô, tính cả 4 px chuyển màu vẫn 4,45. co.png, gach.png. Giữ lần 3, hết lượt. |
+## GĐ6 · Tháp Hải Đăng · map_darklamp_lighthouse · 2026-12-15
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 6 | Tháp Hải Đăng · U7-1 | CHƯA ĐẠT | — | 1683×935 → 4608×2560 ×2.7380. Cửa bắc 38 lát ≥5,06 đúng cột 22–26, vòng 33 lát ≥5,44. Nước bắc chỉ cột 39–70 thay vì 38–70. Bậc thứ nhất x36–39 lẽ ra lên từ trái sang phải lại leo dọc, dải chặn x61–65 y20–22 và x51–55 y34–35 trông như sân phẳng. Không có hàng xóm đạt. |
+| 6 | Tháp Hải Đăng · U7-2 | ĐẠT | 8.1/10 | 1683×935 → 4608×2560 ×2.7380. Bắc đường 22–26, nước 38–70. Cửa 38 lát ≥5,062. Đường xuống qua sân 27 ≥15, cua 21 ≥6,031, sân tây 37 ≥6,969, vòng ngoài 45 ≥10,25, lối trên 33 ≥4,844, dốc 21 ≥4,781, bậc 7 ≥4,535 (mép trên x1315–1421 y450, đo tay ±1–2 px, sát ngưỡng), sân giữa 33 ≥7,125, chân tháp 17 ≥6,281. Ba ngách phụ 10/9/9 ≥4,312/6,688/7,469. Xem kiem/U7-2/do-lat-cat.json. |
+**Tháp Hải Đăng · tự chấm tranh nền, chờ duyệt.** Bản chọn `map_darklamp_lighthouse/chon/nen-4608.png`. Đối chiếu đường viền trên lưới, không phát hiện lệch quá 1 ô. Chỗ lõm nước tây (0,27) có gờ kè mỏng dưới 1 ô theo brief mép ngoài kín. Mái và kè vẽ thành khối chặn như brief riêng của khu, không kèm tháp hay đồ rời. Dốc thoải sang phải, bậc dọc, bề mặt khu ẩn và sân trùm phụ đọc được. Sáng trên trái, vách thấp, màu cùng tranh khóa. Đội nổi trên nền, heo nâu hơi tiệp đường, gạch ở dốc hơi mềm khi phóng, nhịp gạch giữa đường khá đều. Không thấy mối nối hoặc chữ.
+
+N12 xem xám toàn cảnh, xuất phát (24,3), dốc và bậc, không có cầu. Đường sáng tách mái và nước. Không có tranh kề đạt để ghép, chờ Phố Đồng Hồ Tắt, cần ghép lại 12 ô hai bên khi có. N1 đã kiểm phần mã U7. Chưa nghiệm thu N2–11, N13–16 vì đây là nền nháp chưa dựng, không kiểm save hay FPS. Điểm chỉ cho tranh tĩnh.
+## Điểm tiếp tục · 2026-12-15
+GĐ6 đã xét đủ 23 map. Chọn Tháp Hải Đăng U7-2. Bảy map hết 3 lần, 15 map thiếu tranh khóa đạt. Tiếp GĐ7 từ tranh khóa Khoảng Lặng, rồi The Hollow.
