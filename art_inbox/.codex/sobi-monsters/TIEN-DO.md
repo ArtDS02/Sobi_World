@@ -806,3 +806,27 @@ Dơi Thức Đêm đủ 44 khung riêng, 4 thanh tẩy, MASTER lớn và 2 ngoà
 | 07 | web_weaver_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Lần 2. Rình nhấc chân trước, ngủ gập bốn chân gần song song. Giữ hai nanh và hàm răng cưa cả lúc ngủ. |
 ## Điểm tiếp tục · 2026-12-14
 Nhện Dệt Mộng có 36/44 khung trận, 12/12 điểm phát trên nanh alpha 255, 4 dáng thanh tẩy, MASTER, idle lớn và 2 dáng ngoài trận. 27 lượt có ảnh. BỊ CHẶN guard (ô 2 chân nhập vào hàm) và ultimate (ô 3 thiếu chân giữa) sau ba lượt mỗi sheet. Tiếp gói 07 từ Cóc Ngáp (yawn_toad).
+## 2026-12-14 · Cóc Ngáp (yawn_toad)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 07 | yawn_toad_pure_sheet-1.png | CHƯA ĐẠT | Cụm đốm má khi mở mắt có bốn đốm, khi nhắm chỉ còn ba. |
+| 07 | yawn_toad_pure_sheet.png | ĐẠT | 8.6/10. Lần 2. Một đốm xanh trên má, yếm xanh nhạt, tròn mắt rồi cười, xếp chân nghỉ và hé miệng tỉnh giấc. Mảnh đá nhỏ ở ô 4. |
+| 07 | yawn_toad_corr_master.png | ĐẠT | 8.8/10. Dáng gốc 1135 × 904 px, cặp gai kéo chân mày, ba chân lộ mỗi chân ba ngón. Sương tối nằm trong họng, má và yếm xanh phân biệt với thân mận. |
+| 07 | yawn_toad_corr_idle_sheet.png | ĐẠT | 8.8/10. Yếm phồng đẩy cằm lên, khép mắt và miệng rồi há lại. Ba bàn chân giữ vị trí, cả bốn ô có gai mày và một đốm má. |
+| 07 | yawn_toad_corr_attack_sheet.png | ĐẠT | 8.7/10. Nén, đạp chân sau, lao há miệng và hãm đà khép hàm. Bám điểm phát trên môi trên. |
+| 07 | yawn_toad_corr_guard_sheet.png | ĐẠT | 8.8/10. Phồng yếm thành lớp đỡ, ngả cằm lên chịu lực, xẹp yếm và há miệng. Ba bàn chân ổn định. |
+| 07 | yawn_toad_corr_cast_sheet.png | ĐẠT | 8.5/10. Ngậm miệng hạ sát đất, vận sức chỉ sáng trong yếm ô 2, há lớn rồi xả hơi. Ô 1 và 4 hơi xoay để lộ mép đốm má xa. Điểm phát ở môi trên. |
+| 07 | yawn_toad_corr_hurt_sheet.png | ĐẠT | 8.6/10. Chớp mắt đau, giật lùi há miệng, chống tay rộng, dựng đầu về thế thủ. Không mất ngón khi cúi. |
+| 07 | yawn_toad_corr_stun_sheet.png | ĐẠT | 8.4/10. Mắt lim dim để lộ chấm đồng tử ở ô 1, cúi và ngửa khi nhắm mắt ở ô 2–3, tỉnh ở ô 4. Hai chân trước dang rộng khi nghiêng về trước. |
+| 07 | yawn_toad_corr_dodge_sheet.png | ĐẠT | 8.5/10. Chùng chân rồi thu hai tay lùi tránh, chống tay xa khi tiếp đất và thu về thế đứng. Ba ngón mỗi bàn. |
+| 07 | yawn_toad_corr_ultimate_sheet-1.png | CHƯA ĐẠT | Dáng rõ nhưng gai mày xa ở ô 3 chỉ cách ranh hàng khoảng 3 px, thiếu lề trong sheet gốc. |
+| 07 | yawn_toad_corr_ultimate_sheet.png | ĐẠT | 8.6/10. Lần 2. Hạ cằm sát đất, dựng người phồng yếm, ngửa miệng tối đa rồi chùng xuống. Chân sau xa lộ tự nhiên lúc nâng hai tay ở ô 2. Đủ lề, điểm phát trên môi. |
+| 07 | yawn_toad_corr_ko_sheet-1.png | CHƯA ĐẠT | Ô 1 có mẩu tím nhỏ rời khỏi lưng ngay dưới cụm đá. |
+| 07 | yawn_toad_corr_ko_sheet.png | ĐẠT | 8.7/10. Lần 2. Mắt sụp dần, cằm hạ xuống đất rồi miệng khép hẳn, khe đá tắt sáng. Không còn hạt rời trên lưng. |
+| 07 | yawn_toad_corr_victory_sheet-1.png | CHƯA ĐẠT | Phóng lớn ô 3 thấy bàn tay gần có bốn đầu ngón, bàn tay xa ba ngón. |
+| 07 | yawn_toad_corr_victory_sheet.png | ĐẠT | 8.6/10. Lần 2. Nhấc hai tay rồi ngửa đầu gào, lộ chân sau phía xa khi dựng thẳng đứng. Hai bàn tay giữ ba ngón tròn ở đỉnh dáng. |
+| 07 | yawn_toad_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi sát đất, hít vào ngửa cằm rồi mở mắt và miệng trao sức, rũ người sau nhịp thở. Điểm phát trên môi. |
+| 07 | yawn_toad_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Rình hạ cằm và nhấc một tay, ngủ gối cằm trên hai chân trước, khe đá còn sáng khác với gục. |
+## Điểm tiếp tục · 2026-12-14
+Cóc Ngáp đủ 44 khung trận, 16/16 điểm phát trên môi có alpha 255, 4 dáng thanh tẩy, MASTER, idle lớn và 2 dáng ngoài trận. 18 lượt tạo, loại 4. Tiếp gói 07 từ Nhím Mất Giấc (thistle_hedgehog).
