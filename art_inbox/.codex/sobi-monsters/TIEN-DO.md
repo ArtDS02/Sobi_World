@@ -830,3 +830,23 @@ Nhện Dệt Mộng có 36/44 khung trận, 12/12 điểm phát trên nanh alpha
 | 07 | yawn_toad_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Rình hạ cằm và nhấc một tay, ngủ gối cằm trên hai chân trước, khe đá còn sáng khác với gục. |
 ## Điểm tiếp tục · 2026-12-14
 Cóc Ngáp đủ 44 khung trận, 16/16 điểm phát trên môi có alpha 255, 4 dáng thanh tẩy, MASTER, idle lớn và 2 dáng ngoài trận. 18 lượt tạo, loại 4. Tiếp gói 07 từ Nhím Mất Giấc (thistle_hedgehog).
+## 2026-12-14 · Nhím Mất Giấc (thistle_hedgehog)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 07 | thistle_hedgehog_pure_sheet.png | ĐẠT | 8.6/10. Hoa kế trên trán, gai tím chóp nõn chuối, bốn chân ba ngón. Chân sau xa khuất tự nhiên khi nghỉ. Hai nét nhỏ cạnh mảnh đá rơi ô 4. |
+| 07 | thistle_hedgehog_corr_master.png | ĐẠT | 8.7/10. Mẫu 1348 × 937 px giữ tai tròn, mõm kem và hoa kế. Gai đen chóp vàng xanh, một cụm đá lệch trên lưng, hai nanh dài và bốn chân. |
+| 07 | thistle_hedgehog_corr_idle_sheet.png | ĐẠT | 8.6/10. Gai và ngực nâng khi hít, mắt nhắm rồi mở lại, thân chùng xuống gần tư thế ban đầu. Hai nanh lộ dài hơn lúc nâng cằm. |
+| 07 | thistle_hedgehog_corr_attack_sheet.png | ĐẠT | 8.6/10. Nén sát đất, bật trên chân sau, duỗi ngang đớp rồi hãm bằng hai chân trước. Nanh gần là điểm chạm, ngón chân sau chồng nhau trong cú lao. |
+| 07 | thistle_hedgehog_corr_guard_sheet.png | ĐẠT | 8.7/10. Cúi, thu chân sau và dựng quạt gai, giật lùi khép mắt rồi bung về thế đứng. Chân sau xa khuất khi cuộn, giữ chân trước gần làm trụ. |
+| 07 | thistle_hedgehog_corr_cast_sheet.png | ĐẠT | 8.6/10. Dựng gai nâng cằm, chĩa hoa vận sức, ngẩng gào rồi thả lỏng. Điểm phát ở lá bắc xanh ngay dưới bông hoa. Chỉ ô 2 tăng sáng. |
+| 07 | thistle_hedgehog_corr_hurt_sheet.png | ĐẠT | 8.6/10. Nhăn mặt, giật cằm lên, trượt chân trước chống đỡ rồi mở mắt. Chân sau gần bám tại x khoảng 116. |
+| 07 | thistle_hedgehog_corr_stun_sheet.png | ĐẠT | 8.6/10. Khép hờ mắt, gục cằm che một phần bàn chân xa rồi ngửa cổ và mở mắt. Hai ô lắc nối lại được, chân sau gần cố định. |
+| 07 | thistle_hedgehog_corr_dodge_sheet.png | ĐẠT | 8.5/10. Thu cổ, nhấc hai chân trước lùi mặt về trái rồi đáp với chân trước duỗi, lấy lại thăng bằng. Chân sau chuyển theo bước né. |
+| 07 | thistle_hedgehog_corr_ultimate_sheet.png | ĐẠT | 8.6/10. Thu mình, dựng trên chân sau, phóng tới gào và đáp cúi đầu. Lá bắc ở trán chỉ sáng ô 2, chân sau duỗi chéo khi bay. |
+| 07 | thistle_hedgehog_corr_ko_sheet.png | ĐẠT | 8.6/10. Khuỵu gối, khép mắt, hạ cằm rồi duỗi hai chân sau nằm bẹp. Chân trước xa khuất ở hai ô cuối, vết nứt dịu dần. |
+| 07 | thistle_hedgehog_corr_victory_sheet.png | ĐẠT | 8.5/10. Hạ người, co hai chân trước, vươn cao gào rồi đứng lại. Bàn chân sau gần dịch khoảng 14 px khi vươn thẳng, gai không chạm biên. |
+| 07 | thistle_hedgehog_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Gục đầu nhắm mắt, căng ngực hít vào, mở mắt nhả hơi rồi yếu dần. Chân sau gần giữ vị trí, điểm phát trên nanh gần. |
+| 07 | thistle_hedgehog_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình nâng chân trước xa, ngủ cuộn mình gác cằm lên chân, nanh và chân sau phía xa khuất. Gai và bụi hoa rõ ở 96 px. |
+## Điểm tiếp tục · 2026-12-14
+Nhím Mất Giấc đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 dáng thanh tẩy, MASTER và idle lớn sau 14 lượt. Kiểm 16 điểm phát trên nanh và lá bắc đều alpha 255. Khi vươn lên ăn mừng chân trụ dịch 14 px. Tiếp Hươu Ác Mộng, gói 07.
