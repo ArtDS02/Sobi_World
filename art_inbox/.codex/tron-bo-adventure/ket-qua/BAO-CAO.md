@@ -1287,3 +1287,23 @@ Tranh khóa Thành Đèn Tắt tự chấm đạt ở lần 3, còn chờ chủ 
 | 08 | wick_mouse_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình cúi mõm nâng một chân trước. Ngủ cuộn đuôi dọc thân, đầu bấc cạnh mũi, hai chân phía xa khuất. |
 ## Điểm tiếp tục · 2026-12-14
 Chuột Bấc có 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 15 lượt. Loại bản hy sinh có vệt thở. Cả 16 điểm phát alpha 255. Tiếp Ngài Kính, gói 08.
+## 2026-12-14 · Ngài Kính (glass_moth)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 08 | glass_moth_pure_sheet.png | ĐẠT | 8.6/10. Cánh kính giọt mật, râu lông, vòi cuộn. Bốn chân nâu lộ dưới lông khi đứng và bay, ngủ thu chân. Ô 4 còn vảy đá rơi. |
+| 08 | glass_moth_corr_master.png | ĐẠT | 8.5/10. Bản gốc rộng 1235 px. Cánh kính rạn nhọn, vòi thẳng, cụm đá đen ở gốc cánh gần. Ba chân phía gần hiện rõ, hàng xa bị khuất. Chọn mốc chân cụm đá y=276. |
+| 08 | glass_moth_corr_idle_sheet.png | ĐẠT | 8.5/10. Ngẩng vòi và dựng cánh khi hít vào, chớp mắt hạ cánh rồi mở ra khi thở. Tâm ngực [270,276] xuyên suốt. |
+| 08 | glass_moth_corr_attack_sheet.png | ĐẠT | 8.6/10. Cúi gom thân, vỗ cánh, duỗi ngang rồi cuộn bụng ghìm đà. Gắn điểm ở đầu vòi. |
+| 08 | glass_moth_corr_guard_sheet.png | ĐẠT | 8.2/10. Hạ đầu, xoay cánh kính che nửa mặt rồi che cả vòi khi lùi chịu lực. Cánh gần nhìn chính diện như tấm chắn ở ô 2–3, gốc khuất một phần. Ô 4 mở lại. |
+| 08 | glass_moth_corr_cast_sheet.png | ĐẠT | 8.3/10. Vòi từ ngang lên chéo, sáng vàng bám đầu vòi ở ô 2. Hạ cánh cúi đầu bung phép rồi nâng cánh lại. |
+| 08 | glass_moth_corr_hurt_sheet.png | ĐẠT | 8.5/10. Nheo mắt, giật ngửa lùi trái, gập đầu dựng cánh và lấy lại dáng bay. |
+| 08 | glass_moth_corr_stun_sheet.png | ĐẠT | 8.5/10. Râu rũ, gập tới rồi ngả sau nhắm mắt, bật lại tỉnh. Hai ô giữa cùng tâm [280,276], dịch cả dải sang phải 10 px để đủ lề cánh. |
+| 08 | glass_moth_corr_dodge_sheet.png | ĐẠT | 8.2/10. Gom bụng, né ngửa với cánh ép thấp, dựng cánh phanh rồi cân bằng. Chân sau một phần khuất lông khi co ở ô 2. |
+| 08 | glass_moth_corr_ultimate_sheet.png | ĐẠT | 8.1/10. Ô 1 dựng thẳng cánh gập đầu, thu nhỏ nhẹ để không cụt đỉnh. Ô 2 sáng vòi, ô 3 bổ chéo mạnh hơn phép thường, ô 4 hãm thấp cánh. |
+| 08 | glass_moth_corr_ko_sheet.png | ĐẠT | 8.6/10. Mất đà, nhắm mắt rơi, chạm đất rồi xếp cánh. Hai ô cuối chân và vòi chạm y=492, vân tím tắt dần. |
+| 08 | glass_moth_corr_victory_sheet.png | ĐẠT | 8.4/10. Chùng cánh, nâng ngực, ngẩng cao vòi rồi hạ đầu. Đỉnh dáng đọc được qua góc vòi và cánh. |
+| 08 | glass_moth_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. Cúi chào, lấy hơi, mở mắt vươn vòi trao lực, rũ râu và cánh. Không có tia hay vệt rời. |
+| 08 | glass_moth_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình bay thấp, cánh kéo dài ra sau, ngủ xếp cánh che chân, vòi sát đất. |
+## Điểm tiếp tục · 2026-12-14
+Ngài Kính đủ 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 14 lượt. Tâm thân y=276 trừ khi gục. 16 điểm phát ở vòi có alpha 253–255. Tiếp Cò Cột Đèn.
