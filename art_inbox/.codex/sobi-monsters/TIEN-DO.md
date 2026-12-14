@@ -947,3 +947,26 @@ Ngài Kính đủ 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và id
 | 08 | lamp_post_stork_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình nhấc chân xa, ngủ thu cổ tựa đèn vào ngực và gập chân. Bản hai hết lấn ô. |
 ## Điểm tiếp tục · 2026-12-14
 Cò Cột Đèn đủ 44 khung chiến đấu, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 18 lượt. Loại 4 bản do lề mỏ hoặc màu mắt. 16 điểm phát ở mỏ và đèn đều alpha 255. Tiếp Mèo Muội.
+## 2026-12-14 · Mèo Muội (soot_cat)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 08 | soot_cat_pure_sheet.png | ĐẠT | 8.4/10. Lông chàm tím, mắt mật ong, đuôi xoáy đơn. Đứng, bật vui và cuộn ngủ rõ. Ô 4 ngước nhìn, vảy đá rơi. |
+| 08 | soot_cat_corr_master.png | ĐẠT | 8.5/10. Dài 1414 px. Chốt ba đuôi cong tách riêng, lông xoáy tím đậm, cụm đá vai gần, hai nanh dài và ria trắng. Trụ chân sau gần x130, trước gần x322. |
+| 08 | soot_cat_corr_idle_sheet-1.png | CHƯA ĐẠT | Ô 3 và 4 hầu như chỉ mở mắt, ô 4 lặp lại ô 1 cả tư thế lẫn đuôi. Chân trước gần ô 2 dịch trái khoảng 12 px sau khi căn chân sau. |
+| 08 | soot_cat_corr_idle_sheet.png | ĐẠT | 8.3/10. Bản hai có ba đuôi riêng, nhấc ngực, chớp mắt, hạ đầu sát chân khi thở. Ô 4 chùng khá sâu. Chân gần x130 và x322. |
+| 08 | soot_cat_corr_attack_sheet.png | ĐẠT | 8.4/10. Gom chân sau rồi bật lên, duỗi hai chân trước, há miệng ở ô 3, ghìm đà. Đủ ba đuôi. Điểm phát ở nanh. |
+| 08 | soot_cat_corr_guard_sheet.png | ĐẠT | 8.3/10. Hạ cằm, ép sát đất nâng vai đá, giật đầu lên nhắm mắt rồi mở thế. Chân trước gần x322. Ô 2 khuất chân sau xa. |
+| 08 | soot_cat_corr_cast_sheet.png | ĐẠT | 8.6/10. Nhấc chân xa, ánh chàm nằm trong miệng ô 2, ngửa đầu há lớn rồi hạ chân. Ba chân trụ đúng vị trí, điểm phát ở miệng. |
+| 08 | soot_cat_corr_hurt_sheet.png | ĐẠT | 8.5/10. Nhắm mắt co người, giật ngửa nhấc hai chân trước, đáp thấp rồi mở mắt. Trụ chân sau x130. |
+| 08 | soot_cat_corr_stun_sheet-1.png | CHƯA ĐẠT | Tai ba ô đầu thành dài, tròn rủ như tai chó, mất tai mèo tam giác. |
+| 08 | soot_cat_corr_stun_sheet.png | ĐẠT | 8.5/10. Ép tai tam giác sang ngang, nhắm mắt chao tới và ngả sau, dựng tai tỉnh lại. Hai ô giữa trùng chân trụ. |
+| 08 | soot_cat_corr_dodge_sheet.png | ĐẠT | 8.2/10. Chùng xuống, rút chân trước lùi trái 25 px, chạm đất rồi ngẩng cằm. Dáng né thiên về nhấc thân. |
+| 08 | soot_cat_corr_ultimate_sheet.png | ĐẠT | 8.6/10. Cong lưng hạ đầu, đứng trên chân sau x157, miệng sáng ô 2 rồi bật duỗi người gầm, đáp thấp. Điểm phát ở miệng. |
+| 08 | soot_cat_corr_ko_sheet.png | ĐẠT | 8.1/10. Đuôi hạ dần theo đầu, chân ô 2 còn thẳng trước khi gập hẳn ở ô 3. Ô cuối chân xa khuất, má chạm đất. Đuôi sát biên gốc nhưng trọn vẹn. |
+| 08 | soot_cat_corr_victory_sheet.png | ĐẠT | 8.5/10. Hạ thân, vươn lên, giơ cả hai bàn chân trước reo, trở lại bốn chân. Chân sau gần x152, ba đuôi tách biệt. |
+| 08 | soot_cat_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | Chân trước gần trượt khoảng 18 px từ ô 1 sang 2 nếu căn theo chân sau, ô 4 gần trùng cúi đầu đầu dải. |
+| 08 | soot_cat_corr_sacrifice_sheet.png | ĐẠT | 8.4/10. Bản hai chân đứng ổn định, cúi sát đất, ngửa gom lực, mở mắt vươn cằm trao lực, rũ tai nhắm mắt. Điểm phát tại nanh. |
+| 08 | soot_cat_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình nhấc bàn chân trước xa, ngủ gác cằm lên chân, không nhe nanh. Đủ ba đuôi cong mỗi dáng. |
+## Điểm tiếp tục · 2026-12-14
+Mèo Muội đủ 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 17 lượt. Ba bản bị loại do lặp tư thế, sai tai, trượt chân. 16 điểm phát ở miệng và nanh đều alpha 255. Tiếp Rùa Chuông.
