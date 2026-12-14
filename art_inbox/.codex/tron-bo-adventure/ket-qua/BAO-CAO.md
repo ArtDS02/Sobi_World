@@ -1226,3 +1226,28 @@ Cóc Ngáp đủ 44 khung trận, 16/16 điểm phát trên môi có alpha 255, 
 | 07 | thistle_hedgehog_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình nâng chân trước xa, ngủ cuộn mình gác cằm lên chân, nanh và chân sau phía xa khuất. Gai và bụi hoa rõ ở 96 px. |
 ## Điểm tiếp tục · 2026-12-14
 Nhím Mất Giấc đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 dáng thanh tẩy, MASTER và idle lớn sau 14 lượt. Kiểm 16 điểm phát trên nanh và lá bắc đều alpha 255. Khi vươn lên ăn mừng chân trụ dịch 14 px. Tiếp Hươu Ác Mộng, gói 07.
+## 2026-12-14 · Hươu Ác Mộng (nightmare_stag)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 07 | nightmare_stag_pure_sheet.png | ĐẠT | 8.6/10. Gạc đôi hình trăng khuyết, mắt vàng, bờm tím nhạt. Bước vui, gập chân nghỉ, thức dậy cùng mảnh đá rơi. Tai xa khuất sau gạc. |
+| 07 | nightmare_stag_corr_master.png | ĐẠT | 8.6/10. Mẫu 1405 × 979 px, gạc gai khổng lồ vướng hai mảng lưới rách. Bờm khói liền cổ, bốn móng chẻ, một khối đá nứt trên vai gần. |
+| 07 | nightmare_stag_corr_idle_sheet.png | ĐẠT | 8.6/10. Nâng ngực hít vào, khép mắt rồi thở ra hạ cằm gần dáng ban đầu. Cả bốn móng cùng chạm các vị trí cũ, hai mảnh lưới còn rõ. |
+| 07 | nightmare_stag_corr_attack_sheet-1.png | CHƯA ĐẠT | Đầu gạc ô 3 vượt x = 627 sang ô 4 khoảng 10 px khi lao, để lại mảnh rời bên trái ô 4 khi cắt lưới. |
+| 07 | nightmare_stag_corr_attack_sheet.png | ĐẠT | 8.6/10. Nén chân, tung hai chân trước, húc gạc khi duỗi dài rồi ghìm đà. Chốt chạm trên cung gạc ngoài, đủ hai mảnh lưới và bốn móng. |
+| 07 | nightmare_stag_corr_guard_sheet.png | ĐẠT | 8.6/10. Gập cổ nấp sau gạc, lùi người nhắm mắt khi chắn rồi nhấc cằm. Móng trước gần ở x = 252–254 xuyên suốt, chân sau choãi khi chịu đòn. |
+| 07 | nightmare_stag_corr_cast_sheet-1.png | CHƯA ĐẠT | Ô 2 sáng hồng tím trùng màu khe đá, thiếu sắc chàm tím của hệ và tư thế vận sức lại chúi về trước. |
+| 07 | nightmare_stag_corr_cast_sheet.png | ĐẠT | 8.6/10. Nhấc chân mở thế, căng người lấy lực, đạp về trước rồi hạ móng. Gạc chỉ phát sắc chàm ở ô 2, trụ sau gần khoảng x = 80. Điểm phát ở cung gạc ngoài. |
+| 07 | nightmare_stag_corr_hurt_sheet.png | ĐẠT | 8.5/10. Nhắm mắt, ngửa đầu bật tiếng kêu khi lùi, chống chân trước rồi ngẩng lên. Giữ trụ chân sau gần, móng trước di chuyển theo lực. |
+| 07 | nightmare_stag_corr_stun_sheet.png | ĐẠT | 8.5/10. Mắt lịm dần, chao gạc xuống, ngửa đầu rồi mở mắt. Hai ô giữa nối ngược được, móng trụ sau x = 80. Móng sau xa xê dịch nhẹ khi gục cổ. |
+| 07 | nightmare_stag_corr_dodge_sheet.png | ĐẠT | 8.6/10. Hạ thấp thân, kéo hai chân trước lên lùi né rồi chạm đất và đứng vững. Giữ đủ bốn chân, gạc không chạm ô bên. |
+| 07 | nightmare_stag_corr_ultimate_sheet.png | ĐẠT | 8.7/10. Quỳ sâu chĩa gạc, dựng trên chân sau vận sức, nhảy vọt gào rồi chống chân đáp. Điểm phát trên cung gạc, ánh chàm chỉ ô 2. |
+| 07 | nightmare_stag_corr_ko_sheet.png | ĐẠT | 8.5/10. Chân trước hụt, khuỵu gối, bụng chạm đất rồi nằm rũ. Mắt hé lại thoáng qua ô 3 trước khi nhắm hẳn, chân sau xa khuất khi nằm. |
+| 07 | nightmare_stag_corr_victory_sheet-1.png | CHƯA ĐẠT | Chóp gạc ô 3 vượt đường chia ngang khoảng 13 px, dính vào ô 1 khi tách. |
+| 07 | nightmare_stag_corr_victory_sheet.png | ĐẠT | 8.6/10. Thu chân, bật ngực, ngẩng cao mõm rồi đáp đủ bốn móng. Giữ trụ x = 84 qua cả dải, gạc tách hàng rõ ở lần 2. |
+| 07 | nightmare_stag_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi trán, nâng ngực nhắm mắt, hé miệng truyền lực rồi gục cổ. Trụ sau gần giữ tại x xấp xỉ 80, chọn môi trên làm điểm phát. |
+| 07 | nightmare_stag_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Gạc của dáng rình vượt đường chia dọc sang ô ngủ hơn 70 px, dáng rình quá gần thế đứng. |
+| 07 | nightmare_stag_corr_prowl_sleep_sheet-2.png | CHƯA ĐẠT | Đã hết tràn ô nhưng dáng rình vẫn tì cả bốn móng gần như MASTER, chỉ duỗi chân xa. Cần bước rón rõ hơn. |
+| 07 | nightmare_stag_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Lần 3 rình bước rón, nhấc chân trước phía xa. Dáng ngủ gấp chân dưới bụng, nhắm mắt, cả hai gạc nguyên vẹn. |
+## Điểm tiếp tục · 2026-12-14
+Hươu Ác Mộng đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 thanh tẩy, MASTER và idle lớn. 19 ảnh gốc gồm 5 bản loại, 1 lần ngắt không có đầu ra không tính. 16 điểm phát alpha 251–255. Đã căn tỷ lệ thân MASTER và dạng thanh tẩy theo idle, lưu bản trước căn ở kiem/truoc-can-*.png. Tiếp kiểm D05 và tổng hợp gói 07.
