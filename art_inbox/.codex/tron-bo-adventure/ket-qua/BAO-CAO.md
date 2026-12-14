@@ -1354,3 +1354,30 @@ Cò Cột Đèn đủ 44 khung chiến đấu, 2 ngoài trận, 4 thanh tẩy, M
 | 08 | soot_cat_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình nhấc bàn chân trước xa, ngủ gác cằm lên chân, không nhe nanh. Đủ ba đuôi cong mỗi dáng. |
 ## Điểm tiếp tục · 2026-12-14
 Mèo Muội đủ 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 17 lượt. Ba bản bị loại do lặp tư thế, sai tai, trượt chân. 16 điểm phát ở miệng và nanh đều alpha 255. Tiếp Rùa Chuông.
+## 2026-12-14 · Rùa Chuông (bell_tortoise)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 08 | bell_tortoise_pure_sheet-1.png | CHƯA ĐẠT | Ô 2 có ba vạch reo, ô 4 thừa hơi thở và vệt chuyển động. |
+| 08 | bell_tortoise_pure_sheet.png | ĐẠT | 8.6/10. Mai chuông đồng có vòng treo thông, viền gỉ xanh, chân ô liu. Bản hai hết vạch và hơi thở, chỉ còn mảnh đá ở ô 4. |
+| 08 | bell_tortoise_corr_master-1.png | CHƯA ĐẠT | Thân sau tách nền dài 1023 px, thiếu 1 px so với chuẩn MASTER 1024. Còn một mảnh đá lơ lửng bên vòng treo. |
+| 08 | bell_tortoise_corr_master-2.png | CHƯA ĐẠT | Đã đủ 1120 px nhưng hai mảnh đá rời trên mai, mảng bạc trên chân thủng khi tách xám. |
+| 08 | bell_tortoise_corr_master.png | ĐẠT | 8.6/10. Bản ba rộng 1208 px, vòng treo thông, một cụm hai tinh thể trên mai, năm gai viền, lưỡi gắn quả đồng. Giữ phần bạc kín ở giáp chân khi tách nền. |
+| 08 | bell_tortoise_corr_idle_sheet.png | ĐẠT | 8.6/10. Ngẩng cổ, chớp mắt, chùng đầu. Trụ sau x110, năm gai và vòng treo còn rõ. Kiểm lại giáp bạc sau tách nền. |
+| 08 | bell_tortoise_corr_attack_sheet.png | ĐẠT | 8.1/10. Gom cổ, nhấc hai chân trước, duỗi cổ vung quả đồng rồi hãm. Chân trước ô 2 nhìn nghiêng, móng phía xa khuất một phần. Điểm phát giữa quả đồng. |
+| 08 | bell_tortoise_corr_guard_sheet.png | ĐẠT | 8.6/10. Hạ cổ, rụt đầu dưới vành mai, nhắm mắt nghiêng mai chặn rồi ngẩng lại. Chân trước gần x256, chân xa xoay ra khi thu đầu. |
+| 08 | bell_tortoise_corr_cast_sheet.png | ĐẠT | 8.3/10. Chân xa nhấc, ngẩng cằm, ánh thép bám quả đồng ô 2, vươn cổ rồi hạ chân. Gai thứ năm khuất sau đầu lúc ngẩng. Ô 3 quả đồng gần mép gốc nhưng còn nguyên. |
+| 08 | bell_tortoise_corr_hurt_sheet.png | ĐẠT | 8.2/10. Co mắt, ngửa cổ nghiêng mai, chùng xuống rồi nhìn lại. Tâm chân trước x256. Đã hạ nguyên ô 3 thêm 5 px theo biên alpha, chân y492, quả đồng y497, còn 15 px lề. |
+| 08 | bell_tortoise_corr_stun_sheet-1.png | CHƯA ĐẠT | Đáy quả đồng bị cắt phẳng thành bán cầu khi chạm đất ở ô 2. |
+| 08 | bell_tortoise_corr_stun_sheet-2.png | CHƯA ĐẠT | Ô 2 quả đồng đã tròn nhưng đáy thấp hơn móng 24 px gốc. Căn chân y492 sẽ hết lề dưới. |
+| 08 | bell_tortoise_corr_stun_sheet.png | ĐẠT | 8.2/10. Bản ba đổi hướng quả đồng sang trước khi chao tới. Mắt nhắm khi vươn cổ rồi ngửa sau, trụ x110, lề phải đủ. |
+| 08 | bell_tortoise_corr_dodge_sheet-1.png | CHƯA ĐẠT | Ô 1 và 3 quả đồng thấp hơn chân 17 và 12 px gốc, căn đường chân y492 thì thiếu lề dưới. |
+| 08 | bell_tortoise_corr_dodge_sheet.png | ĐẠT | 8.5/10. Trụ sau x110. Thu cổ dồn lực, nhấc hai chân trước lùi đầu, chùng chân khi đáp rồi ngẩng lại. Quả đồng không vượt đường chân. |
+| 08 | bell_tortoise_corr_ultimate_sheet.png | ĐẠT | 8.2/10. Ép bụng, bật cao trên hai chân sau, vươn cổ duỗi chân ra sau rồi đáp. Quả đồng ánh bạc nhẹ ô 2, ô 3 chỉ còn 15 px lề phải ảnh gốc nhưng đủ hình. Điểm phát tại tâm quả đồng. |
+| 08 | bell_tortoise_corr_ko_sheet.png | ĐẠT | 8.3/10. Khép mắt, khuỵu chân, nằm phục rồi duỗi chân sau. Lấy vòng treo x238 làm mốc khi chân trượt. Móng xa khuất khi ép bụng, đá và khe nứt tắt dần. |
+| 08 | bell_tortoise_corr_victory_sheet.png | ĐẠT | 8.1/10. Chùng người, nhấc một chân, chồm vươn cổ và đáp. Chân sau x110, ô 3 cổ che gai cuối và góc nghiêng làm khuất một phần móng chân trước. |
+| 08 | bell_tortoise_corr_sacrifice_sheet.png | ĐẠT | 8.1/10. Chân sau x110. Cúi thấp, ngẩng cổ, mở mắt trao quả đồng rồi khép mắt cúi lại. Ô 1 hạ cả khung 6 px, chỉnh kèm điểm phát. Chân y492, quả đồng y498. |
+| 08 | bell_tortoise_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Dáng ngủ có đáy quả đồng bị bẹt và thấp hơn chân 21 px gốc. |
+| 08 | bell_tortoise_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. Đi tuần nhấc chân xa, ngủ thu đầu dưới mai. Quả đồng đã tròn, xoay sang phải nên không rõ gờ ngang khi nằm. |
+## Điểm tiếp tục · 2026-12-14
+Rùa Chuông đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 ảnh thanh tẩy, MASTER và idle lớn sau 21 lượt. Đã kiểm dải thu nhỏ và 16 điểm phát trên quả đồng, alpha 255. Mốc chân y492, quả đồng thấp hơn mốc 5 px ở hurt 3 và 6 px ở sacrifice 1. Tiếp theo Kỵ Sĩ Đèn Tắt, gói 08.
