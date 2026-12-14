@@ -1576,3 +1576,31 @@ The Hollow chọn lần 1. BỊ CHẶN gói F nen_hollow_canve và nen_hollow_tr
 | 09 | chimera_forgewing_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. 1774×887. Rình giơ chân xa, ngủ khép mắt cuộn đuôi, đầu nằm thấp quay phải, cánh cùng cụp che lưng. |
 ## Điểm tiếp tục · 2026-12-15
 Cánh Lò xong 14 lượt, 40/40 khung 1024, 12/12 điểm mỏ đục, chân y960, thêm rình và ngủ, không thanh tẩy. Đã căn bản MASTER theo thân khung trận, giữ ảnh nguồn lớn. Tiếp gói 09 Hàm Tàu Đắm. Dáng map Cánh Lò chờ nền Chân Núi đạt.
+## 2026-12-15 · Hàm Tàu Đắm (chimera_wreckmaw)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_wreckmaw_corr_master-1.png | CHƯA ĐẠT | 1568×1003. Bóng tiếp xúc đậm dưới cả sáu chân, nền xám còn vệt khi tách. |
+| 09 | chimera_wreckmaw_corr_master.png | ĐẠT | 8.3/10. 1568×1003. Cua 3 chân gần (chân trước như mũi dùi), 3 xa, một càng rất to. Cánh chim xám vằn vàng phía trái, cổ lươn vây hồng phía phải. Đã soi tách nền lông, răng, càng ở 100%, còn ít xám kẽ răng sâu. |
+| 09 | chimera_wreckmaw_corr_idle_sheet.png | ĐẠT | 8.6/10. 1536×1024. Sáu chân đứng yên, hai đầu cùng chớp mắt, cổ lươn và cánh nâng hạ. Trụ gần thứ hai x360. |
+| 09 | chimera_wreckmaw_corr_attack_sheet-1.png | CHƯA ĐẠT | 1536×1024. Ô 2 răng hàm dưới rối thành búi trắng khi há, xem kiem/attack2.png. |
+| 09 | chimera_wreckmaw_corr_attack_sheet.png | ĐẠT | 8.5/10. 1536×1024. Co cổ, há hàm răng tách rõ, đớp ngang hết biên, kéo cằm về sát càng. Điểm phát ở mõm lươn. |
+| 09 | chimera_wreckmaw_corr_guard_sheet-1.png | CHƯA ĐẠT | 1536×1024. Ô 2–3 nâng càng thì chỉ thấy hai chân xa, thiếu chân bên phải và chân giữa trượt. |
+| 09 | chimera_wreckmaw_corr_guard_sheet-2.png | CHƯA ĐẠT | 1536×1024. Đủ chân nhưng ô 2–3 gần trùng dáng, lươn chỉ nhắm mắt và lùi khoảng 11 px, chưa đọc được nhịp chịu lực. |
+| 09 | chimera_wreckmaw_corr_guard_sheet.png | ĐẠT | 8.3/10. 1536×1024. Sáu chân cùng trụ, giơ càng chắn, cổ bật ngược và cánh xòe khi chịu lực, rồi hạ càng. Đầu ô 3 cách mép khoảng 11 px. |
+| 09 | chimera_wreckmaw_corr_cast_sheet.png | ĐẠT | 8.4/10. 1536×1024. Hạ cổ và cánh, vươn họng sáng lam trong thân, dựng cánh gầm, khép hàm. Trụ giữ nguyên. Neo đầu lươn. |
+| 09 | chimera_wreckmaw_corr_hurt_sheet.png | ĐẠT | 8.3/10. 1536×1024. Mắt mở to, giật đầu và cánh, cụp xuống rồi hồi. Lươn mở mắt lại sớm hơn cua một khung. Giữ đủ chân. |
+| 09 | chimera_wreckmaw_corr_stun_sheet-1.png | CHƯA ĐẠT | 1536×1024. Mắt xoắn ốc ô 1, lươn mất vây má san hô ở ô 2 và 3. |
+| 09 | chimera_wreckmaw_corr_stun_sheet.png | ĐẠT | 8.1/10. 1536×1024. Cánh rũ, đầu lươn hạ rồi ngửa, cùng mở mắt tỉnh. Ô 2–3 hai đầu nhắm mắt so le. Vây má rõ, sáu chân. |
+| 09 | chimera_wreckmaw_corr_dodge_sheet.png | ĐẠT | 8.2/10. 1536×1024. Khép chân lấy đà, bung chân lùi né rồi khuỵu và hồi. Theo mắt cua gần, ô 2 lùi 86 px, ô 3 còn 33 px. |
+| 09 | chimera_wreckmaw_corr_ultimate_sheet.png | ĐẠT | 8.5/10. 1536×1024. Nén sâu cánh dựng đứng, dâng cổ sáng lam, phóng đầu lươn há hết hàm rồi rũ. Toàn thân trong ô, neo mõm lươn. |
+| 09 | chimera_wreckmaw_corr_ko_sheet.png | CHƯA ĐẠT | 1536×1024. Chân xa ô 1,2 x588 và x1382 tràn 4 px sang hàng dưới. Ô 3–4 gần trùng và vẫn còn đứng bằng chân. |
+| 09 | chimera_wreckmaw_corr_ko_sheet-2.png | CHƯA ĐẠT | 1536×1024. Chân dưới càng ô 1 vẫn sang hàng dưới x582 y515. Hai chân gần ô 3–4 cùng dày bất thường. |
+| 09 | chimera_wreckmaw_corr_ko_sheet-3.png | BỊ CHẶN | 1254×1254. Lần 3 đủ lề nhưng ô 2 cả hai chân mảnh trái và chân dưới bụng mọc bàn chân dẹt như giày thay cho chân nhọn. Giữ lần 3 để so, không xuất ko. |
+| 09 | chimera_wreckmaw_corr_victory_sheet-1.png | CHƯA ĐẠT | 1536×1024. Ô 3 mất chân xa khi giơ càng, đầu lươn tràn sang ô 1 tại x552 y508. |
+| 09 | chimera_wreckmaw_corr_victory_sheet.png | ĐẠT | 8.2/10. 1536×1024. Ép cổ, dâng đầu, vươn cổ dọc và gầm, hạ đầu. Càng để thấp và đủ chân, cánh ô 3 sát mép khoảng 5 px nhưng nguyên. |
+| 09 | chimera_wreckmaw_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | 1774×887. Rình quá giống MASTER và chân đứng yên như khi ngủ. Cần đưa rõ chân lên trước. |
+| 09 | chimera_wreckmaw_corr_prowl_sleep_sheet-2.png | CHƯA ĐẠT | 2172×724. Mõm lươn ở tư thế rình tràn qua x1086 khoảng 19 px sang ô ngủ. |
+| 09 | chimera_wreckmaw_corr_prowl_sleep_sheet.png | ĐẠT | 8.1/10. Chọn riêng từng ô nguyên vẹn. Rình bên trái lần 3 (2172×724) vươn cổ, đưa chân dày về trước. Ngủ bên phải lần 1 (1774×887) cả hai đầu nhắm mắt, đầu lươn tựa càng. Loại ô ngủ lần 3 vì mắt cua mở. |
+## Điểm tiếp tục · 2026-12-15
+Hàm Tàu Đắm 21 lượt. Chọn 36/40 khung, 12/12 điểm phát, rình lần 3 và ngủ lần 1. Gục hết 3 lượt, chưa xuất. Dáng map chờ Bãi Vỏ Sò. Tiếp gói 09 Tượng Ba Mặt.

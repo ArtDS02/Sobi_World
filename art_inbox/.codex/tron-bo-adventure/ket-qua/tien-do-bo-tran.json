@@ -2029,5 +2029,47 @@
       "corr_ultimate_sheet": 1,
       "corr_victory_sheet": 1
     }
+  },
+  {
+    "id": "chimera_wreckmaw",
+    "ten": "Hàm Tàu Đắm",
+    "goi": "09",
+    "so_anh_goc": 22,
+    "so_anh_thanh_tay": 0,
+    "master": "chimera_wreckmaw_corr_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "victory"
+    ],
+    "hanh_dong_thieu": [
+      "ko"
+    ],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 38,
+    "luot_tao": {
+      "corr_attack_sheet": 2,
+      "corr_cast_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_guard_sheet": 3,
+      "corr_hurt_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_ko_sheet": 3,
+      "corr_master": 2,
+      "corr_prowl_sleep_sheet": 3,
+      "corr_stun_sheet": 2,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 2
+    }
   }
 ]
