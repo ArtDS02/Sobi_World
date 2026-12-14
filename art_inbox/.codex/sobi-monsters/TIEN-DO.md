@@ -1029,3 +1029,23 @@ Kỵ Sĩ Đèn Tắt đủ 44 khung, 16/16 điểm phát có alpha 255, 4 thanh 
 **BỊ CHẶN · Kẻ Nuốt Đèn (lamp_eater), 0 lượt.** Thiếu `art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D06_ke_nuot_den.png` bắt buộc từ bước thanh tẩy và MASTER. Đã kiểm cả tệp local và Git. Tạm bỏ qua cả hai pha và dáng map. Tiếp theo bảng tổng hợp gói 08 và dáng map sáu con có mẫu.
 ## Điểm tiếp tục · 2026-12-14
 Tổng hợp gói 08 tại `sobi-monsters/bao-cao/08-thanh-den-tat.md` và PNG cùng tên trên máy. Sáu loài, 107 lượt, 264/264 khung, 96/96 điểm phát đạt. Trùm thiếu D06. Tiếp theo dáng map Chuột Bấc trên tranh khóa Thành Đèn Tắt.
+## 2026-12-15 · Cánh Lò (chimera_forgewing)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_forgewing_corr_master.png | ĐẠT | 8.6/10. 1672×941. Một cánh sọc vàng nâu gần, màng cam xa, ba chân sa giông ba ngón, mỏ quặp và hàm lửa, tay đá trước gần, đuôi móc một cụm đá. Giữ hình khi thu nhỏ. Cánh khá rộng. |
+| 09 | chimera_forgewing_corr_idle_sheet.png | ĐẠT | 8.5/10. 1536×1024. Hít ngẩng mỏ và nâng cánh, chớp mắt, ngậm mỏ thở ra. Chân sau gần giữ x339, chênh khoảng 1 px. Hơi ngẩng cao ở ô 2. |
+| 09 | chimera_forgewing_corr_attack_sheet.png | ĐẠT | 8.5/10. 1536×1024. Chân sau gần giữ x340. Rụt cổ, há mỏ, cắn vươn thẳng ở ô 3, hạ đầu và xòe cánh ghìm đà. Neo mỏ. |
+| 09 | chimera_forgewing_corr_guard_sheet.png | ĐẠT | 8.2/10. 1536×1024. Thu đầu, phủ cánh lông lên tay đá che mỏ, giật cằm nhắm mắt, nhả thế. Ô 2 khuất mặt sau cánh, vẫn thấy ba chân. Trụ sau x340. |
+| 09 | chimera_forgewing_corr_cast_sheet.png | ĐẠT | 8.4/10. 1536×1024. Gập cánh hạ mỏ, ngửa cổ sáng trong họng, vươn lên gầm rồi cúi, neo mỏ. Đường lửa hàm dưới còn sáng, không có hiệu ứng rời. |
+| 09 | chimera_forgewing_corr_hurt_sheet.png | ĐẠT | 8.2/10. 1536×1024. Mắt mở tròn khi trúng, giật ngửa nhắm mắt, cắm mỏ xuống và hồi. Ô 2 cánh gần mép trên nhưng nguyên, cách khoảng 10 px. |
+| 09 | chimera_forgewing_corr_stun_sheet.png | ĐẠT | 8.1/10. 1536×1024. Chao cổ, nhắm mắt gục xuống và ngửa lên trên cùng trụ, mở mắt hồi. Ô 3 mỏ chồng lên cánh màng, đọc nhờ viền tối. |
+| 09 | chimera_forgewing_corr_dodge_sheet-1.png | CHƯA ĐẠT | Ô 2 bàn chân trước giơ lên mọc thêm ngón như ngón cái, có đốm rời cạnh lông cánh. Đổi sang né bằng cổ và vai. |
+| 09 | chimera_forgewing_corr_dodge_sheet.png | ĐẠT | 8.2/10. 1536×1024. Hạ thân, rút cổ về sau, hạ bụng rồi lấy thăng bằng. Chân trước ba ngón, chân sau gần x340. Đầu đuôi chạm cánh khi ép sát đất. |
+| 09 | chimera_forgewing_corr_ultimate_sheet.png | ĐẠT | 8.6/10. 1536×1024. Ô 1 ép mỏ sát đất và dựng cánh, ô 2 sáng họng, ô 3 lao thấp gầm hết biên, ô 4 hạ cánh chống chân. Neo mỏ, không có vòng phép. |
+| 09 | chimera_forgewing_corr_ko_sheet.png | ĐẠT | 8.5/10. 1536×1024. Chùng gối, hạ bụng và mỏ, cánh ép dần, mắt tắt ở cuối. Giữ ba chân và tay đá. |
+| 09 | chimera_forgewing_corr_victory_sheet.png | ĐẠT | 8.5/10. 1536×1024. Lấy đà, khép mỏ ngẩng lên, tung cánh gầm rồi hạ đầu. Vai có đá, đuôi móc, chân trụ tại x340. |
+| 09 | chimera_forgewing_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Ngủ nhìn thẳng vào người xem, mỏ lệch trái, cần quay đầu sang phải như tư thế rình. |
+| 09 | chimera_forgewing_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. 1774×887. Rình giơ chân xa, ngủ khép mắt cuộn đuôi, đầu nằm thấp quay phải, cánh cùng cụp che lưng. |
+## Điểm tiếp tục · 2026-12-15
+Cánh Lò xong 14 lượt, 40/40 khung 1024, 12/12 điểm mỏ đục, chân y960, thêm rình và ngủ, không thanh tẩy. Đã căn bản MASTER theo thân khung trận, giữ ảnh nguồn lớn. Tiếp gói 09 Hàm Tàu Đắm. Dáng map Cánh Lò chờ nền Chân Núi đạt.
