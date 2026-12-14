@@ -48,5 +48,65 @@
       630
     ],
     "be_ngang_chan": 396
+  },
+  {
+    "id": "wick_mouse",
+    "file": "quai/wick_mouse_map.png",
+    "huong": "phai",
+    "chan": [
+      293,
+      556
+    ],
+    "be_ngang_chan": 474
+  },
+  {
+    "id": "glass_moth",
+    "file": "quai/glass_moth_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      462
+    ],
+    "be_ngang_chan": 0
+  },
+  {
+    "id": "lamp_post_stork",
+    "file": "quai/lamp_post_stork_map.png",
+    "huong": "phai",
+    "chan": [
+      233,
+      632
+    ],
+    "be_ngang_chan": 253
+  },
+  {
+    "id": "soot_cat",
+    "file": "quai/soot_cat_map.png",
+    "huong": "phai",
+    "chan": [
+      353,
+      509
+    ],
+    "be_ngang_chan": 457
+  },
+  {
+    "id": "bell_tortoise",
+    "file": "quai/bell_tortoise_map.png",
+    "huong": "phai",
+    "chan": [
+      284,
+      591
+    ],
+    "be_ngang_chan": 508
+  },
+  {
+    "id": "dark_lamp_knight",
+    "file": "quai/dark_lamp_knight_map.png",
+    "huong": "phai",
+    "chan": [
+      192,
+      632
+    ],
+    "be_ngang_chan": 256
   }
 ]

@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+quai/lamp_post_stork_map.png       creature (79, 141, 86) -> (79, 141, 86)  ok
+1 files, 0 failing

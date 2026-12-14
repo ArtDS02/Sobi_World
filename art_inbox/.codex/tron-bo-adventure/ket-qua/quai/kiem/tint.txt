@@ -1,0 +1,8 @@
+ground  median=102 p90=142 saturation=79
+quai/wick_mouse_map.png            creature (68, 117, 102) -> (68, 117, 102)  ok
+quai/glass_moth_map.png            creature (76, 134, 101) -> (76, 134, 101)  ok
+quai/lamp_post_stork_map.png       creature (81, 136, 74) -> (81, 136, 74)  ok
+quai/soot_cat_map.png              creature (66, 102, 68) -> (66, 102, 68)  ok
+quai/bell_tortoise_map.png         creature (73, 123, 91) -> (73, 123, 91)  ok
+quai/dark_lamp_knight_map.png      creature (74, 124, 77) -> (74, 124, 77)  ok
+6 files, 0 failing

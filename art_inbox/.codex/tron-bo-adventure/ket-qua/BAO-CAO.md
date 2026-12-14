@@ -1413,3 +1413,19 @@ Kỵ Sĩ Đèn Tắt đủ 44 khung, 16/16 điểm phát có alpha 255, 4 thanh 
 **BỊ CHẶN · Kẻ Nuốt Đèn (lamp_eater), 0 lượt.** Thiếu `art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D06_ke_nuot_den.png` bắt buộc từ bước thanh tẩy và MASTER. Đã kiểm cả tệp local và Git. Tạm bỏ qua cả hai pha và dáng map. Tiếp theo bảng tổng hợp gói 08 và dáng map sáu con có mẫu.
 ## Điểm tiếp tục · 2026-12-14
 Tổng hợp gói 08 tại `sobi-monsters/bao-cao/08-thanh-den-tat.md` và PNG cùng tên trên máy. Sáu loài, 107 lượt, 264/264 khung, 96/96 điểm phát đạt. Trùm thiếu D06. Tiếp theo dáng map Chuột Bấc trên tranh khóa Thành Đèn Tắt.
+## Dáng map Thành Đèn Tắt · 2026-12-14
+
+Tông nền 102 / 142 / 79. So số gốc trước mũi tên. Tách nền bỏ nhiễu alpha ≤ 1/255 và cắt lề trong suốt 8 px.
+
+| GĐ | Loài | Tự chấm | Tệp hoặc thư mục kiểm | Ghi chú và số đo |
+|---|---|---|---|---|
+| 5 | wick_mouse · lần 1 | ĐẠT 8.6/10 | quai/wick_mouse_map.png | Gốc 1536×1024, cắt 640×564. Lưng và bốn chân rõ, chân xa cao. Mắt và bấc tím đọc được ở 960. Kiểm râu, bấc và chân ở 400%. quai/wick_mouse_map.png            creature (68, 117, 102) -> (68, 117, 102)  ok |
+| 5 | glass_moth · lần 1 | ĐẠT 8.3/10 | quai/glass_moth_map.png | Gốc 1536×1024, cắt 640×470. Bay thấp, thấy lưng và đỉnh đầu, cánh gần che một phần cánh xa. Vòi, râu và các khe chân sạch. Kiểm cùng ba mẫu ở 960. quai/glass_moth_map.png            creature (76, 134, 101) -> (76, 134, 101)  ok |
+| 5 | lamp_post_stork · lần 1 | CHƯA ĐẠT | quai/kiem/lamp_post_stork/lan-1 | Gốc 1254×1254, cắt 546×640. Chân gần ba ngón, chân xa bốn ngón. Mẫu gốc lộ ba ngón mỗi chân. quai/lamp_post_stork_map.png       creature (79, 141, 86) -> (79, 141, 86)  ok |
+| 5 | lamp_post_stork · lần 2 | CHƯA ĐẠT | quai/kiem/lamp_post_stork/lan-2 | Gốc 1254×1254, cắt 493×640. Chân xa vẫn thừa ngón thứ tư, cao quá mức so với mặt phẳng bàn chân gần. quai/lamp_post_stork_map.png       creature (76, 126, 77) -> (76, 126, 77)  ok |
+| 5 | lamp_post_stork · lần 3 | ĐẠT 8.1/10 | quai/lamp_post_stork_map.png | Gốc 1254×1254, cắt 532×640. Cả hai bàn chân có ba ngón, chân xa cao hơn, mỏ và lông mào nguyên. Mắt hồng nhỏ, bóng đèn dễ thấy hơn ở cỡ 960. quai/lamp_post_stork_map.png       creature (81, 136, 74) -> (81, 136, 74)  ok |
+| 5 | soot_cat · lần 1 | ĐẠT 8.5/10 | quai/soot_cat_map.png | Gốc 1254×1254, cắt 640×517. Ba đuôi tách rõ, thấy bốn chân và hai mắt, tông tím xám tối. Khi cắt bỏ nhiễu alpha ≤ 2/255 phía trên đuôi. Khe đuôi và râu sạch. quai/soot_cat_map.png              creature (66, 102, 68) -> (66, 102, 68)  ok |
+| 5 | bell_tortoise · lần 1 | ĐẠT 8.6/10 | quai/bell_tortoise_map.png | Gốc 1312×1199, cắt 640×599. Vòng treo hở, thấy đỉnh mai phía sau. Năm gai và quả đồng nguyên. Chân sau xa khuất tự nhiên sau mai. quai/bell_tortoise_map.png         creature (73, 123, 91) -> (73, 123, 91)  ok |
+| 5 | dark_lamp_knight · lần 1 | ĐẠT 8.5/10 | quai/dark_lamp_knight_map.png | Gốc 1098×1433, cắt 422×640. Thấy rõ mái sò, mắt, vòm ngực và đèn. Chân xa cao hơn chân gần, đế cột khuất một phần sau ủng. Kiểm các khe giáp và đèn 400%. quai/dark_lamp_knight_map.png      creature (74, 124, 77) -> (74, 124, 77)  ok |
+## Điểm tiếp tục · 2026-12-14
+ĐẠT 8,4/10 cho bộ 6 dáng map Thành Đèn Tắt sau 8 lượt. Xem `ket-qua/quai/kiem-thanh_den_tat.png`. Cạnh dài 640, lề 8, đo tông gốc 6/6 trong giới hạn. Đặt cạnh Sobi và Heo Hiệp Sĩ ở tỷ lệ 80 px/ô, kiểm lại ở 960 × 540. Mắt Cò nhỏ hơn nhóm còn lại. Kẻ Nuốt Đèn thiếu D06, Bóng Tắt Đèn theo giai đoạn 7. Tiếp theo bộ cảnh quan Thành Đèn Tắt theo D-khu-moi §2, bắt đầu cột đèn.
