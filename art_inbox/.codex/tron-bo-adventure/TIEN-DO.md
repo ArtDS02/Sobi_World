@@ -1663,3 +1663,5 @@ Rùa Chuông đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 ảnh thanh t�
 Kỵ Sĩ Đèn Tắt đủ 44 khung, 16/16 điểm phát có alpha 255, 4 thanh tẩy, MASTER + idle lớn, 2 dáng ngoài trận. Kiểm dải thu nhỏ, đổi trụ khi quỳ hoặc trao lực. Tổng 22 lượt.
 
 **BỊ CHẶN · Kẻ Nuốt Đèn (lamp_eater), 0 lượt.** Thiếu `art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D06_ke_nuot_den.png` bắt buộc từ bước thanh tẩy và MASTER. Đã kiểm cả tệp local và Git. Tạm bỏ qua cả hai pha và dáng map. Tiếp theo bảng tổng hợp gói 08 và dáng map sáu con có mẫu.
+## Điểm tiếp tục · 2026-12-14
+Tổng hợp gói 08 tại `sobi-monsters/bao-cao/08-thanh-den-tat.md` và PNG cùng tên trên máy. Sáu loài, 107 lượt, 264/264 khung, 96/96 điểm phát đạt. Trùm thiếu D06. Tiếp theo dáng map Chuột Bấc trên tranh khóa Thành Đèn Tắt.
