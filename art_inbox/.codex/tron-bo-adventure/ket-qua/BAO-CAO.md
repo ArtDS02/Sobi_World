@@ -1266,3 +1266,24 @@ Gói 07 đã lập sobi-monsters/bao-cao/07-thung-khong-ngu.md và .png. 112 ả
 Nền trận gói E Thành Đèn Tắt, nen_darklamp_thuong.png và nen_darklamp_trum.png BỊ CHẶN (0 lượt). Thiếu art_inbox/.codex/monsters/trial/anh/co-thu-pha1-tran.png bắt buộc theo PROMPT-NEN-TRAN.md §2. Tranh khóa và số đo ở ket-qua/khu-moi/thanh_den_tat/bao-cao.md.
 ## Điểm tiếp tục · 2026-12-14
 Tranh khóa Thành Đèn Tắt tự chấm đạt ở lần 3, còn chờ chủ dự án duyệt. Hai nền trận thiếu ảnh bố cục. Tiếp gói 08 từ Chuột Bấc, rồi dáng map và bộ cảnh quan Thành Đèn Tắt.
+## 2026-12-14 · Chuột Bấc (wick_mouse)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 08 | wick_mouse_pure_sheet.png | ĐẠT | 8.6/10. Lông kem, tai hồng, chỏm tóc nhỏ và đuôi cong có giọt sáp bấc tắt. Vui nhảy, cuộn ngủ, thức dậy có mảnh đá rơi. Chân sau xa khuất khi nghỉ. |
+| 08 | wick_mouse_corr_master.png | ĐẠT | 8.7/10. Mẫu 1298 × 946 px. Tai tròn, chỏm trán kem và bấc vẫn rõ. Đuôi cong có lửa tím liền bấc, hai răng cửa dài, vai gần có một cụm đá. |
+| 08 | wick_mouse_corr_idle_sheet.png | ĐẠT | 8.6/10. Nâng ngực và cằm, mắt khép rồi mở lại, hạ mõm thở ra. Bốn chân bám cùng vị trí, lửa liền bấc ở cỡ nhỏ. |
+| 08 | wick_mouse_corr_attack_sheet.png | ĐẠT | 8.6/10. Hạ sát đất, đạp hai chân sau, lao đớp duỗi bốn chân rồi ghìm đà. Điểm chạm trên răng cửa gần, hai bàn chân sau nhìn nghiêng ô 3. |
+| 08 | wick_mouse_corr_guard_sheet.png | ĐẠT | 8.5/10. Hạ trán rồi co người dựng vai, nhắm mắt lùi khi chặn và trở lại thế đứng. Chân trước gần giữ quanh x = 277. Cằm che một phần bàn chân xa và răng cửa xa ô 2. |
+| 08 | wick_mouse_corr_cast_sheet.png | ĐẠT | 8.6/10. Nhấc chân mở thế, nén người vận lửa trong miệng, ngẩng lên nhả phép rồi thu về. Miệng sáng cam chỉ ô 2, đốm lửa tím là một phần của đuôi. |
+| 08 | wick_mouse_corr_hurt_sheet.png | ĐẠT | 8.6/10. Nhắm mắt nhăn mặt, giật ngược đầu nhấc chân, chống hai chân trước rồi nhìn lại. Trụ chân sau gần tại x = 108 qua bốn ô. |
+| 08 | wick_mouse_corr_stun_sheet.png | ĐẠT | 8.6/10. Mắt lim dim, gục đầu rồi ngửa cổ khi nhắm mắt, mở mắt về thế đứng. Chân trụ x = 108, hai dáng lắc nối hai chiều. |
+| 08 | wick_mouse_corr_dodge_sheet.png | ĐẠT | 8.5/10. Chùng chân, ngả trên chân sau kéo mặt về trái, chống hai chân trước khi đáp rồi trở lại thế đứng. Chân sau xa vươn trước khi ngả. |
+| 08 | wick_mouse_corr_ultimate_sheet.png | ĐẠT | 8.6/10. Nén cằm sát đất, nhấc cả hai chân trước vận lửa cam, bật vọt gào và hạ chân trượt tới. Miệng sáng sát thân ở ô 2, không có tia rời. |
+| 08 | wick_mouse_corr_ko_sheet.png | ĐẠT | 8.5/10. Lảo đảo nhấc chân rồi nhắm mắt gục cằm, nằm co và duỗi chân sau. Lửa tím nhỏ dần và khe nứt mờ ở ô cuối, chân trước xa khuất. |
+| 08 | wick_mouse_corr_victory_sheet.png | ĐẠT | 8.5/10. Chùng rồi đứng trên hai chân, ngửa cổ reo, trở lại bốn chân. Chân sau gần xấp xỉ 116. Câu về lề trong prompt còn sót từ “deer”, cả bốn ô vẫn đúng Chuột Bấc. |
+| 08 | wick_mouse_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | Ô 3 có vệt hơi sáng nhô khỏi mõm, không được vẽ sẵn hiệu ứng. |
+| 08 | wick_mouse_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi nhắm mắt, hít căng ngực, mở mắt trao lực rồi gục thấp hơn ô đầu. Bản hai hết vệt hơi, điểm phát ở miệng. |
+| 08 | wick_mouse_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Rình cúi mõm nâng một chân trước. Ngủ cuộn đuôi dọc thân, đầu bấc cạnh mũi, hai chân phía xa khuất. |
+## Điểm tiếp tục · 2026-12-14
+Chuột Bấc có 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và idle lớn sau 15 lượt. Loại bản hy sinh có vệt thở. Cả 16 điểm phát alpha 255. Tiếp Ngài Kính, gói 08.
