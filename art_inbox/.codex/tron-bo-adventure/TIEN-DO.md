@@ -1633,3 +1633,33 @@ Mèo Muội đủ 44 khung riêng, 2 ngoài trận, 4 thanh tẩy, MASTER và id
 | 08 | bell_tortoise_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. Đi tuần nhấc chân xa, ngủ thu đầu dưới mai. Quả đồng đã tròn, xoay sang phải nên không rõ gờ ngang khi nằm. |
 ## Điểm tiếp tục · 2026-12-14
 Rùa Chuông đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 ảnh thanh tẩy, MASTER và idle lớn sau 21 lượt. Đã kiểm dải thu nhỏ và 16 điểm phát trên quả đồng, alpha 255. Mốc chân y492, quả đồng thấp hơn mốc 5 px ở hurt 3 và 6 px ở sacrifice 1. Tiếp theo Kỵ Sĩ Đèn Tắt, gói 08.
+## 2026-12-14 · Kỵ Sĩ Đèn Tắt (dark_lamp_knight)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 08 | dark_lamp_knight_pure_sheet.png | ĐẠT | 8.6/10. Bộ giáp đèn xanh men viền đồng, lửa vàng trong ngực, mái cánh sò. Đứng, nhảy mừng, gối tay ngủ, quỳ chạm mái khi đá rơi. |
+| 08 | dark_lamp_knight_corr_master.png | ĐẠT | 8.7/10. Cao 1306 px gốc. Giáp xỉn, mũ mái sò, vai gần lớn có ba tinh thể, vòm lửa tím và cột đèn lá cuộn. Hai chân trụ vững, chân gần x170. |
+| 08 | dark_lamp_knight_corr_idle_sheet-1.png | CHƯA ĐẠT | Mắt ô 2 cong lên như cười khi hít vào, sai vẻ giận của MASTER. |
+| 08 | dark_lamp_knight_corr_idle_sheet.png | ĐẠT | 8.7/10. Giữ hai ủng và cột đèn thẳng. Ngực nâng, mắt xếch đúng mẫu rồi chớp ở ô 3 và chùng người. Trụ x170. |
+| 08 | dark_lamp_knight_corr_attack_sheet.png | ĐẠT | 8.2/10. Hạ gối, sải bước, vươn tay đá và ghìm đà. Ô 3 cẳng tay gần che bàn tay xa. Bốn điểm phát nằm trên găng đá. |
+| 08 | dark_lamp_knight_corr_guard_sheet-1.png | CHƯA ĐẠT | Ô chịu lực lộ nét miệng cau dưới mắt còn sáng trên mặt vốn rỗng. |
+| 08 | dark_lamp_knight_corr_guard_sheet.png | ĐẠT | 8.4/10. Hạ thấp, đưa cẳng tay lên che mặt, ngả sau mắt tắt rồi nhả thế. Mặt rỗng đúng mẫu. Hai bàn chân và đế cột giữ vị trí. |
+| 08 | dark_lamp_knight_corr_cast_sheet.png | ĐẠT | 8.6/10. Đưa găng trước vòm, ưỡn ngực lên, nghiêng tới vung tay ra sau rồi thu. Chỉ ô 2 lửa chuyển vàng nhạt. Bốn điểm phát trong vòm. |
+| 08 | dark_lamp_knight_corr_hurt_sheet.png | ĐẠT | 8.5/10. Khựng lại, giật ngửa, khuỵu gối ôm ngực rồi đứng lên. Mặt tối ở hai khung giữa, cả hai chân đứng yên. |
+| 08 | dark_lamp_knight_corr_stun_sheet-1.png | CHƯA ĐẠT | Giữa ô 2 và 3 có vệt dài như miệng và cằm lồi thay cho khoang mũ rỗng. |
+| 08 | dark_lamp_knight_corr_stun_sheet-2.png | CHƯA ĐẠT | Mũ đã rỗng nhưng bàn tay gần buông mở chỉ còn ba ngón tách rời ở ô 2 và 3. |
+| 08 | dark_lamp_knight_corr_stun_sheet.png | ĐẠT | 8.1/10. Hai ô giữa trống hốc mũ và găng khép. Lắc tới lui, giữ trụ x170. Bàn chân xa đổi góc nhẹ giữa ô 2 và 3. |
+| 08 | dark_lamp_knight_corr_dodge_sheet-1.png | CHƯA ĐẠT | Cột đèn thẳng ô 3 co còn 441 px so với 498–507 px khi hạ gối. |
+| 08 | dark_lamp_knight_corr_dodge_sheet.png | ĐẠT | 8.7/10. Ngả hẳn lưng, nhấc chân xa, chùng gối và đứng lại. Cột cao 517–525 px gốc, tay trượt dọc cột, ủng trụ x170. |
+| 08 | dark_lamp_knight_corr_ultimate_sheet.png | ĐẠT | 8.1/10. Khuỵu sâu rồi giơ tay, lửa chuyển vàng, sải rộng hạ găng và gập người hồi sức. Mặt trong cánh tay ít vân đá lúc giơ cao. Điểm phát theo găng vì ô 4 che vòm lửa. |
+| 08 | dark_lamp_knight_corr_ko_sheet.png | ĐẠT | 8.7/10. Gối lần lượt chạm đất, chống găng, cúi đầu và tắt lửa. Lấy đế cột x340 làm trụ khi ủng rời đất, găng gần thấp hơn gối 6 px. |
+| 08 | dark_lamp_knight_corr_victory_sheet-1.png | CHƯA ĐẠT | Cột cao từ 490 tới 536 px dù kích thước ủng gần như nhau. Khi giơ tay, mắt chuyển thành hai cung cong sát nhau. |
+| 08 | dark_lamp_knight_corr_victory_sheet.png | ĐẠT | 8.2/10. Cúi lấy đà, kéo găng về ngực, vươn cao rồi chùng gối. Căn theo cột đèn cao 405 px, chân gần x170. Chân xa mở ra một chút ở ô 2. |
+| 08 | dark_lamp_knight_corr_sacrifice_sheet.png | ĐẠT | 8.2/10. Cúi, gom găng về ngực rồi mở vòm trao lực, tắt mắt và lửa nhạt. Chọn ủng xa x306 và cột đèn làm trụ. Chân gần mở rộng khi trao. Mắt còn vệt mảnh ô 2. |
+| 08 | dark_lamp_knight_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Ô đi tuần có đốm sáng trắng giữa khuỷu tay xa và eo, vẫn rõ khi thu nhỏ sau tách nền. |
+| 08 | dark_lamp_knight_corr_prowl_sleep_sheet-2.png | CHƯA ĐẠT | Hai vụn đá đen tách rời và lơ lửng ở đỉnh vai cả hai ô. |
+| 08 | dark_lamp_knight_corr_prowl_sleep_sheet.png | ĐẠT | 8.4/10. Sải một bước, quỳ ngủ vẫn giữ lửa tím. Đã hết đốm trắng và vụn lơ lửng. Đỉnh đá còn gờ nhỏ bám sát. |
+## Điểm tiếp tục · 2026-12-14
+Kỵ Sĩ Đèn Tắt đủ 44 khung, 16/16 điểm phát có alpha 255, 4 thanh tẩy, MASTER + idle lớn, 2 dáng ngoài trận. Kiểm dải thu nhỏ, đổi trụ khi quỳ hoặc trao lực. Tổng 22 lượt.
+
+**BỊ CHẶN · Kẻ Nuốt Đèn (lamp_eater), 0 lượt.** Thiếu `art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D06_ke_nuot_den.png` bắt buộc từ bước thanh tẩy và MASTER. Đã kiểm cả tệp local và Git. Tạm bỏ qua cả hai pha và dáng map. Tiếp theo bảng tổng hợp gói 08 và dáng map sáu con có mẫu.
