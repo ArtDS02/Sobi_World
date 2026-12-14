@@ -1547,5 +1547,50 @@
       "corr_victory_sheet": 1,
       "pure_sheet": 1
     }
+  },
+  {
+    "id": "web_weaver",
+    "ten": "Nhện Dệt Mộng",
+    "goi": "07",
+    "so_anh_goc": 27,
+    "so_anh_thanh_tay": 4,
+    "master": "web_weaver_corr_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ko",
+      "victory",
+      "sacrifice"
+    ],
+    "hanh_dong_thieu": [
+      "guard",
+      "ultimate"
+    ],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 38,
+    "luot_tao": {
+      "corr_attack_sheet": 3,
+      "corr_cast_sheet": 2,
+      "corr_dodge_sheet": 2,
+      "corr_guard_sheet": 3,
+      "corr_hurt_sheet": 3,
+      "corr_idle_sheet": 1,
+      "corr_ko_sheet": 2,
+      "corr_master": 1,
+      "corr_prowl_sleep_sheet": 2,
+      "corr_sacrifice_sheet": 1,
+      "corr_stun_sheet": 2,
+      "corr_ultimate_sheet": 3,
+      "corr_victory_sheet": 1,
+      "pure_sheet": 1
+    }
   }
 ]

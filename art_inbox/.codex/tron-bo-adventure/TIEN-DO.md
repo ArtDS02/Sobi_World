@@ -1399,3 +1399,38 @@ Dơi Thức Đêm đủ 44 khung riêng, 4 thanh tẩy, MASTER lớn và 2 ngoà
 | 07 | lantern_snail_corr_victory_sheet.png | ĐẠT | 8.7/10. Từ tư thế bò sát, nhấc vành chân rồi vươn cổ gào cao hơn vỏ, hạ mình về thế đứng. |
 | 07 | lantern_snail_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi, ngửa lên nhắm mắt, thở ra rồi buông hai cuống. Điểm phát trên răng. |
 | 07 | lantern_snail_corr_prowl_sleep_sheet.png | ĐẠT | 8.4/10. Rình hạ thấp cổ và trườn về trước. Ngủ khép mắt, cuống cong lên và đèn vẫn ấm sáng, khác hẳn khi gục. |
+## Điểm tiếp tục · 2026-12-14
+Ốc Đèn Mơ đủ 44 khung trận khác nhau, 16/16 điểm phát tại răng có alpha 255, 4 dáng thanh tẩy, MASTER, idle lớn và 2 dáng ngoài trận. 17 lượt, loại 3. Tiếp gói 07 từ Nhện Dệt Mộng (web_weaver).
+## 2026-12-14 · Nhện Dệt Mộng (web_weaver)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 07 | web_weaver_pure_sheet.png | ĐẠT | 8.4/10. Bốn chân gần và một chân trước phía xa lộ ra ở cả bốn ô, nghỉ gập chân. Sợi bạc và hoa bốn cánh đọc được ở 96 px, ô 4 có hai nét nhỏ phía trên mảnh đá. |
+| 07 | web_weaver_corr_master.png | ĐẠT | 8.8/10. Năm đầu chân lộ ra đúng góc nhìn thanh tẩy. Cặp hàm răng cưa ôm hai nanh trắng, lưới xanh bạc nối hai mũi đá trên lưng. Thân gốc 1271 × 990 px. |
+| 07 | web_weaver_corr_idle_sheet.png | ĐẠT | 8.7/10. Hít nâng đầu, chớp hai mắt rồi chùng thân về dáng nghỉ. Bốn chân gần giữ vị trí, có một chân xa lộ bên phải. |
+| 07 | web_weaver_corr_attack_sheet-1.png | CHƯA ĐẠT | Nhìn rõ năm chân ở ô 2 nhưng chỉ còn bốn mũi chân ở ô 3 và 4, chân trước thứ hai mất hẳn khi chạm đòn. |
+| 07 | web_weaver_corr_attack_sheet-2.png | CHƯA ĐẠT | Ô 2–4 chỉ còn bốn chân, ô 4 vẫn lao thẳng, chưa ghìm. |
+| 07 | web_weaver_corr_attack_sheet.png | ĐẠT | 8.7/10. Lần 3. Cắn giữ chân tại chỗ, bật thân và vươn hàm xa nhất ở ô 3 rồi khép lại. Đủ năm mũi chân, điểm phát trên nanh ngà gần. |
+| 07 | web_weaver_corr_guard_sheet.png | CHƯA ĐẠT | Ba ô đầu chỉ có bốn chân, chân giữa biến mất ở tư thế che mặt ô 2 và nhận lực ô 3. |
+| 07 | web_weaver_corr_guard_sheet-2.png | CHƯA ĐẠT | Chân giữa vẫn mất ở ô 2–3 khi hai chân trước chụm lại. |
+| 07 | web_weaver_corr_guard_sheet-3.png | BỊ CHẶN | Giữ lần 3 đối chiếu. Ô 2 chân trước gần dính thành một mảng với hàm, không thấy đầu chân và hàm nở quá lớn so với mẫu. Thiếu guard. |
+| 07 | web_weaver_corr_cast_sheet-1.png | CHƯA ĐẠT | Ô 2 có quầng tím bám nền xám quanh hàm, sau tách nền thấy viền xám dày. |
+| 07 | web_weaver_corr_cast_sheet.png | ĐẠT | 8.2/10. Lần 2. Chùng thân ngẩng cằm, giữ lực, nâng ngực rồi hạ đầu. Hàm tím ở ô 2–3, không quầng ngoài. Điểm phát theo nanh ngà gần. |
+| 07 | web_weaver_corr_hurt_sheet-1.png | CHƯA ĐẠT | Ô 2 khi ngửa cổ mất hẳn chân trước gần ngay dưới ngực. |
+| 07 | web_weaver_corr_hurt_sheet-2.png | CHƯA ĐẠT | Ô 2 vẫn có bốn chân, khoảng hở dưới ngực kéo từ chân giữa đến chân phía xa. |
+| 07 | web_weaver_corr_hurt_sheet.png | ĐẠT | 8.5/10. Lần 3. Giật lùi thấp, nén thân, ghìm chân nâng bụng rồi mở mắt trở lại. Giữ năm đầu chân ngay cả ở hai dáng cúi. |
+| 07 | web_weaver_corr_stun_sheet-1.png | CHƯA ĐẠT | Cúi quá sâu ở ô 2, hàm chạm đất che kín chân dưới ngực và chỉ còn thấy bốn mũi chân. |
+| 07 | web_weaver_corr_stun_sheet.png | ĐẠT | 8.6/10. Lần 2. Khép mắt và lắc đầu theo trục dọc, ô 2 hạ thân và ô 3 ngả lui nối được hai chiều. Chân trụ thứ hai giữ tại x gần 150. |
+| 07 | web_weaver_corr_dodge_sheet-1.png | CHƯA ĐẠT | Ô 1 và 3 chỉ còn bốn chân, mất chân trước gần khi hạ bụng. |
+| 07 | web_weaver_corr_dodge_sheet.png | ĐẠT | 8.3/10. Lần 2. Cụm ba chân sau co lại khi né trái, hai chân trước duỗi, sau đó hạ thấp bụng chống chân rồi trở về. |
+| 07 | web_weaver_corr_ultimate_sheet.png | CHƯA ĐẠT | Phóng lớn ô 3 thấy chân trước xa bắt đầu ngay trên mũi hàm, thiếu đoạn nối với ngực. |
+| 07 | web_weaver_corr_ultimate_sheet-2.png | CHƯA ĐẠT | Ô 3 đã tách được chân khỏi hàm, nhưng ô 2 chân xa lại nối vào hàm đang sáng. |
+| 07 | web_weaver_corr_ultimate_sheet-3.png | BỊ CHẶN | Giữ lần 3 đối chiếu. Ô 3 thiếu chân giữa, chỉ có bốn mũi chân. Thiếu ultimate. |
+| 07 | web_weaver_corr_ko_sheet-1.png | CHƯA ĐẠT | Ô 2–4 mất chân gần phía trước ngay từ lúc khuỵu. |
+| 07 | web_weaver_corr_ko_sheet.png | ĐẠT | 8.6/10. Lần 2. Duỗi chân sau khi khuỵu, gập bốn chân gần, gối đầu lên chân trước, mắt khép và khe đá mờ đi. |
+| 07 | web_weaver_corr_victory_sheet.png | ĐẠT | 8.5/10. Chùng, duỗi cao các chân, ngẩng đầu gào ở đỉnh rồi hạ thân. Chân trụ x gần 150 và lưới đủ bốn ô. |
+| 07 | web_weaver_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. Cúi đầu, ngửa lên nhắm mắt lấy hơi rồi mở mắt trao lực và khuỵu. Cả bốn điểm vào nanh ngà gần. |
+| 07 | web_weaver_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | Dáng ngủ còn hai nanh nhưng mất cặp hàm tím răng cưa, cằm thành túm lông trơn. |
+| 07 | web_weaver_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. Lần 2. Rình nhấc chân trước, ngủ gập bốn chân gần song song. Giữ hai nanh và hàm răng cưa cả lúc ngủ. |
+## Điểm tiếp tục · 2026-12-14
+Nhện Dệt Mộng có 36/44 khung trận, 12/12 điểm phát trên nanh alpha 255, 4 dáng thanh tẩy, MASTER, idle lớn và 2 dáng ngoài trận. 27 lượt có ảnh. BỊ CHẶN guard (ô 2 chân nhập vào hàm) và ultimate (ô 3 thiếu chân giữa) sau ba lượt mỗi sheet. Tiếp gói 07 từ Cóc Ngáp (yawn_toad).
