@@ -875,3 +875,8 @@ Nhím Mất Giấc đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 dáng tha
 | 07 | nightmare_stag_corr_prowl_sleep_sheet.png | ĐẠT | 8.6/10. Lần 3 rình bước rón, nhấc chân trước phía xa. Dáng ngủ gấp chân dưới bụng, nhắm mắt, cả hai gạc nguyên vẹn. |
 ## Điểm tiếp tục · 2026-12-14
 Hươu Ác Mộng đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 thanh tẩy, MASTER và idle lớn. 19 ảnh gốc gồm 5 bản loại, 1 lần ngắt không có đầu ra không tính. 16 điểm phát alpha 251–255. Đã căn tỷ lệ thân MASTER và dạng thanh tẩy theo idle, lưu bản trước căn ở kiem/truoc-can-*.png. Tiếp kiểm D05 và tổng hợp gói 07.
+## Gói 07 · Bướm Đêm Mất Ngủ · 2026-12-14
+
+BỊ CHẶN, 0 lượt. Không có ảnh nhận diện bắt buộc art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D05_buom_mat_ngu.png. Không tự thay ảnh hoặc suy diễn tạo hình trùm.
+## Điểm tiếp tục · 2026-12-14
+Gói 07 đã lập sobi-monsters/bao-cao/07-thung-khong-ngu.md và .png. 112 ảnh gốc, 256 khung trận, 12 dáng ngoài trận, 24 thanh tẩy, 6 MASTER. Kiểm 92/92 điểm phát. Căn lại khung chiến thắng Nhím 1, 2 và 4 sang phải 14 px để cả bốn chân trụ cùng x = 130, không đổi hình. Nhện thiếu phòng thủ và tuyệt kỹ sau ba lần mỗi dải. Bướm thiếu D05. Thiếu tranh khóa đạt để làm cảnh và dáng map khu này. Tiếp tranh khóa Thành Đèn Tắt.
