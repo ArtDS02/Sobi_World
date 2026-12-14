@@ -1549,3 +1549,10 @@ GĐ6 đã xét đủ 23 map. Chọn Tháp Hải Đăng U7-2. Bảy map hết 3 l
 | 7 | Khoảng Lặng · khoa-15-3 | ĐẠT | 8.2/10 | 1654×951 → 1920×1104 ×1,161. Tây 48 lát ≥5,062, giữa dưới 23 ≥5,125, giữa trên 18 ≥4,688, đông 9 ≥4,875. Cua chéo ≥5,056. Bốn mép đặt cầu đo gốc 5,006/4,982/4,644/4,764 ô, thẳng hàng. Lưới lệch trong 1 ô, gờ ngắn, đá xám có nứt mảnh, ít chi tiết đúng brief, khoảng trống lam không sao. Nhược điểm bờ cắt thẳng và đá hơi ngả tím. Không vật cấm, xem ảnh xám và đội đều rõ. tone.py ground median=39 p90=158 saturation=200 trên cả ảnh do vực lam chiếm nhiều diện tích. Chờ duyệt. |
 ## Điểm tiếp tục · 2026-12-15
 Khoảng Lặng chọn lần 3. Tiếp tranh khóa The Hollow, kiểm ảnh bắt buộc gói F rồi gói 09.
+## 2026-12-15 · The Hollow · Tranh khóa
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 7 | The Hollow · khoa-16-1 | ĐẠT | 8.1/10 | 1654×951 → 1920×1104 ×1,161. Tây 48 lát, ngưỡng xám 126 bỏ sót bóng đất ở x0/3,25, đo lại 6 lát tay theo bờ đất nện ≥4,668, các lát còn lại ≥4,50. Giữa dưới 23 ≥4,906, giữa trên 17 ≥4,875, đông 9 ≥5,031. Cua chéo ≈4,72. Bờ 4,740/4,764/4,789/4,861, cặp trên lệch tâm khoảng 0,37 ô. Lưới trong 1 ô. Gờ thấp, địa tầng trộn từ rêu, đá son, cát, lát cổ, phiến, granit, đất tím và cuội. Vệt hệ rất mờ, khó phân biệt đủ màu. Không vật rời, ảnh xám rõ, heo nâu hơi tiệp nền. tone.py ground median=28 p90=152 saturation=88 gồm cả vực tối. Chờ duyệt. |
+## Điểm tiếp tục · 2026-12-15
+The Hollow chọn lần 1. BỊ CHẶN gói F nen_hollow_canve và nen_hollow_trumcuoi do thiếu monsters/trial/anh/co-thu-pha1-tran.png. Gói 09 Nanh Gai đã có MASTER gói 00, 10 hành động và hai dáng ngoài trận, giữ nguyên. Tiếp Cánh Lò. Chưa thấy D07, D08, D09, D02 cho gói 10.
