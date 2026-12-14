@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+foliage__phu_khu_an.png            foliage  (70, 101, 23) -> (71, 103, 23)  ok
+1 files, 0 failing

@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+wood__xe_day_hang_b.png            wood     (86, 129, 76) -> (86, 129, 76)  ok
+1 files, 0 failing

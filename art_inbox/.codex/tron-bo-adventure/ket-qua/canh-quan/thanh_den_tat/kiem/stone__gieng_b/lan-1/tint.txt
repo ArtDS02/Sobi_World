@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+stone__gieng_b.png                 stone    (76, 110, 67) -> (77, 111, 67)  ok
+1 files, 0 failing

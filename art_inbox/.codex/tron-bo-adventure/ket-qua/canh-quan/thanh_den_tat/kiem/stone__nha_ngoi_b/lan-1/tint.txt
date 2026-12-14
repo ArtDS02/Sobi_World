@@ -1,0 +1,5 @@
+ground  median=102 p90=142 saturation=79
+stone__nha_ngoi_b_dau_trai.png     stone    (74, 108, 74) -> (76, 111, 74)  ok
+stone__nha_ngoi_b_giua.png         stone    (71, 98, 71) -> (77, 105, 71)  ok
+stone__nha_ngoi_b_dau_phai.png     stone    (70, 92, 70) -> (76, 101, 70)  ok
+3 files, 0 failing

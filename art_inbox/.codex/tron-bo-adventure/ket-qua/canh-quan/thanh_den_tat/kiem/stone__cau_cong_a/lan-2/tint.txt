@@ -1,0 +1,5 @@
+ground  median=102 p90=142 saturation=79
+stone__cau_cong_a_lan_can_sau.png  stone    (65, 114, 55) -> (74, 130, 55)  ok
+stone__cau_cong_a_mat.png          stone    (86, 104, 59) -> (86, 104, 59)  ok
+stone__cau_cong_a_lan_can_truoc.png stone    (64, 110, 53) -> (73, 125, 53)  ok
+3 files, 0 failing

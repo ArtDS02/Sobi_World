@@ -1,0 +1,4 @@
+ground  median=102 p90=142 saturation=79
+stone__loi_thanh_den_tat_khoa_ngang.png stone    (93, 130, 69) -> (93, 130, 69)  ok
+stone__loi_thanh_den_tat_khoa_ngang_vom.png stone    (103, 140, 66) -> (103, 140, 66)  ok
+2 files, 0 failing

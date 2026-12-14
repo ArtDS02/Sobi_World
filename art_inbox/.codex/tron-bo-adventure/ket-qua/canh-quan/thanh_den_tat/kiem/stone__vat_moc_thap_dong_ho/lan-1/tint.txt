@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+stone__vat_moc_thap_dong_ho.png    stone    (86, 122, 57) -> (86, 122, 57)  ok
+1 files, 0 failing

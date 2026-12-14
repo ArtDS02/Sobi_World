@@ -1,0 +1,3 @@
+ground  median=102 p90=142 saturation=79
+stone__bac_them_a.png              stone    (94, 132, 64) -> (94, 132, 64)  ok
+1 files, 0 failing
