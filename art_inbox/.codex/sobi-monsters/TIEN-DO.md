@@ -880,3 +880,5 @@ Hươu Ác Mộng đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 thanh tẩ
 BỊ CHẶN, 0 lượt. Không có ảnh nhận diện bắt buộc art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D05_buom_mat_ngu.png. Không tự thay ảnh hoặc suy diễn tạo hình trùm.
 ## Điểm tiếp tục · 2026-12-14
 Gói 07 đã lập sobi-monsters/bao-cao/07-thung-khong-ngu.md và .png. 112 ảnh gốc, 256 khung trận, 12 dáng ngoài trận, 24 thanh tẩy, 6 MASTER. Kiểm 92/92 điểm phát. Căn lại khung chiến thắng Nhím 1, 2 và 4 sang phải 14 px để cả bốn chân trụ cùng x = 130, không đổi hình. Nhện thiếu phòng thủ và tuyệt kỹ sau ba lần mỗi dải. Bướm thiếu D05. Thiếu tranh khóa đạt để làm cảnh và dáng map khu này. Tiếp tranh khóa Thành Đèn Tắt.
+## Điểm tiếp tục · 2026-12-14
+Tranh khóa Thành Đèn Tắt tự chấm đạt ở lần 3, còn chờ chủ dự án duyệt. Hai nền trận thiếu ảnh bố cục. Tiếp gói 08 từ Chuột Bấc, rồi dáng map và bộ cảnh quan Thành Đèn Tắt.

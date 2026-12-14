@@ -1508,3 +1508,13 @@ Hươu Ác Mộng đủ 44 khung khác nhau, 2 dáng ngoài trận, 4 thanh tẩ
 BỊ CHẶN, 0 lượt. Không có ảnh nhận diện bắt buộc art_inbox/.codex/story/sobi_world_story/00_thiet_ke/D05_buom_mat_ngu.png. Không tự thay ảnh hoặc suy diễn tạo hình trùm.
 ## Điểm tiếp tục · 2026-12-14
 Gói 07 đã lập sobi-monsters/bao-cao/07-thung-khong-ngu.md và .png. 112 ảnh gốc, 256 khung trận, 12 dáng ngoài trận, 24 thanh tẩy, 6 MASTER. Kiểm 92/92 điểm phát. Căn lại khung chiến thắng Nhím 1, 2 và 4 sang phải 14 px để cả bốn chân trụ cùng x = 130, không đổi hình. Nhện thiếu phòng thủ và tuyệt kỹ sau ba lần mỗi dải. Bướm thiếu D05. Thiếu tranh khóa đạt để làm cảnh và dáng map khu này. Tiếp tranh khóa Thành Đèn Tắt.
+## 2026-12-14 · Thành Đèn Tắt · Tranh khóa
+
+| GĐ | Tranh | Tự chấm | Điểm | Kiểm tra |
+|---|---|---|---|---|
+| 5 | Thành Đèn Tắt · khoa-14-1 | CHƯA ĐẠT | — | 1654 × 951. Đường tây, đông và nam đo 12, 8 và 7 lát, nhỏ nhất 4,57 / 5,03 / 5,27 ô. Ở x = 1400 px, chân khối mái bắc y ≈ 76 thay vì 123, lệch khoảng 1,14 ô. Nền lát nổi hơn mẫu, song đội và kênh vẫn đọc rõ. Chi tiết trong kiem/khoa-14-1/do-lat-cat.json. |
+| 5 | Thành Đèn Tắt · khoa-14-2 | CHƯA ĐẠT | — | 1654 × 951. Dãy mái bắc đã sát sơ đồ. 13 / 8 / 7 lát tây, đông, nam có đáy 4,498 / 5,15 / 5,59 ô. Góc rẽ đo chéo từ (1178,630) tới (1310,505) chỉ khoảng 4,40 ô. Đo bổ sung góc rẽ lần 1 cũng hẹp, khoảng 4,34. Xem goc-re.png từng lần. |
+| 5 | Thành Đèn Tắt · khoa-14-3 | ĐẠT | 8.1/10 | 1654 × 951. Đường tây 16 lát ≥ 4,547 ô, đông 8 lát ≥ 4,958, nam 8 lát ≥ 5,127. Chéo góc rẽ 4,635. Biên khối chặn và bậc trong 1 ô trên ảnh chồng. Xuất khoa-phong-cach.png 1920 × 1104. Ground median=102 p90=142 saturation=79. |
+Nền trận gói E Thành Đèn Tắt, nen_darklamp_thuong.png và nen_darklamp_trum.png BỊ CHẶN (0 lượt). Thiếu art_inbox/.codex/monsters/trial/anh/co-thu-pha1-tran.png bắt buộc theo PROMPT-NEN-TRAN.md §2. Tranh khóa và số đo ở ket-qua/khu-moi/thanh_den_tat/bao-cao.md.
+## Điểm tiếp tục · 2026-12-14
+Tranh khóa Thành Đèn Tắt tự chấm đạt ở lần 3, còn chờ chủ dự án duyệt. Hai nền trận thiếu ảnh bố cục. Tiếp gói 08 từ Chuột Bấc, rồi dáng map và bộ cảnh quan Thành Đèn Tắt.
