@@ -1866,3 +1866,5 @@ Rương Giả Núi đạt 40/40 khung, 12 điểm phát, 11 lượt tạo. Dùng
 | 03 | reef_crab_corr_cast_sheet.png | ĐẠT | 8.4/10. 1254×1254. Ô 1, 3 lượt 1 và 2, 4 lượt 2. Chụm thấp, nâng đến cằm, tách ra phía trước, về nghỉ. Mốc mũi càng. |
 ## Điểm tiếp tục · 2026-12-15
 Dừng do công cụ tạo ảnh trả HTTP 429 ngày 15/12, dự kiến đặt lại hạn mức lúc 22:57:28 giờ Việt Nam. Gói 03 Cua Rạn đã lưu 16/44 khung, 8/8 điểm phát của attack và cast. Tiếp tục reef_crab_corr_hurt_sheet.png lượt 1 (yêu cầu bị từ chối chưa sinh ảnh), sau đó stun, dodge, ultimate, ko, victory, sacrifice rồi prowl và sleep. Cập nhật đúng bản ghi reef_crab đang làm trong tien-do-bo-tran.json. Tiếp theo là salt_gull. Không làm lại ảnh đã đạt hoặc vượt ba lượt.
+
+Kiểm lại lúc 21:24 ngày 15/12/2026 (UTC+7) · HTTP 429 khi yêu cầu hurt. Chưa sinh ảnh, vẫn bắt đầu ở lượt 1. Đã kiểm 16 khung RGBA, 8 điểm phát và đủ ảnh tham chiếu cho 7 sheet trận còn lại. Đã lưu prompt dự kiến trong `art_inbox/.codex/sobi-monsters/ket-qua/03/reef_crab/prompt-du-kien.md`. Giữ nguyên các ảnh đơn cũ.
