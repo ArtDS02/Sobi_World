@@ -1561,3 +1561,43 @@ Hồn Nước Mặn · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Dùng 
 ## Điểm tiếp tục · 2026-12-15
 
 Hồn Ma Thủy Triều · 40 khung, 2 dáng ngoài trận, 12 điểm phát. Thiếu tấn công sau ba lượt vì ngón tay. Tâm thân y224 trừ gục. Tổng cộng 62/81 loài đủ bộ, 2980 khung đánh số. Tiếp theo là Tượng Lửa ở phiên B.
+## Hiệp Sĩ Vỏ Ốc · shell_knight · tiếp tục bộ trận
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | shell_knight_corr_idle_sheet.png | ĐẠT | 8.7/10. 1254×1254. Dùng idle cũ ô 1, nâng đầu vỏ khi hít, khép càng tắt mắt ô 3, hạ vai và mở lại mắt. Chân thứ hai từ trái trụ x164. |
+| 03 | shell_knight_corr_attack_sheet.png | ĐẠT | 8.4/10. 1254×1254. Thu càng sát vào, xoay thân tiến, duỗi hết càng ngang bằng attack cũ rồi ghìm lại. Bốn điểm bám càng. |
+| 03 | shell_knight_corr_guard_sheet.png | ĐẠT | 8.8/10. 1254×1254. Hạ đầu, khiên và càng cùng che, ngả ra sau chịu lực, thả khiên. Chân trụ x164. |
+| 03 | shell_knight_corr_cast_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 2 chỉ khác ánh nhỏ, ô 3 đẩy khiên quá ít. Giữ ô 1, 4. |
+| 03 | shell_knight_corr_cast_sheet-2.png | ĐẠT | 8.5/10. 1254×1254. Ô 1 lượt 1 thu càng, cast cũ ô 2 dịch +6 px, ô 3 và 4 lượt 2 giơ cao khiên và thu lại. Điểm phát trên khiên, ô 2 ở khe sáng. |
+## Hiệp Sĩ Vỏ Ốc · shell_knight · tiếp tục bộ trận
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | shell_knight_corr_hurt_sheet.png | ĐẠT | 8.6/10. 1254×1254. Gập đầu, bật ngửa dùng hurt cũ dịch trái 29 px, chân trước nhấc, tì càng chống rồi trở lại. |
+| 03 | shell_knight_corr_stun_sheet.png | CHƯA ĐẠT | 1254×1254. Có vệt bóng nằm ngang ngay dưới chân ở cả bốn ô. |
+| 03 | shell_knight_corr_stun_sheet-2.png | ĐẠT | 8.6/10. 1254×1254. Nền sạch. Ô 2 và 3 tắt khe mắt, nghiêng thấp rồi vươn ngửa lặp quanh trụ x164, sáng lại ô 4. |
+| 03 | shell_knight_corr_dodge_sheet.png | ĐẠT | 8.4/10. 1254×1254. Chùng, thu chân né trái, xoạc chân đáp thấp, trở về mốc x164. Không bóng. |
+| 03 | shell_knight_corr_ultimate_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 2 chỉ thấy ba chân dù lộ cả bụng. Ô 1 càng khép che mất nửa, giữ 3–4. |
+| 03 | shell_knight_corr_ultimate_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 2 tốt. Ô 1 mọc chân nhỏ thứ năm dưới bụng, ô 1 lượt đầu khuất ngàm dưới. Chưa chốt ô 1. |
+| 03 | shell_knight_corr_ultimate_sheet-3.png | ĐẠT | 8.4/10. 1254×1254. Ô 1 lượt 3 mở càng trước mặt, tách nền xám gồm vệt mảnh dưới chân. Ô 2 lượt 2 vươn càng cao, ô 3–4 lượt 1 đập xuống và thu. Cả bốn rõ 4 chân và 4 điểm phát. |
+## Phiên B · Tượng Lửa
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 04 | ember_idol_corr_idle_sheet.png | ĐẠT | 8.7/10. 1254×1254. Dùng idle cũ ô 1, vươn lửa, chớp mắt, thở ra nghiêng nhẹ. Trụ chân trước x316. Ba chân, xoắn ốc và cụm đá khớp. |
+| 04 | ember_idol_corr_attack_sheet.png | ĐẠT | 8.7/10. 1254×1254. Nén chân, nhấc chân trước, lao thấp bằng attack cũ ô 3, ghìm đà. Mỗi ô có điểm phát ở miệng. |
+| 04 | ember_idol_corr_guard_sheet.png | ĐẠT | 8.3/10. 1254×1254. Chùng, nâng mảng xoắn ốc che mặt, dội lùi ngửa, thả. Chân sau cố định x175. |
+| 04 | ember_idol_corr_cast_sheet.png | ĐẠT | 8.9/10. 1254×1254. Cúi mím miệng, nứt sáng với ô 2 cast cũ, há rộng rồi khép. Cả 4 ô đều có điểm phát ở miệng. |
+| 04 | ember_idol_corr_hurt_sheet.png | ĐẠT | 8.6/10. 1254×1254. Giật mình, ngửa trước khi chống chân, hồi thế. Ô 2 dùng hurt cũ đẩy trái 12 px để cố định chân sau tại x186. |
+| 04 | ember_idol_corr_stun_sheet.png | ĐẠT | 8.6/10. 1254×1254. Mắt tối ở nhịp chúc và ngửa, lửa đổi chiều, hai nhịp nghiêng trở lại được trên chân trụ x186. |
+| 04 | ember_idol_corr_dodge_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chùng, co chân trước, tiếp đất mở rộng, về thăng bằng. Trụ x140 trong nhịp lùi, đầu và cuối x186. |
+| 04 | ember_idol_corr_ultimate_sheet.png | ĐẠT | 8.8/10. 1254×1254. Hít sâu, lửa dâng, chúc mạnh về phải, chùng chân trước. Chân sau x186, 4 điểm phát ở miệng bình trên. |
+| 04 | ember_idol_corr_ko_sheet.png | CHƯA ĐẠT | 1254×1254. Dáng chạm đất ô 3 có thêm chân nhỏ dưới bụng. Giữ hai ô đầu, vẽ lẻ ô 3, dùng KO cũ ô cuối. |
+| 04 | ember_idol_corr_ko_o3-2.png | ĐẠT | 8.6/10. 1254×1254. Lượt 2 vẽ riêng ô 3 nằm nghiêng, lửa gần tắt, đủ ba chân. Ô 1–2 lượt 1, ô 4 KO cũ. |
+| 04 | ember_idol_corr_victory_sheet.png | ĐẠT | 8.6/10. 1254×1254. Trụ x145, chùng và bật, ô 3 victory cũ đá chân cao hơn, ô 4 tiếp đất. Tách hai hàng ở y567 để giữ khoảng trống. |
+| 04 | ember_idol_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. 1254×1254. Cúi sâu, gom lực, ngửa miệng trao lực, lửa tàn mắt khép. Trụ x186, đủ bốn điểm phát tại hàm. |
+| 04 | ember_idol_corr_prowl_sleep_sheet.png | ĐẠT | 8.8/10. 1774×887. Đủ ba chân mỗi dáng. Đi tuần nhấc chân trước, ngủ khép miệng co chân. |
+## Điểm tiếp tục · 2026-12-15
+
+Tượng Lửa · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Đủ 11 động tác với 6 ô dùng lại. Ô 3 gục đã tạo riêng lượt 2. Tổng cộng 63/81 loài đủ bộ, 3024 khung đánh số. Tiếp theo là Thầy Tế Bóng Tối ở phiên B.
