@@ -1714,3 +1714,15 @@ Hộ Pháp Cổ Đại · 80 khung, 1 dáng ngoài trận, 24 điểm phát. Hai
 Chỉ tiếp tục khi có nguồn hoặc quyết định mới. Ưu tiên D02–D09 trong art_inbox/.codex/story/sobi_world_story/00_thiet_ke/ và ảnh art_inbox/.codex/monsters/trial/anh/co-thu-pha1-tran.png cho gói E/F. Không tự đặt lại số lượt. Khi có nền Phố Đồng Hồ Tắt đạt, kiểm ghép thật với Tháp Hải Đăng. Không vẽ lại ảnh đã đạt.
 
 Đợt kiểm cũ bổ sung 301 điểm, chỉnh 23 điểm trên 21 hồ sơ, dựng 42 dải kiểm. Danh sách và tọa độ đối chiếu nằm ở [báo cáo tổng hợp](../tron-bo-adventure/ket-qua/BAO-CAO.md).
+
+## Mở lại · Sứa Trôi · cast · 16/12/2026
+
+| Gói | Ảnh | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | drift_jelly_corr_cast_o3-4.png | ĐẠT Ô | Bổ sung 1/3. 1254×1254. 8,6/10. Ba lượt cũ lẫn dải ngắn. Ô 3 riêng đủ bảy đầu, hai nút, quét rộng về sau. Giữ ô 1 lượt 3 để thử nối. |
+| 03 | drift_jelly_corr_cast_doi24-5.png | ĐẠT Ô 4 | Bổ sung 2/3. 1774×887. Giữ ô phải thu thế, bảy dải dài đúng mẫu idle. Ô trái có sợi mảnh thừa dưới dải giữa, nút thắt lệch thứ tự. |
+| 03 | drift_jelly_corr_cast_o2-6.png | 8.5/10 | Bổ sung 3/3. 1254×1254. Đúng bảy xúc tu và hai nút, vòm sáng khi vận sức. Nối lượt 3 ô 1, ô đơn lượt 6, ô đơn lượt 4 và ô phải lượt 5. Tâm y197, điểm phát tại nút trước. |
+
+## Điểm tiếp tục · 16/12/2026
+
+Sứa Trôi · cast · 8.5/10. Thêm 3/3 lượt, tổng 6. Đúng bảy xúc tu và hai nút, vòm sáng khi vận sức. Nối lượt 3 ô 1, ô đơn lượt 6, ô đơn lượt 4 và ô phải lượt 5. Tâm y197, điểm phát tại nút trước. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 68/81 bộ đủ, 3276 khung.

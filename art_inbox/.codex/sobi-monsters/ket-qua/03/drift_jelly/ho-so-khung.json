@@ -205,6 +205,94 @@
     ]
   },
   {
+    "file": "drift_jelly_corr_cast_1.png",
+    "hanh_dong": "cast",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      3,
+      1
+    ],
+    "sheet_nguon": "drift_jelly_corr_cast_sheet-3.png",
+    "tam_than": [
+      256,
+      197
+    ],
+    "diem_phat": [
+      355,
+      314
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_cast_2.png",
+    "hanh_dong": "cast",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      6,
+      1
+    ],
+    "sheet_nguon": "drift_jelly_corr_cast_o2-6.png",
+    "tam_than": [
+      256,
+      197
+    ],
+    "diem_phat": [
+      351,
+      308
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_cast_3.png",
+    "hanh_dong": "cast",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      4,
+      1
+    ],
+    "sheet_nguon": "drift_jelly_corr_cast_o3-4.png",
+    "tam_than": [
+      305,
+      197
+    ],
+    "diem_phat": [
+      388,
+      275
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_cast_4.png",
+    "hanh_dong": "cast",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      5,
+      2
+    ],
+    "sheet_nguon": "drift_jelly_corr_cast_doi24-5.png",
+    "tam_than": [
+      256,
+      197
+    ],
+    "diem_phat": [
+      331,
+      301
+    ]
+  },
+  {
     "file": "drift_jelly_corr_hurt_1.png",
     "hanh_dong": "hurt",
     "o": 1,

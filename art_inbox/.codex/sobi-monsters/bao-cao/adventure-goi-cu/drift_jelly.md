@@ -1,5 +1,10 @@
 # Sứa Trôi · bổ sung chuyển động
 
+## Cập nhật 16/12/2026 · Sứa Trôi · cast
+
+Sứa Trôi · cast · 8.5/10. Thêm 3/3 lượt, tổng 6. Đúng bảy xúc tu và hai nút, vòm sáng khi vận sức. Nối lượt 3 ô 1, ô đơn lượt 6, ô đơn lượt 4 và ô phải lượt 5. Tâm y197, điểm phát tại nút trước. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 68/81 bộ đủ, 3276 khung. Chờ chủ dự án duyệt. [Hồ sơ](../../ket-qua/03/drift_jelly/ho-so-khung.json) · [Prompt từng lượt](../../ket-qua/03/drift_jelly/prompt-da-dung.txt) · [Dải kiểm tại máy](../../ket-qua/03/drift_jelly/kiem/drift_jelly_day-khung-mo-lai-cast-245.png)
+
+
 10/11 động tác, 40 khung, 12 điểm phát và 2/2 dáng ngoài trận. Tổng cộng 27 ảnh gốc. Ô dùng lại tư thế cũ — idle 1. Nguồn idle_master là dáng idle đang bay.
 
 Động tác còn thiếu — cast. Chờ chủ dự án duyệt.

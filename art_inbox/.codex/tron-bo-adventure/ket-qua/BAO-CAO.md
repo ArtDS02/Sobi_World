@@ -2366,3 +2366,15 @@ Thầy Tế Bóng Tối · 44 khung, 2 dáng ngoài trận, 16 điểm phát. D�
 ## Điểm tiếp tục · 2026-12-16
 
 Hộ Pháp Cổ Đại · 80 khung, 1 dáng ngoài trận, 24 điểm phát. Hai pha có 79 hình riêng, dùng lại MASTER khi nối biến hình vào idle. Dùng ô dự phòng khi thi phép và tấn công, không lấy các ô sai số tay hay ngón. Pha 2 tấn công theo chiều ngang, phần cánh tay dưới bên xa khuất sau thân ở ô 2. Dáng p1_map là dáng phục, chưa phải dáng đi bản đồ. Tổng cộng 67/81 loài đủ bộ, 3272 khung đánh số. Tiếp theo là kiểm tra lại mốc phát các bộ cũ.
+
+## Mở lại · Sứa Trôi · cast · 16/12/2026
+
+| Gói | Ảnh | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | drift_jelly_corr_cast_o3-4.png | ĐẠT Ô | Bổ sung 1/3. 1254×1254. 8,6/10. Ba lượt cũ lẫn dải ngắn. Ô 3 riêng đủ bảy đầu, hai nút, quét rộng về sau. Giữ ô 1 lượt 3 để thử nối. |
+| 03 | drift_jelly_corr_cast_doi24-5.png | ĐẠT Ô 4 | Bổ sung 2/3. 1774×887. Giữ ô phải thu thế, bảy dải dài đúng mẫu idle. Ô trái có sợi mảnh thừa dưới dải giữa, nút thắt lệch thứ tự. |
+| 03 | drift_jelly_corr_cast_o2-6.png | 8.5/10 | Bổ sung 3/3. 1254×1254. Đúng bảy xúc tu và hai nút, vòm sáng khi vận sức. Nối lượt 3 ô 1, ô đơn lượt 6, ô đơn lượt 4 và ô phải lượt 5. Tâm y197, điểm phát tại nút trước. |
+
+## Điểm tiếp tục · 16/12/2026
+
+Sứa Trôi · cast · 8.5/10. Thêm 3/3 lượt, tổng 6. Đúng bảy xúc tu và hai nút, vòm sáng khi vận sức. Nối lượt 3 ô 1, ô đơn lượt 6, ô đơn lượt 4 và ô phải lượt 5. Tâm y197, điểm phát tại nút trước. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 68/81 bộ đủ, 3276 khung.

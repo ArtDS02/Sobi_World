@@ -2740,13 +2740,14 @@
     "id": "drift_jelly",
     "ten": "Sứa Trôi",
     "goi": "03",
-    "so_anh_goc": 27,
+    "so_anh_goc": 30,
     "so_anh_thanh_tay": 1,
     "master": "drift_jelly_corr_master.png",
     "hanh_dong_dat": [
       "idle",
       "attack",
       "guard",
+      "cast",
       "hurt",
       "stun",
       "dodge",
@@ -2755,18 +2756,16 @@
       "victory",
       "sacrifice"
     ],
-    "hanh_dong_thieu": [
-      "cast"
-    ],
+    "hanh_dong_thieu": [],
     "ngoai_tran_dat": [
       "prowl",
       "sleep"
     ],
     "ngoai_tran_thieu": [],
-    "so_anh_cat_tran": 42,
+    "so_anh_cat_tran": 46,
     "luot_tao": {
       "corr_attack_sheet": 3,
-      "corr_cast_sheet": 3,
+      "corr_cast_sheet": 6,
       "corr_dodge_sheet": 2,
       "corr_guard_sheet": 2,
       "corr_hurt_sheet": 1,
