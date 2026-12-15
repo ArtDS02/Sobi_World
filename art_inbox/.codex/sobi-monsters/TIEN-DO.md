@@ -1483,3 +1483,23 @@ Hồn Rune · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Tâm thân [256
 ## Điểm tiếp tục · 2026-12-15
 
 Sứa Trôi · 40 khung, 2 dáng ngoài trận, 12 điểm phát. Thiếu cast sau 3 lượt do số dải xúc tu. Hi sinh trao hướng lên, cần duyệt riêng. Giữ y197 trừ gục. Tổng cộng 60/81 loài đủ bộ, 2856 khung đánh số. Tiếp theo là Hồn Nước Mặn (brine_wraith) từ idle.
+## Phiên A · Rương Giả Tàn Tích
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 11 | mimic_ruins_corr_idle_sheet.png | ĐẠT | 1254×1254. 8.5/10. Ô 1 dùng lại idle cũ, mái nâng, tắt mắt, hạ trong lúc mở mắt. Ba chân trụ thẳng hàng. |
+| 11 | mimic_ruins_corr_attack_sheet.png | ĐẠT | 1254×1254. 8.3/10. Thu chân nén, bật dài lao phải, kẹp răng khối, chống chân hãm. Ô 2 chân trước nâng hẳn, khác attack cũ. |
+| 11 | mimic_ruins_corr_guard_sheet.png | ĐẠT | 1254×1254. 8.2/10. Khép mái chắn, trước rương chúc xuống chịu lực, thân lùi nhẹ trên trụ rồi hé nắp. |
+| 11 | mimic_ruins_corr_cast_sheet.png | ĐẠT | 1254×1254. 8.5/10. Co trụ, ô 2 sáng màu hổ phách trong họng, ô 3 bung lưỡi ngang, thả lưỡi hạ mái. |
+| 11 | mimic_ruins_corr_hurt_sheet.png | ĐẠT | 1254×1254. 8.4/10. Trúng đòn cúi đầu, giật lùi mắt nhắm, chân xoè chống và hồi. Dáng cũ nhấc chân sau nên không trùng. |
+| 11 | mimic_ruins_corr_stun_sheet.png | ĐẠT | 1254×1254. 8.5/10. Lắc người trên ba trụ, lưỡi rũ và mắt tắt giữa hai chiều nghiêng, tỉnh ở ô 4. |
+| 11 | mimic_ruins_corr_dodge_sheet.png | CHƯA ĐẠT | 1254×1254. 6.5/10. Ô 1, 3 nhô thêm một bàn chân thứ tư dưới gầm. Ô 2 né lùi và 4 giữ được. |
+| 11 | mimic_ruins_corr_dodge_sheet-2.png | ĐẠT | 1254×1254. 8.3/10. Chọn ô 1, 3, 4 lượt 2 có đúng ba chân. Ô 2 dùng lượt 1 tránh nét nhỏ trên đỉnh mái lượt 2. |
+| 11 | mimic_ruins_corr_ultimate_sheet.png | CHƯA ĐẠT | 1254×1254. 6.8/10. Đáy rương uốn cong và chân dài bất thường khi giữ lực ở ô 2. Ô 1, 3, 4 dùng được. |
+| 11 | mimic_ruins_corr_ultimate_sheet-2.png | ĐẠT | 1254×1254. 8.6/10. Chọn lượt 2, chân về đúng tỷ lệ, thân cứng. Nhấc trụ và ngửa nắp, giữ ánh sáng hổ phách trong họng, gầm lao trước, khuỵu. |
+| 11 | mimic_ruins_corr_ko_sheet.png | ĐẠT | 1254×1254. 8.3/10. Ô 1 dùng hurt cũ có chân sau nhấc khi mất thăng bằng. Chân khuỵu, cằm chạm đất, dùng ko cũ ở ô 4. |
+| 11 | mimic_ruins_corr_victory_sheet.png | ĐẠT | 1254×1254. 8.2/10. Hạ thấp, nâng chân phải, gầm ở đỉnh, hạ trên ba trụ. Ô 3 chừa 6 px phía trên, không cắt mái. Dáng victory cũ lộ thêm chân nên không dùng. |
+| 11 | mimic_ruins_corr_prowl_sleep_sheet.png | ĐẠT | 1774×887. 8.1/10. Rình chân phải nhấc nhẹ, ngủ đóng mái, mắt và chân ẩn. Hoa văn ngủ kéo cả sang mặt phải. |
+## Điểm tiếp tục · 2026-12-15
+
+Rương Giả Tàn Tích · 40 khung, 2 dáng ngoài trận, 12 điểm phát. Đã soát đủ 40 khung. Mái rương sát mép trong ảnh gốc ăn mừng vẫn nguyên. Tổng cộng 61/81 loài đủ bộ, 2896 khung đánh số. Tiếp theo là Bạch Tuộc Vực Thẳm ở phiên A.
