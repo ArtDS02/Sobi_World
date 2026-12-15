@@ -1274,3 +1274,5 @@ Ký Sinh Hư Không đạt 44/44 khung, 16 điểm phát, rình và ngủ. 14 l�
 | 10 | void_stalker_corr_prowl_sleep_sheet.png | ĐẠT | 8.4/10. 1774×887. Rình bước thấp, ngủ thu chân tựa lên tay, khe sáng khép. |
 ## Điểm tiếp tục · 2026-12-15
 Kẻ Rình Hư Không đạt 44/44 khung, 16 điểm phát, rình và ngủ. 20 lượt. Hi sinh chỉ là art chờ xác nhận gameplay. Tiếp đối soát gói 10.
+## Điểm tiếp tục · 2026-12-15
+Gói 10 có 88/88 khung, 32 điểm phát và 4 dáng ngoài trận cho hai loài đủ ảnh. Xem sobi-monsters/bao-cao/10-hoi-cuoi.md. BỊ CHẶN trước MASTER và dáng map do thiếu D07 Giáp Rỗng, D08 Đàn Một Giọng, D09 Gương Méo, D02 Vỏ Chứa Của Umbra. Tiếp năm dáng map có đủ tham chiếu tại Thành Đèn Tắt và The Hollow.
