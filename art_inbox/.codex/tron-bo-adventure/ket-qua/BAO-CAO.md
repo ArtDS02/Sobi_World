@@ -1,5 +1,9 @@
 # Báo cáo art Adventure
 
+## Cập nhật 2026-12-15 · Sứa Trôi
+
+Sứa Trôi · 40 khung, 2 dáng ngoài trận, 12 điểm phát. Thiếu cast sau 3 lượt do số dải xúc tu. Hi sinh trao hướng lên, cần duyệt riêng. Giữ y197 trừ gục. Tổng cộng 60/81 loài đủ bộ, 2856 khung đánh số. Tiếp theo là Hồn Nước Mặn (brine_wraith) từ idle. [Bảng kiểm và prompt](../../sobi-monsters/bao-cao/adventure-goi-cu/drift_jelly.md)
+
 ## Cập nhật 2026-12-15 · Hồn Rune
 
 Hồn Rune · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Tâm thân [256,226] trừ động tác gục. Dùng lại bốn dáng cũ. Tổng cộng 60/81 loài đủ bộ, 2816 khung đánh số. Tiếp theo là Hồn Ma Thủy Triều ở phiên B. [Bảng kiểm và prompt](../../sobi-monsters/bao-cao/adventure-goi-cu/rune_wisp.md)
@@ -2054,3 +2058,12 @@ Rương Giả Biển · 40 khung, 2 dáng ngoài trận, 12 điểm phát. Phiê
 ## Điểm tiếp tục · 2026-12-15
 
 Hồn Rune · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Tâm thân [256,226] trừ động tác gục. Dùng lại bốn dáng cũ. Tổng cộng 60/81 loài đủ bộ, 2816 khung đánh số. Tiếp theo là Hồn Ma Thủy Triều ở phiên B.
+| 03 | drift_jelly_corr_victory_sheet.png | ĐẠT | 8.3/10. 1254×1254. Xẹp chuông, bật lên, nâng hai móc hai bên, hạ xuống. Ô 3 có năm dải buông dưới, khác dáng giơ cao qua đầu của ảnh cũ. |
+| 03 | drift_jelly_corr_sacrifice_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 4 đủ bảy đầu. Ô 2 và 3 có dải nhỏ thừa, đặc biệt ô 3 hai nút vẫn để hai bên thay vì đưa về trước. |
+| 03 | drift_jelly_corr_sacrifice_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 3 thừa một nút ở dải rủ dưới bụng, thành ba nút. |
+| 03 | drift_jelly_corr_sacrifice_sheet-3.png | ĐẠT | 8/10. 1254×1254. Ô 3 lượt 3 thiếu một dải. Dùng cúi đầu lượt 1, tích lực và tắt mắt lượt 3. Ô 3 chưa dùng của guard lượt 2 ngửa chuông, nâng hai nút trao lực hướng lên thay vì duỗi ngang. Cần duyệt nhịp trao. |
+| 03 | drift_jelly_corr_prowl_sleep_sheet.png | CHƯA ĐẠT | 1774×887. Dáng rình thừa một đầu ngắn, dáng ngủ có quá nhiều dải phía sau. |
+| 03 | drift_jelly_corr_prowl_sleep_sheet-2.png | ĐẠT | 8.5/10. 1774×887. Đi tuần rướn về trước, ngủ khép mắt nổi tại chỗ, đều có bảy đầu dải và hai nút. |
+## Điểm tiếp tục · 2026-12-15
+
+Sứa Trôi · 40 khung, 2 dáng ngoài trận, 12 điểm phát. Thiếu cast sau 3 lượt do số dải xúc tu. Hi sinh trao hướng lên, cần duyệt riêng. Giữ y197 trừ gục. Tổng cộng 60/81 loài đủ bộ, 2856 khung đánh số. Tiếp theo là Hồn Nước Mặn (brine_wraith) từ idle.

@@ -1,0 +1,657 @@
+[
+  {
+    "file": "drift_jelly_corr_idle_1.png",
+    "hanh_dong": "idle",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "dung_lai": "drift_jelly_corr_idle.png"
+  },
+  {
+    "file": "drift_jelly_corr_idle_2.png",
+    "hanh_dong": "idle",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_idle_3.png",
+    "hanh_dong": "idle",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_idle_4.png",
+    "hanh_dong": "idle",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_attack_1.png",
+    "hanh_dong": "attack",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      221,
+      197
+    ],
+    "nguon_luot_o": [
+      3,
+      1
+    ],
+    "diem_phat": [
+      335,
+      285
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_attack_2.png",
+    "hanh_dong": "attack",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      270,
+      197
+    ],
+    "nguon_luot_o": [
+      3,
+      4
+    ],
+    "diem_phat": [
+      380,
+      319
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_attack_3.png",
+    "hanh_dong": "attack",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      307,
+      197
+    ],
+    "nguon_luot_o": [
+      1,
+      3
+    ],
+    "diem_phat": [
+      482,
+      267
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_attack_4.png",
+    "hanh_dong": "attack",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      259,
+      197
+    ],
+    "nguon_luot_o": [
+      2,
+      4
+    ],
+    "diem_phat": [
+      347,
+      297
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_guard_1.png",
+    "hanh_dong": "guard",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "nguon_luot_o": [
+      2,
+      1
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_guard_2.png",
+    "hanh_dong": "guard",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "nguon_luot_o": [
+      2,
+      2
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_guard_3.png",
+    "hanh_dong": "guard",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      235,
+      197
+    ],
+    "nguon_luot_o": [
+      1,
+      3
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_guard_4.png",
+    "hanh_dong": "guard",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "nguon_luot_o": [
+      2,
+      4
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_hurt_1.png",
+    "hanh_dong": "hurt",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_hurt_2.png",
+    "hanh_dong": "hurt",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      216,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_hurt_3.png",
+    "hanh_dong": "hurt",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      237,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_hurt_4.png",
+    "hanh_dong": "hurt",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_stun_1.png",
+    "hanh_dong": "stun",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "sheet_nguon": "drift_jelly_corr_guard_sheet.png",
+    "nguon_luot_o": [
+      1,
+      1
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_stun_2.png",
+    "hanh_dong": "stun",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      284,
+      197
+    ],
+    "nguon_luot_o": [
+      1,
+      2
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_stun_3.png",
+    "hanh_dong": "stun",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      234,
+      197
+    ],
+    "nguon_luot_o": [
+      1,
+      3
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_stun_4.png",
+    "hanh_dong": "stun",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "sheet_nguon": "drift_jelly_corr_idle_sheet.png",
+    "nguon_luot_o": [
+      1,
+      4
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_dodge_1.png",
+    "hanh_dong": "dodge",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_dodge_2.png",
+    "hanh_dong": "dodge",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      181,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_dodge_3.png",
+    "hanh_dong": "dodge",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      233,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_dodge_4.png",
+    "hanh_dong": "dodge",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ultimate_1.png",
+    "hanh_dong": "ultimate",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      235,
+      197
+    ],
+    "diem_phat": [
+      220,
+      157
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ultimate_2.png",
+    "hanh_dong": "ultimate",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      245,
+      197
+    ],
+    "diem_phat": [
+      229,
+      153
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ultimate_3.png",
+    "hanh_dong": "ultimate",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      301,
+      197
+    ],
+    "diem_phat": [
+      434,
+      250
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ultimate_4.png",
+    "hanh_dong": "ultimate",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "diem_phat": [
+      250,
+      154
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ko_1.png",
+    "hanh_dong": "ko",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "nguon_luot_o": [
+      2,
+      1
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ko_2.png",
+    "hanh_dong": "ko",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      277
+    ],
+    "nguon_luot_o": [
+      3,
+      2
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ko_3.png",
+    "hanh_dong": "ko",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      3,
+      3
+    ],
+    "tam_than": [
+      256,
+      341
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_ko_4.png",
+    "hanh_dong": "ko",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      3,
+      4
+    ],
+    "tam_than": [
+      256,
+      372
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_victory_1.png",
+    "hanh_dong": "victory",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_victory_2.png",
+    "hanh_dong": "victory",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_victory_3.png",
+    "hanh_dong": "victory",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_victory_4.png",
+    "hanh_dong": "victory",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ]
+  },
+  {
+    "file": "drift_jelly_corr_sacrifice_1.png",
+    "hanh_dong": "sacrifice",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "nguon_luot_o": [
+      1,
+      1
+    ],
+    "diem_phat": [
+      252,
+      149
+    ],
+    "sheet_nguon": "drift_jelly_corr_sacrifice_sheet.png"
+  },
+  {
+    "file": "drift_jelly_corr_sacrifice_2.png",
+    "hanh_dong": "sacrifice",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "nguon_luot_o": [
+      3,
+      2
+    ],
+    "diem_phat": [
+      249,
+      246
+    ],
+    "sheet_nguon": "drift_jelly_corr_sacrifice_sheet-3.png"
+  },
+  {
+    "file": "drift_jelly_corr_sacrifice_3.png",
+    "hanh_dong": "sacrifice",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      272,
+      197
+    ],
+    "nguon_luot_o": [
+      2,
+      3
+    ],
+    "diem_phat": [
+      350,
+      264
+    ],
+    "sheet_nguon": "drift_jelly_corr_guard_sheet-2.png"
+  },
+  {
+    "file": "drift_jelly_corr_sacrifice_4.png",
+    "hanh_dong": "sacrifice",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      256,
+      197
+    ],
+    "nguon_luot_o": [
+      3,
+      4
+    ],
+    "diem_phat": [
+      259,
+      145
+    ],
+    "sheet_nguon": "drift_jelly_corr_sacrifice_sheet-3.png"
+  }
+]
