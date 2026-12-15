@@ -1,0 +1,659 @@
+[
+  {
+    "file": "coral_eel_corr_idle_1.png",
+    "hanh_dong": "idle",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "dung_lai": "coral_eel_corr_idle.png"
+  },
+  {
+    "file": "coral_eel_corr_idle_2.png",
+    "hanh_dong": "idle",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_idle_3.png",
+    "hanh_dong": "idle",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_idle_4.png",
+    "hanh_dong": "idle",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_attack_1.png",
+    "hanh_dong": "attack",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      344,
+      282
+    ]
+  },
+  {
+    "file": "coral_eel_corr_attack_2.png",
+    "hanh_dong": "attack",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      395,
+      186
+    ]
+  },
+  {
+    "file": "coral_eel_corr_attack_3.png",
+    "hanh_dong": "attack",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      165,
+      286
+    ],
+    "dung_lai": "coral_eel_corr_attack.png",
+    "diem_phat": [
+      483,
+      211
+    ]
+  },
+  {
+    "file": "coral_eel_corr_attack_4.png",
+    "hanh_dong": "attack",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      369,
+      256
+    ]
+  },
+  {
+    "file": "coral_eel_corr_guard_1.png",
+    "hanh_dong": "guard",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_guard_2.png",
+    "hanh_dong": "guard",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_guard_3.png",
+    "hanh_dong": "guard",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_guard_4.png",
+    "hanh_dong": "guard",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_cast_1.png",
+    "hanh_dong": "cast",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      376,
+      299
+    ]
+  },
+  {
+    "file": "coral_eel_corr_cast_2.png",
+    "hanh_dong": "cast",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      235,
+      286
+    ],
+    "dung_lai": "coral_eel_corr_cast.png",
+    "diem_phat": [
+      324,
+      182
+    ]
+  },
+  {
+    "file": "coral_eel_corr_cast_3.png",
+    "hanh_dong": "cast",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      261,
+      286
+    ],
+    "diem_phat": [
+      427,
+      172
+    ]
+  },
+  {
+    "file": "coral_eel_corr_cast_4.png",
+    "hanh_dong": "cast",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      374,
+      226
+    ]
+  },
+  {
+    "file": "coral_eel_corr_hurt_1.png",
+    "hanh_dong": "hurt",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_hurt_2.png",
+    "hanh_dong": "hurt",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      217,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_hurt_3.png",
+    "hanh_dong": "hurt",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      249,
+      286
+    ],
+    "dung_lai": "coral_eel_corr_hurt.png"
+  },
+  {
+    "file": "coral_eel_corr_hurt_4.png",
+    "hanh_dong": "hurt",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_stun_1.png",
+    "hanh_dong": "stun",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_stun_2.png",
+    "hanh_dong": "stun",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_stun_3.png",
+    "hanh_dong": "stun",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_stun_4.png",
+    "hanh_dong": "stun",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_dodge_1.png",
+    "hanh_dong": "dodge",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_dodge_2.png",
+    "hanh_dong": "dodge",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      181,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_dodge_3.png",
+    "hanh_dong": "dodge",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      206,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_dodge_4.png",
+    "hanh_dong": "dodge",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ultimate_1.png",
+    "hanh_dong": "ultimate",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      229,
+      286
+    ],
+    "nguon_luot_o": [
+      2,
+      1
+    ],
+    "diem_phat": [
+      390,
+      252
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ultimate_2.png",
+    "hanh_dong": "ultimate",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "nguon_luot_o": [
+      1,
+      2
+    ],
+    "diem_phat": [
+      312,
+      136
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ultimate_3.png",
+    "hanh_dong": "ultimate",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      282,
+      286
+    ],
+    "nguon_luot_o": [
+      2,
+      3
+    ],
+    "diem_phat": [
+      466,
+      120
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ultimate_4.png",
+    "hanh_dong": "ultimate",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "nguon_luot_o": [
+      2,
+      4
+    ],
+    "diem_phat": [
+      397,
+      301
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ko_1.png",
+    "hanh_dong": "ko",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      304
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ko_2.png",
+    "hanh_dong": "ko",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      368
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ko_3.png",
+    "hanh_dong": "ko",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      418
+    ]
+  },
+  {
+    "file": "coral_eel_corr_ko_4.png",
+    "hanh_dong": "ko",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      417
+    ]
+  },
+  {
+    "file": "coral_eel_corr_victory_1.png",
+    "hanh_dong": "victory",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_victory_2.png",
+    "hanh_dong": "victory",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "dung_lai": "coral_eel_corr_victory.png"
+  },
+  {
+    "file": "coral_eel_corr_victory_3.png",
+    "hanh_dong": "victory",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_victory_4.png",
+    "hanh_dong": "victory",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ]
+  },
+  {
+    "file": "coral_eel_corr_sacrifice_1.png",
+    "hanh_dong": "sacrifice",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      384,
+      302
+    ]
+  },
+  {
+    "file": "coral_eel_corr_sacrifice_2.png",
+    "hanh_dong": "sacrifice",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      368,
+      222
+    ]
+  },
+  {
+    "file": "coral_eel_corr_sacrifice_3.png",
+    "hanh_dong": "sacrifice",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      401,
+      157
+    ]
+  },
+  {
+    "file": "coral_eel_corr_sacrifice_4.png",
+    "hanh_dong": "sacrifice",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "tam_than": [
+      242,
+      286
+    ],
+    "diem_phat": [
+      373,
+      294
+    ]
+  }
+]
