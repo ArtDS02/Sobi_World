@@ -1,5 +1,19 @@
 # Báo cáo art Adventure
 
+## Tổng kết ngày 15/12/2026 · tạm dừng khi hết hạn mức
+
+Mục này thay cho các trạng thái cũ bên dưới. Điểm ĐẠT là tự chấm kỹ thuật, chờ chủ dự án duyệt. Chưa đưa tranh vào game.
+
+- **Sơ đồ U7** · [Báo cáo kỹ thuật](../../../agent-loop/new-map-layouts/U7/v1/report.md). Kho có 41 sơ đồ. Cập nhật 37, giữ nguyên địa hình 4 map khóa. Đã kiểm C1–C19, atlas, mép nước, MD5 hai lượt và npm run check. Xuất lại chỉ dẫn để không mất dòng dung nham sát cầu. Ở mép bắc Rừng Sâu dùng cột nước 38–40 theo tranh đã duyệt.
+- **Nền map** · Giữ Rừng Sâu. Cả 14 nền thử lại theo U7 đều hết ba lượt. Hạ Bìa Rừng, Đầm Sương và Cổng Tàn Tích xuống CHƯA ĐẠT sau khi đo đường, giữ ảnh cũ trong chon/ để đối chiếu. Ba map khóa này đã có hai lượt cùng sơ đồ nên chỉ thử thêm một lượt mỗi map. Trong 23 map tiếp theo, 15 chờ khóa phong cách, 7 hết lượt, [Tháp Hải Đăng](map/map_darklamp_lighthouse/chon/nen-4608.png) đạt 8,1/10 ở lượt 2, bậc hẹp nhất khoảng 4,535 ô. Chờ nền Phố Đồng Hồ Tắt để kiểm ghép mép.
+- **Khu mới** · Thành Đèn Tắt, Khoảng Lặng và The Hollow có khóa phong cách chờ duyệt. Thành Đèn Tắt có 53 vật cảnh, 35 trạng thái và 6 dáng map. Thêm 4 dáng map cuối. Bầy Hợp Thể dùng trên map hết ba lượt vì lệch sáng hoặc cụt càng. Không sửa màu. Đảo Mai Rùa, Đỉnh Giông Trôi và Thung Lũng Không Ngủ chưa qua kiểm bề rộng sau ba lượt mỗi khóa.
+- **[Bộ trận](tien-do-bo-tran.json)** · 54/81 loài đủ bộ. Đối chiếu 59 hồ sơ với 2.572 khung RGBA đánh số, đủ tệp. Bốn loài đã hết ba lượt ở năm động tác gồm Hồn Đá Chồng (attack), Nhện Dệt Mộng (guard, ultimate), Hàm Tàu Đắm (ko), Quái Thú Giông (ultimate). Tạm giữ các động tác đạt riêng. Gói 09 có 392/400 khung, 20 dáng ngoài trận. Gói 10 có 88 khung và 4 dáng ngoài trận của hai loài Hư Không.
+- **Bộ cũ** · Đối chiếu danh sách 81 loài thấy 16 bộ có MASTER cần bổ sung. Giữ MASTER 512 px sẵn có khi thiếu bản lớn. Đã xong Rương Giả Núi, [Cua Rạn](../../sobi-monsters/ket-qua/03/reef_crab/ho-so-khung.json) đạt 16/44 khung qua 7 lượt. Dùng lại idle 1, ghép các ô đạt từ các lượt attack và cast theo hồ sơ. Sau Cua Rạn còn 14 loài có MASTER thuộc các gói 03, 04 và 11.
+- **Thiếu tham chiếu bắt buộc** · Tám loài chờ D02–D09 trong story/sobi_world_story/00_thiet_ke/. Nền trận E và F chờ monsters/trial/anh/co-thu-pha1-tran.png. Không tự thay tham chiếu.
+- **Cần duyệt** · Xem các ảnh chọn và các ca sát ngưỡng ở trên. Cần quyết định có mở lượt mới cho những ảnh đã hết ba lượt hay giữ trạng thái bị chặn. Chi tiết từng lần, điểm và lỗi nằm ở [nhật ký](../TIEN-DO.md) và [nhật ký bộ trận](../../sobi-monsters/TIEN-DO.md).
+
+## Lịch sử các đợt trước và nhật ký chi tiết
+
 ## Tiến độ theo sơ đồ ngày 08/12/2026
 
 Rừng Sâu dùng tranh đã chốt. Các map bên dưới dùng sơ đồ mới, với lượt thử mới ghi riêng trong tiến độ. Số đo của các lượt trước được giữ trong phần lưu trữ.
@@ -750,7 +764,7 @@ Tiếp từ root_crawler idle, rồi cairn_spirit, cliff_rhino. Giữ nguyên MA
 ## Điểm tiếp tục — gói 05, sau Rễ Bò
 Rễ Bò đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 18 lượt mới gồm 6 lượt loại. Lỗi ghi prompt tạm thời ở ultimate lần 2 đã được khôi phục. Tiếp từ cairn_spirit idle rồi cliff_rhino. Giữ MASTER và thanh tẩy.
 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
-## 2026-12-13 · Rễ Bò (cairn_spirit)
+## 2026-12-13 · Hồn Đá Chồng (cairn_spirit)
 
 | Gói | Sheet | Tự chấm | Kiểm khung |
 |---|---|---|---|
@@ -1839,3 +1853,16 @@ Danh sách 81 loài có 57 hồ sơ, 8 loài thiếu D02–D09 và 16 loài cũ 
 | 11 | mimic_mountain_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chùng chân, duỗi, ngẩng nắp và nâng xích rồi đáp xuống. |
 ## Điểm tiếp tục · 2026-12-15
 Rương Giả Núi đạt 40/40 khung, 12 điểm phát, 11 lượt tạo. Dùng lại idle 1, attack 3 và ko 4, giữ rình và ngủ cũ. Tiếp mục 1b gói 03 từ Cua Rạn, chưa tạo lượt nào.
+## Bổ sung mục 1b · 2026-12-15 · Cua Rạn (reef_crab)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | reef_crab_corr_idle_sheet.png | ĐẠT | 8.4/10. 1254×1254. Dùng idle cũ ô 1. Nâng mai, chớp hai mắt rồi thở ra, sáu chân giữ vị trí. |
+| 03 | reef_crab_corr_attack_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 3 chỉ thấy hai chân dưới càng lớn. Ảnh attack cũ cũng khuất chân. |
+| 03 | reef_crab_corr_attack_sheet-2.png | CHƯA ĐẠT | 1254×1254. Các ô 1, 2, 4 đủ chân. Ô 3 vẫn thiếu chân xa ngoài cùng. Giữ 1, 2, 4 để ghép nếu cần. |
+| 03 | reef_crab_corr_attack_sheet.png | ĐẠT | 8.2/10. 1254×1254. Dùng ô 1, 2, 4 lượt 2 và ô 4 lượt 3 cho nhịp chạm. Cả bốn khung có sáu chân, càng vươn chếch lên phải. Mốc cạnh ngoài càng. |
+| 03 | reef_crab_corr_guard_sheet.png | ĐẠT | 8.4/10. 1254×1254. Chụm càng che thân, ngửa mai chịu lực, nhả càng. Sáu chân trụ giữ nguyên. |
+| 03 | reef_crab_corr_cast_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 2 gần trùng dáng, thiếu nhịp nâng mai vận sức. |
+| 03 | reef_crab_corr_cast_sheet.png | ĐẠT | 8.4/10. 1254×1254. Ô 1, 3 lượt 1 và 2, 4 lượt 2. Chụm thấp, nâng đến cằm, tách ra phía trước, về nghỉ. Mốc mũi càng. |
+## Điểm tiếp tục · 2026-12-15
+Dừng do công cụ tạo ảnh trả HTTP 429 ngày 15/12, dự kiến đặt lại hạn mức lúc 22:57:28 giờ Việt Nam. Gói 03 Cua Rạn đã lưu 16/44 khung, 8/8 điểm phát của attack và cast. Tiếp tục reef_crab_corr_hurt_sheet.png lượt 1 (yêu cầu bị từ chối chưa sinh ảnh), sau đó stun, dodge, ultimate, ko, victory, sacrifice rồi prowl và sleep. Cập nhật đúng bản ghi reef_crab đang làm trong tien-do-bo-tran.json. Tiếp theo là salt_gull. Không làm lại ảnh đã đạt hoặc vượt ba lượt.

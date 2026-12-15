@@ -1002,7 +1002,7 @@ Tiếp từ root_crawler idle, rồi cairn_spirit, cliff_rhino. Giữ nguyên MA
 ## Điểm tiếp tục — gói 05, sau Rễ Bò
 Rễ Bò đủ 44 khung khác nhau (11 × 4, 512 RGBA, chân 492), hai dáng rình/ngủ. Có hồ sơ điểm phát, dải kiểm đầy đủ và bản 245. 18 lượt mới gồm 6 lượt loại. Lỗi ghi prompt tạm thời ở ultimate lần 2 đã được khôi phục. Tiếp từ cairn_spirit idle rồi cliff_rhino. Giữ MASTER và thanh tẩy.
 14 tranh nền chờ lượt U7, chưa dùng lần nào. Chưa duyệt cuối.
-## 2026-12-13 · Rễ Bò (cairn_spirit)
+## 2026-12-13 · Hồn Đá Chồng (cairn_spirit)
 
 | Gói | Sheet | Tự chấm | Kiểm khung |
 |---|---|---|---|
@@ -2091,3 +2091,16 @@ Danh sách 81 loài có 57 hồ sơ, 8 loài thiếu D02–D09 và 16 loài cũ 
 | 11 | mimic_mountain_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chùng chân, duỗi, ngẩng nắp và nâng xích rồi đáp xuống. |
 ## Điểm tiếp tục · 2026-12-15
 Rương Giả Núi đạt 40/40 khung, 12 điểm phát, 11 lượt tạo. Dùng lại idle 1, attack 3 và ko 4, giữ rình và ngủ cũ. Tiếp mục 1b gói 03 từ Cua Rạn, chưa tạo lượt nào.
+## Bổ sung mục 1b · 2026-12-15 · Cua Rạn (reef_crab)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | reef_crab_corr_idle_sheet.png | ĐẠT | 8.4/10. 1254×1254. Dùng idle cũ ô 1. Nâng mai, chớp hai mắt rồi thở ra, sáu chân giữ vị trí. |
+| 03 | reef_crab_corr_attack_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 3 chỉ thấy hai chân dưới càng lớn. Ảnh attack cũ cũng khuất chân. |
+| 03 | reef_crab_corr_attack_sheet-2.png | CHƯA ĐẠT | 1254×1254. Các ô 1, 2, 4 đủ chân. Ô 3 vẫn thiếu chân xa ngoài cùng. Giữ 1, 2, 4 để ghép nếu cần. |
+| 03 | reef_crab_corr_attack_sheet.png | ĐẠT | 8.2/10. 1254×1254. Dùng ô 1, 2, 4 lượt 2 và ô 4 lượt 3 cho nhịp chạm. Cả bốn khung có sáu chân, càng vươn chếch lên phải. Mốc cạnh ngoài càng. |
+| 03 | reef_crab_corr_guard_sheet.png | ĐẠT | 8.4/10. 1254×1254. Chụm càng che thân, ngửa mai chịu lực, nhả càng. Sáu chân trụ giữ nguyên. |
+| 03 | reef_crab_corr_cast_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 2 gần trùng dáng, thiếu nhịp nâng mai vận sức. |
+| 03 | reef_crab_corr_cast_sheet.png | ĐẠT | 8.4/10. 1254×1254. Ô 1, 3 lượt 1 và 2, 4 lượt 2. Chụm thấp, nâng đến cằm, tách ra phía trước, về nghỉ. Mốc mũi càng. |
+## Điểm tiếp tục · 2026-12-15
+Dừng do công cụ tạo ảnh trả HTTP 429 ngày 15/12, dự kiến đặt lại hạn mức lúc 22:57:28 giờ Việt Nam. Gói 03 Cua Rạn đã lưu 16/44 khung, 8/8 điểm phát của attack và cast. Tiếp tục reef_crab_corr_hurt_sheet.png lượt 1 (yêu cầu bị từ chối chưa sinh ảnh), sau đó stun, dodge, ultimate, ko, victory, sacrifice rồi prowl và sleep. Cập nhật đúng bản ghi reef_crab đang làm trong tien-do-bo-tran.json. Tiếp theo là salt_gull. Không làm lại ảnh đã đạt hoặc vượt ba lượt.
