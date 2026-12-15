@@ -1,5 +1,48 @@
 # Báo cáo art Adventure
 
+## Điểm tiếp tục · 16/12/2026 · đã kiểm hết phần có thể làm
+
+Đã kiểm 73 hồ sơ trong 81 loài. Có 67 bộ đủ, 6 bộ thiếu 7 động tác đã hết ba lượt và 8 loài chờ D02–D09. Kiểm đủ 3.272 khung, 142 dáng ngoài trận và 1.124 điểm phát. Đợt từ Cua Rạn đến Hộ Pháp Cổ Đại tăng 700 khung so với mốc 2.572 và hoàn tất thêm 13 bộ. Tất cả kết quả mới là tự chấm, chờ chủ dự án duyệt. Chưa đưa ảnh vào game.
+
+Chỉ tiếp tục khi có nguồn hoặc quyết định mới. Ưu tiên D02–D09 trong art_inbox/.codex/story/sobi_world_story/00_thiet_ke/ và ảnh art_inbox/.codex/monsters/trial/anh/co-thu-pha1-tran.png cho gói E/F. Không tự đặt lại số lượt. Khi có nền Phố Đồng Hồ Tắt đạt, kiểm ghép thật với Tháp Hải Đăng. Không vẽ lại ảnh đã đạt.
+
+### Bộ trận và kiểm tra lại
+
+[Danh sách bộ trận](tien-do-bo-tran.json) · [Nhật ký chung](../TIEN-DO.md) · [Nhật ký bộ trận](../../sobi-monsters/TIEN-DO.md)
+
+- Có 2.516 khung 512² và 756 khung 1024², tất cả PNG RGBA. Không tính dáng ngoài trận vào khung đánh số. Đã kiểm đủ bộ bốn ô từng động tác đạt, đủ dải nguyên cỡ và 245 px tại máy. Mọi tọa độ phát chiêu trên 73 bộ có alpha từ 230 trở lên.
+- Kiểm lại 22 bộ cũ, dựng thêm 42 dải từ các khung đã có. Bổ sung 301 mốc để theo dõi đủ bốn ô như bộ mới. Chuyển 23 mốc lệch, sát rìa hoặc ngoài thân, giữ 36 mốc. Chỉ trường diem_phat thay đổi trong 21 hồ sơ, giữ nguyên Nanh Gai. [Tọa độ gói 01–02](phien-a/kiem-bo-cu/diem-phat.md) · [Đối chiếu ban đầu](phien-a/kiem-bo-cu.md) · [Các gói còn lại](phien-b/kiem-phan-con-lai.md) · [So sánh tại máy, đỏ cũ và xanh mới](kiem/doi-moc.png).
+- Bảy động tác còn thiếu tương ứng 28 khung. Sứa Trôi thiếu cast do thừa xúc tu. Hồn Ma Thủy Triều thiếu attack do sai số ngón. Các mục hết lượt từ trước gồm Hồn Đá Chồng thiếu attack, Nhện Dệt Mộng thiếu guard và ultimate, Hàm Tàu Đắm thiếu ko, Quái Thú Giông thiếu ultimate. Giữ các động tác đã đạt riêng.
+- Phiên A kiểm nền và chuyển sang hai rương giả, Bạch Tuộc, Hộ Pháp pha 1. Phiên B kiểm cảnh quan và chuyển sang quái Tàn Tích. Phiên chính làm các bộ Biển, Hộ Pháp pha 2, kiểm và nhập kết quả. [Nhật ký A](phien-a/TIEN-DO-A.md) · [Nhật ký B](phien-b/TIEN-DO-B.md). Số liệu trong nhật ký riêng là tại thời điểm kiểm. Thư mục làm việc riêng, ảnh gốc và ảnh kiểm nằm trên máy theo quy tắc lưu art. Hồ sơ, prompt và khung chính thức để xét duyệt nằm trong sobi-monsters/ket-qua/.
+- Đã dùng lại các tư thế phù hợp và chọn ô từ nhiều lượt khi cần. Cả hai trùm dùng chung tư thế cuối biến hình và đầu idle pha 2. Hộ Pháp dùng các ô từ lượt 1–2 cho đòn ngang, bỏ lượt 3 thiếu tay. Tay xa khuất một phần ở ô 2. Hai nắm tay che chân xa khi nện tuyệt kỹ. Chưa có kiểm thử trong game.
+
+Tên loài dẫn đến điểm tự chấm, lỗi và từng lần tạo. Cột lượt tính cả ảnh thử không đạt, kể cả phần Cua Rạn đã làm trước lần nối việc. Hồ sơ ghi tên từng khung. Prompt lưu nguyên văn theo lần tạo.
+
+| Gói | Loài | Khung | Ngoài trận | Lượt | Còn thiếu | Kiểm tra |
+|---|---|---:|---:|---:|---|---|
+| 03 | [Cua Rạn](../../sobi-monsters/bao-cao/adventure-goi-cu/reef_crab.md) | 44 | 2 | 18 | Đủ | [Dải](../../sobi-monsters/ket-qua/03/reef_crab/kiem/reef_crab_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/reef_crab/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/reef_crab/prompt-da-dung.txt) |
+| 03 | [Mòng Biển Muối](../../sobi-monsters/bao-cao/adventure-goi-cu/salt_gull.md) | 44 | 2 | 16 | Đủ | [Dải](../../sobi-monsters/ket-qua/03/salt_gull/kiem/salt_gull_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/salt_gull/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/salt_gull/prompt-da-dung.txt) |
+| 03 | [Lươn San Hô](../../sobi-monsters/bao-cao/adventure-goi-cu/coral_eel.md) | 44 | 2 | 15 | Đủ | [Dải](../../sobi-monsters/ket-qua/03/coral_eel/kiem/coral_eel_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/coral_eel/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/coral_eel/prompt-da-dung.txt) |
+| 04 | [Lính Gác Đá](../../sobi-monsters/bao-cao/adventure-goi-cu/stone_sentinel.md) | 44 | 2 | 12 | Đủ | [Dải](../../sobi-monsters/ket-qua/04/stone_sentinel/kiem/stone_sentinel_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/04/stone_sentinel/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/04/stone_sentinel/prompt-da-dung.txt) |
+| 11 | [Rương Giả Biển](../../sobi-monsters/bao-cao/adventure-goi-cu/mimic_coast.md) | 40 | 2 | 15 | Đủ | [Dải](../../sobi-monsters/ket-qua/11/mimic_coast/kiem/mimic_coast_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/11/mimic_coast/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/11/mimic_coast/prompt-da-dung.txt) |
+| 04 | [Hồn Rune](../../sobi-monsters/bao-cao/adventure-goi-cu/rune_wisp.md) | 44 | 2 | 14 | Đủ | [Dải](../../sobi-monsters/ket-qua/04/rune_wisp/kiem/rune_wisp_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/04/rune_wisp/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/04/rune_wisp/prompt-da-dung.txt) |
+| 03 | [Sứa Trôi](../../sobi-monsters/bao-cao/adventure-goi-cu/drift_jelly.md) | 40 | 2 | 27 | cast | [Dải](../../sobi-monsters/ket-qua/03/drift_jelly/kiem/drift_jelly_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/drift_jelly/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/drift_jelly/prompt-da-dung.txt) |
+| 11 | [Rương Giả Tàn Tích](../../sobi-monsters/bao-cao/adventure-goi-cu/mimic_ruins.md) | 40 | 2 | 13 | Đủ | [Dải](../../sobi-monsters/ket-qua/11/mimic_ruins/kiem/mimic_ruins_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/11/mimic_ruins/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/11/mimic_ruins/prompt-da-dung.txt) |
+| 03 | [Hồn Nước Mặn](../../sobi-monsters/bao-cao/adventure-goi-cu/brine_wraith.md) | 44 | 2 | 17 | Đủ | [Dải](../../sobi-monsters/ket-qua/03/brine_wraith/kiem/brine_wraith_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/brine_wraith/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/brine_wraith/prompt-da-dung.txt) |
+| 04 | [Hồn Ma Thủy Triều](../../sobi-monsters/bao-cao/adventure-goi-cu/tide_wraith.md) | 40 | 2 | 23 | attack | [Dải](../../sobi-monsters/ket-qua/04/tide_wraith/kiem/tide_wraith_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/04/tide_wraith/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/04/tide_wraith/prompt-da-dung.txt) |
+| 04 | [Tượng Lửa](../../sobi-monsters/bao-cao/adventure-goi-cu/ember_idol.md) | 44 | 2 | 13 | Đủ | [Dải](../../sobi-monsters/ket-qua/04/ember_idol/kiem/ember_idol_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/04/ember_idol/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/04/ember_idol/prompt-da-dung.txt) |
+| 03 | [Bạch Tuộc Vực Thẳm](../../sobi-monsters/bao-cao/adventure-goi-cu/abyss_kraken.md) | 80 | 1 | 29 | Đủ | [Dải](../../sobi-monsters/ket-qua/03/abyss_kraken/kiem/abyss_kraken_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/abyss_kraken/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/abyss_kraken/prompt-da-dung.txt) |
+| 03 | [Hiệp Sĩ Vỏ Ốc](../../sobi-monsters/bao-cao/adventure-goi-cu/shell_knight.md) | 44 | 2 | 16 | Đủ | [Dải](../../sobi-monsters/ket-qua/03/shell_knight/kiem/shell_knight_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/shell_knight/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/shell_knight/prompt-da-dung.txt) |
+| 04 | [Thầy Tế Bóng Tối](../../sobi-monsters/bao-cao/adventure-goi-cu/shadow_priest.md) | 44 | 2 | 16 | Đủ | [Dải](../../sobi-monsters/ket-qua/04/shadow_priest/kiem/shadow_priest_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/04/shadow_priest/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/04/shadow_priest/prompt-da-dung.txt) |
+| 04 | [Hộ Pháp Cổ Đại](../../sobi-monsters/bao-cao/adventure-goi-cu/ancient_guardian.md) | 80 | 1 | 29 | Đủ | [Dải](../../sobi-monsters/ket-qua/04/ancient_guardian/kiem/ancient_guardian_day-khung-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/04/ancient_guardian/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/04/ancient_guardian/prompt-da-dung.txt) |
+
+### Nền, cảnh quan và dáng map
+
+- [U7](../../../agent-loop/new-map-layouts/U7/v1/report.md) giữ 4 địa hình khóa trong 41 sơ đồ, cập nhật 37. [Rà soát 40 brief, sai lệch đường và mép nối](phien-a/kiem-nen-U7.md). Giữ Rừng Sâu. [Tháp Hải Đăng](map/map_darklamp_lighthouse/chon/nen-4608.png) tự chấm 8,1/10, bậc 106 px tương đương 4,535 ô, hụt 1 px sẽ dưới ngưỡng. Đã kiểm 54 đoạn giáp nhau trên lưới mặt đất và so vị trí cửa và nước với sơ đồ Phố, chưa đủ cặp tranh để kiểm mép thật. 24 nền hết lượt, 15 nền chờ ba khóa Đảo Mai Rùa, Đỉnh Giông Trôi, Thung Lũng Không Ngủ. Ba khóa này cũng hết lượt.
+- [Cảnh quan, trạng thái và điều kiện còn thiếu](phien-b/kiem-phan-con-lai.md). Dáng map có 9 mẫu và 15 ảnh, khác 142 dáng ngoài trận. Còn 27 chờ nền cũ, 24 chờ ba khóa, 5 chờ MASTER và Bầy Hợp Thể hết lượt. Không tự thay ảnh nguồn, thêm biến thể để vượt giới hạn hoặc đổi tiêu chuẩn.
+- Cần chủ dự án xem dải chuyển động, mốc phát và bậc hẹp của Tháp. Các mục đã dùng đủ ba lượt vẫn bị chặn. Bảng bên dưới ghi lịch sử theo từng thời điểm.
+
+
 ## Cập nhật 2026-12-16 · Hộ Pháp Cổ Đại
 
 Hộ Pháp Cổ Đại · 80 khung, 1 dáng ngoài trận, 24 điểm phát. Hai pha có 79 hình riêng, dùng lại MASTER khi nối biến hình vào idle. Dùng ô dự phòng khi thi phép và tấn công, không lấy các ô sai số tay hay ngón. Pha 2 tấn công theo chiều ngang, phần cánh tay dưới bên xa khuất sau thân ở ô 2. Dáng p1_map là dáng phục, chưa phải dáng đi bản đồ. Tổng cộng 67/81 loài đủ bộ, 3272 khung đánh số. Tiếp theo là kiểm tra lại mốc phát các bộ cũ. [Bảng kiểm và prompt](../../sobi-monsters/bao-cao/adventure-goi-cu/ancient_guardian.md)

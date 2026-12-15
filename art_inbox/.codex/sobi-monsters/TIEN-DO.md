@@ -1707,3 +1707,10 @@ Thầy Tế Bóng Tối · 44 khung, 2 dáng ngoài trận, 16 điểm phát. D�
 ## Điểm tiếp tục · 2026-12-16
 
 Hộ Pháp Cổ Đại · 80 khung, 1 dáng ngoài trận, 24 điểm phát. Hai pha có 79 hình riêng, dùng lại MASTER khi nối biến hình vào idle. Dùng ô dự phòng khi thi phép và tấn công, không lấy các ô sai số tay hay ngón. Pha 2 tấn công theo chiều ngang, phần cánh tay dưới bên xa khuất sau thân ở ô 2. Dáng p1_map là dáng phục, chưa phải dáng đi bản đồ. Tổng cộng 67/81 loài đủ bộ, 3272 khung đánh số. Tiếp theo là kiểm tra lại mốc phát các bộ cũ.
+## Điểm tiếp tục · 16/12/2026 · đã kiểm hết phần có thể làm
+
+Đã kiểm 73 hồ sơ trong 81 loài. Có 67 bộ đủ, 6 bộ thiếu 7 động tác đã hết ba lượt và 8 loài chờ D02–D09. Kiểm đủ 3.272 khung, 142 dáng ngoài trận và 1.124 điểm phát. Đợt từ Cua Rạn đến Hộ Pháp Cổ Đại tăng 700 khung so với mốc 2.572 và hoàn tất thêm 13 bộ. Tất cả kết quả mới là tự chấm, chờ chủ dự án duyệt. Chưa đưa ảnh vào game.
+
+Chỉ tiếp tục khi có nguồn hoặc quyết định mới. Ưu tiên D02–D09 trong art_inbox/.codex/story/sobi_world_story/00_thiet_ke/ và ảnh art_inbox/.codex/monsters/trial/anh/co-thu-pha1-tran.png cho gói E/F. Không tự đặt lại số lượt. Khi có nền Phố Đồng Hồ Tắt đạt, kiểm ghép thật với Tháp Hải Đăng. Không vẽ lại ảnh đã đạt.
+
+Đợt kiểm cũ bổ sung 301 điểm, chỉnh 23 điểm trên 21 hồ sơ, dựng 42 dải kiểm. Danh sách và tọa độ đối chiếu nằm ở [báo cáo tổng hợp](../tron-bo-adventure/ket-qua/BAO-CAO.md).
