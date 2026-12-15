@@ -1117,3 +1117,25 @@ Tượng Ba Mặt 14 lượt. Chọn 40/40 khung, 12/12 điểm phát, rình và
 | 09 | chimera_quakeback_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. 1774×887. Rình nhấc chân xa, ngủ nhắm mắt cằm chạm sàn rễ cuộn, ba móng gần đúng mẫu. |
 ## Điểm tiếp tục · 2026-12-15
 Lưng Địa Chấn 14 lượt. Chọn 40/40 khung, 12/12 điểm phát, rình và ngủ. Dùng lần 3 cho ăn mừng. Tiếp gói 09 Quái Thú Giông.
+## 2026-12-15 · Quái Thú Giông (chimera_tempest)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_tempest_corr_master.png | ĐẠT | 8.6/10. 1568×1003. Bò lông tím bốn móng chẻ, sừng ôm cung, cánh đuối sọc vàng và đầu hạc cao hai chĩa. Tách nền sạch quanh mỏ. |
+| 09 | chimera_tempest_corr_idle_sheet.png | ĐẠT | 8.4/10. 1254×1254. Nâng cả hai đầu, bò chớp mắt khi hạc cúi mỏ, hạ vai. Bốn móng rõ, chân trụ trước gần x570. |
+| 09 | chimera_tempest_corr_attack_sheet-1.png | CHƯA ĐẠT | 1254×1254. Mỏ ô 3 qua ranh 19 px. Ô 2 chỉ thấy ba chân do hai chân trước chồng nhau. |
+| 09 | chimera_tempest_corr_attack_sheet.png | ĐẠT | 8.3/10. 1254×1254. Thấy đủ móng, hạc rụt cổ rồi phóng mỏ tới, kéo về. Mỏ ô 3 còn 19 px tới đường chia. |
+| 09 | chimera_tempest_corr_guard_sheet.png | ĐẠT | 8.1/10. 1254×1254. Gập cánh che mặt bò ở ô 2, còn cặp sừng và hạc, bung ngược khi chịu lực. Bốn chân ổn định. |
+| 09 | chimera_tempest_corr_cast_sheet.png | ĐẠT | 8.4/10. 1254×1254. Giương cánh và hạ thân, mỏ hạc hé sáng vàng, lao đầu gầm và rũ cánh. Neo chân sau gần. |
+| 09 | chimera_tempest_corr_hurt_sheet.png | ĐẠT | 8.5/10. 1254×1254. Hai đầu sửng sốt rồi bật ngược, gập người chống chân và ngẩng lại. Neo theo móng sau gần. |
+| 09 | chimera_tempest_corr_stun_sheet.png | ĐẠT | 8.4/10. 1254×1254. Bò nghiêng đầu, cả hai chúi rồi ngả ra sau, đứng lại. Bốn móng ăn khớp khi đảo vòng. |
+| 09 | chimera_tempest_corr_dodge_sheet.png | ĐẠT | 8.2/10. 1254×1254. Co chân né lùi 80 px rồi đáp thấp, móng sau xa khuất trong lông ô 3, đứng lại. |
+| 09 | chimera_tempest_corr_ultimate_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 1 mõm bẹt sát sàn, ô 4 thè lưỡi quá dài mất nét dữ. |
+| 09 | chimera_tempest_corr_ultimate_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 3 hạ gốc sừng xuống má, thay đổi cấu trúc đầu. |
+| 09 | chimera_tempest_corr_ultimate_sheet-3.png | BỊ CHẶN | 1254×1254. Ô 1 cả hai sừng thành ngà dưới cằm. Giữ lần 3 đối chiếu ô 2–4, không xuất tuyệt kỹ sau 3 lần. |
+| 09 | chimera_tempest_corr_ko_sheet.png | ĐẠT | 8.3/10. 1254×1254. Bước hụt, khuỵu, tì cằm rồi gập hai chân sau. Hai đầu tắt mắt và cánh hạ dần. |
+| 09 | chimera_tempest_corr_victory_sheet.png | ĐẠT | 8.2/10. 1254×1254. Nhún nâng chân, giương cánh và cả hai đầu cùng gầm rồi đáp. Mỏ sát đường chia 3 px, giữ đủ chóp. |
+| 09 | chimera_tempest_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | 1774×887. Bò đã ngủ nhưng hạc còn mắt hồng sáng. |
+| 09 | chimera_tempest_corr_prowl_sleep_sheet.png | ĐẠT | 8.3/10. 1774×887. Rình bước chân xa, ngủ gập gối và hạc rúc vào bờm, cả hai nhắm mắt. |
+## Điểm tiếp tục · 2026-12-15
+Quái Thú Giông 16 lượt. Chọn 36/40 khung và hai dáng, 8 điểm phát. Tuyệt kỹ hết 3 lượt do sai gốc sừng, chưa xuất. Tiếp gói 09 Cơn Mộng Dữ.
