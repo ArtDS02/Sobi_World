@@ -2005,3 +2005,5 @@ Bầy Hợp Thể đạt 40/40 khung, 12 điểm phát, hai dáng ngoài trận.
 | 09 | chimera_first_wound_corr_sleep-3.png | ĐẠT | 8.4/10. 1774×887. Mắt nhắm, đầu tựa cẳng tay, đủ sáu vuốt, khép cánh, ba xúc tu tách rời. |
 ## Điểm tiếp tục · 2026-12-15
 Vết Nứt Đầu Tiên đã đủ 40 khung, 12 điểm phát (hàm cho attack, cast và lõi cho ultimate), rình lượt 1, ngủ lượt 3. 18 ảnh gốc. Stun còn vệt sáng mắt nhưng chuyển động rõ. Tiếp đối soát gói 09, gói 10 và dáng map còn đủ nguồn.
+## Điểm tiếp tục · 2026-12-15
+Gói 09 đã đối soát 392/400 khung, 20 dáng ngoài trận, 116/116 điểm phát (bổ sung 10 và sửa 1 mốc Nanh Gai, giữ ảnh cũ). BỊ CHẶN Hàm Tàu Đắm ko và Quái Thú Giông ultimate sau ba lần mỗi động tác. Xem sobi-monsters/bao-cao/09-chimera.md. Tiếp gói 10 Ký Sinh Hư Không.
