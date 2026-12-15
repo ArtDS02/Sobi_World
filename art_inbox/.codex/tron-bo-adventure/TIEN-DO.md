@@ -2007,3 +2007,23 @@ Bầy Hợp Thể đạt 40/40 khung, 12 điểm phát, hai dáng ngoài trận.
 Vết Nứt Đầu Tiên đã đủ 40 khung, 12 điểm phát (hàm cho attack, cast và lõi cho ultimate), rình lượt 1, ngủ lượt 3. 18 ảnh gốc. Stun còn vệt sáng mắt nhưng chuyển động rõ. Tiếp đối soát gói 09, gói 10 và dáng map còn đủ nguồn.
 ## Điểm tiếp tục · 2026-12-15
 Gói 09 đã đối soát 392/400 khung, 20 dáng ngoài trận, 116/116 điểm phát (bổ sung 10 và sửa 1 mốc Nanh Gai, giữ ảnh cũ). BỊ CHẶN Hàm Tàu Đắm ko và Quái Thú Giông ultimate sau ba lần mỗi động tác. Xem sobi-monsters/bao-cao/09-chimera.md. Tiếp gói 10 Ký Sinh Hư Không.
+## 2026-12-15 · Ký Sinh Hư Không (void_mite)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 10 | void_mite_corr_master.png | ĐẠT | 8.5/10. 1536×1024. Một mắt tím và hai móc ngà. Đủ tám chân, theo phối cảnh thấy năm mũi bên trái miệng và ba bên phải. Cụm đá trên lưng. |
+| 10 | void_mite_corr_idle_sheet.png | ĐẠT | 8.5/10. 1254×1254. Đủ tám chân, giữ chân gần thứ tư tại x222. Nhấc đầu và mai khi hít vào, chớp mắt ô 3 rồi thở ra. |
+| 10 | void_mite_corr_attack_sheet.png | ĐẠT | 8.4/10. 1254×1254. Co chân, nhấc đầu rồi lao, hai móc ngà mở rõ và khép khi ghìm. Mốc móc ngà gần. |
+| 10 | void_mite_corr_guard_sheet.png | ĐẠT | 8.5/10. 1254×1254. Mai che kín mắt ở ô 2, ngửa khi chịu lực và mở mắt trở lại, đủ tám mũi chân. |
+| 10 | void_mite_corr_cast_sheet.png | ĐẠT | 8.3/10. 1254×1254. Hạ mai rồi ngẩng lên gom lực. Ô 3 mắt lộ đồng tử, chúi về trước. Mốc tại mắt. |
+| 10 | void_mite_corr_hurt_sheet.png | ĐẠT | 8.3/10. 1254×1254. Trợn mắt, giật mai ra sau, chùng cả tám chân rồi đứng dậy. Hai móc ngà không đổi. |
+| 10 | void_mite_corr_stun_sheet.png | ĐẠT | 8.5/10. 1254×1254. Mai đổ về trước rồi ngửa lên, mắt lim dim, chân trụ x222 trong hai nhịp lặp. |
+| 10 | void_mite_corr_dodge_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 2 và ô 3 chỉ thấy bảy chân, thiếu mũi chân gần thứ năm. |
+| 10 | void_mite_corr_dodge_sheet.png | ĐẠT | 8.4/10. 1254×1254. Đủ tám mũi chân cả bốn ô. Mai nâng cao lùi sang trái, chùng xuống khi đáp rồi về thế chiến. |
+| 10 | void_mite_corr_ultimate_sheet.png | ĐẠT | 8.5/10. 1254×1254. Ép sát đất, nhấc thân cao mắt trắng tím, bổ xuống rồi thu. Tám chân trụ rộng. Mốc mắt. |
+| 10 | void_mite_corr_ko_sheet.png | ĐẠT | 8.3/10. 1254×1254. Mắt tắt, tám chân chùng từng nhịp tới khi áp bụng xuống. Chân xa thứ ba còn lộ đầu mũi. |
+| 10 | void_mite_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Co chân, nâng thân, duỗi thẳng tám chân và mở cặp móc, hạ người lại. |
+| 10 | void_mite_corr_sacrifice_sheet.png | ĐẠT | 8.3/10. 1254×1254. Cúi đầu, gom sáng ở mắt, ngẩng trao lực rồi mắt dịu dần. Không vẽ tia. Mốc mắt. |
+| 10 | void_mite_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. 1774×887. Rình dang chân bước tới, một chân xa khuất gốc nhưng còn lộ mũi. Ngủ gập tám chân, khép mắt. |
+## Điểm tiếp tục · 2026-12-15
+Ký Sinh Hư Không đạt 44/44 khung, 16 điểm phát, rình và ngủ. 14 lượt. Khung hi sinh chỉ là art chờ xác nhận gameplay. Tiếp Kẻ Rình Hư Không.
