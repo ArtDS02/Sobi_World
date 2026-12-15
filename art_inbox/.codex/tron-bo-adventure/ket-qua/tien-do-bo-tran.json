@@ -2071,5 +2071,46 @@
       "corr_ultimate_sheet": 1,
       "corr_victory_sheet": 2
     }
+  },
+  {
+    "id": "chimera_idol_warden",
+    "ten": "Tượng Ba Mặt",
+    "goi": "09",
+    "so_anh_goc": 14,
+    "so_anh_thanh_tay": 0,
+    "master": "chimera_idol_warden_corr_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 42,
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_ko_sheet": 2,
+      "corr_master": 1,
+      "corr_prowl_sleep_sheet": 2,
+      "corr_stun_sheet": 1,
+      "corr_ultimate_sheet": 1,
+      "corr_victory_sheet": 1
+    }
   }
 ]

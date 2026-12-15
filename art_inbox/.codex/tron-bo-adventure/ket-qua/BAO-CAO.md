@@ -1603,4 +1603,24 @@ Cánh Lò xong 14 lượt, 40/40 khung 1024, 12/12 điểm mỏ đục, chân y9
 | 09 | chimera_wreckmaw_corr_prowl_sleep_sheet-2.png | CHƯA ĐẠT | 2172×724. Mõm lươn ở tư thế rình tràn qua x1086 khoảng 19 px sang ô ngủ. |
 | 09 | chimera_wreckmaw_corr_prowl_sleep_sheet.png | ĐẠT | 8.1/10. Chọn riêng từng ô nguyên vẹn. Rình bên trái lần 3 (2172×724) vươn cổ, đưa chân dày về trước. Ngủ bên phải lần 1 (1774×887) cả hai đầu nhắm mắt, đầu lươn tựa càng. Loại ô ngủ lần 3 vì mắt cua mở. |
 ## Điểm tiếp tục · 2026-12-15
-Hàm Tàu Đắm 21 lượt. Chọn 36/40 khung, 12/12 điểm phát, rình lần 3 và ngủ lần 1. Gục hết 3 lượt, chưa xuất. Dáng map chờ Bãi Vỏ Sò. Tiếp gói 09 Tượng Ba Mặt.
+Hàm Tàu Đắm 22 lượt. Chọn 36/40 khung, 12/12 điểm phát, rình lần 3 và ngủ lần 1. Gục hết 3 lượt, chưa xuất. Dáng map chờ Bãi Vỏ Sò. Tiếp gói 09 Tượng Ba Mặt.
+## 2026-12-15 · Tượng Ba Mặt (chimera_idol_warden)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_idol_warden_corr_master.png | ĐẠT | 8.4/10. 1586×992. Mặt đá, mặt lửa ngà trái và mặt lửa hồng phải nối vai, miệng chum bụng có mắt riêng như mẫu. Tay gần nắm, tay xa giữ trượng. Đầu trượng cách mép 9 px còn nguyên. |
+| 09 | chimera_idol_warden_corr_idle_sheet.png | ĐẠT | 8.4/10. 1254×1254. Nâng ngực ngửa mặt, chớp mắt rồi hạ vai thở ra. Giữ chân gần x400, hai mặt lửa đủ và đầu trượng nguyên. |
+| 09 | chimera_idol_warden_corr_attack_sheet.png | ĐẠT | 8.4/10. 1254×1254. Rút tay, nhấc chân, đấm ngang rồi hạ tay. Điểm phát sát mặt nắm đấm, khung 3 tách khỏi tay giữ trượng. |
+| 09 | chimera_idol_warden_corr_guard_sheet.png | ĐẠT | 8.6/10. 1254×1254. Che mặt bằng giáp tay, bật ngửa khi chịu lực, hạ tay. Hai chân trụ vững. |
+| 09 | chimera_idol_warden_corr_cast_sheet.png | ĐẠT | 8.3/10. 1254×1254. Giơ tay trước ngực, ưỡn chum sáng vàng, lao người tung phép, khép miệng. Chân xa bước rộng ô 3. |
+| 09 | chimera_idol_warden_corr_hurt_sheet.png | ĐẠT | 8.2/10. 1254×1254. Mắt mở tròn lúc trúng, ngửa ngực, ôm bụng chùng gối và lấy lại thế. Đế trụ không trôi. |
+| 09 | chimera_idol_warden_corr_stun_sheet.png | ĐẠT | 8.3/10. 1254×1254. Đầu nghiêng, thõng tay chúi tới rồi ngả sau, siết nắm tay hồi tỉnh. Giữ chân trụ cho vòng 2↔3. |
+| 09 | chimera_idol_warden_corr_dodge_sheet.png | ĐẠT | 8.3/10. 1254×1254. Lùi 70 px nhấc chân xa và chống trượng, tiếp đất sâu, thẳng người. |
+| 09 | chimera_idol_warden_corr_ultimate_sheet.png | ĐẠT | 8.1/10. 1254×1254. Chống nắm đấm, giơ cao che mặt ngà nhưng còn bờm ở ô 2, bước dài phóng lửa trong chum, ghìm lại. Khác rõ thế cast. |
+| 09 | chimera_idol_warden_corr_ko_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 2 có mảnh vụn rời sát bao tay trái. |
+| 09 | chimera_idol_warden_corr_ko_sheet.png | ĐẠT | 8.2/10. 1254×1254. Mất thế, quỳ một gối, tay chống đất, đầu gục sát trượng và lửa tắt. Đổi neo từ chân sang tay khi chạm đất. |
+| 09 | chimera_idol_warden_corr_victory_sheet.png | ĐẠT | 8.2/10. 1254×1254. Nhún rồi ưỡn thân vung tay cao qua đầu che một phần mặt ngà. Trọng lượng dồn trên hai đế đá. |
+| 09 | chimera_idol_warden_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | 1774×887. Dáng rình rõ nhưng mặt ngủ biến thành hai hốc tròn, mắt bụng vẫn sáng. |
+| 09 | chimera_idol_warden_corr_prowl_sleep_sheet.png | ĐẠT | 8.4/10. 1774×887. Dáng rình nhấc cao chân, ngủ quỳ hai gối. Giữ góc cạnh mặt đá và tắt đủ mắt. |
+## Điểm tiếp tục · 2026-12-15
+Tượng Ba Mặt 14 lượt. Chọn 40/40 khung, 12/12 điểm phát, rình và ngủ lần 2. Mặt ngà bị tay che lúc giơ cao ở tuyệt kỹ và ăn mừng. Tiếp gói 09 Lưng Địa Chấn.
