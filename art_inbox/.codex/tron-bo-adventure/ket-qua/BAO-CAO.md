@@ -1666,3 +1666,27 @@ Lưng Địa Chấn 14 lượt. Chọn 40/40 khung, 12/12 điểm phát, rình v
 | 09 | chimera_tempest_corr_prowl_sleep_sheet.png | ĐẠT | 8.3/10. 1774×887. Rình bước chân xa, ngủ gập gối và hạc rúc vào bờm, cả hai nhắm mắt. |
 ## Điểm tiếp tục · 2026-12-15
 Quái Thú Giông 16 lượt. Chọn 36/40 khung và hai dáng, 8 điểm phát. Tuyệt kỹ hết 3 lượt do sai gốc sừng, chưa xuất. Tiếp gói 09 Cơn Mộng Dữ.
+## 2026-12-15 · Cơn Mộng Dữ (chimera_nightterror)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_nightterror_corr_master.png | ĐẠT | 8.5/10. 1672×941. Tám chân nhện tách rõ 4+4 đầu nhọn, sừng gai, hai cánh dơi và lưới rách. Mút sừng xa sát phải nhưng nguyên. |
+| 09 | chimera_nightterror_corr_idle_sheet.png | ĐẠT | 8.3/10. 1254×1254. Bốn ô đều tách được tám đầu chân. Cánh nâng hạ theo cổ, khép mắt khi cúi xuống. Neo chân thứ tư x475. |
+| 09 | chimera_nightterror_corr_attack_sheet.png | ĐẠT | 8.3/10. 1254×1254. Chân 8/8 mỗi ô. Hạ sừng, vươn chân đầu, lao thấp rồi ngẩng phanh. Mốc trên nhánh sừng trước. |
+| 09 | chimera_nightterror_corr_guard_sheet.png | ĐẠT | 8.3/10. 1254×1254. Chân 8/8. Cánh gập che sườn, ngực ngửa chịu lực, hạ đầu về thế. Chân trụ cố định. |
+| 09 | chimera_nightterror_corr_cast_sheet-1.png | CHƯA ĐẠT | 1254×1254. Đủ chân nhưng dưới mỗi mũi có vạch bóng ngang. |
+| 09 | chimera_nightterror_corr_cast_sheet.png | ĐẠT | 8.3/10. 1254×1254. Đủ 8 chân sạch bóng. Giơ cánh mở miệng, ngửa cổ, gầm vươn tới, cụp cánh. Mốc tại miệng. |
+| 09 | chimera_nightterror_corr_hurt_sheet-1.png | CHƯA ĐẠT | 1254×1254. Vệt bóng đen đỡ ngang dưới chân cả bốn ô. |
+| 09 | chimera_nightterror_corr_hurt_sheet.png | ĐẠT | 8.3/10. 1254×1254. Chân 8/8. Giật mình, ngửa cổ nhắm mắt, co thấp nghiến răng rồi ngẩng. Không vệt bóng. |
+| 09 | chimera_nightterror_corr_stun_sheet.png | ĐẠT | 8.3/10. 1254×1254. Đủ tám chân. Lắc đầu ngơ ngác, cúi, ngửa rồi bừng tỉnh giũ cánh. Vòng 2↔3 đồng chân. |
+| 09 | chimera_nightterror_corr_dodge_sheet.png | ĐẠT | 8.3/10. 1254×1254. Chân 8/8. Vươn cao né lùi rồi hạ thân và bung lại cánh. |
+| 09 | chimera_nightterror_corr_ultimate_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 3 còn bảy chân, cụm trước chỉ ba. |
+| 09 | chimera_nightterror_corr_ultimate_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 1 chỉ bảy chân, gạc ô 3 tràn sang ô 4. |
+| 09 | chimera_nightterror_corr_ultimate_sheet.png | ĐẠT | 8.4/10. 1254×1254. Chân 8/8 toàn dải. Sừng ngang, cánh dựng, vận lực tím trong gạc ô 2 rồi vươn cổ gầm. Mốc trên gạc. |
+| 09 | chimera_nightterror_corr_ko_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô cuối mắt vẫn sáng hồng, đầu còn cao. |
+| 09 | chimera_nightterror_corr_ko_sheet-2.png | CHƯA ĐẠT | 1254×1254. Đủ tám chân, mắt nhắm nhưng vẫn chống cả thân trên các mũi chân ô 3–4. |
+| 09 | chimera_nightterror_corr_ko_sheet.png | ĐẠT | 8/10. 1254×1254. Đủ tám chân, ô 4 chân giữa thứ 5 gập lùi nằm sau chân 4, còn thấy chóp khi soi lớn. Gục sát sàn và mắt tắt. |
+| 09 | chimera_nightterror_corr_victory_sheet.png | ĐẠT | 8.3/10. 1254×1254. Chân 8/8. Hạ thấp, ngẩng, duỗi cao gầm xòe hai cánh rồi chùng lại. |
+| 09 | chimera_nightterror_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. 1774×887. Hai dáng tám chân. Rình giương cánh, ngủ đứng gập cánh và nhắm mắt, cằm hạ thấp. |
+## Điểm tiếp tục · 2026-12-15
+Cơn Mộng Dữ 18 lượt. Chọn 40/40 khung và hai dáng, 12/12 điểm phát. Chân 5 gập sau chân 4 khi gục, khó phân biệt cỡ nhỏ, ngủ đứng. Tiếp gói 09 Bóng Tắt Đèn.
