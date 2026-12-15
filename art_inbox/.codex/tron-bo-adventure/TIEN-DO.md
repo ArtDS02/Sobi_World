@@ -2177,3 +2177,44 @@ Mòng Biển Muối · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Dùng 
 ## Điểm tiếp tục · 2026-12-15
 
 Lươn San Hô · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Giữ 5 ô có tư thế cũ khớp. Tâm thân ở y = 286 khi bơi. Phiên A kiểm U7 rồi làm 2 rương giả, phiên B rà vật cảnh và bổ sung gói 04 theo nhật ký riêng. Tổng cộng 57/81 loài đủ bộ, 2688 khung đánh số. Tiếp theo là Sứa Trôi (drift_jelly) từ idle.
+## Sứa Trôi · drift_jelly · tiếp tục bộ trận
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | drift_jelly_corr_idle_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 2 có thêm một dải ngắn bên trái, đếm được tám đầu thay vì bảy. Ô 3–4 giữ được hai nút và bảy đầu. |
+| 03 | drift_jelly_corr_idle_sheet-2.png | ĐẠT | 8.4/10. 1254×1254. Dùng idle cũ ô 1. Chuông phồng lên, xẹp và chớp mắt rồi hồi. Bảy đầu xúc tu, hai nút. Tâm chuông y = 197. |
+| 03 | drift_jelly_corr_attack_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 4 dồn xúc tu, ô 2 chỉ thấy 5 đầu riêng. Giữ ô 3 đủ năm dải sau và hai dải thắt nút vươn sang phải. |
+| 03 | drift_jelly_corr_attack_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 1, 2 và 3 chỉ có sáu đầu tách được. Giữ ô 4 làm dáng hãm. |
+| 03 | drift_jelly_corr_attack_sheet-3.png | ĐẠT | 8.1/10. 1254×1254. Lấy ô 1 và 4 lượt 3 cho lấy đà và phóng chuông, ô 3 lượt 1 cho bung hai móc, ô 4 lượt 2 để hãm. Bảy đầu tách rõ, điểm phát bám móc bên phải. |
+| 03 | drift_jelly_corr_guard_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 2 có tám đầu, hai dải thắt nút dính thành dải ngang. Ô 1, 3, 4 có thể dùng. |
+| 03 | drift_jelly_corr_guard_sheet-2.png | ĐẠT | 8.3/10. 1254×1254. Dùng ô 1, 2, 4 lượt 2 và ô 3 lượt 1. Nâng hai nút lên che, ngửa chuông chịu lực và nhả ra. |
+| 03 | drift_jelly_corr_cast_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 2 có đầu dải lẫn vào nhau, ánh tích phép ô 2 chưa rõ. Ô 3 có thể dùng. |
+| 03 | drift_jelly_corr_cast_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 1 thừa hai dải ngắn. Ô 3 và 4 thừa một dải phía sau. |
+| 03 | drift_jelly_corr_cast_sheet-3.png | BỊ CHẶN | 1254×1254. Ô 2, 3 và 4 còn dải ngắn thứ tám. Dáng cast cũ chỉ tách được năm đầu, không đủ bốn khung đúng bảy xúc tu. Dừng sau ba lượt. |
+## Sứa Trôi · drift_jelly · tiếp tục bộ trận
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | drift_jelly_corr_hurt_sheet.png | ĐẠT | 8.6/10. 1254×1254. Chuông ngửa lùi 40 px, co gập ô 3 rồi hồi. Bảy đầu và hai nút rõ. Giữ tâm y197. |
+| 03 | drift_jelly_corr_stun_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 2 và 3 chao hai phía tốt, giữ được. Ô 1 và 4 mọc thừa đầu ngắn sau dải thắt nút trái. |
+| 03 | drift_jelly_corr_stun_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 4 vẫn có dải phụ ngắn. Giữ ô 2 và 3 làm phương án dao động. |
+| 03 | drift_jelly_corr_stun_sheet-3.png | ĐẠT | 8.1/10. 1254×1254. Lượt 3 vẫn thừa đầu ngắn. Dải ghép đạt từ hai ô chưa dùng guard 1 và idle 4 lượt đầu, kẹp giữa là stun 2–3 lượt 1. Nhắm mắt và chao hai phía. Nguồn trong hồ sơ. |
+## Phiên B · Lính Gác Đá
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 04 | stone_sentinel_corr_idle_sheet.png | ĐẠT | 8.8/10. 1254×1254. Ô 1 dùng lại idle, dịch lên 1 px. Ô 2 nâng thân, ô 3 nhắm mắt, ô 4 chùng. Đế trái cố định x220. |
+| 04 | stone_sentinel_corr_attack_sheet.png | ĐẠT | 8.5/10. 1254×1254. Lấy đà, nhấc chân, chạm ngang bằng ô 3 dùng lại attack cũ, hãm bằng chân trước. Ưu tiên dáng cũ vì ô 3 bản sinh còn xiên lên, cắt giữa khoảng trống x687. Đủ 4 điểm phát. |
+| 04 | stone_sentinel_corr_guard_sheet.png | ĐẠT | 8.9/10. 1254×1254. Hạ đầu, giơ khiên che ngực, ép vai ngửa ra sau, nhả. Chân trụ giữ x220. Thấy rõ thế thủ ở 245 px. |
+| 04 | stone_sentinel_corr_cast_sheet.png | ĐẠT | 8.7/10. 1254×1254. Hạ thân, ô 2 sáng hổ phách ở ngực, bung chéo phải, thu về. Chia tại x667 để chừa lề. Đủ 4 điểm phát, không có hiệu ứng rời. |
+| 04 | stone_sentinel_corr_hurt_sheet.png | ĐẠT | 8.8/10. 1254×1254. Vừa trúng, giật ngửa và nhấc chân ở ô 2 dùng lại hurt, chống chân thấp, đứng lên. Dịch ô 2 (+6,−1) để giữ điểm trụ. |
+| 04 | stone_sentinel_corr_stun_sheet.png | ĐẠT | 8.7/10. 1254×1254. Chao, gập tới và ngả lùi với khe mắt mờ rồi hồi. Ô 2 ↔ 3 lặp hai chiều trên cùng chân trụ. |
+| 04 | stone_sentinel_corr_dodge_sheet.png | ĐẠT | 8.6/10. 1254×1254. Co xuống, lùi né, tiếp đất chân mở, trở lại. Ô 2 và 3 trụ x181 trong nhịp lùi, đầu và cuối x220. |
+| 04 | stone_sentinel_corr_ultimate_sheet.png | ĐẠT | 8.9/10. 1254×1254. Khác hẳn cast. Khuỵu sâu giơ tay, dâng phía trên, xoạc rộng bung ngang thấp, thả tay hồi. Hổ phách chỉ ô 2, cắt x687 hàng dưới, đủ 4 điểm phát. |
+| 04 | stone_sentinel_corr_ko_sheet.png | ĐẠT | 8.4/10. 1254×1254. Chao chân, khuỵu, chạm đất, gục hẳn. Ô 4 dùng lại ko cũ áp mặt xuống. Mắt tối từ ô 2. |
+| 04 | stone_sentinel_corr_victory_sheet.png | ĐẠT | 8.6/10. 1254×1254. Cúi thấp, bật vai, ngẩng cao giơ tay, chùng xuống. Khác victory cũ ở góc đầu, độ nâng ngực và độ mở chân. Chia hàng tại y567. |
+| 04 | stone_sentinel_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. 1254×1254. Gập đầu, ngực gom lực ô 2, vươn khiên, mỏi gục. Bốn điểm phát từ khe khiên, riêng ô 2 là điểm sáng bả vai. |
+| 04 | stone_sentinel_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. 1774×887. Ngoài trận. Tuần tra sải chân phải, ngủ thu gối và tắt khe mắt. Tách hai tệp. |
+## Điểm tiếp tục · 2026-12-15
+
+Lính Gác Đá · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Phiên B hoàn tất trong 12 lượt. Phiên chính đã soát mốc chân và điểm phát. Tổng cộng 58/81 loài đủ bộ, 2732 khung đánh số. Tiếp theo là Hồn Rune ở phiên B.
