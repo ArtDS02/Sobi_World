@@ -1729,3 +1729,27 @@ Bóng Tắt Đèn đạt 40/40 khung, 12/12 điểm phát và hai dáng ngoài t
 | 09 | chimera_hollow_pack_corr_prowl_sleep_sheet.png | ĐẠT | 8.3/10. 2172×724. Rình nhấc chân trước xa, ngủ gác đầu khép mắt, ánh tím ở khe mặt nạ rất mờ. |
 ## Điểm tiếp tục · 2026-12-15
 Bầy Hợp Thể đạt 40/40 khung, 12 điểm phát, hai dáng ngoài trận. 12 ảnh gốc, một yêu cầu ngoài trận ngắt trước khi trả ảnh. Tiếp gói 09 Vết Nứt Đầu Tiên.
+## 2026-12-15 · Vết Nứt Đầu Tiên (chimera_first_wound)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_first_wound_corr_master.png | ĐẠT | 8.6/10. 1586×992. Một cánh rồng, gạc cành cây, hai tay rễ ba vuốt mỗi tay, ba xúc tu xanh cuộn bên trái, lõi tím lớn. |
+| 09 | chimera_first_wound_corr_idle_sheet.png | ĐẠT | 8.6/10. 1254×1254. Ba xúc tu cuộn cố định, hai tay mỗi tay ba vuốt. Cổ nâng lên, chớp mắt rồi hạ cánh. |
+| 09 | chimera_first_wound_corr_attack_sheet.png | ĐẠT | 8.3/10. 1254×1254. Thu cổ, mở hàm, duỗi hết cổ cắn rồi hạ đầu ghìm đà. Mốc hàm rồng. |
+| 09 | chimera_first_wound_corr_guard_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 3 ngửa bàn tay xa lộ bốn vuốt thay vì ba. |
+| 09 | chimera_first_wound_corr_guard_sheet.png | ĐẠT | 8.3/10. 1254×1254. Khép vai, gập cổ che lõi rồi ngửa lên và thả thế. Mỗi tay giữ ba vuốt. |
+| 09 | chimera_first_wound_corr_cast_sheet.png | ĐẠT | 8.3/10. 1254×1254. Chúi cổ, ngẩng miệng sáng tím, gầm lớn rồi khép miệng. Mốc tại hàm, xúc tu trụ cố định. |
+| 09 | chimera_first_wound_corr_hurt_sheet-1.png | CHƯA ĐẠT | 1254×1254. Cổ đổi dáng nhưng thân, cánh và hai tay gần như bất động khi trúng đòn, ô 3 mắt vẫn mở. |
+| 09 | chimera_first_wound_corr_hurt_sheet.png | ĐẠT | 8.5/10. 1254×1254. Thân bật ra sau, cánh dựng, tay co, sau đó hạ toàn thân, khép mắt rồi gượng lên. |
+| 09 | chimera_first_wound_corr_stun_sheet.png | ĐẠT | 8.1/10. 1254×1254. Vòng lặp chao tới và ngửa ra sau, ngực chùng rồi nâng. Mắt còn vệt sáng hẹp khi chao. |
+| 09 | chimera_first_wound_corr_dodge_sheet.png | ĐẠT | 8.3/10. 1254×1254. Thu thân về trái, rút hai tay, ba xúc tu cuộn khi né, hạ thấp rồi về thế đứng. |
+| 09 | chimera_first_wound_corr_ultimate_sheet.png | ĐẠT | 8.6/10. 1254×1254. Dựng một cánh sát thân, bật dậy, vươn hai tay mở ngực rồi thu. Dùng lõi ngực ở cả bốn khung. |
+| 09 | chimera_first_wound_corr_ko_sheet-1.png | CHƯA ĐẠT | 1254×1254. Mắt vẫn mở sáng hồng khi đã gục hẳn ở ô 4. |
+| 09 | chimera_first_wound_corr_ko_sheet-2.png | CHƯA ĐẠT | 1254×1254. Mắt sáng rõ trong cả ô 3 và ô 4 dù đã gục. |
+| 09 | chimera_first_wound_corr_ko_sheet.png | ĐẠT | 8.3/10. 1254×1254. Mắt tắt hẳn từ ô 2, đầu và cánh hạ dần, hai tay buông, ô cuối nằm gục. Lõi vẫn sáng. |
+| 09 | chimera_first_wound_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chùng thấp, nhấc tay, vươn cao gầm rồi hạ xuống. Giữ điểm trụ ở xúc tu dưới. |
+| 09 | chimera_first_wound_corr_prowl_sleep_sheet.png | CHƯA ĐẠT | 2172×724. Rình đạt 8,2/10 ô trái, giữ riêng. Ngủ ô phải hai tay chập nhau nên không phân biệt ba vuốt mỗi bên. |
+| 09 | chimera_first_wound_corr_sleep-2.png | CHƯA ĐẠT | 1672×941. Tay đã tách nhưng mắt còn sáng, đầu chưa tựa xuống. |
+| 09 | chimera_first_wound_corr_sleep-3.png | ĐẠT | 8.4/10. 1774×887. Mắt nhắm, đầu tựa cẳng tay, đủ sáu vuốt, khép cánh, ba xúc tu tách rời. |
+## Điểm tiếp tục · 2026-12-15
+Vết Nứt Đầu Tiên đã đủ 40 khung, 12 điểm phát (hàm cho attack, cast và lõi cho ultimate), rình lượt 1, ngủ lượt 3. 18 ảnh gốc. Stun còn vệt sáng mắt nhưng chuyển động rõ. Tiếp đối soát gói 09, gói 10 và dáng map còn đủ nguồn.
