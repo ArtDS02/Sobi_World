@@ -2072,3 +2072,22 @@ Gói 10 có 88/88 khung, 32 điểm phát và 4 dáng ngoài trận cho hai loà
 | 7 | void_stalker · lần 3 | ĐẠT 8.2/10 | quai/void_stalker_map.png | Gốc 1086×1448, cắt 765×1024. Hai chân so le, mỗi bên ba móng. Khe sáng, tay gần lớn cong xuống đúng nhận diện. Đầu tay thấp hơn chân 14 px sau cắt. ground  median=28 p90=152 saturation=88 · quai/void_stalker_map.png          creature (26, 47, 90) -> (26, 47, 90)  ok |
 ## Điểm tiếp tục · 2026-12-15
 GĐ7 dáng map 4/5 đạt qua 11 lượt. Đã xem ảnh kiểm 1920 và bản 960 của Thành Đèn Tắt (kiem-thanh_den_tat-7.png, giữ ảnh 6 con) và The Hollow (kiem-the_hollow.png). 4/4 tông gốc đạt. Bầy Hợp Thể dừng đủ 3, không đưa vào hồ sơ. Tiếp đối chiếu danh sách và chốt báo cáo.
+## Đối chiếu bổ sung mục 1b · 2026-12-15
+Danh sách 81 loài có 57 hồ sơ, 8 loài thiếu D02–D09 và 16 loài cũ chưa vào JSON. Đối chiếu trên đĩa có MASTER nhưng chưa có khung đánh số. Bổ sung lần lượt Rương Giả Núi, 8 loài Biển và 7 loài Tàn Tích, giữ các ảnh đạt. MASTER cũ chỉ còn bản cắt, dùng nguyên độ phân giải hiện có làm idle_master.
+## Bổ sung mục 1b · 2026-12-15 · Rương Giả (Núi) (mimic_mountain)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 11 | mimic_mountain_corr_idle_sheet.png | ĐẠT | 8.5/10. 1254×1254. Dùng lại idle ô 1. Hít nâng nắp, chớp tắt mắt, hạ nắp. Ba chân trụ. |
+| 11 | mimic_mountain_corr_attack_sheet.png | ĐẠT | 8.5/10. 1254×1254. Thu thấp, đẩy thân, vươn xích ngang, ghìm lại. Dùng lại attack cũ ô 3 để chân lao dài hơn. Điểm ở đầu xích. |
+| 11 | mimic_mountain_corr_guard_sheet.png | ĐẠT | 8.6/10. 1254×1254. Khép nắp thu xích, co chân, bật lùi trên chân trụ rồi mở lại. Giữ khối hộp. |
+| 11 | mimic_mountain_corr_cast_sheet.png | ĐẠT | 8.5/10. 1254×1254. Hạ sát, nâng quặng sáng ô 2, vươn chuỗi chếch lên rồi rút. Mốc đầu xích. |
+| 11 | mimic_mountain_corr_hurt_sheet-1.png | CHƯA ĐẠT | 1254×1254. Mắt ô 1 tròn, ô 2 thành dấu nhọn hoạt hình, mất nét dữ. |
+| 11 | mimic_mountain_corr_hurt_sheet.png | ĐẠT | 8.4/10. 1254×1254. Mắt xếch cả bốn ô, bật ngửa nhấc một chân, đổ thấp rồi hồi thế. |
+| 11 | mimic_mountain_corr_stun_sheet.png | ĐẠT | 8.5/10. 1254×1254. Nghiêng thuận rồi nghịch trên chân giữa, xích đung đưa theo nắp. Hai khung giữa nối vòng. |
+| 11 | mimic_mountain_corr_dodge_sheet.png | ĐẠT | 8.4/10. 1254×1254. Co chân, né ngửa nhấc chân trước, dang chân đáp thấp rồi ổn định. |
+| 11 | mimic_mountain_corr_ultimate_sheet.png | ĐẠT | 8.3/10. 1254×1254. Ép sát, sáng quặng, mở nắp tối đa vươn xích cao, chùng chân. Mốc xích. Móng xa chồng ở ô 1. |
+| 11 | mimic_mountain_corr_ko_sheet.png | ĐẠT | 8.2/10. 1254×1254. Mất thăng bằng, xoạc chân, gục rồi xích buông. Dùng lại ko ô 4, cùng chân trụ, xích rũ chạm đất. |
+| 11 | mimic_mountain_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chùng chân, duỗi, ngẩng nắp và nâng xích rồi đáp xuống. |
+## Điểm tiếp tục · 2026-12-15
+Rương Giả Núi đạt 40/40 khung, 12 điểm phát, 11 lượt tạo. Dùng lại idle 1, attack 3 và ko 4, giữ rình và ngủ cũ. Tiếp mục 1b gói 03 từ Cua Rạn, chưa tạo lượt nào.
