@@ -3004,5 +3004,47 @@
       "corr_p2_transform_sheet": 1,
       "corr_p2_ultimate_sheet": 1
     }
+  },
+  {
+    "id": "shell_knight",
+    "ten": "Hiệp Sĩ Vỏ Ốc",
+    "goi": "03",
+    "so_anh_goc": 16,
+    "so_anh_thanh_tay": 1,
+    "master": "shell_knight_corr_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "victory",
+      "sacrifice"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 46,
+    "luot_tao": {
+      "corr_attack_sheet": 1,
+      "corr_cast_sheet": 2,
+      "corr_dodge_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_prowl_sleep_sheet": 1,
+      "corr_sacrifice_sheet": 1,
+      "corr_stun_sheet": 2,
+      "corr_ultimate_sheet": 3,
+      "corr_victory_sheet": 1
+    }
   }
 ]

@@ -1,5 +1,9 @@
 # Báo cáo art Adventure
 
+## Cập nhật 2026-12-15 · Hiệp Sĩ Vỏ Ốc
+
+Hiệp Sĩ Vỏ Ốc · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Dùng lại 4 ô cũ từ idle, attack, cast và hurt. Giữ vỏ ốc cùng chiều khi gục, chỉnh mốc chân khi cắt cast và hurt. Tổng cộng 65/81 loài đủ bộ, 3148 khung đánh số. Tiếp theo là Hộ Pháp Cổ Đại pha 2. [Bảng kiểm và prompt](../../sobi-monsters/bao-cao/adventure-goi-cu/shell_knight.md)
+
 ## Cập nhật 2026-12-15 · Bạch Tuộc Vực Thẳm
 
 Bạch Tuộc Vực Thẳm · 80 khung, 1 dáng ngoài trận, 24 điểm phát. Hai pha có 80 khung với 79 hình riêng. Cuối biến hình và đầu idle cùng MASTER pha 2 để nối. Ô 2 né vượt trục 4 px tính cả alpha, tách theo khe xám 94 px không cụt. Dáng p1_map là dáng phục quay phải. Tổng cộng 64/81 loài đủ bộ, 3104 khung đánh số. Tiếp theo là Hộ Pháp ở phiên A. [Bảng kiểm và prompt](../../sobi-monsters/bao-cao/adventure-goi-cu/abyss_kraken.md)
@@ -2241,3 +2245,10 @@ Tượng Lửa · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Đủ 11 đ
 ## Điểm tiếp tục · 2026-12-15
 
 Bạch Tuộc Vực Thẳm · 80 khung, 1 dáng ngoài trận, 24 điểm phát. Hai pha có 80 khung với 79 hình riêng. Cuối biến hình và đầu idle cùng MASTER pha 2 để nối. Ô 2 né vượt trục 4 px tính cả alpha, tách theo khe xám 94 px không cụt. Dáng p1_map là dáng phục quay phải. Tổng cộng 64/81 loài đủ bộ, 3104 khung đánh số. Tiếp theo là Hộ Pháp ở phiên A.
+| 03 | shell_knight_corr_ko_sheet.png | ĐẠT | 8.5/10. 1254×1254. Tắt mắt ô 2, chân xoạc dần và vỏ nghiêng xuống chạm đất. Ô 4 giữ hướng vỏ liên tục thay vì xoay ngược vỏ và đổi chỗ càng như ko tĩnh cũ. |
+| 03 | shell_knight_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Nén chân, nhấc càng mở rộng, vươn chéo về trước rồi thu lại. Ô 3 khác victory cũ ở độ nâng càng và chân sau, giữ bốn chân lộ. |
+| 03 | shell_knight_corr_sacrifice_sheet.png | ĐẠT | 8.6/10. 1254×1254. Cúi đầu, khiên sáng ở ô 2, nâng trao khiên, chùng xuống. Bốn điểm phát trên mặt khiên. |
+| 03 | shell_knight_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. 1774×887. Đi tuần vươn chân, khe mắt sáng. Ngủ khép càng, gấp chân, khe mắt tối. Hai dáng tách sạch ở 245 và 96 px. |
+## Điểm tiếp tục · 2026-12-15
+
+Hiệp Sĩ Vỏ Ốc · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Dùng lại 4 ô cũ từ idle, attack, cast và hurt. Giữ vỏ ốc cùng chiều khi gục, chỉnh mốc chân khi cắt cast và hurt. Tổng cộng 65/81 loài đủ bộ, 3148 khung đánh số. Tiếp theo là Hộ Pháp Cổ Đại pha 2.
