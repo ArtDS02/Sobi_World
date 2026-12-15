@@ -2027,3 +2027,29 @@ Gói 09 đã đối soát 392/400 khung, 20 dáng ngoài trận, 116/116 điểm
 | 10 | void_mite_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. 1774×887. Rình dang chân bước tới, một chân xa khuất gốc nhưng còn lộ mũi. Ngủ gập tám chân, khép mắt. |
 ## Điểm tiếp tục · 2026-12-15
 Ký Sinh Hư Không đạt 44/44 khung, 16 điểm phát, rình và ngủ. 14 lượt. Khung hi sinh chỉ là art chờ xác nhận gameplay. Tiếp Kẻ Rình Hư Không.
+## 2026-12-15 · Kẻ Rình Hư Không (void_stalker)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 10 | void_stalker_corr_master.png | ĐẠT | 8.6/10. 1086×1448. Hai chân ba móng, cẳng tay đá gần dài và lớn, cẳng tay xa nhỏ, một khe tím dọc thay cho mặt. |
+| 10 | void_stalker_corr_idle_sheet.png | ĐẠT | 8.6/10. 1254×1254. Chân cố định, nâng ngực, khe sáng tắt ô 3, thở ra. |
+| 10 | void_stalker_corr_attack_sheet-1.png | CHƯA ĐẠT | 1254×1254. Cẳng tay ô 3 tràn sang ô 4 tới x702. |
+| 10 | void_stalker_corr_attack_sheet.png | ĐẠT | 8.4/10. 1254×1254. Co người, đẩy vai, lao duỗi tay, ghìm lại. Ô 3 còn cách mép khoảng 16 px. Mốc đầu tay lớn. |
+| 10 | void_stalker_corr_guard_sheet.png | ĐẠT | 8.5/10. 1254×1254. Hạ đầu, chắn ngang ngực, thân bật lùi rồi nhả thế. Gót trụ cố định. |
+| 10 | void_stalker_corr_cast_sheet.png | ĐẠT | 8.5/10. 1254×1254. Hạ thấp, ngẩng đầu tích sáng, vươn đầu sang phải rồi thu về. Mốc tại khe sáng. |
+| 10 | void_stalker_corr_hurt_sheet.png | ĐẠT | 8.3/10. 1254×1254. Giật mình, ngửa người tắt khe sáng, chống chân rồi hồi thế. |
+| 10 | void_stalker_corr_stun_sheet.png | ĐẠT | 8.3/10. 1254×1254. Hai ô lặp nghiêng trước và ngửa sau, khe sáng mờ. Khôi phục ở ô 4. |
+| 10 | void_stalker_corr_dodge_sheet.png | ĐẠT | 8.5/10. 1254×1254. Lùi nhấc chân trước, hạ thấp dang chân rồi lấy lại thăng bằng. |
+| 10 | void_stalker_corr_ultimate_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 2 tay giơ thành đầu thứ hai, ô 3 tràn sang ô 4 tới x650. |
+| 10 | void_stalker_corr_ultimate_sheet.png | ĐẠT | 8.5/10. 1254×1254. Thu thấp, giơ tay trước mặt, bổ xuống, chống chân. Mốc trên mũi cẳng tay lớn. |
+| 10 | void_stalker_corr_ko_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 4 có ba cẳng tay đá, thừa một mảnh dưới đầu. |
+| 10 | void_stalker_corr_ko_sheet.png | ĐẠT | 8.3/10. 1254×1254. Khuỵu một gối, quỳ hai gối, đầu chạm đất và khe sáng tắt. Bàn chân xa khuất sau ống chân gần. |
+| 10 | void_stalker_corr_victory_sheet-1.png | CHƯA ĐẠT | 1254×1254. Đỉnh đầu ô 3 chạm ranh y627, lề trên 0 px. |
+| 10 | void_stalker_corr_victory_sheet-2.png | CHƯA ĐẠT | 1254×1254. Đầu ô 3 tràn lên ô 1 khoảng 5 px. |
+| 10 | void_stalker_corr_victory_sheet.png | ĐẠT | 8.1/10. 1254×1254. Chùng chân, bật lên, ngả ra sau giơ tay cao rồi hạ xuống. Ngực sáng hơn ở ô 3. |
+| 10 | void_stalker_corr_sacrifice_sheet-1.png | CHƯA ĐẠT | 1254×1254. Đỉnh đầu ô 3 tràn lên ô 1 khoảng 4 px. |
+| 10 | void_stalker_corr_sacrifice_sheet.png | ĐẠT | 8.4/10. 1254×1254. Cúi, co tay gom sáng, ngẩng trao lực khi chùng gối, khe sáng dịu. Mốc khe sáng. |
+| 10 | void_stalker_corr_prowl_sleep_sheet-1.png | CHƯA ĐẠT | 1774×887. Tay lớn của dáng rình lấn vào ô ngủ khoảng 25 px. |
+| 10 | void_stalker_corr_prowl_sleep_sheet.png | ĐẠT | 8.4/10. 1774×887. Rình bước thấp, ngủ thu chân tựa lên tay, khe sáng khép. |
+## Điểm tiếp tục · 2026-12-15
+Kẻ Rình Hư Không đạt 44/44 khung, 16 điểm phát, rình và ngủ. 20 lượt. Hi sinh chỉ là art chờ xác nhận gameplay. Tiếp đối soát gói 10.
