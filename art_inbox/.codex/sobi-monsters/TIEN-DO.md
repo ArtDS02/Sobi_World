@@ -1097,3 +1097,23 @@ Hàm Tàu Đắm 22 lượt. Chọn 36/40 khung, 12/12 điểm phát, rình lầ
 | 09 | chimera_idol_warden_corr_prowl_sleep_sheet.png | ĐẠT | 8.4/10. 1774×887. Dáng rình nhấc cao chân, ngủ quỳ hai gối. Giữ góc cạnh mặt đá và tắt đủ mắt. |
 ## Điểm tiếp tục · 2026-12-15
 Tượng Ba Mặt 14 lượt. Chọn 40/40 khung, 12/12 điểm phát, rình và ngủ lần 2. Mặt ngà bị tay che lúc giơ cao ở tuyệt kỹ và ăn mừng. Tiếp gói 09 Lưng Địa Chấn.
+## 2026-12-15 · Lưng Địa Chấn (chimera_quakeback)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_quakeback_corr_master.png | ĐẠT | 8.5/10. 1586×992. Đầu tê giác sừng chẻ, giáp ốc xoắn hóa thạch, hai chân sau rễ mỗi chân ba móng vàng. Mép sừng phải hẹp 5 px, nét nguyên. |
+| 09 | chimera_quakeback_corr_idle_sheet.png | ĐẠT | 8.3/10. 1254×1254. Ngẩng sừng, chớp mắt lúc cúi rồi thở ra. Cả bốn chân cùng vị trí, chân trước gần x555. |
+| 09 | chimera_quakeback_corr_attack_sheet.png | ĐẠT | 8.1/10. 1254×1254. Dồn chân rễ, bước chân xa, húc ngang rồi hất lên. Khe lưới ô 2 và 3 hẹp 4–5 px nhưng móng và đầu sừng nguyên. |
+| 09 | chimera_quakeback_corr_guard_sheet.png | ĐẠT | 8.4/10. 1254×1254. Cúi, nép sau giáp chân, bật đầu ngược chịu lực, hạ sừng. Bốn chân và mai không đổi. |
+| 09 | chimera_quakeback_corr_cast_sheet.png | ĐẠT | 8.6/10. 1254×1254. Gầm, vận lực hổ phách đúng trong sừng ô 2, chĩa thẳng rồi hạ cổ. Chân trụ đồng vị trí. |
+| 09 | chimera_quakeback_corr_hurt_sheet.png | ĐẠT | 8.3/10. 1254×1254. Trợn mắt, bật ngửa nhắm mắt, chống chân rồi gượng dậy. Dùng chân rễ gần x330 làm trụ. |
+| 09 | chimera_quakeback_corr_stun_sheet.png | ĐẠT | 8.2/10. 1254×1254. Loạng choạng, chúi sừng rồi ngả cổ mắt nhắm, tỉnh lại. Căn vòng theo chân trước gần. |
+| 09 | chimera_quakeback_corr_dodge_sheet.png | ĐẠT | 8.2/10. 1254×1254. Chùng vai, co hai chân trước né lùi, tiếp đất thấp rồi đứng dậy. Chân rễ lùi 80 px. |
+| 09 | chimera_quakeback_corr_ultimate_sheet.png | ĐẠT | 8.5/10. 1254×1254. Sừng sát đất, bật chân trước, gầm lao xuống thế rộng, thu lại. Chỉ ô 2 có ánh hổ phách trên sừng. |
+| 09 | chimera_quakeback_corr_ko_sheet.png | ĐẠT | 8.1/10. 1254×1254. Mất đà, gối trước khuỵu, cằm chạm đất, chân rễ gập khuất một phần khi nằm. |
+| 09 | chimera_quakeback_corr_victory_sheet-1.png | CHƯA ĐẠT | 1254×1254. Sừng ô 3 vượt ranh hàng 22 px, lọt sang ô 1. |
+| 09 | chimera_quakeback_corr_victory_sheet-2.png | CHƯA ĐẠT | 1254×1254. Lề tốt nhưng ô 3 đầu và sừng nhỏ hơn nhiều so với thân, chân trước chỉ đọc được hai móng. |
+| 09 | chimera_quakeback_corr_victory_sheet.png | ĐẠT | 8.2/10. 1254×1254. Hạ thân, bước, nhấc thấp hai chân trước gầm lên rồi hạ xuống. Đủ ba móng mỗi chân trước, sừng cách xa lưới. |
+| 09 | chimera_quakeback_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. 1774×887. Rình nhấc chân xa, ngủ nhắm mắt cằm chạm sàn rễ cuộn, ba móng gần đúng mẫu. |
+## Điểm tiếp tục · 2026-12-15
+Lưng Địa Chấn 14 lượt. Chọn 40/40 khung, 12/12 điểm phát, rình và ngủ. Dùng lần 3 cho ăn mừng. Tiếp gói 09 Quái Thú Giông.
