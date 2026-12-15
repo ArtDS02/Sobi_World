@@ -1312,3 +1312,21 @@ Rương Giả Núi đạt 40/40 khung, 12 điểm phát, 11 lượt tạo. Dùng
 Dừng do công cụ tạo ảnh trả HTTP 429 ngày 15/12, dự kiến đặt lại hạn mức lúc 22:57:28 giờ Việt Nam. Gói 03 Cua Rạn đã lưu 16/44 khung, 8/8 điểm phát của attack và cast. Tiếp tục reef_crab_corr_hurt_sheet.png lượt 1 (yêu cầu bị từ chối chưa sinh ảnh), sau đó stun, dodge, ultimate, ko, victory, sacrifice rồi prowl và sleep. Cập nhật đúng bản ghi reef_crab đang làm trong tien-do-bo-tran.json. Tiếp theo là salt_gull. Không làm lại ảnh đã đạt hoặc vượt ba lượt.
 
 Kiểm lại lúc 21:24 ngày 15/12/2026 (UTC+7) · HTTP 429 khi yêu cầu hurt. Chưa sinh ảnh, vẫn bắt đầu ở lượt 1. Đã kiểm 16 khung RGBA, 8 điểm phát và đủ ảnh tham chiếu cho 7 sheet trận còn lại. Đã lưu prompt dự kiến trong `art_inbox/.codex/sobi-monsters/ket-qua/03/reef_crab/prompt-du-kien.md`. Giữ nguyên các ảnh đơn cũ.
+## Cua Rạn · reef_crab · tiếp tục bộ trận
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 03 | reef_crab_corr_hurt_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chùn chân, ngửa mai giật lùi, hạ sát đất, lấy lại thế. Sáu đầu chân rõ ở cả bốn ô, giữ chân gần làm trụ. Ảnh hurt cũ khuất hai chân. |
+| 03 | reef_crab_corr_stun_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chao rồi chúi mai, ngửa mai và lấy lại thăng bằng. Mắt mờ ở ô 2–3, chân trụ thẳng hàng khi lặp hai chiều. |
+| 03 | reef_crab_corr_dodge_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 3 xòe chân nhưng bên trái chỉ còn hai mũi. Giữ ô 1, 2 và 4 để đối chiếu. |
+| 03 | reef_crab_corr_dodge_sheet-2.png | ĐẠT | 8.3/10. 1254×1254. Ghép ô 3 lượt 2 với ô 1, 2, 4 lượt 1. Né lùi thu càng, bung sáu chân chạm đất rồi đứng lại. Ô 1 lượt 2 thừa chân, không dùng. |
+| 03 | reef_crab_corr_ultimate_sheet.png | ĐẠT | 8.5/10. 1254×1254. Ô 1 dựng càng, 2 nâng mai và ánh lam sát càng, 3 mở rộng càng ra trước, 4 khép càng hạ thân. Bốn mốc trong lòng càng, alpha 255. |
+| 03 | reef_crab_corr_ko_sheet.png | ĐẠT | 8.5/10. 1254×1254. Chân chùng dần, mắt tắt, mai chạm đất và chân duỗi. Sáu chân rõ cả khi nằm, khác dáng ko cũ bị khuất chân. |
+| 03 | reef_crab_corr_victory_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 3 vươn càng cao nhưng chỉ có hai chân bên phải, giống lỗi dáng victory cũ. |
+| 03 | reef_crab_corr_victory_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 3 vẫn chỉ thấy năm mũi chân khi nâng càng quá cao. Các ô khác đủ chân. |
+| 03 | reef_crab_corr_victory_sheet-3.png | ĐẠT | 8.4/10. 1254×1254. Lượt 3 nâng càng ngang mắt, ngửa mai ở đỉnh dáng và hạ chân về thế thấp, đã đủ sáu chân. |
+| 03 | reef_crab_corr_sacrifice_sheet.png | ĐẠT | 8.4/10. 1254×1254. Cúi mai, gom sáng lam giữa đầu càng, vươn cả hai càng rồi rũ mắt. Điểm phát bám càng nhỏ và chỗ hai càng chụm, alpha 255. |
+| 03 | reef_crab_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. 1774×887. Rình bước ngang, càng lớn mở. Ngủ khép mắt, gập chân và ôm càng. Đủ 6 mũi chân mỗi dáng. |
+## Điểm tiếp tục · 2026-12-15
+
+Cua Rạn · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Bổ sung từ hurt qua 11 lượt. Ghép ô tiếp đất dodge từ lượt 2. Dùng victory lượt 3 để thấy đủ chân. Tổng cộng 55/81 loài đủ bộ, 2600 khung đánh số. Tiếp theo là Mòng Biển Muối (salt_gull) từ idle.

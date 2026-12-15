@@ -207,5 +207,305 @@
       336,
       427
     ]
+  },
+  {
+    "file": "reef_crab_corr_hurt_1.png",
+    "hanh_dong": "hurt",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_hurt_2.png",
+    "hanh_dong": "hurt",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_hurt_3.png",
+    "hanh_dong": "hurt",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_hurt_4.png",
+    "hanh_dong": "hurt",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_stun_1.png",
+    "hanh_dong": "stun",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_stun_2.png",
+    "hanh_dong": "stun",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_stun_3.png",
+    "hanh_dong": "stun",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_stun_4.png",
+    "hanh_dong": "stun",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_dodge_1.png",
+    "hanh_dong": "dodge",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      1,
+      1
+    ]
+  },
+  {
+    "file": "reef_crab_corr_dodge_2.png",
+    "hanh_dong": "dodge",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      1,
+      2
+    ]
+  },
+  {
+    "file": "reef_crab_corr_dodge_3.png",
+    "hanh_dong": "dodge",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      2,
+      3
+    ]
+  },
+  {
+    "file": "reef_crab_corr_dodge_4.png",
+    "hanh_dong": "dodge",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      1,
+      4
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ultimate_1.png",
+    "hanh_dong": "ultimate",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      392,
+      346
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ultimate_2.png",
+    "hanh_dong": "ultimate",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      399,
+      292
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ultimate_3.png",
+    "hanh_dong": "ultimate",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      400,
+      312
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ultimate_4.png",
+    "hanh_dong": "ultimate",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      403,
+      385
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ko_1.png",
+    "hanh_dong": "ko",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ko_2.png",
+    "hanh_dong": "ko",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ko_3.png",
+    "hanh_dong": "ko",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_ko_4.png",
+    "hanh_dong": "ko",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_victory_1.png",
+    "hanh_dong": "victory",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_victory_2.png",
+    "hanh_dong": "victory",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_victory_3.png",
+    "hanh_dong": "victory",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_victory_4.png",
+    "hanh_dong": "victory",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ]
+  },
+  {
+    "file": "reef_crab_corr_sacrifice_1.png",
+    "hanh_dong": "sacrifice",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      275,
+      459
+    ]
+  },
+  {
+    "file": "reef_crab_corr_sacrifice_2.png",
+    "hanh_dong": "sacrifice",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      300,
+      377
+    ]
+  },
+  {
+    "file": "reef_crab_corr_sacrifice_3.png",
+    "hanh_dong": "sacrifice",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      310,
+      382
+    ]
+  },
+  {
+    "file": "reef_crab_corr_sacrifice_4.png",
+    "hanh_dong": "sacrifice",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "diem_phat": [
+      258,
+      455
+    ]
   }
 ]
