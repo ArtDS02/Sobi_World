@@ -2236,5 +2236,46 @@
       "corr_ultimate_sheet": 3,
       "corr_victory_sheet": 1
     }
+  },
+  {
+    "id": "chimera_blackout",
+    "ten": "Bóng Tắt Đèn",
+    "goi": "09",
+    "so_anh_goc": 15,
+    "so_anh_thanh_tay": 0,
+    "master": "chimera_blackout_corr_master.png",
+    "hanh_dong_dat": [
+      "idle",
+      "attack",
+      "guard",
+      "cast",
+      "hurt",
+      "stun",
+      "dodge",
+      "ultimate",
+      "ko",
+      "victory"
+    ],
+    "hanh_dong_thieu": [],
+    "ngoai_tran_dat": [
+      "prowl",
+      "sleep"
+    ],
+    "ngoai_tran_thieu": [],
+    "so_anh_cat_tran": 42,
+    "luot_tao": {
+      "corr_attack_sheet": 3,
+      "corr_cast_sheet": 1,
+      "corr_dodge_sheet": 1,
+      "corr_guard_sheet": 1,
+      "corr_hurt_sheet": 1,
+      "corr_idle_sheet": 1,
+      "corr_ko_sheet": 1,
+      "corr_master": 1,
+      "corr_prowl_sleep_sheet": 1,
+      "corr_stun_sheet": 1,
+      "corr_ultimate_sheet": 2,
+      "corr_victory_sheet": 1
+    }
   }
 ]

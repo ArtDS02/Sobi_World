@@ -1942,3 +1942,24 @@ Quái Thú Giông 16 lượt. Chọn 36/40 khung và hai dáng, 8 điểm phát.
 | 09 | chimera_nightterror_corr_prowl_sleep_sheet.png | ĐẠT | 8.2/10. 1774×887. Hai dáng tám chân. Rình giương cánh, ngủ đứng gập cánh và nhắm mắt, cằm hạ thấp. |
 ## Điểm tiếp tục · 2026-12-15
 Cơn Mộng Dữ 18 lượt. Chọn 40/40 khung và hai dáng, 12/12 điểm phát. Chân 5 gập sau chân 4 khi gục, khó phân biệt cỡ nhỏ, ngủ đứng. Tiếp gói 09 Bóng Tắt Đèn.
+## 2026-12-15 · Bóng Tắt Đèn (chimera_blackout)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_blackout_corr_master.png | ĐẠT | 8.6/10. 1568×1003. Ba đuôi chóp vàng, bốn bàn chân ba móng, giáp chân gần, mai chuông và cánh kính. Khe quai chuông sạch. |
+| 09 | chimera_blackout_corr_idle_sheet.png | ĐẠT | 8.3/10. 1254×1254. Giữ ba đuôi, bốn chân và mai. Ngẩng ngực, khép mắt, hạ mõm thở ra. Trụ trước gần x585. |
+| 09 | chimera_blackout_corr_attack_sheet-1.png | CHƯA ĐẠT | 1254×1254. Cả hai chân trước nhấc ở ô 2 rồi đổi sang chân xa vồ ô 3, chân xa ô 4 chỉ thấy hai móng. |
+| 09 | chimera_blackout_corr_attack_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 2 nhấc chân mang giáp, ô 3 vung chân không giáp, đổi chân giữa đòn. |
+| 09 | chimera_blackout_corr_attack_sheet.png | ĐẠT | 8.3/10. 1254×1254. Bốn khung vồ bằng chân xa, chân gần có giáp trụ, giữ ba đuôi và ba móng. Mốc trên vuốt giữa. |
+| 09 | chimera_blackout_corr_guard_sheet.png | ĐẠT | 8.3/10. 1254×1254. Thu đầu dưới mai ở ô 2, giật ngửa rồi mở cánh. Chân sau xa bị che một phần khi hạ thấp. |
+| 09 | chimera_blackout_corr_cast_sheet.png | ĐẠT | 8.5/10. 1254×1254. Hạ đầu, ngửa mõm sáng, gầm tới rồi khép miệng. Điểm phát nằm ở miệng. |
+| 09 | chimera_blackout_corr_hurt_sheet.png | ĐẠT | 8.3/10. 1254×1254. Mắt mở lớn, bật trên hai chân sau, khuỵu sát đất rồi đứng lại. Ba đuôi tách rõ. |
+| 09 | chimera_blackout_corr_stun_sheet.png | ĐẠT | 8.2/10. 1254×1254. Nghiêng đầu, đổ về trước, ngửa lên rồi tỉnh. Chân sau xa khuất một phần. |
+| 09 | chimera_blackout_corr_dodge_sheet.png | ĐẠT | 8.3/10. 1254×1254. Lùi bằng hai chân sau, tiếp đất thấp che chân sau xa rồi về thế đứng. |
+| 09 | chimera_blackout_corr_ultimate_sheet-1.png | CHƯA ĐẠT | 1254×1254. Ô 3 mất giáp chân trước gần và khuất hẳn chân sau xa. |
+| 09 | chimera_blackout_corr_ultimate_sheet.png | ĐẠT | 8.5/10. 1254×1254. Gập thấp rồi bật lên, ô 3 lao duỗi chân giữ giáp và đủ bốn bàn, gầm. Mốc miệng. |
+| 09 | chimera_blackout_corr_ko_sheet.png | ĐẠT | 8.3/10. 1254×1254. Mắt tắt khi khuỵu, hai chân xa bị che dần, cằm chạm đất, khép miệng ở khung cuối. |
+| 09 | chimera_blackout_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Từ ngồi xổm đến nhấc chân xa, vươn cao gầm, về bốn chân. Trụ sau x408. |
+| 09 | chimera_blackout_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. 1774×887. Rình nhấc chân xa, ngủ cuộn chân tựa cằm khép cánh, rõ ba đuôi mỗi dáng. |
+## Điểm tiếp tục · 2026-12-15
+Bóng Tắt Đèn đạt 40/40 khung, 12/12 điểm phát và hai dáng ngoài trận sau 15 lượt. Đòn vồ dùng chân xa, chân gần mang giáp trụ. Tiếp gói 09 Bầy Hợp Thể.
