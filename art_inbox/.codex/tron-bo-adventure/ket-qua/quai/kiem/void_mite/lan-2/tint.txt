@@ -1,0 +1,3 @@
+ground  median=28 p90=152 saturation=88
+quai/void_mite_map.png             creature (27, 47, 75) -> (27, 47, 75)  ok
+1 files, 0 failing

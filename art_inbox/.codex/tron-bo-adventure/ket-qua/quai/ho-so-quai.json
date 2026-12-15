@@ -108,5 +108,45 @@
       632
     ],
     "be_ngang_chan": 256
+  },
+  {
+    "id": "chimera_blackout",
+    "file": "quai/chimera_blackout_map.png",
+    "huong": "phai",
+    "chan": [
+      615,
+      674
+    ],
+    "be_ngang_chan": 684
+  },
+  {
+    "id": "chimera_first_wound",
+    "file": "quai/chimera_first_wound_map.png",
+    "huong": "phai",
+    "chan": [
+      407,
+      672
+    ],
+    "be_ngang_chan": 600
+  },
+  {
+    "id": "void_mite",
+    "file": "quai/void_mite_map.png",
+    "huong": "phai",
+    "chan": [
+      319,
+      458
+    ],
+    "be_ngang_chan": 618
+  },
+  {
+    "id": "void_stalker",
+    "file": "quai/void_stalker_map.png",
+    "huong": "phai",
+    "chan": [
+      330,
+      1002
+    ],
+    "be_ngang_chan": 482
   }
 ]
