@@ -1,0 +1,410 @@
+[
+  {
+    "file": "chimera_hollow_pack_corr_idle_1.png",
+    "hanh_dong": "idle",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_idle_2.png",
+    "hanh_dong": "idle",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_idle_3.png",
+    "hanh_dong": "idle",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_idle_4.png",
+    "hanh_dong": "idle",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_attack_1.png",
+    "hanh_dong": "attack",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      701,
+      910
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_attack_2.png",
+    "hanh_dong": "attack",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      766,
+      810
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_attack_3.png",
+    "hanh_dong": "attack",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      902,
+      859
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_attack_4.png",
+    "hanh_dong": "attack",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      756,
+      816
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_guard_1.png",
+    "hanh_dong": "guard",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_guard_2.png",
+    "hanh_dong": "guard",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_guard_3.png",
+    "hanh_dong": "guard",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_guard_4.png",
+    "hanh_dong": "guard",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_cast_1.png",
+    "hanh_dong": "cast",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      733,
+      841
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_cast_2.png",
+    "hanh_dong": "cast",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      716,
+      729
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_cast_3.png",
+    "hanh_dong": "cast",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      734,
+      775
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_cast_4.png",
+    "hanh_dong": "cast",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      734,
+      885
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_hurt_1.png",
+    "hanh_dong": "hurt",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_hurt_2.png",
+    "hanh_dong": "hurt",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_hurt_3.png",
+    "hanh_dong": "hurt",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_hurt_4.png",
+    "hanh_dong": "hurt",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_stun_1.png",
+    "hanh_dong": "stun",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_stun_2.png",
+    "hanh_dong": "stun",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_stun_3.png",
+    "hanh_dong": "stun",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_stun_4.png",
+    "hanh_dong": "stun",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_dodge_1.png",
+    "hanh_dong": "dodge",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_dodge_2.png",
+    "hanh_dong": "dodge",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_dodge_3.png",
+    "hanh_dong": "dodge",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_dodge_4.png",
+    "hanh_dong": "dodge",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ultimate_1.png",
+    "hanh_dong": "ultimate",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      741,
+      940
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ultimate_2.png",
+    "hanh_dong": "ultimate",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      707,
+      631
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ultimate_3.png",
+    "hanh_dong": "ultimate",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      852,
+      805
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ultimate_4.png",
+    "hanh_dong": "ultimate",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ],
+    "diem_phat": [
+      743,
+      888
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ko_1.png",
+    "hanh_dong": "ko",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ko_2.png",
+    "hanh_dong": "ko",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ko_3.png",
+    "hanh_dong": "ko",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_ko_4.png",
+    "hanh_dong": "ko",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_victory_1.png",
+    "hanh_dong": "victory",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_victory_2.png",
+    "hanh_dong": "victory",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_victory_3.png",
+    "hanh_dong": "victory",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ]
+  },
+  {
+    "file": "chimera_hollow_pack_corr_victory_4.png",
+    "hanh_dong": "victory",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ]
+  }
+]

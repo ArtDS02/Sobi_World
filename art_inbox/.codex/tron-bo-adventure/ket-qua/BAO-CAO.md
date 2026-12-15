@@ -1711,3 +1711,21 @@ Cơn Mộng Dữ 18 lượt. Chọn 40/40 khung và hai dáng, 12/12 điểm ph�
 | 09 | chimera_blackout_corr_prowl_sleep_sheet.png | ĐẠT | 8.5/10. 1774×887. Rình nhấc chân xa, ngủ cuộn chân tựa cằm khép cánh, rõ ba đuôi mỗi dáng. |
 ## Điểm tiếp tục · 2026-12-15
 Bóng Tắt Đèn đạt 40/40 khung, 12/12 điểm phát và hai dáng ngoài trận sau 15 lượt. Đòn vồ dùng chân xa, chân gần mang giáp trụ. Tiếp gói 09 Bầy Hợp Thể.
+## 2026-12-15 · Bầy Hợp Thể (chimera_hollow_pack)
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_hollow_pack_corr_master.png | ĐẠT | 8.5/10. 1672×941. Đầu sói, đầu cừu có sừng xoắn và mặt nạ đá tách lớp rõ. Bốn chân sói, một đuôi sáng chóp, hai tay mỗi tay ba vuốt trên lưng. |
+| 09 | chimera_hollow_pack_corr_idle_sheet.png | ĐẠT | 8.5/10. 1254×1254. Hai tay ba vuốt bám lưng, hai chân gần ba vuốt, hai chân xa thấy hai như MASTER. Bốn chân cố định, sói ngẩng lên rồi chớp mắt. |
+| 09 | chimera_hollow_pack_corr_attack_sheet.png | ĐẠT | 8.4/10. 1254×1254. Hạ mình, bước chân xa rồi duỗi hết thân cắn bằng đầu sói. Hai tay bám lưng không đổi. Mốc tại hàm sói. |
+| 09 | chimera_hollow_pack_corr_guard_sheet.png | ĐẠT | 8.3/10. 1254×1254. Co đầu núp sau vai, mặt nạ còn lộ một mắt ở ô 2. Giật ngửa và hạ đầu về thế sẵn sàng. |
+| 09 | chimera_hollow_pack_corr_cast_sheet.png | ĐẠT | 8.4/10. 1254×1254. Chùng vai, sói ngẩng miệng sáng tím, tru về trước rồi khép hàm. Mốc miệng, bốn chân cố định. |
+| 09 | chimera_hollow_pack_corr_hurt_sheet.png | ĐẠT | 8.3/10. 1254×1254. Sói và cừu giật mình rồi cùng nhắm mắt. Trụ chân sau gần khi bật ngửa, khom người và gượng dậy. |
+| 09 | chimera_hollow_pack_corr_stun_sheet.png | ĐẠT | 8.4/10. 1254×1254. Cả sói và cừu chao đầu tới và ngửa sau, mặt nạ nghiêng theo. Hai khung lặp giữ chân trước gần. |
+| 09 | chimera_hollow_pack_corr_dodge_sheet.png | ĐẠT | 8.2/10. 1254×1254. Co hai chân trước khi lùi né, đáp sát đất che chân sau xa và vươn dậy. |
+| 09 | chimera_hollow_pack_corr_ultimate_sheet.png | ĐẠT | 8.5/10. 1254×1254. Cúi sát đất, bật cao khi dồn lực, bổ xuống duỗi cả hai chân và gầm, chùng cổ. Mốc hàm sói. |
+| 09 | chimera_hollow_pack_corr_ko_sheet.png | ĐẠT | 8.3/10. 1254×1254. Khuỵu chân trước rồi chân sau, hai đầu gục hẳn, mắt tối. Hai tay trên lưng giữ ba vuốt. |
+| 09 | chimera_hollow_pack_corr_victory_sheet.png | ĐẠT | 8.3/10. 1254×1254. Ngồi lấy đà, nhấc chân xa, đứng hai chân tru lên rồi đáp thấp. Một phần tay xa khuất sau sừng ở đỉnh dáng. |
+| 09 | chimera_hollow_pack_corr_prowl_sleep_sheet.png | ĐẠT | 8.3/10. 2172×724. Rình nhấc chân trước xa, ngủ gác đầu khép mắt, ánh tím ở khe mặt nạ rất mờ. |
+## Điểm tiếp tục · 2026-12-15
+Bầy Hợp Thể đạt 40/40 khung, 12 điểm phát, hai dáng ngoài trận. 12 ảnh gốc, một yêu cầu ngoài trận ngắt trước khi trả ảnh. Tiếp gói 09 Vết Nứt Đầu Tiên.
