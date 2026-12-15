@@ -1446,3 +1446,31 @@ Lính Gác Đá · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Phiên B h
 ## Điểm tiếp tục · 2026-12-15
 
 Rương Giả Biển · 40 khung, 2 dáng ngoài trận, 12 điểm phát. Phiên A đã dùng 15 lượt. Dòng cuối của chân ở y492 đồng nhất với dáng cũ. Tổng cộng 59/81 loài đủ bộ, 2772 khung đánh số. Tiếp theo là Rương Giả Tàn Tích ở phiên A.
+| 03 | drift_jelly_corr_dodge_sheet.png | CHƯA ĐẠT | 1254×1254. Cả bốn ô chỉ có sáu đầu, thiếu một dải trơn. |
+| 03 | drift_jelly_corr_dodge_sheet-2.png | ĐẠT | 8.5/10. 1254×1254. Xẹp chuông, lùi 75 px, chúi xuống lấy thăng bằng rồi hồi. Bảy dải ở cả bốn ô. |
+| 03 | drift_jelly_corr_ultimate_sheet.png | CHƯA ĐẠT | 1254×1254. Giữ được ô 2 và 4. Trong ô 1 có đầu dải thừa sau nút trái, ô 3 nhánh tách đôi ở nút phải. |
+| 03 | drift_jelly_corr_ultimate_sheet-2.png | ĐẠT | 8.7/10. 1254×1254. Co chuông, dâng sáng vàng, phóng hai nút về trước, năm dải kéo sau, xẹp chuông. Ô 3 sát mép giữa nhưng còn 11 px nền. Bốn điểm đặc. |
+| 03 | drift_jelly_corr_ko_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 1 và 2 thừa dải ngắn bên trái. Ô 3 và 4 hai nút nằm trên các dải xếp chồng, hạ thân và tắt mắt tốt. |
+| 03 | drift_jelly_corr_ko_sheet-2.png | CHƯA ĐẠT | 1254×1254. Ô 1 đạt. Ô 2–4 chỉ thấy sáu xúc tu, thiếu một dải trơn, chưa rõ là bị che hay thiếu. |
+| 03 | drift_jelly_corr_ko_sheet-3.png | ĐẠT | 8.4/10. 1254×1254. Ô 1 lượt 2, còn lại lượt 3. Chuông hạ dần, bảy đầu dải xòe ra khi chạm đất, mắt tắt từ ô 3. Tâm y197, 277, 341, 372. |
+## Phiên B · Hồn Rune
+
+| Gói | Sheet | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 04 | rune_wisp_corr_idle_sheet.png | ĐẠT | 8.7/10. 1254×1254. Giữ lõi ngay sau mắt tại [256,226]. Tận dụng idle cũ dịch +16 px ngang. Nâng, chớp mắt rồi hồi, hai đuôi chuyển đều. |
+| 04 | rune_wisp_corr_attack_sheet.png | ĐẠT | 8.7/10. 1254×1254. Cuộn, lao, vươn thẳng ngang, hãm ngửa cằm. Khác attack cũ chúi xuống. Đủ bốn điểm trên đá trán. |
+| 04 | rune_wisp_corr_guard_sheet.png | ĐẠT | 8.9/10. 1254×1254. Cúi, kéo đuôi dưới che mặt, chịu lực ngửa nhìn, nhả cuộn. Vẫn thấy rõ đá trán và mắt. |
+| 04 | rune_wisp_corr_cast_sheet.png | CHƯA ĐẠT | 1254×1254. Giữ các ô 1,3,4 để đối chiếu. Ô 2 chưa tách rõ nhịp giữ lực. Bản cũ sáng tím quanh trán, cần ánh vàng đúng hệ. |
+| 04 | rune_wisp_corr_cast_sheet-2.png | ĐẠT | 8.7/10. 1254×1254. Lượt 2 đổi tư thế ô 2 sang đuôi võng chữ U và đá trán sáng vàng. Dùng ô 1,2,4 lượt 2, ô 3 lượt 1 bung đuôi rộng nhất. Đủ bốn điểm trên đá. |
+| 04 | rune_wisp_corr_hurt_sheet.png | ĐẠT | 8.6/10. 1254×1254. Dùng hurt cũ đúng nhịp ô 1 thu đuôi vừa trúng, ô 2 ngửa giật và nhắm mắt, ô 3 chúc xuống hãm, ô 4 hồi mắt. |
+| 04 | rune_wisp_corr_stun_sheet.png | ĐẠT | 8.7/10. 1254×1254. Mắt híp, tắt ở nhịp chúc và ngửa rồi hồi sáng ô 4. Hai đầu vòng 2↔3 xoay quanh lõi, đuôi đảo chiều. |
+| 04 | rune_wisp_corr_dodge_sheet.png | ĐẠT | 8.7/10. 1254×1254. Chúc mặt, ngửa cuộn tránh, duỗi ngang đỡ đà rồi hồi thế. Bốn nhịp rõ cả khi thu nhỏ. |
+| 04 | rune_wisp_corr_ultimate_sheet.png | CHƯA ĐẠT | 1254×1254. Ô 1 cuộn và ô 3 tỏa rộng rõ, ô 4 chùng. Ô 2 lên chưa đủ cao, dáng gần idle. |
+| 04 | rune_wisp_corr_ultimate_sheet-2.png | ĐẠT | 9/10. 1254×1254. Lượt 2 đổi thế giữ lực ngẩng cao với đuôi rủ dọc, đá trán vàng. Dùng cả lượt 2. Ô 1 cuộn tròn chặt, ô 3 tỏa hai đầu như móc, 4 thả. Đủ 4 điểm phát. |
+| 04 | rune_wisp_corr_ko_sheet.png | ĐẠT | 8.6/10. 1254×1254. Đuôi mờ chao rồi chúc, chạm đất ô 3, tan dẹt ô 4 dùng lại ko cũ. Lõi hạ dần y255,354,449,460. |
+| 04 | rune_wisp_corr_victory_sheet.png | ĐẠT | 8.5/10. 1254×1254. Cúi thấp, bật ngang, ngẩng cằm, hồi. Dùng victory cũ đúng nhịp đỉnh ô 3, loại ô 3 bản sinh có lửa rời. |
+| 04 | rune_wisp_corr_sacrifice_sheet.png | ĐẠT | 8.5/10. 1254×1254. Cúi chào, gom vàng và nhắm mắt, ngửa mặt mở đuôi trao lực, khép mắt chùng xuống. Đủ 4 điểm phát. |
+| 04 | rune_wisp_corr_prowl_sleep_sheet.png | ĐẠT | 8.7/10. 1774×887. Hai dáng ngoài trận. Trái duỗi rình, phải cuộn tròn tắt mắt ngủ. Cắt khe x971. Cùng neo [256,226]. |
+## Điểm tiếp tục · 2026-12-15
+
+Hồn Rune · 44 khung, 2 dáng ngoài trận, 16 điểm phát. Tâm thân [256,226] trừ động tác gục. Dùng lại bốn dáng cũ. Tổng cộng 60/81 loài đủ bộ, 2816 khung đánh số. Tiếp theo là Hồn Ma Thủy Triều ở phiên B.
