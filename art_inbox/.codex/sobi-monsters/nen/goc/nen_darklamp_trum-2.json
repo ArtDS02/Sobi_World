@@ -1,0 +1,115 @@
+{
+  "id": "nen_darklamp_trum",
+  "attempt": 2,
+  "tool": "imagegen",
+  "prompt": "Battle background for the 2D game Sobi World, 16:9, hand-painted digital illustration with soft painterly detail.\nSide-on battle view with a wide, flat, open ground plane across the lower middle; horizon at about 45% of the height.\nThis land is being consumed by Umbraflux and is about to become a battlefield: heavy swirling sky with dramatic but\nreadable light, thin violet-magenta cracks in the ground, jagged black stone clusters growing mostly toward the edges\nand distance, broken scenery and churned earth, drifting ash and motes, withered plants with a few healthy colour\npatches left. Tense and dangerous, suitable for all ages: no blood, bodies or bones.\nThe area behind the right half is a soft hazy lighter backdrop with very little detail, so a huge dark boss stands out\nclearly. The background has lower contrast and saturation than the characters that will stand on it. Top strip and\nbottom strip are calm and simple (game UI covers them). Left and right edges frame the scene.\nNO characters, NO creatures, NO UI, NO text, NO symbols, NO frame, NO watermark. Original design; do not imitate any\nexisting game, film, brand or artist.\nScene: Thành Đèn Tắt: phố cổ gốc tự thiết kế, cột đèn gãy, vài đốm sáng còn lại.\nBOSS ARENA: corruption twice as strong, darker sky, one large corruption landmark in the far right distance (not directly behind the boss's head), the arena feels like the creature's lair.\nCreate a single full bleed opaque wide landscape at 1920x1080 or larger. An abandoned old lamplit canal town at the very end of dusk. Its broad empty waterfront square with worn grey-gold flagstones and soft warm cobbles is the battlefield. Beyond the back lip of the square a murky canal recedes through silvery lavender fog. Old stone houses with sagging slate-blue and russet tiled roofs and a few tiny amber lights in the windows gather to the left in the middle distance. Broken ornate lampposts, one faintly glowing crooked lantern, black shards, loose paving stones and scorched weeds frame the extreme left and right edges. At the extreme right beyond the canal rises the ruined town lamp tower, its giant lantern split by branching black stone with a faint magenta core. Ash curls into brooding plum storm clouds, a single cool diffuse break in the clouds lights the mist. Dim warm dusk grazes the plaza. Keep violet fissures sparse and dimmer than on the creature references, confined mainly to the edges.\nReference 1 is for camera and horizon ONLY. Reference 2 is ONLY a guide for reserving empty space for future game overlays. The two paintings on sheet 3 (wolf above tree) inform brushwork and corruption materials ONLY. The two forest paintings on sheet 4 (regular above boss) set the approved battle background style, perspective, scale, and restrained contrast, particularly the lower painting. Reference 5 sets town identity, roof, stone and colour materials only. Ignore its overhead camera. No forest, no top-down view. No people, animals, interface, crests, writing or flags.\nCoordinates on a 1600x900 layout: quiet dark sky along y 0–110. The straight rear edge of the plaza at y 400. Across x 250–1380 y 420–680 keep an uninterrupted moderately lit flat area of subtle fine ground texture with no props, rubble, water, steps or bright details. On the right x 780–1350 y 180–560 a pale, misty opening with almost no detail behind the arena, no tall shapes there. Centre the distant landmark near x 1490. Keep all high contrast framing elements to x 0–220 or 1420–1600. Dark soft simple shadowed foreground y 700–900.\nOne correction only, to floor saturation: keep all paving in the left half of the arena a dusty, nearly neutral grey stone with very low colour saturation like the approved forest ground (sheet 4), clearly less saturated than the pink pig. Keep the yellow colour of the street lantern confined to the lantern itself, with no amber tint on the paving. Preserve floor brightness, brushwork and all composition details.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/public/assets/environment/bg_adventure_forest.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/nen/bao-cao/trong-game/tran-trum.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A2/nen/kiem/soi-co-thu.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A2/nen/kiem/rung-thuong-trum.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/thanh_den_tat/khoa-phong-cach.png"
+  ],
+  "change": "One correction only, to floor saturation: keep all paving in the left half of the arena a dusty, nearly neutral grey stone with very low colour saturation like the approved forest ground (sheet 4), clearly less saturated than the pink pig. Keep the yellow colour of the street lantern confined to the lantern itself, with no amber tint on the paving. Preserve floor brightness, brushwork and all composition details.",
+  "transparent_background": false,
+  "sources": [
+    {
+      "path": "E:/AI_Project/Sobi_World/public/assets/environment/bg_adventure_forest.png",
+      "sha256": "4d9b559e7b012d853cbe84b0f19db0ba8ae36f943ff18c61d286d0377283431a",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/nen/bao-cao/trong-game/tran-trum.png",
+      "sha256": "906cd519b03a0a2a4e672ae13c548be13fd0fa7064477b45ce6cd1e5b617879d",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/chuan/forest_wolf_corr_master.png",
+      "sha256": "bd9fbe4426c512c10b651af6e4db287b91fa4e65e0c282edca09d4c3cd4f1778",
+      "size": [
+        512,
+        512
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/chuan/old_treant_corr_p1_master.png",
+      "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94",
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-tran-forest.png",
+      "sha256": "97366abf19651ad1cf3a65b0327cb004b7bd53c0d4b8b328f5965ccc300f9daa",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-tran-forest-trum.png",
+      "sha256": "bbf78dc057d47b622cbcde69134c3fd6a4db027c32d63893cbd3db86020eabfa",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/thanh_den_tat/khoa-phong-cach.png",
+      "sha256": "75453bf1bbd606f51fb0e9cd82071eb2622b3d49a1a7a2c1180bee3d04444eed",
+      "size": [
+        1920,
+        1104
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "path": "E:/AI_Project/Sobi_World/public/assets/environment/bg_adventure_forest.png",
+      "sha256": "4d9b559e7b012d853cbe84b0f19db0ba8ae36f943ff18c61d286d0377283431a",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/nen/bao-cao/trong-game/tran-trum.png",
+      "sha256": "906cd519b03a0a2a4e672ae13c548be13fd0fa7064477b45ce6cd1e5b617879d",
+      "size": [
+        1600,
+        900
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A2/nen/kiem/soi-co-thu.png",
+      "sha256": "7cd4620987eda1a1bded51c09a1c98905ff651f8782900f213e913d35a13cab3",
+      "size": [
+        1024,
+        1536
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A2/nen/kiem/rung-thuong-trum.png",
+      "sha256": "5ba5f6495df1b0b186dbfb660ba9fb4581002beb0c06b3f12ce11997c0524d3f",
+      "size": [
+        1600,
+        1800
+      ]
+    },
+    {
+      "path": "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/thanh_den_tat/khoa-phong-cach.png",
+      "sha256": "75453bf1bbd606f51fb0e9cd82071eb2622b3d49a1a7a2c1180bee3d04444eed",
+      "size": [
+        1920,
+        1104
+      ]
+    }
+  ]
+}
