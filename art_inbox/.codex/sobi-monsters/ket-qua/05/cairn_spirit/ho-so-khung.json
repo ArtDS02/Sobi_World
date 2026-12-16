@@ -52,6 +52,94 @@
     ]
   },
   {
+    "file": "cairn_spirit_corr_attack_1.png",
+    "hanh_dong": "attack",
+    "o": 1,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      3,
+      1
+    ],
+    "sheet_nguon": "cairn_spirit_corr_attack_sheet-3.png",
+    "tam_than": [
+      199,
+      293
+    ],
+    "diem_phat": [
+      307,
+      248
+    ]
+  },
+  {
+    "file": "cairn_spirit_corr_attack_2.png",
+    "hanh_dong": "attack",
+    "o": 2,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      4,
+      1
+    ],
+    "sheet_nguon": "cairn_spirit_corr_attack_o2-4.png",
+    "tam_than": [
+      214,
+      293
+    ],
+    "diem_phat": [
+      395,
+      250
+    ]
+  },
+  {
+    "file": "cairn_spirit_corr_attack_3.png",
+    "hanh_dong": "attack",
+    "o": 3,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      3,
+      3
+    ],
+    "sheet_nguon": "cairn_spirit_corr_attack_sheet-3.png",
+    "tam_than": [
+      250,
+      293
+    ],
+    "diem_phat": [
+      416,
+      251
+    ]
+  },
+  {
+    "file": "cairn_spirit_corr_attack_4.png",
+    "hanh_dong": "attack",
+    "o": 4,
+    "chan": [
+      256,
+      492
+    ],
+    "nguon_luot_o": [
+      2,
+      4
+    ],
+    "sheet_nguon": "cairn_spirit_corr_attack_sheet-2.png",
+    "tam_than": [
+      232,
+      293
+    ],
+    "diem_phat": [
+      376,
+      279
+    ]
+  },
+  {
     "file": "cairn_spirit_corr_guard_1.png",
     "hanh_dong": "guard",
     "o": 1,

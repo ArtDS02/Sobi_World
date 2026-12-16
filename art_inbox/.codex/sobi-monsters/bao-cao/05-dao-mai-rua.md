@@ -1,5 +1,10 @@
 # Gói 05 · Đảo Mai Rùa
 
+## Cập nhật 16/12/2026 · Hồn Đá Chồng · attack
+
+Hồn Đá Chồng · attack · 8.5/10. Thêm 1/3 lượt, tổng 4. Lượt 1 vượt ô, lượt 2–3 từng mất ngón cái. Ghép ô 1 và 3 lượt 3, ô 4 lượt 2 và ô 2 riêng lượt 4. Ba móng bên trái, bốn bên phải. Tâm y293 theo khối đá giữa, phát từ bàn phải. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 70/81 bộ đủ, 3284 khung. Chờ chủ dự án duyệt. [Hồ sơ](../ket-qua/05/cairn_spirit/ho-so-khung.json) · [Prompt từng lượt](../ket-qua/05/cairn_spirit/prompt-da-dung.txt) · [Dải kiểm tại máy](../ket-qua/05/cairn_spirit/kiem/cairn_spirit_day-khung-mo-lai-attack-245.png)
+
+
 ![Đối chiếu tỷ lệ và bóng đen](05-dao-mai-rua.png)
 
 Heo Hiệp Sĩ, dạng thanh tẩy và MASTER tha hóa theo thứ tự từ trái sang phải. Cạnh dài quy đổi 108 px cho heo và quái thường, 162 px cho quái mạnh. Hàng bóng đen cùng cỡ để xem đường nét. Dùng nền tối trung tính vì khu chưa có cảnh đạt.
