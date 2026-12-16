@@ -2044,17 +2044,16 @@
       "stun",
       "dodge",
       "ultimate",
+      "ko",
       "victory"
     ],
-    "hanh_dong_thieu": [
-      "ko"
-    ],
+    "hanh_dong_thieu": [],
     "ngoai_tran_dat": [
       "prowl",
       "sleep"
     ],
     "ngoai_tran_thieu": [],
-    "so_anh_cat_tran": 38,
+    "so_anh_cat_tran": 42,
     "luot_tao": {
       "corr_attack_sheet": 2,
       "corr_cast_sheet": 1,

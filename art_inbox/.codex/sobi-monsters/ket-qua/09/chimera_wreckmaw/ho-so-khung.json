@@ -336,6 +336,62 @@
     ]
   },
   {
+    "file": "chimera_wreckmaw_corr_ko_1.png",
+    "hanh_dong": "ko",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      3,
+      1
+    ],
+    "sheet_nguon": "chimera_wreckmaw_corr_ko_sheet-3.png"
+  },
+  {
+    "file": "chimera_wreckmaw_corr_ko_2.png",
+    "hanh_dong": "ko",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      2,
+      2
+    ],
+    "sheet_nguon": "chimera_wreckmaw_corr_ko_sheet-2.png"
+  },
+  {
+    "file": "chimera_wreckmaw_corr_ko_3.png",
+    "hanh_dong": "ko",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      3,
+      3
+    ],
+    "sheet_nguon": "chimera_wreckmaw_corr_ko_sheet-3.png"
+  },
+  {
+    "file": "chimera_wreckmaw_corr_ko_4.png",
+    "hanh_dong": "ko",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      3,
+      4
+    ],
+    "sheet_nguon": "chimera_wreckmaw_corr_ko_sheet-3.png"
+  },
+  {
     "file": "chimera_wreckmaw_corr_victory_1.png",
     "hanh_dong": "victory",
     "o": 1,

@@ -1,5 +1,10 @@
 # Gói 09 · Chimera
 
+## Cập nhật 16/12/2026 · Hàm Tàu Đắm · ko
+
+Hàm Tàu Đắm · ko · 8.5/10. Thêm 0/3 lượt, tổng 3. Hai tờ đầu có chân tràn ở hàng trên, riêng ô 2 lượt 2 đủ lề 29 px, chân nhọn gập và càng che chân xa. Dùng ô này thay ô 2 lượt 3 bị chân dẹt, giữ ô 1, 3, 4 lượt 3. Thân khuỵu, đầu rơi rồi cánh phủ xuống. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 72/81 bộ đủ, 3296 khung. Chờ chủ dự án duyệt. [Hồ sơ](../ket-qua/09/chimera_wreckmaw/ho-so-khung.json) · [Prompt từng lượt](../ket-qua/09/chimera_wreckmaw/prompt-da-dung.txt) · [Dải kiểm tại máy](../ket-qua/09/chimera_wreckmaw/kiem/chimera_wreckmaw_day-khung-mo-lai-ko-245.png)
+
+
 ![Đối chiếu với Heo Hiệp Sĩ và bóng đen](09-chimera.png)
 
 Hai nhóm theo thứ tự trong bảng. Nền tối trung tính để so nhiều khu. Heo Hiệp Sĩ cao 63 px, mỗi Chimera cao 126 px. Ảnh kiểm lưu tại máy. Các điểm dưới đây là trung bình các ảnh gốc được đánh dấu ĐẠT trong nhật ký, làm tròn một chữ số. Nanh Gai có nhật ký cũ chỉ ghi đạt hoặc loại.

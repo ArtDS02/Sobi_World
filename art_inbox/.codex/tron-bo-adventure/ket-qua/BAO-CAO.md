@@ -2416,3 +2416,7 @@ Nhện Dệt Mộng · guard · 8.3/10. Thêm 3/3 lượt, tổng 6. Lượt 3 �
 ## Điểm tiếp tục · 16/12/2026
 
 Nhện Dệt Mộng · ultimate · 8.6/10. Thêm 0/3 lượt, tổng 3. Loại các ô dính chân vào hàm hoặc thiếu chân giữa. Dùng ô 1 lượt 1, ô 2 lượt 3, ô 3 lượt 2, ô 4 lượt 3. Đủ năm đầu chân. Chùng sâu, vươn lên, phóng cả hai chân trước rồi nhắm mắt thu lực. Trụ x140, phát tại hàm. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 71/81 bộ đủ, 3292 khung.
+
+## Điểm tiếp tục · 16/12/2026
+
+Hàm Tàu Đắm · ko · 8.5/10. Thêm 0/3 lượt, tổng 3. Hai tờ đầu có chân tràn ở hàng trên, riêng ô 2 lượt 2 đủ lề 29 px, chân nhọn gập và càng che chân xa. Dùng ô này thay ô 2 lượt 3 bị chân dẹt, giữ ô 1, 3, 4 lượt 3. Thân khuỵu, đầu rơi rồi cánh phủ xuống. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 72/81 bộ đủ, 3296 khung.
