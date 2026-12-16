@@ -1,5 +1,10 @@
 # Hồn Ma Thủy Triều · bổ sung chuyển động
 
+## Cập nhật 16/12/2026 · Hồn Ma Thủy Triều · attack
+
+Hồn Ma Thủy Triều · attack · 8.5/10. Thêm 3/3 lượt, tổng 6. Ô 1 lượt 4, ô 2 lượt 6, ô 3 lượt 1, ô 4 lượt 5. Tách theo khe xám ở hai lượt 1 và 5 do ngón tay vượt trục lưới. Giữ đủ bốn ngón mỗi tay, không cắt đầu ngón, không lấy sang hình bên. Tâm y224, điểm phát bàn tay trước. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 69/81 bộ đủ, 3280 khung. Chờ chủ dự án duyệt. [Hồ sơ](../../ket-qua/04/tide_wraith/ho-so-khung.json) · [Prompt từng lượt](../../ket-qua/04/tide_wraith/prompt-da-dung.txt) · [Dải kiểm tại máy](../../ket-qua/04/tide_wraith/kiem/tide_wraith_day-khung-mo-lai-attack-245.png)
+
+
 10/11 động tác, 40 khung, 12 điểm phát và 2/2 dáng ngoài trận. Tổng cộng 23 ảnh gốc. Ô dùng lại tư thế cũ — idle 1, cast 2, ko 4, victory 3. Nguồn idle_master là dáng idle đang bay.
 
 Động tác còn thiếu — attack. Chờ chủ dự án duyệt.

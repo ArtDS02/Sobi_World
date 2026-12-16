@@ -2378,3 +2378,15 @@ Hộ Pháp Cổ Đại · 80 khung, 1 dáng ngoài trận, 24 điểm phát. Hai
 ## Điểm tiếp tục · 16/12/2026
 
 Sứa Trôi · cast · 8.5/10. Thêm 3/3 lượt, tổng 6. Đúng bảy xúc tu và hai nút, vòm sáng khi vận sức. Nối lượt 3 ô 1, ô đơn lượt 6, ô đơn lượt 4 và ô phải lượt 5. Tâm y197, điểm phát tại nút trước. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 68/81 bộ đủ, 3276 khung.
+
+## Mở lại · Hồn Ma Thủy Triều · attack · 16/12/2026
+
+| Gói | Ảnh | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 04 | tide_wraith_corr_attack_doi14-4.png | ĐẠT Ô 1 | Bổ sung 1/3. 1774×887. Giữ dáng lấy đà đủ bốn ngón mỗi tay. Dáng thu thiếu ngón cái bàn phải. Ba lượt cũ chỉ giữ chắc ô chạm lượt 1. |
+| 04 | tide_wraith_corr_attack_doi24-5.png | ĐẠT Ô 4 | Bổ sung 2/3. 1774×887. Ô phải đủ ngón và lề, dùng thu thế. Loại ô trái vì năm ngón bàn sau và vượt trục ô. |
+| 04 | tide_wraith_corr_attack_o2-6.png | 8.5/10 | Bổ sung 3/3. 1254×1254. Ô 1 lượt 4, ô 2 lượt 6, ô 3 lượt 1, ô 4 lượt 5. Tách theo khe xám ở hai lượt 1 và 5 do ngón tay vượt trục lưới. Giữ đủ bốn ngón mỗi tay, không cắt đầu ngón, không lấy sang hình bên. Tâm y224, điểm phát bàn tay trước. |
+
+## Điểm tiếp tục · 16/12/2026
+
+Hồn Ma Thủy Triều · attack · 8.5/10. Thêm 3/3 lượt, tổng 6. Ô 1 lượt 4, ô 2 lượt 6, ô 3 lượt 1, ô 4 lượt 5. Tách theo khe xám ở hai lượt 1 và 5 do ngón tay vượt trục lưới. Giữ đủ bốn ngón mỗi tay, không cắt đầu ngón, không lấy sang hình bên. Tâm y224, điểm phát bàn tay trước. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 69/81 bộ đủ, 3280 khung.
