@@ -2400,3 +2400,19 @@ Hồn Ma Thủy Triều · attack · 8.5/10. Thêm 3/3 lượt, tổng 6. Ô 1 l
 ## Điểm tiếp tục · 16/12/2026
 
 Hồn Đá Chồng · attack · 8.5/10. Thêm 1/3 lượt, tổng 4. Lượt 1 vượt ô, lượt 2–3 từng mất ngón cái. Ghép ô 1 và 3 lượt 3, ô 4 lượt 2 và ô 2 riêng lượt 4. Ba móng bên trái, bốn bên phải. Tâm y293 theo khối đá giữa, phát từ bàn phải. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 70/81 bộ đủ, 3284 khung.
+
+## Mở lại · Nhện Dệt Mộng · guard · 16/12/2026
+
+| Gói | Ảnh | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 07 | web_weaver_corr_guard_doi23-4.png | CHƯA ĐẠT | Bổ sung 1/3. 1774×887. Lượt cũ 3 giữ ô 1 và 4, ô 2 dính chân vào hàm. Cặp mới chỉ còn bốn chân ở cả hai ô, ô phải chân xa bị đứt. |
+| 07 | web_weaver_corr_guard_doi23-5.png | ĐẠT Ô 3 | Bổ sung 2/3. 1774×887. Giữ ô phải, nhắm mắt chịu lực và đủ năm mũi chân. Ô trái chân trước gần bị lẫn vào chân giữa và má. |
+| 07 | web_weaver_corr_guard_o2-6.png | 8.3/10 | Bổ sung 3/3. 1254×1254. Lượt 3 ô 1 và 4, ô 2 riêng lượt 6, ô 3 lấy bên phải lượt 5. Ép sát đất, khép hàm dưới cằm chỉ lộ hai nanh trắng ở ô 2, ngửa mặt nhắm mắt chịu lực rồi mở thế. Đủ năm mũi chân, trụ x140. |
+
+## Điểm tiếp tục · 16/12/2026
+
+Nhện Dệt Mộng · guard · 8.3/10. Thêm 3/3 lượt, tổng 6. Lượt 3 ô 1 và 4, ô 2 riêng lượt 6, ô 3 lấy bên phải lượt 5. Ép sát đất, khép hàm dưới cằm chỉ lộ hai nanh trắng ở ô 2, ngửa mặt nhắm mắt chịu lực rồi mở thế. Đủ năm mũi chân, trụ x140. Đã có 40 khung. Còn thiếu ultimate. Toàn bộ có 70/81 bộ đủ, 3288 khung.
+
+## Điểm tiếp tục · 16/12/2026
+
+Nhện Dệt Mộng · ultimate · 8.6/10. Thêm 0/3 lượt, tổng 3. Loại các ô dính chân vào hàm hoặc thiếu chân giữa. Dùng ô 1 lượt 1, ô 2 lượt 3, ô 3 lượt 2, ô 4 lượt 3. Đủ năm đầu chân. Chùng sâu, vươn lên, phóng cả hai chân trước rồi nhắm mắt thu lực. Trụ x140, phát tại hàm. Đã có 44 khung. Còn thiếu 0 động tác. Toàn bộ có 71/81 bộ đủ, 3292 khung.
