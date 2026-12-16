@@ -2480,3 +2480,6 @@ Quái Thú Giông · ultimate · 8.7/10. Thêm 1/3 lượt, tổng 4. Ô 1 cũ t
 ## 16/12/2026 · Gói F · The Hollow
 Đã kiểm ảnh ghép ở 1600×900 và 640×360. Cận vệ 3/3 tự chấm 8,4, sân trùm cuối 2/3 tự chấm 8,6. Cần xem cành rủ dưới đảo và vệt xanh sau thanh lượt. [Gốc, prompt, bản chọn và phép đo](../../sobi-monsters/nen/bao-cao/hollow.md) tính từ thư mục ket-qua. Chưa đưa vào game hay duyệt cuối.
 Chủ dự án duyệt Đỉnh Giông Trôi và riêng phong cách Đảo Mai Rùa. Giữ Thung Lũng Không Ngủ, Chân Núi, Vịnh Đắm Tàu, Bãi Vỏ Sò cùng năm tranh đang chờ. Không mở lô map.
+
+## 16/12/2026 · Hai khóa mới mở bốn nền gói E
+Đảo Mai Rùa dùng riêng phong cách khóa 3. Đỉnh Giông Trôi dùng khóa 1. Cả bốn sân dùng một lượt mỗi ảnh, gốc 1672×941, bản chọn RGB 1600×900. Tự chấm sân thường và trùm Đảo 8,5 và 8,6, Giông 8,5 và 8,7. Kiểm lại chớp và cành ở góc trái khi ghép thanh lượt thật. Xem turtle.md và storm.md trong art_inbox/.codex/sobi-monsters/nen/bao-cao. Tổng 8/10 nền E/F qua kiểm tĩnh, 2 sân Thung Lũng chờ chủ mở khóa. Không thay đổi số lượt map.
