@@ -1768,3 +1768,21 @@ Nhện Dệt Mộng · ultimate · 8.6/10. Thêm 0/3 lượt, tổng 3. Loại c
 ## Điểm tiếp tục · 16/12/2026
 
 Hàm Tàu Đắm · ko · 8.5/10. Thêm 0/3 lượt, tổng 3. Hai tờ đầu có chân tràn ở hàng trên, riêng ô 2 lượt 2 đủ lề 29 px, chân nhọn gập và càng che chân xa. Dùng ô này thay ô 2 lượt 3 bị chân dẹt, giữ ô 1, 3, 4 lượt 3. Thân khuỵu, đầu rơi rồi cánh phủ xuống. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 72/81 bộ đủ, 3296 khung.
+
+## Mở lại · Quái Thú Giông · ultimate · 16/12/2026
+
+| Gói | Ảnh | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_tempest_corr_ultimate_o1-4.png | 8.7/10 | Bổ sung 1/3. 1254×1254. Ô 1 cũ từng bẹt mõm hoặc biến sừng thành ngà. Dùng ô riêng lượt 4 khom ngực, nâng cánh, giữ hai gốc sừng trên trán. Giữ ô 2–4 lượt 3. Trụ móng sau x360, điểm phát ở sừng gần. |
+
+## Điểm tiếp tục · 16/12/2026
+
+Quái Thú Giông · ultimate · 8.7/10. Thêm 1/3 lượt, tổng 4. Ô 1 cũ từng bẹt mõm hoặc biến sừng thành ngà. Dùng ô riêng lượt 4 khom ngực, nâng cánh, giữ hai gốc sừng trên trán. Giữ ô 2–4 lượt 3. Trụ móng sau x360, điểm phát ở sừng gần. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 73/81 bộ đủ, 3300 khung.
+
+## Điểm tiếp tục · 16/12/2026 · đóng đợt mở lại bảy động tác
+
+Đã tự chấm đạt 7/7 động tác của 6 loài, thêm 28 khung và 20 điểm phát. Tổng cộng 73/81 bộ đủ, 3.300 khung chiến đấu, 142 dáng ngoài trận và 1.144 điểm phát. Cả 8 loài còn lại đều thiếu D02–D09. Đã giữ nguyên ảnh cũ và chỉ ghép từ những ô đúng nhận diện. Chưa đưa vào game, chờ chủ dự án duyệt.
+
+Chỉ một phiên thực hiện. Đã dùng 11 lượt tạo bổ sung, không vượt 3 lượt riêng từng động tác. Trong 28 khung có 18 ô từ ba lượt cũ và 10 ô từ các lượt mới. Hai dải ultimate của Nhện Dệt Mộng và ko của Hàm Tàu Đắm ghép trọn từ nguồn cũ. Không tạo nền map trong khi chờ U8.2. Không thay nguồn D02–D09.
+
+Không tạo tiếp bảy động tác này khi chưa có yêu cầu mới. Chi tiết trong [báo cáo](../tron-bo-adventure/ket-qua/BAO-CAO.md).

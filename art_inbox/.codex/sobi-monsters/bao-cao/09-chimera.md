@@ -1,5 +1,10 @@
 # Gói 09 · Chimera
 
+## Cập nhật 16/12/2026 · Quái Thú Giông · ultimate
+
+Quái Thú Giông · ultimate · 8.7/10. Thêm 1/3 lượt, tổng 4. Ô 1 cũ từng bẹt mõm hoặc biến sừng thành ngà. Dùng ô riêng lượt 4 khom ngực, nâng cánh, giữ hai gốc sừng trên trán. Giữ ô 2–4 lượt 3. Trụ móng sau x360, điểm phát ở sừng gần. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 73/81 bộ đủ, 3300 khung. Chờ chủ dự án duyệt. [Hồ sơ](../ket-qua/09/chimera_tempest/ho-so-khung.json) · [Prompt từng lượt](../ket-qua/09/chimera_tempest/prompt-da-dung.txt) · [Dải kiểm tại máy](../ket-qua/09/chimera_tempest/kiem/chimera_tempest_day-khung-mo-lai-ultimate-245.png)
+
+
 ## Cập nhật 16/12/2026 · Hàm Tàu Đắm · ko
 
 Hàm Tàu Đắm · ko · 8.5/10. Thêm 0/3 lượt, tổng 3. Hai tờ đầu có chân tràn ở hàng trên, riêng ô 2 lượt 2 đủ lề 29 px, chân nhọn gập và càng che chân xa. Dùng ô này thay ô 2 lượt 3 bị chân dẹt, giữ ô 1, 3, 4 lượt 3. Thân khuỵu, đầu rơi rồi cánh phủ xuống. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 72/81 bộ đủ, 3296 khung. Chờ chủ dự án duyệt. [Hồ sơ](../ket-qua/09/chimera_wreckmaw/ho-so-khung.json) · [Prompt từng lượt](../ket-qua/09/chimera_wreckmaw/prompt-da-dung.txt) · [Dải kiểm tại máy](../ket-qua/09/chimera_wreckmaw/kiem/chimera_wreckmaw_day-khung-mo-lai-ko-245.png)

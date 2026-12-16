@@ -1,5 +1,29 @@
 # Báo cáo art Adventure
 
+## Cập nhật 16/12/2026 · hoàn thành 7 động tác được mở lại
+
+Đã tự chấm đạt 7/7 động tác của 6 loài, thêm 28 khung và 20 điểm phát. Tổng cộng 73/81 bộ đủ, 3.300 khung chiến đấu, 142 dáng ngoài trận và 1.144 điểm phát. Cả 8 loài còn lại đều thiếu D02–D09. Đã giữ nguyên ảnh cũ và chỉ ghép từ những ô đúng nhận diện. Chưa đưa vào game, chờ chủ dự án duyệt.
+
+Chỉ một phiên thực hiện. Đã dùng 11 lượt tạo bổ sung, không vượt 3 lượt riêng từng động tác. Trong 28 khung có 18 ô từ ba lượt cũ và 10 ô từ các lượt mới. Hai dải ultimate của Nhện Dệt Mộng và ko của Hàm Tàu Đắm ghép trọn từ nguồn cũ. Không tạo nền map trong khi chờ U8.2. Không thay nguồn D02–D09.
+
+[Ảnh kiểm 7 hàng theo thứ tự bảng tại máy](kiem/bo-sung-7-dong-tac-16-12.png) · [Tiến độ](tien-do-bo-tran.json) · [Nhật ký lỗi và cách xử lý](../TIEN-DO.md)
+
+| Loài | Động tác | Lượt thêm | Điểm /10 | Khung PNG | Dữ liệu |
+|---|---|---:|---:|---|---|
+| Sứa Trôi | cast | 3/3 | 8,5 | [1](../../sobi-monsters/ket-qua/03/drift_jelly/cat/drift_jelly_corr_cast_1.png) · [2](../../sobi-monsters/ket-qua/03/drift_jelly/cat/drift_jelly_corr_cast_2.png) · [3](../../sobi-monsters/ket-qua/03/drift_jelly/cat/drift_jelly_corr_cast_3.png) · [4](../../sobi-monsters/ket-qua/03/drift_jelly/cat/drift_jelly_corr_cast_4.png) | [Dải](../../sobi-monsters/ket-qua/03/drift_jelly/kiem/drift_jelly_day-khung-mo-lai-cast-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/03/drift_jelly/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/03/drift_jelly/prompt-da-dung.txt) |
+| Hồn Ma Thủy Triều | attack | 3/3 | 8,5 | [1](../../sobi-monsters/ket-qua/04/tide_wraith/cat/tide_wraith_corr_attack_1.png) · [2](../../sobi-monsters/ket-qua/04/tide_wraith/cat/tide_wraith_corr_attack_2.png) · [3](../../sobi-monsters/ket-qua/04/tide_wraith/cat/tide_wraith_corr_attack_3.png) · [4](../../sobi-monsters/ket-qua/04/tide_wraith/cat/tide_wraith_corr_attack_4.png) | [Dải](../../sobi-monsters/ket-qua/04/tide_wraith/kiem/tide_wraith_day-khung-mo-lai-attack-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/04/tide_wraith/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/04/tide_wraith/prompt-da-dung.txt) |
+| Hồn Đá Chồng | attack | 1/3 | 8,5 | [1](../../sobi-monsters/ket-qua/05/cairn_spirit/cat/cairn_spirit_corr_attack_1.png) · [2](../../sobi-monsters/ket-qua/05/cairn_spirit/cat/cairn_spirit_corr_attack_2.png) · [3](../../sobi-monsters/ket-qua/05/cairn_spirit/cat/cairn_spirit_corr_attack_3.png) · [4](../../sobi-monsters/ket-qua/05/cairn_spirit/cat/cairn_spirit_corr_attack_4.png) | [Dải](../../sobi-monsters/ket-qua/05/cairn_spirit/kiem/cairn_spirit_day-khung-mo-lai-attack-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/05/cairn_spirit/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/05/cairn_spirit/prompt-da-dung.txt) |
+| Nhện Dệt Mộng | guard | 3/3 | 8,3 | [1](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_guard_1.png) · [2](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_guard_2.png) · [3](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_guard_3.png) · [4](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_guard_4.png) | [Dải](../../sobi-monsters/ket-qua/07/web_weaver/kiem/web_weaver_day-khung-mo-lai-guard-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/07/web_weaver/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/07/web_weaver/prompt-da-dung.txt) |
+| Nhện Dệt Mộng | ultimate | 0/3 | 8,6 | [1](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_ultimate_1.png) · [2](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_ultimate_2.png) · [3](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_ultimate_3.png) · [4](../../sobi-monsters/ket-qua/07/web_weaver/cat/web_weaver_corr_ultimate_4.png) | [Dải](../../sobi-monsters/ket-qua/07/web_weaver/kiem/web_weaver_day-khung-mo-lai-ultimate-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/07/web_weaver/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/07/web_weaver/prompt-da-dung.txt) |
+| Hàm Tàu Đắm | ko | 0/3 | 8,5 | [1](../../sobi-monsters/ket-qua/09/chimera_wreckmaw/cat/chimera_wreckmaw_corr_ko_1.png) · [2](../../sobi-monsters/ket-qua/09/chimera_wreckmaw/cat/chimera_wreckmaw_corr_ko_2.png) · [3](../../sobi-monsters/ket-qua/09/chimera_wreckmaw/cat/chimera_wreckmaw_corr_ko_3.png) · [4](../../sobi-monsters/ket-qua/09/chimera_wreckmaw/cat/chimera_wreckmaw_corr_ko_4.png) | [Dải](../../sobi-monsters/ket-qua/09/chimera_wreckmaw/kiem/chimera_wreckmaw_day-khung-mo-lai-ko-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/09/chimera_wreckmaw/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/09/chimera_wreckmaw/prompt-da-dung.txt) |
+| Quái Thú Giông | ultimate | 1/3 | 8,7 | [1](../../sobi-monsters/ket-qua/09/chimera_tempest/cat/chimera_tempest_corr_ultimate_1.png) · [2](../../sobi-monsters/ket-qua/09/chimera_tempest/cat/chimera_tempest_corr_ultimate_2.png) · [3](../../sobi-monsters/ket-qua/09/chimera_tempest/cat/chimera_tempest_corr_ultimate_3.png) · [4](../../sobi-monsters/ket-qua/09/chimera_tempest/cat/chimera_tempest_corr_ultimate_4.png) | [Dải](../../sobi-monsters/ket-qua/09/chimera_tempest/kiem/chimera_tempest_day-khung-mo-lai-ultimate-245.png) · [Hồ sơ](../../sobi-monsters/ket-qua/09/chimera_tempest/ho-so-khung.json) · [Prompt](../../sobi-monsters/ket-qua/09/chimera_tempest/prompt-da-dung.txt) |
+
+- Hồ sơ ghi tệp nguồn và cặp số lượt, ô trong ảnh gốc. Ảnh lẻ dùng số ô nguồn 1, tên tệp ghi tư thế đích. Prompt lưu nguyên văn ở các lượt bổ sung. Ảnh gốc và dải kiểm chỉ lưu tại máy theo quy trình. Các dải kiểm mới có hậu tố mo-lai để giữ nguyên bản trước.
+- Sứa giữ bảy đầu dải và hai nút. Hồn Ma giữ bốn ngón từng tay, cắt theo khe xám ở lượt 1 và 5 để tránh cắt cụt. Hồn Đá giữ ba móng bên trái và bốn bên phải. Nhện ép sát đất, chỉ lộ hai nanh trắng khi thu hàm ở guard ô 2. Hàm Tàu Đắm gập chân nhọn, khuất chân xa sau càng ở ko ô 2. Quái Thú Giông khom ngực và nâng cánh ở ô 1 để giữ sừng trên trán.
+- Đã kiểm tệp RGBA, biên, thứ tự, điểm phát, tư thế trụ và so dải nền tối, hồng. Đối chiếu mốc e8048f1e, các dòng hồ sơ trước đợt này vẫn nguyên. Các số liệu và trạng thái chặn dưới đây ghi theo thời điểm cũ.
+
+## Lịch sử trước khi mở lại bảy động tác
+
 ## Điểm tiếp tục · 16/12/2026 · đã kiểm hết phần có thể làm
 
 Đã kiểm 73 hồ sơ trong 81 loài. Có 67 bộ đủ, 6 bộ thiếu 7 động tác đã hết ba lượt và 8 loài chờ D02–D09. Kiểm đủ 3.272 khung, 142 dáng ngoài trận và 1.124 điểm phát. Đợt từ Cua Rạn đến Hộ Pháp Cổ Đại tăng 700 khung so với mốc 2.572 và hoàn tất thêm 13 bộ. Tất cả kết quả mới là tự chấm, chờ chủ dự án duyệt. Chưa đưa ảnh vào game.
@@ -2420,3 +2444,13 @@ Nhện Dệt Mộng · ultimate · 8.6/10. Thêm 0/3 lượt, tổng 3. Loại c
 ## Điểm tiếp tục · 16/12/2026
 
 Hàm Tàu Đắm · ko · 8.5/10. Thêm 0/3 lượt, tổng 3. Hai tờ đầu có chân tràn ở hàng trên, riêng ô 2 lượt 2 đủ lề 29 px, chân nhọn gập và càng che chân xa. Dùng ô này thay ô 2 lượt 3 bị chân dẹt, giữ ô 1, 3, 4 lượt 3. Thân khuỵu, đầu rơi rồi cánh phủ xuống. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 72/81 bộ đủ, 3296 khung.
+
+## Mở lại · Quái Thú Giông · ultimate · 16/12/2026
+
+| Gói | Ảnh | Tự chấm | Kiểm khung |
+|---|---|---|---|
+| 09 | chimera_tempest_corr_ultimate_o1-4.png | 8.7/10 | Bổ sung 1/3. 1254×1254. Ô 1 cũ từng bẹt mõm hoặc biến sừng thành ngà. Dùng ô riêng lượt 4 khom ngực, nâng cánh, giữ hai gốc sừng trên trán. Giữ ô 2–4 lượt 3. Trụ móng sau x360, điểm phát ở sừng gần. |
+
+## Điểm tiếp tục · 16/12/2026
+
+Quái Thú Giông · ultimate · 8.7/10. Thêm 1/3 lượt, tổng 4. Ô 1 cũ từng bẹt mõm hoặc biến sừng thành ngà. Dùng ô riêng lượt 4 khom ngực, nâng cánh, giữ hai gốc sừng trên trán. Giữ ô 2–4 lượt 3. Trụ móng sau x360, điểm phát ở sừng gần. Đã có 40 khung. Còn thiếu 0 động tác. Toàn bộ có 73/81 bộ đủ, 3300 khung.

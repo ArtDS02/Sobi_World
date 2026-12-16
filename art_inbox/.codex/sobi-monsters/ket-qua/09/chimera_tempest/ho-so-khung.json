@@ -284,6 +284,78 @@
     ]
   },
   {
+    "file": "chimera_tempest_corr_ultimate_1.png",
+    "hanh_dong": "ultimate",
+    "o": 1,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      4,
+      1
+    ],
+    "sheet_nguon": "chimera_tempest_corr_ultimate_o1-4.png",
+    "diem_phat": [
+      605,
+      792
+    ]
+  },
+  {
+    "file": "chimera_tempest_corr_ultimate_2.png",
+    "hanh_dong": "ultimate",
+    "o": 2,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      3,
+      2
+    ],
+    "sheet_nguon": "chimera_tempest_corr_ultimate_sheet-3.png",
+    "diem_phat": [
+      565,
+      611
+    ]
+  },
+  {
+    "file": "chimera_tempest_corr_ultimate_3.png",
+    "hanh_dong": "ultimate",
+    "o": 3,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      3,
+      3
+    ],
+    "sheet_nguon": "chimera_tempest_corr_ultimate_sheet-3.png",
+    "diem_phat": [
+      662,
+      810
+    ]
+  },
+  {
+    "file": "chimera_tempest_corr_ultimate_4.png",
+    "hanh_dong": "ultimate",
+    "o": 4,
+    "chan": [
+      512,
+      960
+    ],
+    "nguon_luot_o": [
+      3,
+      4
+    ],
+    "sheet_nguon": "chimera_tempest_corr_ultimate_sheet-3.png",
+    "diem_phat": [
+      588,
+      762
+    ]
+  },
+  {
     "file": "chimera_tempest_corr_ko_1.png",
     "hanh_dong": "ko",
     "o": 1,
