@@ -158,5 +158,75 @@
       550
     ],
     "be_ngang_chan": 548
+  },
+  {
+    "id": "cairn_spirit",
+    "file": "quai/cairn_spirit_map.png",
+    "huong": "phai",
+    "chan": [
+      321,
+      592
+    ],
+    "be_ngang_chan": 323
+  },
+  {
+    "id": "chimera_quakeback",
+    "file": "quai/chimera_quakeback_map.png",
+    "huong": "phai",
+    "chan": [
+      474,
+      650
+    ],
+    "be_ngang_chan": 915
+  },
+  {
+    "id": "cliff_rhino",
+    "file": "quai/cliff_rhino_map.png",
+    "huong": "phai",
+    "chan": [
+      275,
+      370
+    ],
+    "be_ngang_chan": 493
+  },
+  {
+    "id": "fossil_snail",
+    "file": "quai/fossil_snail_map.png",
+    "huong": "phai",
+    "chan": [
+      273,
+      405
+    ],
+    "be_ngang_chan": 448
+  },
+  {
+    "id": "pebble_mole",
+    "file": "quai/pebble_mole_map.png",
+    "huong": "phai",
+    "chan": [
+      324,
+      423
+    ],
+    "be_ngang_chan": 573
+  },
+  {
+    "id": "root_crawler",
+    "file": "quai/root_crawler_map.png",
+    "huong": "phai",
+    "chan": [
+      322,
+      364
+    ],
+    "be_ngang_chan": 610
+  },
+  {
+    "id": "shale_lizard",
+    "file": "quai/shale_lizard_map.png",
+    "huong": "phai",
+    "chan": [
+      335,
+      383
+    ],
+    "be_ngang_chan": 552
   }
 ]

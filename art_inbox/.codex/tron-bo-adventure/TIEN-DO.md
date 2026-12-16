@@ -2609,3 +2609,6 @@ Chủ dự án duyệt Đỉnh Giông Trôi và riêng phong cách Đảo Mai R�
 
 ## 16/12/2026 · Hai khóa mới mở bốn nền gói E
 Đảo Mai Rùa dùng riêng phong cách khóa 3. Đỉnh Giông Trôi dùng khóa 1. Cả bốn sân dùng một lượt mỗi ảnh, gốc 1672×941, bản chọn RGB 1600×900. Tự chấm sân thường và trùm Đảo 8,5 và 8,6, Giông 8,5 và 8,7. Kiểm lại chớp và cành ở góc trái khi ghép thanh lượt thật. Xem turtle.md và storm.md trong art_inbox/.codex/sobi-monsters/nen/bao-cao. Tổng 8/10 nền E/F qua kiểm tĩnh, 2 sân Thung Lũng chờ chủ mở khóa. Không thay đổi số lượt map.
+
+## 16/12/2026 · Đảo Mai Rùa · 7 dáng map
+Cả 7 chọn lượt 1/3. Tự chấm root_crawler 8,8 và sáu dáng còn lại 9. Sáu dáng cạnh dài 640 px, chimera_quakeback 1024 px. Đã đo 8 px trong suốt mỗi cạnh và kiểm tông trên khóa U82-3. Hồ sơ và điểm từng ID ở ket-qua/doi-chieu-1612/A2-rua-quai/tong-hop.md. Tổng 32/81 dáng có mẫu hoặc bản chọn tính đến mốc này. Thiếu D03 cho rooted_colossus. Chờ chủ dự án duyệt.
