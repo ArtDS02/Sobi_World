@@ -2489,3 +2489,6 @@ Cả 7 chọn lượt 1/3. Tự chấm root_crawler 8,8 và sáu dáng còn lạ
 
 ## 16/12/2026 · Năm vật mốc Đảo Mai Rùa
 Sáu tệp, chín lượt sinh. Mảng mai nứt 1/3 đạt 8,5. Đầu rùa ngủ 1/3 đạt 8,6. Thân cây 3/3 đạt 8,4, tán 1/3 đạt 8,5, neo tán cao hơn chân thân 177 px. Hóa thạch lượt 2/3 đạt 8,0, vòm còn khá đều. Cột nghiêng 1/3 đạt 8,2, trung vị 100 cao hơn trần 98,7 trong dung sai. Dùng riêng phong cách khóa U82-3, giữ mọi nền map. Kiểm trực tiếp trên nền từng map sau khi mở lô. Xem ket-qua/doi-chieu-1612/M0-rua-moc/tong-hop.md.
+
+## 16/12/2026 · 12 vật rời Đảo Mai Rùa
+Sáu cặp dùng 14 lượt, hai dáng mỗi loại. Đá vảy mai B 9 điểm, 11 vật còn lại 8 điểm. Đá vảy mai A cao hơn trần 4,36%, cột phiến B thấp hơn sàn 4,96%. Bách lùn A và B tính theo toàn cây, khi xét riêng gỗ lần lượt 114/159/75 và 98/154/69, cần xem chỗ thân sáng. Không chỉnh tông bản xuất. Xem ket-qua/doi-chieu-1612/A1-rua-vat/tong-hop.md. Chưa duyệt cuối.

@@ -1,0 +1,12 @@
+{
+  "prompt": "Image 1 is island terrain palette context only. Other images show the angle, shading and soft brushwork ONLY. Paint an original different silhouette. ONE natural rock outcrop of three overlapping narrow upright fins flaring out in an uneven fan, like slightly curved overlapping turtle scutes of slate rock. Tallest fin on the right, lowest shard forward left, short middle fin tilted left. Connected at their base. Each irregular plate has one shallow raised curved rib. Sculptural muted umber ironstone, lilac slate shadows, fine ochre flaking edges. Slightly taller than wide. No carvings, no manufactured or monumental forms, no central split. Median brightness about 82/255.\nHand-painted 2D fantasy world map prop. Three-quarter overhead view, front facing toward the viewer and broad upper surfaces visible. A few broad softly brushed groups of shapes, thin local dark edges. Restrained warm light from UPPER LEFT, cool violet shadows to lower right, darkest at the foot. Keep the underside dark. Highly readable at small game scale. One complete isolated subject centered in the frame on real transparent alpha, padding on ALL sides. All enclosed gaps must be transparent. No shadow cast on the ground. NO soil, platform, base, debris, cast shadow, halo, fog, glow, thick outlines, text, logo, icon frame or watermark. No glossy 3D, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "stone__da_vay_mai_b",
+  "attempt": 1
+}

@@ -1,0 +1,12 @@
+{
+  "prompt": "Image 1 is island terrain palette context only. Other images show the angle, shading and soft brushwork ONLY. Paint an original different silhouette. ONE very low flat irregular five-sided fossilized stone scute lying almost flush on the ground. Eroded terracotta, slate and umber sediment, a single broad naturally concentric curved growth ridge following its rounded rim across one side, broken off irregularly at the opposite side. The long axis points left-to-right, width twice projected height. Broad warm top and thin dark plum front edge. No engraving, ornamental pattern, skeleton or animal. Median brightness 84/255. Keep large planes dark smoky slate gray #58484c, considerably darker than the lighting example rocks.\nHand-painted 2D fantasy world map prop. Three-quarter overhead view, front facing toward the viewer and broad upper surfaces visible. A few broad softly brushed groups of shapes, thin local dark edges. Restrained warm light from UPPER LEFT, cool violet shadows to lower right, darkest at the foot. Keep the underside dark. Highly readable at small game scale. One complete isolated subject centered in the frame on real transparent alpha, padding on ALL sides. All enclosed gaps must be transparent. No shadow cast on the ground. NO soil, platform, base, debris, cast shadow, halo, fog, glow, thick outlines, text, logo, icon frame or watermark. No glossy 3D, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "stone__vay_hoa_thach_a",
+  "attempt": 1
+}

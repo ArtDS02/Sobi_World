@@ -1,0 +1,12 @@
+{
+  "prompt": "Image 1 is island terrain palette context only. Other images show the angle, shading and soft brushwork ONLY. Paint an original different silhouette. ONE exposed living, gnarled, low root of an island cypress, arching over bare air with one thick bend in the shape of an elbow then tapering and diving down at both ends. A small second offshoot anchored to the right, weathered edges and deep longitudinal bark grooves, thin native rusty layers on ridges. Width about 2.6 times height. Dark rock-hard bark in cool umber with purple shadows, restrained warm upper-left gleam. No trunk, no leaves or rock. Entirely ordinary natural root, no magic or growths. Median brightness near 65/255. Darker muted bark than the trunk example, most surfaces in rich smoke-brown #453738, with only the edges in dusty brown light. No magenta. No vegetation attached.\nHand-painted 2D fantasy world map prop. Three-quarter overhead view, front facing toward the viewer and broad upper surfaces visible. A few broad softly brushed groups of shapes, thin local dark edges. Restrained warm light from UPPER LEFT, cool violet shadows to lower right, darkest at the foot. Keep the underside dark. Highly readable at small game scale. One complete isolated subject centered in the frame on real transparent alpha, padding on ALL sides. All enclosed gaps must be transparent. No shadow cast on the ground. NO soil, platform, base, debris, cast shadow, halo, fog, glow, thick outlines, text, logo, icon frame or watermark. No glossy 3D, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cay_lon_a_than.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "bark__re_da_troi_a",
+  "attempt": 1
+}
