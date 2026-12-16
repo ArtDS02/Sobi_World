@@ -2476,3 +2476,7 @@ Quái Thú Giông · ultimate · 8.7/10. Thêm 1/3 lượt, tổng 4. Ô 1 cũ t
 ## 16/12/2026 · Gói E · Thành Đèn Tắt
 - Chủ dự án đã cho dùng sobi-monsters/nen/bao-cao/trong-game/tran-trum.png làm mẫu vị trí heo, trùm và giao diện cho E/F. Tranh thường 1/3 chọn 1, 8,5 điểm. Tranh trùm 2/3 chọn 2, 8,6 điểm. Nền tại mặt nạ heo ở bản trùm lượt đầu có S trung bình 98,2, lượt sau 31,71, so với heo 80,17. Ba ảnh gốc 1672×941. Hai bản chọn 1600×900 đạt kiểm tĩnh 6/6, chờ duyệt. Xem sobi-monsters/nen/bao-cao/darklamp.md và nen/chon/nen_darklamp_{thuong,trum}.png.
 - Giữ cả năm tranh U8.2, khóa Bìa Rừng, Đầm Sương, Cổng Tàn Tích và địa hình nháp theo quyết định của chủ dự án. Bãi Vỏ Sò 2/3 dùng sơ đồ phụ đã qua C20–24, 104/104 lát ao và 24/24 hàng cửa nam đủ rộng nhưng nước mép đông hàng 12 sai, cát lặp và dốc cam. Giữ lượt cuối chờ xem. Lô thử vẫn 0/3. Mọi phương án nằm riêng ở dieu-phoi-adventure/dot-20261216-01, không thay nguồn. Không sửa hay tích hợp game.
+
+## 16/12/2026 · Gói F · The Hollow
+Đã kiểm ảnh ghép ở 1600×900 và 640×360. Cận vệ 3/3 tự chấm 8,4, sân trùm cuối 2/3 tự chấm 8,6. Cần xem cành rủ dưới đảo và vệt xanh sau thanh lượt. [Gốc, prompt, bản chọn và phép đo](../../sobi-monsters/nen/bao-cao/hollow.md) tính từ thư mục ket-qua. Chưa đưa vào game hay duyệt cuối.
+Chủ dự án duyệt Đỉnh Giông Trôi và riêng phong cách Đảo Mai Rùa. Giữ Thung Lũng Không Ngủ, Chân Núi, Vịnh Đắm Tàu, Bãi Vỏ Sò cùng năm tranh đang chờ. Không mở lô map.
