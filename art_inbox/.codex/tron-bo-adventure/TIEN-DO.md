@@ -2580,3 +2580,11 @@ Quái Thú Giông · ultimate · 8.7/10. Thêm 1/3 lượt, tổng 4. Ô 1 cũ t
 Chỉ một phiên thực hiện. Đã dùng 11 lượt tạo bổ sung, không vượt 3 lượt riêng từng động tác. Trong 28 khung có 18 ô từ ba lượt cũ và 10 ô từ các lượt mới. Hai dải ultimate của Nhện Dệt Mộng và ko của Hàm Tàu Đắm ghép trọn từ nguồn cũ. Không tạo nền map trong khi chờ U8.2. Không thay nguồn D02–D09.
 
 Không tạo tiếp bảy động tác này khi chưa có yêu cầu mới. Chi tiết trong [báo cáo](ket-qua/BAO-CAO.md).
+
+## Điều phối 16/12/2026 · Rạn San Hô và đối chứng ba nền
+
+- Cả G và ZIP U8.2 khớp 367 ảnh. Giữ 5 địa hình khóa, Đỉnh Dung Nham chờ C23. Đối chứng cố định 0/3 đạt, không mở lô. Vịnh Đắm Tàu lượt 2/3 khu ẩn đã thông nhưng hõm lệch hơn 4 ô. Chân Núi 1/3 cận dưới cửa nam 4,478 ô, chờ xem. Bãi Vỏ Sò 1/3 có 11/104 lát quanh ao dưới 4,5 ô. Giữ lượt. Bằng chứng trong art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1 theo ID. Không chép dữ liệu U8.2 sang Git chính.
+- Đối chiếu 73 hồ sơ, 3.300 khung đủ lề, cỡ, RGBA, 1.144 điểm phát, 142 dáng ngoài trận. Hai cặp giống nhau là cuối biến hình và đầu idle pha 2 dùng lại MASTER. Thiếu D02–D09 và ảnh bố cục E/F.
+- Dáng map 25/81 gồm 9 mẫu. Rương Giả Biển 3/3, chọn 3, 640×608, điểm tự chấm 9/10. Lượt 1 sáng và chỉ thấy 3 chân. Lượt 2 đã hạ tông, lượt 3 tách 4 chân, tông 59/99/68 trên nền 81/148/106.
+- Trai đá đóng và mở 2/3 mỗi ảnh, 8/10 mỗi ảnh, tông 61/82/43 và 66/97/42. Lần đầu vỏ sáng, bản mở viên ngọc nhỏ. Chọn lần 2, 144×112, chân (72,104), sai khác viền đáy trung bình 0,73 px, tối đa 3 px. Thử trên nền phẳng cỡ chơi boxDiff 24 px đạt 0,068164, chưa thử runtime. Đã có 78 PNG chung, gồm lớp tách.
+- Nguồn và thay đổi prompt trong ket-qua/doi-chieu-1612/*.json, ảnh gốc và ảnh kiểm trong thư mục đợt A2. Tất cả chờ chủ dự án duyệt. Không nhập game.

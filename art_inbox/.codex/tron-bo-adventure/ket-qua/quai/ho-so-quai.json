@@ -148,5 +148,15 @@
       1002
     ],
     "be_ngang_chan": 482
+  },
+  {
+    "id": "mimic_coast",
+    "file": "quai/mimic_coast_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      550
+    ],
+    "be_ngang_chan": 548
   }
 ]

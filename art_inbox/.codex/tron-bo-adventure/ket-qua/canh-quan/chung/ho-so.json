@@ -1900,5 +1900,55 @@
       -185
     ],
     "trang_thai": "mo"
+  },
+  {
+    "file": "stone__trai_dong.png",
+    "lop": 2,
+    "co_o": [
+      1.6,
+      1.2
+    ],
+    "chan": [
+      72,
+      104
+    ],
+    "o_chiem": [
+      1,
+      1
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "dong"
+  },
+  {
+    "file": "magic__trai_mo.png",
+    "lop": 2,
+    "co_o": [
+      1.6,
+      1.2
+    ],
+    "chan": [
+      72,
+      104
+    ],
+    "o_chiem": [
+      1,
+      1
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo"
   }
 ]
