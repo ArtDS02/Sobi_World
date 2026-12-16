@@ -1,0 +1,10 @@
+{
+  "prompt": "Create one original game map landmark as a true transparent PNG. Reference 1 sets the local hues and light only; use the brushwork, soft believable volume and overhead angle of the small rock assets in the other references, not their specific shapes. No scene. \nA single precariously leaning eroded stone waymarker about to topple to the viewer's right, battered and nearly broken through at the narrow foot. A tall rectangular ancient sandstone monolith made of three megalithic layered blocks stacked with a single much wider capstone that has a tortoise-shell pattern sculpted into its top. Strong lean, about 22 degrees. Overall height 1.7 times total width including lean. Slightly irregular bevels, a few chipped corners. Silent unadorned surfaces without any writing. No pedestal. Entire silhouette clearly inside frame. Portrait orientation.\nSobi World cozy adventure, hand-painted digital illustration. Three-quarter top-down with front visible, an orthographic view from 45 degrees above. Compact, grounded, richly modeled shapes, very fine dark local contours, readable at 130 pixels. Medium dark dusty brown-violet shadow planes (#493940), muted earthy clay shingles (#684539), thin warm touches on upper left edges (#a67953), light from top left. Sparse olive sea grass growing inside stone crevices, never below the rock. Cool dark right side and underside. Quiet muted values, mostly dark, no white flecks. No base, no shadow cast onto the ground, no reflection, no ground at all. Fully isolated and centered with even empty alpha margins all around. No scenery, glyphs, writing, marks, logos or frame. Avoid 3D, vector art, thick outlines, pixel art or photographic detail.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "transparent_background": true,
+  "change": "không"
+}

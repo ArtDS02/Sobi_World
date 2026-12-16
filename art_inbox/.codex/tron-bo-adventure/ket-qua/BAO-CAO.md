@@ -2486,3 +2486,6 @@ Chủ dự án duyệt Đỉnh Giông Trôi và riêng phong cách Đảo Mai R�
 
 ## 16/12/2026 · Đảo Mai Rùa · 7 dáng map
 Cả 7 chọn lượt 1/3. Tự chấm root_crawler 8,8 và sáu dáng còn lại 9. Sáu dáng cạnh dài 640 px, chimera_quakeback 1024 px. Đã đo 8 px trong suốt mỗi cạnh và kiểm tông trên khóa U82-3. Hồ sơ và điểm từng ID ở ket-qua/doi-chieu-1612/A2-rua-quai/tong-hop.md. Tổng 32/81 dáng có mẫu hoặc bản chọn tính đến mốc này. Thiếu D03 cho rooted_colossus. Chờ chủ dự án duyệt.
+
+## 16/12/2026 · Năm vật mốc Đảo Mai Rùa
+Sáu tệp, chín lượt sinh. Mảng mai nứt 1/3 đạt 8,5. Đầu rùa ngủ 1/3 đạt 8,6. Thân cây 3/3 đạt 8,4, tán 1/3 đạt 8,5, neo tán cao hơn chân thân 177 px. Hóa thạch lượt 2/3 đạt 8,0, vòm còn khá đều. Cột nghiêng 1/3 đạt 8,2, trung vị 100 cao hơn trần 98,7 trong dung sai. Dùng riêng phong cách khóa U82-3, giữ mọi nền map. Kiểm trực tiếp trên nền từng map sau khi mở lô. Xem ket-qua/doi-chieu-1612/M0-rua-moc/tong-hop.md.

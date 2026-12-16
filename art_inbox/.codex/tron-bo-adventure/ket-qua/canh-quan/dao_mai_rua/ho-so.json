@@ -1,0 +1,146 @@
+[
+  {
+    "file": "bark__vat_moc_cay_co_mai_than.png",
+    "lop": 2,
+    "co_o": [
+      2.9375,
+      3.25
+    ],
+    "chan": [
+      125,
+      268
+    ],
+    "o_chiem": [
+      2.94,
+      1.62
+    ],
+    "nhom_cao": "cay_lon",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": "foliage__vat_moc_cay_co_mai_tan.png",
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "foliage__vat_moc_cay_co_mai_tan.png",
+    "lop": 3,
+    "co_o": [
+      6.0,
+      2.425
+    ],
+    "chan": [
+      248,
+      202
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cay_lon",
+    "bong": "dai",
+    "lay": true,
+    "ghep_voi": "bark__vat_moc_cay_co_mai_than.png",
+    "lech_ghep": [
+      0,
+      -177
+    ]
+  },
+  {
+    "file": "stone__vat_moc_cot_nghieng.png",
+    "lop": 2,
+    "co_o": [
+      3.0,
+      4.35
+    ],
+    "chan": [
+      59,
+      356
+    ],
+    "o_chiem": [
+      3.0,
+      2.17
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_dau_rua.png",
+    "lop": 2,
+    "co_o": [
+      7.0,
+      3.675
+    ],
+    "chan": [
+      288,
+      302
+    ],
+    "o_chiem": [
+      7.0,
+      1.84
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_hoa_thach.png",
+    "lop": 2,
+    "co_o": [
+      9.525,
+      4.0
+    ],
+    "chan": [
+      389,
+      328
+    ],
+    "o_chiem": [
+      9.53,
+      2.0
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_mai_nut.png",
+    "lop": 2,
+    "co_o": [
+      4.0,
+      3.6
+    ],
+    "chan": [
+      168,
+      296
+    ],
+    "o_chiem": [
+      4.0,
+      1.8
+    ],
+    "nhom_cao": "vat_moc",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  }
+]

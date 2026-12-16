@@ -1,0 +1,10 @@
+{
+  "prompt": "One isolated transparent PNG of ONLY THE LEAF CROWN of an ancient tree shaped by the sea wind off the turtle-shell islands. It is a separate upper game layer, robustly filled in its middle to hide all the branch stubs of reference 3, which is provided for lighting only. Exclude the entire trunk, shell, roots, branches and all ground. Use reference 1 for local hues; follow the soft hand-painted foliage treatment of reference 2. Broad slightly windswept low evergreen, two large overlapping broad leaf banks sweeping to the right and a smaller one at left, uneven outline, almost twice as wide as tall. A soft unbroken low edge in the middle, NO gap or arch, distinctly domed on top. Muted dark olive leaves, mossy sage middle tones, shaded petrol green underside with hints of cool plum, sparing honey tipped leaves on warm upper left edges. Median value 75/255, no white. Cozy three-quarter view seen from above, original Sobi World map object. Distinct grouped leaf dabs that read clearly at 180px, soft volume, fine local darker edges. No heavy lines, no glow, no drop shadow, no separate falling leaves, no icon, text, symbols, borders, pedestal or background. Generous transparent clearance all around.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cay_lon_a_tan.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/rua-moc/bark__vat_moc_cay_co_mai_than/goc/bark__vat_moc_cay_co_mai_than-3.png"
+  ],
+  "transparent_background": true,
+  "change": "không"
+}

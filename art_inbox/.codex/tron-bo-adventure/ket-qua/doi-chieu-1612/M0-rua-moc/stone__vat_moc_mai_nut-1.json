@@ -1,0 +1,10 @@
+{
+  "prompt": "Create one original game map landmark as a true transparent PNG. Reference 1 sets the local hues and light only; use the brushwork, soft believable volume and overhead angle of the small rock assets in the other references, not their specific shapes. No scene. \nOne massive weathered fragment of a gigantic fossil turtle shell standing upright like a curved megalith, half buried, broader at bottom. A distinctive deep zigzag fracture cuts from the top rim to the middle between giant raised irregular scutes. One side is missing, revealing an eroded layered cross section. A single asymmetrical silhouette as tall as it is wide, tilted back. Entirely petrified. No head or limbs, no animal.\nSobi World cozy adventure, hand-painted digital illustration. Three-quarter top-down with front visible, an orthographic view from 45 degrees above. Compact, grounded, richly modeled shapes, very fine dark local contours, readable at 130 pixels. Medium dark dusty brown-violet shadow planes (#493940), muted earthy clay shingles (#684539), thin warm touches on upper left edges (#a67953), light from top left. Sparse olive sea grass growing inside stone crevices, never below the rock. Cool dark right side and underside. Quiet muted values, mostly dark, no white flecks. No base, no shadow cast onto the ground, no reflection, no ground at all. Fully isolated and centered with even empty alpha margins all around. No scenery, glyphs, writing, marks, logos or frame. Avoid 3D, vector art, thick outlines, pixel art or photographic detail.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "transparent_background": true,
+  "change": "không"
+}
