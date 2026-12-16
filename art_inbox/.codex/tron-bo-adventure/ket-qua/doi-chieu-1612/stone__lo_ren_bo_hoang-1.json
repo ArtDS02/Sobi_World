@@ -1,0 +1,10 @@
+{
+  "id": "stone__lo_ren_bo_hoang-1",
+  "refs": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_tunnels/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_vom.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_a.png"
+  ],
+  "prompt": "Create one original transparent RGBA game sprite, a separate prop for a hand-painted top-down exploration map. Image 1 is ONLY the color and camera reference: use the dim cool charcoal-plum stone of its cave walls, never the brighter walkway or red pools. Image 2 and 3 are ONLY references for the softly brushed rendering and fine natural broken edge. Do not copy their colors, structures or vegetation. Subject: a compact abandoned cold stone forge in a disused underground workshop, one chunky built object. Overall silhouette width to height 6:5. An empty, nearly black arched firebox, soot-darkened stone rim, squat chipped flue in back, and a broad worn integral stone work ledge across the front. No flames, embers, smoke, tools or loose pieces. Readable at 120 by 100 pixels. Shallow overhead three-quarter view with visible upper planes and front, facing the bottom of the canvas, no perspective convergence. Soft broad brushwork with restrained tiny chipped details, large grouped shapes, thin local-color edges. Keep most stone dark and muted (#453d4c), lower edges shaded cool deep aubergine, subtle glancing warm light from top left along a few worn edges, no bright white. No heavy outlines, no gloss, no photorealism, no hard vector look, no text, logo or symbols. Absolutely no scenery, floor patch, backing, plinth, shadow below the object, aura or surrounding debris. Preserve full silhouette with small transparent padding on every side.",
+  "mod": ""
+}

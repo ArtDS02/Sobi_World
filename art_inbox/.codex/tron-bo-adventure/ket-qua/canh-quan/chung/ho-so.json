@@ -1950,5 +1950,55 @@
       0
     ],
     "trang_thai": "mo"
+  },
+  {
+    "file": "stone__banh_rang_dung.png",
+    "lop": 2,
+    "co_o": [
+      2,
+      2
+    ],
+    "chan": [
+      88,
+      168
+    ],
+    "o_chiem": [
+      1.5,
+      0.8
+    ],
+    "nhom_cao": "vat_do",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "dung"
+  },
+  {
+    "file": "magic__banh_rang_chay.png",
+    "lop": 2,
+    "co_o": [
+      2,
+      2
+    ],
+    "chan": [
+      88,
+      168
+    ],
+    "o_chiem": [
+      1.5,
+      0.8
+    ],
+    "nhom_cao": "vat_do",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "chay"
   }
 ]

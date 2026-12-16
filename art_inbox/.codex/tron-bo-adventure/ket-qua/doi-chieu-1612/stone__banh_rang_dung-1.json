@@ -1,0 +1,11 @@
+{
+  "prompt": "Original single game prop isolated on a true transparent square PNG, no ground or cast shadow. Reference 1 shows the camera angle and level of detail of the setting. Images 2 and 3 show the soft hand-painted stone brushwork and thin local edges. Use image 4 ONLY for the muted dark value and palette of the tunnel stone. Do not draw any scene or reference objects. Paint one stationary ancient upright gear on a short axle in a squat solid stone mounting block with a flat bottom, seen in three-quarter view from slightly above so we see the upper surfaces, nearly frontal with a little thickness showing on the right. Compact square silhouette. A solid weathered charcoal-plum stone cog with eight broad squared teeth, a muted dark bronze center hub with a protruding cap, supported by two low blocky stone feet joined across the bottom. Four short angular engraved channels cut in the face at quarter turns, dark and unlit. No glyphs or letters. Clearly a working mechanism at rest. A few chips, broad gentle painterly planes. Warm light from upper left, cool violet shadows below right. Dark matte, low saturation, overall midtone approximately #49404A, sparse dim lavender highlights around #867578, no white. Full silhouette centered, margin on every side. Crisp antialiased edge. No glow, dirt pile, moss, dust, smoke, motion lines, UI, logos, writing, border, glossy 3D or thick outline.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_cot_phai.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_tunnels/chon/nen-goc.png"
+  ],
+  "transparent_background": true,
+  "change": "không"
+}

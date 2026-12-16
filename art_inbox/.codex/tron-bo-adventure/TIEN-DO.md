@@ -2588,3 +2588,8 @@ Không tạo tiếp bảy động tác này khi chưa có yêu cầu mới. Chi 
 - Dáng map 25/81 gồm 9 mẫu. Rương Giả Biển 3/3, chọn 3, 640×608, điểm tự chấm 9/10. Lượt 1 sáng và chỉ thấy 3 chân. Lượt 2 đã hạ tông, lượt 3 tách 4 chân, tông 59/99/68 trên nền 81/148/106.
 - Trai đá đóng và mở 2/3 mỗi ảnh, 8/10 mỗi ảnh, tông 61/82/43 và 66/97/42. Lần đầu vỏ sáng, bản mở viên ngọc nhỏ. Chọn lần 2, 144×112, chân (72,104), sai khác viền đáy trung bình 0,73 px, tối đa 3 px. Thử trên nền phẳng cỡ chơi boxDiff 24 px đạt 0,068164, chưa thử runtime. Đã có 78 PNG chung, gồm lớp tách.
 - Nguồn và thay đổi prompt trong ket-qua/doi-chieu-1612/*.json, ảnh gốc và ảnh kiểm trong thư mục đợt A2. Tất cả chờ chủ dự án duyệt. Không nhập game.
+
+## 16/12/2026 · Đường Hầm Cổ · 6 ứng viên mới
+- Nền 67/119/69. Lò rèn 1/3 đạt 61/96/58, 8,3 điểm. Cửa đá N5 1/3 đạt 61/84/55, 8,4. Mái N5 chọn 3/3 đạt 67/82/54, 8,0. Lượt 1 hở bảy tâm, 2 vuông, 3 che 44/44 tâm nhưng cạnh trên khá ngang. Khung chống hầm 1/3 đạt 76/100/61, 8,1. Sáng hơn trần 3,12% trong dung sai. Đo lại khi có Mỏ đạt, kiểm va chạm và che đội sau tích hợp.
+- Bánh răng dừng chọn 2/3 sau khi hạ sáng, 68/91/57, 8,3. Bánh răng chạy chọn 3/3, 70/108/55, 8,4. Khe hẹp ở lượt 1, mở rộng ở lượt 2 vẫn chỉ 0,04315 trên cửa sổ 48 px. Lượt 3 làm rõ mạch sáng quanh trục. Cùng cỡ 176×176 chân (88,168), IoU tại alpha ≥128 là 0,99355. Chênh lệch màu tối đa trên nền thử tại 24 px là 0,06748366 và 48 px là 0,05122322. Cần đo lại N4 tại ô tương tác thật.
+- Kiểm tĩnh trong dieu-phoi-adventure/dot-20261216-01/A3/nui và M0/banh-rang. JSON gốc trong ket-qua/doi-chieu-1612. Bộ chung hiện có 80 PNG xuất kể cả lớp tách. A3 đã soi 164 khung nghi vấn, giữ bộ cũ. Cần xem nhịp Cá Chuông Chìm khi thắng và Mèo Muội khi nghỉ. Không cập nhật game hay W.

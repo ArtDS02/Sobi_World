@@ -1,0 +1,12 @@
+{
+  "prompt": "Edit image 1 in place, a precise state change for the same 2D game object. Illuminate ONLY the same four grooves as wide luminous amber inlays filling their full recessed width, each brilliant warm yellow stripe approximately 28 pixels wide at the source resolution, from the hub to the outer end of each groove. A clear change of state at 80 px. Keep the light strictly confined to the inlays; retain the dark original midtones elsewhere. The mechanism is now powered. No other change whatsoever. Lock the 1254 x 1254 square transparent canvas and all opaque pixel positions of image 1, especially the exact silhouette and the two feet, edges, chips, hub, angle, lighting, scale and the charcoal-violet stone. Preserve every dark painted surface in its existing shade. Do not move, rotate or resize the gear. No glow outside grooves, no cast shadow, sparks, text, background or ground. Image 2 is a camera reference, 3 and 4 show brushwork, 5 is the cave palette. Do not include these objects or scenes. Exact same margins as image 1. Transparent PNG.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/banh-rang/stone__banh_rang_dung-2.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_cot_phai.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_tunnels/chon/nen-goc.png"
+  ],
+  "transparent_background": true,
+  "change": "Illuminate ONLY the same four grooves as wide luminous amber inlays filling their full recessed width, each brilliant warm yellow stripe approximately 28 pixels wide at the source resolution, from the hub to the outer end of each groove. A clear change of state at 80 px. Keep the light strictly confined to the inlays; retain the dark original midtones elsewhere."
+}
