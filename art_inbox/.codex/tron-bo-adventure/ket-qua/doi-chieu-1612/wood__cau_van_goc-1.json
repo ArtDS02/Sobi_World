@@ -1,0 +1,10 @@
+{
+  "prompt": "A single original hand-painted corner turn modular footbridge deck sprite for a 2D exploration map. Reference 1 is the coastal scene palette only. Reference 2 shows the overhead angle, brushwork and construction, NOT the brightness or proportions. Subject on genuine transparent PNG. The object is an exact landscape 4:3 rectangle of continuous solid wooden deck with straight square corners, horizontal top and bottom and perfectly vertical left and right boundaries. Overhead parallel projection, no foreshortening. At this corner module the path turns from west to south. A diagonal tight miter joint runs from the lower left corner to the upper right corner. On its upper-left triangular side EIGHT VERTICAL boards. On its lower-right triangular side SIX HORIZONTAL boards. All boards are touching, seamlessly flush. Hairline joins. Image 3 sets the wood color, increase the light brown grain slightly to match, no lower lip. Top and bottom edges are FLUSH cut along the outer planks for joining many modules without gaps. Soft weathering, delicate grain, one or two knots and subtle salt flecks. Very dark weathered driftwood, predominantly #574843 shadow brown, dim upper-left glints at #826959 restricted to 3 percent of area, cool muted plum shading in crevices. Much darker than reference 2. Matte soft painterly finish at small size, thin colored edges. Centered with generous clear margins on all sides. No nails sticking out, rails, posts, ropes, shadows below object, see-through gaps, vegetation, sand, water, scene, letters, text, border, logo, UI, pixel art or glossy 3D. Output one complete isolated rectangular object only.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_reef/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cau_mat.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/van/wood__cau_van_ngang-2.png"
+  ],
+  "transparent_background": true,
+  "change": "không"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "accent__san_ho_a",
+  "attempt": 1,
+  "prompt": "Use case: stylized-concept. Image 1 is coastal color context only. Remaining images provide warm lighting and soft brushwork examples. Paint ONE little dry-land reef coral colony, rooted on a tiny integral calcified foot. A forked staghorn coral with plump finger-like branches growing upward and to the left, few rounded tips, deep dusty brick-red and muted salmon upper edges. Strong clear silhouette at 55px. Cool deep plum shadow underneath every cluster. The base is DARK (#39313c) and the midtones are dusky, very muted. Target median brightness 80/255. No water, rock base, shells or other objects.\nHand-painted fantasy world map object, 3/4 overhead with the front facing the viewer and the upper plane visible. A few broad rounded groups of brush strokes with thin darker local edges. Low-key lighting with warm soft upper left ridges, violet cool shadows lower right and deeply shaded underside. Muted colors. True transparent PNG. One complete isolated subject only, clear margins on every side. Absolutely no ground, surrounding debris, shadow cast underneath, aura, fog, thick outlines, lettering, emblem, frame or watermark. No photorealism, shiny 3D, vector graphics or pixel art.",
+  "refs": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_reef/chon/nen-goc.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "hashes": [
+    "8DA1BF63E6AFFE3654237506DC0485D6C3FEB9110BC23167E4E94002E4122928",
+    "1F96CDAF36DF2ECF9069C47FEF2F254A292C9A7E87C8880C02C5E21719609488",
+    "F2662860E9B39AF1CC2F232C0CF2B48F7EB17D3F44DD0257A20ABCB93D541B13"
+  ],
+  "change": "không",
+  "tool": "image_gen.imagegen",
+  "transparent_background": true
+}
