@@ -1,0 +1,22 @@
+{
+  "prompt": "Paint one original overworld enemy sprite for our 2D game. Reference 1 is the uploaded master of this exact original animal: keep species, anatomy, signature shapes, color families and corruption locations, but simplify and mute it for a small overworld icon. Image 2 is the pale neutral storm-cloud map for tonal reference only. The final two uploaded creatures are examples for matching brushwork, camera and simplification, do not incorporate their anatomy or markings.\nKite ray. One flattened triangular stingray in a stationary low glide parallel to the ground. From above, see both broad pointed swept wings spread apart, the nearer wing extends toward lower left, far wing toward top right, angular snout facing right. Preserve the master's split pair of separate tapering tails trailing to the left, one ochre-yellow pointed arrow tip at the end of each. Storm-gray velvet skin with barely perceptible steel blue on the top and muted blue-gray on the belly edge. One slim yellow curved stripe near the front of each wing. One rough black shard cluster protrudes from the near wing next to a bright magenta fissure. Heavy angry brows over pink eyes, mouth closed. Tattered wing edges are organically pointed. No legs.\nTrue three-quarter overhead view looking down about 40 degrees. Show the crown of head and broad back at the same time. Face RIGHT with alert, angry expression, eyes large enough to read even at 44 pixels. Maintain a distinctly cool BLUE-GRAY main skin, like blue storm clouds and muted steel. Use desaturated slate BLUE #58616A across most of the body. Highlights #88939F, deep blue-gray shadows #3E464E, cooler teal-blue underwing edges. Leave the small golden details and magenta eyes unchanged. No warm gray or brown body, no rim light. Sharp magenta eyes and a few thick connected pink fissures are the only lights. No aura, haze, detached particles or electricity outside the silhouette. Hand-painted soft volume in broad grouped shapes, fine darker local outlines, diffuse upper left light. Original design, no text, logo, frame or watermark. No scenery, background color, pedestal, surface or cast shadow whatsoever. Genuine transparent RGBA background. Keep entire subject intact with clean transparent space around every extremity. Square canvas, subject fills 87 percent of the long edge.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/06/kite_ray/cat/kite_ray_corr_master.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/gale_sparrow_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/forest_wolf_map.png"
+  ],
+  "transparent_background": true,
+  "change": {
+    "from": "Restrict the main body palette to near-achromatic warm grays, graphite and charcoal (HSV saturation around 5 percent), with an almost imperceptible cool tint. Only the small signature details carry local accent color. No rim light.",
+    "to": "Maintain a distinctly cool BLUE-GRAY main skin, like blue storm clouds and muted steel. Use desaturated slate BLUE #58616A across most of the body. Highlights #88939F, deep blue-gray shadows #3E464E, cooler teal-blue underwing edges. Leave the small golden details and magenta eyes unchanged. No warm gray or brown body, no rim light."
+  },
+  "id": "kite_ray",
+  "attempt": 2,
+  "hashes": [
+    "9ab9b00a7073e6098e837e21eb3a657474e2096253e320ee505d3b68e2b4ed4e",
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "0d09b547a7dd69e7a0457d5f89fd1f5afe3da54f4a0f1cd2a3ebb7b8c52d6d75",
+    "fa539213d95e46efb4007da8957a305ec700b6c1151656bef7a5d5c146cb7f67"
+  ]
+}

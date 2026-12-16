@@ -228,5 +228,75 @@
       383
     ],
     "be_ngang_chan": 552
+  },
+  {
+    "id": "chimera_tempest",
+    "file": "quai/chimera_tempest_map.png",
+    "huong": "phai",
+    "chan": [
+      539,
+      740
+    ],
+    "be_ngang_chan": 805
+  },
+  {
+    "id": "cloud_puffer",
+    "file": "quai/cloud_puffer_map.png",
+    "huong": "phai",
+    "chan": [
+      288,
+      632
+    ],
+    "be_ngang_chan": 380
+  },
+  {
+    "id": "floating_mantis",
+    "file": "quai/floating_mantis_map.png",
+    "huong": "phai",
+    "chan": [
+      237,
+      632
+    ],
+    "be_ngang_chan": 320
+  },
+  {
+    "id": "kite_ray",
+    "file": "quai/kite_ray_map.png",
+    "huong": "phai",
+    "chan": [
+      343,
+      438
+    ],
+    "be_ngang_chan": 430
+  },
+  {
+    "id": "rod_crane",
+    "file": "quai/rod_crane_map.png",
+    "huong": "phai",
+    "chan": [
+      215,
+      610
+    ],
+    "be_ngang_chan": 280
+  },
+  {
+    "id": "spark_squirrel",
+    "file": "quai/spark_squirrel_map.png",
+    "huong": "phai",
+    "chan": [
+      320,
+      590
+    ],
+    "be_ngang_chan": 530
+  },
+  {
+    "id": "storm_yak",
+    "file": "quai/storm_yak_map.png",
+    "huong": "phai",
+    "chan": [
+      301,
+      472
+    ],
+    "be_ngang_chan": 470
   }
 ]

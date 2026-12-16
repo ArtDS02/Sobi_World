@@ -2618,3 +2618,7 @@ Sáu tệp, chín lượt sinh. Mảng mai nứt 1/3 đạt 8,5. Đầu rùa ng�
 
 ## 16/12/2026 · 12 vật rời Đảo Mai Rùa
 Sáu cặp dùng 14 lượt, hai dáng mỗi loại. Đá vảy mai B 9 điểm, 11 vật còn lại 8 điểm. Đá vảy mai A cao hơn trần 4,36%, cột phiến B thấp hơn sàn 4,96%. Bách lùn A và B tính theo toàn cây, khi xét riêng gỗ lần lượt 114/159/75 và 98/154/69, cần xem chỗ thân sáng. Không chỉnh tông bản xuất. Xem ket-qua/doi-chieu-1612/A1-rua-vat/tong-hop.md. Chưa duyệt cuối.
+
+## 16/12/2026 · Đỉnh Giông Trôi · 7 dáng map
+Mười lượt trả ảnh. Sóc chọn 2/3, Cá Đuối 3/3, năm dáng còn lại 1/3. Cá Đuối và Bọ Ngựa 8 điểm, năm dáng khác 9 điểm. Giữ riêng ngoại lệ nhận diện §8 của floating_mantis. S toàn ảnh 37 vượt dung sai 36,96, khi đo không tính vùng đầu hổ phách còn 35. Chưa đổi màu ảnh. Hồ sơ trong ket-qua/doi-chieu-1612/A3-giong-quai. Tổng 39/81 dáng có mẫu hoặc bản chọn, cần duyệt riêng phần hổ phách.
+Chủ dự án cho tạo tám concept thay nguồn D02–D09 thất lạc, giữ riêng chờ duyệt trước khi triển khai animation tương ứng. Giữ các lượt của 73 bộ đã có.
