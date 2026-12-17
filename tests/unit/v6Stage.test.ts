@@ -50,6 +50,22 @@ describe('V6 staging layer', () => {
         expect(of(script, 'cutin').length, fx).toBeGreaterThan(0);
         expect(of(script, 'punch').length, fx).toBeGreaterThan(0);
         expect(stops.some((s) => s.tier === 'ultimate'), fx).toBe(true);
+        // A low, short screen flash on the last blow, so the hit-stop does not hold a whitened frame.
+        if (!t.card.original) for (const f of flashes) expect(f.alpha <= 0.25 && f.dur <= 80, fx).toBe(true);
+      }
+      if (tier === 'T4s') {
+        // A support ultimate: the cinema of a T4, nobody on the own side is thrown, no dark veil, a warm low flash.
+        expect(of(script, 'letterbox').length, fx).toBeGreaterThan(0);
+        expect(of(script, 'cutin').map((c) => c.style), fx).toEqual(['rise']);
+        for (const c of of(script, 'cutin')) expect(c.at === 0 && c.dur <= 400, fx).toBe(true);
+        expect(of(script, 'punch').every((p) => p.zoom <= 1.06), fx).toBe(true);
+        expect(strong.filter((m) => ['knock', 'lift'].includes(m.move)), fx).toHaveLength(0);
+        expect(strong.some((m) => m.move === 'hop'), fx).toBe(true);
+        expect(of(script, 'pose').filter((p) => p.pose === 'hurt'), fx).toHaveLength(0);
+        expect(of(script, 'vignette').filter((v) => v.color === 0x0a0612), fx).toHaveLength(0);
+        for (const f of flashes) expect(f.alpha, fx).toBeLessThanOrEqual(0.15);
+        for (const x of shakes) expect(x.amount, fx).toBeLessThanOrEqual(5);
+        expect(stops.every((x) => x.tier === 'light'), fx).toBe(true);
       }
       if (tier === 'tell') {
         expect(stops, fx).toHaveLength(0);
@@ -74,14 +90,20 @@ describe('V6 staging layer', () => {
       // Gathering starts at 0 and is over soon after the release.
       for (const a of script) if (!t.card.original && a.do === 'move' && a.move.startsWith('cast_')) expect(a.at === 0 && a.dur <= t.release + 150, fx).toBe(true);
     }
-    expect([...seen].sort()).toEqual(['T0', 'T2', 'T3', 'T4', 'tell']);
+    expect([...seen].sort()).toEqual(['T0', 'T2', 'T3', 'T4', 'T4s', 'tell']);
+    // The attacking ultimates keep the full T4; the ones that help the own side are T4s.
+    for (const fx of ['v6_037', 'v6_037_plus', 'v6_039', 'v6_047'] as const) expect(v6Tier(V6_TRACKS.get(fx)!, true), fx).toBe('T4s');
+    for (const fx of ['v6_038', 'v6_040', 'v6_043', 'v6_048'] as const) expect(v6Tier(V6_TRACKS.get(fx)!, false), fx).toBe('T4');
   });
 
   it('moves a struck unit more the stronger the tier is', () => {
     const knock = (fx: V6Id) => of(scriptOf(fx), 'move').find((m) => m.move === 'knock')!.x!;
     expect(knock('v6_002')).toBe(26);
     expect(knock('v6_005')).toBe(38);
-    expect(knock('v6_040')).toBe(54);
+    expect(knock('v6_040')).toBe(62);
+    const lift = of(scriptOf('v6_043'), 'move').find((m) => m.move === 'lift')!;
+    expect(lift.y).toBe(56);
+    expect(of(scriptOf('v6_043'), 'pose').find((p) => p.pose === 'hurt')!.dur).toBe(420);
     expect(of(scriptOf('v6_008'), 'move').some((m) => m.move === 'hop')).toBe(true);
   });
 
@@ -136,5 +158,21 @@ describe('V6 staging layer', () => {
     }
     row.mockRestore();
     expect(off).toEqual([]);
+  });
+
+  it('darkens the stage like night when either element is a storm, slowly up to about the impact', () => {
+    for (const [fx, t] of V6_TRACKS) {
+      if (t.mode === 'tell') continue;
+      const night = [t.card.element, t.card.secondary].some((e) => e === 'LIGHTNING' || e === 'DARK' || e === 'VOID');
+      const tint = of(scriptOf(fx), 'tint')[0];
+      if (!night || !tint || t.card.original) continue;
+      expect(tint.color, fx).toBe(0x0c1030);
+      expect(tint.dur, fx).toBe(t.end);
+      expect(tint.fade, fx).toBeGreaterThanOrEqual(Math.min(t.impact, t.end * 0.4) - 1);
+    }
+    const t43 = of(scriptOf('v6_043'), 'tint')[0]!;
+    expect([t43.color, t43.alpha]).toEqual([0x0c1030, 0.45]);
+    const cut = of(scriptOf('v6_043'), 'cutin')[0]!;
+    expect([cut.at, cut.dur]).toEqual([0, 400]);
   });
 });

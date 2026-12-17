@@ -2,8 +2,11 @@
 import type { V6Aim, V6Element, V6Id } from './v6';
 import type { Move } from './battleScript';
 
-/** Force tiers (docs/animation/library/STANDARDS.md §4): `tell` is the warning bell, T0 support, T2 single, T3 row, T4 ultimate. */
-export type Tier = 'tell' | 'T0' | 'T2' | 'T3' | 'T4';
+/**
+ * Force tiers (docs/animation/library/STANDARDS.md §4): `tell` is the warning bell, T0 support, T2 single, T3 row, T4 ultimate,
+ * T4s a support ultimate (the cinema of a T4, the warmth of a support: no knock-back, no dark veil, no white flash).
+ */
+export type Tier = 'tell' | 'T0' | 'T2' | 'T3' | 'T4' | 'T4s';
 
 /** How the body gathers power, by element (a support skill bows). */
 export const CAST_MOVE: Record<V6Element, Move> = {
@@ -22,10 +25,12 @@ export const CAST_MOVE: Record<V6Element, Move> = {
 
 /** Back-drop dye. Dark elements use night blue, fire a warm orange, the rest the beat's own colour. */
 export const NIGHT_ELEMENTS: readonly V6Element[] = ['LIGHTNING', 'DARK', 'VOID'];
+/** A support ultimate dims the stage only for these (a storm over the own team stays a warm light). */
+export const NIGHT_SUPPORT: readonly V6Element[] = ['DARK', 'VOID'];
 export const TINT_ALPHA = {
-  night: { tell: 0.12, T0: 0.08, T2: 0.12, T3: 0.2, T4: 0.45 },
-  fire: { tell: 0.1, T0: 0.08, T2: 0.1, T3: 0.13, T4: 0.15 },
-  plain: { tell: 0.06, T0: 0.06, T2: 0.06, T3: 0.08, T4: 0.1 },
+  night: { tell: 0.12, T0: 0.08, T2: 0.12, T3: 0.2, T4: 0.45, T4s: 0.2 },
+  fire: { tell: 0.1, T0: 0.08, T2: 0.1, T3: 0.13, T4: 0.15, T4s: 0.15 },
+  plain: { tell: 0.06, T0: 0.06, T2: 0.06, T3: 0.08, T4: 0.1, T4s: 0.14 },
 } as const;
 
 /** A key forced into another tier than the rule gives. */
