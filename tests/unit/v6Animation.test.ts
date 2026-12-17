@@ -4,7 +4,7 @@ import { scriptSchema, VFX3D_IDS } from '../../content/schemas/adventure/battleS
 import { V6_CARDS, V6_TRACKS, poseTime } from '../../content/schemas/adventure/v6';
 import { v6Effects } from '../../src/areas/adventure/scene/battle/vfx3d/v6';
 import { BATTLE_FX, SKILLS } from '../../src/areas/adventure/logic/config/content';
-import { previewMotion } from '../../tools/admin/v6Lab';
+import { previewMotion, v6ScriptInput } from '../../tools/admin/v6Lab';
 
 // CPU tests run the real mesh builders and timeline without creating a renderer or a DOM canvas.
 vi.mock('phaser', () => ({}));
@@ -48,7 +48,7 @@ describe('V6 animation library', () => {
       expect(beat.impact).toBe(t.impact * motion.speed);
       expect(beat.end).toBe(t.end * motion.speed);
       const script = BATTLE_FX.skills[beat.skillId!]!.script!;
-      expect(scriptSchema.safeParse(script).success, fx).toBe(true);
+      expect(scriptSchema.safeParse(v6ScriptInput(fx, ['a', 'b', 'c'], ['x', 'y', 'z'])).success, fx).toBe(true);
       expect(script[0]).toMatchObject({ do: 'vfx3d', fx, dur: t.end });
     }
   });

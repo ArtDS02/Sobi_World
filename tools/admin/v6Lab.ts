@@ -1,5 +1,8 @@
 // Read-only previews, separate from the content editor. Only the lab's runtime look table sees these keys.
 import { V6_CARDS, V6_TRACKS, type V6Id } from '../../content/schemas/adventure/v6';
+import type { z } from 'zod';
+import { scriptSchema } from '../../content/schemas/adventure/battleScript';
+import { stageV6 } from '../../content/schemas/adventure/v6Stage';
 import { BATTLE_FX, ELEMENT_LIST } from '../../src/areas/adventure/logic/config/content';
 import type { StepMotion } from '../../src/areas/adventure/ui/battleMotion';
 import { esc } from './labels';
@@ -73,7 +76,7 @@ export function previewControls(key: string) {
   ${track ? `<small>Tụ 0 · Xả ${track.release} · Đỉnh ${track.impact} · Tan ${track.settle}–${track.end} ms</small>` : ''}</div>`;
 }
 
-export function previewMotion(key: string, mine: string[], foes: string[], fast: boolean, elementFilter = ''): StepMotion | undefined {
+function plan(key: string, mine: string[], foes: string[], elementFilter: string) {
   const track = lookup(key);
   if (!track) return;
   const { fx, mode, card, n, release, impact, end } = track;
@@ -95,22 +98,33 @@ export function previewMotion(key: string, mine: string[], foes: string[], fast:
   const omit = mode === 'plus' && [70, 71, 72, 74, 121].includes(n);
   const noBounce = [51, 96, 113, 133].includes(n) && (targets.length < 2 || (n !== 96 && mode !== 'plus'));
   const hits = omit ? [] : mode === 'tell' || mode === 'proc' || noBounce ? [impact] : n === 87 ? track.hits.slice(1) : track.hits;
-  const speed = fast ? BATTLE_FX.pacing.fast : 1;
   const skillId = 'lab_' + fx;
-  BATTLE_FX.skills[skillId] = {
-    timing: { release, impact, end },
-    circle: false,
-    script: [
-      { do: 'vfx3d', fx, at: 0, dur: end, who: support ? 'allyside' : 'foeside', color: '$color' },
-      { do: 'sound', who: 'actor', at: release, sound: sound ? 'adv_' + sound + '_cast' : 'adv_cast' },
-      ...hits.map((at) => ({
-        do: 'sound' as const,
-        who: 'target' as const,
-        at,
-        sound: mode === 'tell' ? 'adv_bell' : support ? 'adv_buff' : sound ? 'adv_' + sound + '_hit' : 'adv_pow',
-      })),
-    ],
-  };
+  const source = card.original ? BATTLE_FX.skills[card.original] : undefined;
+  const original = source?.timing && source.script ? { timing: source.timing, script: source.script } : undefined;
+  const input: z.input<typeof scriptSchema> = [
+    { do: 'vfx3d', fx, at: 0, dur: end, who: support ? 'allyside' : 'foeside', color: '$color' },
+    { do: 'sound', who: 'actor', at: release, sound: sound ? 'adv_' + sound + '_cast' : 'adv_cast' },
+    ...hits.map((at) => ({
+      do: 'sound' as const,
+      who: 'target' as const,
+      at,
+      sound: mode === 'tell' ? 'adv_bell' : support ? 'adv_buff' : sound ? 'adv_' + sound + '_hit' : 'adv_pow',
+    })),
+    ...stageV6(track, { support, hits, targets: targets.length, ...(original ? { original } : {}) }),
+  ];
+  return { track, actor, targets, element, skillId, input };
+}
+
+/** The script of a preview key in the schema's input form (colours as "#rrggbb" / `$color`): drawing first, then sounds and staging. */
+export const v6ScriptInput = (key: string, mine: string[], foes: string[], elementFilter = '') => plan(key, mine, foes, elementFilter)?.input;
+
+export function previewMotion(key: string, mine: string[], foes: string[], fast: boolean, elementFilter = ''): StepMotion | undefined {
+  const p = plan(key, mine, foes, elementFilter);
+  if (!p) return;
+  const { track, actor, targets, element, skillId, input } = p;
+  const { release, impact, end } = track;
+  const speed = fast ? BATTLE_FX.pacing.fast : 1;
+  BATTLE_FX.skills[skillId] = { timing: { release, impact, end }, circle: false, script: scriptSchema.parse(input) };
   return {
     speed,
     reactions: [],
