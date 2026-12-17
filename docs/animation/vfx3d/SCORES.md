@@ -252,3 +252,33 @@ Bộ phần dùng lại của hệ; file `glowExtra.ts`, `riftExtra.ts`, `waterE
 | `skill_qs_boulder_roll` Lăn Tảng | `boulder_roll` | 7,5 | — |
 | `skill_qs_dust_cloud` Mây Bụi | `dust_cloud` | 7 | — |
 Bài học: `lines.ts` vẽ lõi trắng, màu chỉ ở quầng, nên tia nhiều màu (cầu vồng) phải là chuỗi hạt sơn. FPS RTX 3050: Lăng Kính Tán Sắc, Xoáy Nước Cổ, Màn Cát, Mưa Chông đều 60 fps.
+
+## V6 R3 · Chờ duyệt chuyển động
+
+Chủ dự án đánh giá R2 khoảng **5/10**. Mây đi ngang từ phía đồng đội, các hiệu ứng thiếu thời gian để phân biệt tụ lực, thi triển, bùng nổ và giảm dần. [Bản R3](v6/README.md) đã thay nhịp và cách đặt mây. Chưa chấm lại.
+
+## V6 R2 · Điểm tự chấm cũ trong Xưởng ngày 17/12/2026
+
+Các mẫu dưới đây đang chờ duyệt, tách khỏi 134 chiêu đã duyệt. Chấm theo §7 của [chuẩn animation](../../SKILL_ANIMATION_STANDARD.md). Dãy điểm lần lượt là đúng mô tả, dễ đọc, chuyển động, vật liệu và hiệu năng/an toàn. Chấm chuyển động qua các khung tĩnh nên tối đa 1,5. FPS trung bình trên RTX 3050 sau một lượt làm nóng, ba lượt đo. Chi tiết và giới hạn mô phỏng ở [hồ sơ V6](v6/README.md).
+
+| Chiêu · ảnh gốc | Tự chấm | Năm tiêu chí | FPS | Thấy gì | Còn yếu |
+|---|---:|---|---:|---|---|
+| [039 · Cầu Vồng Qua Mưa](v6/r2/v6_039_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,1 | Cung tách bảy màu, chân cầu nhấc lên từng ô, mưa rút ngược. Dấu cộng và mũi tên cách nhau 280 ms. | Các dấu sáng chồng nhau khi đội đứng gần. Chưa có thông tin về từng trạng thái bị gỡ. |
+| [043 · Bão Điện Đại Dương](v6/r2/v6_043_sheet.jpg) · [tiêu Ướt](v6/r2/v6_043_plus_sheet.jpg) | 8 | 1,5 / 2 / 1,5 / 1,5 / 1,5 | 60,2 | Mây tối, nước dựng hai mép để hở lõi, sét từ bụng mây vào từng ô cách 111 ms. Một vòng điện chỉ xuất hiện ở ô đầu của bản tiêu Ướt. | Các vũng sát nhau, điểm trúng thứ hai khá sáng. Xưởng quy ước ô đầu có Ướt ở nhánh thử. FPS đo nhánh này. |
+| [049 · Đại Thụ Hộ Mệnh](v6/r2/v6_049_sheet.jpg) · [gãy rễ](v6/r2/v6_049_proc_sheet.jpg) · [hết hạn](v6/r2/v6_049_plus_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 / 60,1 | Cây mọc sau đội, ba rễ bám ba cung. Một lần chắn tách cung, hết hạn mới rải lá hồi. FPS đo triệu hồi và hết hạn. | Gốc đá còn thô. Các lượt độc lập chưa diễn được số rễ còn lại giữa hai lượt. |
+| [075 · Mưa Ngược Đáy Giếng](v6/r2/v6_075_sheet.jpg) | 7 | 1,5 / 1,5 / 1,5 / 1 / 1,5 | 60,4 | Gợn co vào tâm giếng, giọt vọt lên riêng ở ba ô, cặn tối rơi trễ. | Màu mực lấn sắc nước, giọt hơi dày ở chân giếng. |
+| [117 · Biển Treo Ngược](v6/r2/v6_117_sheet.jpg) | 7,5 | 1,5 / 2 / 1,5 / 1,5 / 1 | 60,0 | Mép biển chảy ngược phía trên, cặn đen và bọt trắng, cột đổ từng ô rồi rút. | Cột đặc khi đi qua mặt. Khung chậm nhất 33,3 ms. Nhánh có khiên mới giả lập theo cả hàng. |
+| [128 · Mưa Chông Thép](v6/r2/v6_128_sheet.jpg) | 7 | 1,5 / 1,5 / 1,5 / 1 / 1,5 | 60,2 | Bốn lần nhả theo thứ tự A, B, C, A. Tấm ảnh giữ đủ bốn cú chạm. | Điểm lóe còn gắt, chông trên ray sát nhau. Chưa kiểm trường hợp một ô gục giữa chuỗi trong trận thật. |
+| [035 · Chia Bữa](v6/r2/v6_035_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,4 | Lá võng theo sức nặng của giọt, giọt chính tách trước rồi mới đến các ô khác. | Khó phân biệt hai giọt nhỏ khi chúng đi cùng hướng. |
+| [038 · Chòm Sao Lạc Nhịp](v6/r2/v6_038_plus_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Sáu sao rỗng nổi trên mép khe. Nhánh mẫu thắp ba sao, thu về giọt đầu dải. | Mảnh vụn ở điểm chia đường còn tụ dày. Số huy hiệu được mô phỏng. |
+| [041 · Lụa Lửa Khai Hoa](v6/r2/v6_041_plus_sheet.jpg) | 8 | 1,5 / 2 / 1,5 / 1,5 / 1,5 | 60,1 | Mười nếp lụa có lõi nóng, từng đầu cánh bén lửa lệch pha, nhánh than quay về ô nguồn. | Đuôi lửa dễ nhập vào cánh hoa trên ô sát nhất. |
+| [042 · Rạp Xiếc Thủy Triều](v6/r2/v6_042_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Bóng có phản quang, ba vòng bọt, ba điểm đổ nước. Thấu kính và vạch ngắm xuất hiện cuối lượt. | Vòng bọt xa bị chìm trước nền sáng. Xem thấu kính rõ hơn ở 2.852 ms trong bản chạy. |
+| [071 · Vườn Chuông Trái Mùa](v6/r2/v6_071_sheet.jpg) | 7,5 | 1,5 / 1,5 / 1,5 / 1,5 / 1,5 | 60,2 | Ba cuống cong, nụ rủ có gân, phấn tách khỏi mỗi miệng chuông. | Mép các nụ sát nhau. Mới có trường hợp còn cả ba hoặc mất hết. |
+| [088 · Kim Chỉ Bão](v6/r2/v6_088_sheet.jpg) | 7 | 1 / 1,5 / 1,5 / 1,5 / 1,5 | 58,7–60,3 | Kim kim loại quay theo nấc trong vòng có vạch, phóng khỏi trục cùng điện phân nhánh. | Một khung 133,4 ms ở lượt đo đầu, đo lại chậm nhất 16,8 ms. Tia dò hiện quanh trục, chưa lần lượt quét hết đội hình. |
+| [102 · Thánh Đường Không Bóng](v6/r2/v6_102_sheet.jpg) | 7,5 | 1,5 / 2 / 1,5 / 1,5 / 1 | 60,3 | Mười một ô kính ghép thành mái, ba mảnh tối rời vòm đến các ô theo thứ tự. | Vệt phản chiếu mờ sớm, chưa kiểm đủ các cách sắp đội hình. |
+
+Kinh nghiệm kiểm hình R2
+
+- Mặt phẳng của cột sáng và tia sáng có thể hiện thành mảng trắng chữ nhật khi khử răng cưa lấy mẫu ngoài mép UV. Giới hạn đầu vào của phép lũy thừa phân số trước khi cộng sáng.
+- Giữ khung trúng cuối khi lịch có bốn nhịp. Ưu tiên bỏ khung dư âm trung gian.
+- So ảnh cùng mốc và xem vùng trúng ở tỉ lệ gốc trước khi chấm. Bảng thu nhỏ chỉ giúp phát hiện chiêu mất hình hoặc che sai ô.

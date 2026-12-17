@@ -31,6 +31,8 @@ const rigPictures = (art: string): string[] => {
 
 /** What the battle's UI tells the stage every frame. */
 export interface BattleStageState {
+  /** A freshly restarted lab step sampled directly at a requested frame. */
+  sampleMs?: number;
   /** A battle (or the replay of its last blow) is on screen. */
   active: boolean;
   /** The fighters, their feet in page px (client coordinates). */
@@ -163,7 +165,7 @@ export class BattleScene extends Phaser.Scene {
       this.cues = stepPlan(p, sides, s.reduce).map((c) => ({ ...c, done: false }));
       // A step already under way when it first shows (a reload) skips what is long past.
       const into = now - p.at;
-      for (const c of this.cues) if (c.at < into - 250) c.done = true;
+      for (const c of this.cues) if (s.sampleMs === undefined && c.at < into - 250) c.done = true;
       // The pictures its scripts name are asked for now, so they are there when their act plays.
       for (const c of this.cues) if (c.kind === 'act') for (const id of actImages(c.cue.act)) this.want(id);
       this.holdUntil = 0;
@@ -173,7 +175,7 @@ export class BattleScene extends Phaser.Scene {
     const scale = s.reduce ? 1 : this.fx.screen.timeScale(now);
     this.lost += Math.max(0, Math.min(50, now - (this.stageLast || now))) * (1 - scale);
     this.stageLast = now;
-    let t = now - this.lost - (p.at - this.lostAtStep);
+    let t = s.sampleMs ?? (now - this.lost - (p.at - this.lostAtStep));
     if (import.meta.env.DEV) {
       const actor = this.data.get('cutoutImpactActor') as string | undefined;
       const beat = actor && p.motion.beats.find((b) => b.actor === actor && t >= b.impact && t <= b.end);
@@ -285,7 +287,7 @@ export class BattleScene extends Phaser.Scene {
       this.loops = this.loops.filter((l) => l.at > now);
       for (const l of due) this.fx.play({ at: 0, kind: 'act', cue: l.cue }, fxAnchors);
     }
-    this.fx.update(holding ? 0 : dt * scale, this.scale.width, this.scale.height);
+    this.fx.update(s.sampleMs !== undefined ? s.sampleMs / 1000 : holding ? 0 : dt * scale, this.scale.width, this.scale.height);
     this.fx.screen.update(now);
     // Whose turn it is, until a step starts playing (ANIM-011).
     const playing = t >= 0 && t <= p.motion.total + 200;

@@ -36,10 +36,12 @@ import { frostBreath, iceBloom } from './frostFx';
 import { corruptBloom, rootBind, rootQuake, thornStorm } from './plantArea';
 import { sporeCone, thornVolley, vineWhip } from './plantHits';
 import type { Vfx3dFactory } from './stage3d';
+import { v6Effects } from './v6';
 import { tridentSea } from './tridentSea';
 import { bubbleShot, bubbleSpray, tsunamiSweep } from './waterFx';
 
 export const VFX3D: Record<(typeof VFX3D_IDS)[number], Vfx3dFactory> = {
+  ...v6Effects,
   trident_sea: tridentSea,
   bubble_shot: bubbleShot,
   bubble_spray: bubbleSpray,

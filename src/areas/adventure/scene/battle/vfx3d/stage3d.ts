@@ -16,6 +16,8 @@ export interface Vfx3dHandle {
 
 /** What an effect is built from: where it stands in the 3D world and how big one unit's width is there. */
 export interface Vfx3dEnv {
+  /** Time budget after fast mode and step compression. */
+  durationMs?: number;
   /** The 3D scene to add objects to (an effect adds one group and removes it on dispose). */
   scene: THREE.Scene;
   /** The ground point under the spot the act names. */
@@ -215,7 +217,7 @@ export class Stage3d {
     const tall = opts.heightPx ? opts.heightPx / this.pxPerUnitUp(o) : unit;
     const targets = pts(opts.targets, o);
     const before = this.scene3.children.length;
-    const handle = factory({ scene: this.scene3, origin: o, from: f, unit, quality: MODES[this.mode].quality, color: opts.color ?? null, row: opts.row ?? false, targets, friends: pts(opts.friends, f), struck: opts.struck?.length ? pts(opts.struck, o) : targets, tall });
+    const handle = factory({ durationMs: dur, scene: this.scene3, origin: o, from: f, unit, quality: MODES[this.mode].quality, color: opts.color ?? null, row: opts.row ?? false, targets, friends: pts(opts.friends, f), struck: opts.struck?.length ? pts(opts.struck, o) : targets, tall });
     // Additive materials of the effect become light: they brighten the picture and never cover it (see post3d.ts).
     for (const root of this.scene3.children.slice(before)) {
       root.traverse((c) => {

@@ -98,7 +98,8 @@ void main(){
   // A column of light: soft at the sides, brightest at its foot, fading upward, with streaks running up it.
   float x=abs(vUv.x-.5)*2.;
   float side=smoothstep(1.,.2,x);
-  float up=pow(1.-vUv.y,1.4);
+  // On MSAA edges the fragment centre can extrapolate past the top. A negative pow base poisons the bloom passes.
+  float up=pow(max(0.,1.-vUv.y),1.4);
   float streak=smoothstep(.55,.9,vnoise(vec2(vUv.x*14.,vUv.y*3.-uT*2.5)));
   gl_FragColor=vec4(uCol*(1.+streak*.8),side*up*(.45+.4*streak)*uFade);
 }`;

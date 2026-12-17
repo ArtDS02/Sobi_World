@@ -17,7 +17,7 @@ const VIEW = new THREE.Vector3(0, 23.7, 36.4).normalize();
 const RAY_FRAG = `
 varying vec2 vUv; uniform float uHead, uTail, uT, uFade, uLen, uPaint; uniform vec3 uCol;
 void main(){
-  float a=abs(vUv.y-.5)*2.;
+  float a=min(1.,abs(vUv.y-.5)*2.); // MSAA can sample beyond the edge before the fractional powers below.
   float along=step(vUv.x,uHead)*smoothstep(uTail-.01,uTail+.06,vUv.x);
   // Fine streaks run down the ray; its head is the brightest part.
   float streak=.72+.28*sin(vUv.x*uLen*7.-uT*42.+sin(vUv.y*17.)*2.2);
