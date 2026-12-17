@@ -16,7 +16,8 @@ const ids = (process.argv[2] ?? '').split(',').filter(Boolean);
 if (ids.length === 0 || ids[0]!.startsWith('--')) throw new Error('usage: tsx scripts/animation/fps.ts <skillId[,skillId…]> [--mode off|light|full]');
 const mode = arg('mode');
 const skills = new Map((JSON.parse(readFileSync('content/adventure/skills.json', 'utf8')) as { skills: { id: string; type: string }[] }).skills.map((s) => [s.id, s]));
-const srv = await startServer('fps', Number(arg('port', '5197')));
+const port = Number(arg('port', '5197'));
+const srv = await startServer('fps-' + port, port);
 const { browser } = await openBrowser(!process.argv.includes('--software'));
 try {
   const context = await browser.newContext({ viewport: { width: 1600, height: 900 }, deviceScaleFactor: 1 });

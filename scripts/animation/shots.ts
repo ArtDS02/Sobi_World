@@ -39,7 +39,8 @@ const cut = (png: Buffer): Buffer => {
 const skills = new Map((JSON.parse(readFileSync('content/adventure/skills.json', 'utf8')) as { skills: { id: string; type: string; target: string }[] }).skills.map((s) => [s.id, s]));
 
 mkdirSync(out, { recursive: true });
-const srv = await startServer('shots', Number(arg('port', '5196')));
+const port = Number(arg('port', '5196'));
+const srv = await startServer('shots-' + port, port); // per-port cache: parallel runs must not wipe each other's Vite cache
 const { browser } = await openBrowser(process.argv.includes('--gpu'));
 try {
   for (const id of ids) {
