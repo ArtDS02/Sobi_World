@@ -2512,3 +2512,7 @@ A3 chọn 5 hình từ 6 lượt. Vòng đồng lượt 2 đủ tám cột quanh
 ## 17/12 · Sáu cặp cảnh quan Đỉnh Giông
 
 A2 chọn 12 PNG trong 14 lượt. Cả hai bụi cỏ dùng lượt 2 vì tông. P90 cờ A 182 trong dung sai, đá trôi không chiếm ô. Tất cả giữ lề alpha 8 px, chân theo hồ sơ. Xem đối chiếu trong ket-qua/doi-chieu-1612/A2-giong-vat.
+
+## 17/12 · Tám vật bổ sung tại Đảo Mai Rùa
+
+Chọn 8 tệp từ 11 lượt. Lối khóa dọc chọn 1/3, giữ hai bản thử sau trong thư mục đối chiếu. Sau thu đồng tỉ lệ theo hai chân, lệch tâm xa 0,245 px và gần 0,2 px. Cột xa có thể che đầu người giữa lối do cùng điểm sắp lớp. Lớp phủ 2/2 kín 640×480 trước lọc, cần kiểm lại viền khi thu. Đảo đủ 32 tệp cảnh quan tĩnh, chờ duyệt.

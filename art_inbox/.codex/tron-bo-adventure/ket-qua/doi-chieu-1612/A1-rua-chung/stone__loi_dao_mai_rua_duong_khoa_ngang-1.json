@@ -1,0 +1,13 @@
+{
+  "prompt": "EDIT the FIRST image only. Reproduce both original pillars in precisely the same locations with IDENTICAL outlines, bases, height, width, lichen pattern, carved notch, shading, NO movement or redesign. ONLY change the open passage between them. Add a tight pile of broken slate slabs at the bottom between the pillars. The rocks form a low but complete barrier, from the inner left column foot all the way to the inner right foot. All rubble stays at or slightly ABOVE the existing two baselines. Leave the upper 60 percent of the space between pillars empty. Use smoky dark brown-plum stone #55474b with thin warm edge accents from upper left, in the same hand-painted style. The other references are island palette, game perspective and paint technique only. No surrounding scene, floor, ground shadow, stray stones, dirt, vegetation around the bases, effects, text, numbers, borders or arrows. Preserve transparent alpha and the same framing and original margins exactly.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/rua-chung/stone__loi_dao_mai_rua_duong_mo_ngang/goc/stone__loi_dao_mai_rua_duong_mo_ngang-1.png",
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/zone_dao_mai_rua/goc/U82-3.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "stone__loi_dao_mai_rua_duong_khoa_ngang",
+  "attempt": 1
+}

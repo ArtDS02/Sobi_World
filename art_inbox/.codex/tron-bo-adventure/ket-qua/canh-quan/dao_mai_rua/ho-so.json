@@ -574,5 +574,201 @@
       0,
       0
     ]
+  },
+  {
+    "file": "accent__goi_y_loi_an_dao_mai_rua.png",
+    "lop": 2,
+    "co_o": [
+      2.0,
+      2.0
+    ],
+    "chan": [
+      88,
+      168
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "trung",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "magic__suoi_hoi_dao_mai_rua.png",
+    "lop": 2,
+    "co_o": [
+      2.0,
+      1.8
+    ],
+    "chan": [
+      88,
+      152
+    ],
+    "o_chiem": [
+      1.9,
+      1.05
+    ],
+    "nhom_cao": "trung",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__bia_dao_mai_rua.png",
+    "lop": 2,
+    "co_o": [
+      1.0,
+      1.6
+    ],
+    "chan": [
+      48,
+      136
+    ],
+    "o_chiem": [
+      0.86,
+      0.55
+    ],
+    "nhom_cao": "trung",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_khoa_doc.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      0.7,
+      4.5
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_doc"
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_khoa_ngang.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      4.5,
+      0.7
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "khoa_ngang"
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_mo_doc.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_doc"
+  },
+  {
+    "file": "stone__loi_dao_mai_rua_duong_mo_ngang.png",
+    "lop": 2,
+    "co_o": [
+      4.5,
+      3.5
+    ],
+    "chan": [
+      188,
+      288
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ],
+    "trang_thai": "mo_ngang"
+  },
+  {
+    "file": "stone__phu_dao_mai_rua.png",
+    "lop": 4,
+    "co_o": [
+      8.0,
+      6.0
+    ],
+    "chan": [
+      328,
+      488
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "cao",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
   }
 ]
