@@ -2622,3 +2622,7 @@ Sáu cặp dùng 14 lượt, hai dáng mỗi loại. Đá vảy mai B 9 điểm,
 ## 16/12/2026 · Đỉnh Giông Trôi · 7 dáng map
 Mười lượt trả ảnh. Sóc chọn 2/3, Cá Đuối 3/3, năm dáng còn lại 1/3. Cá Đuối và Bọ Ngựa 8 điểm, năm dáng khác 9 điểm. Giữ riêng ngoại lệ nhận diện §8 của floating_mantis. S toàn ảnh 37 vượt dung sai 36,96, khi đo không tính vùng đầu hổ phách còn 35. Chưa đổi màu ảnh. Hồ sơ trong ket-qua/doi-chieu-1612/A3-giong-quai. Tổng 39/81 dáng có mẫu hoặc bản chọn, cần duyệt riêng phần hổ phách.
 Chủ dự án cho tạo tám concept thay nguồn D02–D09 thất lạc, giữ riêng chờ duyệt trước khi triển khai animation tương ứng. Giữ các lượt của 73 bộ đã có.
+
+## 17/12 · Bảng nhận diện D02–D09
+
+Chủ dự án cho phép tạo concept mới do thiếu cả tám bản gốc. Bảng duyệt và phiếu kiểm ở ket-qua/doi-chieu-1612/nhan-dien. Tám đề xuất từ 12 lần trả ảnh, 8,5–9/10. D02 và D05 chọn lần 3, sáu mẫu còn lại chọn lần 1. D02 khuất một chân, D05 cần xác nhận đủ sáu chân khi đổi dáng. Xám biên lệch nhẹ. Chưa dùng làm bộ trận. Không ghi vào kho story.
