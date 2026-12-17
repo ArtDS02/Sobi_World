@@ -2630,3 +2630,7 @@ Chủ dự án cho phép tạo concept mới do thiếu cả tám bản gốc. B
 ## 17/12 · Cầu Mai Rùa và Đỉnh Giông
 
 Bốn bộ ba lớp, chọn 12/14 lần trả ảnh. Cỡ tĩnh 80 px/ô, thu mặt sàn theo hai chiều để khớp nhịp. Đã kiểm 3 điểm Đảo và 10 điểm Giông trên sơ đồ, lõi 4,5 ô có alpha tối thiểu 250. Khoảng trụ ngang 384 hoặc 394 px, lọt dây dọc 362 px. Khe ngắn nhất có thể lấn bờ 2,5 ô mỗi đầu. Mép ngoài sàn đá và sàn dọc có răng cưa alpha. Heo phải sát dây khi đi dàn hàng. Kiểm lại khi có tranh map và ghép thật. Xem dieu-phoi-adventure/dot-20261216-01/M0/cau-ghep.
+
+## 17/12 · Năm mốc Giông
+
+A3 chọn 5 hình từ 6 lượt. Vòng đồng lượt 2 đủ tám cột quanh trụ giữa. Chủ dự án cần xem lông bên phải tượng chim có gợi thêm cánh không. Tổ mây vượt nhẹ trung vị và P90 trong dung sai. Kiểm 308 hồ sơ vật và dáng ở kho kết quả, không có PNG trùng, sai alpha biên hoặc thiếu chân.

@@ -142,5 +142,125 @@
       0,
       0
     ]
+  },
+  {
+    "file": "foliage__vat_moc_to_may.png",
+    "lop": 2,
+    "co_o": [
+      6.0,
+      4.45
+    ],
+    "chan": [
+      248,
+      364
+    ],
+    "o_chiem": [
+      4.5,
+      2.8
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_chim_gio.png",
+    "lop": 2,
+    "co_o": [
+      3.4875,
+      5.0
+    ],
+    "chan": [
+      147,
+      408
+    ],
+    "o_chiem": [
+      2.1,
+      1.25
+    ],
+    "nhom_cao": "cao",
+    "bong": "dai",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_neo_xich.png",
+    "lop": 2,
+    "co_o": [
+      3.7875,
+      4.0
+    ],
+    "chan": [
+      240,
+      327
+    ],
+    "o_chiem": [
+      1,
+      0.5
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_thu_loi_lon.png",
+    "lop": 2,
+    "co_o": [
+      2.6625,
+      6.0
+    ],
+    "chan": [
+      114,
+      488
+    ],
+    "o_chiem": [
+      2.5,
+      1.6
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__vat_moc_vong_dong.png",
+    "lop": 2,
+    "co_o": [
+      2.8875,
+      3.0
+    ],
+    "chan": [
+      123,
+      248
+    ],
+    "o_chiem": [
+      2.7,
+      2
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
   }
 ]

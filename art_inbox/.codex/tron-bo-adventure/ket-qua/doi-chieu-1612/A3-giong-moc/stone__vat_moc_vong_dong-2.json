@@ -1,0 +1,17 @@
+{
+  "prompt": "Image 1 is the mountain palette only. Other images show the painting quality, angle and modelling only. Create ONE original isolated 2D hand-painted map prop. Single monumental master conductor pedestal. Exactly EIGHT clearly visible short cylindrical weathered copper columns arranged in a precise ring in four pairs around ONE additional central silver lightning rod. Place TWO posts in the front row, TWO at back, TWO along the left, TWO along the right, with the gap between the two front posts centered on the central rod, on a single thick circular stepped granite plinth. The cylindrical pillars are heavily tarnished nearly silver grey with a sliver of muted copper on each rounded cap and bottom ring. See all the columns, looking down on it from an elevated angle. Overall silhouette square. No sparks, lightning or sky.\nExtremely low saturation, nearly monochrome cool neutral silver grey. HSV saturation median 4%, median value 115 of 255. A whisper of blue in shadow, hint of pale warm edge light; muted, no black or white.\nThree-quarter view from above, visible front and top planes. Big readable shapes, soft brushwork, delicate dark local outlines. Soft light upper left, cooler shadows bottom right, darken feet. Fully visible, centered with empty margin ALL sides, on true transparent alpha. Transparent enclosed gaps between parts. No surrounding ground, soil, cast shadow, glow outside subject, scenery, detached pieces, text, icon, watermark, logos. No thick outlines, 3D render, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_cot_trai.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png"
+  ],
+  "transparent_background": true,
+  "change": "Exactly EIGHT clearly visible short cylindrical weathered copper columns arranged in a precise ring in four pairs around ONE additional central silver lightning rod. Place TWO posts in the front row, TWO at back, TWO along the left, TWO along the right, with the gap between the two front posts centered on the central rod",
+  "id": "stone__vat_moc_vong_dong",
+  "attempt": 2,
+  "hashes": [
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "f95654b62e681a65b1bb0f82707c068583c15b8b3b887a961522e6490b150bd6",
+    "1f96cdaf36df2ecf9069c47fef2f254a292c9a7e87c8880c02c5e21719609488"
+  ]
+}
