@@ -2516,3 +2516,8 @@ A2 chọn 12 PNG trong 14 lượt. Cả hai bụi cỏ dùng lượt 2 vì tông
 ## 17/12 · Tám vật bổ sung tại Đảo Mai Rùa
 
 Chọn 8 tệp từ 11 lượt. Lối khóa dọc chọn 1/3, giữ hai bản thử sau trong thư mục đối chiếu. Sau thu đồng tỉ lệ theo hai chân, lệch tâm xa 0,245 px và gần 0,2 px. Cột xa có thể che đầu người giữa lối do cùng điểm sắp lớp. Lớp phủ 2/2 kín 640×480 trước lọc, cần kiểm lại viền khi thu. Đảo đủ 32 tệp cảnh quan tĩnh, chờ duyệt.
+
+## 17/12 · Lối Giông và duyệt tám nhận diện
+
+Đủ tám vật thêm từ 9 lượt. Lớp phủ 2/2 kín 640×480. Lối ngang trùng nét cột 99,75%, dọc 99,90%. Đảo và Giông có 63 tệp cảnh quan, 14 dáng map. Bản ghép trước tích hợp ở dieu-phoi-adventure/dot-20261216-01/XEM.html.
+Chủ đã duyệt D02–D09 làm nhận diện bộ trận. Giữ bốn chân gốc D02 và sáu chân D05. Lượt concept tách khỏi các lượt bộ trận, không cấp lại. Mở F cho tám loài, chờ MASTER đạt để làm phụ thuộc.

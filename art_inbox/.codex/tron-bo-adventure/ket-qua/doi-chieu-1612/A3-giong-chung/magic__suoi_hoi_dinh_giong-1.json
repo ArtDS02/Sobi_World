@@ -1,0 +1,17 @@
+{
+  "prompt": "Image 1 is the mountain palette only. Other images show the painting quality, angle and modelling only. Create ONE original isolated 2D hand-painted map prop. One tiny magical healing spring in a naturally hollowed round windswept granite basin. Several broad angular weathered uneven grey rocks hug clear silver water, small gently glowing concentric ripples with a tiny pale cyan center, one sprig of silver grass sweeps right. Intact full bowl about 1.1 times as wide as tall. No spray or mist.\nExtremely low saturation, nearly monochrome cool neutral silver grey. HSV saturation median 4%, median value 115 of 255. A whisper of blue in shadow, hint of pale warm edge light; muted, no black or white.\nThree-quarter view from above, visible front and top planes. Big readable shapes, soft brushwork, delicate dark local outlines. Soft light upper left, cooler shadows bottom right, darken feet. Fully visible, centered with empty margin ALL sides, on true transparent alpha. Transparent enclosed gaps between parts. No surrounding ground, soil, cast shadow, glow outside subject, scenery, detached pieces, text, icon, watermark, logos. No thick outlines, 3D render, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_b.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "magic__suoi_hoi_dinh_giong",
+  "attempt": 1,
+  "hashes": [
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "1f96cdaf36df2ecf9069c47fef2f254a292c9a7e87c8880c02c5e21719609488",
+    "f2662860e9b39af1cc2f232c0cf2b48f7eb17d3f44dd0257a20abcb93d541b13"
+  ]
+}

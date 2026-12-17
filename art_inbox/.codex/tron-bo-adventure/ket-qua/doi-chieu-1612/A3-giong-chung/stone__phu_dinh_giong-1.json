@@ -1,0 +1,17 @@
+{
+  "prompt": "Image 1 is the mountain palette only. Other images show the painting quality, angle and modelling only. Create ONE original isolated 2D hand-painted map prop. One solid almost rectangular wide dense mass of irregular frost-grey granite outcrops, a cover asset to completely hide a small secret area. Looking down at a gently rolling field of clustered rounded angular boulders on a mountaintop, many chipped plates, very sparse windswept silver lichen on a few edges. Completely solid interior, uneven natural outer silhouette, NO holes or open space inside, soft clumps project around the corners. Width 4:3 height, no landmarks, no walls.\nExtremely low saturation, nearly monochrome cool neutral silver grey. HSV saturation median 4%, median value 115 of 255. A whisper of blue in shadow, hint of pale warm edge light; muted, no black or white.\nThree-quarter view from above, visible front and top planes. Big readable shapes, soft brushwork, delicate dark local outlines. Soft light upper left, cooler shadows bottom right, darken feet. Fully visible, centered with empty margin ALL sides, on true transparent alpha. Transparent enclosed gaps between parts. No surrounding ground, soil, cast shadow, glow outside subject, scenery, detached pieces, text, icon, watermark, logos. No thick outlines, 3D render, photorealism, pixel art or flat vector.",
+  "referenced_image_paths": [
+    "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/zone_dinh_giong/goc/U82-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/phu_khu_an.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_c.png"
+  ],
+  "transparent_background": true,
+  "change": "không",
+  "id": "stone__phu_dinh_giong",
+  "attempt": 1,
+  "hashes": [
+    "2637e323aa4ac6b754b6e3ec43c328bdbe3af7f7468f39afb24345e29b76555e",
+    "6908fffb89586527232cb2f6738f8092ad1379967a3c8e45b2d42e030d81dbf3",
+    "f2662860e9b39af1cc2f232c0cf2b48f7eb17d3f44dd0257a20abcb93d541b13"
+  ]
+}
