@@ -1,0 +1,23 @@
+{
+  "id": "wood__loi_rung_duong_mo_doc",
+  "prompt": "Draw ONE isolated original sprite for a hand-painted 2D woodland exploration map. True transparent RGBA, no ground or cast shadow, no scene, no additional items. The first two references establish muted colours, texture and elevated 3/4 camera only. Third shows the modelling of forms only. Light from upper left, subdued cool violet shadowed undersides. Fine local edges in darker shades, soft brushwork. No black outlines, halos, letters, emblems or symbols, no characters, no frame. Leave a clear transparent margin all around. ONE OPEN forest path arch of rough tree branches lashed together with coarse rope. References 4 and 5 are two parts of our gate across a north/south path. This time redraw that same structure as viewed obliquely ACROSS AN EAST-WEST PATH through the opening: nearer post rooted LOWER LEFT and farther post rooted MUCH HIGHER RIGHT. Dramatic height difference at their bases. Two upright natural weathered timber posts on the edges of the path with their tops joined by an arcing crooked branch tied with ropes and one or two dim leaves. Fully open, absolutely empty transparent space beneath the arch and between posts. No floor, thorns, stones, hanging objects, barriers or supports between posts. Entire gate including posts roughly 1.25 times as wide as tall. Preserve the stout rugged shape. Landscape. Dim upper-left highlights only, preserving mid-dark ash brown wood #554B46 with gently lit edges around #786858 and cool dusky shadows, no bright beige or bright green.",
+  "change": "Dim upper-left highlights only, preserving mid-dark ash brown wood #554B46 with gently lit edges around #786858 and cool dusky shadows, no bright beige or bright green.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_vom.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/chung/wood__loi_rung_duong_mo_ngang.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/chung/wood__loi_rung_duong_mo_ngang_vom.png"
+  ],
+  "hashes": [
+    "4ededaba2c2a8a14946aec23d9b5a2cfeb12a788b0466e40483b7e26d461310f",
+    "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+    "40cd608fbb4f5650cfda70e361aec54e49e355bd027c2fb93cc100fd6c3495ff",
+    "24956c7690d74d04188211b8b9c80753ecf7f03dacbdb5db58b4da53ce538d7f",
+    "92f11c45e568de1d773be9743bcf6b01751630159cb85b5f088db06b4de8c70d"
+  ],
+  "transparent_background": true,
+  "tool": "image_gen.imagegen",
+  "luot_cu": 3,
+  "luot_bo_sung": 1
+}

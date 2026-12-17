@@ -2000,5 +2000,55 @@
       0
     ],
     "trang_thai": "chay"
-  }
+  },
+{
+  "file": "magic__cong_nuoc_mo_ngang.png",
+  "lop": 2,
+  "co_o": [
+    1.0,
+    2.5
+  ],
+  "chan": [
+    48,
+    208
+  ],
+  "o_chiem": [
+    0,
+    0
+  ],
+  "nhom_cao": "thap",
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": "magic__cong_nuoc_doan_ngang.png",
+  "lech_ghep": [
+    0,
+    0
+  ],
+  "trang_thai": "mo_ngang"
+},
+{
+  "file": "stone__loi_rung_ham_khoa_doc.png",
+  "lop": 2,
+  "co_o": [
+    4.5,
+    3.5
+  ],
+  "chan": [
+    188,
+    288
+  ],
+  "o_chiem": [
+    4.5,
+    1
+  ],
+  "nhom_cao": "cao",
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": "stone__loi_rung_ham_mo_doc.png",
+  "lech_ghep": [
+    0,
+    0
+  ],
+  "trang_thai": "khoa_doc"
+}
 ]

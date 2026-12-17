@@ -1,0 +1,60 @@
+{
+ "id": "foliage__co_dam_c",
+ "luot": 1,
+ "chon": 1,
+ "diem": 8.5,
+ "loi": "",
+ "nhan_xet": "Cụm lá ô liu, lộ khe và đầu khô. Đầu lá nhỏ ở cỡ 960.",
+ "do": {
+  "goc": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/bo-sung-vat/foliage__co_dam_c/goc/foliage__co_dam_c-1.png",
+   "sha256": "899dea9086e7eb473b5f3e3d542ecc9a6f82cd39b4c8c1c690569a2bbceb491f"
+  },
+  "ton": [
+   71,
+   105,
+   69
+  ],
+  "ton_goc": [
+   71,
+   106,
+   69
+  ],
+  "cat": [
+   117,
+   126,
+   1289,
+   924
+  ],
+  "co": [
+   136,
+   112
+  ],
+  "phoi": 2,
+  "lien": 0
+ },
+ "ho_so": {
+  "file": "foliage__co_dam_c.png",
+  "lop": 2,
+  "co_o": [
+   1.5,
+   1.2
+  ],
+  "chan": [
+   68,
+   104
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": "co_nuoc",
+  "bong": "khong",
+  "lay": true,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ]
+ }
+}

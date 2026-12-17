@@ -1,0 +1,54 @@
+{
+  "id": "magic__cong_nuoc_mo_ngang",
+  "luot": 1,
+  "luot_bo_sung": 1,
+  "luot_cu": 3,
+  "chon": 1,
+  "diem": 8,
+  "loi": "",
+  "nhan_xet": "Vũng xanh cao 8 px giữa ảnh xuất, còn 4 px ở cỡ chơi. Nối kín cả 14 hàng. Màu hơi chìm khi đặt trên nước, đọc ổn trên đường. Cùng chân và cùng khung với màn nước đóng.",
+  "chu_duyet": false,
+  "sha256": "4d4b531f0767fd6fd645bdc57e0b3dadf3424c2878c6c4c1488b50a2eee4ff59",
+  "kiem": [
+    {
+      "lan": 1,
+      "tone": [
+        71,
+        100,
+        72
+      ],
+      "file": "kiem/so.json"
+    }
+  ],
+  "tep": {
+    "magic__cong_nuoc_mo_ngang.png": {
+      "tone": [
+        71,
+        100,
+        72
+      ],
+      "nguong": {
+        "min": 63.75,
+        "max": 89.25,
+        "p90": 132.84,
+        "sat": 86.9
+      },
+      "lech": {
+        "min": 0,
+        "max": 0,
+        "p90": 0,
+        "sat": 0
+      },
+      "dat": true,
+      "sha256": "4d4b531f0767fd6fd645bdc57e0b3dadf3424c2878c6c4c1488b50a2eee4ff59",
+      "alpha": [
+        8,
+        194,
+        88,
+        208
+      ]
+    }
+  },
+  "ho_so": "xuat/ho-so.json",
+  "prompt": "goc/magic__cong_nuoc_mo_ngang-1.json"
+}

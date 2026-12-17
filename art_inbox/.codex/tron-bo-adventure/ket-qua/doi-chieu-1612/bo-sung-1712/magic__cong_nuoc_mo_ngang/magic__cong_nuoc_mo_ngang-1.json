@@ -1,0 +1,23 @@
+{
+  "id": "magic__cong_nuoc_mo_ngang",
+  "prompt": "Draw ONE isolated original sprite for a hand-painted 2D woodland exploration map. True transparent RGBA, no ground or cast shadow, no scene, no additional items. The first two references establish muted colours, texture and elevated 3/4 camera only. Third shows the modelling of forms only. Light from upper left, subdued cool violet shadowed undersides. Fine local edges in darker shades, soft brushwork. No black outlines, halos, letters, emblems or symbols, no characters, no frame. Leave a clear transparent margin all around. OPEN water gate, horizontal, ONE single small low walkable rectangular stone sill with a broad shallow pool of residual muted slate-blue water in a shallow recess on top. This is the bottom rail from the closed gate 4 AFTER the watery curtain has gone completely, seen from above as in 5 but straight horizontal, no slant. No posts. Each end is a straight vertical flat cut edge, perfect for horizontal repetition. NO SIDE RIMS. One long straight dry dark stone rim facing us and one at back, water all the way out to the left and right joining edges. Shape of this level flat threshold is a compact rectangle about 3 times as wide as high. A few wispy ripples. No splashes or glow. Palette straight from ref 4: dark slate blues #394F60, deep muted stone #514A48, quiet narrow highlights #767775. The whole piece is dusk dark. Landscape image. Make the blue pool visibly broad, occupying two thirds of the height of the short threshold so the water remains clear when scaled down to 40 pixels in width.",
+  "change": "Make the blue pool visibly broad, occupying two thirds of the height of the short threshold so the water remains clear when scaled down to 40 pixels in width.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/chung/magic__cong_nuoc_doan_ngang.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/chung/magic__cong_nuoc_mo_doc.png"
+  ],
+  "hashes": [
+    "4ededaba2c2a8a14946aec23d9b5a2cfeb12a788b0466e40483b7e26d461310f",
+    "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+    "6936b13fdc51adf24c831dfcd52d896c531ea9d80e7f2b198414dfffeffecbaf",
+    "89b134b81d75e500aae794d87606f53b49a113cbe7cf59e7de1a7b8ac21dedb5",
+    "2b4486bae6288018f23381e04a9668a405de0f8d64d0c41306422924b13c4972"
+  ],
+  "transparent_background": true,
+  "tool": "image_gen.imagegen",
+  "luot_cu": 3,
+  "luot_bo_sung": 1
+}

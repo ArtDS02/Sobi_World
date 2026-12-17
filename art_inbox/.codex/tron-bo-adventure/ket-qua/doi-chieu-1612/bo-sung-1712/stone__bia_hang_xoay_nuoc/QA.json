@@ -1,0 +1,60 @@
+{
+ "id": "stone__bia_hang_xoay_nuoc",
+ "luot": 1,
+ "chon": 1,
+ "diem": 8.5,
+ "loi": "",
+ "nhan_xet": "Mặt bia chạm xoáy ba nhánh. Rãnh chìm hơi tối ở 960.",
+ "do": {
+  "goc": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/bo-sung-vat/stone__bia_hang_xoay_nuoc/goc/stone__bia_hang_xoay_nuoc-1.png",
+   "sha256": "dd6fa5d10d6eebbfb15232415dcc961e705b4ca7516699fc4784aace557e9169"
+  },
+  "ton": [
+   66,
+   89,
+   30
+  ],
+  "ton_goc": [
+   66,
+   91,
+   31
+  ],
+  "cat": [
+   88,
+   76,
+   909,
+   1554
+  ],
+  "co": [
+   96,
+   144
+  ],
+  "phoi": 1,
+  "lien": 0
+ },
+ "ho_so": {
+  "lop": 2,
+  "co_o": [
+   1,
+   1.6
+  ],
+  "chan": [
+   48,
+   136
+  ],
+  "o_chiem": [
+   0.75,
+   0.48
+  ],
+  "nhom_cao": "trung",
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "file": "stone__bia_hang_xoay_nuoc.png"
+ }
+}

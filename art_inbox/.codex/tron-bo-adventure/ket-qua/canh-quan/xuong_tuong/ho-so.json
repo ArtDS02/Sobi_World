@@ -510,5 +510,29 @@
     ],
     "bong": "khong",
     "ghep_voi": "stone__loi_xuong_tuong_khoa_doc.png"
-  }
+  },
+{
+  "file": "wood__gian_giao_a.png",
+  "lop": 2,
+  "co_o": [
+    3.6,
+    2.4125
+  ],
+  "chan": [
+    152,
+    201
+  ],
+  "o_chiem": [
+    3.45,
+    0.95
+  ],
+  "nhom_cao": "trung",
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+    0,
+    0
+  ]
+}
 ]

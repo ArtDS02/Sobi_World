@@ -1,0 +1,81 @@
+{
+  "id": "wood__loi_rung_duong_mo_doc",
+  "luot": 1,
+  "luot_bo_sung": 1,
+  "luot_cu": 3,
+  "chon": null,
+  "diem": 6,
+  "loi": "Vòm riêng 91 / 141 / 58, p90 vượt 125,46 khoảng 12,39%, quá ngưỡng 131,733. Dừng trước bản khóa.",
+  "nhan_xet": "Ghép nguyên đạt 85 / 131 / 58. P90 lệch 4,42% so với trần 125,46. Tách cột và vòm ở ngay dưới dây buộc. Cột 79 / 115 / 58 đạt. Ghép lại trùng từng điểm ảnh hiển thị. Trong ca đội đứng giữa, sát cột gần có thể thấy đường cắt ngang nếu heo đè vào thân. Không thấy PNG khóa trong kho art_inbox/.codex, giữ 1/3 cũ.",
+  "chu_duyet": false,
+  "sha256": "6e14675c4a822af6d7a4acb8675cc38816faa9a76c2edf0cc7aded1dc4dc2494",
+  "kiem": [
+    {
+      "lan": 1,
+      "tone": [
+        85,
+        131,
+        58
+      ],
+      "file": "kiem/so.json"
+    }
+  ],
+  "tep": {
+    "wood__loi_rung_duong_mo_doc.png": {
+      "tone": [
+        79,
+        115,
+        58
+      ],
+      "nguong": {
+        "min": 68.0,
+        "max": 93.50000000000001,
+        "p90": 125.46000000000001,
+        "sat": 90.85
+      },
+      "lech": {
+        "min": 0,
+        "max": 0,
+        "p90": 0,
+        "sat": 0
+      },
+      "dat": true,
+      "sha256": "6e14675c4a822af6d7a4acb8675cc38816faa9a76c2edf0cc7aded1dc4dc2494",
+      "alpha": [
+        8,
+        73,
+        368,
+        316
+      ]
+    },
+    "wood__loi_rung_duong_mo_doc_vom.png": {
+      "tone": [
+        91,
+        141,
+        58
+      ],
+      "nguong": {
+        "min": 68.0,
+        "max": 93.50000000000001,
+        "p90": 125.46000000000001,
+        "sat": 90.85
+      },
+      "lech": {
+        "min": 0,
+        "max": 0,
+        "p90": 0.1238641798182687,
+        "sat": 0
+      },
+      "dat": false,
+      "sha256": "72e99efeb36e5eecbd902303d3d473085aa430c9b1cb254a6463f60d4db296a0",
+      "alpha": [
+        20,
+        8,
+        361,
+        234
+      ]
+    }
+  },
+  "ho_so": "xuat/ho-so.json",
+  "prompt": "goc/wood__loi_rung_duong_mo_doc-1.json"
+}

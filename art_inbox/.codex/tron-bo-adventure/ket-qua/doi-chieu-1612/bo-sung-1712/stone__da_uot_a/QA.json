@@ -1,0 +1,60 @@
+{
+ "id": "stone__da_uot_a",
+ "luot": 1,
+ "chon": 1,
+ "diem": 9,
+ "loi": "",
+ "nhan_xet": "Đá đặc tròn bẹt, hai vỏ sò trên mặt ướt. Vỏ nhỏ ở 960.",
+ "do": {
+  "goc": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/bo-sung-vat/stone__da_uot_a/goc/stone__da_uot_a-1.png",
+   "sha256": "dc868cb53e503b6518ef0fb6633f70a43577e4929ffdc76c92e1b0f119f7883f"
+  },
+  "ton": [
+   64,
+   91,
+   29
+  ],
+  "ton_goc": [
+   65,
+   92,
+   30
+  ],
+  "cat": [
+   17,
+   58,
+   1655,
+   900
+  ],
+  "co": [
+   184,
+   112
+  ],
+  "phoi": 1,
+  "lien": 0
+ },
+ "ho_so": {
+  "lop": 2,
+  "co_o": [
+   2.1,
+   1.2
+  ],
+  "chan": [
+   92,
+   104
+  ],
+  "o_chiem": [
+   1.5750000000000002,
+   0.36
+  ],
+  "nhom_cao": "thap",
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "file": "stone__da_uot_a.png"
+ }
+}

@@ -486,5 +486,29 @@
     ],
     "bong": "khong",
     "ghep_voi": "stone__loi_thanh_chim_khoa_doc.png"
-  }
+  },
+{
+  "file": "stone__vom_do_b.png",
+  "lop": 2,
+  "co_o": [
+    1.9375,
+    2.8
+  ],
+  "chan": [
+    74,
+    232
+  ],
+  "o_chiem": [
+    1.63,
+    0.84
+  ],
+  "nhom_cao": "trung",
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+    0,
+    0
+  ]
+}
 ]

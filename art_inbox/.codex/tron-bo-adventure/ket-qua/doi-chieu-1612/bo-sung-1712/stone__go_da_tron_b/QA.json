@@ -1,0 +1,60 @@
+{
+ "id": "stone__go_da_tron_b",
+ "luot": 1,
+ "chon": 1,
+ "diem": 8,
+ "loi": "",
+ "nhan_xet": "Thu đều về 240 × 48 trong khung 256 × 124. Ba đoạn bước 237 px, liền 36 hàng alpha ≥240, còn ranh sáng thẳng ở mối ghép.",
+ "do": {
+  "goc": {
+   "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/M0/bo-sung-vat/stone__go_da_tron_b/goc/stone__go_da_tron_b-1.png",
+   "sha256": "d9e2431b2a12259fe34e86545749287644429ed8f3cbfeb00bc1c3d48e18af5e"
+  },
+  "ton": [
+   65,
+   88,
+   39
+  ],
+  "ton_goc": [
+   66,
+   89,
+   41
+  ],
+  "cat": [
+   28,
+   225,
+   1845,
+   591
+  ],
+  "co": [
+   256,
+   124
+  ],
+  "phoi": 1,
+  "lien": 36
+ },
+ "ho_so": {
+  "lop": 2,
+  "co_o": [
+   3,
+   1.35
+  ],
+  "chan": [
+   128,
+   116
+  ],
+  "o_chiem": [
+   3,
+   0.6
+  ],
+  "nhom_cao": "thap",
+  "bong": "dai",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   237,
+   0
+  ],
+  "file": "stone__go_da_tron_b.png"
+ }
+}

@@ -2535,3 +2535,9 @@ Tổng 46/81 dáng gồm 9 mẫu đã duyệt và 37 bản đạt kiểm tĩnh. 
 D04 chọn 24 từ 31 lượt, D05 chọn 25 từ 40 lượt gồm ô vui đã cấp riêng 1/1. Mỗi loài thêm 80 khung, 24 điểm phát và một dáng ngoài trận. Tổng 3.848 khung, 1.312 điểm và 153 dáng. Xem bổ sung tám loài trong tron-bo-adventure/ket-qua/tien-do-bo-tran-1712.json cạnh sổ 73 loài gốc. Bảng đối chiếu sobi-monsters/bao-cao/BANG-TRAN-1712.png và bo-06-1712.md, bo-07-1712.md. Phát thử cục bộ ở dieu-phoi-adventure/dot-20261216-01/XEM-TRAN.html.
 
 D04 chỉnh điểm phát vào mỏ. D05 giữ ô 1, 3, 4 của bản thanh tẩy 3/3. Prompt lần đầu bị cắt thiếu mô tả tư thế, hai lượt sau thừa chân ô vui. Ảnh đơn thay ô vui đủ sáu chân. Một số thế co nghiêng pha 2 chỉ thấy năm móc do khuất chân xa. D05 map vẫn chờ khóa Thung Lũng. Chưa duyệt chuyển động hay tích hợp vào game.
+
+## 17/12 · Kiểm lại D04 và 13 lượt riêng
+
+D04 có mảng nền sáng kẹt giữa móng và cánh ở pha 1 guard ô 1, 3, 4. Đã tách lại alpha từ cùng nguồn ở guard hai pha, cast pha 1 và ko pha 2. Đã kiểm lại lề, điểm phát, tâm và phát thử ngoại tuyến 3.848 khung, không lỗi tải. Vảy đá pure ô 4 còn nguyên trên nền sáng. Không sinh thêm.
+
+Điểm tiếp tục trong tron-bo-adventure/ket-qua/doi-chieu-1612/bo-sung-1712/PHIEU.md. Dùng đúng một lượt riêng cho từng ID sau 3/3, đạt tĩnh 11/13. Bầy Hợp Thể tông 28/50/86 đạt. Tổng 47/81 dáng. Cảnh quan đạt thêm Cỏ đầm C, Vòm đổ B, Giàn giáo A và 5 vật Hang. Gờ đá B ghép kín nhưng còn ranh sáng. Nhũ neo giữa trên, cỡ đề xuất. Vật chung thêm cổng Nước mở và hầm khóa dọc. Đo theo Rừng Sâu, chưa xác minh tại Bìa Rừng. Loại cổng Ánh sáng hở và vượt tông, vòm gỗ mở dọc p90 141 vượt 131,733 khi tách lớp. Không dùng lượt khóa gỗ 1/3. Giữ năm tranh U8.2, ba ca thử, ba khóa địa hình và Thung Lũng theo yêu cầu. Chưa đưa vào game.

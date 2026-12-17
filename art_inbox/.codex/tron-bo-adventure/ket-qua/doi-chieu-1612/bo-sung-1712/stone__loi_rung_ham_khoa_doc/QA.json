@@ -1,0 +1,54 @@
+{
+  "id": "stone__loi_rung_ham_khoa_doc",
+  "luot": 1,
+  "luot_bo_sung": 1,
+  "luot_cu": 3,
+  "chon": 1,
+  "diem": 8,
+  "loi": "",
+  "nhan_xet": "Chân trái y274 so với y273 và phải y288 trùng y288 ở bản mở. Khung 376 × 296, neo [188, 288] trùng bản mở. Mảng rêu nhạt màu hơn bản mở. Tông cũ bản mở 71 / 124 / 86 có bão hòa cao hơn 82,95, giữ nguyên hồ sơ cũ, cần xem cả cặp.",
+  "chu_duyet": false,
+  "sha256": "1758713acff3fe508df32003c6c0f7f36aa32fb2a924dd9792042ee0ecfe9415",
+  "kiem": [
+    {
+      "lan": 1,
+      "tone": [
+        87,
+        124,
+        44
+      ],
+      "file": "kiem/so.json"
+    }
+  ],
+  "tep": {
+    "stone__loi_rung_ham_khoa_doc.png": {
+      "tone": [
+        87,
+        124,
+        44
+      ],
+      "nguong": {
+        "min": 63.75,
+        "max": 89.25,
+        "p90": 127.92,
+        "sat": 79.0
+      },
+      "lech": {
+        "min": 0,
+        "max": 0,
+        "p90": 0,
+        "sat": 0
+      },
+      "dat": true,
+      "sha256": "1758713acff3fe508df32003c6c0f7f36aa32fb2a924dd9792042ee0ecfe9415",
+      "alpha": [
+        8,
+        21,
+        368,
+        288
+      ]
+    }
+  },
+  "ho_so": "xuat/ho-so.json",
+  "prompt": "goc/stone__loi_rung_ham_khoa_doc-1.json"
+}

@@ -368,5 +368,15 @@
       647
     ],
     "be_ngang_chan": 916
-  }
+  },
+{
+  "id": "chimera_hollow_pack",
+  "file": "quai/chimera_hollow_pack_map.png",
+  "huong": "phai",
+  "chan": [
+    546,
+    630
+  ],
+  "be_ngang_chan": 753
+}
 ]

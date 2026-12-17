@@ -1,0 +1,21 @@
+{
+  "id": "stone__loi_rung_ham_khoa_doc",
+  "prompt": "Draw ONE isolated original sprite for a hand-painted 2D woodland exploration map. True transparent RGBA, no ground or cast shadow, no scene, no additional items. The first two references establish muted colours, texture and elevated 3/4 camera only. Third shows the modelling of forms only. Light from upper left, subdued cool violet shadowed undersides. Fine local edges in darker shades, soft brushwork. No black outlines, halos, letters, emblems or symbols, no characters, no frame. Leave a clear transparent margin all around. Image 4 is the EXACT original sprite to edit. Match the silhouette, angled camera looking from bottom left, feet, rocks, earth arch and roots perfectly. Make one CLOSED state of that very same oblique forest tunnel entrance by filling ONLY the black tunnel opening completely with a tight pile of irregular large mid-dark weathered granite rocks. The rocks fill the mouth up to the arch and stop at the entrance, no protruding debris. No other changes in geometry. Keep its precise aspect ratio. Landscape 1.3:1. Mute the colours only. Nearly greyscale rocks, taupe grey bark and soil, moss a very muted grey with just a hint of olive. Midtones #514F4D, light faces #767474 and dark undersides #373339.",
+  "change": "Mute the colours only. Nearly greyscale rocks, taupe grey bark and soil, moss a very muted grey with just a hint of olive. Midtones #514F4D, light faces #767474 and dark undersides #373339.",
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/canh-chuan-1920.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/da_a.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/chung/stone__loi_rung_ham_mo_doc.png"
+  ],
+  "hashes": [
+    "4ededaba2c2a8a14946aec23d9b5a2cfeb12a788b0466e40483b7e26d461310f",
+    "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+    "6936b13fdc51adf24c831dfcd52d896c531ea9d80e7f2b198414dfffeffecbaf",
+    "78035262e9882552ec6c6e2d5b95453e3430f113b95dfac1adc72c7be690fd9b"
+  ],
+  "transparent_background": true,
+  "tool": "image_gen.imagegen",
+  "luot_cu": 3,
+  "luot_bo_sung": 1
+}
