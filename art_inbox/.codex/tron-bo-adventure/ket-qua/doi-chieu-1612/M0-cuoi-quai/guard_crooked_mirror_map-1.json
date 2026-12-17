@@ -1,0 +1,13 @@
+{
+  "prompt": "One full-body original enemy idle sprite for a cozy hand-painted RPG overworld. Reference 1 gives exact character, proportions, color and corruption. Reference 2 only for light and habitat. Last two references for brushwork and camera only. Deep-black angular spiky hunched stone creature with a sharp brow and small head. Exactly two long crooked arms grip a massive oval mirror at TOP AND BOTTOM, held forward on the right. Both clawed feet planted. Tilt the cracked mirror towards viewer to show vague warped smoke only in dark muted violet glass, rim full of inward hooked stone teeth. Head and upper back visible to left of mirror, a rough pitch-black crystal cluster on one side. Correct exposure ONLY: the entire creature should look like an almost solid ink-black silhouette with faint graphite contours visible only on close inspection. Use the darkest possible color values throughout, preserving tiny muted color accents, eyes and magenta fissures. Deep black, median value 18 of 255. Face screen RIGHT. True elevated 40 degree overhead three quarter view of head and wide back. Far feet higher than near. Alert fierce narrowed luminous magenta eyes, idle still. Broad softly painted shapes, subtle darker outlines, diffuse light from upper left. Jagged matte dark rough crystals with a few connected magenta fissures growing asymmetrically. Preserve visible eyes and core even at thumbnail size. No glow except eyes, fissures and core. No particles, aura, shadow, ground, props, text, watermark, frame or scenery. Transparent RGBA background crisp contour. Large canvas 1600 on the long side, creature fills 85 percent. Clear air beyond every tip.",
+  "transparent_background": true,
+  "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/10/guard_crooked_mirror/kiem/nhan-dang/guard_crooked_mirror_corr_idle_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/khu-moi/the_hollow/khoa-phong-cach.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/gale_sparrow_map.png"
+  ],
+  "change": "không",
+  "id": "guard_crooked_mirror",
+  "attempt": 1
+}

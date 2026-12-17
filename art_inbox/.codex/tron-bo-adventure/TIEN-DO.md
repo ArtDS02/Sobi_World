@@ -2647,3 +2647,7 @@ Chọn 8 tệp từ 11 lượt. Lối khóa dọc chọn 1/3, giữ hai bản th
 
 Đủ tám vật thêm từ 9 lượt. Lớp phủ 2/2 kín 640×480. Lối ngang trùng nét cột 99,75%, dọc 99,90%. Đảo và Giông có 63 tệp cảnh quan, 14 dáng map. Bản ghép trước tích hợp ở dieu-phoi-adventure/dot-20261216-01/XEM.html.
 Chủ đã duyệt D02–D09 làm nhận diện bộ trận. Giữ bốn chân gốc D02 và sáu chân D05. Lượt concept tách khỏi các lượt bộ trận, không cấp lại. Mở F cho tám loài, chờ MASTER đạt để làm phụ thuộc.
+
+## 17/12 · Thêm 7 dáng map từ nguồn D02–D09
+
+Tổng 46/81 dáng gồm 9 mẫu đã duyệt và 37 bản đạt kiểm tĩnh. 11 PNG mới chọn 7. D02 lượt 3, D07–08 lượt 2, D03–04 và D06, D09 lượt 1. Hồ sơ và năm ảnh ghép ở ket-qua/quai/kiem-*-1712*.png. Xem đối chiếu tại ket-qua/doi-chieu-1612/M0-cuoi-quai/tong-hop.md. Giữ bản MASTER dùng làm nguồn map ở kiem/nhan-dang của từng loài, trước khi đồng bộ cỡ toàn bộ khung. Trên nền vực tối cần đặt D02 và cận vệ trên phần đất. D05 chờ Thung Lũng. Chưa đưa vào game.

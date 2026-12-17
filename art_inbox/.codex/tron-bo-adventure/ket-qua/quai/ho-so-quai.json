@@ -298,5 +298,75 @@
       472
     ],
     "be_ngang_chan": 470
+  },
+  {
+    "id": "blind_stormbird",
+    "file": "quai/blind_stormbird_map.png",
+    "huong": "phai",
+    "chan": [
+      626,
+      635
+    ],
+    "be_ngang_chan": 482
+  },
+  {
+    "id": "guard_crooked_mirror",
+    "file": "quai/guard_crooked_mirror_map.png",
+    "huong": "phai",
+    "chan": [
+      205,
+      696
+    ],
+    "be_ngang_chan": 377
+  },
+  {
+    "id": "guard_hollow_armor",
+    "file": "quai/guard_hollow_armor_map.png",
+    "huong": "phai",
+    "chan": [
+      332,
+      979
+    ],
+    "be_ngang_chan": 530
+  },
+  {
+    "id": "guard_one_voice",
+    "file": "quai/guard_one_voice_map.png",
+    "huong": "phai",
+    "chan": [
+      512,
+      679
+    ],
+    "be_ngang_chan": 689
+  },
+  {
+    "id": "lamp_eater",
+    "file": "quai/lamp_eater_map.png",
+    "huong": "phai",
+    "chan": [
+      521,
+      708
+    ],
+    "be_ngang_chan": 925
+  },
+  {
+    "id": "rooted_colossus",
+    "file": "quai/rooted_colossus_map.png",
+    "huong": "phai",
+    "chan": [
+      516,
+      742
+    ],
+    "be_ngang_chan": 950
+  },
+  {
+    "id": "umbra_vessel",
+    "file": "quai/umbra_vessel_map.png",
+    "huong": "phai",
+    "chan": [
+      513,
+      647
+    ],
+    "be_ngang_chan": 916
   }
 ]
