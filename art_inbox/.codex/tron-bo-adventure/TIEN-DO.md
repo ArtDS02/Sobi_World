@@ -2655,3 +2655,9 @@ Tổng 46/81 dáng gồm 9 mẫu đã duyệt và 37 bản đạt kiểm tĩnh. 
 ## 17/12 · Đã xuất D02, D03, D06, D07, D08, D09
 
 79/81 bộ trận đủ khung, chờ duyệt. Thêm 388 khung, 120 điểm phát và 9 dáng ngoài trận, tổng 3.688 khung, 1.264 điểm và 151 dáng. Giữ đủ 133 lượt gốc sáu loài này. Hồ sơ theo từng loài trong sobi-monsters/ket-qua, bảng chấm và bóng đen ở sobi-monsters/bao-cao/bo-{05,08,10}-1712.md. D02 có bốn chân trụ và thêm hai nhánh ở pha 2–3. Lưu ý viền trên idle pha 3 và ánh sát môi ô nạp. D04, D05 đang làm. Chưa tích hợp.
+
+## 17/12 · Đủ 81/81 bộ trận ở bước kiểm tĩnh
+
+D04 chọn 24 từ 31 lượt, D05 chọn 25 từ 40 lượt gồm ô vui đã cấp riêng 1/1. Mỗi loài thêm 80 khung, 24 điểm phát và một dáng ngoài trận. Tổng 3.848 khung, 1.312 điểm và 153 dáng. Xem bổ sung tám loài trong tron-bo-adventure/ket-qua/tien-do-bo-tran-1712.json cạnh sổ 73 loài gốc. Bảng đối chiếu sobi-monsters/bao-cao/BANG-TRAN-1712.png và bo-06-1712.md, bo-07-1712.md. Phát thử cục bộ ở dieu-phoi-adventure/dot-20261216-01/XEM-TRAN.html.
+
+D04 chỉnh điểm phát vào mỏ. D05 giữ ô 1, 3, 4 của bản thanh tẩy 3/3. Prompt lần đầu bị cắt thiếu mô tả tư thế, hai lượt sau thừa chân ô vui. Ảnh đơn thay ô vui đủ sáu chân. Một số thế co nghiêng pha 2 chỉ thấy năm móc do khuất chân xa. D05 map vẫn chờ khóa Thung Lũng. Chưa duyệt chuyển động hay tích hợp vào game.
