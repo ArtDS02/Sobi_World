@@ -2241,6 +2241,211 @@
       "asset": "props/crop_sunflower_wilt.png"
     },
     {
+      "id": "adv_ready_fish_ca_tran_de_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_ca_tran_de_1.png"
+    },
+    {
+      "id": "fish_ca_tran_de",
+      "status": "production",
+      "asset": "props/fish_ca_tran_de.png"
+    },
+    {
+      "id": "cb_fish_ca_tran_de_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_ca_tran_de_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_hai_quy_mien_da_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_hai_quy_mien_da_1.png"
+    },
+    {
+      "id": "adv_ready_fish_hai_quy_mien_da_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_hai_quy_mien_da_2.png"
+    },
+    {
+      "id": "adv_ready_fish_hai_quy_mien_da_3",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_hai_quy_mien_da_3.png"
+    },
+    {
+      "id": "fish_hai_quy_mien_da",
+      "status": "production",
+      "asset": "props/fish_hai_quy_mien_da.png"
+    },
+    {
+      "id": "cb_fish_hai_quy_mien_da_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_hai_quy_mien_da_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_ha_da_hong_lo_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_ha_da_hong_lo_1.png"
+    },
+    {
+      "id": "adv_ready_fish_ha_da_hong_lo_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_ha_da_hong_lo_2.png"
+    },
+    {
+      "id": "fish_ha_da_hong_lo",
+      "status": "production",
+      "asset": "props/fish_ha_da_hong_lo.png"
+    },
+    {
+      "id": "cb_fish_ha_da_hong_lo_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_ha_da_hong_lo_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_hai_cau_doi_trieu_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_hai_cau_doi_trieu_1.png"
+    },
+    {
+      "id": "adv_ready_fish_hai_cau_doi_trieu_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_hai_cau_doi_trieu_2.png"
+    },
+    {
+      "id": "fish_hai_cau_doi_trieu",
+      "status": "production",
+      "asset": "props/fish_hai_cau_doi_trieu.png"
+    },
+    {
+      "id": "cb_fish_hai_cau_doi_trieu_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_hai_cau_doi_trieu_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_hai_sam_gu_gai_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_hai_sam_gu_gai_1.png"
+    },
+    {
+      "id": "adv_ready_fish_hai_sam_gu_gai_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_hai_sam_gu_gai_2.png"
+    },
+    {
+      "id": "fish_hai_sam_gu_gai",
+      "status": "production",
+      "asset": "props/fish_hai_sam_gu_gai.png"
+    },
+    {
+      "id": "cb_fish_hai_sam_gu_gai_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_hai_sam_gu_gai_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_rua_mai_bac_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_rua_mai_bac_1.png"
+    },
+    {
+      "id": "adv_ready_fish_rua_mai_bac_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_rua_mai_bac_2.png"
+    },
+    {
+      "id": "adv_ready_fish_rua_mai_bac_3",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_rua_mai_bac_3.png"
+    },
+    {
+      "id": "fish_rua_mai_bac",
+      "status": "production",
+      "asset": "props/fish_rua_mai_bac.png"
+    },
+    {
+      "id": "cb_fish_rua_mai_bac_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_rua_mai_bac_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_ca_ngua_bom_chop_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_ca_ngua_bom_chop_1.png"
+    },
+    {
+      "id": "fish_ca_ngua_bom_chop",
+      "status": "production",
+      "asset": "props/fish_ca_ngua_bom_chop.png"
+    },
+    {
+      "id": "cb_fish_ca_ngua_bom_chop_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_ca_ngua_bom_chop_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_bach_tuoc_mo_neo_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_bach_tuoc_mo_neo_1.png"
+    },
+    {
+      "id": "adv_ready_fish_bach_tuoc_mo_neo_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_bach_tuoc_mo_neo_2.png"
+    },
+    {
+      "id": "adv_ready_fish_bach_tuoc_mo_neo_3",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_bach_tuoc_mo_neo_3.png"
+    },
+    {
+      "id": "fish_bach_tuoc_mo_neo",
+      "status": "production",
+      "asset": "props/fish_bach_tuoc_mo_neo.png"
+    },
+    {
+      "id": "cb_fish_bach_tuoc_mo_neo_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_bach_tuoc_mo_neo_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_muc_nang_bong_ran_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_muc_nang_bong_ran_1.png"
+    },
+    {
+      "id": "adv_ready_fish_muc_nang_bong_ran_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_muc_nang_bong_ran_2.png"
+    },
+    {
+      "id": "fish_muc_nang_bong_ran",
+      "status": "production",
+      "asset": "props/fish_muc_nang_bong_ran.png"
+    },
+    {
+      "id": "cb_fish_muc_nang_bong_ran_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_muc_nang_bong_ran_idle.png"
+    },
+    {
+      "id": "adv_ready_fish_sua_chuong_ho_phach_1",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_sua_chuong_ho_phach_1.png"
+    },
+    {
+      "id": "adv_ready_fish_sua_chuong_ho_phach_2",
+      "status": "production",
+      "asset": "props/combat/ready/adv_ready_fish_sua_chuong_ho_phach_2.png"
+    },
+    {
+      "id": "fish_sua_chuong_ho_phach",
+      "status": "production",
+      "asset": "props/fish_sua_chuong_ho_phach.png"
+    },
+    {
+      "id": "cb_fish_sua_chuong_ho_phach_idle",
+      "status": "production",
+      "asset": "props/combat/cb_fish_sua_chuong_ho_phach_idle.png"
+    },
+    {
       "id": "fish_goldfish",
       "status": "production",
       "asset": "props/fish_goldfish.png"
@@ -11542,6 +11747,56 @@
       "id": "ui_item_fertilizer",
       "status": "production",
       "asset": "ui/ui_item_fertilizer.png"
+    },
+    {
+      "id": "ui_item_fish_ca_tran_de",
+      "status": "production",
+      "asset": "ui/ui_item_fish_ca_tran_de.png"
+    },
+    {
+      "id": "ui_item_fish_hai_quy_mien_da",
+      "status": "production",
+      "asset": "ui/ui_item_fish_hai_quy_mien_da.png"
+    },
+    {
+      "id": "ui_item_fish_ha_da_hong_lo",
+      "status": "production",
+      "asset": "ui/ui_item_fish_ha_da_hong_lo.png"
+    },
+    {
+      "id": "ui_item_fish_hai_cau_doi_trieu",
+      "status": "production",
+      "asset": "ui/ui_item_fish_hai_cau_doi_trieu.png"
+    },
+    {
+      "id": "ui_item_fish_hai_sam_gu_gai",
+      "status": "production",
+      "asset": "ui/ui_item_fish_hai_sam_gu_gai.png"
+    },
+    {
+      "id": "ui_item_fish_rua_mai_bac",
+      "status": "production",
+      "asset": "ui/ui_item_fish_rua_mai_bac.png"
+    },
+    {
+      "id": "ui_item_fish_ca_ngua_bom_chop",
+      "status": "production",
+      "asset": "ui/ui_item_fish_ca_ngua_bom_chop.png"
+    },
+    {
+      "id": "ui_item_fish_bach_tuoc_mo_neo",
+      "status": "production",
+      "asset": "ui/ui_item_fish_bach_tuoc_mo_neo.png"
+    },
+    {
+      "id": "ui_item_fish_muc_nang_bong_ran",
+      "status": "production",
+      "asset": "ui/ui_item_fish_muc_nang_bong_ran.png"
+    },
+    {
+      "id": "ui_item_fish_sua_chuong_ho_phach",
+      "status": "production",
+      "asset": "ui/ui_item_fish_sua_chuong_ho_phach.png"
     },
     {
       "id": "ui_item_fish_goldfish",

@@ -5,7 +5,7 @@
 import { AREA_HUD_ART, itemArtId } from '../../../core/config/assetIds';
 import { ITEMS, ITEM_IDS } from '../../../core/config/items';
 import { ELEMENTS } from '../../../systems/combat/types';
-import { ENEMY_LIST, PROP_LIST, SKILL_SCROLL, ZONE_LIST, type LineageId } from './config/content';
+import { BATTLE_FX, ENEMY_LIST, PROP_LIST, SKILL_SCROLL, ZONE_LIST, type LineageId } from './config/content';
 
 /** Materials and rations the Adventure introduced (GĐ10 forest drops, GĐ11 mountain, ruins and field kitchen, the Skill Scroll). */
 const ADVENTURE_MATERIALS = ['item_forest_herb', 'item_beast_fang', 'item_mountain_ore', 'item_ancient_cog', 'item_ancient_rune', 'item_ration_hearty', 'item_ration_spicy', 'item_ration_swift', 'item_pig_egg_wild', SKILL_SCROLL];
@@ -63,6 +63,8 @@ export const ICON_ART_IDS = [
 export const adventureArtIds = (): string[] => [
   ...Object.values(AREA_HUD_ART),
   ...ENEMY_LIST.map((e) => e.art),
+  ...Object.entries(BATTLE_FX.creatures).flatMap(([art, creature]) =>
+    creature.readyLoop ? [art, `cb_${art}_idle`, ...creature.readyLoop.pages.map((p) => p.asset)] : []),
   ...ZONE_LIST.map((z) => z.backdrop),
   ...ZONE_LIST.flatMap((z) => (z.arena ? [z.arena.normal, z.arena.boss, ...Object.values(z.arena.maps ?? {})] : [])),
   ...ADVENTURE_ITEM_IDS.map(itemArtId),

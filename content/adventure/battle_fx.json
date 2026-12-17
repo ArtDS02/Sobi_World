@@ -38,6 +38,133 @@
     "enemy_ember_idol": { "body": "heavy" },
     "enemy_shadow_priest": { "body": "floater" },
     "enemy_ancient_guardian": { "body": "heavy" },
+    "fish_ca_tran_de": {
+      "body": "aquatic",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [{ "asset": "adv_ready_fish_ca_tran_de_1", "count": 62 }]
+      }
+    },
+    "fish_hai_quy_mien_da": {
+      "body": "heavy",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_hai_quy_mien_da_1", "count": 64 },
+          { "asset": "adv_ready_fish_hai_quy_mien_da_2", "count": 64 },
+          { "asset": "adv_ready_fish_hai_quy_mien_da_3", "count": 8 }
+        ]
+      }
+    },
+    "fish_ha_da_hong_lo": {
+      "body": "heavy",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_ha_da_hong_lo_1", "count": 64 },
+          { "asset": "adv_ready_fish_ha_da_hong_lo_2", "count": 64 }
+        ]
+      }
+    },
+    "fish_hai_cau_doi_trieu": {
+      "body": "aquatic",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_hai_cau_doi_trieu_1", "count": 64 },
+          { "asset": "adv_ready_fish_hai_cau_doi_trieu_2", "count": 24 }
+        ]
+      }
+    },
+    "fish_hai_sam_gu_gai": {
+      "body": "heavy",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_hai_sam_gu_gai_1", "count": 64 },
+          { "asset": "adv_ready_fish_hai_sam_gu_gai_2", "count": 54 }
+        ]
+      }
+    },
+    "fish_rua_mai_bac": {
+      "body": "heavy",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_rua_mai_bac_1", "count": 64 },
+          { "asset": "adv_ready_fish_rua_mai_bac_2", "count": 64 },
+          { "asset": "adv_ready_fish_rua_mai_bac_3", "count": 32 }
+        ]
+      }
+    },
+    "fish_ca_ngua_bom_chop": {
+      "body": "aquatic",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [{ "asset": "adv_ready_fish_ca_ngua_bom_chop_1", "count": 60 }]
+      }
+    },
+    "fish_bach_tuoc_mo_neo": {
+      "body": "aquatic",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_bach_tuoc_mo_neo_1", "count": 64 },
+          { "asset": "adv_ready_fish_bach_tuoc_mo_neo_2", "count": 64 },
+          { "asset": "adv_ready_fish_bach_tuoc_mo_neo_3", "count": 2 }
+        ]
+      }
+    },
+    "fish_muc_nang_bong_ran": {
+      "body": "aquatic",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_muc_nang_bong_ran_1", "count": 64 },
+          { "asset": "adv_ready_fish_muc_nang_bong_ran_2", "count": 32 }
+        ]
+      }
+    },
+    "fish_sua_chuong_ho_phach": {
+      "body": "floater",
+      "readyLoop": {
+        "frameSize": 256,
+        "frameMs": 20,
+        "originY": 0.921875,
+        "restOriginY": 0.9609375,
+        "pages": [
+          { "asset": "adv_ready_fish_sua_chuong_ho_phach_1", "count": 64 },
+          { "asset": "adv_ready_fish_sua_chuong_ho_phach_2", "count": 46 }
+        ]
+      }
+    },
     "fish_betta": { "body": "aquatic" },
     "fish_pufferfish": { "body": "aquatic" },
     "pig_phoenix": { "body": "flyer" },

@@ -31,6 +31,22 @@ export const baseArt = (art: string): string => Object.keys(BATTLE_FX.creatures)
 /** What battle_fx.json says about the creature drawn as `art`; a later phase's drawing shares its creature's entry. */
 export const creatureOf = (art: string) => BATTLE_FX.creatures[art] ?? BATTLE_FX.creatures[baseArt(art)];
 
+export type ReadyLoop = NonNullable<NonNullable<ReturnType<typeof creatureOf>>['readyLoop']>;
+export const READY_LOOPS: Readonly<Record<string, ReadyLoop | undefined>> = Object.fromEntries(
+  Object.entries(BATTLE_FX.creatures).flatMap(([art, creature]) => creature.readyLoop ? [[art, creature.readyLoop] as const] : []),
+);
+
+/** Select a real frame, including across page boundaries and on wrap. */
+export function readyFrameAt(loop: ReadyLoop, elapsed: number): { key: string; frame: number } {
+  const count = loop.pages.reduce((sum, page) => sum + page.count, 0);
+  let frame = Math.floor(Math.max(0, elapsed) / loop.frameMs) % count;
+  for (const page of loop.pages) {
+    if (frame < page.count) return { key: page.asset, frame };
+    frame -= page.count;
+  }
+  return { key: loop.pages[0]!.asset, frame: 0 };
+}
+
 /** The drawing of a creature in its phase (0 = the first one). */
 export function phaseArt(art: string, phase: number): string {
   const later = BATTLE_FX.creatures[art]?.phases;

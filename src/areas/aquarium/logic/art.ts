@@ -4,6 +4,7 @@ import { ITEMS, ITEM_IDS } from '../../../core/config/items';
 import { FISH_LIST } from './config/content';
 
 export const TURTLE_PADDLE_ART = 'fish_sea_turtle_paddle';
+export const RIGID_FISH_ART = new Set(FISH_LIST.filter((fish) => fish.rigidArt).map((fish) => fish.art));
 
 export const SWIM_ATLASES: Readonly<Record<string, { key: string; count: number } | undefined>> = {
   fish_jellyfish: { key: 'fish_jellyfish_swim', count: 44 },

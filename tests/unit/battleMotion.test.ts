@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { deliveryOf, stepMotion } from '../../src/areas/adventure/ui/battleMotion';
-import { BODY, FAST_SHARE, STEP_MAX_MS, TIMING, bodyOf, mirrored, timingOf } from '../../src/areas/adventure/ui/motionProfiles';
+import { BODY, FAST_SHARE, READY_LOOPS, STEP_MAX_MS, TIMING, bodyOf, mirrored, readyFrameAt, timingOf } from '../../src/areas/adventure/ui/motionProfiles';
+import { poseOf, type PoseAnchor } from '../../src/areas/adventure/ui/battlePose';
 import { BATTLE_FX, ENEMY_LIST } from '../../src/areas/adventure/logic/config/content';
 import type { BattleEvent, BattleState } from '../../src/systems/combat/types';
 
@@ -8,6 +9,35 @@ const ally = 'sobi_farm:p1';
 const foe = 'enemy_mossling#1';
 const battle = { combatants: [{ id: ally, side: 'ally' }, { id: foe, side: 'enemy' }] } as unknown as BattleState;
 const hit = (actor: string, target: string, extra: Partial<Extract<BattleEvent, { type: 'damage' }>> = {}): BattleEvent => ({ type: 'damage', actor, target, amount: 50, crit: false, mult: 1, skillId: null, absorbed: 0, element: 'NATURE', ...extra });
+
+it('plays each ready loop through its exact page boundaries and wraps at the approved duration', () => {
+  const loops = Object.values(READY_LOOPS).filter((loop) => loop !== undefined);
+  expect(loops).toHaveLength(10);
+  let totalFrames = 0;
+  for (const loop of loops) {
+    expect(loop.frameMs).toBe(20);
+    let elapsed = 0;
+    for (const page of loop.pages) {
+      expect(readyFrameAt(loop, elapsed)).toEqual({ key: page.asset, frame: 0 });
+      elapsed += page.count * loop.frameMs;
+      expect(readyFrameAt(loop, elapsed - 1)).toEqual({ key: page.asset, frame: page.count - 1 });
+      totalFrames += page.count;
+    }
+    expect(readyFrameAt(loop, elapsed)).toEqual(readyFrameAt(loop, 0));
+  }
+  expect(totalFrames).toBe(1088);
+});
+
+it('does not add idle deformation or play the loop over freeze or an action pose', () => {
+  const anchor: PoseAnchor = { side: 'ally', art: 'fish_rua_mai_bac', feet: { x: 200, y: 200 }, width: 100 };
+  const log: BattleEvent[] = [{ type: 'turn', actor: ally }, { type: 'use', actor: ally, skillId: null, ultimate: false }, hit(ally, foe)];
+  const motion = stepMotion(battle, log);
+  const step = { motion, enter: false } as Parameters<typeof poseOf>[3];
+  const anchors = new Map([[ally, anchor]]);
+  expect(poseOf(ally, anchor, anchors, step, -1, 500)).toMatchObject({ ready: true, sx: 1, sy: 1, dx: 0, dy: 0, rot: 0 });
+  expect(poseOf(ally, { ...anchor, frozen: true }, anchors, step, -1, 500).ready).toBe(false);
+  expect(poseOf(ally, anchor, anchors, step, motion.beats[0]!.impact - 1, 500).ready).toBe(false);
+});
 
 describe('battle motion (GĐ14 vertical slice)', () => {
   it('a skill moves its user by category and target count; the slice skill has its own', () => {

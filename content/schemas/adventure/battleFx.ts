@@ -153,6 +153,14 @@ const status = z.strictObject({
   priority: z.number().int().min(0).max(100).optional(),
 });
 
+const readyLoop = z.strictObject({
+  frameSize: posInt,
+  frameMs: posInt,
+  originY: unit,
+  restOriginY: unit,
+  pages: z.array(z.strictObject({ asset: assetId, count: posInt })).min(1),
+});
+
 export const battleFxFileSchema = z
   .strictObject({
     /** Particle sizes and speeds are drawn × this next to the fighters on screen. */
@@ -172,6 +180,7 @@ export const battleFxFileSchema = z
     bodies: z.record(z.enum(BODY_VALUES), z.strictObject({ idleMs: posInt, lunge: nonNeg, bob: nonNeg, breathe: nonNeg })),
     /** Creatures whose picture breaks the convention (it looks right) or that move in another way; the key is the art id. */
     creatures: z.record(assetId, z.strictObject({ facing: z.enum(FACING_VALUES).optional(), body: z.enum(BODY_VALUES).optional(),
+      readyLoop: readyLoop.optional(),
       /** The art of its later phases, in order (phase 2 first); each is drawn like this one. */
       phases: z.array(assetId).min(1).optional() })),
     particles: z.record(fxRef, burst),

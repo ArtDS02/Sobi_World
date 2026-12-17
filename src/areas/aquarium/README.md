@@ -19,6 +19,7 @@ Area thứ ba: nuôi cá trong bể (cho ăn, giữ nước trong, chữa bệnh
 - `stage.ts` — nối hook `onEnter/onExit` với cảnh.
 - Bạch Tuộc Con dùng atlas `fish_octopus_swim` (48 khung, 2,6 giây). Tám xúc tu gom rồi mở lệch nhịp trên cùng một hình, đầu nhún nhẹ theo cú đẩy. Xung tốc độ trong `swimStyles.ts` đi trước động tác mở xúc tu một chút để vận tốc đạt đỉnh khi đẩy nước. Chế độ giảm chuyển động dùng ảnh tĩnh.
 - Sứa Kẹo Bông dùng atlas `fish_jellyfish_swim` (44 khung, 2,2 giây). Chuông co nhẹ, các xúc tu uốn lệch nhịp trên một hình liền, rồi thân nhô lên và hạ chậm theo chu kỳ. Chế độ giảm chuyển động dùng ảnh tĩnh.
+- Mười loài chiến binh dưới nước của [decision 092](../../../docs/decisions/092-sinh-vat-duoi-nuoc-adventure.md) vào bể qua luồng câu, thả và nuôi hiện có. `rigidArt` giữ tỉ lệ và hình bao khi bơi trong bể. Khi trưởng thành và Adventure đã mở, người chơi có thể chọn mục đích Phiêu lưu.
 
 Vòng lặp: khoai tây (Garden) → Máy xay → thức ăn cá → cá → vảy + ngọc trai (câu) → nâng bể và Vòi tưới (Garden); cá nuôi lớn → bán; cá câu được → Codex, đơn hàng.
 Area không import Area khác (guard: `npm run guard`).

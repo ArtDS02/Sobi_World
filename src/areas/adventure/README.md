@@ -48,3 +48,7 @@ Map Builder (decision 047): `maps.json` → `spawns[]` (điểm tới có tên),
 Heo Hiệp Sĩ dùng cùng bộ pose cutout trên bản đồ 2D, Diorama và sân trận. `scene/walker.ts` và `scene/diorama/party.ts` nhận vị trí theo chân thủ lĩnh. `ui/battlePerf.ts` chọn clip cutout theo sự kiện và `scene/battle/battlePuppets.ts` nối clip vào mốc thả chiêu, va chạm và kết thúc. Khi trúng đòn, clip đổi mắt và miệng sang nét nhăn mặt. Gục giữ tư thế cuối cho tới lúc hồi sinh. Rút lui giải quyết lượt ngay và giữ sân trận khoảng nửa giây để hiện bước lùi. Số liệu và ảnh nghiệm thu nằm trong `PILOT_CUTOUT_RIG.md` ở gốc repo.
 
 Heo Rừng dùng atlas cutout trong sân trận. Chạy `node scripts/rig/pack-boar-cutout.mjs` từ gốc repo để đóng gói lại SVG. Đặt `SOBI_CAPTURE_RIG=pig_boar` khi chạy công cụ quay lại kịch bản combat trong Electron.
+
+### Chiến binh dưới nước
+
+Mười loài mới lấy từ Aquarium theo [decision 092](../../../docs/decisions/092-sinh-vat-duoi-nuoc-adventure.md). `battle_fx.json → creatures → readyLoop` khai báo điểm neo, thời lượng khung và các trang atlas. Sân trận phát vòng chờ theo đồng hồ chung và dùng ảnh nghỉ khi giảm chuyển động. Các loài dùng kỹ năng dòng Thủ hộ và class đã có.

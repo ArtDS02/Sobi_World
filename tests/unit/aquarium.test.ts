@@ -4,6 +4,9 @@ import { describe, expect, it } from 'vitest';
 import { AREAS } from '../../src/app/areas';
 import { SAVE_CODEC, parseWorldSave } from '../../src/app/saveCodec';
 import { aquariumArea } from '../../src/areas/aquarium';
+import { identityOf } from '../../src/areas/adventure/logic/config/content';
+import { memberOf, newFighter, whyNotReady } from '../../src/areas/adventure/logic/fighters';
+import { READY_LOOPS } from '../../src/areas/adventure/ui/motionProfiles';
 import { AB, AQUARIUM_AREA_ID, FISH, FISH_LIST, tankCapacity } from '../../src/areas/aquarium/logic/config/content';
 import { castCooldownLeft, nextTankLevel, tankFree } from '../../src/areas/aquarium/logic/derived';
 import { cast, catchOdds, drawCastEvent, recordCatch, sizeCmOf } from '../../src/areas/aquarium/logic/fishing';
@@ -61,6 +64,28 @@ function tankWorld(fishList: Fish[] = [fish()], bag: Record<string, number> = {}
   );
 }
 const tank = (w: WorldSave) => aquariumOf(w);
+
+it('each aquatic combat animal is obtainable and can join an Adventure party using its own art', () => {
+  const fighters = FISH_LIST.filter((species) => READY_LOOPS[species.art]);
+  expect(fighters).toHaveLength(10);
+  const odds = catchOdds(0.9, false);
+  for (const species of fighters) {
+    expect(odds.find((entry) => entry.item === species.item)?.share).toBeGreaterThan(0);
+    const world = tankWorld([], { [species.item]: 1 });
+    world.world.unlockedAreas.push('sobi_adventure');
+    const released = ok(releaseFish(world, { itemId: species.item }, ctxAt(T0)));
+    const stocked = tank(released).fish[0]!;
+    expect(stocked.breed).toBe(species.id);
+    const grown = withAquarium(released, { ...tank(released), fish: [{ ...stocked, growthProgress: 100 }] });
+    const assigned = ok(setFishPurpose(grown, { fishId: stocked.id, purpose: 'ADVENTURE' }, ctxAt(T0)));
+    const entry = aquariumArea.roster!(assigned)[0]!;
+    const fighter = newFighter(T0);
+    const identity = identityOf(entry);
+    expect(identity).toBeDefined();
+    expect(whyNotReady(entry, fighter, T0)).toBeNull();
+    expect(memberOf(entry.key, fighter, entry, identity!).art).toBe(species.art);
+  }
+});
 
 describe('opening', () => {
   it('opens at world level 6 with the starter fish and a few meals, once', () => {

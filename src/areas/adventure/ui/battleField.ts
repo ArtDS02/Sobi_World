@@ -1,6 +1,4 @@
-// The battle field (adventure-big-update-1 §1, §3, §9): where each unit stands (ours left facing right, theirs right facing left),
-// a unit with its nameplate (element, name, level, health, MP and the way to the next level, statuses, the enemies' intent) and its
-// target marker while an action is being aimed, the big marker over a whole side, and the turn bar at the very top.
+// Battle positions, nameplates, targeting markers and the turn bar (adventure-big-update-1 §1, §3, §9).
 import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
@@ -15,8 +13,7 @@ import { ACTION_ART } from './vmKit';
 import { act } from './battleCommand';
 import { ESCORT_SPOTS } from './battlePhase';
 import { battleLook, towers } from '../logic/foeSizes';
-import { mirrored } from './motionProfiles';
-
+import { READY_LOOPS, mirrored } from './motionProfiles';
 
 /** Where each unit stands on the field (its feet, % of the field): ours on the left, theirs on the right, the first one in front. */
 export const SPOTS = {
@@ -33,6 +30,9 @@ export const SPOTS = {
   ],
 } as const;
 
+// Low, wide silhouettes in the third slot would sit behind the party dock.
+const AQUATIC_ALLY_SPOTS = [{ x: 36, y: 78 }, { x: 12, y: 61 }, { x: 23, y: 78 }] as const;
+
 export interface Spot {
   x: number;
   y: number;
@@ -46,6 +46,12 @@ export const spotOf = (side: UnitVm['side'], index: number, besideGiant = false)
   return spots[index % spots.length]!;
 };
 
+function allySpot(allies: readonly UnitVm[], index: number): Spot {
+  return allies.length === AQUATIC_ALLY_SPOTS.length && allies.some((u) => READY_LOOPS[u.art])
+    ? AQUATIC_ALLY_SPOTS[index]!
+    : spotOf('ally', index);
+}
+
 /** The units a marker can be put on for an action aimed at one unit (or at the actor itself). */
 function aimable(u: UnitVm, action: BattleActionVm, actor: string | null): boolean {
   if (u.down) return false;
@@ -55,10 +61,7 @@ function aimable(u: UnitVm, action: BattleActionVm, actor: string | null): boole
   return false;
 }
 
-/**
- * ANIM-002: while aiming, a unit that can be picked stands above the ones that cannot (its z-index is the spot's y + this), so its marker
- * and click area are never under another unit's body or name plate. The whole-side marker is above all of them (_adventure.scss).
- */
+// ANIM-002: keep target markers above other bodies and nameplates.
 const AIM_Z_LIFT = 100;
 
 /** The ring with an X that fires the action on what it marks. */
@@ -105,8 +108,8 @@ export function unitOnField(
   const foes = vm.units.filter((x) => x.side === 'enemy');
   const escorts = foes.filter((x) => !towers(x.rank));
   const besideGiant = u.side === 'enemy' && !giant && escorts.length < foes.length;
-  const spot = besideGiant ? spotOf(u.side, escorts.findIndex((x) => x.id === u.id), true) : spotOf(u.side, index);
-  // A unit knocked out in this step stands until its blow lands, then falls (the stage plays the fall).
+  const spot = u.side === 'ally' ? allySpot(vm.units.filter((x) => x.side === 'ally'), index)
+    : besideGiant ? spotOf(u.side, escorts.findIndex((x) => x.id === u.id), true) : spotOf(u.side, index);
   const down = u.down && !falling;
   return el(
     'div',
@@ -211,7 +214,7 @@ export function sideMarker(
   action: BattleActionVm,
   ctx: ViewCtx,
 ): HTMLElement | null {
-  const standing = units.map((u, i) => ({ u, s: spotOf(side, i) })).filter((x) => !x.u.down);
+  const standing = units.map((u, i) => ({ u, s: side === 'ally' ? allySpot(units, i) : spotOf(side, i) })).filter((x) => !x.u.down);
   if (standing.length === 0) return null;
   const xs = standing.map((x) => x.s.x);
   const ys = standing.map((x) => x.s.y);

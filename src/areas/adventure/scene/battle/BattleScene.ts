@@ -78,6 +78,7 @@ export class BattleScene extends Phaser.Scene {
   private lost = 0;
   private lostAtStep = 0;
   private stageLast = 0;
+  private readyClock = 0;
   private held = new Map<string, BodyPose | null>();
   private poseAnchors = new Map<string, PoseAnchor>();
   private poseSides = new Map<string, 'ally' | 'enemy'>();
@@ -89,7 +90,7 @@ export class BattleScene extends Phaser.Scene {
 
   create() {
     ensureFxTextures(this);
-    this.units = new BattleUnits(this, (id) => this.want(id), (id) => this.deps.image(id)?.url ?? null);
+    this.units = new BattleUnits(this, (id, frameSize) => this.want(id, frameSize), (id) => this.deps.image(id)?.url ?? null);
     this.fx = new FxPlayer(this, { hold: (ms) => (this.holdUntil = Math.max(this.holdUntil, this.frameNow + ms)), ghosts: () => this.units.allGhosts(), now: () => this.frameNow });
     this.badges = new StatusBadges(this, (id) => this.want(id));
     this.turn = new TurnMarker(this);
@@ -104,12 +105,13 @@ export class BattleScene extends Phaser.Scene {
   }
 
   /** Loads a manifest image the first time it is wanted (one that has no file is asked once and never again). */
-  private want(id: string) {
+  private want(id: string, frameSize?: number) {
     if (this.asked.has(id) || this.textures.exists(id)) return;
     this.asked.add(id);
     const img = this.deps.image(id);
     if (!img) return;
-    if (img.frames) this.load.spritesheet(id, img.url, { frameWidth: img.frames.width, frameHeight: img.frames.height });
+    if (frameSize) this.load.spritesheet(id, img.url, { frameWidth: frameSize, frameHeight: frameSize });
+    else if (img.frames) this.load.spritesheet(id, img.url, { frameWidth: img.frames.width, frameHeight: img.frames.height });
     else this.load.image(id, img.url);
     if (!this.load.isLoading()) this.load.start();
   }
@@ -134,6 +136,7 @@ export class BattleScene extends Phaser.Scene {
     if (!s || !s.active) {
       if (this.key) {
         this.key = '';
+        this.readyClock = 0;
         this.cues = [];
         this.fx.clear();
       }
@@ -183,6 +186,7 @@ export class BattleScene extends Phaser.Scene {
     }
     // Hit stop: the bodies keep the pose they had, the effects and particles wait.
     const holding = !s.reduce && s.departAt === undefined && now < this.holdUntil;
+    if (!holding && !s.reduce) this.readyClock += dt * 1000 * scale;
     this.tweens.timeScale = holding ? 0 : scale;
     this.time.timeScale = holding ? 0 : scale;
     this.fx.bursts.pause(holding);
@@ -230,7 +234,7 @@ export class BattleScene extends Phaser.Scene {
       const travel = target
         ? { x: target.feet.x - u.feet.x - sign * (u.width * 0.32 + target.width * 0.32), y: (target.feet.y - u.feet.y) * 0.9 }
         : undefined;
-      this.units.apply(u, shown, now, this.badges.tintOf(u.statuses), { ...want, travel });
+      this.units.apply(u, shown, now, this.readyClock, this.badges.tintOf(u.statuses), { ...want, travel });
     }
     if (import.meta.env.DEV) {
       const beat = p.motion.beats.find((b) => t >= b.cast && t <= b.end);

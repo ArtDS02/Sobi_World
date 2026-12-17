@@ -7,7 +7,7 @@
 // the frame that holds, a second strip bent the same way dissolves the next one in over it, and the coded bend is kept
 // small (DRAWN_BEND) since the drawings already move the tail. Holding still it shows its plain picture.
 import * as Phaser from 'phaser';
-import { SWIM_ATLASES, TURTLE_PADDLE_ART } from '../logic/art';
+import { RIGID_FISH_ART, SWIM_ATLASES, TURTLE_PADDLE_ART } from '../logic/art';
 import { bendAt, DRAWN_BEND, swimFrameAt, type BendMode } from './swimStyles';
 import { TURTLE_ART } from './turtlePaddleMotion';
 import { TurtlePaddleRig } from './turtlePaddleRig';
@@ -55,7 +55,7 @@ export class FishBody {
     art = '',
   ) {
     this.key = key;
-    const bendable = !SWIM_ATLASES[art] && scene.renderer.type === Phaser.WEBGL;
+    const bendable = !RIGID_FISH_ART.has(art) && !SWIM_ATLASES[art] && scene.renderer.type === Phaser.WEBGL;
     this.rope = bendable ? scene.add.rope(x, y, key) : null;
     this.obj = (this.rope ?? scene.add.image(x, y, key)).setDepth(depth);
     this.hit = scene.add.zone(x, y, 1, 1).setDepth(depth).setInteractive({ useHandCursor: true });
@@ -131,6 +131,7 @@ export class FishBody {
    * (holding still) shows the plain picture even when the species has drawn frames.
    */
   pose(x: number, y: number, flip: boolean, rotation: number, sx: number, sy: number, phase: number, bend: number, mode: BendMode = 'tail', swim = true, paddleTime?: number, cycle?: number) {
+    if (RIGID_FISH_ART.has(this.art)) sy = sx;
     this.obj.setPosition(x, y).setRotation(rotation).setScale(sx, sy);
     if (paddleTime !== undefined && swim && this.usesPaddle) {
       if (!this.paddle) {

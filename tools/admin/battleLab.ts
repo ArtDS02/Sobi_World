@@ -9,6 +9,7 @@ import battleFxRaw from '../../content/adventure/battle_fx.json';
 import { battleFxFileSchema } from '../../content/schemas/adventure/battleFx';
 import { BattleScene, type BattleStageState } from '../../src/areas/adventure/scene/battle/BattleScene';
 import { BATTLE_FX, CLASS_LIST, ELEMENT_LIST, ELEMENT_NAMES, ENEMY_LIST, REACTIONS as REACTION_ROWS, SKILL_LIST, SKILLS, TREES } from '../../src/areas/adventure/logic/config/content';
+import { FISH_LIST } from '../../src/areas/aquarium/logic/config/content';
 import { reactionArt } from '../../src/areas/adventure/ui/vmKit';
 import { stepMotion } from '../../src/areas/adventure/ui/battleMotion';
 import type { PlayingStep } from '../../src/areas/adventure/ui/battleFxView';
@@ -325,7 +326,7 @@ export function renderBattleLab(root: HTMLElement) {
     const row = lab.images.get(id);
     return row?.asset ? `/assets/${row.asset}` : null;
   };
-  const creatureName = (id: string) => ENEMY_LIST.find((e) => e.art === id)?.nameVi ?? state.pigs.find((p) => p.id === id)?.nameVi ?? (id.startsWith('fish_') ? 'Cá' : '');
+  const creatureName = (id: string) => ENEMY_LIST.find((e) => e.art === id)?.nameVi ?? state.pigs.find((p) => p.id === id)?.nameVi ?? FISH_LIST.find((f) => f.art === id)?.nameVi ?? (id.startsWith('fish_') ? 'Cá' : '');
   const skillPic = (id: string, element: string | null) => pic(`ui_${id}`) ?? (element && element !== 'SELF' ? pic(`ui_icon_elem_${element.toLowerCase()}`) : null) ?? pic('ui_icon_adv_skill');
   // Combat animals (pigs, fish) and monsters are listed apart: the side that strikes and the side that is struck each get their own kind.
   const animals = [...lab.images.values()].filter((r) => /^(pig_|fish_)/.test(r.id) && !/_(hurt|sleep|wake)$/.test(r.id)).map((r) => r.id);
