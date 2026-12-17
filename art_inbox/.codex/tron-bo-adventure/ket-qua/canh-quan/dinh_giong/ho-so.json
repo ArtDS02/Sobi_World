@@ -262,5 +262,293 @@
       0,
       0
     ]
+  },
+  {
+    "file": "foliage__co_gio_a.png",
+    "lop": 2,
+    "co_o": [
+      1.6,
+      0.7125
+    ],
+    "chan": [
+      39,
+      61
+    ],
+    "o_chiem": [
+      0.5,
+      0.4
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "foliage__co_gio_b.png",
+    "lop": 2,
+    "co_o": [
+      1.075,
+      1.5
+    ],
+    "chan": [
+      42,
+      126
+    ],
+    "o_chiem": [
+      0.45,
+      0.4
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "sapling__thong_gio_a.png",
+    "lop": 2,
+    "co_o": [
+      5.7,
+      4.2
+    ],
+    "chan": [
+      132,
+      317
+    ],
+    "o_chiem": [
+      1.35,
+      1
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "sapling__thong_gio_b.png",
+    "lop": 2,
+    "co_o": [
+      2.2,
+      4.7
+    ],
+    "chan": [
+      46,
+      374
+    ],
+    "o_chiem": [
+      0.6,
+      0.6
+    ],
+    "nhom_cao": "cao",
+    "bong": "tron",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__cot_thu_loi_a.png",
+    "lop": 2,
+    "co_o": [
+      1.0375,
+      2.6
+    ],
+    "chan": [
+      49,
+      195
+    ],
+    "o_chiem": [
+      1,
+      1
+    ],
+    "nhom_cao": "vua",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__cot_thu_loi_b.png",
+    "lop": 2,
+    "co_o": [
+      1.425,
+      2.725
+    ],
+    "chan": [
+      65,
+      207
+    ],
+    "o_chiem": [
+      1.25,
+      1
+    ],
+    "nhom_cao": "vua",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__da_troi_a.png",
+    "lop": 2,
+    "co_o": [
+      1.3,
+      0.9625
+    ],
+    "chan": [
+      52,
+      84
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__da_troi_b.png",
+    "lop": 2,
+    "co_o": [
+      1.025,
+      1.175
+    ],
+    "chan": [
+      41,
+      100
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__granit_a.png",
+    "lop": 2,
+    "co_o": [
+      2.8,
+      1.4875
+    ],
+    "chan": [
+      118,
+      117
+    ],
+    "o_chiem": [
+      2.4,
+      1
+    ],
+    "nhom_cao": "thap",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "stone__granit_b.png",
+    "lop": 2,
+    "co_o": [
+      1.4375,
+      2.4
+    ],
+    "chan": [
+      59,
+      188
+    ],
+    "o_chiem": [
+      1.1,
+      0.85
+    ],
+    "nhom_cao": "vua",
+    "bong": "tron",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "wood__cot_co_bac_a.png",
+    "lop": 2,
+    "co_o": [
+      1.65,
+      2.85
+    ],
+    "chan": [
+      16,
+      232
+    ],
+    "o_chiem": [
+      0.25,
+      0.25
+    ],
+    "nhom_cao": "vua",
+    "bong": "dai",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "wood__cot_co_bac_b.png",
+    "lop": 2,
+    "co_o": [
+      3.0875,
+      2.7
+    ],
+    "chan": [
+      16,
+      219
+    ],
+    "o_chiem": [
+      0.25,
+      0.25
+    ],
+    "nhom_cao": "vua",
+    "bong": "dai",
+    "lay": true,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
   }
 ]

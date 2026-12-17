@@ -2508,3 +2508,7 @@ Bốn bộ ba lớp, chọn 12/14 lần trả ảnh. Cỡ tĩnh 80 px/ô, thu m�
 ## 17/12 · Năm mốc Giông
 
 A3 chọn 5 hình từ 6 lượt. Vòng đồng lượt 2 đủ tám cột quanh trụ giữa. Chủ dự án cần xem lông bên phải tượng chim có gợi thêm cánh không. Tổ mây vượt nhẹ trung vị và P90 trong dung sai. Kiểm 308 hồ sơ vật và dáng ở kho kết quả, không có PNG trùng, sai alpha biên hoặc thiếu chân.
+
+## 17/12 · Sáu cặp cảnh quan Đỉnh Giông
+
+A2 chọn 12 PNG trong 14 lượt. Cả hai bụi cỏ dùng lượt 2 vì tông. P90 cờ A 182 trong dung sai, đá trôi không chiếm ô. Tất cả giữ lề alpha 8 px, chân theo hồ sơ. Xem đối chiếu trong ket-qua/doi-chieu-1612/A2-giong-vat.
