@@ -2651,3 +2651,7 @@ Chủ đã duyệt D02–D09 làm nhận diện bộ trận. Giữ bốn chân g
 ## 17/12 · Thêm 7 dáng map từ nguồn D02–D09
 
 Tổng 46/81 dáng gồm 9 mẫu đã duyệt và 37 bản đạt kiểm tĩnh. 11 PNG mới chọn 7. D02 lượt 3, D07–08 lượt 2, D03–04 và D06, D09 lượt 1. Hồ sơ và năm ảnh ghép ở ket-qua/quai/kiem-*-1712*.png. Xem đối chiếu tại ket-qua/doi-chieu-1612/M0-cuoi-quai/tong-hop.md. Giữ bản MASTER dùng làm nguồn map ở kiem/nhan-dang của từng loài, trước khi đồng bộ cỡ toàn bộ khung. Trên nền vực tối cần đặt D02 và cận vệ trên phần đất. D05 chờ Thung Lũng. Chưa đưa vào game.
+
+## 17/12 · Đã xuất D02, D03, D06, D07, D08, D09
+
+79/81 bộ trận đủ khung, chờ duyệt. Thêm 388 khung, 120 điểm phát và 9 dáng ngoài trận, tổng 3.688 khung, 1.264 điểm và 151 dáng. Giữ đủ 133 lượt gốc sáu loài này. Hồ sơ theo từng loài trong sobi-monsters/ket-qua, bảng chấm và bóng đen ở sobi-monsters/bao-cao/bo-{05,08,10}-1712.md. D02 có bốn chân trụ và thêm hai nhánh ở pha 2–3. Lưu ý viền trên idle pha 3 và ánh sát môi ô nạp. D04, D05 đang làm. Chưa tích hợp.

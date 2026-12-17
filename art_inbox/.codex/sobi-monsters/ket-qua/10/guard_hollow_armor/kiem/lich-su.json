@@ -1,0 +1,590 @@
+[
+ {
+  "ten": "guard_hollow_armor_corr_master",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1024,
+   1536
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D07_can_ve_giap_rong.png",
+    "sha256": "ba76a209853a1166cb193f2269d7144e795367ec90c427220762200de270511a"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: guard hollow armor. Element accent: starless black with white-violet pinpoints.\nFINAL GUARD: about 2.5x the height of a party pig, silent and overwhelming.\nCorrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.\nDesign: an empty suit of stone and bronze armour held together by thick corruption cords (match story board D07): towering, asymmetric, empty dark helmet, cords bursting out as extra limbs, colossal gauntlets.\nONE single large image of this creature in a threatening idle stance, long side at least 1536 px.\nUse image 1 as the approved sole identity for this creature. Preserve its silhouette and colors. Image 2 is the approved richly detailed painted style and corruption quality only, do not borrow any anatomy, branches or wood. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. Use a threatening neutral battle idle pose, focused toward screen right, stable and balanced. Keep the entire creature inside a generous plain grey margin on every side, no clipped parts. Portrait.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D07_can_ve_giap_rong.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "ba76a209853a1166cb193f2269d7144e795367ec90c427220762200de270511a",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_idle_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "560e42d805a6f7497ddcc2dc1f3f0640463734f471b884ba7b3af41f8139ecd1",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. IDLE breathing. Feet stay planted. No attacks. 1 top left: original idle stance. 2 top right: inhaling, lift chest and raise head, shoulders and hands, flex tendrils more upright. 3 bottom left: blink, eyes CLOSED with no glow, helmet dips and gauntlets draw in slightly. 4 bottom right: eyes reopen, exhale sink into knees with shoulders low, claws relax, return toward 1. Subtle but distinct movement.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_idle_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "467bba42725ea5ee48bfb04f12634ae3c784420e1e236dc4c676162d1c0c86f6",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. IDLE breathing. Feet stay planted. No attacks. 1 top left: original idle stance. 2 top right: inhaling, lift chest and raise head, shoulders and hands, flex tendrils more upright. 3 bottom left: head dipped, absolutely empty pitch-black helmet interior, BOTH eye lights vanish completely for this one frame of blinking. Keep the rest of the glowing cracks and posture. 4 bottom right: eyes reopen, exhale sink into knees with shoulders low, claws relax, return toward 1. Subtle but distinct movement.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "3 bottom left: head dipped, absolutely empty pitch-black helmet interior, BOTH eye lights vanish completely for this one frame of blinking. Keep the rest of the glowing cracks and posture.",
+   "attempt": 2,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_attack_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "b3ce87dc79d24d4940e52265b9048bd1c86fb29dff74851fcb57c0ecc5573d3c",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. ATTACK. 1 wind up, crouch, draw near gauntlet back. 2 push off the rear foot into a forward lunge, winding shoulder forward. 3 contact: massive near fist fully extended forward level to screen right, helmet above, far arm behind fist, tendrils stream back. 4 brake and retract, front knee bent, arm low.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_guard_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "sha256": "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "f6a86de0e58357c9cbf638c005acbbd0948af0b4b292d6ce151bf296371bb60a",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. GUARD. 1 dip head and bring fists up. 2 cross both rigid gauntlets in front of chest, blocking to the right. 3 brace against impact, lean back with crossed forearms pushed toward helmet and knees deeply bent. 4 release guard, separate and lower arms. Feet planted.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_cast_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "4e72d2822ab901a0ec63206936975ce74d7e7a76b0aee83ce84aca053f4ef82c",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. CAST. 1 distinct low casting stance, aim forward with one palm raised toward screen RIGHT. 2 hold and draw the hand back to chest, tiny white-violet glint attached to palm, no detached effects. 3 open that palm and thrust toward the right at shoulder level, fingers clearly spread for emission, other arm kept low. 4 retract hand, drop shoulder and recover. Feet planted.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_cast_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "e235918f5558fe97e486fb7a9349a7ce69de4a35fef207e7ca9d878c3c8483e7",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with FOUR talons each, the open casting hand always has precisely THREE thick hooked fingers plus ONE opposing thumb, four digits total, never a human five fingered hand, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. CAST. 1 distinct low casting stance, aim forward with one palm raised toward screen RIGHT. 2 hold and draw the hand back to chest, tiny white-violet glint attached to palm, no detached effects. 3 open that palm and thrust toward the right at shoulder level, fingers clearly spread for emission, other arm kept low. 4 retract hand, drop shoulder and recover. Feet planted.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "TWO colossal clawed gauntlets with FOUR talons each, the open casting hand always has precisely THREE thick hooked fingers plus ONE opposing thumb, four digits total, never a human five fingered hand",
+   "attempt": 2,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_hurt_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "9eb784483670c6a127ec23fd2141db4d5c7dc8ba2f0dc5cf451126da93f5f44b",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. HURT. 1 recoil from a hit to chest, head snaps back. 2 biggest recoil, lean far back left with arms thrown open and tendrils whipping forward. 3 twist, brace on a bent leg and pull fists inward. 4 breathe and straighten toward idle.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_stun_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "sha256": "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "de40bf882d9284b32b8f07e42a86cf0f75579a03b2e9843b60e3b8e8810aae00",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. STUN. 1 dazed stagger on bent knees. 2 sway forward with helmet hanging low and limp arms in front. 3 sway backward left with chin tilted up, arms pendulum back, tendrils follow with delay. 4 shake off dizziness and regain balance. Feet planted, frames two and three can alternate. No stars or swirls.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_dodge_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png",
+    "sha256": "c30b41517ea74b0e099c8b0fcb9a07edccb3ecbcd8253d5d022e56f5eb8a0a79"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "a547faf84ffa86294da8be4eadfad0d1276b71fe95c66eb6b47e77ee8e1b8870",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. DODGE. 1 crouch low. 2 evade quickly leaning sharply backward left out of the way, one foot slightly lifted, both arms swept back. 3 foot plants in deep backward step, knees compressed and arms out to balance. 4 regain stable forward-facing battle posture. Keep facing right.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "c30b41517ea74b0e099c8b0fcb9a07edccb3ecbcd8253d5d022e56f5eb8a0a79",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_ultimate_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "08c711abd8cb09e27de2b848c1bc6363085f15b606a31b3bfca570ef56bed10c",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. ULTIMATE. Much grander than a simple one-handed cast. 1 very deep squat both gauntlets flung wide and tendrils raised. 2 rise to full height lifting BOTH fists overhead, tiny violet highlights only on the wrists. 3 powerfully pitch torso forward, thrust both OPEN gauntlets together forward toward screen right, claws splayed, both tendrils snapping toward target overhead. 4 brace bent over, arms sinking almost to ground, recover. No energy outside body.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_ultimate_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "2cce4ec9781fcc146e96846f0527913605f118c1d416d3782a6f2c957ff69682",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Reduce scale throughout the sheet. Use ONLY the central 78 percent of EACH quadrant, leaving thick grey padding of at least 10 percent on ALL sides especially to the right of the bottom-left pose where all claws must end noticeably before the central gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. ULTIMATE. Much grander than a simple one-handed cast. 1 very deep squat both gauntlets flung wide and tendrils raised. 2 rise to full height lifting BOTH fists overhead, tiny violet highlights only on the wrists. 3 powerfully pitch torso forward, thrust both OPEN gauntlets together forward toward screen right, claws splayed, both tendrils snapping toward target overhead. 4 brace bent over, arms sinking almost to ground, recover. No energy outside body.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "Reduce scale throughout the sheet. Use ONLY the central 78 percent of EACH quadrant, leaving thick grey padding of at least 10 percent on ALL sides especially to the right of the bottom-left pose where all claws must end noticeably before the central gutter.",
+   "attempt": 2,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_ko_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "sha256": "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "ab64c6138d6bbb1c244760dce19b9d2b1d23905e70ac92689c68cdb7e51cae09",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. KNOCKED OUT. 1 lose balance, sagging. 2 buckle onto one knee, one hand props up torso, tendrils falling. 3 collapse to the ground onto side, helmet toward right, arms splayed, cords limp. 4 stay completely down in a low horizontal silhouette, helmet lowered still further, arms settled, tendrils lie flat, eye glow gone and cracks dim. Intact armor in all stages.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_victory_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png",
+    "sha256": "85e8dd41fadd9cf2fae3686c10a2e946f53c0b3c61f3bcea794fba732a4984bd"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "c366961fe60baa7af243bef30f0b1cd96d41b7d86f09bee103e779b26b30aa78",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. VICTORY. 1 bend knees to gather force, fists lowered. 2 spring up onto toes, lift fists and chin. 3 peak triumphant pose, head high, both fists raised in a wide V and tendrils flared up. 4 land on both boots, knees flexed, fists carried wide by momentum. Four different action stages.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "85e8dd41fadd9cf2fae3686c10a2e946f53c0b3c61f3bcea794fba732a4984bd",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_hollow_armor_corr_prowl_sleep_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1774,
+   887
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "sha256": "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "11fe628ec180c0eaca8176ba5f4e2d1a6b6f3d5232245c2316b385a5f826c4dd",
+  "prompt": {
+   "prompt": "Two equal cells side by side in a WIDE horizontal landscape sheet, 2 columns and ONE ROW only. Same original creature from reference 1 in two distinct poses, both facing RIGHT in three-quarter side view. Preserve identity, colors, exact anatomy and relative size across cells. Reference 2 only for rich hand painted detail and upper-left lighting, no wood or branches. Uniform plain grey #C8C8C8 in all gaps and background. Full body in each half with thick empty grey margins around every part, wide central gutter, no crops. No shadows, ground, text, lines, numbers, frame, props, floating effects or particles. No gore, no imitating any game, film, brand or artist. Empty stone armor with aged golden bronze trims. Hollow black helmet at screen right with two narrow magenta slits. Black fractured spike cluster growing from the screen LEFT shoulder with branching magenta fissures. Exactly TWO thick braided dark purple free cord tendrils like upward-curving whips emerging from its BACK, TWO colossal clawed gauntlets with exactly four digits per hand, three talons and one thumb, TWO broad armored boots. Cords at the neck, waist, arms and knees connect the rigid empty sections. Retain gaps, stones, cracks and bronze plate patterns. No living face, extra limbs or props. LEFT HALF: menacing prowling mid-step with the helmet lowered, foot raised and claws ready, both eyes glowing. RIGHT HALF: same enemy asleep in ambush, slumped on its knees with claws resting on ground, head tucked down, both tendrils slack. Helmet completely empty black inside, no eye lights at all, only the shoulder cracks glow faintly.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_hollow_armor/goc/guard_hollow_armor_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "54160427f4c502c8e73299a7cac51e93869f825b0b7d704b9227110c1b3babf9",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ }
+]

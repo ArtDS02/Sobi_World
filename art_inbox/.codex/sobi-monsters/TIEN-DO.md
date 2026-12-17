@@ -1786,3 +1786,7 @@ Quái Thú Giông · ultimate · 8.7/10. Thêm 1/3 lượt, tổng 4. Ô 1 cũ t
 Chỉ một phiên thực hiện. Đã dùng 11 lượt tạo bổ sung, không vượt 3 lượt riêng từng động tác. Trong 28 khung có 18 ô từ ba lượt cũ và 10 ô từ các lượt mới. Hai dải ultimate của Nhện Dệt Mộng và ko của Hàm Tàu Đắm ghép trọn từ nguồn cũ. Không tạo nền map trong khi chờ U8.2. Không thay nguồn D02–D09.
 
 Không tạo tiếp bảy động tác này khi chưa có yêu cầu mới. Chi tiết trong [báo cáo](../tron-bo-adventure/ket-qua/BAO-CAO.md).
+
+## 17/12 · Đã xuất D02, D03, D06, D07, D08, D09
+
+79/81 bộ trận đủ khung, chờ duyệt. Thêm 388 khung, 120 điểm phát và 9 dáng ngoài trận, tổng 3.688 khung, 1.264 điểm và 151 dáng. Giữ đủ 133 lượt gốc sáu loài này. Hồ sơ theo từng loài trong sobi-monsters/ket-qua, bảng chấm và bóng đen ở sobi-monsters/bao-cao/bo-{05,08,10}-1712.md. D02 có bốn chân trụ và thêm hai nhánh ở pha 2–3. Lưu ý viền trên idle pha 3 và ánh sát môi ô nạp. D04, D05 đang làm. Chưa tích hợp.

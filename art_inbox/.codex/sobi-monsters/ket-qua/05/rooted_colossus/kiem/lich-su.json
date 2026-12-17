@@ -1,0 +1,1139 @@
+[
+ {
+  "ten": "rooted_colossus_pure_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1774,
+   887
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat/old_treant_pure_calm_idle.png",
+    "sha256": "c3c06047509e60bfc896ed2f834f7baa47bac8a218b8a0d8cc7d7bf4e66b5d19"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D03_cu_thach_moc_re.png",
+    "sha256": "e88361126e581366101b0ff657d5d488a3b66fd4cfcd1095a6317f068ddba519"
+   }
+  ],
+  "sha256": "49bdfc0ca057d2ca031e266e3ab5ced4974e9713eeec20581a72fb58cd851cb9",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: rooted colossus. Element accent: amber-ochre.\nPURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).\nDesign: a round four-legged stone beast wrapped in warm brown roots with small leaf buds, kind brown eyes (match story board D03, purified side).\nIt is a dignified, huge adult guardian, majestic rather than cute.\n2x2 grid, four equal cells, same scale, wide gaps:\n1 CALM IDLE: relaxed, gentle\n2 JOYFUL: happy, freed\n3 RESTING: lying down or sleeping peacefully\n4 WAKING: just freed, dazed and relieved, a last black stone flake falling away\nFirst image is rendering quality and gentle lighting only. Use exactly the adult silhouette and anatomy of the LEFT character in the second reference for ALL four poses. Keep four thick stone legs with broad three-toed feet, jaw roots curling to carry leaf buds above temples, amber stacked shoulder plates, low flat stone brows. Broad horizontal 2x2 sheet with 4 distinct fully separated and fully visible characters, centered within quadrants. Consistent body scale. Outer clear margins and full width and height grey divider gaps across both axes. No ground shadow, no scenery, no additional figures.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat/old_treant_pure_calm_idle.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D03_cu_thach_moc_re.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_pure_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_pure_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat/old_treant_pure_calm_idle.png",
+    "sha256": "c3c06047509e60bfc896ed2f834f7baa47bac8a218b8a0d8cc7d7bf4e66b5d19"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D03_cu_thach_moc_re.png",
+    "sha256": "e88361126e581366101b0ff657d5d488a3b66fd4cfcd1095a6317f068ddba519"
+   }
+  ],
+  "sha256": "90c03401879bd33ff6f874dce7c0b92614ee200e0f4cc086bacef211204964c7",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: rooted colossus. Element accent: amber-ochre.\nPURIFIED form (healthy, uncorrupted, gentle; warm clear eyes; NO black stone, NO magenta, NO cracks).\nDesign: a round four-legged stone beast wrapped in warm brown roots with small leaf buds, kind brown eyes (match story board D03, purified side).\nIt is a dignified, huge adult guardian, majestic rather than cute.\n2x2 grid, four equal cells, same scale, wide gaps:\n1 CALM IDLE: relaxed, gentle\n2 JOYFUL: happy, freed\n3 RESTING: lying down or sleeping peacefully\n4 WAKING: just freed, dazed and relieved, a last black stone flake falling away\nFirst image is rendering quality and gentle lighting only. Use exactly the adult silhouette and anatomy of the LEFT character in the second reference for ALL four poses. Keep four thick stone legs with broad three-toed feet, jaw roots curling to carry leaf buds above temples, amber stacked shoulder plates, low flat stone brows. Broad horizontal 2x2 sheet with 4 distinct fully separated and fully visible characters, centered within quadrants. Consistent body scale. Outer clear margins and full width and height grey divider gaps across both axes. No ground shadow, no scenery, no additional figures.\nSheet spacing correction: a 5:4 format with the same plain uniform #C8C8C8 light grey uninterrupted across the whole canvas, including the gaps. Leave at least 50 pixels clear above every leaf tip and below each foot inside each quadrant, with absolutely no visible grid lines or panel boundaries.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/cat/old_treant_pure_calm_idle.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D03_cu_thach_moc_re.png"
+   ],
+   "transparent_background": false,
+   "change": "Sheet spacing correction: a 5:4 format with the same plain uniform #C8C8C8 light grey uninterrupted across the whole canvas, including the gaps. Leave at least 50 pixels clear above every leaf tip and below each foot inside each quadrant, with absolutely no visible grid lines or panel boundaries.",
+   "stem": "rooted_colossus_pure_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_master",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_pure_sheet-2.png",
+    "sha256": "90c03401879bd33ff6f874dce7c0b92614ee200e0f4cc086bacef211204964c7"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D03_cu_thach_moc_re.png",
+    "sha256": "e88361126e581366101b0ff657d5d488a3b66fd4cfcd1095a6317f068ddba519"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: rooted colossus. Element accent: amber-ochre.\nZONE BOSS: colossal, 2.5-3x the height of a party pig, adult proportions (small head and small deep-set eyes on a massive body), heavy corruption, exposed corruption core, mid-roar or mid-threat. It must NOT look like a mascot, a baby or a mini-boss.\nCorrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.\nDesign: keep the four-legged rooted stone beast identity but make it hill-sized: low broad head with a heavy stone brow and small burning eyes, boulder back piled into a jagged ridge, thick black roots crushing it so the stone splits open around a violet core, front legs like pillars, horn-like curled roots turned into massive spikes.\nONE single large image of this creature in a threatening idle stance, long side at least 1536 px.\nReference 1 is the same original creature when healthy. Match the RIGHT-hand corrupted form in image 2 precisely, including proportions, silhouette and placement of the visible dark rocks, cracks and chest core. Image 3 sets the level of painterly detail and menace only. Keep four clearly readable pillar legs and BOTH curling root horns, heavy stone brow and three amber shoulder plates. Exactly ONE full body with room around every tip on all sides. Plain #C8C8C8. Avoid ground shadow, flying debris, typography, or effects outside body.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_pure_sheet-2.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D03_cu_thach_moc_re.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_master",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_map",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "26aed69ccc5bf045fe83805f6dcb6f233b78792f6c964ee566f1fa6be6bb32e5",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nSame creature as the attached MASTER: identical anatomy, colours, shards and cracks.\nONE single large image. Pose: WORLD MAP: dormant but ominous lair pose, readable at small size.\nReference one is the exact individual. Second for rendering quality only. One original full-body dormant but powerful pose, clean isolated silhouette on plain grey. No scenery, ground or shadow.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_map",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_master",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   }
+  ],
+  "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: rooted colossus. Element accent: amber-ochre.\nZONE BOSS: colossal, 2.5-3x the height of a party pig, adult proportions (small head and small deep-set eyes on a massive body), heavy corruption, exposed corruption core, mid-roar or mid-threat. It must NOT look like a mascot, a baby or a mini-boss.\nCorrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.\nDesign: keep the four-legged rooted stone beast identity but make it hill-sized: low broad head with a heavy stone brow and small burning eyes, boulder back piled into a jagged ridge, thick black roots crushing it so the stone splits open around a violet core, front legs like pillars, horn-like curled roots turned into massive spikes.\nPHASE 2, clearly more monstrous than before: the back ridge bursts open, roots lash out like extra limbs, slabs break off and hover, the core is fully exposed.\nONE single large image, threatening idle stance.\nImage 1 is your exact basis for anatomy and design. Image 2 ONLY shows the quality of brushwork and corruption. One isolated subject, long side at least 1536 pixels, clear all around including tips and margins. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_master",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_intro_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "ebb271e9152bc28db4388b2c94ec009e7153b6f388342ef1b91a50a8c63bfdff",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nBOSS ENTRANCE. 1 arriving crouched very low, glaring right, 2 rises in a grand arch, 3 at peak height immense terrifying skyward roar with mouth wide open, 4 heavily settles into master battle stance, facing right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_intro_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_idle_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   }
+  ],
+  "sha256": "fe06b9d8b5fb1940e90281152af08f41d659749c8b79f0d4ab9289dae76f0c62",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nIDLE BREATHING LOOP, feet fixed. 1 original threatening idle, 2 great inhalation, chest and chin lift clearly, 3 eyes blink fully shut, mouth closes with neck sinking, 4 eyes reopen on exhale, head dips several degrees below idle ready to loop.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_idle_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_attack_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   }
+  ],
+  "sha256": "55f23a9798361826d155772910eb3c651bceb6f84ba20db5c77b5b1df9566e0b",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nPHYSICAL ATTACK. 1 recoil back and coil on the rear, 2 power forward from the rear in an explosive rightward lunge, 3 full extension forward RIGHT at contact with unseen target, 4 brake, absorbing the momentum with forequarters low.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_attack_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_guard_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "sha256": "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106"
+   }
+  ],
+  "sha256": "7fe1a93dc2fa3b3e6c9c4e84d09ac0fab230af28b20fcd475642773b0d444d18",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nGUARD AND BLOCK. 1 bow head and lower stance, 2 turn the broad armored shoulder toward the threat, brace and shield head behind it, 3 recoil backward at impact, folding inward under force, 4 release guard and rise bristling.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_guard_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_cast_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   }
+  ],
+  "sha256": "ebe6e7b2ee4550d554d0c80759bebc13d6bf44048638de15d535fcf661ede170",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nCAST PREPARATION. 1 clearly different from idle, lower body and aim face forward, lift one casting limb, 2 gather power chin up with faint warm element light clinging to jaws, 3 PROJECT forward through wide open mouth to right, 4 mouth closes and chest recoils.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_cast_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_hurt_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   }
+  ],
+  "sha256": "9b1ec64b68b4168aa79c1f88e933253ead566be0a2fd843e65a12ab7f22608d6",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nHURT. 1 abrupt initial flinch eyes squeezed shut, 2 head and shoulders snapped BACK and up on recoil mouth open, 3 brace and catch weight leaning forward and down, 4 regain balance with head low, eyes glaring right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_hurt_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_hurt_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   }
+  ],
+  "sha256": "410b8e6b86b577a9e80a6647ab2eca2eba137a3ebca7d87e3b5c7de654acd7e3",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nHURT. 1 abrupt initial flinch eyes squeezed shut, 2 head and shoulders snapped BACK and up on recoil mouth open, 3 brace and catch weight leaning forward and down, 4 regain balance with head low, eyes glaring right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nMake the recovery in the bottom row much clearer: third frame torso collapses deeply forwards on one folded foreleg, chest nearly touches ground, fourth frame back on ALL FOUR straight pillars, high raised head, looking straight right and alert, nearly original height.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "Make the recovery in the bottom row much clearer: third frame torso collapses deeply forwards on one folded foreleg, chest nearly touches ground, fourth frame back on ALL FOUR straight pillars, high raised head, looking straight right and alert, nearly original height.",
+   "stem": "rooted_colossus_corr_p1_hurt_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_stun_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "sha256": "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997"
+   }
+  ],
+  "sha256": "c06b9c0ab06dba0cf8e396ff653c719a0f775b53c6f4fd6ed09c48606d9876fc",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nSTUN LOOP. 1 sudden wobble dazed, jaw slack, 2 nod far FORWARD and low, 3 sway BACK, chin tilted up and eyes squeezed shut, exact reversible motion with 2, 4 shake it off, glare RIGHT, stabilize.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_stun_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_dodge_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png",
+    "sha256": "c30b41517ea74b0e099c8b0fcb9a07edccb3ecbcd8253d5d022e56f5eb8a0a79"
+   }
+  ],
+  "sha256": "f8e4d5a7151d61de2650088486e6e7ee0eb1e664acbf10b9329faaae9ed58746",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nDODGE BACK. 1 flatten into deep preparatory crouch, 2 leap BACK toward left with all limbs tucked off the ground, head still right, 3 hindquarters land first with front lifted, 4 settle balanced facing right.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_dodge_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_ultimate_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   }
+  ],
+  "sha256": "4a4942769daf6e4de5a93ffca41003c17579374aeba478f76062badf2bd51215",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nULTIMATE. 1 unmistakable extreme coiled start much stronger than regular cast, chin low, casting limb high. 2 surge upright with enormous inhale, chest proud, warm glow on jaws. 3 EXPLOSIVE total extension, head flung forward in full roar right. 4 fall into a deep wide brace and recover. In frame one lift BOTH massive forelegs together with head hung low between them. In frame two rear up vertically with both legs high over chest. In frame three stretch both forelegs fully forward into the air, both hind feet thrusting off the ground, lower jaw aimed right. Do not repeat a plain standing posture.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_ultimate_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_victory_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png",
+    "sha256": "85e8dd41fadd9cf2fae3686c10a2e946f53c0b3c61f3bcea794fba732a4984bd"
+   }
+  ],
+  "sha256": "dc25b79ef25f3f8178f1912b143ce9b360045d108438889466a73a2671fd2bb5",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nTRIUMPH. 1 squat to load, 2 spring upwards, 3 apex raised head and roaring in dominance, limbs thrown out, 4 heavy landing with forequarters low.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_victory_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p1_ko_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "sha256": "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218"
+   }
+  ],
+  "sha256": "44a1aade0fd82368206ef607185ca089a1cd469af0cbf3fc007df3898daa563a",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. \nDEFEATED. 1 stagger off balance eyes wide, 2 knees buckle, head drops, 3 chest hits ground chin strikes low, 4 completely collapsed flat lying at rest eyes shut, dim chest core. Keep body intact. No debris or ground.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p1_ko_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_transform_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   }
+  ],
+  "sha256": "b3e81c6e1e0ba03148b1073d3b031528acbf673db1b0d695092bdbc348c082ba",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nTRANSFORMATION INTO SECOND PHASE. 1 starting form as in last image with corruption splitting open, 2 halfway changing, 3 reveal fully transformed form displayed at peak extension, 4 settle into exact new battle stance of first image. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_transform_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_transform_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png",
+    "sha256": "f5bdaa5536f7b40f5fb37f43cf942b2d6dacdb6ebdf6e630ae96831bed746528"
+   }
+  ],
+  "sha256": "9b34c59e968529983e1f7453da33b77884acf16a30bbdfc72090d70da28ca28f",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nTRANSFORMATION INTO SECOND PHASE. 1 starting form as in last image with corruption splitting open, 2 halfway changing, 3 reveal fully transformed form displayed at peak extension, 4 settle into exact new battle stance of first image. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nCorrect the transformation sequence so the body itself changes pose with the eruption. Frame one crouches very low with only a fissure and no emerging whips or hovering plates yet, matching image 3. Frame two bends the spine and begins to push up with half-emerged roots. Frame three is the PEAK of release with head thrown far UP, chest lifted high, BOTH front feet off floor, roaring skyward. Frame four back down on all four legs like image 1.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_master-1.png"
+   ],
+   "transparent_background": false,
+   "change": "Correct the transformation sequence so the body itself changes pose with the eruption. Frame one crouches very low with only a fissure and no emerging whips or hovering plates yet, matching image 3. Frame two bends the spine and begins to push up with half-emerged roots. Frame three is the PEAK of release with head thrown far UP, chest lifted high, BOTH front feet off floor, roaring skyward. Frame four back down on all four legs like image 1.",
+   "stem": "rooted_colossus_corr_p2_transform_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_idle_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   }
+  ],
+  "sha256": "6b92c6546a7346b6849704da9d6338470e01a113017980e20304ec3812fdeefa",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nIDLE BREATHING LOOP, feet fixed. 1 original threatening idle, 2 great inhalation, chest and chin lift clearly, 3 eyes blink fully shut, mouth closes with neck sinking, 4 eyes reopen on exhale, head dips several degrees below idle ready to loop. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_idle_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_idle_sheet-lan-2",
+  "luot": 2,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   }
+  ],
+  "sha256": "3c20f4cce7900c6c0d29044f5c9303c569899b45e585279715f9380fe4825589",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nIDLE BREATHING LOOP, feet fixed. 1 original threatening idle, 2 great inhalation, chest and chin lift clearly, 3 eyes blink fully shut, mouth closes with neck sinking, 4 eyes reopen on exhale, head dips several degrees below idle ready to loop. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nBlink correction only: in the BOTTOM LEFT image, completely close the eyes with heavy stone lids, eye light entirely out and the chin tucked down, mouth clenched. Make this a clear single eye blink between the other open eyed poses.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "Blink correction only: in the BOTTOM LEFT image, completely close the eyes with heavy stone lids, eye light entirely out and the chin tucked down, mouth clenched. Make this a clear single eye blink between the other open eyed poses.",
+   "stem": "rooted_colossus_corr_p2_idle_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_idle_sheet",
+  "luot": 3,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   },
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p1_idle_sheet-1.png",
+    "sha256": "fe06b9d8b5fb1940e90281152af08f41d659749c8b79f0d4ab9289dae76f0c62"
+   }
+  ],
+  "sha256": "1a14eacddd5cff22961d27523a09e95ff8b3ec5a22dd6ea8394ccf83439e4799",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nIDLE BREATHING LOOP, feet fixed. 1 original threatening idle, 2 great inhalation, chest and chin lift clearly, 3 eyes blink fully shut, mouth closes with neck sinking, 4 eyes reopen on exhale, head dips several degrees below idle ready to loop. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nBlink correction only: in the BOTTOM LEFT image, completely close the eyes with heavy stone lids, eye light entirely out and the chin tucked down, mouth clenched. Make this a clear single eye blink between the other open eyed poses.\nUse the fourth reference for the precise blink timing ONLY: copy the closed stone eyelid expression from its lower left frame with no light visible through the closed eyelid. Keep the design and back roots of image 1.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p1_idle_sheet-1.png"
+   ],
+   "transparent_background": false,
+   "change": "Use the fourth reference for the precise blink timing ONLY: copy the closed stone eyelid expression from its lower left frame with no light visible through the closed eyelid. Keep the design and back roots of image 1.",
+   "stem": "rooted_colossus_corr_p2_idle_sheet",
+   "n": 3
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_attack_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   }
+  ],
+  "sha256": "f9d7243273132dec1104c0e5cfc250db51b7df263dc207ecfb96d0c38b27a98e",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nPHYSICAL ATTACK. 1 recoil back and coil on the rear, 2 power forward from the rear in an explosive rightward lunge, 3 full extension forward RIGHT at contact with unseen target, 4 brake, absorbing the momentum with forequarters low. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_attack_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_guard_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "sha256": "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106"
+   }
+  ],
+  "sha256": "9317d1b386754c190ee28859eeb80b11948ff410c56b9858d24130dcef0dcf8c",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nGUARD AND BLOCK. 1 bow head and lower stance, 2 turn the broad armored shoulder toward the threat, brace and shield head behind it, 3 recoil backward at impact, folding inward under force, 4 release guard and rise bristling. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_guard_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_cast_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   }
+  ],
+  "sha256": "efb6e5a7cb92e5a010e77a926af3d9b1e14afec3be6c035176c284db26fed8c8",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nCAST PREPARATION. 1 clearly different from idle, lower body and aim face forward, lift one casting limb, 2 gather power chin up with faint warm element light clinging to jaws, 3 PROJECT forward through wide open mouth to right, 4 mouth closes and chest recoils. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_cast_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_cast_sheet-lan-2",
+  "luot": 2,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   }
+  ],
+  "sha256": "eade4b21fd6acce6d3053ed955940343ffc7e3ccd2429f8b15bb4b18d3ad9a4c",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nCAST PREPARATION. 1 clearly different from idle, lower body and aim face forward, lift one casting limb, 2 gather power chin up with faint warm element light clinging to jaws, 3 PROJECT forward through wide open mouth to right, 4 mouth closes and chest recoils. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nRoot anatomy correction throughout: exactly two major dark root whips over its back as in the FIRST reference. One thick tip curves to the left and up; one to the right. Never fork one into a third thick tendril. Thin bark fibers are fine.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "Root anatomy correction throughout: exactly two major dark root whips over its back as in the FIRST reference. One thick tip curves to the left and up; one to the right. Never fork one into a third thick tendril. Thin bark fibers are fine.",
+   "stem": "rooted_colossus_corr_p2_cast_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_cast_sheet",
+  "luot": 3,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   },
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p1_cast_sheet-1.png",
+    "sha256": "ebe6e7b2ee4550d554d0c80759bebc13d6bf44048638de15d535fcf661ede170"
+   }
+  ],
+  "sha256": "f77c556a98e7c100372e788e2f9e2caab189d469ee67bd61874fd5c87a17ff05",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nCAST PREPARATION. 1 clearly different from idle, lower body and aim face forward, lift one casting limb, 2 gather power chin up with faint warm element light clinging to jaws, 3 PROJECT forward through wide open mouth to right, 4 mouth closes and chest recoils. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nRoot anatomy correction throughout: exactly two major dark root whips over its back as in the FIRST reference. One thick tip curves to the left and up; one to the right. Never fork one into a third thick tendril. Thin bark fibers are fine.\nFollow the head details in the fourth reference throughout the cast. Its two clearly separate curling horns are both visible at all times and the mouth interior is dark in all cells except during charging at top right. Everything else follows the first reference.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p1_cast_sheet-1.png"
+   ],
+   "transparent_background": false,
+   "change": "Follow the head details in the fourth reference throughout the cast. Its two clearly separate curling horns are both visible at all times and the mouth interior is dark in all cells except during charging at top right. Everything else follows the first reference.",
+   "stem": "rooted_colossus_corr_p2_cast_sheet",
+   "n": 3
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_hurt_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   }
+  ],
+  "sha256": "7a9c87d140834125de622608639739a7cffc9a146d4fb60e8a821f6bbb92fca9",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nHURT. 1 abrupt initial flinch eyes squeezed shut, 2 head and shoulders snapped BACK and up on recoil mouth open, 3 brace and catch weight leaning forward and down, 4 regain balance with head low, eyes glaring right. In frame 3 drop with one foreleg folded and face almost touching ground; in frame 4 stand upright with all four feet planted. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_hurt_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_stun_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "sha256": "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997"
+   }
+  ],
+  "sha256": "153db82e00ade1dcad1ca3c1bf787138878fcb8e2ce852de56e99951d8c21f08",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nSTUN LOOP. 1 sudden wobble dazed, jaw slack, 2 nod far FORWARD and low, 3 sway BACK, chin tilted up and eyes squeezed shut, exact reversible motion with 2, 4 shake it off, glare RIGHT, stabilize. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_stun_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_ultimate_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   }
+  ],
+  "sha256": "59e1260b43fa51489c3347ecdc5eb647d50166ec5bfdb7d8f3e23a07dc530410",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nULTIMATE. 1 unmistakable extreme coiled start much stronger than regular cast, chin low, casting limb high. 2 surge upright with enormous inhale, chest proud, warm glow on jaws. 3 EXPLOSIVE total extension, head flung forward in full roar right. 4 fall into a deep wide brace and recover. In frame one lift BOTH massive forelegs together with head hung low between them. In frame two rear up vertically with both legs high over chest. In frame three stretch both forelegs fully forward into the air, both hind feet thrusting off the ground, lower jaw aimed right. Do not repeat a plain standing posture. Only frame two has the warm glow touching jaw. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_ultimate_sheet",
+   "n": 1
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_ultimate_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   }
+  ],
+  "sha256": "7aa4e231390f39cf42605117c53abe9022222992d0f3cfa93b045a4e8363dba7",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nULTIMATE. 1 unmistakable extreme coiled start much stronger than regular cast, chin low, casting limb high. 2 surge upright with enormous inhale, chest proud, warm glow on jaws. 3 EXPLOSIVE total extension, head flung forward in full roar right. 4 fall into a deep wide brace and recover. In frame one lift BOTH massive forelegs together with head hung low between them. In frame two rear up vertically with both legs high over chest. In frame three stretch both forelegs fully forward into the air, both hind feet thrusting off the ground, lower jaw aimed right. Do not repeat a plain standing posture. Only frame two has the warm glow touching jaw. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.\nStage the head in clear right-facing profile entirely past both forelegs in every frame, with both horn blades readable; especially in frame 2 lift the muzzle and face high above the raised paws with a gold glow touching the jaw.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "Stage the head in clear right-facing profile entirely past both forelegs in every frame, with both horn blades readable; especially in frame 2 lift the muzzle and face high above the raised paws with a gold glow touching the jaw.",
+   "stem": "rooted_colossus_corr_p2_ultimate_sheet",
+   "n": 2
+  }
+ },
+ {
+  "ten": "rooted_colossus_corr_p2_ko_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1402,
+   1122
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "sha256": "36e7683a725c6d5599221e8d694662b11a5fe616684ec1bd4f6025eb319db268"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "sha256": "213c0909be138d22956fee976ed1a9e14b34b5c1dae5fce28d6c639986dbfa06"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "sha256": "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218"
+   }
+  ],
+  "sha256": "7d692514708315c0d871a341fd4b9218fc933cd53450b5d09a3a59419be9efdd",
+  "prompt": {
+   "prompt": "Paint a wide 5:4 hand-painted 2D combat animation sheet. Use image 1 for exact creature identity throughout. Image 2 is rendering quality and corruption treatment only. The last sheet is timing reference ONLY; ignore its appearance, species, direction and colors. Four distinct complete full-body poses, evenly spaced in a strict 2 by 2 layout in reading order, upper left, upper right, lower left, lower right. Facing RIGHT three-quarter side view in all four, including recoils. No mirror. Same anatomy and size, matched supporting foot baseline or flight center. Preserve enormous adult boss proportions, detailed tactile brushwork, light from upper left, soft thin local outlines. Preserve exact asymmetrical dark shards and magenta fissures at same positions. Four massive weight-bearing stone legs wrapped in roots, two scythe-like root horns, golden layered shoulder scutes and glowing chest. Force travels through hips, shoulders and neck, maintaining volume. Keep two original horn roots, four walking legs, amber layered shoulder. Exactly TWO additional massive arching black root whips emerging from the split ridge, one on each side with pointed tapering ends, lifted in silhouette above the back. A pair of dark rock plates hovering immediately above this eruption. Core blazing wide open at chest.\nDEFEATED. 1 stagger off balance eyes wide, 2 knees buckle, head drops, 3 chest hits ground chin strikes low, 4 completely collapsed flat lying at rest eyes shut, dim chest core. Keep body intact. No debris or ground. The two drifting slabs are an anatomical part of the second phase, maintain both immediately over the spine, carried on its bright magenta core. Omit tiny floating debris. Keep both root whips fully inside the pose, inner and outer margins generously clear.\nUnmarked uniform light grey #C8C8C8 everywhere outside subject, even in enclosed gaps. Clear padding on all sides of EVERY pose, all tips inside each quadrant, wide gaps. No dividing lines, no borders or frame, text, numbers, marks, ground, platform, cast shadow, particles, magic circles, free glow, lightning beyond body, sparks, motion trails or blood.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/tran-moi/rooted_colossus/goc/rooted_colossus_corr_p2_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p2_master.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "stem": "rooted_colossus_corr_p2_ko_sheet",
+   "n": 1
+  }
+ }
+]

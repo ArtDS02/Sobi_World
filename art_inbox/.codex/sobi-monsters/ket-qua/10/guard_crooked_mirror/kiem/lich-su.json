@@ -1,0 +1,510 @@
+[
+ {
+  "ten": "guard_crooked_mirror_corr_master",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1536,
+   1024
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D09_can_ve_guong_meo.png",
+    "sha256": "cfe19cbae3cb059654f80e171523ef6256871b347ed900c3a62b2438f24ab655"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+  "prompt": {
+   "prompt": "Original creature design for the 2D game Sobi World. Hand-painted 2D digital illustration, soft thin outlines in a darker shade of the local colour (no thick uniform brown or black outline), soft volume shading, main light from the upper left. 3/4 side view FACING RIGHT. Full body, nothing cropped. Flat plain grey #C8C8C8 background. No ground, no base, no cast shadow, no text, no frame, no watermark. No blood, gore, exposed organs or wounds. Do not imitate any existing game, film, brand or artist.\nCreature: guard crooked mirror. Element accent: starless black with white-violet pinpoints.\nFINAL GUARD: about 2.5x the height of a party pig, silent and overwhelming.\nCorrupted by Umbraflux: glowing magenta eyes without friendly highlights, heavy angry brow; jagged black stone shards erupting asymmetrically; glowing violet-magenta cracks spreading from them; aggressive hunched posture; sharp, unbalanced silhouette. No smile, no blush, no cute face. Body colours darker and muted, but keep the element accent clearly readable.\nDesign: a hunched dark stone creature wielding a huge cracked stone mirror (match story board D09): long crooked arms, the mirror rim bristling like a jaw, only vague warped shapes in the glass.\nONE single large image of this creature in a threatening idle stance, long side at least 1536 px.\nUse image 1 as the approved sole identity for this creature. Preserve its silhouette and colors. Image 2 is the approved richly detailed painted style and corruption quality only, do not borrow any anatomy, branches or wood. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Use a threatening neutral battle idle pose, focused toward screen right, stable and balanced. Keep the entire creature inside a generous plain grey margin on every side, no clipped parts. Landscape.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/doi-chieu-1612/nhan-dien/D09_can_ve_guong_meo.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "cfe19cbae3cb059654f80e171523ef6256871b347ed900c3a62b2438f24ab655",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_idle_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "sha256": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "8c69e3ec7f5b0a77542d1e67bd307803b49c26484bb2a266d34dccc949e397b1",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. IDLE. 1. alert standing pose. 2. breathe in, slightly lift the head, chest and mirror together. 3. blink, BOTH angular eyes unlit and completely black, dip the snout. 4. eyes open, breathe out, knees bend a little, shoulders relaxed. Show gentle but distinct motion. Keep same planted feet in place in all four poses.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_idle_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_attack_sheet-lan-1",
+  "luot": 1,
+  "chon": false,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "2400517c22ada4cf3324cdea956d6afac63bd8128e6fa7f4f2296ad32af28938",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. ATTACK using the mirror as a battering ram. 1. coil, squat and pull mirror close against chest. 2. push off with back foot, front knee raised to charge right. 3. impact, driving shoulders low, straightening back leg and thrusting both arms forward, vertical mirror striking the target to right at full reach. 4. brake, bend knees with rear foot catching up, angle mirror back, head up.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_attack_sheet",
+  "luot": 2,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "sha256": "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "e7fa9bb7d4caa240aad376de9b0a455bc8c3f7a6dd7ad501a39a8e7b2e0b4882",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. ATTACK using the mirror as a battering ram. 1. coil, squat and pull mirror close against chest. 2. push off with back foot, front knee raised to charge right. 3. impact, driving shoulders low, straightening back leg and thrusting both arms forward, vertical mirror striking the target to right at full reach. 4. brake, bend knees with rear foot catching up, angle mirror back, head up.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_attack_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter.",
+   "attempt": 2,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "61be0c7cfdbed5c81dfee9ff3605cdd2fc095f28086cde2b9d59b4e249637c85",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_guard_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "sha256": "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "995608f27b6fe467cecc08e72bf0290803efdb83ec713c0be29eb15e5e780d7b",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. GUARD. 1. duck head, tense both arms. 2. deep crouch, hug upright mirror across chest for protection, peek over left edge. 3. absorb impact, rock backwards against the shield with head tilted up and deeply bent elbows, mirror tilting back over body. 4. straighten up, extend elbows and tilt shield out, release tension.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_guard_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "444f5256b435ef8c12c5fb6adae50b422d07c7be71dcb0518957a8651dd1c106",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_cast_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "sha256": "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "43f87d69a71a4682a03e9503ab59efaff5f58acbf168fca8341f93d8e27c92ae",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. CAST. 1. crouch, extend mirror forward tilted up toward sky like a platter, deliberate spellcasting stance. 2. bring mirror up to chest level, tiny white-violet glint on center of crack ONLY HERE. 3. lean forward and point mirror vertically out toward enemy, full extension, plain non-glowing crack. 4. lower mirror to a shallow diagonal and pull back into light crouch. No effects, no flares except the one attached pinpoint in pose 2.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_cast_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "34835ebc787b5731fe6119a80beaee19e2ae29ebf076d258bdf19bdf73121c4c",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_hurt_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "sha256": "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "0378fbc44bc9f23fbcc58a605f129b0ebe11714d8edafbb26afce87e9b476cf7",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. HURT. 1. flinch, head snaps down, elbows tense. 2. violent backward recoil, nose jerks upwards, eyes squeezed shut in pain, off balance with one foot lifted. 3. catch weight on bent legs with head nearly touching floor and mirror tipping away. 4. right the mirror, raise head and open eyes, recover.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_hurt_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "74088913173b2a6c5868c25bf73ef00a291263c0d078f2dea30a214cedc249a9",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_stun_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "sha256": "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "c678479021e42890943ebdf63022d00f45dded9885cfe924451b862c2b896eb5",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. STUN. 1. disoriented, shoulders sag and head droops. 2. tip sharply FORWARD, bend waist, head very low, upper mirror edge tipped far forward to the right. 3. opposite tilt BACKWARD, nose and chest up as mirror tips back to the left, knees wobble. 4. regain composure, focus and steady mirror. Feet remain planted. Clear seesaw motion between poses 2 and 3. No stars.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_stun_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "d32f704038e97f0b513f69c6f2ab69ff394d076a8095002377e4a9a44f86f997",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_dodge_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png",
+    "sha256": "c30b41517ea74b0e099c8b0fcb9a07edccb3ecbcd8253d5d022e56f5eb8a0a79"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "0274f14d41841c413a28d9842e5892f243b6e0f7d17f57ac68d8e888f81bdff6",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. DODGE. 1. drop hips into low squat, pull mirror close. 2. evade by springing to the LEFT and back, lean away, pull mirror close, feet tucked up. 3. touch down awkwardly, very low, keeping mirror angled out and head down. 4. rise and regain balance, lift mirror into ready position.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_dodge_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "c30b41517ea74b0e099c8b0fcb9a07edccb3ecbcd8253d5d022e56f5eb8a0a79",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_ultimate_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "sha256": "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "e233786965748be036016b94a9cc898ad58c7b95b7547bd277fcbfe9d80a35c9",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. ULTIMATE. 1. very deep squat with giant mirror lifted like a canopy horizontally above head, eyes aimed right. 2. rear up to full height lifting the mirror high overhead, single white-violet pinpoint ON center of glass crack only in this pose. 3. violent downward slam, huge stride right, back leg extended, chest parallel to ground, drive entire mirror down diagonally into ground at screen right with both arms extended, keep glass intact, dark crack only. 4. kneeling recovery, hands pulling mirror up again. No light effects except that attached pinpoint in pose 2.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ultimate_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "17bc7f5aaa8f2d56d088f1e8987bb798a35fb5d18c501e76fa265f13af834a82",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_ko_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "sha256": "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "1cd2522ad65659c209efc112e0f0ff2d88bb5029c23beeb79dd167a394a22ab8",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. KNOCKED OUT. 1. off balance, stumble and lift one foot. 2. knees buckle and drop to floor, mirror starts tipping flat. 3. forearms hit the floor, nearly prone over mirror resting at low angle. 4. fully collapsed flat, eyes completely dark and head on ground, mirror resting almost horizontal on ground, hands still holding both ends. Nothing breaks off.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_ko_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "a944c99c21d40e5f076fa55b2f03c2e5fed0fbb4c1cb4c1baf80e63d4ae40218",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_victory_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   1254,
+   1254
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png",
+    "sha256": "85e8dd41fadd9cf2fae3686c10a2e946f53c0b3c61f3bcea794fba732a4984bd"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "53a92e136e5c46158514c2434e653b7162954f9b8672b26a79b68618928af954",
+  "prompt": {
+   "prompt": "Create a large square 1:1, highest available resolution 2x2 sheet for one original hand-painted 2D fantasy game character. Exactly FOUR full-body poses in equal quadrants, read left-to-right then down. Full rectangle of plain light grey #C8C8C8, no grid lines, labels, letters, symbols, borders, ground, floor, shadows, props, frames, watermark or detached effects. Leave clear empty grey margins around EVERY part in EVERY quadrant including the center gutter. Same size in all four frames and same baseline. No cropping. Reference 1 is the sole character MASTER, preserve all details, anatomy, materials, colors, glowing magenta eyes and cracks in every pose. View 3/4 side FACING RIGHT throughout. Reference 2 is only pose timing, absolutely do not use its species or any visual details. Reference 3 is paint texture and warm upper-left lighting only; do not use its silhouette or wood. Thin dark local contours, richly detailed soft shaded forms. No blood or gore, no spell circles, symbols, particles, beams or motion lines, no shadows. No imitation of other games, films, brands or artists. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. Reduce all figures to 78 percent of cell width, each entirely centered within its own equal quarter. Reserve a broad blank grey center cross and outer grey border, including a clear vertical gutter at least 10 percent of canvas width at exact middle, with NO part of ANY figure crossing this gutter. VICTORY. 1. crouch low to leap, chin down. 2. push off with legs extending and lift mirror to chest height. 3. peak jump, both feet in air and knees tucked, chin high with mirror raised triumphantly overhead in both hands. 4. land on both feet, bend knees absorbing force, mirror angled forward.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_victory_sheet.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "85e8dd41fadd9cf2fae3686c10a2e946f53c0b3c61f3bcea794fba732a4984bd",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ },
+ {
+  "ten": "guard_crooked_mirror_corr_prowl_sleep_sheet",
+  "luot": 1,
+  "chon": true,
+  "co": [
+   2172,
+   724
+  ],
+  "nguon": [
+   {
+    "path": "art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "sha256": "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209"
+   },
+   {
+    "path": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png",
+    "sha256": "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   }
+  ],
+  "sha256": "bf64f0777b958f9e09df807ca60c77721ef654c6bd5db487ae839805108fd4dc",
+  "prompt": {
+   "prompt": "Two equal cells side by side in a WIDE horizontal landscape sheet, 2 columns and ONE ROW only. Same original creature from reference 1 in two distinct poses, both facing RIGHT in three-quarter side view. Preserve identity, colors, exact anatomy and relative size across cells. Reference 2 only for rich hand painted detail and upper-left lighting, no wood or branches. Uniform plain grey #C8C8C8 in all gaps and background. Full body in each half with thick empty grey margins around every part, wide central gutter, no crops. No shadows, ground, text, lines, numbers, frame, props, floating effects or particles. No gore, no imitating any game, film, brand or artist. Hunched charcoal purple stone creature with an angular pointed low head, two bright angry slit eyes, jagged black rock cluster on its back. Two bent legs and two long crooked arms. Both hands firmly hold ONE tall oval cracked stone mirror at screen right, far hand at upper rim, near hand at bottom rim. Jaw-like rim of inward curved teeth. Pale silver-violet glass with same Y-shaped crack and faint blurred abstract ripples only. No faces or letters in glass. LEFT HALF: prowl low and tense, advance mid-step, claws grip mirror ready, eyes bright. RIGHT HALF: asleep in ambush, curled on bent knees, head tucked on arms, mirror resting diagonally on floor held in both hands. Both eye slits completely dark and shut, cracks only faintly glowing.",
+   "referenced_image_paths": [
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A3/tran-moi/guard_crooked_mirror/goc/guard_crooked_mirror_corr_master-1.png",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/old_treant_corr_p1_master.png"
+   ],
+   "transparent_background": false,
+   "change": "không",
+   "attempt": 1,
+   "hashes": [
+    "19ce0944f2a81e1f69bebc6bb0e200bbc5cb14c4d754b2b1c8da11b89e1df209",
+    "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94"
+   ]
+  }
+ }
+]
