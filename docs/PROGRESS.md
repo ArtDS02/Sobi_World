@@ -16,6 +16,14 @@
 
 ## Nhật ký
 
+### 2026-12-18 — V6 R4: lớp dàn dựng chung + dựng lại 6 skill mẫu (vòng lặp `v6-r4`, nhánh `v6-r4`, chờ cổng G1)
+✅ Lớp dàn dựng cho cả 259 khóa V6 (`content/schemas/adventure/v6Stage.ts`): tư thế + tụ lực theo hệ, tint, rung, một hit-stop ở cú trúng cuối, chớp theo bậc, mục tiêu nhấc / giật lùi; bậc T4s cho tuyệt kỹ hỗ trợ. Xưởng V6 phát lớp này (trước đây chỉ có một act vfx3d).
+✅ Dựng lại trên bộ phần đã duyệt (`vfx3d/v6/r4/`): 043 Bão Điện Đại Dương, 126 Chém Thép, 005 Thảm Lửa Cuộn, 120 Đại Hồng Chung (báo + xả), 001 Phân Thân Bóng Đêm, 037 Đảo Đón Bình Minh — 13 khóa, reviewer chấm 7,0–9,0 (R3 ~5), `docs/animation/vfx3d/SCORES.md` mục V6 R4, ảnh `docs/animation/vfx3d/v6/r4/`.
+🧪 `npm run check` xanh trừ lint đỏ sẵn ở `audit_tools/` (216 file, 2706 test); FPS 60,2 trên RTX 3050 cho 043 / 037 / 120 / 005.
+⚠️ Tự quyết: hit-stop chỉ một lần ở cú trúng cuối (theo skill_ult_ld) vì hit-stop đóng băng đồng hồ 3D; đổi `v6Animation.test.ts` dòng 51 kiểm kịch bản dạng nhập (màu chuỗi) thay vì bản đã parse; công cụ chụp dùng cache Vite theo cổng. Lint `audit_tools/` (commit 9d8d5af2) đỏ sẵn, không thuộc việc này.
+👉 Chủ dự án: xem tấm so R3 / R4 `art_inbox/agent-loop/v6-r4/G1/compare/`, quyết nhân rộng cách làm cho 127 skill V6 còn lại.
+
+
 ### 2026-11-28 — Bàn giao sang máy khác
 ✅ Ghi chú `docs/HANDOFF_2026-11-28.md`. Codex khu Biển: xong 2 nền và 3 / 8 quái (Cua Rạn, Mòng Biển Muối, Lươn San Hô); Sứa Trôi thiếu ko và victory do hết hạn mức; còn Hồn Nước Mặn, Hiệp Sĩ Vỏ Ốc, Rương Giả Biển, Bạch Tuộc Vực Thẳm. Chưa soát ảnh, chưa vào game.
 ⚠️ Việc dở của phiên khác (Cloud, Garden, Aquarium, Admin) được commit riêng dạng `wip`. `art_inbox/` không có trong git, phải chép tay.

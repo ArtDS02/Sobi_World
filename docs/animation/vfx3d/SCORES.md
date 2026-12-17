@@ -253,6 +253,21 @@ Bộ phần dùng lại của hệ; file `glowExtra.ts`, `riftExtra.ts`, `waterE
 | `skill_qs_dust_cloud` Mây Bụi | `dust_cloud` | 7 | — |
 Bài học: `lines.ts` vẽ lõi trắng, màu chỉ ở quầng, nên tia nhiều màu (cầu vồng) phải là chuỗi hạt sơn. FPS RTX 3050: Lăng Kính Tán Sắc, Xoáy Nước Cổ, Màn Cát, Mưa Chông đều 60 fps.
 
+## V6 R4 · Sáu skill mẫu dựng lại (vòng lặp v6-r4, 2026-12-18, chờ chủ dự án duyệt G1)
+
+Dựng lại trên bộ phần đã duyệt (`vfx3d/v6/r4/`), cộng lớp dàn dựng chung cho mọi khóa V6 (`content/schemas/adventure/v6Stage.ts`). Reviewer độc lập chấm theo §7 trên ảnh chụp sau lần sửa cuối (`docs/animation/vfx3d/v6/r4/*_sheet.jpg`, 7–10 mốc tuyệt đối mỗi khóa). FPS RTX 3050: 043 / 037 / 120 / 005 đều 60,2, khung chậm nhất ≤ 17 ms. Điểm chủ dự án là điểm cuối.
+
+| Khóa | Tự chấm | R3 | Thấy gì | Còn yếu |
+|---|---|---|---|---|
+| v6_043 / _plus | 8,0 / 8,0 | ~5 | Mây giông tụ tại chỗ trên hàng địch (shader riêng, bụng tối đỉnh bạc), vách nước hai bên từng đích, ba tia sét 1810/1930/2050, cú cuối lớn nhất + hai vòng xung kích; _plus vòng giọt Ướt + vành điện đích 1 | Mây lệch phải khi hàng địch sát mép; khung sau cú cuối sáng mạnh (hit-stop giữ); _plus khác cast ít |
+| v6_126 / _plus | 8,0 / 8,0 | ~5 | Lưỡi thép dài tụ sáng, cung thép bạc sơn ~400 px, nổ sao 8 tia lúc trúng, mảnh thép/đồng nảy; _plus rãnh nứt đỏ cam ở ngực + 2 clang | Lực sau cú trúng còn nhẹ; rãnh _plus hơi giống thanh dán |
+| v6_005 / _plus | 9,0 / 9,0 | ~5 | Tàn lửa xoáy tụ, thảm lửa liền một dải quét hàng, mép lửa lệch 90 ms mỗi đích, không che đích, đuôi cuộn bay + khói mảnh; _plus than âm ỉ đỏ lại | Lưỡi lửa còn cùng kiểu; dư âm cuối hơi mỏng |
+| v6_120_tell / v6_120 / _plus | 8,0 / 8,5 / 9,0 | ~5 | Chuông đồng tiện tròn nhô từ đất sau hàng, hai chốt 3D + dây sét qua vết nứt, ngả – vung – rung, vòng thép torus phóng xuống từng đích, chốt bật văng, chuông vỡ mảnh đồng; _plus chuông khàn, điện thoát khe | Vòng cảnh báo _tell mảnh; mảnh vỡ nhỏ so với chuông |
+| v6_001 / _proc | 7,0 / 7,5 | ~5 | Bản in thú mực (tai nhọn, đuôi nét bút, vằn) mọc từ vũng cạnh người tung, dây mực đứt; _proc lỗ ngực, vỡ, nét bút cong 600 px quét tới đích, dòng mực chảy về vũng | Bản in còn phẳng; va chạm _proc chưa có "nổ" thị giác |
+| v6_037 / _plus | 8,0 / 8,0 | ~5 | Ba vòng đồng mức vàng tụ, đảo đá cát ba tầng nhô tại chỗ có rễ đá, mặt trời + chùm nắng ấm, vòm lục giác khép từng đồng đội lệch 110 ms, mũi tên DEF, chìm từng tầng; _plus cỏ + dấu cộng HEAL | Đảo ít chuyển động khi đứng; dấu cộng _plus phẳng như icon |
+
+Xác nhận hình gốc (decision 048): chuông, chốt, đảo, thú mực vẽ bằng code từ hình cơ bản; thú mực được thêm tai nhọn, đuôi nét bút, vằn mực để không gợi nhân vật có sẵn.
+
 ## V6 R3 · Chờ duyệt chuyển động
 
 Chủ dự án đánh giá R2 khoảng **5/10**. Mây đi ngang từ phía đồng đội, các hiệu ứng thiếu thời gian để phân biệt tụ lực, thi triển, bùng nổ và giảm dần. [Bản R3](v6/README.md) đã thay nhịp và cách đặt mây. Chưa chấm lại.

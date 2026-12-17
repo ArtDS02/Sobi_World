@@ -1,9 +1,9 @@
 # STATE — v6-r4 (nâng animation skill V6 từ R3 ~5/10 lên chuẩn đã duyệt ≥ 7: đủ bốn pha, uy lực, sinh động)
-Nhánh: v6-r4 (tách từ pilot/cutout-rig @ c022f6f9 — V6 R3 của Codex)   Commit xanh gần nhất: c022f6f9 (R3 Codex)
-Mốc hiện tại: U1 ∥ U2 (pilot)   Vòng: 0/3   Model coder: opus (LESSONS §9.2: việc thẩm mỹ dùng opus ngay)
-Đang làm: coder sonnet U1 (v6Stage) ∥ coder opus U2 (v6_043) (bắt đầu 17:41)
-Brief đang chạy: mẫu C — U1: design §A+§B1, sửa content/schemas/adventure/v6Stage*.ts, tools/admin/v6Lab.ts, tests/unit/v6Stage.test.ts; U2: design §A+§B2, sửa src/.../vfx3d/v6/r4/oceanStorm.ts (+ file mới r4/), v6/index.ts (Object.assign)
-Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill đã duyệt cùng hệ + loại đòn); tuyệt kỹ / phối hợp ≥ 7,5; và ≥ R3 + 2 (design.md)   Pilot: U2 v6_043 —
+Nhánh: v6-r4 (tách từ pilot/cutout-rig @ c022f6f9 — V6 R3 của Codex)   Commit xanh gần nhất: commit 6 skill (sau 5374b121)
+Mốc hiện tại: ⏸ G1 — chờ chủ dự án duyệt 6 skill mẫu
+Đang làm: — (chờ cổng G1)
+Brief đang chạy: —
+Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill đã duyệt cùng hệ + loại đòn); tuyệt kỹ / phối hợp ≥ 7,5; và ≥ R3 + 2 (design.md)   Pilot: U2 v6_043 8,0 (v4)
 
 ## Chẩn đoán R3 (Chỉ đạo, 17:33)
 - Xưởng V6 phát MỘT act vfx3d + âm thanh; không pose / move / tint / flash / shake / stop / knock / letterbox / cutin; mục tiêu không giật (reactions rỗng) — 134 skill đã duyệt dựa vào lớp này để có lực (tools/admin/v6Lab.ts previewMotion).
@@ -14,11 +14,11 @@ Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill 
 | # | Đơn vị | Trạng thái | Vòng | Điểm | Commit |
 |---|---|---|---|---|---|
 | U1 | Lớp dàn dựng chung mọi khóa V6 (Xưởng + bộ sinh kịch bản) | ✅ | 2 | Đạt (a/b/c) | commit U1 |
-| U2 | PILOT v6_043 Bão Điện Đại Dương (dựng lại trên stormParts + waterParts) | ⏸ chờ U1 v2 để chụp lại | 1 | — | — |
-| U3 | v6_126 Chém Thép + v6_005 Thảm Lửa Cuộn | ⏳ | 0 | — | — |
-| U4 | v6_120 Đại Hồng Chung Rạn Vỡ (báo + xả) + v6_001 Phân Thân Bóng Đêm | ⏳ | 0 | — | — |
-| U5 | v6_037 Đảo Đón Bình Minh (tuyệt kỹ) | ⏳ | 0 | — | — |
-| G1 | ⏸ Cổng chủ dự án: tấm so R3 / R4 của 6 skill trước khi nhân rộng 127 skill còn lại | ⏳ | — | — | — |
+| U2 | PILOT v6_043 Bão Điện Đại Dương (dựng lại trên stormParts + waterParts) | ✅ | 3 | G1 8,0 | commit 6 skill |
+| U3 | U3a v6_126 Chém Thép · U3b v6_005 Thảm Lửa Cuộn | ✅ | 3 | G1 8,0 / 9,0 | commit 6 skill |
+| U4 | U4a v6_120 Đại Hồng Chung (báo + xả + plus) · U4b v6_001 Phân Thân (cast + proc) | ✅ | 3 | G1 8,0–9,0 / 7,0–7,5 | commit 6 skill |
+| U5 | v6_037 Đảo Đón Bình Minh (tuyệt kỹ) | ✅ | 3b | G1 8,0 | commit 6 skill |
+| G1 | ⏸ Cổng chủ dự án: tấm so R3 / R4 của 6 skill trước khi nhân rộng 127 skill còn lại | ⏸ | — | — | — |
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 17:33 Chỉ đạo P: tạo nhánh v6-r4, STATE; chẩn đoán R3 từ 8 contact sheet + lưới 60 khung bùng nổ.
@@ -33,9 +33,45 @@ Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill 
 - 18:06 coder U1 v2: knock dur 600, x 26/38/54 (đo v6_002 +150 lệch ~25 px); tint gộp vignette khi gốc có; stop 1 lần ở cú trúng cuối thật; cutin at 0; v6Stage+v6Animation 10/10 (136k tổng). → checker U1+U2 + chụp U2/v2
 - 18:07 reviewer U1 v2: (a)(c) Đạt, (b) Đạt sát ngưỡng (T2 knock 10–15 px, trong bảng chuẩn 10–18); 125 nền tối = tint gốc 0,5 đã duyệt + veil Paint R3 (sẽ thay khi dựng lại 125). Chỉ đạo: U1 ĐẠT, chờ checker để commit (41k)
 - 18:10 checker U1 v2 + U2 v1: XANH (typecheck, lint chỉ đỏ sẵn audit_tools, guard, assets, test 216 file 2705 test); chụp U2 v2 10 mốc × 2 khóa (19k, 3,6′)
+- 18:11 Chỉ đạo M: commit U1 96a5feca. → reviewer U2 v2 (sonnet mới)
+- 18:12 reviewer U2 v2: 6,5 (ngưỡng 8) — mây nhòe cắt mép, vách nước rối, chớp 2200 rửa trắng, nền không tối (tint theo hệ chính WATER), cutin che 300, tan chậm, plus mờ, pool chỉ đích 1 (sonnet). → vòng 2 coder U2 opus (cho sửa tint hệ phụ + cutin 400 + flash T4 0,35 ở v6Stage)
+- 18:13 Chỉ đạo: shots.ts / fps.ts cache Vite theo cổng (chụp song song không xóa cache của nhau). Giao U3 (cổng 5301) ∥ U4 (cổng 5311), coder opus, kèm bài học pilot v1
+- 18:20 coder U2 v2 (opus): mây shader thunderhead mới (mép mềm, bụng tối, đỉnh bạc), vách mảnh, quầng ≤ 100 ms, pool 3 đích, tan từ 2300, plus 16 giọt; v6Stage: tint đêm theo hệ phụ, cutin T4 400, flash T4 0,35; tsc/eslint sạch, vitest 11/11, FPS 60,1 RTX 3050. → reviewer U2 v3
+- 18:20 giao U5 v6_037 (coder opus, cổng 5321)
+- 18:20 reviewer U2 v3: 7,5 cả 043 và plus (ngưỡng 8; R3+2,5 đạt) — thiếu uy lực hit cuối, mây sát mép phải, 2300 hơi trắng (flash trong hit-stop), vách nhỏ, pool đích 3 sót, tụ 500 thưa (~60k tổng). → vòng 3 coder opus MỚI
+- 18:36 coder U2 v3 (opus mới): sét cuối ×1,9, shock ×1,5 + vòng quét, mây span×1,6, vách 1,1 tall + bọt, pool so le, chớp/mưa từ 300; v6Stage T4: flash 0,25/70, lift 56, knock 62, hurt 420; vitest 11/11; FPS 60,1 (122k, 15′). Chỉ đạo đo 2300: L120 sat49 (cảnh thường sat77) = đỉnh sét bị hit-stop 220 ms giữ + bloom, không phải flash màn. → reviewer U2 v4
+- 18:37 reviewer U2 v4: 8,0 cả 043 và plus — ĐẠT ngưỡng 8 (R3+3); còn: bloom cú cuối che đích 3 ~250 ms, mây sát mép phải, dải đen do shake ở 2300 (chung engine). → đánh bóng v5 (bloom −30–40 %, mây vào trong) bởi coder vòng 3
+- 18:40 coder U5 v1 (opus): r4/dawnIsle.ts 252 + dawnIsleParts.ts 67; #1–4, #6 dựng; FPS 59,8 (khung chậm nhất 66,5 ms); phát hiện lỗi U1: T4 hỗ trợ (037…) nhận kịch bản đòn đánh lên đồng đội. → U5 sửa nhánh T4 hỗ trợ trong v6Stage + tia nắng + bóng bậc, chụp v2
+- 22:31 SỰ CỐ: hết hạn mức 5 giờ API — U2 (đánh bóng v5), U3, U4, U5 (v2 nhánh T4 hỗ trợ) dừng giữa chừng; phần dở trên đĩa. Hạn mức reset → SendMessage cho từng agent làm tiếp
+- 22:32 coder U2 v5 đánh bóng: bloom cú cuối −38 %, mây mép phải cách khung ~80 px; khối trắng ở đích 3 = nháy trắng sprite khi trúng (cơ chế chung) bị hit-stop giữ; vitest 11/11. Chỉ đạo: U2 CHỐT v5 (điểm v4 8,0; v5 chỉ giảm sáng + dời mây), chờ checker chung để commit
+- 22:35 coder U5 v2: bậc T4s (tuyệt kỹ hỗ trợ: letterbox, cutin rise, punch 1,06, shake ≤ 5, stop light, flash ấm 0,15, hop; không knock/lift/hurt/vignette) + test; chùm nắng ấm thay laser; bỏ bóng bậc; vitest 11/11 (184k + vòng 2). → reviewer U5 v2 (sonnet mới)
+- 22:36 coder U4 v1 (opus): r4/crackedBell.ts 241 + crackedBellParts.ts 129 + inkTwin.ts 195; 5 khóa dựng đủ; tsc/eslint sạch, v6Animation 5/5; FPS 59,5 (khung chậm nhất 116,6 ms) (225k). Chỉ đạo đo: 001_proc 560 chớp màn T2 (sat 93→67), 120 không chớp. → reviewer U4 v1 (sonnet mới)
+- 22:36 reviewer U5 v2: 037 6,5 / plus 7,0 (ngưỡng 7,5) — tụ nghèo, bình minh nhỏ, đảo xỉn đáy phẳng, mũi tên/lục giác không đọc, tan đột ngột, plus thiếu HEAL. → vòng 3 coder opus MỚI (coder cũ 213k)
+- 22:36 coder U3 v1 (opus): r4/steelSlash.ts 230 + fireCarpet.ts 251 + steelFireKit.ts 84 (import rewindGuard từ oceanStormParts); đổi kỹ thuật lửa sang lưỡi noise đứng, cung 126 nằm ngang; tsc/eslint sạch, vitest 11/11; FPS 005 60,2. → reviewer U3 v1 (sonnet mới)
+- 22:37 reviewer U4 v1: 120_tell 6,5 · 120 6,5 · 120_plus 7 · 001 6 · 001_proc 6,5 — chuông che đầu heo suốt, chốt như icon phẳng, vòng phẳng chen nhau, chuông bất động; bản in là cục mực không ra dáng. → TÁCH U4a (120, cổng 5311) ∥ U4b (001, cổng 5331), mỗi phần coder opus MỚI vòng 2
+- 22:38 reviewer U3 v1: 126 6,5 · 126_plus 6,5 (ngưỡng 7,5) — cung trắng đặc như vệt kem, tụ 780 trống, rãnh plus nguệch ngoạc; 005 6,8 · plus 7,0 — lửa che sói > 250 ms, màn trắng 1260, khói cục, than chết. → TÁCH U3a (126, cổng 5301) ∥ U3b (005, cổng 5341), coder opus MỚI vòng 2 (coder cũ 245k)
+- 22:48 coder U4b v2 (opus): r4/inkTwinParts.ts 95 (shader bóng con vật) + inkTwin.ts 202; 4 mục đã thấy; nét bút proc 570 px; vitest 11/11. → reviewer U4 (cùng đơn vị) chấm 001
+- 22:48 reviewer U4 (001 v2): 001 7,0 · proc 7,0 — đạt sát; bản in phẳng, nét bút thẳng, blot đích yếu, nhập bóng không đọc; IP: gợi gấu nhẹ → vòng 3 đánh bóng (cùng coder U4b, 98k)
+- 22:49 coder U3a v2 (opus): steelSlash.ts 276 + steelSlashParts.ts 123 (cung thép sơn, rãnh shader); 4 mục đã thấy; vitest 11/11. → reviewer U3 (cùng đơn vị) chấm 126
+- 22:50 reviewer U3 (126 v2): 126 7,0 · plus 7,0 (ngưỡng 7,5) — lực trúng yếu, cung nhỏ, rãnh plus cao/mảnh, mảnh nảy ít. → vòng 3 cùng coder U3a (116k)
+- 22:53 coder U3b v2 (opus): fireCarpet.ts 299 + fireCarpetParts.ts 98 (foeGuard, wisps, coalHeap); lửa không che (sói giữa ~80 % lộ ở 1260); FPS 60,2. Chỉ đạo sửa v6Stage: chớp T3 cuối #fff6c8 0,3 → $color 0,2 (màn trắng 1350); vitest 11/11. → reviewer U3 chấm 005
+- 22:54 reviewer U3 (005 v2): 005 7,2 · plus 7,4 — ĐẠT; đánh bóng: thảm liền, lưỡi so le, đuôi cuộn → vòng 3 cùng coder U3b
+- 22:54 coder U5 v3 (opus mới): dawnIsle.ts 300 + dawnIsleParts.ts 125 + dawnIsleLight.ts 93; 6 mục đã thấy; FPS 60,1. → reviewer U5 (cùng đơn vị) chấm v3
+- 22:55 coder U4a v2 (opus mới): crackedBell.ts 269 + crackedBellParts.ts 147 + crackedBellRing.ts 127; 5 mục đã thấy; FPS 60,1 (126k). → reviewer U4 chấm 120
+- 22:55 reviewer U4 (120 v2): tell 7 · 120 7,5 · plus 7 — ĐẠT; đánh bóng mảnh vỡ, vòng, đầu hộp, plus → vòng 3 cùng coder U4a
+- 22:55 reviewer U5 v3: 037 7,0 · plus 7,0 (ngưỡng 7,5) — đảo đẹp hơn; lỗi MỚI: nắng quét làm heo cháy trắng, quầng bị letterbox cắt, mũi tên không đọc. Chỉ đạo: vượt trần 3 vòng một lượt 3b (lỗi mới, sửa cơ học) với coder v3 (154k); nếu vẫn < 7,5 thì dừng, báo chủ dự án
+- 22:57 coder U3b v3: thảm liền một dải, lưỡi so le, đuôi cuộn bay; chớp 1350 nay màu cam; vitest 11/11. (chấm lại cùng bộ ảnh cuối)
+- 03:31 SỰ CỐ lần 2: hết hạn mức 5 giờ — U4b v3, U3a v3, U5 3b, U4a v3 dừng giữa chừng; reset → SendMessage làm tiếp
+- 03:32 coder U4a v3: mảnh đồng 32 cục rơi, torus dày nghiêng + vệt, đầu hộp bevel, plus xỉn/biên độ 0,55; vitest 11/11 (tsc: 1 lỗi TS6133 ở dawnIsle.ts đang sửa của U5)
+- 03:34 coder U3a v3: nổ sao 8 tia lúc trúng, cung ~400 px, rãnh plus ở ngực + 2 clang cam, ≥ 8 mảnh nảy (×1,6), cụm 780 to hơn; tsc/eslint sạch, vitest 11/11
+- 03:34 coder U4b v3: bản in gradient + tai nhọn + đuôi nét bút + vằn (hết dáng gấu), nét bút proc 600 px cong, vệt mực lớn trên đích, dòng mực chảy về vũng; vitest 11/11
+- 03:35 coder U5 3b (v4): hết chói (màu < 0,9, alpha nắng 0,25, đất ≤ 0,12), quầng nhỏ/thấp (đỉnh chạm mép letterbox), mũi tên ×1,5, HEAL xanh đậm viền, chìm từng tầng; vitest 11/11. → checker tổng + chụp G1 (15 khóa) + FPS
+- 03:36 checker tổng: typecheck, lint xanh; guard ĐỎ fireCarpet.ts + steelSlash.ts 301 > 300 → Chỉ đạo bỏ 1 dòng trống mỗi file (299), guard + tsc xanh; checker chạy tiếp bước 4–20
+- 03:48 checker tổng (tiếp): XANH — guard 1003, assets, test 216 file 2706 test; G1 13 khóa đủ ảnh + sheet; FPS 043 60,2 · 037 60,2 · 120 60,2 · 005 60,3 (RTX 3050 D3D11, khung chậm nhất ≤ 17 ms). → reviewer G1 (sonnet mới) chấm điểm cuối
+- 03:49 reviewer G1: 13/13 đạt — 043 8,0/8,0 · 126 8,0/8,0 · 005 9,0/9,0 · 120 tell 8,0 · 120 8,5 · plus 9,0 · 001 7,0 · proc 7,5 · 037 8,0/8,0 (53k). Chỉ đạo: SCORES mục V6 R4, sheet docs/animation/vfx3d/v6/r4/, tấm so G1/compare/, PROGRESS, LESSONS §10 → commit; ⏸ cổng G1
 - 18:10 checker U1v2+U2v1: XANH (typecheck, lint chỉ đỏ sẵn audit_tools, guard, assets, test 216/2705); chụp U2/v2 10 mốc × 2 khóa
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —
-Chờ chủ dự án: —
+Chờ chủ dự án: duyệt tấm so R3/R4 (art_inbox/agent-loop/v6-r4/G1/compare/) và quyết nhân rộng cho 127 skill V6 còn lại
 Ghi chú: ảnh R3 ở art_inbox/.codex/v6-review/r3/<fx>_sheet.jpg (ngoài git) — mốc TRƯỚC.

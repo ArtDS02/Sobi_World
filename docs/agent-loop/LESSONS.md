@@ -145,3 +145,21 @@ Lỗi / tốn:
 4. **Số FPS overlay khi freeze/step là `actualFps` giả** (31–43) làm reviewer báo nhầm; FPS thật phải đo rAF chạy thật 5 s.
 5. **Lặp seed (C2) không đạt** cả việc — số khung thật trước freeze khác nhau; bỏ khỏi cổng, ghi lỗi mở.
 6. **Coder bị kẹt khi ổ đầy / hết hạn mức**: báo cáo mất, phải dừng và giao coder mới "hoàn thiện phần dở" bằng `git diff`; STATE trên đĩa cứu được.
+
+## 10. `v6-r4` — nâng animation skill V6 tới cổng G1 (2026-12-17 → 18)
+
+Đường đi: P (Chỉ đạo chấm R3 từ contact sheet + lưới 60 khung) → K0 ∥ R → D (opus) → U1 (lớp dàn dựng, 2 vòng) ∥ U2 pilot 043 (4 vòng: 6,5 → 7,5 → 8,0 + đánh bóng) → U3, U4 tách đôi, U5 song song → K tổng + chụp G1 → reviewer G1. Sổ `docs/agent-loop/v6-r4/STATE.md`; commit `96a5feca` (U1), `78a35d36`, `5374b121`, commit 6 skill.
+
+Hiệu quả:
+1. **Tìm lỗi hệ thống trước khi sửa từng skill**: Xưởng V6 chỉ phát một act vfx3d, không có tư thế / rung / hit-stop / đích giật — một module dàn dựng nâng cả 259 khóa cùng lúc (`96a5feca`).
+2. **Chỉ đạo đo số khi coder bế tắc** (khung 2300 trắng): độ sáng + bão hòa theo khung chỉ ra lớp phủ toàn màn do hit-stop giữ đỉnh sáng, không phải chớp màn.
+3. **Tách đơn vị 2 skill thành 2 coder mới khi coder cũ > 220k** (U3a/U3b, U4a/U4b): vòng 2 chạy song song, mỗi coder ~100–170k.
+4. **Một reviewer mới chấm lại toàn bộ bộ ảnh cuối** thay vì chấm lại từng vòng đánh bóng: rẻ (53k) và có điểm cùng thước cho cổng.
+
+Lỗi / tốn:
+1. **Lớp dùng chung đổi giữa chừng** (stop từng hit → một lần; T4 hỗ trợ bị áp kịch bản đánh) phát hiện qua pilot và U5 — design ghi bậc theo số thẻ, không theo đích. → Design lớp dàn dựng phải liệt kê đích (đánh / hỗ trợ) × bậc, có test cho từng ô.
+2. **Hết hạn mức 5 giờ API hai lần** với 4–5 coder opus song song; SendMessage làm tiếp được, không mất việc. → Tối đa 3 coder opus cùng lúc.
+3. **Chụp song song xóa cache Vite của nhau** (`sobi-anim-vite-shots` cố định) → cache theo cổng (`78a35d36`).
+4. **Reviewer tự đặt tên tiêu chí** khi brief không bảo mở §7 → brief V ghi "mở §7, dùng đúng 5 tên tiêu chí".
+5. **File 301 dòng lọt tới checker tổng** (coder tự kiểm không chạy guard) → brief C thêm `npm run guard`.
+
