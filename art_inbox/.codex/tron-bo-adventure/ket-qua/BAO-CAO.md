@@ -2500,3 +2500,7 @@ Chủ dự án cho tạo tám concept thay nguồn D02–D09 thất lạc, giữ
 ## 17/12 · Bảng nhận diện D02–D09
 
 Chủ dự án cho phép tạo concept mới do thiếu cả tám bản gốc. Bảng duyệt và phiếu kiểm ở ket-qua/doi-chieu-1612/nhan-dien. Tám đề xuất từ 12 lần trả ảnh, 8,5–9/10. D02 và D05 chọn lần 3, sáu mẫu còn lại chọn lần 1. D02 khuất một chân, D05 cần xác nhận đủ sáu chân khi đổi dáng. Xám biên lệch nhẹ. Chưa dùng làm bộ trận. Không ghi vào kho story.
+
+## 17/12 · Cầu Mai Rùa và Đỉnh Giông
+
+Bốn bộ ba lớp, chọn 12/14 lần trả ảnh. Cỡ tĩnh 80 px/ô, thu mặt sàn theo hai chiều để khớp nhịp. Đã kiểm 3 điểm Đảo và 10 điểm Giông trên sơ đồ, lõi 4,5 ô có alpha tối thiểu 250. Khoảng trụ ngang 384 hoặc 394 px, lọt dây dọc 362 px. Khe ngắn nhất có thể lấn bờ 2,5 ô mỗi đầu. Mép ngoài sàn đá và sàn dọc có răng cưa alpha. Heo phải sát dây khi đi dàn hàng. Kiểm lại khi có tranh map và ghép thật. Xem dieu-phoi-adventure/dot-20261216-01/M0/cau-ghep.

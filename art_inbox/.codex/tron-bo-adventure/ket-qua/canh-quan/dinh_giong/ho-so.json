@@ -1,0 +1,146 @@
+[
+  {
+    "file": "wood__cau_day_a_lan_can_sau.png",
+    "lop": 2,
+    "co_o": [
+      6.875,
+      1.125
+    ],
+    "chan": [
+      283,
+      98
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "wood__cau_day_a_mat.png",
+    "lech_ghep": [
+      0,
+      -390
+    ]
+  },
+  {
+    "file": "wood__cau_day_a_lan_can_truoc.png",
+    "lop": 3,
+    "co_o": [
+      6.875,
+      1.1125
+    ],
+    "chan": [
+      283,
+      97
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "wood__cau_day_a_mat.png",
+    "lech_ghep": [
+      0,
+      4
+    ]
+  },
+  {
+    "file": "wood__cau_day_a_mat.png",
+    "lop": 1,
+    "co_o": [
+      7.0,
+      5.125
+    ],
+    "chan": [
+      288,
+      418
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "sat_dat",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  },
+  {
+    "file": "wood__cau_day_b_day_phai.png",
+    "lop": 3,
+    "co_o": [
+      0.475,
+      5.375
+    ],
+    "chan": [
+      27,
+      438
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "wood__cau_day_b_mat.png",
+    "lech_ghep": [
+      200,
+      0
+    ]
+  },
+  {
+    "file": "wood__cau_day_b_day_trai.png",
+    "lop": 2,
+    "co_o": [
+      0.475,
+      5.375
+    ],
+    "chan": [
+      27,
+      438
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "thap",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": "wood__cau_day_b_mat.png",
+    "lech_ghep": [
+      -200,
+      0
+    ]
+  },
+  {
+    "file": "wood__cau_day_b_mat.png",
+    "lop": 1,
+    "co_o": [
+      5.0,
+      5.0
+    ],
+    "chan": [
+      208,
+      408
+    ],
+    "o_chiem": [
+      0,
+      0
+    ],
+    "nhom_cao": "sat_dat",
+    "bong": "khong",
+    "lay": false,
+    "ghep_voi": null,
+    "lech_ghep": [
+      0,
+      0
+    ]
+  }
+]
