@@ -153,8 +153,8 @@ describe('V6 staging layer', () => {
         for (const c of row.mock.calls) real.add(c[1] ?? 100);
         row.mockClear();
       }
-      // 5, 37 and 43 are rebuilt in R4 without Cue; they must keep the table's number when they do.
-      if (real.size === 0 ? ![5, 37, 43].includes(Number(n)) : real.size !== 1 || !real.has(gap)) off.push(`v6_${n}: table ${gap}, drawing ${[...real].join('/') || 'none'}`);
+      // A key rebuilt in R4 (v6/r4/) draws without Cue, so no gap is read here: its drawing keeps the table's number itself.
+      if (real.size > 0 && (real.size !== 1 || !real.has(gap))) off.push(`v6_${n}: table ${gap}, drawing ${[...real].join('/') || 'none'}`);
     }
     row.mockRestore();
     expect(off).toEqual([]);

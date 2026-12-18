@@ -23,6 +23,11 @@ import { v6_005, v6_005_plus } from './r4/fireCarpet';
 import { v6_120, v6_120_plus, v6_120_tell } from './r4/crackedBell';
 import { v6_001, v6_001_proc } from './r4/inkTwin';
 import { v6_037, v6_037_plus } from './r4/dawnIsle';
+import { v6_041, v6_041_plus } from './r4/silkBloom';
+import { v6_038, v6_038_plus } from './r4/starDrift';
+import { v6_039 } from './r4/rainBridge';
+import { v6_040 } from './r4/crescentSeal';
+import { v6_042 } from './r4/tideBall';
 
 const cast: Record<number, Score> = {
   ...elemental,
@@ -62,4 +67,4 @@ for (const [key, track] of V6_TRACKS) {
   };
 }
 // R4 rebuilds (docs/agent-loop/v6-r4/design.md) replace the shared score for their keys.
-Object.assign(v6Effects, { v6_043, v6_043_plus, v6_126, v6_126_plus, v6_005, v6_005_plus, v6_120_tell, v6_120, v6_120_plus, v6_001, v6_001_proc, v6_037, v6_037_plus });
+Object.assign(v6Effects, { v6_043, v6_043_plus, v6_126, v6_126_plus, v6_005, v6_005_plus, v6_120_tell, v6_120, v6_120_plus, v6_001, v6_001_proc, v6_037, v6_037_plus, v6_038, v6_038_plus, v6_039, v6_041, v6_041_plus, v6_040, v6_042 });
