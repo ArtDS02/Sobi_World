@@ -51,6 +51,7 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 ## Chi phí nhóm (token coder / reviewer, vòng)
 - L1a 038,038_plus,039: v1 coder 256k, reviewer 50k → v2 (opus mới, đang chạy)
 - L1b 040,042: 3 vòng · coder v1 205k + v2 173k (tiếp, sau ngắt) + v3 201k · reviewer 46k + 15k + 14k · checker 19k ≈ 673k · 040 7,5 / 042 7,7 ✅
+- L2a 044,044_plus: 1 vòng · coder 282k (chung 047) · reviewer 60k · 7,5 / 7,7 ✅
 - L1c 041,041_plus: 3 vòng · coder v1 211k + v2 201k + v3 143k · reviewer 41k + 13k + 14k ≈ 623k · 7,5 / 7,5 ✅
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
@@ -127,6 +128,10 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - 17:48 coder L1c v3 (opus): cột lửa ≤ 0,62 tall tắt 120 ms (hết che), lụa xoắn lật mặt + phản quang dọc, đóa có khe tối/nếp/cánh trong sáng hơn, silkBloomBud.ts 98 (nụ 3 cánh + HEAL dày), tan so le từ 1700; FPS 59,9 (1 khung 50 ms). → reviewer L1c v3 (SendMessage reviewer cũ). Chỗ trống → giao L2b (045 + 049) opus cổng 5311
 - 17:48 reviewer L1c v3: 041 7,5 · plus 7,5 ĐẠT (sát; còn: vòng lụa ~1 vòng, khói 2700 đặc, cú 1740 nhỏ). Chỉ đạo: sheet + SCORES. → gộp checker cùng L1b
 - 17:50 checker L1b: XANH (typecheck, eslint, guard 1021, assets, test 2706/2706) (19k). Chỉ đạo kiểm L1c: tsc 0 lỗi, eslint silkBloom* sạch; vitest đỏ chỉ ở starDrift.ts:85 (L1a v3 đang sửa, không commit). → commit L1b, L1c
+- 22:11 SỰ CỐ lần 3: hết hạn mức 5 giờ (~18:00, reset 22:10) — L1a v3, L2a v1, L2b v1 dừng giữa chừng (L1a v3 có ảnh chưa sheet, starDrift.ts:85 lỗi test; L2a có ảnh + report; L2b chưa có guardTree.ts) → SendMessage cả ba làm tiếp. Chờ: L2c (046+050, cổng 5321), L2d (048, cổng 5341)
+- 22:12 coder L2a v1 (opus, sau ngắt): emberBed.ts 254 + Parts 219 (cánh SDF + lưỡi flame trong hoa) · springCup.ts 229 + Parts 199 (cột liquid, chén lathe, màn chuông); ⏳ dòng rót 047 hơi mảnh; FPS 60,1. → reviewer L2a v1 (sonnet mới). Chỗ trống → giao L2c (046 + 050) opus cổng 5321
+- 22:13 reviewer L2a v1: 044 7,5 · plus 7,7 ĐẠT (còn: lửa rễ chỉ quầng, rễ ruy băng thẳng, hoa không rũ/tàn, hoa chồng che địch, lá tím rời) · 047 7,3 · plus 7,3 CHƯA — dòng rót như dây thừng đặc + cột đục xa actor (kỹ thuật), không hạ/thấm, chén đè đầu, màn _plus che > 250 ms. → vòng 2 coder opus MỚI (đổi kỹ thuật liquid; coder cũ 282k) cho 047 + đánh bóng 044 #1–#3; CHỜ chỗ (3 coder: L1a v3, L2b, L2c), ưu tiên trước L2d
+- 22:14 Chỉ đạo (theo phiên chính): 044 commit ngay không đánh bóng; index.ts stage riêng dòng emberBed (springCup chưa commit); tsc 0, eslint emberBed sạch, vitest v6 11/11. 047 vòng 2 → coder SONNET mới (7,3 ≥ 7; dòng rót sửa trong cùng phần liquid: mảnh, trong, viền trắng, rơi vào chén — không đổi hẳn kỹ thuật)
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —

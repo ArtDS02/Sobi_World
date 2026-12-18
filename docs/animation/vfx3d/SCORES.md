@@ -276,6 +276,14 @@ Cùng cách chấm như mục trên (reviewer độc lập, §7, ảnh sau lần
 | v6_042 | 7,7 | ~5 | 3 | Bóng nước trong nảy trên vũng, sóng chở bóng qua vòng bọt, mỗi đích một con sóng cuộn đổ trước mặt viền bọt (lệch 108 ms, cú cuối lớn nhất), thấu kính nước phản quang sau-trên đồng đội + mũi tên ACC + giọt MP | Dải sóng 1200 cạnh còn thẳng; kính 2250 xa đồng đội |
 | v6_041 / _plus | 7,5 / 7,5 | ~5 | 3 | Dải lụa lửa xoắn lật mặt (cam-vàng / đỏ thẫm) tụ tại chỗ, bung thành cốc cánh lụa 3D 16 cánh nghiêng về camera, lửa chạy dọc mép cánh, cánh đỏ đáp cạnh từng đích + fireBurst (đích 3 ×1,35), tan so le thành mảnh cháy + khói; _plus than dưới đích 1–2, nụ xanh 3 cánh khép trên vai người tung rồi nở + dấu cộng HEAL | Vòng lụa đầu chỉ ~1 vòng; đóa còn hơi dẹt; khói 2700 đặc; cú 1740 nhỏ |
 
+## V6 R4 · L2 phối hợp (vòng lặp v6-r4, 2026-12-18)
+
+Cùng cách chấm; skill phối hợp phải đọc rõ hai hệ. FPS RTX 3050 60,1.
+
+| Khóa | Tự chấm | R3 | Vòng | Thấy gì | Còn yếu |
+|---|---|---|---|---|---|
+| v6_044 / _plus | 7,5 / 7,7 | ~4 | 1 | Rễ cây mọc từ đất dưới hàng địch, đốm lửa leo thân, mỗi đích một đóa 7 cánh cam sơn (SDF mép nhiễu) bung với lưỡi lửa mọc từ lòng hoa, hoa cuối 1,26×; _plus 3 lá độc tím, hoa 1,3×, tàn gấp đôi | Lửa trên rễ chỉ là quầng; rễ thẳng cứng; hoa không rũ trước khi tắt; hoa to chồng nhau ở _plus |
+
 Xác nhận hình gốc (decision 048): chuông, chốt, đảo, thú mực vẽ bằng code từ hình cơ bản; thú mực được thêm tai nhọn, đuôi nét bút, vằn mực để không gợi nhân vật có sẵn.
 
 ## V6 R3 · Chờ duyệt chuyển động
