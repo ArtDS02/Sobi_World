@@ -1,6 +1,6 @@
 # STATE — v6-r4 (nâng animation skill V6 từ R3 ~5/10 lên chuẩn đã duyệt ≥ 7: đủ bốn pha, uy lực, sinh động)
 Nhánh: v6-r4 (tách từ pilot/cutout-rig @ c022f6f9 — V6 R3 của Codex)   Commit xanh gần nhất: commit 6 skill (sau 5374b121)
-Mốc hiện tại: ⏸ G1 — chờ chủ dự án duyệt 6 skill mẫu
+Mốc hiện tại: L1 (tuyệt kỹ) — D designer   (G1 ĐÃ DUYỆT 2026-12-18)
 Đang làm: — (chờ cổng G1)
 Brief đang chạy: —
 Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill đã duyệt cùng hệ + loại đòn); tuyệt kỹ / phối hợp ≥ 7,5; và ≥ R3 + 2 (design.md)   Pilot: U2 v6_043 8,0 (v4)
@@ -18,7 +18,34 @@ Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill 
 | U3 | U3a v6_126 Chém Thép · U3b v6_005 Thảm Lửa Cuộn | ✅ | 3 | G1 8,0 / 9,0 | commit 6 skill |
 | U4 | U4a v6_120 Đại Hồng Chung (báo + xả + plus) · U4b v6_001 Phân Thân (cast + proc) | ✅ | 3 | G1 8,0–9,0 / 7,0–7,5 | commit 6 skill |
 | U5 | v6_037 Đảo Đón Bình Minh (tuyệt kỹ) | ✅ | 3b | G1 8,0 | commit 6 skill |
-| G1 | ⏸ Cổng chủ dự án: tấm so R3 / R4 của 6 skill trước khi nhân rộng 127 skill còn lại | ⏸ | — | — | — |
+| G1 | Cổng chủ dự án: tấm so R3 / R4 của 6 skill | ✅ duyệt 2026-12-18 | — | — | — |
+
+## Kế hoạch lô (chủ dự án duyệt G1 ngày 2026-12-18: "Duyệt, làm tiếp"; decision 094)
+127 skill còn lại chia thành 14 lô theo nhóm. Số trong ngoặc là aim (o một đích, r hàng, p cặp, c xoay vòng, s tự thân, a đồng đội, t cả đội) và số khóa.
+| Lô | Nhóm | Skill (số V6) | Trạng thái |
+|---|---|---|---|
+| L1 | Tuyệt kỹ | 038 r2 · 039 t1 · 040 o1 · 041 r2 · 042 r1 | ⏳ |
+| L2 | Phối hợp | 044 r2 · 045 t2 · 046 r2 · 047 t2 · 048 o1 · 049 t3 · 050 r2 | ⏳ |
+| L3 | Sấm | 003 · 004 · 021 · 054 · 063 · 072 · 087 · 088 · 089 · 090 · 125 | ⏳ |
+| L4 | Nước | 012 · 015 · 018 · 051 · 060 · 069 · 075 · 076 · 077 · 078 · 117 | ⏳ |
+| L5 | Lửa | 010 · 013 · 017 · 052 · 061 · 070 · 079 · 080 · 081 · 082 · 124 · 131 | ⏳ |
+| L6 | Kim | 006 · 007 · 011 · 022 · 056 · 065 · 095 · 096 · 097 · 098 · 127 · 128 | ⏳ |
+| L7 | Thiên nhiên | 008 · 009 · 014 · 019 · 053 · 062 · 071 · 083 · 084 · 085 · 086 · 119 | ⏳ |
+| L8 | Đất | 016 · 020 · 055 · 064 · 091 · 092 · 093 · 094 · 130 · 133 | ⏳ |
+| L9 | Bóng tối | 002 · 023 · 058 · 067 · 073 · 103 · 104 · 105 · 106 | ⏳ |
+| L10 | Hư không | 059 · 068 · 074 · 107 · 108 · 109 · 110 · 122 · 132 | ⏳ |
+| L11 | Ánh sáng | 024 · 057 · 066 · 099 · 100 · 101 · 102 | ⏳ |
+| L12 | Lai hệ | 111 · 112 · 113 · 114 · 115 · 116 · 118 · 121 | ⏳ |
+| L13 | Hệ người dùng | 026 · 027 · 028 · 029 · 030 · 031 · 032 · 033 · 123 | ⏳ |
+| L14 | Hỗ trợ | 025 · 034 · 035 · 036 · 129 | ⏳ |
+
+Mỗi lô chạy D → nhóm coder → K → V → F → M:
+- **D (designer opus, một lần mỗi lô):** viết `docs/agent-loop/v6-r4/design-L<n>.md`. Phần A dẫn chiếu `design.md` §A (KHÔNG ĐƯỢC 1–11) và §C, không chép lại. Mỗi skill ≤ 15 dòng: hình chủ đạo dựng từ bộ phần đã duyệt nào, PHẢI THẤY có số đo theo mốc, các mốc `--abs` của từng khóa (cast, _plus, _tell, _proc), ngưỡng. Đầu vào: hồ sơ `docs/animation/vfx3d/v6/v6_NNN.md`, `research.md`, mẫu r4 cùng hệ.
+- **C (coder opus):** mỗi nhóm 3–4 skill cùng hệ. Tối đa 3 coder opus chạy cùng lúc (đã hai lần hết hạn mức 5 giờ khi chạy 4–5). Mỗi nhóm một cổng chụp riêng, 54x1. File mới đặt ở `vfx3d/v6/r4/<tên>.ts`, mỗi file ≤ 300 dòng. Đăng ký vào `Object.assign` trong `v6/index.ts`, đọc lại file ngay trước khi sửa. Không sửa `v6Stage*` (nếu cần thì báo Chỉ đạo). Tự kiểm gồm `npm run guard`.
+- **Bài học pilot (chép vào mọi brief C):** khối lớn không có cạnh thẳng và không bị khung cắt. Quầng ở cú trúng cuối nhỏ và tắt ≤ 100 ms, vì hit-stop giữ khung. Hình của các đích không chồng nhau. Vật nằm cạnh đội hoặc sau đội thì lùi ra sau và lên cao, vì lớp 3D luôn đè lên sprite. Không dùng biểu tượng phẳng kiểu icon. Hình xấu thì đổi kỹ thuật, không chỉ chỉnh số. Pha tụ chụp từ 500 ms với T4 (cutin che 0–400 ms).
+- **V (reviewer sonnet, mới cho mỗi nhóm):** brief ghi "mở `docs/SKILL_ANIMATION_STANDARD.md` §7, dùng đúng 5 tên tiêu chí", so với sheet R3 `art_inbox/.codex/v6-review/r3/<id>_sheet.jpg` và mẫu r4 cùng hệ. Chưa đạt thì vòng 2 dùng lại coder cũ nếu < 200k token, không thì giao coder opus mới. Tối đa 3 vòng.
+- **M:** mỗi nhóm một commit `feat(fx): v6-r4 L<n> - <skill…> (review x–y)`. Ảnh tỉ lệ 3200 px vào `docs/animation/vfx3d/v6/r4/`. Thêm dòng vào mục V6 R4 của `SCORES.md`.
+- **Hết lô:** ghi một dòng vào PROGRESS. Sau L2 (hết tuyệt kỹ và phối hợp) gửi chủ dự án tấm so R3/R4 trước khi chạy tiếp.
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 17:33 Chỉ đạo P: tạo nhánh v6-r4, STATE; chẩn đoán R3 từ 8 contact sheet + lưới 60 khung bùng nổ.
@@ -69,9 +96,10 @@ Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill 
 - 03:36 checker tổng: typecheck, lint xanh; guard ĐỎ fireCarpet.ts + steelSlash.ts 301 > 300 → Chỉ đạo bỏ 1 dòng trống mỗi file (299), guard + tsc xanh; checker chạy tiếp bước 4–20
 - 03:48 checker tổng (tiếp): XANH — guard 1003, assets, test 216 file 2706 test; G1 13 khóa đủ ảnh + sheet; FPS 043 60,2 · 037 60,2 · 120 60,2 · 005 60,3 (RTX 3050 D3D11, khung chậm nhất ≤ 17 ms). → reviewer G1 (sonnet mới) chấm điểm cuối
 - 03:49 reviewer G1: 13/13 đạt — 043 8,0/8,0 · 126 8,0/8,0 · 005 9,0/9,0 · 120 tell 8,0 · 120 8,5 · plus 9,0 · 001 7,0 · proc 7,5 · 037 8,0/8,0 (53k). Chỉ đạo: SCORES mục V6 R4, sheet docs/animation/vfx3d/v6/r4/, tấm so G1/compare/, PROGRESS, LESSONS §10 → commit; ⏸ cổng G1
+- 07:00 Chủ dự án DUYỆT G1 ("Duyệt, làm tiếp"). Chỉ đạo: decision 094, kế hoạch 14 lô + brief mẫu (mục Kế hoạch lô)
 - 18:10 checker U1v2+U2v1: XANH (typecheck, lint chỉ đỏ sẵn audit_tools, guard, assets, test 216/2705); chụp U2/v2 10 mốc × 2 khóa
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —
-Chờ chủ dự án: duyệt tấm so R3/R4 (art_inbox/agent-loop/v6-r4/G1/compare/) và quyết nhân rộng cho 127 skill V6 còn lại
+Chờ chủ dự án: — (G1 đã duyệt; gửi lại tấm so sau L2)
 Ghi chú: ảnh R3 ở art_inbox/.codex/v6-review/r3/<fx>_sheet.jpg (ngoài git) — mốc TRƯỚC.
