@@ -52,6 +52,7 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - L1a 038,038_plus,039: v1 coder 256k, reviewer 50k → v2 (opus mới, đang chạy)
 - L1b 040,042: 3 vòng · coder v1 205k + v2 173k (tiếp, sau ngắt) + v3 201k · reviewer 46k + 15k + 14k · checker 19k ≈ 673k · 040 7,5 / 042 7,7 ✅
 - L2a 044,044_plus: 1 vòng · coder 282k (chung 047) · reviewer 60k · 7,5 / 7,7 ✅
+- L2a 047,047_plus: 2 vòng · coder v1 (chung 044) + v2 sonnet 66k · reviewer 13k · 7,8 / 7,8 ✅
 - L1c 041,041_plus: 3 vòng · coder v1 211k + v2 201k + v3 143k · reviewer 41k + 13k + 14k ≈ 623k · 7,5 / 7,5 ✅
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
@@ -132,6 +133,10 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - 22:12 coder L2a v1 (opus, sau ngắt): emberBed.ts 254 + Parts 219 (cánh SDF + lưỡi flame trong hoa) · springCup.ts 229 + Parts 199 (cột liquid, chén lathe, màn chuông); ⏳ dòng rót 047 hơi mảnh; FPS 60,1. → reviewer L2a v1 (sonnet mới). Chỗ trống → giao L2c (046 + 050) opus cổng 5321
 - 22:13 reviewer L2a v1: 044 7,5 · plus 7,7 ĐẠT (còn: lửa rễ chỉ quầng, rễ ruy băng thẳng, hoa không rũ/tàn, hoa chồng che địch, lá tím rời) · 047 7,3 · plus 7,3 CHƯA — dòng rót như dây thừng đặc + cột đục xa actor (kỹ thuật), không hạ/thấm, chén đè đầu, màn _plus che > 250 ms. → vòng 2 coder opus MỚI (đổi kỹ thuật liquid; coder cũ 282k) cho 047 + đánh bóng 044 #1–#3; CHỜ chỗ (3 coder: L1a v3, L2b, L2c), ưu tiên trước L2d
 - 22:14 Chỉ đạo (theo phiên chính): 044 commit ngay không đánh bóng; index.ts stage riêng dòng emberBed (springCup chưa commit); tsc 0, eslint emberBed sạch, vitest v6 11/11. 047 vòng 2 → coder SONNET mới (7,3 ≥ 7; dòng rót sửa trong cùng phần liquid: mảnh, trong, viền trắng, rơi vào chén — không đổi hẳn kỹ thuật)
+- 22:14 commit 3a39764a L2a-044. coder L2a v2 047 (SONNET mới) giao. coder L1a v3 (opus, sau ngắt): phễu riêng funnel() từng địch thân dày mũi tròn, giọt 2700 nhỏ/không cắt, cast 3/6 tương phản rõ, dải cách mép 150 px; 039 lõi kem + giọt thấy suốt, dấu nhỏ ½; 6/6 ✅; FPS 038 59,9 (1 khung 67 ms lần đầu) · 039 60,1; còn mép thẳng đứng ở chỗ chia nhánh 2700. → reviewer L1a v3 (SendMessage reviewer cũ). Đang chạy coder: L2b (opus), L2c (opus), L2a v2 (sonnet); L2d chờ
+- 22:15 reviewer L1a v3: 038 7,2 · plus 7,1 · 039 7,1 CHƯA (hết 3 vòng) — còn toàn lỗi CƠ HỌC: mép thẳng chỗ chia nhánh 2700, phễu đích 2/3 sát nhau, đốm giọt 039 cháy trắng cục bộ, vài SPD lạc, giọt plus to 10–15 %. Chỉ đạo: theo tiền lệ U5 (3b), cho một lượt 3b cơ học với coder v3 cũ (145k < 200k, quy tắc 3); nếu vẫn < 7,5 thì dừng L1a, báo chủ dự án cùng tấm so. CHỜ chỗ
+- 22:21 coder L2a v2 047 (sonnet): dòng rót shader nước trong viền trắng, rơi vào chén + bắn, cột sát actor; hạ từ 1700, rỗng 3100; chén lệch bên, màn _plus 220 ms + tan (~340 ms, lệch design 750–1000 theo reviewer); FPS 59,9. → reviewer L2a v2 (SendMessage reviewer cũ). Chỗ trống → L1a 3b (SendMessage coder v3)
+- 22:22 reviewer L2a v2: 047 7,8 · plus 7,8 ĐẠT (còn nhẹ: dây leo thẳng cắt thân, dòng rót 1200 nhạt, chồi trên đỉnh mũ). Chỉ đạo: stage riêng dòng springCup ở index.ts; tsc 0, eslint sạch, vitest v6 11/11 → commit
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —
