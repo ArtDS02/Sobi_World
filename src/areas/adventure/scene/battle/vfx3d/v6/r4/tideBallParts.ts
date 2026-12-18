@@ -1,8 +1,8 @@
-// Pieces of v6_042 "Rạp Xiếc Thủy Triều" (R4) that are not in the shared kits: a water roof (a half ellipse of water poured from
-// the top over a foe and running down both sides to the ground, translucent teal with white foam on its outer edge and its falling
-// heads, the foe left clear inside), the riding wave (a long low swell whose soft crest follows the ball, no straight edge), the
-// clear water ball (a liquid core inside a soap-bubble skin) and a glass lens (a bright rim lit from above-left, a dark outline so
-// it reads on any ground, a faint clear face). Shapes are signed distances from basic shapes, edges broken by noise.
+// Pieces of v6_042 "Rạp Xiếc Thủy Triều" (R4) that are not in the shared kits: a breaking wave (a curl rising behind a foe and
+// falling over it in front, a thick translucent body with a bright core, ragged foam on its outer edge, spray off the crest; the
+// foe left clear in its hollow), the riding wave (a long low swell whose soft crest follows the ball, no straight edge), the clear
+// water ball (a liquid core inside a soap-bubble skin) and a water lens (clear middle thickening to the edge, slanted glints,
+// faint caustics, no hard ring). Shapes are signed distances / spirals from basic shapes, edges broken by noise.
 import * as THREE from 'three';
 import { NOISE, UV_VERT } from '../../glsl';
 import { bubbleSkin, liquid } from '../../waterParts';
@@ -21,56 +21,64 @@ function plane(root: THREE.Object3D, frag: string, names: string[], pivot: 'cent
   return { mesh, u };
 }
 
-const ROOF_FRAG = `
+const CURL_FRAG = `
 ${NOISE}
 varying vec2 vUv;
-uniform float uT, uFade, uFall, uDrain, uSeed;
+uniform float uT, uFade, uLip, uTail, uSeed;
+const float A0=-.2;
+// The curl is a band along a tightening spiral round a hollow over the foe: a fat back body that thins into a falling lip.
+float rad(float a){ return .66*(1.-.18*(a-A0)/3.1416); }
+float bandW(float a){ return mix(.3,.09,smoothstep(.4,3.5,a)); }
 void main(){
-  // x across (-1..1), y up (0..1); the roof is a half ellipse from the ground on one side, over the top, to the other.
-  vec2 p=vec2((vUv.x-.5)*2.,vUv.y);
-  vec2 q=vec2(p.x/.8,p.y/.86);
-  float r=length(q);
-  float th=atan(q.y,q.x);
-  float s=abs(th-1.5708)/1.5708; // 0 at the top, 1 at the ground
-  float n=fbm(vec2(th*3.+uSeed,r*4.-uT*3.));
-  // The falling heads are fat and ragged; the band thins where it has drained from the top.
-  float head=smoothstep(uFall-.25,uFall,s);
-  float hw=.1+.08*head+.03*(n-.5);
-  float off=r-1.-.02*sin(th*9.-uT*10.);
-  float lead=s-uFall+.06*(fbm(vec2(r*7.,uT*4.+uSeed))-.5);
-  float tail=uDrain-s;
-  float d=max(abs(off)-hw,max(lead,tail)*.45);
-  float a=smoothstep(.02,-.02,d)*smoothstep(0.,.03,p.y);
-  float streak=smoothstep(.55,.72,fbm(vec2(th*14.+uSeed,r*2.-uT*6.)));
-  vec3 col=mix(vec3(.06,.52,.64),vec3(.36,.88,.93),.45*streak+.3*(1.-s));
-  // Foam on the outer edge (thick), the inner edge (thin) and the heads; spray torn off the outer edge.
-  float foam=smoothstep(hw-.08,hw-.01,off)+.7*smoothstep(hw-.035,hw,-off)+1.2*smoothstep(-.16,0.,lead)+.35*streak;
-  float spray=smoothstep(.62,.8,fbm(vec2(th*20.+uSeed,uT*5.)))*smoothstep(.1,0.,off-hw)*step(0.,off-hw)*step(s,uFall)*step(uDrain,s);
+  vec2 p=vec2((vUv.x-.5)*2.2,vUv.y*1.75);
+  vec2 d=p-vec2(-.1,.76);
+  float a=atan(d.y,d.x);
+  if(a<A0) a+=6.2832;
+  float n=fbm(vec2(a*2.5+uSeed,length(d)*3.-uT*2.));
+  float toHead=uLip-a;
+  float hw=bandW(a)*(1.+.3*(n-.5))*(1.+.8*smoothstep(.5,0.,toHead));
+  float s=(length(d)-rad(a))/hw;
+  float edge=smoothstep(1.08,.85,abs(s)+.3*(n-.5)+.25*step(0.,s)*(fbm(vec2(a*30.,uT*4.+uSeed))-.5));
+  float head=smoothstep(-.05,.12,toHead+.15*(fbm(vec2(s*2.,uT*5.+uSeed))-.5));
+  float tail=smoothstep(-.05,.3,a-uTail);
+  float foot=smoothstep(A0,A0+.9,a+.35*(n-.5));
+  float m=edge*head*tail*foot;
+  // Water running along the band: a bright core line with streaks, deep teal on the hollow's side.
+  float fl=fbm(vec2(a*9.-uT*7.+uSeed,s*1.5));
+  float cs=(s-.1)/.38;
+  float core=exp(-cs*cs);
+  vec3 col=mix(vec3(.02,.3,.55),vec3(.15,.66,.9),smoothstep(-1.,.3,s));
+  col=mix(col,vec3(.8,1.,1.),core*(.35+.5*fl));
+  // Ragged white foam on the outer edge, heaviest over the crest, and boiling at the falling head.
+  float crest=smoothstep(.5,1.8,a)*smoothstep(3.7,2.7,a);
+  float foam=smoothstep(.05,.7,s+.7*(fbm(vec2(a*12.+uSeed,uT*3.))-.5))*(.6+.6*crest);
+  foam=max(foam,smoothstep(.4,0.,toHead)*smoothstep(.35,.6,fbm(vec2(a*8.,s*3.+uT*4.))+.15));
   foam=clamp(foam,0.,1.);
   col=mix(col,vec3(.96,1.,1.),foam);
-  // A thin deep-teal line just outside the foam so the roof reads on a bright field.
-  float line=smoothstep(.025,0.,abs(off-hw-.012))*step(s,uFall)*step(uDrain,s)*step(0.,p.y);
-  col=mix(mix(col,vec3(.96,1.,1.),spray),vec3(.04,.32,.42),line*(1.-a));
-  float al=max(max(a*(.46+.54*foam),spray*.8),line*.6);
-  gl_FragColor=vec4(col,al*uFade);
+  float al=m*(.6+.2*core+.3*foam);
+  // Spray torn off the outer edge over the crest and the head.
+  float sp=smoothstep(.66,.74,fbm(vec2(a*26.+uSeed,length(d)*14.-uT*6.)))*smoothstep(.9,1.3,s)*smoothstep(2.2,1.4,s);
+  sp*=max(crest,smoothstep(.6,0.,toHead))*head*tail*foot;
+  col=mix(col,vec3(.96,1.,1.),sp*(1.-m));
+  gl_FragColor=vec4(col,max(al,sp*.85)*uFade);
 }`;
 
 /**
- * A water roof on a plane with its pivot at the bottom centre: scale x = 2.5 × half width, y = 1.16 × height (the ellipse fills
- * 0.8 / 0.86 of the plane). `set(sec, fade, fall, drain)`: `fall` how far the two heads have run down (0 top .. 1 ground), `drain`
- * how far the top has emptied.
+ * A breaking wave on a plane with its pivot at the bottom centre (the foe's feet), its back on +x (scale x = ±2.2 × size,
+ * y = 1.75 × size; the hollow is about 0.6 size wide at 0.8 size up). `set(sec, fade, lip, tail)`: `lip` the spiral angle the
+ * falling head has reached (0.3 rising .. 1.9 over the crest .. 3.6 down in front), `tail` how far the back has drained.
  */
-export function waterRoof(root: THREE.Object3D, seed: number, order = 6) {
-  const { mesh, u } = plane(root, ROOF_FRAG, ['uT', 'uFade', 'uFall', 'uDrain', 'uSeed'], 'centre', order);
+export function waterCurl(root: THREE.Object3D, seed: number, order = 6) {
+  const { mesh, u } = plane(root, CURL_FRAG, ['uT', 'uFade', 'uLip', 'uTail', 'uSeed'], 'centre', order);
   u.uSeed!.value = seed * 3.1;
   return {
     mesh,
-    set(sec: number, fade: number, fall: number, drain: number) {
-      mesh.visible = fade > 0.01 && fall > 0.01 && drain < 0.99;
+    set(sec: number, fade: number, lip: number, tail: number) {
+      mesh.visible = fade > 0.01 && tail < lip - 0.05;
       u.uT!.value = sec;
       u.uFade!.value = fade;
-      u.uFall!.value = fall;
-      u.uDrain!.value = drain;
+      u.uLip!.value = lip;
+      u.uTail!.value = tail;
     },
   };
 }
@@ -141,22 +149,25 @@ varying vec2 vUv;
 uniform float uFade, uT;
 void main(){
   vec2 p=(vUv-.5)*2.4;
-  float r=length(p);
   float ang=atan(p.y,p.x);
-  float lit=.5+.5*cos(ang-2.36);
-  // A glass rim: bright white where the light falls (up-left), clear cyan round the rest, a sheen sliding along it.
-  float rim=smoothstep(.1,.07,abs(r-.9));
-  vec3 col=mix(vec3(.35,.88,.98),vec3(1.05,1.05,1.05),lit*.85);
-  col+=vec3(.25)*smoothstep(.9,1.,cos(ang*2.-uT*3.))*rim;
-  // A thin dark teal outline outside the rim, a rainbow fringe inside it, a faint face and a curved highlight.
-  float line=smoothstep(.03,.0,abs(r-1.01));
-  float fringe=smoothstep(.05,0.,abs(r-.79));
-  vec3 rb=.5+.5*cos(6.2832*(ang*.16+uT*.2+vec3(0.,.33,.67)));
-  float spec=smoothstep(.07,0.,abs(r-.6))*smoothstep(.75,.98,lit);
-  float face=step(r,.8)*.07;
-  vec3 c=col*rim+vec3(.05,.3,.38)*line*(1.-rim)+rb*fringe*(1.-rim)+vec3(1.)*spec+vec3(.6,.9,1.)*face;
-  float a=max(max(rim*(.8+.2*lit),line*.7),max(fringe*.35,max(spec*.8,face)));
-  gl_FragColor=vec4(min(c/max(a,.05),vec3(1.2)),a*uFade);
+  // A water lens: the outline wobbles a little, the middle is clear and the glass thickens toward the edge (fresnel).
+  float rr=1.+.03*sin(ang*3.+uT*4.)+.02*sin(ang*5.-uT*3.);
+  float r=length(p)/rr;
+  float inside=smoothstep(1.03,.96,r);
+  float fres=pow(clamp(r,0.,1.),3.);
+  // Light from above-left: a broad slanted glint across the face, a thin second one, a bright spot, the far edge lit through.
+  float sx=(p.x-p.y)*.7071;
+  float glint=smoothstep(.2,.0,abs(sx+.35+.06*sin(uT*1.3)))*.55+smoothstep(.05,0.,abs(sx+.02+.05*sin(uT*1.3)))*.35;
+  glint*=smoothstep(.95,.5,r);
+  float spot=smoothstep(.17,0.,length(p-vec2(-.42,.5)));
+  float far=smoothstep(.6,.97,r)*smoothstep(.2,.9,dot(p/max(r,.01),vec2(.6,-.8)));
+  // Bent light inside the glass: faint caustic lines that drift.
+  float cau=smoothstep(.9,1.,sin(p.x*5.+sin(p.y*4.+uT*1.7)*1.4))*.25*(1.-fres);
+  float rim=smoothstep(.05,0.,abs(r-.985))*.3;
+  vec3 col=mix(vec3(.45,.86,.98),vec3(.82,.98,1.),fres);
+  col=mix(col,vec3(1.05),clamp(glint+spot+.6*far+cau,0.,1.));
+  float a=inside*(.05+.4*fres+.55*glint+.85*spot+.45*far+cau)+rim;
+  gl_FragColor=vec4(col,clamp(a,0.,1.)*uFade);
 }`;
 
 /** A glass lens on a plane facing the camera (scale = 2.4 × radius): `set(sec, fade)`. */

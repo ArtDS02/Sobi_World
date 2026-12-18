@@ -98,9 +98,7 @@ function crescentSeal(): Vfx3dFactory {
     // Paint: the stream (violet rim under, ink body, ragged edges), whips, splats, drops, ink drawn to the seal, ground wave, ink home.
     const NT = Math.max(40, Math.round(64 * q));
     const NS = Math.max(24, Math.round(40 * q));
-    const ND = 10;
-    const NB = Math.max(20, Math.round(30 * q));
-    const NG = 10;
+    const [ND, NG, NB] = [10, 10, Math.max(20, Math.round(30 * q))];
     const NR = Math.max(16, Math.round(30 * q));
     const NH = Math.max(14, Math.round(24 * q));
     const I_S = 3 * NT;
@@ -115,8 +113,7 @@ function crescentSeal(): Vfx3dFactory {
     const light = quads(root, NM + 4, true, F.soft);
     const edge = lines(root, 26);
     const reset = rewindGuard(root);
-    const [a, b, c] = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()];
-    const [sd, ctl] = [new THREE.Vector3(), new THREE.Vector3()];
+    const [a, b, c, sd, ctl] = [new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3(), new THREE.Vector3()];
 
     return {
       update(age) {
@@ -197,11 +194,12 @@ function crescentSeal(): Vfx3dFactory {
             paint.look(i, near > 0.4 ? F.smoke : F.soft, u * 5, 0.75);
           }
         });
-        // -- each beat on the chest: a splat with satellite blots, drops thrown wide, a small violet halo gone within 90 ms --
+        // -- each beat on the chest: a splat with satellite blots, drops thrown wide, a small violet halo gone within 90 ms; the last
+        // splat is the largest but clears the foe's body fastest (gone 120 ms after it lands) --
         HITS.forEach((hit, k) => {
           const big = k === 3;
           const t0 = hit - 30;
-          const g = smooth(t0, t0 + 25, ms) * (1 - smooth(hit + 90, hit + 170, ms));
+          const g = smooth(t0, t0 + 25, ms) * (1 - (big ? smooth(hit + 20, hit + 90, ms) : smooth(hit + 90, hit + 170, ms)));
           for (let j = 0; j < 4; j++) {
             const i = I_SP + k * 4 + j;
             if (g <= 0.01) {
@@ -210,8 +208,10 @@ function crescentSeal(): Vfx3dFactory {
             }
             const sz = j === 0 ? (big ? 1.0 : 0.5) : (big ? 0.34 : 0.2) * (0.8 + 0.4 * h(j, 1, 20 + k));
             const spread = (j === 0 ? 0 : (big ? 0.55 : 0.32) * T) * (0.6 + 0.4 * smooth(t0, t0 + 70, ms));
-            const ang = h(j, 2, 20 + k) * 6.28;
-            paint.put(i, chest.x + Math.cos(ang) * spread, chest.y + (big ? 0.05 * T : 0) + Math.sin(ang) * spread * 0.8, chest.z + 0.05, T * sz * (0.8 + 0.2 * smooth(t0, t0 + 80, ms)), INK[0] + 0.03, INK[1] + 0.01, INK[2] + 0.08, 0.9 * g);
+            // The big splat lands high on the foe's back (toward the seal) and throws its blots up and away, so it hides less of it.
+            const ang = big ? 1.5708 - dir * 0.6 + (h(j, 2, 20 + k) - 0.5) * 2 : h(j, 2, 20 + k) * 6.28;
+            const bx = chest.x + (big ? dir * 0.2 * T : 0);
+            paint.put(i, bx + Math.cos(ang) * spread, chest.y + (big ? 0.3 * T : 0) + Math.sin(ang) * spread * 0.8, chest.z + 0.05, T * sz * (0.8 + 0.2 * smooth(t0, t0 + 80, ms)), INK[0] + 0.03, INK[1] + 0.01, INK[2] + 0.08, (big ? 0.8 : 0.9) * g);
             paint.look(i, F.foam, k * 1.7 + j);
           }
           const at = (ms - t0) / 1000;
@@ -233,20 +233,20 @@ function crescentSeal(): Vfx3dFactory {
               continue;
             }
             onArc(k, 0.45 * h(j, 1, 8 + k), a).lerp(sealMid, easeInOut(t));
-            paint.put(i, a.x, a.y, a.z, T * 0.18 * (1 - 0.4 * t), INK[0], INK[1], INK[2], 0.92 * Math.sin(Math.PI * t));
+            paint.put(i, a.x, a.y, a.z, T * 0.13 * (1 - 0.4 * t), INK[0], INK[1], INK[2], 0.92 * Math.sin(Math.PI * t));
             paint.look(i, F.soft);
           }
         }
-        // The seal: grows behind the foe, stands through the hit-stop, then lies down on the field as a carved crescent.
+        // The seal: grows behind the foe, stands through the hit-stop, then lies down flat on the field as a shallow carved crescent.
         const grow = 0.3 + 0.7 * easeOut3(clamp((ms - (SEAL - 100)) / 170));
         const lie = easeInOut(clamp((ms - (SEAL + 20)) / 140));
         const sf = smooth(SEAL - 100, SEAL - 40, ms) * (1 - 0.78 * smooth(2560, 2950, ms)) * (1 - smooth(end - 200, end - 20, ms));
         const ls = MS * (1 - 0.3 * lie);
         seal.mesh.rotation.x = TILT + (-Math.PI / 2 - TILT) * lie;
-        seal.mesh.scale.set(dir * ls, ls, 1);
+        seal.mesh.scale.set(dir * ls * (1 + 0.2 * lie), ls * (1 - 0.45 * lie), 1);
         // It falls back about its foot where it stood (behind the foe's far side), so the mark lies on the field away from the camera.
         seal.mesh.position.set(stand.x - dir * 0.15 * T * lie, stand.y + (0.03 - stand.y) * lie, stand.z + 0.2 * lie);
-        seal.set(sec, sf, grow, smooth(SEAL + 100, SEAL + 200, ms), 1 - 0.4 * lie);
+        seal.set(sec, sf, grow, smooth(SEAL + 100, SEAL + 200, ms), 1 - lie);
         // A wave of ink running out over the ground round the foe, its edge lit violet.
         const wk = (ms - SEAL) / 300;
         const wg = wk > 0 && wk < 1 ? smooth(0, 0.08, wk) * (1 - smooth(0.55, 1, wk)) : 0;

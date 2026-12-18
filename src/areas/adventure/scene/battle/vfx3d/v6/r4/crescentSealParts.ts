@@ -97,7 +97,7 @@ void main(){
   // The body's depth: the crescent pushed back and down, seen as a dark violet side under the face.
   float ds=cres(pw-vec2(.07,-.08)*g*(.6+.4*uThick),g);
   float face=smoothstep(.012,-.012,d);
-  float side=smoothstep(.012,-.012,ds)*(1.-face);
+  float side=smoothstep(.012,-.012,ds)*(1.-face)*(.15+.85*uThick);
   // Ink soaking out past the edge in ragged blots.
   float bleed=smoothstep(.13,0.,d)*smoothstep(.5,.72,fbm(p*7.+vec2(uSeed,1.3)))*(1.-face)*.6;
   // Bevel: near the edge the surface turns outward; the side facing the light (up-left) catches silver, the other stays violet.
@@ -117,7 +117,7 @@ void main(){
   col=mix(col,sc,side);
   col=mix(col,vec3(.05,.03,.09),bleed*(1.-side));
   // Carved: the face sinks into a dark groove; the lit lip and the side stay as the cut edges of a mark in the ground.
-  float fill=mix(1.,.7,uCarve);
+  float fill=mix(1.,.45,uCarve*(1.-.6*uThick));
   float al=max(face*max(band*lit,fill),max(side*.95,bleed));
   gl_FragColor=vec4(col,clamp(al,0.,1.)*uFade);
 }`;
