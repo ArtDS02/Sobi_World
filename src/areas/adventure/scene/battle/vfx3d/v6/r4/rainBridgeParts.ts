@@ -41,23 +41,26 @@ void main(){
   // A bead of light where each drop is woven in: a bright knot in the core with a faint prism ring.
   float along=du*abs(uA0-uA1)*uR/uCore;
   float bd=length(vec2(along,v*1.1));
-  float bead=exp(-bd*bd*3.)*uWeave;
-  float prism=smoothstep(.16,0.,abs(bd-.85))*uWeave;
+  float bead=exp(-bd*bd*4.)*uWeave;
+  // Each bead: a clear drop held in the core, a bright rim with a darker, cooler middle (it stays visible on the warm core).
+  float bring=exp(-pow((bd-.42)*7.,2.))*uWeave;
   if(uPass<.5){
-    vec3 col=mix(vec3(1.,.84,.58),vec3(1.,.98,.93),hot);
-    col*=.94+.1*run;
-    float tb=smoothstep(.45,1.+rr*.6,-v);
-    float to=smoothstep(.45,1.+rr*.6,v);
-    col=mix(col,vec3(.46,.76,1.),tb);
-    col=mix(col,mix(vec3(1.,.74,.42),vec3(1.,.52,.42),smoothstep(.9,1.+rr,v)),to);
-    col=mix(col,v<0. ? vec3(.62,.86,1.) : vec3(1.,.7,.6),prism*.5);
-    float a=inside*(.62+.3*hot+.12*max(tb,to))+prism*.25*inside;
+    // A warm cream core (never pure white), its streaks a shade apart; the rims are thin pastel edges, not stripes.
+    vec3 col=mix(vec3(1.,.8,.56),vec3(1.,.9,.72),hot);
+    col*=.9+.14*run;
+    float tb=smoothstep(.85,1.+rr*.4,-v);
+    float to=smoothstep(.85,1.+rr*.4,v);
+    col=mix(col,vec3(.55,.75,1.),tb);
+    col=mix(col,vec3(1.,.62,.62),to);
+    col=mix(col,vec3(.86,.88,.9),bead*.15);
+    col=mix(col,vec3(1.,.95,.86),bring*.2);
+    float a=inside*(.6+.25*hot+.25*max(tb,to));
     gl_FragColor=vec4(col,clamp(a,0.,1.)*woven*kept*foot*uFade);
   } else {
-    // The glow: the hot middle and the beads go past white into the bloom, a soft warm halo round the whole band.
-    float halo=exp(-v*v/((1.+rr)*(1.+rr)*1.6))*.35;
-    float g=hot*(.55+.25*run)+bead*.9+halo;
-    vec3 col=mix(vec3(1.2,.95,.7),vec3(1.5,1.42,1.25),hot+bead*.5);
+    // The glow: a soft warm light in the middle and on the beads' rims, a faint halo round the whole band (no white burn).
+    float halo=exp(-v*v/((1.+rr)*(1.+rr)*.8))*.1;
+    float g=hot*(.07+.06*run)+bring*.1+halo;
+    vec3 col=mix(vec3(1.,.8,.58),vec3(1.05,.95,.8),min(1.,hot+bring));
     gl_FragColor=vec4(col,clamp(g,0.,1.)*woven*kept*foot*uFade);
   }
 }`;
@@ -132,10 +135,10 @@ uniform float uUp, uFade, uT, uFace0, uFace1;
 void main(){
   float x=(vUv.x-.5)*2.;
   float y=vUv.y;
-  float shown=smoothstep(uUp+.02,uUp-.04,y);
+  float shown=smoothstep(uUp+.03,uUp-.14,y);
   // The rims stand at both sides of the ally (blue on one side, rose-orange on the other), the middle stays clear.
-  float rl=exp(-pow((x+.8)/.13,2.)), rr=exp(-pow((x-.8)/.13,2.));
-  float mid=smoothstep(1.,.6,abs(x));
+  float rl=exp(-pow((x+.74)/.1,2.)), rr=exp(-pow((x-.74)/.1,2.));
+  float mid=smoothstep(.95,.4,abs(x));
   float streak=smoothstep(.5,.85,vnoise(vec2(x*9.,y*4.-uT*3.)));
   // The bright front climbing with it, softer over the face so the ally reads through.
   float face=1.-.65*smoothstep(uFace0-.05,uFace0+.05,y)*smoothstep(uFace1+.05,uFace1-.05,y);
@@ -143,8 +146,8 @@ void main(){
   vec3 col=vec3(1.,.93,.76);
   col=mix(col,vec3(.5,.8,1.2),rl);
   col=mix(col,vec3(1.25,.66,.5),rr);
-  float a=mid*(.14+.12*streak)*face+(rl+rr)*.75+front*.55;
-  gl_FragColor=vec4(col,clamp(a,0.,1.)*shown*smoothstep(0.,.08,y)*uFade);
+  float a=mid*(.03+.12*streak)*face+(rl+rr)*(.45+.35*streak)+front*.5;
+  gl_FragColor=vec4(col,clamp(a,0.,1.)*shown*smoothstep(0.,.12,y)*uFade);
 }`;
 
 /** A clear column standing on its mesh's position (foot at the origin, 1 wide, 1 tall): `set(up 0..1, fade, sec)`. */

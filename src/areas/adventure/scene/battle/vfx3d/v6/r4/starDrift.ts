@@ -3,7 +3,7 @@
 // set back, and a large blue drop of MP hangs at its end over the team. Cast: six small star hollows sit in the band; a soft light
 // climbs from each foe's head to the band and lights its hollows (one per foe; two in `_plus`), and faint constellation lines join
 // them, re-drawn every 45 ms. Burst: the band pinches into a funnel of night over each foe in turn (100 ms apart), its tip held
-// above the head, and space breaks round the foe into a ring of dark fragments that snap out and hang; the last ring is the
+// above the head, and space breaks round the foe into a thin clear ring with glass slivers that snaps out and hangs; the last ring is the
 // largest; just after each hit its lit stars leave the band on curved paths and pour into the drop, which swells. Fade: the band forks
 // into one tongue per ally (behind and over each), a small blue glow at every tip, then breaks into star dust where it hangs. `_plus`: every
 // hollow is lit, the drop swells further, the tongues are thicker. Pure function of age; times come from V6_TRACKS.
@@ -12,22 +12,18 @@ import { V6_TRACKS } from '../../../../../../../../content/schemas/adventure/v6'
 import { F } from '../../atlas';
 import { MP } from '../../boonParts';
 import { clamp, easeOut, easeOutBack, smooth } from '../../effectParts';
-import { h, type Rgb } from '../../fxKit';
+import { h } from '../../fxKit';
 import { lines } from '../../lines';
 import { quads } from '../../quads';
-import { VOID_HOT } from '../../riftParts';
 import { disposeTree, type Vfx3dFactory } from '../../stage3d';
 import { rewindGuard } from './oceanStormParts';
-import { curve, nightBand, onPlane } from './starDriftParts';
+import { curve, funnel, nightBand, onPlane } from './starDriftParts';
+import { HOLLOW_N, PALE, RING_N, ROSE, hollow, spaceRing } from './starDriftMarks';
 
 /** Delay between one foe's funnel and the next (v6Gap of this key). */
 const GAP = 100;
 const HOLLOWS = 6;
-const FRAG = 10;
-const GLINT = 8;
 const TRAIL = 5;
-const PALE: Rgb = [0.75, 0.8, 1.6];
-const ROSE: Rgb = [1.3, 0.6, 1.25];
 
 function starDrift(plus: boolean): Vfx3dFactory {
   const track = V6_TRACKS.get(plus ? 'v6_038_plus' : 'v6_038')!;
@@ -51,27 +47,41 @@ function starDrift(plus: boolean): Vfx3dFactory {
     const proj = (x: number, y: number, z: number) => onPlane(tmp.set(x, y, z), zB, new THREE.Vector3());
     const farFoe = dir > 0 ? Math.max(...fx) : Math.min(...fx);
     const aEnd = proj(ax + dir * 0.1, 0, midZ).x;
-    const fEnd = proj(farFoe + dir * 0.55, 0, midZ).x;
+    // A little past the far foe, so a funnel set beside it still falls in the band and not in its round cap.
+    const fEnd = proj(farFoe + dir * 0.08 * T, 0, midZ).x;
     const cx = (aEnd + fEnd) / 2;
     const L = Math.abs(fEnd - aEnd);
     const local = (wx: number) => (wx - cx) * dir;
-    const bandY = proj(cx, 1.8 * T, midZ).y;
+    const bandY = proj(cx, 2.0 * T, midZ).y;
 
     const HALF = 0.36 * T;
     // Where each foe's head shows on the plane and on the stage front (z = 0), for the funnel tips and the rings.
     const heads = foes.map((f) => proj(f.x, 1.2 * T, f.z));
     const scr = foes.map((f) => onPlane(tmp.set(f.x, 0.55 * T, f.z), 0, new THREE.Vector3()));
-    // A funnel tip never comes down through another foe that stands higher on the screen in the same column.
-    const blocked = foes.map((_, i) => foes.some((_o, j) => j !== i && Math.abs(scr[j]!.x - scr[i]!.x) < 0.5 * T + 0.2 && scr[j]!.y > scr[i]!.y));
-    // The tip's centre line stops so that the funnel's point hangs at least 0.25 tall over the head (0.2 asked).
-    const tips = foes.map((f) => proj(f.x, 1.5 * T, f.z).y + 0.3 * HALF);
-    // A foe under another in the same screen column gets its funnel beside that foe (toward the open side), so each funnel reads
-    // on its own and none comes down through a body; a thread then joins the tip to its foe's head.
-    const tipX = foes.map((_f, i) => {
-      const over = foes.findIndex((_o, j) => j !== i && Math.abs(scr[j]!.x - scr[i]!.x) < 0.5 * T + 0.2 && scr[j]!.y > scr[i]!.y);
-      if (over < 0) return local(heads[i]!.x);
-      const side = Math.abs(scr[i]!.x - scr[over]!.x) > 0.05 ? Math.sign(scr[i]!.x - scr[over]!.x) : dir;
-      return local(proj(scr[over]!.x + side * 0.75 * T, 0, 0).x);
+    // One funnel of night per foe, its own thick body with a round tip. Funnels of foes that overlap on the screen are pushed apart
+    // sideways (kept inside the band, short of its cap) so each one reads; a thread then joins a moved tip to its foe's head.
+    const FA = HALF;
+    const FB = 0.12 * T;
+    // Neighbouring funnels share the band at their tops; their bodies and tips stand apart.
+    const S = 1.6 * FA + 0.16 * T;
+    const tipX = heads.map((p) => local(p.x));
+    const want = tipX.slice();
+    const order = foes.map((_, i) => i).sort((i, j) => want[i]! - want[j]! || scr[j]!.y - scr[i]!.y);
+    for (let k = 1; k < N; k++) tipX[order[k]!] = Math.max(tipX[order[k]!]!, tipX[order[k - 1]!]! + S);
+    const hi = L / 2 + 0.5 - 1.05 * HALF - 0.3 * FA;
+    if (tipX[order[N - 1]!]! > hi) {
+      tipX[order[N - 1]!] = hi;
+      for (let k = N - 2; k >= 0; k--) tipX[order[k]!] = Math.min(tipX[order[k]!]!, tipX[order[k + 1]!]! - S);
+    }
+    const moved = tipX.map((x, i) => Math.abs(x - want[i]!) > 0.3 * T);
+    // The round tip's lowest point hangs at least 0.2 tall over the head of every foe in its column (its own and any other).
+    const clear = foes.map((f) => proj(f.x, 1.32 * T, f.z).y);
+    const fTop = bandY - 0.15 * HALF;
+    // It always shows a body below the band (its tip at least 0.6 half-band under the band's lower lip).
+    const tips = tipX.map((x, i) => Math.min(bandY - 1.5 * HALF, Math.max(clear[i]!, ...heads.map((p, j) => (Math.abs(local(p.x) - x) < FB + 0.45 * T ? clear[j]! : -9))) + FB));
+    const funnels = foes.map((_f, i) => {
+      const lean = moved[i] ? clamp((want[i]! - tipX[i]!) * 0.3, -0.15 * T, 0.15 * T) : (i % 2 ? 0.04 : -0.04) * T;
+      return funnel(root, cx + dir * tipX[i]!, fTop, tips[i]!, zB + 0.05, FA, FB, dir * lean, 3 + i * 7);
     });
     // Each tongue ends over its ally's head; one hidden under a higher ally's column ends beside that ally's head instead.
     const ascr = allies.map((p) => onPlane(tmp.set(p.x, 0.55 * T, p.z), 0, new THREE.Vector3()));
@@ -85,17 +95,16 @@ function starDrift(plus: boolean): Vfx3dFactory {
     const W = Math.max(L, 2 * Math.max(...branch.map((b) => Math.abs(local(b.x))))) + 1.6;
     const band = nightBand(root, cx, (yTop + yLow) / 2, zB, W, yTop - yLow, dir);
     const U = band.u;
-    const fun = [U.uF0, U.uF1, U.uF2].map((v) => v!.value as THREE.Vector3);
     const fork = [U.uB0, U.uB1, U.uB2].map((v) => v!.value as THREE.Vector3);
     U.uForkX!.value = forkX;
     U.uForkW!.value = plus ? 1.05 : 0.7;
-    const lineY = (x: number, sec: number) => bandY + 0.22 * Math.sin(x * 1.15 + sec * 0.9) + 0.08 * Math.sin(x * 2.7 - sec * 1.3);
+    const lineY = (x: number, sec: number) => bandY + 0.14 * Math.sin(x * 1.15 + sec * 0.9) + 0.06 * Math.sin(x * 2.7 - sec * 1.3);
     const world = (lx: number, y: number, out: THREE.Vector3) => out.set(cx + dir * lx, y, zB);
     // Six hollows along the foes' half of the band; foe i owns hollows 2i and 2i + 1.
     const hx = Array.from({ length: HOLLOWS }, (_, j) => -L * 0.08 + (L * 0.44) * (j / (HOLLOWS - 1)));
     const lit = (j: number) => (j >> 1) < N && (plus || j % 2 === 0);
     const LIT = Array.from({ length: HOLLOWS }, (_, j) => j).filter(lit);
-    const dropL = -L / 2 + 1.0;
+    const dropL = -L / 2 + 0.9;
     // The drop's bottom stays over the heads of the allies under it.
     const dropX = cx + dir * dropL;
     const crown = Math.max(-9, ...allies.map((p) => proj(p.x, 1.2 * T, p.z)).filter((p) => Math.abs(p.x - dropX) < 0.6 * T).map((p) => p.y));
@@ -105,8 +114,8 @@ function starDrift(plus: boolean): Vfx3dFactory {
     // Rings: as large as allowed without touching a neighbour's ring on screen; the last one larger still.
     const room = scr.map((s, i) => Math.min(9, ...scr.filter((_, j) => j !== i).map((o) => Math.hypot(o.x - s.x, o.y - s.y))) * 0.5);
     const R0 = Math.min(0.62 * T, ...room.map((r, i) => (0.85 * r) / (i === N - 1 ? 1.3 : 1)));
-    const paint = quads(root, 1, false, F.drop);
-    const light = quads(root, HOLLOWS * 6 + HOLLOWS * 2 + N * (GLINT + 3 + 2 + FRAG) + HOLLOWS * (TRAIL + 1) + 3 + 7, true, F.soft);
+    const paint = quads(root, 1 + HOLLOWS, false, F.drop);
+    const light = quads(root, HOLLOWS * (HOLLOW_N + 2) + N * (RING_N + 3) + HOLLOWS * (TRAIL + 1) + 3 + 7, true, F.soft);
     const DU = Math.max(14, Math.round(40 * q));
     const dust = quads(root, DU, true, F.star);
     const wires = lines(root, 12 + N);
@@ -136,18 +145,22 @@ function starDrift(plus: boolean): Vfx3dFactory {
         U.uDust!.value = 0.95 * smooth(2550, 3250, ms);
         const forkK = easeOut(smooth(settle - 230, settle + 170, ms));
         U.uFork!.value = forkK;
-        // The band wakes as each beam reaches it, and flares on every pinch.
-        const pinch = foes.map((_, i) => easeOutBack(clamp((ms - impact - i * GAP + 150) / 150)) * (1 - smooth(impact + i * GAP + 280, impact + i * GAP + 560, ms)));
+        // Each funnel comes down over its foe just before the blow, holds, and draws back up; the band flares on every blow.
+        const pinch = foes.map((_, i) => {
+          const hit = impact + i * GAP;
+          funnels[i]!.set(sec, easeOutBack(clamp((ms - hit + 180) / 180)) * (1 - easeOut(smooth(hit + 280, hit + 460, ms))), gone, Math.exp(-Math.abs(ms - hit) / 90));
+          return Math.exp(-Math.abs(ms - hit) / 70);
+        });
         U.uGlow!.value = 0.1 * smooth(1150, 1550, ms) * (1 - smooth(settle, settle + 400, ms)) + 0.3 * Math.max(0, ...pinch.map((p) => p * p));
-        fun.forEach((f, i) => (i < N ? f.set(tipX[i]!, tips[i]!, Math.min(1, pinch[i]!)) : f.set(0, 0, 0)));
         fork.forEach((f, i) => (i < branch.length ? f.set(local(branch[i]!.x), branch[i]!.y, clamp(forkK * 1.15 - i * 0.08)) : f.set(0, 0, 0)));
 
         let l = 0;
         // -- the drop of MP at the team's end of the band: painted body, a soft glow round it, a highlight; it swells as stars pour in --
         const poured = LIT.reduce((sum, j) => sum + smooth(leave(j), leave(j) + FLY, ms), 0);
-        const swell = (plus ? 1 + 0.25 * smooth(impact, settle + 200, ms) : 1) * (1 + 0.12 * poured) * (1 + 0.06 * Math.sin(ms / 110) * smooth(impact, impact + 200, ms));
-        const dropS = 0.78 * T * easeOutBack(clamp((ms - 150) / 450)) * swell * (1 - smooth(2800, 3150, ms));
-        world(dropL, Math.max(lineY(dropL, sec), crown + dropS * 0.62 + 0.12 * T), dropAt);
+        // Cast ends ~1.09 x its start, `_plus` ~1.4 x the cast; the drop hangs low enough that it never reaches the frame's top.
+        const swell = (plus ? 1 + 0.3 * smooth(impact, settle + 200, ms) : 1) * (1 + 0.03 * poured) * (1 + 0.04 * Math.sin(ms / 110) * smooth(impact, impact + 200, ms));
+        const dropS = 0.6 * T * easeOutBack(clamp((ms - 150) / 450)) * swell * (1 - smooth(2800, 3150, ms));
+        world(dropL, crown > -5 ? crown + dropS * 0.55 + 0.1 * T : lineY(dropL, sec), dropAt);
         if (dropS > 0.01) {
           paint.put(0, dropAt.x, dropAt.y, dropAt.z + 0.05, dropS * 1.1, MP[0] * 0.45, MP[1] * 0.55, MP[2] * 0.6, 0.95);
           paint.look(0, F.drop, 0, 1.15);
@@ -169,22 +182,12 @@ function starDrift(plus: boolean): Vfx3dFactory {
           const glow = on ? smooth(t0 + 220, t0 + 360, ms) : 0;
           world(x, lineY(x, sec) + (j % 2 ? -0.1 : 0.1) * HALF, stars[j]!);
           const s = stars[j]!;
-          // The hollow: a deep pool of soft light in the band (violet outside, pale inside) with a few fine stars in it; once lit, a
-          // small bright star burns at its heart. No outline (it must not read as an icon).
+          // The hollow: a deep pool of soft light with fine stars in it, a small bright star at its heart once lit (no outline).
           const free = on && ms > leave(j);
-          const tw = 0.8 + 0.2 * Math.sin(ms / 70 + j);
-          light.put(l, s.x, s.y, s.z + 0.04, 0.8 * T * (1 + 0.1 * glow), VOID_HOT[0] * 0.35, VOID_HOT[1] * 0.3, VOID_HOT[2] * 0.6, (0.38 + 0.2 * glow) * ring);
-          light.look(l++, F.soft);
-          light.put(l, s.x, s.y, s.z + 0.05, 0.42 * T * (1 + 0.15 * glow), PALE[0] * 0.55, PALE[1] * 0.6, PALE[2] * 0.7, (0.3 + 0.3 * glow) * ring);
-          light.look(l++, F.soft);
-          light.put(l, s.x, s.y, s.z + 0.07, 0.26 * T * (0.6 + 0.4 * glow), 1.35, 1.4, 2, free ? 0 : glow * gone * tw);
-          light.look(l++, F.star, ms / 900 + j);
-          for (let k = 0; k < 3; k++) {
-            const ang = k * 2.1 + j;
-            const r = (0.1 + 0.04 * k) * T;
-            light.put(l, s.x + Math.cos(ang) * r, s.y + Math.sin(ang) * r * 0.8, s.z + 0.06, (0.07 + 0.02 * k) * T, 1.1, 1.15, 1.8, (0.55 + 0.35 * glow) * ring * (0.6 + 0.4 * Math.sin(ms / 90 + k * 2 + j)));
-            light.look(l++, F.star, k);
-          }
+          l = hollow(light, l, s, T, glow, ring, free ? 0 : glow * gone, ms, j);
+          // An unlit hollow is a dark pit in the band (so the 3 lit of the cast read against 3 dark ones).
+          paint.put(1 + j, s.x, s.y, s.z + 0.03, 0.62 * T, 0.01, 0.01, 0.05, on ? 0 : 0.7 * ring);
+          paint.look(1 + j, F.soft);
           // The beam: a soft streak climbing from the foe's head to the hollow, with a mote riding its front.
           const beam = on ? smooth(t0 - 60, t0 + 280, ms) : 0;
           const bf = beam * (1 - smooth(t0 + 380, t0 + 620, ms));
@@ -235,41 +238,21 @@ function starDrift(plus: boolean): Vfx3dFactory {
           const t = (hitAge + 25) / 1000;
           const R = R0 * (i === N - 1 ? 1.3 : 1);
           c.set(f.x, 0.55 * T, f.z + 0.3);
-          // A thin, clear ring of broken space (blue lip inside a faint rose one) snaps out and hangs, a few fine glass slivers on
-          // it: the foe reads through it.
-          const live = t > 0 && t <= 0.42;
-          const fade = live ? smooth(0, 0.03, t) * (1 - smooth(0.2, 0.42, t)) : 0;
-          const rr = R * (0.25 + 0.75 * (1 - Math.exp(-Math.max(0, t) / 0.045))) + 0.06 * R * t;
-          light.put(l, c.x, c.y, c.z, 2 * rr, PALE[0] * 0.7, PALE[1] * 0.75, PALE[2] * 0.85, 0.45 * fade);
-          light.look(l++, F.ring);
-          light.put(l, c.x, c.y, c.z - 0.02, 2 * rr * 1.08, ROSE[0] * 0.55, ROSE[1] * 0.5, ROSE[2] * 0.6, 0.2 * fade);
-          light.look(l++, F.ring);
-          for (let k = 0; k < FRAG; k++) {
-            const ang = (k / FRAG) * 6.2832 + 0.4 * h(k, 0, i);
-            const r = rr * (0.94 + 0.12 * h(k, 1, i));
-            light.put(l, c.x + Math.cos(ang) * r, c.y + Math.sin(ang) * r, c.z + 0.02, (0.07 + 0.05 * h(k, 2, i)) * T, PALE[0] * 0.8, PALE[1] * 0.85, PALE[2], 0.5 * fade);
-            light.look(l++, F.shard, h(k, 3, i) * 6.28 + t * (h(k, 4, i) - 0.5) * 3);
-          }
-          for (let k = 0; k < GLINT; k++) {
-            const ang = ((k + 0.5) / GLINT) * 6.2832 + 0.3;
-            const r = R * (1 - Math.exp(-Math.max(0, t) / 0.05));
-            const g = t > 0 ? Math.exp(-t / 0.18) : 0;
-            light.put(l, c.x + Math.cos(ang) * r, c.y + Math.sin(ang) * r, c.z + 0.05, 0.16 * T, VOID_HOT[0], VOID_HOT[1], VOID_HOT[2], 0.6 * g);
-            light.look(l++, F.star, ang);
-          }
+          // A thin, clear ring of broken space snaps out and hangs, fine glass slivers and glints on it: the foe reads through it.
+          l = spaceRing(light, l, c, R, t, T, i);
           // The glare: no wider than the foe, gone within 100 ms (the hit-stop must not hold a blob over it).
           const glare = hitAge >= 0 && hitAge < 100 ? Math.exp(-hitAge / 35) * (1 - smooth(70, 100, hitAge)) : 0;
           light.put(l, c.x, c.y + 0.25 * T, c.z + 0.1, (i === N - 1 ? 0.9 : 0.8) * T, 0.7, 0.65, 1.5, 0.35 * glare);
           light.look(l++, F.soft);
           // The funnel's last thread: a short dark-blue line from its tip to the foe's head while it is pinched.
-          const thread = blocked[i] ? smooth(-90, -30, hitAge) * (1 - smooth(140, 240, hitAge)) : 0;
-          world(tipX[i]!, tips[i]! - 0.3 * HALF, a);
+          const thread = moved[i] ? smooth(-90, -30, hitAge) * (1 - smooth(260, 400, hitAge)) : 0;
+          world(tipX[i]!, tips[i]! - FB, a);
           b.set(f.x, 1.12 * T, f.z + 0.2);
           light.put(l, (a.x + b.x) / 2, (a.y + b.y) / 2, (a.z + b.z) / 2, 0.16 * T, 0.55, 0.45, 1.5, 0.7 * thread);
           light.look(l, F.soft, 0, 1);
           light.stretch(l++, (b.x - a.x) * 0.9, (b.y - a.y) * 0.9, (b.z - a.z) * 0.9);
-          world(tipX[i]!, tips[i]! - 0.2 * HALF, a);
-          light.put(l, a.x, a.y, a.z + 0.1, 0.4 * T, 0.6, 0.55, 1.6, 0.5 * pinch[i]! * (1 - smooth(0, 160, hitAge)));
+          world(tipX[i]!, tips[i]!, a);
+          light.put(l, a.x, a.y, a.z + 0.1, 0.4 * T, 0.6, 0.55, 1.6, 0.5 * pinch[i]!);
           light.look(l++, F.soft);
         });
         wires.show(n, 1);

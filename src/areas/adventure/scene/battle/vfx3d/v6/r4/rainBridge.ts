@@ -56,7 +56,7 @@ function rainBridge(): Vfx3dFactory {
     // Its legs melt into rain before they reach the height of the team's heads (it never crosses an ally).
     const heads = Math.max(...allies.map((al) => onPlane(new THREE.Vector3(al.x, 1.15 * T, al.z), zA, new THREE.Vector3()).y));
     const core = 0.2 * T;
-    const rim = 0.08 * T;
+    const rim = 0.05 * T;
     const arc = bridge(root, cx - toward * half, cx + toward * half, top, zA, core, rim, DROPS, heads);
     const skin = bubbleSkin();
     const ball = new THREE.SphereGeometry(1, 20, 14);
@@ -104,7 +104,7 @@ function rainBridge(): Vfx3dFactory {
         drops.forEach((d, k) => {
           const born = 120 + Math.abs(k - (DROPS - 1) / 2) * 45;
           const grow = easeOutBack(clamp((ms - born) / 420));
-          const s = 0.13 * T * grow * (1 - 0.35 * smooth(release + 200, impact, ms)) * (1 - smooth(settle, settle + 500, ms));
+          const s = 0.13 * T * grow * (1 - 0.45 * smooth(release + 200, impact, ms)) * (1 - smooth(2650, 3050, ms));
           d.m.visible = s > 0.005;
           d.m.position.set(d.at.x, d.at.y + 0.03 * Math.sin(ms / 230 + k), d.at.z + 0.1);
           d.m.scale.setScalar(Math.max(0.001, s));
@@ -115,12 +115,12 @@ function rainBridge(): Vfx3dFactory {
           shades.put(k * 2 + 1, d.at.x, 0.05, d.at.z + 0.5, 0.52 * T * grow, ROSE[0], ROSE[1], ROSE[2], sh);
           shades.look(k * 2 + 1, F.ring, 0, 0.32);
         });
-        // Once the arc is woven the drops sink into its core (the shader's bright beads take their place).
-        skin.set(sec, 1 - 0.85 * smooth(release + 100, 1250, ms));
+        // Once the arc is woven the drops sit in its core as small clear beads (the shader rings them), seen till the fade.
+        skin.set(sec, 1 - 0.45 * smooth(release + 100, 1250, ms));
         // -- the bridge: woven out from the drops, whole by 1200, dimmed and drawn back from its feet in the fade --
         const weave = easeOut(smooth(release - 120, 1180, ms));
         const lit = 0.9 + 0.1 * smooth(release, impact, ms);
-        arc.set(sec, lit * (1 - 0.6 * back) * gone, weave, smooth(settle + 300, 3250, ms));
+        arc.set(sec, lit * (1 - 0.45 * back) * gone, weave, smooth(settle + 700, 3300, ms));
 
         // -- the legs: bend down behind each ally once the bridge is whole; each sweeps its ally at its own beat --
         allies.forEach((al, i) => {
@@ -140,9 +140,9 @@ function rainBridge(): Vfx3dFactory {
               curve(leg, u0, a);
               curve(leg, u1, b);
               // A warm core with its two rims hugging its sides (no gap between them).
-              const off = r === 0 ? 0 : (r === 1 ? -1 : 1) * 0.085 * T * (1 - 0.3 * u0);
+              const off = r === 0 ? 0 : (r === 1 ? -1 : 1) * 0.075 * T * (1 - 0.3 * u0);
               const col = r === 0 ? CORE : r === 1 ? BLUE : ROSE;
-              const w = (r === 0 ? 0.17 : 0.06) * T * (1 - 0.3 * u0);
+              const w = (r === 0 ? 0.17 : 0.04) * T * (1 - 0.3 * u0);
               const len = a.distanceTo(b);
               const k2 = Math.max(0, 1 - w / Math.max(1e-3, len));
               legQ.put(j, (a.x + b.x) / 2 + off, (a.y + b.y) / 2, (a.z + b.z) / 2, w, col[0], col[1], col[2], (r === 0 ? 0.6 : 0.55) * fade);
@@ -152,7 +152,7 @@ function rainBridge(): Vfx3dFactory {
           }
           // The sweep: a clear band of light rising from the feet to over the head (the ally reads through it).
           const up = easeOut(clamp((ms - touch + 60) / SWEEP));
-          const sw = smooth(touch - 60, touch - 20, ms) * (1 - smooth(touch + 300, touch + 560, ms)) * gone;
+          const sw = smooth(touch - 60, touch - 20, ms) * (1 - smooth(touch + 240, touch + 440, ms)) * gone;
           const sp = sweeps[i]!;
           sp.mesh.position.set(al.x, 0, al.z + 0.3);
           sp.mesh.scale.set(0.95 * T, 1.45 * T, 1);
@@ -191,21 +191,22 @@ function rainBridge(): Vfx3dFactory {
           for (let k = 0; k < SIGNS; k++) {
             const j = (i * SIGNS + k) * 4;
             const ring = (k + 0.5) / SIGNS;
-            // Pluses: spread over and round the body, each rising slowly through the window.
+            // Pluses: small, round the body's sides and over the head (never over the face), each rising slowly through the window.
             const lp = clamp((ms - HEAL_AT[0] - i * 40 - h(k, 0, 60 + i) * 120) / (HEAL_AT[1] - HEAL_AT[0]));
-            const px = al.x + (ring - 0.5) * 1.15 * T + (h(k, 1, 60 + i) - 0.5) * 0.12 * T;
-            const py = (0.2 + 0.85 * h(k, 2, 60 + i)) * T + lp * 0.35 * T;
-            if (healA > 0.01) plus(signs, j, px, py, al.z + 0.35, (0.26 + 0.08 * h(k, 3, 60 + i)) * T, [HEAL[0] * 0.5, HEAL[1] * 0.75, HEAL[2] * 0.5], healA * smooth(0, 0.08, lp));
+            const pside = k % 3 === 1 ? 0 : k % 3 === 0 ? -1 : 1;
+            const px = al.x + (pside ? pside * (0.66 + 0.1 * h(k, 1, 60 + i)) * T : (ring - 0.5) * 0.9 * T);
+            const py = (pside ? 0.15 + 0.7 * h(k, 2, 60 + i) : 1.2 + 0.15 * h(k, 2, 60 + i)) * T + lp * 0.25 * T;
+            if (healA > 0.01) plus(signs, j, px, py, al.z + 0.35, (0.1 + 0.03 * h(k, 3, 60 + i)) * T, [HEAL[0] * 0.5, HEAL[1] * 0.75, HEAL[2] * 0.5], healA * smooth(0, 0.08, lp));
             else {
               signs.hide(j);
               signs.hide(j + 1);
             }
-            // Arrows: two climbing files at the ally's sides and a few over its head.
+            // Arrows: two short climbing files hugging the ally's sides (low on the face side), none over the head or the field.
             const la = Math.max(0, (ms - SPD_AT[0] - i * 15) / 1000);
-            const side = k % 3 === 2 ? 0 : k % 3 === 0 ? -1 : 1;
-            const ax = al.x + (side ? side * (0.5 + 0.08 * h(k, 4, 70 + i)) * T : (h(k, 5, 70 + i) - 0.5) * 0.5 * T);
-            const ay = (side ? 0.2 + 0.85 * h(k, 6, 70 + i) : 1.25 + 0.1 * h(k, 6, 70 + i)) * T + ((la * 0.9 + h(k, 7, 70 + i)) % 1) * 0.3 * T;
-            if (spdA > 0.01) chevron(signs, j + 2, ax, ay, al.z + 0.38, (0.3 + 0.08 * h(k, 8, 70 + i)) * T, [SPD[0] * 0.75, SPD[1] * 0.65, SPD[2] * 0.4], spdA);
+            const side = k % 2 ? 1 : -1;
+            const ax = al.x + side * (0.42 + 0.05 * h(k, 4, 70 + i)) * T;
+            const ay = (side * toward > 0 ? 0.1 + 0.35 * h(k, 6, 70 + i) : 0.2 + 0.7 * h(k, 6, 70 + i)) * T + ((la * 0.9 + h(k, 7, 70 + i)) % 1) * 0.18 * T;
+            if (spdA > 0.01) chevron(signs, j + 2, ax, ay, al.z + 0.38, (0.11 + 0.03 * h(k, 8, 70 + i)) * T, [SPD[0] * 0.75, SPD[1] * 0.65, SPD[2] * 0.4], spdA);
             else {
               signs.hide(j + 2);
               signs.hide(j + 3);

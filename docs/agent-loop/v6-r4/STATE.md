@@ -24,7 +24,7 @@ Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill 
 127 skill còn lại chia thành 14 lô theo nhóm. Số trong ngoặc là aim (o một đích, r hàng, p cặp, c xoay vòng, s tự thân, a đồng đội, t cả đội) và số khóa.
 | Lô | Nhóm | Skill (số V6) | Trạng thái |
 |---|---|---|---|
-| L1 | Tuyệt kỹ | 038 r2 · 039 t1 · 040 o1 · 041 r2 · 042 r1 | 🔄 040 ✅ 042 ✅ 041 ✅ · 038/039 v3 |
+| L1 | Tuyệt kỹ | 038 r2 · 039 t1 · 040 o1 · 041 r2 · 042 r1 | ✅ 040 · 042 · 041 · 038 — ⚠️ 038_plus 7,4, 039 7,2 chờ chủ dự án |
 | L2 | Phối hợp | 044 r2 · 045 t2 · 046 r2 · 047 t2 · 048 o1 · 049 t3 · 050 r2 | ⏳ |
 | L3 | Sấm | 003 · 004 · 021 · 054 · 063 · 072 · 087 · 088 · 089 · 090 · 125 | ⏳ |
 | L4 | Nước | 012 · 015 · 018 · 051 · 060 · 069 · 075 · 076 · 077 · 078 · 117 | ⏳ |
@@ -49,7 +49,7 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - **Hết lô:** ghi một dòng vào PROGRESS. Sau L2 (hết tuyệt kỹ và phối hợp) gửi chủ dự án tấm so R3/R4 trước khi chạy tiếp.
 
 ## Chi phí nhóm (token coder / reviewer, vòng)
-- L1a 038,038_plus,039: v1 coder 256k, reviewer 50k → v2 (opus mới, đang chạy)
+- L1a 038,038_plus,039: 3 vòng + 3b · coder v1 256k + v2 186k + v3 145k + 3b 186k (tiếp) · reviewer 50k + 22k + 21k + 17k ≈ 883k · 038 7,5 ✅ / plus 7,4 ⚠️ / 039 7,2 ⚠️ (dừng, chờ chủ dự án)
 - L1b 040,042: 3 vòng · coder v1 205k + v2 173k (tiếp, sau ngắt) + v3 201k · reviewer 46k + 15k + 14k · checker 19k ≈ 673k · 040 7,5 / 042 7,7 ✅
 - L2a 044,044_plus: 1 vòng · coder 282k (chung 047) · reviewer 60k · 7,5 / 7,7 ✅
 - L2a 047,047_plus: 2 vòng · coder v1 (chung 044) + v2 sonnet 66k · reviewer 13k · 7,8 / 7,8 ✅
@@ -137,6 +137,9 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - 22:15 reviewer L1a v3: 038 7,2 · plus 7,1 · 039 7,1 CHƯA (hết 3 vòng) — còn toàn lỗi CƠ HỌC: mép thẳng chỗ chia nhánh 2700, phễu đích 2/3 sát nhau, đốm giọt 039 cháy trắng cục bộ, vài SPD lạc, giọt plus to 10–15 %. Chỉ đạo: theo tiền lệ U5 (3b), cho một lượt 3b cơ học với coder v3 cũ (145k < 200k, quy tắc 3); nếu vẫn < 7,5 thì dừng L1a, báo chủ dự án cùng tấm so. CHỜ chỗ
 - 22:21 coder L2a v2 047 (sonnet): dòng rót shader nước trong viền trắng, rơi vào chén + bắn, cột sát actor; hạ từ 1700, rỗng 3100; chén lệch bên, màn _plus 220 ms + tan (~340 ms, lệch design 750–1000 theo reviewer); FPS 59,9. → reviewer L2a v2 (SendMessage reviewer cũ). Chỗ trống → L1a 3b (SendMessage coder v3)
 - 22:22 reviewer L2a v2: 047 7,8 · plus 7,8 ĐẠT (còn nhẹ: dây leo thẳng cắt thân, dòng rót 1200 nhạt, chồi trên đỉnh mũ). Chỉ đạo: stage riêng dòng springCup ở index.ts; tsc 0, eslint sạch, vitest v6 11/11 → commit
+- 22:30 coder L2b v1 (opus, sau ngắt): bronzeGate.ts 239 + Parts 151 + Proc 182 (tấm đồng vát bay về cột, vòm nhọn khóa) · guardTree.ts 299 + Parts 106 (tán shader thunderhead xanh) + Proc 106; ⏳ vòm 045 đồng đội gần chồng, rễ 049 cắt đồng đội giữa; FPS 60,2. Chỉ đạo chấp nhận lệch: cỡ theo B = 0,8 tall, vòng rễ quanh chân từng đồng đội, chevron proc 75 % lam-tím. → reviewer L2b v1 (sonnet mới). Chỗ trống → L2d (048) opus cổng 5341
+- 22:30 coder L1a 3b: 5/6 — hết mép thẳng chia nhánh, phễu cách 150–190 px, SPD bám thân, giọt plus −10 %; #3 một phần (quầng ấm giọt 039, cung 2900 nhạt); #6 khung 66,6 ms ở 038 không do phễu (chưa rõ). → reviewer L1a 3b (SendMessage reviewer cũ)
+- 22:31 reviewer L1a 3b: 038 7,5 ĐẠT · 038_plus 7,4 · 039 7,2 CHƯA (lỗi cơ học nhẹ: cung 2900 nhạt, viền mảnh, giọt plus che dải). Chỉ đạo: DỪNG L1a (hết 3 vòng + 3b, quy tắc §1); commit bản tốt nhất; 038_plus và 039 đưa chủ dự án quyết trong tấm so sau L2. reviewer L2b v1: 045 6,5 · proc 6,5 · 049 7,0 · plus 7,0 · proc 6,0 CHƯA — đồng cam phẳng/vòm hoop, cuộn đồng như vòng hạt, tán đĩa dẹt, dấu + icon, vòm rễ như ván (kỹ thuật). → vòng 2 TÁCH: L2b1 045 (opus mới, ngay), L2b2 049 (opus mới, chờ chỗ)
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —
