@@ -1,7 +1,7 @@
 # STATE — v6-r4 (nâng animation skill V6 từ R3 ~5/10 lên chuẩn đã duyệt ≥ 7: đủ bốn pha, uy lực, sinh động)
 Nhánh: v6-r4 (tách từ pilot/cutout-rig @ c022f6f9 — V6 R3 của Codex)   Commit xanh gần nhất: commit 6 skill (sau 5374b121)
 Mốc hiện tại: L1 (tuyệt kỹ) — D designer   (G1 ĐÃ DUYỆT 2026-12-18)
-Đang làm: L1 — C coder L1a ∥ L1b ∥ L1c (opus)
+Đang làm: L1 — F vòng 2 coder L1a ∥ L1b ∥ L1c (opus); design-L2 xong (có phụ lục G KỸ THUẬT VẼ)
 Brief đang chạy: D L1 (designer opus): design-L1.md cho 038/038_plus · 039 · 040 · 041/041_plus · 042; nhóm L1a 038+039 (cổng 5301) · L1b 040+042 (5311) · L1c 041 (5321)
 Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill đã duyệt cùng hệ + loại đòn); tuyệt kỹ / phối hợp ≥ 7,5; và ≥ R3 + 2 (design.md)   Pilot: U2 v6_043 8,0 (v4)
 
@@ -24,7 +24,7 @@ Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill 
 127 skill còn lại chia thành 14 lô theo nhóm. Số trong ngoặc là aim (o một đích, r hàng, p cặp, c xoay vòng, s tự thân, a đồng đội, t cả đội) và số khóa.
 | Lô | Nhóm | Skill (số V6) | Trạng thái |
 |---|---|---|---|
-| L1 | Tuyệt kỹ | 038 r2 · 039 t1 · 040 o1 · 041 r2 · 042 r1 | 🔄 C |
+| L1 | Tuyệt kỹ | 038 r2 · 039 t1 · 040 o1 · 041 r2 · 042 r1 | 🔄 040 ✅ 042 ✅ 041 ✅ · 038/039 v3 |
 | L2 | Phối hợp | 044 r2 · 045 t2 · 046 r2 · 047 t2 · 048 o1 · 049 t3 · 050 r2 | ⏳ |
 | L3 | Sấm | 003 · 004 · 021 · 054 · 063 · 072 · 087 · 088 · 089 · 090 · 125 | ⏳ |
 | L4 | Nước | 012 · 015 · 018 · 051 · 060 · 069 · 075 · 076 · 077 · 078 · 117 | ⏳ |
@@ -50,8 +50,8 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 
 ## Chi phí nhóm (token coder / reviewer, vòng)
 - L1a 038,038_plus,039: v1 coder 256k, reviewer 50k → v2 (opus mới, đang chạy)
-- L1b 040,042: v1 coder 205k, reviewer 46k → v2 (opus mới, đang chạy)
-- L1c 041,041_plus: v1 coder 211k, reviewer 41k → v2 (opus mới, đang chạy)
+- L1b 040,042: 3 vòng · coder v1 205k + v2 173k (tiếp, sau ngắt) + v3 201k · reviewer 46k + 15k + 14k · checker 19k ≈ 673k · 040 7,5 / 042 7,7 ✅
+- L1c 041,041_plus: 3 vòng · coder v1 211k + v2 201k + v3 143k · reviewer 41k + 13k + 14k ≈ 623k · 7,5 / 7,5 ✅
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 17:33 Chỉ đạo P: tạo nhánh v6-r4, STATE; chẩn đoán R3 từ 8 contact sheet + lưới 60 khung bùng nổ.
@@ -113,6 +113,20 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - 09:18 coder L1a v1 (opus): starDrift.ts 299 + Parts 112 · rainBridge.ts 214 + Parts 96; ⏳ một phần B1#3 (phễu đích 2/3 cùng cột màn), B1#4 (nhánh 3 khuất), B2#4 (SPD trễ, lệch hit-stop) — đã dựng, hạn chế ở ảnh; chân cầu 039 tan trên đầu đội (không chạm đất); FPS 038/039 60,1 RTX 3050. → reviewer L1a v1 (sonnet mới) chấm luôn, ⏳ gộp vào vòng 2
 - 09:19 reviewer L1a v1: 038 7,0 · plus 7,1 · 039 6,4 (R3 ≈ 5–5,5) — CHƯA: cung 039 vệt kem mờ + nét bút (đổi kỹ thuật), chân cầu mảnh, HEAL/SPD thiếu; 038 phễu chỉ đích 1, vòng mảnh như đá vụn icon, dải hình thoi, hốc sao icon. Lưu ý: sheet chỉ 8 ô (4×2), 2 mốc cuối phải xem png lẻ. → vòng 2 coder opus MỚI (coder cũ 256k)
 - 09:26 Chủ dự án duyệt cách chạy tiết kiệm (Kế hoạch lô). Designer L2 đang thêm phụ lục G KỸ THUẬT VẼ. HẾT HẠN MỨC: L1a/L1b/L1c v2 + designer L2 có thể dừng giữa chừng → tiếp tục: kiểm art_inbox/agent-loop/v6-r4/L1x/v2/report.md; có ảnh → reviewer; không → coder mới "phần dở đã có, chỉ hoàn thiện" với danh sách lỗi v1 trong report v1
+- 17:15 Chủ dự án commit WIP 1bfdafd1 (bàn giao, docs/HANDOFF_V6.md); designer L2 xong phụ lục G KỸ THUẬT VẼ (design-L2 158 dòng, +146k). Ba coder v2 bị ngắt ~09:26 (v2 dở: L1a chỉ ảnh 038, starDrift 312 > 300; L1b ảnh 040/042 cũ hơn code; L1c chỉ ảnh 041) → SendMessage làm tiếp, chụp lại đủ
+- 17:19 coder L1b v2 (opus): 040 mực sơn dày, 3 lưỡi liềm tách, ấn SDF có khối + viền vát, blot ×2 cú cuối; 042 mái vòm trong suốt viền bọt (waterRoof), sóng mào cong, thấu kính sau-trên + 9 ACC + 3 MP; 8/8 ✅; FPS 60,1; ảnh v2 17:16–17:20. → reviewer L1b v2 (SendMessage reviewer cũ, 46k)
+- 17:20 Chỉ đạo: chỗ trống (L1b chờ review) → giao L2a sớm (quy tắc 4). L2a 3 skill quá lớn cho 1 vòng (L1: 2 skill ≈ 210–260k) → tách L2a = 044 + 047 (cổng 5331/5332, vì 5301 L1a còn dùng) · L2d = 048 (cổng 5341/5342, giao khi có chỗ). Coder L2a opus
+- 17:20 reviewer L1b v2: 040 7,5 ĐẠT (còn: trăng 2800 chưa nằm xuống, khói phủ đích 1 ở 2290, blot nhỏ) · 042 7,3 CHƯA — mái nước thành cổng vòm cứng như hoop (kỹ thuật, lần 2), thấu kính vòng viền phẳng như icon (kỹ thuật), kính chồng đầu, ACC 2–3, 1200 rối. → vòng 3 coder opus MỚI cho 042 (+ đánh bóng 040 #1), CHỜ chỗ (đang 3 coder: L1a v2, L1c v2, L2a v1)
+- 17:20 Lý do dùng opus cho 042 vòng 3 (dù 7,3 ≥ 7,0): hình chủ đạo mái nước phải đổi hẳn kỹ thuật vẽ — reviewer chê hai vòng liền (v1 phễu đục, v2 cổng vòm cứng như hoop), cùng thấu kính dạng icon vòng; quy tắc 3 (đổi kỹ thuật → opus) + hard rule 5 (cùng lỗi hình hai review liền → opus mới)
+- 17:25 coder L1c v2 (opus): đóa thành cốc cánh lụa 3D 9+7 cánh nghiêng về camera, lửa hemFire dọc mép, 2700 tháo cuộn bay, fireBurst lọt 1940 (đích 3 ×1,35), nụ HEAL _plus; + silkBloomHits.ts 109; FPS 60,2. Chỉ đạo quyết #1: giữ đóa rõ 38–43 % khung (≥ 1/3, đạt §C3) thay vì 55 % dẹt. → reviewer L1c v2 (SendMessage reviewer cũ). Chỗ trống → giao 042 v3 opus
+- 17:26 reviewer L1c v2: 041 7,0 · plus 6,5 CHƯA — cột lửa che sói 2–3 ≥ 310 ms (KĐ3, cơ học), lụa 500/860 như đai donut trơn, mặt đóa đặc phẳng (kỹ thuật), nụ _plus 1 lá + sao lóe (kỹ thuật), tan nhảy cóc 2250→2700. → vòng 3 coder opus MỚI (plus 6,5 < 7 + lỗi kỹ thuật), CHỜ chỗ (3 coder: L1a v2, L1b v3, L2a v1)
+- 17:34 coder L1a v2 (opus): cung 039 lõi trắng nóng + viền sát lõi + giọt dệt, sweepColumn từng đồng đội, HEAL/SPD 9 mỗi người; 038 dải đầu tròn, starDriftMarks.ts 61 (hốc quầng mềm, vòng mảnh trong suốt), giọt 0,78 tall; starDrift 276; #4 phễu địch 2 vẫn nông; FPS 60,1. → reviewer L1a v2 (SendMessage reviewer cũ). Chỗ trống → giao L1c v3 opus
+- 17:34 reviewer L1a v2: 038 7,2 · plus 7,1 · 039 6,7 CHƯA — 039 HEAL/SPD quá to che mặt, lõi cung cháy trắng mất giọt; 038 giọt 2700 to cắt đỉnh (plus), phễu địch 2/3 vẫn yếu (kỹ thuật, lần 2), cast/plus khó phân biệt, dải sát mép phải. → vòng 3 coder opus MỚI (039 < 7 + phễu lỗi hai review liền = hard rule 5), CHỜ chỗ (3 coder: L1b v3, L1c v3, L2a v1)
+- 17:46 coder L1b v3 (opus): 042 waterCurl (sóng cuộn đổ trước mặt, lõi sáng, bọt nhiễu), thấu kính mặt kính phản quang né đồng đội, 9 ACC/người; 040 ấn nằm phẳng thành dấu khắc, mực cú cuối tắt ~120 ms; 6/6 ✅; FPS 60,1. → reviewer L1b v3 (SendMessage reviewer cũ). Chỗ trống → giao L1a v3 opus
+- 17:47 reviewer L1b v3: 040 7,5 ĐẠT (giữ) · 042 7,7 ĐẠT (sóng cuộn viền bọt, kính phản quang). Chỉ đạo: sheet 3200 px vào docs/animation/vfx3d/v6/r4/, SCORES mục L1. → checker L1b (index.ts KHÔNG commit vì đang import file L2a chưa xong)
+- 17:48 coder L1c v3 (opus): cột lửa ≤ 0,62 tall tắt 120 ms (hết che), lụa xoắn lật mặt + phản quang dọc, đóa có khe tối/nếp/cánh trong sáng hơn, silkBloomBud.ts 98 (nụ 3 cánh + HEAL dày), tan so le từ 1700; FPS 59,9 (1 khung 50 ms). → reviewer L1c v3 (SendMessage reviewer cũ). Chỗ trống → giao L2b (045 + 049) opus cổng 5311
+- 17:48 reviewer L1c v3: 041 7,5 · plus 7,5 ĐẠT (sát; còn: vòng lụa ~1 vòng, khói 2700 đặc, cú 1740 nhỏ). Chỉ đạo: sheet + SCORES. → gộp checker cùng L1b
+- 17:50 checker L1b: XANH (typecheck, eslint, guard 1021, assets, test 2706/2706) (19k). Chỉ đạo kiểm L1c: tsc 0 lỗi, eslint silkBloom* sạch; vitest đỏ chỉ ở starDrift.ts:85 (L1a v3 đang sửa, không commit). → commit L1b, L1c
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —

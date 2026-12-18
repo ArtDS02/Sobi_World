@@ -13,7 +13,7 @@ attribute vec3 aN; varying vec2 vUv; varying vec3 vN; varying vec3 vW;
 void main(){ vUv=uv; vN=aN; vec4 w=modelMatrix*vec4(position,1.); vW=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; }`;
 const SILK_FRAG = `
 ${NOISE}
-varying vec2 vUv; varying vec3 vN; varying vec3 vW; uniform float uT, uFade, uBurn, uTint, uHeat, uSeed, uRoot;
+varying vec2 vUv; varying vec3 vN; varying vec3 vW; uniform float uT, uFade, uBurn, uTint, uHeat, uSeed, uRoot, uLum, uDeep;
 void main(){
   float u=vUv.x, v=vUv.y, across=abs(v-.5)*2.;
   float n=fbm(vec2(u*6.+uSeed, v*2.5-uT*.4));
@@ -30,20 +30,31 @@ void main(){
   vec3 N=normalize(vN);
   bool inner=dot(N,V)>0.;
   if(!inner) N=-N;
-  float lit=.62+.5*max(dot(N,normalize(vec3(-.35,.85,.45))),0.)+.18*pow(1.-abs(dot(N,V)),2.);
+  // Lit by its curve: strong light-to-shade across the cupped cloth, a sheen where it turns edge-on.
+  float lit=.4+.78*max(dot(N,normalize(vec3(-.35,.85,.45))),0.)+.26*pow(1.-abs(dot(N,V)),2.);
   // Inner face: gold-hot at the root, flame orange through the body, red toward the tip. Outer face: deep crimson.
   vec3 face=inner ? mix(mix(vec3(1.3,.98,.42),vec3(1.12,.5,.09),smoothstep(.08,.5,u)),vec3(.95,.24,.05),smoothstep(.78,1.,u))*(.88+.24*n)
-    : mix(vec3(.62,.07,.06),vec3(.98,.26,.07),n*.7+.3*(1.-u));
-  vec3 leaf=inner ? vec3(.5,.95,.38) : vec3(.14,.5,.2);
+    : mix(vec3(.5,.04,.05),vec3(.85,.18,.06),n*.7+.3*(1.-u));
+  vec3 leaf=inner ? vec3(.5,.95,.38) : vec3(.12,.42,.17);
   vec3 col=mix(face,leaf,uTint)*lit;
-  // Silk sheen: a pale band sliding along the strip; a soft fold down the middle (a vein of the cloth).
+  // Pleats running down the cloth: soft folds across it, shaded light and dark.
+  float pleat=.5+.5*sin(v*18.85+n*2.4+u*2.);
+  col*=.72+.36*pleat;
+  // A reflection running lengthwise (silk), wandering across the band; a fainter band sliding along it.
+  float sv=.3+.12*sin(u*6.+uT*1.4+uSeed);
+  float streak=exp(-pow((v-sv)*11.,2.))*smoothstep(0.,.15,u)*smoothstep(1.,.82,u);
+  col+=vec3(1.,.9,.68)*streak*(inner ? .7 : .4)*(1.-.4*uTint);
   float sh=pow(max(0.,1.-abs(fract(u*1.2-uT*.5+v*.3)-.5)*3.),3.);
-  col+=vec3(1.,.88,.6)*sh*(inner ? .55 : .25)*(1.-.6*uTint);
-  col*=.86+.14*smoothstep(0.,.2,abs(v-.5)*2.);
-  // The rolled hem is darker, then fire catches its outer part (the hem fire strip stands on it).
-  col*=1.-.3*smoothstep(.7,.9,e);
-  float hot=smoothstep(.55,.95,e)*smoothstep(uRoot,uRoot+.5,u)*uHeat*(1.-uTint);
-  col=mix(col,vec3(1.35,.82,.28),clamp(hot,0.,1.)*.8);
+  col+=vec3(1.,.88,.6)*sh*(inner ? .22 : .1)*(1.-.6*uTint);
+  // Depth in the cup: dark down at the root and in the gaps the next petals overlap (the root's sides).
+  float ao=smoothstep(0.,.45,u)*(1.-.5*across*(1.-smoothstep(.15,.6,u)));
+  col*=mix(1.,.3+.7*ao,uDeep);
+  // The hem: a dark crease just inside it, then a bright rolled edge; fire catches its outer part (the hem fire stands on it).
+  col*=1.-.3*smoothstep(.5,.66,e)*(1.-smoothstep(.68,.78,e));
+  col+=vec3(1.,.78,.42)*smoothstep(.72,.84,e)*(1.-smoothstep(.86,.96,e))*.5;
+  float hot=smoothstep(.74,.97,e)*smoothstep(uRoot,uRoot+.5,u)*uHeat*(1.-uTint);
+  col=mix(col,vec3(1.35,.82,.28),clamp(hot,0.,1.)*.7);
+  col*=uLum;
   col=mix(col,vec3(.16,.04,.03),charred*.85);
   col=mix(col,vec3(1.6,1.1,.42),rim);
   gl_FragColor=vec4(col,a*uFade);
@@ -66,6 +77,8 @@ export interface Silk {
    * band there (unit). Valid after `pose`.
    */
   edge(t: number, from: number, out: THREE.Vector3, way: THREE.Vector3): THREE.Vector3;
+  /** Fixed look: brightness, how dark it goes deep at the root (0..1), where the hem starts to burn (share of the length). */
+  look(lum: number, deep: number, root?: number): void;
 }
 
 const C: THREE.Vector3[] = [];
@@ -96,7 +109,7 @@ export function silk(root: THREE.Object3D, segs: number, seed: number): Silk {
   geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
   geo.setIndex(idx);
   const mat = new THREE.ShaderMaterial({
-    uniforms: { uT: { value: 0 }, uFade: { value: 0 }, uBurn: { value: 0 }, uTint: { value: 0 }, uHeat: { value: 0 }, uSeed: { value: seed * 2.9 }, uRoot: { value: 0.3 } },
+    uniforms: { uT: { value: 0 }, uFade: { value: 0 }, uBurn: { value: 0 }, uTint: { value: 0 }, uHeat: { value: 0 }, uSeed: { value: seed * 2.9 }, uRoot: { value: 0.3 }, uLum: { value: 1 }, uDeep: { value: 0 } },
     vertexShader: SILK_VERT, fragmentShader: SILK_FRAG, transparent: true, depthWrite: false, depthTest: false, side: THREE.DoubleSide,
   });
   const mesh = new THREE.Mesh(geo, mat);
@@ -138,6 +151,11 @@ export function silk(root: THREE.Object3D, segs: number, seed: number): Silk {
       un.uBurn!.value = burn;
       un.uTint!.value = tint;
       un.uHeat!.value = heat;
+    },
+    look(lum, deep, root = 0.3) {
+      un.uLum!.value = lum;
+      un.uDeep!.value = deep;
+      un.uRoot!.value = root;
     },
     edge(t, from, out, way) {
       const left = t < 0.5;

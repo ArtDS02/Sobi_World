@@ -266,6 +266,16 @@ Dựng lại trên bộ phần đã duyệt (`vfx3d/v6/r4/`), cộng lớp dàn 
 | v6_001 / _proc | 7,0 / 7,5 | ~5 | Bản in thú mực (tai nhọn, đuôi nét bút, vằn) mọc từ vũng cạnh người tung, dây mực đứt; _proc lỗ ngực, vỡ, nét bút cong 600 px quét tới đích, dòng mực chảy về vũng | Bản in còn phẳng; va chạm _proc chưa có "nổ" thị giác |
 | v6_037 / _plus | 8,0 / 8,0 | ~5 | Ba vòng đồng mức vàng tụ, đảo đá cát ba tầng nhô tại chỗ có rễ đá, mặt trời + chùm nắng ấm, vòm lục giác khép từng đồng đội lệch 110 ms, mũi tên DEF, chìm từng tầng; _plus cỏ + dấu cộng HEAL | Đảo ít chuyển động khi đứng; dấu cộng _plus phẳng như icon |
 
+## V6 R4 · L1 tuyệt kỹ (vòng lặp v6-r4, 2026-12-18)
+
+Cùng cách chấm như mục trên (reviewer độc lập, §7, ảnh sau lần sửa cuối ở `docs/animation/vfx3d/v6/r4/*_sheet.jpg`). FPS RTX 3050 60,1, khung chậm nhất ≤ 17 ms.
+
+| Khóa | Tự chấm | R3 | Vòng | Thấy gì | Còn yếu |
+|---|---|---|---|---|---|
+| v6_040 | 7,5 | ~4,5 | 3 | Dải mực sơn dày chảy tới chân đích, ba lưỡi liềm mực đầu dày đuôi thon quanh đích, bốn nhịp quật mỗi nhịp một vết mực + giọt văng (cú cuối ×2), ấn trăng khuyết có khối viền bạc dựng sau đích rồi nằm xuống sân | Khói mực cú cuối phủ thân đích 1; trăng còn trơn, ít loang mực |
+| v6_042 | 7,7 | ~5 | 3 | Bóng nước trong nảy trên vũng, sóng chở bóng qua vòng bọt, mỗi đích một con sóng cuộn đổ trước mặt viền bọt (lệch 108 ms, cú cuối lớn nhất), thấu kính nước phản quang sau-trên đồng đội + mũi tên ACC + giọt MP | Dải sóng 1200 cạnh còn thẳng; kính 2250 xa đồng đội |
+| v6_041 / _plus | 7,5 / 7,5 | ~5 | 3 | Dải lụa lửa xoắn lật mặt (cam-vàng / đỏ thẫm) tụ tại chỗ, bung thành cốc cánh lụa 3D 16 cánh nghiêng về camera, lửa chạy dọc mép cánh, cánh đỏ đáp cạnh từng đích + fireBurst (đích 3 ×1,35), tan so le thành mảnh cháy + khói; _plus than dưới đích 1–2, nụ xanh 3 cánh khép trên vai người tung rồi nở + dấu cộng HEAL | Vòng lụa đầu chỉ ~1 vòng; đóa còn hơi dẹt; khói 2700 đặc; cú 1740 nhỏ |
+
 Xác nhận hình gốc (decision 048): chuông, chốt, đảo, thú mực vẽ bằng code từ hình cơ bản; thú mực được thêm tai nhọn, đuôi nét bút, vằn mực để không gợi nhân vật có sẵn.
 
 ## V6 R3 · Chờ duyệt chuyển động

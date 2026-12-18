@@ -6,9 +6,9 @@
 import * as THREE from 'three';
 
 /** Tilt of the cup's axis from straight up toward the camera (radians). */
-const TILT = -0.12;
+const TILT = 0.2;
 /** Front-to-back reach of the cup as a share of its side-to-side reach. */
-const DEEP = 0.42;
+const DEEP = 0.55;
 
 /** The stage's fixed camera (Stage3d: fov 10, 16:9, at (0, 23.7, 36.4) looking at the origin). */
 const CAM = new THREE.PerspectiveCamera(10, 16 / 9, 1, 160);
@@ -72,13 +72,22 @@ export interface Coil {
   turns: number;
   spin: number;
   rise: number;
+  /** Turns the band twists about its own length (each half turn shows the other face), and where the twist starts (radians). */
+  twist: number;
+  phase: number;
 }
-/** Local point of the rolled heart's band at `u` (0 outer end, 1 inner end) and its across direction (up the axis, leaning out). */
+/**
+ * Local point of the rolled heart's band at `u` (0 outer end, 1 inner end) and its across direction: between up the axis and out
+ * from it, turned about the band's own length by the twist, so its two faces take turns toward the eye along the roll.
+ */
 export function coilLocal(k: Coil, u: number, c: THREE.Vector3, side: THREE.Vector3) {
   const a = k.spin - u * k.turns * Math.PI * 2;
   const r = k.outer + (k.inner - k.outer) * u;
   c.set(Math.cos(a) * r, Math.sin(a) * r * DEEP * 1.25, k.band + k.rise * u);
-  side.set(Math.cos(a) * (0.3 + 0.45 * (1 - u)), Math.sin(a) * (0.3 + 0.45 * (1 - u)), 1);
+  const tw = k.phase + u * k.twist * Math.PI * 2;
+  const up = Math.cos(tw);
+  const out = Math.sin(tw);
+  side.set(Math.cos(a) * (out + 0.35 * up), Math.sin(a) * (out + 0.35 * up), up);
   return c;
 }
 
@@ -133,9 +142,9 @@ export function fitCup(o: FitOpts): Cup {
   const w0 = box();
   cup.s = o.width / Math.max(0.01, w0.r - w0.l);
   const bodies = [...o.foes, ...o.others].map((f) => {
-    const l = ndc(P.set(f.x - 0.62 * o.tall, o.tall, f.z)).x;
-    const r = ndc(P.set(f.x + 0.62 * o.tall, o.tall, f.z)).x;
-    return { l, r, head: ndc(P.set(f.x, o.tall * 1.02, f.z)).y + 0.04 };
+    const l = ndc(P.set(f.x - 0.5 * o.tall, o.tall, f.z)).x;
+    const r = ndc(P.set(f.x + 0.5 * o.tall, o.tall, f.z)).x;
+    return { l, r, head: ndc(P.set(f.x, o.tall * 0.95, f.z)).y + 0.02 };
   });
   for (let it = 0; it < 80; it++) {
     place();
