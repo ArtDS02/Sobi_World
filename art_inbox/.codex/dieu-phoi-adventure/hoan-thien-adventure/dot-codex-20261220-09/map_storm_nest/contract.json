@@ -1,0 +1,33 @@
+{
+ "name": "Tổ Mây",
+ "focus": "vành tổ",
+ "landmark": {
+  "nameVi": "Tổ cỏ heo mây",
+  "x": 30,
+  "y": 22,
+  "w": 6,
+  "h": 5,
+  "map": "map_storm_nest"
+ },
+ "water": "biển mây hướng đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 2,
+  "covers": 2,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

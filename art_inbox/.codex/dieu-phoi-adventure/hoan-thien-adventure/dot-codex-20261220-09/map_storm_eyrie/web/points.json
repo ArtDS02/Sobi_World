@@ -1,0 +1,133 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 960,
+  "y": 540,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 1820,
+  "y": 740
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 880,
+  "y": 700
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 880,
+  "y": 815
+ },
+ {
+  "name": "cover_s3_a",
+  "x": 1340,
+  "y": 500
+ },
+ {
+  "name": "exit_s3_e · đóng",
+  "x": 1900,
+  "y": 720,
+  "opened": false
+ },
+ {
+  "name": "exit_s3_e · mở",
+  "x": 1900,
+  "y": 720,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 1620,
+  "y": 500,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 1620,
+  "y": 500,
+  "opened": true
+ },
+ {
+  "name": "chest_s3_boss · đóng",
+  "x": 500,
+  "y": 660,
+  "opened": false
+ },
+ {
+  "name": "chest_s3_boss · mở",
+  "x": 500,
+  "y": 660,
+  "opened": true
+ },
+ {
+  "name": "chest_s3_a · đóng",
+  "x": 1540,
+  "y": 820,
+  "opened": false
+ },
+ {
+  "name": "chest_s3_a · mở",
+  "x": 1540,
+  "y": 820,
+  "opened": true
+ },
+ {
+  "name": "chest_s3_hidden · đóng",
+  "x": 180,
+  "y": 860,
+  "opened": false
+ },
+ {
+  "name": "chest_s3_hidden · mở",
+  "x": 180,
+  "y": 860,
+  "opened": true
+ },
+ {
+  "name": "Tượng chim đá gió",
+  "x": 880,
+  "y": 760
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 940,
+  "y": 540
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 940,
+  "y": 780
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 700,
+  "y": 540
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 940,
+  "y": 220
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 140,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 700,
+  "y": 780
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1140,
+  "y": 940
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 380,
+  "y": 420
+ }
+]

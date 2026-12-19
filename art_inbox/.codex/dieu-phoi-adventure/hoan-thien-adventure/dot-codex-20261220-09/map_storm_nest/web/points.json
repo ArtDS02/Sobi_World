@@ -1,0 +1,208 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 2740,
+  "y": 380
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 180,
+  "y": 1254
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 180,
+  "y": 1369
+ },
+ {
+  "name": "cover_s4_a",
+  "x": 840,
+  "y": 1220
+ },
+ {
+  "name": "cover_s4_b",
+  "x": 1880,
+  "y": 400
+ },
+ {
+  "name": "gate_s4_storm · đóng",
+  "x": 1080,
+  "y": 1140,
+  "opened": false
+ },
+ {
+  "name": "gate_s4_storm · mở",
+  "x": 1080,
+  "y": 1140,
+  "opened": true
+ },
+ {
+  "name": "exit_s4_e · đóng",
+  "x": 2860,
+  "y": 320,
+  "opened": false
+ },
+ {
+  "name": "exit_s4_e · mở",
+  "x": 2860,
+  "y": 320,
+  "opened": true
+ },
+ {
+  "name": "npc_s4_herder",
+  "x": 1060,
+  "y": 660
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 2500,
+  "y": 420,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 2500,
+  "y": 420,
+  "opened": true
+ },
+ {
+  "name": "chest_s4_a · đóng",
+  "x": 340,
+  "y": 660,
+  "opened": false
+ },
+ {
+  "name": "chest_s4_a · mở",
+  "x": 340,
+  "y": 660,
+  "opened": true
+ },
+ {
+  "name": "chest_s4_b · đóng",
+  "x": 2140,
+  "y": 620,
+  "opened": false
+ },
+ {
+  "name": "chest_s4_b · mở",
+  "x": 2140,
+  "y": 620,
+  "opened": true
+ },
+ {
+  "name": "chest_s4_hidden · đóng",
+  "x": 420,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "chest_s4_hidden · mở",
+  "x": 420,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "chest_s4_c · đóng",
+  "x": 1140,
+  "y": 620,
+  "opened": false
+ },
+ {
+  "name": "chest_s4_c · mở",
+  "x": 1140,
+  "y": 620,
+  "opened": true
+ },
+ {
+  "name": "chest_s4_vault · đóng",
+  "x": 1380,
+  "y": 1220,
+  "opened": false
+ },
+ {
+  "name": "chest_s4_vault · mở",
+  "x": 1380,
+  "y": 1220,
+  "opened": true
+ },
+ {
+  "name": "puzzle_s4_a · đóng",
+  "x": 660,
+  "y": 580,
+  "opened": false
+ },
+ {
+  "name": "puzzle_s4_a · mở",
+  "x": 660,
+  "y": 580,
+  "opened": true
+ },
+ {
+  "name": "puzzle_s4_b · đóng",
+  "x": 2260,
+  "y": 740,
+  "opened": false
+ },
+ {
+  "name": "puzzle_s4_b · mở",
+  "x": 2260,
+  "y": 740,
+  "opened": true
+ },
+ {
+  "name": "Tổ cỏ heo mây",
+  "x": 1320,
+  "y": 1080
+ },
+ {
+  "name": "Cầu chính",
+  "x": 2620,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1300,
+  "y": 860
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 260,
+  "y": 1260
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 660,
+  "y": 380
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1100,
+  "y": 1020
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 1460,
+  "y": 420
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1940,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 2300,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 1540,
+  "y": 940
+ }
+]

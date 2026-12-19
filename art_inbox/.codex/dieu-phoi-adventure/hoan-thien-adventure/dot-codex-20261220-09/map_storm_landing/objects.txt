@@ -1,0 +1,63 @@
+objects of map_storm_landing (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_s1_a             closed   vat/obj-chest_s1_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_s1_a             open     vat/obj-chest_s1_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_s1_b             closed   vat/obj-chest_s1_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_s1_b             open     vat/obj-chest_s1_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_s1_c             closed   vat/obj-chest_s1_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_s1_c             open     vat/obj-chest_s1_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_s1_hidden        closed   vat/obj-chest_s1_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_s1_hidden        open     vat/obj-chest_s1_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_s1_pocket        closed   vat/obj-chest_s1_pocket-closed.png     78x58    wood__chung__ruong_vang x1
+chest   chest_s1_pocket        open     vat/obj-chest_s1_pocket-open.png       80x62    wood__chung__ruong_vang_mo x1
+node    herb_s1_a              default  vat/obj-herb_s1_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_s1_b               default  vat/obj-ore_s1_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_s1_cable          closed   vat/obj-gate_s1_cable-closed.png      202x117   magic__chung__cong_sam_doan_ngang x4
+gate    gate_s1_cable          open     vat/obj-gate_s1_cable-open.png        178x35    magic__chung__cong_sam_mo_ngang x4
+spring  spring_s1              default  vat/obj-spring_s1-default.png          88x84    magic__dinh_giong__suoi_hoi_dinh_giong x1
+lore    lore_s1_bolt           default  vat/obj-lore_s1_bolt-default.png       75x88    stone__dinh_giong__bia_dinh_giong x1
+portal  map_storm_landing      off      vat/obj-map_storm_landing-off.png     144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_storm_landing      on       vat/obj-map_storm_landing-on.png      144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_s1_e              locked   vat/obj-exit_s1_e-locked.png          142x636   wood__dinh_giong__loi_dinh_giong_duong_khoa_doc x1
+exit    exit_s1_e              open     vat/obj-exit_s1_e-open.png            142x650   wood__dinh_giong__loi_dinh_giong_duong_mo_doc x1
+exit    exit_s1_s              locked   vat/obj-exit_s1_s-locked.png          196x136   wood__dinh_giong__loi_dinh_giong_duong_khoa_ngang x1
+exit    exit_s1_s              open     vat/obj-exit_s1_s-open.png            196x135   wood__dinh_giong__loi_dinh_giong_duong_mo_ngang x1
+exit    exit_s1_w              locked   vat/obj-exit_s1_w-locked.png          142x636   wood__dinh_giong__loi_dinh_giong_duong_khoa_doc x1
+exit    exit_s1_w              open     vat/obj-exit_s1_w-open.png            142x650   wood__dinh_giong__loi_dinh_giong_duong_mo_doc x1
+24 pictures, 0 missing
+contact sheet 1680x2100 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_storm_landing\contact-sheet.png
+g_s1_a           closed=True  open=True  ok
+g_s1_b           closed=True  open=True  ok
+g_s1_c           closed=True  open=True  ok
+g_s1_d           closed=True  open=True  ok
+g_s1_e           closed=True  open=True  ok
+g_s1_f           closed=True  open=True  ok
+g_s1_g           closed=True  open=True  ok
+g_s1_h           closed=True  open=True  ok
+g_s1_i           closed=True  open=True  ok
+g_s1_j           closed=True  open=True  ok
+g_s1_k           closed=True  open=True  ok
+g_s1_l           closed=True  open=True  ok
+g_s1_m           closed=True  open=True  ok
+g_s1_n           closed=True  open=True  ok
+g_s1_elite       closed=True  open=True  ok
+gate_s1_cable    closed=False open=True  ok
+exit_s1_e        closed=True  open=True  ok
+exit_s1_s        closed=True  open=True  ok
+exit_s1_w        closed=True  open=True  ok
+chest_s1_a       closed=True  open=True  ok
+chest_s1_b       closed=True  open=True  ok
+chest_s1_c       closed=True  open=True  ok
+chest_s1_hidden  closed=True  open=True  ok
+chest_s1_pocket  closed=False open=True  ok
+spring_s1        closed=True  open=True  ok
+herb_s1_a        closed=True  open=True  ok
+ore_s1_b         closed=True  open=True  ok
+lore_s1_bolt     closed=True  open=True  ok
+cover_s1_a       closed=True  open=True  ok
+cover_s1_b       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_storm_isles closed=True  open=True  ok
+spawn_from_storm_nest closed=True  open=True  ok
+spawn_from_mountain_pass closed=True  open=True  ok
+walk check: 34 places, 0 failing
