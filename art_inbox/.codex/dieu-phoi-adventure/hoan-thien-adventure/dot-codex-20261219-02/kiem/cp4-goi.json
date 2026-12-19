@@ -1,0 +1,174 @@
+{
+ "version": "074988c3435031f28c9a13339e94858acb5c3b62e550dbeec8091a8bd4f47be4",
+ "hashes": {
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_crypt/goc/U82-1.png": "16ba1c3b8af96a1230b02d37ec85e9c0cefb9da8e54148757ffe9be373219bb1",
+  "../dot-codex-20261219-02/map/cho-xem/map_ruins_crypt.jpg": "1e83b884b3fc96ae32c9cb02d700d97abd453ffac489da19eae50dbaa961378d",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_ruins_crypt.png": "0ae73cc90b19fcccf925d8801786f4600dc637d79de8fc88b9da81a0a625c2d6",
+  "../../dot-codex-20261219-01/map/map_ruins_crypt.jpg": "ef61a8495830a0f540136742bd29be7b602010227a9fee928e3c07051152a2a5",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_whirl/goc/U82-1.png": "c936e2d40746c1eb87e26a741ff49aa45a8cbc4d51c4db958443cecb12b096c5",
+  "../dot-codex-20261219-02/map/cho-xem/map_coast_whirl.jpg": "016948723d1a1696c5307f69e281e584269be630e7812c24e53afb0c734d82fe",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_coast_whirl.png": "734bb8ad61bc798fb96cd4260044a983eb5ff27c04b323a7ffc96ade2a8ab6fb",
+  "../../dot-codex-20261219-01/map/map_coast_whirl.jpg": "694e71e7e801a9a060533416140692fa14218a39c72f1d8034a030b2dd2444d8",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_mine/goc/U82-1.png": "7fa558c21803bef7a74b1a226fa263a600560c8bf1ec31e41915c3e9923a05b0",
+  "../dot-codex-20261219-02/map/cho-xem/map_mountain_mine.jpg": "b25c53810aa13a13bd5f0b18c349e5aa8e7c449cfe5952dfc59425653eeb7f54",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_mountain_mine.png": "50537d32d79dad88982dbe721c7164887f66ab0d1ae829424481d415fa1c549c",
+  "../../dot-codex-20261219-01/map/map_mountain_mine.jpg": "fa560e17c87f4979f8b5dddc825b66217a57b9d00aa459037fbb326decf5176e",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_forest_heart/goc/U82-1.png": "eb3bd1639a79f0bb15d039ecc3dc1662cadd127debb5e1c5f06f97ab0c423143",
+  "../dot-codex-20261219-02/map/cho-xem/map_forest_heart.jpg": "c81c1247ecb4813ca0031ce1741211ea3b58544c311189601cfb08d98b3ed1a2",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_forest_heart.png": "0b1504fcbf41910497c85aec5d58a5656706a9bfd5ce2ecc013cd4e28750fde7",
+  "../../dot-codex-20261219-01/map/map_forest_heart.jpg": "6a9da697f2c203c8c5e119d625bd7b8b148da6a3bcb5c9d43e0bc704f71909b2",
+  "../dot-codex-20261219-02/map/map_forest_heart/sau.png": "2f799094452938a39e5bcb95cfe36f9a075d6cd1a3d513cb527828dad35a2da0",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_hall/goc/U82-1.png": "8884527a55e83770bf7e112e414ef6adb5bed2f5398e60a6d9fa70e38aab19ff",
+  "../dot-codex-20261219-02/map/cho-xem/map_ruins_hall.jpg": "1605c6d40d26ace119df122d9cc0be02e9f4efe57fe77aee9014cde8888b62f2",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_ruins_hall.png": "51cad028888f413cfda6bf9dccd1f2e559158c35af3329a2ba0ffd72a1362053",
+  "../../dot-codex-20261219-01/map/map_ruins_hall.jpg": "73f79eadc8bea56ccfec59aaad3116f9f4b0a7df8255c7008f0920a4da29df1a",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/zone_thung_khong_ngu/goc/U82-2.png": "e1c6d0b79e7291b84b8901d85ba09d1835208162e324701a724e8ac8db6b5014",
+  "../dot-codex-20261219-02/map/cho-xem/zone_thung_khong_ngu.jpg": "da5ba5acdef0bf04da4a3dfbbf76c9cfcf1e383432caacde42426e69bd5dbe19",
+  "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/khoa/zone_thung_khong_ngu.png": "040e0b2ab5036a9d4137aaa53634d75d4c556abc955e6d1426d54f9c58fa98f8",
+  "../../dot-codex-20261219-01/map/zone_thung_khong_ngu.jpg": "875932be9d1c15a0d97676a43cc902680d1a870497cf08f35b8bdc496890fea9"
+ },
+ "items": [
+  {
+   "id": "B/map_ruins_crypt",
+   "title": "Hầm Mộ Rune",
+   "desc": "Cổ bắc. Cận dưới ban đầu 4,493 ô, đo bổ sung được 4,405 ô. Chưa thể xác nhận 4,5 ô. · B/map_ruins_crypt",
+   "pics": [
+    [
+     "Tranh đang giữ",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_crypt/goc/U82-1.png"
+    ],
+    [
+     "Xám · biên dự kiến",
+     "../dot-codex-20261219-02/map/cho-xem/map_ruins_crypt.jpg"
+    ],
+    [
+     "Sơ đồ khi tạo tranh",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_ruins_crypt.png"
+    ],
+    [
+     "Bảng kiểm cũ",
+     "../../dot-codex-20261219-01/map/map_ruins_crypt.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "B/map_coast_whirl",
+   "title": "Hang Xoáy Nước",
+   "desc": "Ranh cát và đá có thể lệch hơn 1 ô. · B/map_coast_whirl",
+   "pics": [
+    [
+     "Tranh đang giữ",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_whirl/goc/U82-1.png"
+    ],
+    [
+     "Xám · biên dự kiến",
+     "../dot-codex-20261219-02/map/cho-xem/map_coast_whirl.jpg"
+    ],
+    [
+     "Sơ đồ khi tạo tranh",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_coast_whirl.png"
+    ],
+    [
+     "Bảng kiểm cũ",
+     "../../dot-codex-20261219-01/map/map_coast_whirl.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "B/map_mountain_mine",
+   "title": "Mỏ Quặng Bỏ Hoang",
+   "desc": "Viền dung nham và mặt cầu dưới. · B/map_mountain_mine",
+   "pics": [
+    [
+     "Tranh đang giữ",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_mine/goc/U82-1.png"
+    ],
+    [
+     "Xám · biên dự kiến",
+     "../dot-codex-20261219-02/map/cho-xem/map_mountain_mine.jpg"
+    ],
+    [
+     "Sơ đồ khi tạo tranh",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_mountain_mine.png"
+    ],
+    [
+     "Bảng kiểm cũ",
+     "../../dot-codex-20261219-01/map/map_mountain_mine.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "B/map_forest_heart",
+   "title": "Lõi Rừng",
+   "desc": "Cổ phụ sát 4 ô và mép đông lấn tâm hàng 25. · B/map_forest_heart",
+   "pics": [
+    [
+     "Tranh đang giữ",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_forest_heart/goc/U82-1.png"
+    ],
+    [
+     "Xám · biên dự kiến",
+     "../dot-codex-20261219-02/map/cho-xem/map_forest_heart.jpg"
+    ],
+    [
+     "Sơ đồ khi tạo tranh",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_forest_heart.png"
+    ],
+    [
+     "Bảng kiểm cũ",
+     "../../dot-codex-20261219-01/map/map_forest_heart.jpg"
+    ],
+    [
+     "Đề xuất hình học, chưa áp dụng",
+     "../dot-codex-20261219-02/map/map_forest_heart/sau.png"
+    ]
+   ]
+  },
+  {
+   "id": "B/map_ruins_hall",
+   "title": "Hành Lang Rune",
+   "desc": "Hõm tối cửa bắc và màu ghép mép tây. · B/map_ruins_hall",
+   "pics": [
+    [
+     "Tranh đang giữ",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_hall/goc/U82-1.png"
+    ],
+    [
+     "Xám · biên dự kiến",
+     "../dot-codex-20261219-02/map/cho-xem/map_ruins_hall.jpg"
+    ],
+    [
+     "Sơ đồ khi tạo tranh",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_ruins_hall.png"
+    ],
+    [
+     "Bảng kiểm cũ",
+     "../../dot-codex-20261219-01/map/map_ruins_hall.jpg"
+    ]
+   ]
+  },
+  {
+   "id": "C/thung_khong_ngu",
+   "title": "Thung Lũng Không Ngủ",
+   "desc": "Viền bắc · C/thung_khong_ngu",
+   "pics": [
+    [
+     "Tranh đang giữ",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/zone_thung_khong_ngu/goc/U82-2.png"
+    ],
+    [
+     "Xám · biên dự kiến",
+     "../dot-codex-20261219-02/map/cho-xem/zone_thung_khong_ngu.jpg"
+    ],
+    [
+     "Sơ đồ khi tạo tranh",
+     "file:///C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/khoa/zone_thung_khong_ngu.png"
+    ],
+    [
+     "Bảng kiểm cũ",
+     "../../dot-codex-20261219-01/map/zone_thung_khong_ngu.jpg"
+    ]
+   ]
+  }
+ ]
+}

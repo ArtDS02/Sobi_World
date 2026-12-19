@@ -1,0 +1,42 @@
+id	lát thiếu	px đổi	ô ảnh	quyết định
+map_mountain_foot	1	19	1	đề xuất
+map_coast_beach	2	135	2	đề xuất
+map_coast_cove	1	137	1	đề xuất
+map_coast_reef	0	0	0	không cần nới
+map_coast_sunken	1	42	1	đề xuất
+map_coast_whirl	0	0	0	không cần nới
+map_darklamp_citadel	0	0	0	không cần nới
+map_darklamp_clock	0	0	0	không cần nới
+map_darklamp_fountain	27	412	5	loại M3
+map_darklamp_library	3	187	2	đề xuất
+map_darklamp_lighthouse	6	0	0	khóa hoặc phụ thuộc §1B
+map_forest_deep	118	0	0	khóa hoặc phụ thuộc §1B
+map_forest_edge	56	0	0	khóa hoặc phụ thuộc §1B
+map_forest_falls	18	0	0	chờ xác nhận phạm vi phụ thuộc map khóa
+map_forest_heart	3	135	3	đề xuất
+map_forest_hollow	2	0	0	chờ xác nhận phạm vi phụ thuộc map khóa
+map_forest_marsh	90	0	0	khóa hoặc phụ thuộc §1B
+map_mountain_mine	1	0	0	chờ xác nhận phạm vi phụ thuộc map khóa
+map_mountain_pass	1	0	0	chờ xác nhận phạm vi phụ thuộc map khóa
+map_mountain_peak	4	0	0	khóa hoặc phụ thuộc §1B
+map_mountain_tunnels	4	260	4	đề xuất
+map_ruins_crypt	4	0	0	chờ xác nhận phạm vi phụ thuộc map khóa
+map_ruins_gate	108	0	0	khóa hoặc phụ thuộc §1B
+map_ruins_hall	3	0	0	chờ xác nhận phạm vi phụ thuộc map khóa
+map_ruins_sanctum	2	136	2	đề xuất
+map_ruins_workshop	0	0	0	không cần nới
+map_sleepless_gate	3	124	2	đề xuất
+map_sleepless_hill	0	0	0	không cần nới
+map_sleepless_loom	0	0	0	không cần nới
+map_sleepless_shade	1	27	1	đề xuất
+map_sleepless_village	0	0	0	không cần nới
+map_storm_eyrie	0	0	0	khóa hoặc phụ thuộc §1B
+map_storm_isles	0	0	0	khóa hoặc phụ thuộc §1B
+map_storm_landing	0	0	0	khóa hoặc phụ thuộc §1B
+map_storm_nest	6	0	0	khóa hoặc phụ thuộc §1B
+map_storm_rods	9	0	0	khóa hoặc phụ thuộc §1B
+map_turtle_crown	0	0	0	không cần nới
+map_turtle_fossil	1	22	1	đề xuất
+map_turtle_ridge	13	480	8	đề xuất
+map_turtle_shore	1	22	1	đề xuất
+map_turtle_slide	0	0	0	không cần nới

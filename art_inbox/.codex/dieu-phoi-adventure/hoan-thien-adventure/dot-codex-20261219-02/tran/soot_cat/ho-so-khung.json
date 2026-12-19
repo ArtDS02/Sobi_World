@@ -1,0 +1,38 @@
+[
+ {
+  "file": "soot_cat_corr_idle_1.png",
+  "hanh_dong": "idle",
+  "o": 1,
+  "chan": [
+   256,
+   492
+  ]
+ },
+ {
+  "file": "soot_cat_corr_idle_2.png",
+  "hanh_dong": "idle",
+  "o": 2,
+  "chan": [
+   256,
+   492
+  ]
+ },
+ {
+  "file": "soot_cat_corr_idle_3.png",
+  "hanh_dong": "idle",
+  "o": 3,
+  "chan": [
+   256,
+   492
+  ]
+ },
+ {
+  "file": "soot_cat_corr_idle_4.png",
+  "hanh_dong": "idle",
+  "o": 4,
+  "chan": [
+   256,
+   492
+  ]
+ }
+]

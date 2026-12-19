@@ -246,8 +246,8 @@
   "moi": []
  },
  "B/map_coast_cove": {
-  "luot": 2,
-  "con": 1,
+  "luot": 3,
+  "con": 0,
   "con_tung_anh": null,
   "luot_bo_sung": null,
   "con_bo_sung": null,
@@ -273,11 +273,34 @@
    }
   ],
   "lich_su": "../dot-20261216-01/SO-CONG-VIEC.json#B/map_coast_cove",
-  "moi": []
+  "moi": [
+   {
+    "id": "B/map_coast_cove",
+    "lan": 3,
+    "brief": "dot-codex-20261219-02/map/map_coast_cove/BRIEF.md",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-02/map/map_coast_cove/vat-lieu.png": "035c9a0b41ae60ffce8cae59c25c88d181dff9bfa0af738c2a086871580992f8",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-tran-coast.png": "4c8add9942f3fe85eaf1dcd40cfb2b8f834fa136c63ad7c28898cc3e48994f21",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/so-do-rung-sau.png": "b1dd177f2f823b415f964f22ed6a5186b543a25882eb3ea63ad98cc8394bd409",
+     "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_cove/ghep-mep/bac-ran.png": "5452808b4ffba4e2ea40caa02b432ea353902187db5d01bae650116d8dd543be"
+    },
+    "doi": "Chuyển hướng dẫn sang vật liệu theo DE-XUAT §3, kèm hình học G4. Chủ xác nhận ngày 19/12 cho thay cả câu tô đè bằng mô tả bố cục theo vật liệu, giữ nguyên mọi mục tiêu khác ở cả ba ca.",
+    "tep": "dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png",
+    "ket_qua": "truot",
+    "cong": "M1–3 trước lượt, C20–24 sơ đồ. M4 truot",
+    "sha": "e7889de03bfe0f16fb8689fb3377c3336bd4fefd99e5f29a871c9003564ccf5a",
+    "loi": [
+     "chuẩn [1.25, 10.5, 90] px [32.65625, 274.4583333333333] = 3.407819976076555 < 4",
+     "cam >1%"
+    ],
+    "soi": "Đã có hõm ngay dưới bãi x310–361 y867–900, ứng với vách 33,25. Ô kích hoạt ở x12–13 y31 không đổi. Vân cát xiên lặp x450–950 y210–421. Ngưỡng §5 cam áp nguyên văn cả trên cát."
+   }
+  ]
  },
  "B/map_mountain_foot": {
-  "luot": 1,
-  "con": 2,
+  "luot": 2,
+  "con": 1,
   "con_tung_anh": null,
   "luot_bo_sung": null,
   "con_bo_sung": null,
@@ -299,7 +322,31 @@
    }
   ],
   "lich_su": "../dot-20261216-01/SO-CONG-VIEC.json#B/map_mountain_foot",
-  "moi": []
+  "moi": [
+   {
+    "id": "B/map_mountain_foot",
+    "lan": 2,
+    "brief": "dot-codex-20261219-02/map/map_mountain_foot/BRIEF.md",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-02/map/map_mountain_foot/vat-lieu.png": "04a0f83148d499f8bed6aa6d82a18d0311f3e6b3538af04df4febb7ecc9c0817",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-tran-mountain.png": "f2bef46caa40362bac876288ca8929449df3333a96d1304a1c7c3793c88103c9",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/so-do-rung-sau.png": "b1dd177f2f823b415f964f22ed6a5186b543a25882eb3ea63ad98cc8394bd409",
+     "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_foot/ghep-mep/map_forest_marsh-6.png": "0c2d4c1b7ed01c7b2119fa71de327c39e86819a18f2694f8e5f026c2630ec6d3"
+    },
+    "doi": "Chuyển hướng dẫn sang vật liệu theo DE-XUAT §3, kèm hình học G4. Chủ xác nhận ngày 19/12 cho thay cả câu tô đè bằng mô tả bố cục theo vật liệu, giữ nguyên mọi mục tiêu khác ở cả ba ca.",
+    "tep": "dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png",
+    "ket_qua": "truot",
+    "cong": "M1–3 trước lượt, C20–24 sơ đồ. M4 truot",
+    "sha": "2762fd4a7f22b50532a04e32d6af133a1525e4a78469b2bcef8132f0f2b40a0a",
+    "loi": [
+     "exit_m1_north [46.0, 35.98087141339001, 0] px [1201.75, 940.5000000000001] = 4.329694976076555 < 4.5",
+     "chuẩn [56.875, 32.875, 97.97] px [1485.859375, 859.3159722222223] = 4.079694976076555 < 4.5",
+     "exit_m1_east [63.44497607655502, 9.0, 90] px [1657.5, 235.25] = 4.251569976076555 < 4.5"
+    ],
+    "soi": "Cửa nam y940 lấn đường. Hai rạch nham liền. Đá lặp vân chéo, khối bo ở góc trái x16–157 y332–478. Giữ lượt cuối theo M4."
+   }
+  ]
  },
  "B/map_ruins_sanctum": {
   "luot": 0,
@@ -365,8 +412,8 @@
   "moi": []
  },
  "B/map_coast_beach": {
-  "luot": 2,
-  "con": 1,
+  "luot": 3,
+  "con": 0,
   "con_tung_anh": null,
   "luot_bo_sung": null,
   "con_bo_sung": null,
@@ -464,7 +511,29 @@
    }
   ],
   "lich_su": "../dot-20261216-01/SO-CONG-VIEC.json#B/map_coast_beach",
-  "moi": []
+  "moi": [
+   {
+    "id": "B/map_coast_beach",
+    "lan": 3,
+    "brief": "dot-codex-20261219-02/map/map_coast_beach/BRIEF.md",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-02/map/map_coast_beach/vat-lieu.png": "6a9e197fab5e5211a1e8a539df9da8ec03be73195dc3bdb520f93c7da329d5ee",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-tran-coast.png": "4c8add9942f3fe85eaf1dcd40cfb2b8f834fa136c63ad7c28898cc3e48994f21",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/so-do-rung-sau.png": "b1dd177f2f823b415f964f22ed6a5186b543a25882eb3ea63ad98cc8394bd409",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/dot-20261216-01/A1/map_coast_beach/ghep-mep/tay-dam-dong-ran.png": "abd24c6adef56352453831a763707d21b4d523080327fdacbb90d47fda7079cc"
+    },
+    "doi": "Chuyển hướng dẫn sang vật liệu theo DE-XUAT §3, kèm hình học G4. Chủ xác nhận ngày 19/12 cho thay cả câu tô đè bằng mô tả bố cục theo vật liệu, giữ nguyên mọi mục tiêu khác ở cả ba ca.",
+    "tep": "dot-codex-20261219-02/map/map_coast_beach/goc/U82-3.png",
+    "ket_qua": "truot",
+    "cong": "M1–3 trước lượt, C20–24 sơ đồ. M4 truot",
+    "sha": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
+    "loi": [
+     "cam >1%"
+    ],
+    "soi": "Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Ngưỡng §5 cam áp nguyên văn cả trên cát. Cửa và 104 lát ao đủ bề rộng."
+   }
+  ]
  },
  "B/map_darklamp_clock": {
   "luot": 0,
@@ -8207,7 +8276,7 @@
    "corr_dodge_sheet": 1,
    "corr_guard_sheet": 1,
    "corr_hurt_sheet": 1,
-   "corr_idle_sheet": 2,
+   "corr_idle_sheet": 3,
    "corr_ko_sheet": 1,
    "corr_master": 1,
    "corr_prowl_sleep_sheet": 1,
@@ -8224,7 +8293,7 @@
    "corr_dodge_sheet": 2,
    "corr_guard_sheet": 2,
    "corr_hurt_sheet": 2,
-   "corr_idle_sheet": 1,
+   "corr_idle_sheet": 0,
    "corr_ko_sheet": 2,
    "corr_master": 2,
    "corr_prowl_sleep_sheet": 2,
@@ -8249,7 +8318,67 @@
    }
   ],
   "lich_su": "../dot-20261216-01/SO-CONG-VIEC.json#F/soot_cat",
-  "moi": []
+  "moi": [
+   {
+    "id": "F/soot_cat",
+    "sheet": "corr_idle_sheet",
+    "lan": 3,
+    "brief": "dot-codex-20261219-02/BRIEF.md",
+    "nguon": {
+     "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\soot_cat\\cat\\soot_cat_corr_master.png": "9dbdea2bf546b1f4a26866a8d9dbd3d95dc3474c77ad340d49133aeb6df57c6a",
+     "art_inbox\\.codex\\combat-clip-demo\\void-pangolin\\enemy_void_pangolin_idle_sheet.png": "f0f3c56656d87db0a08b480111e1854912b3ca40f8ed0fdb73d201c331f423af",
+     "art_inbox\\.codex\\tron-bo-adventure\\tham-chieu\\quai-chuan\\forest_wolf_corr_master.png": "bd9fbe4426c512c10b651af6e4db287b91fa4e65e0c282edca09d4c3cd4f1778"
+    },
+    "doi": "Make the exhale in frame 4 slight, with the open-eyed head almost back to frame 1, ears up, all three tails almost back to frame 1. No deep crouch.",
+    "tep": "dot-codex-20261219-02/tran/soot_cat/goc/soot_cat_corr_idle_sheet-3.png",
+    "ket_qua": "T1–T8 không có cờ, chờ T9",
+    "sha256": "e4a6e38eb321180d831713e2f0dcbadaa12354987b6ae45a441798361d5a7ee3",
+    "sha_khung": [
+     "4b7e0aea54abe8c95c6afb1d031597c4e93d3b79ad1ec20e8319e4d4c919bb51",
+     "3fef6370cd04b479b132a3354d97e7079b293cdad7b3e0174b4406688625c2ec",
+     "ac779120abac5dd12c62bc544c7a3005147bd940617062193d34b93017b075ae",
+     "e062d46679b6ffc0f001641ea5dd01febd2778396aa33258e3d71e3421240b34"
+    ],
+    "cong": [
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "mien",
+     "dat",
+     "chua_kiem",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "mien",
+     "dat",
+     "chua_kiem",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "mien",
+     "dat",
+     "chua_kiem",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "dat",
+     "mien",
+     "dat",
+     "chua_kiem"
+    ]
+   }
+  ]
  },
  "H/soot_cat": {
   "luot": null,

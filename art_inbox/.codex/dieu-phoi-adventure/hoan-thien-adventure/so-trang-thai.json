@@ -21,68 +21,74 @@
  },
  "B/map_ruins_crypt": {
   "ten": "Hầm Mộ Rune",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_ruins_crypt",
    "Cần duyệt",
    "Cổ bắc. Cận dưới ban đầu 4,493 ô, đo bổ sung được 4,405 ô. Chưa thể xác nhận 4,5 ô.",
-   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm."
+   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm.",
+   "duyet/DUYET-CP4.html · chỉ kết luận hình ảnh"
   ]
  },
  "B/map_coast_whirl": {
   "ten": "Hang Xoáy Nước",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_coast_whirl",
    "Cần duyệt",
    "Ranh cát và đá có thể lệch hơn 1 ô.",
-   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm."
+   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm.",
+   "duyet/DUYET-CP4.html · chỉ kết luận hình ảnh"
   ]
  },
  "B/map_mountain_mine": {
   "ten": "Mỏ Quặng Bỏ Hoang",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_mountain_mine",
    "Cần duyệt",
    "Viền dung nham và mặt cầu dưới.",
-   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm."
+   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm.",
+   "duyet/DUYET-CP4.html · chỉ kết luận hình ảnh"
   ]
  },
  "B/map_forest_heart": {
   "ten": "Lõi Rừng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_forest_heart",
    "Cần duyệt",
    "Cổ phụ sát 4 ô và mép đông lấn tâm hàng 25.",
-   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm."
+   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm.",
+   "duyet/DUYET-CP4.html · chỉ kết luận hình ảnh"
   ]
  },
  "B/map_ruins_hall": {
   "ten": "Hành Lang Rune",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_ruins_hall",
    "Cần duyệt",
    "Hõm tối cửa bắc và màu ghép mép tây.",
-   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm."
+   "Chủ dự án yêu cầu giữ nguyên chờ xem. Không thử thêm.",
+   "duyet/DUYET-CP4.html · chỉ kết luận hình ảnh"
   ]
  },
  "B/map_forest_falls": {
   "ten": "Thác Rêu",
-  "trang_thai": "chưa làm",
+  "trang_thai": "dừng, chờ chủ",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_forest_falls",
    "Bị chặn",
    "Suối nam lấn cột 41, chéo cổng 4,406 ô.",
-   "Giữ lượt cũ. Cần quyết định riêng"
+   "Giữ lượt cũ. Cần quyết định riêng",
+   "Thác Rêu hết 3/3, lấn cột 41. Giữ địa hình do kề Đầm khóa."
   ]
  },
  "B/map_darklamp_citadel": {
@@ -98,24 +104,28 @@
  },
  "B/map_coast_cove": {
   "ten": "Vịnh Đắm Tàu",
-  "trang_thai": "chưa làm",
+  "trang_thai": "dừng, chờ chủ",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_coast_cove",
    "Chưa đạt",
    "Khu ẩn đã thông, hõm hầm lệch, giữ lượt cuối",
-   "Chủ yêu cầu giữ, không dùng thêm lượt"
+   "Chủ yêu cầu giữ, không dùng thêm lượt",
+   "dot-codex-20261219-02/map/map_coast_cove/BRIEF.md",
+   "dot-codex-20261219-02/map/map_coast_cove/sau-luot.json Đã có hõm ngay dưới bãi x310–361 y867–900, ứng với vách 33,25. Ô kích hoạt ở x12–13 y31 không đổi. Vân cát xiên lặp x450–950 y210–421. Ngưỡng §5 cam áp nguyên văn cả trên cát."
   ]
  },
  "B/map_mountain_foot": {
   "ten": "Chân Núi",
-  "trang_thai": "chưa làm",
+  "trang_thai": "dừng, chờ chủ",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_mountain_foot",
    "Cần duyệt",
    "Cận dưới cửa nam 4,478 ô. Lệch màu mép bắc",
-   "Chủ yêu cầu giữ, không dùng thêm lượt"
+   "Chủ yêu cầu giữ, không dùng thêm lượt",
+   "dot-codex-20261219-02/map/map_mountain_foot/BRIEF.md",
+   "dot-codex-20261219-02/map/map_mountain_foot/sau-luot.json Cửa nam y940 lấn đường. Hai rạch nham liền. Đá lặp vân chéo, khối bo ở góc trái x16–157 y332–478. Giữ lượt cuối theo M4."
   ]
  },
  "B/map_ruins_sanctum": {
@@ -153,13 +163,16 @@
  },
  "B/map_coast_beach": {
   "ten": "Bãi Vỏ Sò",
-  "trang_thai": "chưa làm",
+  "trang_thai": "dừng, chờ chủ",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_coast_beach",
    "Chưa đạt",
    "Mép đông hàng 12 thiếu nước. Cát lặp, dốc cam, lấn tâm (7,1). Ao và nam đã rộng.",
-   "Chủ yêu cầu giữ, không dùng thêm lượt"
+   "Chủ yêu cầu giữ, không dùng thêm lượt",
+   "dot-codex-20261219-02/map/map_coast_beach/BRIEF.md",
+   "dot-codex-20261219-02/map/map_coast_beach/sau-luot.json Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Kiểm dải nước đông hàng 12 và hai cổ.",
+   "dot-codex-20261219-02/map/map_coast_beach/sau-luot.json Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Ngưỡng §5 cam áp nguyên văn cả trên cát. Cửa và 104 lát ao đủ bề rộng."
   ]
  },
  "B/map_darklamp_clock": {
@@ -463,12 +476,13 @@
  },
  "A/map_mountain_tunnels": {
   "ten": "Đường Hầm Cổ",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_mountain_tunnels",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_mountain_tunnels/do.json map_mountain_tunnels · 260 px trên 4 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (56.875, 14.125) đạt 4.8125 / cần 4.8 ô."
   ]
  },
  "A/map_ruins_crypt": {
@@ -503,12 +517,13 @@
  },
  "A/map_forest_heart": {
   "ten": "Lõi Rừng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_forest_heart",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_forest_heart/do.json map_forest_heart · 135 px trên 3 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (24.125, 5.125) đạt 4.8125 / cần 4.8 ô."
   ]
  },
  "A/map_ruins_hall": {
@@ -543,32 +558,35 @@
  },
  "A/map_coast_cove": {
   "ten": "Vịnh Đắm Tàu",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_coast_cove",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_coast_cove/do.json map_coast_cove · 137 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (1.25, 10.5) đạt 4.3125 / cần 4.3 ô. Xác nhận vị trí hõm theo A1. Ô kích hoạt x=12–13 y=31, hõm ở vách bên dưới y=33,25 để giữ bãi đi được."
   ]
  },
  "A/map_mountain_foot": {
   "ten": "Chân Núi",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_mountain_foot",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_mountain_foot/do.json map_mountain_foot · 19 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (12.125, 13.875) đạt 4.8125 / cần 4.8 ô."
   ]
  },
  "A/map_ruins_sanctum": {
   "ten": "Điện Phong Ấn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_ruins_sanctum",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_ruins_sanctum/do.json map_ruins_sanctum · 136 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (44.625, 13.125) đạt 4.8125 / cần 4.8 ô."
   ]
  },
  "A/map_forest_hollow": {
@@ -593,12 +611,13 @@
  },
  "A/map_coast_beach": {
   "ten": "Bãi Vỏ Sò",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_coast_beach",
    "Đạt hình học",
-   "Đã dùng bản phụ riêng ở lượt 2. Không thay gốc."
+   "Đã dùng bản phụ riêng ở lượt 2. Không thay gốc.",
+   "dot-codex-20261219-02/map/map_coast_beach/do.json map_coast_beach · 135 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (46.875, 5.875) đạt 4.8125 / cần 4.8 ô."
   ]
  },
  "A/map_darklamp_clock": {
@@ -613,32 +632,35 @@
  },
  "A/map_darklamp_fountain": {
   "ten": "Quảng Trường Đài Cạn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "dừng, chờ chủ",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_darklamp_fountain",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_darklamp_fountain/do.json map_darklamp_fountain · 412 px trên 5 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (16.625, 3.875) đạt 4.0 / cần 4.3 ô. Giữ nguồn. Cầu dài 6 ô, lòng cầu 4 ô. Nới tiếp sẽ đụng mặt cầu trên nước."
   ]
  },
  "A/map_darklamp_library": {
   "ten": "Thư Viện Chìm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_darklamp_library",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_darklamp_library/do.json map_darklamp_library · 187 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (3.875, 29.875) đạt 4.8125 / cần 4.8 ô."
   ]
  },
  "A/map_coast_sunken": {
   "ten": "Thành Chìm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_coast_sunken",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_coast_sunken-b/do.json map_coast_sunken · 42 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (61.875, 23.625) đạt 4.84375 / cần 4.8 ô."
   ]
  },
  "A/map_ruins_workshop": {
@@ -653,12 +675,13 @@
  },
  "A/map_sleepless_gate": {
   "ten": "Cửa Thung Mộng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_sleepless_gate",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_sleepless_gate/do.json map_sleepless_gate · 124 px trên 2 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (54.375, 29.875) đạt 4.84375 / cần 4.8 ô."
   ]
  },
  "A/map_sleepless_loom": {
@@ -693,12 +716,13 @@
  },
  "A/map_sleepless_shade": {
   "ten": "Rừng Bóng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_sleepless_shade",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_sleepless_shade/do.json map_sleepless_shade · 27 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (35.875, 6.875) đạt 4.8125 / cần 4.8 ô."
   ]
  },
  "A/map_storm_landing": {
@@ -753,22 +777,24 @@
  },
  "A/map_turtle_shore": {
   "ten": "Bờ Mai Nứt",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_turtle_shore",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_turtle_shore/do.json map_turtle_shore · 22 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (24.875, 21.875) đạt 4.875 / cần 4.8 ô."
   ]
  },
  "A/map_turtle_ridge": {
   "ten": "Sống Lưng Rùa",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_turtle_ridge",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_turtle_ridge/do.json map_turtle_ridge · 480 px trên 8 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (54.875, 7.875) đạt 4.3125 / cần 4.3 ô."
   ]
  },
  "A/map_turtle_crown": {
@@ -783,12 +809,13 @@
  },
  "A/map_turtle_fossil": {
   "ten": "Hốc Hóa Thạch",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#A/map_turtle_fossil",
    "Đạt hình học",
-   "Bảo toàn W"
+   "Bảo toàn W",
+   "dot-codex-20261219-02/map/map_turtle_fossil/do.json map_turtle_fossil · 22 px trên 1 ô ảnh, 0 ô terrain. Lát sát ngưỡng nhất (42.375, 24.125) đạt 4.828125 / cần 4.8 ô."
   ]
  },
  "A/map_turtle_slide": {
@@ -894,13 +921,14 @@
  },
  "C/thung_khong_ngu": {
   "ten": "Thung Lũng Không Ngủ",
-  "trang_thai": "chưa làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#C/thung_khong_ngu",
    "Cần duyệt",
    "Viền bắc",
-   "Chủ yêu cầu giữ, không dùng lượt cuối"
+   "Chủ yêu cầu giữ, không dùng lượt cuối",
+   "duyet/DUYET-CP4.html · chỉ kết luận hình ảnh"
   ]
  },
  "C/thanh_den_tat": {
@@ -965,13 +993,14 @@
  },
  "F/mossling": {
   "ten": "Rêu Con",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mossling",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/mossling"
   ]
  },
  "H/mossling": {
@@ -996,13 +1025,14 @@
  },
  "F/thorn_sprout": {
   "ten": "Mầm Gai",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thorn_sprout",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/thorn_sprout"
   ]
  },
  "H/thorn_sprout": {
@@ -1027,13 +1057,14 @@
  },
  "F/gale_sparrow": {
   "ten": "Chim Sẻ Sấm",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/gale_sparrow",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/gale_sparrow"
   ]
  },
  "H/gale_sparrow": {
@@ -1058,13 +1089,14 @@
  },
  "F/ember_fox": {
   "ten": "Cáo Lửa",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ember_fox",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/ember_fox"
   ]
  },
  "H/ember_fox": {
@@ -1089,13 +1121,14 @@
  },
  "F/dew_frog": {
   "ten": "Ếch Sương",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/dew_frog",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/dew_frog"
   ]
  },
  "H/dew_frog": {
@@ -1120,13 +1153,14 @@
  },
  "F/forest_wolf": {
   "ten": "Sói Đêm",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/forest_wolf",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/forest_wolf"
   ]
  },
  "H/forest_wolf": {
@@ -1151,13 +1185,14 @@
  },
  "F/bramble_boar": {
   "ten": "Heo Rừng Gai",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/bramble_boar",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/bramble_boar"
   ]
  },
  "H/bramble_boar": {
@@ -1182,13 +1217,14 @@
  },
  "F/wolf_alpha": {
   "ten": "Sói Đầu Đàn",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/wolf_alpha",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/wolf_alpha"
   ]
  },
  "H/wolf_alpha": {
@@ -1213,13 +1249,14 @@
  },
  "F/mushroom_lurker": {
   "ten": "Nấm Rình Mồi",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mushroom_lurker",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/mushroom_lurker"
   ]
  },
  "H/mushroom_lurker": {
@@ -1245,13 +1282,14 @@
  },
  "F/old_treant": {
   "ten": "Cổ Thụ Giận Dữ",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/old_treant",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/old_treant"
   ]
  },
  "H/old_treant": {
@@ -1276,13 +1314,14 @@
  },
  "F/rock_beetle": {
   "ten": "Bọ Giáp Thép",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rock_beetle",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/rock_beetle"
   ]
  },
  "H/rock_beetle": {
@@ -1308,13 +1347,14 @@
  },
  "F/cliff_hawk": {
   "ten": "Ưng Vách Đá",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cliff_hawk",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/cliff_hawk"
   ]
  },
  "H/cliff_hawk": {
@@ -1340,13 +1380,14 @@
  },
  "F/lava_newt": {
   "ten": "Kỳ Nhông Dung Nham",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lava_newt",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/lava_newt"
   ]
  },
  "H/lava_newt": {
@@ -1372,13 +1413,14 @@
  },
  "F/snow_goat": {
   "ten": "Dê Tuyết",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/snow_goat",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/snow_goat"
   ]
  },
  "H/snow_goat": {
@@ -1404,13 +1446,14 @@
  },
  "F/ore_golem": {
   "ten": "Người Đá Quặng",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ore_golem",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/ore_golem"
   ]
  },
  "H/ore_golem": {
@@ -1436,13 +1479,14 @@
  },
  "F/thunder_ram": {
   "ten": "Cừu Sừng Sấm",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thunder_ram",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/thunder_ram"
   ]
  },
  "H/thunder_ram": {
@@ -1468,13 +1512,14 @@
  },
  "F/cinder_vulture": {
   "ten": "Kền Kền Tro",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cinder_vulture",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/cinder_vulture"
   ]
  },
  "H/cinder_vulture": {
@@ -1500,13 +1545,14 @@
  },
  "F/magma_drake": {
   "ten": "Rồng Dung Nham",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/magma_drake",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/magma_drake"
   ]
  },
  "H/magma_drake": {
@@ -1532,13 +1578,14 @@
  },
  "F/reef_crab": {
   "ten": "Cua Rạn",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/reef_crab",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/reef_crab"
   ]
  },
  "H/reef_crab": {
@@ -1564,13 +1611,14 @@
  },
  "F/salt_gull": {
   "ten": "Mòng Biển Muối",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/salt_gull",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/salt_gull"
   ]
  },
  "H/salt_gull": {
@@ -1596,13 +1644,14 @@
  },
  "F/coral_eel": {
   "ten": "Lươn San Hô",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/coral_eel",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/coral_eel"
   ]
  },
  "H/coral_eel": {
@@ -1628,13 +1677,14 @@
  },
  "F/drift_jelly": {
   "ten": "Sứa Trôi",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/drift_jelly",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/drift_jelly"
   ]
  },
  "H/drift_jelly": {
@@ -1660,13 +1710,14 @@
  },
  "F/brine_wraith": {
   "ten": "Hồn Nước Mặn",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/brine_wraith",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/brine_wraith"
   ]
  },
  "H/brine_wraith": {
@@ -1692,13 +1743,14 @@
  },
  "F/shell_knight": {
   "ten": "Hiệp Sĩ Vỏ Ốc",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shell_knight",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/shell_knight"
   ]
  },
  "H/shell_knight": {
@@ -1724,14 +1776,15 @@
  },
  "F/bell_angler": {
   "ten": "Cá Chuông Chìm",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/bell_angler",
    "Đạt tĩnh",
    "Duyệt nhịp bật thắng",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/bell_angler"
   ]
  },
  "H/bell_angler": {
@@ -1758,13 +1811,14 @@
  },
  "F/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/abyss_kraken",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/abyss_kraken"
   ]
  },
  "H/abyss_kraken": {
@@ -1790,13 +1844,14 @@
  },
  "F/stone_sentinel": {
   "ten": "Lính Gác Đá",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/stone_sentinel",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/stone_sentinel"
   ]
  },
  "H/stone_sentinel": {
@@ -1821,13 +1876,14 @@
  },
  "F/rune_wisp": {
   "ten": "Hồn Rune",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rune_wisp",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/rune_wisp"
   ]
  },
  "H/rune_wisp": {
@@ -1852,13 +1908,14 @@
  },
  "F/tide_wraith": {
   "ten": "Hồn Ma Thủy Triều",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/tide_wraith",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/tide_wraith"
   ]
  },
  "H/tide_wraith": {
@@ -1883,13 +1940,14 @@
  },
  "F/ember_idol": {
   "ten": "Tượng Lửa",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ember_idol",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/ember_idol"
   ]
  },
  "H/ember_idol": {
@@ -1914,13 +1972,14 @@
  },
  "F/shadow_priest": {
   "ten": "Thầy Tế Bóng Tối",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shadow_priest",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/shadow_priest"
   ]
  },
  "H/shadow_priest": {
@@ -1946,13 +2005,14 @@
  },
  "F/chain_censer": {
   "ten": "Lư Xích",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chain_censer",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chain_censer"
   ]
  },
  "H/chain_censer": {
@@ -1978,13 +2038,14 @@
  },
  "F/ancient_guardian": {
   "ten": "Hộ Pháp Cổ Đại",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ancient_guardian",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/ancient_guardian"
   ]
  },
  "H/ancient_guardian": {
@@ -2010,13 +2071,14 @@
  },
  "F/pebble_mole": {
   "ten": "Chuột Chũi Sỏi",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/pebble_mole",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/pebble_mole"
   ]
  },
  "H/pebble_mole": {
@@ -2041,13 +2103,14 @@
  },
  "F/shale_lizard": {
   "ten": "Thằn Lằn Phiến",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shale_lizard",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/shale_lizard"
   ]
  },
  "H/shale_lizard": {
@@ -2072,13 +2135,14 @@
  },
  "F/fossil_snail": {
   "ten": "Ốc Hóa Thạch",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/fossil_snail",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/fossil_snail"
   ]
  },
  "H/fossil_snail": {
@@ -2103,13 +2167,14 @@
  },
  "F/root_crawler": {
   "ten": "Rễ Bò",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/root_crawler",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/root_crawler"
   ]
  },
  "H/root_crawler": {
@@ -2134,13 +2199,14 @@
  },
  "F/cairn_spirit": {
   "ten": "Hồn Đá Chồng",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cairn_spirit",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/cairn_spirit"
   ]
  },
  "H/cairn_spirit": {
@@ -2165,13 +2231,14 @@
  },
  "F/cliff_rhino": {
   "ten": "Tê Giác Vách Đá",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cliff_rhino",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/cliff_rhino"
   ]
  },
  "H/cliff_rhino": {
@@ -2196,14 +2263,15 @@
  },
  "F/rooted_colossus": {
   "ten": "Cự Thạch Mọc Rễ",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rooted_colossus",
    "Đạt tĩnh",
    "Rễ nhỏ tỏa ở roi sau. Pha 1 tuyệt kỹ ô 2 có ánh sáng sát hàm. Pha 2 gục vẫn còn ánh hồng lưng. Đánh và tuyệt kỹ lấy bàn chân trước, cast lấy miệng.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/rooted_colossus"
   ]
  },
  "H/rooted_colossus": {
@@ -2230,13 +2298,14 @@
  },
  "F/spark_squirrel": {
   "ten": "Sóc Tĩnh Điện",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/spark_squirrel",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/spark_squirrel"
   ]
  },
  "H/spark_squirrel": {
@@ -2261,13 +2330,14 @@
  },
  "F/cloud_puffer": {
   "ten": "Mây Phồng",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cloud_puffer",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/cloud_puffer"
   ]
  },
  "H/cloud_puffer": {
@@ -2292,13 +2362,14 @@
  },
  "F/kite_ray": {
   "ten": "Đuối Diều",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/kite_ray",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/kite_ray"
   ]
  },
  "H/kite_ray": {
@@ -2323,13 +2394,14 @@
  },
  "F/rod_crane": {
   "ten": "Hạc Cột Thu Lôi",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rod_crane",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/rod_crane"
   ]
  },
  "H/rod_crane": {
@@ -2354,13 +2426,14 @@
  },
  "F/floating_mantis": {
   "ten": "Bọ Ngựa Đá Bay",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/floating_mantis",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/floating_mantis"
   ]
  },
  "H/floating_mantis": {
@@ -2385,13 +2458,14 @@
  },
  "F/storm_yak": {
   "ten": "Bò Rừng Giông",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/storm_yak",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/storm_yak"
   ]
  },
  "H/storm_yak": {
@@ -2416,14 +2490,15 @@
  },
  "F/blind_stormbird": {
   "ten": "Chim Bão Mù",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/blind_stormbird",
    "Đạt tĩnh",
    "Mây che mắt, điểm phát ở mỏ. Giữ vảy rơi trong ô thức tỉnh. Kiểm lông sáng khi ghép nền sáng.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/blind_stormbird"
   ]
  },
  "H/blind_stormbird": {
@@ -2450,13 +2525,14 @@
  },
  "F/insomnia_bat": {
   "ten": "Dơi Thức Đêm",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/insomnia_bat",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/insomnia_bat"
   ]
  },
  "H/insomnia_bat": {
@@ -2482,13 +2558,14 @@
  },
  "F/lantern_snail": {
   "ten": "Ốc Đèn Mơ",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lantern_snail",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/lantern_snail"
   ]
  },
  "H/lantern_snail": {
@@ -2514,13 +2591,14 @@
  },
  "F/web_weaver": {
   "ten": "Nhện Dệt Mộng",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/web_weaver",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/web_weaver"
   ]
  },
  "H/web_weaver": {
@@ -2546,13 +2624,14 @@
  },
  "F/yawn_toad": {
   "ten": "Cóc Ngáp",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/yawn_toad",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/yawn_toad"
   ]
  },
  "H/yawn_toad": {
@@ -2578,13 +2657,14 @@
  },
  "F/thistle_hedgehog": {
   "ten": "Nhím Mất Giấc",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thistle_hedgehog",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/thistle_hedgehog"
   ]
  },
  "H/thistle_hedgehog": {
@@ -2610,13 +2690,14 @@
  },
  "F/nightmare_stag": {
   "ten": "Hươu Ác Mộng",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/nightmare_stag",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/nightmare_stag"
   ]
  },
  "H/nightmare_stag": {
@@ -2642,14 +2723,15 @@
  },
  "F/sleepless_moth": {
   "ten": "Bướm Đêm Mất Ngủ",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/sleepless_moth",
    "Đạt tĩnh",
    "Giữ ô 1, 3, 4 của thanh tẩy lần 3 và ảnh vui đơn 1/1 được chủ cho phép. Sheet lượt 1 thiếu mô tả tư thế do đọc thiếu prompt. Hai lần sau sai số chân ô vui. MASTER và ô vui đủ sáu chân. Pha 2 có góc co, nghiêng mạnh của guard, hurt, stun, idle ô 2 và ko ô 2 chỉ thấy năm móc, chân xa bị khuất. Điểm đánh đặt tại móc, cast và tuyệt kỹ tại miệng.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/sleepless_moth"
   ]
  },
  "H/sleepless_moth": {
@@ -2676,13 +2758,14 @@
  },
  "F/wick_mouse": {
   "ten": "Chuột Bấc",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/wick_mouse",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/wick_mouse"
   ]
  },
  "H/wick_mouse": {
@@ -2707,13 +2790,14 @@
  },
  "F/glass_moth": {
   "ten": "Ngài Kính",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/glass_moth",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/glass_moth"
   ]
  },
  "H/glass_moth": {
@@ -2738,13 +2822,14 @@
  },
  "F/lamp_post_stork": {
   "ten": "Cò Cột Đèn",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lamp_post_stork",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/lamp_post_stork"
   ]
  },
  "H/lamp_post_stork": {
@@ -2769,14 +2854,16 @@
  },
  "F/soot_cat": {
   "ten": "Mèo Muội",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/soot_cat",
    "Đạt tĩnh",
    "Xem chuyển động nghỉ 4→1",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "T1–T8 không có cờ, chờ T9",
+   "duyet/DUYET-T9.html · F/soot_cat"
   ]
  },
  "H/soot_cat": {
@@ -2802,13 +2889,14 @@
  },
  "F/bell_tortoise": {
   "ten": "Rùa Chuông",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/bell_tortoise",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/bell_tortoise"
   ]
  },
  "H/bell_tortoise": {
@@ -2833,13 +2921,14 @@
  },
  "F/dark_lamp_knight": {
   "ten": "Kỵ Sĩ Đèn Tắt",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/dark_lamp_knight",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/dark_lamp_knight"
   ]
  },
  "H/dark_lamp_knight": {
@@ -2864,14 +2953,15 @@
  },
  "F/lamp_eater": {
   "ten": "Kẻ Nuốt Đèn",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lamp_eater",
    "Đạt tĩnh",
    "Pha 2 có hai đèn trên lưng. Các đèn xích nhỏ bị giản lược ở một số khung đánh và tuyệt kỹ. Phát từ hàm trên hoặc vùng đèn bụng.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/lamp_eater"
   ]
  },
  "H/lamp_eater": {
@@ -2898,13 +2988,14 @@
  },
  "F/chimera_thornfang": {
   "ten": "Nanh Gai",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_thornfang",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_thornfang"
   ]
  },
  "H/chimera_thornfang": {
@@ -2929,13 +3020,14 @@
  },
  "F/chimera_forgewing": {
   "ten": "Cánh Lò",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_forgewing",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_forgewing"
   ]
  },
  "H/chimera_forgewing": {
@@ -2961,13 +3053,14 @@
  },
  "F/chimera_wreckmaw": {
   "ten": "Hàm Tàu Đắm",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_wreckmaw",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_wreckmaw"
   ]
  },
  "H/chimera_wreckmaw": {
@@ -2993,13 +3086,14 @@
  },
  "F/chimera_idol_warden": {
   "ten": "Tượng Ba Mặt",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_idol_warden",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_idol_warden"
   ]
  },
  "H/chimera_idol_warden": {
@@ -3025,13 +3119,14 @@
  },
  "F/chimera_quakeback": {
   "ten": "Lưng Địa Chấn",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_quakeback",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_quakeback"
   ]
  },
  "H/chimera_quakeback": {
@@ -3056,13 +3151,14 @@
  },
  "F/chimera_tempest": {
   "ten": "Quái Thú Giông",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_tempest",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_tempest"
   ]
  },
  "H/chimera_tempest": {
@@ -3087,13 +3183,14 @@
  },
  "F/chimera_nightterror": {
   "ten": "Cơn Mộng Dữ",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_nightterror",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_nightterror"
   ]
  },
  "H/chimera_nightterror": {
@@ -3119,13 +3216,14 @@
  },
  "F/chimera_blackout": {
   "ten": "Bóng Tắt Đèn",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_blackout",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_blackout"
   ]
  },
  "H/chimera_blackout": {
@@ -3150,13 +3248,14 @@
  },
  "F/chimera_hollow_pack": {
   "ten": "Bầy Hợp Thể",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_hollow_pack",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_hollow_pack"
   ]
  },
  "H/chimera_hollow_pack": {
@@ -3182,13 +3281,14 @@
  },
  "F/chimera_first_wound": {
   "ten": "Vết Nứt Đầu Tiên",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_first_wound",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/chimera_first_wound"
   ]
  },
  "H/chimera_first_wound": {
@@ -3213,13 +3313,14 @@
  },
  "F/void_mite": {
   "ten": "Ký Sinh Hư Không",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/void_mite",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/void_mite"
   ]
  },
  "H/void_mite": {
@@ -3244,13 +3345,14 @@
  },
  "F/void_stalker": {
   "ten": "Kẻ Rình Hư Không",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/void_stalker",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/void_stalker"
   ]
  },
  "H/void_stalker": {
@@ -3275,14 +3377,15 @@
  },
  "F/guard_hollow_armor": {
   "ten": "Giáp Rỗng",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/guard_hollow_armor",
    "Đạt tĩnh",
    "Giáp tách theo dây bóng ở các khớp. Điểm phát ở bàn tay, kiểm vị trí móng khi lật trong game.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/guard_hollow_armor"
   ]
  },
  "H/guard_hollow_armor": {
@@ -3309,14 +3412,15 @@
  },
  "F/guard_one_voice": {
   "ten": "Đàn Một Giọng",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/guard_one_voice",
    "Đạt tĩnh",
    "Giữ tâm thân trong lúc bầy tách hàm. Điểm phát ở khớp hàm, không dùng chóp mõm.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/guard_one_voice"
   ]
  },
  "H/guard_one_voice": {
@@ -3343,14 +3447,15 @@
  },
  "F/guard_crooked_mirror": {
   "ten": "Gương Méo",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/guard_crooked_mirror",
    "Đạt tĩnh",
    "Điểm phát thủ công theo chạc nứt giữa gương. Cần xem kỹ chỗ rìa gương và đầu ngón tay khi thu nhỏ.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/guard_crooked_mirror"
   ]
  },
  "H/guard_crooked_mirror": {
@@ -3377,14 +3482,15 @@
  },
  "F/umbra_vessel": {
   "ten": "Vỏ Chứa Của Umbra",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/umbra_vessel",
    "Đạt tĩnh",
    "Pha 3 idle ô 2 còn 3 px ở phần nét trên, rìa alpha mờ chạm đầu ảnh gốc. Soi lại lọn mảnh. Biến hình pha 3 lấy lần 2, kén khép mở dần. Bốn chân trụ, hai nhánh bóng vai từ pha 2, điểm phát ở mõm.",
    "Chờ xem chuyển động và thử trong game",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/umbra_vessel"
   ]
  },
  "H/umbra_vessel": {
@@ -3411,13 +3517,14 @@
  },
  "F/mimic_forest": {
   "ten": "Rương Giả (Rừng)",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_forest",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/mimic_forest"
   ]
  },
  "H/mimic_forest": {
@@ -3443,13 +3550,14 @@
  },
  "F/mimic_mountain": {
   "ten": "Rương Giả (Núi)",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_mountain",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/mimic_mountain"
   ]
  },
  "H/mimic_mountain": {
@@ -3475,13 +3583,14 @@
  },
  "F/mimic_ruins": {
   "ten": "Rương Giả (Tàn Tích)",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_ruins",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/mimic_ruins"
   ]
  },
  "H/mimic_ruins": {
@@ -3507,13 +3616,14 @@
  },
  "F/mimic_coast": {
   "ten": "Rương Giả (Biển)",
-  "trang_thai": "đang làm",
+  "trang_thai": "chờ duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_coast",
    "Đạt tĩnh",
    "Giữ bộ cũ, duyệt chuyển động",
-   "G1 · tran/phan-loai.tsv và T9"
+   "G1 · tran/phan-loai.tsv và T9",
+   "duyet/DUYET-T9.html · F/mimic_coast"
   ]
  },
  "H/mimic_coast": {

@@ -899667,5 +899667,6715 @@
    "tran/do.json"
   ],
   "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "RGBA 512² và hồ sơ",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "mép ≥4",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "6% cùng dấu",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "492 ±6",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "0,72–1,35",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "≥1 và ≤1,3",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T7",
+  "ket_qua": "mien",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "idle không phát",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "§8.1 T8",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_1.png",
+  "cong": "T9",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "o": 1,
+   "sheet": [
+    54,
+    128,
+    582,
+    493
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "0",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    25,
+    172,
+    487,
+    492
+   ],
+   "foot": 491,
+   "ratio": "1",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3607/80763"
+  },
+  "nguong": "8/4 fps ≥3 vòng",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "RGBA 512² và hồ sơ",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "mép ≥4",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "6% cùng dấu",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "492 ±6",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "0,72–1,35",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "≥1 và ≤1,3",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T7",
+  "ket_qua": "mien",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "idle không phát",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "§8.1 T8",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_2.png",
+  "cong": "T9",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "o": 2,
+   "sheet": [
+    671,
+    99,
+    1208,
+    493
+   ],
+   "le": 44,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 79,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8898165211/6811725249",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    21,
+    147,
+    491,
+    492
+   ],
+   "foot": 491,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3755/88229"
+  },
+  "nguong": "8/4 fps ≥3 vòng",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "RGBA 512² và hồ sơ",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "mép ≥4",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "6% cùng dấu",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "492 ±6",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "0,72–1,35",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "≥1 và ≤1,3",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T7",
+  "ket_qua": "mien",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "idle không phát",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "§8.1 T8",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_3.png",
+  "cong": "T9",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "o": 3,
+   "sheet": [
+    48,
+    726,
+    587,
+    1120
+   ],
+   "le": 45,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 77,
+    "ref": 77,
+    "w": 458,
+    "dc": "-1378900652/1145799585",
+    "hit": false,
+    "hold": true,
+    "safe": false
+   },
+   "xy": [
+    20,
+    147,
+    492,
+    492
+   ],
+   "foot": 490,
+   "ratio": "344/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "3786/89035"
+  },
+  "nguong": "8/4 fps ≥3 vòng",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "RGBA 512² và hồ sơ",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "mép ≥4",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "6% cùng dấu",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "492 ±6",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "0,72–1,35",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "≥1 và ≤1,3",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T7",
+  "ket_qua": "mien",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "idle không phát",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "§8.1 T8",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "tran/soot_cat/cat/soot_cat_corr_idle_4.png",
+  "cong": "T9",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "o": 4,
+   "sheet": [
+    678,
+    752,
+    1208,
+    1120
+   ],
+   "le": 46,
+   "scale": 0.87569573283859,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": null,
+    "rear": 76,
+    "ref": 77,
+    "w": 458,
+    "dc": "-8597245072/6300200529",
+    "hit": false,
+    "hold": true,
+    "safe": true
+   },
+   "xy": [
+    24,
+    170,
+    488,
+    492
+   ],
+   "foot": 490,
+   "ratio": "321/319",
+   "loop": "796850766817294113319/1414039407272244351825",
+   "steps": [
+    "10600119/196792",
+    "4881335/361432",
+    "4776371/97397",
+    "7361687/336660"
+   ],
+   "flat": [],
+   "semi": "896/20411"
+  },
+  "nguong": "8/4 fps ≥3 vòng",
+  "bang_chung": [
+   "tran/soot_cat/do.json",
+   "tran/soot_cat/soi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/vat-lieu.png",
+  "cong": "M1",
+  "ket_qua": "dat",
+  "so_do": "Chuyển hướng dẫn sang vật liệu theo DE-XUAT §3, kèm hình học G4. Chủ xác nhận ngày 19/12 cho thay cả câu tô đè bằng mô tả bố cục theo vật liệu, giữ nguyên mọi mục tiêu khác ở cả ba ca.",
+  "nguong": "LESSONS và STANDARD theo phiếu",
+  "bang_chung": [
+   "map/map_mountain_foot/BRIEF.md",
+   "map/map_mountain_foot/vat-lieu.json",
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/vat-lieu.png",
+  "cong": "M2",
+  "ket_qua": "dat",
+  "so_do": 0,
+  "nguong": "giải mã 0 px và đủ dấu",
+  "bang_chung": [
+   "map/map_mountain_foot/BRIEF.md",
+   "map/map_mountain_foot/vat-lieu.json",
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/vat-lieu.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": 0.3125,
+  "nguong": "dư ≥0,3 ô",
+  "bang_chung": [
+   "map/map_mountain_foot/BRIEF.md",
+   "map/map_mountain_foot/vat-lieu.json",
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N1",
+  "ket_qua": "chua_kiem",
+  "so_do": "check G0 xanh, chưa tích hợp",
+  "nguong": "MAP_2D_STANDARD §4 N1",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N2",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa ghép vật",
+  "nguong": "MAP_2D_STANDARD §4 N2",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N3",
+  "ket_qua": "chua_kiem",
+  "so_do": "atlas và thin5 trên bản sao, chưa walk game",
+  "nguong": "MAP_2D_STANDARD §4 N3",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N4",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có trạng thái",
+  "nguong": "MAP_2D_STANDARD §4 N4",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N5",
+  "ket_qua": "chua_kiem",
+  "so_do": "không đọc save",
+  "nguong": "MAP_2D_STANDARD §4 N5",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N6",
+  "ket_qua": "chua_kiem",
+  "so_do": [
+   1672,
+   941
+  ],
+  "nguong": "MAP_2D_STANDARD §4 N6",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N7",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa chạy màn rộng",
+  "nguong": "MAP_2D_STANDARD §4 N7",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N8",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa ghép đội",
+  "nguong": "MAP_2D_STANDARD §4 N8",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N9",
+  "ket_qua": "chua_kiem",
+  "so_do": "chỉ mặt nước tĩnh",
+  "nguong": "MAP_2D_STANDARD §4 N9",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N10",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có lớp che",
+  "nguong": "MAP_2D_STANDARD §4 N10",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N11",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có HUD",
+  "nguong": "MAP_2D_STANDARD §4 N11",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N12",
+  "ket_qua": "chua_kiem",
+  "so_do": "xám và biên toàn cảnh, chưa có cảnh game",
+  "nguong": "MAP_2D_STANDARD §4 N12",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N13",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa đo FPS",
+  "nguong": "MAP_2D_STANDARD §4 N13",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N14",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa chạy Electron",
+  "nguong": "MAP_2D_STANDARD §4 N14",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N15",
+  "ket_qua": "chua_kiem",
+  "so_do": "chờ bản trong game",
+  "nguong": "MAP_2D_STANDARD §4 N15",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "N16",
+  "ket_qua": "chua_kiem",
+  "so_do": "chờ bản trong game",
+  "nguong": "MAP_2D_STANDARD §4 N16",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": "c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map/map_mountain_foot/goc/U82-2.png",
+  "cong": "M4",
+  "ket_qua": "truot",
+  "so_do": [
+   [
+    "exit_m1_north [46.0, 35.98087141339001, 0] px [1201.75, 940.5000000000001] = 4.329694976076555 < 4.5",
+    "chuẩn [56.875, 32.875, 97.97] px [1485.859375, 859.3159722222223] = 4.079694976076555 < 4.5",
+    "exit_m1_east [63.44497607655502, 9.0, 90] px [1657.5, 235.25] = 4.251569976076555 < 4.5"
+   ],
+   "Cửa nam y940 lấn đường. Hai rạch nham liền. Đá lặp vân chéo, khối bo ở góc trái x16–157 y332–478. Giữ lượt cuối theo M4."
+  ],
+  "nguong": "N1–16, C20–24, đề xuất §5",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_mountain_foot/xam.png",
+   "map/map_mountain_foot/va-cham.png",
+   "map/map_mountain_foot/soi-toi.jpg",
+   "map/map_mountain_foot/soi-sang.jpg",
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/kiem-lab.json",
+   "map/map_mountain_foot/kiem-lab-lat.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "lab": {
+   "bien_truc": 4.784688995215311,
+   "lat_kiem_lai": 18,
+   "khong_dat": [
+    {
+     "at": [
+      56.875,
+      32.875,
+      97.97
+     ],
+     "px": [
+      1485.859375,
+      859.3159722222223
+     ],
+     "bien": [
+      [
+       -2.1614583333333335,
+       -2.1614583333333335,
+       -2.1927083333333335
+      ],
+      [
+       2.3697916666666665,
+       2.3802083333333335,
+       2.3697916666666665
+      ]
+     ],
+     "duoi": 4.454694976076555,
+     "nguong": 4.5
+    }
+   ]
+  }
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/vat-lieu.png",
+  "cong": "M1",
+  "ket_qua": "dat",
+  "so_do": "Chuyển hướng dẫn sang vật liệu theo DE-XUAT §3, kèm hình học G4. Chủ xác nhận ngày 19/12 cho thay cả câu tô đè bằng mô tả bố cục theo vật liệu, giữ nguyên mọi mục tiêu khác ở cả ba ca.",
+  "nguong": "LESSONS và STANDARD theo phiếu",
+  "bang_chung": [
+   "map/map_coast_beach/BRIEF.md",
+   "map/map_coast_beach/vat-lieu.json",
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/vat-lieu.png",
+  "cong": "M2",
+  "ket_qua": "dat",
+  "so_do": 0,
+  "nguong": "giải mã 0 px và đủ dấu",
+  "bang_chung": [
+   "map/map_coast_beach/BRIEF.md",
+   "map/map_coast_beach/vat-lieu.json",
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/vat-lieu.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": 0.3125,
+  "nguong": "dư ≥0,3 ô",
+  "bang_chung": [
+   "map/map_coast_beach/BRIEF.md",
+   "map/map_coast_beach/vat-lieu.json",
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/vat-lieu.png",
+  "cong": "M1",
+  "ket_qua": "dat",
+  "so_do": "Chuyển hướng dẫn sang vật liệu theo DE-XUAT §3, kèm hình học G4. Chủ xác nhận ngày 19/12 cho thay cả câu tô đè bằng mô tả bố cục theo vật liệu, giữ nguyên mọi mục tiêu khác ở cả ba ca.",
+  "nguong": "LESSONS và STANDARD theo phiếu",
+  "bang_chung": [
+   "map/map_coast_cove/BRIEF.md",
+   "map/map_coast_cove/vat-lieu.json",
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/vat-lieu.png",
+  "cong": "M2",
+  "ket_qua": "dat",
+  "so_do": 0,
+  "nguong": "giải mã 0 px và đủ dấu",
+  "bang_chung": [
+   "map/map_coast_cove/BRIEF.md",
+   "map/map_coast_cove/vat-lieu.json",
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/vat-lieu.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": 0.3125,
+  "nguong": "dư ≥0,3 ô",
+  "bang_chung": [
+   "map/map_coast_cove/BRIEF.md",
+   "map/map_coast_cove/vat-lieu.json",
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/prompt.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N1",
+  "ket_qua": "chua_kiem",
+  "so_do": "check G0 xanh, chưa tích hợp",
+  "nguong": "MAP_2D_STANDARD §4 N1",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N2",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa ghép vật",
+  "nguong": "MAP_2D_STANDARD §4 N2",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N3",
+  "ket_qua": "chua_kiem",
+  "so_do": "atlas và thin5 trên bản sao, chưa walk game",
+  "nguong": "MAP_2D_STANDARD §4 N3",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N4",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có trạng thái",
+  "nguong": "MAP_2D_STANDARD §4 N4",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N5",
+  "ket_qua": "chua_kiem",
+  "so_do": "không đọc save",
+  "nguong": "MAP_2D_STANDARD §4 N5",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N6",
+  "ket_qua": "chua_kiem",
+  "so_do": [
+   1683,
+   935
+  ],
+  "nguong": "MAP_2D_STANDARD §4 N6",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N7",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa chạy màn rộng",
+  "nguong": "MAP_2D_STANDARD §4 N7",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N8",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa ghép đội",
+  "nguong": "MAP_2D_STANDARD §4 N8",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N9",
+  "ket_qua": "chua_kiem",
+  "so_do": "chỉ mặt nước tĩnh",
+  "nguong": "MAP_2D_STANDARD §4 N9",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N10",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có lớp che",
+  "nguong": "MAP_2D_STANDARD §4 N10",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N11",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có HUD",
+  "nguong": "MAP_2D_STANDARD §4 N11",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N12",
+  "ket_qua": "chua_kiem",
+  "so_do": "xám và biên toàn cảnh, chưa có cảnh game",
+  "nguong": "MAP_2D_STANDARD §4 N12",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N13",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa đo FPS",
+  "nguong": "MAP_2D_STANDARD §4 N13",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N14",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa chạy Electron",
+  "nguong": "MAP_2D_STANDARD §4 N14",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N15",
+  "ket_qua": "chua_kiem",
+  "so_do": "chờ bản trong game",
+  "nguong": "MAP_2D_STANDARD §4 N15",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "N16",
+  "ket_qua": "chua_kiem",
+  "so_do": "chờ bản trong game",
+  "nguong": "MAP_2D_STANDARD §4 N16",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": "37122c908981e3a7698439dbcb4c34b8f4c78c9eb85b07c9afeb626ddfc1eef4",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": "37122c908981e3a7698439dbcb4c34b8f4c78c9eb85b07c9afeb626ddfc1eef4",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": "37122c908981e3a7698439dbcb4c34b8f4c78c9eb85b07c9afeb626ddfc1eef4",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": "37122c908981e3a7698439dbcb4c34b8f4c78c9eb85b07c9afeb626ddfc1eef4",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": "37122c908981e3a7698439dbcb4c34b8f4c78c9eb85b07c9afeb626ddfc1eef4",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "map/map_coast_beach/goc/U82-3.png",
+  "cong": "M4",
+  "ket_qua": "truot",
+  "so_do": [
+   [
+    "cam >1%"
+   ],
+   "Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Ngưỡng §5 cam áp nguyên văn cả trên cát. Cửa và 104 lát ao đủ bề rộng."
+  ],
+  "nguong": "N1–16, C20–24, đề xuất §5",
+  "bang_chung": [
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_beach/xam.png",
+   "map/map_coast_beach/va-cham.png",
+   "map/map_coast_beach/soi-toi.jpg",
+   "map/map_coast_beach/soi-sang.jpg",
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/kiem-lab.json",
+   "map/map_coast_beach/kiem-lab-lat.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "lab": {
+   "bien_truc": 5.176470588235294,
+   "lat_kiem_lai": 0,
+   "khong_dat": []
+  }
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N1",
+  "ket_qua": "chua_kiem",
+  "so_do": "check G0 xanh, chưa tích hợp",
+  "nguong": "MAP_2D_STANDARD §4 N1",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N2",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa ghép vật",
+  "nguong": "MAP_2D_STANDARD §4 N2",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N3",
+  "ket_qua": "chua_kiem",
+  "so_do": "atlas và thin5 trên bản sao, chưa walk game",
+  "nguong": "MAP_2D_STANDARD §4 N3",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N4",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có trạng thái",
+  "nguong": "MAP_2D_STANDARD §4 N4",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N5",
+  "ket_qua": "chua_kiem",
+  "so_do": "không đọc save",
+  "nguong": "MAP_2D_STANDARD §4 N5",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N6",
+  "ket_qua": "chua_kiem",
+  "so_do": [
+   1672,
+   941
+  ],
+  "nguong": "MAP_2D_STANDARD §4 N6",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N7",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa chạy màn rộng",
+  "nguong": "MAP_2D_STANDARD §4 N7",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N8",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa ghép đội",
+  "nguong": "MAP_2D_STANDARD §4 N8",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N9",
+  "ket_qua": "chua_kiem",
+  "so_do": "chỉ mặt nước tĩnh",
+  "nguong": "MAP_2D_STANDARD §4 N9",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N10",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có lớp che",
+  "nguong": "MAP_2D_STANDARD §4 N10",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N11",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa có HUD",
+  "nguong": "MAP_2D_STANDARD §4 N11",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N12",
+  "ket_qua": "chua_kiem",
+  "so_do": "xám và biên toàn cảnh, chưa có cảnh game",
+  "nguong": "MAP_2D_STANDARD §4 N12",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N13",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa đo FPS",
+  "nguong": "MAP_2D_STANDARD §4 N13",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N14",
+  "ket_qua": "chua_kiem",
+  "so_do": "chưa chạy Electron",
+  "nguong": "MAP_2D_STANDARD §4 N14",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N15",
+  "ket_qua": "chua_kiem",
+  "so_do": "chờ bản trong game",
+  "nguong": "MAP_2D_STANDARD §4 N15",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "N16",
+  "ket_qua": "chua_kiem",
+  "so_do": "chờ bản trong game",
+  "nguong": "MAP_2D_STANDARD §4 N16",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+  "nguong": "sơ đồ đi kèm, không thay thế nghiệm thu tranh",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "map/map_coast_cove/goc/U82-3.png",
+  "cong": "M4",
+  "ket_qua": "truot",
+  "so_do": [
+   [
+    "chuẩn [1.25, 10.5, 90] px [32.65625, 274.4583333333333] = 3.407819976076555 < 4",
+    "cam >1%"
+   ],
+   "Đã có hõm ngay dưới bãi x310–361 y867–900, ứng với vách 33,25. Ô kích hoạt ở x12–13 y31 không đổi. Vân cát xiên lặp x450–950 y210–421. Ngưỡng §5 cam áp nguyên văn cả trên cát."
+  ],
+  "nguong": "N1–16, C20–24, đề xuất §5",
+  "bang_chung": [
+   "map/map_coast_cove/sau-luot.json",
+   "map/map_coast_cove/xam.png",
+   "map/map_coast_cove/va-cham.png",
+   "map/map_coast_cove/soi-toi.jpg",
+   "map/map_coast_cove/soi-sang.jpg",
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/kiem-lab.json",
+   "map/map_coast_cove/kiem-lab-lat.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "lab": {
+   "bien_truc": 3.404888416578108,
+   "lat_kiem_lai": 1,
+   "khong_dat": [
+    {
+     "at": [
+      1.25,
+      10.5,
+      90
+     ],
+     "px": [
+      32.65625,
+      274.4583333333333
+     ],
+     "bien": [
+      [
+       -2.0,
+       -1.9895833333333333,
+       -1.9583333333333333
+      ],
+      [
+       1.5520833333333333,
+       1.5520833333333333,
+       1.5520833333333333
+      ]
+     ],
+     "duoi": 3.4338616427432216,
+     "nguong": 4
+    }
+   ]
+  }
+ },
+ {
+  "id": "G4",
+  "tep": "map",
+  "cong": "P2",
+  "ket_qua": "dat",
+  "so_do": "Chân Núi 19 px đầu tiên",
+  "nguong": "thử một ca trước",
+  "bang_chung": [
+   "map/map_mountain_foot/toi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_foot",
+  "tep": "map/map_mountain_foot/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    12.125,
+    13.875,
+    85.93,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   19
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/toi.png",
+   "map/map_mountain_foot/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_foot",
+  "tep": "map/map_mountain_foot/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    12.125,
+    13.875,
+    85.93,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   19
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/toi.png",
+   "map/map_mountain_foot/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_foot",
+  "tep": "map/map_mountain_foot/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    12.125,
+    13.875,
+    85.93,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   19
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/toi.png",
+   "map/map_mountain_foot/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_foot",
+  "tep": "map/map_mountain_foot/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    12.125,
+    13.875,
+    85.93,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   19
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/toi.png",
+   "map/map_mountain_foot/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_foot",
+  "tep": "map/map_mountain_foot/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    12.125,
+    13.875,
+    85.93,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   19
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/toi.png",
+   "map/map_mountain_foot/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_foot",
+  "tep": "map/map_mountain_foot/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    12.125,
+    13.875,
+    85.93,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   19
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/toi.png",
+   "map/map_mountain_foot/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_foot",
+  "tep": "map/map_mountain_foot/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    12.125,
+    13.875,
+    85.93,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 40,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   19
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_foot/do.json",
+   "map/map_mountain_foot/toi.png",
+   "map/map_mountain_foot/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_beach",
+  "tep": "map/map_coast_beach/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    46.875,
+    5.875,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 12,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/toi.png",
+   "map/map_coast_beach/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_beach",
+  "tep": "map/map_coast_beach/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    46.875,
+    5.875,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 12,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/toi.png",
+   "map/map_coast_beach/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_beach",
+  "tep": "map/map_coast_beach/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    46.875,
+    5.875,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 12,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/toi.png",
+   "map/map_coast_beach/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_beach",
+  "tep": "map/map_coast_beach/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    46.875,
+    5.875,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 12,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/toi.png",
+   "map/map_coast_beach/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_beach",
+  "tep": "map/map_coast_beach/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    46.875,
+    5.875,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 12,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/toi.png",
+   "map/map_coast_beach/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_beach",
+  "tep": "map/map_coast_beach/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    46.875,
+    5.875,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 12,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/toi.png",
+   "map/map_coast_beach/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_beach",
+  "tep": "map/map_coast_beach/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    46.875,
+    5.875,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 6,
+     "largest_pocket": 12,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_beach/do.json",
+   "map/map_coast_beach/toi.png",
+   "map/map_coast_beach/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_cove",
+  "tep": "map/map_coast_cove/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    1.25,
+    10.5,
+    90,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   137
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/toi.png",
+   "map/map_coast_cove/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_cove",
+  "tep": "map/map_coast_cove/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    1.25,
+    10.5,
+    90,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   137
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/toi.png",
+   "map/map_coast_cove/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_cove",
+  "tep": "map/map_coast_cove/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    1.25,
+    10.5,
+    90,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   137
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/toi.png",
+   "map/map_coast_cove/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_cove",
+  "tep": "map/map_coast_cove/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    1.25,
+    10.5,
+    90,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   137
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/toi.png",
+   "map/map_coast_cove/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_cove",
+  "tep": "map/map_coast_cove/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    1.25,
+    10.5,
+    90,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   137
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/toi.png",
+   "map/map_coast_cove/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_cove",
+  "tep": "map/map_coast_cove/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    1.25,
+    10.5,
+    90,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   137
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/toi.png",
+   "map/map_coast_cove/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_cove",
+  "tep": "map/map_coast_cove/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    1.25,
+    10.5,
+    90,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 5,
+     "largest_pocket": 23,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   137
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_cove/do.json",
+   "map/map_coast_cove/toi.png",
+   "map/map_coast_cove/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken-b/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    61.875,
+    23.625,
+    164.05,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   42
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_sunken-b/do.json",
+   "map/map_coast_sunken-b/toi.png",
+   "map/map_coast_sunken-b/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken-b/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    61.875,
+    23.625,
+    164.05,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   42
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_sunken-b/do.json",
+   "map/map_coast_sunken-b/toi.png",
+   "map/map_coast_sunken-b/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken-b/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    61.875,
+    23.625,
+    164.05,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   42
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_sunken-b/do.json",
+   "map/map_coast_sunken-b/toi.png",
+   "map/map_coast_sunken-b/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken-b/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    61.875,
+    23.625,
+    164.05,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   42
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_sunken-b/do.json",
+   "map/map_coast_sunken-b/toi.png",
+   "map/map_coast_sunken-b/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken-b/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    61.875,
+    23.625,
+    164.05,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   42
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_sunken-b/do.json",
+   "map/map_coast_sunken-b/toi.png",
+   "map/map_coast_sunken-b/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken-b/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    61.875,
+    23.625,
+    164.05,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   42
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_sunken-b/do.json",
+   "map/map_coast_sunken-b/toi.png",
+   "map/map_coast_sunken-b/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken-b/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    61.875,
+    23.625,
+    164.05,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 1,
+     "largest_pocket": 4,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   42
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_coast_sunken-b/do.json",
+   "map/map_coast_sunken-b/toi.png",
+   "map/map_coast_sunken-b/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_coast_sunken",
+  "tep": "map/map_coast_sunken/sau.png",
+  "cong": "C21",
+  "ket_qua": "truot",
+  "so_do": [
+   [
+    1,
+    2
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "nguong": "liên thông phải giữ nguyên, loại bản a",
+  "bang_chung": [
+   "map/map_coast_sunken/do.json",
+   "map/map_coast_sunken/toi.png",
+   "map/map_coast_sunken/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_fountain",
+  "tep": "map/map_darklamp_fountain/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    16.625,
+    3.875,
+    85.93,
+    4,
+    4.0
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   412
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_fountain/do.json",
+   "map/map_darklamp_fountain/toi.png",
+   "map/map_darklamp_fountain/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_fountain",
+  "tep": "map/map_darklamp_fountain/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    16.625,
+    3.875,
+    85.93,
+    4,
+    4.0
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   412
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_fountain/do.json",
+   "map/map_darklamp_fountain/toi.png",
+   "map/map_darklamp_fountain/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_fountain",
+  "tep": "map/map_darklamp_fountain/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    16.625,
+    3.875,
+    85.93,
+    4,
+    4.0
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   412
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_fountain/do.json",
+   "map/map_darklamp_fountain/toi.png",
+   "map/map_darklamp_fountain/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_fountain",
+  "tep": "map/map_darklamp_fountain/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    16.625,
+    3.875,
+    85.93,
+    4,
+    4.0
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   412
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_fountain/do.json",
+   "map/map_darklamp_fountain/toi.png",
+   "map/map_darklamp_fountain/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_fountain",
+  "tep": "map/map_darklamp_fountain/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    16.625,
+    3.875,
+    85.93,
+    4,
+    4.0
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   412
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_fountain/do.json",
+   "map/map_darklamp_fountain/toi.png",
+   "map/map_darklamp_fountain/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_fountain",
+  "tep": "map/map_darklamp_fountain/sau.png",
+  "cong": "M3",
+  "ket_qua": "truot",
+  "so_do": [
+   [
+    16.625,
+    3.875,
+    85.93,
+    4,
+    4.0
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   412
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_fountain/do.json",
+   "map/map_darklamp_fountain/toi.png",
+   "map/map_darklamp_fountain/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_fountain",
+  "tep": "map/map_darklamp_fountain/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    16.625,
+    3.875,
+    85.93,
+    4,
+    4.0
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 3,
+     "largest_pocket": 124,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   412
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_fountain/do.json",
+   "map/map_darklamp_fountain/toi.png",
+   "map/map_darklamp_fountain/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_library",
+  "tep": "map/map_darklamp_library/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    3.875,
+    29.875,
+    164.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   187
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_library/do.json",
+   "map/map_darklamp_library/toi.png",
+   "map/map_darklamp_library/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_library",
+  "tep": "map/map_darklamp_library/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    3.875,
+    29.875,
+    164.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   187
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_library/do.json",
+   "map/map_darklamp_library/toi.png",
+   "map/map_darklamp_library/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_library",
+  "tep": "map/map_darklamp_library/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    3.875,
+    29.875,
+    164.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   187
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_library/do.json",
+   "map/map_darklamp_library/toi.png",
+   "map/map_darklamp_library/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_library",
+  "tep": "map/map_darklamp_library/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    3.875,
+    29.875,
+    164.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   187
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_library/do.json",
+   "map/map_darklamp_library/toi.png",
+   "map/map_darklamp_library/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_library",
+  "tep": "map/map_darklamp_library/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    3.875,
+    29.875,
+    164.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   187
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_library/do.json",
+   "map/map_darklamp_library/toi.png",
+   "map/map_darklamp_library/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_library",
+  "tep": "map/map_darklamp_library/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    3.875,
+    29.875,
+    164.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   187
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_library/do.json",
+   "map/map_darklamp_library/toi.png",
+   "map/map_darklamp_library/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_darklamp_library",
+  "tep": "map/map_darklamp_library/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    3.875,
+    29.875,
+    164.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 0,
+     "largest_pocket": 0,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   187
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_darklamp_library/do.json",
+   "map/map_darklamp_library/toi.png",
+   "map/map_darklamp_library/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_forest_heart",
+  "tep": "map/map_forest_heart/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.125,
+    5.125,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_forest_heart/do.json",
+   "map/map_forest_heart/toi.png",
+   "map/map_forest_heart/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_forest_heart",
+  "tep": "map/map_forest_heart/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.125,
+    5.125,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_forest_heart/do.json",
+   "map/map_forest_heart/toi.png",
+   "map/map_forest_heart/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_forest_heart",
+  "tep": "map/map_forest_heart/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.125,
+    5.125,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_forest_heart/do.json",
+   "map/map_forest_heart/toi.png",
+   "map/map_forest_heart/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_forest_heart",
+  "tep": "map/map_forest_heart/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.125,
+    5.125,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_forest_heart/do.json",
+   "map/map_forest_heart/toi.png",
+   "map/map_forest_heart/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_forest_heart",
+  "tep": "map/map_forest_heart/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.125,
+    5.125,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_forest_heart/do.json",
+   "map/map_forest_heart/toi.png",
+   "map/map_forest_heart/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_forest_heart",
+  "tep": "map/map_forest_heart/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.125,
+    5.125,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_forest_heart/do.json",
+   "map/map_forest_heart/toi.png",
+   "map/map_forest_heart/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_forest_heart",
+  "tep": "map/map_forest_heart/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.125,
+    5.125,
+    170.28,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 9,
+     "largest_pocket": 25,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   135
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_forest_heart/do.json",
+   "map/map_forest_heart/toi.png",
+   "map/map_forest_heart/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_tunnels",
+  "tep": "map/map_mountain_tunnels/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    56.875,
+    14.125,
+    74.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   260
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_tunnels/do.json",
+   "map/map_mountain_tunnels/toi.png",
+   "map/map_mountain_tunnels/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_tunnels",
+  "tep": "map/map_mountain_tunnels/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    56.875,
+    14.125,
+    74.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   260
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_tunnels/do.json",
+   "map/map_mountain_tunnels/toi.png",
+   "map/map_mountain_tunnels/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_tunnels",
+  "tep": "map/map_mountain_tunnels/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    56.875,
+    14.125,
+    74.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   260
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_tunnels/do.json",
+   "map/map_mountain_tunnels/toi.png",
+   "map/map_mountain_tunnels/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_tunnels",
+  "tep": "map/map_mountain_tunnels/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    56.875,
+    14.125,
+    74.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   260
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_tunnels/do.json",
+   "map/map_mountain_tunnels/toi.png",
+   "map/map_mountain_tunnels/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_tunnels",
+  "tep": "map/map_mountain_tunnels/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    56.875,
+    14.125,
+    74.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   260
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_tunnels/do.json",
+   "map/map_mountain_tunnels/toi.png",
+   "map/map_mountain_tunnels/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_tunnels",
+  "tep": "map/map_mountain_tunnels/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    56.875,
+    14.125,
+    74.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   260
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_tunnels/do.json",
+   "map/map_mountain_tunnels/toi.png",
+   "map/map_mountain_tunnels/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_mountain_tunnels",
+  "tep": "map/map_mountain_tunnels/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    56.875,
+    14.125,
+    74.05,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 8,
+     "largest_pocket": 16,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   260
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_mountain_tunnels/do.json",
+   "map/map_mountain_tunnels/toi.png",
+   "map/map_mountain_tunnels/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_ruins_sanctum",
+  "tep": "map/map_ruins_sanctum/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    44.625,
+    13.125,
+    141.66,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 36,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   136
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_ruins_sanctum/do.json",
+   "map/map_ruins_sanctum/toi.png",
+   "map/map_ruins_sanctum/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_ruins_sanctum",
+  "tep": "map/map_ruins_sanctum/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    44.625,
+    13.125,
+    141.66,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 36,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   136
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_ruins_sanctum/do.json",
+   "map/map_ruins_sanctum/toi.png",
+   "map/map_ruins_sanctum/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_ruins_sanctum",
+  "tep": "map/map_ruins_sanctum/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    44.625,
+    13.125,
+    141.66,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 36,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   136
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_ruins_sanctum/do.json",
+   "map/map_ruins_sanctum/toi.png",
+   "map/map_ruins_sanctum/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_ruins_sanctum",
+  "tep": "map/map_ruins_sanctum/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    44.625,
+    13.125,
+    141.66,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 36,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   136
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_ruins_sanctum/do.json",
+   "map/map_ruins_sanctum/toi.png",
+   "map/map_ruins_sanctum/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_ruins_sanctum",
+  "tep": "map/map_ruins_sanctum/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    44.625,
+    13.125,
+    141.66,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 36,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   136
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_ruins_sanctum/do.json",
+   "map/map_ruins_sanctum/toi.png",
+   "map/map_ruins_sanctum/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_ruins_sanctum",
+  "tep": "map/map_ruins_sanctum/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    44.625,
+    13.125,
+    141.66,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 36,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   136
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_ruins_sanctum/do.json",
+   "map/map_ruins_sanctum/toi.png",
+   "map/map_ruins_sanctum/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_ruins_sanctum",
+  "tep": "map/map_ruins_sanctum/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    44.625,
+    13.125,
+    141.66,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 36,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   136
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_ruins_sanctum/do.json",
+   "map/map_ruins_sanctum/toi.png",
+   "map/map_ruins_sanctum/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_gate",
+  "tep": "map/map_sleepless_gate/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.375,
+    29.875,
+    145.19,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   124
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_gate/do.json",
+   "map/map_sleepless_gate/toi.png",
+   "map/map_sleepless_gate/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_gate",
+  "tep": "map/map_sleepless_gate/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.375,
+    29.875,
+    145.19,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   124
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_gate/do.json",
+   "map/map_sleepless_gate/toi.png",
+   "map/map_sleepless_gate/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_gate",
+  "tep": "map/map_sleepless_gate/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.375,
+    29.875,
+    145.19,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   124
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_gate/do.json",
+   "map/map_sleepless_gate/toi.png",
+   "map/map_sleepless_gate/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_gate",
+  "tep": "map/map_sleepless_gate/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.375,
+    29.875,
+    145.19,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   124
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_gate/do.json",
+   "map/map_sleepless_gate/toi.png",
+   "map/map_sleepless_gate/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_gate",
+  "tep": "map/map_sleepless_gate/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.375,
+    29.875,
+    145.19,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   124
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_gate/do.json",
+   "map/map_sleepless_gate/toi.png",
+   "map/map_sleepless_gate/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_gate",
+  "tep": "map/map_sleepless_gate/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.375,
+    29.875,
+    145.19,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   124
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_gate/do.json",
+   "map/map_sleepless_gate/toi.png",
+   "map/map_sleepless_gate/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_gate",
+  "tep": "map/map_sleepless_gate/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.375,
+    29.875,
+    145.19,
+    4.5,
+    4.84375
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 34,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   124
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_gate/do.json",
+   "map/map_sleepless_gate/toi.png",
+   "map/map_sleepless_gate/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_shade",
+  "tep": "map/map_sleepless_shade/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    35.875,
+    6.875,
+    167.96,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   27
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_shade/do.json",
+   "map/map_sleepless_shade/toi.png",
+   "map/map_sleepless_shade/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_shade",
+  "tep": "map/map_sleepless_shade/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    35.875,
+    6.875,
+    167.96,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   27
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_shade/do.json",
+   "map/map_sleepless_shade/toi.png",
+   "map/map_sleepless_shade/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_shade",
+  "tep": "map/map_sleepless_shade/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    35.875,
+    6.875,
+    167.96,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   27
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_shade/do.json",
+   "map/map_sleepless_shade/toi.png",
+   "map/map_sleepless_shade/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_shade",
+  "tep": "map/map_sleepless_shade/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    35.875,
+    6.875,
+    167.96,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   27
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_shade/do.json",
+   "map/map_sleepless_shade/toi.png",
+   "map/map_sleepless_shade/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_shade",
+  "tep": "map/map_sleepless_shade/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    35.875,
+    6.875,
+    167.96,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   27
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_shade/do.json",
+   "map/map_sleepless_shade/toi.png",
+   "map/map_sleepless_shade/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_shade",
+  "tep": "map/map_sleepless_shade/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    35.875,
+    6.875,
+    167.96,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   27
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_shade/do.json",
+   "map/map_sleepless_shade/toi.png",
+   "map/map_sleepless_shade/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_sleepless_shade",
+  "tep": "map/map_sleepless_shade/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    35.875,
+    6.875,
+    167.96,
+    4.5,
+    4.8125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 56,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   27
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_sleepless_shade/do.json",
+   "map/map_sleepless_shade/toi.png",
+   "map/map_sleepless_shade/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_fossil",
+  "tep": "map/map_turtle_fossil/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    42.375,
+    24.125,
+    69.18,
+    4.5,
+    4.828125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 19,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_fossil/do.json",
+   "map/map_turtle_fossil/toi.png",
+   "map/map_turtle_fossil/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_fossil",
+  "tep": "map/map_turtle_fossil/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    42.375,
+    24.125,
+    69.18,
+    4.5,
+    4.828125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 19,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_fossil/do.json",
+   "map/map_turtle_fossil/toi.png",
+   "map/map_turtle_fossil/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_fossil",
+  "tep": "map/map_turtle_fossil/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    42.375,
+    24.125,
+    69.18,
+    4.5,
+    4.828125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 19,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_fossil/do.json",
+   "map/map_turtle_fossil/toi.png",
+   "map/map_turtle_fossil/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_fossil",
+  "tep": "map/map_turtle_fossil/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    42.375,
+    24.125,
+    69.18,
+    4.5,
+    4.828125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 19,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_fossil/do.json",
+   "map/map_turtle_fossil/toi.png",
+   "map/map_turtle_fossil/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_fossil",
+  "tep": "map/map_turtle_fossil/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    42.375,
+    24.125,
+    69.18,
+    4.5,
+    4.828125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 19,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_fossil/do.json",
+   "map/map_turtle_fossil/toi.png",
+   "map/map_turtle_fossil/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_fossil",
+  "tep": "map/map_turtle_fossil/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    42.375,
+    24.125,
+    69.18,
+    4.5,
+    4.828125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 19,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_fossil/do.json",
+   "map/map_turtle_fossil/toi.png",
+   "map/map_turtle_fossil/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_fossil",
+  "tep": "map/map_turtle_fossil/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    42.375,
+    24.125,
+    69.18,
+    4.5,
+    4.828125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 2,
+     "largest_pocket": 19,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_fossil/do.json",
+   "map/map_turtle_fossil/toi.png",
+   "map/map_turtle_fossil/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_ridge",
+  "tep": "map/map_turtle_ridge/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.875,
+    7.875,
+    85.93,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 7,
+     "largest_pocket": 24,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   480
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_ridge/do.json",
+   "map/map_turtle_ridge/toi.png",
+   "map/map_turtle_ridge/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_ridge",
+  "tep": "map/map_turtle_ridge/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.875,
+    7.875,
+    85.93,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 7,
+     "largest_pocket": 24,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   480
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_ridge/do.json",
+   "map/map_turtle_ridge/toi.png",
+   "map/map_turtle_ridge/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_ridge",
+  "tep": "map/map_turtle_ridge/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.875,
+    7.875,
+    85.93,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 7,
+     "largest_pocket": 24,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   480
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_ridge/do.json",
+   "map/map_turtle_ridge/toi.png",
+   "map/map_turtle_ridge/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_ridge",
+  "tep": "map/map_turtle_ridge/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.875,
+    7.875,
+    85.93,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 7,
+     "largest_pocket": 24,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   480
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_ridge/do.json",
+   "map/map_turtle_ridge/toi.png",
+   "map/map_turtle_ridge/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_ridge",
+  "tep": "map/map_turtle_ridge/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.875,
+    7.875,
+    85.93,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 7,
+     "largest_pocket": 24,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   480
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_ridge/do.json",
+   "map/map_turtle_ridge/toi.png",
+   "map/map_turtle_ridge/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_ridge",
+  "tep": "map/map_turtle_ridge/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.875,
+    7.875,
+    85.93,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 7,
+     "largest_pocket": 24,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   480
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_ridge/do.json",
+   "map/map_turtle_ridge/toi.png",
+   "map/map_turtle_ridge/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_ridge",
+  "tep": "map/map_turtle_ridge/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    54.875,
+    7.875,
+    85.93,
+    4,
+    4.3125
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 7,
+     "largest_pocket": 24,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   480
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_ridge/do.json",
+   "map/map_turtle_ridge/toi.png",
+   "map/map_turtle_ridge/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_shore",
+  "tep": "map/map_turtle_shore/sau.png",
+  "cong": "C20",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.875,
+    21.875,
+    170.28,
+    4.5,
+    4.875
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_shore/do.json",
+   "map/map_turtle_shore/toi.png",
+   "map/map_turtle_shore/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_shore",
+  "tep": "map/map_turtle_shore/sau.png",
+  "cong": "C21",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.875,
+    21.875,
+    170.28,
+    4.5,
+    4.875
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_shore/do.json",
+   "map/map_turtle_shore/toi.png",
+   "map/map_turtle_shore/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_shore",
+  "tep": "map/map_turtle_shore/sau.png",
+  "cong": "C22",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.875,
+    21.875,
+    170.28,
+    4.5,
+    4.875
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_shore/do.json",
+   "map/map_turtle_shore/toi.png",
+   "map/map_turtle_shore/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_shore",
+  "tep": "map/map_turtle_shore/sau.png",
+  "cong": "C23",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.875,
+    21.875,
+    170.28,
+    4.5,
+    4.875
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_shore/do.json",
+   "map/map_turtle_shore/toi.png",
+   "map/map_turtle_shore/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_shore",
+  "tep": "map/map_turtle_shore/sau.png",
+  "cong": "C24",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.875,
+    21.875,
+    170.28,
+    4.5,
+    4.875
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_shore/do.json",
+   "map/map_turtle_shore/toi.png",
+   "map/map_turtle_shore/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_shore",
+  "tep": "map/map_turtle_shore/sau.png",
+  "cong": "M3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.875,
+    21.875,
+    170.28,
+    4.5,
+    4.875
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_shore/do.json",
+   "map/map_turtle_shore/toi.png",
+   "map/map_turtle_shore/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A/map_turtle_shore",
+  "tep": "map/map_turtle_shore/sau.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   [
+    24.875,
+    21.875,
+    170.28,
+    4.5,
+    4.875
+   ],
+   [
+    true,
+    {
+     "missing": [],
+     "thin5_main": 0,
+     "pockets": 4,
+     "largest_pocket": 8,
+     "at": []
+    }
+   ],
+   "no new problems\n",
+   22
+  ],
+  "nguong": "U8.2 và dự phòng 0,3, P3 đối chiếu bằng tia vô hướng",
+  "bang_chung": [
+   "map/map_turtle_shore/do.json",
+   "map/map_turtle_shore/toi.png",
+   "map/map_turtle_shore/sang.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B",
+  "tep": "map",
+  "cong": "M5",
+  "ket_qua": "truot",
+  "so_do": "0/3",
+  "nguong": "≥2/3 và chủ duyệt CP3",
+  "bang_chung": [
+   "map/map_mountain_foot/sau-luot.json",
+   "map/map_coast_beach/sau-luot.json",
+   "map/map_coast_cove/sau-luot.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G4",
+  "tep": "map",
+  "cong": "P2",
+  "ket_qua": "dat",
+  "so_do": "Chân Núi 19 px đầu tiên",
+  "nguong": "thử một ca trước",
+  "bang_chung": [
+   "map/map_mountain_foot/toi.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G1",
+  "tep": "kiem/trang.json",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   962,
+   3852,
+   356
+  ],
+  "nguong": "đủ đường dẫn và 2 tốc độ, không điền kết luận",
+  "bang_chung": [
+   "kiem/trang.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G2",
+  "tep": "tran/soot_cat/do.json",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": "4/4, 0 dịch",
+  "nguong": "đối chiếu diff bằng NumPy và hộp alpha",
+  "bang_chung": [
+   "tran/soot_cat/do.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G4",
+  "tep": "kiem/u6.json",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": "13 bản giữ, 2 loại",
+  "nguong": "kiểm tâm 2×2, cầu, nước, mép bản chấp nhận",
+  "bang_chung": [
+   "kiem/u6.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G2",
+  "tep": "tran/soot_cat/ho-so-khung.json",
+  "cong": "P4",
+  "ket_qua": "dat",
+  "so_do": "chỉ bản sao",
+  "nguong": "chưa nhận, chưa tích hợp",
+  "bang_chung": [
+   "kiem/trang.json"
+  ],
+  "nguoi_kiem": "Codex"
  }
 ]

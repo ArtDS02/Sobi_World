@@ -1,19 +1,23 @@
-# Adventure · G1 · phân xử
+# Adventure · CP1–CP4 · chờ chủ
 Đợt dot-codex-20261219-02. Chưa đủ §0. Không tự nhận ảnh.
-- Kế tiếp — G2 Mèo Muội và CP1
-- Chờ chủ — Chưa có trang mở
-- [('chưa làm', 796), ('đang làm', 81), ('đã duyệt', 51), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 2)]
-- Git ui-popup-standard, mốc trước commit 98a687a77b1bc08d0381d49934259a73366d4ec9. Nếu có commit kế tiếp của chính chỉ thị, đối chiếu lịch sử, nội dung và cây Git trước khi tiếp tục.
+- Kế tiếp — Đọc BAO-CAO.md, kiểm Git/SHA, nhập phiếu. G3 thử 1 loài sau đủ cổng. M5 0/3, không mở lô.
+- Chờ chủ — T9, cách ly, CP3 gồm hình học và hõm, CP4 sáu tranh. Xác nhận phụ thuộc, ngưỡng cam cho cát. Chân Núi còn 1, giữ theo M4.
+- [('chưa làm', 772), ('chờ duyệt', 100), ('đã duyệt', 51), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 7)]
+- Git ui-popup-standard, mốc trước commit db6cc55a8d27dba227bb21d4bb8fa1dc0b576014. Nếu có commit kế tiếp của chính chỉ thị, đối chiếu lịch sử, nội dung và cây Git trước khi tiếp tục.
 - U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm lại moc.json, 167 SHA của tep.tsv, git status, git diff và hồ sơ trước khi nhập duyet/duyet-*.json.
 - Khóa theo §1A/B, 13 ngoại lệ không mở. Giữ D02–09, D05 theo §5 G2. Chờ CP1 trước G3, CP3 và ≥2/3 trước lô. Chưa mở CP5.
 ## SHA-256
-be40372bce47e3d5afa14b0d60d136c954e13f4c8641c43037192cf13e342165  so-trang-thai.json
-f5fef95804850b4da2604cafc5b0c4033cd2af364f5daed3dc8fcff31328c321  so-luot.json
-67003a3bd6899df6e694c6eeeed6d6dcf545019bdf6a7af0591b94775992981c  dot-codex-20261219-02/kiem/cong-kiem.json
+20014310c232b2b33e50aa4f9cf53a2cd56b70c67ff81e429bd1247072f10f08  so-trang-thai.json
+73e1408969fe08d1084e53670c2c43d6efb53bc799c7c6bc3f034cde0bb61f5a  so-luot.json
+36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
 b3b8358f8fe5ec54457d90fe4c3fcf467c014b37433699a32b4e25c5d7c169f9  ../PROMPT-CODEX-HOAN-THIEN.txt
 4b84c757572c6fe4eb118bdaf9ca8eb34b74da2c2cb5457d7fb93983c91e07a6  ../dot-codex-20261219-01/kiem/tep.tsv
 bd7dd65640deff425857d95bf36750b5ef94c1fe434ab8ab9e64282fbc33d188  dot-codex-20261219-02/kiem/moc.json
+c3c06077f4a2e8cbd648ab9a57fe73e8d1dca2b3e94b53cb1bb98946fa90d30b  duyet/DUYET-CACH-LY.html
+8189e454b8264b7e89d62c965f00ed5163bff32bb1a83ba414ea3328e048d67c  duyet/DUYET-CP3.html
+4e6721d1d8fb17ef6b50f58bf63da8941f8ad6701f467832713a722be8ad7449  duyet/DUYET-CP4.html
+ecad35d8916178b066d8bb40f863560af8a5138740e6f2a76f186c58bbe408a6  duyet/DUYET-T9.html
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
 - A/map_coast_beach null bổ sung 0
@@ -57,8 +61,8 @@ bd7dd65640deff425857d95bf36750b5ef94c1fe434ab8ab9e64282fbc33d188  dot-codex-2026
 - A/map_turtle_ridge null bổ sung 0
 - A/map_turtle_shore null bổ sung 0
 - A/map_turtle_slide null bổ sung 0
-- B/map_coast_beach 2 bổ sung 0
-- B/map_coast_cove 2 bổ sung 0
+- B/map_coast_beach 3 bổ sung 0
+- B/map_coast_cove 3 bổ sung 0
 - B/map_coast_reef 1 bổ sung 0
 - B/map_coast_sunken 0 bổ sung 0
 - B/map_coast_whirl 1 bổ sung 0
@@ -73,7 +77,7 @@ bd7dd65640deff425857d95bf36750b5ef94c1fe434ab8ab9e64282fbc33d188  dot-codex-2026
 - B/map_forest_heart 1 bổ sung 0
 - B/map_forest_hollow 0 bổ sung 0
 - B/map_forest_marsh 3 bổ sung 0
-- B/map_mountain_foot 1 bổ sung 0
+- B/map_mountain_foot 2 bổ sung 0
 - B/map_mountain_mine 1 bổ sung 0
 - B/map_mountain_pass 0 bổ sung 0
 - B/map_mountain_peak null bổ sung 0
@@ -709,7 +713,7 @@ bd7dd65640deff425857d95bf36750b5ef94c1fe434ab8ab9e64282fbc33d188  dot-codex-2026
 - F/shell_knight {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 2, "corr_ultimate_sheet": 3, "corr_victory_sheet": 1} bổ sung 0
 - F/sleepless_moth {"pure_sheet": 3, "corr_master": 3, "corr_p1_map": 1, "corr_p2_master": 2, "corr_p1_intro_sheet": 1, "corr_p1_idle_sheet": 2, "corr_p1_attack_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_hurt_sheet": 1, "corr_p1_stun_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p2_transform_sheet": 1, "corr_p2_idle_sheet": 1, "corr_p2_attack_sheet": 3, "corr_p2_guard_sheet": 3, "corr_p2_cast_sheet": 1, "corr_p2_hurt_sheet": 3, "corr_p2_stun_sheet": 1, "corr_p2_ultimate_sheet": 3, "corr_p2_ko_sheet": 2, "pure_joyful": 1} bổ sung 0
 - F/snow_goat {"corr_guard_sheet": 2, "corr_stun_sheet": 1, "corr_cast_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_attack_sheet": 2, "corr_ko_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
-- F/soot_cat {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 2, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/soot_cat {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 3, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 2, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
 - F/spark_squirrel {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 2, "corr_hurt_sheet": 3, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 2, "pure_sheet": 2} bổ sung 0
 - F/stone_sentinel {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
 - F/storm_yak {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 2, "pure_sheet": 2} bổ sung 0
@@ -957,3 +961,14 @@ bd7dd65640deff425857d95bf36750b5ef94c1fe434ab8ab9e64282fbc33d188  dot-codex-2026
 - N/bao-cao null bổ sung 0
 - N/so null bổ sung 0
 - N/zip null bổ sung 0
+
+## Mốc bổ sung · commit kế db6cc55a là gói duyệt, xác minh bằng git log và git diff HEAD trước khi tiếp tục
+c3b2ed288a257e7a58df250851056952457c487c20526918892e6b256461b07e  dot-codex-20261219-02/BAO-CAO.md
+9760af8f612d06931857c6eeed54fe8e689ae9073f02fdab21be2282bd684ad0  ../../../../docs/maps/MAP_2D_LESSONS.md
+8913cab0c3a26249dd16d6d0b648d1f2a348ba9843768f8ae95ac200ac976852  dot-codex-20261219-02/kiem/u6.json
+365199f2ca37d4dd466c6a092cd20ca50634cb581b1d91f22e8bb784676afa35  dot-codex-20261219-02/kiem/trang.json
+be870f586c705dffa818b7ab07fda7a978998d1216822e82eb3359ad0ddc50f4  dot-codex-20261219-02/tran/phan-loai.tsv
+4a191b992ad5d26a256b689c68bb9168a51042e20309ebc98bceb3405a44cba2  dot-codex-20261219-02/kiem/cach-ly-goi.json
+29e52ff33b542f54ca1dc8a348066b9dd0c0f9cc75cce95cec0de26d7c678284  dot-codex-20261219-02/kiem/cp3-goi.json
+a247a1e9d162db188249db45a541c933861f77710f55722c4ff6a57e7bcf418f  dot-codex-20261219-02/kiem/cp4-goi.json
+8537af016083f933c90887a3fdb61e5484fb35be57c26c981affc9c0aea5528f  dot-codex-20261219-02/kiem/t9-goi.json

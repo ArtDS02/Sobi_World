@@ -1,0 +1,120 @@
+{
+ "sha": "035c9a0b41ae60ffce8cae59c25c88d181dff9bfa0af738c2a086871580992f8",
+ "nguon": "148ae40eee3fef01f399951342b81efe939c82344dd7b479164d7a437008f237",
+ "giai_ma": {
+  "(72, 74, 71)": [
+   60,
+   96,
+   92
+  ],
+  "(59, 82, 99)": [
+   66,
+   108,
+   160
+  ],
+  "(211, 151, 113)": [
+   158,
+   134,
+   104
+  ],
+  "(211, 151, 114)": [
+   206,
+   178,
+   140
+  ],
+  "(188, 134, 101)": [
+   158,
+   134,
+   104
+  ],
+  "(188, 134, 102)": [
+   206,
+   178,
+   140
+  ],
+  "(40, 41, 39)": [
+   60,
+   96,
+   92
+  ]
+ },
+ "khac": 0,
+ "moc": [
+  [
+   "cát dưới bóng tại ô kích hoạt (12–13,31)",
+   [
+    384,
+    992,
+    448,
+    1024
+   ],
+   2048
+  ],
+  [
+   "đá tối ở vách đầu tiên ngay dưới bãi y=33,25 theo A1",
+   [
+    384,
+    1064,
+    448,
+    1096
+   ],
+   2048
+  ]
+ ],
+ "cua": [
+  {
+   "id": "exit_n9_west",
+   "x": 16,
+   "y": 0,
+   "w": 4,
+   "h": 1,
+   "to": "map_coast_beach",
+   "arriveX": 54,
+   "arriveY": 38,
+   "kind": "shore",
+   "facing": "up",
+   "arrive": "spawn_from_coast_cove"
+  },
+  {
+   "id": "exit_n9_north",
+   "x": 53,
+   "y": 0,
+   "w": 4,
+   "h": 1,
+   "to": "map_coast_reef",
+   "arriveX": 19,
+   "arriveY": 38,
+   "kind": "shore",
+   "facing": "up",
+   "arrive": "spawn_from_coast_cove"
+  },
+  {
+   "x": 12,
+   "y": 31,
+   "w": 2,
+   "h": 1,
+   "id": "exit_c3_whirl",
+   "to": "map_coast_whirl",
+   "facing": "right",
+   "kind": "tunnel",
+   "arriveX": 1,
+   "arriveY": 20,
+   "arrive": "spawn_from_coast_cove"
+  },
+  {
+   "x": 63,
+   "y": 15,
+   "w": 1,
+   "h": 4,
+   "id": "exit_n9_east",
+   "to": "map_turtle_shore",
+   "facing": "right",
+   "kind": "trail",
+   "lock": "guardian",
+   "arriveX": 1,
+   "arriveY": 17,
+   "arrive": "spawn_from_coast_cove"
+  }
+ ],
+ "ao": []
+}
