@@ -1,0 +1,36 @@
+{
+ "name": "Chân Núi",
+ "focus": "lán bên khe đỏ",
+ "landmark": {
+  "id": "prop_adv_lm_m1",
+  "nameVi": "Lán thợ mỏ",
+  "art": "prop_adv_mountain_cabin",
+  "w": 3,
+  "h": 3,
+  "scale": 1,
+  "prop": "prop_adv_lm_m1",
+  "x": 27,
+  "y": 14
+ },
+ "water": "dung nham từ bắc xuống nam",
+ "direction": [
+  0,
+  1
+ ],
+ "count": {
+  "groups": 22,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": true
+}

@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 420
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1020,
+  "y": 860
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1020,
+  "y": 975
+ },
+ {
+  "name": "cover_m2_a",
+  "x": 1240,
+  "y": 200
+ },
+ {
+  "name": "gate_m2_lightning · đóng",
+  "x": 2280,
+  "y": 1220,
+  "opened": false
+ },
+ {
+  "name": "gate_m2_lightning · mở",
+  "x": 2280,
+  "y": 1220,
+  "opened": true
+ },
+ {
+  "name": "gate_m2_water · đóng",
+  "x": 480,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "gate_m2_water · mở",
+  "x": 480,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "exit_m2_west · đóng",
+  "x": 20,
+  "y": 440,
+  "opened": false
+ },
+ {
+  "name": "exit_m2_west · mở",
+  "x": 20,
+  "y": 440,
+  "opened": true
+ },
+ {
+  "name": "exit_m2_east · đóng",
+  "x": 2540,
+  "y": 840,
+  "opened": false
+ },
+ {
+  "name": "exit_m2_east · mở",
+  "x": 2540,
+  "y": 840,
+  "opened": true
+ },
+ {
+  "name": "exit_m2_south · đóng",
+  "x": 1400,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_m2_south · mở",
+  "x": 1400,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 220,
+  "y": 460,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 220,
+  "y": 460,
+  "opened": true
+ },
+ {
+  "name": "chest_m2_flooded · đóng",
+  "x": 460,
+  "y": 940,
+  "opened": false
+ },
+ {
+  "name": "chest_m2_flooded · mở",
+  "x": 460,
+  "y": 940,
+  "opened": true
+ },
+ {
+  "name": "chest_m2_niche · đóng",
+  "x": 2340,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "chest_m2_niche · mở",
+  "x": 2340,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "chest_m2_hidden · đóng",
+  "x": 1380,
+  "y": 260,
+  "opened": false
+ },
+ {
+  "name": "chest_m2_hidden · mở",
+  "x": 1380,
+  "y": 260,
+  "opened": true
+ },
+ {
+  "name": "chest_m2_hall · đóng",
+  "x": 900,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "chest_m2_hall · mở",
+  "x": 900,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "Tháp nâng mỏ",
+  "x": 1020,
+  "y": 920
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1660,
+  "y": 140
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 980,
+  "y": 780
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 780,
+  "y": 540
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1740,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 2180,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 500,
+  "y": 340
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 2420,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 2180,
+  "y": 180
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 220,
+  "y": 380
+ }
+]

@@ -29,7 +29,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_mountain_tunnels/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 35,
+    "missing": 0,
+    "monsters": 16,
+    "pieces": 122,
+    "objects": 27,
+    "water": 28,
+    "place": 0
+   },
+   "luoi": 0,
+   "ban_nhap": false
+  }
  },
  "B/map_ruins_crypt": {
   "ten": "Hầm Mộ Rune",
@@ -83,7 +98,22 @@
   ],
   "truoc_khi_dung": "chờ duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_mountain_mine/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 30,
+    "missing": 0,
+    "monsters": 12,
+    "pieces": 118,
+    "objects": 25,
+    "water": 53,
+    "place": 0
+   },
+   "luoi": 6,
+   "ban_nhap": false
+  }
  },
  "B/map_forest_heart": {
   "ten": "Lõi Rừng",
@@ -237,7 +267,22 @@
    "dot-codex-20261219-07/kiem/phu-thuoc.json#B/map_mountain_foot"
   ],
   "ly_do_dung": "M5 · Hai cổ cũ đã đủ, nhưng còn 4 lát hẹp dù nới tối đa. Tại (38,125 / 17,125) khoảng px (996,448) chỉ 4 ô, tại (25,875 / 25,375) px (676,663) gần cầu chỉ 4,046875. Phải chừa đất cho cả hai phía nham và đầu cầu.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_mountain_foot/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 34,
+    "missing": 0,
+    "monsters": 22,
+    "pieces": 128,
+    "objects": 26,
+    "water": 415,
+    "place": 7
+   },
+   "luoi": 36,
+   "ban_nhap": false
+  }
  },
  "B/map_ruins_sanctum": {
   "ten": "Điện Phong Ấn",
@@ -306,7 +351,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_mountain_pass/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 35,
+    "missing": 0,
+    "monsters": 17,
+    "pieces": 123,
+    "objects": 27,
+    "water": 188,
+    "place": 2
+   },
+   "luoi": 300,
+   "ban_nhap": false
+  }
  },
  "B/map_coast_beach": {
   "ten": "Bãi Vỏ Sò",
@@ -705,7 +765,22 @@
    "dot-codex-20261219-08/anh/B/map_mountain_peak/goc.png"
   ],
   "lenh_khoa": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_mountain_peak",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_mountain_peak/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 23,
+    "missing": 0,
+    "monsters": 9,
+    "pieces": 73,
+    "objects": 20,
+    "water": 52,
+    "place": 1
+   },
+   "luoi": 18,
+   "ban_nhap": false
+  }
  },
  "B/map_forest_deep": {
   "ten": "Rừng Sâu",

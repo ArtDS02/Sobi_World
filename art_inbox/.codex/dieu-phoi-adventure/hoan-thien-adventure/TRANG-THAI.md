@@ -475,8 +475,9 @@
 - 20/12 01:18 · A · Commit e54d2d01. npm run check 235 tệp, 2899 test qua. Đủ 33 ảnh nối phiên, không dùng ký hiệu tạm. B · 40 hợp đồng tại dot-codex-20261220-09/map_*/design.md. Giữ 18 map game, 23 bản U8.2 riêng để duyệt.
 - 20/12 01:29 · B · forest · 6 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước e54d2d01.
 - 20/12 01:37 · B · forest · 6 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước e54d2d01.
+- 20/12 01:52 · B · mountain · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 5edebc53.
 ## SHA-256
-81fcbcbcdee9106e76c867c233d1176f77b6ed50bb00369ff0f18756660a9cbc  so-trang-thai.json
+c0357dc8b1b779f16843d2919817838cbe62b17060931f27ea5ac8009e4806df  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

@@ -1,0 +1,67 @@
+objects of map_mountain_tunnels (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_n5_cavern        closed   vat/obj-chest_n5_cavern-closed.png     78x58    wood__chung__ruong_vang x1
+chest   chest_n5_cavern        open     vat/obj-chest_n5_cavern-open.png       80x62    wood__chung__ruong_vang_mo x1
+chest   chest_n5_grotto        closed   vat/obj-chest_n5_grotto-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_n5_grotto        open     vat/obj-chest_n5_grotto-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_n5_hall          closed   vat/obj-chest_n5_hall-closed.png       78x62    wood__chung__ruong_bac x1
+chest   chest_n5_hall          open     vat/obj-chest_n5_hall-open.png         78x64    wood__chung__ruong_bac_mo x1
+chest   chest_n5_entry         closed   vat/obj-chest_n5_entry-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_n5_entry         open     vat/obj-chest_n5_entry-open.png        80x66    wood__chung__ruong_go_mo x1
+node    ore_n5_a               default  vat/obj-ore_n5_a-default.png           53x42    stone__chung__diem_quang x1
+node    ore_n5_b               default  vat/obj-ore_n5_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_n5_earth          closed   vat/obj-gate_n5_earth-closed.png      106x154   stone__chung__cong_dat_doan_ngang x1
+gate    gate_n5_earth          open     vat/obj-gate_n5_earth-open.png         74x40    stone__chung__cong_dat_mo_ngang x1
+gate    gate_n5_metal          closed   vat/obj-gate_n5_metal-closed.png      106x154   stone__chung__cong_kim_loai_doan_ngang x1
+gate    gate_n5_metal          open     vat/obj-gate_n5_metal-open.png         72x40    stone__chung__cong_kim_loai_mo_ngang x1
+puzzle  puzzle_n5_gear         off      vat/obj-puzzle_n5_gear-off.png         80x70    stone__chung__banh_rang_dung x1
+puzzle  puzzle_n5_gear         on       vat/obj-puzzle_n5_gear-on.png          80x70    magic__chung__banh_rang_chay x1
+spring  spring_n5              default  vat/obj-spring_n5-default.png          96x86    magic__chung__suoi_hoi_nui x1
+lore    lore_n5                default  vat/obj-lore_n5-default.png            64x62    stone__chung__bia_nui x1
+portal  map_mountain_tunnels   off      vat/obj-map_mountain_tunnels-off.png  144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_mountain_tunnels   on       vat/obj-map_mountain_tunnels-on.png   144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_n5_west           locked   vat/obj-exit_n5_west-locked.png       116x110   wood__chung__loi_nui_ham_khoa_doc x1
+exit    exit_n5_west           open     vat/obj-exit_n5_west-open.png         116x106   wood__chung__loi_nui_ham_mo_doc x1
+exit    exit_n5_north          locked   vat/obj-exit_n5_north-locked.png      144x98    wood__chung__loi_nui_ham_khoa_ngang x1
+exit    exit_n5_north          open     vat/obj-exit_n5_north-open.png        144x97    wood__chung__loi_nui_ham_mo_ngang x1
+exit    exit_n5_east           locked   vat/obj-exit_n5_east-locked.png       116x110   wood__chung__loi_nui_ham_khoa_doc x1
+exit    exit_n5_east           open     vat/obj-exit_n5_east-open.png         116x106   wood__chung__loi_nui_ham_mo_doc x1
+prop    prop_adv_lm_n5@51,21   default  vat/v069.png                          168x232   scene piece moc (retouched game art)
+27 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_mountain_tunnels\contact-sheet.png
+g_n5_boss        closed=False open=True  ok
+g_n5_elite       closed=True  open=True  ok
+g_n5_special     closed=True  open=True  ok
+g_n5_a           closed=True  open=True  ok
+g_n5_b           closed=True  open=True  ok
+g_n5_c           closed=True  open=True  ok
+g_n5_d           closed=True  open=True  ok
+g_n5_e           closed=True  open=True  ok
+g_n5_f           closed=True  open=True  ok
+g_n5_g           closed=True  open=True  ok
+g_n5_h           closed=True  open=True  ok
+g_n5_i           closed=True  open=True  ok
+g_n5_j           closed=True  open=True  ok
+g_n5_k           closed=True  open=True  ok
+g_n5_l           closed=True  open=True  ok
+g_n5_mimic       closed=True  open=True  ok
+gate_n5_earth    closed=False open=True  ok
+gate_n5_metal    closed=False open=True  ok
+exit_n5_west     closed=True  open=True  ok
+exit_n5_north    closed=True  open=True  ok
+exit_n5_east     closed=True  open=True  ok
+chest_n5_cavern  closed=False open=True  ok
+chest_n5_grotto  closed=True  open=True  ok
+chest_n5_hall    closed=False open=True  ok
+chest_n5_entry   closed=True  open=True  ok
+spring_n5        closed=True  open=True  ok
+puzzle_n5_gear   closed=True  open=True  ok
+ore_n5_a         closed=True  open=True  ok
+ore_n5_b         closed=True  open=True  ok
+lore_n5          closed=True  open=True  ok
+cover_n5_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_forest_deep closed=True  open=True  ok
+spawn_from_mountain_mine closed=True  open=True  ok
+spawn_from_ruins_hall closed=True  open=True  ok
+walk check: 35 places, 0 failing

@@ -1,0 +1,30 @@
+objects of map_mountain_foot (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_m1_ledge         closed   vat/obj-chest_m1_ledge-closed.png      78x62    wood__chung__ruong_bac x1
+chest   chest_m1_ledge         open     vat/obj-chest_m1_ledge-open.png        78x64    wood__chung__ruong_bac_mo x1
+chest   chest_m1_hidden        closed   vat/obj-chest_m1_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_m1_hidden        open     vat/obj-chest_m1_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_m1_terrace       closed   vat/obj-chest_m1_terrace-closed.png    80x65    wood__chung__ruong_go x1
+chest   chest_m1_terrace       open     vat/obj-chest_m1_terrace-open.png      80x66    wood__chung__ruong_go_mo x1
+chest   chest_m1_camp          closed   vat/obj-chest_m1_camp-closed.png       80x65    wood__chung__ruong_go x1
+chest   chest_m1_camp          open     vat/obj-chest_m1_camp-open.png         80x66    wood__chung__ruong_go_mo x1
+chest   chest_mountain_foot_5  closed   vat/obj-chest_mountain_foot_5-closed.png   72x61    magic__chung__ruong_an x1
+chest   chest_mountain_foot_5  open     vat/obj-chest_mountain_foot_5-open.png   80x68    magic__chung__ruong_an_mo x1
+node    ore_m1_a               default  vat/obj-ore_m1_a-default.png           53x42    stone__chung__diem_quang x1
+node    ore_m1_b               default  vat/obj-ore_m1_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_m1_metal          closed   vat/obj-gate_m1_metal-closed.png       82x117   stone__chung__cong_kim_loai_doan_ngang x1
+gate    gate_m1_metal          open     vat/obj-gate_m1_metal-open.png         57x34    stone__chung__cong_kim_loai_mo_ngang x1
+spring  spring_m1              default  vat/obj-spring_m1-default.png          96x86    magic__chung__suoi_hoi_nui x1
+npc     npc_m1_miner           default  vat/obj-npc_m1_miner-default.png       62x62    character__chung__traveler x1
+lore    lore_m1_carving        default  vat/obj-lore_m1_carving-default.png    64x62    stone__chung__bia_nui x1
+portal  map_mountain_foot      off      vat/obj-map_mountain_foot-off.png     144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_mountain_foot      on       vat/obj-map_mountain_foot-on.png      144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_m1_back           locked   vat/obj-exit_m1_back-locked.png       116x108   stone__chung__loi_nui_duong_khoa_doc x1
+exit    exit_m1_back           open     vat/obj-exit_m1_back-open.png         116x114   stone__chung__loi_nui_duong_mo_doc x1
+exit    exit_m1_east           locked   vat/obj-exit_m1_east-locked.png       116x108   stone__chung__loi_nui_duong_khoa_doc x1
+exit    exit_m1_east           open     vat/obj-exit_m1_east-open.png         116x114   stone__chung__loi_nui_duong_mo_doc x1
+exit    exit_m1_north          locked   vat/obj-exit_m1_north-locked.png      139x76    stone__chung__loi_nui_duong_khoa_ngang x1
+exit    exit_m1_north          open     vat/obj-exit_m1_north-open.png        139x76    stone__chung__loi_nui_duong_mo_ngang x1
+prop    prop_adv_lm_m1@27,14   default  vat/v044.png                          168x168   scene piece moc (retouched game art)
+26 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_mountain_foot\contact-sheet.png
