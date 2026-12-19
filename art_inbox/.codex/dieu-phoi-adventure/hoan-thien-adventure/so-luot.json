@@ -436,7 +436,12 @@
     "tep": "dot-codex-20261219-05/map/map_mountain_foot/U9-1/goc.png",
     "sha": "120c0d08990c4500500b3849f9aae9a7ed47ca26d712350c9dcb1dc976319507",
     "soi": "Túi đất x12–173 y319–482 còn bo bốn góc. Vân xiên lên phải rõ trên đất (832,576) và đá (320,512), lặp khắp ảnh. Đường sáng dễ nhận ở 960 và 1920. Hai lòng nham đỏ liên tục, vài nét nóng tối hơn ngưỡng lõi sáng. Không có vật đứng, chữ hay bóng rời.",
-    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-1/soi.md"
+    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-1/soi.md",
+    "tai_xet_QD3": {
+     "B3a": "truot",
+     "B3b": "chua_kiem",
+     "tep": "dot-codex-20261219-06/map/M5.md"
+    }
    },
    {
     "id": "B/map_mountain_foot",
@@ -455,7 +460,12 @@
     "tep": "dot-codex-20261219-05/map/map_mountain_foot/U9-2/goc.png",
     "sha": "0beca3dc6a1ac42cf8731bef0fadc900aad0d32eacfc3382ba2f8bfb68eb020a",
     "soi": "Nhìn 960 và ảnh xám, túi đất x14–175 y320–482 vẫn như ô vuông bo, cạnh dưới gần ngang. Ở 1920 còn vân xiên cùng chiều nhưng mờ hơn tại (448,704) và (1088,576). Đọc được đường, hai rạch nham liên tục kể cả dòng đỏ tối. Không có chữ, vật rời hoặc bóng giả.",
-    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-2/soi.md"
+    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-2/soi.md",
+    "tai_xet_QD3": {
+     "B3a": "truot",
+     "B3b": "chua_kiem",
+     "tep": "dot-codex-20261219-06/map/M5.md"
+    }
    },
    {
     "id": "B/map_mountain_foot",
@@ -474,7 +484,12 @@
     "tep": "dot-codex-20261219-05/map/map_mountain_foot/U9-3/goc.png",
     "sha": "8c3300b1d2c56bc6535041a952a4d8425356c8e304ffd7de78779082df3edab9",
     "soi": "Túi x17–170 y326–470 bớt vuông nhờ bờ xói, nhưng vân xiên vẫn phủ cả tranh ở cả 1920 và 960. Nổi rõ trên túi trái (64,384), chân đường đông (1408,320), bãi tây nam (300,710) và đá (1088,576). Hai lòng nham đỏ liên tục, ảnh xám phân biệt đường và đá. Không có chữ, vật đứng hoặc bóng giả.",
-    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-3/soi.md"
+    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-3/soi.md",
+    "tai_xet_QD3": {
+     "B3a": "dat",
+     "B3b": "truot",
+     "tep": "dot-codex-20261219-06/map/M5.md"
+    }
    }
   ]
  },

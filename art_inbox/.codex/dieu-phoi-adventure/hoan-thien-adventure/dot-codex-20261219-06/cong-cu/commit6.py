@@ -42,6 +42,16 @@ elif sys.argv[1]=='bo4':
   assert sha(Path(target))==checksum
   files.append(Path(target))
  files.extend([Path('src/areas/adventure/ui/battleFrames.ts'),R/'tran/thu4.jpg',Path('src/areas/adventure/ui/battleDrawings.json'),Path('public/assets/manifest/assets.json')])
+elif sys.argv[1]=='g8':
+ files.extend([L,R/'BAO-CAO.md',*[Path('docs')/v for v in ['ASSET_TODO.md','PROGRESS.md','decisions/098-adventure-kiem-tranh-va-tran.md','maps/MAP_2D_LESSONS.md']]])
+ add('cong-cu','canh6.py cham6.py chot6.py di6.ts dungluong.py ip6.py kiemluoi.py luoi6.py map6.py nen6.py ssim6.py thu6.mjs van6.py baocao6.py')
+ add('kiem','check-g8.log release.log ip.json phu-thuoc.json')
+ add('map','M5.md cham.json so.json soi0.jpg soi10.jpg lesson.txt x0.jpg x2.jpg x3.jpg')
+ add('map/b3b','atlas.txt game.txt atlas.png game.png thu-m1.json ket.json di.json soi.png goc.png luoi.png scripts/art/map2d/scenes/map_mountain_foot.json')
+ add('nen','QD6.md tong.json mau.json khac.json game6/shots.json game6/ssim.json game6/timing.json game6/so.png')
+ for v in read(R/'nen/game6/ssim.json'):
+  src=R/'nen/game6'/(v['k']+'-'+v['tag']+'.png')
+  assert sha(src)==v['sha'];files.append(src)
 else:raise ValueError()
 print([str(p) for p in files if not p.is_file()][:4])
 publish(files,sys.argv[2], '--go' in sys.argv)

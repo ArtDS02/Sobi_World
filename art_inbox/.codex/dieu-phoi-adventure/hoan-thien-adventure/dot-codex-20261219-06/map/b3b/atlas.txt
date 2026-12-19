@@ -1,0 +1,25 @@
+terrain of map_mountain_foot (64x36 tiles) from scene walk block
+[1] painting colour classes (earth: red-green > 28, water: blue-red > 18); bridge decks left out
+  PASS traced areas               walk area is earth                 99.8 % (2107282 / 2112300 px)
+  FAIL traced areas               blocked, outside water, is earth   24.0 % (373880 / 1558100 px)
+  PASS 10 px grid after footings  walk area is earth                 99.8 % (2107282 / 2112300 px)
+  FAIL 10 px grid after footings  blocked, outside water, is earth   24.0 % (373880 / 1558100 px)
+[2] road widths in tiles
+[tiles] blocked -> walkable: 96 ; walkable -> blocked: 23 ; any character changed: 119 ; walkable now: 1320
+  blocked -> walkable (x per row) y2: 20; y3: 7,21; y4: 7,21,33; y5: 21,38; y6: 21,53,54,55,56,57,60,61,62; y7: 51; y8: 50; y9: 12,21,22,49; y10: 3,4,5,6,12,45,46,47,48; y11: 11,25,26,27,28,31,32,33; y12: 57; y13: 28,40,56; y14: 30,40; y15: 30,54; y16: 14,15,16,30,54; y17: 17,30,56; y18: 19,20,26,57; y19: 57; y20: 59; y21: 17,18,20,30,48; y22: 12,13,14,42,50; y23: 15,41,50,51; y24: 40; y25: 6,58; y28: 33,57; y29: 26,47,57; y30: 25,39,47,57,58,59,60; y31: 17,25; y32: 6,14,15
+  walkable -> blocked (x per row) y1: 6; y2: 6,8; y6: 23; y7: 17,18,19,23; y8: 17,44; y12: 22; y13: 5; y14: 5; y15: 5; y16: 5; y17: 3,4,5; y19: 21; y23: 25; y33: 60; y34: 35,60
+[rules] tiles blocked by a solid footing (pin): 0: none
+  spurs blocked: 16: 6,1 12,1 23,6 7,11 36,11 42,11 39,12 35,13 5,14 8,15 35,15 46,26 36,29 42,30 61,31 25,33
+  footing centres on a walkable tile: 0 of 0 ; of the solid ones: 0 of 0
+  characters kept by the keep-old rule that do not match the painting: '=' off a deck 0, '~' on a tile that is mostly not water 8, mostly water but not '~' 1; deck tiles '=' 10
+  scene gate band gate_m1_metal: matches maps.json
+[objects] to move: 0 of 45
+[reach] objects where maps.json has them today, new terrain:
+  FAIL open gate_m1_metal only -> None NOT reachable
+  reach: 45 objects checked with the gates closed, 1 failing (chest_f2_vines, chest_f2_boulder must be locked)
+[orphans] walkable tiles nobody reaches with every gate open (proposed layout): 27: 6,5 6,6 6,7 6,8 6,9 1,13 2,13 3,13 4,13 1,14 2,14 3,14 4,14 30,14 1,15 2,15 3,15 4,15 30,15 1,16 2,16 3,16 4,16 30,16 1,17 2,17 30,17
+[reach] with the proposed tiles applied, new terrain:
+  FAIL open gate_m1_metal only -> None NOT reachable
+  reach: 45 objects checked with the gates closed, 1 failing (chest_f2_vines, chest_f2_boulder must be locked)
+  FAIL chest_f2_hidden under cover_m1_a
+write: 119 tiles of map_mountain_foot changed in E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261219-06\map\b3b\thu.json
