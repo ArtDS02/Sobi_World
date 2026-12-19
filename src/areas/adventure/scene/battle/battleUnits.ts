@@ -6,6 +6,7 @@ import * as Phaser from 'phaser';
 import type { PoseArt } from '../../../../../content/schemas/adventure/battleFx';
 import type { BodyPose } from '../../ui/battlePose';
 import type { Want } from '../../../../systems/animation';
+import { drawing } from '../../ui/battleFrames';
 import { poseArts } from '../../ui/motionProfiles';
 import { VEINS_TINT } from '../foeMarks';
 import { BattlePuppets } from './battlePuppets';
@@ -35,6 +36,10 @@ export interface StageUnit {
 }
 
 interface Body {
+  clip?: string;
+  since?: number;
+  shown?: ReturnType<typeof drawing>;
+  source?: { x: number; y: number } | null;
   art: string;
   main: Phaser.GameObjects.Image;
   light: Phaser.GameObjects.Image;
@@ -80,6 +85,10 @@ export class BattleUnits {
   /** The ghosts of every unit (a colour split copies the whole field). */
   allGhosts(): Ghost[] {
     return [...this.bodies.keys()].flatMap((id) => this.ghosts(id));
+  }
+
+  emission(id: string) {
+    return this.bodies.get(id)?.source ?? null;
   }
 
   picture(id: string): Phaser.GameObjects.Image | null {
@@ -131,11 +140,23 @@ export class BattleUnits {
    * Draws a unit at its pose (`pose` null: standing still, reduced motion). `now` drives the pulse of a unit that can be aimed at;
    * `statusTint` colours the body while a status says so (a pose's own tint wins). `want` is what a puppet performs (a fighter with a rig).
    */
-  apply(u: StageUnit, pose: BodyPose | null, now: number, statusTint: number | null = null, want: Want = { action: 'idle' }) {
+  apply(u: StageUnit, pose: BodyPose | null, now: number, statusTint: number | null = null, want: Want = { action: 'idle' }, hold = false) {
     const b = this.bodies.get(u.id);
     if (!b) return;
     const posture: PoseArt = u.down ? 'ko' : (pose?.posture ?? 'idle');
-    const key = this.texture(u.art, posture);
+    b.source = null;
+    const clock = this.puppets.elapsed;
+    const clip = u.art + ':' + want.action + ':' + (want.key ?? '');
+    if (b.clip !== clip && !hold) {
+      b.since = clock;
+      b.clip = clip;
+    }
+    const play = pose ? want : { action: u.down ? 'ko' : 'idle', timing: { t: u.down ? 10000 : 0 } };
+    if (!hold || !b.shown) b.shown = u.side === 'enemy' ? drawing(u.art, play, clock - (b.since ?? clock)) : null;
+    const frame = b.shown;
+    if (frame) for (const [id] of frame.clip) if (!this.scene.textures.exists(id)) this.want(id);
+    const ready = frame && this.scene.textures.exists(frame.cell[0]) ? frame : null;
+    const key = ready?.cell[0] ?? this.texture(u.art, posture);
     if (!key) {
       for (const img of everyImage(b)) img.setVisible(false);
       return;
@@ -157,7 +178,14 @@ export class BattleUnits {
         .setPosition(u.feet.x + p.dx, u.feet.y + p.dy)
         .setAngle(p.rot)
         .setScale(fit * p.sx, fit * p.sy)
-        .setFlipX(u.mirrored);
+        .setOrigin(ready ? ready.foot[0] / tw : 0.5, ready ? ready.foot[1] / th : 1)
+        .setFlipX(ready ? true : u.mirrored);
+    }
+    if (ready && ready.cell.length === 3) {
+      // Source drawings face right. Phaser flips pixels in the canvas before applying the body transform.
+      const [, x, y] = ready.cell;
+      const pt = b.main.getWorldTransformMatrix().transformPoint(tw - x - ready.foot[0], y - ready.foot[1]);
+      b.source = { x: pt.x, y: pt.y };
     }
     b.main.setDepth(depth).setAlpha(opacity);
     const tint = p.tint ?? statusTint;
@@ -167,7 +195,7 @@ export class BattleUnits {
     // A fighter with a rig is its puppet: the picture stays hidden (its key pose is still set, for the cut-in portrait).
     const glowAim = p.glow ?? (u.aimable ? 0xffffff : null);
     const glowAimAlpha = p.glow !== null ? 0.6 : u.aimable ? 0.35 + 0.2 * Math.sin(now / 160) : 0;
-    if (this.puppets.draw(u, pose, want, { bright: p.bright, gray, tint, glow: glowAim, glowAlpha: glowAimAlpha, opacity }, depth)) {
+    if (!ready && this.puppets.draw(u, pose, want, { bright: p.bright, gray, tint, glow: glowAim, glowAlpha: glowAimAlpha, opacity }, depth)) {
       for (const img of [b.main, b.light, b.glow]) img.setVisible(false);
       this.marks(u, b, u.width * 0.9, u.height * 0.8, p.dx, opacity, depth);
       this.shadow(u, b, p, opacity, depth);

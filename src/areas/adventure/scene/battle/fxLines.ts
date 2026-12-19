@@ -9,7 +9,7 @@ const fadeIO = (t: number, inn = 0.12, out = 0.25) => (t < inn ? t / inn : t > 1
 
 export function beam(h: ActHost, from: FxAnchor, to: FxAnchor, color: number, width: number, dur: number, through: boolean) {
   const W = h.scene.scale.width;
-  const o = from.chest;
+  const o = from.emission ?? from.chest;
   let end = to.chest;
   if (through) {
     const dx = to.chest.x - o.x;
@@ -28,7 +28,7 @@ export function beam(h: ActHost, from: FxAnchor, to: FxAnchor, color: number, wi
 }
 
 export function tether(h: ActHost, from: FxAnchor, to: FxAnchor, color: number, wave: number, dur: number, ref: string | null) {
-  const o = from.chest;
+  const o = from.emission ?? from.chest;
   const e = to.chest;
   let since = 0;
   h.add(dur, (t, g, dt) => {
@@ -54,7 +54,7 @@ export function tether(h: ActHost, from: FxAnchor, to: FxAnchor, color: number, 
 
 export function cone(h: ActHost, from: FxAnchor, to: FxAnchor, color: number, width: number, dur: number, ref: string | null) {
   const dir = from.side === 'ally' ? 1 : -1;
-  const o = { x: from.chest.x + dir * from.width * 0.35, y: from.head.y + from.height * 0.08 };
+  const o = from.emission ?? { x: from.chest.x + dir * from.width * 0.35, y: from.head.y + from.height * 0.08 };
   const end = { x: to.chest.x + dir * to.width * 0.5, y: to.chest.y };
   const ang = Math.atan2(end.y - o.y, end.x - o.x);
   const len = Math.hypot(end.x - o.x, end.y - o.y);

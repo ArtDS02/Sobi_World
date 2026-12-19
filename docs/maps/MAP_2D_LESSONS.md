@@ -140,6 +140,9 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Vịnh vẫn bị vát đầu túi tây dù prompt đã cho dải cát theo phần trăm | Ở x=1,25 ô, sơ đồ rộng 4,3125 nhưng nét đá hai đầu chỉ để lại cận dưới 3,486 ô theo màu và 3,455 theo Lab | Đo cả phần thu ở chóp thay vì chỉ đo thân túi. Khi xét nới, kiểm lại giới hạn giữ nguyên mép ngoài, tâm ô, cửa và liên thông trước khi duyệt sơ đồ |
 | Nước Vịnh ăn sâu vào khối đá phía đông bắc | Điểm (1302,179) px thành nước trong khi hướng dẫn là đá. Cả hai đều không đi được nên biên đi bộ không phát hiện | Đo lệch riêng từng vật liệu, kiểm bằng mảng lân cận và so hai ảnh tại cực trị trước khi kết luận |
 | Ba ca U8.2, 10 lượt, 0 đạt (Chân Núi 3, Bãi 3, Vịnh 4) | Sơ đồ khối bo và phép đo tranh sát ngưỡng khiến viền vẽ 1–2 px cũng làm trượt lối | Không bảo mô hình tô đè/khớp chính xác sơ đồ khối; sơ đồ phải lượn nhẹ và có dư; bề rộng đo trên lưới cuối, không trên pixel tranh. |
+| Chân Núi U9-1 còn vân xiên trên đất và đá, túi tây còn vuông bo | Nét chéo trên cả hai chất liệu cùng chiều ở 153/155 mẫu sàn và 95/103 mẫu đá. Đo lõi sáng bỏ sót nham tối | Tách chất mặt theo từng mảng loang không hướng, kiểm nham bằng cả lòng đỏ và mắt |
+| Chân Núi U9-2 mặt đất mịn hơn nhưng túi trái vẫn ra hình ô ở x14–175 y320–482 | Lớp màu loang chỉ làm dịu vân. Bờ ô vẫn đọc thành bốn cạnh ở ảnh xám | Riêng bờ đất nên có vết xói lõm và chân đá lệch, tránh đường bao bốn cạnh |
+| Chân Núi U9-3 bớt ô vuông nhưng vân xiên cùng hướng còn rõ trên nền và đá | Mô tả bờ xói thay được hình túi trái, không đổi sự lặp nét giữa vật liệu. 151/155 mẫu sàn và 91/102 mẫu đá cùng chiều | Xem cả 960, 1920 và ảnh xám, đo sai phân hai hướng trên nhiều vùng để định vị vân trước khi xét lưới |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.

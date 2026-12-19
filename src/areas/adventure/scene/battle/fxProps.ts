@@ -37,7 +37,7 @@ export function playProp(h: ActHost, spotOf: SpotOf, act: Extract<Act, { do: 'pr
   img.setFlipX(flipped);
   const dir = flipped ? -1 : 1;
   const target = spotOf(a, act.spot, act.path === 'rise' || act.path === 'sweep' ? 'feet' : 'chest');
-  const start = from ? from.chest : { x: dir > 0 ? -size : W + size, y: target.y };
+  const start = from ? (from.emission ?? from.chest) : { x: dir > 0 ? -size : W + size, y: target.y };
   const spin = (act.spin ?? 0) * Math.PI * 2;
   if (act.shadow) {
     const sh = h.scene.add.image(target.x, a ? a.feet.y : H * 0.84, SHADOW_KEY).setDepth(GROUND_DEPTH).setTint(0x1a1020);
@@ -90,7 +90,7 @@ export function playProp(h: ActHost, spotOf: SpotOf, act: Extract<Act, { do: 'pr
       }
       case 'stretch': {
         img.setOrigin(0, 0.5);
-        const o = from ? { x: from.chest.x + (from.side === 'ally' ? 1 : -1) * from.width * 0.3, y: from.chest.y } : start;
+        const o = from?.emission ?? (from ? { x: from.chest.x + (from.side === 'ally' ? 1 : -1) * from.width * 0.3, y: from.chest.y } : start);
         const dist = Math.hypot(target.x - o.x, target.y - o.y);
         const reach = t < 0.4 ? easeOut(t / 0.4) : t > 0.7 ? 1 - easeIn((t - 0.7) / 0.3) : 1;
         img.setFlipX(false).setPosition(o.x, o.y).setRotation(Math.atan2(target.y - o.y, target.x - o.x));

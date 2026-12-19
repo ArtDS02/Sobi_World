@@ -116,12 +116,13 @@
    "dot-codex-20261219-03/map/M5.md · Bỏ trần cam cho cát. Túi tây thiếu bề rộng, chờ phiếu CP3, dừng vì 3/3.",
    "dot-codex-20261219-04/map/map_coast_cove/BRIEF.md",
    "dot-codex-20261219-04/map/map_coast_cove/sau-luot.json Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới.",
-   "dot-codex-20261219-04/map/m5.json · Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới."
+   "dot-codex-20261219-04/map/m5.json · Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới.",
+   "dot-codex-20261219-05/map/cong-kiem.json · Dừng nhánh map B4 · Chân Núi U9 3/3 trượt B3a vì vân xiên lặp cả ba lần. Bãi 0, Vịnh 0. M5 0/3, chưa mở B3b hay lô map."
   ]
  },
  "B/map_mountain_foot": {
   "ten": "Chân Núi",
-  "trang_thai": "đang làm",
+  "trang_thai": "dừng, chờ chủ",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_mountain_foot",
@@ -134,7 +135,8 @@
    "dot-codex-20261219-04/map/map_mountain_foot/BRIEF.md",
    "dot-codex-20261219-04/map/map_mountain_foot/sau-luot.json §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền.",
    "dot-codex-20261219-04/map/m5.json · §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền.",
-   "dot-codex-20261219-05/map/map_mountain_foot/U9-1/BRIEF.md · B1 và B2"
+   "dot-codex-20261219-05/map/map_mountain_foot/U9-1/BRIEF.md · B1 và B2",
+   "dot-codex-20261219-05/map/cong-kiem.json · Dừng nhánh map B4 · Chân Núi U9 3/3 trượt B3a vì vân xiên lặp cả ba lần. Bãi 0, Vịnh 0. M5 0/3, chưa mở B3b hay lô map."
   ]
  },
  "B/map_ruins_sanctum": {
@@ -182,7 +184,8 @@
    "dot-codex-20261219-02/map/map_coast_beach/BRIEF.md",
    "dot-codex-20261219-02/map/map_coast_beach/sau-luot.json Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Kiểm dải nước đông hàng 12 và hai cổ.",
    "dot-codex-20261219-02/map/map_coast_beach/sau-luot.json Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Ngưỡng §5 cam áp nguyên văn cả trên cát. Cửa và 104 lát ao đủ bề rộng.",
-   "dot-codex-20261219-03/map/M5.md · Bỏ trần cam cho cát. Bề rộng đủ, chờ phiếu CP3 về màu và hình. Dừng vì 3/3, chưa kết luận đạt."
+   "dot-codex-20261219-03/map/M5.md · Bỏ trần cam cho cát. Bề rộng đủ, chờ phiếu CP3 về màu và hình. Dừng vì 3/3, chưa kết luận đạt.",
+   "dot-codex-20261219-05/map/cong-kiem.json · Dừng nhánh map B4 · Chân Núi U9 3/3 trượt B3a vì vân xiên lặp cả ba lần. Bãi 0, Vịnh 0. M5 0/3, chưa mở B3b hay lô map."
   ]
  },
  "B/map_darklamp_clock": {
@@ -1003,7 +1006,7 @@
  },
  "F/mossling": {
   "ten": "Rêu Con",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mossling",
@@ -1014,7 +1017,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/mau/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"

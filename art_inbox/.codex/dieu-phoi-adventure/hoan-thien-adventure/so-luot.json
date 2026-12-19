@@ -431,8 +431,50 @@
     },
     "doi": "Ca đầu U9 theo B1–B2, hướng dẫn vật liệu và phong cách Rừng Sâu.",
     "them": "",
-    "ket_qua": "da_ghi_truoc",
-    "cong": "B1, P3, M1, B2 đạt"
+    "ket_qua": "truot",
+    "cong": "B1, M1, B2 và P3 trước lượt đạt. B3a trượt, B3b chưa kiểm",
+    "tep": "dot-codex-20261219-05/map/map_mountain_foot/U9-1/goc.png",
+    "sha": "120c0d08990c4500500b3849f9aae9a7ed47ca26d712350c9dcb1dc976319507",
+    "soi": "Túi đất x12–173 y319–482 còn bo bốn góc. Vân xiên lên phải rõ trên đất (832,576) và đá (320,512), lặp khắp ảnh. Đường sáng dễ nhận ở 960 và 1920. Hai lòng nham đỏ liên tục, vài nét nóng tối hơn ngưỡng lõi sáng. Không có vật đứng, chữ hay bóng rời.",
+    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-1/soi.md"
+   },
+   {
+    "id": "B/map_mountain_foot",
+    "lan": 2,
+    "brief": "dot-codex-20261219-05/map/map_mountain_foot/U9-2/BRIEF.md",
+    "prompt": "dot-codex-20261219-05/map/map_mountain_foot/U9-2/prompt.json",
+    "prompt_sha": "ee7d12ea8788597c336951bdbe7a1307d1007b148e8bd668a998022c40c15f61",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Chỉ thay cách vẽ chất bề mặt để bỏ vân cùng hướng.",
+    "them": "Riêng chất bề mặt hãy dùng màu nước loang mảng lớn thật êm. Nền đất là những lớp bụi phấn mờ liền màu phẳng mịn, đôi chỗ lấm tấm sỏi tròn li ti ngẫu nhiên sát bờ. Nền đá là những cụm khoáng không định hướng hòa lẫn mảng trơn sẫm. Không dùng nét cọ kéo dài, không phủ lớp vân hoặc hạt lên cả hình, không để lại bất cứ chuỗi vệt nào song song.",
+    "ket_qua": "truot",
+    "cong": "B1, M1, B2 và P3 trước lượt đạt. B3a trượt, B3b chưa kiểm",
+    "tep": "dot-codex-20261219-05/map/map_mountain_foot/U9-2/goc.png",
+    "sha": "0beca3dc6a1ac42cf8731bef0fadc900aad0d32eacfc3382ba2f8bfb68eb020a",
+    "soi": "Nhìn 960 và ảnh xám, túi đất x14–175 y320–482 vẫn như ô vuông bo, cạnh dưới gần ngang. Ở 1920 còn vân xiên cùng chiều nhưng mờ hơn tại (448,704) và (1088,576). Đọc được đường, hai rạch nham liên tục kể cả dòng đỏ tối. Không có chữ, vật rời hoặc bóng giả.",
+    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-2/soi.md"
+   },
+   {
+    "id": "B/map_mountain_foot",
+    "lan": 3,
+    "brief": "dot-codex-20261219-05/map/map_mountain_foot/U9-3/BRIEF.md",
+    "prompt": "dot-codex-20261219-05/map/map_mountain_foot/U9-3/prompt.json",
+    "prompt_sha": "8d2ad730664fd3415f5ed7cb94aa1b5066c4576269165288c71cbaaae1611e53",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Chỉ đổi hình dạng bờ đất bị xói, nhất là túi tây.",
+    "them": "Cách thể hiện bờ đất là bờ xói mòn bất đối xứng: riêng mảnh đất nhỏ nằm giữa sát trái (tâm tại 5% chiều ngang, 43% chiều cao), cho bờ trên xiên vát, bờ phải khuyết một hõm lệch, chân bờ dưới tan vào vỉa đá vụn theo hình giọt nước lệch về trái, tuyệt đối tránh bốn cạnh của ô. Cho những bờ đất khác biến đổi theo mạch xói tự nhiên, từng túi một hình dáng riêng, nhưng luôn giữ nguyên vị trí và lối thông của vùng đất.",
+    "ket_qua": "truot",
+    "cong": "B1, M1, B2 và P3 trước lượt đạt. B3a trượt, B3b chưa kiểm",
+    "tep": "dot-codex-20261219-05/map/map_mountain_foot/U9-3/goc.png",
+    "sha": "8c3300b1d2c56bc6535041a952a4d8425356c8e304ffd7de78779082df3edab9",
+    "soi": "Túi x17–170 y326–470 bớt vuông nhờ bờ xói, nhưng vân xiên vẫn phủ cả tranh ở cả 1920 và 960. Nổi rõ trên túi trái (64,384), chân đường đông (1408,320), bãi tây nam (300,710) và đá (1088,576). Hai lòng nham đỏ liên tục, ảnh xám phân biệt đường và đá. Không có chữ, vật đứng hoặc bóng giả.",
+    "bang_chung": "dot-codex-20261219-05/map/map_mountain_foot/U9-3/soi.md"
    }
   ]
  },

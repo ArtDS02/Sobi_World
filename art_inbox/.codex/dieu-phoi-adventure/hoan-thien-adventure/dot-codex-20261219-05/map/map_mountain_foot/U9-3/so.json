@@ -1,0 +1,33 @@
+{
+ "ten": "map_mountain_foot",
+ "tep": "map_mountain_foot/U9-3/goc.png",
+ "sha": "8c3300b1d2c56bc6535041a952a4d8425356c8e304ffd7de78779082df3edab9",
+ "co": [
+  1672,
+  941
+ ],
+ "luoi": [
+  64,
+  36
+ ],
+ "cam": [
+  0,
+  845913,
+  0.0
+ ],
+ "goc": 160,
+ "huong": 0.3434213753190742,
+ "sang": [
+  114.0,
+  71.0
+ ],
+ "mau": "đất đá ≤1%",
+ "nham39": [
+  24,
+  false
+ ],
+ "nham26": [
+  13,
+  false
+ ]
+}

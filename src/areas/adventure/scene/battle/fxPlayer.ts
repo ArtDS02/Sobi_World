@@ -19,8 +19,8 @@ export interface FxAnchor extends BurstSpot {
   side: 'ally' | 'enemy';
   width: number;
   height: number;
-  /** The unit's picture now (the cut-in portrait). */
   picture: Phaser.GameObjects.Image | null;
+  emission?: { x: number; y: number } | null;
   /** For a row (`@enemy`, `@ally`): the middle of its feet, where a 3D effect over the whole row stands. */
   mid?: { x: number; y: number };
   /** What a ghost of it copies now (its picture, or its puppet's parts: decision 050). */
@@ -28,7 +28,6 @@ export interface FxAnchor extends BurstSpot {
   /** Where a named part of its puppet is now (`mouth`, `tail`: the rig's anchors), null when it has none. */
   part?: (name: string) => { x: number; y: number } | null;
 }
-
 export interface Timed {
   age: number;
   dur: number;
@@ -216,19 +215,20 @@ export class FxPlayer {
 
   private shot(from: FxAnchor, to: FxAnchor, look: BattleLook, dur: number) {
     const p = look.projectile;
-    const core = this.picture(p.core, from.chest.x, from.chest.y, look.color);
-    const halo = this.scene.add.image(from.chest.x, from.chest.y, shapeKey('glow')).setDepth(AIR_DEPTH - 1).setBlendMode(Phaser.BlendModes.ADD).setTint(look.glow);
+    const source = from.emission ?? from.chest;
+    const core = this.picture(p.core, source.x, source.y, look.color);
+    const halo = this.scene.add.image(source.x, source.y, shapeKey('glow')).setDepth(AIR_DEPTH - 1).setBlendMode(Phaser.BlendModes.ADD).setTint(look.glow);
     const size = p.size * 1.5;
     if (isShape(p.core)) core.setDisplaySize(size, size);
     halo.setDisplaySize(size * 2.4, size * 2.4).setAlpha(0.7);
-    let last = { x: from.chest.x, y: from.chest.y };
+    let last = source;
     let travelled = 0;
     this.add(dur, (t, _g, dt) => {
       // Slow start then faster (smoothstep, ANIM-042); the core and halo beat; the trail is laid by distance flown, so it stays even at x2.
       const e = t * t * (3 - 2 * t);
-      const x = Phaser.Math.Linear(from.chest.x, to.chest.x, e);
-      const y = Phaser.Math.Linear(from.chest.y, to.chest.y, e) - Math.sin(e * Math.PI) * p.arc;
-      core.setPosition(x, y).setRotation(Math.atan2(y - last.y, x - last.x) + (to.chest.x < from.chest.x && !isShape(p.core) ? Math.PI : 0));
+      const x = Phaser.Math.Linear(source.x, to.chest.x, e);
+      const y = Phaser.Math.Linear(source.y, to.chest.y, e) - Math.sin(e * Math.PI) * p.arc;
+      core.setPosition(x, y).setRotation(Math.atan2(y - last.y, x - last.x) + (to.chest.x < source.x && !isShape(p.core) ? Math.PI : 0));
       if (isShape(p.core)) {
         const beat = 1 + 0.08 * Math.sin(t * dur * 0.001 * Math.PI * 2 * 8);
         core.setDisplaySize(size * beat, size * beat);

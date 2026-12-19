@@ -11,6 +11,8 @@ import { actImages } from '../../../../../content/schemas/adventure/battleScript
 import { BATTLE_FX } from '../../logic/config/content';
 import { stepPlan, type CueSound, type FxCue } from '../../ui/battlePlan';
 import { rigImages, rigOf } from '../../../../systems/animation';
+import { drawing, hasFrames } from '../../ui/battleFrames';
+import { REACT_MS } from '../../ui/poseKit';
 import { perfOf } from '../../ui/battlePerf';
 import { phaseLook } from '../../ui/battlePhase';
 import { creatureOf, baseArt } from '../../ui/motionProfiles';
@@ -65,6 +67,7 @@ export class BattleScene extends Phaser.Scene {
   private fx!: FxPlayer;
   private key = '';
   private cues: (FxCue & { done: boolean })[] = [];
+  private resident = new Set<string>();
   private asked = new Set<string>();
   private last = 0;
   private badges!: StatusBadges;
@@ -106,6 +109,7 @@ export class BattleScene extends Phaser.Scene {
     this.asked.add(id);
     const img = this.deps.image(id);
     if (!img) return;
+    if (id.startsWith('adv_enemy_')) this.resident.add(id);
     if (img.frames) this.load.spritesheet(id, img.url, { frameWidth: img.frames.width, frameHeight: img.frames.height });
     else this.load.image(id, img.url);
     if (!this.load.isLoading()) this.load.start();
@@ -132,6 +136,15 @@ export class BattleScene extends Phaser.Scene {
         this.fx.clear();
       }
       this.units.hideAll();
+      // A new fight may have an entirely different roster. Release only the frame textures we requested.
+      if (!this.load.isLoading() && this.resident.size) {
+        this.units.sync([]);
+        for (const id of this.resident) {
+          if (this.textures.exists(id)) this.textures.remove(id);
+          this.asked.delete(id);
+        }
+        this.resident.clear();
+      }
       this.badges.hideAll();
       this.turn.hide();
       return;
@@ -145,6 +158,18 @@ export class BattleScene extends Phaser.Scene {
       this.lostAtStep = this.lost;
       this.fx.screen.reset();
       if (p.fresh) this.restart();
+      // Preload only the drawings needed for this step, including fast reactions.
+      for (const u of units) {
+        if (u.side !== 'enemy' || !hasFrames(u.art)) continue;
+        const acts = new Set(['idle']);
+        if (!s.reduce) {
+          if (p.enter) acts.add('intro');
+          for (const b of p.motion.beats) if (b.actor === u.id && b.pose) acts.add(b.pose);
+          for (const r of p.motion.reactions) if (r.unit === u.id) acts.add(r.kind === 'miss' ? 'dodge' : r.kind === 'ko' ? 'ko' : 'hurt');
+          for (const m of p.motion.marks) if (m.unit === u.id) acts.add(m.kind === 'phase' ? 'transform' : m.kind);
+        }
+        for (const action of acts) for (const [id] of drawing(u.art, { action }, 0)?.clip ?? []) this.want(id);
+      }
       const sides = new Map(units.map((u) => [u.id, u.side] as const));
       this.cues = stepPlan(p, sides, s.reduce).map((c) => ({ ...c, done: false }));
       // A step already under way when it first shows (a reload) skips what is long past.
@@ -192,7 +217,17 @@ export class BattleScene extends Phaser.Scene {
       if (!holding) this.held.set(u.id, pose);
       const shown = pose && turning.has(u.id) ? { ...pose, posture: 'victory' as const } : pose;
       const want = turning.has(u.id) && !u.down ? { action: 'victory' as const, key: `${p.key}:transform` } : perfOf(u.id, p, t, pose?.posture ?? 'idle', u.down);
-      this.units.apply(u, shown, now, this.badges.tintOf(u.statuses), want);
+      let frameWant = want;
+      if (hasFrames(u.art)) {
+        if (p.enter && t < 0 && !u.down) frameWant = { action: 'intro', key: p.key };
+        const ko = u.down && p.motion.reactions.find((r) => r.unit === u.id && r.kind === 'ko');
+        if (ko) frameWant = t < ko.at ? perfOf(u.id, p, t, pose?.posture ?? 'idle', false) : { action: 'ko', timing: { t: t - ko.at, marks: { end: REACT_MS.ko } } };
+        if (want.action === 'stunned' || want.action === 'guard') {
+          const beat = p.motion.beats.find((b) => b.actor === u.id && b.pose === want.action && b.start <= t && t <= b.end + 40);
+          if (beat) frameWant = { ...want, timing: { t: t - beat.start, marks: { end: beat.end - beat.start } } };
+        }
+      }
+      this.units.apply(u, shown, now, this.badges.tintOf(u.statuses), frameWant, holding && !s.reduce);
     }
     const fxAnchors = new Map<string, FxAnchor>(
       units.map((u) => [
@@ -205,9 +240,10 @@ export class BattleScene extends Phaser.Scene {
           chest: { x: u.feet.x, y: u.feet.y - u.height * 0.45 },
           // A puppet's head is where its eyes are now (it ducks, rears, is knocked back); a picture's is guessed from its box.
           head: this.units.puppets.head(u.id) ?? { x: u.feet.x + (u.side === 'ally' ? 1 : -1) * u.width * 0.16, y: u.feet.y - u.height * 0.58 },
+          emission: this.units.emission(u.id),
           picture: this.units.picture(u.id),
           ghosts: () => this.units.ghosts(u.id),
-          part: (name: string) => this.units.puppets.anchor(u.id, name),
+          part: (name: string) => (name === 'mouth' ? this.units.emission(u.id) : null) ?? this.units.puppets.anchor(u.id, name),
         },
       ]),
     );

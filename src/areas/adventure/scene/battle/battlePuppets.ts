@@ -15,6 +15,10 @@ export class BattlePuppets {
   /** The puppets' own clock (ms): it stops during a hit stop and slows with slow motion, like the rest of the stage. */
   private clock = 0;
 
+  get elapsed() {
+    return this.clock;
+  }
+
   constructor(
     private readonly scene: Phaser.Scene,
     private readonly want: (id: string) => void,
@@ -85,14 +89,14 @@ export class BattlePuppets {
   anchor(id: string, name: string): { x: number; y: number } | null {
     const p = this.puppets.get(id);
     const at = p?.rig.anchors[name];
-    if (!p || !at) return null;
+    if (!p?.container.visible || !at) return null;
     return p.rig.chains.some((c) => c.id === at) ? p.point(`${at}:tip`) : p.point(at);
   }
 
   /** Where a unit's head is now (its eyes, else its head bone), for the effects that land on it. */
   head(id: string): { x: number; y: number } | null {
     const p = this.puppets.get(id);
-    if (!p) return null;
+    if (!p?.container.visible) return null;
     return p.point('eyes') ?? p.point('head');
   }
 }

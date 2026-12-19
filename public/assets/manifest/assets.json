@@ -10695,6 +10695,226 @@
       "id": "rig_fish_betta_skin_move3",
       "status": "production",
       "asset": "props/rig/fish_betta/rig_fish_betta_skin_move3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_attack_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_attack_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_attack_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_attack_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_attack_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_attack_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_attack_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_attack_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_idle_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_idle_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_idle_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_idle_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_idle_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_idle_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_idle_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_idle_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_guard_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_guard_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_guard_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_guard_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_guard_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_guard_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_guard_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_guard_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_hurt_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_hurt_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_hurt_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_hurt_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_hurt_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_hurt_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_hurt_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_hurt_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_stun_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_stun_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_stun_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_stun_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_stun_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_stun_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_stun_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_stun_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_cast_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_cast_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_cast_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_cast_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_cast_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_cast_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_cast_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_cast_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_dodge_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_dodge_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_dodge_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_dodge_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_dodge_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_dodge_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_dodge_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_dodge_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ultimate_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ultimate_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ultimate_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ultimate_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ultimate_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ultimate_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ultimate_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ultimate_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ko_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ko_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ko_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ko_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ko_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ko_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_ko_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_ko_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_victory_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_victory_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_victory_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_victory_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_victory_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_victory_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_victory_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_victory_4.png"
+    },
+    {
+      "id": "adv_enemy_mossling_sacrifice_1",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_sacrifice_1.png"
+    },
+    {
+      "id": "adv_enemy_mossling_sacrifice_2",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_sacrifice_2.png"
+    },
+    {
+      "id": "adv_enemy_mossling_sacrifice_3",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_sacrifice_3.png"
+    },
+    {
+      "id": "adv_enemy_mossling_sacrifice_4",
+      "status": "production",
+      "asset": "props/adventure/battle/mossling/adv_enemy_mossling_sacrifice_4.png"
     }
   ],
   "buildings": [

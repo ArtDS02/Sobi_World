@@ -1358,5 +1358,720 @@
    "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
   ],
   "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-1/goc.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_mountain_foot",
+   "tep": "map_mountain_foot/U9-1/goc.png",
+   "sha": "120c0d08990c4500500b3849f9aae9a7ed47ca26d712350c9dcb1dc976319507",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    0,
+    845913,
+    0.0
+   ],
+   "goc": 160,
+   "huong": 0.38250804989028925,
+   "sang": [
+    109.0,
+    67.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nham39": [
+    6,
+    false
+   ],
+   "nham26": [
+    13,
+    false
+   ],
+   "mat": "Túi đất x12–173 y319–482 còn bo bốn góc. Vân xiên lên phải rõ trên đất (832,576) và đá (320,512), lặp khắp ảnh. Đường sáng dễ nhận ở 960 và 1920. Hai lòng nham đỏ liên tục, vài nét nóng tối hơn ngưỡng lõi sáng. Không có vật đứng, chữ hay bóng rời."
+  },
+  "nguong": "Không bo khối, không biên thẳng hay vân lặp, màu đất đá ≤1% cam, đọc đường và liền dung nham",
+  "bang_chung": [
+   "map_mountain_foot/U9-1/so.json",
+   "map_mountain_foot/U9-1/p3.json",
+   "map_mountain_foot/U9-1/sang.jpg",
+   "map_mountain_foot/U9-1/toi.jpg",
+   "map_mountain_foot/U9-1/xam.jpg",
+   "map_mountain_foot/U9-1/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-1/goc.png",
+  "cong": "P3",
+  "ket_qua": "truot",
+  "so_do": {
+   "nham39": {
+    "trong": 0,
+    "noi": true,
+    "min": 17
+   },
+   "nham26": {
+    "trong": 0,
+    "noi": true,
+    "min": 16
+   },
+   "cam": [
+    1,
+    845597
+   ],
+   "san": {
+    "giam_xien_len": 153,
+    "tong": 155,
+    "vidu": [
+     [
+      832,
+      576,
+      4.372587798637507,
+      3.5067525333156726
+     ],
+     [
+      192,
+      128,
+      6.540787226646743,
+      5.289709844559206
+     ],
+     [
+      1088,
+      448,
+      3.908049913682187,
+      3.201441024786977
+     ],
+     [
+      1280,
+      256,
+      4.939047533397524,
+      4.065497899208268
+     ]
+    ]
+   },
+   "da": {
+    "giam_xien_len": 95,
+    "tong": 103,
+    "vidu": [
+     [
+      320,
+      512,
+      4.429407844010224,
+      3.5230868788353384
+     ],
+     [
+      1280,
+      128,
+      5.841932313771699,
+      4.6937001002905685
+     ],
+     [
+      256,
+      0,
+      5.679502688155567,
+      4.598238418114112
+     ],
+     [
+      1536,
+      384,
+      4.645726848547416,
+      3.7656017500599157
+     ]
+    ]
+   },
+   "do_sang_trung_binh": [
+    108.64338213120435,
+    70.65166848733433
+   ],
+   "sha": "120c0d08990c4500500b3849f9aae9a7ed47ca26d712350c9dcb1dc976319507"
+  },
+  "nguong": "RGB nguyên và liên thông nham tối, sai phân theo hướng trên nhiều mảng, ảnh xám và hai nền",
+  "bang_chung": [
+   "map_mountain_foot/U9-1/so.json",
+   "map_mountain_foot/U9-1/p3.json",
+   "map_mountain_foot/U9-1/sang.jpg",
+   "map_mountain_foot/U9-1/toi.jpg",
+   "map_mountain_foot/U9-1/xam.jpg",
+   "map_mountain_foot/U9-1/soi.md",
+   "p3_u9.py"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-1/goc.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "ly_do": "B3a trượt"
+  },
+  "nguong": "Chỉ dựng terrain thử sau B3a đạt",
+  "bang_chung": [
+   "map_mountain_foot/U9-1/so.json",
+   "map_mountain_foot/U9-1/p3.json",
+   "map_mountain_foot/U9-1/sang.jpg",
+   "map_mountain_foot/U9-1/toi.jpg",
+   "map_mountain_foot/U9-1/xam.jpg",
+   "map_mountain_foot/U9-1/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-2/prompt.json",
+  "cong": "M1",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "ee7d12ea8788597c336951bdbe7a1307d1007b148e8bd668a998022c40c15f61",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Chỉ thay cách vẽ chất bề mặt để bỏ vân cùng hướng."
+  },
+  "nguong": "Bảng đối chiếu LESSONS, STANDARD và kiểm hình hướng dẫn",
+  "bang_chung": [
+   "map_mountain_foot/U9-2/BRIEF.md",
+   "map_mountain_foot/U9-2/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-2/prompt.json",
+  "cong": "B2",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "ee7d12ea8788597c336951bdbe7a1307d1007b148e8bd668a998022c40c15f61",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Chỉ thay cách vẽ chất bề mặt để bỏ vân cùng hướng."
+  },
+  "nguong": "Hai tham chiếu, bảng vật liệu, phạm vi, tọa độ, không cụm cấm",
+  "bang_chung": [
+   "map_mountain_foot/U9-2/BRIEF.md",
+   "map_mountain_foot/U9-2/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-2/prompt.json",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "ee7d12ea8788597c336951bdbe7a1307d1007b148e8bd668a998022c40c15f61",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Chỉ thay cách vẽ chất bề mặt để bỏ vân cùng hướng."
+  },
+  "nguong": "Kiểm tay theo vị trí thực của hai rạch và cửa trên ảnh, đối chiếu nguồn với B1 và SHA ảnh phong cách",
+  "bang_chung": [
+   "map_mountain_foot/U9-2/BRIEF.md",
+   "map_mountain_foot/U9-2/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-2/goc.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_mountain_foot",
+   "tep": "map_mountain_foot/U9-2/goc.png",
+   "sha": "0beca3dc6a1ac42cf8731bef0fadc900aad0d32eacfc3382ba2f8bfb68eb020a",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    0,
+    845913,
+    0.0
+   ],
+   "goc": 0,
+   "huong": 0.37827463562651376,
+   "sang": [
+    114.0,
+    70.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nham39": [
+    1,
+    false
+   ],
+   "nham26": [
+    0,
+    true
+   ],
+   "mat": "Nhìn 960 và ảnh xám, túi đất x14–175 y320–482 vẫn như ô vuông bo, cạnh dưới gần ngang. Ở 1920 còn vân xiên cùng chiều nhưng mờ hơn tại (448,704) và (1088,576). Đọc được đường, hai rạch nham liên tục kể cả dòng đỏ tối. Không có chữ, vật rời hoặc bóng giả."
+  },
+  "nguong": "Không bo khối, không biên thẳng hay vân lặp, màu đất đá ≤1% cam, đọc đường và liền dung nham",
+  "bang_chung": [
+   "map_mountain_foot/U9-2/so.json",
+   "map_mountain_foot/U9-2/p3.json",
+   "map_mountain_foot/U9-2/sang.jpg",
+   "map_mountain_foot/U9-2/toi.jpg",
+   "map_mountain_foot/U9-2/xam.jpg",
+   "map_mountain_foot/U9-2/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-2/goc.png",
+  "cong": "P3",
+  "ket_qua": "truot",
+  "so_do": {
+   "nham39": {
+    "trong": 0,
+    "noi": true,
+    "min": 19
+   },
+   "nham26": {
+    "trong": 0,
+    "noi": true,
+    "min": 19
+   },
+   "cam": [
+    0,
+    845597
+   ],
+   "san": {
+    "giam_xien_len": 151,
+    "tong": 155,
+    "vidu": [
+     [
+      192,
+      128,
+      2.81044573877043,
+      2.219731014625614
+     ],
+     [
+      448,
+      704,
+      2.6520710255935773,
+      2.1510234978306215
+     ],
+     [
+      384,
+      768,
+      3.417621120516566,
+      2.7989538189964343
+     ],
+     [
+      1344,
+      576,
+      2.29681554306109,
+      1.885501367483037
+     ]
+    ]
+   },
+   "da": {
+    "giam_xien_len": 93,
+    "tong": 103,
+    "vidu": [
+     [
+      896,
+      704,
+      4.177621674621458,
+      3.4582126382786784
+     ],
+     [
+      1088,
+      576,
+      3.970453554565434,
+      3.3292657661603173
+     ],
+     [
+      768,
+      64,
+      2.5147230962862497,
+      2.113118278641794
+     ],
+     [
+      1024,
+      640,
+      3.6063662748763585,
+      3.0500987154814188
+     ]
+    ]
+   },
+   "do_sang_trung_binh": [
+    113.38944438071563,
+    73.76083159854622
+   ],
+   "sha": "0beca3dc6a1ac42cf8731bef0fadc900aad0d32eacfc3382ba2f8bfb68eb020a"
+  },
+  "nguong": "RGB nguyên và liên thông nham tối, sai phân theo hướng trên nhiều mảng, ảnh xám và hai nền",
+  "bang_chung": [
+   "map_mountain_foot/U9-2/so.json",
+   "map_mountain_foot/U9-2/p3.json",
+   "map_mountain_foot/U9-2/sang.jpg",
+   "map_mountain_foot/U9-2/toi.jpg",
+   "map_mountain_foot/U9-2/xam.jpg",
+   "map_mountain_foot/U9-2/soi.md",
+   "p3_u9.py"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-2/goc.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "ly_do": "B3a trượt"
+  },
+  "nguong": "Chỉ dựng terrain thử sau B3a đạt",
+  "bang_chung": [
+   "map_mountain_foot/U9-2/so.json",
+   "map_mountain_foot/U9-2/p3.json",
+   "map_mountain_foot/U9-2/sang.jpg",
+   "map_mountain_foot/U9-2/toi.jpg",
+   "map_mountain_foot/U9-2/xam.jpg",
+   "map_mountain_foot/U9-2/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-3/prompt.json",
+  "cong": "M1",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "8d2ad730664fd3415f5ed7cb94aa1b5066c4576269165288c71cbaaae1611e53",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Chỉ đổi hình dạng bờ đất bị xói, nhất là túi tây."
+  },
+  "nguong": "Bảng đối chiếu LESSONS, STANDARD và kiểm hình hướng dẫn",
+  "bang_chung": [
+   "map_mountain_foot/U9-3/BRIEF.md",
+   "map_mountain_foot/U9-3/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-3/prompt.json",
+  "cong": "B2",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "8d2ad730664fd3415f5ed7cb94aa1b5066c4576269165288c71cbaaae1611e53",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Chỉ đổi hình dạng bờ đất bị xói, nhất là túi tây."
+  },
+  "nguong": "Hai tham chiếu, bảng vật liệu, phạm vi, tọa độ, không cụm cấm",
+  "bang_chung": [
+   "map_mountain_foot/U9-3/BRIEF.md",
+   "map_mountain_foot/U9-3/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-3/prompt.json",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "8d2ad730664fd3415f5ed7cb94aa1b5066c4576269165288c71cbaaae1611e53",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Chỉ đổi hình dạng bờ đất bị xói, nhất là túi tây."
+  },
+  "nguong": "Kiểm tay theo vị trí thực của hai rạch và cửa trên ảnh, đối chiếu nguồn với B1 và SHA ảnh phong cách",
+  "bang_chung": [
+   "map_mountain_foot/U9-3/BRIEF.md",
+   "map_mountain_foot/U9-3/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-3/goc.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_mountain_foot",
+   "tep": "map_mountain_foot/U9-3/goc.png",
+   "sha": "8c3300b1d2c56bc6535041a952a4d8425356c8e304ffd7de78779082df3edab9",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    0,
+    845913,
+    0.0
+   ],
+   "goc": 160,
+   "huong": 0.3434213753190742,
+   "sang": [
+    114.0,
+    71.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nham39": [
+    24,
+    false
+   ],
+   "nham26": [
+    13,
+    false
+   ],
+   "mat": "Túi x17–170 y326–470 bớt vuông nhờ bờ xói, nhưng vân xiên vẫn phủ cả tranh ở cả 1920 và 960. Nổi rõ trên túi trái (64,384), chân đường đông (1408,320), bãi tây nam (300,710) và đá (1088,576). Hai lòng nham đỏ liên tục, ảnh xám phân biệt đường và đá. Không có chữ, vật đứng hoặc bóng giả."
+  },
+  "nguong": "Không bo khối, không biên thẳng hay vân lặp, màu đất đá ≤1% cam, đọc đường và liền dung nham",
+  "bang_chung": [
+   "map_mountain_foot/U9-3/so.json",
+   "map_mountain_foot/U9-3/p3.json",
+   "map_mountain_foot/U9-3/sang.jpg",
+   "map_mountain_foot/U9-3/toi.jpg",
+   "map_mountain_foot/U9-3/xam.jpg",
+   "map_mountain_foot/U9-3/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-3/goc.png",
+  "cong": "P3",
+  "ket_qua": "truot",
+  "so_do": {
+   "nham39": {
+    "trong": 0,
+    "noi": true,
+    "min": 14
+   },
+   "nham26": {
+    "trong": 0,
+    "noi": true,
+    "min": 15
+   },
+   "cam": [
+    0,
+    845597
+   ],
+   "san": {
+    "giam_xien_len": 151,
+    "tong": 155,
+    "vidu": [
+     [
+      1408,
+      320,
+      4.39924660166186,
+      3.075820614114846
+     ],
+     [
+      1280,
+      384,
+      3.0912978042426613,
+      2.3214798565692356
+     ],
+     [
+      64,
+      384,
+      3.3985516120236823,
+      2.561470123357134
+     ],
+     [
+      1536,
+      256,
+      3.3984332020230394,
+      2.587974742426653
+     ]
+    ]
+   },
+   "da": {
+    "giam_xien_len": 91,
+    "tong": 102,
+    "vidu": [
+     [
+      1088,
+      576,
+      4.637550517836568,
+      3.533262659102884
+     ],
+     [
+      256,
+      0,
+      4.51294430746569,
+      3.4554704592377705
+     ],
+     [
+      384,
+      832,
+      3.9981093987394787,
+      3.175020337222436
+     ],
+     [
+      1472,
+      320,
+      5.422425188421237,
+      4.323883096629443
+     ]
+    ]
+   },
+   "do_sang_trung_binh": [
+    113.71689350837337,
+    75.38292969474617
+   ],
+   "sha": "8c3300b1d2c56bc6535041a952a4d8425356c8e304ffd7de78779082df3edab9"
+  },
+  "nguong": "RGB nguyên và liên thông nham tối, sai phân theo hướng trên nhiều mảng, ảnh xám và hai nền",
+  "bang_chung": [
+   "map_mountain_foot/U9-3/so.json",
+   "map_mountain_foot/U9-3/p3.json",
+   "map_mountain_foot/U9-3/sang.jpg",
+   "map_mountain_foot/U9-3/toi.jpg",
+   "map_mountain_foot/U9-3/xam.jpg",
+   "map_mountain_foot/U9-3/soi.md",
+   "p3_u9.py"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-3/goc.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "ly_do": "B3a trượt"
+  },
+  "nguong": "Chỉ dựng terrain thử sau B3a đạt",
+  "bang_chung": [
+   "map_mountain_foot/U9-3/so.json",
+   "map_mountain_foot/U9-3/p3.json",
+   "map_mountain_foot/U9-3/sang.jpg",
+   "map_mountain_foot/U9-3/toi.jpg",
+   "map_mountain_foot/U9-3/xam.jpg",
+   "map_mountain_foot/U9-3/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "B4.md",
+  "cong": "B4",
+  "ket_qua": "truot",
+  "so_do": {
+   "U9": 3,
+   "loi": "Vân xiên lặp ở cả ba lượt",
+   "ket_qua": "dừng, chờ chủ"
+  },
+  "nguong": "Chân Núi phải đạt trong 3 lượt mới được mở Bãi và Vịnh",
+  "bang_chung": [
+   "cham-cu.json",
+   "map_mountain_foot/U9-1/soi.md",
+   "map_mountain_foot/U9-2/soi.md",
+   "map_mountain_foot/U9-3/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "B4.md",
+  "cong": "M5",
+  "ket_qua": "truot",
+  "so_do": {
+   "dat": 0,
+   "tong": 3,
+   "luot_U9": 3
+  },
+  "nguong": "Đạt ≥2/3 sau B3a và B3b",
+  "bang_chung": [
+   "cham-cu.json",
+   "map_mountain_foot/U9-1/soi.md",
+   "map_mountain_foot/U9-2/soi.md",
+   "map_mountain_foot/U9-3/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "B4.md",
+  "cong": "M5",
+  "ket_qua": "truot",
+  "so_do": {
+   "dat": 0,
+   "tong": 3,
+   "luot_U9": 0
+  },
+  "nguong": "Đạt ≥2/3 sau B3a và B3b",
+  "bang_chung": [
+   "cham-cu.json",
+   "map_mountain_foot/U9-1/soi.md",
+   "map_mountain_foot/U9-2/soi.md",
+   "map_mountain_foot/U9-3/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "B4.md",
+  "cong": "M5",
+  "ket_qua": "truot",
+  "so_do": {
+   "dat": 0,
+   "tong": 3,
+   "luot_U9": 0
+  },
+  "nguong": "Đạt ≥2/3 sau B3a và B3b",
+  "bang_chung": [
+   "cham-cu.json",
+   "map_mountain_foot/U9-1/soi.md",
+   "map_mountain_foot/U9-2/soi.md",
+   "map_mountain_foot/U9-3/soi.md"
+  ],
+  "nguoi_kiem": "Codex"
  }
 ]
