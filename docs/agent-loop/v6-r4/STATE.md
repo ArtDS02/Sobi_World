@@ -1,8 +1,8 @@
 # STATE — v6-r4 (nâng animation skill V6 từ R3 ~5/10 lên chuẩn đã duyệt ≥ 7: đủ bốn pha, uy lực, sinh động)
 Nhánh: v6-r4 (tách từ pilot/cutout-rig @ c022f6f9 — V6 R3 của Codex)   Commit xanh gần nhất: commit 6 skill (sau 5374b121)
 Mốc hiện tại: L1 (tuyệt kỹ) — D designer   (G1 ĐÃ DUYỆT 2026-12-18)
-Đang làm: L1 — F vòng 2 coder L1a ∥ L1b ∥ L1c (opus); design-L2 xong (có phụ lục G KỸ THUẬT VẼ)
-Brief đang chạy: D L1 (designer opus): design-L1.md cho 038/038_plus · 039 · 040 · 041/041_plus · 042; nhóm L1a 038+039 (cổng 5301) · L1b 040+042 (5311) · L1c 041 (5321)
+Đang làm: — (BÀN GIAO CHO CODEX, 2026-12-19)
+Brief đang chạy: — (mọi agent đã dừng)
 Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill đã duyệt cùng hệ + loại đòn); tuyệt kỹ / phối hợp ≥ 7,5; và ≥ R3 + 2 (design.md)   Pilot: U2 v6_043 8,0 (v4)
 
 ## Chẩn đoán R3 (Chỉ đạo, 17:33)
@@ -25,7 +25,7 @@ Ngưỡng: SKILL_ANIMATION_STANDARD §7, ≥ max(7, điểm thấp nhất skill 
 | Lô | Nhóm | Skill (số V6) | Trạng thái |
 |---|---|---|---|
 | L1 | Tuyệt kỹ | 038 r2 · 039 t1 · 040 o1 · 041 r2 · 042 r1 | ✅ 040 · 042 · 041 · 038 — ⚠️ 038_plus 7,4, 039 7,2 chờ chủ dự án |
-| L2 | Phối hợp | 044 r2 · 045 t2 · 046 r2 · 047 t2 · 048 o1 · 049 t3 · 050 r2 | ⏳ |
+| L2 | Phối hợp | 044 r2 · 045 t2 · 046 r2 · 047 t2 · 048 o1 · 049 t3 · 050 r2 | ✅ 044 · 047 · 048 — 🔄 045 · 046 · 049 · 050 (bàn giao) |
 | L3 | Sấm | 003 · 004 · 021 · 054 · 063 · 072 · 087 · 088 · 089 · 090 · 125 | ⏳ |
 | L4 | Nước | 012 · 015 · 018 · 051 · 060 · 069 · 075 · 076 · 077 · 078 · 117 | ⏳ |
 | L5 | Lửa | 010 · 013 · 017 · 052 · 061 · 070 · 079 · 080 · 081 · 082 · 124 · 131 | ⏳ |
@@ -55,6 +55,18 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - L2d 048: 1 vòng · coder 206k · reviewer 31k · 7,6 ✅
 - L2a 047,047_plus: 2 vòng · coder v1 (chung 044) + v2 sonnet 66k · reviewer 13k · 7,8 / 7,8 ✅
 - L1c 041,041_plus: 3 vòng · coder v1 211k + v2 201k + v3 143k · reviewer 41k + 13k + 14k ≈ 623k · 7,5 / 7,5 ✅
+
+## BÀN GIAO CHO CODEX (2026-12-19, chủ dự án chuyển phần còn lại)
+Đã commit và đạt: 040 7,5 · 042 7,7 · 041/_plus 7,5/7,5 · 038 7,5 · 044/_plus 7,5/7,7 · 047/_plus 7,8/7,8 · 048 7,6 (SCORES mục L1, L2; sheet docs/animation/vfx3d/v6/r4/).
+Dưới ngưỡng, dừng, CHỜ CHỦ DỰ ÁN QUYẾT (đã commit bản tốt nhất 5b98a8f5): 038_plus 7,4 (giọt 2700 che đầu trái dải, đầu dải thô) · 039 7,2 (cung 2900 nhạt lẫn mưa, viền lam/hồng mảnh kém đọc). Ảnh: art_inbox/agent-loop/v6-r4/L1a/v3b/.
+Đang dở (commit WIP chưa review; ảnh art_inbox ngoài git — chỉ có ở máy này):
+| Khóa | File | Vòng | Điểm gần nhất | Lỗi reviewer còn lại (vòng gần nhất) | Ảnh mới nhất |
+|---|---|---|---|---|---|
+| 045 / _proc | r4/bronzeGate.ts, bronzeGateMetal.ts (mới v2), bronzeGateParts.ts, bronzeGateProc.ts | v2 dở (code sửa một phần, chưa chụp đủ, chưa chấm) | v1 6,5 / 6,5 | đồng cam phẳng không phản quang + vòm mảnh như hoop; vòm đồng đội gần chồng, trụ che thân; cuộn đồng như vòng hạt; proc chevron nhỏ như ký hiệu, chưa thấy lật cam→lam | v1: L2b/v1/; v2 dở: L2b/v2/v6_045_*.png (chụp giữa chừng) |
+| 049 / _plus / _proc | r4/guardTree.ts, guardTreeParts.ts, guardTreeProc.ts, guardTreeRoot.ts (mới v2) | v2 dở (mới bắt đầu sửa, chưa chụp) | v1 7,0 / 7,0 / 6,0 | rễ cắt ngang đồng đội giữa, vòng rễ dẹt như đĩa; tán đĩa dẹt tối, hoa trắng như icon; dấu + _plus gắt như icon, bay tản; tán vàng thành nâu bẩn; proc vòm rễ như tấm ván, không đọc NATURE | L2b/v1/ |
+| 046 / _plus | r4/twinEclipse.ts, twinEclipseParts.ts, twinEclipseSash.ts (dùng chung 050) | v1 xong; v2 vừa giao rồi dừng (chưa sửa) | v1 6,0 / 6,0 | đĩa vàng như huy hiệu + tia răng cưa icon; nửa mực khối đá mép cứng (KĐ1); 2160 chưa khép + chưa quét ấm/HEAL; cú trúng nhỏ, nhịp cuối không lớn | L2c/v1/ |
+| 050 / _plus | r4/cometOrbit.ts, cometOrbitParts.ts | v1 xong; v2 chưa giao | v1 6,5 / 6,0 | sao 8 cánh phẳng icon, khe răng cưa như cánh dơi (chưa ra ngân hà); mảnh vỡ ô vuông như giấy, vòng quỹ đạo nhạt; _plus trụ sao sọc trắng không đọc Void; khe còn muộn ở 3300 | L2c/v1/ |
+048 đã đạt và commit 88ac83c0 (không còn dở). Báo cáo coder/reviewer từng vòng: art_inbox/agent-loop/v6-r4/<nhóm>/v<n>/report.md. design-L2.md (có Phụ lục G kỹ thuật vẽ) dùng tiếp cho 4 khóa trên; L3–L14 chưa có design.
 
 ## Nhật ký (một dòng mỗi báo cáo, mới nhất dưới cùng)
 - 17:33 Chỉ đạo P: tạo nhánh v6-r4, STATE; chẩn đoán R3 từ 8 contact sheet + lưới 60 khung bùng nổ.
@@ -145,6 +157,7 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - 22:49 coder L2c v1 (opus, 278k): twinEclipse.ts 243 + Parts 223 + Sash 120 · cometOrbit.ts 217 + Parts 108; FPS 60,1. Chỉ đạo chấp nhận lệch: đĩa 046 cao 1,2 tall (cutin cắt), tia vàng trong shader (halo như icon), 050 vòng quỹ đạo vỡ thay shatter (mảnh ngũ giác bị cấm). → reviewer L2c v1 (sonnet mới)
 - 13:35 SỰ CỐ lần 4: hết hạn mức (~23:10, reset 03:10) — reviewer L2c v1, reviewer L2d v1, coder 045 v2, coder 049 v2 dừng giữa chừng → (13:35, ngày 19) SendMessage cả bốn làm tiếp
 - 13:36 reviewer L2d v1: 048 7,6 ĐẠT (còn: lưỡi lửa gai vương miện, mưa kim, quạt dẹt) → commit ngay không đánh bóng (index stage riêng splitEmber; tsc 0, eslint sạch, vitest v6 11/11). reviewer L2c v1: 046 6,0 · plus 6,0 · 050 6,5 · plus 6,0 CHƯA — đĩa vàng như huy hiệu + tia răng cưa icon, nửa mực khối đá mép cứng (KĐ1), cú trúng nhỏ; sao 8 cánh phẳng icon, khe răng cưa như cánh dơi, mảnh vỡ ô vuông giấy, trụ sao sọc trắng. → vòng 2 TÁCH: L2c1 046 · L2c2 050, mỗi skill coder opus MỚI (< 7 + đổi kỹ thuật; coder cũ 278k)
+- 13:37 DỪNG theo phiên chính: chủ dự án chuyển phần còn lại sang Codex. TaskStop coder 045 v2, 049 v2, 046 v2. typecheck XANH, guard XANH (1037 file), vitest v6 11/11. Commit WIP toàn bộ phần dở L2 (045/046/049/050), không push
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —
