@@ -1,0 +1,597 @@
+{
+ "id": "map_sleepless_loom",
+ "zoneId": "zone_sleepless",
+ "nameVi": "Bãi Khung Dệt",
+ "corruption": 65,
+ "tile": 40,
+ "cols": 64,
+ "rows": 36,
+ "terrain": [
+  "############################,,,,,####~~~~~~#####################",
+  "############################,,,,,####~~~~~~#####################",
+  "############################,,,,,####~~~~~~#####################",
+  "############################,,,,,##,,,,,,,,,####################",
+  "###########################,,,,,,,,,,,,,,,,,####################",
+  "##########################,,,,,,,,,,,,,,,,,,####################",
+  "#######################,,,,,,,,,,.........,,####################",
+  "###################...,,,,,,,,,,,..........#~###################",
+  "#################....,,,,,,,,,,,,.......~~~~~~~~~~##############",
+  "##############.......,,,,,,,,,#####....#~~~~~~~~~~~#############",
+  "#############.......,,,,,,,,,,#####.....~~~~~~~~~~##############",
+  "###########.........,,,,,,,...#####.........~###################",
+  "##########..........,,,,,,......,............#..################",
+  "#########...........,,,,,,,,,,,,,,,,,,,,.........##.....########",
+  "#########...........,,,,,,,,,,,,,,,,,,,,,,,.............########",
+  "########.............,,,,,,,,,,,,,,,,,,,,,,,.............#######",
+  "########...........,,,,,,,,,,,,,,,,,,,,,,,,,,,...........#######",
+  "########..........,,,,,,,,,,,,.....,,,,,,,,,,,,..........#######",
+  "########.........,,,,,,,,..~~~.....~~~..,,,,,,,,........########",
+  "########.........,,,,,,...~~~~=====~~~~...,,,,,,.........#######",
+  "########.........,,,,,..~~~~~~=====~~~~~~.,,,,,,.........#######",
+  "########....,...,,,,,..~~~~~~~=====~~~~~~~,,,,,,,.......########",
+  "###############..,,,,,,,~~~~~~=====~~~~~~.,,,,,,,,.....#########",
+  "###############..,,,,,,,,~~~~~=====~~~~~..,,,,,,,,,,...####,,,,,",
+  "################.,,,,,,,,..~~~=====~~~..,,,,,,,,,,,,,,,,,,,,,,,,",
+  "###############,,,,,,,,,,,,,,,,,.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  "##############,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+  "##############,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,..,,,,,,,,,,,,,,,,,,",
+  "##############,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.....,,,,,,,,,,,,,,,,",
+  "##############,,,,,,,....,,,,,,,,,,,,,,,........################",
+  "##############,,,,,####......##.,.........##........############",
+  "##############,,,,,#######################..........############",
+  "##############,,,,,#######################..........#########~~~",
+  "##############,,,,,#######################..........#########~~~",
+  "##############,,,,,#######################.....##############~~~",
+  "##############,,,,,############################################~"
+ ],
+ "spawn": {
+  "x": 30,
+  "y": 4
+ },
+ "spawns": [
+  {
+   "id": "spawn_from_sleepless_gate",
+   "nameVi": "Từ Cửa Thung Mộng",
+   "x": 30,
+   "y": 1,
+   "facing": "down"
+  },
+  {
+   "id": "spawn_from_sleepless_hill",
+   "nameVi": "Từ Đồi Đồng Hồ Cát",
+   "x": 62,
+   "y": 26,
+   "facing": "left"
+  },
+  {
+   "id": "spawn_from_sleepless_shade",
+   "nameVi": "Từ Rừng Bóng",
+   "x": 16,
+   "y": 34,
+   "facing": "up"
+  }
+ ],
+ "portal": {
+  "x": 27,
+  "y": 6
+ },
+ "exits": [
+  {
+   "x": 28,
+   "y": 0,
+   "w": 4,
+   "h": 1,
+   "id": "exit_v2_n",
+   "to": "map_sleepless_gate",
+   "facing": "up",
+   "kind": "trail",
+   "arriveX": 30,
+   "arriveY": 34,
+   "arrive": "spawn_from_sleepless_loom"
+  },
+  {
+   "x": 63,
+   "y": 24,
+   "w": 1,
+   "h": 4,
+   "id": "exit_v2_e",
+   "to": "map_sleepless_hill",
+   "lock": "guardian",
+   "facing": "right",
+   "kind": "trail",
+   "arriveX": 1,
+   "arriveY": 17,
+   "arrive": "spawn_from_sleepless_loom"
+  },
+  {
+   "x": 14,
+   "y": 35,
+   "w": 4,
+   "h": 1,
+   "id": "exit_v2_s",
+   "to": "map_sleepless_shade",
+   "facing": "down",
+   "kind": "trail",
+   "arriveX": 24,
+   "arriveY": 1,
+   "arrive": "spawn_from_sleepless_loom"
+  }
+ ],
+ "props": [],
+ "groups": [
+  {
+   "id": "g_v2_a",
+   "x": 14,
+   "y": 13,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_b",
+   "x": 9,
+   "y": 20,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_c",
+   "x": 15,
+   "y": 23,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_d",
+   "x": 22,
+   "y": 27,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_e",
+   "x": 26,
+   "y": 8,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_f",
+   "x": 38,
+   "y": 8,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_g",
+   "x": 46,
+   "y": 13,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_h",
+   "x": 51,
+   "y": 19,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_i",
+   "x": 47,
+   "y": 24,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_j",
+   "x": 40,
+   "y": 28,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_k",
+   "x": 32,
+   "y": 29,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_l",
+   "x": 18,
+   "y": 11,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_m",
+   "x": 40,
+   "y": 14,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_yawn_toad"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_n",
+   "x": 10,
+   "y": 14,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_yawn_toad"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_yawn_toad",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v2_elite",
+   "x": 54,
+   "y": 26,
+   "kind": "elite",
+   "pool": [
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_nightmare_stag",
+      "enemy_web_weaver"
+     ]
+    }
+   ],
+   "gift": {
+    "item_adv_exp_small": 4,
+    "item_potion_mana": 2
+   }
+  }
+ ],
+ "chests": [
+  {
+   "id": "chest_v2_a",
+   "x": 8,
+   "y": 17,
+   "table": "chest_wood_ruins",
+   "type": "wood"
+  },
+  {
+   "id": "chest_v2_b",
+   "x": 55,
+   "y": 13,
+   "table": "chest_wood_ruins",
+   "type": "wood"
+  },
+  {
+   "id": "chest_v2_c",
+   "x": 36,
+   "y": 30,
+   "table": "treasure_ruins",
+   "type": "silver"
+  },
+  {
+   "id": "chest_v2_hidden",
+   "x": 20,
+   "y": 12,
+   "table": "treasure_ruins",
+   "type": "hidden"
+  },
+  {
+   "id": "chest_v2_pocket",
+   "x": 46,
+   "y": 32,
+   "table": "chest_gold_ruins",
+   "type": "gold"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "herb_v2_a",
+   "x": 13,
+   "y": 10,
+   "kind": "herb",
+   "table": "herbs"
+  },
+  {
+   "id": "ore_v2_b",
+   "x": 52,
+   "y": 13,
+   "kind": "ore",
+   "table": "ore_vein"
+  }
+ ],
+ "gates": [
+  {
+   "id": "gate_v2_dark",
+   "x": 44,
+   "y": 28,
+   "w": 4,
+   "h": 2,
+   "element": "DARK"
+  }
+ ],
+ "covers": [
+  {
+   "id": "cover_v2_a",
+   "x": 6,
+   "y": 14,
+   "w": 6,
+   "h": 4,
+   "look": "canopy"
+  },
+  {
+   "id": "cover_v2_b",
+   "x": 50,
+   "y": 15,
+   "w": 6,
+   "h": 4,
+   "look": "canopy"
+  }
+ ],
+ "puzzles": [],
+ "springs": [
+  {
+   "id": "spring_v2",
+   "x": 37,
+   "y": 9
+  }
+ ],
+ "npcs": [],
+ "lore": [
+  {
+   "id": "lore_v2_loom",
+   "x": 36,
+   "y": 27,
+   "textVi": "Khung dệt ở bờ bắc hồ đã đứt chỉ từ đêm đầu tiên. Người dệt bỏ đi, nhưng sợi tơ vẫn căng, như đợi ai buộc nốt một giấc mơ."
+  }
+ ]
+}

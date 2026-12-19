@@ -1,0 +1,546 @@
+{
+ "id": "map_sleepless_shade",
+ "zoneId": "zone_sleepless",
+ "nameVi": "Rừng Bóng",
+ "corruption": 80,
+ "tile": 40,
+ "cols": 72,
+ "rows": 40,
+ "terrain": [
+  "######################,,,,,############################################~",
+  "######################,,,,,#############################################",
+  "######################,,,,,##.........##########........################",
+  "######################,,,,,##.........#########..........###############",
+  "######################,,,,,,#.........#########..........###############",
+  "######################,,,,,,,.........#########..........###############",
+  "#################~####,,,,,,,,,,,,....#########.........################",
+  "##############~~~~~~~#,,,,,,,,,,,,....,,,,,,,,,,,,,,####################",
+  "############~~~~~~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###############",
+  "############~~~~~~~~~~~#,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,##############",
+  "###########~~~~~~~~~~~~~#,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#############",
+  "############~~~~~~~~~~~#####,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#############",
+  "############~~~~~~~~~~~######,,,,,,,,,,,~~~~####,,,,,,,,,,,,,.......####",
+  "##############~~~~~~~###################~~~~#########,,,,,,,,.......####",
+  "#################~######################~~~~##########,,,,,,,.......####",
+  "#################################,,,,,,~~~~###########,,,,,,,.......####",
+  "###....#######,,,,,,,#########,,,,,,..=====.....####,,,,,,,,,###....####",
+  "###....######,,,,,,,,,,,,,,,,,,,,,,,..=====...,,,,,,,,,,,,,,####....####",
+  "###....####,,,,,,,,,,,,,,,,,,,,,,,,,..=====...,,,,,,,,,,,,,,####....####",
+  "###....###,,,,,,,,,,,,,,,,,,,,,,,,,,..=====...,,,,,,,,,,,,,#####....####",
+  "###....##,,,,,,,,,,,,,,,,,,,,,,,,,,,..=====...,,,,,,,,,,,,,#####....####",
+  "###....##,,,,,,,,,,,,,,,,,,,,,,,,,######~~~,,,,,,,,,,,,,################",
+  "###....##,,,,,,,,#####,,,,,,....,,,,###~~~~,,,,,,,,...,#################",
+  "###....##,,,,,,#######,.,,,,........###~~~~######.......################",
+  "###......,,,,,,,,,,,,,,...,,........##~~~~###~###.......################",
+  "###......,,,,,,,,,,,,,,....,........##~~~~##~~~##.......################",
+  "###......,,,,,,,,,,,,,,............~#~~~~##~~~~~#.......################",
+  "###......,,,,,,,,,,,,,,....##########~~~~###~~~##.......################",
+  "#########,,,,,,,,,,,,,,...###########~~~#####~#####.....######.....#####",
+  "#########,,,,,,,,,,,,,,.#############~~~~##########.................####",
+  "#########,,,,,,,,,,,##,,,,,,,,,,,,,##~~~~##########..,,,,,,,,........###",
+  "##########,,,,,,,,,,,,,,,,,,,,,,,,..======..,,,,,,,,,,,,,,,,,........###",
+  "############,,,,,,,,,,,,,,,,,,,,,,..======..,,,,,,,,,,,,,,,,,........###",
+  "#############,,,,,,,,,,,,,,,,,,,,,..======..,,,,,,,,,,,,,,,,,........###",
+  "##############,,,,,,,,,,,,,,,,,,,,..======..,,,,,,,,,,,,,,,,,........###",
+  "################,,,,,,,,,,,####,,,..======..,,,,,,,,,,,,,...........####",
+  "####################################~~~~,,,,,,,,######.............#####",
+  "####################################~~~~################.........,######",
+  "####################################~~~#################################",
+  "####################################~~~#################################"
+ ],
+ "spawn": {
+  "x": 24,
+  "y": 3
+ },
+ "spawns": [
+  {
+   "id": "spawn_from_sleepless_loom",
+   "nameVi": "Từ Bãi Khung Dệt",
+   "x": 24,
+   "y": 1,
+   "facing": "down"
+  }
+ ],
+ "portal": {
+  "x": 25,
+  "y": 5
+ },
+ "exits": [
+  {
+   "x": 22,
+   "y": 0,
+   "w": 4,
+   "h": 1,
+   "id": "exit_v5_n",
+   "to": "map_sleepless_loom",
+   "facing": "up",
+   "kind": "trail",
+   "arriveX": 16,
+   "arriveY": 34,
+   "arrive": "spawn_from_sleepless_shade"
+  }
+ ],
+ "props": [],
+ "groups": [
+  {
+   "id": "g_v5_a",
+   "x": 24,
+   "y": 5,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_b",
+   "x": 30,
+   "y": 8,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_c",
+   "x": 46,
+   "y": 8,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_d",
+   "x": 56,
+   "y": 11,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_e",
+   "x": 52,
+   "y": 20,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_f",
+   "x": 36,
+   "y": 20,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_g",
+   "x": 24,
+   "y": 20,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_h",
+   "x": 12,
+   "y": 24,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_i",
+   "x": 14,
+   "y": 30,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_j",
+   "x": 26,
+   "y": 32,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_k",
+   "x": 49,
+   "y": 32,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_lantern_snail",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_l",
+   "x": 54,
+   "y": 34,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver",
+      "enemy_lantern_snail"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_elite",
+   "x": 56,
+   "y": 15,
+   "kind": "elite",
+   "pool": [
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_nightmare_stag",
+      "enemy_web_weaver"
+     ]
+    }
+   ],
+   "gift": {
+    "item_adv_exp_small": 4,
+    "item_potion_mana": 2
+   }
+  },
+  {
+   "id": "g_v5_boss",
+   "x": 62,
+   "y": 32,
+   "kind": "subboss",
+   "corruption": 4,
+   "pool": [
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_nightmare_stag",
+      "enemy_nightmare_stag"
+     ]
+    }
+   ],
+   "gift": {
+    "item_adv_exp_small": 5,
+    "item_skill_scroll": 1
+   }
+  },
+  {
+   "id": "g_v5_night",
+   "x": 38,
+   "y": 32,
+   "kind": "special",
+   "when": "night",
+   "pool": [
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_chimera_nightterror"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_v5_mut",
+   "x": 50,
+   "y": 20,
+   "kind": "mutant",
+   "element2": "DARK",
+   "pool": [
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_web_weaver"
+     ]
+    }
+   ]
+  }
+ ],
+ "chests": [
+  {
+   "id": "chest_v5_a",
+   "x": 30,
+   "y": 3,
+   "table": "chest_wood_ruins",
+   "type": "wood"
+  },
+  {
+   "id": "chest_v5_b",
+   "x": 66,
+   "y": 20,
+   "table": "chest_wood_ruins",
+   "type": "wood"
+  },
+  {
+   "id": "chest_v5_c",
+   "x": 33,
+   "y": 25,
+   "table": "treasure_ruins",
+   "type": "silver"
+  },
+  {
+   "id": "chest_v5_hidden",
+   "x": 4,
+   "y": 17,
+   "table": "treasure_ruins",
+   "type": "hidden"
+  },
+  {
+   "id": "chest_v5_boss",
+   "x": 65,
+   "y": 35,
+   "table": "chest_gold_ruins",
+   "type": "gold"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "herb_v5_a",
+   "x": 53,
+   "y": 26,
+   "kind": "herb",
+   "table": "herbs"
+  },
+  {
+   "id": "ore_v5_b",
+   "x": 55,
+   "y": 3,
+   "kind": "ore",
+   "table": "ore_vein"
+  }
+ ],
+ "gates": [],
+ "covers": [
+  {
+   "id": "cover_v5_a",
+   "x": 40,
+   "y": 6,
+   "w": 7,
+   "h": 4,
+   "look": "canopy"
+  },
+  {
+   "id": "cover_v5_b",
+   "x": 48,
+   "y": 18,
+   "w": 6,
+   "h": 4,
+   "look": "canopy"
+  },
+  {
+   "id": "cover_v5_c",
+   "x": 30,
+   "y": 30,
+   "w": 7,
+   "h": 4,
+   "look": "canopy"
+  }
+ ],
+ "puzzles": [],
+ "springs": [
+  {
+   "id": "spring_v5",
+   "x": 22,
+   "y": 7
+  }
+ ],
+ "npcs": [],
+ "lore": [
+  {
+   "id": "lore_v5_shade",
+   "x": 29,
+   "y": 12,
+   "textVi": "Cành rừng khép lại thành vòm, và vòm khép lại thành mê cung. Kẻ lạc đường ở đây không sợ bóng tối, chỉ sợ gặp lại chính mình ở ngã rẽ."
+  }
+ ]
+}

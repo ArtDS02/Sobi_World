@@ -1,0 +1,33 @@
+{
+ "name": "Cửa Thung Mộng",
+ "focus": "hốc cây rỗng",
+ "landmark": {
+  "nameVi": "Gốc cây mộng rỗng",
+  "x": 44,
+  "y": 20,
+  "w": 5,
+  "h": 5,
+  "map": "map_sleepless_gate"
+ },
+ "water": "suối tím chảy xuống nam",
+ "direction": [
+  0,
+  1
+ ],
+ "count": {
+  "groups": 14,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 2,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

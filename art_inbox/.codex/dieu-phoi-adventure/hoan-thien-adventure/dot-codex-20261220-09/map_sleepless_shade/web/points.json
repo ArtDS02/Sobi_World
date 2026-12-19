@@ -1,0 +1,172 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 980,
+  "y": 140
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 2360,
+  "y": 1100
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 2360,
+  "y": 1215
+ },
+ {
+  "name": "cover_v5_a",
+  "x": 1740,
+  "y": 320
+ },
+ {
+  "name": "cover_v5_b",
+  "x": 2040,
+  "y": 800
+ },
+ {
+  "name": "cover_v5_c",
+  "x": 1340,
+  "y": 1280
+ },
+ {
+  "name": "exit_v5_n · đóng",
+  "x": 960,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_v5_n · mở",
+  "x": 960,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 1020,
+  "y": 220,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 1020,
+  "y": 220,
+  "opened": true
+ },
+ {
+  "name": "chest_v5_a · đóng",
+  "x": 1220,
+  "y": 140,
+  "opened": false
+ },
+ {
+  "name": "chest_v5_a · mở",
+  "x": 1220,
+  "y": 140,
+  "opened": true
+ },
+ {
+  "name": "chest_v5_b · đóng",
+  "x": 2660,
+  "y": 820,
+  "opened": false
+ },
+ {
+  "name": "chest_v5_b · mở",
+  "x": 2660,
+  "y": 820,
+  "opened": true
+ },
+ {
+  "name": "chest_v5_c · đóng",
+  "x": 1340,
+  "y": 1020,
+  "opened": false
+ },
+ {
+  "name": "chest_v5_c · mở",
+  "x": 1340,
+  "y": 1020,
+  "opened": true
+ },
+ {
+  "name": "chest_v5_hidden · đóng",
+  "x": 180,
+  "y": 700,
+  "opened": false
+ },
+ {
+  "name": "chest_v5_hidden · mở",
+  "x": 180,
+  "y": 700,
+  "opened": true
+ },
+ {
+  "name": "chest_v5_boss · đóng",
+  "x": 2620,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "chest_v5_boss · mở",
+  "x": 2620,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "Vòm cành khép",
+  "x": 2360,
+  "y": 1160
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1540,
+  "y": 660
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 180,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 2220,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1860,
+  "y": 1460
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 2500,
+  "y": 1140
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 1980,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 980,
+  "y": 1100
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1740,
+  "y": 900
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 700,
+  "y": 1420
+ }
+]

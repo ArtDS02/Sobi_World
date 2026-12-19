@@ -1,0 +1,33 @@
+{
+ "name": "Làng Mộng",
+ "focus": "đèn ngủ",
+ "landmark": {
+  "nameVi": "Chòi ngủ treo",
+  "x": 36,
+  "y": 6,
+  "w": 5,
+  "h": 4,
+  "map": "map_sleepless_village"
+ },
+ "water": "lạch giữa làng chảy về đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 2,
+  "puzzles": 2,
+  "covers": 3,
+  "lore": 2,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

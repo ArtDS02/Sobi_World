@@ -1,0 +1,33 @@
+{
+ "name": "Bãi Khung Dệt",
+ "focus": "sợi chỉ đứt",
+ "landmark": {
+  "nameVi": "Khung dệt đêm đứt chỉ",
+  "x": 30,
+  "y": 9,
+  "w": 5,
+  "h": 3,
+  "map": "map_sleepless_loom"
+ },
+ "water": "hồ giữa khung trôi về đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 15,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 3,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 2,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

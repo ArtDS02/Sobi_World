@@ -1,0 +1,33 @@
+{
+ "name": "Rừng Bóng",
+ "focus": "tán khép",
+ "landmark": {
+  "nameVi": "Vòm cành khép",
+  "x": 56,
+  "y": 26,
+  "w": 6,
+  "h": 3,
+  "map": "map_sleepless_shade"
+ },
+ "water": "khe dọc chảy về nam",
+ "direction": [
+  0,
+  1
+ ],
+ "count": {
+  "groups": 16,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 0,
+  "exits": 1,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 3,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

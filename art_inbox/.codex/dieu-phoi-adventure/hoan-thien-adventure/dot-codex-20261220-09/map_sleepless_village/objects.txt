@@ -1,0 +1,68 @@
+objects of map_sleepless_village (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_v4_a             closed   vat/obj-chest_v4_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_v4_a             open     vat/obj-chest_v4_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_v4_b             closed   vat/obj-chest_v4_b-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_v4_b             open     vat/obj-chest_v4_b-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_v4_c             closed   vat/obj-chest_v4_c-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_v4_c             open     vat/obj-chest_v4_c-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_v4_hidden        closed   vat/obj-chest_v4_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_v4_hidden        open     vat/obj-chest_v4_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_v4_vault         closed   vat/obj-chest_v4_vault-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_v4_vault         open     vat/obj-chest_v4_vault-open.png        80x62    wood__chung__ruong_vang_mo x1
+node    herb_v4_a              default  vat/obj-herb_v4_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_v4_b               default  vat/obj-ore_v4_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_v4_dark           closed   vat/obj-gate_v4_dark-closed.png       242x117   magic__chung__cong_bong_toi_doan_ngang x5
+gate    gate_v4_dark           open     vat/obj-gate_v4_dark-open.png         219x35    magic__chung__cong_bong_toi_mo_ngang x5
+puzzle  puzzle_v4_a            off      vat/obj-puzzle_v4_a-off.png            64x46    stone__chung__phien_sang_tat x1
+puzzle  puzzle_v4_a            on       vat/obj-puzzle_v4_a-on.png             63x45    magic__chung__phien_sang_bat x1
+puzzle  puzzle_v4_b            off      vat/obj-puzzle_v4_b-off.png            64x46    stone__chung__phien_sang_tat x1
+puzzle  puzzle_v4_b            on       vat/obj-puzzle_v4_b-on.png             63x45    magic__chung__phien_sang_bat x1
+spring  spring_v4              default  vat/obj-spring_v4-default.png          90x72    magic__thung_khong_ngu__suoi_hoi_thung_khong_ngu x1
+npc     npc_v4_a               default  vat/obj-npc_v4_a-default.png           62x62    character__chung__traveler x1
+npc     npc_v4_b               default  vat/obj-npc_v4_b-default.png           62x62    character__chung__traveler x1
+lore    lore_v4_a              default  vat/obj-lore_v4_a-default.png          68x70    stone__thung_khong_ngu__bia_thung_khong_ngu x1
+lore    lore_v4_b              default  vat/obj-lore_v4_b-default.png          68x70    stone__thung_khong_ngu__bia_thung_khong_ngu x1
+portal  map_sleepless_village  off      vat/obj-map_sleepless_village-off.png  144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_sleepless_village  on       vat/obj-map_sleepless_village-on.png  144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_v4_w              locked   vat/obj-exit_v4_w-locked.png          144x114   bark__thung_khong_ngu__loi_mong_khoa_doc+foliage__chung__cong_lua_doan_ngang x4
+exit    exit_v4_w              open     vat/obj-exit_v4_w-open.png            115x126   bark__thung_khong_ngu__loi_mong_mo_doc x1
+27 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_sleepless_village\contact-sheet.png
+g_v4_a           closed=True  open=True  ok
+g_v4_b           closed=True  open=True  ok
+g_v4_c           closed=True  open=True  ok
+g_v4_d           closed=True  open=True  ok
+g_v4_e           closed=True  open=True  ok
+g_v4_f           closed=True  open=True  ok
+g_v4_g           closed=True  open=True  ok
+g_v4_h           closed=True  open=True  ok
+g_v4_i           closed=True  open=True  ok
+g_v4_j           closed=True  open=True  ok
+g_v4_k           closed=True  open=True  ok
+g_v4_l           closed=True  open=True  ok
+g_v4_elite       closed=True  open=True  ok
+g_v4_boss        closed=True  open=True  ok
+g_v4_night       closed=True  open=True  ok
+g_v4_mut         closed=True  open=True  ok
+gate_v4_dark     closed=False open=True  ok
+exit_v4_w        closed=True  open=True  ok
+npc_v4_a         closed=True  open=True  ok
+npc_v4_b         closed=True  open=True  ok
+chest_v4_a       closed=True  open=True  ok
+chest_v4_b       closed=True  open=True  ok
+chest_v4_c       closed=True  open=True  ok
+chest_v4_hidden  closed=True  open=True  ok
+chest_v4_vault   closed=False open=True  ok
+spring_v4        closed=True  open=True  ok
+puzzle_v4_a      closed=True  open=True  ok
+puzzle_v4_b      closed=True  open=True  ok
+herb_v4_a        closed=True  open=True  ok
+ore_v4_b         closed=True  open=True  ok
+lore_v4_a        closed=True  open=True  ok
+lore_v4_b        closed=True  open=True  ok
+cover_v4_a       closed=True  open=True  ok
+cover_v4_c       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_sleepless_gate closed=True  open=True  ok
+walk check: 36 places, 0 failing
