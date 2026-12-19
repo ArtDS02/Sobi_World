@@ -1,7 +1,7 @@
 # Adventure · Đợt 06 · 19/12/2026
-- Mốc ui-popup-standard 5895d1f209eb5eca6b3482a7f40e8416fd87fab7 trước commit. U8.2 chỉ đọc bc1730b4. Không push.
-- QĐ4 nhận 3 bộ, 8 khung, 2 hồ sơ và 3 điểm phát. T9 đạt 962/962. Tiếp G3 nối và chụp lại. QĐ5 5895d1f2.
-- [('dừng, chờ chủ', 696), ('đã duyệt', 157), ('đã tích hợp', 64), ('đạt kỹ thuật', 13), ('khóa theo lệnh chủ', 11)]
+- Mốc ui-popup-standard bc108884c2448cf8cf5a0794ff132cc403c210ad trước commit. U8.2 chỉ đọc bc1730b4. Không push.
+- QĐ4, QĐ5 · 33 loài có trận, 37 pha. 48 loài giữ đã duyệt, thiếu đối tượng gameplay. 3.848 khung, 1.312 điểm. Tiếp QĐ3 rồi QĐ6 (mốc 3.720).
+- [('dừng, chờ chủ', 696), ('đã duyệt', 155), ('đã tích hợp', 66), ('đạt kỹ thuật', 13), ('khóa theo lệnh chủ', 11)]
 
 BỔ SUNG 2 CHO PROMPT-CODEX-HOAN-THIEN.txt (chủ dự án, 2026-12-19, sau mốc 953696d6)
 
@@ -191,7 +191,7 @@ Vẫn giữ:
 
 ## SHA-256
 518d52828316dd6b8ec33cf1b79db149894693c423b068c4284d14cae7f4c56e  duyet/DUYET-CP3-04.html
-247eefa1714a7b89a52d9b6b5fd39a8da038053e677d494cfdb5a63088607753  so-trang-thai.json
+8fce06850be1b3bc9be8eda9902b39afd50ab3b75531fbe079b5b4c888f07889  so-trang-thai.json
 e816325d891bea18d109f1eeedfd63c190fb34968ad010e147ec636593b9634e  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
@@ -283,8 +283,8 @@ ac64936b15b9d264efb6e4627a1fecadff44892cdb67b2699ba9c1281a8676f1  dot-codex-2026
 b83c695679e5533d717822204d320df7f8a4caf7f4ee620a4a3e5d53dfda1e10  dot-codex-20261219-05/map/B4.md
 ff632410b0d8b435a2b05471b04453b74472e43a44735590eb3308b386be1218  dot-codex-20261219-05/map/cong-kiem.json
 d03beafc6ebfff9401414c441faa4054286b3c692f293861428c09c2f66881c7  dot-codex-20261219-05/tran/mau/kiem-anh.json
-819e212fdcf7a659fc7830e8d4d6060ed5edbb70a957d2a13870f2e9820538df  ../../../../public/assets/manifest/assets.json
-959636b000a00d5e0441c9774c02dc0f13515a8172e3cff5615b89e46b02bb17  ../../../../src/areas/adventure/ui/battleDrawings.json
+d1e35773cedc86bda1c30db5055c62cbf67e6ff9567ab352d89d643502433561  ../../../../public/assets/manifest/assets.json
+5df41872eff60ededf3a9b3964c4faca51ec80e68c6c2b762ba9e84a38dd4ee4  ../../../../src/areas/adventure/ui/battleDrawings.json
 64f4aa52162a3afcca6ba7b20595d1c4637f54b3699c2fe4bc605ec929c60b84  dot-codex-20261219-05/tran/chan.json
 1df4791c64ec8b729b3cf715b62654c2f9b061911b025dc33a4be4657b81a830  dot-codex-20261219-05/tran/chinh/kiem-anh.json
 194358051deca5413133a0690e556c37b9117e5d0f177f189023c26355a5fdd2  dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/dark_lamp_knight_corr_sacrifice_sheet-2.png
@@ -309,10 +309,10 @@ adead136aef34ec4e1cdc775743310c7383cc488295ac1c2e9948b682b1c9413  dot-codex-2026
 d323320f15fca09334b992c0dde18e9166461e465a0c382ce35c69510dbf1eeb  dot-codex-20261219-05/kiem/release.log
 698f4f9913b817b9829d1982fd6039388274eeba6baff446e2d5e27a14a8d3e9  dot-codex-20261219-05/kiem/e2e-r2.log
 0eeb01663e1acbf5722e07d42ddf3a6050320a4aa3317fad3870aa71dd2debef  ../../../../docs/decisions/097-adventure-khung-va-nen.md
-594a3aa9a35e9830748c7d3769e64c86b7f0e8f15781e3aebc48423d128da05c  dot-codex-20261219-06/kiem/cong-kiem.json
+6b31f75b2654ea224f28a0d79f1bd10b4d2a6b106a91e3e2d6b8bf89d39c544a  dot-codex-20261219-06/kiem/cong-kiem.json
 31398e1deebb75d2a12cc5b62226a127b14efc8d5e23e062ce5e2ceeda57533f  ../PROMPT-CODEX-HOAN-THIEN-BO-SUNG-2.txt
-982094ee79755a52331bb1e5ab4dd22610a9f1185511048e31458eec68d255be  dot-codex-20261219-06/tran/TRAN.html
-de27d50f6021a6b376d229da12d66749d69868e8c15bbb51c6951842a152d1a9  dot-codex-20261219-06/tran/do.json
+355d0c9f92f8efc2ea3f1ea7f5639a94c0df31345eebc3764a708663dbb3505f  dot-codex-20261219-06/tran/TRAN.html
+58fad96d3450460b590f3c2c6565eb463ece85690b42f4e820018aade6db4cc6  dot-codex-20261219-06/tran/do.json
 64f2740d131d5313f2a99a39e381c8d3e85c9ff86f885b79298b69d2d7928da4  dot-codex-20261219-06/kiem/src5.json
 e2adbd6802f0208bb075cedca5af442f7a0412adeda735a2a490ccfbf7ee114a  ../../../../src/areas/adventure/scene/battle/BattleScene.ts
 fd33f2b0f6de97d79912052a4add275f2a95769f7ebf68b4aa0eead79a2f97e8  ../../../../src/areas/adventure/scene/battle/battleUnits.ts
@@ -329,7 +329,7 @@ afe5d3928e7e5a1730c1945829e163102bff495ae31baa69d3f127289753ff1a  ../../../../sr
 3dceaa386b4b1432764274b96a53b0f6e820d33cdd4646baa6dc6eb1222fad26  ../../../../src/areas/adventure/scene/battle/vfx3d/stormFx.ts
 045b92501a82ef37d64306a7a88d5acca58f94a922ced5390a6e9ca87051fa0b  ../../../../src/areas/adventure/scene/battle/vfx3d/waterFx.ts
 b8b906b9846d3ea4c090741fad348c0c2235b620c5043bfc54001ec9058dfa50  ../../../../src/areas/adventure/ui/battleField.ts
-1dc9a54e30d21b3e3ecd47397cc251ca8026fd866d7dd487b9fd3814e9a41f7d  ../../../../src/areas/adventure/ui/battleFrames.ts
+d8b2c355705c8306f0cb3d9a7062db5c4d4735226d8130c50c363fb17cdad761  ../../../../src/areas/adventure/ui/battleFrames.ts
 d06f0fc77540c688442d5fd9cda795a8f1023dcf5b3d4d8624b78f3363c6e73e  dot-codex-20261219-06/tran/thu-nhan.json
 9fff0b9589cfdc826cb6347987dee29f58148cfbe9ce8f533767c8cd3ef0b594  dot-codex-20261219-06/tran/master4.json
 a3fec649aebaf496005cf2deb15e9cb8bae691c5da1d1b93e4fcc7d3709f70e0  dot-codex-20261219-06/tran/sua4/ke-hoach.json
@@ -344,6 +344,8 @@ c2c1f876dc5909d3e8eed636c6b749e3c46d76ff217d961dc266f339080982d9  dot-codex-2026
 1da5ab3c56a448db363a89d0113c96a0cd403972a93abb38bfccf5581db19233  ../../sobi-monsters/ket-qua/10/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_1.png
 0c6b6de9b457d08eacc4ca97ee88ab6040270dc60ae46c527b75686a73de222b  ../../sobi-monsters/ket-qua/10/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_3.png
 212d831581f068336d9f1d2993215701854d14d85d5fb82d9a43f6eba5e683d7  ../../sobi-monsters/ket-qua/10/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_4.png
+42b58cb3e3a329cebfa8b3dbce28076152113826292fb35f05d8475a91de3f3b  dot-codex-20261219-06/tran/bo4/kiem.json
+3052a532c822021101eb5c15d69df5d7ad1d1b34d34f30b180ddf12f2d02a584  dot-codex-20261219-06/tran/bo4/plan.json
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
 Đợt 06 dùng 0 lượt.

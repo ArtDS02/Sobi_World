@@ -25,7 +25,7 @@ async function launch(dev){
  await page.locator('.plazabar__dock').waitFor();console.log('ready',dev);
 }
 const shot=name=>page.screenshot({path:join(out,name+'.jpg'),type:'jpeg',quality:95,timeout:10000});
-const ids=JSON.parse(readFileSync('content/adventure/enemies.json')).enemies.filter(e=>e.art!=='enemy_shadow_priest').flatMap(e=>e.boss?[e.id,e.id+'_p2']:[e.id]);
+const ids=JSON.parse(readFileSync('content/adventure/enemies.json')).enemies.flatMap(e=>e.boss?[e.id,e.id+'_p2']:[e.id]);
 try{
  await server.listen();await launch(false);await app.close();app=null;
  const seeded=JSON.parse(readFileSync(save));seeded.progression.areas.sobi_farm={xp:100000};seeded.wallet.coins=20000;seeded.settings.tutorialDone=true;writeFileSync(save,JSON.stringify(seeded));

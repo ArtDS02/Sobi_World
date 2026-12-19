@@ -1,0 +1,380 @@
+{
+  "art": "enemy_guard_crooked_mirror",
+  "realKey": "adv_enemy_guard_crooked_mirror_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_1",
+      "pt": {
+        "x": 98.16015625,
+        "y": 462.15234375
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_2",
+      "pt": {
+        "x": 312.98828125,
+        "y": 454.2890625
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_3",
+      "pt": {
+        "x": 565.703125,
+        "y": 463.34375
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_4",
+      "pt": {
+        "x": 834.14453125,
+        "y": 462.390625
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_1",
+      "pt": {
+        "x": 65.515625,
+        "y": 953.3203125
+      },
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_2",
+      "pt": {
+        "x": 335.86328125,
+        "y": 973.8125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_3",
+      "pt": {
+        "x": 557.36328125,
+        "y": 969.28515625
+      },
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_4",
+      "pt": {
+        "x": 838.43359375,
+        "y": 986.6796875
+      },
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_1",
+      "pt": {
+        "x": 104.59375,
+        "y": 1995.2265625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_2",
+      "pt": {
+        "x": 353.01953125,
+        "y": 1960.19921875
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_3",
+      "pt": {
+        "x": 591.9140625,
+        "y": 2038.1171875
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_4",
+      "pt": {
+        "x": 826.28125,
+        "y": 2020.0078125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.000002435751501973889,
+  "fps": 19.44427490234375,
+  "ms": [
+    65.40000000223517,
+    32.19999999925494,
+    35.399999998509884,
+    37.400000002235174,
+    35.5,
+    43.79999999701977,
+    33.400000002235174,
+    34.69999999925494,
+    34.30000000074506,
+    38.5,
+    46.80000000074506,
+    38.29999999701977,
+    33.70000000298023
+  ]
+}

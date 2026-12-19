@@ -1686,6 +1686,86 @@
    "adv_enemy_ember_idol_hurt_3"
   ]
  },
+ "enemy_shadow_priest": {
+  "id": "enemy_shadow_priest",
+  "co": [
+   252,
+   252
+  ],
+  "nhom": {
+   "kind": "elite",
+   "map": "map_ruins_hall",
+   "g": "g_r2_elite"
+  },
+  "phep": "skill_e_curse",
+  "fx": [
+   "curse_eyes"
+  ],
+  "nguon": {
+   "x": 1200.2671498060226,
+   "y": 641.2350541651249
+  },
+  "sai_so": 8.173120727399047e-06,
+  "phep_chieu": 122,
+  "sai_so_chieu": 7.958078640513122e-13,
+  "fps": 134.13541533341865,
+  "so_khung": 525,
+  "cho": 90.90000000223517,
+  "khung": [
+   "adv_enemy_shadow_priest_idle_3",
+   "adv_enemy_shadow_priest_idle_4",
+   "adv_enemy_shadow_priest_idle_1",
+   "adv_enemy_shadow_priest_idle_2",
+   "adv_enemy_shadow_priest_idle_3",
+   "adv_enemy_shadow_priest_idle_4",
+   "adv_enemy_shadow_priest_idle_1",
+   "adv_enemy_shadow_priest_idle_2",
+   "adv_enemy_shadow_priest_idle_3",
+   "adv_enemy_shadow_priest_idle_4",
+   "adv_enemy_shadow_priest_cast_1",
+   "adv_enemy_shadow_priest_cast_2",
+   "adv_enemy_shadow_priest_cast_1",
+   "adv_enemy_shadow_priest_cast_2",
+   "adv_enemy_shadow_priest_cast_3",
+   "adv_enemy_shadow_priest_cast_4",
+   "adv_enemy_shadow_priest_idle_1",
+   "adv_enemy_shadow_priest_hurt_1",
+   "adv_enemy_shadow_priest_hurt_2",
+   "adv_enemy_shadow_priest_hurt_3"
+  ],
+  "tep": {
+   "old": {
+    "path": "tran/te4/enemy_shadow_priest-old.jpg",
+    "sha": "54c709d16213afe4f91251da0dc56ef07d0a3efb8edbb9c1cfb1a8250dcb0f71"
+   },
+   "idle": {
+    "path": "tran/te4/enemy_shadow_priest-idle.jpg",
+    "sha": "2f9f967eb998a17c8c8102598929b41fa4420e4f5a61ae611904c06baa8189a0"
+   },
+   "cast": {
+    "path": "tran/te4/enemy_shadow_priest-cast.jpg",
+    "sha": "1227e08be1d373071d409f334c42c99af63b2720fa7f74101f12036cc9361e56"
+   },
+   "hurt": {
+    "path": "tran/te4/enemy_shadow_priest-hurt.jpg",
+    "sha": "8c852e848d8a88c19839058b85e69280a103dd142e2b5d0f40f05b85d3f2249c"
+   }
+  },
+  "ty_le_than": 1.0119999973424694,
+  "chenh_chan": 1.98643750336214,
+  "bay": false,
+  "khung_chuyen": [
+   "adv_enemy_shadow_priest_cast_1",
+   "adv_enemy_shadow_priest_cast_2",
+   "adv_enemy_shadow_priest_cast_1",
+   "adv_enemy_shadow_priest_cast_2",
+   "adv_enemy_shadow_priest_cast_3",
+   "adv_enemy_shadow_priest_cast_4",
+   "adv_enemy_shadow_priest_hurt_1",
+   "adv_enemy_shadow_priest_hurt_2",
+   "adv_enemy_shadow_priest_hurt_3"
+  ]
+ },
  "enemy_ancient_guardian": {
   "id": "enemy_ancient_guardian",
   "co": [

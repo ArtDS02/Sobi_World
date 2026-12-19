@@ -41,6 +41,6 @@ for name in names:
  html.append('</section>')
  print(name,round(z['ty_le_than'],2),round(z['chenh_chan'],2),z['bay'],z['phep_chieu'],len(z['khung_chuyen']))
 if '--du' in sys.argv:
- assert len(rows)==36
+ assert len(rows)==37
  write(R/'tran/TRAN.html','\n'.join(html)+'</html>');save(R/'tran/do.json',rows)
  print('FPS',min(x['fps'] for x in rows.values()),median(x['fps'] for x in rows.values()),max(x['fps'] for x in rows.values()),'max err',max(x['sai_so'] for x in rows.values()),max(x['sai_so_chieu'] for x in rows.values()))

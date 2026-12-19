@@ -29295,6 +29295,646 @@
       "id": "adv_enemy_dark_lamp_knight_sacrifice_4",
       "status": "production",
       "asset": "props/combat/adventure/dark_lamp_knight/adv_enemy_dark_lamp_knight_sacrifice_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_idle_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_idle_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_idle_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_idle_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_idle_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_idle_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_idle_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_idle_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_attack_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_attack_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_attack_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_attack_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_attack_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_attack_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_attack_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_attack_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_guard_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_guard_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_guard_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_guard_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_guard_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_guard_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_guard_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_guard_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_cast_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_cast_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_cast_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_cast_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_cast_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_cast_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_cast_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_cast_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_hurt_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_hurt_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_hurt_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_hurt_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_hurt_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_hurt_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_hurt_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_hurt_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_stun_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_stun_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_stun_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_stun_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_stun_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_stun_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_stun_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_stun_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_dodge_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_dodge_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_dodge_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_dodge_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_dodge_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_dodge_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_dodge_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_dodge_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ultimate_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ultimate_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ultimate_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ultimate_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ultimate_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ultimate_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ultimate_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ultimate_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ko_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ko_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ko_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ko_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ko_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ko_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_ko_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_ko_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_victory_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_victory_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_victory_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_victory_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_victory_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_victory_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_victory_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_victory_4.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_sacrifice_1",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_sacrifice_1.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_sacrifice_2",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_sacrifice_2.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_sacrifice_3",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_sacrifice_3.png"
+    },
+    {
+      "id": "adv_enemy_shadow_priest_sacrifice_4",
+      "status": "production",
+      "asset": "props/combat/adventure/shadow_priest/adv_enemy_shadow_priest_sacrifice_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_guard_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_guard_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_guard_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_guard_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_guard_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_guard_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_guard_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_guard_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_attack_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_attack_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_attack_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_attack_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_attack_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_attack_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_attack_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_attack_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_cast_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_cast_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_cast_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_cast_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_cast_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_cast_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_cast_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_cast_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_stun_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_stun_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_stun_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_stun_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_stun_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_stun_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_stun_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_stun_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_hurt_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_hurt_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_hurt_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_hurt_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_hurt_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_hurt_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_hurt_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_hurt_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_idle_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_idle_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_idle_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_idle_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_idle_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_idle_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_idle_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_idle_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ko_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ko_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ko_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ko_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ko_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ko_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ko_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ko_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ultimate_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ultimate_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ultimate_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ultimate_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ultimate_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ultimate_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_ultimate_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_ultimate_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_victory_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_victory_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_victory_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_victory_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_victory_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_victory_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_victory_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_victory_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_dodge_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_dodge_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_dodge_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_dodge_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_dodge_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_dodge_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_dodge_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_dodge_4.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_sacrifice_1",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_sacrifice_1.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_sacrifice_2",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_sacrifice_2.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_sacrifice_3",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_sacrifice_3.png"
+    },
+    {
+      "id": "adv_enemy_chain_censer_sacrifice_4",
+      "status": "production",
+      "asset": "props/combat/adventure/chain_censer/adv_enemy_chain_censer_sacrifice_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_idle_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_idle_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_idle_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_idle_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_idle_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_attack_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_attack_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_attack_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_attack_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_attack_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_guard_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_guard_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_guard_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_guard_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_guard_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_cast_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_cast_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_cast_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_cast_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_cast_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_hurt_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_hurt_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_hurt_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_hurt_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_hurt_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_stun_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_stun_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_stun_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_stun_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_stun_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_dodge_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_dodge_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_dodge_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_dodge_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_dodge_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ultimate_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ultimate_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ultimate_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ultimate_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ultimate_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ko_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ko_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ko_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_ko_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_ko_4.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_1",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_victory_1.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_2",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_victory_2.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_3",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_victory_3.png"
+    },
+    {
+      "id": "adv_enemy_guard_crooked_mirror_victory_4",
+      "status": "production",
+      "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_victory_4.png"
     }
   ],
   "buildings": [

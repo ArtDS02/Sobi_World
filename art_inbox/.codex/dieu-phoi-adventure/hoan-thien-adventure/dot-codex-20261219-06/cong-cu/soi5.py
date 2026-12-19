@@ -16,6 +16,7 @@ pr=read(Path('src/areas/adventure/ui/battleDrawings.json'))
 fx=read(Path('content/adventure/battle_fx.json'))['skills']
 ids=[e['id']+p for e in read(Path('content/adventure/enemies.json'))['enemies'] if e['art'] in pr for p in (['','_p2'] if e.get('boss') else [''])]
 def directory(name):
+ if name=='enemy_shadow_priest':return R/'tran/te4'
  return R/'tran/mep' if name in read(R/'kiem/mep.json') else D
 def audit(name):
  D=directory(name)

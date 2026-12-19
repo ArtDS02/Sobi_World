@@ -30,6 +30,7 @@ const idleRise: Record<string, number> = {
   enemy_ancient_guardian_p2: 1093 / 1024,
   enemy_salt_gull: 940 / 1024,
   enemy_shell_knight: 626 / 1024,
+  enemy_shadow_priest: 395 / 512,
   enemy_mimic_mountain: 696 / 1024,
   enemy_mimic_ruins: 562 / 1024,
   enemy_mimic_coast: 698 / 1024,

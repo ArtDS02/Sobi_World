@@ -32,6 +32,16 @@ elif sys.argv[1]=='nhan':
   assert sha(Path(r['dich']))==r['sau'] and sha(R/r['sao'])==r['truoc']
   files.extend([Path(r['dich']),R/r['sao']])
  files.extend(f for f in (R/'tran/sua4').rglob('*') if f.is_file() and f.suffix in ('.jpg','.png','.json'))
+elif sys.argv[1]=='bo4':
+ add('kiem','check-bo4.log build-bo4.log e2e-bo4.log')
+ add('cong-cu','goi.py chup.mjs san.js thu4.mjs xac4.py ket5.py soi5.py that.mjs')
+ add('tran','TRAN.html do.json')
+ for group in ['bo4','te4']:
+  files.extend(f for f in (R/'tran'/group).iterdir() if f.suffix in ('.json','.jpg') and 'error' not in f.name)
+ for src,target,checksum in read(R/'tran/bo4/plan.json')['files']:
+  assert sha(Path(target))==checksum
+  files.append(Path(target))
+ files.extend([Path('src/areas/adventure/ui/battleFrames.ts'),R/'tran/thu4.jpg',Path('src/areas/adventure/ui/battleDrawings.json'),Path('public/assets/manifest/assets.json')])
 else:raise ValueError()
 print([str(p) for p in files if not p.is_file()][:4])
 publish(files,sys.argv[2], '--go' in sys.argv)
