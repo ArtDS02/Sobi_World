@@ -83,7 +83,7 @@ interface Ctx {
  * Plays `acts` from `start` (step ms) with times × `k`: `actor` is who the script is about, `targets` its targets in order, `stagger`
  * the default gap between units of an act over several.
  */
-function run(c: Ctx, acts: readonly Act[], start: number, k: number, actor: string, targets: readonly string[], look: BattleLook, stagger = 0, title: string | null = null) {
+function run(c: Ctx, acts: readonly Act[], start: number, k: number, actor: string, targets: readonly string[], look: BattleLook, stagger = 0, title: string | null = null, staggerScale = k) {
   const side = c.sides.get(actor);
   const units = (who: Act['who']): (string | null)[] => {
     switch (who) {
@@ -108,7 +108,7 @@ function run(c: Ctx, acts: readonly Act[], start: number, k: number, actor: stri
   for (const raw of acts) {
     const a = resolve(raw, look, k);
     if (!a) continue;
-    const gap = (raw.stagger ?? stagger) * k;
+    const gap = (raw.stagger ?? stagger) * staggerScale;
     units(raw.who).forEach((unit, i) => {
       const at = start + raw.at * k + i * gap;
       if (BODY_ACTS.has(a.do)) {
@@ -158,7 +158,7 @@ export function stepScript(p: Readonly<PlayingStep>, sides: ReadonlyMap<string, 
     // The content's beat starts after the circle; its impact lands where the motion put it (the step may be squeezed).
     const raw = b.delivery ? timingOf(b.pose, b.delivery, b.skillId).impact : 0;
     const kb = raw > 0 ? (b.impact - b.cast) / raw : k;
-    run(c, acts, b.cast, kb, b.actor, b.targets, look, skillFx(b.skillId)?.stagger ?? 0, b.skillId ? (SKILLS[b.skillId]?.nameVi ?? null) : null);
+    run(c, acts, b.cast, kb, b.actor, b.targets, look, skillFx(b.skillId)?.stagger ?? 0, b.skillId ? (SKILLS[b.skillId]?.nameVi ?? null) : null, k);
     if (own && acts.some((a) => a.who === 'actor' && (a.do === 'move' || a.do === 'pose' || a.do === 'track'))) out.scripted.add(b.actor);
   }
   const neutral = lookOf(null);

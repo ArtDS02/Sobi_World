@@ -1,0 +1,768 @@
+[
+ {
+  "id": "enemy_mossling",
+  "name": "Rêu Con",
+  "zone": "Rừng",
+  "element": "NATURE",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_thorn_sprout",
+  "name": "Mầm Gai",
+  "zone": "Rừng",
+  "element": "NATURE",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_gale_sparrow",
+  "name": "Chim Sẻ Sấm",
+  "zone": "Rừng",
+  "element": "LIGHTNING",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_ember_fox",
+  "name": "Cáo Lửa",
+  "zone": "Rừng",
+  "element": "FIRE",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_dew_frog",
+  "name": "Ếch Sương",
+  "zone": "Rừng",
+  "element": "WATER",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_forest_wolf",
+  "name": "Sói Đêm",
+  "zone": "Rừng",
+  "element": "DARK",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_bramble_boar",
+  "name": "Heo Rừng Gai",
+  "zone": "Rừng",
+  "element": "EARTH",
+  "rank": "mạnh",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_wolf_alpha",
+  "name": "Sói Đầu Đàn",
+  "zone": "Rừng",
+  "element": "DARK",
+  "rank": "mạnh",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_mushroom_lurker",
+  "name": "Nấm Rình Mồi",
+  "zone": "Rừng",
+  "element": "NATURE",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_old_treant",
+  "name": "Cổ Thụ Giận Dữ",
+  "zone": "Rừng",
+  "element": "NATURE",
+  "rank": "trùm khu",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_rock_beetle",
+  "name": "Bọ Giáp Thép",
+  "zone": "Núi",
+  "element": "METAL",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_cliff_hawk",
+  "name": "Ưng Vách Đá",
+  "zone": "Núi",
+  "element": "LIGHTNING",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_lava_newt",
+  "name": "Kỳ Nhông Dung Nham",
+  "zone": "Núi",
+  "element": "FIRE",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_snow_goat",
+  "name": "Dê Tuyết",
+  "zone": "Núi",
+  "element": "WATER",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_ore_golem",
+  "name": "Người Đá Quặng",
+  "zone": "Núi",
+  "element": "EARTH",
+  "rank": "mạnh",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_thunder_ram",
+  "name": "Cừu Sừng Sấm",
+  "zone": "Núi",
+  "element": "LIGHTNING",
+  "rank": "mạnh",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_cinder_vulture",
+  "name": "Kền Kền Tro",
+  "zone": "Núi",
+  "element": "FIRE",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_magma_drake",
+  "name": "Rồng Dung Nham",
+  "zone": "Núi",
+  "element": "FIRE",
+  "rank": "trùm khu",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_reef_crab",
+  "name": "Cua Rạn",
+  "zone": "Biển",
+  "element": "WATER",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_salt_gull",
+  "name": "Mòng Biển Muối",
+  "zone": "Biển",
+  "element": "LIGHTNING",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_coral_eel",
+  "name": "Lươn San Hô",
+  "zone": "Biển",
+  "element": "WATER",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_drift_jelly",
+  "name": "Sứa Trôi",
+  "zone": "Biển",
+  "element": "LIGHT",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_brine_wraith",
+  "name": "Hồn Nước Mặn",
+  "zone": "Biển",
+  "element": "DARK",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_shell_knight",
+  "name": "Hiệp Sĩ Vỏ Ốc",
+  "zone": "Biển",
+  "element": "METAL",
+  "rank": "mạnh",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_bell_angler",
+  "name": "Cá Chuông Chìm",
+  "zone": "Biển",
+  "element": "DARK",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_abyss_kraken",
+  "name": "Bạch Tuộc Vực Thẳm",
+  "zone": "Biển",
+  "element": "WATER",
+  "rank": "trùm khu",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_stone_sentinel",
+  "name": "Lính Gác Đá",
+  "zone": "Tàn Tích",
+  "element": "EARTH",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_rune_wisp",
+  "name": "Hồn Rune",
+  "zone": "Tàn Tích",
+  "element": "LIGHT",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_tide_wraith",
+  "name": "Hồn Ma Thủy Triều",
+  "zone": "Tàn Tích",
+  "element": "DARK",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_ember_idol",
+  "name": "Tượng Lửa",
+  "zone": "Tàn Tích",
+  "element": "FIRE",
+  "rank": "thường",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_shadow_priest",
+  "name": "Thầy Tế Bóng Tối",
+  "zone": "Tàn Tích",
+  "element": "DARK",
+  "rank": "mạnh",
+  "live": true,
+  "notes": [
+   "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép, bị đánh và dùng tuyệt kỹ."
+  ]
+ },
+ {
+  "id": "enemy_chain_censer",
+  "name": "Lư Xích",
+  "zone": "Tàn Tích",
+  "element": "METAL",
+  "rank": "thường",
+  "live": false,
+  "notes": [
+   "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép và vung xích."
+  ]
+ },
+ {
+  "id": "enemy_ancient_guardian",
+  "name": "Hộ Pháp Cổ Đại",
+  "zone": "Tàn Tích",
+  "element": "METAL",
+  "rank": "trùm khu",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_pebble_mole",
+  "name": "Chuột Chũi Sỏi",
+  "zone": "Đảo Mai Rùa",
+  "element": "EARTH",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_shale_lizard",
+  "name": "Thằn Lằn Phiến",
+  "zone": "Đảo Mai Rùa",
+  "element": "EARTH",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_fossil_snail",
+  "name": "Ốc Hóa Thạch",
+  "zone": "Đảo Mai Rùa",
+  "element": "METAL",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_root_crawler",
+  "name": "Rễ Bò",
+  "zone": "Đảo Mai Rùa",
+  "element": "NATURE",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_cairn_spirit",
+  "name": "Hồn Đá Chồng",
+  "zone": "Đảo Mai Rùa",
+  "element": "LIGHT",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_cliff_rhino",
+  "name": "Tê Giác Vách Đá",
+  "zone": "Đảo Mai Rùa",
+  "element": "EARTH",
+  "rank": "mạnh",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_rooted_colossus",
+  "name": "Cự Thạch Mọc Rễ",
+  "zone": "Đảo Mai Rùa",
+  "element": "EARTH",
+  "rank": "trùm khu",
+  "live": false,
+  "notes": [
+   "Dáng map · Bốn chân đá, lõi ngực và hai sừng rễ còn rõ ở 960."
+  ]
+ },
+ {
+  "id": "enemy_spark_squirrel",
+  "name": "Sóc Tĩnh Điện",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "LIGHTNING",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_cloud_puffer",
+  "name": "Mây Phồng",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "WATER",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_kite_ray",
+  "name": "Đuối Diều",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "LIGHTNING",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_rod_crane",
+  "name": "Hạc Cột Thu Lôi",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "METAL",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_floating_mantis",
+  "name": "Bọ Ngựa Đá Bay",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "EARTH",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_storm_yak",
+  "name": "Bò Rừng Giông",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "LIGHTNING",
+  "rank": "mạnh",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_blind_stormbird",
+  "name": "Chim Bão Mù",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "LIGHTNING",
+  "rank": "trùm khu",
+  "live": false,
+  "notes": [
+   "Dáng map · Mây che trán, khe mắt hồng, lõi rõ, đầu cánh vàng dịu. Thân lượn thấp."
+  ]
+ },
+ {
+  "id": "enemy_insomnia_bat",
+  "name": "Dơi Thức Đêm",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "DARK",
+  "rank": "thường",
+  "live": false,
+  "notes": [
+   "Dáng map · C/thung_khong_ngu"
+  ]
+ },
+ {
+  "id": "enemy_lantern_snail",
+  "name": "Ốc Đèn Mơ",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "LIGHT",
+  "rank": "thường",
+  "live": false,
+  "notes": [
+   "Dáng map · C/thung_khong_ngu"
+  ]
+ },
+ {
+  "id": "enemy_web_weaver",
+  "name": "Nhện Dệt Mộng",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "DARK",
+  "rank": "thường",
+  "live": false,
+  "notes": [
+   "Dáng map · C/thung_khong_ngu"
+  ]
+ },
+ {
+  "id": "enemy_yawn_toad",
+  "name": "Cóc Ngáp",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "WATER",
+  "rank": "thường",
+  "live": false,
+  "notes": [
+   "Dáng map · C/thung_khong_ngu"
+  ]
+ },
+ {
+  "id": "enemy_thistle_hedgehog",
+  "name": "Nhím Mất Giấc",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "NATURE",
+  "rank": "thường",
+  "live": false,
+  "notes": [
+   "Dáng map · C/thung_khong_ngu"
+  ]
+ },
+ {
+  "id": "enemy_nightmare_stag",
+  "name": "Hươu Ác Mộng",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "DARK",
+  "rank": "mạnh",
+  "live": false,
+  "notes": [
+   "Dáng map · C/thung_khong_ngu"
+  ]
+ },
+ {
+  "id": "enemy_sleepless_moth",
+  "name": "Bướm Đêm Mất Ngủ",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "DARK",
+  "rank": "trùm khu",
+  "live": false,
+  "notes": [
+   "Dáng map · Giữ khóa theo yêu cầu của chủ."
+  ]
+ },
+ {
+  "id": "enemy_wick_mouse",
+  "name": "Chuột Bấc",
+  "zone": "Thành Đèn Tắt",
+  "element": "FIRE",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_glass_moth",
+  "name": "Ngài Kính",
+  "zone": "Thành Đèn Tắt",
+  "element": "LIGHT",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_lamp_post_stork",
+  "name": "Cò Cột Đèn",
+  "zone": "Thành Đèn Tắt",
+  "element": "LIGHT",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_soot_cat",
+  "name": "Mèo Muội",
+  "zone": "Thành Đèn Tắt",
+  "element": "DARK",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_bell_tortoise",
+  "name": "Rùa Chuông",
+  "zone": "Thành Đèn Tắt",
+  "element": "METAL",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_dark_lamp_knight",
+  "name": "Kỵ Sĩ Đèn Tắt",
+  "zone": "Thành Đèn Tắt",
+  "element": "LIGHT",
+  "rank": "mạnh",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_lamp_eater",
+  "name": "Kẻ Nuốt Đèn",
+  "zone": "Thành Đèn Tắt",
+  "element": "LIGHT",
+  "rank": "trùm khu",
+  "live": false,
+  "notes": [
+   "Dáng map · Hai cột đèn gãy, mắt và lõi rõ. Chân sau xa bị bụng che, đèn trong họng mờ khi thu nhỏ."
+  ]
+ },
+ {
+  "id": "enemy_chimera_thornfang",
+  "name": "Nanh Gai",
+  "zone": "Rừng",
+  "element": "NATURE",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_chimera_forgewing",
+  "name": "Cánh Lò",
+  "zone": "Núi",
+  "element": "FIRE",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_chimera_wreckmaw",
+  "name": "Hàm Tàu Đắm",
+  "zone": "Biển",
+  "element": "WATER",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_chimera_idol_warden",
+  "name": "Tượng Ba Mặt",
+  "zone": "Tàn Tích",
+  "element": "METAL",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_chimera_quakeback",
+  "name": "Lưng Địa Chấn",
+  "zone": "Đảo Mai Rùa",
+  "element": "EARTH",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_chimera_tempest",
+  "name": "Quái Thú Giông",
+  "zone": "Đỉnh Giông Trôi",
+  "element": "LIGHTNING",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_chimera_nightterror",
+  "name": "Cơn Mộng Dữ",
+  "zone": "Thung Lũng Không Ngủ",
+  "element": "DARK",
+  "rank": "chimera",
+  "live": false,
+  "notes": [
+   "Dáng map · C/thung_khong_ngu"
+  ]
+ },
+ {
+  "id": "enemy_chimera_blackout",
+  "name": "Bóng Tắt Đèn",
+  "zone": "Thành Đèn Tắt",
+  "element": "LIGHT",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_chimera_hollow_pack",
+  "name": "Bầy Hợp Thể",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "chimera",
+  "live": false,
+  "notes": [
+   "Dáng map · Lượt riêng 1/1 sau 3/3. Còn đủ bốn móng, hai đầu và mặt nạ. Mắt nhỏ trên nền tối. Đặt trên phần đất sáng."
+  ]
+ },
+ {
+  "id": "enemy_chimera_first_wound",
+  "name": "Vết Nứt Đầu Tiên",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "chimera",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_void_mite",
+  "name": "Ký Sinh Hư Không",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "thường",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_void_stalker",
+  "name": "Kẻ Rình Hư Không",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "mạnh",
+  "live": false,
+  "notes": []
+ },
+ {
+  "id": "enemy_guard_hollow_armor",
+  "name": "Giáp Rỗng",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "cận vệ",
+  "live": false,
+  "notes": [
+   "Dáng map · Giáp hai chân tách, mắt nhỏ nhưng còn đọc ở 960. Đặt trên đất, tránh nền vực tối."
+  ]
+ },
+ {
+  "id": "enemy_guard_one_voice",
+  "name": "Đàn Một Giọng",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "cận vệ",
+  "live": false,
+  "notes": [
+   "Dáng map · Bầy tụ thành một đầu, mắt chính và khe rõ khi thu, rìa ảnh sạch."
+  ]
+ },
+ {
+  "id": "enemy_guard_crooked_mirror",
+  "name": "Gương Méo",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "cận vệ",
+  "live": false,
+  "notes": [
+   "Giữ bản đã căn lại ở đợt 06. Soát chân khi bị đánh.",
+   "Dáng map · Hai chân tách, mắt và vành gương rõ. Cần đặt toàn bộ trên đất để phân biệt đá đen."
+  ]
+ },
+ {
+  "id": "enemy_umbra_vessel",
+  "name": "Vỏ Chứa Của Umbra",
+  "zone": "Hồi cuối",
+  "element": "VOID",
+  "rank": "trùm cuối",
+  "live": false,
+  "notes": [
+   "Dáng map · Bốn móng tách, có mắt và kén rõ ở 960. Nền trống dễ lẫn đuôi trái, nên đặt trên đất."
+  ]
+ },
+ {
+  "id": "enemy_mimic_forest",
+  "name": "Rương Giả (Rừng)",
+  "zone": "Rừng",
+  "element": "EARTH",
+  "rank": "rương giả",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_mimic_mountain",
+  "name": "Rương Giả (Núi)",
+  "zone": "Núi",
+  "element": "EARTH",
+  "rank": "rương giả",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_mimic_ruins",
+  "name": "Rương Giả (Tàn Tích)",
+  "zone": "Tàn Tích",
+  "element": "EARTH",
+  "rank": "rương giả",
+  "live": true,
+  "notes": []
+ },
+ {
+  "id": "enemy_mimic_coast",
+  "name": "Rương Giả (Biển)",
+  "zone": "Biển",
+  "element": "WATER",
+  "rank": "rương giả",
+  "live": true,
+  "notes": []
+ }
+]

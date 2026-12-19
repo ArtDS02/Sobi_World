@@ -3199,6 +3199,7 @@
   },
   "skills": {
     "skill_nh_bubble": {
+      "circle": true,
       "timing": { "release": 300, "impact": 720, "end": 1400 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1400, "fx": "bubble_shot" },
@@ -3213,6 +3214,7 @@
       ]
     },
     "skill_nh_soothe": {
+      "circle": true,
       "timing": { "release": 320, "impact": 700, "end": 1650 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "target", "dur": 1300, "fx": "wave_mend", "color": "#8fe8d8" },
@@ -3224,6 +3226,7 @@
       ]
     },
     "skill_nh_tide_song": {
+      "circle": true,
       "timing": { "release": 380, "impact": 950, "end": 1900 },
       "stagger": 130,
       "script": [
@@ -3238,6 +3241,7 @@
       ]
     },
     "skill_nh_tsunami": {
+      "circle": true,
       "timing": { "release": 700, "impact": 1050, "end": 2300 },
       "stagger": 90,
       "script": [
@@ -3258,6 +3262,7 @@
       ]
     },
     "skill_ult_nh": {
+      "circle": true,
       "timing": { "release": 500, "impact": 1300, "end": 3300 },
       "circleMs": 820,
       "stagger": 150,
@@ -3294,6 +3299,7 @@
       ]
     },
     "skill_qs_rock_smash": {
+      "circle": true,
       "gesture": "summon_ground",
       "timing": { "release": 350, "impact": 760, "end": 1500 },
       "script": [
@@ -3308,6 +3314,7 @@
       ]
     },
     "skill_qs_stone_skin": {
+      "circle": true,
       "gesture": "brace",
       "timing": { "release": 300, "impact": 780, "end": 1750 },
       "script": [
@@ -3321,6 +3328,7 @@
       ]
     },
     "skill_qs_mountain_shell": {
+      "circle": true,
       "gesture": "brace",
       "timing": { "release": 350, "impact": 900, "end": 1870 },
       "stagger": 110,
@@ -3350,6 +3358,7 @@
       ]
     },
     "skill_qs_quake": {
+      "circle": true,
       "gesture": "slam",
       "timing": { "release": 420, "impact": 600, "end": 1550 },
       "stagger": 130,
@@ -3367,6 +3376,7 @@
       ]
     },
     "skill_ult_qs": {
+      "circle": true,
       "timing": { "release": 600, "impact": 1450, "end": 3300 },
       "circleMs": 900,
       "stagger": 150,
@@ -3398,6 +3408,7 @@
       ]
     },
     "skill_dm_ink": {
+      "circle": true,
       "gesture": "shoot",
       "timing": { "release": 260, "impact": 620, "end": 1500 },
       "script": [
@@ -3413,6 +3424,7 @@
       ]
     },
     "skill_dm_ink_veil": {
+      "circle": true,
       "timing": { "release": 320, "impact": 820, "end": 1770 },
       "script": [
         { "do": "vfx3d", "at": 520, "who": "allyside", "dur": 1250, "fx": "ink_veil", "color": "#5ae0c8" },
@@ -3426,6 +3438,7 @@
       ]
     },
     "skill_dm_night_net": {
+      "circle": true,
       "gesture": "lash",
       "timing": { "release": 360, "impact": 860, "end": 1550 },
       "stagger": 80,
@@ -3451,6 +3464,7 @@
       ]
     },
     "skill_dm_nightmare": {
+      "circle": true,
       "timing": { "release": 360, "impact": 820, "end": 1500 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1500, "fx": "nightmare" },
@@ -3473,6 +3487,7 @@
       ]
     },
     "skill_ult_dm": {
+      "circle": true,
       "timing": { "release": 450, "impact": 1250, "end": 3100 },
       "circleMs": 760,
       "stagger": 150,
@@ -3517,6 +3532,7 @@
       ]
     },
     "skill_qt_ray": {
+      "circle": true,
       "timing": { "release": 260, "impact": 440, "end": 950 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 950, "fx": "light_ray" },
@@ -3532,6 +3548,7 @@
       ]
     },
     "skill_qt_first_light": {
+      "circle": true,
       "timing": { "release": 360, "impact": 820, "end": 1770 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "target", "dur": 1420, "fx": "dawn_mend", "color": "#fff0a0" },
@@ -3544,6 +3561,7 @@
       ]
     },
     "skill_qt_guiding_lamp": {
+      "circle": true,
       "timing": { "release": 300, "impact": 800, "end": 1750 },
       "stagger": 120,
       "script": [
@@ -3555,6 +3573,7 @@
       ]
     },
     "skill_qt_lumina": {
+      "circle": true,
       "timing": { "release": 460, "impact": 660, "end": 1400 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1400, "fx": "lumina_ray" },
@@ -3570,6 +3589,7 @@
       ]
     },
     "skill_ult_qt": {
+      "circle": true,
       "timing": { "release": 520, "impact": 1300, "end": 3200 },
       "circleMs": 700,
       "stagger": 150,
@@ -3596,6 +3616,7 @@
       ]
     },
     "skill_ld_thunder_strike": {
+      "circle": true,
       "timing": { "release": 300, "impact": 470, "end": 1100 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1100, "fx": "thunder_strike" },
@@ -3612,6 +3633,7 @@
       ]
     },
     "skill_ld_swift_bolt": {
+      "circle": true,
       "timing": { "release": 260, "impact": 700, "end": 1650 },
       "stagger": 100,
       "script": [
@@ -3624,6 +3646,7 @@
       ]
     },
     "skill_ld_chain": {
+      "circle": true,
       "timing": { "release": 320, "impact": 320, "end": 1550 },
       "stagger": 220,
       "script": [
@@ -3645,6 +3668,7 @@
       ]
     },
     "skill_ld_call_thunder": {
+      "circle": true,
       "timing": { "release": 420, "impact": 420, "end": 1650 },
       "stagger": 160,
       "script": [
@@ -3660,6 +3684,7 @@
       ]
     },
     "skill_ult_ld": {
+      "circle": true,
       "timing": { "release": 300, "impact": 1200, "end": 3100 },
       "circleMs": 420,
       "stagger": 120,
@@ -3711,6 +3736,7 @@
       ]
     },
     "skill_tg_steel_slash": {
+      "circle": true,
       "timing": { "release": 260, "impact": 400, "end": 1050 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1050, "fx": "steel_slash" },
@@ -3727,6 +3753,7 @@
       ]
     },
     "skill_tg_bronze_wall": {
+      "circle": true,
       "timing": { "release": 250, "impact": 520, "end": 1490 },
       "script": [
         { "do": "vfx3d", "at": 190, "who": "actor", "dur": 1300, "fx": "bronze_wall", "color": "#d89a50" },
@@ -3739,6 +3766,7 @@
       ]
     },
     "skill_tg_armor_break": {
+      "circle": true,
       "timing": { "release": 280, "impact": 560, "end": 1500 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1500, "fx": "armor_break" },
@@ -3753,6 +3781,7 @@
       ]
     },
     "skill_tg_steel_charge": {
+      "circle": true,
       "timing": { "release": 400, "impact": 660, "end": 1250 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1250, "fx": "steel_charge" },
@@ -3769,6 +3798,7 @@
       ]
     },
     "skill_ult_tg": {
+      "circle": true,
       "timing": { "release": 400, "impact": 1200, "end": 3300 },
       "circleMs": 640,
       "stagger": 100,
@@ -3797,6 +3827,7 @@
       ]
     },
     "skill_hg_hot_claw": {
+      "circle": true,
       "timing": { "release": 280, "impact": 480, "end": 1100 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1100, "fx": "claw_clamp" },
@@ -3813,6 +3844,7 @@
       ]
     },
     "skill_hg_forge_fire": {
+      "circle": true,
       "timing": { "release": 300, "impact": 950, "end": 1900 },
       "script": [
         { "do": "vfx3d", "at": 300, "who": "actor", "dur": 1600, "fx": "forge_fire", "color": "#ff7a3a" },
@@ -3828,6 +3860,7 @@
       ]
     },
     "skill_hg_lava": {
+      "circle": true,
       "timing": { "release": 400, "impact": 400, "end": 1550 },
       "stagger": 120,
       "script": [
@@ -3853,6 +3886,7 @@
       ]
     },
     "skill_hg_inferno_hammer": {
+      "circle": true,
       "gesture": "summon_sky",
       "timing": { "release": 500, "impact": 800, "end": 1450 },
       "script": [
@@ -3871,6 +3905,7 @@
       ]
     },
     "skill_ult_hg": {
+      "circle": true,
       "timing": { "release": 320, "impact": 1200, "end": 3300 },
       "circleMs": 480,
       "stagger": 60,
@@ -3902,6 +3937,7 @@
       ]
     },
     "skill_mm_poison_thorn": {
+      "circle": true,
       "gesture": "shoot",
       "timing": { "release": 300, "impact": 600, "end": 1500 },
       "script": [
@@ -3915,6 +3951,7 @@
       ]
     },
     "skill_mm_sprout": {
+      "circle": true,
       "timing": { "release": 280, "impact": 650, "end": 1600 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "target", "dur": 1250, "fx": "sprout_mend", "color": "#7ccf5a" },
@@ -3925,6 +3962,7 @@
       ]
     },
     "skill_mm_binding_roots": {
+      "circle": true,
       "timing": { "release": 360, "impact": 360, "end": 1450 },
       "stagger": 110,
       "script": [
@@ -3939,6 +3977,7 @@
       ]
     },
     "skill_mm_blossom": {
+      "circle": true,
       "timing": { "release": 300, "impact": 750, "end": 1700 },
       "stagger": 100,
       "script": [
@@ -3957,6 +3996,7 @@
       ]
     },
     "skill_ult_mm": {
+      "circle": true,
       "timing": { "release": 560, "impact": 1300, "end": 3400 },
       "circleMs": 880,
       "stagger": 120,
@@ -3983,6 +4023,7 @@
       ]
     },
     "skill_hk_pure_impact": {
+      "circle": true,
       "timing": { "release": 300, "impact": 560, "end": 1050 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1050, "fx": "void_fist" },
@@ -3998,6 +4039,7 @@
       ]
     },
     "skill_hk_void_veil": {
+      "circle": true,
       "timing": { "release": 320, "impact": 700, "end": 1620 },
       "stagger": 60,
       "script": [
@@ -4010,6 +4052,7 @@
       ]
     },
     "skill_hk_phase_shift": {
+      "circle": true,
       "timing": { "release": 300, "impact": 750, "end": 1700 },
       "script": [
         { "do": "vfx3d", "at": 300, "who": "actor", "dur": 1400, "fx": "phase_shift", "color": "#b48aff" },
@@ -4024,6 +4067,7 @@
       ]
     },
     "skill_hk_void_vortex": {
+      "circle": true,
       "timing": { "release": 350, "impact": 850, "end": 1550 },
       "stagger": 60,
       "script": [
@@ -4040,6 +4084,7 @@
       ]
     },
     "skill_ult_hk": {
+      "circle": true,
       "timing": { "release": 700, "impact": 1200, "end": 3200 },
       "circleMs": 1000,
       "script": [
@@ -4083,6 +4128,7 @@
       ]
     },
     "skill_ult_phoenix": {
+      "circle": true,
       "timing": { "release": 350, "impact": 1300, "end": 3400 },
       "circleMs": 560,
       "stagger": 90,
@@ -4109,6 +4155,7 @@
       ]
     },
     "skill_ult_trident": {
+      "circle": true,
       "timing": { "release": 450, "impact": 1100, "end": 3200 },
       "circleMs": 600,
       "stagger": 400,
@@ -4154,6 +4201,7 @@
       ]
     },
     "skill_ult_mythical": {
+      "circle": true,
       "timing": { "release": 650, "impact": 1400, "end": 3500 },
       "circleMs": 960,
       "stagger": 100,
@@ -4190,6 +4238,7 @@
       ]
     },
     "skill_cl_taunt": {
+      "circle": true,
       "timing": { "release": 300, "impact": 600, "end": 1570 },
       "script": [
         { "do": "vfx3d", "at": 270, "who": "actor", "dur": 1300, "fx": "taunt_call", "color": "#ffa040" },
@@ -4201,6 +4250,7 @@
       ]
     },
     "skill_cl_hold_fast": {
+      "circle": true,
       "timing": { "release": 250, "impact": 650, "end": 1620 },
       "script": [
         { "do": "vfx3d", "at": 250, "who": "actor", "dur": 1370, "fx": "hold_fast", "color": "#9ab8ff" },
@@ -4211,6 +4261,7 @@
       ]
     },
     "skill_cl_shield_wall": {
+      "circle": true,
       "timing": { "release": 300, "impact": 850, "end": 1820 },
       "stagger": 120,
       "script": [
@@ -4222,6 +4273,7 @@
       ]
     },
     "skill_cl_second_wind": {
+      "circle": true,
       "timing": { "release": 300, "impact": 700, "end": 1650 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "actor", "dur": 1300, "fx": "second_wind", "color": "#8ff0b0" },
@@ -4276,6 +4328,7 @@
       ]
     },
     "skill_cl_fortress": {
+      "circle": true,
       "timing": { "release": 300, "impact": 800, "end": 1770 },
       "script": [
         { "do": "vfx3d", "at": 330, "who": "actor", "dur": 1440, "fx": "fortress", "color": "#ffd66a" },
@@ -4339,6 +4392,7 @@
       ]
     },
     "skill_cl_aim": {
+      "circle": true,
       "timing": { "release": 250, "impact": 650, "end": 1600 },
       "stagger": 100,
       "script": [
@@ -4403,6 +4457,7 @@
       ]
     },
     "skill_cl_dash": {
+      "circle": true,
       "timing": { "release": 200, "impact": 700, "end": 1650 },
       "script": [
         { "do": "vfx3d", "at": 300, "who": "actor", "dur": 1350, "fx": "wind_dash", "color": "#5ae0c8" },
@@ -4490,6 +4545,7 @@
       ]
     },
     "skill_cl_energy_orb": {
+      "circle": true,
       "timing": { "release": 420, "impact": 720, "end": 1200 },
       "script": [
         {
@@ -4510,6 +4566,7 @@
       ]
     },
     "skill_cl_focus": {
+      "circle": true,
       "timing": { "release": 250, "impact": 700, "end": 1650 },
       "script": [
         { "do": "vfx3d", "at": 300, "who": "actor", "dur": 1350, "fx": "focus_charge", "color": "#b06aff" },
@@ -4521,6 +4578,7 @@
       ]
     },
     "skill_cl_elemental_rain": {
+      "circle": true,
       "timing": { "release": 400, "impact": 500, "end": 1650 },
       "stagger": 90,
       "script": [
@@ -4541,6 +4599,7 @@
       ]
     },
     "skill_cl_pierce": {
+      "circle": true,
       "timing": { "release": 300, "impact": 450, "end": 1100 },
       "script": [
         {
@@ -4562,6 +4621,7 @@
       ]
     },
     "skill_cl_freeze": {
+      "circle": true,
       "timing": { "release": 350, "impact": 700, "end": 1500 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1500, "fx": "ice_bloom" },
@@ -4575,6 +4635,7 @@
       ]
     },
     "skill_cl_seal": {
+      "circle": true,
       "timing": { "release": 380, "impact": 800, "end": 1420 },
       "script": [
         {
@@ -4594,6 +4655,7 @@
       ]
     },
     "skill_cl_meteor": {
+      "circle": true,
       "timing": { "release": 500, "impact": 1100, "end": 2030 },
       "stagger": 60,
       "script": [
@@ -4620,6 +4682,7 @@
       ]
     },
     "skill_cl_spell_storm": {
+      "circle": true,
       "timing": { "release": 400, "impact": 800, "end": 1750 },
       "stagger": 100,
       "script": [
@@ -4640,6 +4703,7 @@
       ]
     },
     "skill_cl_mend": {
+      "circle": true,
       "timing": { "release": 300, "impact": 620, "end": 1570 },
       "script": [
         { "do": "vfx3d", "at": 320, "who": "target", "dur": 1250, "fx": "mend_cross", "color": "#8ff0b0" },
@@ -4650,6 +4714,7 @@
       ]
     },
     "skill_cl_cheer": {
+      "circle": true,
       "timing": { "release": 350, "impact": 650, "end": 1600 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "target", "dur": 1250, "fx": "cheer_burst", "color": "#ff9a4a" },
@@ -4660,6 +4725,7 @@
       ]
     },
     "skill_cl_healing_rain": {
+      "circle": true,
       "timing": { "release": 300, "impact": 600, "end": 1550 },
       "stagger": 100,
       "script": [
@@ -4672,6 +4738,7 @@
       ]
     },
     "skill_cl_purify": {
+      "circle": true,
       "timing": { "release": 320, "impact": 900, "end": 1820 },
       "stagger": 120,
       "script": [
@@ -4684,6 +4751,7 @@
       ]
     },
     "skill_cl_rally": {
+      "circle": true,
       "timing": { "release": 350, "impact": 850, "end": 1800 },
       "stagger": 100,
       "script": [
@@ -4695,6 +4763,7 @@
       ]
     },
     "skill_cl_channel": {
+      "circle": true,
       "timing": { "release": 300, "impact": 850, "end": 1300 },
       "script": [
         { "do": "vfx3d", "at": 200, "who": "target", "dur": 1100, "fx": "mp_stream", "color": "#6fc4ff" },
@@ -4707,6 +4776,7 @@
       ]
     },
     "skill_cl_undying": {
+      "circle": true,
       "timing": { "release": 300, "impact": 650, "end": 1620 },
       "script": [
         { "do": "vfx3d", "at": 320, "who": "target", "dur": 1300, "fx": "undying_spark", "color": "#fff0a0" },
@@ -4719,6 +4789,7 @@
       ]
     },
     "skill_cl_aura": {
+      "circle": true,
       "timing": { "release": 300, "impact": 950, "end": 1900 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "allyside", "dur": 1550, "fx": "aura_regen", "color": "#9af0b0" },
@@ -4744,6 +4815,7 @@
       ]
     },
     "skill_e_poison_spore": {
+      "circle": true,
       "timing": { "release": 350, "impact": 700, "end": 1700 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1700, "fx": "spore_cone" },
@@ -4788,6 +4860,7 @@
       ]
     },
     "skill_e_bubble": {
+      "circle": true,
       "timing": { "release": 320, "impact": 720, "end": 1300 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1300, "fx": "bubble_spray" },
@@ -4799,6 +4872,7 @@
       ]
     },
     "skill_e_soothe": {
+      "circle": true,
       "timing": { "release": 300, "impact": 700, "end": 1650 },
       "script": [
         { "do": "vfx3d", "at": 400, "who": "target", "dur": 1250, "fx": "mend_cross", "color": "#8fe8d8" },
@@ -4808,6 +4882,7 @@
       ]
     },
     "skill_e_howl": {
+      "circle": true,
       "timing": { "release": 400, "impact": 900, "end": 1850 },
       "script": [
         { "do": "vfx3d", "at": 300, "who": "allyside", "dur": 1550, "fx": "howl_wave", "color": "#ff7a3a" },
@@ -4860,6 +4935,7 @@
       ]
     },
     "skill_e_bark_skin": {
+      "circle": true,
       "timing": { "release": 250, "impact": 750, "end": 1720 },
       "script": [
         { "do": "vfx3d", "at": 330, "who": "actor", "dur": 1390, "fx": "bark_skin", "color": "#7ccf5a" },
@@ -4869,6 +4945,7 @@
       ]
     },
     "skill_e_root_quake": {
+      "circle": true,
       "timing": { "release": 420, "impact": 420, "end": 1550 },
       "stagger": 130,
       "script": [
@@ -4884,6 +4961,7 @@
       ]
     },
     "skill_e_corrupt_bloom": {
+      "circle": true,
       "timing": { "release": 400, "impact": 900, "end": 1550 },
       "stagger": 90,
       "script": [
@@ -4922,6 +5000,7 @@
       ]
     },
     "skill_e_iron_shell": {
+      "circle": true,
       "timing": { "release": 250, "impact": 750, "end": 1720 },
       "script": [
         { "do": "vfx3d", "at": 420, "who": "actor", "dur": 1300, "fx": "iron_shell", "color": "#c8d0dc" },
@@ -4963,6 +5042,7 @@
       ]
     },
     "skill_e_lava_spit": {
+      "circle": true,
       "timing": { "release": 320, "impact": 720, "end": 1400 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1400, "fx": "lava_glob" },
@@ -4978,6 +5058,7 @@
       ]
     },
     "skill_e_frost_breath": {
+      "circle": true,
       "timing": { "release": 350, "impact": 850, "end": 1500 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1500, "fx": "frost_breath" },
@@ -5025,6 +5106,7 @@
       ]
     },
     "skill_e_magma_breath": {
+      "circle": true,
       "timing": { "release": 450, "impact": 450, "end": 1550 },
       "stagger": 100,
       "script": [
@@ -5040,6 +5122,7 @@
       ]
     },
     "skill_e_dragon_roar": {
+      "circle": true,
       "timing": { "release": 350, "impact": 850, "end": 1800 },
       "script": [
         { "do": "vfx3d", "at": 300, "who": "allyside", "dur": 1500, "fx": "roar_wave", "color": "#ff5a3a" },
@@ -5051,6 +5134,7 @@
       ]
     },
     "skill_e_meteor": {
+      "circle": true,
       "timing": { "release": 600, "impact": 1000, "end": 2400 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "foeside", "dur": 2400, "fx": "meteor_rain" },
@@ -5072,6 +5156,7 @@
       ]
     },
     "skill_e_stone_guard": {
+      "circle": true,
       "timing": { "release": 300, "impact": 800, "end": 1770 },
       "stagger": 110,
       "script": [
@@ -5084,6 +5169,7 @@
       ]
     },
     "skill_e_rune_beam": {
+      "circle": true,
       "timing": { "release": 380, "impact": 560, "end": 1150 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1150, "fx": "rune_beam" },
@@ -5099,6 +5185,7 @@
       ]
     },
     "skill_e_holy_ward": {
+      "circle": true,
       "timing": { "release": 300, "impact": 650, "end": 1600 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "target", "dur": 1250, "fx": "ward_mend", "color": "#fff0a0" },
@@ -5108,6 +5195,7 @@
       ]
     },
     "skill_e_wraith_touch": {
+      "circle": true,
       "timing": { "release": 300, "impact": 650, "end": 1250 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1250, "fx": "wraith_touch" },
@@ -5124,6 +5212,7 @@
       ]
     },
     "skill_e_curse": {
+      "circle": true,
       "timing": { "release": 400, "impact": 900, "end": 1800 },
       "stagger": 120,
       "script": [
@@ -5141,6 +5230,7 @@
       ]
     },
     "skill_e_idol_flame": {
+      "circle": true,
       "timing": { "release": 400, "impact": 900, "end": 1800 },
       "stagger": 110,
       "script": [
@@ -5156,6 +5246,7 @@
       ]
     },
     "skill_e_doom_mark": {
+      "circle": true,
       "timing": { "release": 400, "impact": 900, "end": 1700 },
       "script": [
         { "do": "vfx3d", "at": 200, "who": "target", "dur": 1500, "fx": "doom_sigil", "color": "#a04ad0" },
@@ -5208,6 +5299,7 @@
       ]
     },
     "skill_e_glare": {
+      "circle": true,
       "timing": { "release": 380, "impact": 560, "end": 1150 },
       "script": [
         { "do": "vfx3d", "at": 140, "who": "target", "dur": 1010, "fx": "glare_flash" },
@@ -5220,6 +5312,7 @@
       ]
     },
     "skill_e_halo_burst": {
+      "circle": true,
       "timing": { "release": 400, "impact": 900, "end": 1800 },
       "stagger": 120,
       "script": [
@@ -5232,6 +5325,7 @@
       ]
     },
     "skill_e_prism_lance": {
+      "circle": true,
       "timing": { "release": 380, "impact": 560, "end": 1150 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1150, "fx": "prism_lance" },
@@ -5244,6 +5338,7 @@
       ]
     },
     "skill_e_void_touch": {
+      "circle": true,
       "timing": { "release": 300, "impact": 650, "end": 1250 },
       "script": [
         { "do": "vfx3d", "at": 320, "who": "target", "dur": 930, "fx": "void_drain" },
@@ -5256,6 +5351,7 @@
       ]
     },
     "skill_e_rift_pulse": {
+      "circle": true,
       "timing": { "release": 400, "impact": 900, "end": 1800 },
       "stagger": 120,
       "script": [
@@ -5268,6 +5364,7 @@
       ]
     },
     "skill_e_null_gaze": {
+      "circle": true,
       "timing": { "release": 380, "impact": 560, "end": 1150 },
       "script": [
         { "do": "vfx3d", "at": 0, "who": "target", "dur": 1150, "fx": "null_gaze" },
@@ -5293,6 +5390,7 @@
       ]
     },
     "skill_e_whirlpool": {
+      "circle": true,
       "timing": { "release": 600, "impact": 1100, "end": 2000 },
       "stagger": 120,
       "script": [
@@ -5349,6 +5447,7 @@
       ]
     },
     "skill_e_sand_veil": {
+      "circle": true,
       "timing": { "release": 350, "impact": 700, "end": 1700 },
       "script": [
         { "do": "vfx3d", "at": 150, "who": "target", "dur": 1550, "fx": "sand_veil" },
@@ -5360,6 +5459,7 @@
       ]
     },
     "skill_qt_prism": {
+      "circle": true,
       "timing": { "release": 350, "impact": 850, "end": 1550 },
       "stagger": 60,
       "script": [
@@ -5375,6 +5475,7 @@
       ]
     },
     "skill_qt_dawn_spear": {
+      "circle": true,
       "timing": { "release": 320, "impact": 320, "end": 1550 },
       "stagger": 220,
       "script": [
@@ -5392,6 +5493,7 @@
       ]
     },
     "skill_hk_star_fall": {
+      "circle": true,
       "timing": { "release": 320, "impact": 320, "end": 1550 },
       "stagger": 200,
       "script": [
@@ -5409,6 +5511,7 @@
       ]
     },
     "skill_hk_null_ward": {
+      "circle": true,
       "timing": { "release": 300, "impact": 850, "end": 1820 },
       "stagger": 120,
       "script": [
@@ -5420,6 +5523,7 @@
       ]
     },
     "skill_nh_whirlpool": {
+      "circle": true,
       "timing": { "release": 700, "impact": 1050, "end": 2300 },
       "stagger": 90,
       "script": [
@@ -5437,6 +5541,7 @@
       ]
     },
     "skill_nh_rising_tide": {
+      "circle": true,
       "timing": { "release": 320, "impact": 700, "end": 1650 },
       "script": [
         { "do": "vfx3d", "at": 350, "who": "target", "dur": 1300, "fx": "rising_tide" },
@@ -5448,6 +5553,7 @@
       ]
     },
     "skill_tg_spike_barrage": {
+      "circle": true,
       "timing": { "release": 320, "impact": 320, "end": 1550 },
       "stagger": 200,
       "script": [
@@ -5465,6 +5571,7 @@
       ]
     },
     "skill_tg_iron_oath": {
+      "circle": true,
       "timing": { "release": 300, "impact": 850, "end": 1820 },
       "stagger": 120,
       "script": [
@@ -5476,6 +5583,7 @@
       ]
     },
     "skill_qs_boulder_roll": {
+      "circle": true,
       "timing": { "release": 350, "impact": 760, "end": 1500 },
       "script": [
         { "do": "vfx3d", "at": 240, "who": "target", "dur": 1260, "fx": "boulder_roll" },
@@ -5489,6 +5597,7 @@
       ]
     },
     "skill_qs_dust_cloud": {
+      "circle": true,
       "timing": { "release": 420, "impact": 600, "end": 1550 },
       "stagger": 130,
       "script": [

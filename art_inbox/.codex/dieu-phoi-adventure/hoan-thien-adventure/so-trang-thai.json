@@ -2167,7 +2167,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "NATURE",
+   "phan_hoi": []
+  }
  },
  "F/thorn_sprout": {
   "ten": "Mầm Gai",
@@ -2222,7 +2227,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "NATURE",
+   "phan_hoi": []
+  }
  },
  "F/gale_sparrow": {
   "ten": "Chim Sẻ Sấm",
@@ -2277,7 +2287,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/ember_fox": {
   "ten": "Cáo Lửa",
@@ -2332,7 +2347,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "FIRE",
+   "phan_hoi": []
+  }
  },
  "F/dew_frog": {
   "ten": "Ếch Sương",
@@ -2387,7 +2407,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "F/forest_wolf": {
   "ten": "Sói Đêm",
@@ -2442,7 +2467,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "DARK",
+   "phan_hoi": []
+  }
  },
  "F/bramble_boar": {
   "ten": "Heo Rừng Gai",
@@ -2497,7 +2527,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/wolf_alpha": {
   "ten": "Sói Đầu Đàn",
@@ -2552,7 +2587,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "DARK",
+   "phan_hoi": []
+  }
  },
  "F/mushroom_lurker": {
   "ten": "Nấm Rình Mồi",
@@ -2614,7 +2654,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "NATURE",
+   "phan_hoi": []
+  }
  },
  "F/old_treant": {
   "ten": "Cổ Thụ Giận Dữ",
@@ -2671,7 +2716,12 @@
   ],
   "truoc_khi_dung": "đã duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "NATURE",
+   "phan_hoi": []
+  }
  },
  "F/rock_beetle": {
   "ten": "Bọ Giáp Thép",
@@ -2727,7 +2777,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "METAL",
+   "phan_hoi": []
+  }
  },
  "F/cliff_hawk": {
   "ten": "Ưng Vách Đá",
@@ -2783,7 +2838,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/lava_newt": {
   "ten": "Kỳ Nhông Dung Nham",
@@ -2839,7 +2899,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "FIRE",
+   "phan_hoi": []
+  }
  },
  "F/snow_goat": {
   "ten": "Dê Tuyết",
@@ -2895,7 +2960,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "F/ore_golem": {
   "ten": "Người Đá Quặng",
@@ -2951,7 +3021,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/thunder_ram": {
   "ten": "Cừu Sừng Sấm",
@@ -3007,7 +3082,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/cinder_vulture": {
   "ten": "Kền Kền Tro",
@@ -3069,7 +3149,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "FIRE",
+   "phan_hoi": []
+  }
  },
  "F/magma_drake": {
   "ten": "Rồng Dung Nham",
@@ -3127,7 +3212,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "FIRE",
+   "phan_hoi": []
+  }
  },
  "F/reef_crab": {
   "ten": "Cua Rạn",
@@ -3183,7 +3273,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "F/salt_gull": {
   "ten": "Mòng Biển Muối",
@@ -3239,7 +3334,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/coral_eel": {
   "ten": "Lươn San Hô",
@@ -3295,7 +3395,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "F/drift_jelly": {
   "ten": "Sứa Trôi",
@@ -3351,7 +3456,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "LIGHT",
+   "phan_hoi": []
+  }
  },
  "F/brine_wraith": {
   "ten": "Hồn Nước Mặn",
@@ -3407,7 +3517,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "DARK",
+   "phan_hoi": []
+  }
  },
  "F/shell_knight": {
   "ten": "Hiệp Sĩ Vỏ Ốc",
@@ -3463,7 +3578,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "METAL",
+   "phan_hoi": []
+  }
  },
  "F/bell_angler": {
   "ten": "Cá Chuông Chìm",
@@ -3527,7 +3647,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "DARK",
+   "phan_hoi": []
+  }
  },
  "F/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
@@ -3585,7 +3710,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "F/stone_sentinel": {
   "ten": "Lính Gác Đá",
@@ -3640,7 +3770,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/rune_wisp": {
   "ten": "Hồn Rune",
@@ -3695,7 +3830,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "LIGHT",
+   "phan_hoi": []
+  }
  },
  "F/tide_wraith": {
   "ten": "Hồn Ma Thủy Triều",
@@ -3750,7 +3890,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "DARK",
+   "phan_hoi": []
+  }
  },
  "F/ember_idol": {
   "ten": "Tượng Lửa",
@@ -3805,7 +3950,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "FIRE",
+   "phan_hoi": []
+  }
  },
  "F/shadow_priest": {
   "ten": "Thầy Tế Bóng Tối",
@@ -3863,7 +4013,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "DARK",
+   "phan_hoi": [
+    "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép, bị đánh và dùng tuyệt kỹ."
+   ]
+  }
  },
  "F/chain_censer": {
   "ten": "Lư Xích",
@@ -3927,7 +4084,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "METAL",
+   "phan_hoi": [
+    "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép và vung xích."
+   ]
+  }
  },
  "F/ancient_guardian": {
   "ten": "Hộ Pháp Cổ Đại",
@@ -3985,7 +4149,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "METAL",
+   "phan_hoi": []
+  }
  },
  "F/pebble_mole": {
   "ten": "Chuột Chũi Sỏi",
@@ -4046,7 +4215,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/shale_lizard": {
   "ten": "Thằn Lằn Phiến",
@@ -4107,7 +4281,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/fossil_snail": {
   "ten": "Ốc Hóa Thạch",
@@ -4168,7 +4347,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "METAL",
+   "phan_hoi": []
+  }
  },
  "F/root_crawler": {
   "ten": "Rễ Bò",
@@ -4229,7 +4413,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "NATURE",
+   "phan_hoi": []
+  }
  },
  "F/cairn_spirit": {
   "ten": "Hồn Đá Chồng",
@@ -4290,7 +4479,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHT",
+   "phan_hoi": []
+  }
  },
  "F/cliff_rhino": {
   "ten": "Tê Giác Vách Đá",
@@ -4351,7 +4545,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/rooted_colossus": {
   "ten": "Cự Thạch Mọc Rễ",
@@ -4415,7 +4614,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "EARTH",
+   "phan_hoi": [
+    "Dáng map · Bốn chân đá, lõi ngực và hai sừng rễ còn rõ ở 960."
+   ]
+  }
  },
  "F/spark_squirrel": {
   "ten": "Sóc Tĩnh Điện",
@@ -4476,7 +4682,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/cloud_puffer": {
   "ten": "Mây Phồng",
@@ -4537,7 +4748,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "F/kite_ray": {
   "ten": "Đuối Diều",
@@ -4598,7 +4814,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/rod_crane": {
   "ten": "Hạc Cột Thu Lôi",
@@ -4659,7 +4880,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "METAL",
+   "phan_hoi": []
+  }
  },
  "F/floating_mantis": {
   "ten": "Bọ Ngựa Đá Bay",
@@ -4720,7 +4946,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/storm_yak": {
   "ten": "Bò Rừng Giông",
@@ -4781,7 +5012,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/blind_stormbird": {
   "ten": "Chim Bão Mù",
@@ -4845,7 +5081,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHTNING",
+   "phan_hoi": [
+    "Dáng map · Mây che trán, khe mắt hồng, lõi rõ, đầu cánh vàng dịu. Thân lượn thấp."
+   ]
+  }
  },
  "F/insomnia_bat": {
   "ten": "Dơi Thức Đêm",
@@ -4906,7 +5149,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "DARK",
+   "phan_hoi": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  }
  },
  "F/lantern_snail": {
   "ten": "Ốc Đèn Mơ",
@@ -4967,7 +5217,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHT",
+   "phan_hoi": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  }
  },
  "F/web_weaver": {
   "ten": "Nhện Dệt Mộng",
@@ -5028,7 +5285,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "DARK",
+   "phan_hoi": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  }
  },
  "F/yawn_toad": {
   "ten": "Cóc Ngáp",
@@ -5089,7 +5353,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "WATER",
+   "phan_hoi": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  }
  },
  "F/thistle_hedgehog": {
   "ten": "Nhím Mất Giấc",
@@ -5150,7 +5421,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "NATURE",
+   "phan_hoi": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  }
  },
  "F/nightmare_stag": {
   "ten": "Hươu Ác Mộng",
@@ -5211,7 +5489,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "DARK",
+   "phan_hoi": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  }
  },
  "F/sleepless_moth": {
   "ten": "Bướm Đêm Mất Ngủ",
@@ -5274,7 +5559,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "DARK",
+   "phan_hoi": [
+    "Dáng map · Giữ khóa theo yêu cầu của chủ."
+   ]
+  }
  },
  "F/wick_mouse": {
   "ten": "Chuột Bấc",
@@ -5335,7 +5627,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "FIRE",
+   "phan_hoi": []
+  }
  },
  "F/glass_moth": {
   "ten": "Ngài Kính",
@@ -5396,7 +5693,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHT",
+   "phan_hoi": []
+  }
  },
  "F/lamp_post_stork": {
   "ten": "Cò Cột Đèn",
@@ -5457,7 +5759,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHT",
+   "phan_hoi": []
+  }
  },
  "F/soot_cat": {
   "ten": "Mèo Muội",
@@ -5521,7 +5828,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "DARK",
+   "phan_hoi": []
+  }
  },
  "F/bell_tortoise": {
   "ten": "Rùa Chuông",
@@ -5582,7 +5894,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "METAL",
+   "phan_hoi": []
+  }
  },
  "F/dark_lamp_knight": {
   "ten": "Kỵ Sĩ Đèn Tắt",
@@ -5644,7 +5961,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHT",
+   "phan_hoi": []
+  }
  },
  "F/lamp_eater": {
   "ten": "Kẻ Nuốt Đèn",
@@ -5708,7 +6030,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHT",
+   "phan_hoi": [
+    "Dáng map · Hai cột đèn gãy, mắt và lõi rõ. Chân sau xa bị bụng che, đèn trong họng mờ khi thu nhỏ."
+   ]
+  }
  },
  "F/chimera_thornfang": {
   "ten": "Nanh Gai",
@@ -5769,7 +6098,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "NATURE",
+   "phan_hoi": []
+  }
  },
  "F/chimera_forgewing": {
   "ten": "Cánh Lò",
@@ -5831,7 +6165,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "FIRE",
+   "phan_hoi": []
+  }
  },
  "F/chimera_wreckmaw": {
   "ten": "Hàm Tàu Đắm",
@@ -5893,7 +6232,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "F/chimera_idol_warden": {
   "ten": "Tượng Ba Mặt",
@@ -5955,7 +6299,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "METAL",
+   "phan_hoi": []
+  }
  },
  "F/chimera_quakeback": {
   "ten": "Lưng Địa Chấn",
@@ -6016,7 +6365,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/chimera_tempest": {
   "ten": "Quái Thú Giông",
@@ -6077,7 +6431,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHTNING",
+   "phan_hoi": []
+  }
  },
  "F/chimera_nightterror": {
   "ten": "Cơn Mộng Dữ",
@@ -6138,7 +6497,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "Chủ yêu cầu giữ Thung Lũng Không Ngủ. Không dùng lượt phụ thuộc.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "DARK",
+   "phan_hoi": [
+    "Dáng map · C/thung_khong_ngu"
+   ]
+  }
  },
  "F/chimera_blackout": {
   "ten": "Bóng Tắt Đèn",
@@ -6199,7 +6565,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "LIGHT",
+   "phan_hoi": []
+  }
  },
  "F/chimera_hollow_pack": {
   "ten": "Bầy Hợp Thể",
@@ -6261,7 +6632,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": [
+    "Dáng map · Lượt riêng 1/1 sau 3/3. Còn đủ bốn móng, hai đầu và mặt nạ. Mắt nhỏ trên nền tối. Đặt trên phần đất sáng."
+   ]
+  }
  },
  "F/chimera_first_wound": {
   "ten": "Vết Nứt Đầu Tiên",
@@ -6322,7 +6700,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": []
+  }
  },
  "F/void_mite": {
   "ten": "Ký Sinh Hư Không",
@@ -6383,7 +6766,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": []
+  }
  },
  "F/void_stalker": {
   "ten": "Kẻ Rình Hư Không",
@@ -6444,7 +6832,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": []
+  }
  },
  "F/guard_hollow_armor": {
   "ten": "Giáp Rỗng",
@@ -6508,7 +6901,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": [
+    "Dáng map · Giáp hai chân tách, mắt nhỏ nhưng còn đọc ở 960. Đặt trên đất, tránh nền vực tối."
+   ]
+  }
  },
  "F/guard_one_voice": {
   "ten": "Đàn Một Giọng",
@@ -6572,7 +6972,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": [
+    "Dáng map · Bầy tụ thành một đầu, mắt chính và khe rõ khi thu, rìa ảnh sạch."
+   ]
+  }
  },
  "F/guard_crooked_mirror": {
   "ten": "Gương Méo",
@@ -6638,7 +7045,15 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": [
+    "Giữ bản đã căn lại ở đợt 06. Soát chân khi bị đánh.",
+    "Dáng map · Hai chân tách, mắt và vành gương rõ. Cần đặt toàn bộ trên đất để phân biệt đá đen."
+   ]
+  }
  },
  "F/umbra_vessel": {
   "ten": "Vỏ Chứa Của Umbra",
@@ -6702,7 +7117,14 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": false,
+   "he": "VOID",
+   "phan_hoi": [
+    "Dáng map · Bốn móng tách, có mắt và kén rõ ở 960. Nền trống dễ lẫn đuôi trái, nên đặt trên đất."
+   ]
+  }
  },
  "F/mimic_forest": {
   "ten": "Rương Giả (Rừng)",
@@ -6758,7 +7180,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/mimic_mountain": {
   "ten": "Rương Giả (Núi)",
@@ -6814,7 +7241,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/mimic_ruins": {
   "ten": "Rương Giả (Tàn Tích)",
@@ -6870,7 +7302,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "đã xuất, chờ duyệt admin"
+  "toan_bo": "đã xuất, chờ duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "EARTH",
+   "phan_hoi": []
+  }
  },
  "F/mimic_coast": {
   "ten": "Rương Giả (Biển)",
@@ -6925,7 +7362,12 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Thiếu cảnh đích thử dáng đi.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "tran_09": {
+   "gameplay": true,
+   "he": "WATER",
+   "phan_hoi": []
+  }
  },
  "I/nen_turtle_thuong": {
   "ten": "nen_turtle_thuong",

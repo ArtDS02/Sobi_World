@@ -1,0 +1,8660 @@
+{
+ "enemy_mossling/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/attack",
+  "revised": false
+ },
+ "enemy_mossling/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/idle",
+  "revised": false
+ },
+ "enemy_mossling/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/guard",
+  "revised": false
+ },
+ "enemy_mossling/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/hurt",
+  "revised": false
+ },
+ "enemy_mossling/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/stun",
+  "revised": false
+ },
+ "enemy_mossling/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/cast",
+  "revised": false
+ },
+ "enemy_mossling/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/dodge",
+  "revised": false
+ },
+ "enemy_mossling/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/ultimate",
+  "revised": false
+ },
+ "enemy_mossling/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/ko",
+  "revised": false
+ },
+ "enemy_mossling/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/victory",
+  "revised": false
+ },
+ "enemy_mossling/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mossling/sacrifice",
+  "revised": false
+ },
+ "enemy_thorn_sprout/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/attack",
+  "revised": false
+ },
+ "enemy_thorn_sprout/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/cast",
+  "revised": false
+ },
+ "enemy_thorn_sprout/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/guard",
+  "revised": false
+ },
+ "enemy_thorn_sprout/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/idle",
+  "revised": false
+ },
+ "enemy_thorn_sprout/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/stun",
+  "revised": false
+ },
+ "enemy_thorn_sprout/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/hurt",
+  "revised": false
+ },
+ "enemy_thorn_sprout/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/dodge",
+  "revised": false
+ },
+ "enemy_thorn_sprout/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/ultimate",
+  "revised": false
+ },
+ "enemy_thorn_sprout/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/ko",
+  "revised": false
+ },
+ "enemy_thorn_sprout/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/victory",
+  "revised": false
+ },
+ "enemy_thorn_sprout/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thorn_sprout/sacrifice",
+  "revised": false
+ },
+ "enemy_gale_sparrow/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/idle",
+  "revised": false
+ },
+ "enemy_gale_sparrow/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/guard",
+  "revised": false
+ },
+ "enemy_gale_sparrow/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/stun",
+  "revised": false
+ },
+ "enemy_gale_sparrow/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/cast",
+  "revised": false
+ },
+ "enemy_gale_sparrow/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/hurt",
+  "revised": false
+ },
+ "enemy_gale_sparrow/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/sacrifice",
+  "revised": false
+ },
+ "enemy_gale_sparrow/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/dodge",
+  "revised": false
+ },
+ "enemy_gale_sparrow/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/attack",
+  "revised": false
+ },
+ "enemy_gale_sparrow/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/victory",
+  "revised": false
+ },
+ "enemy_gale_sparrow/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/ultimate",
+  "revised": false
+ },
+ "enemy_gale_sparrow/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "gale_sparrow/ko",
+  "revised": false
+ },
+ "enemy_ember_fox/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/idle",
+  "revised": false
+ },
+ "enemy_ember_fox/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/guard",
+  "revised": false
+ },
+ "enemy_ember_fox/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/stun",
+  "revised": false
+ },
+ "enemy_ember_fox/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/hurt",
+  "revised": false
+ },
+ "enemy_ember_fox/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/dodge",
+  "revised": false
+ },
+ "enemy_ember_fox/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/ultimate",
+  "revised": false
+ },
+ "enemy_ember_fox/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/attack",
+  "revised": false
+ },
+ "enemy_ember_fox/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/cast",
+  "revised": false
+ },
+ "enemy_ember_fox/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/ko",
+  "revised": false
+ },
+ "enemy_ember_fox/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/victory",
+  "revised": false
+ },
+ "enemy_ember_fox/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_fox/sacrifice",
+  "revised": false
+ },
+ "enemy_dew_frog/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/guard",
+  "revised": false
+ },
+ "enemy_dew_frog/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/hurt",
+  "revised": false
+ },
+ "enemy_dew_frog/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/attack",
+  "revised": false
+ },
+ "enemy_dew_frog/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/stun",
+  "revised": false
+ },
+ "enemy_dew_frog/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/idle",
+  "revised": false
+ },
+ "enemy_dew_frog/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/cast",
+  "revised": false
+ },
+ "enemy_dew_frog/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/ultimate",
+  "revised": false
+ },
+ "enemy_dew_frog/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/ko",
+  "revised": false
+ },
+ "enemy_dew_frog/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/victory",
+  "revised": false
+ },
+ "enemy_dew_frog/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/sacrifice",
+  "revised": false
+ },
+ "enemy_dew_frog/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dew_frog/dodge",
+  "revised": false
+ },
+ "enemy_forest_wolf/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/idle",
+  "revised": false
+ },
+ "enemy_forest_wolf/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/guard",
+  "revised": false
+ },
+ "enemy_forest_wolf/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/attack",
+  "revised": false
+ },
+ "enemy_forest_wolf/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/hurt",
+  "revised": false
+ },
+ "enemy_forest_wolf/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/ko",
+  "revised": false
+ },
+ "enemy_forest_wolf/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/victory",
+  "revised": false
+ },
+ "enemy_forest_wolf/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/dodge",
+  "revised": false
+ },
+ "enemy_forest_wolf/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/ultimate",
+  "revised": false
+ },
+ "enemy_forest_wolf/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/cast",
+  "revised": false
+ },
+ "enemy_forest_wolf/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/stun",
+  "revised": false
+ },
+ "enemy_forest_wolf/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "forest_wolf/sacrifice",
+  "revised": false
+ },
+ "enemy_bramble_boar/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/idle",
+  "revised": false
+ },
+ "enemy_bramble_boar/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/attack",
+  "revised": false
+ },
+ "enemy_bramble_boar/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/stun",
+  "revised": false
+ },
+ "enemy_bramble_boar/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/dodge",
+  "revised": false
+ },
+ "enemy_bramble_boar/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/hurt",
+  "revised": false
+ },
+ "enemy_bramble_boar/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/cast",
+  "revised": false
+ },
+ "enemy_bramble_boar/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/sacrifice",
+  "revised": false
+ },
+ "enemy_bramble_boar/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/victory",
+  "revised": false
+ },
+ "enemy_bramble_boar/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/ultimate",
+  "revised": false
+ },
+ "enemy_bramble_boar/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/guard",
+  "revised": false
+ },
+ "enemy_bramble_boar/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bramble_boar/ko",
+  "revised": false
+ },
+ "enemy_wolf_alpha/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/attack",
+  "revised": false
+ },
+ "enemy_wolf_alpha/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/idle",
+  "revised": false
+ },
+ "enemy_wolf_alpha/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/hurt",
+  "revised": false
+ },
+ "enemy_wolf_alpha/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/stun",
+  "revised": false
+ },
+ "enemy_wolf_alpha/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/sacrifice",
+  "revised": false
+ },
+ "enemy_wolf_alpha/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/cast",
+  "revised": false
+ },
+ "enemy_wolf_alpha/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/guard",
+  "revised": false
+ },
+ "enemy_wolf_alpha/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/dodge",
+  "revised": false
+ },
+ "enemy_wolf_alpha/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/victory",
+  "revised": false
+ },
+ "enemy_wolf_alpha/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/ultimate",
+  "revised": false
+ },
+ "enemy_wolf_alpha/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wolf_alpha/ko",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/ko",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/cast",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/stun",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/idle",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/hurt",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/dodge",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/victory",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/guard",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/attack",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/sacrifice",
+  "revised": false
+ },
+ "enemy_mushroom_lurker/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mushroom_lurker/ultimate",
+  "revised": false
+ },
+ "enemy_old_treant/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_attack",
+  "revised": false
+ },
+ "enemy_old_treant/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_idle",
+  "revised": false
+ },
+ "enemy_old_treant/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_cast",
+  "revised": false
+ },
+ "enemy_old_treant/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_stun",
+  "revised": false
+ },
+ "enemy_old_treant/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_hurt",
+  "revised": false
+ },
+ "enemy_old_treant/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_guard",
+  "revised": false
+ },
+ "enemy_old_treant/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_intro",
+  "revised": false
+ },
+ "enemy_old_treant/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_dodge",
+  "revised": false
+ },
+ "enemy_old_treant/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_ko",
+  "revised": false
+ },
+ "enemy_old_treant/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_victory",
+  "revised": false
+ },
+ "enemy_old_treant/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p1_ultimate",
+  "revised": false
+ },
+ "enemy_old_treant_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_guard",
+  "revised": false
+ },
+ "enemy_old_treant_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_idle",
+  "revised": false
+ },
+ "enemy_old_treant_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_cast",
+  "revised": false
+ },
+ "enemy_old_treant_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_ko",
+  "revised": false
+ },
+ "enemy_old_treant_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_transform",
+  "revised": false
+ },
+ "enemy_old_treant_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_hurt",
+  "revised": false
+ },
+ "enemy_old_treant_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_stun",
+  "revised": false
+ },
+ "enemy_old_treant_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_attack",
+  "revised": false
+ },
+ "enemy_old_treant_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "old_treant/p2_ultimate",
+  "revised": false
+ },
+ "enemy_rock_beetle/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/attack",
+  "revised": false
+ },
+ "enemy_rock_beetle/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/ultimate",
+  "revised": false
+ },
+ "enemy_rock_beetle/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/dodge",
+  "revised": false
+ },
+ "enemy_rock_beetle/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/ko",
+  "revised": false
+ },
+ "enemy_rock_beetle/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/idle",
+  "revised": false
+ },
+ "enemy_rock_beetle/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/guard",
+  "revised": false
+ },
+ "enemy_rock_beetle/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/hurt",
+  "revised": false
+ },
+ "enemy_rock_beetle/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/sacrifice",
+  "revised": false
+ },
+ "enemy_rock_beetle/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/victory",
+  "revised": false
+ },
+ "enemy_rock_beetle/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/cast",
+  "revised": false
+ },
+ "enemy_rock_beetle/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rock_beetle/stun",
+  "revised": false
+ },
+ "enemy_cliff_hawk/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/guard",
+  "revised": false
+ },
+ "enemy_cliff_hawk/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/stun",
+  "revised": false
+ },
+ "enemy_cliff_hawk/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/idle",
+  "revised": false
+ },
+ "enemy_cliff_hawk/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/cast",
+  "revised": false
+ },
+ "enemy_cliff_hawk/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/attack",
+  "revised": false
+ },
+ "enemy_cliff_hawk/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/hurt",
+  "revised": false
+ },
+ "enemy_cliff_hawk/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/ko",
+  "revised": false
+ },
+ "enemy_cliff_hawk/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/ultimate",
+  "revised": false
+ },
+ "enemy_cliff_hawk/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/victory",
+  "revised": false
+ },
+ "enemy_cliff_hawk/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/dodge",
+  "revised": false
+ },
+ "enemy_cliff_hawk/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_hawk/sacrifice",
+  "revised": false
+ },
+ "enemy_lava_newt/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/idle",
+  "revised": false
+ },
+ "enemy_lava_newt/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/attack",
+  "revised": false
+ },
+ "enemy_lava_newt/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/cast",
+  "revised": false
+ },
+ "enemy_lava_newt/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/stun",
+  "revised": false
+ },
+ "enemy_lava_newt/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/guard",
+  "revised": false
+ },
+ "enemy_lava_newt/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/hurt",
+  "revised": false
+ },
+ "enemy_lava_newt/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/dodge",
+  "revised": false
+ },
+ "enemy_lava_newt/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/ultimate",
+  "revised": false
+ },
+ "enemy_lava_newt/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/ko",
+  "revised": false
+ },
+ "enemy_lava_newt/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/victory",
+  "revised": false
+ },
+ "enemy_lava_newt/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lava_newt/sacrifice",
+  "revised": false
+ },
+ "enemy_snow_goat/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/stun",
+  "revised": false
+ },
+ "enemy_snow_goat/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/cast",
+  "revised": false
+ },
+ "enemy_snow_goat/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/idle",
+  "revised": false
+ },
+ "enemy_snow_goat/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/ko",
+  "revised": false
+ },
+ "enemy_snow_goat/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/hurt",
+  "revised": false
+ },
+ "enemy_snow_goat/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/dodge",
+  "revised": false
+ },
+ "enemy_snow_goat/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/ultimate",
+  "revised": false
+ },
+ "enemy_snow_goat/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/victory",
+  "revised": false
+ },
+ "enemy_snow_goat/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/guard",
+  "revised": false
+ },
+ "enemy_snow_goat/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/attack",
+  "revised": false
+ },
+ "enemy_snow_goat/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "snow_goat/sacrifice",
+  "revised": false
+ },
+ "enemy_ore_golem/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/attack",
+  "revised": false
+ },
+ "enemy_ore_golem/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/cast",
+  "revised": false
+ },
+ "enemy_ore_golem/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/hurt",
+  "revised": false
+ },
+ "enemy_ore_golem/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/guard",
+  "revised": false
+ },
+ "enemy_ore_golem/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/stun",
+  "revised": false
+ },
+ "enemy_ore_golem/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/idle",
+  "revised": false
+ },
+ "enemy_ore_golem/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/ko",
+  "revised": false
+ },
+ "enemy_ore_golem/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/dodge",
+  "revised": false
+ },
+ "enemy_ore_golem/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/ultimate",
+  "revised": false
+ },
+ "enemy_ore_golem/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/victory",
+  "revised": false
+ },
+ "enemy_ore_golem/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ore_golem/sacrifice",
+  "revised": false
+ },
+ "enemy_thunder_ram/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/idle",
+  "revised": false
+ },
+ "enemy_thunder_ram/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/hurt",
+  "revised": false
+ },
+ "enemy_thunder_ram/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/cast",
+  "revised": false
+ },
+ "enemy_thunder_ram/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/guard",
+  "revised": false
+ },
+ "enemy_thunder_ram/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/attack",
+  "revised": false
+ },
+ "enemy_thunder_ram/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/dodge",
+  "revised": false
+ },
+ "enemy_thunder_ram/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/ultimate",
+  "revised": false
+ },
+ "enemy_thunder_ram/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/stun",
+  "revised": false
+ },
+ "enemy_thunder_ram/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/ko",
+  "revised": false
+ },
+ "enemy_thunder_ram/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/sacrifice",
+  "revised": false
+ },
+ "enemy_thunder_ram/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thunder_ram/victory",
+  "revised": false
+ },
+ "enemy_cinder_vulture/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/attack",
+  "revised": false
+ },
+ "enemy_cinder_vulture/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/idle",
+  "revised": false
+ },
+ "enemy_cinder_vulture/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/cast",
+  "revised": false
+ },
+ "enemy_cinder_vulture/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/stun",
+  "revised": false
+ },
+ "enemy_cinder_vulture/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/hurt",
+  "revised": false
+ },
+ "enemy_cinder_vulture/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/ko",
+  "revised": false
+ },
+ "enemy_cinder_vulture/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/victory",
+  "revised": false
+ },
+ "enemy_cinder_vulture/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/ultimate",
+  "revised": false
+ },
+ "enemy_cinder_vulture/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/guard",
+  "revised": false
+ },
+ "enemy_cinder_vulture/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/dodge",
+  "revised": false
+ },
+ "enemy_cinder_vulture/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cinder_vulture/sacrifice",
+  "revised": false
+ },
+ "enemy_magma_drake/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_cast",
+  "revised": false
+ },
+ "enemy_magma_drake/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_attack",
+  "revised": false
+ },
+ "enemy_magma_drake/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_guard",
+  "revised": false
+ },
+ "enemy_magma_drake/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_hurt",
+  "revised": false
+ },
+ "enemy_magma_drake/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_stun",
+  "revised": false
+ },
+ "enemy_magma_drake/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_dodge",
+  "revised": false
+ },
+ "enemy_magma_drake/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_ultimate",
+  "revised": false
+ },
+ "enemy_magma_drake/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_ko",
+  "revised": false
+ },
+ "enemy_magma_drake/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_victory",
+  "revised": false
+ },
+ "enemy_magma_drake/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_idle",
+  "revised": false
+ },
+ "enemy_magma_drake/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p1_intro",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_transform",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_idle",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_attack",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_guard",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_cast",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_hurt",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_stun",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_ultimate",
+  "revised": false
+ },
+ "enemy_magma_drake_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "magma_drake/p2_ko",
+  "revised": false
+ },
+ "enemy_reef_crab/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/idle",
+  "revised": false
+ },
+ "enemy_reef_crab/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/attack",
+  "revised": false
+ },
+ "enemy_reef_crab/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/guard",
+  "revised": false
+ },
+ "enemy_reef_crab/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/cast",
+  "revised": false
+ },
+ "enemy_reef_crab/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/hurt",
+  "revised": false
+ },
+ "enemy_reef_crab/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/stun",
+  "revised": false
+ },
+ "enemy_reef_crab/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/dodge",
+  "revised": false
+ },
+ "enemy_reef_crab/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/ultimate",
+  "revised": false
+ },
+ "enemy_reef_crab/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/ko",
+  "revised": false
+ },
+ "enemy_reef_crab/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/victory",
+  "revised": false
+ },
+ "enemy_reef_crab/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "reef_crab/sacrifice",
+  "revised": false
+ },
+ "enemy_salt_gull/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/idle",
+  "revised": false
+ },
+ "enemy_salt_gull/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/attack",
+  "revised": false
+ },
+ "enemy_salt_gull/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/guard",
+  "revised": false
+ },
+ "enemy_salt_gull/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/cast",
+  "revised": false
+ },
+ "enemy_salt_gull/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/hurt",
+  "revised": false
+ },
+ "enemy_salt_gull/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/stun",
+  "revised": false
+ },
+ "enemy_salt_gull/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/dodge",
+  "revised": false
+ },
+ "enemy_salt_gull/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/ultimate",
+  "revised": false
+ },
+ "enemy_salt_gull/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/ko",
+  "revised": false
+ },
+ "enemy_salt_gull/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/victory",
+  "revised": false
+ },
+ "enemy_salt_gull/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "salt_gull/sacrifice",
+  "revised": false
+ },
+ "enemy_coral_eel/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/idle",
+  "revised": false
+ },
+ "enemy_coral_eel/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/attack",
+  "revised": false
+ },
+ "enemy_coral_eel/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/guard",
+  "revised": false
+ },
+ "enemy_coral_eel/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/cast",
+  "revised": false
+ },
+ "enemy_coral_eel/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/hurt",
+  "revised": false
+ },
+ "enemy_coral_eel/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/stun",
+  "revised": false
+ },
+ "enemy_coral_eel/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/dodge",
+  "revised": false
+ },
+ "enemy_coral_eel/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/ultimate",
+  "revised": false
+ },
+ "enemy_coral_eel/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/ko",
+  "revised": false
+ },
+ "enemy_coral_eel/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/victory",
+  "revised": false
+ },
+ "enemy_coral_eel/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "coral_eel/sacrifice",
+  "revised": false
+ },
+ "enemy_drift_jelly/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/idle",
+  "revised": false
+ },
+ "enemy_drift_jelly/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/attack",
+  "revised": false
+ },
+ "enemy_drift_jelly/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/guard",
+  "revised": false
+ },
+ "enemy_drift_jelly/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/cast",
+  "revised": false
+ },
+ "enemy_drift_jelly/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/hurt",
+  "revised": false
+ },
+ "enemy_drift_jelly/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/stun",
+  "revised": false
+ },
+ "enemy_drift_jelly/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/dodge",
+  "revised": false
+ },
+ "enemy_drift_jelly/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/ultimate",
+  "revised": false
+ },
+ "enemy_drift_jelly/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/ko",
+  "revised": false
+ },
+ "enemy_drift_jelly/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/victory",
+  "revised": false
+ },
+ "enemy_drift_jelly/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "drift_jelly/sacrifice",
+  "revised": false
+ },
+ "enemy_brine_wraith/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/idle",
+  "revised": false
+ },
+ "enemy_brine_wraith/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/attack",
+  "revised": false
+ },
+ "enemy_brine_wraith/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/guard",
+  "revised": false
+ },
+ "enemy_brine_wraith/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/cast",
+  "revised": false
+ },
+ "enemy_brine_wraith/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/hurt",
+  "revised": false
+ },
+ "enemy_brine_wraith/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/stun",
+  "revised": false
+ },
+ "enemy_brine_wraith/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/dodge",
+  "revised": false
+ },
+ "enemy_brine_wraith/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/ultimate",
+  "revised": false
+ },
+ "enemy_brine_wraith/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/ko",
+  "revised": false
+ },
+ "enemy_brine_wraith/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/victory",
+  "revised": false
+ },
+ "enemy_brine_wraith/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "brine_wraith/sacrifice",
+  "revised": false
+ },
+ "enemy_shell_knight/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/idle",
+  "revised": false
+ },
+ "enemy_shell_knight/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/attack",
+  "revised": false
+ },
+ "enemy_shell_knight/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/guard",
+  "revised": false
+ },
+ "enemy_shell_knight/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/cast",
+  "revised": false
+ },
+ "enemy_shell_knight/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/hurt",
+  "revised": false
+ },
+ "enemy_shell_knight/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/stun",
+  "revised": false
+ },
+ "enemy_shell_knight/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/dodge",
+  "revised": false
+ },
+ "enemy_shell_knight/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/ultimate",
+  "revised": false
+ },
+ "enemy_shell_knight/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/ko",
+  "revised": false
+ },
+ "enemy_shell_knight/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/victory",
+  "revised": false
+ },
+ "enemy_shell_knight/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shell_knight/sacrifice",
+  "revised": false
+ },
+ "enemy_bell_angler/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/cast",
+  "revised": false
+ },
+ "enemy_bell_angler/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/guard",
+  "revised": false
+ },
+ "enemy_bell_angler/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/attack",
+  "revised": false
+ },
+ "enemy_bell_angler/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/idle",
+  "revised": false
+ },
+ "enemy_bell_angler/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/stun",
+  "revised": false
+ },
+ "enemy_bell_angler/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/hurt",
+  "revised": false
+ },
+ "enemy_bell_angler/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/ko",
+  "revised": false
+ },
+ "enemy_bell_angler/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/ultimate",
+  "revised": false
+ },
+ "enemy_bell_angler/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/dodge",
+  "revised": false
+ },
+ "enemy_bell_angler/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/victory",
+  "revised": false
+ },
+ "enemy_bell_angler/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_angler/sacrifice",
+  "revised": false
+ },
+ "enemy_abyss_kraken/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_intro",
+  "revised": false
+ },
+ "enemy_abyss_kraken/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_idle",
+  "revised": false
+ },
+ "enemy_abyss_kraken/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_attack",
+  "revised": false
+ },
+ "enemy_abyss_kraken/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_guard",
+  "revised": false
+ },
+ "enemy_abyss_kraken/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_cast",
+  "revised": false
+ },
+ "enemy_abyss_kraken/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_hurt",
+  "revised": false
+ },
+ "enemy_abyss_kraken/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_stun",
+  "revised": false
+ },
+ "enemy_abyss_kraken/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_dodge",
+  "revised": false
+ },
+ "enemy_abyss_kraken/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_ultimate",
+  "revised": false
+ },
+ "enemy_abyss_kraken/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_ko",
+  "revised": false
+ },
+ "enemy_abyss_kraken/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p1_victory",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_transform",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_idle",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_attack",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_guard",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_cast",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_hurt",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_stun",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_ultimate",
+  "revised": false
+ },
+ "enemy_abyss_kraken_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "abyss_kraken/p2_ko",
+  "revised": false
+ },
+ "enemy_stone_sentinel/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/idle",
+  "revised": false
+ },
+ "enemy_stone_sentinel/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/attack",
+  "revised": false
+ },
+ "enemy_stone_sentinel/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/guard",
+  "revised": false
+ },
+ "enemy_stone_sentinel/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/cast",
+  "revised": false
+ },
+ "enemy_stone_sentinel/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/hurt",
+  "revised": false
+ },
+ "enemy_stone_sentinel/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/stun",
+  "revised": false
+ },
+ "enemy_stone_sentinel/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/dodge",
+  "revised": false
+ },
+ "enemy_stone_sentinel/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/ultimate",
+  "revised": false
+ },
+ "enemy_stone_sentinel/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/ko",
+  "revised": false
+ },
+ "enemy_stone_sentinel/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/victory",
+  "revised": false
+ },
+ "enemy_stone_sentinel/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "stone_sentinel/sacrifice",
+  "revised": false
+ },
+ "enemy_rune_wisp/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/idle",
+  "revised": false
+ },
+ "enemy_rune_wisp/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/attack",
+  "revised": false
+ },
+ "enemy_rune_wisp/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/guard",
+  "revised": false
+ },
+ "enemy_rune_wisp/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/cast",
+  "revised": false
+ },
+ "enemy_rune_wisp/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/hurt",
+  "revised": false
+ },
+ "enemy_rune_wisp/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/stun",
+  "revised": false
+ },
+ "enemy_rune_wisp/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/dodge",
+  "revised": false
+ },
+ "enemy_rune_wisp/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/ultimate",
+  "revised": false
+ },
+ "enemy_rune_wisp/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/ko",
+  "revised": false
+ },
+ "enemy_rune_wisp/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/victory",
+  "revised": false
+ },
+ "enemy_rune_wisp/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rune_wisp/sacrifice",
+  "revised": false
+ },
+ "enemy_tide_wraith/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/idle",
+  "revised": false
+ },
+ "enemy_tide_wraith/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/attack",
+  "revised": false
+ },
+ "enemy_tide_wraith/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/guard",
+  "revised": false
+ },
+ "enemy_tide_wraith/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/cast",
+  "revised": false
+ },
+ "enemy_tide_wraith/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/hurt",
+  "revised": false
+ },
+ "enemy_tide_wraith/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/stun",
+  "revised": false
+ },
+ "enemy_tide_wraith/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/dodge",
+  "revised": false
+ },
+ "enemy_tide_wraith/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/ultimate",
+  "revised": false
+ },
+ "enemy_tide_wraith/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/ko",
+  "revised": false
+ },
+ "enemy_tide_wraith/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/victory",
+  "revised": false
+ },
+ "enemy_tide_wraith/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "tide_wraith/sacrifice",
+  "revised": false
+ },
+ "enemy_ember_idol/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/idle",
+  "revised": false
+ },
+ "enemy_ember_idol/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/attack",
+  "revised": false
+ },
+ "enemy_ember_idol/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/guard",
+  "revised": false
+ },
+ "enemy_ember_idol/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/cast",
+  "revised": false
+ },
+ "enemy_ember_idol/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/hurt",
+  "revised": false
+ },
+ "enemy_ember_idol/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/stun",
+  "revised": false
+ },
+ "enemy_ember_idol/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/dodge",
+  "revised": false
+ },
+ "enemy_ember_idol/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/ultimate",
+  "revised": false
+ },
+ "enemy_ember_idol/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/ko",
+  "revised": false
+ },
+ "enemy_ember_idol/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/victory",
+  "revised": false
+ },
+ "enemy_ember_idol/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "ember_idol/sacrifice",
+  "revised": false
+ },
+ "enemy_shadow_priest/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/idle",
+  "revised": true
+ },
+ "enemy_shadow_priest/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/attack",
+  "revised": true
+ },
+ "enemy_shadow_priest/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/guard",
+  "revised": true
+ },
+ "enemy_shadow_priest/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "chua_kiem",
+  "source": "shadow_priest/cast",
+  "revised": true
+ },
+ "enemy_shadow_priest/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "chua_kiem",
+  "source": "shadow_priest/hurt",
+  "revised": true
+ },
+ "enemy_shadow_priest/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/stun",
+  "revised": true
+ },
+ "enemy_shadow_priest/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/dodge",
+  "revised": true
+ },
+ "enemy_shadow_priest/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "chua_kiem",
+  "source": "shadow_priest/ultimate",
+  "revised": true
+ },
+ "enemy_shadow_priest/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/ko",
+  "revised": true
+ },
+ "enemy_shadow_priest/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/victory",
+  "revised": true
+ },
+ "enemy_shadow_priest/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shadow_priest/sacrifice",
+  "revised": true
+ },
+ "enemy_chain_censer/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/guard",
+  "revised": true
+ },
+ "enemy_chain_censer/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/attack",
+  "revised": true
+ },
+ "enemy_chain_censer/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "chua_kiem",
+  "source": "chain_censer/cast",
+  "revised": true
+ },
+ "enemy_chain_censer/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/stun",
+  "revised": true
+ },
+ "enemy_chain_censer/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/hurt",
+  "revised": true
+ },
+ "enemy_chain_censer/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/idle",
+  "revised": true
+ },
+ "enemy_chain_censer/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/ko",
+  "revised": true
+ },
+ "enemy_chain_censer/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/ultimate",
+  "revised": true
+ },
+ "enemy_chain_censer/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/victory",
+  "revised": true
+ },
+ "enemy_chain_censer/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/dodge",
+  "revised": true
+ },
+ "enemy_chain_censer/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "chain_censer/sacrifice",
+  "revised": true
+ },
+ "enemy_ancient_guardian/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_intro",
+  "revised": false
+ },
+ "enemy_ancient_guardian/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_idle",
+  "revised": false
+ },
+ "enemy_ancient_guardian/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_attack",
+  "revised": false
+ },
+ "enemy_ancient_guardian/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_guard",
+  "revised": false
+ },
+ "enemy_ancient_guardian/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_cast",
+  "revised": false
+ },
+ "enemy_ancient_guardian/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_hurt",
+  "revised": false
+ },
+ "enemy_ancient_guardian/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_stun",
+  "revised": false
+ },
+ "enemy_ancient_guardian/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_dodge",
+  "revised": false
+ },
+ "enemy_ancient_guardian/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_ultimate",
+  "revised": false
+ },
+ "enemy_ancient_guardian/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_ko",
+  "revised": false
+ },
+ "enemy_ancient_guardian/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p1_victory",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_transform",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_idle",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_attack",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_guard",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_cast",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_hurt",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_stun",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_ultimate",
+  "revised": false
+ },
+ "enemy_ancient_guardian_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "ancient_guardian/p2_ko",
+  "revised": false
+ },
+ "enemy_pebble_mole/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/idle",
+  "revised": false
+ },
+ "enemy_pebble_mole/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/attack",
+  "revised": false
+ },
+ "enemy_pebble_mole/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/guard",
+  "revised": false
+ },
+ "enemy_pebble_mole/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/cast",
+  "revised": false
+ },
+ "enemy_pebble_mole/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/hurt",
+  "revised": false
+ },
+ "enemy_pebble_mole/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/dodge",
+  "revised": false
+ },
+ "enemy_pebble_mole/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/stun",
+  "revised": false
+ },
+ "enemy_pebble_mole/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/ultimate",
+  "revised": false
+ },
+ "enemy_pebble_mole/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/ko",
+  "revised": false
+ },
+ "enemy_pebble_mole/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/victory",
+  "revised": false
+ },
+ "enemy_pebble_mole/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "pebble_mole/sacrifice",
+  "revised": false
+ },
+ "enemy_shale_lizard/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/idle",
+  "revised": false
+ },
+ "enemy_shale_lizard/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/attack",
+  "revised": false
+ },
+ "enemy_shale_lizard/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/guard",
+  "revised": false
+ },
+ "enemy_shale_lizard/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/cast",
+  "revised": false
+ },
+ "enemy_shale_lizard/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/hurt",
+  "revised": false
+ },
+ "enemy_shale_lizard/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/dodge",
+  "revised": false
+ },
+ "enemy_shale_lizard/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/stun",
+  "revised": false
+ },
+ "enemy_shale_lizard/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/ultimate",
+  "revised": false
+ },
+ "enemy_shale_lizard/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/ko",
+  "revised": false
+ },
+ "enemy_shale_lizard/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/victory",
+  "revised": false
+ },
+ "enemy_shale_lizard/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "shale_lizard/sacrifice",
+  "revised": false
+ },
+ "enemy_fossil_snail/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/idle",
+  "revised": false
+ },
+ "enemy_fossil_snail/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/attack",
+  "revised": false
+ },
+ "enemy_fossil_snail/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/guard",
+  "revised": false
+ },
+ "enemy_fossil_snail/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/cast",
+  "revised": false
+ },
+ "enemy_fossil_snail/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/hurt",
+  "revised": false
+ },
+ "enemy_fossil_snail/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/stun",
+  "revised": false
+ },
+ "enemy_fossil_snail/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/dodge",
+  "revised": false
+ },
+ "enemy_fossil_snail/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/ultimate",
+  "revised": false
+ },
+ "enemy_fossil_snail/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/ko",
+  "revised": false
+ },
+ "enemy_fossil_snail/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/victory",
+  "revised": false
+ },
+ "enemy_fossil_snail/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "fossil_snail/sacrifice",
+  "revised": false
+ },
+ "enemy_root_crawler/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/idle",
+  "revised": false
+ },
+ "enemy_root_crawler/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/attack",
+  "revised": false
+ },
+ "enemy_root_crawler/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/guard",
+  "revised": false
+ },
+ "enemy_root_crawler/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/cast",
+  "revised": false
+ },
+ "enemy_root_crawler/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/hurt",
+  "revised": false
+ },
+ "enemy_root_crawler/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/stun",
+  "revised": false
+ },
+ "enemy_root_crawler/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/dodge",
+  "revised": false
+ },
+ "enemy_root_crawler/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/ultimate",
+  "revised": false
+ },
+ "enemy_root_crawler/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/ko",
+  "revised": false
+ },
+ "enemy_root_crawler/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/victory",
+  "revised": false
+ },
+ "enemy_root_crawler/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "root_crawler/sacrifice",
+  "revised": false
+ },
+ "enemy_cairn_spirit/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/idle",
+  "revised": false
+ },
+ "enemy_cairn_spirit/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/attack",
+  "revised": false
+ },
+ "enemy_cairn_spirit/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/guard",
+  "revised": false
+ },
+ "enemy_cairn_spirit/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/cast",
+  "revised": false
+ },
+ "enemy_cairn_spirit/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/hurt",
+  "revised": false
+ },
+ "enemy_cairn_spirit/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/stun",
+  "revised": false
+ },
+ "enemy_cairn_spirit/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/dodge",
+  "revised": false
+ },
+ "enemy_cairn_spirit/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/ultimate",
+  "revised": false
+ },
+ "enemy_cairn_spirit/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/ko",
+  "revised": false
+ },
+ "enemy_cairn_spirit/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/victory",
+  "revised": false
+ },
+ "enemy_cairn_spirit/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cairn_spirit/sacrifice",
+  "revised": false
+ },
+ "enemy_cliff_rhino/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/idle",
+  "revised": false
+ },
+ "enemy_cliff_rhino/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/attack",
+  "revised": false
+ },
+ "enemy_cliff_rhino/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/guard",
+  "revised": false
+ },
+ "enemy_cliff_rhino/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/cast",
+  "revised": false
+ },
+ "enemy_cliff_rhino/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/hurt",
+  "revised": false
+ },
+ "enemy_cliff_rhino/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/stun",
+  "revised": false
+ },
+ "enemy_cliff_rhino/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/dodge",
+  "revised": false
+ },
+ "enemy_cliff_rhino/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/ultimate",
+  "revised": false
+ },
+ "enemy_cliff_rhino/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/ko",
+  "revised": false
+ },
+ "enemy_cliff_rhino/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/victory",
+  "revised": false
+ },
+ "enemy_cliff_rhino/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cliff_rhino/sacrifice",
+  "revised": false
+ },
+ "enemy_rooted_colossus/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_intro",
+  "revised": false
+ },
+ "enemy_rooted_colossus/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_idle",
+  "revised": false
+ },
+ "enemy_rooted_colossus/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_attack",
+  "revised": false
+ },
+ "enemy_rooted_colossus/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_guard",
+  "revised": false
+ },
+ "enemy_rooted_colossus/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_cast",
+  "revised": false
+ },
+ "enemy_rooted_colossus/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_hurt",
+  "revised": false
+ },
+ "enemy_rooted_colossus/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_stun",
+  "revised": false
+ },
+ "enemy_rooted_colossus/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_dodge",
+  "revised": false
+ },
+ "enemy_rooted_colossus/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_ultimate",
+  "revised": false
+ },
+ "enemy_rooted_colossus/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_victory",
+  "revised": false
+ },
+ "enemy_rooted_colossus/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p1_ko",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_transform",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_idle",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_attack",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_guard",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_cast",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_hurt",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_stun",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_ultimate",
+  "revised": false
+ },
+ "enemy_rooted_colossus_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "rooted_colossus/p2_ko",
+  "revised": false
+ },
+ "enemy_spark_squirrel/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/idle",
+  "revised": false
+ },
+ "enemy_spark_squirrel/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/attack",
+  "revised": false
+ },
+ "enemy_spark_squirrel/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/guard",
+  "revised": false
+ },
+ "enemy_spark_squirrel/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/cast",
+  "revised": false
+ },
+ "enemy_spark_squirrel/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/hurt",
+  "revised": false
+ },
+ "enemy_spark_squirrel/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/stun",
+  "revised": false
+ },
+ "enemy_spark_squirrel/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/dodge",
+  "revised": false
+ },
+ "enemy_spark_squirrel/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/ultimate",
+  "revised": false
+ },
+ "enemy_spark_squirrel/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/ko",
+  "revised": false
+ },
+ "enemy_spark_squirrel/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/victory",
+  "revised": false
+ },
+ "enemy_spark_squirrel/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "spark_squirrel/sacrifice",
+  "revised": false
+ },
+ "enemy_cloud_puffer/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/idle",
+  "revised": false
+ },
+ "enemy_cloud_puffer/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/attack",
+  "revised": false
+ },
+ "enemy_cloud_puffer/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/guard",
+  "revised": false
+ },
+ "enemy_cloud_puffer/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/cast",
+  "revised": false
+ },
+ "enemy_cloud_puffer/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/hurt",
+  "revised": false
+ },
+ "enemy_cloud_puffer/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/stun",
+  "revised": false
+ },
+ "enemy_cloud_puffer/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/dodge",
+  "revised": false
+ },
+ "enemy_cloud_puffer/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/ultimate",
+  "revised": false
+ },
+ "enemy_cloud_puffer/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/ko",
+  "revised": false
+ },
+ "enemy_cloud_puffer/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/victory",
+  "revised": false
+ },
+ "enemy_cloud_puffer/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "cloud_puffer/sacrifice",
+  "revised": false
+ },
+ "enemy_kite_ray/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/idle",
+  "revised": false
+ },
+ "enemy_kite_ray/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/attack",
+  "revised": false
+ },
+ "enemy_kite_ray/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/guard",
+  "revised": false
+ },
+ "enemy_kite_ray/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/cast",
+  "revised": false
+ },
+ "enemy_kite_ray/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/hurt",
+  "revised": false
+ },
+ "enemy_kite_ray/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/stun",
+  "revised": false
+ },
+ "enemy_kite_ray/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/dodge",
+  "revised": false
+ },
+ "enemy_kite_ray/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/ultimate",
+  "revised": false
+ },
+ "enemy_kite_ray/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/ko",
+  "revised": false
+ },
+ "enemy_kite_ray/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/victory",
+  "revised": false
+ },
+ "enemy_kite_ray/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "kite_ray/sacrifice",
+  "revised": false
+ },
+ "enemy_rod_crane/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/idle",
+  "revised": false
+ },
+ "enemy_rod_crane/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/attack",
+  "revised": false
+ },
+ "enemy_rod_crane/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/guard",
+  "revised": false
+ },
+ "enemy_rod_crane/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/cast",
+  "revised": false
+ },
+ "enemy_rod_crane/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/hurt",
+  "revised": false
+ },
+ "enemy_rod_crane/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/stun",
+  "revised": false
+ },
+ "enemy_rod_crane/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/dodge",
+  "revised": false
+ },
+ "enemy_rod_crane/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/ultimate",
+  "revised": false
+ },
+ "enemy_rod_crane/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/ko",
+  "revised": false
+ },
+ "enemy_rod_crane/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/victory",
+  "revised": false
+ },
+ "enemy_rod_crane/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "rod_crane/sacrifice",
+  "revised": false
+ },
+ "enemy_floating_mantis/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/idle",
+  "revised": false
+ },
+ "enemy_floating_mantis/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/attack",
+  "revised": false
+ },
+ "enemy_floating_mantis/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/guard",
+  "revised": false
+ },
+ "enemy_floating_mantis/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/cast",
+  "revised": false
+ },
+ "enemy_floating_mantis/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/hurt",
+  "revised": false
+ },
+ "enemy_floating_mantis/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/stun",
+  "revised": false
+ },
+ "enemy_floating_mantis/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/dodge",
+  "revised": false
+ },
+ "enemy_floating_mantis/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/ultimate",
+  "revised": false
+ },
+ "enemy_floating_mantis/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/ko",
+  "revised": false
+ },
+ "enemy_floating_mantis/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/victory",
+  "revised": false
+ },
+ "enemy_floating_mantis/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "floating_mantis/sacrifice",
+  "revised": false
+ },
+ "enemy_storm_yak/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/idle",
+  "revised": false
+ },
+ "enemy_storm_yak/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/attack",
+  "revised": false
+ },
+ "enemy_storm_yak/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/guard",
+  "revised": false
+ },
+ "enemy_storm_yak/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/cast",
+  "revised": false
+ },
+ "enemy_storm_yak/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/hurt",
+  "revised": false
+ },
+ "enemy_storm_yak/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/stun",
+  "revised": false
+ },
+ "enemy_storm_yak/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/dodge",
+  "revised": false
+ },
+ "enemy_storm_yak/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/ultimate",
+  "revised": false
+ },
+ "enemy_storm_yak/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/ko",
+  "revised": false
+ },
+ "enemy_storm_yak/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/victory",
+  "revised": false
+ },
+ "enemy_storm_yak/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "storm_yak/sacrifice",
+  "revised": false
+ },
+ "enemy_blind_stormbird/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_intro",
+  "revised": false
+ },
+ "enemy_blind_stormbird/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_idle",
+  "revised": false
+ },
+ "enemy_blind_stormbird/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_attack",
+  "revised": false
+ },
+ "enemy_blind_stormbird/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_guard",
+  "revised": false
+ },
+ "enemy_blind_stormbird/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_cast",
+  "revised": false
+ },
+ "enemy_blind_stormbird/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_hurt",
+  "revised": false
+ },
+ "enemy_blind_stormbird/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_stun",
+  "revised": false
+ },
+ "enemy_blind_stormbird/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_dodge",
+  "revised": false
+ },
+ "enemy_blind_stormbird/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_ultimate",
+  "revised": false
+ },
+ "enemy_blind_stormbird/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_victory",
+  "revised": false
+ },
+ "enemy_blind_stormbird/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p1_ko",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_transform",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_idle",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_attack",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_guard",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_cast",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_hurt",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_stun",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_ultimate",
+  "revised": false
+ },
+ "enemy_blind_stormbird_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "blind_stormbird/p2_ko",
+  "revised": false
+ },
+ "enemy_insomnia_bat/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/idle",
+  "revised": false
+ },
+ "enemy_insomnia_bat/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/attack",
+  "revised": false
+ },
+ "enemy_insomnia_bat/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/guard",
+  "revised": false
+ },
+ "enemy_insomnia_bat/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/cast",
+  "revised": false
+ },
+ "enemy_insomnia_bat/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/hurt",
+  "revised": false
+ },
+ "enemy_insomnia_bat/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/stun",
+  "revised": false
+ },
+ "enemy_insomnia_bat/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/dodge",
+  "revised": false
+ },
+ "enemy_insomnia_bat/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/ultimate",
+  "revised": false
+ },
+ "enemy_insomnia_bat/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/ko",
+  "revised": false
+ },
+ "enemy_insomnia_bat/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/victory",
+  "revised": false
+ },
+ "enemy_insomnia_bat/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "insomnia_bat/sacrifice",
+  "revised": false
+ },
+ "enemy_lantern_snail/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/idle",
+  "revised": false
+ },
+ "enemy_lantern_snail/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/attack",
+  "revised": false
+ },
+ "enemy_lantern_snail/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/guard",
+  "revised": false
+ },
+ "enemy_lantern_snail/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/cast",
+  "revised": false
+ },
+ "enemy_lantern_snail/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/hurt",
+  "revised": false
+ },
+ "enemy_lantern_snail/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/stun",
+  "revised": false
+ },
+ "enemy_lantern_snail/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/dodge",
+  "revised": false
+ },
+ "enemy_lantern_snail/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/ultimate",
+  "revised": false
+ },
+ "enemy_lantern_snail/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/ko",
+  "revised": false
+ },
+ "enemy_lantern_snail/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/victory",
+  "revised": false
+ },
+ "enemy_lantern_snail/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lantern_snail/sacrifice",
+  "revised": false
+ },
+ "enemy_web_weaver/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/idle",
+  "revised": false
+ },
+ "enemy_web_weaver/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/attack",
+  "revised": false
+ },
+ "enemy_web_weaver/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/guard",
+  "revised": false
+ },
+ "enemy_web_weaver/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/cast",
+  "revised": false
+ },
+ "enemy_web_weaver/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/hurt",
+  "revised": false
+ },
+ "enemy_web_weaver/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/stun",
+  "revised": false
+ },
+ "enemy_web_weaver/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/dodge",
+  "revised": false
+ },
+ "enemy_web_weaver/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/ultimate",
+  "revised": false
+ },
+ "enemy_web_weaver/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/ko",
+  "revised": false
+ },
+ "enemy_web_weaver/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/victory",
+  "revised": false
+ },
+ "enemy_web_weaver/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "web_weaver/sacrifice",
+  "revised": false
+ },
+ "enemy_yawn_toad/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/idle",
+  "revised": false
+ },
+ "enemy_yawn_toad/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/attack",
+  "revised": false
+ },
+ "enemy_yawn_toad/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/guard",
+  "revised": false
+ },
+ "enemy_yawn_toad/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/cast",
+  "revised": false
+ },
+ "enemy_yawn_toad/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/hurt",
+  "revised": false
+ },
+ "enemy_yawn_toad/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/stun",
+  "revised": false
+ },
+ "enemy_yawn_toad/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/dodge",
+  "revised": false
+ },
+ "enemy_yawn_toad/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/ultimate",
+  "revised": false
+ },
+ "enemy_yawn_toad/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/ko",
+  "revised": false
+ },
+ "enemy_yawn_toad/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/victory",
+  "revised": false
+ },
+ "enemy_yawn_toad/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "yawn_toad/sacrifice",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/idle",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/attack",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/guard",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/cast",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/hurt",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/stun",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/dodge",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/ultimate",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/ko",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/victory",
+  "revised": false
+ },
+ "enemy_thistle_hedgehog/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "thistle_hedgehog/sacrifice",
+  "revised": false
+ },
+ "enemy_nightmare_stag/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/idle",
+  "revised": false
+ },
+ "enemy_nightmare_stag/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/attack",
+  "revised": false
+ },
+ "enemy_nightmare_stag/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/guard",
+  "revised": false
+ },
+ "enemy_nightmare_stag/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/cast",
+  "revised": false
+ },
+ "enemy_nightmare_stag/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/hurt",
+  "revised": false
+ },
+ "enemy_nightmare_stag/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/stun",
+  "revised": false
+ },
+ "enemy_nightmare_stag/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/dodge",
+  "revised": false
+ },
+ "enemy_nightmare_stag/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/ultimate",
+  "revised": false
+ },
+ "enemy_nightmare_stag/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/ko",
+  "revised": false
+ },
+ "enemy_nightmare_stag/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/victory",
+  "revised": false
+ },
+ "enemy_nightmare_stag/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "nightmare_stag/sacrifice",
+  "revised": false
+ },
+ "enemy_sleepless_moth/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_intro",
+  "revised": false
+ },
+ "enemy_sleepless_moth/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_idle",
+  "revised": false
+ },
+ "enemy_sleepless_moth/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_attack",
+  "revised": false
+ },
+ "enemy_sleepless_moth/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_guard",
+  "revised": false
+ },
+ "enemy_sleepless_moth/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_cast",
+  "revised": false
+ },
+ "enemy_sleepless_moth/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_hurt",
+  "revised": false
+ },
+ "enemy_sleepless_moth/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_stun",
+  "revised": false
+ },
+ "enemy_sleepless_moth/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_dodge",
+  "revised": false
+ },
+ "enemy_sleepless_moth/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_ultimate",
+  "revised": false
+ },
+ "enemy_sleepless_moth/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_victory",
+  "revised": false
+ },
+ "enemy_sleepless_moth/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p1_ko",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_transform",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_idle",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_attack",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_guard",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_cast",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_hurt",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_stun",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_ultimate",
+  "revised": false
+ },
+ "enemy_sleepless_moth_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "sleepless_moth/p2_ko",
+  "revised": false
+ },
+ "enemy_wick_mouse/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/idle",
+  "revised": false
+ },
+ "enemy_wick_mouse/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/attack",
+  "revised": false
+ },
+ "enemy_wick_mouse/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/guard",
+  "revised": false
+ },
+ "enemy_wick_mouse/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/cast",
+  "revised": false
+ },
+ "enemy_wick_mouse/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/hurt",
+  "revised": false
+ },
+ "enemy_wick_mouse/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/stun",
+  "revised": false
+ },
+ "enemy_wick_mouse/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/dodge",
+  "revised": false
+ },
+ "enemy_wick_mouse/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/ultimate",
+  "revised": false
+ },
+ "enemy_wick_mouse/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/ko",
+  "revised": false
+ },
+ "enemy_wick_mouse/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/victory",
+  "revised": false
+ },
+ "enemy_wick_mouse/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "wick_mouse/sacrifice",
+  "revised": false
+ },
+ "enemy_glass_moth/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/idle",
+  "revised": false
+ },
+ "enemy_glass_moth/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/attack",
+  "revised": false
+ },
+ "enemy_glass_moth/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/guard",
+  "revised": false
+ },
+ "enemy_glass_moth/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/cast",
+  "revised": false
+ },
+ "enemy_glass_moth/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/hurt",
+  "revised": false
+ },
+ "enemy_glass_moth/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/stun",
+  "revised": false
+ },
+ "enemy_glass_moth/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/dodge",
+  "revised": false
+ },
+ "enemy_glass_moth/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/ultimate",
+  "revised": false
+ },
+ "enemy_glass_moth/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/ko",
+  "revised": false
+ },
+ "enemy_glass_moth/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/victory",
+  "revised": false
+ },
+ "enemy_glass_moth/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "glass_moth/sacrifice",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/idle",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/attack",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/guard",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/cast",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/hurt",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/stun",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/dodge",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/ultimate",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/ko",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/victory",
+  "revised": false
+ },
+ "enemy_lamp_post_stork/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "lamp_post_stork/sacrifice",
+  "revised": false
+ },
+ "enemy_soot_cat/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/idle",
+  "revised": false
+ },
+ "enemy_soot_cat/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/attack",
+  "revised": false
+ },
+ "enemy_soot_cat/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/guard",
+  "revised": false
+ },
+ "enemy_soot_cat/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/cast",
+  "revised": false
+ },
+ "enemy_soot_cat/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/hurt",
+  "revised": false
+ },
+ "enemy_soot_cat/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/stun",
+  "revised": false
+ },
+ "enemy_soot_cat/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/dodge",
+  "revised": false
+ },
+ "enemy_soot_cat/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/ultimate",
+  "revised": false
+ },
+ "enemy_soot_cat/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/ko",
+  "revised": false
+ },
+ "enemy_soot_cat/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/victory",
+  "revised": false
+ },
+ "enemy_soot_cat/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "soot_cat/sacrifice",
+  "revised": false
+ },
+ "enemy_bell_tortoise/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/idle",
+  "revised": false
+ },
+ "enemy_bell_tortoise/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/attack",
+  "revised": false
+ },
+ "enemy_bell_tortoise/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/guard",
+  "revised": false
+ },
+ "enemy_bell_tortoise/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/cast",
+  "revised": false
+ },
+ "enemy_bell_tortoise/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/hurt",
+  "revised": false
+ },
+ "enemy_bell_tortoise/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/stun",
+  "revised": false
+ },
+ "enemy_bell_tortoise/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/dodge",
+  "revised": false
+ },
+ "enemy_bell_tortoise/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/ultimate",
+  "revised": false
+ },
+ "enemy_bell_tortoise/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/ko",
+  "revised": false
+ },
+ "enemy_bell_tortoise/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/victory",
+  "revised": false
+ },
+ "enemy_bell_tortoise/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "bell_tortoise/sacrifice",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/idle",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/attack",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/guard",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/cast",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/hurt",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/stun",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/dodge",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/ultimate",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/ko",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/victory",
+  "revised": false
+ },
+ "enemy_dark_lamp_knight/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "dark_lamp_knight/sacrifice",
+  "revised": false
+ },
+ "enemy_lamp_eater/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_intro",
+  "revised": false
+ },
+ "enemy_lamp_eater/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_idle",
+  "revised": false
+ },
+ "enemy_lamp_eater/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_attack",
+  "revised": false
+ },
+ "enemy_lamp_eater/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_guard",
+  "revised": false
+ },
+ "enemy_lamp_eater/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_cast",
+  "revised": false
+ },
+ "enemy_lamp_eater/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_hurt",
+  "revised": false
+ },
+ "enemy_lamp_eater/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_stun",
+  "revised": false
+ },
+ "enemy_lamp_eater/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_dodge",
+  "revised": false
+ },
+ "enemy_lamp_eater/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_ultimate",
+  "revised": false
+ },
+ "enemy_lamp_eater/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_victory",
+  "revised": false
+ },
+ "enemy_lamp_eater/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p1_ko",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_transform",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_idle",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_attack",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_guard",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_cast",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_hurt",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_stun",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_ultimate",
+  "revised": false
+ },
+ "enemy_lamp_eater_p2/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "lamp_eater/p2_ko",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/guard",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/attack",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/idle",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/stun",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/cast",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/dodge",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/victory",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/hurt",
+  "revised": false
+ },
+ "enemy_chimera_thornfang/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_thornfang/ko",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/idle",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/attack",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/guard",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/cast",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/hurt",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/stun",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/dodge",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/ko",
+  "revised": false
+ },
+ "enemy_chimera_forgewing/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_forgewing/victory",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/idle",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/attack",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/guard",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/cast",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/hurt",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/stun",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/dodge",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/ko",
+  "revised": false
+ },
+ "enemy_chimera_wreckmaw/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_wreckmaw/victory",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/idle",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/attack",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/guard",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/cast",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/hurt",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/stun",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/dodge",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/ko",
+  "revised": false
+ },
+ "enemy_chimera_idol_warden/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_idol_warden/victory",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/idle",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/attack",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/guard",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/cast",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/hurt",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/stun",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/dodge",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/ko",
+  "revised": false
+ },
+ "enemy_chimera_quakeback/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_quakeback/victory",
+  "revised": false
+ },
+ "enemy_chimera_tempest/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/idle",
+  "revised": false
+ },
+ "enemy_chimera_tempest/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/attack",
+  "revised": false
+ },
+ "enemy_chimera_tempest/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/guard",
+  "revised": false
+ },
+ "enemy_chimera_tempest/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/cast",
+  "revised": false
+ },
+ "enemy_chimera_tempest/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/hurt",
+  "revised": false
+ },
+ "enemy_chimera_tempest/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/stun",
+  "revised": false
+ },
+ "enemy_chimera_tempest/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/dodge",
+  "revised": false
+ },
+ "enemy_chimera_tempest/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_tempest/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/ko",
+  "revised": false
+ },
+ "enemy_chimera_tempest/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_tempest/victory",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/idle",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/attack",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/guard",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/cast",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/hurt",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/stun",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/dodge",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/ko",
+  "revised": false
+ },
+ "enemy_chimera_nightterror/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_nightterror/victory",
+  "revised": false
+ },
+ "enemy_chimera_blackout/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/idle",
+  "revised": false
+ },
+ "enemy_chimera_blackout/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/attack",
+  "revised": false
+ },
+ "enemy_chimera_blackout/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/guard",
+  "revised": false
+ },
+ "enemy_chimera_blackout/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/cast",
+  "revised": false
+ },
+ "enemy_chimera_blackout/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/hurt",
+  "revised": false
+ },
+ "enemy_chimera_blackout/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/stun",
+  "revised": false
+ },
+ "enemy_chimera_blackout/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/dodge",
+  "revised": false
+ },
+ "enemy_chimera_blackout/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_blackout/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/ko",
+  "revised": false
+ },
+ "enemy_chimera_blackout/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_blackout/victory",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/idle",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/attack",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/guard",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/cast",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/hurt",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/stun",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/dodge",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/ko",
+  "revised": false
+ },
+ "enemy_chimera_hollow_pack/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_hollow_pack/victory",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/idle",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/attack",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/guard",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/cast",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/hurt",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/stun",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/dodge",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/ultimate",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/ko",
+  "revised": false
+ },
+ "enemy_chimera_first_wound/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "chimera_first_wound/victory",
+  "revised": false
+ },
+ "enemy_void_mite/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/idle",
+  "revised": false
+ },
+ "enemy_void_mite/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/attack",
+  "revised": false
+ },
+ "enemy_void_mite/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/guard",
+  "revised": false
+ },
+ "enemy_void_mite/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/cast",
+  "revised": false
+ },
+ "enemy_void_mite/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/hurt",
+  "revised": false
+ },
+ "enemy_void_mite/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/stun",
+  "revised": false
+ },
+ "enemy_void_mite/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/dodge",
+  "revised": false
+ },
+ "enemy_void_mite/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/ultimate",
+  "revised": false
+ },
+ "enemy_void_mite/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/ko",
+  "revised": false
+ },
+ "enemy_void_mite/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/victory",
+  "revised": false
+ },
+ "enemy_void_mite/sacrifice": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "void_mite/sacrifice",
+  "revised": false
+ },
+ "enemy_void_stalker/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/idle",
+  "revised": false
+ },
+ "enemy_void_stalker/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/attack",
+  "revised": false
+ },
+ "enemy_void_stalker/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/guard",
+  "revised": false
+ },
+ "enemy_void_stalker/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/cast",
+  "revised": false
+ },
+ "enemy_void_stalker/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/hurt",
+  "revised": false
+ },
+ "enemy_void_stalker/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/stun",
+  "revised": false
+ },
+ "enemy_void_stalker/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/dodge",
+  "revised": false
+ },
+ "enemy_void_stalker/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/ultimate",
+  "revised": false
+ },
+ "enemy_void_stalker/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/ko",
+  "revised": false
+ },
+ "enemy_void_stalker/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/victory",
+  "revised": false
+ },
+ "enemy_void_stalker/sacrifice": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "void_stalker/sacrifice",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/idle",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/attack",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/guard",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/cast",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/hurt",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/stun",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/dodge",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/ultimate",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/ko",
+  "revised": false
+ },
+ "enemy_guard_hollow_armor/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_hollow_armor/victory",
+  "revised": false
+ },
+ "enemy_guard_one_voice/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/idle",
+  "revised": false
+ },
+ "enemy_guard_one_voice/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/attack",
+  "revised": false
+ },
+ "enemy_guard_one_voice/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/guard",
+  "revised": false
+ },
+ "enemy_guard_one_voice/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/cast",
+  "revised": false
+ },
+ "enemy_guard_one_voice/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/hurt",
+  "revised": false
+ },
+ "enemy_guard_one_voice/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/stun",
+  "revised": false
+ },
+ "enemy_guard_one_voice/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/dodge",
+  "revised": false
+ },
+ "enemy_guard_one_voice/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/ultimate",
+  "revised": false
+ },
+ "enemy_guard_one_voice/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/ko",
+  "revised": false
+ },
+ "enemy_guard_one_voice/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_one_voice/victory",
+  "revised": false
+ },
+ "enemy_guard_crooked_mirror/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/idle",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/attack",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/guard",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/cast",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "chua_kiem",
+  "source": "guard_crooked_mirror/hurt",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/stun",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/dodge",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/ultimate",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/ko",
+  "revised": true
+ },
+ "enemy_guard_crooked_mirror/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "guard_crooked_mirror/victory",
+  "revised": true
+ },
+ "enemy_umbra_vessel/intro": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_intro",
+  "revised": false
+ },
+ "enemy_umbra_vessel/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_idle",
+  "revised": false
+ },
+ "enemy_umbra_vessel/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_attack",
+  "revised": false
+ },
+ "enemy_umbra_vessel/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_guard",
+  "revised": false
+ },
+ "enemy_umbra_vessel/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_cast",
+  "revised": false
+ },
+ "enemy_umbra_vessel/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_hurt",
+  "revised": false
+ },
+ "enemy_umbra_vessel/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_stun",
+  "revised": false
+ },
+ "enemy_umbra_vessel/dodge": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_dodge",
+  "revised": false
+ },
+ "enemy_umbra_vessel/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_ultimate",
+  "revised": false
+ },
+ "enemy_umbra_vessel/victory": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p1_victory",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_transform",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_idle",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_attack",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_guard",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_cast",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_hurt",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_stun",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p2/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p2_ultimate",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/transform": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_transform",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/idle": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_idle",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/attack": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_attack",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/guard": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_guard",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/cast": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_cast",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/hurt": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_hurt",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/stun": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_stun",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/ultimate": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_ultimate",
+  "revised": false
+ },
+ "enemy_umbra_vessel_p3/ko": {
+  "foot": [
+   512,
+   960
+  ],
+  "previous": "dat",
+  "source": "umbra_vessel/p3_ko",
+  "revised": false
+ },
+ "enemy_mimic_forest/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/attack",
+  "revised": false
+ },
+ "enemy_mimic_forest/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/idle",
+  "revised": false
+ },
+ "enemy_mimic_forest/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/guard",
+  "revised": false
+ },
+ "enemy_mimic_forest/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/stun",
+  "revised": false
+ },
+ "enemy_mimic_forest/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/dodge",
+  "revised": false
+ },
+ "enemy_mimic_forest/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/victory",
+  "revised": false
+ },
+ "enemy_mimic_forest/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/cast",
+  "revised": false
+ },
+ "enemy_mimic_forest/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/ko",
+  "revised": false
+ },
+ "enemy_mimic_forest/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/hurt",
+  "revised": false
+ },
+ "enemy_mimic_forest/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_forest/ultimate",
+  "revised": false
+ },
+ "enemy_mimic_mountain/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/idle",
+  "revised": false
+ },
+ "enemy_mimic_mountain/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/attack",
+  "revised": false
+ },
+ "enemy_mimic_mountain/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/guard",
+  "revised": false
+ },
+ "enemy_mimic_mountain/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/cast",
+  "revised": false
+ },
+ "enemy_mimic_mountain/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/hurt",
+  "revised": false
+ },
+ "enemy_mimic_mountain/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/stun",
+  "revised": false
+ },
+ "enemy_mimic_mountain/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/dodge",
+  "revised": false
+ },
+ "enemy_mimic_mountain/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/ultimate",
+  "revised": false
+ },
+ "enemy_mimic_mountain/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/ko",
+  "revised": false
+ },
+ "enemy_mimic_mountain/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_mountain/victory",
+  "revised": false
+ },
+ "enemy_mimic_ruins/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/idle",
+  "revised": false
+ },
+ "enemy_mimic_ruins/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/attack",
+  "revised": false
+ },
+ "enemy_mimic_ruins/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/guard",
+  "revised": false
+ },
+ "enemy_mimic_ruins/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/cast",
+  "revised": false
+ },
+ "enemy_mimic_ruins/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/hurt",
+  "revised": false
+ },
+ "enemy_mimic_ruins/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/stun",
+  "revised": false
+ },
+ "enemy_mimic_ruins/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/dodge",
+  "revised": false
+ },
+ "enemy_mimic_ruins/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/ultimate",
+  "revised": false
+ },
+ "enemy_mimic_ruins/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/ko",
+  "revised": false
+ },
+ "enemy_mimic_ruins/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_ruins/victory",
+  "revised": false
+ },
+ "enemy_mimic_coast/idle": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/idle",
+  "revised": false
+ },
+ "enemy_mimic_coast/attack": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/attack",
+  "revised": false
+ },
+ "enemy_mimic_coast/guard": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/guard",
+  "revised": false
+ },
+ "enemy_mimic_coast/cast": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/cast",
+  "revised": false
+ },
+ "enemy_mimic_coast/hurt": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/hurt",
+  "revised": false
+ },
+ "enemy_mimic_coast/stun": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/stun",
+  "revised": false
+ },
+ "enemy_mimic_coast/dodge": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/dodge",
+  "revised": false
+ },
+ "enemy_mimic_coast/ultimate": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/ultimate",
+  "revised": false
+ },
+ "enemy_mimic_coast/ko": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/ko",
+  "revised": false
+ },
+ "enemy_mimic_coast/victory": {
+  "foot": [
+   256,
+   492
+  ],
+  "previous": "dat",
+  "source": "mimic_coast/victory",
+  "revised": false
+ }
+}

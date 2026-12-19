@@ -19,6 +19,8 @@ import { creatureOf, baseArt } from '../../ui/motionProfiles';
 import { poseOf, type BodyPose, type PoseAnchor } from '../../ui/battlePose';
 import { BattleUnits, type StageUnit } from './battleUnits';
 import { FxPlayer, type FxAnchor } from './fxPlayer';
+import { spellGlyph } from '../../ui/spellClock';
+import { ELEMENTS } from '../../../../systems/combat/types';
 import { ensureFxTextures } from './fxTextures';
 import { StatusBadges } from './statusBadges';
 import { TurnMarker } from './turnMarker';
@@ -89,6 +91,7 @@ export class BattleScene extends Phaser.Scene {
 
   create() {
     ensureFxTextures(this);
+    for (const element of ELEMENTS) this.want(spellGlyph(element));
     this.units = new BattleUnits(this, (id) => this.want(id));
     this.fx = new FxPlayer(this, { hold: (ms) => (this.holdUntil = Math.max(this.holdUntil, performance.now() + ms)), ghosts: () => this.units.allGhosts() });
     this.badges = new StatusBadges(this, (id) => this.want(id));
@@ -219,6 +222,13 @@ export class BattleScene extends Phaser.Scene {
       const want = turning.has(u.id) && !u.down ? { action: 'victory' as const, key: `${p.key}:transform` } : perfOf(u.id, p, t, pose?.posture ?? 'idle', u.down);
       let frameWant = want;
       if (hasFrames(u.art)) {
+        const cast = p.motion.beats.find((b) => b.actor === u.id && b.circle && t >= b.start && t < b.end);
+        if (cast && !u.down && !turning.has(u.id) && !want.key?.includes(':r')) {
+          const big = cast.pose === 'ultimate';
+          const release = cast.release - cast.start;
+          const contact = cast.impact - cast.start;
+          frameWant = { action: big ? 'ultimate' : 'cast', timing: { t: t - cast.start, marks: { release, contact, end: contact + (big ? 140 : 75) * p.motion.speed } } };
+        }
         if (p.enter && t < 0 && !u.down) frameWant = { action: 'intro', key: p.key };
         const ko = u.down && p.motion.reactions.find((r) => r.unit === u.id && r.kind === 'ko');
         if (ko) frameWant = t < ko.at ? perfOf(u.id, p, t, pose?.posture ?? 'idle', false) : { action: 'ko', timing: { t: t - ko.at, marks: { end: REACT_MS.ko } } };

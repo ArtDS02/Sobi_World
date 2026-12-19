@@ -3,6 +3,7 @@
 // reaches the targets (delivery, element, the skill's own look) and when it lands; every event of the step gets the time it plays at,
 // so the numbers, the hit reactions and the banner land on the impact of the action that caused them. The whole step is squeezed under
 // STEP_MAX_MS. Presentation only: it reads the step's events and never touches the battle. Pure.
+import { spellClock } from './spellClock';
 import type { BattleEvent, BattleState, Element } from '../../../systems/combat/types';
 import { SKILLS } from '../logic/config/content';
 import { hashSeed, mulberry32 } from '../../../core/rng';
@@ -17,12 +18,12 @@ export interface MotionBeat {
   skillId: string | null;
   /** The units its effect reaches, in order. */
   targets: string[];
-  /** A skill is cast inside a magic circle first (adventure-big-update-1 §6): the circle shows from `start` to `cast`. */
+  /** A skill is cast inside a magic circle first (adventure-big-update-1 §6): the circle shows from `start` to `release`. */
   circle: boolean;
   /** An enemy's turn opens with a pause as if it were thinking: it lasts from `thinkAt` for `thinkMs` (0: none), then the beat starts. */
   thinkAt: number;
   thinkMs: number;
-  /** Times from the start of the step (ms): the circle ends at `cast` (= `start` without one), the wind-up at `release`. */
+  /** Times from the start of the step (ms): the circle opens fully at `cast` (= `start` without one), the wind-up at `release`. */
   start: number;
   cast: number;
   release: number;
@@ -118,7 +119,7 @@ function draftBeats(events: readonly BattleEvent[], battle: BattleState): Draft[
         d.skillId = e.skillId;
         // A class skill takes its user's element (decision 044: its colours and particles are the user's).
         const own = e.skillId ? SKILLS[e.skillId]?.element : null;
-        d.element = own === 'SELF' ? (battle.combatants.find((c) => c.id === e.actor)?.element ?? null) : ((own as Element | null | undefined) ?? null);
+        d.element = own === 'SELF' || (!own && circleOf(d)) ? (battle.combatants.find((c) => c.id === e.actor)?.element ?? null) : ((own as Element | null | undefined) ?? null);
         break;
       }
       case 'guard':
@@ -158,7 +159,8 @@ const scaleTiming = (t: Timing, k: number): Timing => ({ release: t.release * k,
 function circleOf(d: Pick<Draft, 'pose' | 'skillId'>): number {
   if (d.skillId === null || d.pose === null || d.pose === 'guard' || d.pose === 'stunned') return 0;
   const own = skillFx(d.skillId);
-  if (!(own?.circle ?? d.pose !== 'attack')) return 0;
+  if (SKILLS[d.skillId]?.category === 'physical' || d.pose === 'attack') return 0;
+  if (own?.script?.length ? own.circle !== true : own?.circle === false) return 0;
   return own?.circleMs ?? (d.pose === 'ultimate' ? CIRCLE_MS.ultimate : CIRCLE_MS.skill);
 }
 
@@ -170,14 +172,22 @@ export function stepMotion(battle: BattleState | null, log: readonly { type: str
   const events = log as readonly BattleEvent[];
   if (!battle || events.length === 0) return EMPTY;
   const drafts = draftBeats(events, battle).filter((d) => d.events.some((i) => events[i]!.type !== 'turn' && events[i]!.type !== 'round' && events[i]!.type !== 'ready'));
-  const timings = drafts.map((d): Timing => {
+  // The four-drawing enemy casts have shared keyframes. Ally rigs keep their authored scripts.
+  const clocks = drafts.map((d) => circleOf(d) && battle.combatants.some((u) => u.id === d.actor && u.side === 'enemy')
+    ? spellClock(d.pose === 'ultimate') : null);
+  const timings = drafts.map((d, i): Timing => {
+    const clock = clocks[i];
+    if (clock) {
+      const tail = staggerOf(d.skillId) * Math.max(0, d.targets.length - 1);
+      return { release: clock.release, impact: clock.impact, end: Math.max(clock.end, clock.impact + tail + 320) };
+    }
     const base = d.delivery ? timingOf(d.pose, d.delivery, d.skillId) : { release: 0, impact: 0, end: QUIET_MS };
     const c = circleOf(d);
     // The last of the staggered targets still needs its reaction played out.
     const end = d.delivery ? Math.max(base.end, base.impact + staggerOf(d.skillId) * Math.max(0, d.targets.length - 1) + 320) : base.end;
     return { release: base.release + c, impact: base.impact + c, end: end + c };
   });
-  const circles = drafts.map(circleOf);
+  const circles = drafts.map((d, i) => clocks[i]?.circle ?? circleOf(d));
   const raw = timings.reduce((sum, t) => sum + t.end, 0) + BEAT_GAP_MS * Math.max(0, drafts.length - 1);
   const k = (fast ? FAST_SHARE : 1) * Math.min(1, STEP_MAX_MS / Math.max(1, raw));
   const eventAt: number[] = events.map(() => 0);

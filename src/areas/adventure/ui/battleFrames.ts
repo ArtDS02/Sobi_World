@@ -1,4 +1,5 @@
 // Four drawings per action. Timing comes from the same battle beat as the whole-body pose.
+import { spellClock } from './spellClock';
 import frames from './battleDrawings.json';
 import type { Want } from '../../../systems/animation';
 
@@ -44,8 +45,8 @@ export function frameAir(art: string, look: { scale: number; air: number }): num
 const aliases: Record<string, string> = {
   hurt_heavy: 'hurt', hurt_crit: 'hurt', stunned: 'stun', support: 'cast', charge: 'cast', enter: 'intro',
 };
-const lengths: Record<string, number> = {
-  attack: 620, cast: 1310, ultimate: 2060, dodge: 620, guard: 810, hurt: 660,
+export const lengths: Record<string, number> = {
+  idle: 1600, stun: 1380, attack: 620, cast: 1310, ultimate: 2060, dodge: 620, guard: 810, hurt: 660,
   ko: 900, victory: 1170, sacrifice: 1010, intro: 1100, transform: 900,
 };
 
@@ -59,7 +60,15 @@ export function frameIndex(action: string, elapsed: number, timing?: Want['timin
   }
   const end = Math.max(1, timing?.marks?.end ?? lengths[action] ?? 900);
   const marks = timing?.marks;
-  const at = action === 'attack' ? marks?.contact : marks?.release;
+  if (action === 'cast' || action === 'ultimate') {
+    const clock = spellClock(action === 'ultimate');
+    const release = marks?.release ?? clock.release;
+    if (t < release) return t < release * clock.circle / clock.release ? 0 : 1;
+    return t < (marks?.contact ?? clock.impact) ? 2 : 3;
+  }
+  if (action === 'hurt') return t < end * 105 / 660 ? 0 : t < end * .49 ? 1 : t < end * .77 ? 2 : 3;
+  const contact = { attack: 330 / 620, guard: 360 / 810, sacrifice: 650 / 1010 }[action];
+  const at = action === 'attack' && marks?.contact ? marks.contact : end * (contact ?? .5);
   const peak = Math.min(end, Math.max(1, at ?? end / 2));
   if (t < peak) return t < peak / 2 ? 0 : 1;
   return t < (peak + end) / 2 ? 2 : 3;

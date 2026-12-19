@@ -29935,6 +29935,51 @@
       "id": "adv_enemy_guard_crooked_mirror_victory_4",
       "status": "production",
       "asset": "props/combat/adventure/guard_crooked_mirror/adv_enemy_guard_crooked_mirror_victory_4.webp"
+    },
+    {
+      "id": "adv_spell_dark",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_dark.png"
+    },
+    {
+      "id": "adv_spell_earth",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_earth.png"
+    },
+    {
+      "id": "adv_spell_fire",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_fire.png"
+    },
+    {
+      "id": "adv_spell_light",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_light.png"
+    },
+    {
+      "id": "adv_spell_metal",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_metal.png"
+    },
+    {
+      "id": "adv_spell_nature",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_nature.png"
+    },
+    {
+      "id": "adv_spell_thunder",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_thunder.png"
+    },
+    {
+      "id": "adv_spell_void",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_void.png"
+    },
+    {
+      "id": "adv_spell_water",
+      "status": "production",
+      "asset": "props/combat/adventure/spells/adv_spell_water.png"
     }
   ],
   "buildings": [

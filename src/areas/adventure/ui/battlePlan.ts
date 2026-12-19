@@ -4,6 +4,7 @@
 // kind and moment. Each cue is plain data with its time on the step's clock: the battle scene (scene/battle/) plays it, battle_fx.json
 // says what each looks like. A skill or an action with a script (decision 044, ui/battleScript.ts) plays its acts instead of the
 // default charge, shot and landing. Presentation only. Pure.
+import { spellGlyph } from './spellClock';
 import type { BattleLook, ReactionFx } from '../../../../content/schemas/adventure/battleFx';
 import { BATTLE_FX } from '../logic/config/content';
 import { ENTER_MS, type PlayingStep } from './battleFxView';
@@ -20,7 +21,7 @@ export type FxCue = { at: number } & (
   /** A fighter comes in out of a column of light, `delay` ms after the cue. */
   | { kind: 'teleport'; unit: string; delay: number }
   /** The magic circle under a caster for `dur` ms. */
-  | { kind: 'circle'; unit: string; look: BattleLook; dur: number; big: boolean }
+  | { kind: 'circle'; glyph: string; unit: string; look: BattleLook; dur: number; big: boolean }
   /** The screen dims to `to` (an Ultimate) or back. */
   | { kind: 'dim'; to: number }
   /** Power gathering on a caster for `dur` ms. */
@@ -65,7 +66,7 @@ export function stepPlan(p: Readonly<PlayingStep>, sides: ReadonlyMap<string, 'a
     const own = skillFx(b.skillId)?.script ?? (b.skillId === null && b.pose === 'attack' ? BATTLE_FX.actions.attack : undefined);
     if (b.circle) {
       sound(b.start, 'adv_cast');
-      if (!reduce) add({ at: b.start, kind: 'circle', unit: actor, look, dur: b.cast - b.start + 250, big });
+      if (!reduce) add({ at: b.start, kind: 'circle', unit: actor, look, glyph: spellGlyph(b.element), dur: b.release - b.start, big });
     }
     if (reduce) {
       // Nothing moves, flashes or shakes, but who acts (until the blow lands) and who it is for stay readable.
