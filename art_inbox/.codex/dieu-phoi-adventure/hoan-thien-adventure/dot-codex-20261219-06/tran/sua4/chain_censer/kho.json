@@ -1,0 +1,202 @@
+[
+ {
+  "tep": "chain_censer_corr_cast_1.png",
+  "truoc": "99b454ce3b18ddf7023df97835cca90d14888ac5382ce2573f56cf06a45efbaf",
+  "hanh_dong": "cast",
+  "dxdy": [
+   0,
+   0
+  ],
+  "margin": 20,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    447,
+    451
+   ],
+   "rear": 69,
+   "ref": 96,
+   "w": 435,
+   "dc": "7269104581/1806101103",
+   "hit": false,
+   "hold": true,
+   "safe": false
+  },
+  "foot": 491,
+  "ratio": "34/39",
+  "pt": [
+   447,
+   451
+  ],
+  "dist2": 0,
+  "flat": [],
+  "semi": "1353/29129",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "40536883/470252",
+   "40720631/449900",
+   "33994689/403972"
+  ]
+ },
+ {
+  "tep": "chain_censer_corr_cast_2.png",
+  "truoc": "b37d8da3cb6e93096c177fb48aa2ae91fd90cf91ff9fbbdb1470c7cb64ac64db",
+  "hanh_dong": "cast",
+  "dxdy": [
+   0,
+   0
+  ],
+  "margin": 20,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    444,
+    423
+   ],
+   "rear": 91,
+   "ref": 96,
+   "w": 435,
+   "dc": "-7593267446/1123552515",
+   "hit": false,
+   "hold": true,
+   "safe": true
+  },
+  "foot": 489,
+  "ratio": "361/351",
+  "pt": [
+   444,
+   423
+  ],
+  "dist2": 0,
+  "flat": [],
+  "semi": "5096/95629",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "40536883/470252",
+   "40720631/449900",
+   "33994689/403972"
+  ]
+ },
+ {
+  "tep": "chain_censer_corr_cast_3.png",
+  "truoc": "bc22547a3252160c501282176985cf51d8684dc51008a52ff10701ffc16032f2",
+  "hanh_dong": "cast",
+  "dxdy": [
+   0,
+   43
+  ],
+  "margin": 17,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    468,
+    364
+   ],
+   "rear": 76,
+   "ref": 96,
+   "w": 435,
+   "dc": "-561109079/19044704",
+   "hit": false,
+   "hold": true,
+   "safe": true
+  },
+  "foot": 491,
+  "ratio": "35/39",
+  "pt": [
+   468,
+   364
+  ],
+  "dist2": 0,
+  "flat": [],
+  "semi": "4257/74572",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "40536883/470252",
+   "40720631/449900",
+   "33994689/403972"
+  ]
+ },
+ {
+  "tep": "chain_censer_corr_cast_4.png",
+  "truoc": "2b8bd55eb98c2532c376b3fdc3c393e38a2ae3e7ddac53026307480b7d130a80",
+  "hanh_dong": "cast",
+  "dxdy": [
+   0,
+   0
+  ],
+  "margin": 20,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    408,
+    421
+   ],
+   "rear": 113,
+   "ref": 96,
+   "w": 435,
+   "dc": "-9485687060/6936948411",
+   "hit": false,
+   "hold": true,
+   "safe": false
+  },
+  "foot": 491,
+  "ratio": "328/351",
+  "pt": [
+   408,
+   421
+  ],
+  "dist2": 0,
+  "flat": [],
+  "semi": "4369/84129",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "40536883/470252",
+   "40720631/449900",
+   "33994689/403972"
+  ]
+ }
+]

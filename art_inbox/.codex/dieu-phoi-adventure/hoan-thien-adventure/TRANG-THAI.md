@@ -1,7 +1,7 @@
 # Adventure · Đợt 06 · 19/12/2026
-- Mốc ui-popup-standard 953696d6159ae2d1202b0a5f90cbdb152e874cc4 trước commit. U8.2 chỉ đọc bc1730b4. Không push.
-- QĐ5 · 32 bộ, 36 pha, 108 ảnh trận mới + 36 đối chiếu tại tran/TRAN.html. Đã sửa cỡ, bảng máu và nguồn 3D. Tiếp QĐ4, QĐ3, QĐ6.
-- [('dừng, chờ chủ', 702), ('đã duyệt', 151), ('đã tích hợp', 64), ('đạt kỹ thuật', 13), ('khóa theo lệnh chủ', 11)]
+- Mốc ui-popup-standard 5895d1f209eb5eca6b3482a7f40e8416fd87fab7 trước commit. U8.2 chỉ đọc bc1730b4. Không push.
+- QĐ4 nhận 3 bộ, 8 khung, 2 hồ sơ và 3 điểm phát. T9 đạt 962/962. Tiếp G3 nối và chụp lại. QĐ5 5895d1f2.
+- [('dừng, chờ chủ', 696), ('đã duyệt', 157), ('đã tích hợp', 64), ('đạt kỹ thuật', 13), ('khóa theo lệnh chủ', 11)]
 
 BỔ SUNG 2 CHO PROMPT-CODEX-HOAN-THIEN.txt (chủ dự án, 2026-12-19, sau mốc 953696d6)
 
@@ -191,7 +191,7 @@ Vẫn giữ:
 
 ## SHA-256
 518d52828316dd6b8ec33cf1b79db149894693c423b068c4284d14cae7f4c56e  duyet/DUYET-CP3-04.html
-a018814b8c88d98eb34a8a9fe954db81b687f5298a4997bbcbfcecd91f894e11  so-trang-thai.json
+247eefa1714a7b89a52d9b6b5fd39a8da038053e677d494cfdb5a63088607753  so-trang-thai.json
 e816325d891bea18d109f1eeedfd63c190fb34968ad010e147ec636593b9634e  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
@@ -309,7 +309,7 @@ adead136aef34ec4e1cdc775743310c7383cc488295ac1c2e9948b682b1c9413  dot-codex-2026
 d323320f15fca09334b992c0dde18e9166461e465a0c382ce35c69510dbf1eeb  dot-codex-20261219-05/kiem/release.log
 698f4f9913b817b9829d1982fd6039388274eeba6baff446e2d5e27a14a8d3e9  dot-codex-20261219-05/kiem/e2e-r2.log
 0eeb01663e1acbf5722e07d42ddf3a6050320a4aa3317fad3870aa71dd2debef  ../../../../docs/decisions/097-adventure-khung-va-nen.md
-4d18271258f7e8befc37130badf8bd2d1005cf529fd94259e2bb01de0d5fe6b3  dot-codex-20261219-06/kiem/cong-kiem.json
+594a3aa9a35e9830748c7d3769e64c86b7f0e8f15781e3aebc48423d128da05c  dot-codex-20261219-06/kiem/cong-kiem.json
 31398e1deebb75d2a12cc5b62226a127b14efc8d5e23e062ce5e2ceeda57533f  ../PROMPT-CODEX-HOAN-THIEN-BO-SUNG-2.txt
 982094ee79755a52331bb1e5ab4dd22610a9f1185511048e31458eec68d255be  dot-codex-20261219-06/tran/TRAN.html
 de27d50f6021a6b376d229da12d66749d69868e8c15bbb51c6951842a152d1a9  dot-codex-20261219-06/tran/do.json
@@ -330,6 +330,20 @@ afe5d3928e7e5a1730c1945829e163102bff495ae31baa69d3f127289753ff1a  ../../../../sr
 045b92501a82ef37d64306a7a88d5acca58f94a922ced5390a6e9ca87051fa0b  ../../../../src/areas/adventure/scene/battle/vfx3d/waterFx.ts
 b8b906b9846d3ea4c090741fad348c0c2235b620c5043bfc54001ec9058dfa50  ../../../../src/areas/adventure/ui/battleField.ts
 1dc9a54e30d21b3e3ecd47397cc251ca8026fd866d7dd487b9fd3814e9a41f7d  ../../../../src/areas/adventure/ui/battleFrames.ts
+d06f0fc77540c688442d5fd9cda795a8f1023dcf5b3d4d8624b78f3363c6e73e  dot-codex-20261219-06/tran/thu-nhan.json
+9fff0b9589cfdc826cb6347987dee29f58148cfbe9ce8f533767c8cd3ef0b594  dot-codex-20261219-06/tran/master4.json
+a3fec649aebaf496005cf2deb15e9cb8bae691c5da1d1b93e4fcc7d3709f70e0  dot-codex-20261219-06/tran/sua4/ke-hoach.json
+c2c1f876dc5909d3e8eed636c6b749e3c46d76ff217d961dc266f339080982d9  dot-codex-20261219-06/tran/sua4/t9.json
+2766afef6a8f48e5ad4671a39cf74d2bd96501d471ef85a14703eac2c5a9a438  ../../sobi-monsters/ket-qua/04/chain_censer/cat/chain_censer_corr_cast_3.png
+9e4f0a4d0a6be63bb3c0e32e1c22da060c797a51dda29270575ac6de80e1955a  ../../sobi-monsters/ket-qua/04/chain_censer/ho-so-khung.json
+073664c5da9fa8e7234c8bc4952947efd920d6be0b03b630048f72f74b40d6fa  ../../sobi-monsters/ket-qua/04/shadow_priest/cat/shadow_priest_corr_cast_3.png
+4491337d5c40d5121d4af93a78163aef55ef318c3652d039926694deda7b2d95  ../../sobi-monsters/ket-qua/04/shadow_priest/cat/shadow_priest_corr_hurt_1.png
+63b4405d87604f0b94e4a3293334adf88bf96b5183766aec4c71de1b0d8ae04f  ../../sobi-monsters/ket-qua/04/shadow_priest/cat/shadow_priest_corr_hurt_4.png
+493c164a00858c9f2965ec648b1396abc5adf2e840034c36f1c420754eb50978  ../../sobi-monsters/ket-qua/04/shadow_priest/cat/shadow_priest_corr_ultimate_4.png
+778abb40dfeab28444ea9990d5c6cc699941ffc24ad2376c947f2298c44b0417  ../../sobi-monsters/ket-qua/04/shadow_priest/ho-so-khung.json
+1da5ab3c56a448db363a89d0113c96a0cd403972a93abb38bfccf5581db19233  ../../sobi-monsters/ket-qua/10/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_1.png
+0c6b6de9b457d08eacc4ca97ee88ab6040270dc60ae46c527b75686a73de222b  ../../sobi-monsters/ket-qua/10/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_3.png
+212d831581f068336d9f1d2993215701854d14d85d5fb82d9a43f6eba5e683d7  ../../sobi-monsters/ket-qua/10/guard_crooked_mirror/cat/guard_crooked_mirror_corr_hurt_4.png
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
 Đợt 06 dùng 0 lượt.

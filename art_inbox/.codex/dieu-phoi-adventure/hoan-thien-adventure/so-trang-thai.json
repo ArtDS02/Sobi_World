@@ -2675,7 +2675,7 @@
  },
  "F/shadow_priest": {
   "ten": "Thầy Tế Bóng Tối",
-  "trang_thai": "dừng, chờ chủ",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shadow_priest",
@@ -2686,24 +2686,26 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate",
-   "dot-codex-20261219-05/kiem/phu-thuoc.json#F/shadow_priest · shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+   "dot-codex-20261219-05/kiem/phu-thuoc.json#F/shadow_priest · shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json.",
+   "dot-codex-20261219-06/tran/sua4/shadow_priest/do.json · QĐ4 sửa bản sao, đủ cổng. T9 3 vòng × 2 tốc độ."
   ],
-  "truoc_khi_dung": "đang làm",
-  "ly_do_dung": "shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/shadow_priest": {
   "ten": "Thầy Tế Bóng Tối",
-  "trang_thai": "dừng, chờ chủ",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/shadow_priest",
    "Đạt tĩnh",
    "Trình duyệt",
    "dot-codex-20261219-05/tran/master-du.json#shadow_priest · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi",
-   "dot-codex-20261219-05/kiem/phu-thuoc.json#H/shadow_priest · shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+   "dot-codex-20261219-05/kiem/phu-thuoc.json#H/shadow_priest · shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json.",
+   "dot-codex-20261219-06/tran/sua4/shadow_priest/do.json · QĐ4 sửa bản sao, đủ cổng. T9 3 vòng × 2 tốc độ."
   ],
-  "truoc_khi_dung": "đang làm",
-  "ly_do_dung": "shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/shadow_priest": {
   "ten": "Thầy Tế Bóng Tối",
@@ -2721,7 +2723,7 @@
  },
  "F/chain_censer": {
   "ten": "Lư Xích",
-  "trang_thai": "dừng, chờ chủ",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chain_censer",
@@ -2732,24 +2734,26 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · chain_censer/cast",
-   "dot-codex-20261219-05/kiem/phu-thuoc.json#F/chain_censer · chain_censer/cast · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+   "dot-codex-20261219-05/kiem/phu-thuoc.json#F/chain_censer · chain_censer/cast · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json.",
+   "dot-codex-20261219-06/tran/sua4/chain_censer/do.json · QĐ4 sửa bản sao, đủ cổng. T9 3 vòng × 2 tốc độ."
   ],
-  "truoc_khi_dung": "đang làm",
-  "ly_do_dung": "chain_censer/cast · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chain_censer": {
   "ten": "Lư Xích",
-  "trang_thai": "dừng, chờ chủ",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chain_censer",
    "Đạt tĩnh",
    "Trình duyệt",
    "dot-codex-20261219-05/tran/master-du.json#chain_censer · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi",
-   "dot-codex-20261219-05/kiem/phu-thuoc.json#H/chain_censer · chain_censer/cast · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+   "dot-codex-20261219-05/kiem/phu-thuoc.json#H/chain_censer · chain_censer/cast · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json.",
+   "dot-codex-20261219-06/tran/sua4/chain_censer/do.json · QĐ4 sửa bản sao, đủ cổng. T9 3 vòng × 2 tốc độ."
   ],
-  "truoc_khi_dung": "đang làm",
-  "ly_do_dung": "chain_censer/cast · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chain_censer": {
   "ten": "Lư Xích",
@@ -4855,7 +4859,7 @@
  },
  "F/guard_crooked_mirror": {
   "ten": "Gương Méo",
-  "trang_thai": "dừng, chờ chủ",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/guard_crooked_mirror",
@@ -4867,14 +4871,15 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · guard_crooked_mirror/hurt",
-   "dot-codex-20261219-05/kiem/phu-thuoc.json#F/guard_crooked_mirror · guard_crooked_mirror/hurt · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+   "dot-codex-20261219-05/kiem/phu-thuoc.json#F/guard_crooked_mirror · guard_crooked_mirror/hurt · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json.",
+   "dot-codex-20261219-06/tran/sua4/guard_crooked_mirror/do.json · QĐ4 sửa bản sao, đủ cổng. T9 3 vòng × 2 tốc độ."
   ],
-  "truoc_khi_dung": "đang làm",
-  "ly_do_dung": "guard_crooked_mirror/hurt · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/guard_crooked_mirror": {
   "ten": "Gương Méo",
-  "trang_thai": "dừng, chờ chủ",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/guard_crooked_mirror",
@@ -4882,10 +4887,11 @@
    "Điểm phát thủ công theo chạc nứt giữa gương. Cần xem kỹ chỗ rìa gương và đầu ngón tay khi thu nhỏ.",
    "Chờ xem chuyển động và thử trong game",
    "dot-codex-20261219-05/tran/master-du.json#guard_crooked_mirror · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi",
-   "dot-codex-20261219-05/kiem/phu-thuoc.json#H/guard_crooked_mirror · guard_crooked_mirror/hurt · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+   "dot-codex-20261219-05/kiem/phu-thuoc.json#H/guard_crooked_mirror · guard_crooked_mirror/hurt · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json.",
+   "dot-codex-20261219-06/tran/sua4/guard_crooked_mirror/do.json · QĐ4 sửa bản sao, đủ cổng. T9 3 vòng × 2 tốc độ."
   ],
-  "truoc_khi_dung": "đang làm",
-  "ly_do_dung": "guard_crooked_mirror/hurt · Cờ T3/T4 chưa khép, thiếu căn cứ dịch neo A/A2 hoặc lỗi nguồn C. Xem tran/chan.json và tran/duyet.json."
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/guard_crooked_mirror": {
   "ten": "Gương Méo",

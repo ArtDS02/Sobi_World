@@ -24,6 +24,14 @@ if sys.argv[1]=='q5':
  add('tran','TRAN.html do.json kiem-lai.md truoc/enemy_old_treant-old.png truoc/enemy_old_treant-idle.png thu/enemy_mossling-cast.png')
  for k,z in read(R/'tran/do.json').items():
   files.extend(R/x['path'] for x in z['tep'].values());files.append((R/z['tep']['idle']['path']).parent/(k+'.json'))
+elif sys.argv[1]=='nhan':
+ add('kiem','check-nhan.log')
+ add('cong-cu','sua4.py nhan4.py t9.mjs')
+ add('tran','thu-nhan.json master4.json')
+ for r in read(R/'tran/sua4/ke-hoach.json'):
+  assert sha(Path(r['dich']))==r['sau'] and sha(R/r['sao'])==r['truoc']
+  files.extend([Path(r['dich']),R/r['sao']])
+ files.extend(f for f in (R/'tran/sua4').rglob('*') if f.is_file() and f.suffix in ('.jpg','.png','.json'))
 else:raise ValueError()
 print([str(p) for p in files if not p.is_file()][:4])
 publish(files,sys.argv[2], '--go' in sys.argv)

@@ -1,0 +1,178 @@
+[
+ {
+  "tep": "guard_crooked_mirror_corr_hurt_1.png",
+  "truoc": "ee4c29066225f3fe937e70d4af2860505cb9c9164dfdb0ce7d4a62db6ae93fea",
+  "hanh_dong": "hurt",
+  "dxdy": [
+   56,
+   0
+  ],
+  "margin": 64,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": null,
+   "rear": 391,
+   "ref": 391,
+   "w": 482,
+   "dc": "-4971747851/1062887892",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 958,
+  "ratio": "367/381",
+  "pt": null,
+  "dist2": null,
+  "flat": [],
+  "semi": "4724/112421",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "17772797/268724",
+   "1992197/24978",
+   "8878362/128075"
+  ]
+ },
+ {
+  "tep": "guard_crooked_mirror_corr_hurt_2.png",
+  "truoc": "2af79101476d42bf18f689e605e2225202cd2344d53de75e8a0af58f81fa3758",
+  "hanh_dong": "hurt",
+  "dxdy": [
+   0,
+   0
+  ],
+  "margin": 64,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": null,
+   "rear": 413,
+   "ref": 391,
+   "w": 482,
+   "dc": "-16383641603/2314018740",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 959,
+  "ratio": "404/381",
+  "pt": null,
+  "dist2": null,
+  "flat": [],
+  "semi": "4750/111263",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "17772797/268724",
+   "1992197/24978",
+   "8878362/128075"
+  ]
+ },
+ {
+  "tep": "guard_crooked_mirror_corr_hurt_3.png",
+  "truoc": "292d52bddcdca80d9a6c8896bd704a193a707316285efd3769b16d8ca2214abf",
+  "hanh_dong": "hurt",
+  "dxdy": [
+   43,
+   0
+  ],
+  "margin": 64,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": null,
+   "rear": 391,
+   "ref": 391,
+   "w": 482,
+   "dc": "-49454037423/10573350964",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 958,
+  "ratio": "343/381",
+  "pt": null,
+  "dist2": null,
+  "flat": [],
+  "semi": "4083/101582",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "17772797/268724",
+   "1992197/24978",
+   "8878362/128075"
+  ]
+ },
+ {
+  "tep": "guard_crooked_mirror_corr_hurt_4.png",
+  "truoc": "a6597ce997a45fa18586f3d354f62a180adf1085dbbf52cf78fa5e117311e929",
+  "hanh_dong": "hurt",
+  "dxdy": [
+   61,
+   0
+  ],
+  "margin": 64,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": null,
+   "rear": 391,
+   "ref": 391,
+   "w": 482,
+   "dc": "-34846400903/5665231748",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 958,
+  "ratio": "118/127",
+  "pt": null,
+  "dist2": null,
+  "flat": [],
+  "semi": "4733/109088",
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "steps": [
+   "17772797/268724",
+   "1992197/24978",
+   "8878362/128075"
+  ]
+ }
+]
