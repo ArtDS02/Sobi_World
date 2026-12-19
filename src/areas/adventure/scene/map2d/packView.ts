@@ -31,6 +31,7 @@ export class PackView {
   private mask!: Phaser.GameObjects.Graphics;
   private broken = false;
   private shown = 0;
+  private readonly fades = new Map<string, number>();
   private disposed = false;
   private readonly alphas: AlphaMasks;
   private readonly stack = new CoverStack();
@@ -120,15 +121,21 @@ export class PackView {
   }
 
   /** `under`: the game's own answer to "is the party in the hidden area" (its cover); null = the pack's own polygon (trial page). */
-  frame(leader: Vec, followers: readonly Vec[], dtMs: number, time: number, under: boolean | null = null) {
-    this.shown = revealStep(this.shown, under ?? inPolygon(leader.x, leader.y, this.pack.hiddenArea), dtMs);
+  frame(leader: Vec, followers: readonly Vec[], dtMs: number, time: number, under: boolean | string | null = null) {
+    this.shown = revealStep(this.shown, (typeof under === 'string' ? true : under) ?? inPolygon(leader.x, leader.y, this.pack.hiddenArea), dtMs);
     const bodies = partyBodies(leader, followers);
     this.stack.next();
     for (let i = 0; i < this.pieces.length; i += 1) {
       const { p, img, alpha } = this.pieces[i]!;
-      if (p.hiddenCover) img.setAlpha(1 - this.shown);
-      else if (p.onlyOpen) img.setAlpha(this.shown);
-      else if (p.layer === 2 || p.layer === 3) {
+      if (p.hiddenCover || p.onlyOpen) {
+        // Several secret areas can coexist. The original single-area packs share one fade.
+        let alpha = this.shown;
+        if (p.group?.startsWith('cover_')) {
+          alpha = revealStep(this.fades.get(p.key) ?? 0, under === p.group || under === true, dtMs);
+          this.fades.set(p.key, alpha);
+        }
+        img.setAlpha(p.hiddenCover ? 1 - alpha : alpha);
+      } else if (p.layer === 2 || p.layer === 3) {
         // What stands in front of anyone of the party, or hangs over them, turns see-through while it really hides them.
         const bits = hiddenBodies(p, bodies, alpha, img.alpha < HOLD_BELOW);
         img.setAlpha(fadeStep(img.alpha, bits !== 0, dtMs, this.stack.add(bits)));

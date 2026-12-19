@@ -472,8 +472,11 @@
 - 20/12 01:14 · A · A3/void đã nhận (1254, 1254).
 - 20/12 01:14 · A3 · 9 ảnh xuất, đã kiểm trên đỏ/tối. Ghi chú trong cat-A3.json.
 - 20/12 01:14 · A · 41 nền, 389 vật D, 113 vật E, 81 dáng map, 10 nền trận, 9 ký hiệu. Đã kiểm SHA, khung và tông. Chờ kiểm mã và commit A, sau đó B.
+- 20/12 01:18 · A · Commit e54d2d01. npm run check 235 tệp, 2899 test qua. Đủ 33 ảnh nối phiên, không dùng ký hiệu tạm. B · 40 hợp đồng tại dot-codex-20261220-09/map_*/design.md. Giữ 18 map game, 23 bản U8.2 riêng để duyệt.
+- 20/12 01:29 · B · forest · 6 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước e54d2d01.
+- 20/12 01:37 · B · forest · 6 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước e54d2d01.
 ## SHA-256
-7fd8f042ecc1b2791f9b1bc9ec423657bbd38b096b96d23edccc85851cb01dab  so-trang-thai.json
+81fcbcbcdee9106e76c867c233d1176f77b6ed50bb00369ff0f18756660a9cbc  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

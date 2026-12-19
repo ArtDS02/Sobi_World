@@ -1,0 +1,191 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 860
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 460,
+  "y": 180
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 460,
+  "y": 295
+ },
+ {
+  "name": "cover_f2_a",
+  "x": 2240,
+  "y": 1120
+ },
+ {
+  "name": "gate_f2_vines · đóng",
+  "x": 1280,
+  "y": 220,
+  "opened": false
+ },
+ {
+  "name": "gate_f2_vines · mở",
+  "x": 1280,
+  "y": 220,
+  "opened": true
+ },
+ {
+  "name": "gate_f2_boulder · đóng",
+  "x": 360,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "gate_f2_boulder · mở",
+  "x": 360,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "exit_f2_west · đóng",
+  "x": 20,
+  "y": 860,
+  "opened": false
+ },
+ {
+  "name": "exit_f2_west · mở",
+  "x": 20,
+  "y": 860,
+  "opened": true
+ },
+ {
+  "name": "exit_f2_east · đóng",
+  "x": 2540,
+  "y": 300,
+  "opened": false
+ },
+ {
+  "name": "exit_f2_east · mở",
+  "x": 2540,
+  "y": 300,
+  "opened": true
+ },
+ {
+  "name": "exit_f2_south · đóng",
+  "x": 1800,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_f2_south · mở",
+  "x": 1800,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "npc_f2_shrine",
+  "x": 780,
+  "y": 180
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 140,
+  "y": 940,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 140,
+  "y": 940,
+  "opened": true
+ },
+ {
+  "name": "chest_f2_hidden · đóng",
+  "x": 2260,
+  "y": 1220,
+  "opened": false
+ },
+ {
+  "name": "chest_f2_hidden · mở",
+  "x": 2260,
+  "y": 1220,
+  "opened": true
+ },
+ {
+  "name": "chest_f2_vines · đóng",
+  "x": 1260,
+  "y": 140,
+  "opened": false
+ },
+ {
+  "name": "chest_f2_vines · mở",
+  "x": 1260,
+  "y": 140,
+  "opened": true
+ },
+ {
+  "name": "chest_f2_boulder · đóng",
+  "x": 340,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "chest_f2_boulder · mở",
+  "x": 340,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "Vòng đá rêu",
+  "x": 460,
+  "y": 200
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1460,
+  "y": 300
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1220,
+  "y": 1260
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1660,
+  "y": 1220
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 180,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 660,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 2420,
+  "y": 860
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1460,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 260,
+  "y": 660
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 860,
+  "y": 140
+ }
+]

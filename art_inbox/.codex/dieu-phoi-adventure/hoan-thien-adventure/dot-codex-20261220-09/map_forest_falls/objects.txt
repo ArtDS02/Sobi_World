@@ -1,0 +1,63 @@
+objects of map_forest_falls (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_n2_shelf         closed   vat/obj-chest_n2_shelf-closed.png      78x58    wood__chung__ruong_vang x1
+chest   chest_n2_shelf         open     vat/obj-chest_n2_shelf-open.png        80x62    wood__chung__ruong_vang_mo x1
+chest   chest_n2_cave          closed   vat/obj-chest_n2_cave-closed.png       72x61    magic__chung__ruong_an x1
+chest   chest_n2_cave          open     vat/obj-chest_n2_cave-open.png         80x68    magic__chung__ruong_an_mo x1
+chest   chest_n2_nook          closed   vat/obj-chest_n2_nook-closed.png       78x62    wood__chung__ruong_bac x1
+chest   chest_n2_nook          open     vat/obj-chest_n2_nook-open.png         78x64    wood__chung__ruong_bac_mo x1
+chest   chest_n2_glade         closed   vat/obj-chest_n2_glade-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_n2_glade         open     vat/obj-chest_n2_glade-open.png        80x66    wood__chung__ruong_go_mo x1
+chest   chest_n2_bank          closed   vat/obj-chest_n2_bank-closed.png       80x65    wood__chung__ruong_go x1
+chest   chest_n2_bank          open     vat/obj-chest_n2_bank-open.png         80x66    wood__chung__ruong_go_mo x1
+node    herb_n2                default  vat/obj-herb_n2-default.png            59x52    foliage__chung__diem_thao_moc x1
+gate    gate_n2_boulder        closed   vat/obj-gate_n2_boulder-closed.png    198x356   stone__chung__cong_dat_doan_ngang x1
+gate    gate_n2_boulder        open     vat/obj-gate_n2_boulder-open.png      154x65    stone__chung__cong_dat_mo_ngang x1
+spring  spring_n2              default  vat/obj-spring_n2-default.png          88x65    magic__chung__suoi_hoi_rung x1
+lore    lore_n2                default  vat/obj-lore_n2-default.png            62x84    stone__chung__bia_rung x1
+portal  map_forest_falls       off      vat/obj-map_forest_falls-off.png      144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_forest_falls       on       vat/obj-map_forest_falls-on.png       144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_n2_west           locked   vat/obj-exit_n2_west-locked.png       142x118   wood__chung__loi_rung_duong_khoa_doc x1
+exit    exit_n2_west           open     vat/obj-exit_n2_west-open.png         116x88    wood__chung__loi_rung_duong_mo_doc x1
+exit    exit_n2_south          locked   vat/obj-exit_n2_south-locked.png      138x74    wood__chung__loi_rung_duong_khoa_ngang x1
+exit    exit_n2_south          open     vat/obj-exit_n2_south-open.png        137x73    wood__chung__loi_rung_duong_mo_ngang x1
+exit    exit_n2_east           locked   vat/obj-exit_n2_east-locked.png       142x118   wood__chung__loi_rung_duong_khoa_doc x1
+exit    exit_n2_east           open     vat/obj-exit_n2_east-open.png         116x88    wood__chung__loi_rung_duong_mo_doc x1
+prop    prop_adv_lm_n2@26,31   default  vat/v086.png                          168x116   scene piece moc (retouched game art)
+24 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_forest_falls\contact-sheet.png
+g_n2_boss        closed=True  open=True  ok
+g_n2_elite       closed=True  open=True  ok
+g_n2_special     closed=True  open=True  ok
+g_n2_a           closed=True  open=True  ok
+g_n2_b           closed=True  open=True  ok
+g_n2_c           closed=True  open=True  ok
+g_n2_d           closed=True  open=True  ok
+g_n2_e           closed=True  open=True  ok
+g_n2_f           closed=True  open=True  ok
+g_n2_g           closed=True  open=True  ok
+g_n2_h           closed=True  open=True  ok
+g_n2_i           closed=True  open=True  ok
+g_n2_j           closed=True  open=True  ok
+g_n2_k           closed=True  open=True  ok
+g_n2_l           closed=True  open=True  ok
+g_n2_m           closed=True  open=True  ok
+g_n2_n           closed=True  open=True  ok
+gate_n2_boulder  closed=False open=True  ok
+exit_n2_west     closed=True  open=True  ok
+exit_n2_south    closed=True  open=True  ok
+exit_n2_east     closed=True  open=True  ok
+chest_n2_shelf   closed=True  open=True  ok
+chest_n2_cave    closed=True  open=True  ok
+chest_n2_nook    closed=False open=True  ok
+chest_n2_glade   closed=True  open=True  ok
+chest_n2_bank    closed=True  open=True  ok
+spring_n2        closed=True  open=True  ok
+herb_n2          closed=True  open=True  ok
+lore_n2          closed=True  open=True  ok
+cover_n2_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_forest_heart closed=True  open=True  ok
+spawn_from_forest_hollow closed=True  open=True  ok
+spawn_from_forest_marsh closed=True  open=True  ok
+walk check: 34 places, 0 failing

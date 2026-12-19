@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1600,
+  "y": 900,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 1140
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1820,
+  "y": 174
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1820,
+  "y": 289
+ },
+ {
+  "name": "cover_n3_a",
+  "x": 1280,
+  "y": 460
+ },
+ {
+  "name": "gate_n3_water · đóng",
+  "x": 1640,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "gate_n3_water · mở",
+  "x": 1640,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "exit_n3_west · đóng",
+  "x": 20,
+  "y": 1160,
+  "opened": false
+ },
+ {
+  "name": "exit_n3_west · mở",
+  "x": 20,
+  "y": 1160,
+  "opened": true
+ },
+ {
+  "name": "exit_n3_east · đóng",
+  "x": 3180,
+  "y": 760,
+  "opened": false
+ },
+ {
+  "name": "exit_n3_east · mở",
+  "x": 3180,
+  "y": 760,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 180,
+  "y": 1100,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 180,
+  "y": 1100,
+  "opened": true
+ },
+ {
+  "name": "chest_n3_island · đóng",
+  "x": 1780,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "chest_n3_island · mở",
+  "x": 1780,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "chest_n3_reeds · đóng",
+  "x": 1340,
+  "y": 500,
+  "opened": false
+ },
+ {
+  "name": "chest_n3_reeds · mở",
+  "x": 1340,
+  "y": 500,
+  "opened": true
+ },
+ {
+  "name": "chest_n3_guarded · đóng",
+  "x": 2700,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "chest_n3_guarded · mở",
+  "x": 2700,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "chest_n3_bank · đóng",
+  "x": 1540,
+  "y": 1700,
+  "opened": false
+ },
+ {
+  "name": "chest_n3_bank · mở",
+  "x": 1540,
+  "y": 1700,
+  "opened": true
+ },
+ {
+  "name": "chest_n3_north · đóng",
+  "x": 2900,
+  "y": 460,
+  "opened": false
+ },
+ {
+  "name": "chest_n3_north · mở",
+  "x": 2900,
+  "y": 460,
+  "opened": true
+ },
+ {
+  "name": "puzzle_n3_wheel · đóng",
+  "x": 1820,
+  "y": 860,
+  "opened": false
+ },
+ {
+  "name": "puzzle_n3_wheel · mở",
+  "x": 1820,
+  "y": 860,
+  "opened": true
+ },
+ {
+  "name": "Chòi đổ nát",
+  "x": 2100,
+  "y": 1680
+ },
+ {
+  "name": "Cầu chính",
+  "x": 1580,
+  "y": 1340
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 420,
+  "y": 1340
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 1900,
+  "y": 60
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 2060,
+  "y": 1540
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 900,
+  "y": 1620
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 2540,
+  "y": 1300
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1860,
+  "y": 540
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 2900,
+  "y": 1540
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 740,
+  "y": 1220
+ }
+]

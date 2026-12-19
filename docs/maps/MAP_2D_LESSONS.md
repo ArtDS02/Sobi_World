@@ -91,6 +91,13 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 6. Nói rõ phần nào mới thử trên ảnh tĩnh, phần nào chưa kiểm.
 
 ## 6. Nhật ký bài học
+- Bìa Rừng, 20/12. Dò màu dễ mở thêm cột đi dưới trụ phải khu ẩn. Giữ cột 56, hàng 23–26 làm chân trụ trong cuts của hồ sơ và chạy geoCoverFade cùng walk check. Cửa vào vẫn ở cột 54–55.
+- Cổng dài, 20/12. Dùng nhiều đoạn đúng tỉ lệ cho toàn dải chặn và trạng thái mở tương ứng. Một đoạn kéo ngang làm méo tranh, dễ gây hiểu nhầm chỗ đi qua.
+
+
+- 20/12 · Bìa Rừng. Ô bia (29,27) là ngõ cụt chỉ còn một láng giềng. Khi xuất, bước loại ô cụt của terrain.py có thể biến ô đối tượng thành nước dù walk check xanh. Đối chiếu mapIssues trên bản sao, giữ vị trí bia và nối thêm bờ bên cạnh.
+- 20/12 · terrain_report.py có tên rương và cổng cố định của Rừng Sâu. Ngoài Rừng Sâu, đối chiếu thêm từng cổng và từng khu che theo ID thực tế. Không lấy dòng kiểm rương Rừng Sâu làm kết luận cho map khác.
+
 | Lỗi | Nguyên nhân | Cách tránh |
 |---|---|---|
 | Nền thành mảng đa giác lát hoa văn (3 lượt vẽ hỏng) | prompt tự thêm ô nền lặp và đoạn viền; không đọc tài liệu định hướng | đọc đủ tài liệu trước khi viết prompt; mặt đất là một tranh liền |

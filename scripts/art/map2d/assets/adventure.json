@@ -1,0 +1,233 @@
+{
+ "note": "Adventure · khối và bóng theo vật liệu. Chân cảnh đặt trên ô chặn đã khoanh trong walk.areas.",
+ "shading": {
+  "shade_rgb": [
+   128,
+   110,
+   146
+  ],
+  "sun_rgb": [
+   58,
+   44,
+   18
+  ],
+  "kinds": {
+   "beast": {
+    "side": 130,
+    "rim": 125,
+    "foot": 70,
+    "sun": 95,
+    "foot_reach": 0.3
+   },
+   "friend": {
+    "side": 80,
+    "rim": 80,
+    "foot": 30,
+    "sun": 55,
+    "foot_reach": 0.3
+   },
+   "tree": {
+    "side": 205,
+    "rim": 215,
+    "foot": 120,
+    "sun": 150,
+    "foot_reach": 0.16,
+    "under_crown": 190
+   },
+   "young": {
+    "side": 130,
+    "rim": 150,
+    "foot": 100,
+    "sun": 110,
+    "foot_reach": 0.3
+   },
+   "crown": {
+    "side": 105,
+    "rim": 0,
+    "foot": 120,
+    "sun": 70,
+    "foot_reach": 0.3
+   },
+   "marker": {
+    "side": 205,
+    "rim": 150,
+    "foot": 95,
+    "sun": 245,
+    "foot_reach": 0.22
+   },
+   "stone": {
+    "side": 125,
+    "rim": 135,
+    "foot": 135,
+    "sun": 100,
+    "foot_reach": 0.3
+   },
+   "plant": {
+    "side": 100,
+    "rim": 100,
+    "foot": 115,
+    "sun": 80,
+    "foot_reach": 0.3
+   }
+  }
+ },
+ "blocks": {
+  "trunk": {
+   "up": 9,
+   "rx": 0.34,
+   "min_rx": 10,
+   "ry": 10,
+   "pin_min_rx": 10
+  },
+  "bush": {
+   "up": 8,
+   "rx": 0.62,
+   "min_rx": 0,
+   "ry": 9
+  },
+  "rock": {
+   "up": 11,
+   "rx": 0.82,
+   "min_rx": 0,
+   "ry": 13,
+   "pin_min_rx": 10
+  },
+  "standing_stone": {
+   "up": 6,
+   "rx": 0.82,
+   "min_rx": 9,
+   "ry": 8,
+   "per_body": true,
+   "pin_min_rx": 9
+  }
+ },
+ "assets": [
+  {
+   "match": "quai/*treant*",
+   "monster_shadow": {
+    "type": "ellipse",
+    "offset": [
+     20,
+     -66
+    ],
+    "width": 0.36,
+    "ry": 70,
+    "strength": 140,
+    "blur": 18
+   }
+  },
+  {
+   "match": "quai/*",
+   "monster_shadow": {
+    "type": "pool",
+    "low": 0.86,
+    "drop": 4,
+    "strength": 170
+   }
+  },
+  {
+   "match": "character__*",
+   "shade": "friend",
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__phu*",
+   "shade": null,
+   "shadow": {
+    "group": "none"
+   },
+   "crown": false
+  },
+  {
+   "match": "*__*_tan",
+   "shade": "crown",
+   "shadow": {
+    "group": "crown"
+   },
+   "crown": true
+  },
+  {
+   "match": "*__*_tan.png",
+   "shade": "crown",
+   "shadow": {
+    "group": "crown"
+   },
+   "crown": true
+  },
+  {
+   "match": "*__co_tan_*",
+   "shade": "crown",
+   "shadow": {
+    "group": "crown"
+   },
+   "crown": true
+  },
+  {
+   "match": "*__vat_moc*",
+   "shade": "marker",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "bark__*",
+   "shade": "young",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "sapling__*",
+   "shade": "young",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "stone__*",
+   "shade": "stone",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "foliage__*",
+   "shade": "plant",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "wood__*",
+   "shade": "young",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "accent__*",
+   "shade": "plant",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  },
+  {
+   "match": "magic__*",
+   "shade": "marker",
+   "shadow": {
+    "group": "mound"
+   },
+   "crown": false
+  }
+ ]
+}

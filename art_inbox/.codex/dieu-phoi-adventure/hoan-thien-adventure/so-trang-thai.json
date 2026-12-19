@@ -101,7 +101,22 @@
   ],
   "truoc_khi_dung": "chờ duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_forest_heart/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 27,
+    "missing": 0,
+    "monsters": 11,
+    "pieces": 63,
+    "objects": 22,
+    "water": 0,
+    "place": 0
+   },
+   "luoi": 9,
+   "ban_nhap": false
+  }
  },
  "B/map_ruins_hall": {
   "ten": "Hành Lang Rune",
@@ -135,7 +150,22 @@
    "dot-codex-20261219-06/kiem/phu-thuoc.json#B/map_forest_falls"
   ],
   "ly_do_dung": "Giữ lượt cũ. Cần quyết định riêng · Giữ lệnh và lịch sử, không mở thêm.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_forest_falls/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 34,
+    "missing": 0,
+    "monsters": 17,
+    "pieces": 123,
+    "objects": 24,
+    "water": 125,
+    "place": 0
+   },
+   "luoi": 44,
+   "ban_nhap": false
+  }
  },
  "B/map_darklamp_citadel": {
   "ten": "Cổng Thành Lớn",
@@ -243,7 +273,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_forest_hollow/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 34,
+    "missing": 0,
+    "monsters": 17,
+    "pieces": 104,
+    "objects": 26,
+    "water": 133,
+    "place": 4
+   },
+   "luoi": 191,
+   "ban_nhap": false
+  }
  },
  "B/map_mountain_pass": {
   "ten": "Đèo Gió",
@@ -709,7 +754,22 @@
    "dot-codex-20261219-06/kiem/phu-thuoc.json#B/map_forest_edge"
   ],
   "lenh_khoa": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_forest_edge",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_forest_edge/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 27,
+    "missing": 0,
+    "monsters": 11,
+    "pieces": 109,
+    "objects": 22,
+    "water": 122,
+    "place": 0
+   },
+   "luoi": 44,
+   "ban_nhap": false
+  }
  },
  "B/map_forest_marsh": {
   "ten": "Đầm Sương",
@@ -725,7 +785,22 @@
    "dot-codex-20261219-06/kiem/phu-thuoc.json#B/map_forest_marsh"
   ],
   "lenh_khoa": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_forest_marsh",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_forest_marsh/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 34,
+    "missing": 0,
+    "monsters": 19,
+    "pieces": 125,
+    "objects": 24,
+    "water": 316,
+    "place": 0
+   },
+   "luoi": 14,
+   "ban_nhap": false
+  }
  },
  "B/map_ruins_gate": {
   "ten": "Cổng Tàn Tích",

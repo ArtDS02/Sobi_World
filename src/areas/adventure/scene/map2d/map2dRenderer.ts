@@ -185,7 +185,7 @@ export class Map2dRenderer implements MapRenderer {
     this.edges?.frame(cam.width / cam.zoom, cam.height / cam.zoom, this.pack);
     this.lastTime = time;
     const at = this.held ?? time;
-    view.frame(pos, walker.followerSpots(), this.held === null ? Math.min(delta, 100) * this.pace : 0, at, coverUnder(map, pos) !== null);
+    view.frame(pos, walker.followerSpots(), this.held === null ? Math.min(delta, 100) * this.pace : 0, at, coverUnder(map, pos) ?? false);
     this.objects?.frame(s, pos, at, this.deps.reduceMotion());
     this.things?.frame(s, pos);
     this.water?.frame(time, this.deps.reduceMotion());

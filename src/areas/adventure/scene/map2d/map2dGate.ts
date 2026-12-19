@@ -1,5 +1,5 @@
 // Whether a content map is drawn by the layered 2D map in the game, and which renderer does it (dev flag only: `?dev&m2d`,
-// logic/map2d/flag.ts). The pack is fetched once at start; a map is drawn this way once the pack is checked, names that map
+// logic/map2d/flag.ts). The default pack follows the current map; a map is drawn this way once the pack is checked, names that map
 // and has a picture for every state of its objects. The pack's picture files start loading right then (PackPictures), so the
 // first entry into the map does not wait for them all. Anything else (no flag, a pack that is still loading, a wrong pack, pictures
 // that did not load) is the classic drawing, with a console.warn on the first refusal. A build has none of this: the dynamic
@@ -7,7 +7,7 @@
 import type * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
 import { bindPack } from '../../logic/map2d/bind';
-import { packBaseOf } from '../../logic/map2d/flag';
+import { DEFAULT_PACK_BASE, packBaseOf } from '../../logic/map2d/flag';
 import { packFiles, parsePack, type Pack } from '../../logic/map2d/pack';
 import type { MapRenderer } from '../mapRenderer';
 import type { Walker } from '../walker';
@@ -24,8 +24,20 @@ export class Map2dGate {
   private renderer: Map2dRenderer | null = null;
   private readonly refused = new Map<string, boolean>();
 
-  constructor() {
-    if (import.meta.env.DEV && this.base !== null) void this.prepare(this.base);
+  private requested = '';
+
+  private select(map: AreaMap) {
+    if (!import.meta.env.DEV || !this.base) return;
+    const base = this.base === DEFAULT_PACK_BASE
+      ? '/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/' + map.id + '/web'
+      : this.base;
+    if (base === this.requested) return;
+    this.requested = base;
+    this.pack = null;
+    this.renderer = null;
+    this.pictures = null;
+    this.refused.clear();
+    void this.prepare(base);
   }
 
   private async prepare(base: string) {
@@ -33,9 +45,11 @@ export class Map2dGate {
       const raw: unknown = JSON.parse(await (await fetch(`${base}/scene.json`)).text());
       const result = parsePack(raw);
       if (!result.ok) throw new Error(result.reason);
+      const Renderer = (await import('./map2dRenderer')).Map2dRenderer;
+      if (base !== this.requested) return;
       this.pictures = new PackPictures(packFiles(result.pack, base));
       void this.pictures.fetchAll();
-      this.Renderer = (await import('./map2dRenderer')).Map2dRenderer;
+      this.Renderer = Renderer;
       this.pack = result.pack;
     } catch (e) {
       console.warn(`map2d: the pack at ${base} cannot be used: ${(e as Error).message}`);
@@ -44,6 +58,7 @@ export class Map2dGate {
 
   /** True when `map` is drawn by the layered 2D map now. */
   wants(map: AreaMap): boolean {
+    if (import.meta.env.DEV) this.select(map);
     if (!this.pack || !this.Renderer || this.renderer?.failedIds.has(map.id)) return false;
     let fits = this.refused.get(map.id);
     if (fits === undefined) {
