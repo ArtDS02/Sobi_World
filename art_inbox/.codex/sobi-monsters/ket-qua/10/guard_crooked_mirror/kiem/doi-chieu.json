@@ -454,14 +454,19 @@
     960
    ],
    "bbox": [
-    333,
+    391,
     586,
-    784,
+    842,
     960
    ],
-   "sha256": "bb57b9e9610a6bb26d4c7c57b89b535c509d38154250ebd80f5d0d74579961bd",
+   "sha256": "948c10949f8441fb47a69f8b8872c6c6f6bd2307e742187cccd391ada9ba9e22",
    "ty_le": 0.8717917885188874,
-   "chieu_cao": 374
+   "chieu_cao": 374,
+   "sua_neo": {
+    "dx": 58,
+    "sha256_cu": "bb57b9e9610a6bb26d4c7c57b89b535c509d38154250ebd80f5d0d74579961bd",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "guard_crooked_mirror_corr_stun_2.png",
@@ -472,14 +477,19 @@
     960
    ],
    "bbox": [
-    359,
+    390,
     622,
-    863,
+    894,
     960
    ],
-   "sha256": "fee732991fc65949495da6942bbd2ffb4173802071178030487a9cc51ed1dd20",
+   "sha256": "69514090ff417a1fa183a7e9c6f6c45849a2ca3f15866feab284912a860ea3da",
    "ty_le": 0.8717917885188874,
-   "chieu_cao": 338
+   "chieu_cao": 338,
+   "sua_neo": {
+    "dx": 31,
+    "sha256_cu": "fee732991fc65949495da6942bbd2ffb4173802071178030487a9cc51ed1dd20",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "guard_crooked_mirror_corr_stun_3.png",
@@ -508,14 +518,19 @@
     960
    ],
    "bbox": [
-    321,
+    390,
     578,
-    802,
+    871,
     960
    ],
-   "sha256": "bc96cbb6498874f4388528c5837fc932bfc4636e363c6b8c4de6aa435c11da7f",
+   "sha256": "0c3b595faec0ebfedaec7f33f21ca3a4ce1f31a563483aecd591637ee57b7fe3",
    "ty_le": 0.8717917885188874,
-   "chieu_cao": 382
+   "chieu_cao": 382,
+   "sua_neo": {
+    "dx": 69,
+    "sha256_cu": "bc96cbb6498874f4388528c5837fc932bfc4636e363c6b8c4de6aa435c11da7f",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "guard_crooked_mirror_corr_dodge_1.png",

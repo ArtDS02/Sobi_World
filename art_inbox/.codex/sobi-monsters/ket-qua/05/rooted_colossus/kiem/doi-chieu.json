@@ -386,18 +386,23 @@
     960
    ],
    "diem_phat": [
-    730,
+    668,
     732
    ],
    "bbox": [
-    334,
+    272,
     578,
-    836,
+    774,
     960
    ],
-   "sha256": "fe18bc7dbe0e1365aec23ab51a206569ddf225a2038c2e9712b34645f5f5380c",
+   "sha256": "0cdaa21555aad030d5638fac283be2c99c1363ffd2a4d33cd79192a511909044",
    "ty_le": 0.8257253540072976,
-   "chieu_cao": 382
+   "chieu_cao": 382,
+   "sua_neo": {
+    "dx": -62,
+    "sha256_cu": "fe18bc7dbe0e1365aec23ab51a206569ddf225a2038c2e9712b34645f5f5380c",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "rooted_colossus_corr_p1_cast_2.png",
@@ -690,18 +695,23 @@
     960
    ],
    "diem_phat": [
-    809,
+    701,
     824
    ],
    "bbox": [
-    379,
+    271,
     530,
-    891,
+    783,
     960
    ],
-   "sha256": "b8bcfb258da65051f3fafe4bd267747fb49c2a547052673c1facce27a494f7a2",
+   "sha256": "1655da522f8c649ebf00a218c541fcd8818cfe71c4155de244a0043b70aef789",
    "ty_le": 0.8996193917957788,
-   "chieu_cao": 430
+   "chieu_cao": 430,
+   "sua_neo": {
+    "dx": -108,
+    "sha256_cu": "b8bcfb258da65051f3fafe4bd267747fb49c2a547052673c1facce27a494f7a2",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "rooted_colossus_corr_p1_ultimate_2.png",
@@ -712,18 +722,23 @@
     960
    ],
    "diem_phat": [
-    829,
+    721,
     711
    ],
    "bbox": [
-    379,
+    271,
     491,
-    852,
+    744,
     960
    ],
-   "sha256": "fb0374764c3c477367ba8b1f1762e7b20a0bde1f40a8b2bb58f80913a3ed0c69",
+   "sha256": "81c8d15d65beadf945a631ca1a14b838e12f56d32167dbe436acf617d6870469",
    "ty_le": 0.8996193917957788,
-   "chieu_cao": 469
+   "chieu_cao": 469,
+   "sua_neo": {
+    "dx": -108,
+    "sha256_cu": "fb0374764c3c477367ba8b1f1762e7b20a0bde1f40a8b2bb58f80913a3ed0c69",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "rooted_colossus_corr_p1_ultimate_3.png",
@@ -1226,18 +1241,23 @@
     960
    ],
    "diem_phat": [
-    751,
+    696,
     779
    ],
    "bbox": [
-    328,
+    273,
     569,
-    836,
+    781,
     960
    ],
-   "sha256": "acb2051428836279ac721b45f3f1e522a65308e7bc04da8ea96b16a6cefefa1a",
+   "sha256": "9fc1dff827a9d58283d6760584f6310fee283d27dae63a09787aa4aa18c437ec",
    "ty_le": 0.8142930641853443,
-   "chieu_cao": 391
+   "chieu_cao": 391,
+   "sua_neo": {
+    "dx": -55,
+    "sha256_cu": "acb2051428836279ac721b45f3f1e522a65308e7bc04da8ea96b16a6cefefa1a",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "rooted_colossus_corr_p2_cast_2.png",
@@ -1458,18 +1478,23 @@
     960
    ],
    "diem_phat": [
-    745,
+    629,
     899
    ],
    "bbox": [
-    369,
+    253,
     516,
-    840,
+    724,
     960
    ],
-   "sha256": "0ecce82df1aa6ba242419365b4133b17c9c47cdae68059ec39b270a9a3fdfb06",
+   "sha256": "7feb10acf21a2a2360c96ea219ba052d8ba67b9c19a78a32c671c91c0a6e4c1f",
    "ty_le": 0.8803193939018757,
-   "chieu_cao": 444
+   "chieu_cao": 444,
+   "sua_neo": {
+    "dx": -116,
+    "sha256_cu": "0ecce82df1aa6ba242419365b4133b17c9c47cdae68059ec39b270a9a3fdfb06",
+    "nguon": "dot-claude-20261217-01 (chủ nhận 2026-12-19)"
+   }
   },
   {
    "file": "rooted_colossus_corr_p2_ultimate_2.png",
