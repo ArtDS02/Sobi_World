@@ -1,0 +1,86 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_storm_rods.png",
+ "sha": "95f86b06164d50901f4761f279f31eee6e4b0a28f93dbf171bde6bcfd793b175",
+ "mau": {
+  "e28c46": "aeadab",
+  "ced8e8": "cbd6e3",
+  "9e8668": "a3a2a0",
+  "969668": "b4b3b1",
+  "787e96": "545e74",
+  "462c22": "5f5264",
+  "ceb28c": "a8a7a5"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  5
+ ],
+ "lat": 430,
+ "hep": [
+  [
+   32.125,
+   11.875,
+   77.96,
+   4.5,
+   4.65625
+  ],
+  [
+   31.625,
+   12.125,
+   72.81,
+   4.5,
+   4.78125
+  ],
+  [
+   31.875,
+   12.125,
+   74.05,
+   4.5,
+   4.671875
+  ],
+  [
+   31.625,
+   30.875,
+   107.19,
+   4.5,
+   4.78125
+  ],
+  [
+   31.875,
+   30.875,
+   105.95,
+   4.5,
+   4.640625
+  ],
+  [
+   41.125,
+   30.875,
+   74.05,
+   4.5,
+   4.6875
+  ],
+  [
+   41.375,
+   30.875,
+   72.81,
+   4.5,
+   4.75
+  ],
+  [
+   32.125,
+   31.125,
+   105.95,
+   4.5,
+   4.640625
+  ],
+  [
+   40.875,
+   31.125,
+   77.96,
+   4.5,
+   4.671875
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_storm_rods.md"
+}

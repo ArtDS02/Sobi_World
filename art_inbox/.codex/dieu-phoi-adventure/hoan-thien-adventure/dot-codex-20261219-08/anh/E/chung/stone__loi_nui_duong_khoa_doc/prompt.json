@@ -1,0 +1,9 @@
+{
+ "prompt": "Create one original standalone hand-painted fantasy exploration game prop on true transparent alpha, isolated and centered with clear margin all around. Subject (Vietnamese art brief, do not write it): hai cột đá chồng đánh dấu đèo, dây cờ vải bạc màu, now LOCKED AND PHYSICALLY IMPASSABLE. Fill the center of the passage between the two sides down to the ground with a solid barrier of tảng đá lăn chắn Side view from above, spans top to bottom across a horizontal path, near post lower and far post higher, visible thickness. Image 3 is the same item in its other state. Preserve its camera, proportions, base contacts, materials and design. Change only the indicated state.\nUse image 1 only for the local palette and light. Image 2 only for brushwork and oblique three-quarter overhead camera, do not copy its subject. Show top and front surfaces. Quiet, tactile, soft gouache scumbling with grouped shapes readable small. Warm sunlight from upper left, muted cool plum shade into the right flank and deep foot. Natural edges, no heavy outlines or white rim. No surrounding scenery, dirt base, floor, drop shadow, contact shadow, halo, particles, characters, text, numbers, watermark, grid, border, logo or sheet. All enclosed gaps are transparent. Keep the entire object including extremities within frame. High resolution RGBA PNG.",
+ "referenced_image_paths": [
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_mountain_foot/U9-4/goc.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_vom.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/E/chung/stone__loi_nui_duong_mo_doc/goc.png"
+ ],
+ "transparent_background": true
+}

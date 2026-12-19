@@ -1,0 +1,5516 @@
+[
+ {
+  "id": "N/so",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/PROMPT-CODEX-HOAN-THIEN-TOAN-BO.txt",
+  "cong": "mốc",
+  "ket_qua": "dat",
+  "so_do": 332,
+  "nguong": "93111487, worktree bc1730b4 sạch, 332 SHA",
+  "bang_chung": [
+   "93111487:TRANG-THAI.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_ruins_sanctum",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_ruins_sanctum/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Bậc tường vuông và khối tách."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_ruins_sanctum/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_ruins_sanctum/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_forest_hollow",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_forest_hollow/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Dải đất bắc ngang nước gần (580–678,493–565) trên bản gốc, so cầu rời."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_forest_hollow/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_forest_hollow/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_pass",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_mountain_pass/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": "Khe đỏ nhỏ cạnh dòng xanh, kiểm lại chất liệu dung nham và giao đường."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_mountain_pass/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_mountain_pass/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_darklamp_clock",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_clock/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Kiểm cầu đã có sẵn trên nền."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_clock/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_clock/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_darklamp_fountain",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_fountain/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Kiểm mái nhà ở mép trước khi đặt vật."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_fountain/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_fountain/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_darklamp_library",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_library/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_library/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_darklamp_library/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_sunken",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_coast_sunken/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": "Dòng dài giống mẫu Rừng Sâu, kiểm vùng vũng triều."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_coast_sunken/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_coast_sunken/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_ruins_workshop",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_ruins_workshop/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": "Bốn hốc vuông, so vật che."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_ruins_workshop/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_ruins_workshop/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_sleepless_gate",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_gate/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_gate/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_gate/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_sleepless_loom",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_loom/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_loom/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_loom/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_sleepless_hill",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_hill/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Rìa bắc thẳng dài, nhánh đá sát lõi vuông."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_hill/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_hill/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_sleepless_village",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_village/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_village/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_village/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_sleepless_shade",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_shade/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_shade/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_sleepless_shade/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_storm_landing",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_landing/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Mép vực trái vuông."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_landing/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_landing/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_storm_isles",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_isles/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Kiểm các đảo bước đã dính nhau."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_isles/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_isles/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_storm_eyrie",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_eyrie/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Kiểm mép phải quanh túi đường phía tây."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_eyrie/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_eyrie/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_storm_nest",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_nest/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_nest/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_nest/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_storm_rods",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_rods/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_rods/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_storm_rods/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_turtle_shore",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_shore/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_shore/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_shore/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_turtle_ridge",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_ridge/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Mảng nước nhỏ xanh sáng."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_ridge/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_ridge/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_turtle_crown",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_crown/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": "Kiểm đường vào nhánh trên bên phải và vùng nông."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_crown/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_crown/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_turtle_fossil",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_fossil/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": "Góc phải dưới còn vuông."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_fossil/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_fossil/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_turtle_slide",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_slide/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1683,
+    935
+   ],
+   "lech": 0,
+   "xem": "Khe xanh chữ nhật ở cổ hẹp phía dưới."
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_slide/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_turtle_slide/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_peak",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_mountain_peak/goc.png",
+  "cong": "A1",
+  "ket_qua": "dat",
+  "so_do": {
+   "co": [
+    1672,
+    941
+   ],
+   "lech": 0,
+   "xem": ""
+  },
+  "nguong": "PNG đọc được, đủ khung, 1 lượt. So địa hình ở B.",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_mountain_peak/so.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/B/map_mountain_peak/goc.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/bark__cay_chet_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__cay_chet_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    448,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/bark__cay_chet_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__cay_chet_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    366,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/bark__re_troi_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__re_troi_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    256,
+    112
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/bark__re_troi_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__re_troi_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    256,
+    112
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/accent__nam_phat_sang_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/accent__nam_phat_sang_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    108,
+    61
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/accent__nam_phat_sang_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/accent__nam_phat_sang_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    108,
+    68
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/accent__nam_phat_sang_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/accent__nam_phat_sang_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    108,
+    53
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/sapling__nam_cao_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/sapling__nam_cao_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    238,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/sapling__nam_cao_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/sapling__nam_cao_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    223,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/stone__da_reu_uot_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__da_reu_uot_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    142
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/stone__da_reu_uot_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__da_reu_uot_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    195
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/stone__da_reu_uot_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__da_reu_uot_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    130
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/stone__bac_da_thac",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/stone__bac_da_thac.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/bark__vat_moc_f3",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__vat_moc_f3.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    418,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/sapling__vat_moc_n1",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/sapling__vat_moc_n1.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    509,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/bark__vat_moc_n2",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/bark__vat_moc_n2.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    576,
+    399
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/foliage__phu_f3_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/foliage__phu_f3_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    736,
+    496
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/foliage__phu_n1_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/foliage__phu_n1_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1136,
+    736
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "kiểm độ kín"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/rung/foliage__phu_n2_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/rung/foliage__phu_n2_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1056,
+    336
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-rung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/stone__bac_da_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/stone__bac_da_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    176
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/stone__bac_da_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/stone__bac_da_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    176
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/stone__vat_moc_r2",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/stone__vat_moc_r2.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    576,
+    406
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/magic__vat_moc_r3",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/magic__vat_moc_r3.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    576,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/stone__vat_moc_n6",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/stone__vat_moc_n6.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    531,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/stone__phu_r2_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/stone__phu_r2_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    976,
+    1056
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/stone__phu_r3_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/stone__phu_r3_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    416
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "kiểm độ kín"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/tan-tich/stone__phu_n6_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/tan-tich/stone__phu_n6_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1056,
+    896
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-tan-tich.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/bark__co_than_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/bark__co_than_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    232,
+    396
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/foliage__co_tan_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/foliage__co_tan_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    384,
+    203
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/bark__co_than_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/bark__co_than_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    239,
+    396
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/foliage__co_tan_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/foliage__co_tan_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    384,
+    192
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/foliage__bui_bien_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/foliage__bui_bien_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    79
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/foliage__bui_bien_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/foliage__bui_bien_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    70
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/foliage__bui_bien_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/foliage__bui_bien_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    67
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/stone__da_bo_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/stone__da_bo_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    208,
+    111
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/stone__da_bo_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/stone__da_bo_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    208,
+    102
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/stone__da_bo_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/stone__da_bo_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    208,
+    102
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/stone__da_ha_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/stone__da_ha_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    152,
+    86
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/stone__da_ha_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/stone__da_ha_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    152,
+    78
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/accent__vo_so_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/accent__vo_so_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    80,
+    52
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/accent__vo_so_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/accent__vo_so_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    80,
+    49
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/accent__rong_kho_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/accent__rong_kho_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    92,
+    52
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__go_troi_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__go_troi_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    96
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__go_troi_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__go_troi_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    96
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__coc_cau_van",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__coc_cau_van.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    64,
+    136
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__neo",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__neo.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    157
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__phao",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__phao.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    185
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__thung_hang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__thung_hang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__choi_ca",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__choi_ca.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    336,
+    296
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/stone__vat_moc_c1",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/stone__vat_moc_c1.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    349,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/wood__vat_moc_c3",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/wood__vat_moc_c3.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    573,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/foliage__phu_c1_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/foliage__phu_c1_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    976,
+    656
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/bien/stone__phu_c3_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/bien/stone__phu_c3_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    576,
+    496
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Vòm hở mép dưới, thử độ kín khu ẩn Vịnh Đắm Tàu."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-bien.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__da_tang_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__da_tang_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    220,
+    119
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__da_tang_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__da_tang_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    220,
+    114
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__da_tang_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__da_tang_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    220,
+    108
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__cot_da_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__cot_da_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    311,
+    376
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__cot_da_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__cot_da_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    261,
+    376
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__vach_doan_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__vach_doan_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    336,
+    216
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__vach_doan_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__vach_doan_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    336,
+    216
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__vach_doan_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__vach_doan_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    336,
+    216
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Đỉnh đoạn giữa thấp hơn hai đầu. Hai dãy ghép thử trong kiem/vach.jpg không hở chân."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__vach_dau_trai",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__vach_dau_trai.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    336,
+    216
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__vach_dau_phai",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__vach_dau_phai.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    336,
+    216
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/sapling__thong_kho_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/sapling__thong_kho_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    283,
+    320
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/sapling__thong_kho_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/sapling__thong_kho_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    302,
+    320
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/foliage__bui_kho_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/foliage__bui_kho_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    128,
+    74
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/foliage__bui_kho_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/foliage__bui_kho_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    128,
+    69
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/foliage__bui_kho_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/foliage__bui_kho_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    128,
+    75
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__soi_nui_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__soi_nui_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    64
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__soi_nui_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__soi_nui_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    64
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/magic__tinh_the_quang_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/magic__tinh_the_quang_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    128,
+    94
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/magic__tinh_the_quang_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/magic__tinh_the_quang_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    128,
+    76
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/magic__tinh_the_quang_c",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/magic__tinh_the_quang_c.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    128,
+    76
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/wood__ray_mo_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/wood__ray_mo_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    336,
+    96
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/wood__ray_mo_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/wood__ray_mo_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    336
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/wood__xe_gooong",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/wood__xe_gooong.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    69
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__cau_da_mat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__cau_da_mat.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    336
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__cau_da_lan_can_sau",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__cau_da_lan_can_sau.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    136
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__cau_da_lan_can_truoc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__cau_da_lan_can_truoc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    136
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/wood__cau_go_nui",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/wood__cau_go_nui.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/wood__vat_moc_m1",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/wood__vat_moc_m1.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    456,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/wood__vat_moc_m2",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/wood__vat_moc_m2.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    345,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__vat_moc_m3",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__vat_moc_m3.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    552,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__vat_moc_n4",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__vat_moc_n4.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    471,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__phu_m1_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__phu_m1_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    656,
+    496
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__phu_m2_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__phu_m2_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    656,
+    496
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "kiểm độ kín"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__phu_m3_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__phu_m3_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    576,
+    416
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/nui/stone__phu_n4_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/nui/stone__phu_n4_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    736,
+    496
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-nui.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/moc-1",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__vat_moc_mong_1.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    486,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/moc-2",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__vat_moc_mong_2.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    453,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/moc-3",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/stone__vat_moc_mong_3.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    280,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/moc-4",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__vat_moc_mong_4.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    310,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/moc-5",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__vat_moc_mong_5.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    534,
+    456
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    160
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/stone__bia_thung_khong_ngu",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/stone__bia_thung_khong_ngu.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    176
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/loi_mo_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__loi_mong_mo_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/loi_mo_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__loi_mong_mo_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Hai trạng thái chung khung và neo, mép hình lệch trên 8 px. Xem chuyển trạng thái."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/phu",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/foliage__phu_mong.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    656,
+    496
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/bark__cay_mong_a_than",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__cay_mong_a_than.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    581,
+    400
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/sapling__cay_con_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/sapling__cay_con_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    347,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/foliage__bui_cham_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/foliage__bui_cham_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    67
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/accent__nam_den_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/accent__nam_den_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    157,
+    104
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/accent__to_bac_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/accent__to_bac_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    216,
+    114
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/stone__da_reu_cham_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/stone__da_reu_cham_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    192,
+    95
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__den_mong_a",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__den_mong_a.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    146,
+    128
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/foliage__cay_mong_a_tan",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/foliage__cay_mong_a_tan.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    296
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__cau_mong_a_mat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__cau_mong_a_mat.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    336
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Mặt hẹp, khi dựng kiểm chiều sâu và chân lan can."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__cau_mong_a_lan_can_sau",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__cau_mong_a_lan_can_sau.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__cau_mong_a_lan_can_truoc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__cau_mong_a_lan_can_truoc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/bark__cay_mong_b_than",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__cay_mong_b_than.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    258,
+    400
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/loi_khoa_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__loi_mong_khoa_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Gai quấn vòm, lòng còn trống. Khi khóa cần ghép đoạn gai chắn lối đã có."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/loi_khoa_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/bark__loi_mong_khoa_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Gai quấn vòm, lòng còn trống. Khi khóa cần ghép đoạn gai chắn lối đã có."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/sapling__cay_con_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/sapling__cay_con_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    186,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/foliage__bui_cham_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/foliage__bui_cham_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    132,
+    94
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/accent__nam_den_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/accent__nam_den_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    74,
+    104
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/accent__to_bac_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/accent__to_bac_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    216,
+    307
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/stone__da_reu_cham_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/stone__da_reu_cham_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    192,
+    211
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__den_mong_b",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__den_mong_b.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    62,
+    128
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/foliage__cay_mong_b_tan",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/foliage__cay_mong_b_tan.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    311,
+    352
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__cau_mong_b_mat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__cau_mong_b_mat.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    336
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__cau_mong_b_lan_can_sau",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__cau_mong_b_lan_can_sau.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "D/thung_khong_ngu/wood__cau_mong_b_lan_can_truoc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/wood__cau_mong_b_lan_can_truoc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    496,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-D-thung_khong_ngu.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_rung_duong_khoa_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_rung_duong_khoa_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    324
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/stone__loi_nui_duong_mo_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_mo_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/stone__loi_nui_duong_mo_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_mo_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Hai trạng thái chung khung và neo, mép hình lệch trên 8 px. Xem chuyển trạng thái."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_nui_ham_mo_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_mo_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_nui_ham_mo_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_mo_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_duong_mo_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_mo_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_duong_mo_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_mo_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_ben_mo_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_mo_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_ben_mo_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_mo_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Hai trụ chéo nhưng mặt ván vẫn hướng ngang."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/magic__suoi_hoi_nui",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__suoi_hoi_nui.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    160
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/stone__loi_nui_duong_khoa_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_khoa_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/stone__loi_nui_duong_khoa_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_khoa_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_nui_ham_khoa_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_khoa_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_nui_ham_khoa_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_khoa_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_duong_khoa_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_khoa_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/magic__suoi_hoi_bien",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__suoi_hoi_bien.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    160
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/stone__bia_nui",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__bia_nui.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/stone__bia_bien",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__bia_bien.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/accent__goi_y_loi_an_nui",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/accent__goi_y_loi_an_nui.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    176
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/accent__goi_y_loi_an_bien",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/accent__goi_y_loi_an_bien.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    176,
+    176
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/magic__lo_lua_tat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__lo_lua_tat.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    112,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/magic__cot_thu_loi_tat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__cot_thu_loi_tat.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Cột sáng thiếu bệ đá và cao hơn bản tắt 79 px trong khung chung. Căn chiều cao cột khi xếp cảnh."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/stone__phien_sang_tat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__phien_sang_tat.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    136,
+    96
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_duong_khoa_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_khoa_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_ben_khoa_ngang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_khoa_ngang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/wood__loi_bien_ben_khoa_doc",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_khoa_doc.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    376,
+    316
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Hai trụ chéo nhưng mặt ván vẫn hướng ngang."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/magic__lo_lua_chay",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__lo_lua_chay.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    112,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/magic__cot_thu_loi_sang",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__cot_thu_loi_sang.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    96,
+    256
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "Cột sáng thiếu bệ đá và cao hơn bản tắt 79 px trong khung chung. Căn chiều cao cột khi xếp cảnh."
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "E/chung/magic__phien_sang_bat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__phien_sang_bat.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    136,
+    96
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-E-chung.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/mushroom_lurker",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mushroom_lurker_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    563
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "độ sáng giữa vượt 5% so với ngưỡng trên nền khu",
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/rock_beetle",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/rock_beetle_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    487
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/cliff_hawk",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/cliff_hawk_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    400
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/lava_newt",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/lava_newt_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    383
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/snow_goat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/snow_goat_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    473
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/ore_golem",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/ore_golem_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    606
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/thunder_ram",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/thunder_ram_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    533
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu",
+    "độ bão hòa vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/cinder_vulture",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/cinder_vulture_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    450
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/magma_drake",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/magma_drake_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    780
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/reef_crab",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/reef_crab_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    459
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/salt_gull",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/salt_gull_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    422
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/coral_eel",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/coral_eel_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    614
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/drift_jelly",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/drift_jelly_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    469
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/brine_wraith",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/brine_wraith_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    422
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/shell_knight",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/shell_knight_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    525
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/bell_angler",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/bell_angler_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    393
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/abyss_kraken",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/abyss_kraken_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    753
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/shadow_priest",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/shadow_priest_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    484
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/chain_censer",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chain_censer_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    482
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/ancient_guardian",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/ancient_guardian_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    834
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/insomnia_bat",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/insomnia_bat_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    462
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/lantern_snail",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/lantern_snail_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    470
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "độ sáng giữa vượt 5% so với ngưỡng trên nền khu",
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/web_weaver",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/web_weaver_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    516
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/yawn_toad",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/yawn_toad_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    498
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/thistle_hedgehog",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/thistle_hedgehog_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    465
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/nightmare_stag",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/nightmare_stag_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    489
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/sleepless_moth",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/sleepless_moth_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    639
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/chimera_forgewing",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_forgewing_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    626
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/chimera_wreckmaw",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_wreckmaw_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    762
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/chimera_idol_warden",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_idol_warden_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    847
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/chimera_nightterror",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_nightterror_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    1024,
+    704
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/mimic_forest",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_forest_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    572
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "độ sáng giữa vượt 5% so với ngưỡng trên nền khu",
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/mimic_mountain",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_mountain_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    590
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "G/mimic_ruins",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_ruins_map.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    640,
+    628
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": [
+    "vùng sáng vượt 5% so với ngưỡng trên nền khu",
+    "độ bão hòa vượt 5% so với ngưỡng trên nền khu"
+   ]
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-G.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "I/nen_sleepless_thuong",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/I/nen_sleepless_thuong.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "goc": [
+    1672,
+    941
+   ],
+   "khung": [
+    1600,
+    900
+   ],
+   "do_sang_do_lech_bao_hoa": {
+    "tron": [
+     97.8,
+     33.2,
+     74.2
+    ],
+    "san_heo": [
+     107.8,
+     17.0,
+     73.2
+    ],
+    "san_quai": [
+     118.9,
+     16.1,
+     71.2
+    ],
+    "sau_trum": [
+     134.8,
+     26.4,
+     64.9
+    ],
+    "tien_canh": [
+     73.7,
+     23.7,
+     76.6
+    ]
+   }
+  },
+  "nguong": "1600 × 900 RGB, không phóng, không kéo méo",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/nen_sleepless_thuong.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "I/nen_sleepless_trum",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/I/nen_sleepless_trum.png",
+  "cong": "A2",
+  "ket_qua": "dat",
+  "so_do": {
+   "goc": [
+    1672,
+    941
+   ],
+   "khung": [
+    1600,
+    900
+   ],
+   "do_sang_do_lech_bao_hoa": {
+    "tron": [
+     83.4,
+     34.2,
+     93.6
+    ],
+    "san_heo": [
+     101.9,
+     16.8,
+     86.1
+    ],
+    "san_quai": [
+     107.1,
+     16.0,
+     86.5
+    ],
+    "sau_trum": [
+     122.1,
+     34.7,
+     83.7
+    ],
+    "tien_canh": [
+     58.3,
+     20.5,
+     95.1
+    ]
+   }
+  },
+  "nguong": "1600 × 900 RGB, không phóng, không kéo méo",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/nen_sleepless_trum.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/water",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/water.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/fire",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/fire.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/nature",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/nature.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/earth",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/earth.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/metal",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/metal.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/thunder",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/thunder.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/dark",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/dark.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/light",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/light.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "A3/void",
+  "tep": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/A3/void.png",
+  "cong": "A3",
+  "ket_qua": "dat",
+  "so_do": {
+   "khung": [
+    144,
+    144
+   ],
+   "bien": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "xem": []
+  },
+  "nguong": "PNG RGBA, lề 8, không phóng, không cụt",
+  "bang_chung": [
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.json",
+   "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/kiem/cat-A3.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ }
+]

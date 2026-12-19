@@ -1,0 +1,48 @@
+{
+ "D/thung_khong_ngu/loi_mo_ngang": {
+  "ghep": "D/thung_khong_ngu/loi_khoa_ngang",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   8,
+   167,
+   367,
+   307
+  ],
+  "bien_2": [
+   8,
+   173,
+   367,
+   307
+  ]
+ },
+ "D/thung_khong_ngu/loi_mo_doc": {
+  "ghep": "D/thung_khong_ngu/loi_khoa_doc",
+  "khung": [
+   376,
+   316
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "bien_1": [
+   24,
+   8,
+   351,
+   307
+  ],
+  "bien_2": [
+   44,
+   9,
+   331,
+   306
+  ]
+ }
+}

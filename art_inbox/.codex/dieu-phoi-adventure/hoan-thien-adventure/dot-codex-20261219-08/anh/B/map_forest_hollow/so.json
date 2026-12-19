@@ -1,0 +1,37 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_forest_hollow.png",
+ "sha": "8f75ec7b7d4e574d1deb0900fd11a496d36316f7352b8dfa1e991b797668adeb",
+ "mau": {
+  "e28c46": "a7826e",
+  "ceb28c": "a17c68",
+  "9e8668": "9c7763",
+  "969668": "ad8874",
+  "462c22": "63473f",
+  "426ca0": "407a84",
+  "3e5c42": "365549"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  0
+ ],
+ "lat": 192,
+ "hep": [
+  [
+   12.875,
+   11.375,
+   126.75,
+   4.5,
+   4.6875
+  ],
+  [
+   18.375,
+   28.875,
+   144.72,
+   4.5,
+   4.671875
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_forest_hollow.md"
+}

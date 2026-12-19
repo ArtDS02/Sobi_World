@@ -1,0 +1,1230 @@
+{
+ "E/chung/wood__loi_rung_duong_khoa_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_rung_duong_khoa_doc.png",
+  "sha": "8e2fe91750e978abb4b42c8ae55d20a3c468cbd61bfbbb4a8ac0026c0a12659b",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.85
+  ],
+  "chan": [
+   188,
+   316
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.85,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_rung_duong_mo_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_rung_duong_khoa_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.28169014084507044,
+  "xem": [],
+  "khung": [
+   376,
+   324
+  ],
+  "noi_dung": [
+   360,
+   306
+  ]
+ },
+ "E/chung/stone__loi_nui_duong_mo_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_mo_ngang.png",
+  "sha": "297d2b162d9a9e0856804bacf2e62bbebbeda200b41f73cd9202f2e1e6c13976",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/stone__loi_nui_duong_khoa_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_mo_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2158273381294964,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   162
+  ]
+ },
+ "E/chung/stone__loi_nui_duong_mo_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_mo_doc.png",
+  "sha": "d2505fac9c92ada2066082bdfed0726a97bb5e364d5c10ba17ec77f6219a9cbe",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/stone__loi_nui_duong_khoa_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_mo_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.30181086519114686,
+  "xem": [
+   "Hai trạng thái chung khung và neo, mép hình lệch trên 8 px. Xem chuyển trạng thái."
+  ],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   331,
+   300
+  ]
+ },
+ "E/chung/wood__loi_nui_ham_mo_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_mo_ngang.png",
+  "sha": "41e5d1b9001f750bee1c7d2bdf2bf895864b4a37d06db639bc4e2dbbea718a9b",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_nui_ham_khoa_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_mo_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2553191489361702,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   232
+  ]
+ },
+ "E/chung/wood__loi_nui_ham_mo_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_mo_doc.png",
+  "sha": "706991d93f89c53c6b1a4095c8fd28f98f9917beb5f199770b8ee96d6014c5b2",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_nui_ham_khoa_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_mo_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.30425963488843816,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   358,
+   300
+  ]
+ },
+ "E/chung/wood__loi_bien_duong_mo_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_mo_ngang.png",
+  "sha": "1ae2a6a87cfeac9059b0e05b7ff1dac3b5474011a31c5d7a095e9a37ccedd9de",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_duong_khoa_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_mo_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2360655737704918,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   185
+  ]
+ },
+ "E/chung/wood__loi_bien_duong_mo_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_mo_doc.png",
+  "sha": "56f30dfb60a925970036bd29fb113f49b48e6d03f1582b198c338c6250c00455",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_duong_khoa_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_mo_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.20040080160320642,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   179,
+   300
+  ]
+ },
+ "E/chung/wood__loi_bien_ben_mo_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_mo_ngang.png",
+  "sha": "6a32b55729b2a1f5f6307477e44a03a2eea32fd3cedb13f364cd5e349128d496",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_ben_khoa_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_mo_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2247191011235955,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   140
+  ]
+ },
+ "E/chung/wood__loi_bien_ben_mo_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_mo_doc.png",
+  "sha": "c186e482e73fdd1e498d3310a1abc912f5ca4c88e9a460dfe7070853f239a01c",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_ben_khoa_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_mo_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2767102229054573,
+  "xem": [
+   "Hai trụ chéo nhưng mặt ván vẫn hướng ngang."
+  ],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   237
+  ]
+ },
+ "E/chung/magic__suoi_hoi_nui": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__suoi_hoi_nui.png",
+  "sha": "4994ac5943a1b52b9f833e3fd56d6adb0f4bd794273f00d0cdda88bbf86be8c1",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   1.8
+  ],
+  "chan": [
+   88,
+   147
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.8,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.15151515151515152,
+  "xem": [],
+  "khung": [
+   176,
+   160
+  ],
+  "noi_dung": [
+   160,
+   135
+  ]
+ },
+ "E/chung/stone__loi_nui_duong_khoa_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_khoa_ngang.png",
+  "sha": "25c0e778b67d696d2dc569c054df226218f94617afefa7e952edf78fee6e798c",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/stone__loi_nui_duong_mo_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_khoa_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.21518230723251644,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   162
+  ]
+ },
+ "E/chung/stone__loi_nui_duong_khoa_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__loi_nui_duong_khoa_doc.png",
+  "sha": "119c117a0c7ffc428107bb94dc8d06d736f4d151c29d724353e29919cc5ee91a",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/stone__loi_nui_duong_mo_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_khoa_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2995008319467554,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   299
+  ]
+ },
+ "E/chung/wood__loi_nui_ham_khoa_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_khoa_ngang.png",
+  "sha": "51b0f9622f4e22b8dcbc09d849175ef47be1e5c12ec8a2ce4a90f7cff7e7f5f4",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_nui_ham_mo_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_khoa_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2517482517482518,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   234
+  ]
+ },
+ "E/chung/wood__loi_nui_ham_khoa_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_nui_ham_khoa_doc.png",
+  "sha": "d1d9ca13310cb00abefe60e90e21a636ddfdb7c21633560be01456f372b9ef97",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_nui_ham_mo_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_khoa_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.30303030303030304,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   300
+  ]
+ },
+ "E/chung/wood__loi_bien_duong_khoa_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_khoa_ngang.png",
+  "sha": "e026ef72fb534b5561e3959eb1b341fac8f7696ca805754804ac64e5e39f167a",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_duong_mo_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_khoa_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2354480052321779,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   185
+  ]
+ },
+ "E/chung/magic__suoi_hoi_bien": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__suoi_hoi_bien.png",
+  "sha": "f41ab57d3f05a5f911a44c770f84afb29ce8b503a7eba2ef000fb6e0bd6701b3",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   1.8
+  ],
+  "chan": [
+   82,
+   148
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.8,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.13570822731128074,
+  "xem": [],
+  "khung": [
+   176,
+   160
+  ],
+  "noi_dung": [
+   160,
+   106
+  ]
+ },
+ "E/chung/stone__bia_nui": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__bia_nui.png",
+  "sha": "c58a8681d2aa985ca509f7b86ce0fc2d8457f9f006650cf85e7bc122718b2a0b",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   1.6
+  ],
+  "chan": [
+   46,
+   133
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.08998875140607424,
+  "xem": [],
+  "khung": [
+   96,
+   144
+  ],
+  "noi_dung": [
+   80,
+   86
+  ]
+ },
+ "E/chung/stone__bia_bien": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__bia_bien.png",
+  "sha": "e53785ca6c6ddc454a7ee90ddd272233013dc4340a9d9d17423723864c859f9f",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   1.6
+  ],
+  "chan": [
+   47,
+   132
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.10624169986719788,
+  "xem": [],
+  "khung": [
+   96,
+   144
+  ],
+  "noi_dung": [
+   80,
+   93
+  ]
+ },
+ "E/chung/accent__goi_y_loi_an_nui": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/accent__goi_y_loi_an_nui.png",
+  "sha": "3bf61746bf392833f7b2cba63c08ddb4bad2e27801c354a0641543febf23ecd6",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   2.0
+  ],
+  "chan": [
+   80,
+   162
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 2.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.17130620985010706,
+  "xem": [],
+  "khung": [
+   176,
+   176
+  ],
+  "noi_dung": [
+   160,
+   149
+  ]
+ },
+ "E/chung/accent__goi_y_loi_an_bien": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/accent__goi_y_loi_an_bien.png",
+  "sha": "2d8578b4b8aa4f711c099640e49ff7efc596e2177f5cd3718490093bc8a2959e",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   2.0
+  ],
+  "chan": [
+   84,
+   162
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 2.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null,
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.16771488469601678,
+  "xem": [],
+  "khung": [
+   176,
+   176
+  ],
+  "noi_dung": [
+   160,
+   147
+  ]
+ },
+ "E/chung/magic__lo_lua_tat": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__lo_lua_tat.png",
+  "sha": "05fb26785a236d128c5a34a9559aa3c695613b19880a940cb70dd79c5cf847f5",
+  "lop": 2,
+  "co_o": [
+   1.2,
+   1.6
+  ],
+  "chan": [
+   56,
+   136
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/magic__lo_lua_chay",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__lo_lua_tat",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.09048067860508954,
+  "xem": [],
+  "khung": [
+   112,
+   144
+  ],
+  "noi_dung": [
+   96,
+   95
+  ]
+ },
+ "E/chung/magic__cot_thu_loi_tat": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__cot_thu_loi_tat.png",
+  "sha": "7872be836c96c399b5137861497b5faf5aef05ca96d65d589b236e215a2afc21",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   3.0
+  ],
+  "chan": [
+   48,
+   248
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/magic__cot_thu_loi_sang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__cot_thu_loi_tat",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.09650180940892641,
+  "xem": [
+   "Cột sáng thiếu bệ đá và cao hơn bản tắt 79 px trong khung chung. Căn chiều cao cột khi xếp cảnh."
+  ],
+  "khung": [
+   96,
+   256
+  ],
+  "noi_dung": [
+   80,
+   121
+  ]
+ },
+ "E/chung/stone__phien_sang_tat": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/stone__phien_sang_tat.png",
+  "sha": "26914574ba432aee7b60725b353d8130feb8c93026f0d38e3034eecf99a7d96a",
+  "lop": 1,
+  "co_o": [
+   1.5,
+   1.0
+  ],
+  "chan": [
+   68,
+   48
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": "E/chung/magic__phien_sang_bat",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__phien_sang_tat",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.09884678747940692,
+  "xem": [],
+  "khung": [
+   136,
+   96
+  ],
+  "noi_dung": [
+   120,
+   68
+  ]
+ },
+ "E/chung/wood__loi_bien_duong_khoa_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_duong_khoa_doc.png",
+  "sha": "b1b75d508299d58ddc3af5767b158b4c693cd3eb71ac21a49069585024387f28",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_duong_mo_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_khoa_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.20242914979757085,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   178,
+   300
+  ]
+ },
+ "E/chung/wood__loi_bien_ben_khoa_ngang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_khoa_ngang.png",
+  "sha": "e247d3abdb7072d02fbbdcde9995487ec77aa5f0c2d4cfba4fe9d9b96add3141",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_ben_mo_ngang",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_khoa_ngang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.21201413427561838,
+  "xem": [],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   137
+  ]
+ },
+ "E/chung/wood__loi_bien_ben_khoa_doc": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/wood__loi_bien_ben_khoa_doc.png",
+  "sha": "f0b07b3a66acba07e7735aee65cf26abe589a9337bedabfbc708088d666a5add",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/wood__loi_bien_ben_mo_doc",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_khoa_doc",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.2735562310030395,
+  "xem": [
+   "Hai trụ chéo nhưng mặt ván vẫn hướng ngang."
+  ],
+  "khung": [
+   376,
+   316
+  ],
+  "noi_dung": [
+   360,
+   234
+  ]
+ },
+ "E/chung/magic__lo_lua_chay": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__lo_lua_chay.png",
+  "sha": "464c69558e0281fe1b5e7e5b962cccc6a6f3bf826d2f1d70ad60a9e5481d7d79",
+  "lop": 2,
+  "co_o": [
+   1.2,
+   1.6
+  ],
+  "chan": [
+   56,
+   136
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/magic__lo_lua_tat",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__lo_lua_chay",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.08921933085501858,
+  "xem": [],
+  "khung": [
+   112,
+   144
+  ],
+  "noi_dung": [
+   96,
+   95
+  ]
+ },
+ "E/chung/magic__cot_thu_loi_sang": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__cot_thu_loi_sang.png",
+  "sha": "6babc433d2d6d0ca70e798f2389b1e4433eb81b1e0152feb500d75515ad66d48",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   3.0
+  ],
+  "chan": [
+   48,
+   248
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "E/chung/magic__cot_thu_loi_tat",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__cot_thu_loi_sang",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.1386481802426343,
+  "xem": [
+   "Cột sáng thiếu bệ đá và cao hơn bản tắt 79 px trong khung chung. Căn chiều cao cột khi xếp cảnh."
+  ],
+  "khung": [
+   96,
+   256
+  ],
+  "noi_dung": [
+   80,
+   200
+  ]
+ },
+ "E/chung/magic__phien_sang_bat": {
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/E/chung/magic__phien_sang_bat.png",
+  "sha": "4d86cc61cce5ba117eba68b1e807ce766ab76732e43e3953d864e635a75f02a1",
+  "lop": 1,
+  "co_o": [
+   1.5,
+   1.0
+  ],
+  "chan": [
+   68,
+   48
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": "E/chung/stone__phien_sang_tat",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__phien_sang_bat",
+  "bien": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "ti_le": 0.09917355371900827,
+  "xem": [],
+  "khung": [
+   136,
+   96
+  ],
+  "noi_dung": [
+   120,
+   68
+  ]
+ }
+}

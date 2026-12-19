@@ -1,0 +1,30 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_mountain_pass.png",
+ "sha": "c2158b7cbabadbb98bfb42e52868ad681770f6f729ef0dd9043d98fe2209ae38",
+ "mau": {
+  "e28c46": "ab7e6f",
+  "d65428": "c64332",
+  "ceb28c": "a57869",
+  "9e8668": "a07364",
+  "969668": "b18475",
+  "5c5464": "514652",
+  "462c22": "644543"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  2,
+  2
+ ],
+ "lat": 456,
+ "hep": [
+  [
+   26.125,
+   10.375,
+   53.25,
+   4.5,
+   4.6875
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_mountain_pass.md"
+}

@@ -1,0 +1,145 @@
+{
+ "D/dao_mai_rua/vat-1": [
+  "D/dao_mai_rua/stone__da_vay_mai_a",
+  "D/dao_mai_rua/stone__da_vay_mai_b"
+ ],
+ "D/dao_mai_rua/vat-2": [
+  "D/dao_mai_rua/stone__cot_da_phien_a",
+  "D/dao_mai_rua/stone__cot_da_phien_b"
+ ],
+ "D/dao_mai_rua/vat-3": [
+  "D/dao_mai_rua/sapling__bach_lun_a",
+  "D/dao_mai_rua/sapling__bach_lun_b"
+ ],
+ "D/dao_mai_rua/vat-4": [
+  "D/dao_mai_rua/foliage__co_da_a",
+  "D/dao_mai_rua/foliage__co_da_b"
+ ],
+ "D/dao_mai_rua/vat-5": [
+  "D/dao_mai_rua/bark__re_da_troi_a",
+  "D/dao_mai_rua/bark__re_da_troi_b"
+ ],
+ "D/dao_mai_rua/vat-6": [
+  "D/dao_mai_rua/stone__vay_hoa_thach_a",
+  "D/dao_mai_rua/stone__vay_hoa_thach_b"
+ ],
+ "D/dao_mai_rua/vat-7": [
+  "D/dao_mai_rua/stone__cau_mai_a_mat",
+  "D/dao_mai_rua/stone__cau_mai_a_lan_can_sau",
+  "D/dao_mai_rua/stone__cau_mai_a_lan_can_truoc",
+  "D/dao_mai_rua/stone__cau_mai_b_mat",
+  "D/dao_mai_rua/stone__cau_mai_b_lan_can_sau",
+  "D/dao_mai_rua/stone__cau_mai_b_lan_can_truoc"
+ ],
+ "D/dao_mai_rua/moc-1": [
+  "D/dao_mai_rua/stone__vat_moc_mai_nut"
+ ],
+ "D/dao_mai_rua/moc-2": [
+  "D/dao_mai_rua/stone__vat_moc_dau_rua"
+ ],
+ "D/dao_mai_rua/moc-3": [
+  "D/dao_mai_rua/bark__vat_moc_cay_co_mai_than",
+  "D/dao_mai_rua/foliage__vat_moc_cay_co_mai_tan"
+ ],
+ "D/dao_mai_rua/moc-4": [
+  "D/dao_mai_rua/stone__vat_moc_hoa_thach"
+ ],
+ "D/dao_mai_rua/moc-5": [
+  "D/dao_mai_rua/stone__vat_moc_cot_nghieng"
+ ],
+ "D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua": [
+  "D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua/png"
+ ],
+ "D/dao_mai_rua/stone__bia_dao_mai_rua": [
+  "D/dao_mai_rua/stone__bia_dao_mai_rua/png"
+ ],
+ "D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua": [
+  "D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua/png"
+ ],
+ "D/dao_mai_rua/loi_mo_ngang": [
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_ngang"
+ ],
+ "D/dao_mai_rua/loi_mo_doc": [
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_doc"
+ ],
+ "D/dao_mai_rua/loi_khoa_ngang": [
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_ngang"
+ ],
+ "D/dao_mai_rua/loi_khoa_doc": [
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_doc"
+ ],
+ "D/dao_mai_rua/phu": [
+  "D/dao_mai_rua/stone__phu_dao_mai_rua"
+ ],
+ "D/dinh_giong/vat-1": [
+  "D/dinh_giong/stone__granit_a",
+  "D/dinh_giong/stone__granit_b"
+ ],
+ "D/dinh_giong/vat-2": [
+  "D/dinh_giong/stone__cot_thu_loi_a",
+  "D/dinh_giong/stone__cot_thu_loi_b"
+ ],
+ "D/dinh_giong/vat-3": [
+  "D/dinh_giong/sapling__thong_gio_a",
+  "D/dinh_giong/sapling__thong_gio_b"
+ ],
+ "D/dinh_giong/vat-4": [
+  "D/dinh_giong/foliage__co_gio_a",
+  "D/dinh_giong/foliage__co_gio_b"
+ ],
+ "D/dinh_giong/vat-5": [
+  "D/dinh_giong/wood__cot_co_bac_a",
+  "D/dinh_giong/wood__cot_co_bac_b"
+ ],
+ "D/dinh_giong/vat-6": [
+  "D/dinh_giong/wood__cau_day_a_mat",
+  "D/dinh_giong/wood__cau_day_a_lan_can_sau",
+  "D/dinh_giong/wood__cau_day_a_lan_can_truoc",
+  "D/dinh_giong/wood__cau_day_b_mat",
+  "D/dinh_giong/wood__cau_day_b_day_trai",
+  "D/dinh_giong/wood__cau_day_b_day_phai"
+ ],
+ "D/dinh_giong/vat-7": [
+  "D/dinh_giong/stone__da_troi_a",
+  "D/dinh_giong/stone__da_troi_b"
+ ],
+ "D/dinh_giong/moc-1": [
+  "D/dinh_giong/stone__vat_moc_thu_loi_lon"
+ ],
+ "D/dinh_giong/moc-2": [
+  "D/dinh_giong/stone__vat_moc_neo_xich"
+ ],
+ "D/dinh_giong/moc-3": [
+  "D/dinh_giong/stone__vat_moc_chim_gio"
+ ],
+ "D/dinh_giong/moc-4": [
+  "D/dinh_giong/foliage__vat_moc_to_may"
+ ],
+ "D/dinh_giong/moc-5": [
+  "D/dinh_giong/stone__vat_moc_vong_dong"
+ ],
+ "D/dinh_giong/magic__suoi_hoi_dinh_giong": [
+  "D/dinh_giong/magic__suoi_hoi_dinh_giong/png"
+ ],
+ "D/dinh_giong/stone__bia_dinh_giong": [
+  "D/dinh_giong/stone__bia_dinh_giong/png"
+ ],
+ "D/dinh_giong/accent__goi_y_loi_an_dinh_giong": [
+  "D/dinh_giong/accent__goi_y_loi_an_dinh_giong/png"
+ ],
+ "D/dinh_giong/loi_mo_ngang": [
+  "D/dinh_giong/wood__loi_dinh_giong_duong_mo_ngang"
+ ],
+ "D/dinh_giong/loi_mo_doc": [
+  "D/dinh_giong/wood__loi_dinh_giong_duong_mo_doc"
+ ],
+ "D/dinh_giong/loi_khoa_ngang": [
+  "D/dinh_giong/wood__loi_dinh_giong_duong_khoa_ngang"
+ ],
+ "D/dinh_giong/loi_khoa_doc": [
+  "D/dinh_giong/wood__loi_dinh_giong_duong_khoa_doc"
+ ],
+ "D/dinh_giong/phu": [
+  "D/dinh_giong/stone__phu_dinh_giong"
+ ]
+}

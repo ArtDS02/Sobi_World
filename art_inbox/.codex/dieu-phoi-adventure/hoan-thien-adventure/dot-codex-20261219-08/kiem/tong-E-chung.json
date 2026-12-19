@@ -1,0 +1,756 @@
+{
+ "E/chung/wood__loi_rung_duong_khoa_doc": {
+  "nen": "B/map_forest_edge",
+  "so_nen": [
+   84,
+   125,
+   87
+  ],
+  "goc": [
+   77,
+   131,
+   87
+  ],
+  "dong_bo": [
+   75,
+   127,
+   86
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   75,
+   127,
+   86
+  ],
+  "loi": []
+ },
+ "E/chung/stone__loi_nui_duong_mo_ngang": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   93,
+   144,
+   75
+  ],
+  "dong_bo": [
+   83,
+   128,
+   75
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   83,
+   128,
+   75
+  ],
+  "loi": []
+ },
+ "E/chung/stone__loi_nui_duong_mo_doc": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   103,
+   159,
+   80
+  ],
+  "dong_bo": [
+   82,
+   127,
+   79
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   82,
+   127,
+   79
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_nui_ham_mo_ngang": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   101,
+   155,
+   85
+  ],
+  "dong_bo": [
+   81,
+   125,
+   86
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   81,
+   125,
+   86
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_nui_ham_mo_doc": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   86,
+   147,
+   95
+  ],
+  "dong_bo": [
+   73,
+   126,
+   95
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   73,
+   126,
+   95
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_duong_mo_ngang": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   119,
+   174,
+   102
+  ],
+  "dong_bo": [
+   136,
+   198,
+   101
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   136,
+   198,
+   101
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_duong_mo_doc": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   119,
+   183,
+   114
+  ],
+  "dong_bo": [
+   135,
+   206,
+   112
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   135,
+   206,
+   112
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_ben_mo_ngang": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   131,
+   181,
+   100
+  ],
+  "dong_bo": [
+   150,
+   206,
+   99
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   150,
+   206,
+   99
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_ben_mo_doc": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   131,
+   190,
+   94
+  ],
+  "dong_bo": [
+   149,
+   213,
+   92
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   149,
+   213,
+   92
+  ],
+  "loi": []
+ },
+ "E/chung/magic__suoi_hoi_nui": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   110,
+   170,
+   68
+  ],
+  "dong_bo": [
+   85,
+   132,
+   69
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   85,
+   132,
+   69
+  ],
+  "loi": []
+ },
+ "E/chung/stone__loi_nui_duong_khoa_ngang": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   98,
+   150,
+   80
+  ],
+  "dong_bo": [
+   83,
+   128,
+   81
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   83,
+   128,
+   81
+  ],
+  "loi": []
+ },
+ "E/chung/stone__loi_nui_duong_khoa_doc": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   101,
+   156,
+   76
+  ],
+  "dong_bo": [
+   83,
+   128,
+   77
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   83,
+   128,
+   77
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_nui_ham_khoa_ngang": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   106,
+   158,
+   85
+  ],
+  "dong_bo": [
+   84,
+   124,
+   85
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   84,
+   124,
+   85
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_nui_ham_khoa_doc": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   89,
+   147,
+   90
+  ],
+  "dong_bo": [
+   76,
+   125,
+   90
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   76,
+   125,
+   90
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_duong_khoa_ngang": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   119,
+   174,
+   106
+  ],
+  "dong_bo": [
+   135,
+   197,
+   105
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   135,
+   197,
+   105
+  ],
+  "loi": []
+ },
+ "E/chung/magic__suoi_hoi_bien": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   143,
+   208,
+   79
+  ],
+  "dong_bo": [
+   143,
+   208,
+   79
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   143,
+   208,
+   79
+  ],
+  "loi": []
+ },
+ "E/chung/stone__bia_nui": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   103,
+   143,
+   92
+  ],
+  "dong_bo": [
+   92,
+   129,
+   91
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   129,
+   91
+  ],
+  "loi": []
+ },
+ "E/chung/stone__bia_bien": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   159,
+   200,
+   98
+  ],
+  "dong_bo": [
+   159,
+   200,
+   98
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   159,
+   200,
+   98
+  ],
+  "loi": []
+ },
+ "E/chung/accent__goi_y_loi_an_nui": {
+  "nen": "B/map_mountain_foot",
+  "so_nen": [
+   104,
+   124,
+   98
+  ],
+  "goc": [
+   95,
+   153,
+   88
+  ],
+  "dong_bo": [
+   92,
+   148,
+   88
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   92,
+   148,
+   88
+  ],
+  "loi": []
+ },
+ "E/chung/accent__goi_y_loi_an_bien": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   136,
+   204,
+   113
+  ],
+  "dong_bo": [
+   152,
+   222,
+   110
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   152,
+   222,
+   110
+  ],
+  "loi": []
+ },
+ "E/chung/magic__lo_lua_tat": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   99,
+   147,
+   56
+  ],
+  "dong_bo": [
+   76,
+   114,
+   58
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   76,
+   114,
+   58
+  ],
+  "loi": []
+ },
+ "E/chung/magic__cot_thu_loi_tat": {
+  "nen": "B/map_mountain_pass",
+  "so_nen": [
+   100,
+   140,
+   87
+  ],
+  "goc": [
+   95,
+   145,
+   70
+  ],
+  "dong_bo": [
+   95,
+   145,
+   70
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   95,
+   145,
+   70
+  ],
+  "loi": []
+ },
+ "E/chung/stone__phien_sang_tat": {
+  "nen": "B/map_ruins_crypt",
+  "so_nen": [
+   94,
+   136,
+   73
+  ],
+  "goc": [
+   122,
+   164,
+   63
+  ],
+  "dong_bo": [
+   98,
+   131,
+   65
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   98,
+   131,
+   65
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_duong_khoa_doc": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   120,
+   187,
+   114
+  ],
+  "dong_bo": [
+   137,
+   208,
+   111
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   137,
+   208,
+   111
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_ben_khoa_ngang": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   124,
+   181,
+   110
+  ],
+  "dong_bo": [
+   142,
+   205,
+   109
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   142,
+   205,
+   109
+  ],
+  "loi": []
+ },
+ "E/chung/wood__loi_bien_ben_khoa_doc": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   126,
+   190,
+   102
+  ],
+  "dong_bo": [
+   144,
+   211,
+   100
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   144,
+   211,
+   100
+  ],
+  "loi": []
+ },
+ "E/chung/magic__lo_lua_chay": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   107,
+   162,
+   75
+  ],
+  "dong_bo": [
+   77,
+   115,
+   74
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   77,
+   115,
+   74
+  ],
+  "loi": []
+ },
+ "E/chung/magic__cot_thu_loi_sang": {
+  "nen": "B/map_mountain_pass",
+  "so_nen": [
+   100,
+   140,
+   87
+  ],
+  "goc": [
+   114,
+   171,
+   84
+  ],
+  "dong_bo": [
+   100,
+   150,
+   85
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   100,
+   150,
+   85
+  ],
+  "loi": []
+ },
+ "E/chung/magic__phien_sang_bat": {
+  "nen": "B/map_ruins_crypt",
+  "so_nen": [
+   94,
+   136,
+   73
+  ],
+  "goc": [
+   124,
+   172,
+   75
+  ],
+  "dong_bo": [
+   98,
+   135,
+   77
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   98,
+   135,
+   77
+  ],
+  "loi": []
+ }
+}

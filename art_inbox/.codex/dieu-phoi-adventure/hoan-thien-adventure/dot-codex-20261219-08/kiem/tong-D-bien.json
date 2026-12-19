@@ -1,0 +1,702 @@
+{
+ "D/bien/bark__co_than_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   114,
+   174,
+   101
+  ],
+  "dong_bo": [
+   114,
+   174,
+   101
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   114,
+   174,
+   101
+  ],
+  "loi": []
+ },
+ "D/bien/foliage__co_tan_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   114,
+   172,
+   64
+  ],
+  "dong_bo": [
+   130,
+   196,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   130,
+   196,
+   63
+  ],
+  "loi": []
+ },
+ "D/bien/bark__co_than_b": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   113,
+   183,
+   98
+  ],
+  "dong_bo": [
+   110,
+   179,
+   98
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   110,
+   179,
+   98
+  ],
+  "loi": []
+ },
+ "D/bien/foliage__co_tan_b": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   118,
+   180,
+   58
+  ],
+  "dong_bo": [
+   134,
+   203,
+   58
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   134,
+   203,
+   58
+  ],
+  "loi": []
+ },
+ "D/bien/foliage__bui_bien_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   105,
+   166,
+   74
+  ],
+  "dong_bo": [
+   120,
+   189,
+   74
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   120,
+   189,
+   74
+  ],
+  "loi": []
+ },
+ "D/bien/foliage__bui_bien_b": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   101,
+   155,
+   61
+  ],
+  "dong_bo": [
+   115,
+   177,
+   61
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   115,
+   177,
+   61
+  ],
+  "loi": []
+ },
+ "D/bien/foliage__bui_bien_c": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   96,
+   157,
+   62
+  ],
+  "dong_bo": [
+   110,
+   179,
+   63
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   110,
+   179,
+   63
+  ],
+  "loi": []
+ },
+ "D/bien/stone__da_bo_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   104,
+   179,
+   74
+  ],
+  "dong_bo": [
+   118,
+   203,
+   74
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   118,
+   203,
+   74
+  ],
+  "loi": []
+ },
+ "D/bien/stone__da_bo_b": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   107,
+   186,
+   78
+  ],
+  "dong_bo": [
+   122,
+   211,
+   77
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   122,
+   211,
+   77
+  ],
+  "loi": []
+ },
+ "D/bien/stone__da_bo_c": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   107,
+   194,
+   88
+  ],
+  "dong_bo": [
+   121,
+   216,
+   87
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   121,
+   216,
+   87
+  ],
+  "loi": []
+ },
+ "D/bien/stone__da_ha_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   107,
+   174,
+   69
+  ],
+  "dong_bo": [
+   122,
+   199,
+   69
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   122,
+   199,
+   69
+  ],
+  "loi": []
+ },
+ "D/bien/stone__da_ha_b": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   110,
+   169,
+   78
+  ],
+  "dong_bo": [
+   125,
+   193,
+   77
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   125,
+   193,
+   77
+  ],
+  "loi": []
+ },
+ "D/bien/accent__vo_so_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   168,
+   214,
+   105
+  ],
+  "dong_bo": [
+   168,
+   214,
+   105
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   168,
+   214,
+   105
+  ],
+  "loi": []
+ },
+ "D/bien/accent__vo_so_b": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   169,
+   217,
+   106
+  ],
+  "dong_bo": [
+   169,
+   217,
+   106
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   169,
+   217,
+   106
+  ],
+  "loi": []
+ },
+ "D/bien/accent__rong_kho_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   106,
+   167,
+   129
+  ],
+  "dong_bo": [
+   121,
+   190,
+   128
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   121,
+   190,
+   128
+  ],
+  "loi": []
+ },
+ "D/bien/wood__go_troi_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   115,
+   183,
+   94
+  ],
+  "dong_bo": [
+   131,
+   209,
+   93
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   131,
+   209,
+   93
+  ],
+  "loi": []
+ },
+ "D/bien/wood__go_troi_b": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   112,
+   175,
+   90
+  ],
+  "dong_bo": [
+   128,
+   200,
+   89
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   128,
+   200,
+   89
+  ],
+  "loi": []
+ },
+ "D/bien/wood__coc_cau_van": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   102,
+   158,
+   102
+  ],
+  "dong_bo": [
+   117,
+   180,
+   101
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   117,
+   180,
+   101
+  ],
+  "loi": []
+ },
+ "D/bien/wood__neo": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   108,
+   167,
+   104
+  ],
+  "dong_bo": [
+   123,
+   190,
+   102
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   123,
+   190,
+   102
+  ],
+  "loi": []
+ },
+ "D/bien/wood__phao": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   119,
+   196,
+   94
+  ],
+  "dong_bo": [
+   136,
+   221,
+   93
+  ],
+  "truoc": [
+   "p90 1.09x ground, wood allows 1.02x"
+  ],
+  "chinh": {
+   "balance": [
+    0.97,
+    0.97,
+    0.97
+   ]
+  },
+  "sau": [
+   132,
+   214,
+   92
+  ],
+  "loi": []
+ },
+ "D/bien/wood__thung_hang": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   116,
+   166,
+   117
+  ],
+  "dong_bo": [
+   132,
+   189,
+   116
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   132,
+   189,
+   116
+  ],
+  "loi": []
+ },
+ "D/bien/wood__choi_ca": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   127,
+   184,
+   105
+  ],
+  "dong_bo": [
+   145,
+   207,
+   103
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   145,
+   207,
+   103
+  ],
+  "loi": []
+ },
+ "D/bien/stone__vat_moc_c1": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   125,
+   199,
+   84
+  ],
+  "dong_bo": [
+   142,
+   222,
+   81
+  ],
+  "truoc": [
+   "p90 1.09x ground, stone allows 1.04x"
+  ],
+  "chinh": {
+   "balance": [
+    0.98,
+    0.98,
+    0.98
+   ]
+  },
+  "sau": [
+   139,
+   218,
+   80
+  ],
+  "loi": []
+ },
+ "D/bien/wood__vat_moc_c3": {
+  "nen": "B/map_coast_cove",
+  "so_nen": [
+   178,
+   196,
+   132
+  ],
+  "goc": [
+   107,
+   170,
+   80
+  ],
+  "dong_bo": [
+   122,
+   194,
+   79
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   122,
+   194,
+   79
+  ],
+  "loi": []
+ },
+ "D/bien/foliage__phu_c1_a": {
+  "nen": "B/map_coast_beach",
+  "so_nen": [
+   190,
+   203,
+   126
+  ],
+  "goc": [
+   87,
+   154,
+   47
+  ],
+  "dong_bo": [
+   99,
+   175,
+   47
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   99,
+   175,
+   47
+  ],
+  "loi": []
+ },
+ "D/bien/stone__phu_c3_a": {
+  "nen": "B/map_coast_cove",
+  "so_nen": [
+   178,
+   196,
+   132
+  ],
+  "goc": [
+   116,
+   196,
+   78
+  ],
+  "dong_bo": [
+   132,
+   216,
+   78
+  ],
+  "truoc": [
+   "p90 1.10x ground, stone allows 1.04x"
+  ],
+  "chinh": {
+   "balance": [
+    0.97,
+    0.97,
+    0.97
+   ]
+  },
+  "sau": [
+   128,
+   209,
+   78
+  ],
+  "loi": []
+ }
+}

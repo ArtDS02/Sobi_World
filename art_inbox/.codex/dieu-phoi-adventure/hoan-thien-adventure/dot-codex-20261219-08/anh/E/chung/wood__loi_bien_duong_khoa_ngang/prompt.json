@@ -1,0 +1,9 @@
+{
+ "prompt": "Create one original standalone hand-painted fantasy exploration game prop on true transparent alpha, isolated and centered with clear margin all around. Subject (Vietnamese art brief, do not write it): cổng ván và cọc buộc dây, now LOCKED AND PHYSICALLY IMPASSABLE. Fill the center of the passage between the two sides down to the ground with a solid barrier of dây thừng chăng, ván gãy Front view from above, spans left to right across a vertical pathway. Image 3 is the same item in its other state. Preserve its camera, proportions, base contacts, materials and design. Change only the indicated state.\nUse image 1 only for the local palette and light. Image 2 only for brushwork and oblique three-quarter overhead camera, do not copy its subject. Show top and front surfaces. Quiet, tactile, soft gouache scumbling with grouped shapes readable small. Warm sunlight from upper left, muted cool plum shade into the right flank and deep foot. Natural edges, no heavy outlines or white rim. No surrounding scenery, dirt base, floor, drop shadow, contact shadow, halo, particles, characters, text, numbers, watermark, grid, border, logo or sheet. All enclosed gaps are transparent. Keep the entire object including extremities within frame. High resolution RGBA PNG.",
+ "referenced_image_paths": [
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/U9-3/goc.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/vat-mau/cong_vom.png",
+  "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/anh/E/chung/wood__loi_bien_duong_mo_ngang/goc.png"
+ ],
+ "transparent_background": true
+}

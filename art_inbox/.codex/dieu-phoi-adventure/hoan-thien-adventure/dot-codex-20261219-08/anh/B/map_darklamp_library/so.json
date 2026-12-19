@@ -1,0 +1,41 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_darklamp_library.png",
+ "sha": "099c63f2f356c9462ce3f369e04e9b52064f0157642f673daaf7d47090ca81d0",
+ "mau": {
+  "ceb28c": "b59b7e",
+  "9e8668": "b09679",
+  "5a5646": "50474c",
+  "549cd6": "3f6179"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  3
+ ],
+ "lat": 768,
+ "hep": [
+  [
+   3.875,
+   29.625,
+   162.81,
+   4.5,
+   4.78125
+  ],
+  [
+   3.875,
+   29.875,
+   164.05,
+   4.5,
+   4.640625
+  ],
+  [
+   4.125,
+   30.125,
+   164.05,
+   4.5,
+   4.640625
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_darklamp_library.md"
+}

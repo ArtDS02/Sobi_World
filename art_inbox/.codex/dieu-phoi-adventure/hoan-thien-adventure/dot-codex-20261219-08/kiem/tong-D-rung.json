@@ -1,0 +1,504 @@
+{
+ "D/rung/bark__cay_chet_a": {
+  "nen": "B/map_forest_heart",
+  "so_nen": [
+   95,
+   123,
+   93
+  ],
+  "goc": [
+   103,
+   149,
+   68
+  ],
+  "dong_bo": [
+   73,
+   106,
+   67
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   73,
+   106,
+   67
+  ],
+  "loi": []
+ },
+ "D/rung/bark__cay_chet_b": {
+  "nen": "B/map_forest_heart",
+  "so_nen": [
+   95,
+   123,
+   93
+  ],
+  "goc": [
+   109,
+   157,
+   61
+  ],
+  "dong_bo": [
+   73,
+   106,
+   60
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   73,
+   106,
+   60
+  ],
+  "loi": []
+ },
+ "D/rung/bark__re_troi_a": {
+  "nen": "B/map_forest_heart",
+  "so_nen": [
+   95,
+   123,
+   93
+  ],
+  "goc": [
+   111,
+   163,
+   83
+  ],
+  "dong_bo": [
+   73,
+   108,
+   81
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   73,
+   108,
+   81
+  ],
+  "loi": []
+ },
+ "D/rung/bark__re_troi_b": {
+  "nen": "B/map_forest_heart",
+  "so_nen": [
+   95,
+   123,
+   93
+  ],
+  "goc": [
+   100,
+   150,
+   73
+  ],
+  "dong_bo": [
+   71,
+   106,
+   71
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   71,
+   106,
+   71
+  ],
+  "loi": []
+ },
+ "D/rung/accent__nam_phat_sang_a": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   107,
+   169,
+   53
+  ],
+  "dong_bo": [
+   84,
+   133,
+   50
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   84,
+   133,
+   50
+  ],
+  "loi": []
+ },
+ "D/rung/accent__nam_phat_sang_b": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   127,
+   200,
+   44
+  ],
+  "dong_bo": [
+   84,
+   133,
+   42
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   84,
+   133,
+   42
+  ],
+  "loi": []
+ },
+ "D/rung/accent__nam_phat_sang_c": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   129,
+   185,
+   53
+  ],
+  "dong_bo": [
+   86,
+   123,
+   49
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   86,
+   123,
+   49
+  ],
+  "loi": []
+ },
+ "D/rung/sapling__nam_cao_a": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   107,
+   172,
+   61
+  ],
+  "dong_bo": [
+   71,
+   114,
+   61
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   71,
+   114,
+   61
+  ],
+  "loi": []
+ },
+ "D/rung/sapling__nam_cao_b": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   113,
+   178,
+   63
+  ],
+  "dong_bo": [
+   75,
+   118,
+   63
+  ],
+  "truoc": [
+   "median 1.01x ground, sapling allows 0.95x"
+  ],
+  "chinh": {
+   "balance": [
+    0.98,
+    0.98,
+    0.98
+   ]
+  },
+  "sau": [
+   73,
+   116,
+   63
+  ],
+  "loi": []
+ },
+ "D/rung/stone__da_reu_uot_a": {
+  "nen": "B/map_forest_falls",
+  "so_nen": [
+   76,
+   128,
+   86
+  ],
+  "goc": [
+   66,
+   113,
+   55
+  ],
+  "dong_bo": [
+   66,
+   113,
+   55
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   66,
+   113,
+   55
+  ],
+  "loi": []
+ },
+ "D/rung/stone__da_reu_uot_b": {
+  "nen": "B/map_forest_falls",
+  "so_nen": [
+   76,
+   128,
+   86
+  ],
+  "goc": [
+   71,
+   124,
+   56
+  ],
+  "dong_bo": [
+   71,
+   124,
+   56
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   71,
+   124,
+   56
+  ],
+  "loi": []
+ },
+ "D/rung/stone__da_reu_uot_c": {
+  "nen": "B/map_forest_falls",
+  "so_nen": [
+   76,
+   128,
+   86
+  ],
+  "goc": [
+   76,
+   121,
+   69
+  ],
+  "dong_bo": [
+   76,
+   121,
+   69
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   76,
+   121,
+   69
+  ],
+  "loi": []
+ },
+ "D/rung/stone__bac_da_thac": {
+  "nen": "B/map_forest_falls",
+  "so_nen": [
+   76,
+   128,
+   86
+  ],
+  "goc": [
+   97,
+   148,
+   81
+  ],
+  "dong_bo": [
+   79,
+   120,
+   81
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   79,
+   120,
+   81
+  ],
+  "loi": []
+ },
+ "D/rung/bark__vat_moc_f3": {
+  "nen": "B/map_forest_heart",
+  "so_nen": [
+   95,
+   123,
+   93
+  ],
+  "goc": [
+   113,
+   160,
+   78
+  ],
+  "dong_bo": [
+   75,
+   107,
+   77
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   75,
+   107,
+   77
+  ],
+  "loi": []
+ },
+ "D/rung/sapling__vat_moc_n1": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   94,
+   159,
+   89
+  ],
+  "dong_bo": [
+   62,
+   106,
+   76
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   62,
+   106,
+   76
+  ],
+  "loi": []
+ },
+ "D/rung/bark__vat_moc_n2": {
+  "nen": "B/map_forest_falls",
+  "so_nen": [
+   76,
+   128,
+   86
+  ],
+  "goc": [
+   79,
+   144,
+   90
+  ],
+  "dong_bo": [
+   59,
+   108,
+   85
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   59,
+   108,
+   85
+  ],
+  "loi": []
+ },
+ "D/rung/foliage__phu_f3_a": {
+  "nen": "B/map_forest_heart",
+  "so_nen": [
+   95,
+   123,
+   93
+  ],
+  "goc": [
+   71,
+   121,
+   45
+  ],
+  "dong_bo": [
+   71,
+   121,
+   45
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   71,
+   121,
+   45
+  ],
+  "loi": []
+ },
+ "D/rung/foliage__phu_n1_a": {
+  "nen": "B/map_forest_hollow",
+  "so_nen": [
+   74,
+   115,
+   76
+  ],
+  "goc": [
+   73,
+   118,
+   39
+  ],
+  "dong_bo": [
+   70,
+   113,
+   38
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   70,
+   113,
+   38
+  ],
+  "loi": []
+ },
+ "D/rung/foliage__phu_n2_a": {
+  "nen": "B/map_forest_falls",
+  "so_nen": [
+   76,
+   128,
+   86
+  ],
+  "goc": [
+   63,
+   110,
+   44
+  ],
+  "dong_bo": [
+   63,
+   110,
+   44
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   63,
+   110,
+   44
+  ],
+  "loi": []
+ }
+}

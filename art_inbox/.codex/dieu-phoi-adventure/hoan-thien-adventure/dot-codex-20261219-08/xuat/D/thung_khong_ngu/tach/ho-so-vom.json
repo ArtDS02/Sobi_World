@@ -1,0 +1,89 @@
+{
+ "D/thung_khong_ngu/moc-5": [
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__vat_moc_mong_5_vom.png",
+   "lop": 3,
+   "chan": [
+    370,
+    430
+   ],
+   "sha": "74f36a63402790f8ddd17f7dceca5f2f60534254522229ed4715cada03c744e6"
+  },
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__vat_moc_mong_5_trai.png",
+   "lop": 2,
+   "chan": [
+    370,
+    430
+   ],
+   "sha": "0550d6a3134dcb2bb1209ef3261980eb7b6f75ed3de750a9ec38391dda489c04"
+  },
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__vat_moc_mong_5_phai.png",
+   "lop": 2,
+   "chan": [
+    370,
+    430
+   ],
+   "sha": "7f36c5fb02ab651ca007804314377d45730dd14898714880edf68f7e036089a4"
+  }
+ ],
+ "D/thung_khong_ngu/loi_mo_ngang": [
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__loi_mong_mo_ngang_vom.png",
+   "lop": 3,
+   "chan": [
+    188,
+    308
+   ],
+   "sha": "de9e0bf2b85858572e35f9ac417e4289239c4091b6db46d9b924c0ee81e1e642"
+  },
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__loi_mong_mo_ngang_trai.png",
+   "lop": 2,
+   "chan": [
+    188,
+    308
+   ],
+   "sha": "a8dae79834b07adeb1cf4244bfb7266ec1cbc50455dbe4249134d8f7b37fc2ff"
+  },
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__loi_mong_mo_ngang_phai.png",
+   "lop": 2,
+   "chan": [
+    188,
+    308
+   ],
+   "sha": "621b1d177b1e65c8c0b9f0efd86569c005ed8691bbf6467b76c4ebcd21ac612d"
+  }
+ ],
+ "D/thung_khong_ngu/loi_mo_doc": [
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__loi_mong_mo_doc_vom.png",
+   "lop": 3,
+   "chan": [
+    188,
+    308
+   ],
+   "sha": "9ab2e837c9c1f266bb7cc03284ddcd5bbb707d357dccd5386017dfc1edb6bd29"
+  },
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__loi_mong_mo_doc_trai.png",
+   "lop": 2,
+   "chan": [
+    188,
+    308
+   ],
+   "sha": "f1ef8b2766e0f70093b8921635db1762c6fa84612b3cd9343811d0e234449898"
+  },
+  {
+   "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/D/thung_khong_ngu/tach/bark__loi_mong_mo_doc_phai.png",
+   "lop": 2,
+   "chan": [
+    188,
+    308
+   ],
+   "sha": "294b682488046c9d62068647f1640fa8a8cb8e9feb06b28ff1f648ed3707a55d"
+  }
+ ]
+}

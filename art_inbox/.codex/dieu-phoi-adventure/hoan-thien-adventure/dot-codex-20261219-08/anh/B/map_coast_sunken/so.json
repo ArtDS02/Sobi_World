@@ -1,0 +1,28 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_coast_sunken.png",
+ "sha": "10294dafe5ca7c54f67bf2b78b82a3378714e3d89affd49d85c4fb6ca661b56d",
+ "mau": {
+  "ceb28c": "dfba89",
+  "9e8668": "dab584",
+  "462c22": "674f49",
+  "426ca0": "407689",
+  "3c605c": "465356"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  2
+ ],
+ "lat": 530,
+ "hep": [
+  [
+   61.875,
+   23.875,
+   167.96,
+   4.5,
+   4.75
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_coast_sunken.md"
+}

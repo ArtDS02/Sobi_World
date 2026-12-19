@@ -152,6 +152,11 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Bãi Vỏ Sò U9-3 · Tại (46,375 / 22,125) px (1077,520), bờ đá đối diện vũng nhỏ chỉ chừa 2,453125 ô, P3 giao tia 2,467265. 31 phương án giữ ít nhất 6/10 ô nước đều thiếu rộng. Cần rút mũi đá phía trên vũng.
 - Vịnh Đắm Tàu U9-3 · Nắn 94 ô trên bản sao, đủ C20–C24 và P3 rộng 4,762208 ô. Ô chặn (34,9) px (901,248) ngay sát lối chính và NPC (34,10) trông 100% như cát. Mở ô này làm mất lỗ chặn duy nhất. Cần thể hiện gờ đá chìm riêng ở đây.
 
+### 2026-12-19 · Nền có mẫu màu và sơ đồ
+
+- Ở Đèo Gió và Thành Chìm, mẫu màu có sông dài khiến tranh đưa cả dòng xanh vào chỗ khe nóng hoặc vũng triều. Khi chọn mẫu, kiểm cả hình mặt nước lẫn màu. Đối chiếu chất liệu trước khi đặt hiệu ứng.
+- Ở Vực Sạt Lở, dải nước ngắn còn hai đầu vuông. Ở Thung Nấm, nền đã có đất bắc ngang nước. Kiểm hai đầu dải và chỗ đặt cầu trên tranh gốc trước khi đặt vật rời, tránh đặt hai lần.
+
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
 - Nướng sẵn vào ảnh: tông, khối sáng tối (sau khi lật), lớp chỉnh chung, bóng cố định vào nền. Để riêng: tha hóa, bóng

@@ -1,0 +1,727 @@
+[
+ {
+  "file": "wood__loi_rung_duong_khoa_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.85
+  ],
+  "chan": [
+   188,
+   316
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.85,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_rung_duong_mo_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_rung_duong_khoa_doc"
+ },
+ {
+  "file": "stone__loi_nui_duong_mo_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "stone__loi_nui_duong_khoa_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_mo_ngang"
+ },
+ {
+  "file": "stone__loi_nui_duong_mo_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "stone__loi_nui_duong_khoa_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_mo_doc"
+ },
+ {
+  "file": "wood__loi_nui_ham_mo_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_nui_ham_khoa_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_mo_ngang"
+ },
+ {
+  "file": "wood__loi_nui_ham_mo_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_nui_ham_khoa_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_mo_doc"
+ },
+ {
+  "file": "wood__loi_bien_duong_mo_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_duong_khoa_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_mo_ngang"
+ },
+ {
+  "file": "wood__loi_bien_duong_mo_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_duong_khoa_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_mo_doc"
+ },
+ {
+  "file": "wood__loi_bien_ben_mo_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_ben_khoa_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_mo_ngang"
+ },
+ {
+  "file": "wood__loi_bien_ben_mo_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_ben_khoa_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_mo_doc"
+ },
+ {
+  "file": "magic__suoi_hoi_nui.png",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   1.8
+  ],
+  "chan": [
+   88,
+   147
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.8,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__loi_nui_duong_khoa_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "stone__loi_nui_duong_mo_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_khoa_ngang"
+ },
+ {
+  "file": "stone__loi_nui_duong_khoa_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "stone__loi_nui_duong_mo_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__loi_nui_duong_khoa_doc"
+ },
+ {
+  "file": "wood__loi_nui_ham_khoa_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_nui_ham_mo_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_khoa_ngang"
+ },
+ {
+  "file": "wood__loi_nui_ham_khoa_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_nui_ham_mo_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_nui_ham_khoa_doc"
+ },
+ {
+  "file": "wood__loi_bien_duong_khoa_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_duong_mo_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_khoa_ngang"
+ },
+ {
+  "file": "magic__suoi_hoi_bien.png",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   1.8
+  ],
+  "chan": [
+   82,
+   148
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.8,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__bia_nui.png",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   1.6
+  ],
+  "chan": [
+   46,
+   133
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "stone__bia_bien.png",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   1.6
+  ],
+  "chan": [
+   47,
+   132
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "accent__goi_y_loi_an_nui.png",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   2.0
+  ],
+  "chan": [
+   80,
+   162
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 2.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "accent__goi_y_loi_an_bien.png",
+  "lop": 2,
+  "co_o": [
+   2.0,
+   2.0
+  ],
+  "chan": [
+   84,
+   162
+  ],
+  "o_chiem": [
+   1,
+   1
+  ],
+  "nhom_cao": 2.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": null,
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": null
+ },
+ {
+  "file": "magic__lo_lua_tat.png",
+  "lop": 2,
+  "co_o": [
+   1.2,
+   1.6
+  ],
+  "chan": [
+   56,
+   136
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "magic__lo_lua_chay.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__lo_lua_tat"
+ },
+ {
+  "file": "magic__cot_thu_loi_tat.png",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   3.0
+  ],
+  "chan": [
+   48,
+   248
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "magic__cot_thu_loi_sang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__cot_thu_loi_tat"
+ },
+ {
+  "file": "stone__phien_sang_tat.png",
+  "lop": 1,
+  "co_o": [
+   1.5,
+   1.0
+  ],
+  "chan": [
+   68,
+   48
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": "magic__phien_sang_bat.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "stone__phien_sang_tat"
+ },
+ {
+  "file": "wood__loi_bien_duong_khoa_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_duong_mo_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_duong_khoa_doc"
+ },
+ {
+  "file": "wood__loi_bien_ben_khoa_ngang.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_ben_mo_ngang.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_khoa_ngang"
+ },
+ {
+  "file": "wood__loi_bien_ben_khoa_doc.png",
+  "lop": 2,
+  "co_o": [
+   4.5,
+   3.75
+  ],
+  "chan": [
+   188,
+   308
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.75,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "wood__loi_bien_ben_mo_doc.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "wood__loi_bien_ben_khoa_doc"
+ },
+ {
+  "file": "magic__lo_lua_chay.png",
+  "lop": 2,
+  "co_o": [
+   1.2,
+   1.6
+  ],
+  "chan": [
+   56,
+   136
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.6,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "magic__lo_lua_tat.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__lo_lua_chay"
+ },
+ {
+  "file": "magic__cot_thu_loi_sang.png",
+  "lop": 2,
+  "co_o": [
+   1.0,
+   3.0
+  ],
+  "chan": [
+   48,
+   248
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 3.0,
+  "bong": "tron",
+  "lay": false,
+  "ghep_voi": "magic__cot_thu_loi_tat.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__cot_thu_loi_sang"
+ },
+ {
+  "file": "magic__phien_sang_bat.png",
+  "lop": 1,
+  "co_o": [
+   1.5,
+   1.0
+  ],
+  "chan": [
+   68,
+   48
+  ],
+  "o_chiem": [
+   0,
+   0
+  ],
+  "nhom_cao": 1.0,
+  "bong": "khong",
+  "lay": false,
+  "ghep_voi": "stone__phien_sang_tat.png",
+  "lech_ghep": [
+   0,
+   0
+  ],
+  "trang_thai": "magic__phien_sang_bat"
+ }
+]

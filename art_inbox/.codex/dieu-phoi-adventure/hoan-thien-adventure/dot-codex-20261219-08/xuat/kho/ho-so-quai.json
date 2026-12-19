@@ -1,0 +1,902 @@
+[
+ {
+  "id": "stone_sentinel",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/stone_sentinel_map.png",
+  "huong": "phai",
+  "chan": [
+   304,
+   459
+  ],
+  "be_ngang_chan": 190,
+  "sha": "b38c1d97965fdbdc7b0669be3690a9af54b4e3918c505d984cf830f2cb2e32fc"
+ },
+ {
+  "id": "chimera_thornfang",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_thornfang_map.png",
+  "huong": "phai",
+  "chan": [
+   535,
+   710
+  ],
+  "be_ngang_chan": 790,
+  "sha": "833848fa4852ceba2214a4b7e3b163a0b79a5a35135ab72294d6e0974bfe0369"
+ },
+ {
+  "id": "tide_wraith",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/tide_wraith_map.png",
+  "huong": "phai",
+  "chan": [
+   142,
+   632
+  ],
+  "be_ngang_chan": 0,
+  "sha": "f4ae4d3d185fb75c378d2b9e15f654b0c5554ccf5b60825fabcb300bf98b0330"
+ },
+ {
+  "id": "rune_wisp",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/rune_wisp_map.png",
+  "huong": "phai",
+  "chan": [
+   320,
+   494
+  ],
+  "be_ngang_chan": 0,
+  "sha": "12111f358d683fd976e7279c0bd54ec9d438fc3e53ffdfca713dfa557fbfddf0"
+ },
+ {
+  "id": "ember_idol",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/ember_idol_map.png",
+  "huong": "phai",
+  "chan": [
+   277,
+   630
+  ],
+  "be_ngang_chan": 396,
+  "sha": "479e84a866b08b54535206e88b9bd4a325f0b53f48f1d65f02c2de8f267cac6d"
+ },
+ {
+  "id": "wick_mouse",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/wick_mouse_map.png",
+  "huong": "phai",
+  "chan": [
+   293,
+   556
+  ],
+  "be_ngang_chan": 474,
+  "sha": "83c9b526befe94ba1bcbefe53420a07f119c3c5b255e313ed82def4a6c060924"
+ },
+ {
+  "id": "glass_moth",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/glass_moth_map.png",
+  "huong": "phai",
+  "chan": [
+   320,
+   462
+  ],
+  "be_ngang_chan": 0,
+  "sha": "883bbc96b15e201fd04dde5fdcd96791ba05d1c6d39fdebcda952a6d47d1a7e0"
+ },
+ {
+  "id": "lamp_post_stork",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/lamp_post_stork_map.png",
+  "huong": "phai",
+  "chan": [
+   233,
+   632
+  ],
+  "be_ngang_chan": 253,
+  "sha": "d57eb4b9a7dce54d0d6b3f8635ca6c770b119238b9d3dab06b56f31503554b42"
+ },
+ {
+  "id": "soot_cat",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/soot_cat_map.png",
+  "huong": "phai",
+  "chan": [
+   353,
+   509
+  ],
+  "be_ngang_chan": 457,
+  "sha": "bb3c8f5fb0a17bc25ba43e35862fb807e80ac21d43bdbcbd9d087baa712e6623"
+ },
+ {
+  "id": "bell_tortoise",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/bell_tortoise_map.png",
+  "huong": "phai",
+  "chan": [
+   284,
+   591
+  ],
+  "be_ngang_chan": 508,
+  "sha": "85f0f68933d7d15802698b51051addd600637c7e084f865826a79a4550fef768"
+ },
+ {
+  "id": "dark_lamp_knight",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/dark_lamp_knight_map.png",
+  "huong": "phai",
+  "chan": [
+   192,
+   632
+  ],
+  "be_ngang_chan": 256,
+  "sha": "ac2adb83e5648eefdb32988b31b2fa48e3b5a2468e6d800b903e0f8fa7e5c42e"
+ },
+ {
+  "id": "chimera_blackout",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_blackout_map.png",
+  "huong": "phai",
+  "chan": [
+   615,
+   674
+  ],
+  "be_ngang_chan": 684,
+  "sha": "b8460707ede74bd7766c85a7556f4a635fff2bf6132dcd34ce30c62e8a34aa51"
+ },
+ {
+  "id": "chimera_first_wound",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_first_wound_map.png",
+  "huong": "phai",
+  "chan": [
+   407,
+   672
+  ],
+  "be_ngang_chan": 600,
+  "sha": "47ae58954b0748bf3db32155486e741081798074c8674caf9505b210e8d00a22"
+ },
+ {
+  "id": "void_mite",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/void_mite_map.png",
+  "huong": "phai",
+  "chan": [
+   319,
+   458
+  ],
+  "be_ngang_chan": 618,
+  "sha": "1677ddf19e2e4b335d6d2347ee25b742f4eccfdd17751c83b63df3c462321792"
+ },
+ {
+  "id": "void_stalker",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/void_stalker_map.png",
+  "huong": "phai",
+  "chan": [
+   330,
+   1002
+  ],
+  "be_ngang_chan": 482,
+  "sha": "83635f23a0385f516163f3c931ba69a3daeea1356d7e6049a0e47c117bcdd3fc"
+ },
+ {
+  "id": "mimic_coast",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/mimic_coast_map.png",
+  "huong": "phai",
+  "chan": [
+   320,
+   550
+  ],
+  "be_ngang_chan": 548,
+  "sha": "8eff6e74f14efe06c9864a7a3961ae5629dcccc80a1af6efae03798c4ff4c11a"
+ },
+ {
+  "id": "cairn_spirit",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/cairn_spirit_map.png",
+  "huong": "phai",
+  "chan": [
+   321,
+   592
+  ],
+  "be_ngang_chan": 323,
+  "sha": "fbe91dd5de63646c4331efe7cdcf8add62c64e7f66b0d923689a3e5ca0d4dcf5"
+ },
+ {
+  "id": "chimera_quakeback",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_quakeback_map.png",
+  "huong": "phai",
+  "chan": [
+   474,
+   650
+  ],
+  "be_ngang_chan": 915,
+  "sha": "20437895697bc4654f6233574706ed33b390c9efd0bfe1031acbc5cab24701bf"
+ },
+ {
+  "id": "cliff_rhino",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/cliff_rhino_map.png",
+  "huong": "phai",
+  "chan": [
+   275,
+   370
+  ],
+  "be_ngang_chan": 493,
+  "sha": "5c44da241a374f3cce96900c75f0d416b70de6341a58f3c940340af9e257e754"
+ },
+ {
+  "id": "fossil_snail",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/fossil_snail_map.png",
+  "huong": "phai",
+  "chan": [
+   273,
+   405
+  ],
+  "be_ngang_chan": 448,
+  "sha": "54763d07ca75d7d28ad4ee5bbba86cd15da1d996ac9daf4b98f30f727f9d8c51"
+ },
+ {
+  "id": "pebble_mole",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/pebble_mole_map.png",
+  "huong": "phai",
+  "chan": [
+   324,
+   423
+  ],
+  "be_ngang_chan": 573,
+  "sha": "92e43e0d5776ff42ea3d1996c43a7c87be89aae114fcacd65465a58aabfb8b1f"
+ },
+ {
+  "id": "root_crawler",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/root_crawler_map.png",
+  "huong": "phai",
+  "chan": [
+   322,
+   364
+  ],
+  "be_ngang_chan": 610,
+  "sha": "c8e25045a0a1c4dd4a9c792a27a1b5e251e6cd09bd42d78250a475f116d6e2c7"
+ },
+ {
+  "id": "shale_lizard",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/shale_lizard_map.png",
+  "huong": "phai",
+  "chan": [
+   335,
+   383
+  ],
+  "be_ngang_chan": 552,
+  "sha": "74d6d1ca297d0294596d03ed01283b181b58e1e04992e5d97d374eec17d94ab2"
+ },
+ {
+  "id": "chimera_tempest",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_tempest_map.png",
+  "huong": "phai",
+  "chan": [
+   539,
+   740
+  ],
+  "be_ngang_chan": 805,
+  "sha": "d240d0fabd04f96db0f81a2ee49756c125e513a5da8fa94c1956b17374ebbc88"
+ },
+ {
+  "id": "cloud_puffer",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/cloud_puffer_map.png",
+  "huong": "phai",
+  "chan": [
+   288,
+   632
+  ],
+  "be_ngang_chan": 380,
+  "sha": "cda680a7f97ecd37aac7cedd40487ba960f6ee86650ab6951b5c1b657a58f808"
+ },
+ {
+  "id": "floating_mantis",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/floating_mantis_map.png",
+  "huong": "phai",
+  "chan": [
+   237,
+   632
+  ],
+  "be_ngang_chan": 320,
+  "sha": "2fefca71c216a74f286b675b549696b715086194e28221e13c3f7314173d86c8"
+ },
+ {
+  "id": "kite_ray",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/kite_ray_map.png",
+  "huong": "phai",
+  "chan": [
+   343,
+   438
+  ],
+  "be_ngang_chan": 430,
+  "sha": "7b01a45d6791a995e065b32470af078b5083659cf3801edfe69fc4a0e0bec0b6"
+ },
+ {
+  "id": "rod_crane",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/rod_crane_map.png",
+  "huong": "phai",
+  "chan": [
+   215,
+   610
+  ],
+  "be_ngang_chan": 280,
+  "sha": "dcca7f56b645c77068a2ba122f521c2212bd035646d2aa7f3fccc6dc7eba1467"
+ },
+ {
+  "id": "spark_squirrel",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/spark_squirrel_map.png",
+  "huong": "phai",
+  "chan": [
+   320,
+   590
+  ],
+  "be_ngang_chan": 530,
+  "sha": "25b31fb6cc792614c528d3d09816fad4b9d4969f194bb81f2c3bb03eae052d7a"
+ },
+ {
+  "id": "storm_yak",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/storm_yak_map.png",
+  "huong": "phai",
+  "chan": [
+   301,
+   472
+  ],
+  "be_ngang_chan": 470,
+  "sha": "a12e209da8f62b67f2c445bcce5b68502b23104e8fef274c2a32b9cac487dbd9"
+ },
+ {
+  "id": "blind_stormbird",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/blind_stormbird_map.png",
+  "huong": "phai",
+  "chan": [
+   626,
+   635
+  ],
+  "be_ngang_chan": 482,
+  "sha": "82abee6e9c6b33b14210ad9103af27efd6a706390d57105d2561df8380f2f185"
+ },
+ {
+  "id": "guard_crooked_mirror",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/guard_crooked_mirror_map.png",
+  "huong": "phai",
+  "chan": [
+   205,
+   696
+  ],
+  "be_ngang_chan": 377,
+  "sha": "e94997f89de0ba4a82ab1db53a0a4aa7a6e9c288bb73e9b67c0e2a7266e3e75a"
+ },
+ {
+  "id": "guard_hollow_armor",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/guard_hollow_armor_map.png",
+  "huong": "phai",
+  "chan": [
+   332,
+   979
+  ],
+  "be_ngang_chan": 530,
+  "sha": "18acdbaaa1865b5030ea5412944136d579e002ccb79a301a5737bfbc58cc7ad6"
+ },
+ {
+  "id": "guard_one_voice",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/guard_one_voice_map.png",
+  "huong": "phai",
+  "chan": [
+   512,
+   679
+  ],
+  "be_ngang_chan": 689,
+  "sha": "ff778632d7beaf2e61e7506ae40517dfd82ffc11b248f93d23b4c2b895056939"
+ },
+ {
+  "id": "lamp_eater",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/lamp_eater_map.png",
+  "huong": "phai",
+  "chan": [
+   521,
+   708
+  ],
+  "be_ngang_chan": 925,
+  "sha": "5d5e31906a718ca5d8bbc121e6838394784ae5119093f258ca2ac6ba061bad93"
+ },
+ {
+  "id": "rooted_colossus",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/rooted_colossus_map.png",
+  "huong": "phai",
+  "chan": [
+   516,
+   742
+  ],
+  "be_ngang_chan": 950,
+  "sha": "35c0719350d14e7e008f25080b9616a9deb555043360a9dc31258e5351b403af"
+ },
+ {
+  "id": "umbra_vessel",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/umbra_vessel_map.png",
+  "huong": "phai",
+  "chan": [
+   513,
+   647
+  ],
+  "be_ngang_chan": 916,
+  "sha": "11ce61f57a89efd61c4b82d6b711ca71b4557fae1489cd39aff885c104d7b760"
+ },
+ {
+  "id": "chimera_hollow_pack",
+  "file": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_hollow_pack_map.png",
+  "huong": "phai",
+  "chan": [
+   546,
+   630
+  ],
+  "be_ngang_chan": 753,
+  "sha": "fcac3b0dfa8a45c31a8282646f8e2d66e8c828baaa8fcdc2a2b285f4f092caa7"
+ },
+ {
+  "id": "mushroom_lurker",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mushroom_lurker_map.png",
+  "huong": "phai",
+  "chan": [
+   323,
+   531
+  ],
+  "be_ngang_chan": 338,
+  "sha": "9f830cf914041c0273d74e1448659973a8e62efa717dd0e1bef668642d9846d5"
+ },
+ {
+  "id": "rock_beetle",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/rock_beetle_map.png",
+  "huong": "phai",
+  "chan": [
+   304,
+   458
+  ],
+  "be_ngang_chan": 312,
+  "sha": "b353a22d0b8d2eeb68b9501ae44ca6a6e5efb07d6f04e4bea4ef6e92b55c9b5a"
+ },
+ {
+  "id": "cliff_hawk",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/cliff_hawk_map.png",
+  "huong": "phai",
+  "chan": [
+   125,
+   375
+  ],
+  "be_ngang_chan": 188,
+  "sha": "0aff97ff0aacc7bd3459138f665a8a3813d295c2a73d8b1a6a7ff128fcf03658"
+ },
+ {
+  "id": "lava_newt",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/lava_newt_map.png",
+  "huong": "phai",
+  "chan": [
+   316,
+   358
+  ],
+  "be_ngang_chan": 303,
+  "sha": "587a43c68811e961a686fa05d20c114891b86ad4baf4679f096a2e96499a2e4a"
+ },
+ {
+  "id": "snow_goat",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/snow_goat_map.png",
+  "huong": "phai",
+  "chan": [
+   368,
+   445
+  ],
+  "be_ngang_chan": 207,
+  "sha": "d89cd5c44705b5cb99c0d1eb0432c974f4d65e3ff3dc4cf151762c70db33d89d"
+ },
+ {
+  "id": "ore_golem",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/ore_golem_map.png",
+  "huong": "phai",
+  "chan": [
+   228,
+   572
+  ],
+  "be_ngang_chan": 243,
+  "sha": "159932f3bf78ecba9b08e9fd2b2b7c97db318dacead0fbb19b7e14d8d5165f1b"
+ },
+ {
+  "id": "thunder_ram",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/thunder_ram_map.png",
+  "huong": "phai",
+  "chan": [
+   406,
+   502
+  ],
+  "be_ngang_chan": 230,
+  "sha": "f10b9a38bca98aa1134b05673e0a66972cd2c58df4826975fef56726d82f0883"
+ },
+ {
+  "id": "cinder_vulture",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/cinder_vulture_map.png",
+  "huong": "phai",
+  "chan": [
+   96,
+   422
+  ],
+  "be_ngang_chan": 146,
+  "sha": "0f125f40a44fd5b11bc1a7667894d021211a6dfd53f2ba76a873fac024360bda"
+ },
+ {
+  "id": "magma_drake",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/magma_drake_map.png",
+  "huong": "phai",
+  "chan": [
+   702,
+   738
+  ],
+  "be_ngang_chan": 340,
+  "sha": "c962e4eb88567d9e8c56864d93c6a3ef68b46d3a46967cb4a006df2bf79a9a1c"
+ },
+ {
+  "id": "reef_crab",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/reef_crab_map.png",
+  "huong": "phai",
+  "chan": [
+   345,
+   430
+  ],
+  "be_ngang_chan": 525,
+  "sha": "9105eae0c52deaf7a87ee316c2413e459c7d0f93396e3c589ee86a9ae0ea00bd"
+ },
+ {
+  "id": "salt_gull",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/salt_gull_map.png",
+  "huong": "phai",
+  "chan": [
+   123,
+   396
+  ],
+  "be_ngang_chan": 203,
+  "sha": "7fb4822ec63eadf5431a84e5e9c6a16819054b849561bd7fb89ceec846d8766d"
+ },
+ {
+  "id": "coral_eel",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/coral_eel_map.png",
+  "huong": "phai",
+  "chan": [
+   256,
+   579
+  ],
+  "be_ngang_chan": 407,
+  "sha": "93becb5fca183a22466ae8bb1762d3eb669a9be93398a46d1066ba50bafec37a"
+ },
+ {
+  "id": "drift_jelly",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/drift_jelly_map.png",
+  "huong": "phai",
+  "chan": [
+   162,
+   440
+  ],
+  "be_ngang_chan": 229,
+  "sha": "aa5ae46e487c9703dbf6398a6e239f7a1a9c406c7c85d5c103e421f9c626d0ab"
+ },
+ {
+  "id": "brine_wraith",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/brine_wraith_map.png",
+  "huong": "phai",
+  "chan": [
+   206,
+   396
+  ],
+  "be_ngang_chan": 162,
+  "sha": "933e78acb15cfd09ab56a3459c6494f3bcb8685c0e39852a15e487f2cfb00959"
+ },
+ {
+  "id": "shell_knight",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/shell_knight_map.png",
+  "huong": "phai",
+  "chan": [
+   370,
+   495
+  ],
+  "be_ngang_chan": 355,
+  "sha": "c35e3fb9fb92e99edd1658c46d90bb81213250925f76cb6d0730acd537de15c1"
+ },
+ {
+  "id": "bell_angler",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/bell_angler_map.png",
+  "huong": "phai",
+  "chan": [
+   312,
+   368
+  ],
+  "be_ngang_chan": 325,
+  "sha": "1db30e3fec4953433f751c9ffffd50e851c282db21535f5a9524b362592e7ba4"
+ },
+ {
+  "id": "abyss_kraken",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/abyss_kraken_map.png",
+  "huong": "phai",
+  "chan": [
+   550,
+   713
+  ],
+  "be_ngang_chan": 842,
+  "sha": "bd044bc1f1f27eeef0c494c88fbc00ae91a62af598dfd9c6562e313d6c17e54e"
+ },
+ {
+  "id": "shadow_priest",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/shadow_priest_map.png",
+  "huong": "phai",
+  "chan": [
+   376,
+   454
+  ],
+  "be_ngang_chan": 268,
+  "sha": "e2362c47ee2c2a73c711a6f69c7948d6d7141f3902c4fbc3cd8f2b1021a27020"
+ },
+ {
+  "id": "chain_censer",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chain_censer_map.png",
+  "huong": "phai",
+  "chan": [
+   366,
+   453
+  ],
+  "be_ngang_chan": 486,
+  "sha": "6bdfe49ce4af325d1d73ef5a49b5c018f02a5f8f9ffd33142235cecd06cad854"
+ },
+ {
+  "id": "ancient_guardian",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/ancient_guardian_map.png",
+  "huong": "phai",
+  "chan": [
+   308,
+   790
+  ],
+  "be_ngang_chan": 437,
+  "sha": "ae7174c69f005cbe0e4b48f34a8af3c27bea1ac2dae388ae7b75b2c8ec9d414e"
+ },
+ {
+  "id": "insomnia_bat",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/insomnia_bat_map.png",
+  "huong": "phai",
+  "chan": [
+   102,
+   433
+  ],
+  "be_ngang_chan": 177,
+  "sha": "04f284ff7e61393661f6b156e9ea60efded178e8ef1180cf50aa7e2a8f90cae0"
+ },
+ {
+  "id": "lantern_snail",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/lantern_snail_map.png",
+  "huong": "phai",
+  "chan": [
+   239,
+   442
+  ],
+  "be_ngang_chan": 276,
+  "sha": "34de5983cf03b91a14edda2766495119719af82b1a06e91b2a76d90cb4a31874"
+ },
+ {
+  "id": "web_weaver",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/web_weaver_map.png",
+  "huong": "phai",
+  "chan": [
+   229,
+   486
+  ],
+  "be_ngang_chan": 427,
+  "sha": "98ff67f2561b0ba3ad9f48c924700e3294ce97037a00dfe7f7049a750addfed9"
+ },
+ {
+  "id": "yawn_toad",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/yawn_toad_map.png",
+  "huong": "phai",
+  "chan": [
+   222,
+   469
+  ],
+  "be_ngang_chan": 268,
+  "sha": "9c7c6b7a2c5eefe167d0490ccd4ed0401ddb13bad2a61d51877a4a495426cd78"
+ },
+ {
+  "id": "thistle_hedgehog",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/thistle_hedgehog_map.png",
+  "huong": "phai",
+  "chan": [
+   416,
+   437
+  ],
+  "be_ngang_chan": 224,
+  "sha": "fe67576d9c4ccc924bab30a8d637fa1ec13ccf08559eb78b73433f3ef385035e"
+ },
+ {
+  "id": "nightmare_stag",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/nightmare_stag_map.png",
+  "huong": "phai",
+  "chan": [
+   355,
+   460
+  ],
+  "be_ngang_chan": 213,
+  "sha": "d1ee0fa5168c24663d974f8bd25cfc4a4aa5b05bf6cd30d3f481e03e8bfcd193"
+ },
+ {
+  "id": "sleepless_moth",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/sleepless_moth_map.png",
+  "huong": "phai",
+  "chan": [
+   512,
+   603
+  ],
+  "be_ngang_chan": 438,
+  "sha": "4294dd413007c9587bd455d51fcf7a48ad7f43ebf444dd21a069f68baf32d5fc"
+ },
+ {
+  "id": "chimera_forgewing",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_forgewing_map.png",
+  "huong": "phai",
+  "chan": [
+   337,
+   591
+  ],
+  "be_ngang_chan": 300,
+  "sha": "60670790e4dde55e1df92069cba25d582d2b1ac5c5e67d4d55be9fee7ba9f563"
+ },
+ {
+  "id": "chimera_wreckmaw",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_wreckmaw_map.png",
+  "huong": "phai",
+  "chan": [
+   541,
+   722
+  ],
+  "be_ngang_chan": 702,
+  "sha": "23f7719b7d8e41e9e5b7e14d1a355c38d85472808b568ec2dca5523835fc8a58"
+ },
+ {
+  "id": "chimera_idol_warden",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_idol_warden_map.png",
+  "huong": "phai",
+  "chan": [
+   332,
+   803
+  ],
+  "be_ngang_chan": 224,
+  "sha": "1c510ba0f6292890b294ab5efef1997fda5d0b33d9f8a4d2bf1297cb1742a438"
+ },
+ {
+  "id": "chimera_nightterror",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_nightterror_map.png",
+  "huong": "phai",
+  "chan": [
+   508,
+   665
+  ],
+  "be_ngang_chan": 604,
+  "sha": "959e02d49ef77d90133e4e7ca0b5be751baa9e71c29f0da675393b61b2c1ea05"
+ },
+ {
+  "id": "mimic_forest",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_forest_map.png",
+  "huong": "phai",
+  "chan": [
+   407,
+   539
+  ],
+  "be_ngang_chan": 396,
+  "sha": "d91b96d6ac8a4cfa8563b6df259947f18cfcbe41129d60f7c4f25a3bd4ddccc9"
+ },
+ {
+  "id": "mimic_mountain",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_mountain_map.png",
+  "huong": "phai",
+  "chan": [
+   274,
+   556
+  ],
+  "be_ngang_chan": 142,
+  "sha": "75b992aa90e23ee852435ec879f37ae6c0f69382cfd7331c8a13c8e0cb39ddc1"
+ },
+ {
+  "id": "mimic_ruins",
+  "file": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_ruins_map.png",
+  "huong": "phai",
+  "chan": [
+   357,
+   593
+  ],
+  "be_ngang_chan": 293,
+  "sha": "ebef142dc0caebae51e9692cf3e0a14fc7c7c8cfcf3bee5a0adef126e050a1e2"
+ },
+ {
+  "id": "mossling",
+  "huong": "phai",
+  "chan": [
+   222,
+   604
+  ],
+  "be_ngang_chan": 345,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/mossling_map.png",
+  "sha": "0a60070c6b21ed70aa2a0822953e1bc15b98ed1b22dba7cea2c5fb7dfb8bbb3b"
+ },
+ {
+  "id": "thorn_sprout",
+  "huong": "phai",
+  "chan": [
+   253,
+   605
+  ],
+  "be_ngang_chan": 364,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/thorn_sprout_map.png",
+  "sha": "7a92095bc4a78c5fc200e227d417c2ac473795fb339641b2e1b2104b063cc028"
+ },
+ {
+  "id": "gale_sparrow",
+  "huong": "phai",
+  "chan": [
+   249,
+   605
+  ],
+  "be_ngang_chan": 459,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/gale_sparrow_map.png",
+  "sha": "0d09b547a7dd69e7a0457d5f89fd1f5afe3da54f4a0f1cd2a3ebb7b8c52d6d75"
+ },
+ {
+  "id": "ember_fox",
+  "huong": "phai",
+  "chan": [
+   318,
+   560
+  ],
+  "be_ngang_chan": 502,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/ember_fox_map.png",
+  "sha": "652c5b82f653a7f916f1a3ebe01ac34f408519aa25c2e0c0c3502bc056e94ce1"
+ },
+ {
+  "id": "dew_frog",
+  "huong": "phai",
+  "chan": [
+   334,
+   446
+  ],
+  "be_ngang_chan": 552,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/dew_frog_map.png",
+  "sha": "e9ed9ecd2c871a64c5711bb483e76f7ee85bc1762d8d6726592f50b5c86818d0"
+ },
+ {
+  "id": "forest_wolf",
+  "huong": "phai",
+  "chan": [
+   320,
+   495
+  ],
+  "be_ngang_chan": 482,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/forest_wolf_map.png",
+  "sha": "fa539213d95e46efb4007da8957a305ec700b6c1151656bef7a5d5c146cb7f67"
+ },
+ {
+  "id": "bramble_boar",
+  "huong": "phai",
+  "chan": [
+   320,
+   433
+  ],
+  "be_ngang_chan": 453,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png",
+  "sha": "6c41cb56a5a6a902e4f00889a0dee2a70aaf6a95bb667560f86e50502e639e0f"
+ },
+ {
+  "id": "wolf_alpha",
+  "huong": "phai",
+  "chan": [
+   363,
+   438
+  ],
+  "be_ngang_chan": 466,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/wolf_alpha_map.png",
+  "sha": "0c5470137d5dab7f58cf2d18ede5da99742539545d3f53f222081fd5bf9539bd"
+ },
+ {
+  "id": "old_treant",
+  "huong": "phai",
+  "chan": [
+   484,
+   819
+  ],
+  "be_ngang_chan": 751,
+  "ghi_chu": "đo trực tiếp mẫu",
+  "file": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/old_treant_map.png",
+  "sha": "26ccb65d03d26f393993bdb598186b347f33c8972df90a6b38eed9cf763d36ce"
+ }
+]

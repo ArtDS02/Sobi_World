@@ -1,0 +1,210 @@
+{
+ "D/tan-tich/stone__bac_da_a": {
+  "nen": "B/map_ruins_sanctum",
+  "so_nen": [
+   118,
+   155,
+   71
+  ],
+  "goc": [
+   125,
+   169,
+   56
+  ],
+  "dong_bo": [
+   119,
+   161,
+   56
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   119,
+   161,
+   56
+  ],
+  "loi": []
+ },
+ "D/tan-tich/stone__bac_da_b": {
+  "nen": "B/map_ruins_sanctum",
+  "so_nen": [
+   118,
+   155,
+   71
+  ],
+  "goc": [
+   118,
+   177,
+   55
+  ],
+  "dong_bo": [
+   106,
+   161,
+   55
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   106,
+   161,
+   55
+  ],
+  "loi": []
+ },
+ "D/tan-tich/stone__vat_moc_r2": {
+  "nen": "B/map_ruins_hall",
+  "so_nen": [
+   122,
+   163,
+   75
+  ],
+  "goc": [
+   107,
+   165,
+   61
+  ],
+  "dong_bo": [
+   107,
+   165,
+   61
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   107,
+   165,
+   61
+  ],
+  "loi": []
+ },
+ "D/tan-tich/magic__vat_moc_r3": {
+  "nen": "B/map_ruins_sanctum",
+  "so_nen": [
+   118,
+   155,
+   71
+  ],
+  "goc": [
+   113,
+   169,
+   68
+  ],
+  "dong_bo": [
+   112,
+   167,
+   68
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   112,
+   167,
+   68
+  ],
+  "loi": []
+ },
+ "D/tan-tich/stone__vat_moc_n6": {
+  "nen": "B/map_ruins_crypt",
+  "so_nen": [
+   94,
+   136,
+   73
+  ],
+  "goc": [
+   99,
+   150,
+   58
+  ],
+  "dong_bo": [
+   93,
+   141,
+   58
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   93,
+   141,
+   58
+  ],
+  "loi": []
+ },
+ "D/tan-tich/stone__phu_r2_a": {
+  "nen": "B/map_ruins_hall",
+  "so_nen": [
+   122,
+   163,
+   75
+  ],
+  "goc": [
+   100,
+   161,
+   70
+  ],
+  "dong_bo": [
+   100,
+   161,
+   70
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   100,
+   161,
+   70
+  ],
+  "loi": []
+ },
+ "D/tan-tich/stone__phu_r3_a": {
+  "nen": "B/map_ruins_sanctum",
+  "so_nen": [
+   118,
+   155,
+   71
+  ],
+  "goc": [
+   107,
+   170,
+   73
+  ],
+  "dong_bo": [
+   100,
+   159,
+   71
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   100,
+   159,
+   71
+  ],
+  "loi": []
+ },
+ "D/tan-tich/stone__phu_n6_a": {
+  "nen": "B/map_ruins_crypt",
+  "so_nen": [
+   94,
+   136,
+   73
+  ],
+  "goc": [
+   92,
+   155,
+   66
+  ],
+  "dong_bo": [
+   83,
+   141,
+   67
+  ],
+  "truoc": [],
+  "chinh": {},
+  "sau": [
+   83,
+   141,
+   67
+  ],
+  "loi": []
+ }
+}

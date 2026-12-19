@@ -1,0 +1,36 @@
+{
+ "so_do": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/so-do/map_ruins_sanctum.png",
+ "sha": "0b6364d4ab5d2ed393b2febdac1e03a8571a86749d43ac46008b41d938d5ebd8",
+ "mau": {
+  "e28c46": "bfa788",
+  "ceb28c": "b9a182",
+  "9e8668": "b49c7d",
+  "969668": "c5ad8e",
+  "685c54": "514844",
+  "462c22": "746350"
+ },
+ "lech": 0,
+ "doi": 0,
+ "lien_thong": [
+  1,
+  2
+ ],
+ "lat": 303,
+ "hep": [
+  [
+   44.375,
+   12.875,
+   142.85,
+   4.5,
+   4.640625
+  ],
+  [
+   44.625,
+   13.125,
+   141.66,
+   4.5,
+   4.703125
+  ]
+ ],
+ "brief": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/A-map/map_ruins_sanctum.md"
+}
