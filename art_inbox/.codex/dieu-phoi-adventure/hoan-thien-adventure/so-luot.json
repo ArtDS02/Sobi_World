@@ -8740,9 +8740,15 @@
     },
     "doi": "Foot placement correction only: use the same wide planted stance as image 1 throughout. Keep both metal boots and the lamp base in fixed positions relative to each cell, with the same large gap between boots in every panel. The action happens above the knees.",
     "tep": "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/dark_lamp_knight_corr_sacrifice_sheet-2.png",
-    "ket_qua": "T1–T8 đạt, đã soi dải T9. Chờ kiểm hồ sơ nhận",
+    "ket_qua": "dat",
     "sha256": "194358051deca5413133a0690e556c37b9117e5d0f177f189023c26355a5fdd2",
-    "cong": "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/do.json"
+    "cong": [
+     "tran/dark_lamp_knight/sacrifice-2/soi.png",
+     "tran/dark_lamp_knight/sacrifice-2/do.json",
+     "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+     "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+    ],
+    "nhan": "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/da-nhan.json"
    }
   ]
  },

@@ -1025,13 +1025,16 @@
  },
  "H/mossling": {
   "ten": "Rêu Con",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mossling",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#mossling · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/mossling": {
   "ten": "Rêu Con",
@@ -1064,13 +1067,16 @@
  },
  "H/thorn_sprout": {
   "ten": "Mầm Gai",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/thorn_sprout",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#thorn_sprout · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/thorn_sprout": {
   "ten": "Mầm Gai",
@@ -1103,13 +1109,16 @@
  },
  "H/gale_sparrow": {
   "ten": "Chim Sẻ Sấm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/gale_sparrow",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#gale_sparrow · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/gale_sparrow": {
   "ten": "Chim Sẻ Sấm",
@@ -1142,13 +1151,16 @@
  },
  "H/ember_fox": {
   "ten": "Cáo Lửa",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ember_fox",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#ember_fox · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/ember_fox": {
   "ten": "Cáo Lửa",
@@ -1181,13 +1193,16 @@
  },
  "H/dew_frog": {
   "ten": "Ếch Sương",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/dew_frog",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#dew_frog · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/dew_frog": {
   "ten": "Ếch Sương",
@@ -1220,13 +1235,16 @@
  },
  "H/forest_wolf": {
   "ten": "Sói Đêm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/forest_wolf",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#forest_wolf · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/forest_wolf": {
   "ten": "Sói Đêm",
@@ -1259,13 +1277,16 @@
  },
  "H/bramble_boar": {
   "ten": "Heo Rừng Gai",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/bramble_boar",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#bramble_boar · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/bramble_boar": {
   "ten": "Heo Rừng Gai",
@@ -1298,13 +1319,16 @@
  },
  "H/wolf_alpha": {
   "ten": "Sói Đầu Đàn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/wolf_alpha",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#wolf_alpha · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/wolf_alpha": {
   "ten": "Sói Đầu Đàn",
@@ -1336,13 +1360,16 @@
  },
  "H/mushroom_lurker": {
   "ten": "Nấm Rình Mồi",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mushroom_lurker",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#mushroom_lurker · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/mushroom_lurker": {
   "ten": "Nấm Rình Mồi",
@@ -1376,13 +1403,16 @@
  },
  "H/old_treant": {
   "ten": "Cổ Thụ Giận Dữ",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/old_treant",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#old_treant · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/old_treant": {
   "ten": "Cổ Thụ Giận Dữ",
@@ -1415,13 +1445,16 @@
  },
  "H/rock_beetle": {
   "ten": "Bọ Giáp Thép",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/rock_beetle",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#rock_beetle · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/rock_beetle": {
   "ten": "Bọ Giáp Thép",
@@ -1455,13 +1488,16 @@
  },
  "H/cliff_hawk": {
   "ten": "Ưng Vách Đá",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/cliff_hawk",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#cliff_hawk · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/cliff_hawk": {
   "ten": "Ưng Vách Đá",
@@ -1495,13 +1531,16 @@
  },
  "H/lava_newt": {
   "ten": "Kỳ Nhông Dung Nham",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/lava_newt",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#lava_newt · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/lava_newt": {
   "ten": "Kỳ Nhông Dung Nham",
@@ -1535,13 +1574,16 @@
  },
  "H/snow_goat": {
   "ten": "Dê Tuyết",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/snow_goat",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#snow_goat · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/snow_goat": {
   "ten": "Dê Tuyết",
@@ -1575,13 +1617,16 @@
  },
  "H/ore_golem": {
   "ten": "Người Đá Quặng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ore_golem",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#ore_golem · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/ore_golem": {
   "ten": "Người Đá Quặng",
@@ -1615,13 +1660,16 @@
  },
  "H/thunder_ram": {
   "ten": "Cừu Sừng Sấm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/thunder_ram",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#thunder_ram · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/thunder_ram": {
   "ten": "Cừu Sừng Sấm",
@@ -1654,13 +1702,16 @@
  },
  "H/cinder_vulture": {
   "ten": "Kền Kền Tro",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/cinder_vulture",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#cinder_vulture · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/cinder_vulture": {
   "ten": "Kền Kền Tro",
@@ -1694,13 +1745,16 @@
  },
  "H/magma_drake": {
   "ten": "Rồng Dung Nham",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/magma_drake",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#magma_drake · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/magma_drake": {
   "ten": "Rồng Dung Nham",
@@ -1734,13 +1788,16 @@
  },
  "H/reef_crab": {
   "ten": "Cua Rạn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/reef_crab",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#reef_crab · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/reef_crab": {
   "ten": "Cua Rạn",
@@ -1774,13 +1831,16 @@
  },
  "H/salt_gull": {
   "ten": "Mòng Biển Muối",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/salt_gull",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#salt_gull · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/salt_gull": {
   "ten": "Mòng Biển Muối",
@@ -1814,13 +1874,16 @@
  },
  "H/coral_eel": {
   "ten": "Lươn San Hô",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/coral_eel",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#coral_eel · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/coral_eel": {
   "ten": "Lươn San Hô",
@@ -1854,13 +1917,16 @@
  },
  "H/drift_jelly": {
   "ten": "Sứa Trôi",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/drift_jelly",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#drift_jelly · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/drift_jelly": {
   "ten": "Sứa Trôi",
@@ -1894,13 +1960,16 @@
  },
  "H/brine_wraith": {
   "ten": "Hồn Nước Mặn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/brine_wraith",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#brine_wraith · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/brine_wraith": {
   "ten": "Hồn Nước Mặn",
@@ -1934,13 +2003,16 @@
  },
  "H/shell_knight": {
   "ten": "Hiệp Sĩ Vỏ Ốc",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/shell_knight",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#shell_knight · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/shell_knight": {
   "ten": "Hiệp Sĩ Vỏ Ốc",
@@ -1974,14 +2046,17 @@
  },
  "H/bell_angler": {
   "ten": "Cá Chuông Chìm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/bell_angler",
    "Đạt tĩnh",
    "Duyệt nhịp bật thắng",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#bell_angler · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/bell_angler": {
   "ten": "Cá Chuông Chìm",
@@ -2015,13 +2090,16 @@
  },
  "H/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/abyss_kraken",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#abyss_kraken · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
@@ -2055,13 +2133,16 @@
  },
  "H/stone_sentinel": {
   "ten": "Lính Gác Đá",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/stone_sentinel",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#stone_sentinel · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/stone_sentinel": {
   "ten": "Lính Gác Đá",
@@ -2094,13 +2175,16 @@
  },
  "H/rune_wisp": {
   "ten": "Hồn Rune",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/rune_wisp",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#rune_wisp · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/rune_wisp": {
   "ten": "Hồn Rune",
@@ -2133,13 +2217,16 @@
  },
  "H/tide_wraith": {
   "ten": "Hồn Ma Thủy Triều",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/tide_wraith",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#tide_wraith · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/tide_wraith": {
   "ten": "Hồn Ma Thủy Triều",
@@ -2172,13 +2259,16 @@
  },
  "H/ember_idol": {
   "ten": "Tượng Lửa",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ember_idol",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#ember_idol · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/ember_idol": {
   "ten": "Tượng Lửa",
@@ -2207,12 +2297,13 @@
  },
  "H/shadow_priest": {
   "ten": "Thầy Tế Bóng Tối",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/shadow_priest",
    "Đạt tĩnh",
-   "Trình duyệt"
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#shadow_priest · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
   ]
  },
  "G/shadow_priest": {
@@ -2243,12 +2334,13 @@
  },
  "H/chain_censer": {
   "ten": "Lư Xích",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chain_censer",
    "Đạt tĩnh",
-   "Trình duyệt"
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chain_censer · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
   ]
  },
  "G/chain_censer": {
@@ -2283,13 +2375,16 @@
  },
  "H/ancient_guardian": {
   "ten": "Hộ Pháp Cổ Đại",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ancient_guardian",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#ancient_guardian · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/ancient_guardian": {
   "ten": "Hộ Pháp Cổ Đại",
@@ -2322,13 +2417,16 @@
  },
  "H/pebble_mole": {
   "ten": "Chuột Chũi Sỏi",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/pebble_mole",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#pebble_mole · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/pebble_mole": {
   "ten": "Chuột Chũi Sỏi",
@@ -2360,13 +2458,16 @@
  },
  "H/shale_lizard": {
   "ten": "Thằn Lằn Phiến",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/shale_lizard",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#shale_lizard · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/shale_lizard": {
   "ten": "Thằn Lằn Phiến",
@@ -2398,13 +2499,16 @@
  },
  "H/fossil_snail": {
   "ten": "Ốc Hóa Thạch",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/fossil_snail",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#fossil_snail · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/fossil_snail": {
   "ten": "Ốc Hóa Thạch",
@@ -2436,13 +2540,16 @@
  },
  "H/root_crawler": {
   "ten": "Rễ Bò",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/root_crawler",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#root_crawler · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/root_crawler": {
   "ten": "Rễ Bò",
@@ -2474,13 +2581,16 @@
  },
  "H/cairn_spirit": {
   "ten": "Hồn Đá Chồng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/cairn_spirit",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#cairn_spirit · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/cairn_spirit": {
   "ten": "Hồn Đá Chồng",
@@ -2512,13 +2622,16 @@
  },
  "H/cliff_rhino": {
   "ten": "Tê Giác Vách Đá",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/cliff_rhino",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#cliff_rhino · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/cliff_rhino": {
   "ten": "Tê Giác Vách Đá",
@@ -2551,14 +2664,17 @@
  },
  "H/rooted_colossus": {
   "ten": "Cự Thạch Mọc Rễ",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/rooted_colossus",
    "Đạt tĩnh",
    "Rễ nhỏ tỏa ở roi sau. Pha 1 tuyệt kỹ ô 2 có ánh sáng sát hàm. Pha 2 gục vẫn còn ánh hồng lưng. Đánh và tuyệt kỹ lấy bàn chân trước, cast lấy miệng.",
-   "Chờ xem chuyển động và thử trong game"
-  ]
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#rooted_colossus · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/rooted_colossus": {
   "ten": "Cự Thạch Mọc Rễ",
@@ -2591,13 +2707,16 @@
  },
  "H/spark_squirrel": {
   "ten": "Sóc Tĩnh Điện",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/spark_squirrel",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#spark_squirrel · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/spark_squirrel": {
   "ten": "Sóc Tĩnh Điện",
@@ -2629,13 +2748,16 @@
  },
  "H/cloud_puffer": {
   "ten": "Mây Phồng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/cloud_puffer",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#cloud_puffer · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/cloud_puffer": {
   "ten": "Mây Phồng",
@@ -2667,13 +2789,16 @@
  },
  "H/kite_ray": {
   "ten": "Đuối Diều",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/kite_ray",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#kite_ray · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/kite_ray": {
   "ten": "Đuối Diều",
@@ -2705,13 +2830,16 @@
  },
  "H/rod_crane": {
   "ten": "Hạc Cột Thu Lôi",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/rod_crane",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#rod_crane · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/rod_crane": {
   "ten": "Hạc Cột Thu Lôi",
@@ -2743,13 +2871,16 @@
  },
  "H/floating_mantis": {
   "ten": "Bọ Ngựa Đá Bay",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/floating_mantis",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#floating_mantis · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/floating_mantis": {
   "ten": "Bọ Ngựa Đá Bay",
@@ -2781,13 +2912,16 @@
  },
  "H/storm_yak": {
   "ten": "Bò Rừng Giông",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/storm_yak",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#storm_yak · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/storm_yak": {
   "ten": "Bò Rừng Giông",
@@ -2820,14 +2954,17 @@
  },
  "H/blind_stormbird": {
   "ten": "Chim Bão Mù",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/blind_stormbird",
    "Đạt tĩnh",
    "Mây che mắt, điểm phát ở mỏ. Giữ vảy rơi trong ô thức tỉnh. Kiểm lông sáng khi ghép nền sáng.",
-   "Chờ xem chuyển động và thử trong game"
-  ]
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#blind_stormbird · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/blind_stormbird": {
   "ten": "Chim Bão Mù",
@@ -2860,13 +2997,16 @@
  },
  "H/insomnia_bat": {
   "ten": "Dơi Thức Đêm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/insomnia_bat",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#insomnia_bat · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/insomnia_bat": {
   "ten": "Dơi Thức Đêm",
@@ -2899,13 +3039,16 @@
  },
  "H/lantern_snail": {
   "ten": "Ốc Đèn Mơ",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/lantern_snail",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#lantern_snail · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/lantern_snail": {
   "ten": "Ốc Đèn Mơ",
@@ -2938,13 +3081,16 @@
  },
  "H/web_weaver": {
   "ten": "Nhện Dệt Mộng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/web_weaver",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#web_weaver · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/web_weaver": {
   "ten": "Nhện Dệt Mộng",
@@ -2977,13 +3123,16 @@
  },
  "H/yawn_toad": {
   "ten": "Cóc Ngáp",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/yawn_toad",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#yawn_toad · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/yawn_toad": {
   "ten": "Cóc Ngáp",
@@ -3016,13 +3165,16 @@
  },
  "H/thistle_hedgehog": {
   "ten": "Nhím Mất Giấc",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/thistle_hedgehog",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#thistle_hedgehog · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/thistle_hedgehog": {
   "ten": "Nhím Mất Giấc",
@@ -3055,13 +3207,16 @@
  },
  "H/nightmare_stag": {
   "ten": "Hươu Ác Mộng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/nightmare_stag",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#nightmare_stag · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/nightmare_stag": {
   "ten": "Hươu Ác Mộng",
@@ -3095,14 +3250,17 @@
  },
  "H/sleepless_moth": {
   "ten": "Bướm Đêm Mất Ngủ",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/sleepless_moth",
    "Đạt tĩnh",
    "Giữ ô 1, 3, 4 của thanh tẩy lần 3 và ảnh vui đơn 1/1 được chủ cho phép. Sheet lượt 1 thiếu mô tả tư thế do đọc thiếu prompt. Hai lần sau sai số chân ô vui. MASTER và ô vui đủ sáu chân. Pha 2 có góc co, nghiêng mạnh của guard, hurt, stun, idle ô 2 và ko ô 2 chỉ thấy năm móc, chân xa bị khuất. Điểm đánh đặt tại móc, cast và tuyệt kỹ tại miệng.",
-   "Chờ xem chuyển động và thử trong game"
-  ]
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#sleepless_moth · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/sleepless_moth": {
   "ten": "Bướm Đêm Mất Ngủ",
@@ -3135,13 +3293,16 @@
  },
  "H/wick_mouse": {
   "ten": "Chuột Bấc",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/wick_mouse",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#wick_mouse · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/wick_mouse": {
   "ten": "Chuột Bấc",
@@ -3173,13 +3334,16 @@
  },
  "H/glass_moth": {
   "ten": "Ngài Kính",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/glass_moth",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#glass_moth · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/glass_moth": {
   "ten": "Ngài Kính",
@@ -3211,13 +3375,16 @@
  },
  "H/lamp_post_stork": {
   "ten": "Cò Cột Đèn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/lamp_post_stork",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#lamp_post_stork · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/lamp_post_stork": {
   "ten": "Cò Cột Đèn",
@@ -3251,14 +3418,17 @@
  },
  "H/soot_cat": {
   "ten": "Mèo Muội",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/soot_cat",
    "Đạt tĩnh",
    "Xem chuyển động nghỉ 4→1",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#soot_cat · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/soot_cat": {
   "ten": "Mèo Muội",
@@ -3290,13 +3460,16 @@
  },
  "H/bell_tortoise": {
   "ten": "Rùa Chuông",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/bell_tortoise",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#bell_tortoise · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/bell_tortoise": {
   "ten": "Rùa Chuông",
@@ -3310,7 +3483,7 @@
  },
  "F/dark_lamp_knight": {
   "ten": "Kỵ Sĩ Đèn Tắt",
-  "trang_thai": "đang làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/dark_lamp_knight",
@@ -3321,18 +3494,24 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · dark_lamp_knight/sacrifice",
-   "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/BRIEF.md"
-  ]
+   "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/da-nhan.json · Hai ủng và đèn giữ đường chân qua cả 4 ô và ảnh chồng. Nắm tay chạm ngực ô 2, duỗi ngang ô 3, lửa tắt dần ở ô 4. Điểm phát ở giữa khoang lửa."
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
  },
  "H/dark_lamp_knight": {
   "ten": "Kỵ Sĩ Đèn Tắt",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/dark_lamp_knight",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#dark_lamp_knight · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/dark_lamp_knight": {
   "ten": "Kỵ Sĩ Đèn Tắt",
@@ -3365,14 +3544,17 @@
  },
  "H/lamp_eater": {
   "ten": "Kẻ Nuốt Đèn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/lamp_eater",
    "Đạt tĩnh",
    "Pha 2 có hai đèn trên lưng. Các đèn xích nhỏ bị giản lược ở một số khung đánh và tuyệt kỹ. Phát từ hàm trên hoặc vùng đèn bụng.",
-   "Chờ xem chuyển động và thử trong game"
-  ]
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#lamp_eater · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/lamp_eater": {
   "ten": "Kẻ Nuốt Đèn",
@@ -3405,13 +3587,16 @@
  },
  "H/chimera_thornfang": {
   "ten": "Nanh Gai",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_thornfang",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_thornfang · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_thornfang": {
   "ten": "Nanh Gai",
@@ -3443,13 +3628,16 @@
  },
  "H/chimera_forgewing": {
   "ten": "Cánh Lò",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_forgewing",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_forgewing · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_forgewing": {
   "ten": "Cánh Lò",
@@ -3482,13 +3670,16 @@
  },
  "H/chimera_wreckmaw": {
   "ten": "Hàm Tàu Đắm",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_wreckmaw",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_wreckmaw · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_wreckmaw": {
   "ten": "Hàm Tàu Đắm",
@@ -3521,13 +3712,16 @@
  },
  "H/chimera_idol_warden": {
   "ten": "Tượng Ba Mặt",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_idol_warden",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_idol_warden · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_idol_warden": {
   "ten": "Tượng Ba Mặt",
@@ -3560,13 +3754,16 @@
  },
  "H/chimera_quakeback": {
   "ten": "Lưng Địa Chấn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_quakeback",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_quakeback · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_quakeback": {
   "ten": "Lưng Địa Chấn",
@@ -3598,13 +3795,16 @@
  },
  "H/chimera_tempest": {
   "ten": "Quái Thú Giông",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_tempest",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_tempest · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_tempest": {
   "ten": "Quái Thú Giông",
@@ -3636,13 +3836,16 @@
  },
  "H/chimera_nightterror": {
   "ten": "Cơn Mộng Dữ",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_nightterror",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_nightterror · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_nightterror": {
   "ten": "Cơn Mộng Dữ",
@@ -3675,13 +3878,16 @@
  },
  "H/chimera_blackout": {
   "ten": "Bóng Tắt Đèn",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_blackout",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_blackout · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_blackout": {
   "ten": "Bóng Tắt Đèn",
@@ -3713,13 +3919,16 @@
  },
  "H/chimera_hollow_pack": {
   "ten": "Bầy Hợp Thể",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_hollow_pack",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_hollow_pack · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_hollow_pack": {
   "ten": "Bầy Hợp Thể",
@@ -3752,13 +3961,16 @@
  },
  "H/chimera_first_wound": {
   "ten": "Vết Nứt Đầu Tiên",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/chimera_first_wound",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#chimera_first_wound · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/chimera_first_wound": {
   "ten": "Vết Nứt Đầu Tiên",
@@ -3790,13 +4002,16 @@
  },
  "H/void_mite": {
   "ten": "Ký Sinh Hư Không",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/void_mite",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#void_mite · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/void_mite": {
   "ten": "Ký Sinh Hư Không",
@@ -3828,13 +4043,16 @@
  },
  "H/void_stalker": {
   "ten": "Kẻ Rình Hư Không",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/void_stalker",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#void_stalker · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/void_stalker": {
   "ten": "Kẻ Rình Hư Không",
@@ -3867,14 +4085,17 @@
  },
  "H/guard_hollow_armor": {
   "ten": "Giáp Rỗng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/guard_hollow_armor",
    "Đạt tĩnh",
    "Giáp tách theo dây bóng ở các khớp. Điểm phát ở bàn tay, kiểm vị trí móng khi lật trong game.",
-   "Chờ xem chuyển động và thử trong game"
-  ]
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#guard_hollow_armor · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/guard_hollow_armor": {
   "ten": "Giáp Rỗng",
@@ -3908,14 +4129,17 @@
  },
  "H/guard_one_voice": {
   "ten": "Đàn Một Giọng",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/guard_one_voice",
    "Đạt tĩnh",
    "Giữ tâm thân trong lúc bầy tách hàm. Điểm phát ở khớp hàm, không dùng chóp mõm.",
-   "Chờ xem chuyển động và thử trong game"
-  ]
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#guard_one_voice · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/guard_one_voice": {
   "ten": "Đàn Một Giọng",
@@ -3946,13 +4170,14 @@
  },
  "H/guard_crooked_mirror": {
   "ten": "Gương Méo",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/guard_crooked_mirror",
    "Đạt tĩnh",
    "Điểm phát thủ công theo chạc nứt giữa gương. Cần xem kỹ chỗ rìa gương và đầu ngón tay khi thu nhỏ.",
-   "Chờ xem chuyển động và thử trong game"
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#guard_crooked_mirror · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
   ]
  },
  "G/guard_crooked_mirror": {
@@ -3987,14 +4212,17 @@
  },
  "H/umbra_vessel": {
   "ten": "Vỏ Chứa Của Umbra",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/umbra_vessel",
    "Đạt tĩnh",
    "Pha 3 idle ô 2 còn 3 px ở phần nét trên, rìa alpha mờ chạm đầu ảnh gốc. Soi lại lọn mảnh. Biến hình pha 3 lấy lần 2, kén khép mở dần. Bốn chân trụ, hai nhánh bóng vai từ pha 2, điểm phát ở mõm.",
-   "Chờ xem chuyển động và thử trong game"
-  ]
+   "Chờ xem chuyển động và thử trong game",
+   "dot-codex-20261219-05/tran/master-du.json#umbra_vessel · MASTER gốc làm tham chiếu, chưa có nghiệm thu cảnh chơi"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/umbra_vessel": {
   "ten": "Vỏ Chứa Của Umbra",
@@ -4028,13 +4256,16 @@
  },
  "H/mimic_forest": {
   "ten": "Rương Giả (Rừng)",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_forest",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#mimic_forest · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/mimic_forest": {
   "ten": "Rương Giả (Rừng)",
@@ -4068,13 +4299,16 @@
  },
  "H/mimic_mountain": {
   "ten": "Rương Giả (Núi)",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_mountain",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#mimic_mountain · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/mimic_mountain": {
   "ten": "Rương Giả (Núi)",
@@ -4108,13 +4342,16 @@
  },
  "H/mimic_ruins": {
   "ten": "Rương Giả (Tàn Tích)",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_ruins",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#mimic_ruins · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/mimic_ruins": {
   "ten": "Rương Giả (Tàn Tích)",
@@ -4148,13 +4385,16 @@
  },
  "H/mimic_coast": {
   "ten": "Rương Giả (Biển)",
-  "trang_thai": "chưa làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_coast",
    "Đạt tĩnh",
-   "Trình duyệt"
-  ]
+   "Trình duyệt",
+   "dot-codex-20261219-05/tran/master-du.json#mimic_coast · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "G/mimic_coast": {
   "ten": "Rương Giả (Biển)",

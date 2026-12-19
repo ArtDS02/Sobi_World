@@ -1025588,5 +1025588,5590 @@
   ],
   "nguoi_kiem": "Codex",
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "RGBA 512², có hồ sơ",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "lề ≥4 px",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "neo 6% cùng dấu",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "y492 ±6",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "cao 0,72–1,35",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "bước ≥1",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T7",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "trong khung, cách thân ≤6%",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+   "o": 1,
+   "sheet": [
+    141,
+    36,
+    491,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    121,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     254,
+     293
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "2753112219/477584296",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "403/5498",
+   "dist2": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "993b2812ca1703b4b64a076eeb4554407d34e1978d48c9206f0484e2b4573127"
+  },
+  "nguong": "viền và mảng phẳng",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_1.png",
+  "cong": "T9",
+  "ket_qua": "dat",
+  "so_do": "Hai ủng và đèn giữ đường chân qua cả 4 ô và ảnh chồng. Nắm tay chạm ngực ô 2, duỗi ngang ô 3, lửa tắt dần ở ô 4. Điểm phát ở giữa khoang lửa.",
+  "nguong": "Bổ sung 1, đủ ba điều",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "RGBA 512², có hồ sơ",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "lề ≥4 px",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "neo 6% cùng dấu",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "y492 ±6",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "cao 0,72–1,35",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "bước ≥1",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T7",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "trong khung, cách thân ≤6%",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+   "o": 2,
+   "sheet": [
+    780,
+    36,
+    1118,
+    554
+   ],
+   "le": 36,
+   "scale": 0.7818532818532818,
+   "xy": [
+    131,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     263,
+     270
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "13711748365/1147233464",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3297/47456",
+   "dist2": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "570384a35dea74558839329c262d1b86d13b39d8bf050f1c5c45179b0f89faad"
+  },
+  "nguong": "viền và mảng phẳng",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_2.png",
+  "cong": "T9",
+  "ket_qua": "dat",
+  "so_do": "Hai ủng và đèn giữ đường chân qua cả 4 ô và ảnh chồng. Nắm tay chạm ngực ô 2, duỗi ngang ô 3, lửa tắt dần ở ô 4. Điểm phát ở giữa khoang lửa.",
+  "nguong": "Bổ sung 1, đủ ba điều",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "RGBA 512², có hồ sơ",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "lề ≥4 px",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "neo 6% cùng dấu",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "y492 ±6",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "cao 0,72–1,35",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "bước ≥1",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T7",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "trong khung, cách thân ≤6%",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+   "o": 3,
+   "sheet": [
+    82,
+    663,
+    491,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    75,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     309
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "10788860743/1177367176",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "1720/24369",
+   "dist2": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "876163828c6cc19cdd16dfe97b6b27364ebe378efd1a759d15e276b231eee0ae"
+  },
+  "nguong": "viền và mảng phẳng",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_3.png",
+  "cong": "T9",
+  "ket_qua": "dat",
+  "so_do": "Hai ủng và đèn giữ đường chân qua cả 4 ô và ảnh chồng. Nắm tay chạm ngực ô 2, duỗi ngang ô 3, lửa tắt dần ở ô 4. Điểm phát ở giữa khoang lửa.",
+  "nguong": "Bổ sung 1, đủ ba điều",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T1",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "RGBA 512², có hồ sơ",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T2",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "lề ≥4 px",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T3",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "neo 6% cùng dấu",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T4",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "y492 ±6",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "cao 0,72–1,35",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T6",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "bước ≥1",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T7",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "trong khung, cách thân ≤6%",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T8",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "F/dark_lamp_knight",
+   "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+   "o": 4,
+   "sheet": [
+    773,
+    663,
+    1118,
+    1181
+   ],
+   "le": 55,
+   "scale": 0.7818532818532818,
+   "xy": [
+    125,
+    87,
+    395,
+    492
+   ],
+   "dx": 0,
+   "neo": {
+    "x": 0,
+    "y": 0,
+    "dx": 0,
+    "diem": [
+     256,
+     302
+    ],
+    "rear": 134,
+    "ref": 134,
+    "w": 263,
+    "dc": "6193323979/1188579720",
+    "hit": false,
+    "hold": false,
+    "safe": false
+   },
+   "foot": 491,
+   "margin": 20,
+   "ratio": "1",
+   "flat": [],
+   "semi": "3553/49240",
+   "dist2": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "steps": [
+    "8570455/215648",
+    "9845681/218764",
+    "2946536/57423"
+   ],
+   "T": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "sha": "5262cacd78bc19e24e1d94762014eb7bca943070a18a017d31ed1b02dd03f499"
+  },
+  "nguong": "viền và mảng phẳng",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/cat/dark_lamp_knight_corr_sacrifice_4.png",
+  "cong": "T9",
+  "ket_qua": "dat",
+  "so_do": "Hai ủng và đèn giữ đường chân qua cả 4 ô và ảnh chồng. Nắm tay chạm ngực ô 2, duỗi ngang ô 3, lửa tắt dần ở ô 4. Điểm phát ở giữa khoang lửa.",
+  "nguong": "Bổ sung 1, đủ ba điều",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/do.json",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": "PIL / NumPy kiểm bước, bbox, so lại điểm phát, SHA và định dạng JSON.",
+  "nguong": "Trùng khớp",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "tran/dark_lamp_knight/sacrifice-2/do.json",
+  "cong": "CP2",
+  "ket_qua": "dat",
+  "so_do": "Hai ủng và đèn giữ đường chân qua cả 4 ô và ảnh chồng. Nắm tay chạm ngực ô 2, duỗi ngang ô 3, lửa tắt dần ở ô 4. Điểm phát ở giữa khoang lửa.",
+  "nguong": "Thay 4 ô, 40 ô cũ đạt, đủ T1–T9",
+  "bang_chung": [
+   "tran/dark_lamp_knight/sacrifice-2/soi.png",
+   "tran/dark_lamp_knight/sacrifice-2/do.json",
+   "tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+   "tran/dark_lamp_knight/sacrifice-2/ho-so-khung.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/mushroom_lurker",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\mushroom_lurker\\cat\\mushroom_lurker_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "e8dab1574d8c3da30ac699a8f4cf4f35eeaefc8cd6327b898ef2f7800442c7e3",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#mushroom_lurker",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/mushroom_lurker",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\mushroom_lurker\\cat\\mushroom_lurker_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#mushroom_lurker",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/cinder_vulture",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\cinder_vulture\\cat\\cinder_vulture_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "864fde75b2cbd59c031a00e725e0c8f0ecf85a8a4fc4a0189bf13973ce5cefbc",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#cinder_vulture",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/cinder_vulture",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\cinder_vulture\\cat\\cinder_vulture_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#cinder_vulture",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/bell_angler",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\bell_angler\\cat\\bell_angler_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "1db732ec35df929f51daeac7a14714072f5dfe7a426c1823438244e446ca1681",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#bell_angler",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/bell_angler",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\bell_angler\\cat\\bell_angler_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#bell_angler",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chain_censer",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\chain_censer\\cat\\chain_censer_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "a9277614b0d2106993a39dfc6b4689abe391d082a628bf9dd3a9baf62cdd5c65",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chain_censer",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chain_censer",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\chain_censer\\cat\\chain_censer_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chain_censer",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/mossling",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\mossling\\cat\\mossling_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "ab6e042c50d43e64d6481e56e3076342a8568feb3aa1b6c404019573c712daa1",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#mossling",
+   "tran/master-du-27.jpg",
+   "tran/mau/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/mossling",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\mossling\\cat\\mossling_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#mossling",
+   "tran/master-du-27.jpg",
+   "tran/mau/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/thorn_sprout",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\thorn_sprout\\cat\\thorn_sprout_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "da7edf58d6553ae44b1314b3f85a4ea83ca8cc5bb690f04e65e3e65aedbf6ad8",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#thorn_sprout",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/thorn_sprout",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\thorn_sprout\\cat\\thorn_sprout_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#thorn_sprout",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/gale_sparrow",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\gale_sparrow\\cat\\gale_sparrow_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "deaa08b1b9f61eea210c5c2f9fabd6ea6955342e235c54ae329385c64e1208c8",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#gale_sparrow",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/gale_sparrow",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\gale_sparrow\\cat\\gale_sparrow_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#gale_sparrow",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/ember_fox",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\ember_fox\\cat\\ember_fox_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "fa1ccee96d65580e584a5311b6521591c29cfd1fb26284720504b66ea691326c",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#ember_fox",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/ember_fox",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\ember_fox\\cat\\ember_fox_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#ember_fox",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/dew_frog",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\dew_frog\\cat\\dew_frog_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "ab6b7bbb665bbbb768f76a7f441e0b4788cafdb4621d35f6348dcf9b66912ef0",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#dew_frog",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/dew_frog",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\dew_frog\\cat\\dew_frog_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#dew_frog",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/forest_wolf",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\00\\forest_wolf\\cat\\forest_wolf_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "bd9fbe4426c512c10b651af6e4db287b91fa4e65e0c282edca09d4c3cd4f1778",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#forest_wolf",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/forest_wolf",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\00\\forest_wolf\\cat\\forest_wolf_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#forest_wolf",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/bramble_boar",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\bramble_boar\\cat\\bramble_boar_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "9199827ede020ba1333dde521ecde1d37bd3c5252d8912b3560c95f4bd9cc544",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#bramble_boar",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/bramble_boar",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\bramble_boar\\cat\\bramble_boar_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#bramble_boar",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/wolf_alpha",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\wolf_alpha\\cat\\wolf_alpha_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "d4db39106611dff7d6387b8dbc1ca423d23f2825dcb71525ab315853a391efb6",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#wolf_alpha",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/wolf_alpha",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\01\\wolf_alpha\\cat\\wolf_alpha_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#wolf_alpha",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/old_treant",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\00\\old_treant\\cat\\old_treant_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "372e5de179ddef4da932307b42b9446481433b9a9b4685c8339c5c783a10ac94",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#old_treant",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/old_treant",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\00\\old_treant\\cat\\old_treant_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#old_treant",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_thornfang",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_thornfang\\cat\\chimera_thornfang_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "30b5260f04cbb5273369f417e3902bce20b644ef631bd4aeeb234653336bc678",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_thornfang",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_thornfang",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_thornfang\\cat\\chimera_thornfang_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_thornfang",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/mimic_forest",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_forest\\cat\\mimic_forest_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "bb988fc66d37bf23a769e6f357dd6e48d683cd37554c9e7aa986d3373d6398c2",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#mimic_forest",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/mimic_forest",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_forest\\cat\\mimic_forest_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 12,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#mimic_forest",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/rock_beetle",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\rock_beetle\\cat\\rock_beetle_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "33bbbed9efea8265cfef759450734509f898ec2014dd36b6475bb10beb7d66d4",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#rock_beetle",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/rock_beetle",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\rock_beetle\\cat\\rock_beetle_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#rock_beetle",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/cliff_hawk",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\cliff_hawk\\cat\\cliff_hawk_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "a4e3311d9b86a2be80bd95373082bc13d96d0805c6abcaaaa96993196507f1d9",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#cliff_hawk",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/cliff_hawk",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\cliff_hawk\\cat\\cliff_hawk_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#cliff_hawk",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/lava_newt",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\lava_newt\\cat\\lava_newt_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "5a31eed66ff4f138ce7c15aefc2bf8dcfd34cfbf4f711849c567172e897584a7",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#lava_newt",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/lava_newt",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\lava_newt\\cat\\lava_newt_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#lava_newt",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/snow_goat",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\snow_goat\\cat\\snow_goat_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "816e475983185ea5831d625533206ba2f1abf463dd11b2886171986b512d54f8",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#snow_goat",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/snow_goat",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\snow_goat\\cat\\snow_goat_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#snow_goat",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/ore_golem",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\ore_golem\\cat\\ore_golem_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "dd7d30acb0c140b0a80878fc4ef28fd82afde2ff7de020e392ba2e9d5a5460ac",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#ore_golem",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/ore_golem",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\ore_golem\\cat\\ore_golem_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#ore_golem",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/thunder_ram",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\thunder_ram\\cat\\thunder_ram_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "173da8aaa1e69e2d4d9a8b1c8daab7ead244217a2c5903755c8053299473057e",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#thunder_ram",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/thunder_ram",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\thunder_ram\\cat\\thunder_ram_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#thunder_ram",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/magma_drake",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\magma_drake\\cat\\magma_drake_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "44b7ddb797a20a9a62ec387f12895e4d7ba4516d923031cc2114e27d6908b8a0",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#magma_drake",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/magma_drake",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\02\\magma_drake\\cat\\magma_drake_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#magma_drake",
+   "tran/master-du-27.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/pebble_mole",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\pebble_mole\\cat\\pebble_mole_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "7af145cfc72c8b7ce553e2c07be6b68185baac61d32f60ccc382c80db2cdf9d9",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#pebble_mole",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/pebble_mole",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\pebble_mole\\cat\\pebble_mole_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1536,
+    1024
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#pebble_mole",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/shale_lizard",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\shale_lizard\\cat\\shale_lizard_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "8931ce6ed11ee7a4489ef891d9b22d19de3db25f9cb704fed76e65167f751212",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#shale_lizard",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/shale_lizard",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\shale_lizard\\cat\\shale_lizard_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1351,
+    908
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#shale_lizard",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/fossil_snail",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\fossil_snail\\cat\\fossil_snail_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "a1cba29d18deef27e570ef6ae2256a9e0dbaa7ad1fee23bd70c05981b9ce30ce",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#fossil_snail",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/fossil_snail",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\fossil_snail\\cat\\fossil_snail_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1294,
+    879
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#fossil_snail",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/root_crawler",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\root_crawler\\cat\\root_crawler_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "d202f4212a0532490d6171c99479ebd5618425f7d49e6722c27286d750b7c3c7",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#root_crawler",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/root_crawler",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\root_crawler\\cat\\root_crawler_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1465,
+    950
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#root_crawler",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/cairn_spirit",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\cairn_spirit\\cat\\cairn_spirit_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "231b2f53703d072e7ba18c572479093c8b123e1615003f237367f841ae738cd8",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#cairn_spirit",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/cairn_spirit",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\cairn_spirit\\cat\\cairn_spirit_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1111,
+    1126
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#cairn_spirit",
+   "tran/master-du-27.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/cliff_rhino",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\cliff_rhino\\cat\\cliff_rhino_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "f3800138a02da33a03644263401f4788e983c5788aa999a773baa566bc985c00",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#cliff_rhino",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/cliff_rhino",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\cliff_rhino\\cat\\cliff_rhino_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1439,
+    892
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#cliff_rhino",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/spark_squirrel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\spark_squirrel\\cat\\spark_squirrel_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "1dc8e2ab2ae3be4e87f62b7d148d30fb2f8640401a6f5b87270116d1d27ef9d1",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#spark_squirrel",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/spark_squirrel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\spark_squirrel\\cat\\spark_squirrel_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#spark_squirrel",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/cloud_puffer",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\cloud_puffer\\cat\\cloud_puffer_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "66b59189e4fd7e854591c3e39c7bdc056ac89a571f97fddac4521a16f76ad340",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#cloud_puffer",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/cloud_puffer",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\cloud_puffer\\cat\\cloud_puffer_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#cloud_puffer",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/kite_ray",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\kite_ray\\cat\\kite_ray_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "9ab9b00a7073e6098e837e21eb3a657474e2096253e320ee505d3b68e2b4ed4e",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#kite_ray",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/kite_ray",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\kite_ray\\cat\\kite_ray_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#kite_ray",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/rod_crane",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\rod_crane\\cat\\rod_crane_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "3ff8d6327b888284e8ed6ba18264cb5e9a9bd697ee0a8b59d735db717f2f9afb",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#rod_crane",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/rod_crane",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\rod_crane\\cat\\rod_crane_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#rod_crane",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/floating_mantis",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\floating_mantis\\cat\\floating_mantis_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "e639cd590286bddade87b16dee7acbc8976f5033240a47e966dcad32cbce7116",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#floating_mantis",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/floating_mantis",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\floating_mantis\\cat\\floating_mantis_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#floating_mantis",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/storm_yak",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\storm_yak\\cat\\storm_yak_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "ab38a2a5507fe15a965c4862cee76168268d1d99b6837b18e5ee1d702cfc6b6b",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#storm_yak",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/storm_yak",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\storm_yak\\cat\\storm_yak_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#storm_yak",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/insomnia_bat",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\insomnia_bat\\cat\\insomnia_bat_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "275bd89c2fe77c432b68749cfdd48a16bb9b9a1e50efe010f92ad7fa9b5a23f3",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#insomnia_bat",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/insomnia_bat",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\insomnia_bat\\cat\\insomnia_bat_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#insomnia_bat",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/lantern_snail",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\lantern_snail\\cat\\lantern_snail_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "7a0acfede966a5fc5d0fc78b8ecdef9feb58a6a9570f5b0c3b69adbdd9e8fe40",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#lantern_snail",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/lantern_snail",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\lantern_snail\\cat\\lantern_snail_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#lantern_snail",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/web_weaver",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\web_weaver\\cat\\web_weaver_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "12babc1a3f1435480d55b69fe0c429723b1a97019bce9971cf2af90488fc4b4c",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#web_weaver",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/web_weaver",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\web_weaver\\cat\\web_weaver_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#web_weaver",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/yawn_toad",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\yawn_toad\\cat\\yawn_toad_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "4a63dae55c08d1d92507db07164e99520bbb2fe4973b51dc2d7d591f43f29667",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#yawn_toad",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/yawn_toad",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\yawn_toad\\cat\\yawn_toad_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#yawn_toad",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/thistle_hedgehog",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\thistle_hedgehog\\cat\\thistle_hedgehog_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "040b3f9b83af06b885272d175be6db74c45cec72d6f4923ff9a91005bcd5390d",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#thistle_hedgehog",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/thistle_hedgehog",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\thistle_hedgehog\\cat\\thistle_hedgehog_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#thistle_hedgehog",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/nightmare_stag",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\nightmare_stag\\cat\\nightmare_stag_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "907d6f9b6e959b0b2d3fbdf0081bf3a26c57eb058f7ac49eeb5d26aaff12303f",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#nightmare_stag",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/nightmare_stag",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\nightmare_stag\\cat\\nightmare_stag_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#nightmare_stag",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/wick_mouse",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\wick_mouse\\cat\\wick_mouse_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "cddc8bd553291bef58ef5fbd7932ea2dbe42831ed781b6eb8a8364c0e2c7ae7b",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#wick_mouse",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/wick_mouse",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\wick_mouse\\cat\\wick_mouse_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#wick_mouse",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/glass_moth",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\glass_moth\\cat\\glass_moth_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "c3c5e464eb0a794738ca73aec6b00a39aa8ba5253d5a873bb591bcc4e121f292",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#glass_moth",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/glass_moth",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\glass_moth\\cat\\glass_moth_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#glass_moth",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/lamp_post_stork",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\lamp_post_stork\\cat\\lamp_post_stork_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "e47d61484ec54beefd1e3e559b60998c8530adc4b4a310163df3377060f8f022",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#lamp_post_stork",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/lamp_post_stork",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\lamp_post_stork\\cat\\lamp_post_stork_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#lamp_post_stork",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/soot_cat",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\soot_cat\\cat\\soot_cat_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "9dbdea2bf546b1f4a26866a8d9dbd3d95dc3474c77ad340d49133aeb6df57c6a",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#soot_cat",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/soot_cat",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\soot_cat\\cat\\soot_cat_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#soot_cat",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/bell_tortoise",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\bell_tortoise\\cat\\bell_tortoise_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "a824ee0efc553eb55f8808a9acc9a8f78c3fe30afa6b7b57cee8e6d945f8f080",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#bell_tortoise",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/bell_tortoise",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\bell_tortoise\\cat\\bell_tortoise_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#bell_tortoise",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/dark_lamp_knight",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\dark_lamp_knight\\cat\\dark_lamp_knight_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "c918a499e0df8d42fe75d1a1c8224449ac9eac994d5eeb44eb12930dd85efc1d",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#dark_lamp_knight",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/dark_lamp_knight",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\dark_lamp_knight\\cat\\dark_lamp_knight_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#dark_lamp_knight",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_forgewing",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_forgewing\\cat\\chimera_forgewing_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "6c81f70d48a10e0d7d212df7ee1d22f8935cc66834b38846cf6d1b7bd5712f14",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_forgewing",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_forgewing",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_forgewing\\cat\\chimera_forgewing_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_forgewing",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_wreckmaw",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_wreckmaw\\cat\\chimera_wreckmaw_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "071707be9669af3de87cf108dd7b6e85f6c9168b9a0d72f878783656226f3c1a",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_wreckmaw",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_wreckmaw",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_wreckmaw\\cat\\chimera_wreckmaw_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_wreckmaw",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_idol_warden",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_idol_warden\\cat\\chimera_idol_warden_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "02a613514c3401a8719f66522ac781e5fbe061f22109e9c86287cc3e857c9b97",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_idol_warden",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_idol_warden",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_idol_warden\\cat\\chimera_idol_warden_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_idol_warden",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_quakeback",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_quakeback\\cat\\chimera_quakeback_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "b1d8176781edac3941e76429df031bc0d0c56c5200d71500c26c423fa511140a",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_quakeback",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_quakeback",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_quakeback\\cat\\chimera_quakeback_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_quakeback",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_tempest",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_tempest\\cat\\chimera_tempest_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "bfe4b172e10f79ce28540d02f8d70be45c50e8a9d81c2d19596405fb64c43858",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_tempest",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_tempest",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_tempest\\cat\\chimera_tempest_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_tempest",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_nightterror",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_nightterror\\cat\\chimera_nightterror_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "56ca72a075df7a815565ccca620a5423ed7638ddce6ecb9b7a56a23e1a78fa40",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_nightterror",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_nightterror",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_nightterror\\cat\\chimera_nightterror_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_nightterror",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_blackout",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_blackout\\cat\\chimera_blackout_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "cfbfda41d06159372a03cf0875510ee3f0d0f0e247fd46d488382d646af73994",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_blackout",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_blackout",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_blackout\\cat\\chimera_blackout_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_blackout",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_hollow_pack",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_hollow_pack\\cat\\chimera_hollow_pack_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "d400ef97df5bbe6d10bfc339e3ad2f69df125a7fc113663ae36b0bc85e8f498c",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_hollow_pack",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_hollow_pack",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_hollow_pack\\cat\\chimera_hollow_pack_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_hollow_pack",
+   "tran/master-du-54.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/chimera_first_wound",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_first_wound\\cat\\chimera_first_wound_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "168b5bc4a16c826762060d4ee74a55cd69840626dfc94751b41d933fe499f19c",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#chimera_first_wound",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/chimera_first_wound",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\09\\chimera_first_wound\\cat\\chimera_first_wound_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#chimera_first_wound",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/void_mite",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\void_mite\\cat\\void_mite_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "750dd7b5535e9a94beb92d152b1182bdeb3c5cd3a8fa3aff9cddee6af7c18779",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#void_mite",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/void_mite",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\void_mite\\cat\\void_mite_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#void_mite",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/void_stalker",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\void_stalker\\cat\\void_stalker_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "4d015d90713116bc4c7bfa7c3acce04a45dbb2ef3bd8a227cca10fd355189ce1",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#void_stalker",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/void_stalker",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\void_stalker\\cat\\void_stalker_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#void_stalker",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/mimic_mountain",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_mountain\\cat\\mimic_mountain_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "ba7d190e909bdb46acf49ee7368ab05d88c70ddf47345e92ee28fb3b7039211d",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#mimic_mountain",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/mimic_mountain",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_mountain\\cat\\mimic_mountain_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 12,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#mimic_mountain",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/reef_crab",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\reef_crab\\cat\\reef_crab_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "8d50f1eeffc5b1bd2a2decd45ee6f32778b8017f40c827555ad9c36936511880",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#reef_crab",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/reef_crab",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\reef_crab\\cat\\reef_crab_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#reef_crab",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/salt_gull",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\salt_gull\\cat\\salt_gull_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "d47fe9533817e0264325943758bc42170d0f525724d926b5d9b3532dd49251ef",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#salt_gull",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/salt_gull",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\salt_gull\\cat\\salt_gull_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#salt_gull",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/coral_eel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\coral_eel\\cat\\coral_eel_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "225ce095c2bffc79b2a0984f7243b50d6e773eef9e5169109b7b5485855a2cc1",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#coral_eel",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/coral_eel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\coral_eel\\cat\\coral_eel_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#coral_eel",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/stone_sentinel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\stone_sentinel\\cat\\stone_sentinel_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "422cd6b9038e350bdec0887f41531aef6a804c27802040ebb787990099bbe9ae",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#stone_sentinel",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/stone_sentinel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\stone_sentinel\\cat\\stone_sentinel_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#stone_sentinel",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/mimic_coast",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_coast\\cat\\mimic_coast_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "9b8fd0431fd601b40540b2041b3fb3f2e816741beda3c29feb2c09706054875e",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#mimic_coast",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/mimic_coast",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_coast\\cat\\mimic_coast_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 12,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#mimic_coast",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/rune_wisp",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\rune_wisp\\cat\\rune_wisp_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "0552aee89529837392bcb82cbec00b3eeaebb8a00dd3b969b206f3b213027abc",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#rune_wisp",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/rune_wisp",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\rune_wisp\\cat\\rune_wisp_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#rune_wisp",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/drift_jelly",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\drift_jelly\\cat\\drift_jelly_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "eea07c2fc4fea0efcc5b86416e3a99697951bfe4d37e38e04d63fa19d584e657",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#drift_jelly",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/drift_jelly",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\drift_jelly\\cat\\drift_jelly_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#drift_jelly",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/mimic_ruins",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_ruins\\cat\\mimic_ruins_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "57a97756b908bc9416b50f25cdce23a1b1b47db4579e23ce6791b40a4cd1f6da",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#mimic_ruins",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/mimic_ruins",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\11\\mimic_ruins\\cat\\mimic_ruins_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 12,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#mimic_ruins",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/brine_wraith",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\brine_wraith\\cat\\brine_wraith_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "c2bdbeef781e2d6ab7ab02e1fc71d25fe278ab7b0f97d929d37beee524d562fb",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#brine_wraith",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/brine_wraith",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\brine_wraith\\cat\\brine_wraith_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#brine_wraith",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/tide_wraith",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\tide_wraith\\cat\\tide_wraith_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "079b536e64e4ab267c0ab3f311fec7dec2447ef6b9d1be835a6c9c81175e5d72",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#tide_wraith",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/tide_wraith",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\tide_wraith\\cat\\tide_wraith_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#tide_wraith",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/ember_idol",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\ember_idol\\cat\\ember_idol_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "fe5d625b7c27a1c8e64d8b7810da629472e0dfe8908eb7fef1371ae2609d22f2",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#ember_idol",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/ember_idol",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\ember_idol\\cat\\ember_idol_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#ember_idol",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/abyss_kraken",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\abyss_kraken\\cat\\abyss_kraken_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "a0cecd33b611a4f80bf8254797f58cfa2b4f8b3521bd25ca1c77801d470d4f49",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#abyss_kraken",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/abyss_kraken",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\abyss_kraken\\cat\\abyss_kraken_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#abyss_kraken",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/shell_knight",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\shell_knight\\cat\\shell_knight_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "25eb35c21117d975bcfc839b638a9d56416f046c19bd98aa5e13e5c11b6eea18",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#shell_knight",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/shell_knight",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\03\\shell_knight\\cat\\shell_knight_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#shell_knight",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/shadow_priest",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\shadow_priest\\cat\\shadow_priest_corr_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "0bff1f0b28b83c115ef10c063cacf9f515c6160b7d0910ba0f36c74f66dfb748",
+   16
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#shadow_priest",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/shadow_priest",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\shadow_priest\\cat\\shadow_priest_corr_master.png",
+  "cong": "G3-H",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "master": [
+    512,
+    512
+   ],
+   "diem": 16,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#shadow_priest",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/ancient_guardian",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\ancient_guardian\\cat\\ancient_guardian_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "c619716efe2335f55b20c4ed6b593c8e53114fc1159df675d353428efd4b799f",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#ancient_guardian",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/ancient_guardian",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\04\\ancient_guardian\\cat\\ancient_guardian_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": true
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#ancient_guardian",
+   "tran/master-du-81.jpg",
+   "tran/chinh/kiem-anh.json"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/umbra_vessel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\umbra_vessel\\cat\\umbra_vessel_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "581ca221730f4b5ceb27d345fc0fa7c7b2d4eaa06c8479c8ace1055ec3170b64",
+   36
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#umbra_vessel",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/umbra_vessel",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\umbra_vessel\\cat\\umbra_vessel_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 36,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#umbra_vessel",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/rooted_colossus",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\rooted_colossus\\cat\\rooted_colossus_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "50e9a95c971558a7eefd97e709ce4a9aff46676eebe8be564ab6ab06a5579598",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#rooted_colossus",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/rooted_colossus",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\05\\rooted_colossus\\cat\\rooted_colossus_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#rooted_colossus",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/blind_stormbird",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\blind_stormbird\\cat\\blind_stormbird_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "74c6c836d5a07d45e85fbeafc8ffdd9a3ee5fe31ca066b4ba4982e7bea9d19fe",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#blind_stormbird",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/blind_stormbird",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\06\\blind_stormbird\\cat\\blind_stormbird_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#blind_stormbird",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/sleepless_moth",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\sleepless_moth\\cat\\sleepless_moth_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "5e2d8aac6ed35d39229540443ec33d39a862a5d843f0003f85a8c12dec8d9e09",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#sleepless_moth",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/sleepless_moth",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\07\\sleepless_moth\\cat\\sleepless_moth_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#sleepless_moth",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/lamp_eater",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\lamp_eater\\cat\\lamp_eater_corr_p1_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "4421d2476f7614ed51d49bb23c1d23195e70c6f8183bfdf55341c10d751e5bcd",
+   24
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#lamp_eater",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/lamp_eater",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\08\\lamp_eater\\cat\\lamp_eater_corr_p1_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 24,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#lamp_eater",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/guard_hollow_armor",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_hollow_armor\\cat\\guard_hollow_armor_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "a2467001eaf918b34b48b737130da4d30de044a545950740bc0544f95cb9499a",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#guard_hollow_armor",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/guard_hollow_armor",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_hollow_armor\\cat\\guard_hollow_armor_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#guard_hollow_armor",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/guard_one_voice",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_one_voice\\cat\\guard_one_voice_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "e623a5ae6c1f0af02251420ea33a17c56da6e11fb1f33c2aaf32ce1a795fbae8",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#guard_one_voice",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/guard_one_voice",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_one_voice\\cat\\guard_one_voice_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "dat",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#guard_one_voice",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "H/guard_crooked_mirror",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_crooked_mirror\\cat\\guard_crooked_mirror_corr_idle_master.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": [
+   "7235e47274a86b20405d8879e7061e61988656df9a7ed01580bbb6c69bf4d955",
+   12
+  ],
+  "nguong": "Đúng SHA MASTER, hộp alpha trùng PIL/NumPy. Từng điểm cách thân ≤6% cạnh.",
+  "bang_chung": [
+   "tran/master-du.json#guard_crooked_mirror",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "H/guard_crooked_mirror",
+  "tep": "art_inbox\\.codex\\sobi-monsters\\ket-qua\\10\\guard_crooked_mirror\\cat\\guard_crooked_mirror_corr_idle_master.png",
+  "cong": "G3-H",
+  "ket_qua": "chua_kiem",
+  "so_do": {
+   "master": [
+    1024,
+    1024
+   ],
+   "diem": 12,
+   "da_kiem_san": false
+  },
+  "nguong": "Dùng MASTER làm đối chiếu, kiểm theo bộ trận và các điểm phát thực",
+  "bang_chung": [
+   "tran/master-du.json#guard_crooked_mirror",
+   "tran/master-du-81.jpg"
+  ],
+  "nguoi_kiem": "Codex"
  }
 ]

@@ -19,6 +19,10 @@ ids=set(x['id'] for lst in read(manifest).values() if type(lst)==list for x in l
 spec=read(N/'kiem/t9-goi.json')
 expected={asset(j).name:spec['hashes'][j] for e in spec['items'] for j in e.get('alt',e['frames'])}
 assert len(expected)==3848
+for item in plan['loai'].values():
+ for alt in item['thay']:
+  assert sha(R/alt['nguon'])==alt['sau']
+  expected[alt['tep']]=alt['sau']
 def build(group,species,apply):
  rows=[];copies=[];new={}
  for k in species:
@@ -36,7 +40,11 @@ def build(group,species,apply):
    copies.append([str(src),dest.as_posix(),expected[name]])
    rows.append(dict(id=id,status='production',asset=target))
    entry=new.setdefault(art,dict(foot=r['chan'],clips={}))
-   assert entry['foot']==r['chan']
+   # The victory jump is already drawn above the ground. Keep the idle baseline as display origin.
+   if entry['foot']!=r['chan']:
+    assert k in ('mushroom_lurker','bell_angler') and a=='victory' and r['o'] in (2,3)
+    assert entry['foot']==[256,492] and r['chan']==[256,462 if r['o']==2 else 434]
+    entry.setdefault('airFeet',{})[id]=r['chan']
    clip=entry['clips'].setdefault(a,[None]*4)
    assert clip[r['o']-1] is None
    clip[r['o']-1]=[id,*r.get('diem_phat',[])]

@@ -5194,22 +5194,30 @@
  },
  "dark_lamp_knight/sacrifice": {
   "id": "dark_lamp_knight/sacrifice",
-  "i": 518,
-  "anh": "tran/t9/17.jpg",
-  "nhan_xet": "Giữ lại. trượng được giữ thẳng nhưng hai biên chân không đồng dịch, cần xem chuyển cảnh. sacrifice ô 1, dư mép sau/trước [1, -6] px trượng được giữ thẳng nhưng hai biên chân không đồng dịch, cần xem chuyển cảnh. sacrifice ô 2, dư mép sau/trước [12, -8] px trượng được giữ thẳng nhưng hai biên chân không đồng dịch, cần xem chuyển cảnh. sacrifice ô 4, dư mép sau/trước [9, -7] px",
-  "ket_qua": "chua_kiem",
-  "can_soi": {
-   "dark_lamp_knight_corr_sacrifice_1.png": [
-    "T3"
-   ],
-   "dark_lamp_knight_corr_sacrifice_2.png": [
-    "T3"
-   ],
-   "dark_lamp_knight_corr_sacrifice_4.png": [
-    "T3"
-   ]
-  },
-  "nguoi_kiem": "Codex (chủ ủy quyền)"
+  "ket_qua": "dat",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "anh": "tran/dark_lamp_knight/sacrifice-2/soi.png",
+  "nhan_xet": "Hai ủng và đèn giữ đường chân qua cả 4 ô và ảnh chồng. Nắm tay chạm ngực ô 2, duỗi ngang ô 3, lửa tắt dần ở ô 4. Điểm phát ở giữa khoang lửa.",
+  "thay": {
+   "id": "dark_lamp_knight/sacrifice",
+   "i": 518,
+   "anh": "tran/t9/17.jpg",
+   "nhan_xet": "Giữ lại. trượng được giữ thẳng nhưng hai biên chân không đồng dịch, cần xem chuyển cảnh. sacrifice ô 1, dư mép sau/trước [1, -6] px trượng được giữ thẳng nhưng hai biên chân không đồng dịch, cần xem chuyển cảnh. sacrifice ô 2, dư mép sau/trước [12, -8] px trượng được giữ thẳng nhưng hai biên chân không đồng dịch, cần xem chuyển cảnh. sacrifice ô 4, dư mép sau/trước [9, -7] px",
+   "ket_qua": "chua_kiem",
+   "can_soi": {
+    "dark_lamp_knight_corr_sacrifice_1.png": [
+     "T3"
+    ],
+    "dark_lamp_knight_corr_sacrifice_2.png": [
+     "T3"
+    ],
+    "dark_lamp_knight_corr_sacrifice_4.png": [
+     "T3"
+    ]
+   },
+   "nguoi_kiem": "Codex (chủ ủy quyền)"
+  }
  },
  "dark_lamp_knight/stun": {
   "id": "dark_lamp_knight/stun",
