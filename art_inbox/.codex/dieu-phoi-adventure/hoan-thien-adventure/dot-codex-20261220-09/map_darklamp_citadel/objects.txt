@@ -1,0 +1,39 @@
+objects of map_darklamp_citadel (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_l3_boss          closed   vat/obj-chest_l3_boss-closed.png       78x58    wood__chung__ruong_vang x1
+chest   chest_l3_boss          open     vat/obj-chest_l3_boss-open.png         80x62    wood__chung__ruong_vang_mo x1
+chest   chest_l3_hidden        closed   vat/obj-chest_l3_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_l3_hidden        open     vat/obj-chest_l3_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_l3_a             closed   vat/obj-chest_l3_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_l3_a             open     vat/obj-chest_l3_a-open.png            80x66    wood__chung__ruong_go_mo x1
+node    herb_l3_a              default  vat/obj-herb_l3_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_l3_b               default  vat/obj-ore_l3_b-default.png           53x42    stone__chung__diem_quang x1
+spring  spring_l3              default  vat/obj-spring_l3-default.png         102x92    magic__thanh_den_tat__suoi_hoi_thanh_den_tat x1
+lore    lore_l3_gate           default  vat/obj-lore_l3_gate-default.png       74x84    stone__thanh_den_tat__bia_thanh_den_tat x1
+portal  map_darklamp_citadel   off      vat/obj-map_darklamp_citadel-off.png  144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_darklamp_citadel   on       vat/obj-map_darklamp_citadel-on.png   144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_l3_w              locked   vat/obj-exit_l3_w-locked.png          116x73    stone__thanh_den_tat__loi_thanh_den_tat_khoa_doc x1
+exit    exit_l3_w              open     vat/obj-exit_l3_w-open.png            116x69    stone__thanh_den_tat__loi_thanh_den_tat_mo_doc x1
+14 pictures, 0 missing
+contact sheet 1680x1400 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_darklamp_citadel\contact-sheet.png
+g_l3_a           closed=True  open=True  ok
+g_l3_b           closed=True  open=True  ok
+g_l3_c           closed=True  open=True  ok
+g_l3_d           closed=True  open=True  ok
+g_l3_e           closed=True  open=True  ok
+g_l3_f           closed=True  open=True  ok
+g_l3_g           closed=True  open=True  ok
+g_l3_h           closed=True  open=True  ok
+g_l3_boss        closed=True  open=True  ok
+exit_l3_w        closed=True  open=True  ok
+chest_l3_boss    closed=True  open=True  ok
+chest_l3_hidden  closed=True  open=True  ok
+chest_l3_a       closed=True  open=True  ok
+spring_l3        closed=True  open=True  ok
+herb_l3_a        closed=True  open=True  ok
+ore_l3_b         closed=True  open=True  ok
+lore_l3_gate     closed=True  open=True  ok
+cover_l3_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_darklamp_fountain closed=True  open=True  ok
+walk check: 20 places, 0 failing

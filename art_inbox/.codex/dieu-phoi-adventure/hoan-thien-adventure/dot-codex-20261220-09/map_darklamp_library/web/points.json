@@ -1,0 +1,198 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 980
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 2720,
+  "y": 220
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 2720,
+  "y": 335
+ },
+ {
+  "name": "cover_l4_a",
+  "x": 1000,
+  "y": 960
+ },
+ {
+  "name": "gate_l4_read · đóng",
+  "x": 2320,
+  "y": 980,
+  "opened": false
+ },
+ {
+  "name": "gate_l4_read · mở",
+  "x": 2320,
+  "y": 980,
+  "opened": true
+ },
+ {
+  "name": "exit_l4_w · đóng",
+  "x": 20,
+  "y": 960,
+  "opened": false
+ },
+ {
+  "name": "exit_l4_w · mở",
+  "x": 20,
+  "y": 960,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 300,
+  "y": 660,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 300,
+  "y": 660,
+  "opened": true
+ },
+ {
+  "name": "chest_l4_a · đóng",
+  "x": 140,
+  "y": 1380,
+  "opened": false
+ },
+ {
+  "name": "chest_l4_a · mở",
+  "x": 140,
+  "y": 1380,
+  "opened": true
+ },
+ {
+  "name": "chest_l4_b · đóng",
+  "x": 1220,
+  "y": 1180,
+  "opened": false
+ },
+ {
+  "name": "chest_l4_b · mở",
+  "x": 1220,
+  "y": 1180,
+  "opened": true
+ },
+ {
+  "name": "chest_l4_c · đóng",
+  "x": 1140,
+  "y": 380,
+  "opened": false
+ },
+ {
+  "name": "chest_l4_c · mở",
+  "x": 1140,
+  "y": 380,
+  "opened": true
+ },
+ {
+  "name": "chest_l4_hidden · đóng",
+  "x": 140,
+  "y": 580,
+  "opened": false
+ },
+ {
+  "name": "chest_l4_hidden · mở",
+  "x": 140,
+  "y": 580,
+  "opened": true
+ },
+ {
+  "name": "chest_l4_vault · đóng",
+  "x": 2660,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "chest_l4_vault · mở",
+  "x": 2660,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "puzzle_l4_a · đóng",
+  "x": 2100,
+  "y": 180,
+  "opened": false
+ },
+ {
+  "name": "puzzle_l4_a · mở",
+  "x": 2100,
+  "y": 180,
+  "opened": true
+ },
+ {
+  "name": "puzzle_l4_b · đóng",
+  "x": 1940,
+  "y": 1380,
+  "opened": false
+ },
+ {
+  "name": "puzzle_l4_b · mở",
+  "x": 1940,
+  "y": 1380,
+  "opened": true
+ },
+ {
+  "name": "Cửa thư viện chạm khắc",
+  "x": 2720,
+  "y": 280
+ },
+ {
+  "name": "Cầu chính",
+  "x": 2260,
+  "y": 300
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 2700,
+  "y": 300
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 620,
+  "y": 1420
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 660,
+  "y": 460
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 660,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 140,
+  "y": 220
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 700,
+  "y": 180
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1260,
+  "y": 1420
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 140,
+  "y": 1420
+ }
+]

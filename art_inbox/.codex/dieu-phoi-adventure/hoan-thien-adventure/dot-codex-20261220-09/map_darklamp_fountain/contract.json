@@ -1,0 +1,33 @@
+{
+ "name": "Quảng Trường Đài Cạn",
+ "focus": "lòng đài trống",
+ "landmark": {
+  "nameVi": "Đài phun nước cạn",
+  "x": 30,
+  "y": 16,
+  "w": 5,
+  "h": 5,
+  "map": "map_darklamp_fountain"
+ },
+ "water": "kênh góc tây bắc chảy về tây nam",
+ "direction": [
+  -1,
+  1
+ ],
+ "count": {
+  "groups": 15,
+  "chests": 5,
+  "nodes": 2,
+  "gates": 1,
+  "exits": 2,
+  "springs": 1,
+  "npcs": 1,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}
