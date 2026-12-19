@@ -1,0 +1,114 @@
+[
+ {
+  "id": "g_c4_a.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_b.png",
+  "dx": 0,
+  "dy": -80,
+  "touch": 0.0,
+  "foot": 0.7375
+ },
+ {
+  "id": "g_c4_c.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_d.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_e.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_f.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_g.png",
+  "dx": -20,
+  "dy": -60,
+  "touch": 0.0,
+  "foot": 0.7283333333333334
+ },
+ {
+  "id": "g_c4_h.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_i.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_j.png",
+  "dx": -140,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 0.8109375
+ },
+ {
+  "id": "g_c4_k.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_l.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_elite.png",
+  "dx": 0,
+  "dy": -120,
+  "touch": 0.0,
+  "foot": 0.8187943262411348
+ },
+ {
+  "id": "g_c4_boss.png",
+  "dx": 0,
+  "dy": -80,
+  "touch": 0.0,
+  "foot": 0.8647798742138365
+ },
+ {
+  "id": "g_c4_mimic.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ },
+ {
+  "id": "g_c4_mut.png",
+  "dx": 0,
+  "dy": 0,
+  "touch": 0.0,
+  "foot": 1.0
+ }
+]
