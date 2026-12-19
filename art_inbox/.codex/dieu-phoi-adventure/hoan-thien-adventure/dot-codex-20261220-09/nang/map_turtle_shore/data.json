@@ -1,0 +1,23 @@
+{
+ "before": "d442ef1e99fb52399d389a1e6ff556218d3add9f67e452e9264803d24bca82ab",
+ "source": "c92bdaca47eb2cba4ddbfd5e8ea9cfc6c5c34a1321a3389987a84fced883e5cf",
+ "extra": 4,
+ "changes": {
+  "exit_t1_s": [
+   0.03594,
+   0.10684
+  ]
+ },
+ "values": {
+  "chest_t1_a": 0.06813,
+  "chest_t1_b": 0.07143,
+  "chest_t1_c": 0.05677,
+  "chest_t1_hidden": 0.08551,
+  "chest_t1_pocket": 0.05797,
+  "gate_t1_water": 0.30326,
+  "map_turtle_shore": 0.1916,
+  "exit_t1_w": 0.21042,
+  "exit_t1_e": 0.19562,
+  "exit_t1_s": 0.10684
+ }
+}

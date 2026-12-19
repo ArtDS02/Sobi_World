@@ -1,0 +1,15 @@
+{
+ "before": "891aecc5ec2e474fcacf3feefefe46b2fe2713638968d439cba2cb3adb408eba",
+ "source": "094e3b17eac3f1e00c69dda664bf20329c9983c111edadffc51550b713572f73",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_c5_a": 0.05715,
+  "chest_c5_b": 0.06689,
+  "chest_c5_c": 0.07279,
+  "chest_c5_hidden": 0.07639,
+  "chest_c5_vault": 0.07048,
+  "map_coast_whirl": 0.37435,
+  "exit_c5_w": 0.13962
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "before": "f10456c282bb867ec0dcf8f11e7a85313f7624c446759e5313a55909fbfdaed9",
+ "source": "6ee9b53d246d5f0281b24b7a1be50269951f98fbed576b6e1fcfac068ef20545",
+ "extra": 0,
+ "changes": {
+  "exit_s5_n": [
+   0.03806,
+   0.10181
+  ]
+ },
+ "values": {
+  "chest_s5_a": 0.08006,
+  "chest_s5_b": 0.06224,
+  "chest_s5_hidden": 0.08948,
+  "chest_s5_c": 0.0811,
+  "chest_s5_boss": 0.07556,
+  "map_storm_rods": 0.21513,
+  "exit_s5_n": 0.10181
+ }
+}

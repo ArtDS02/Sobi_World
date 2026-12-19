@@ -1,0 +1,38 @@
+{
+ "distances": {
+  "g_c3_boss": 0.0,
+  "g_c3_a": 0.0,
+  "g_c3_b": 0.0,
+  "g_c3_c": 0.0,
+  "g_c3_d": 0.0,
+  "g_c3_e": 0.0,
+  "g_c3_f": 0.0,
+  "g_c3_g": 0.0,
+  "g_c3_h": 0.0,
+  "g_c3_i": 0.0
+ },
+ "diff": {
+  "chest_c3_grotto": 0.11105,
+  "chest_c3_cliff": 0.08431,
+  "chest_c3_boss": 0.08546,
+  "chest_c3_shore": 0.0639,
+  "map_coast_cove": 0.37916,
+  "exit_n9_west": 0.22058,
+  "exit_n9_north": 0.13096
+ },
+ "points": 29,
+ "moves": [
+  {
+   "n": 1725,
+   "moved": 323,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1725,
+   "moved": 323,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

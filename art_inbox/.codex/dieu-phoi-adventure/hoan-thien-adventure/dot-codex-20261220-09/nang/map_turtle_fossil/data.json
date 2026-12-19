@@ -1,0 +1,23 @@
+{
+ "before": "ba0cf14fde354576004f12bd280e75ee7303680ceda20df271d6d141a120a574",
+ "source": "b5830f06c5cffafadb9068e141db6afa249d306a8b3b1c2e220fc3fb28b7a735",
+ "extra": 0,
+ "changes": {
+  "exit_t4_n": [
+   0.04229,
+   0.11031
+  ]
+ },
+ "values": {
+  "chest_t4_a": 0.0703,
+  "chest_t4_b": 0.06291,
+  "chest_t4_hidden": 0.09775,
+  "chest_t4_c": 0.07061,
+  "chest_t4_vault": 0.0657,
+  "gate_t4_vault": 0.2395,
+  "puzzle_t4_a": 0.05973,
+  "puzzle_t4_b": 0.05833,
+  "map_turtle_fossil": 0.31324,
+  "exit_t4_n": 0.11031
+ }
+}

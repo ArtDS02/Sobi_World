@@ -1,0 +1,44 @@
+{
+ "distances": {
+  "g_l5_a": 0.0,
+  "g_l5_b": 0.0,
+  "g_l5_c": 0.0,
+  "g_l5_d": 0.0,
+  "g_l5_e": 0.0,
+  "g_l5_f": 0.0,
+  "g_l5_g": 0.0,
+  "g_l5_h": 0.0,
+  "g_l5_i": 0.0,
+  "g_l5_j": 0.0,
+  "g_l5_k": 0.0,
+  "g_l5_l": 0.0,
+  "g_l5_elite": 0.0,
+  "g_l5_boss": 0.0,
+  "g_l5_night": 0.0,
+  "g_l5_mut": 0.0
+ },
+ "diff": {
+  "chest_l5_a": 0.06443,
+  "chest_l5_b": 0.06641,
+  "chest_l5_c": 0.05771,
+  "chest_l5_hidden": 0.08457,
+  "chest_l5_boss": 0.05824,
+  "map_darklamp_lighthouse": 0.1735,
+  "exit_l5_n": 0.15309
+ },
+ "points": 28,
+ "moves": [
+  {
+   "n": 743,
+   "moved": 23,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 743,
+   "moved": 23,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

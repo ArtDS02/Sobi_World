@@ -1,0 +1,38 @@
+{
+ "distances": {
+  "g_m3_boss": 0.0,
+  "g_m3_a": 0.0,
+  "g_m3_b": 0.0,
+  "g_m3_c": 0.0,
+  "g_m3_d": 0.0,
+  "g_m3_e": 0.0,
+  "g_m3_f": 0.0,
+  "g_m3_g": 0.0,
+  "g_m3_h": 0.0
+ },
+ "diff": {
+  "chest_m3_island": 0.07589,
+  "chest_m3_hidden": 0.0794,
+  "chest_m3_boss": 0.06318,
+  "gate_m3_boulder": 0.13264,
+  "map_mountain_peak": 0.22935,
+  "exit_m3_west": 0.12869,
+  "exit_m3_north": 0.05406,
+  "exit_m3_next": 0.07054
+ },
+ "points": 31,
+ "moves": [
+  {
+   "n": 1029,
+   "moved": 142,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1069,
+   "moved": 150,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

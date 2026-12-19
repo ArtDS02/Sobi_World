@@ -1,0 +1,47 @@
+{
+ "distances": {
+  "g_t4_a": 0.0,
+  "g_t4_b": 0.0,
+  "g_t4_c": 0.0,
+  "g_t4_d": 0.0,
+  "g_t4_e": 0.0,
+  "g_t4_f": 0.0,
+  "g_t4_g": 0.0,
+  "g_t4_h": 0.0,
+  "g_t4_i": 0.0,
+  "g_t4_j": 0.0,
+  "g_t4_k": 0.0,
+  "g_t4_l": 0.0,
+  "g_t4_elite": 0.0,
+  "g_t4_boss": 0.0,
+  "g_t4_night": 0.0,
+  "g_t4_mut": 0.0
+ },
+ "diff": {
+  "chest_t4_a": 0.0703,
+  "chest_t4_b": 0.06291,
+  "chest_t4_hidden": 0.09775,
+  "chest_t4_c": 0.07061,
+  "chest_t4_vault": 0.0657,
+  "gate_t4_vault": 0.2395,
+  "puzzle_t4_a": 0.05973,
+  "puzzle_t4_b": 0.05833,
+  "map_turtle_fossil": 0.31324,
+  "exit_t4_n": 0.11031
+ },
+ "points": 34,
+ "moves": [
+  {
+   "n": 1042,
+   "moved": 59,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1116,
+   "moved": 59,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

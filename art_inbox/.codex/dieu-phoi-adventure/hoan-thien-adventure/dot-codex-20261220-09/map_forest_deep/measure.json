@@ -1,0 +1,29 @@
+{
+ "distances": {
+  "g_f2_elite": 0.3,
+  "g_f2_a": 0.3,
+  "g_f2_b": 0.3,
+  "g_f2_c": 0.125,
+  "g_f2_d": 0.3,
+  "g_f2_e": 0.3,
+  "g_f2_f": 0.125,
+  "g_f2_g": 0.188,
+  "g_f2_h": 0.3,
+  "g_f2_i": 0.3,
+  "g_f2_j": 0.3,
+  "g_f2_sleep": 0.3
+ },
+ "diff": {
+  "chest_f2_hidden": 0.1345,
+  "chest_f2_vines": 0.147,
+  "chest_f2_boulder": 0.1053,
+  "gate_f2_vines": 0.1429,
+  "gate_f2_boulder": 0.1316,
+  "map_forest_deep": 0.1171,
+  "exit_f2_west": 0.1279,
+  "exit_f2_east": 0.1424,
+  "exit_f2_south": 0.1847
+ },
+ "points": 34,
+ "moves": []
+}

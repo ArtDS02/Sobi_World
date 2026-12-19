@@ -1,0 +1,35 @@
+{
+ "distances": {
+  "g_v3_a": 0.0,
+  "g_v3_b": 0.0,
+  "g_v3_c": 0.0,
+  "g_v3_d": 0.0,
+  "g_v3_e": 0.0,
+  "g_v3_f": 0.0,
+  "g_v3_g": 0.0,
+  "g_v3_h": 0.0,
+  "g_v3_boss": 0.0
+ },
+ "diff": {
+  "chest_v3_boss": 0.06546,
+  "chest_v3_a": 0.07289,
+  "chest_v3_hidden": 0.091,
+  "map_sleepless_hill": 0.1958,
+  "exit_v3_w": 0.2715
+ },
+ "points": 24,
+ "moves": [
+  {
+   "n": 595,
+   "moved": 17,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 595,
+   "moved": 17,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

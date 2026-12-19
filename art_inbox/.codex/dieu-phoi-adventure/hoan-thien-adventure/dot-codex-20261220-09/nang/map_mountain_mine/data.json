@@ -1,0 +1,18 @@
+{
+ "before": "3819201caaf4111ef58098dae7107882e2b98e0999a1d48f1937b119cde4ceaf",
+ "source": "383b113860d33871484670b688b6582e669f6c0b67d2294c33bdd677f4242ee0",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_m2_flooded": 0.05412,
+  "chest_m2_niche": 0.06322,
+  "chest_m2_hidden": 0.08357,
+  "chest_m2_hall": 0.07032,
+  "gate_m2_lightning": 0.14063,
+  "gate_m2_water": 0.17176,
+  "map_mountain_mine": 0.19588,
+  "exit_m2_west": 0.15182,
+  "exit_m2_east": 0.15075,
+  "exit_m2_south": 0.09728
+ }
+}

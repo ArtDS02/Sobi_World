@@ -1,0 +1,13 @@
+{
+ "before": "c1a23ccdc6f79dfb592d25eb3716b87ad3300b548aa5c17d469371c844c306d2",
+ "source": "39b00435b2a4aee188a54972c56ac54e765d505acebb8637e59c8233c40c7b5b",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_l3_boss": 0.05792,
+  "chest_l3_hidden": 0.08521,
+  "chest_l3_a": 0.06691,
+  "map_darklamp_citadel": 0.24862,
+  "exit_l3_w": 0.07251
+ }
+}

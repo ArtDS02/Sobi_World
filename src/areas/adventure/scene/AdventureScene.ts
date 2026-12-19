@@ -20,7 +20,6 @@ import { coverUnder } from './coverUnder';
 import { foeInReach } from './foeTouch';
 import type { ArtFn } from './diorama/artKit';
 import type { MapLook } from './mapLook';
-import type { MapRenderer } from './mapRenderer';
 import { RendererSwitch } from './rendererSwitch';
 import { playMapVfx } from './mapVfx';
 import { MarkSender } from './sceneMarks';
@@ -47,7 +46,7 @@ export interface AdventureSceneDeps {
 }
 
 /** The one place that picks how the map is drawn: the diorama of a Forest area when the settings say so, else the classic 2D drawing. */
-function createRenderer(scene: Phaser.Scene, walker: Walker, deps: AdventureSceneDeps): MapRenderer {
+function createRenderer(scene: Phaser.Scene, walker: Walker, deps: AdventureSceneDeps): RendererSwitch {
   return new RendererSwitch(scene, walker, deps);
 }
 
@@ -63,7 +62,7 @@ export class AdventureScene extends Phaser.Scene {
   private ambient!: BattleAmbient;
   private walker!: Walker;
   private map: AreaMap | null = null;
-  private mapRenderer!: MapRenderer;
+  private mapRenderer!: RendererSwitch;
   private placeKey = '';
   private walk: { gates: string; ground: Walkable } | null = null;
   private focus: string | null = null;
@@ -284,11 +283,12 @@ export class AdventureScene extends Phaser.Scene {
 
   private saveNow(s: AdventureSceneState, delta: number) {
     const pos = this.walker.position;
-    const away = Math.hypot(pos.x - this.saved.x, pos.y - this.saved.y) > 2;
+    const immediate = this.mapRenderer.reportOnStop();
+    const away = Math.hypot(pos.x - this.saved.x, pos.y - this.saved.y) > (immediate ? 1 : 2);
     this.sinceSave += delta;
     this.restMs = this.walker.isMoving ? 0 : this.restMs + delta;
     if (s.paused || !away) return;
-    if ((this.walker.isMoving && this.sinceSave >= MOVE_EVERY_MS) || (!this.walker.isMoving && this.restMs >= REST_SAVE_MS)) {
+    if (this.walker.isMoving ? this.sinceSave >= MOVE_EVERY_MS : immediate || this.restMs >= REST_SAVE_MS) {
       this.sinceSave = 0;
       this.saved = { x: pos.x, y: pos.y };
       this.deps.report.move(pos);

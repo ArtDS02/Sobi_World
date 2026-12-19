@@ -28,6 +28,14 @@
    },
    "luoi": 25,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 33,
+   "ghi_chu": [
+    "Ranh tranh và lưới · 25 ô cần soi, đầu tiên [[41, 5], [40, 6], [41, 6]].",
+    "Đối chiếu cụm sàn gỗ lớn và khoảng đi quanh rạn."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_coast_reef"
   }
  },
  "B/map_mountain_tunnels": {
@@ -59,6 +67,11 @@
    },
    "luoi": 0,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [],
+   "duong_dan": "#/adventure-review/maps/map_mountain_tunnels"
   }
  },
  "B/map_ruins_crypt": {
@@ -92,6 +105,17 @@
    },
    "luoi": 123,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [
+    "Cổ bắc. Cận dưới ban đầu 4,493 ô, đo bổ sung được 4,405 ô. Chưa thể xác nhận 4,5 ô.",
+    "Ranh tranh và lưới · 123 ô cần soi, đầu tiên [[7, 1], [8, 1], [9, 1]].",
+    "1 vị trí cần xem chân · g_n6_a, g_n6_boss, g_n6_elite",
+    "Kiểm cổ hẹp dưới 4,5 ô · 4,405 ô",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_ruins_crypt"
   }
  },
  "B/map_coast_whirl": {
@@ -125,6 +149,16 @@
    },
    "luoi": 167,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 30,
+   "ghi_chu": [
+    "Ranh cát và đá có thể lệch hơn 1 ô.",
+    "Ranh tranh và lưới · 167 ô cần soi, đầu tiên [[14, 5], [15, 5], [8, 6]].",
+    "2 vị trí cần xem chân · g_c5_l, g_c5_elite, g_c5_a",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_coast_whirl"
   }
  },
  "B/map_mountain_mine": {
@@ -158,6 +192,14 @@
    },
    "luoi": 6,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 35,
+   "ghi_chu": [
+    "Viền dung nham và mặt cầu dưới.",
+    "Ranh tranh và lưới · 6 ô cần soi, đầu tiên [[32, 3], [40, 5], [40, 6]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_mountain_mine"
   }
  },
  "B/map_forest_heart": {
@@ -191,6 +233,14 @@
    },
    "luoi": 9,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 32,
+   "ghi_chu": [
+    "Cổ phụ sát 4 ô và mép đông lấn tâm hàng 25.",
+    "Ranh tranh và lưới · 9 ô cần soi, đầu tiên [[15, 0], [16, 0], [17, 0]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_forest_heart"
   }
  },
  "B/map_ruins_hall": {
@@ -224,6 +274,14 @@
    },
    "luoi": 3,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 37,
+   "ghi_chu": [
+    "Hõm tối cửa bắc và màu ghép mép tây.",
+    "Ranh tranh và lưới · 3 ô cần soi, đầu tiên [[22, 27], [22, 28], [22, 29]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_ruins_hall"
   }
  },
  "B/map_forest_falls": {
@@ -255,6 +313,14 @@
    },
    "luoi": 44,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 35,
+   "ghi_chu": [
+    "Suối nam lấn cột 41, chéo cổng 4,406 ô.",
+    "Ranh tranh và lưới · 44 ô cần soi, đầu tiên [[39, 1], [39, 2], [32, 3]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_forest_falls"
   }
  },
  "B/map_darklamp_citadel": {
@@ -287,6 +353,14 @@
    },
    "luoi": 19,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 25,
+   "ghi_chu": [
+    "Cửa phía đông hào lệch hàng, 3,30–3,53 ô.",
+    "Ranh tranh và lưới · 19 ô cần soi, đầu tiên [[20, 2], [21, 4], [21, 5]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_darklamp_citadel"
   }
  },
  "B/map_coast_cove": {
@@ -331,6 +405,14 @@
    },
    "luoi": 18,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 29,
+   "ghi_chu": [
+    "Khu ẩn đã thông, hõm hầm lệch, giữ lượt cuối",
+    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[36, 0], [37, 0], [13, 6]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_coast_cove"
   }
  },
  "B/map_mountain_foot": {
@@ -372,6 +454,17 @@
    },
    "luoi": 36,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [
+    "Cận dưới cửa nam 4,478 ô. Lệch màu mép bắc",
+    "Ranh tranh và lưới · 36 ô cần soi, đầu tiên [[36, 0], [37, 0], [5, 1]].",
+    "7 vị trí cần xem chân · g_mountain_foot_20, g_mountain_foot_15, g_mountain_foot_21",
+    "Kiểm cổ hẹp dưới 4,5 ô · 4,478 ô phía nam",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_mountain_foot"
   }
  },
  "B/map_ruins_sanctum": {
@@ -405,6 +498,14 @@
    },
    "luoi": 85,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 28,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 85 ô cần soi, đầu tiên [[1, 1], [2, 1], [3, 1]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_ruins_sanctum"
   }
  },
  "B/map_forest_hollow": {
@@ -438,6 +539,16 @@
    },
    "luoi": 191,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 37,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 191 ô cần soi, đầu tiên [[31, 1], [32, 1], [50, 3]].",
+    "4 vị trí cần xem chân · g_n1_f, g_n1_h, g_n1_j",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_forest_hollow"
   }
  },
  "B/map_mountain_pass": {
@@ -471,6 +582,16 @@
    },
    "luoi": 300,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 37,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 300 ô cần soi, đầu tiên [[50, 0], [51, 0], [1, 1]].",
+    "2 vị trí cần xem chân · g_n4_h, g_n4_mimic, g_n4_g",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_mountain_pass"
   }
  },
  "B/map_coast_beach": {
@@ -513,6 +634,14 @@
    },
    "luoi": 33,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 33,
+   "ghi_chu": [
+    "Mép đông hàng 12 thiếu nước. Cát lặp, dốc cam, lấn tâm (7,1). Ao và nam đã rộng.",
+    "Ranh tranh và lưới · 33 ô cần soi, đầu tiên [[16, 1], [17, 1], [70, 9]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_coast_beach"
   }
  },
  "B/map_darklamp_clock": {
@@ -546,6 +675,14 @@
    },
    "luoi": 73,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 39,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 73 ô cần soi, đầu tiên [[42, 0], [31, 1], [32, 1]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_darklamp_clock"
   }
  },
  "B/map_darklamp_fountain": {
@@ -579,6 +716,14 @@
    },
    "luoi": 36,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 34,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 36 ô cần soi, đầu tiên [[25, 1], [26, 1], [55, 1]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_darklamp_fountain"
   }
  },
  "B/map_darklamp_library": {
@@ -612,6 +757,14 @@
    },
    "luoi": 18,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 35,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[32, 3], [31, 4], [62, 7]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_darklamp_library"
   }
  },
  "B/map_coast_sunken": {
@@ -645,6 +798,16 @@
    },
    "luoi": 262,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 29,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 262 ô cần soi, đầu tiên [[23, 3], [24, 3], [48, 3]].",
+    "5 vị trí cần xem chân · g_c4_j, g_c4_elite, g_c4_b",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_coast_sunken"
   }
  },
  "B/map_ruins_workshop": {
@@ -678,6 +841,14 @@
    },
    "luoi": 45,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 30,
+   "ghi_chu": [
+    "Lô thử 0/3 < 2/3",
+    "Ranh tranh và lưới · 45 ô cần soi, đầu tiên [[55, 0], [23, 4], [41, 4]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_ruins_workshop"
   }
  },
  "B/map_sleepless_gate": {
@@ -710,6 +881,14 @@
    },
    "luoi": 33,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 33 ô cần soi, đầu tiên [[15, 7], [16, 7], [17, 7]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_sleepless_gate"
   }
  },
  "B/map_sleepless_loom": {
@@ -742,6 +921,14 @@
    },
    "luoi": 53,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 53 ô cần soi, đầu tiên [[20, 9], [21, 9], [22, 9]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_sleepless_loom"
   }
  },
  "B/map_sleepless_hill": {
@@ -774,6 +961,14 @@
    },
    "luoi": 6,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 24,
+   "ghi_chu": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 6 ô cần soi, đầu tiên [[14, 7], [31, 11], [31, 16]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_sleepless_hill"
   }
  },
  "B/map_sleepless_village": {
@@ -806,6 +1001,16 @@
    },
    "luoi": 35,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 39,
+   "ghi_chu": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 35 ô cần soi, đầu tiên [[23, 8], [22, 9], [23, 9]].",
+    "1 vị trí cần xem chân · g_v4_e, g_v4_c, g_v4_a",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_sleepless_village"
   }
  },
  "B/map_sleepless_shade": {
@@ -838,6 +1043,16 @@
    },
    "luoi": 1,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 31,
+   "ghi_chu": [
+    "Thung Lũng Không Ngủ |",
+    "Ranh tranh và lưới · 1 ô cần soi, đầu tiên [[39, 12]].",
+    "1 vị trí cần xem chân · g_v5_night, g_v5_a, g_v5_b",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_sleepless_shade"
   }
  },
  "B/map_storm_landing": {
@@ -871,6 +1086,17 @@
    },
    "luoi": 25,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 25 ô cần soi, đầu tiên [[8, 5], [42, 7], [48, 8]].",
+    "8 vị trí cần xem chân · g_s1_j, g_s1_m, g_s1_c",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_storm_landing"
   }
  },
  "B/map_storm_isles": {
@@ -904,6 +1130,17 @@
    },
    "luoi": 27,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 27 ô cần soi, đầu tiên [[50, 3], [21, 4], [54, 4]].",
+    "3 vị trí cần xem chân · g_s2_e, g_s2_m, g_s2_k",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_storm_isles"
   }
  },
  "B/map_storm_eyrie": {
@@ -937,6 +1174,15 @@
    },
    "luoi": 88,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 24,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 88 ô cần soi, đầu tiên [[19, 1], [20, 1], [4, 2]].",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_storm_eyrie"
   }
  },
  "B/map_storm_nest": {
@@ -970,6 +1216,17 @@
    },
    "luoi": 68,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 37,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 68 ô cần soi, đầu tiên [[64, 6], [51, 7], [46, 8]].",
+    "2 vị trí cần xem chân · g_s4_c, g_s4_a, g_s4_f",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_storm_nest"
   }
  },
  "B/map_storm_rods": {
@@ -1003,6 +1260,15 @@
    },
    "luoi": 92,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 28,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 92 ô cần soi, đầu tiên [[48, 0], [35, 1], [38, 1]].",
+    "Soát mép đường với mây, đá đỡ và chân ở các đảo."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_storm_rods"
   }
  },
  "B/map_turtle_shore": {
@@ -1036,6 +1302,14 @@
    },
    "luoi": 130,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 36,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 130 ô cần soi, đầu tiên [[27, 8], [36, 8], [25, 9]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_turtle_shore"
   }
  },
  "B/map_turtle_ridge": {
@@ -1069,6 +1343,14 @@
    },
    "luoi": 2,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 34,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 2 ô cần soi, đầu tiên [[0, 12], [63, 22]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_turtle_ridge"
   }
  },
  "B/map_turtle_crown": {
@@ -1102,6 +1384,14 @@
    },
    "luoi": 123,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 26,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 123 ô cần soi, đầu tiên [[43, 1], [44, 1], [17, 2]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_turtle_crown"
   }
  },
  "B/map_turtle_fossil": {
@@ -1135,6 +1425,14 @@
    },
    "luoi": 42,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 34,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 42 ô cần soi, đầu tiên [[16, 0], [16, 1], [15, 7]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_turtle_fossil"
   }
  },
  "B/map_turtle_slide": {
@@ -1168,6 +1466,14 @@
    },
    "luoi": 1,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 29,
+   "ghi_chu": [
+    "Chưa đủ 2/3 ca thử",
+    "Ranh tranh và lưới · 1 ô cần soi, đầu tiên [[45, 21]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_turtle_slide"
   }
  },
  "B/map_mountain_peak": {
@@ -1200,6 +1506,16 @@
    },
    "luoi": 18,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 31,
+   "ghi_chu": [
+    "Cột 287",
+    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[14, 11], [21, 12], [22, 12]].",
+    "1 vị trí cần xem chân · g_m3_f, g_m3_boss, g_m3_a",
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_mountain_peak"
   }
  },
  "B/map_forest_deep": {
@@ -1216,7 +1532,12 @@
   ],
   "lenh_khoa": "Bổ sung 1 QĐ2 và sổ gốc · Rừng Sâu là mẫu khóa, giữ nguyên",
   "truoc_khi_khoa": "đã duyệt",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "duyet_09": {
+   "anh": 34,
+   "ghi_chu": [],
+   "duong_dan": "#/adventure-review/maps/map_forest_deep"
+  }
  },
  "B/map_darklamp_lighthouse": {
   "ten": "Tháp Hải Đăng",
@@ -1248,6 +1569,14 @@
    },
    "luoi": 9,
    "ban_nhap": true
+  },
+  "duyet_09": {
+   "anh": 28,
+   "ghi_chu": [
+    "Bậc sát chuẩn",
+    "Ranh tranh và lưới · 9 ô cần soi, đầu tiên [[48, 17], [44, 18], [45, 18]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_darklamp_lighthouse"
   }
  },
  "B/map_forest_edge": {
@@ -1279,6 +1608,15 @@
    },
    "luoi": 44,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 32,
+   "ghi_chu": [
+    "y26,27 lối ẩn 1,58 và 1,52 ô. U7-3 tây bắc 3,69, thêm lối giả",
+    "Ranh tranh và lưới · 44 ô cần soi, đầu tiên [[35, 0], [36, 0], [22, 1]].",
+    "Hai mặt cầu sát nhau ở dòng suối phía đông điểm xuất phát."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_forest_edge"
   }
  },
  "B/map_forest_marsh": {
@@ -1310,6 +1648,14 @@
    },
    "luoi": 14,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 35,
+   "ghi_chu": [
+    "x42 nam hồ 3,48 ô. U7-3 còn 4,37",
+    "Ranh tranh và lưới · 14 ô cần soi, đầu tiên [[14, 1], [78, 1], [53, 3]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_forest_marsh"
   }
  },
  "B/map_ruins_gate": {
@@ -1341,6 +1687,14 @@
    },
    "luoi": 26,
    "ban_nhap": false
+  },
+  "duyet_09": {
+   "anh": 35,
+   "ghi_chu": [
+    "y24,5 lối tây 1,39 ô. U7-3 rộng 3,54, lệch 1,66",
+    "Ranh tranh và lưới · 26 ô cần soi, đầu tiên [[32, 0], [33, 0], [1, 1]]."
+   ],
+   "duong_dan": "#/adventure-review/maps/map_ruins_gate"
   }
  },
  "A/map_coast_reef": {

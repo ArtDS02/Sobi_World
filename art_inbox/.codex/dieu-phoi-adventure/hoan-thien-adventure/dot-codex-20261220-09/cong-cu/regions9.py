@@ -38,10 +38,22 @@ def process(z):
    if p.exists() and 'Traceback' in p.read_text('utf8'):raise ValueError(k)
    time.sleep(6)
  print(z,'checking',flush=True)
- call('panel9',*keys)
- call('fix9',*keys)
- ts(D9/'cong-cu/walk9.ts',*keys)
- call('web9',*keys)
+ import os
+ lock=D9/(z+'-xuat.lock')
+ done=D9/(z+'-xuat.done')
+ while not done.exists():
+  try:lock.mkdir()
+  except FileExistsError:
+   time.sleep(5);continue
+  try:
+   call('panel9',*keys)
+   call('fix9',*keys)
+   ts(D9/'cong-cu/walk9.ts',*keys)
+   call('web9',*keys)
+   write(done,'OK')
+  finally:lock.rmdir()
+ if os.environ.get('SOBI_EXPORT_ONLY')=='1':return
+ os.environ['VITEST_MAX_WORKERS']='6'
  if in_game:call('terrain9','game',*in_game)
  ts('scripts/maps/atlasCheck.ts')
  call('stage9',z)
@@ -50,11 +62,13 @@ def process(z):
  for f in files:
   assert f==ref(T) or f==ref(S) or f=='content/adventure/maps.json' or f==ref(R/'kiem/moc.json') or any(f.startswith(ref(D9/k)+'/') or f==ref(art/'scenes'/(k+'.json')) for k in keys),f
  run('check8',phase)
+ # Defer automatic repacking of the asset store to the next normal Git maintenance cycle.
+ if 'GIT_CONFIG_COUNT' not in os.environ:os.environ.update(GIT_CONFIG_COUNT='1',GIT_CONFIG_KEY_0='maintenance.auto',GIT_CONFIG_VALUE_0='false')
  run('luu8',phase,'commit')
  print(z,'committed',flush=True)
 if __name__=='__main__':
  for z in sys.argv[1:]:
-  with (D9/(z+'-pipeline.txt')).open('wb') as f:
+  with (D9/(z+('-xuat.txt' if __import__('os').environ.get('SOBI_EXPORT_ONLY')=='1' else '-pipeline.txt'))).open('wb') as f:
    r0=subprocess.run([sys.executable,'-B','-X','utf8','-c',f"import sys;sys.path.insert(0,{str(D9/'cong-cu')!r});from regions9 import process;process({z!r})"],stdout=f,stderr=subprocess.STDOUT)
   print(z,r0.returncode,flush=True)
   if r0.returncode:sys.exit(1)

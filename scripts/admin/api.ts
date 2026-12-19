@@ -25,6 +25,7 @@
 //        → publish all or nothing, earlier versions back as drafts (scripts/admin/mapPublishApi.ts)
 //   POST /adventure/maps/preview { ids, mapId } → pictures of the area in the game's renderer (scripts/admin/mapPreviewApi.ts)
 //   GET  /adventure/assets · POST /adventure/assets/{save,upload,delete} → the decoration library (scripts/admin/mapAssets.ts)
+import { adventureVotes } from './adventureReview';
 import { readFileSync } from 'node:fs';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import type { Plugin, ViteDevServer } from 'vite';
@@ -345,6 +346,10 @@ async function route(server: ViteDevServer, req: IncomingMessage): Promise<Resul
       const r = results.get(url.searchParams.get('id') ?? '');
       return r ?? { status: 404, body: { error: 'unknown request' } };
     }
+    case 'GET /adventure/review':
+      return adventureVotes();
+    case 'POST /adventure/review':
+      return adventureVotes(await body());
     case 'GET /adventure/maps':
       return readMapBuilder();
     case 'POST /adventure/maps/draft':

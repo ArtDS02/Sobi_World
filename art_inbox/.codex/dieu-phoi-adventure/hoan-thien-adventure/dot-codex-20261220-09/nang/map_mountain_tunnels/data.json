@@ -1,0 +1,19 @@
+{
+ "before": "281dba26c44c0367aca7788d90b5a0a41028d9a0058f2e7802902b47648276ae",
+ "source": "e9d350c8ea01627239ac53d570f0b69d71464620ba1139fde92ca6f7a02f3308",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_n5_cavern": 0.05666,
+  "chest_n5_grotto": 0.07803,
+  "chest_n5_hall": 0.05017,
+  "chest_n5_entry": 0.06366,
+  "gate_n5_earth": 0.12343,
+  "gate_n5_metal": 0.08762,
+  "puzzle_n5_gear": 0.0562,
+  "map_mountain_tunnels": 0.2145,
+  "exit_n5_west": 0.16215,
+  "exit_n5_north": 0.08487,
+  "exit_n5_east": 0.13256
+ }
+}

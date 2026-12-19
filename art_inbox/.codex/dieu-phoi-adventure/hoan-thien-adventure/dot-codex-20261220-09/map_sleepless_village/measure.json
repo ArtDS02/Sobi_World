@@ -1,0 +1,47 @@
+{
+ "distances": {
+  "g_v4_a": 0.0,
+  "g_v4_b": 0.0,
+  "g_v4_c": 0.0,
+  "g_v4_d": 0.0,
+  "g_v4_e": 0.0,
+  "g_v4_f": 0.0,
+  "g_v4_g": 0.0,
+  "g_v4_h": 0.0,
+  "g_v4_i": 0.0,
+  "g_v4_j": 0.0,
+  "g_v4_k": 0.0,
+  "g_v4_l": 0.0,
+  "g_v4_elite": 0.0,
+  "g_v4_boss": 0.0,
+  "g_v4_night": 0.0,
+  "g_v4_mut": 0.0
+ },
+ "diff": {
+  "chest_v4_a": 0.06095,
+  "chest_v4_b": 0.05276,
+  "chest_v4_c": 0.06532,
+  "chest_v4_hidden": 0.07269,
+  "chest_v4_vault": 0.05603,
+  "gate_v4_dark": 0.17499,
+  "puzzle_v4_a": 0.05364,
+  "puzzle_v4_b": 0.05554,
+  "map_sleepless_village": 0.18959,
+  "exit_v4_w": 0.25571
+ },
+ "points": 39,
+ "moves": [
+  {
+   "n": 1231,
+   "moved": 3,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1270,
+   "moved": 3,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

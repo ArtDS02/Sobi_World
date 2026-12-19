@@ -485,8 +485,9 @@
 - 20/12 02:20 · B · turtle · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 72723465.
 - 20/12 02:23 · C · 81 loài, 91 hồ sơ, 962 hành động, 3848 WebP. Chín ký hiệu và đồng hồ vòng phép. Giữ 3 bộ đã căn đợt 06. Kiểm trận thật trong tran/live. Mốc trước 90a46ed8.
 - 20/12 02:29 · C · 81 loài, 91 hồ sơ, 962 hành động, 3848 WebP. Chín ký hiệu và đồng hồ vòng phép. Giữ 3 bộ đã căn đợt 06. Kiểm trận thật trong tran/live. Mốc trước 90a46ed8.
+- 20/12 02:42 · D · N12 đạt 107/107 sau khi chỉnh lớp tối ngoài đường 6 map. Báo vị trí lúc dừng m2d dev ngay. 41 map, 1347 ảnh điểm duyệt, 81 loài. Phiếu tại tools/admin/data/adventure-review, không kèm phiếu cá nhân trong Git. Đã kiểm lại 4122 vị trí giả lập. Mốc trước 59dfd341.
 ## SHA-256
-f38f2f177950d1842cb6384f99e1673078c55fc7fab06b000efdf8db56fb90d9  so-trang-thai.json
+0c7332a84d089e97faeba9ca8e9a266753ea4d537f67bdbfbd32f41bc19b96b7  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

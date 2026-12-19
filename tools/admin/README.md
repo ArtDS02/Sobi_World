@@ -35,3 +35,12 @@ Quy tắc:
 
 - `plotLab.ts` + `plotLabScene.ts` — trang "Khuông & cảnh bậc" (`#/plot-lab`): xem một tầng mây / khu đất ở từng bậc nâng cấp và từng mẫu khuông bằng chính code của game (cảnh, chủ đề màu, khung viền, hạt bay), kèm bảng lớp đang hiện và trạng thái ảnh. Chỉ xem, không lưu.
 - `areaLayout.ts` + `areaLayoutModel.ts` (thuần, có test) + `areaLayout.css` — trang "Bố cục khu" (`#/area-layout`, decision 057 B5): kéo-thả vị trí ô trồng, công trình, bảng tên, chỗ câu của Sobi Cloud / Garden / Aquarium trên chính ảnh nền của khu; lưu vào `content/<area>/layout.json` qua API nội dung. Farm và Sảnh vẫn dùng "Bố cục cảnh".
+
+## Duyệt Adventure
+
+Chạy `npm run admin` rồi mở [Duyệt Adventure](http://localhost:5175/admin.html#/adventure-review). Cần cây tệp làm việc có các gói WebP đã lưu trong `art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09`. Trang này chỉ dùng lúc phát triển, không được đưa vào game phát hành.
+
+- **Bản đồ** có 18 map đang chơi được và 23 bản dựng U8.2. Dùng WASD, chọn điểm duyệt để nhảy tới vị trí đi được gần nhất, mở vật hoặc bật lưới va chạm và các lớp. Ảnh tại điểm là khung hình lưu từ trình xem 1600 × 900. Ảnh toàn cảnh và ảnh xám ở cuối trang. Kết quả N ghi rõ kiểm nào mới đo trên gói hoặc còn cần kiểm trong game.
+- **Sinh vật** có bộ lọc vùng, hạng, hệ và gameplay. Đổi pha trong danh sách hành động. Dùng thanh thời gian, chọn từng ô hoặc bật Cả bộ để xem nối tiếp các hành động. Vòng phép trong trình xem minh họa hệ của loài. Trong game vòng theo hệ chiêu, chiêu vật lý không mở vòng. Chỉ 33 loài đã có gameplay tham gia trận thật.
+- **Phiếu** lưu riêng theo map hoặc mã pha và hành động. Đạt, Cần sửa và ghi chú tự lưu qua `GET/POST /__admin/adventure/review` vào `tools/admin/data/adventure-review/feedback.json`. Chờ chữ Đã lưu trước khi đóng. Nút Xuất phiếu tải JSON về máy. API chỉ chạy trên Vite admin khi serve.
+- Ví dụ mở trực tiếp [Chân Núi](http://localhost:5175/admin.html#/adventure-review/maps/map_mountain_foot) hoặc [Thầy Tế · Tung phép](http://localhost:5175/admin.html#/adventure-review/species/enemy_shadow_priest/enemy_shadow_priest/cast).

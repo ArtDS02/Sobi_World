@@ -1,0 +1,27 @@
+{
+ "before": "9113dc3c303842b1e0f4490e1abac1863319cd95e49340d2cf84d4de760916c5",
+ "source": "9502ecda44e679d28b0bdd5c7e7924812be7e4b27ef22f205857ee438576c5fc",
+ "extra": 0,
+ "changes": {
+  "exit_r1_back": [
+   0.04463,
+   0.09066
+  ],
+  "exit_r1_side": [
+   0.04467,
+   0.08608
+  ]
+ },
+ "values": {
+  "chest_r1_crypt": 0.06442,
+  "chest_r1_hidden": 0.08838,
+  "chest_r1_court": 0.08119,
+  "chest_r1_corner": 0.0806,
+  "gate_r1_light": 0.17823,
+  "map_ruins_gate": 0.21528,
+  "exit_r1_back": 0.09066,
+  "exit_r1_east": 0.07127,
+  "exit_r1_side": 0.08608,
+  "exit_r1_pass": 0.10044
+ }
+}

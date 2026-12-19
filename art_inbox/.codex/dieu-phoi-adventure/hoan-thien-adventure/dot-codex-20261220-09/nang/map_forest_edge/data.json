@@ -1,0 +1,16 @@
+{
+ "before": "8f46b11dc87fe6f1cf48c640bcd9ba2ebe56f8798e6966beef501a4915d06391",
+ "source": "15e21f8e800f7ff9d7850e3e34b92678600fcaad0a2b3acb2d9bc9e0fc25ce1d",
+ "extra": 6,
+ "changes": {},
+ "values": {
+  "chest_f1_hidden": 0.08162,
+  "chest_f1_pocket": 0.05366,
+  "chest_f1_grove": 0.06803,
+  "chest_f1_meadow": 0.06925,
+  "gate_f1_bramble": 0.20795,
+  "map_forest_edge": 0.12773,
+  "exit_f1_east": 0.22893,
+  "exit_f1_north": 0.08989
+ }
+}

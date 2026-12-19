@@ -81,6 +81,8 @@ def convert(k):
  write(target/'scene.json',json.dumps(pack,separators=(',',':')))
  save(target/'points.json',pts)
  save(target/'map.json',{n:v for n,v in m.items() if n!='scene'})
+ from exposure9 import grade,levels
+ if k in levels:grade(k)
  print(k,len(pack['files']),len(pts),flush=True)
 if __name__=='__main__':
  for name in sys.argv[1:]:convert(name)

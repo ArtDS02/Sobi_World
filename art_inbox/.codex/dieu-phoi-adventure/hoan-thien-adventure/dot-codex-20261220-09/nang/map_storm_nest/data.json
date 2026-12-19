@@ -1,0 +1,18 @@
+{
+ "before": "05d9b9e16d53e0d4275ebdbd6a5b58b7d64c416b1aa29faafa4b86035e5c0d2a",
+ "source": "c87eebb23b6bcc377ec22094cc0f26b6a6168f110e8b65efee3730536f0d3ef2",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_s4_a": 0.07805,
+  "chest_s4_b": 0.0633,
+  "chest_s4_hidden": 0.09382,
+  "chest_s4_c": 0.07964,
+  "chest_s4_vault": 0.06114,
+  "gate_s4_storm": 0.18287,
+  "puzzle_s4_a": 0.09301,
+  "puzzle_s4_b": 0.10504,
+  "map_storm_nest": 0.24216,
+  "exit_s4_e": 0.1042
+ }
+}

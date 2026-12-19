@@ -1,0 +1,15 @@
+{
+ "before": "779de99da5855af9d76fa6051a6d63735a0ba5522b65127e6c08211366777a82",
+ "source": "e743b7484a6dade26e0eef8abad15475821c8431c62e68c26a7534afe3a315dc",
+ "extra": 0,
+ "changes": {},
+ "values": {
+  "chest_r3_metal": 0.07786,
+  "chest_r3_hidden": 0.10475,
+  "chest_r3_boss": 0.06479,
+  "gate_r3_metal": 0.10434,
+  "map_ruins_sanctum": 0.30533,
+  "exit_r3_west": 0.08595,
+  "exit_r3_south": 0.07206
+ }
+}

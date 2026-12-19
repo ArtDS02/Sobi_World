@@ -1,0 +1,46 @@
+{
+ "distances": {
+  "g_c2_boss": 0.0,
+  "g_c2_elite": 0.0,
+  "g_c2_special": 0.0,
+  "g_c2_a": 0.0,
+  "g_c2_b": 0.0,
+  "g_c2_c": 0.0,
+  "g_c2_d": 0.0,
+  "g_c2_e": 0.0,
+  "g_c2_f": 0.0,
+  "g_c2_g": 0.0,
+  "g_c2_h": 0.0,
+  "g_c2_i": 0.0,
+  "g_c2_j": 0.0,
+  "g_c2_k": 0.0,
+  "g_c2_l": 0.0,
+  "g_c2_mimic": 0.0
+ },
+ "diff": {
+  "chest_c2_island": 0.06417,
+  "chest_c2_cave": 0.08398,
+  "chest_c2_bar": 0.06954,
+  "chest_c2_guarded": 0.05547,
+  "gate_c2_coral": 0.07377,
+  "puzzle_c2_clam": 0.0578,
+  "map_coast_reef": 0.25951,
+  "exit_n8_west": 0.13818,
+  "exit_n8_south": 0.08034
+ },
+ "points": 33,
+ "moves": [
+  {
+   "n": 1727,
+   "moved": 336,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1951,
+   "moved": 363,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

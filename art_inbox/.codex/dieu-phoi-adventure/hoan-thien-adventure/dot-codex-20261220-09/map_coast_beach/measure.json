@@ -1,0 +1,42 @@
+{
+ "distances": {
+  "g_c1_elite": 0.0,
+  "g_c1_a": 0.0,
+  "g_c1_b": 0.0,
+  "g_c1_c": 0.0,
+  "g_c1_d": 0.0,
+  "g_c1_e": 0.0,
+  "g_c1_f": 0.0,
+  "g_c1_g": 0.0,
+  "g_c1_h": 0.0,
+  "g_c1_i": 0.0,
+  "g_c1_j": 0.0,
+  "g_c1_k": 0.0
+ },
+ "diff": {
+  "chest_c1_nook": 0.06703,
+  "chest_c1_hidden": 0.11775,
+  "chest_c1_dune": 0.08615,
+  "chest_c1_shore": 0.08878,
+  "gate_c1_coral": 0.36681,
+  "map_coast_beach": 0.35381,
+  "exit_n7_west": 0.20562,
+  "exit_n7_east": 0.20531,
+  "exit_n7_dock": 0.21614
+ },
+ "points": 33,
+ "moves": [
+  {
+   "n": 3190,
+   "moved": 168,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 3249,
+   "moved": 172,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

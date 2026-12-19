@@ -1,0 +1,53 @@
+{
+ "distances": {
+  "g_m1_elite": 0.0,
+  "g_m1_a": 0.0,
+  "g_m1_b": 0.0,
+  "g_m1_c": 0.0,
+  "g_m1_d": 0.0,
+  "g_m1_e": 0.0,
+  "g_m1_f": 0.0,
+  "g_m1_g": 0.0,
+  "g_m1_h": 0.0,
+  "g_m1_i": 0.0,
+  "g_m1_j": 0.0,
+  "g_m1_k": 0.0,
+  "g_mountain_foot_13": 0.0,
+  "g_mountain_foot_14": 0.0,
+  "g_mountain_foot_15": 0.0,
+  "g_mountain_foot_16": 0.0,
+  "g_mountain_foot_17": 0.0,
+  "g_mountain_foot_18": 0.0,
+  "g_mountain_foot_19": 0.0,
+  "g_mountain_foot_20": 0.0,
+  "g_mountain_foot_21": 0.0,
+  "g_mountain_foot_22": 0.0
+ },
+ "diff": {
+  "chest_m1_ledge": 0.05807,
+  "chest_m1_hidden": 0.08172,
+  "chest_m1_terrace": 0.07256,
+  "chest_m1_camp": 0.07288,
+  "chest_mountain_foot_5": 0.08331,
+  "gate_m1_metal": 0.06121,
+  "map_mountain_foot": 0.20157,
+  "exit_m1_back": 0.09779,
+  "exit_m1_east": 0.12268,
+  "exit_m1_north": 0.05766
+ },
+ "points": 36,
+ "moves": [
+  {
+   "n": 2014,
+   "moved": 231,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 2108,
+   "moved": 241,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

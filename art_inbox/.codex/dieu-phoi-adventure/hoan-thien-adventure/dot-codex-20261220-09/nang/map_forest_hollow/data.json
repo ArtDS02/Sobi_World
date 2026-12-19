@@ -1,0 +1,28 @@
+{
+ "before": "133b11b48f90c5f729909c1160528b53fd1aa7f0ceed3ef495802b7e4279f206",
+ "source": "ab6a0fc66231ce70b9b7f7f4a2b0fe01025df76c7dad875368fda50b4674125d",
+ "extra": 3,
+ "changes": {
+  "puzzle_n1_brazier_a": [
+   0.02266,
+   0.0671
+  ],
+  "puzzle_n1_brazier_b": [
+   0.0228,
+   0.06348
+  ]
+ },
+ "values": {
+  "chest_n1_terrace": 0.05624,
+  "chest_n1_hidden": 0.08075,
+  "chest_n1_nook": 0.05084,
+  "chest_n1_ridge": 0.06903,
+  "chest_n1_glade": 0.07347,
+  "gate_n1_bramble": 0.17675,
+  "puzzle_n1_brazier_a": 0.0671,
+  "puzzle_n1_brazier_b": 0.06348,
+  "map_forest_hollow": 0.18383,
+  "exit_n1_south": 0.09587,
+  "exit_n1_east": 0.12484
+ }
+}

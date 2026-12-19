@@ -1,0 +1,44 @@
+{
+ "distances": {
+  "g_s5_a": 0.0,
+  "g_s5_b": 0.0,
+  "g_s5_c": 0.0,
+  "g_s5_d": 0.0,
+  "g_s5_e": 0.0,
+  "g_s5_f": 0.0,
+  "g_s5_g": 0.0,
+  "g_s5_h": 0.0,
+  "g_s5_i": 0.0,
+  "g_s5_j": 0.0,
+  "g_s5_k": 0.0,
+  "g_s5_l": 0.0,
+  "g_s5_elite": 0.0,
+  "g_s5_boss": 0.0,
+  "g_s5_night": 0.0,
+  "g_s5_mut": 0.0
+ },
+ "diff": {
+  "chest_s5_a": 0.08006,
+  "chest_s5_b": 0.06224,
+  "chest_s5_hidden": 0.08948,
+  "chest_s5_c": 0.0811,
+  "chest_s5_boss": 0.07556,
+  "map_storm_rods": 0.21513,
+  "exit_s5_n": 0.10181
+ },
+ "points": 28,
+ "moves": [
+  {
+   "n": 996,
+   "moved": 85,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 996,
+   "moved": 85,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

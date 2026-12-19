@@ -63,6 +63,7 @@ const NAV: readonly (readonly [group: string | null, items: readonly NavItem[]])
     ['adventure-editor', '✏️', 'Map Editor', 'map-editor'],
     ['adventure-assets', '🌲', 'Asset bản đồ', 'map-assets'],
     ['adventure-maps', '🗺️', 'Bản đồ khu', 'adventure-maps'],
+    ['adventure-review', '🔎', 'Duyệt Adventure', 'adventure-maps'],
     ['diorama-lab', '🏞️', 'Diorama map', 'adventure-maps'],
   ]],
   // Plan 8.3: each Area has its own group; its pages are the content files that belong to it (shortcuts into "Nội dung game").
@@ -250,6 +251,7 @@ function render() {
     'adventure-assets': () => renderMapAssets(content),
     'adventure-maps': () => renderAdventureMaps(content, id),
     'combat-db': () => renderCombatDb(content, id),
+    'adventure-review': () => void import('./adventureReview/review').then(({ review }) => { if (content.isConnected) void review(content); }),
     'battle-lab': () => renderBattleLab(content),
     'diorama-lab': () => renderDioramaLab(content),
     'rig-lab': () => renderRigLab(content),

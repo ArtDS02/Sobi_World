@@ -1,0 +1,20 @@
+{
+ "before": "ddcffd4ae00353ff6d05db4420b27e7490dc8d757a94511581c7b9705cf85a4f",
+ "source": "7b3e153b8c40e53678015eb9c5cdbe6c8d61496c620c4a878452e3b51b0b5582",
+ "extra": 2,
+ "changes": {
+  "exit_t5_n": [
+   0.04311,
+   0.11765
+  ]
+ },
+ "values": {
+  "chest_t5_a": 0.07276,
+  "chest_t5_b": 0.07312,
+  "chest_t5_c": 0.06351,
+  "chest_t5_hidden": 0.10271,
+  "chest_t5_gold": 0.06514,
+  "map_turtle_slide": 0.29889,
+  "exit_t5_n": 0.11765
+ }
+}

@@ -39,6 +39,11 @@ export class RendererSwitch implements MapRenderer {
     this.active = this.classic;
   }
 
+  /** A close request can arrive before the normal rest debounce. Send the stopped position to the store on this frame. */
+  reportOnStop(): boolean {
+    return import.meta.env.DEV && this.active === this.m2d.current;
+  }
+
   /** Whether `map` is drawn as a diorama now. */
   private wants(map: AreaMap): boolean {
     const look = this.deps.mapLook?.();

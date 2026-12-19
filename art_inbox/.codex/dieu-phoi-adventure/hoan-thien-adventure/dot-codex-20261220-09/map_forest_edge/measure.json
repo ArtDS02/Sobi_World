@@ -1,0 +1,40 @@
+{
+ "distances": {
+  "g_f1_elite": 0.0,
+  "g_f1_a": 0.0,
+  "g_f1_b": 0.0,
+  "g_f1_c": 0.0,
+  "g_f1_d": 0.0,
+  "g_f1_e": 0.0,
+  "g_f1_f": 0.0,
+  "g_f1_g": 0.0,
+  "g_f1_h": 0.0,
+  "g_f1_i": 0.0,
+  "g_f1_sleep": 0.0
+ },
+ "diff": {
+  "chest_f1_hidden": 0.08162,
+  "chest_f1_pocket": 0.05366,
+  "chest_f1_grove": 0.06803,
+  "chest_f1_meadow": 0.06925,
+  "gate_f1_bramble": 0.20795,
+  "map_forest_edge": 0.12773,
+  "exit_f1_east": 0.22893,
+  "exit_f1_north": 0.08989
+ },
+ "points": 32,
+ "moves": [
+  {
+   "n": 2257,
+   "moved": 85,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 2287,
+   "moved": 93,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}

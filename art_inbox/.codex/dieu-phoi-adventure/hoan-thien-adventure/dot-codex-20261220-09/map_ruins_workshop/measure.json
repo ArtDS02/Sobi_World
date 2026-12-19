@@ -1,0 +1,44 @@
+{
+ "distances": {
+  "g_r5_a": 0.0,
+  "g_r5_b": 0.0,
+  "g_r5_c": 0.0,
+  "g_r5_d": 0.0,
+  "g_r5_e": 0.0,
+  "g_r5_f": 0.0,
+  "g_r5_g": 0.0,
+  "g_r5_h": 0.0,
+  "g_r5_i": 0.0,
+  "g_r5_j": 0.0,
+  "g_r5_k": 0.0,
+  "g_r5_l": 0.0,
+  "g_r5_elite": 0.0,
+  "g_r5_boss": 0.0,
+  "g_r5_night": 0.0,
+  "g_r5_mut": 0.0
+ },
+ "diff": {
+  "chest_r5_a": 0.07853,
+  "chest_r5_b": 0.08028,
+  "chest_r5_c": 0.06505,
+  "chest_r5_hidden": 0.10123,
+  "chest_r5_vault": 0.06753,
+  "map_ruins_workshop": 0.36487,
+  "exit_r5_n": 0.19655
+ },
+ "points": 30,
+ "moves": [
+  {
+   "n": 1415,
+   "moved": 46,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1415,
+   "moved": 46,
+   "fail": 0,
+   "open": false
+  }
+ ]
+}

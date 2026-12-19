@@ -1,0 +1,43 @@
+{
+ "distances": {
+  "g_m2_elite": 0.0,
+  "g_m2_a": 0.0,
+  "g_m2_b": 0.0,
+  "g_m2_c": 0.0,
+  "g_m2_d": 0.0,
+  "g_m2_e": 0.0,
+  "g_m2_f": 0.0,
+  "g_m2_g": 0.0,
+  "g_m2_h": 0.0,
+  "g_m2_i": 0.0,
+  "g_m2_j": 0.0,
+  "g_m2_k": 0.0
+ },
+ "diff": {
+  "chest_m2_flooded": 0.05412,
+  "chest_m2_niche": 0.06322,
+  "chest_m2_hidden": 0.08357,
+  "chest_m2_hall": 0.07032,
+  "gate_m2_lightning": 0.14063,
+  "gate_m2_water": 0.17176,
+  "map_mountain_mine": 0.19588,
+  "exit_m2_west": 0.15182,
+  "exit_m2_east": 0.15075,
+  "exit_m2_south": 0.09728
+ },
+ "points": 35,
+ "moves": [
+  {
+   "n": 1278,
+   "moved": 183,
+   "fail": 0,
+   "open": false
+  },
+  {
+   "n": 1331,
+   "moved": 221,
+   "fail": 0,
+   "open": true
+  }
+ ]
+}
