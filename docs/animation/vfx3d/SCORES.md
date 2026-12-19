@@ -286,6 +286,7 @@ Cùng cách chấm; skill phối hợp phải đọc rõ hai hệ. FPS RTX 3050 
 |---|---|---|---|---|---|
 | v6_044 / _plus | 7,5 / 7,7 | ~4 | 1 | Rễ cây mọc từ đất dưới hàng địch, đốm lửa leo thân, mỗi đích một đóa 7 cánh cam sơn (SDF mép nhiễu) bung với lưỡi lửa mọc từ lòng hoa, hoa cuối 1,26×; _plus 3 lá độc tím, hoa 1,3×, tàn gấp đôi | Lửa trên rễ chỉ là quầng; rễ thẳng cứng; hoa không rũ trước khi tắt; hoa to chồng nhau ở _plus |
 | v6_047 / _plus | 7,8 / 7,8 | ~4 | 2 | Mạch nước phun thành cột nước trong viền trắng sát người tung, ba dòng rót mảnh rơi vào ba chén hoa lathe trắng-hồng treo cạnh từng đồng đội (lệch 110 ms), dây leo nâng chén, dấu HEAL, cột hạ và vũng thấm; _plus cả 3 chén cùng tràn, màn nước ngắn trên từng đồng đội, chồi xanh | Dây leo còn thẳng, cắt chéo thân; dòng rót 1200 nhạt; chồi nằm trên đỉnh đầu |
+| v6_048 | 7,6 | ~4,5 | 1 | Giọt dung nham vỏ nứt bay cung lên trên đích rồi nở tại chỗ, tia sét trắng-vàng nhiều nhánh cắt giọt thành ba mảnh (mặt cắt nóng chảy), hai mảnh nhỏ rơi trúng 1640/1850, mảnh nặng rơi 2060 thành quạt lửa sơn + vết cháy + vòng chấn (1,9× nhịp đầu), mưa lửa và tàn bay ngược | Lưỡi lửa trên giọt như vương miện gai; mưa lửa mảnh như kim; quạt cuối thấp dẹt; nền đêm khó thấy |
 
 Xác nhận hình gốc (decision 048): chuông, chốt, đảo, thú mực vẽ bằng code từ hình cơ bản; thú mực được thêm tai nhọn, đuôi nét bút, vằn mực để không gợi nhân vật có sẵn.
 

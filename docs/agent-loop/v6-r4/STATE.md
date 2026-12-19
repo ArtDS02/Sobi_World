@@ -52,6 +52,7 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - L1a 038,038_plus,039: 3 vòng + 3b · coder v1 256k + v2 186k + v3 145k + 3b 186k (tiếp) · reviewer 50k + 22k + 21k + 17k ≈ 883k · 038 7,5 ✅ / plus 7,4 ⚠️ / 039 7,2 ⚠️ (dừng, chờ chủ dự án)
 - L1b 040,042: 3 vòng · coder v1 205k + v2 173k (tiếp, sau ngắt) + v3 201k · reviewer 46k + 15k + 14k · checker 19k ≈ 673k · 040 7,5 / 042 7,7 ✅
 - L2a 044,044_plus: 1 vòng · coder 282k (chung 047) · reviewer 60k · 7,5 / 7,7 ✅
+- L2d 048: 1 vòng · coder 206k · reviewer 31k · 7,6 ✅
 - L2a 047,047_plus: 2 vòng · coder v1 (chung 044) + v2 sonnet 66k · reviewer 13k · 7,8 / 7,8 ✅
 - L1c 041,041_plus: 3 vòng · coder v1 211k + v2 201k + v3 143k · reviewer 41k + 13k + 14k ≈ 623k · 7,5 / 7,5 ✅
 
@@ -140,6 +141,10 @@ Mỗi lô chạy D → nhóm coder → K → V → F → M:
 - 22:30 coder L2b v1 (opus, sau ngắt): bronzeGate.ts 239 + Parts 151 + Proc 182 (tấm đồng vát bay về cột, vòm nhọn khóa) · guardTree.ts 299 + Parts 106 (tán shader thunderhead xanh) + Proc 106; ⏳ vòm 045 đồng đội gần chồng, rễ 049 cắt đồng đội giữa; FPS 60,2. Chỉ đạo chấp nhận lệch: cỡ theo B = 0,8 tall, vòng rễ quanh chân từng đồng đội, chevron proc 75 % lam-tím. → reviewer L2b v1 (sonnet mới). Chỗ trống → L2d (048) opus cổng 5341
 - 22:30 coder L1a 3b: 5/6 — hết mép thẳng chia nhánh, phễu cách 150–190 px, SPD bám thân, giọt plus −10 %; #3 một phần (quầng ấm giọt 039, cung 2900 nhạt); #6 khung 66,6 ms ở 038 không do phễu (chưa rõ). → reviewer L1a 3b (SendMessage reviewer cũ)
 - 22:31 reviewer L1a 3b: 038 7,5 ĐẠT · 038_plus 7,4 · 039 7,2 CHƯA (lỗi cơ học nhẹ: cung 2900 nhạt, viền mảnh, giọt plus che dải). Chỉ đạo: DỪNG L1a (hết 3 vòng + 3b, quy tắc §1); commit bản tốt nhất; 038_plus và 039 đưa chủ dự án quyết trong tấm so sau L2. reviewer L2b v1: 045 6,5 · proc 6,5 · 049 7,0 · plus 7,0 · proc 6,0 CHƯA — đồng cam phẳng/vòm hoop, cuộn đồng như vòng hạt, tán đĩa dẹt, dấu + icon, vòm rễ như ván (kỹ thuật). → vòng 2 TÁCH: L2b1 045 (opus mới, ngay), L2b2 049 (opus mới, chờ chỗ)
+- 22:49 coder L2d v1 048 (opus): splitEmber.ts 247 + Parts 108 (giọt dung nham sphere fbm vỏ nứt) + Hits 141 (quạt như fireCarpet); FPS 59,9 (1 khung 50 ms). Chỉ đạo chấp nhận lệch: R = 0,34 tall, tâm y 1,0 tall lệch về actor 0,25 (cỡ design làm khung cắt), mảnh xếp chéo. → reviewer L2d v1 (sonnet mới). Chỗ trống → L2b2 049 v2 opus
+- 22:49 coder L2c v1 (opus, 278k): twinEclipse.ts 243 + Parts 223 + Sash 120 · cometOrbit.ts 217 + Parts 108; FPS 60,1. Chỉ đạo chấp nhận lệch: đĩa 046 cao 1,2 tall (cutin cắt), tia vàng trong shader (halo như icon), 050 vòng quỹ đạo vỡ thay shatter (mảnh ngũ giác bị cấm). → reviewer L2c v1 (sonnet mới)
+- 13:35 SỰ CỐ lần 4: hết hạn mức (~23:10, reset 03:10) — reviewer L2c v1, reviewer L2d v1, coder 045 v2, coder 049 v2 dừng giữa chừng → (13:35, ngày 19) SendMessage cả bốn làm tiếp
+- 13:36 reviewer L2d v1: 048 7,6 ĐẠT (còn: lưỡi lửa gai vương miện, mưa kim, quạt dẹt) → commit ngay không đánh bóng (index stage riêng splitEmber; tsc 0, eslint sạch, vitest v6 11/11). reviewer L2c v1: 046 6,0 · plus 6,0 · 050 6,5 · plus 6,0 CHƯA — đĩa vàng như huy hiệu + tia răng cưa icon, nửa mực khối đá mép cứng (KĐ1), cú trúng nhỏ; sao 8 cánh phẳng icon, khe răng cưa như cánh dơi, mảnh vỡ ô vuông giấy, trụ sao sọc trắng. → vòng 2 TÁCH: L2c1 046 · L2c2 050, mỗi skill coder opus MỚI (< 7 + đổi kỹ thuật; coder cũ 278k)
 
 Đỏ sẵn (baseline): lint audit_tools/{battle.ts,run.mts,stage.ts} 24 lỗi (commit 9d8d5af2, không thuộc việc này); còn lại xanh: typecheck, guard, assets:check, test 215 file / 2700 test
 Lỗi đang mở: —
