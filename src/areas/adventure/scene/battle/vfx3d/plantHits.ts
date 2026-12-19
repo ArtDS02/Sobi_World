@@ -89,7 +89,7 @@ export function vineWhip(env: Vfx3dEnv): Vfx3dHandle {
   const root = new THREE.Group();
   env.scene.add(root);
   const dir = env.origin.x >= env.from.x ? 1 : -1;
-  const base = new THREE.Vector3(env.from.x + dir * 0.3, 0.1, env.from.z);
+  const base = env.emission ?? new THREE.Vector3(env.from.x + dir * 0.3, 0.1, env.from.z);
   const chest = new THREE.Vector3(env.origin.x, env.tall * 0.5, env.origin.z);
   const reach = Math.abs(chest.x - base.x) + 0.7;
   const vine = stem(root, 26, DARK_GREEN, LEAF, 16);
@@ -115,7 +115,7 @@ export function vineWhip(env: Vfx3dEnv): Vfx3dHandle {
         // Bend grows toward the tip: the base leads, the tip lags and cracks through last.
         const th = ang * (0.35 + 0.65 * u) + curl * u * u;
         const r = reach * u * (1 - 0.25 * rest);
-        return out.set(base.x + dir * Math.cos(th) * r, base.y + chest.y * u * (1 - snap * 0.2) + Math.sin(th) * r * 0.75 + 0.5 * u * (1 - u), base.z);
+        return out.set(base.x + dir * Math.cos(th) * r, base.y + (chest.y - (env.emission ? base.y : 0)) * u * (1 - snap * 0.2) + Math.sin(th) * r * 0.75 + 0.5 * u * (1 - u), base.z);
       };
       const live = 1 - smooth(820, 1020, ms);
       vine.set(path, (u) => 0.12 - 0.085 * u + 0.012 * Math.sin(u * 40), grow, live);
@@ -161,7 +161,7 @@ export function sporeCone(env: Vfx3dEnv): Vfx3dHandle {
   const root = new THREE.Group();
   env.scene.add(root);
   const dir = env.origin.x >= env.from.x ? 1 : -1;
-  const from = new THREE.Vector3(env.from.x + dir * 0.55, env.tall * 0.55, env.from.z);
+  const from = env.emission ?? new THREE.Vector3(env.from.x + dir * 0.55, env.tall * 0.55, env.from.z);
   const chest = new THREE.Vector3(env.origin.x, env.tall * 0.5, env.origin.z);
   const v = new THREE.Vector3().subVectors(chest, from);
   const puffs = quads(root, Math.round(170 * env.quality), false, F.smoke);
@@ -171,6 +171,7 @@ export function sporeCone(env: Vfx3dEnv): Vfx3dHandle {
   const streamN = Math.floor(puffs.n * 0.55);
   return {
     update(ms) {
+      v.subVectors(chest, from);
       // The puff: spores leave the mouth for 450 ms, fan out and slow down over the target.
       const stream = (i: number, seed: number, life: number) => {
         const t = (ms - 340 - h(i, 0, seed) * 450) / life;

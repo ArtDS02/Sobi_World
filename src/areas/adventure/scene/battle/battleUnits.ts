@@ -39,6 +39,7 @@ interface Body {
   clip?: string;
   since?: number;
   shown?: ReturnType<typeof drawing>;
+  loaded?: ReturnType<typeof drawing>;
   source?: { x: number; y: number } | null;
   art: string;
   main: Phaser.GameObjects.Image;
@@ -155,7 +156,11 @@ export class BattleUnits {
     if (!hold || !b.shown) b.shown = u.side === 'enemy' ? drawing(u.art, play, clock - (b.since ?? clock)) : null;
     const frame = b.shown;
     if (frame) for (const [id] of frame.clip) if (!this.scene.textures.exists(id)) this.want(id);
-    const ready = frame && this.scene.textures.exists(frame.cell[0]) ? frame : null;
+    // Stay on a loaded drawing of this fighter while the next clip decodes.
+    if (!frame || b.art !== u.art) b.loaded = null;
+    b.art = u.art;
+    if (frame && this.scene.textures.exists(frame.cell[0])) b.loaded = frame;
+    const ready = b.loaded;
     const key = ready?.cell[0] ?? this.texture(u.art, posture);
     if (!key) {
       for (const img of everyImage(b)) img.setVisible(false);
@@ -165,7 +170,7 @@ export class BattleUnits {
     const tw = b.main.width || 1;
     const th = b.main.height || 1;
     // Fitted into the box the DOM gave it, standing on its feet (object-fit: contain, bottom).
-    const fit = Math.min(u.width / tw, u.height / th);
+    const fit = Math.min(u.width / tw, u.height / th) * (ready?.scale ?? 1);
     const p = pose ?? { dx: 0, dy: 0, rot: 0, sx: 1, sy: 1, bright: 1, gray: 0, opacity: 1, glow: null, tint: null, posture, air: 0 };
     // A monster that fell is gone once the fall has played (ANIM-103); a friend stays down, faded, so it is clear it can be saved.
     const gone = u.down && u.side === 'enemy';

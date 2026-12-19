@@ -100,7 +100,7 @@ export function frostBreath(env: Vfx3dEnv): Vfx3dHandle {
   const root = new THREE.Group();
   env.scene.add(root);
   const dir = env.origin.x >= env.from.x ? 1 : -1;
-  const from = new THREE.Vector3(env.from.x + dir * 0.55, env.tall * 0.55, env.from.z);
+  const from = env.emission ?? new THREE.Vector3(env.from.x + dir * 0.55, env.tall * 0.55, env.from.z);
   const feet = new THREE.Vector3(env.origin.x, 0, env.origin.z);
   const chest = new THREE.Vector3(feet.x, env.tall * 0.45, feet.z);
   const breath = quads(root, Math.round(150 * env.quality), false, F.smoke);
@@ -116,6 +116,7 @@ export function frostBreath(env: Vfx3dEnv): Vfx3dHandle {
   const v = new THREE.Vector3().subVectors(chest, from);
   return {
     update(ms) {
+      v.subVectors(chest, from);
       // The breath: puffs leave the mouth one after the other, swell as they travel and pile up on the target.
       const stream = (q: typeof breath, i: number, seed: number, life: number) => {
         const t = (ms - 330 - h(i, 0, seed) * 620) / life;

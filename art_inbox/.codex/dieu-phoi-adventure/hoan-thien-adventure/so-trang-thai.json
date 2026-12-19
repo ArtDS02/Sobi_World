@@ -1257,7 +1257,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/mau/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/mau/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mossling · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1270,7 +1271,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mossling",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#mossling · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#mossling · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mossling · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1301,7 +1303,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · thorn_sprout/cast",
    "dot-codex-20261219-05/tran/chan.json · Nhận đủ SHA, không đổi tệp. Ô 3 Mầm Gai mở thế trụ khi phóng dây. Chân sau x66–141 và x57–129 ở hai ô lấy lực 3 và 1, trở về x116–188 ở ô 4 so với nghỉ x122–188. Biên trước chỉ lùi 12 px khi chân sau mở 56 px. Độ rộng thế trụ tăng từ 230 lên 274 px, hai chân không trôi cùng nhau.",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_thorn_sprout · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguoi_kiem": "Codex",
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
@@ -1314,7 +1317,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/thorn_sprout",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#thorn_sprout · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#thorn_sprout · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_thorn_sprout · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1345,7 +1349,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_gale_sparrow · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1358,7 +1363,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/gale_sparrow",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#gale_sparrow · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#gale_sparrow · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_gale_sparrow · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1389,7 +1395,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ember_fox · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1402,7 +1409,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ember_fox",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#ember_fox · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#ember_fox · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ember_fox · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1433,7 +1441,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_dew_frog · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1446,7 +1455,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/dew_frog",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#dew_frog · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#dew_frog · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_dew_frog · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1477,7 +1487,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_forest_wolf · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1490,7 +1501,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/forest_wolf",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#forest_wolf · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#forest_wolf · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_forest_wolf · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1521,7 +1533,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_bramble_boar · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1534,7 +1547,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/bramble_boar",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#bramble_boar · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#bramble_boar · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_bramble_boar · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1565,7 +1579,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_wolf_alpha · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1578,7 +1593,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/wolf_alpha",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#wolf_alpha · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#wolf_alpha · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_wolf_alpha · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1657,7 +1673,9 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_old_treant · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_old_treant_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1670,7 +1688,9 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/old_treant",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#old_treant · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#old_treant · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_old_treant · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_old_treant_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1701,7 +1721,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_rock_beetle · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1714,7 +1735,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/rock_beetle",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#rock_beetle · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#rock_beetle · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_rock_beetle · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1747,7 +1769,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_cliff_hawk · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Khi bổ nhào, đầu cánh thoáng qua sau thanh lượt."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1760,7 +1783,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/cliff_hawk",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#cliff_hawk · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#cliff_hawk · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_cliff_hawk · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Khi bổ nhào, đầu cánh thoáng qua sau thanh lượt."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1793,7 +1817,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_lava_newt · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1806,7 +1831,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/lava_newt",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#lava_newt · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#lava_newt · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_lava_newt · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1839,7 +1865,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_snow_goat · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1852,7 +1879,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/snow_goat",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#snow_goat · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#snow_goat · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_snow_goat · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1885,7 +1913,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ore_golem · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1898,7 +1927,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ore_golem",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#ore_golem · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#ore_golem · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ore_golem · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1931,7 +1961,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_thunder_ram · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1944,7 +1975,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/thunder_ram",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#thunder_ram · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#thunder_ram · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_thunder_ram · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2025,7 +2057,9 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_magma_drake · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_magma_drake_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2038,7 +2072,9 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/magma_drake",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#magma_drake · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#magma_drake · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_magma_drake · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_magma_drake_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2071,7 +2107,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_reef_crab · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2084,7 +2121,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/reef_crab",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#reef_crab · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#reef_crab · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_reef_crab · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2117,7 +2155,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_salt_gull · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Cánh khép ở ô 2."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2130,7 +2169,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/salt_gull",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#salt_gull · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#salt_gull · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_salt_gull · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Cánh khép ở ô 2."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2163,7 +2203,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_coral_eel · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2176,7 +2217,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/coral_eel",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#coral_eel · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#coral_eel · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_coral_eel · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2209,7 +2251,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_drift_jelly · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2222,7 +2265,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/drift_jelly",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#drift_jelly · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#drift_jelly · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_drift_jelly · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2255,7 +2299,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_brine_wraith · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2268,7 +2313,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/brine_wraith",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#brine_wraith · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#brine_wraith · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_brine_wraith · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2301,7 +2347,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_shell_knight · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2314,7 +2361,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/shell_knight",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#shell_knight · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#shell_knight · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_shell_knight · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2397,7 +2445,9 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_abyss_kraken · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_abyss_kraken_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2410,7 +2460,9 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/abyss_kraken",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#abyss_kraken · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#abyss_kraken · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_abyss_kraken · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_abyss_kraken_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2443,7 +2495,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · stone_sentinel/attack",
    "dot-codex-20261219-05/tran/chan.json · Nhận đủ SHA, không đổi tệp. Ô 4 chân sau x186–251 so với x189–249, chân trước duỗi sang x286–345 khi thu giáo. Cạnh khiên tới x170 ở dáng nghỉ. Đúng tư thế ghìm trên chân duỗi ghi trong brief.",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_stone_sentinel · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguoi_kiem": "Codex",
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
@@ -2456,7 +2509,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/stone_sentinel",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#stone_sentinel · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#stone_sentinel · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_stone_sentinel · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2489,7 +2543,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_rune_wisp · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2502,7 +2557,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/rune_wisp",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#rune_wisp · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#rune_wisp · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_rune_wisp · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2535,7 +2591,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_tide_wraith · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Thân co tay trong ô nghỉ 2, ô 1 giữ cỡ gốc."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2548,7 +2605,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/tide_wraith",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#tide_wraith · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#tide_wraith · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_tide_wraith · Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Thân co tay trong ô nghỉ 2, ô 1 giữ cỡ gốc."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2581,7 +2639,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ember_idol · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2594,7 +2653,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ember_idol",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#ember_idol · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#ember_idol · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ember_idol · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2719,7 +2779,9 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ancient_guardian · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ancient_guardian_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2732,7 +2794,9 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/ancient_guardian",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#ancient_guardian · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#ancient_guardian · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ancient_guardian · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi.",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_ancient_guardian_p2 · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4903,7 +4967,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_forest · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4916,7 +4981,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_forest",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#mimic_forest · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#mimic_forest · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_forest · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4949,7 +5015,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_mountain · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4962,7 +5029,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_mountain",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#mimic_mountain · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#mimic_mountain · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_mountain · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4995,7 +5063,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_ruins · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -5008,7 +5077,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_ruins",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#mimic_ruins · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#mimic_ruins · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_ruins · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -5041,7 +5111,8 @@
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
    "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
-   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_coast · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -5054,7 +5125,8 @@
    "../dot-20261216-01/SO-CONG-VIEC.json#H/mimic_coast",
    "Đạt tĩnh",
    "Trình duyệt",
-   "dot-codex-20261219-05/tran/master-du.json#mimic_coast · MASTER gốc làm tham chiếu, điểm phát chạy trong trận"
+   "dot-codex-20261219-05/tran/master-du.json#mimic_coast · MASTER gốc làm tham chiếu, điểm phát chạy trong trận",
+   "dot-codex-20261219-06/tran/TRAN.html#enemy_mimic_coast · Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"

@@ -1,0 +1,18 @@
+{
+ "src/areas/adventure/scene/battle/BattleScene.ts": "e2adbd6802f0208bb075cedca5af442f7a0412adeda735a2a490ccfbf7ee114a",
+ "src/areas/adventure/scene/battle/battleUnits.ts": "fd33f2b0f6de97d79912052a4add275f2a95769f7ebf68b4aa0eead79a2f97e8",
+ "src/areas/adventure/scene/battle/fxActs.ts": "a5e3e7a437e757bcff34e69a57eaae06415ab4aa9827c703fbfc4d1013a348cc",
+ "src/areas/adventure/scene/battle/fxPlayer.ts": "8d0f2c6def9ececb5514683204b94973509bc53c26373cf94573b6cca9f33984",
+ "src/areas/adventure/scene/battle/vfx3d/boonTeam.ts": "b6084b1d126071f925c8783d9bbd35e9207797d356e1ea0aac807b3cd9559b8d",
+ "src/areas/adventure/scene/battle/vfx3d/fireArea.ts": "b38e2a9b6bd22b0729ec36052fe47b899e9188420c05f0d7e4952f832a16bdcc",
+ "src/areas/adventure/scene/battle/vfx3d/fireHits.ts": "fe780e01b91bc6ddff55438024fc1098cc76900a4914e79566d4400989fcd793",
+ "src/areas/adventure/scene/battle/vfx3d/frostFx.ts": "1d5e3b6a21d0a5c9605f6fdb0b6f4660404b9ca6067cc9c9d69a5fb3dd4211b4",
+ "src/areas/adventure/scene/battle/vfx3d/glowFx.ts": "afe5d3928e7e5a1730c1945829e163102bff495ae31baa69d3f127289753ff1a",
+ "src/areas/adventure/scene/battle/vfx3d/plantHits.ts": "6cf4e62a903029aec006fa716dd499e2d05ddd7b1b5321799aab3967c42df907",
+ "src/areas/adventure/scene/battle/vfx3d/stage3d.ts": "39cfcf34fdd8d7cab0f089ad680ea21f0269545d35d000be5b0fe35701701336",
+ "src/areas/adventure/scene/battle/vfx3d/stoneExtra.ts": "5df5cbf7da070ed5f40bc5703fe823394268c1436d55e0aaaca8e0ca298d1db3",
+ "src/areas/adventure/scene/battle/vfx3d/stormFx.ts": "3dceaa386b4b1432764274b96a53b0f6e820d33cdd4646baa6dc6eb1222fad26",
+ "src/areas/adventure/scene/battle/vfx3d/waterFx.ts": "045b92501a82ef37d64306a7a88d5acca58f94a922ced5390a6e9ca87051fa0b",
+ "src/areas/adventure/ui/battleField.ts": "b8b906b9846d3ea4c090741fad348c0c2235b620c5043bfc54001ec9058dfa50",
+ "src/areas/adventure/ui/battleFrames.ts": "1dc9a54e30d21b3e3ecd47397cc251ca8026fd866d7dd487b9fd3814e9a41f7d"
+}

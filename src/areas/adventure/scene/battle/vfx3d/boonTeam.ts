@@ -165,7 +165,7 @@ export const rallyWave = (env: Vfx3dEnv) => handle(env, (root, allies) => {
 
 function roar(env: Vfx3dEnv, big: boolean) {
   return handle(env, (root, allies) => {
-    const mouth = new THREE.Vector3(env.from.x, env.tall * 0.6, env.from.z);
+    const mouth = env.emission ?? new THREE.Vector3(env.from.x, env.tall * 0.6, env.from.z);
     const N = big ? 4 : 3;
     const waves = Array.from({ length: N }, () => {
       const m = halo(root, big ? [1.5, 0.55, 0.3] : [1.4, 0.75, 0.45], 0);

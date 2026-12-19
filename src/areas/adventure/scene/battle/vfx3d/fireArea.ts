@@ -69,7 +69,7 @@ export function magmaCone(env: Vfx3dEnv): Vfx3dHandle {
   env.scene.add(root);
   const { mid, foes, span } = rowOf(env);
   const dir = mid.x >= env.from.x ? 1 : -1;
-  const from = new THREE.Vector3(env.from.x + dir * 0.6, env.tall * 0.6, env.from.z);
+  const from = env.emission ?? new THREE.Vector3(env.from.x + dir * 0.6, env.tall * 0.6, env.from.z);
   const far = Math.max(...foes.map((t) => (t.x - from.x) * dir)) + 0.9;
   const breath = quads(root, Math.round(300 * env.quality), true, F.flame);
   const gobs = quads(root, Math.round(90 * env.quality), false, F.drop);

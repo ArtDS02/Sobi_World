@@ -129,7 +129,8 @@ export function sparkPeck(env: Vfx3dEnv): Vfx3dHandle {
       rig.begin();
       [380, 470].forEach((t, i) => {
         // The attacker is on the foe by now: the arc is short, from just in front of it.
-        a.copy(chest).lerp(beak, 0.35 - i * 0.1).setY(chest.y + 0.5 - i * 0.2);
+        if (env.emission) a.copy(env.emission);
+        else a.copy(chest).lerp(beak, 0.35 - i * 0.1).setY(chest.y + 0.5 - i * 0.2);
         rig.n = strike(rig.bolts, rig.n, a, chest, ms, t, 150, 61 + i * 9, 0.09 + i * 0.03, 3);
         rig.hit(i, ms - t, 0.55 + i * 0.25);
         const g = ms >= t ? Math.exp(-(ms - t) / 70) : 0;

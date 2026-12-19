@@ -1,3 +1,95 @@
+# Adventure · Đợt 06 · 19/12/2026
+- Mốc ui-popup-standard 953696d6159ae2d1202b0a5f90cbdb152e874cc4 trước commit. U8.2 chỉ đọc bc1730b4. Không push.
+- QĐ5 · 32 bộ, 36 pha, 108 ảnh trận mới + 36 đối chiếu tại tran/TRAN.html. Đã sửa cỡ, bảng máu và nguồn 3D. Tiếp QĐ4, QĐ3, QĐ6.
+- [('dừng, chờ chủ', 702), ('đã duyệt', 151), ('đã tích hợp', 64), ('đạt kỹ thuật', 13), ('khóa theo lệnh chủ', 11)]
+
+BỔ SUNG 2 CHO PROMPT-CODEX-HOAN-THIEN.txt (chủ dự án, 2026-12-19, sau mốc 953696d6)
+
+Giữ nguyên PROMPT-CODEX-HOAN-THIEN.txt và BỔ SUNG 1. Bản này thêm 4 quyết định. Ghi nguyên văn chúng vào TRANG-THAI.md.
+
+======================================================================
+QĐ3 — VÂN XIÊN: SO VỚI MẪU RỪNG SÂU, KHÔNG ĐÒI "KHÔNG CÓ VÂN" (chủ giao Claude quyết)
+======================================================================
+Claude đã đo. Mẫu phong cách đã duyệt tron-bo-adventure\tham-chieu\nen-rung-sau.png CŨNG có kết cấu nét hướng, và đó là đặc trưng của công cụ tạo ảnh.
+
+Phép đo:
+- Lấy độ sáng, trừ đi bản Gauss σ = 3 px để chỉ còn kết cấu mịn.
+- Tính tensor cấu trúc Sobel trên vùng đất phẳng (gradient lớn mượt < 6, R > G + 15, độ sáng > 110, co biên 8 px).
+- Độ nhất hướng = |(Jxx − Jyy, 2Jxy)| / (Jxx + Jyy). Biên độ = RMS gradient.
+
+Kết quả:
+| Ảnh | Độ nhất hướng | Biên độ |
+|---|---|---|
+| Rừng Sâu (mẫu đã duyệt) | 0,538 | 13,60 |
+| Chân Núi U9-1 | 0,530 | 21,42 |
+| Chân Núi U9-2 | 0,515 | 11,14 |
+| Chân Núi U9-3 | 0,487 | 13,44 |
+
+Vì vậy cổng "không vân xiên lặp" ở B3a đang đòi khắt khe hơn cả mẫu chuẩn. Đó là lý do nhánh map kẹt. Chuẩn chỉ yêu cầu "map sau không được kém Rừng Sâu".
+
+Áp dụng:
+- Thay mục vân trong B3a bằng phép SO SÁNH với mẫu: đạt khi độ nhất hướng ≤ 0,538 VÀ biên độ ≤ 1,2 × 13,60 = 16,32, cùng phép đo trên.
+- Thêm điều kiện soi mắt ở 960 và 1920: vân không nổi hơn Rừng Sâu.
+- Tài liệu hóa phép đo thành script trong đợt, kèm kiểm P3 bằng một phép đo khác (ví dụ phổ FFT theo góc).
+- Các mục còn lại của B3a giữ nguyên.
+- Chấm lại theo B3a mới, KHÔNG tốn lượt: U9-1, U9-2, U9-3 Chân Núi và 16 tranh cũ (10 ca thử + 6 chờ xem).
+- Theo số đo, U9-2 và U9-3 đạt phần vân. U9-3 có túi tây tốt nhất. Nếu U9-3 qua đủ B3a mới thì chuyển sang B3b (lưới cuối, terrain, C20–C24, đi thử, save cũ) với 0 lượt mới.
+- Chân Núi đạt → làm Bãi, Vịnh theo B4 (chấm lại trước, tối đa 3 lượt U9 mỗi ca nếu chưa đạt). Mở lô khi ≥ 2/3.
+- Ghi bài học vào MAP_2D_LESSONS §6: "Cổng thẩm mỹ phải đặt tương đối so với mẫu đã duyệt, đo trên chính mẫu trước khi dùng làm ngưỡng."
+
+======================================================================
+QĐ4 — BA BỘ TRẬN CÒN CỜ KỸ THUẬT (Lư Xích, Thầy Tế Bóng Tối, Gương Méo)
+======================================================================
+- Chủ cho Codex tự quyết cách xử lý trong giới hạn: sửa kỹ thuật trên bản sao, hoặc dùng lượt theo §1A (≤ 3 / ID).
+- Không duyệt theo ủy quyền khi cờ còn mở.
+- Bộ nào không gỡ được cờ thì giữ hình cũ trong game và ghi "dừng, chờ chủ".
+
+======================================================================
+QĐ5 — ẢNH CHỤP TRẬN THẬT TRONG GAME (bắt buộc theo §0.4)
+======================================================================
+Các ảnh "thử trận" hiện có chỉ là bảng khung dựng bằng script, không phải trận trong game. E2E Adventure không chụp trận.
+
+Với mọi bộ trận đã tích hợp, chụp trong game (dev build, thư mục save tạm, không đụng save thật):
+- 1 ảnh lúc nghỉ;
+- 1 ảnh lúc tung chiêu, có điểm phát;
+- 1 ảnh lúc bị đánh.
+
+Soát từng ảnh:
+- cỡ quái so với bản cũ (không nhỏ hoặc to bất thường);
+- chân nằm đúng sàn;
+- hướng mặt đúng;
+- hiệu ứng ra đúng điểm phát;
+- không nháy khung khi chuyển hành động;
+- FPS trận.
+
+Bộ nào lỗi trong game thì tạm gỡ về hình cũ, sửa, rồi nối lại. Đặt ảnh vào đợt và liệt kê trong báo cáo.
+
+======================================================================
+QĐ6 — DUNG LƯỢNG ẢNH: ĐO TRƯỚC, CHƯA PUSH
+======================================================================
+Hiện trạng: 3.720 PNG bộ trận thêm 944 MB vào public\assets (592 MB → ~1,5 GB) và đã nằm trong 6 commit chưa push.
+
+- Không push. Không viết lại lịch sử Git (không rebase, squash, reset). Việc gộp hay viết lại commit để bỏ 944 MB khỏi lịch sử là quyết định của chủ.
+- Lập báo cáo phương án trong đợt (không đổi game), thử trên 3 loài, so ảnh trong trận:
+  (a) nén PNG không mất dữ liệu: dung lượng còn lại;
+  (b) giảm cỡ khung về đúng cỡ hiển thị lớn nhất × 2. Phải đo hộp hiển thị thật trong trận (u.width / u.height ở battleUnits.ts) ở 1920 × 1080;
+  (c) WebP chất lượng 90 nếu Phaser / Electron của dự án nạp được. Kiểm bằng test, không đoán.
+- Mỗi phương án ghi: tổng MB cho 3.720 ảnh, thời gian nạp một trận, chênh ảnh (SSIM / ΔE trên vùng thân), ảnh so trong trận.
+- Đề xuất một phương án nhưng chưa áp dụng. Chờ chủ chọn.
+
+======================================================================
+THỨ TỰ
+======================================================================
+1. Kiểm mốc 953696d6.
+2. QĐ5 (chụp trận thật).
+3. QĐ4 (ba bộ còn cờ).
+4. QĐ3 (chấm lại map, đi tiếp B3b nếu đạt).
+5. QĐ6 (báo cáo dung lượng).
+6. Làm tiếp các phần còn lại theo chỉ thị trọn gói.
+Báo cáo tiếng Việt theo AGENT_RULES §7; mục "Chủ cần quyết" chỉ gồm QĐ6 và những gì thật sự bị chặn.
+
+
+## Mốc trước đợt 06
 # Adventure · G1–G3 và U9 · dot-codex-20261219-05
 Áp dụng Bổ sung 1. Không chờ phiếu. Phiếu chủ về sau được ưu tiên. Chưa đủ §0.
 - Mốc ui-popup-standard 0300bf2fa5c377d3a1ebf062b1e622496cf04112 trước commit đợt này. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm Git và SHA trước khi tiếp tục.
@@ -99,7 +191,7 @@ Vẫn giữ:
 
 ## SHA-256
 518d52828316dd6b8ec33cf1b79db149894693c423b068c4284d14cae7f4c56e  duyet/DUYET-CP3-04.html
-faaefd7ea732d2005b54cc9995ab1d2f1000f510b133298321ee6c3e61b52a0d  so-trang-thai.json
+a018814b8c88d98eb34a8a9fe954db81b687f5298a4997bbcbfcecd91f894e11  so-trang-thai.json
 e816325d891bea18d109f1eeedfd63c190fb34968ad010e147ec636593b9634e  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
@@ -217,8 +309,30 @@ adead136aef34ec4e1cdc775743310c7383cc488295ac1c2e9948b682b1c9413  dot-codex-2026
 d323320f15fca09334b992c0dde18e9166461e465a0c382ce35c69510dbf1eeb  dot-codex-20261219-05/kiem/release.log
 698f4f9913b817b9829d1982fd6039388274eeba6baff446e2d5e27a14a8d3e9  dot-codex-20261219-05/kiem/e2e-r2.log
 0eeb01663e1acbf5722e07d42ddf3a6050320a4aa3317fad3870aa71dd2debef  ../../../../docs/decisions/097-adventure-khung-va-nen.md
+4d18271258f7e8befc37130badf8bd2d1005cf529fd94259e2bb01de0d5fe6b3  dot-codex-20261219-06/kiem/cong-kiem.json
+31398e1deebb75d2a12cc5b62226a127b14efc8d5e23e062ce5e2ceeda57533f  ../PROMPT-CODEX-HOAN-THIEN-BO-SUNG-2.txt
+982094ee79755a52331bb1e5ab4dd22610a9f1185511048e31458eec68d255be  dot-codex-20261219-06/tran/TRAN.html
+de27d50f6021a6b376d229da12d66749d69868e8c15bbb51c6951842a152d1a9  dot-codex-20261219-06/tran/do.json
+64f2740d131d5313f2a99a39e381c8d3e85c9ff86f885b79298b69d2d7928da4  dot-codex-20261219-06/kiem/src5.json
+e2adbd6802f0208bb075cedca5af442f7a0412adeda735a2a490ccfbf7ee114a  ../../../../src/areas/adventure/scene/battle/BattleScene.ts
+fd33f2b0f6de97d79912052a4add275f2a95769f7ebf68b4aa0eead79a2f97e8  ../../../../src/areas/adventure/scene/battle/battleUnits.ts
+a5e3e7a437e757bcff34e69a57eaae06415ab4aa9827c703fbfc4d1013a348cc  ../../../../src/areas/adventure/scene/battle/fxActs.ts
+8d0f2c6def9ececb5514683204b94973509bc53c26373cf94573b6cca9f33984  ../../../../src/areas/adventure/scene/battle/fxPlayer.ts
+b6084b1d126071f925c8783d9bbd35e9207797d356e1ea0aac807b3cd9559b8d  ../../../../src/areas/adventure/scene/battle/vfx3d/boonTeam.ts
+b38e2a9b6bd22b0729ec36052fe47b899e9188420c05f0d7e4952f832a16bdcc  ../../../../src/areas/adventure/scene/battle/vfx3d/fireArea.ts
+fe780e01b91bc6ddff55438024fc1098cc76900a4914e79566d4400989fcd793  ../../../../src/areas/adventure/scene/battle/vfx3d/fireHits.ts
+1d5e3b6a21d0a5c9605f6fdb0b6f4660404b9ca6067cc9c9d69a5fb3dd4211b4  ../../../../src/areas/adventure/scene/battle/vfx3d/frostFx.ts
+afe5d3928e7e5a1730c1945829e163102bff495ae31baa69d3f127289753ff1a  ../../../../src/areas/adventure/scene/battle/vfx3d/glowFx.ts
+6cf4e62a903029aec006fa716dd499e2d05ddd7b1b5321799aab3967c42df907  ../../../../src/areas/adventure/scene/battle/vfx3d/plantHits.ts
+39cfcf34fdd8d7cab0f089ad680ea21f0269545d35d000be5b0fe35701701336  ../../../../src/areas/adventure/scene/battle/vfx3d/stage3d.ts
+5df5cbf7da070ed5f40bc5703fe823394268c1436d55e0aaaca8e0ca298d1db3  ../../../../src/areas/adventure/scene/battle/vfx3d/stoneExtra.ts
+3dceaa386b4b1432764274b96a53b0f6e820d33cdd4646baa6dc6eb1222fad26  ../../../../src/areas/adventure/scene/battle/vfx3d/stormFx.ts
+045b92501a82ef37d64306a7a88d5acca58f94a922ced5390a6e9ca87051fa0b  ../../../../src/areas/adventure/scene/battle/vfx3d/waterFx.ts
+b8b906b9846d3ea4c090741fad348c0c2235b620c5043bfc54001ec9058dfa50  ../../../../src/areas/adventure/ui/battleField.ts
+1dc9a54e30d21b3e3ecd47397cc251ca8026fd866d7dd487b9fd3814e9a41f7d  ../../../../src/areas/adventure/ui/battleFrames.ts
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
+Đợt 06 dùng 0 lượt.
 Đợt 05 dùng 4 lượt. B/map_mountain_foot U9 1–3 và F/dark_lamp_knight corr_sacrifice_sheet 2/3. Không mở lại 13 ngoại lệ.
 - A/map_coast_beach null bổ sung 0
 - A/map_coast_cove null bổ sung 0

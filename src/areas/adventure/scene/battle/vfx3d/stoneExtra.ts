@@ -41,9 +41,10 @@ export const boulderToss = (env: Vfx3dEnv) => handle(env, ({ root, dir, chest })
   const ring = shock(root, new THREE.Vector3(chest.x, 0, chest.z), 3, [1.2, 1, 0.8]);
   const LIFT = 250;
   const HIT = 560;
-  const from = new THREE.Vector3(env.from.x + dir * 0.7, env.tall * 0.4, env.from.z);
+  const from = env.emission?.clone() ?? new THREE.Vector3(env.from.x + dir * 0.7, env.tall * 0.4, env.from.z);
   const R = 0.45 + env.tall * 0.3;
   return (ms, sec) => {
+    if (env.emission && ms < LIFT) from.copy(env.emission);
     const up = easeOut(clamp(ms / LIFT));
     const fly = clamp((ms - LIFT) / (HIT - LIFT));
     const p = new THREE.Vector3().copy(from).lerp(chest, fly);

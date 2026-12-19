@@ -15,7 +15,7 @@ import { bubbleSkin, pool, surge, waveRing } from './waterParts';
 const WATER: Rgb = [0.3, 0.7, 1];
 const FOAM: Rgb = [0.9, 0.98, 1];
 const SPRAY: Rgb = [0.55, 0.8, 1];
-const mouth = (env: Vfx3dEnv) => new THREE.Vector3(env.from.x + (env.origin.x >= env.from.x ? 0.55 : -0.55), env.tall * 0.55, env.from.z);
+const mouth = (env: Vfx3dEnv) => env.emission ?? new THREE.Vector3(env.from.x + (env.origin.x >= env.from.x ? 0.55 : -0.55), env.tall * 0.55, env.from.z);
 
 export function bubbleShot(env: Vfx3dEnv): Vfx3dHandle {
   const root = new THREE.Group();

@@ -122,7 +122,7 @@ export function runeBeam(env: Vfx3dEnv): Vfx3dHandle {
   const root = new THREE.Group();
   env.scene.add(root);
   const dir = env.origin.x >= env.from.x ? 1 : -1;
-  const src = new THREE.Vector3(env.from.x + dir * 1.0, env.tall * 0.65, env.from.z);
+  const src = env.emission ?? new THREE.Vector3(env.from.x + dir * 1.0, env.tall * 0.65, env.from.z);
   const feet = new THREE.Vector3(env.origin.x, 0, env.origin.z);
   const chest = new THREE.Vector3(feet.x, env.tall * 0.5, feet.z);
   const wheel = halo(root, RUNE, 0, 1);
@@ -144,6 +144,8 @@ export function runeBeam(env: Vfx3dEnv): Vfx3dHandle {
     update(ms) {
       const sec = ms / 1000;
       const hit = ms - HIT;
+      wheel.mesh.position.copy(src);
+      inner.mesh.position.copy(src);
       // The wheel: opens, spins up, its heart brightens as the marks charge.
       const open = easeOutBack(clamp((ms - 60) / 260));
       wheel.mesh.scale.setScalar((1.9 + env.tall * 0.5) * open * (1 + 0.1 * pulse(ms, FIRE, 30, 140)));

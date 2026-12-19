@@ -21,6 +21,7 @@ export interface FxAnchor extends BurstSpot {
   height: number;
   picture: Phaser.GameObjects.Image | null;
   emission?: { x: number; y: number } | null;
+  liveEmission?: () => { x: number; y: number } | null;
   /** For a row (`@enemy`, `@ally`): the middle of its feet, where a 3D effect over the whole row stands. */
   mid?: { x: number; y: number };
   /** What a ghost of it copies now (its picture, or its puppet's parts: decision 050). */

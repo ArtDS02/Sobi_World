@@ -22,6 +22,8 @@ export interface Vfx3dEnv {
   origin: THREE.Vector3;
   /** The ground point under whoever acts (a shot or a breath starts there); the origin when the act has no actor. */
   from: THREE.Vector3;
+  /** The moving point on the drawn actor projected at its own depth. Ground and target effects still use their feet. */
+  emission?: THREE.Vector3 | undefined;
   /** The act's own colour (a number), or null: effects keep their default. */
   color: number | null;
   /** The anchor is a whole row (or the stage), not one unit: effects spread over three spots. */
@@ -46,6 +48,7 @@ type Px = { x: number; y: number };
 export interface PlayOpts {
   scale?: number;
   from?: Px | undefined;
+  emission?: (() => Px | null) | undefined;
   color?: number | null;
   row?: boolean;
   /** Feet of the units played on / of the acting side, in game px. */
@@ -215,7 +218,18 @@ export class Stage3d {
     const tall = opts.heightPx ? opts.heightPx / this.pxPerUnitUp(o) : unit;
     const targets = pts(opts.targets, o);
     const before = this.scene3.children.length;
-    const handle = factory({ scene: this.scene3, origin: o, from: f, unit, quality: MODES[this.mode].quality, color: opts.color ?? null, row: opts.row ?? false, targets, friends: pts(opts.friends, f), struck: opts.struck?.length ? pts(opts.struck, o) : targets, tall });
+    const readSource = opts.emission;
+    const emission = readSource?.() ? new THREE.Vector3() : undefined;
+    const follow = () => {
+      if (!emission || !readSource) return;
+      const spot = readSource();
+      if (!spot) return;
+      const { width, height } = this.scene.scale;
+      const z = emission.copy(f).project(this.cam).z;
+      emission.set(2 * spot.x / width - 1, 1 - 2 * spot.y / height, z).unproject(this.cam);
+    };
+    follow();
+    const handle = factory({ emission, scene: this.scene3, origin: o, from: f, unit, quality: MODES[this.mode].quality, color: opts.color ?? null, row: opts.row ?? false, targets, friends: pts(opts.friends, f), struck: opts.struck?.length ? pts(opts.struck, o) : targets, tall });
     // Additive materials of the effect become light: they brighten the picture and never cover it (see post3d.ts).
     for (const root of this.scene3.children.slice(before)) {
       root.traverse((c) => {
@@ -225,7 +239,10 @@ export class Stage3d {
     }
     this.live.add(handle);
     handle.update(0);
-    add(dur, (t) => handle.update(t * dur), () => {
+    add(dur, (t) => {
+      follow();
+      handle.update(t * dur);
+    }, () => {
       this.live.delete(handle);
       handle.dispose();
     });

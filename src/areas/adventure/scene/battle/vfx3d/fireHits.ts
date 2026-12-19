@@ -176,7 +176,7 @@ export function lavaGlob(env: Vfx3dEnv): Vfx3dHandle {
   const root = new THREE.Group();
   env.scene.add(root);
   const dir = env.origin.x >= env.from.x ? 1 : -1;
-  const from = new THREE.Vector3(env.from.x + dir * 0.55, env.tall * 0.55, env.from.z);
+  const from = env.emission?.clone() ?? new THREE.Vector3(env.from.x + dir * 0.55, env.tall * 0.55, env.from.z);
   const feet = new THREE.Vector3(env.origin.x, 0, env.origin.z);
   const chest = new THREE.Vector3(feet.x, env.tall * 0.45, feet.z);
   const melt = hotIron(0x4a1408);
@@ -201,6 +201,7 @@ export function lavaGlob(env: Vfx3dEnv): Vfx3dHandle {
       const sec = ms / 1000;
       const hit = ms - HIT;
       const fly = clamp((ms - 320) / (HIT - 320));
+      if (env.emission && fly === 0) from.copy(env.emission);
       at(fly, p);
       // Swells in the mouth, wobbles like a drop of thick liquid in flight.
       const r = (0.18 + 0.3 * easeOutBack(clamp((ms - 200) / 200))) * (1 + 0.15 * fly);

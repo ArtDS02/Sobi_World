@@ -1,0 +1,3430 @@
+[
+ {
+  "id": "N/so",
+  "tep": "kiem/moc.md",
+  "cong": "G0",
+  "ket_qua": "dat",
+  "so_do": 119,
+  "nguong": "Khớp 119 SHA và HEAD",
+  "bang_chung": [
+   "kiem/moc.md"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/mossling",
+  "tep": "enemy_mossling",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_mossling",
+   "co": [
+    190.390625,
+    190.390625
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_forest_edge",
+    "g": "g_f1_a"
+   },
+   "phep": "skill_e_vine_lash",
+   "fx": [
+    "vine_whip"
+   ],
+   "nguon": {
+    "x": 1210.765086889267,
+    "y": 711.7452411055565
+   },
+   "sai_so": 6.753721972662284e-07,
+   "phep_chieu": 124,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 137.53402903802535,
+   "so_khung": 486,
+   "cho": 123.30000000074506,
+   "khung": [
+    "adv_enemy_mossling_idle_2",
+    "adv_enemy_mossling_idle_3",
+    "adv_enemy_mossling_idle_4",
+    "adv_enemy_mossling_idle_1",
+    "adv_enemy_mossling_idle_2",
+    "adv_enemy_mossling_idle_3",
+    "adv_enemy_mossling_idle_4",
+    "adv_enemy_mossling_idle_1",
+    "adv_enemy_mossling_idle_2",
+    "adv_enemy_mossling_idle_3",
+    "adv_enemy_mossling_attack_1",
+    "adv_enemy_mossling_attack_2",
+    "adv_enemy_mossling_attack_3",
+    "adv_enemy_mossling_attack_4",
+    "adv_enemy_mossling_idle_1",
+    "adv_enemy_mossling_idle_2",
+    "adv_enemy_mossling_hurt_1",
+    "adv_enemy_mossling_hurt_2",
+    "adv_enemy_mossling_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_mossling-old.jpg",
+     "sha": "00bfb0c37946e8ccafbdd40739f1a03bc15e659d269f58ad501fc9a44e96ebd3"
+    },
+    "idle": {
+     "path": "tran/game/enemy_mossling-idle.jpg",
+     "sha": "433f8249e496a02c1ac5dd15798e981fd9bc499b1b6f5bcb03e2f102993b02f3"
+    },
+    "cast": {
+     "path": "tran/game/enemy_mossling-cast.jpg",
+     "sha": "2abcf101aebe41fe081c3c17ec737e74904d1dbd8cb27028b18af8edb74c6c26"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_mossling-hurt.jpg",
+     "sha": "a6ca23f3c3e20dcfc1d119e1ad529f136a94814568687449b46876538f2266b5"
+    }
+   },
+   "ty_le_than": 0.9680399512430274,
+   "chenh_chan": -0.36502855455694316,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_mossling_attack_1",
+    "adv_enemy_mossling_attack_2",
+    "adv_enemy_mossling_attack_3",
+    "adv_enemy_mossling_attack_4",
+    "adv_enemy_mossling_hurt_1",
+    "adv_enemy_mossling_hurt_2",
+    "adv_enemy_mossling_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_mossling-old.jpg",
+   "tran/game/enemy_mossling-idle.jpg",
+   "tran/game/enemy_mossling-cast.jpg",
+   "tran/game/enemy_mossling-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/thorn_sprout",
+  "tep": "enemy_thorn_sprout",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_thorn_sprout",
+   "co": [
+    170.234375,
+    170.234375
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_forest_edge",
+    "g": "g_f1_b"
+   },
+   "phep": "skill_e_poison_spore",
+   "fx": [
+    "spore_cone"
+   ],
+   "nguon": {
+    "x": 1213.2291945815086,
+    "y": 698.25066614151
+   },
+   "sai_so": 2.4825129192880656e-06,
+   "phep_chieu": 157,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 144.03011538782144,
+   "so_khung": 529,
+   "cho": 41.100000001490116,
+   "khung": [
+    "adv_enemy_thorn_sprout_idle_2",
+    "adv_enemy_thorn_sprout_idle_3",
+    "adv_enemy_thorn_sprout_idle_4",
+    "adv_enemy_thorn_sprout_idle_1",
+    "adv_enemy_thorn_sprout_idle_2",
+    "adv_enemy_thorn_sprout_idle_3",
+    "adv_enemy_thorn_sprout_idle_4",
+    "adv_enemy_thorn_sprout_idle_1",
+    "adv_enemy_thorn_sprout_idle_2",
+    "adv_enemy_thorn_sprout_cast_1",
+    "adv_enemy_thorn_sprout_cast_2",
+    "adv_enemy_thorn_sprout_cast_1",
+    "adv_enemy_thorn_sprout_cast_2",
+    "adv_enemy_thorn_sprout_cast_3",
+    "adv_enemy_thorn_sprout_cast_4",
+    "adv_enemy_thorn_sprout_idle_1",
+    "adv_enemy_thorn_sprout_hurt_1",
+    "adv_enemy_thorn_sprout_hurt_2",
+    "adv_enemy_thorn_sprout_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_thorn_sprout-old.jpg",
+     "sha": "19aa208fd8f894a2b527a14513298460512f3636735acd94fea75a41ad898c22"
+    },
+    "idle": {
+     "path": "tran/game/enemy_thorn_sprout-idle.jpg",
+     "sha": "2a30021e5af7be46dbd996052ed6d5970173f9d6ec5e678624dbc271a374a4d8"
+    },
+    "cast": {
+     "path": "tran/game/enemy_thorn_sprout-cast.jpg",
+     "sha": "e999b64c0f579dbc004beaec37dacadc35bb5998c771aec120c22ef25e02545c"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_thorn_sprout-hurt.jpg",
+     "sha": "344a6e80348c87f10f74f1022d1f2fccdc749893a8a39e78bda4c7bc58469fdc"
+    }
+   },
+   "ty_le_than": 1.006108524445225,
+   "chenh_chan": -0.3231807964824611,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_thorn_sprout_cast_1",
+    "adv_enemy_thorn_sprout_cast_2",
+    "adv_enemy_thorn_sprout_cast_1",
+    "adv_enemy_thorn_sprout_cast_2",
+    "adv_enemy_thorn_sprout_cast_3",
+    "adv_enemy_thorn_sprout_cast_4",
+    "adv_enemy_thorn_sprout_hurt_1",
+    "adv_enemy_thorn_sprout_hurt_2",
+    "adv_enemy_thorn_sprout_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_thorn_sprout-old.jpg",
+   "tran/game/enemy_thorn_sprout-idle.jpg",
+   "tran/game/enemy_thorn_sprout-cast.jpg",
+   "tran/game/enemy_thorn_sprout-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/gale_sparrow",
+  "tep": "enemy_gale_sparrow",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_gale_sparrow",
+   "co": [
+    180.796875,
+    180.796875
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_forest_edge",
+    "g": "g_f1_c"
+   },
+   "phep": "skill_e_spark_peck",
+   "fx": [
+    "spark_peck"
+   ],
+   "nguon": {
+    "x": 1086.2203691322356,
+    "y": 672.4375033881515
+   },
+   "sai_so": 4.453459127585603e-05,
+   "phep_chieu": 126,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 140.4015221098564,
+   "so_khung": 429,
+   "cho": 39.80000000074506,
+   "khung": [
+    "adv_enemy_gale_sparrow_idle_2",
+    "adv_enemy_gale_sparrow_idle_3",
+    "adv_enemy_gale_sparrow_idle_4",
+    "adv_enemy_gale_sparrow_idle_1",
+    "adv_enemy_gale_sparrow_idle_2",
+    "adv_enemy_gale_sparrow_idle_3",
+    "adv_enemy_gale_sparrow_idle_4",
+    "adv_enemy_gale_sparrow_idle_1",
+    "adv_enemy_gale_sparrow_idle_2",
+    "adv_enemy_gale_sparrow_attack_1",
+    "adv_enemy_gale_sparrow_attack_2",
+    "adv_enemy_gale_sparrow_attack_3",
+    "adv_enemy_gale_sparrow_attack_4",
+    "adv_enemy_gale_sparrow_idle_1",
+    "adv_enemy_gale_sparrow_idle_2",
+    "adv_enemy_gale_sparrow_hurt_1",
+    "adv_enemy_gale_sparrow_hurt_2",
+    "adv_enemy_gale_sparrow_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_gale_sparrow-old.jpg",
+     "sha": "ce3ad5a512d7d340364a0a22bdadf147afbc579f4e880a9bb87d1f2c75364775"
+    },
+    "idle": {
+     "path": "tran/game/enemy_gale_sparrow-idle.jpg",
+     "sha": "c3300ac8206391f31f2c08124dba175802bb9755fc934da135d9de91b4f0a94d"
+    },
+    "cast": {
+     "path": "tran/game/enemy_gale_sparrow-cast.jpg",
+     "sha": "590515be6791caceea662f1922be3e8aa93bf18999d3a2a493ff4df37ba61d02"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_gale_sparrow-hurt.jpg",
+     "sha": "e2f6a7a29befe6c945df6089e24e2f5e1ba6231113033bc062b381da36c09586"
+    }
+   },
+   "ty_le_than": 0.9791354644180805,
+   "chenh_chan": -17.02789826451658,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_gale_sparrow_attack_1",
+    "adv_enemy_gale_sparrow_attack_2",
+    "adv_enemy_gale_sparrow_attack_3",
+    "adv_enemy_gale_sparrow_attack_4",
+    "adv_enemy_gale_sparrow_hurt_1",
+    "adv_enemy_gale_sparrow_hurt_2",
+    "adv_enemy_gale_sparrow_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_gale_sparrow-old.jpg",
+   "tran/game/enemy_gale_sparrow-idle.jpg",
+   "tran/game/enemy_gale_sparrow-cast.jpg",
+   "tran/game/enemy_gale_sparrow-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/ember_fox",
+  "tep": "enemy_ember_fox",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_ember_fox",
+   "co": [
+    554.546875,
+    554.546875
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_forest_hollow",
+    "g": "g_n1_special"
+   },
+   "phep": "skill_e_ember_bite",
+   "fx": [
+    "jaw_flame"
+   ],
+   "nguon": {
+    "x": 867.4219413101673,
+    "y": 673.7464430369437
+   },
+   "sai_so": 5.4370180803140556e-05,
+   "phep_chieu": 145,
+   "sai_so_chieu": 6.821210263296962e-13,
+   "fps": 141.8684037455102,
+   "so_khung": 454,
+   "cho": 38.80000000074506,
+   "khung": [
+    "adv_enemy_ember_fox_idle_2",
+    "adv_enemy_ember_fox_idle_3",
+    "adv_enemy_ember_fox_idle_4",
+    "adv_enemy_ember_fox_idle_1",
+    "adv_enemy_ember_fox_idle_2",
+    "adv_enemy_ember_fox_idle_3",
+    "adv_enemy_ember_fox_idle_4",
+    "adv_enemy_ember_fox_idle_1",
+    "adv_enemy_ember_fox_idle_2",
+    "adv_enemy_ember_fox_attack_1",
+    "adv_enemy_ember_fox_attack_2",
+    "adv_enemy_ember_fox_attack_3",
+    "adv_enemy_ember_fox_attack_4",
+    "adv_enemy_ember_fox_idle_1",
+    "adv_enemy_ember_fox_idle_2",
+    "adv_enemy_ember_fox_hurt_1",
+    "adv_enemy_ember_fox_hurt_2",
+    "adv_enemy_ember_fox_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_ember_fox-old.jpg",
+     "sha": "17c85250ee3ce158c6cba3bd33b0832d3e84d1017e22bdf9fcf2facc5a9cd0f0"
+    },
+    "idle": {
+     "path": "tran/game/enemy_ember_fox-idle.jpg",
+     "sha": "0e54790abda2897bac2efb9018c1cf0828093f1231a421efad04a80ae65b7799"
+    },
+    "cast": {
+     "path": "tran/game/enemy_ember_fox-cast.jpg",
+     "sha": "97960127cb598e14bed42c4979a5031417315f5d69285a5cd1c9154e2fa1b2c7"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_ember_fox-hurt.jpg",
+     "sha": "2d0cd51d4da8249a23ae27e257981312024517105d5a3646f205dd3f2d9ee71b"
+    }
+   },
+   "ty_le_than": 1.0042747850703317,
+   "chenh_chan": -1.1129849254458577,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_ember_fox_attack_1",
+    "adv_enemy_ember_fox_attack_2",
+    "adv_enemy_ember_fox_attack_3",
+    "adv_enemy_ember_fox_attack_4",
+    "adv_enemy_ember_fox_hurt_1",
+    "adv_enemy_ember_fox_hurt_2",
+    "adv_enemy_ember_fox_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_ember_fox-old.jpg",
+   "tran/game/enemy_ember_fox-idle.jpg",
+   "tran/game/enemy_ember_fox-cast.jpg",
+   "tran/game/enemy_ember_fox-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/dew_frog",
+  "tep": "enemy_dew_frog",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_dew_frog",
+   "co": [
+    268.3125,
+    268.3125
+   ],
+   "nhom": {
+    "kind": "elite",
+    "map": "map_forest_marsh",
+    "g": "g_n3_elite"
+   },
+   "phep": "skill_e_bubble",
+   "fx": [
+    "bubble_spray"
+   ],
+   "nguon": {
+    "x": 1208.704344034195,
+    "y": 679.5393346250057
+   },
+   "sai_so": 1.0814333764890782e-06,
+   "phep_chieu": 136,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 144.0233623148862,
+   "so_khung": 435,
+   "cho": 47,
+   "khung": [
+    "adv_enemy_dew_frog_idle_2",
+    "adv_enemy_dew_frog_idle_3",
+    "adv_enemy_dew_frog_idle_4",
+    "adv_enemy_dew_frog_idle_1",
+    "adv_enemy_dew_frog_idle_2",
+    "adv_enemy_dew_frog_idle_3",
+    "adv_enemy_dew_frog_idle_4",
+    "adv_enemy_dew_frog_idle_1",
+    "adv_enemy_dew_frog_cast_1",
+    "adv_enemy_dew_frog_cast_2",
+    "adv_enemy_dew_frog_cast_1",
+    "adv_enemy_dew_frog_cast_2",
+    "adv_enemy_dew_frog_cast_3",
+    "adv_enemy_dew_frog_cast_4",
+    "adv_enemy_dew_frog_idle_1",
+    "adv_enemy_dew_frog_hurt_1",
+    "adv_enemy_dew_frog_hurt_2",
+    "adv_enemy_dew_frog_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_dew_frog-old.jpg",
+     "sha": "467ea80a3809ce9623991f66b19fa438509f0ff3c1cb6ee8ec69aafa396cd66e"
+    },
+    "idle": {
+     "path": "tran/game/enemy_dew_frog-idle.jpg",
+     "sha": "7937597f3595d7d6d9276051097551c17d0012e1271cb5fc5b2d1fc9954fd044"
+    },
+    "cast": {
+     "path": "tran/game/enemy_dew_frog-cast.jpg",
+     "sha": "6a24239d8a2c03e9125577a4db812f43349d26c3454113b6e44877a0ceabe6be"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_dew_frog-hurt.jpg",
+     "sha": "54d902310decfa01c17f6f135accd9b66a83d00b83daffbb3932d1ba51ef2f00"
+    }
+   },
+   "ty_le_than": 0.9803771192442436,
+   "chenh_chan": -0.4419048598061863,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_dew_frog_cast_1",
+    "adv_enemy_dew_frog_cast_2",
+    "adv_enemy_dew_frog_cast_1",
+    "adv_enemy_dew_frog_cast_2",
+    "adv_enemy_dew_frog_cast_3",
+    "adv_enemy_dew_frog_cast_4",
+    "adv_enemy_dew_frog_hurt_1",
+    "adv_enemy_dew_frog_hurt_2",
+    "adv_enemy_dew_frog_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_dew_frog-old.jpg",
+   "tran/game/enemy_dew_frog-idle.jpg",
+   "tran/game/enemy_dew_frog-cast.jpg",
+   "tran/game/enemy_dew_frog-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/forest_wolf",
+  "tep": "enemy_forest_wolf",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_forest_wolf",
+   "co": [
+    570.71875,
+    570.71875
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_forest_falls",
+    "g": "g_n2_special"
+   },
+   "phep": "skill_e_shadow_bite",
+   "fx": [
+    "shadow_bite"
+   ],
+   "nguon": {
+    "x": 493.9332783482969,
+    "y": 736.1907928418368
+   },
+   "sai_so": 8.044027388561589e-06,
+   "phep_chieu": 130,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 132.88655955554572,
+   "so_khung": 465,
+   "cho": 42.599999997764826,
+   "khung": [
+    "adv_enemy_forest_wolf_idle_2",
+    "adv_enemy_forest_wolf_idle_3",
+    "adv_enemy_forest_wolf_idle_4",
+    "adv_enemy_forest_wolf_idle_1",
+    "adv_enemy_forest_wolf_idle_2",
+    "adv_enemy_forest_wolf_idle_3",
+    "adv_enemy_forest_wolf_idle_4",
+    "adv_enemy_forest_wolf_idle_1",
+    "adv_enemy_forest_wolf_idle_2",
+    "adv_enemy_forest_wolf_idle_3",
+    "adv_enemy_forest_wolf_attack_1",
+    "adv_enemy_forest_wolf_attack_2",
+    "adv_enemy_forest_wolf_attack_3",
+    "adv_enemy_forest_wolf_attack_4",
+    "adv_enemy_forest_wolf_idle_1",
+    "adv_enemy_forest_wolf_idle_2",
+    "adv_enemy_forest_wolf_hurt_1",
+    "adv_enemy_forest_wolf_hurt_2",
+    "adv_enemy_forest_wolf_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_forest_wolf-old.jpg",
+     "sha": "a0df8b04ad5e033a6a21769336f136bd51541b2d3d07c3710b4eacb88e65237e"
+    },
+    "idle": {
+     "path": "tran/game/enemy_forest_wolf-idle.jpg",
+     "sha": "39edd03a08739dc675e22fabf50aeb9d6423af4ec5bdfb44e5c9d68ba74e0af0"
+    },
+    "cast": {
+     "path": "tran/game/enemy_forest_wolf-cast.jpg",
+     "sha": "e750ffffc65068c2dd7ca7a8e522ebae60e93e6485a362183773757d831307fd"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_forest_wolf-hurt.jpg",
+     "sha": "4c6cc20c0e5cf1feb968102299f782e3135686320808c6549e71bef89930364c"
+    }
+   },
+   "ty_le_than": 0.9871500767009218,
+   "chenh_chan": -1.0957745961645742,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_forest_wolf_attack_1",
+    "adv_enemy_forest_wolf_attack_2",
+    "adv_enemy_forest_wolf_attack_3",
+    "adv_enemy_forest_wolf_attack_4",
+    "adv_enemy_forest_wolf_hurt_1",
+    "adv_enemy_forest_wolf_hurt_2",
+    "adv_enemy_forest_wolf_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_forest_wolf-old.jpg",
+   "tran/game/enemy_forest_wolf-idle.jpg",
+   "tran/game/enemy_forest_wolf-cast.jpg",
+   "tran/game/enemy_forest_wolf-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/bramble_boar",
+  "tep": "enemy_bramble_boar",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_bramble_boar",
+   "co": [
+    257.75,
+    257.75
+   ],
+   "nhom": {
+    "kind": "elite",
+    "map": "map_forest_edge",
+    "g": "g_f1_elite"
+   },
+   "phep": "skill_e_tusk_charge",
+   "fx": [
+    "tusk_charge"
+   ],
+   "nguon": {
+    "x": 587.7764155864716,
+    "y": 721.037842810154
+   },
+   "sai_so": 1.109508401369954e-05,
+   "phep_chieu": 207,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 140.7453556864819,
+   "so_khung": 498,
+   "cho": 47.19999999925494,
+   "khung": [
+    "adv_enemy_bramble_boar_idle_2",
+    "adv_enemy_bramble_boar_idle_3",
+    "adv_enemy_bramble_boar_idle_4",
+    "adv_enemy_bramble_boar_idle_1",
+    "adv_enemy_bramble_boar_idle_2",
+    "adv_enemy_bramble_boar_idle_3",
+    "adv_enemy_bramble_boar_idle_4",
+    "adv_enemy_bramble_boar_idle_1",
+    "adv_enemy_bramble_boar_idle_2",
+    "adv_enemy_bramble_boar_attack_1",
+    "adv_enemy_bramble_boar_attack_2",
+    "adv_enemy_bramble_boar_attack_3",
+    "adv_enemy_bramble_boar_attack_4",
+    "adv_enemy_bramble_boar_idle_1",
+    "adv_enemy_bramble_boar_hurt_1",
+    "adv_enemy_bramble_boar_hurt_2",
+    "adv_enemy_bramble_boar_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_bramble_boar-old.jpg",
+     "sha": "54a45af05a9e59b1260e2f55a6edb486af3f640ee07ecd785add0295306ca7b1"
+    },
+    "idle": {
+     "path": "tran/game/enemy_bramble_boar-idle.jpg",
+     "sha": "e9f333d224876a51e91c735230f9fa706c2804c8a3a617bf1c4d6d2aed3d36d9"
+    },
+    "cast": {
+     "path": "tran/game/enemy_bramble_boar-cast.jpg",
+     "sha": "9af27d392bb586e3cd73c8c6952c8d0fb8300f601565b8bc196fbae02eaa8356"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_bramble_boar-hurt.jpg",
+     "sha": "19746ad16c60747e44ef6baa0b5fa29798aa2714545273ec18c9d079f8c5a95e"
+    }
+   },
+   "ty_le_than": 0.981501623741371,
+   "chenh_chan": -0.5008898843037741,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_bramble_boar_attack_1",
+    "adv_enemy_bramble_boar_attack_2",
+    "adv_enemy_bramble_boar_attack_3",
+    "adv_enemy_bramble_boar_attack_4",
+    "adv_enemy_bramble_boar_hurt_1",
+    "adv_enemy_bramble_boar_hurt_2",
+    "adv_enemy_bramble_boar_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_bramble_boar-old.jpg",
+   "tran/game/enemy_bramble_boar-idle.jpg",
+   "tran/game/enemy_bramble_boar-cast.jpg",
+   "tran/game/enemy_bramble_boar-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/wolf_alpha",
+  "tep": "enemy_wolf_alpha",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_wolf_alpha",
+   "co": [
+    262.234375,
+    262.234375
+   ],
+   "nhom": {
+    "kind": "elite",
+    "map": "map_forest_deep",
+    "g": "g_f2_elite"
+   },
+   "phep": "skill_e_shadow_bite",
+   "fx": [
+    "shadow_bite"
+   ],
+   "nguon": {
+    "x": 615.0942905033007,
+    "y": 737.9846929316409
+   },
+   "sai_so": 8.793755818388123e-06,
+   "phep_chieu": 154,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 143.71033967895139,
+   "so_khung": 463,
+   "cho": 53.599999997764826,
+   "khung": [
+    "adv_enemy_wolf_alpha_idle_2",
+    "adv_enemy_wolf_alpha_idle_3",
+    "adv_enemy_wolf_alpha_idle_4",
+    "adv_enemy_wolf_alpha_idle_1",
+    "adv_enemy_wolf_alpha_idle_2",
+    "adv_enemy_wolf_alpha_idle_3",
+    "adv_enemy_wolf_alpha_idle_4",
+    "adv_enemy_wolf_alpha_idle_1",
+    "adv_enemy_wolf_alpha_idle_2",
+    "adv_enemy_wolf_alpha_attack_1",
+    "adv_enemy_wolf_alpha_attack_2",
+    "adv_enemy_wolf_alpha_attack_3",
+    "adv_enemy_wolf_alpha_attack_4",
+    "adv_enemy_wolf_alpha_idle_1",
+    "adv_enemy_wolf_alpha_idle_2",
+    "adv_enemy_wolf_alpha_hurt_1",
+    "adv_enemy_wolf_alpha_hurt_2",
+    "adv_enemy_wolf_alpha_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_wolf_alpha-old.jpg",
+     "sha": "7a2d505c21c12f626127e25b1248459e1bc1b6b3037c5bab782950bb511328e8"
+    },
+    "idle": {
+     "path": "tran/game/enemy_wolf_alpha-idle.jpg",
+     "sha": "e19e176ba3e7acaed70b6a060cc67437eac98a05abc1cdccf45fb380d6aee373"
+    },
+    "cast": {
+     "path": "tran/game/enemy_wolf_alpha-cast.jpg",
+     "sha": "9bb3daec7bc49b09376873b5fe84c75806e3e4dc4ac950af4aeca10b3dad5051"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_wolf_alpha-hurt.jpg",
+     "sha": "4925aa91b10abdb8cbe3d9f2a6dfe131fa26d9783e7f005217eee56affff51d3"
+    }
+   },
+   "ty_le_than": 0.990214519911918,
+   "chenh_chan": -0.5264007516631182,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_wolf_alpha_attack_1",
+    "adv_enemy_wolf_alpha_attack_2",
+    "adv_enemy_wolf_alpha_attack_3",
+    "adv_enemy_wolf_alpha_attack_4",
+    "adv_enemy_wolf_alpha_hurt_1",
+    "adv_enemy_wolf_alpha_hurt_2",
+    "adv_enemy_wolf_alpha_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_wolf_alpha-old.jpg",
+   "tran/game/enemy_wolf_alpha-idle.jpg",
+   "tran/game/enemy_wolf_alpha-cast.jpg",
+   "tran/game/enemy_wolf_alpha-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/old_treant",
+  "tep": "enemy_old_treant",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_old_treant",
+   "co": [
+    382.390625,
+    382.390625
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_forest_heart",
+    "g": "g_f3_boss"
+   },
+   "phep": "skill_e_vine_lash",
+   "fx": [
+    "vine_whip"
+   ],
+   "nguon": {
+    "x": 1063.4637546539307,
+    "y": 726.0608322620392
+   },
+   "sai_so": 7.448046158996295e-06,
+   "phep_chieu": 148,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 142.01882009799354,
+   "so_khung": 410,
+   "cho": 88.69999999925494,
+   "khung": [
+    "adv_enemy_old_treant_idle_2",
+    "adv_enemy_old_treant_idle_3",
+    "adv_enemy_old_treant_idle_4",
+    "adv_enemy_old_treant_idle_1",
+    "adv_enemy_old_treant_idle_2",
+    "adv_enemy_old_treant_idle_3",
+    "adv_enemy_old_treant_idle_4",
+    "adv_enemy_old_treant_idle_1",
+    "adv_enemy_old_treant_idle_2",
+    "adv_enemy_old_treant_attack_1",
+    "adv_enemy_old_treant_attack_2",
+    "adv_enemy_old_treant_attack_3",
+    "adv_enemy_old_treant_attack_4",
+    "adv_enemy_old_treant_idle_1",
+    "adv_enemy_old_treant_idle_2",
+    "adv_enemy_old_treant_hurt_1",
+    "adv_enemy_old_treant_hurt_2",
+    "adv_enemy_old_treant_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_old_treant-old.jpg",
+     "sha": "9f4ef011b5ef49b66048cd5ba70bd20e60e2033d081dfc3da5b095abef6296bd"
+    },
+    "idle": {
+     "path": "tran/game/enemy_old_treant-idle.jpg",
+     "sha": "ff8a4e6b3c5e84a84ab45906bde5759cc22dfdc227c98e8cb00d913070103106"
+    },
+    "cast": {
+     "path": "tran/game/enemy_old_treant-cast.jpg",
+     "sha": "550261d048a52fd16bcc5c6b53047a7000f7fe47a6baab40c1721d4cd4eda74a"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_old_treant-hurt.jpg",
+     "sha": "a0d27009ab7864c883960ca0357f1f158d4baba7f7d85b7ca0343333c6116757"
+    }
+   },
+   "ty_le_than": 1.001678891705665,
+   "chenh_chan": -0.5143670805699685,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_old_treant_attack_1",
+    "adv_enemy_old_treant_attack_2",
+    "adv_enemy_old_treant_attack_3",
+    "adv_enemy_old_treant_attack_4",
+    "adv_enemy_old_treant_hurt_1",
+    "adv_enemy_old_treant_hurt_2",
+    "adv_enemy_old_treant_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_old_treant-old.jpg",
+   "tran/game/enemy_old_treant-idle.jpg",
+   "tran/game/enemy_old_treant-cast.jpg",
+   "tran/game/enemy_old_treant-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/old_treant",
+  "tep": "enemy_old_treant_p2",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_old_treant_p2",
+   "co": [
+    382.390625,
+    382.390625
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_forest_heart",
+    "g": "g_f3_boss"
+   },
+   "phep": "skill_e_vine_lash",
+   "fx": [
+    "vine_whip"
+   ],
+   "nguon": {
+    "x": 1041.4487363100052,
+    "y": 693.8872258067131
+   },
+   "sai_so": 3.0910780880957758e-06,
+   "phep_chieu": 113,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 134.24339403557167,
+   "so_khung": 475,
+   "cho": 219.80000000074506,
+   "khung": [
+    "adv_enemy_old_treant_p2_idle_3",
+    "adv_enemy_old_treant_p2_idle_4",
+    "adv_enemy_old_treant_p2_idle_1",
+    "adv_enemy_old_treant_p2_idle_2",
+    "adv_enemy_old_treant_p2_idle_3",
+    "adv_enemy_old_treant_p2_idle_4",
+    "adv_enemy_old_treant_p2_idle_1",
+    "adv_enemy_old_treant_p2_idle_2",
+    "adv_enemy_old_treant_p2_idle_3",
+    "adv_enemy_old_treant_p2_idle_4",
+    "adv_enemy_old_treant_p2_attack_1",
+    "adv_enemy_old_treant_p2_attack_2",
+    "adv_enemy_old_treant_p2_attack_3",
+    "adv_enemy_old_treant_p2_attack_4",
+    "adv_enemy_old_treant_p2_idle_1",
+    "adv_enemy_old_treant_p2_idle_2",
+    "adv_enemy_old_treant_p2_hurt_1",
+    "adv_enemy_old_treant_p2_hurt_2",
+    "adv_enemy_old_treant_p2_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_old_treant_p2-old.jpg",
+     "sha": "c597c82e3ce49433745147dd503090b2f41dc15f72eb69d2c5095c91426cd410"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_old_treant_p2-idle.jpg",
+     "sha": "c6b6442e1491154b30ad15bbd5ebc0280e65dae7fe9ef46e2f0ec65025d3a9ab"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_old_treant_p2-cast.jpg",
+     "sha": "91eb837a140c4ab755d397ad2f9cb177a0dd4b279d3afeaf435c81b1e761b8b8"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_old_treant_p2-hurt.jpg",
+     "sha": "9e705bf9c1fa13c83f34808a45aa128ade44f27205f9191788dacc10bee679fd"
+    }
+   },
+   "ty_le_than": 1.0133354657670448,
+   "chenh_chan": -0.516980407703727,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_old_treant_p2_attack_1",
+    "adv_enemy_old_treant_p2_attack_2",
+    "adv_enemy_old_treant_p2_attack_3",
+    "adv_enemy_old_treant_p2_attack_4",
+    "adv_enemy_old_treant_p2_hurt_1",
+    "adv_enemy_old_treant_p2_hurt_2",
+    "adv_enemy_old_treant_p2_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_old_treant_p2-old.jpg",
+   "tran/mep/enemy_old_treant_p2-idle.jpg",
+   "tran/mep/enemy_old_treant_p2-cast.jpg",
+   "tran/mep/enemy_old_treant_p2-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/rock_beetle",
+  "tep": "enemy_rock_beetle",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_rock_beetle",
+   "co": [
+    199.671875,
+    199.671875
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_mountain_foot",
+    "g": "g_m1_a"
+   },
+   "phep": "skill_e_metal_claw",
+   "fx": [
+    "metal_claw"
+   ],
+   "nguon": {
+    "x": 1089.6800665762275,
+    "y": 686.2521033845842
+   },
+   "sai_so": 5.939618370770171e-05,
+   "phep_chieu": 143,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 141.9363927728293,
+   "so_khung": 404,
+   "cho": 44.5,
+   "khung": [
+    "adv_enemy_rock_beetle_idle_2",
+    "adv_enemy_rock_beetle_idle_3",
+    "adv_enemy_rock_beetle_idle_4",
+    "adv_enemy_rock_beetle_idle_1",
+    "adv_enemy_rock_beetle_idle_2",
+    "adv_enemy_rock_beetle_idle_3",
+    "adv_enemy_rock_beetle_idle_4",
+    "adv_enemy_rock_beetle_idle_1",
+    "adv_enemy_rock_beetle_attack_1",
+    "adv_enemy_rock_beetle_attack_2",
+    "adv_enemy_rock_beetle_attack_3",
+    "adv_enemy_rock_beetle_attack_4",
+    "adv_enemy_rock_beetle_idle_1",
+    "adv_enemy_rock_beetle_idle_2",
+    "adv_enemy_rock_beetle_hurt_1",
+    "adv_enemy_rock_beetle_hurt_2",
+    "adv_enemy_rock_beetle_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_rock_beetle-old.jpg",
+     "sha": "4dfffbd90911648ce7d56d762bc4f8e36bb2931570201adcb3cfc4a7073ed67c"
+    },
+    "idle": {
+     "path": "tran/game/enemy_rock_beetle-idle.jpg",
+     "sha": "baa7904916fed7a72834244d79095ed6ee03d46fbc5b83e66ca4e2eead79c08f"
+    },
+    "cast": {
+     "path": "tran/game/enemy_rock_beetle-cast.jpg",
+     "sha": "ce6947d889985ac90ee2ac0a14147d2953507ceb91850fbcb0a826a8d3ad9021"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_rock_beetle-hurt.jpg",
+     "sha": "b8ab8702dd64eaef96dfd21affc0cd7826d940068ca48e9c166d2a0de3d0d8dc"
+    }
+   },
+   "ty_le_than": 0.9929241336388674,
+   "chenh_chan": -0.3874680613013197,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_rock_beetle_attack_1",
+    "adv_enemy_rock_beetle_attack_2",
+    "adv_enemy_rock_beetle_attack_3",
+    "adv_enemy_rock_beetle_attack_4",
+    "adv_enemy_rock_beetle_hurt_1",
+    "adv_enemy_rock_beetle_hurt_2",
+    "adv_enemy_rock_beetle_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_rock_beetle-old.jpg",
+   "tran/game/enemy_rock_beetle-idle.jpg",
+   "tran/game/enemy_rock_beetle-cast.jpg",
+   "tran/game/enemy_rock_beetle-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/cliff_hawk",
+  "tep": "enemy_cliff_hawk",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_cliff_hawk",
+   "co": [
+    525.75,
+    525.75
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_mountain_pass",
+    "g": "g_n4_special"
+   },
+   "phep": "skill_e_dive",
+   "fx": [
+    "lightning_dive"
+   ],
+   "nguon": {
+    "x": 784.5097802877426,
+    "y": 274.6467270553112
+   },
+   "sai_so": 2.7472539182107003e-05,
+   "phep_chieu": 168,
+   "sai_so_chieu": 8.038873388460929e-13,
+   "fps": 140.81713605717965,
+   "so_khung": 498,
+   "cho": 80.89999999850988,
+   "khung": [
+    "adv_enemy_cliff_hawk_idle_2",
+    "adv_enemy_cliff_hawk_idle_3",
+    "adv_enemy_cliff_hawk_idle_4",
+    "adv_enemy_cliff_hawk_idle_1",
+    "adv_enemy_cliff_hawk_idle_2",
+    "adv_enemy_cliff_hawk_idle_3",
+    "adv_enemy_cliff_hawk_idle_4",
+    "adv_enemy_cliff_hawk_idle_1",
+    "adv_enemy_cliff_hawk_idle_2",
+    "adv_enemy_cliff_hawk_idle_3",
+    "adv_enemy_cliff_hawk_attack_1",
+    "adv_enemy_cliff_hawk_attack_2",
+    "adv_enemy_cliff_hawk_attack_3",
+    "adv_enemy_cliff_hawk_attack_4",
+    "adv_enemy_cliff_hawk_idle_1",
+    "adv_enemy_cliff_hawk_idle_2",
+    "adv_enemy_cliff_hawk_hurt_1",
+    "adv_enemy_cliff_hawk_hurt_2",
+    "adv_enemy_cliff_hawk_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_cliff_hawk-old.jpg",
+     "sha": "4e2e13e806c53bc97d51ea11280cb548ac292d77569061b3b389e9e5c89942a3"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_cliff_hawk-idle.jpg",
+     "sha": "627303d9b4772583c81cd1912a1fae1b79debb752b2be341b45d4b9c16a4965a"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_cliff_hawk-cast.jpg",
+     "sha": "b4f3c79ec171e68df8b7f79df450df9a34f47064e35af5665af53c833bc07cab"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_cliff_hawk-hurt.jpg",
+     "sha": "d54d4dbb5c13d89a1b1f25ee4a9e6da7459c79ee660e6902658379a634a2296a"
+    }
+   },
+   "ty_le_than": 0.9986190842499413,
+   "chenh_chan": -108.3234094874258,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_cliff_hawk_attack_1",
+    "adv_enemy_cliff_hawk_attack_2",
+    "adv_enemy_cliff_hawk_attack_3",
+    "adv_enemy_cliff_hawk_attack_4",
+    "adv_enemy_cliff_hawk_hurt_1",
+    "adv_enemy_cliff_hawk_hurt_2",
+    "adv_enemy_cliff_hawk_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Khi bổ nhào, đầu cánh thoáng qua sau thanh lượt."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_cliff_hawk-old.jpg",
+   "tran/mep/enemy_cliff_hawk-idle.jpg",
+   "tran/mep/enemy_cliff_hawk-cast.jpg",
+   "tran/mep/enemy_cliff_hawk-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/lava_newt",
+  "tep": "enemy_lava_newt",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_lava_newt",
+   "co": [
+    213.4375,
+    213.4375
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_mountain_foot",
+    "g": "g_m1_c"
+   },
+   "phep": "skill_e_lava_spit",
+   "fx": [
+    "lava_glob"
+   ],
+   "nguon": {
+    "x": 1207.2205092906952,
+    "y": 712.5633625984192
+   },
+   "sai_so": 1.0952470046606628e-06,
+   "phep_chieu": 121,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 144.0017035320818,
+   "so_khung": 542,
+   "cho": 41.900000002235174,
+   "khung": [
+    "adv_enemy_lava_newt_idle_2",
+    "adv_enemy_lava_newt_idle_3",
+    "adv_enemy_lava_newt_idle_4",
+    "adv_enemy_lava_newt_idle_1",
+    "adv_enemy_lava_newt_idle_2",
+    "adv_enemy_lava_newt_idle_3",
+    "adv_enemy_lava_newt_idle_4",
+    "adv_enemy_lava_newt_idle_1",
+    "adv_enemy_lava_newt_idle_2",
+    "adv_enemy_lava_newt_idle_3",
+    "adv_enemy_lava_newt_cast_1",
+    "adv_enemy_lava_newt_cast_2",
+    "adv_enemy_lava_newt_cast_1",
+    "adv_enemy_lava_newt_cast_2",
+    "adv_enemy_lava_newt_cast_3",
+    "adv_enemy_lava_newt_cast_4",
+    "adv_enemy_lava_newt_idle_1",
+    "adv_enemy_lava_newt_hurt_1",
+    "adv_enemy_lava_newt_hurt_2",
+    "adv_enemy_lava_newt_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_lava_newt-old.jpg",
+     "sha": "18841375d1f8c939681ffe3d9d5773ed027df7d97e2168bf72773a387aa171aa"
+    },
+    "idle": {
+     "path": "tran/game/enemy_lava_newt-idle.jpg",
+     "sha": "64802f8ea4bf6b8e34ed4f6fab24c764a16e5531469afde31c1cbdd3165f06eb"
+    },
+    "cast": {
+     "path": "tran/game/enemy_lava_newt-cast.jpg",
+     "sha": "56a3524334de1a7da2223052bc38e55e6354afd563cff5f576f44fe38a753eda"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_lava_newt-hurt.jpg",
+     "sha": "d6f0b20b2d7dcc0a80443dd5f37186a51008b3bc7ca95d6cd55011a06880232a"
+    }
+   },
+   "ty_le_than": 0.9753825367521087,
+   "chenh_chan": -0.40881928627447905,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_lava_newt_cast_1",
+    "adv_enemy_lava_newt_cast_2",
+    "adv_enemy_lava_newt_cast_1",
+    "adv_enemy_lava_newt_cast_2",
+    "adv_enemy_lava_newt_cast_3",
+    "adv_enemy_lava_newt_cast_4",
+    "adv_enemy_lava_newt_hurt_1",
+    "adv_enemy_lava_newt_hurt_2",
+    "adv_enemy_lava_newt_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_lava_newt-old.jpg",
+   "tran/game/enemy_lava_newt-idle.jpg",
+   "tran/game/enemy_lava_newt-cast.jpg",
+   "tran/game/enemy_lava_newt-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/snow_goat",
+  "tep": "enemy_snow_goat",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_snow_goat",
+   "co": [
+    200.796875,
+    200.796875
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_mountain_foot",
+    "g": "g_m1_b"
+   },
+   "phep": "skill_e_frost_breath",
+   "fx": [
+    "frost_breath"
+   ],
+   "nguon": {
+    "x": 1208.2663727998734,
+    "y": 691.6714507341385
+   },
+   "sai_so": 1.3257309238479053e-06,
+   "phep_chieu": 141,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 144.01220442410374,
+   "so_khung": 473,
+   "cho": 45.400000002235174,
+   "khung": [
+    "adv_enemy_snow_goat_idle_2",
+    "adv_enemy_snow_goat_idle_3",
+    "adv_enemy_snow_goat_idle_4",
+    "adv_enemy_snow_goat_idle_1",
+    "adv_enemy_snow_goat_idle_2",
+    "adv_enemy_snow_goat_idle_3",
+    "adv_enemy_snow_goat_idle_4",
+    "adv_enemy_snow_goat_idle_1",
+    "adv_enemy_snow_goat_cast_1",
+    "adv_enemy_snow_goat_cast_2",
+    "adv_enemy_snow_goat_cast_1",
+    "adv_enemy_snow_goat_cast_2",
+    "adv_enemy_snow_goat_cast_3",
+    "adv_enemy_snow_goat_cast_4",
+    "adv_enemy_snow_goat_idle_1",
+    "adv_enemy_snow_goat_hurt_1",
+    "adv_enemy_snow_goat_hurt_2",
+    "adv_enemy_snow_goat_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_snow_goat-old.jpg",
+     "sha": "281da2fa3091a3b5014d98123b8cdfa0e3c3ec8b761b838429640ee640a79af5"
+    },
+    "idle": {
+     "path": "tran/game/enemy_snow_goat-idle.jpg",
+     "sha": "4e74e6aab8d49352dbe34b91224ed17891334aa7d3de51b86affc58bc0a0c03f"
+    },
+    "cast": {
+     "path": "tran/game/enemy_snow_goat-cast.jpg",
+     "sha": "f8dd7419a17f650be55df98cf2e49d95877f85c51dbb12982d8d7a0945fdd2da"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_snow_goat-hurt.jpg",
+     "sha": "ae20733fd97630527ba12b6087688d8d679b6d8673c52ccdbccb7e64d4479689"
+    }
+   },
+   "ty_le_than": 1.0012116726463507,
+   "chenh_chan": -0.39891177732249616,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_snow_goat_cast_1",
+    "adv_enemy_snow_goat_cast_2",
+    "adv_enemy_snow_goat_cast_1",
+    "adv_enemy_snow_goat_cast_2",
+    "adv_enemy_snow_goat_cast_3",
+    "adv_enemy_snow_goat_cast_4",
+    "adv_enemy_snow_goat_hurt_1",
+    "adv_enemy_snow_goat_hurt_2",
+    "adv_enemy_snow_goat_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_snow_goat-old.jpg",
+   "tran/game/enemy_snow_goat-idle.jpg",
+   "tran/game/enemy_snow_goat-cast.jpg",
+   "tran/game/enemy_snow_goat-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/ore_golem",
+  "tep": "enemy_ore_golem",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_ore_golem",
+   "co": [
+    227.828125,
+    227.828125
+   ],
+   "nhom": {
+    "kind": "elite",
+    "map": "map_mountain_foot",
+    "g": "g_m1_elite"
+   },
+   "phep": "skill_e_rock_slam",
+   "fx": [
+    "rock_fist"
+   ],
+   "nguon": {
+    "x": 1188.225116789341,
+    "y": 696.0995903015137
+   },
+   "sai_so": 1.4448067842431905e-06,
+   "phep_chieu": 201,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 139.65230729902342,
+   "so_khung": 438,
+   "cho": 42.80000000074506,
+   "khung": [
+    "adv_enemy_ore_golem_idle_2",
+    "adv_enemy_ore_golem_idle_3",
+    "adv_enemy_ore_golem_idle_4",
+    "adv_enemy_ore_golem_idle_1",
+    "adv_enemy_ore_golem_idle_2",
+    "adv_enemy_ore_golem_idle_3",
+    "adv_enemy_ore_golem_idle_4",
+    "adv_enemy_ore_golem_idle_1",
+    "adv_enemy_ore_golem_attack_1",
+    "adv_enemy_ore_golem_attack_2",
+    "adv_enemy_ore_golem_attack_3",
+    "adv_enemy_ore_golem_attack_4",
+    "adv_enemy_ore_golem_idle_1",
+    "adv_enemy_ore_golem_hurt_1",
+    "adv_enemy_ore_golem_hurt_2",
+    "adv_enemy_ore_golem_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_ore_golem-old.jpg",
+     "sha": "48e7ea4058be972ef55aafba3a182cd06c1b31324de4fa89372f466bff71d4b4"
+    },
+    "idle": {
+     "path": "tran/game/enemy_ore_golem-idle.jpg",
+     "sha": "a56a123bd03199d32be3d30745ce583e37de66d68ddc46b2b1d51755ff633cd3"
+    },
+    "cast": {
+     "path": "tran/game/enemy_ore_golem-cast.jpg",
+     "sha": "223f0a6cfe6a34c49c54fcbbc10586e831984deb59f9e973c1cf538379994ce3"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_ore_golem-hurt.jpg",
+     "sha": "7958c3d2bdad1c3df6e90f505367fc845f711408f7b509499eb5e0c3826b1a38"
+    }
+   },
+   "ty_le_than": 0.9977540552128674,
+   "chenh_chan": -0.45297513623381747,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_ore_golem_attack_1",
+    "adv_enemy_ore_golem_attack_2",
+    "adv_enemy_ore_golem_attack_3",
+    "adv_enemy_ore_golem_attack_4",
+    "adv_enemy_ore_golem_hurt_1",
+    "adv_enemy_ore_golem_hurt_2",
+    "adv_enemy_ore_golem_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_ore_golem-old.jpg",
+   "tran/game/enemy_ore_golem-idle.jpg",
+   "tran/game/enemy_ore_golem-cast.jpg",
+   "tran/game/enemy_ore_golem-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/thunder_ram",
+  "tep": "enemy_thunder_ram",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_thunder_ram",
+   "co": [
+    209.265625,
+    209.265625
+   ],
+   "nhom": {
+    "kind": "elite",
+    "map": "map_mountain_mine",
+    "g": "g_m2_elite"
+   },
+   "phep": "skill_e_thunder_charge",
+   "fx": [
+    "thunder_rush"
+   ],
+   "nguon": {
+    "x": 1127.4433467481285,
+    "y": 686.1025367937982
+   },
+   "sai_so": 4.141066164605214e-05,
+   "phep_chieu": 182,
+   "sai_so_chieu": 9.25343817704044e-13,
+   "fps": 143.49187850550936,
+   "so_khung": 395,
+   "cho": 46.600000001490116,
+   "khung": [
+    "adv_enemy_thunder_ram_idle_2",
+    "adv_enemy_thunder_ram_idle_3",
+    "adv_enemy_thunder_ram_idle_4",
+    "adv_enemy_thunder_ram_idle_1",
+    "adv_enemy_thunder_ram_idle_2",
+    "adv_enemy_thunder_ram_idle_3",
+    "adv_enemy_thunder_ram_idle_4",
+    "adv_enemy_thunder_ram_idle_1",
+    "adv_enemy_thunder_ram_attack_1",
+    "adv_enemy_thunder_ram_attack_2",
+    "adv_enemy_thunder_ram_attack_3",
+    "adv_enemy_thunder_ram_attack_4",
+    "adv_enemy_thunder_ram_idle_1",
+    "adv_enemy_thunder_ram_hurt_1",
+    "adv_enemy_thunder_ram_hurt_2",
+    "adv_enemy_thunder_ram_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_thunder_ram-old.jpg",
+     "sha": "6b5c5653784fa67b4acf7e4b6ba18cd213704875b2158714f7fe2d85a4fd3563"
+    },
+    "idle": {
+     "path": "tran/game/enemy_thunder_ram-idle.jpg",
+     "sha": "b532b604409e1092850563d901f6120c33ce081b36245003d7efdedfd7695dd6"
+    },
+    "cast": {
+     "path": "tran/game/enemy_thunder_ram-cast.jpg",
+     "sha": "ff6a4e4a3c897ad59b3cbe1271ba29dc5d499bdebf3d9580748ebcdbf288639a"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_thunder_ram-hurt.jpg",
+     "sha": "308ae555c1fcb29804b4bf27104a447d7e92dfda3c8f303faf44420790753eff"
+    }
+   },
+   "ty_le_than": 0.9867982720541074,
+   "chenh_chan": -0.4289007026669651,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_thunder_ram_attack_1",
+    "adv_enemy_thunder_ram_attack_2",
+    "adv_enemy_thunder_ram_attack_3",
+    "adv_enemy_thunder_ram_attack_4",
+    "adv_enemy_thunder_ram_hurt_1",
+    "adv_enemy_thunder_ram_hurt_2",
+    "adv_enemy_thunder_ram_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_thunder_ram-old.jpg",
+   "tran/game/enemy_thunder_ram-idle.jpg",
+   "tran/game/enemy_thunder_ram-cast.jpg",
+   "tran/game/enemy_thunder_ram-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/magma_drake",
+  "tep": "enemy_magma_drake",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_magma_drake",
+   "co": [
+    399.1875,
+    399.1875
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_mountain_peak",
+    "g": "g_m3_boss"
+   },
+   "phep": "skill_e_ember_bite",
+   "fx": [
+    "jaw_flame"
+   ],
+   "nguon": {
+    "x": 829.6980008929968,
+    "y": 638.8082696050406
+   },
+   "sai_so": 6.814409462754394e-05,
+   "phep_chieu": 140,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 138.70477545352475,
+   "so_khung": 430,
+   "cho": 93.89999999850988,
+   "khung": [
+    "adv_enemy_magma_drake_idle_2",
+    "adv_enemy_magma_drake_idle_3",
+    "adv_enemy_magma_drake_idle_4",
+    "adv_enemy_magma_drake_idle_1",
+    "adv_enemy_magma_drake_idle_2",
+    "adv_enemy_magma_drake_idle_3",
+    "adv_enemy_magma_drake_idle_4",
+    "adv_enemy_magma_drake_idle_1",
+    "adv_enemy_magma_drake_idle_2",
+    "adv_enemy_magma_drake_attack_1",
+    "adv_enemy_magma_drake_attack_2",
+    "adv_enemy_magma_drake_attack_3",
+    "adv_enemy_magma_drake_attack_4",
+    "adv_enemy_magma_drake_idle_1",
+    "adv_enemy_magma_drake_idle_2",
+    "adv_enemy_magma_drake_hurt_1",
+    "adv_enemy_magma_drake_hurt_2",
+    "adv_enemy_magma_drake_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_magma_drake-old.jpg",
+     "sha": "e5a97be965322183913927bfe28d7650d39cc5964b86736d552ae8cf602e5a61"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_magma_drake-idle.jpg",
+     "sha": "191d04c465adc096f8042ce0f2385187093b83582f3ebb29e15a5a6f31a78856"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_magma_drake-cast.jpg",
+     "sha": "ffa0d0153ea09762e609029eb49bb73d88d0134bfe637e534a4eaae80a335945"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_magma_drake-hurt.jpg",
+     "sha": "0f733c2160c168570965c4fbc2a2838e3fdab0f37eea0a7cbc5a20cf6166840e"
+    }
+   },
+   "ty_le_than": 0.9859809681841658,
+   "chenh_chan": -0.5782098989683391,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_magma_drake_attack_1",
+    "adv_enemy_magma_drake_attack_2",
+    "adv_enemy_magma_drake_attack_3",
+    "adv_enemy_magma_drake_attack_4",
+    "adv_enemy_magma_drake_hurt_1",
+    "adv_enemy_magma_drake_hurt_2",
+    "adv_enemy_magma_drake_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_magma_drake-old.jpg",
+   "tran/mep/enemy_magma_drake-idle.jpg",
+   "tran/mep/enemy_magma_drake-cast.jpg",
+   "tran/mep/enemy_magma_drake-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/magma_drake",
+  "tep": "enemy_magma_drake_p2",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_magma_drake_p2",
+   "co": [
+    399.1875,
+    399.1875
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_mountain_peak",
+    "g": "g_m3_boss"
+   },
+   "phep": "skill_e_ember_bite",
+   "fx": [
+    "jaw_flame"
+   ],
+   "nguon": {
+    "x": 833.0949348807335,
+    "y": 578.8972469717264
+   },
+   "sai_so": 3.138308394156372e-05,
+   "phep_chieu": 144,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 141.3560170128584,
+   "so_khung": 453,
+   "cho": 88.10000000149012,
+   "khung": [
+    "adv_enemy_magma_drake_p2_idle_2",
+    "adv_enemy_magma_drake_p2_idle_3",
+    "adv_enemy_magma_drake_p2_idle_4",
+    "adv_enemy_magma_drake_p2_idle_1",
+    "adv_enemy_magma_drake_p2_idle_2",
+    "adv_enemy_magma_drake_p2_idle_3",
+    "adv_enemy_magma_drake_p2_idle_4",
+    "adv_enemy_magma_drake_p2_idle_1",
+    "adv_enemy_magma_drake_p2_idle_2",
+    "adv_enemy_magma_drake_p2_attack_1",
+    "adv_enemy_magma_drake_p2_attack_2",
+    "adv_enemy_magma_drake_p2_attack_3",
+    "adv_enemy_magma_drake_p2_attack_4",
+    "adv_enemy_magma_drake_p2_idle_1",
+    "adv_enemy_magma_drake_p2_idle_2",
+    "adv_enemy_magma_drake_p2_hurt_1",
+    "adv_enemy_magma_drake_p2_hurt_2",
+    "adv_enemy_magma_drake_p2_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_magma_drake_p2-old.jpg",
+     "sha": "7572cd83462f9f888e3e6230694be4d8248f24bfe937cd306be52be134048ad5"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_magma_drake_p2-idle.jpg",
+     "sha": "f2a7e1b0e215a8d9271c251571ecc8e81dd5bb8237c89176f77ecaf3499378ad"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_magma_drake_p2-cast.jpg",
+     "sha": "db2a3e30aadd04b018b03c9b90a19ac76c5d7e3ad1092a1243ed8980226327cd"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_magma_drake_p2-hurt.jpg",
+     "sha": "c75ed2ee3d626fe3378b14849450dd996c664bccccb7083e22adc9e693ef4f26"
+    }
+   },
+   "ty_le_than": 1.022679411000479,
+   "chenh_chan": -0.5835814556959349,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_magma_drake_p2_attack_1",
+    "adv_enemy_magma_drake_p2_attack_2",
+    "adv_enemy_magma_drake_p2_attack_3",
+    "adv_enemy_magma_drake_p2_attack_4",
+    "adv_enemy_magma_drake_p2_hurt_1",
+    "adv_enemy_magma_drake_p2_hurt_2",
+    "adv_enemy_magma_drake_p2_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_magma_drake_p2-old.jpg",
+   "tran/mep/enemy_magma_drake_p2-idle.jpg",
+   "tran/mep/enemy_magma_drake_p2-cast.jpg",
+   "tran/mep/enemy_magma_drake_p2-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/stone_sentinel",
+  "tep": "enemy_stone_sentinel",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_stone_sentinel",
+   "co": [
+    401.90625,
+    401.90625
+   ],
+   "nhom": {
+    "kind": "elite",
+    "map": "map_ruins_gate",
+    "g": "g_r1_elite"
+   },
+   "phep": "skill_e_rock_slam",
+   "fx": [
+    "rock_fist"
+   ],
+   "nguon": {
+    "x": 1097.117357492447,
+    "y": 677.5376921892166
+   },
+   "sai_so": 4.385026572601659e-06,
+   "phep_chieu": 192,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 139.61545123852417,
+   "so_khung": 404,
+   "cho": 45.69999999925494,
+   "khung": [
+    "adv_enemy_stone_sentinel_idle_2",
+    "adv_enemy_stone_sentinel_idle_3",
+    "adv_enemy_stone_sentinel_idle_4",
+    "adv_enemy_stone_sentinel_idle_1",
+    "adv_enemy_stone_sentinel_idle_2",
+    "adv_enemy_stone_sentinel_idle_3",
+    "adv_enemy_stone_sentinel_idle_4",
+    "adv_enemy_stone_sentinel_idle_1",
+    "adv_enemy_stone_sentinel_attack_1",
+    "adv_enemy_stone_sentinel_attack_2",
+    "adv_enemy_stone_sentinel_attack_3",
+    "adv_enemy_stone_sentinel_attack_4",
+    "adv_enemy_stone_sentinel_idle_1",
+    "adv_enemy_stone_sentinel_hurt_1",
+    "adv_enemy_stone_sentinel_hurt_2",
+    "adv_enemy_stone_sentinel_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_stone_sentinel-old.jpg",
+     "sha": "73ddad2231c2810f1083dc4a992ff28a88c14e8604ad38f4ba24697297f7f5bc"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_stone_sentinel-idle.jpg",
+     "sha": "5d366467cedba5671e79d4285015130bc66092d00fa353dc2baea4672f2d568c"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_stone_sentinel-cast.jpg",
+     "sha": "f9c7caeffcadbb6a2249857f5e78f611ab7032c225337961a218853255e21ce0"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_stone_sentinel-hurt.jpg",
+     "sha": "190904b0a1002034d0095e44d746162f59f7389f87badf9381b593c12e320bd8"
+    }
+   },
+   "ty_le_than": 1.0114615439605943,
+   "chenh_chan": -0.7734611423212527,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_stone_sentinel_attack_1",
+    "adv_enemy_stone_sentinel_attack_2",
+    "adv_enemy_stone_sentinel_attack_3",
+    "adv_enemy_stone_sentinel_attack_4",
+    "adv_enemy_stone_sentinel_hurt_1",
+    "adv_enemy_stone_sentinel_hurt_2",
+    "adv_enemy_stone_sentinel_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_stone_sentinel-old.jpg",
+   "tran/mep/enemy_stone_sentinel-idle.jpg",
+   "tran/mep/enemy_stone_sentinel-cast.jpg",
+   "tran/mep/enemy_stone_sentinel-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/rune_wisp",
+  "tep": "enemy_rune_wisp",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_rune_wisp",
+   "co": [
+    816,
+    816
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_mountain_tunnels",
+    "g": "g_n5_special"
+   },
+   "phep": "skill_e_rune_beam",
+   "fx": [
+    "rune_beam"
+   ],
+   "nguon": {
+    "x": 1233.7660304307938,
+    "y": 279.70906162261963
+   },
+   "sai_so": 5.209850627946894e-06,
+   "phep_chieu": 156,
+   "sai_so_chieu": 6.821210263296962e-13,
+   "fps": 142.41914746329886,
+   "so_khung": 433,
+   "cho": 46.30000000074506,
+   "khung": [
+    "adv_enemy_rune_wisp_idle_2",
+    "adv_enemy_rune_wisp_idle_3",
+    "adv_enemy_rune_wisp_idle_4",
+    "adv_enemy_rune_wisp_idle_1",
+    "adv_enemy_rune_wisp_idle_2",
+    "adv_enemy_rune_wisp_idle_3",
+    "adv_enemy_rune_wisp_idle_4",
+    "adv_enemy_rune_wisp_idle_1",
+    "adv_enemy_rune_wisp_cast_1",
+    "adv_enemy_rune_wisp_cast_2",
+    "adv_enemy_rune_wisp_cast_1",
+    "adv_enemy_rune_wisp_cast_2",
+    "adv_enemy_rune_wisp_cast_3",
+    "adv_enemy_rune_wisp_cast_4",
+    "adv_enemy_rune_wisp_idle_1",
+    "adv_enemy_rune_wisp_hurt_1",
+    "adv_enemy_rune_wisp_hurt_2",
+    "adv_enemy_rune_wisp_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_rune_wisp-old.jpg",
+     "sha": "53a1ff913d21fd412750aa629a6b3feea3bcfbc0dc510c5f35457a352e9239ea"
+    },
+    "idle": {
+     "path": "tran/game/enemy_rune_wisp-idle.jpg",
+     "sha": "cbbff2206712d2f9a617651d5feab7db44fa36de4d5c66778c493057a340252a"
+    },
+    "cast": {
+     "path": "tran/game/enemy_rune_wisp-cast.jpg",
+     "sha": "191ab184c527488f2442b9cdc2767b71f61686e7a0c6e9f9a03e18eee1bfc17b"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_rune_wisp-hurt.jpg",
+     "sha": "645ad515de175e6350b8c0c924d3f8f0926d553c45ee790344c8e9fa1333e373"
+    }
+   },
+   "ty_le_than": 0.9965966014979241,
+   "chenh_chan": -296.4568423651846,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_rune_wisp_cast_1",
+    "adv_enemy_rune_wisp_cast_2",
+    "adv_enemy_rune_wisp_cast_1",
+    "adv_enemy_rune_wisp_cast_2",
+    "adv_enemy_rune_wisp_cast_3",
+    "adv_enemy_rune_wisp_cast_4",
+    "adv_enemy_rune_wisp_hurt_1",
+    "adv_enemy_rune_wisp_hurt_2",
+    "adv_enemy_rune_wisp_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_rune_wisp-old.jpg",
+   "tran/game/enemy_rune_wisp-idle.jpg",
+   "tran/game/enemy_rune_wisp-cast.jpg",
+   "tran/game/enemy_rune_wisp-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/tide_wraith",
+  "tep": "enemy_tide_wraith",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_tide_wraith",
+   "co": [
+    574.390625,
+    574.390625
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_forest_marsh",
+    "g": "g_n3_special"
+   },
+   "phep": "skill_e_wraith_touch",
+   "fx": [
+    "wraith_touch"
+   ],
+   "nguon": {
+    "x": 1105.3571348190308,
+    "y": 321.97642517089844
+   },
+   "sai_so": 3.1836779631703046e-05,
+   "phep_chieu": 150,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 144.08699592206617,
+   "so_khung": 478,
+   "cho": 40.5,
+   "khung": [
+    "adv_enemy_tide_wraith_idle_2",
+    "adv_enemy_tide_wraith_idle_3",
+    "adv_enemy_tide_wraith_idle_4",
+    "adv_enemy_tide_wraith_idle_1",
+    "adv_enemy_tide_wraith_idle_2",
+    "adv_enemy_tide_wraith_idle_3",
+    "adv_enemy_tide_wraith_idle_4",
+    "adv_enemy_tide_wraith_idle_1",
+    "adv_enemy_tide_wraith_cast_1",
+    "adv_enemy_tide_wraith_cast_2",
+    "adv_enemy_tide_wraith_cast_1",
+    "adv_enemy_tide_wraith_cast_2",
+    "adv_enemy_tide_wraith_cast_3",
+    "adv_enemy_tide_wraith_cast_4",
+    "adv_enemy_tide_wraith_idle_1",
+    "adv_enemy_tide_wraith_hurt_1",
+    "adv_enemy_tide_wraith_hurt_2",
+    "adv_enemy_tide_wraith_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_tide_wraith-old.jpg",
+     "sha": "a17b41d485c25695fb9b2d6806bf763d4a15b7d222006c7f3950047d1e54a6a8"
+    },
+    "idle": {
+     "path": "tran/game/enemy_tide_wraith-idle.jpg",
+     "sha": "c20ff09f013b5d22780bceaec1fe7d2b4424510045e7ea15e355a5f97f15d659"
+    },
+    "cast": {
+     "path": "tran/game/enemy_tide_wraith-cast.jpg",
+     "sha": "9ab1e252235796c114eb5159f5f8e409e1a1ca38d1db09db2f8360db0b0ce103"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_tide_wraith-hurt.jpg",
+     "sha": "5bc3e91d66c8ce5787b2c6e01ce8a87c977aaf53e92b2ea09849bfdfee76fc6c"
+    }
+   },
+   "ty_le_than": 0.7763935474921579,
+   "chenh_chan": -21.560454958268906,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_tide_wraith_cast_1",
+    "adv_enemy_tide_wraith_cast_2",
+    "adv_enemy_tide_wraith_cast_1",
+    "adv_enemy_tide_wraith_cast_2",
+    "adv_enemy_tide_wraith_cast_3",
+    "adv_enemy_tide_wraith_cast_4",
+    "adv_enemy_tide_wraith_hurt_1",
+    "adv_enemy_tide_wraith_hurt_2",
+    "adv_enemy_tide_wraith_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Thân co tay trong ô nghỉ 2, ô 1 giữ cỡ gốc."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_tide_wraith-old.jpg",
+   "tran/game/enemy_tide_wraith-idle.jpg",
+   "tran/game/enemy_tide_wraith-cast.jpg",
+   "tran/game/enemy_tide_wraith-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/ember_idol",
+  "tep": "enemy_ember_idol",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_ember_idol",
+   "co": [
+    309.109375,
+    309.109375
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_ruins_gate",
+    "g": "g_r1_b"
+   },
+   "phep": "skill_e_idol_flame",
+   "fx": [
+    "flame_pillars"
+   ],
+   "nguon": {
+    "x": 1230.4739689826965,
+    "y": 693.8044431209564
+   },
+   "sai_so": 5.640164716537176e-07,
+   "phep_chieu": 152,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 143.802494273352,
+   "so_khung": 566,
+   "cho": 44.100000001490116,
+   "khung": [
+    "adv_enemy_ember_idol_idle_2",
+    "adv_enemy_ember_idol_idle_3",
+    "adv_enemy_ember_idol_idle_4",
+    "adv_enemy_ember_idol_idle_1",
+    "adv_enemy_ember_idol_idle_2",
+    "adv_enemy_ember_idol_idle_3",
+    "adv_enemy_ember_idol_idle_4",
+    "adv_enemy_ember_idol_idle_1",
+    "adv_enemy_ember_idol_idle_2",
+    "adv_enemy_ember_idol_idle_3",
+    "adv_enemy_ember_idol_cast_1",
+    "adv_enemy_ember_idol_cast_2",
+    "adv_enemy_ember_idol_cast_1",
+    "adv_enemy_ember_idol_cast_2",
+    "adv_enemy_ember_idol_cast_3",
+    "adv_enemy_ember_idol_cast_4",
+    "adv_enemy_ember_idol_idle_1",
+    "adv_enemy_ember_idol_hurt_1",
+    "adv_enemy_ember_idol_hurt_2",
+    "adv_enemy_ember_idol_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_ember_idol-old.jpg",
+     "sha": "91bbdf78a61888967091e74d0a472a763b0dd3828cd0ad197424bf163f62359b"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_ember_idol-idle.jpg",
+     "sha": "6133a826aeb36cdb9ac725463daa591ee77f2381c428b2b5062d8515572ded9d"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_ember_idol-cast.jpg",
+     "sha": "b71c03daebe2f4ea080cc4727a341364453be56cd27e50d79d6008e3f81b90ce"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_ember_idol-hurt.jpg",
+     "sha": "34a299990e77ad90ed0a4c043b5b3a569b42c1a6c5b725bfc4487a97838efe26"
+    }
+   },
+   "ty_le_than": 0.9511117042430766,
+   "chenh_chan": -0.6125795097606215,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_ember_idol_cast_1",
+    "adv_enemy_ember_idol_cast_2",
+    "adv_enemy_ember_idol_cast_1",
+    "adv_enemy_ember_idol_cast_2",
+    "adv_enemy_ember_idol_cast_3",
+    "adv_enemy_ember_idol_cast_4",
+    "adv_enemy_ember_idol_hurt_1",
+    "adv_enemy_ember_idol_hurt_2",
+    "adv_enemy_ember_idol_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_ember_idol-old.jpg",
+   "tran/mep/enemy_ember_idol-idle.jpg",
+   "tran/mep/enemy_ember_idol-cast.jpg",
+   "tran/mep/enemy_ember_idol-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/ancient_guardian",
+  "tep": "enemy_ancient_guardian",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_ancient_guardian",
+   "co": [
+    411.828125,
+    411.828125
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_ruins_sanctum",
+    "g": "g_r3_boss"
+   },
+   "phep": "skill_e_bronze_crush",
+   "fx": [
+    "bronze_fist"
+   ],
+   "nguon": {
+    "x": 1016.5163303613663,
+    "y": 718.9583940505981
+   },
+   "sai_so": 2.2260025032176907e-06,
+   "phep_chieu": 205,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 140.83707195181302,
+   "so_khung": 497,
+   "cho": 118.69999999925494,
+   "khung": [
+    "adv_enemy_ancient_guardian_idle_2",
+    "adv_enemy_ancient_guardian_idle_3",
+    "adv_enemy_ancient_guardian_idle_4",
+    "adv_enemy_ancient_guardian_idle_1",
+    "adv_enemy_ancient_guardian_idle_2",
+    "adv_enemy_ancient_guardian_idle_3",
+    "adv_enemy_ancient_guardian_idle_4",
+    "adv_enemy_ancient_guardian_idle_1",
+    "adv_enemy_ancient_guardian_idle_2",
+    "adv_enemy_ancient_guardian_idle_3",
+    "adv_enemy_ancient_guardian_attack_1",
+    "adv_enemy_ancient_guardian_attack_2",
+    "adv_enemy_ancient_guardian_attack_3",
+    "adv_enemy_ancient_guardian_attack_4",
+    "adv_enemy_ancient_guardian_idle_1",
+    "adv_enemy_ancient_guardian_hurt_1",
+    "adv_enemy_ancient_guardian_hurt_2",
+    "adv_enemy_ancient_guardian_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_ancient_guardian-old.jpg",
+     "sha": "c70ba179b50e36fc6773d94981d8a2bf463f2b99e7d63b28e7e9ec29cfa2a40d"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_ancient_guardian-idle.jpg",
+     "sha": "9eb8693e5a69072465c26b53533f3d02af42b74209ef1b092018eaed20448d74"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_ancient_guardian-cast.jpg",
+     "sha": "f8196248a6573cd5c0332366e8b5d13ff5aafd4ca832ad0b8ad58ce08b90c328"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_ancient_guardian-hurt.jpg",
+     "sha": "f288a3a6c13698a976817e16d94a8f5c38cec451010eddfb086361af16611d5a"
+    }
+   },
+   "ty_le_than": 1.0207222764908797,
+   "chenh_chan": 0.0,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_ancient_guardian_attack_1",
+    "adv_enemy_ancient_guardian_attack_2",
+    "adv_enemy_ancient_guardian_attack_3",
+    "adv_enemy_ancient_guardian_attack_4",
+    "adv_enemy_ancient_guardian_hurt_1",
+    "adv_enemy_ancient_guardian_hurt_2",
+    "adv_enemy_ancient_guardian_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_ancient_guardian-old.jpg",
+   "tran/mep/enemy_ancient_guardian-idle.jpg",
+   "tran/mep/enemy_ancient_guardian-cast.jpg",
+   "tran/mep/enemy_ancient_guardian-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/ancient_guardian",
+  "tep": "enemy_ancient_guardian_p2",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_ancient_guardian_p2",
+   "co": [
+    411.828125,
+    411.828125
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_ruins_sanctum",
+    "g": "g_r3_boss"
+   },
+   "phep": "skill_e_bronze_crush",
+   "fx": [
+    "bronze_fist"
+   ],
+   "nguon": {
+    "x": 1033.5041416883469,
+    "y": 579.7731131911278
+   },
+   "sai_so": 1.0503388693463945e-05,
+   "phep_chieu": 210,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 139.17077413743115,
+   "so_khung": 481,
+   "cho": 112.80000000074506,
+   "khung": [
+    "adv_enemy_ancient_guardian_p2_idle_2",
+    "adv_enemy_ancient_guardian_p2_idle_3",
+    "adv_enemy_ancient_guardian_p2_idle_4",
+    "adv_enemy_ancient_guardian_p2_idle_1",
+    "adv_enemy_ancient_guardian_p2_idle_2",
+    "adv_enemy_ancient_guardian_p2_idle_3",
+    "adv_enemy_ancient_guardian_p2_idle_4",
+    "adv_enemy_ancient_guardian_p2_idle_1",
+    "adv_enemy_ancient_guardian_p2_idle_2",
+    "adv_enemy_ancient_guardian_p2_attack_1",
+    "adv_enemy_ancient_guardian_p2_attack_2",
+    "adv_enemy_ancient_guardian_p2_attack_3",
+    "adv_enemy_ancient_guardian_p2_attack_4",
+    "adv_enemy_ancient_guardian_p2_idle_1",
+    "adv_enemy_ancient_guardian_p2_hurt_1",
+    "adv_enemy_ancient_guardian_p2_hurt_2",
+    "adv_enemy_ancient_guardian_p2_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_ancient_guardian_p2-old.jpg",
+     "sha": "7a074e5630eb0a4bfefc4c8a9b198cb48170482ae45981a2a6f8e737127d0a6e"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_ancient_guardian_p2-idle.jpg",
+     "sha": "a0bfe74e8cacc121139b432e816b5c942e682db1c28da32417c8f74ce9c70f36"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_ancient_guardian_p2-cast.jpg",
+     "sha": "39d4e8dbf1a112293392cd16875d68b2d0c4a13bdc36ff9317256866c78c7757"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_ancient_guardian_p2-hurt.jpg",
+     "sha": "274fd86ee13edf863af915b84390fa9528bb3764c309775ed34a254e23a0b2ce"
+    }
+   },
+   "ty_le_than": 1.0423141856846652,
+   "chenh_chan": 0.0,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_ancient_guardian_p2_attack_1",
+    "adv_enemy_ancient_guardian_p2_attack_2",
+    "adv_enemy_ancient_guardian_p2_attack_3",
+    "adv_enemy_ancient_guardian_p2_attack_4",
+    "adv_enemy_ancient_guardian_p2_hurt_1",
+    "adv_enemy_ancient_guardian_p2_hurt_2",
+    "adv_enemy_ancient_guardian_p2_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_ancient_guardian_p2-old.jpg",
+   "tran/mep/enemy_ancient_guardian_p2-idle.jpg",
+   "tran/mep/enemy_ancient_guardian_p2-cast.jpg",
+   "tran/mep/enemy_ancient_guardian_p2-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/reef_crab",
+  "tep": "enemy_reef_crab",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_reef_crab",
+   "co": [
+    213.75,
+    213.75
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_coast_beach",
+    "g": "g_c1_a"
+   },
+   "phep": "skill_e_bubble",
+   "fx": [
+    "bubble_spray"
+   ],
+   "nguon": {
+    "x": 1221.8742594718933,
+    "y": 712.551669895649
+   },
+   "sai_so": 1.8634694180995893e-06,
+   "phep_chieu": 151,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 143.91969522878344,
+   "so_khung": 477,
+   "cho": 39.29999999701977,
+   "khung": [
+    "adv_enemy_reef_crab_idle_2",
+    "adv_enemy_reef_crab_idle_3",
+    "adv_enemy_reef_crab_idle_4",
+    "adv_enemy_reef_crab_idle_1",
+    "adv_enemy_reef_crab_idle_2",
+    "adv_enemy_reef_crab_idle_3",
+    "adv_enemy_reef_crab_idle_4",
+    "adv_enemy_reef_crab_idle_1",
+    "adv_enemy_reef_crab_cast_1",
+    "adv_enemy_reef_crab_cast_2",
+    "adv_enemy_reef_crab_cast_1",
+    "adv_enemy_reef_crab_cast_2",
+    "adv_enemy_reef_crab_cast_3",
+    "adv_enemy_reef_crab_cast_4",
+    "adv_enemy_reef_crab_idle_1",
+    "adv_enemy_reef_crab_hurt_1",
+    "adv_enemy_reef_crab_hurt_2",
+    "adv_enemy_reef_crab_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_reef_crab-old.jpg",
+     "sha": "ad559570caf72081acd2b7086b154f594c752e89a72408f806833a20e865a3b3"
+    },
+    "idle": {
+     "path": "tran/game/enemy_reef_crab-idle.jpg",
+     "sha": "b1ad787dd3d2c5ba2e62bf14ea48920a3be7e6dd229c2a9df7d3e7378010dbff"
+    },
+    "cast": {
+     "path": "tran/game/enemy_reef_crab-cast.jpg",
+     "sha": "e37648480e71ea7ab3478d049ea00f5149554d7a262f17116d56d1ce9f8430d3"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_reef_crab-hurt.jpg",
+     "sha": "61c945f1642d91cae80ce226348332826fc18464779afc08d09290967fed173c"
+    }
+   },
+   "ty_le_than": 0.9851999530451515,
+   "chenh_chan": -0.40996591084774536,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_reef_crab_cast_1",
+    "adv_enemy_reef_crab_cast_2",
+    "adv_enemy_reef_crab_cast_1",
+    "adv_enemy_reef_crab_cast_2",
+    "adv_enemy_reef_crab_cast_3",
+    "adv_enemy_reef_crab_cast_4",
+    "adv_enemy_reef_crab_hurt_1",
+    "adv_enemy_reef_crab_hurt_2",
+    "adv_enemy_reef_crab_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_reef_crab-old.jpg",
+   "tran/game/enemy_reef_crab-idle.jpg",
+   "tran/game/enemy_reef_crab-cast.jpg",
+   "tran/game/enemy_reef_crab-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/salt_gull",
+  "tep": "enemy_salt_gull",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_salt_gull",
+   "co": [
+    184,
+    184
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_coast_beach",
+    "g": "g_c1_b"
+   },
+   "phep": "skill_e_dive",
+   "fx": [
+    "lightning_dive"
+   ],
+   "nguon": {
+    "x": 713.0392489880323,
+    "y": 526.3460558801889
+   },
+   "sai_so": 2.8982944373409034e-05,
+   "phep_chieu": 150,
+   "sai_so_chieu": 8.038873388460929e-13,
+   "fps": 133.70754627741127,
+   "so_khung": 425,
+   "cho": 77.09999999776483,
+   "khung": [
+    "adv_enemy_salt_gull_idle_2",
+    "adv_enemy_salt_gull_idle_3",
+    "adv_enemy_salt_gull_idle_4",
+    "adv_enemy_salt_gull_idle_1",
+    "adv_enemy_salt_gull_idle_2",
+    "adv_enemy_salt_gull_idle_3",
+    "adv_enemy_salt_gull_idle_4",
+    "adv_enemy_salt_gull_idle_1",
+    "adv_enemy_salt_gull_attack_1",
+    "adv_enemy_salt_gull_attack_2",
+    "adv_enemy_salt_gull_attack_3",
+    "adv_enemy_salt_gull_attack_4",
+    "adv_enemy_salt_gull_idle_1",
+    "adv_enemy_salt_gull_idle_2",
+    "adv_enemy_salt_gull_hurt_1",
+    "adv_enemy_salt_gull_hurt_2",
+    "adv_enemy_salt_gull_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_salt_gull-old.jpg",
+     "sha": "23475bd2963522558b437f9d84d78413e28a2f7855dee89aa423bc270fcdcf18"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_salt_gull-idle.jpg",
+     "sha": "772ab9634c28af1ba9882ded6d21d1bad8d2ad2e31203eb56fe34a68093c218c"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_salt_gull-cast.jpg",
+     "sha": "a3f5d10627f4cf0c4e8b2db49d4c05994484d8f9a3f49ee644e561dfdf91de88"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_salt_gull-hurt.jpg",
+     "sha": "e0139f2923ad6f4dff478b657179457244f6c562fd721380ab208a2d4d5aef3e"
+    }
+   },
+   "ty_le_than": 0.8647097614228855,
+   "chenh_chan": -36.079975875092146,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_salt_gull_attack_1",
+    "adv_enemy_salt_gull_attack_2",
+    "adv_enemy_salt_gull_attack_3",
+    "adv_enemy_salt_gull_attack_4",
+    "adv_enemy_salt_gull_hurt_1",
+    "adv_enemy_salt_gull_hurt_2",
+    "adv_enemy_salt_gull_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi. Cánh khép ở ô 2."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_salt_gull-old.jpg",
+   "tran/mep/enemy_salt_gull-idle.jpg",
+   "tran/mep/enemy_salt_gull-cast.jpg",
+   "tran/mep/enemy_salt_gull-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/coral_eel",
+  "tep": "enemy_coral_eel",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_coral_eel",
+   "co": [
+    227.515625,
+    227.515625
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_coast_beach",
+    "g": "g_c1_c"
+   },
+   "phep": "skill_e_bubble",
+   "fx": [
+    "bubble_spray"
+   ],
+   "nguon": {
+    "x": 1190.943109124899,
+    "y": 617.5447896132246
+   },
+   "sai_so": 2.620780655248074e-06,
+   "phep_chieu": 152,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 143.0281094019712,
+   "so_khung": 491,
+   "cho": 74.10000000149012,
+   "khung": [
+    "adv_enemy_coral_eel_idle_2",
+    "adv_enemy_coral_eel_idle_3",
+    "adv_enemy_coral_eel_idle_4",
+    "adv_enemy_coral_eel_idle_1",
+    "adv_enemy_coral_eel_idle_2",
+    "adv_enemy_coral_eel_idle_3",
+    "adv_enemy_coral_eel_idle_4",
+    "adv_enemy_coral_eel_idle_1",
+    "adv_enemy_coral_eel_idle_2",
+    "adv_enemy_coral_eel_cast_1",
+    "adv_enemy_coral_eel_cast_2",
+    "adv_enemy_coral_eel_cast_1",
+    "adv_enemy_coral_eel_cast_2",
+    "adv_enemy_coral_eel_cast_3",
+    "adv_enemy_coral_eel_cast_4",
+    "adv_enemy_coral_eel_idle_1",
+    "adv_enemy_coral_eel_hurt_1",
+    "adv_enemy_coral_eel_hurt_2",
+    "adv_enemy_coral_eel_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_coral_eel-old.jpg",
+     "sha": "d25311bf4870b6b02118e897171e1b4cdc17f7f77fcc332a2f4f75edc15dcc57"
+    },
+    "idle": {
+     "path": "tran/game/enemy_coral_eel-idle.jpg",
+     "sha": "47a1244ec0cc9d5edd3fa8a4cc42def2c47dd91410283f6be340253e7b55d55a"
+    },
+    "cast": {
+     "path": "tran/game/enemy_coral_eel-cast.jpg",
+     "sha": "0a6628014493a664b11fe6692664d7054b5a602677548a9cabb0828976d08fcc"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_coral_eel-hurt.jpg",
+     "sha": "d0ed3a15ee606b88c4fcb3488fc40163d5fed2ba4a2f3dcc017646523f74884d"
+    }
+   },
+   "ty_le_than": 0.9692506936708459,
+   "chenh_chan": -22.552232097983733,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_coral_eel_cast_1",
+    "adv_enemy_coral_eel_cast_2",
+    "adv_enemy_coral_eel_cast_1",
+    "adv_enemy_coral_eel_cast_2",
+    "adv_enemy_coral_eel_cast_3",
+    "adv_enemy_coral_eel_cast_4",
+    "adv_enemy_coral_eel_hurt_1",
+    "adv_enemy_coral_eel_hurt_2",
+    "adv_enemy_coral_eel_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_coral_eel-old.jpg",
+   "tran/game/enemy_coral_eel-idle.jpg",
+   "tran/game/enemy_coral_eel-cast.jpg",
+   "tran/game/enemy_coral_eel-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/drift_jelly",
+  "tep": "enemy_drift_jelly",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_drift_jelly",
+   "co": [
+    603.828125,
+    603.828125
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_coast_reef",
+    "g": "g_c2_special"
+   },
+   "phep": "skill_e_rune_beam",
+   "fx": [
+    "rune_beam"
+   ],
+   "nguon": {
+    "x": 1112.8446974754333,
+    "y": 503.5006146430969
+   },
+   "sai_so": 1.5129149532983928e-05,
+   "phep_chieu": 155,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 143.3399370701782,
+   "so_khung": 493,
+   "cho": 79.19999999925494,
+   "khung": [
+    "adv_enemy_drift_jelly_idle_2",
+    "adv_enemy_drift_jelly_idle_3",
+    "adv_enemy_drift_jelly_idle_4",
+    "adv_enemy_drift_jelly_idle_1",
+    "adv_enemy_drift_jelly_idle_2",
+    "adv_enemy_drift_jelly_idle_3",
+    "adv_enemy_drift_jelly_idle_4",
+    "adv_enemy_drift_jelly_idle_1",
+    "adv_enemy_drift_jelly_idle_2",
+    "adv_enemy_drift_jelly_cast_1",
+    "adv_enemy_drift_jelly_cast_2",
+    "adv_enemy_drift_jelly_cast_1",
+    "adv_enemy_drift_jelly_cast_2",
+    "adv_enemy_drift_jelly_cast_3",
+    "adv_enemy_drift_jelly_cast_4",
+    "adv_enemy_drift_jelly_idle_1",
+    "adv_enemy_drift_jelly_hurt_1",
+    "adv_enemy_drift_jelly_hurt_2",
+    "adv_enemy_drift_jelly_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_drift_jelly-old.jpg",
+     "sha": "a59a2d731f09525b17db4f030f4fc1ef2e588d57e941079fd5caeb8c7f87c101"
+    },
+    "idle": {
+     "path": "tran/game/enemy_drift_jelly-idle.jpg",
+     "sha": "e9c3bebe5b147056ac42d45e390058526bbc49dff082132f36b34e29680e6e70"
+    },
+    "cast": {
+     "path": "tran/game/enemy_drift_jelly-cast.jpg",
+     "sha": "48a1e3c4be19cadbe578c6b4cbf3cb5b2903b7b217148729112bc222dc077d36"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_drift_jelly-hurt.jpg",
+     "sha": "29175d982f6be1f9de3cd22fc312e02075e83201a51bedc770aeaab5af92f5c3"
+    }
+   },
+   "ty_le_than": 1.010872961351885,
+   "chenh_chan": -71.11885032229839,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_drift_jelly_cast_1",
+    "adv_enemy_drift_jelly_cast_2",
+    "adv_enemy_drift_jelly_cast_1",
+    "adv_enemy_drift_jelly_cast_2",
+    "adv_enemy_drift_jelly_cast_3",
+    "adv_enemy_drift_jelly_cast_4",
+    "adv_enemy_drift_jelly_hurt_1",
+    "adv_enemy_drift_jelly_hurt_2",
+    "adv_enemy_drift_jelly_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_drift_jelly-old.jpg",
+   "tran/game/enemy_drift_jelly-idle.jpg",
+   "tran/game/enemy_drift_jelly-cast.jpg",
+   "tran/game/enemy_drift_jelly-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/brine_wraith",
+  "tep": "enemy_brine_wraith",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_brine_wraith",
+   "co": [
+    215.515625,
+    215.515625
+   ],
+   "nhom": {
+    "kind": "normal",
+    "map": "map_coast_beach",
+    "g": "g_c1_d"
+   },
+   "phep": "skill_e_wraith_touch",
+   "fx": [
+    "wraith_touch"
+   ],
+   "nguon": {
+    "x": 1188.0704198777676,
+    "y": 669.2326138019562
+   },
+   "sai_so": 9.250709466320807e-06,
+   "phep_chieu": 146,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 142.68927312405575,
+   "so_khung": 426,
+   "cho": 66.30000000074506,
+   "khung": [
+    "adv_enemy_brine_wraith_idle_2",
+    "adv_enemy_brine_wraith_idle_3",
+    "adv_enemy_brine_wraith_idle_4",
+    "adv_enemy_brine_wraith_idle_1",
+    "adv_enemy_brine_wraith_idle_2",
+    "adv_enemy_brine_wraith_idle_3",
+    "adv_enemy_brine_wraith_idle_4",
+    "adv_enemy_brine_wraith_idle_1",
+    "adv_enemy_brine_wraith_cast_1",
+    "adv_enemy_brine_wraith_cast_2",
+    "adv_enemy_brine_wraith_cast_1",
+    "adv_enemy_brine_wraith_cast_2",
+    "adv_enemy_brine_wraith_cast_3",
+    "adv_enemy_brine_wraith_cast_4",
+    "adv_enemy_brine_wraith_idle_1",
+    "adv_enemy_brine_wraith_hurt_1",
+    "adv_enemy_brine_wraith_hurt_2",
+    "adv_enemy_brine_wraith_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_brine_wraith-old.jpg",
+     "sha": "f4c6813434f3cc0933a9c40df556a2165b3153c49e92441d66f46e5dd7c8fd3e"
+    },
+    "idle": {
+     "path": "tran/game/enemy_brine_wraith-idle.jpg",
+     "sha": "7bf9ad7f9cd389fcd2832550dc8c6010a84567896e2d2faed0e232e7128f6e20"
+    },
+    "cast": {
+     "path": "tran/game/enemy_brine_wraith-cast.jpg",
+     "sha": "18e35a73f325ca2649ee254273538d94a72dc5230a8ba18521081a3759242076"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_brine_wraith-hurt.jpg",
+     "sha": "5daccca684ac2d11606547a0d6db1001654c63d233cf949b893cdef830950e33"
+    }
+   },
+   "ty_le_than": 1.0110114001737136,
+   "chenh_chan": -17.53847122288073,
+   "bay": true,
+   "khung_chuyen": [
+    "adv_enemy_brine_wraith_cast_1",
+    "adv_enemy_brine_wraith_cast_2",
+    "adv_enemy_brine_wraith_cast_1",
+    "adv_enemy_brine_wraith_cast_2",
+    "adv_enemy_brine_wraith_cast_3",
+    "adv_enemy_brine_wraith_cast_4",
+    "adv_enemy_brine_wraith_hurt_1",
+    "adv_enemy_brine_wraith_hurt_2",
+    "adv_enemy_brine_wraith_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, giữ khoảng bay so với bóng. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_brine_wraith-old.jpg",
+   "tran/game/enemy_brine_wraith-idle.jpg",
+   "tran/game/enemy_brine_wraith-cast.jpg",
+   "tran/game/enemy_brine_wraith-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/shell_knight",
+  "tep": "enemy_shell_knight",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_shell_knight",
+   "co": [
+    285.4375,
+    285.4375
+   ],
+   "nhom": {
+    "kind": "elite",
+    "map": "map_coast_beach",
+    "g": "g_c1_elite"
+   },
+   "phep": "skill_e_metal_claw",
+   "fx": [
+    "metal_claw"
+   ],
+   "nguon": {
+    "x": 1053.5466695623472,
+    "y": 737.2362221097574
+   },
+   "sai_so": 6.155169167387175e-05,
+   "phep_chieu": 142,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 141.210842395715,
+   "so_khung": 436,
+   "cho": 52.400000002235174,
+   "khung": [
+    "adv_enemy_shell_knight_idle_2",
+    "adv_enemy_shell_knight_idle_3",
+    "adv_enemy_shell_knight_idle_4",
+    "adv_enemy_shell_knight_idle_1",
+    "adv_enemy_shell_knight_idle_2",
+    "adv_enemy_shell_knight_idle_3",
+    "adv_enemy_shell_knight_idle_4",
+    "adv_enemy_shell_knight_idle_1",
+    "adv_enemy_shell_knight_idle_2",
+    "adv_enemy_shell_knight_attack_1",
+    "adv_enemy_shell_knight_attack_2",
+    "adv_enemy_shell_knight_attack_3",
+    "adv_enemy_shell_knight_attack_4",
+    "adv_enemy_shell_knight_idle_1",
+    "adv_enemy_shell_knight_idle_2",
+    "adv_enemy_shell_knight_hurt_1",
+    "adv_enemy_shell_knight_hurt_2",
+    "adv_enemy_shell_knight_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_shell_knight-old.jpg",
+     "sha": "1cb96bbca7c932cb114f3544d8751bb3644214ce552b745315488ba12fa558ff"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_shell_knight-idle.jpg",
+     "sha": "ffa17f0c60e023b0d5eac50d292636effc7f62935955d5acaed2229779912f62"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_shell_knight-cast.jpg",
+     "sha": "fcf84d12a13123e7f8978a49e8d8b51cce27522aae52969f628c3333f88b3a0d"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_shell_knight-hurt.jpg",
+     "sha": "5ed8b19cf61973dc5ae0a51b093578f7696a9916b0cd1c91da9323dd36d39fdf"
+    }
+   },
+   "ty_le_than": 1.0000216794266965,
+   "chenh_chan": 0.0,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_shell_knight_attack_1",
+    "adv_enemy_shell_knight_attack_2",
+    "adv_enemy_shell_knight_attack_3",
+    "adv_enemy_shell_knight_attack_4",
+    "adv_enemy_shell_knight_hurt_1",
+    "adv_enemy_shell_knight_hurt_2",
+    "adv_enemy_shell_knight_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_shell_knight-old.jpg",
+   "tran/mep/enemy_shell_knight-idle.jpg",
+   "tran/mep/enemy_shell_knight-cast.jpg",
+   "tran/mep/enemy_shell_knight-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/abyss_kraken",
+  "tep": "enemy_abyss_kraken",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_abyss_kraken",
+   "co": [
+    376.796875,
+    376.796875
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_coast_cove",
+    "g": "g_c3_boss"
+   },
+   "phep": "skill_e_bubble",
+   "fx": [
+    "bubble_spray"
+   ],
+   "nguon": {
+    "x": 1184.831078669522,
+    "y": 558.8031620430993
+   },
+   "sai_so": 1.9829537341245205e-05,
+   "phep_chieu": 151,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 141.45224302842516,
+   "so_khung": 526,
+   "cho": 147.89999999850988,
+   "khung": [
+    "adv_enemy_abyss_kraken_idle_2",
+    "adv_enemy_abyss_kraken_idle_3",
+    "adv_enemy_abyss_kraken_idle_4",
+    "adv_enemy_abyss_kraken_idle_1",
+    "adv_enemy_abyss_kraken_idle_2",
+    "adv_enemy_abyss_kraken_idle_3",
+    "adv_enemy_abyss_kraken_idle_4",
+    "adv_enemy_abyss_kraken_idle_1",
+    "adv_enemy_abyss_kraken_idle_2",
+    "adv_enemy_abyss_kraken_idle_3",
+    "adv_enemy_abyss_kraken_cast_1",
+    "adv_enemy_abyss_kraken_cast_2",
+    "adv_enemy_abyss_kraken_cast_1",
+    "adv_enemy_abyss_kraken_cast_2",
+    "adv_enemy_abyss_kraken_cast_3",
+    "adv_enemy_abyss_kraken_cast_4",
+    "adv_enemy_abyss_kraken_idle_1",
+    "adv_enemy_abyss_kraken_hurt_1",
+    "adv_enemy_abyss_kraken_hurt_2",
+    "adv_enemy_abyss_kraken_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_abyss_kraken-old.jpg",
+     "sha": "0cdc571ed6ab8cc0d9fe6fae832e20fc465f9bd45c8e31c5aafd332ad75382bf"
+    },
+    "idle": {
+     "path": "tran/game/enemy_abyss_kraken-idle.jpg",
+     "sha": "aa12cc35fc30d5c9216e0da155227456d7e51346013b82054a0e235f655e1f52"
+    },
+    "cast": {
+     "path": "tran/game/enemy_abyss_kraken-cast.jpg",
+     "sha": "f557475d60f8bbc7f89ef0c31729c4d1ee7e8f703c239a2913cc455a2d40df50"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_abyss_kraken-hurt.jpg",
+     "sha": "2b62cca0d52f345f415448b765901d72c68ba0a0c40540cc4f56ce644f2a442f"
+    }
+   },
+   "ty_le_than": 0.9336329239130318,
+   "chenh_chan": 0.3903805772800979,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_abyss_kraken_cast_1",
+    "adv_enemy_abyss_kraken_cast_2",
+    "adv_enemy_abyss_kraken_cast_1",
+    "adv_enemy_abyss_kraken_cast_2",
+    "adv_enemy_abyss_kraken_cast_3",
+    "adv_enemy_abyss_kraken_cast_4",
+    "adv_enemy_abyss_kraken_hurt_1",
+    "adv_enemy_abyss_kraken_hurt_2",
+    "adv_enemy_abyss_kraken_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_abyss_kraken-old.jpg",
+   "tran/game/enemy_abyss_kraken-idle.jpg",
+   "tran/game/enemy_abyss_kraken-cast.jpg",
+   "tran/game/enemy_abyss_kraken-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/abyss_kraken",
+  "tep": "enemy_abyss_kraken_p2",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_abyss_kraken_p2",
+   "co": [
+    376.796875,
+    376.796875
+   ],
+   "nhom": {
+    "kind": "boss",
+    "map": "map_coast_cove",
+    "g": "g_c3_boss"
+   },
+   "phep": "skill_e_bubble",
+   "fx": [
+    "bubble_spray"
+   ],
+   "nguon": {
+    "x": 1199.0051563745365,
+    "y": 590.5038973093033
+   },
+   "sai_so": 1.5974144231143423e-05,
+   "phep_chieu": 150,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 139.90490124356734,
+   "so_khung": 460,
+   "cho": 150.19999999925494,
+   "khung": [
+    "adv_enemy_abyss_kraken_p2_idle_2",
+    "adv_enemy_abyss_kraken_p2_idle_3",
+    "adv_enemy_abyss_kraken_p2_idle_4",
+    "adv_enemy_abyss_kraken_p2_idle_1",
+    "adv_enemy_abyss_kraken_p2_idle_2",
+    "adv_enemy_abyss_kraken_p2_idle_3",
+    "adv_enemy_abyss_kraken_p2_idle_4",
+    "adv_enemy_abyss_kraken_p2_idle_1",
+    "adv_enemy_abyss_kraken_p2_idle_2",
+    "adv_enemy_abyss_kraken_p2_cast_1",
+    "adv_enemy_abyss_kraken_p2_cast_2",
+    "adv_enemy_abyss_kraken_p2_cast_1",
+    "adv_enemy_abyss_kraken_p2_cast_2",
+    "adv_enemy_abyss_kraken_p2_cast_3",
+    "adv_enemy_abyss_kraken_p2_cast_4",
+    "adv_enemy_abyss_kraken_p2_idle_1",
+    "adv_enemy_abyss_kraken_p2_hurt_1",
+    "adv_enemy_abyss_kraken_p2_hurt_2",
+    "adv_enemy_abyss_kraken_p2_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_abyss_kraken_p2-old.jpg",
+     "sha": "bea3f3057f3174ed3dd52264e6e72dba51bd63af12d079cdfc2201150f9c6de5"
+    },
+    "idle": {
+     "path": "tran/game/enemy_abyss_kraken_p2-idle.jpg",
+     "sha": "01d063373445319e83b13f3c3a889a100f6db72d8c5c0c68ef307eb2e7079d02"
+    },
+    "cast": {
+     "path": "tran/game/enemy_abyss_kraken_p2-cast.jpg",
+     "sha": "92bbc93be1431ff6862da948ebc7daacb1b19d13c90261d0f9da525a4c38da6c"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_abyss_kraken_p2-hurt.jpg",
+     "sha": "212a51c6d65c9fc0e0e9ac262fb44ac11c543913702e84006d038effee140ea4"
+    }
+   },
+   "ty_le_than": 0.9725536717435511,
+   "chenh_chan": -1.3457976287511428,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_abyss_kraken_p2_cast_1",
+    "adv_enemy_abyss_kraken_p2_cast_2",
+    "adv_enemy_abyss_kraken_p2_cast_1",
+    "adv_enemy_abyss_kraken_p2_cast_2",
+    "adv_enemy_abyss_kraken_p2_cast_3",
+    "adv_enemy_abyss_kraken_p2_cast_4",
+    "adv_enemy_abyss_kraken_p2_hurt_1",
+    "adv_enemy_abyss_kraken_p2_hurt_2",
+    "adv_enemy_abyss_kraken_p2_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_abyss_kraken_p2-old.jpg",
+   "tran/game/enemy_abyss_kraken_p2-idle.jpg",
+   "tran/game/enemy_abyss_kraken_p2-cast.jpg",
+   "tran/game/enemy_abyss_kraken_p2-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/mimic_forest",
+  "tep": "enemy_mimic_forest",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_mimic_forest",
+   "co": [
+    544,
+    544
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_forest_hollow",
+    "g": "g_n1_mimic"
+   },
+   "phep": "skill_e_tusk_charge",
+   "fx": [
+    "tusk_charge"
+   ],
+   "nguon": {
+    "x": 617.5635282546282,
+    "y": 585.0324502903968
+   },
+   "sai_so": 2.2886400302795195e-05,
+   "phep_chieu": 205,
+   "sai_so_chieu": 9.094947017729282e-13,
+   "fps": 142.90908073946542,
+   "so_khung": 512,
+   "cho": 64.39999999850988,
+   "khung": [
+    "adv_enemy_mimic_forest_idle_2",
+    "adv_enemy_mimic_forest_idle_3",
+    "adv_enemy_mimic_forest_idle_4",
+    "adv_enemy_mimic_forest_idle_1",
+    "adv_enemy_mimic_forest_idle_2",
+    "adv_enemy_mimic_forest_idle_3",
+    "adv_enemy_mimic_forest_idle_4",
+    "adv_enemy_mimic_forest_idle_1",
+    "adv_enemy_mimic_forest_idle_2",
+    "adv_enemy_mimic_forest_idle_3",
+    "adv_enemy_mimic_forest_attack_1",
+    "adv_enemy_mimic_forest_attack_2",
+    "adv_enemy_mimic_forest_attack_3",
+    "adv_enemy_mimic_forest_attack_4",
+    "adv_enemy_mimic_forest_idle_1",
+    "adv_enemy_mimic_forest_hurt_1",
+    "adv_enemy_mimic_forest_hurt_2",
+    "adv_enemy_mimic_forest_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/game/enemy_mimic_forest-old.jpg",
+     "sha": "b5fa83ee30eeeb0788089e6a6ae2c2f782c7e4f589fbc53e773995f746a22c17"
+    },
+    "idle": {
+     "path": "tran/game/enemy_mimic_forest-idle.jpg",
+     "sha": "5c5b66b307307bf0149e09cd8cc7c8257632373e5f56b94318019d49a2b86b18"
+    },
+    "cast": {
+     "path": "tran/game/enemy_mimic_forest-cast.jpg",
+     "sha": "8fa6ad9861b80e9a2c5385e66081dc45c27851420b2ce1e91ffb76e8aa293a10"
+    },
+    "hurt": {
+     "path": "tran/game/enemy_mimic_forest-hurt.jpg",
+     "sha": "6e7c9ea64c7673e80b0ad87b54148a34e150ca239125a458cfe1f2ec8e35652f"
+    }
+   },
+   "ty_le_than": 0.9806505102729091,
+   "chenh_chan": -2.0916544887754753,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_mimic_forest_attack_1",
+    "adv_enemy_mimic_forest_attack_2",
+    "adv_enemy_mimic_forest_attack_3",
+    "adv_enemy_mimic_forest_attack_4",
+    "adv_enemy_mimic_forest_hurt_1",
+    "adv_enemy_mimic_forest_hurt_2",
+    "adv_enemy_mimic_forest_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/game/enemy_mimic_forest-old.jpg",
+   "tran/game/enemy_mimic_forest-idle.jpg",
+   "tran/game/enemy_mimic_forest-cast.jpg",
+   "tran/game/enemy_mimic_forest-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/mimic_mountain",
+  "tep": "enemy_mimic_mountain",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_mimic_mountain",
+   "co": [
+    544.46875,
+    544.46875
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_mountain_pass",
+    "g": "g_n4_mimic"
+   },
+   "phep": "skill_e_rock_slam",
+   "fx": [
+    "rock_fist"
+   ],
+   "nguon": {
+    "x": 1030.0484818220139,
+    "y": 614.0419254302979
+   },
+   "sai_so": 4.947845152329143e-06,
+   "phep_chieu": 188,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 139.09338679859425,
+   "so_khung": 445,
+   "cho": 57.100000001490116,
+   "khung": [
+    "adv_enemy_mimic_mountain_idle_2",
+    "adv_enemy_mimic_mountain_idle_3",
+    "adv_enemy_mimic_mountain_idle_4",
+    "adv_enemy_mimic_mountain_idle_1",
+    "adv_enemy_mimic_mountain_idle_2",
+    "adv_enemy_mimic_mountain_idle_3",
+    "adv_enemy_mimic_mountain_idle_4",
+    "adv_enemy_mimic_mountain_idle_1",
+    "adv_enemy_mimic_mountain_idle_2",
+    "adv_enemy_mimic_mountain_attack_1",
+    "adv_enemy_mimic_mountain_attack_2",
+    "adv_enemy_mimic_mountain_attack_3",
+    "adv_enemy_mimic_mountain_attack_4",
+    "adv_enemy_mimic_mountain_idle_1",
+    "adv_enemy_mimic_mountain_hurt_1",
+    "adv_enemy_mimic_mountain_hurt_2",
+    "adv_enemy_mimic_mountain_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_mimic_mountain-old.jpg",
+     "sha": "bb25d13e096be48e85cacd8c5518f2d1f11d7bf1fcb968f93a7825b11d3ab839"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_mimic_mountain-idle.jpg",
+     "sha": "0964df841d2029c6decf0eabe6a5d4adc70bfb3730f90764827d7051ac05ab76"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_mimic_mountain-cast.jpg",
+     "sha": "0bca75ce37c92cd8ce3411229f2a1f96aed6846c504d382167860ae1f151d7cf"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_mimic_mountain-hurt.jpg",
+     "sha": "341048a184aaad8a6dc2cdb8e4f228aecf3e8e325379e8a2c9b202ecb365590e"
+    }
+   },
+   "ty_le_than": 1.0074155238311766,
+   "chenh_chan": -1.0723494060069925,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_mimic_mountain_attack_1",
+    "adv_enemy_mimic_mountain_attack_2",
+    "adv_enemy_mimic_mountain_attack_3",
+    "adv_enemy_mimic_mountain_attack_4",
+    "adv_enemy_mimic_mountain_hurt_1",
+    "adv_enemy_mimic_mountain_hurt_2",
+    "adv_enemy_mimic_mountain_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_mimic_mountain-old.jpg",
+   "tran/mep/enemy_mimic_mountain-idle.jpg",
+   "tran/mep/enemy_mimic_mountain-cast.jpg",
+   "tran/mep/enemy_mimic_mountain-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/mimic_ruins",
+  "tep": "enemy_mimic_ruins",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_mimic_ruins",
+   "co": [
+    713.90625,
+    713.90625
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_ruins_crypt",
+    "g": "g_n6_mimic"
+   },
+   "phep": "skill_e_rock_slam",
+   "fx": [
+    "rock_fist"
+   ],
+   "nguon": {
+    "x": 1050.474292755127,
+    "y": 643.100001335144
+   },
+   "sai_so": 5.444600403001153e-06,
+   "phep_chieu": 212,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 140.7469342251951,
+   "so_khung": 506,
+   "cho": 49.399999998509884,
+   "khung": [
+    "adv_enemy_mimic_ruins_idle_2",
+    "adv_enemy_mimic_ruins_idle_3",
+    "adv_enemy_mimic_ruins_idle_4",
+    "adv_enemy_mimic_ruins_idle_1",
+    "adv_enemy_mimic_ruins_idle_2",
+    "adv_enemy_mimic_ruins_idle_3",
+    "adv_enemy_mimic_ruins_idle_4",
+    "adv_enemy_mimic_ruins_idle_1",
+    "adv_enemy_mimic_ruins_idle_2",
+    "adv_enemy_mimic_ruins_attack_1",
+    "adv_enemy_mimic_ruins_attack_2",
+    "adv_enemy_mimic_ruins_attack_3",
+    "adv_enemy_mimic_ruins_attack_4",
+    "adv_enemy_mimic_ruins_idle_1",
+    "adv_enemy_mimic_ruins_hurt_1",
+    "adv_enemy_mimic_ruins_hurt_2",
+    "adv_enemy_mimic_ruins_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_mimic_ruins-old.jpg",
+     "sha": "fdcbccf36e7a8a9d00641ba6f41a764b30e1d81f34bbb03d41205845307dbfc2"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_mimic_ruins-idle.jpg",
+     "sha": "713f55cb095964b1b3d31b216ca8ba141d22ce664ccf1168988e0b968733bd71"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_mimic_ruins-cast.jpg",
+     "sha": "19065bc328126e31d23f50474763712451c4268c76ca79bf9d6bee31d093ca18"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_mimic_ruins-hurt.jpg",
+     "sha": "b768c84db53892280d133409a33ec57a0c034226fbf189764c8e69903f4b47f8"
+    }
+   },
+   "ty_le_than": 1.0771795755979745,
+   "chenh_chan": 0.0,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_mimic_ruins_attack_1",
+    "adv_enemy_mimic_ruins_attack_2",
+    "adv_enemy_mimic_ruins_attack_3",
+    "adv_enemy_mimic_ruins_attack_4",
+    "adv_enemy_mimic_ruins_hurt_1",
+    "adv_enemy_mimic_ruins_hurt_2",
+    "adv_enemy_mimic_ruins_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_mimic_ruins-old.jpg",
+   "tran/mep/enemy_mimic_ruins-idle.jpg",
+   "tran/mep/enemy_mimic_ruins-cast.jpg",
+   "tran/mep/enemy_mimic_ruins-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/mimic_coast",
+  "tep": "enemy_mimic_coast",
+  "cong": "QĐ5",
+  "ket_qua": "dat",
+  "so_do": {
+   "id": "enemy_mimic_coast",
+   "co": [
+    563.671875,
+    563.671875
+   ],
+   "nhom": {
+    "kind": "special",
+    "map": "map_coast_reef",
+    "g": "g_c2_mimic"
+   },
+   "phep": "skill_e_bubble",
+   "fx": [
+    "bubble_spray"
+   ],
+   "nguon": {
+    "x": 1149.9033534526825,
+    "y": 539.9896852970123
+   },
+   "sai_so": 6.94751907810915e-06,
+   "phep_chieu": 129,
+   "sai_so_chieu": 7.958078640513122e-13,
+   "fps": 143.41590612788426,
+   "so_khung": 540,
+   "cho": 67.39999999850988,
+   "khung": [
+    "adv_enemy_mimic_coast_idle_2",
+    "adv_enemy_mimic_coast_idle_3",
+    "adv_enemy_mimic_coast_idle_4",
+    "adv_enemy_mimic_coast_idle_1",
+    "adv_enemy_mimic_coast_idle_2",
+    "adv_enemy_mimic_coast_idle_3",
+    "adv_enemy_mimic_coast_idle_4",
+    "adv_enemy_mimic_coast_idle_1",
+    "adv_enemy_mimic_coast_idle_2",
+    "adv_enemy_mimic_coast_idle_3",
+    "adv_enemy_mimic_coast_cast_1",
+    "adv_enemy_mimic_coast_cast_2",
+    "adv_enemy_mimic_coast_cast_1",
+    "adv_enemy_mimic_coast_cast_2",
+    "adv_enemy_mimic_coast_cast_3",
+    "adv_enemy_mimic_coast_cast_4",
+    "adv_enemy_mimic_coast_idle_1",
+    "adv_enemy_mimic_coast_hurt_1",
+    "adv_enemy_mimic_coast_hurt_2",
+    "adv_enemy_mimic_coast_hurt_3"
+   ],
+   "tep": {
+    "old": {
+     "path": "tran/mep/enemy_mimic_coast-old.jpg",
+     "sha": "b73c12d6dba1714d2d4d78d3e2126e1f9a5e327da7988f5c386a5efc457eb937"
+    },
+    "idle": {
+     "path": "tran/mep/enemy_mimic_coast-idle.jpg",
+     "sha": "2e69c70b4714dac7d585843c728dd4ac4ce259255d43ea510c900c2012d226e9"
+    },
+    "cast": {
+     "path": "tran/mep/enemy_mimic_coast-cast.jpg",
+     "sha": "095a815d925eb137c512059a21304dd706edf7f6c7f5b6301fe14b6b11edcc38"
+    },
+    "hurt": {
+     "path": "tran/mep/enemy_mimic_coast-hurt.jpg",
+     "sha": "4f0d8538c1f9845d4da723ac46009db6470a688d8d7b89f5b101156da207efef"
+    }
+   },
+   "ty_le_than": 0.9841083574387547,
+   "chenh_chan": 0.0,
+   "bay": false,
+   "khung_chuyen": [
+    "adv_enemy_mimic_coast_cast_1",
+    "adv_enemy_mimic_coast_cast_2",
+    "adv_enemy_mimic_coast_cast_1",
+    "adv_enemy_mimic_coast_cast_2",
+    "adv_enemy_mimic_coast_cast_3",
+    "adv_enemy_mimic_coast_cast_4",
+    "adv_enemy_mimic_coast_hurt_1",
+    "adv_enemy_mimic_coast_hurt_2",
+    "adv_enemy_mimic_coast_hurt_3"
+   ],
+   "nhan_xet": "Ảnh cũ và mới cùng hạng. Hướng trái, chân trên mặt sân. Thấy động tác và phản ứng. Không thấy chuyển về hình cũ trong dải ghi."
+  },
+  "nguong": "Cùng sân dev 1920×1080, ảnh nghỉ, chiêu, bị đánh. Kiểm hình cũ, FPS, nguồn chuyển hệ <0,001 px, quan sát chuyển động qua log.",
+  "bang_chung": [
+   "tran/TRAN.html",
+   "tran/do.json",
+   "tran/mep/enemy_mimic_coast-old.jpg",
+   "tran/mep/enemy_mimic_coast-idle.jpg",
+   "tran/mep/enemy_mimic_coast-cast.jpg",
+   "tran/mep/enemy_mimic_coast-hurt.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ }
+]

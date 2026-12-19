@@ -120,6 +120,7 @@ export class ActPlayer {
         const feetOf = (side: FxAnchor['side'] | undefined) => units.filter((u) => u.side === side).map((u) => ({ x: u.feet.x, y: u.feet.y }));
         const actingSide = from?.side ?? (a ? (a.side === 'ally' ? 'enemy' : 'ally') : undefined);
         this.h.stage3d?.play(VFX3D[act.fx], p.x, p.y, p.width, act.dur, this.h.add, {
+          emission: from?.liveEmission,
           scale: act.size ?? 1, from: from ? { x: from.feet.x, y: from.feet.y } : undefined, color: (act.color as number | undefined) ?? null, row,
           targets: row ? feetOf(a?.side) : a ? [{ x: a.feet.x, y: a.feet.y }] : [], friends: feetOf(actingSide),
           struck: (cue.struck ?? []).map((id) => anchors.get(id)).filter((u): u is FxAnchor => !!u && (!a || u.side === a.side)).map((u) => ({ x: u.feet.x, y: u.feet.y })), ...(a ? { heightPx: a.height } : {}),

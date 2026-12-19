@@ -241,6 +241,7 @@ export class BattleScene extends Phaser.Scene {
           // A puppet's head is where its eyes are now (it ducks, rears, is knocked back); a picture's is guessed from its box.
           head: this.units.puppets.head(u.id) ?? { x: u.feet.x + (u.side === 'ally' ? 1 : -1) * u.width * 0.16, y: u.feet.y - u.height * 0.58 },
           emission: this.units.emission(u.id),
+          liveEmission: () => this.units.emission(u.id),
           picture: this.units.picture(u.id),
           ghosts: () => this.units.ghosts(u.id),
           part: (name: string) => (name === 'mouth' ? this.units.emission(u.id) : null) ?? this.units.puppets.anchor(u.id, name),
