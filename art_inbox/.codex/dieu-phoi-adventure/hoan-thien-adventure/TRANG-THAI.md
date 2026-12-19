@@ -1,0 +1,959 @@
+# Adventure · G1 · phân xử
+Đợt dot-codex-20261219-02. Chưa đủ §0. Không tự nhận ảnh.
+- Kế tiếp — G2 Mèo Muội và CP1
+- Chờ chủ — Chưa có trang mở
+- [('chưa làm', 796), ('đang làm', 81), ('đã duyệt', 51), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 2)]
+- Git ui-popup-standard, mốc trước commit 98a687a77b1bc08d0381d49934259a73366d4ec9. Nếu có commit kế tiếp của chính chỉ thị, đối chiếu lịch sử, nội dung và cây Git trước khi tiếp tục.
+- U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm lại moc.json, 167 SHA của tep.tsv, git status, git diff và hồ sơ trước khi nhập duyet/duyet-*.json.
+- Khóa theo §1A/B, 13 ngoại lệ không mở. Giữ D02–09, D05 theo §5 G2. Chờ CP1 trước G3, CP3 và ≥2/3 trước lô. Chưa mở CP5.
+## SHA-256
+be40372bce47e3d5afa14b0d60d136c954e13f4c8641c43037192cf13e342165  so-trang-thai.json
+f5fef95804850b4da2604cafc5b0c4033cd2af364f5daed3dc8fcff31328c321  so-luot.json
+67003a3bd6899df6e694c6eeeed6d6dcf545019bdf6a7af0591b94775992981c  dot-codex-20261219-02/kiem/cong-kiem.json
+b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
+b3b8358f8fe5ec54457d90fe4c3fcf467c014b37433699a32b4e25c5d7c169f9  ../PROMPT-CODEX-HOAN-THIEN.txt
+4b84c757572c6fe4eb118bdaf9ca8eb34b74da2c2cb5457d7fb93983c91e07a6  ../dot-codex-20261219-01/kiem/tep.tsv
+bd7dd65640deff425857d95bf36750b5ef94c1fe434ab8ab9e64282fbc33d188  dot-codex-20261219-02/kiem/moc.json
+
+## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
+- A/map_coast_beach null bổ sung 0
+- A/map_coast_cove null bổ sung 0
+- A/map_coast_reef null bổ sung 0
+- A/map_coast_sunken null bổ sung 0
+- A/map_coast_whirl null bổ sung 0
+- A/map_darklamp_citadel null bổ sung 0
+- A/map_darklamp_clock null bổ sung 0
+- A/map_darklamp_fountain null bổ sung 0
+- A/map_darklamp_library null bổ sung 0
+- A/map_darklamp_lighthouse null bổ sung 0
+- A/map_forest_deep null bổ sung 0
+- A/map_forest_edge null bổ sung 0
+- A/map_forest_falls null bổ sung 0
+- A/map_forest_heart null bổ sung 0
+- A/map_forest_hollow null bổ sung 0
+- A/map_forest_marsh null bổ sung 0
+- A/map_mountain_foot null bổ sung 0
+- A/map_mountain_mine null bổ sung 0
+- A/map_mountain_pass null bổ sung 0
+- A/map_mountain_peak null bổ sung 0
+- A/map_mountain_tunnels null bổ sung 0
+- A/map_ruins_crypt null bổ sung 0
+- A/map_ruins_gate null bổ sung 0
+- A/map_ruins_hall null bổ sung 0
+- A/map_ruins_sanctum null bổ sung 0
+- A/map_ruins_workshop null bổ sung 0
+- A/map_sleepless_gate null bổ sung 0
+- A/map_sleepless_hill null bổ sung 0
+- A/map_sleepless_loom null bổ sung 0
+- A/map_sleepless_shade null bổ sung 0
+- A/map_sleepless_village null bổ sung 0
+- A/map_storm_eyrie null bổ sung 0
+- A/map_storm_isles null bổ sung 0
+- A/map_storm_landing null bổ sung 0
+- A/map_storm_nest null bổ sung 0
+- A/map_storm_rods null bổ sung 0
+- A/map_turtle_crown null bổ sung 0
+- A/map_turtle_fossil null bổ sung 0
+- A/map_turtle_ridge null bổ sung 0
+- A/map_turtle_shore null bổ sung 0
+- A/map_turtle_slide null bổ sung 0
+- B/map_coast_beach 2 bổ sung 0
+- B/map_coast_cove 2 bổ sung 0
+- B/map_coast_reef 1 bổ sung 0
+- B/map_coast_sunken 0 bổ sung 0
+- B/map_coast_whirl 1 bổ sung 0
+- B/map_darklamp_citadel 2 bổ sung 0
+- B/map_darklamp_clock 0 bổ sung 0
+- B/map_darklamp_fountain 0 bổ sung 0
+- B/map_darklamp_library 0 bổ sung 0
+- B/map_darklamp_lighthouse 2 bổ sung 0
+- B/map_forest_deep null bổ sung 0
+- B/map_forest_edge 3 bổ sung 0
+- B/map_forest_falls 3 bổ sung 0
+- B/map_forest_heart 1 bổ sung 0
+- B/map_forest_hollow 0 bổ sung 0
+- B/map_forest_marsh 3 bổ sung 0
+- B/map_mountain_foot 1 bổ sung 0
+- B/map_mountain_mine 1 bổ sung 0
+- B/map_mountain_pass 0 bổ sung 0
+- B/map_mountain_peak null bổ sung 0
+- B/map_mountain_tunnels 1 bổ sung 0
+- B/map_ruins_crypt 1 bổ sung 0
+- B/map_ruins_gate 3 bổ sung 0
+- B/map_ruins_hall 1 bổ sung 0
+- B/map_ruins_sanctum 0 bổ sung 0
+- B/map_ruins_workshop 0 bổ sung 0
+- B/map_sleepless_gate 0 bổ sung 0
+- B/map_sleepless_hill 0 bổ sung 0
+- B/map_sleepless_loom 0 bổ sung 0
+- B/map_sleepless_shade 0 bổ sung 0
+- B/map_sleepless_village 0 bổ sung 0
+- B/map_storm_eyrie 0 bổ sung 0
+- B/map_storm_isles 0 bổ sung 0
+- B/map_storm_landing 0 bổ sung 0
+- B/map_storm_nest 0 bổ sung 0
+- B/map_storm_rods 0 bổ sung 0
+- B/map_turtle_crown 0 bổ sung 0
+- B/map_turtle_fossil 0 bổ sung 0
+- B/map_turtle_ridge 0 bổ sung 0
+- B/map_turtle_shore 0 bổ sung 0
+- B/map_turtle_slide 0 bổ sung 0
+- C/dao_mai_rua 3 bổ sung 0
+- C/dinh_giong 1 bổ sung 0
+- C/hang_xoay_nuoc 3 bổ sung 0
+- C/khoang_lang 3 bổ sung 0
+- C/thanh_chim 2 bổ sung 0
+- C/thanh_den_tat 3 bổ sung 0
+- C/the_hollow 1 bổ sung 0
+- C/thung_khong_ngu 2 bổ sung 0
+- C/xuong_tuong 2 bổ sung 0
+- D/bien/accent__rong_kho_a 0 bổ sung 0
+- D/bien/accent__san_ho_a 1 bổ sung 0
+- D/bien/accent__san_ho_b 1 bổ sung 0
+- D/bien/accent__san_ho_c 2 bổ sung 0
+- D/bien/accent__vo_so_a 0 bổ sung 0
+- D/bien/accent__vo_so_b 0 bổ sung 0
+- D/bien/bark__co_than_a 0 bổ sung 0
+- D/bien/bark__co_than_b 0 bổ sung 0
+- D/bien/foliage__bui_bien_a 0 bổ sung 0
+- D/bien/foliage__bui_bien_b 0 bổ sung 0
+- D/bien/foliage__bui_bien_c 0 bổ sung 0
+- D/bien/foliage__co_tan_a 0 bổ sung 0
+- D/bien/foliage__co_tan_b 0 bổ sung 0
+- D/bien/foliage__phu_c1_a 0 bổ sung 0
+- D/bien/stone__da_bo_a 0 bổ sung 0
+- D/bien/stone__da_bo_b 0 bổ sung 0
+- D/bien/stone__da_bo_c 0 bổ sung 0
+- D/bien/stone__da_ha_a 0 bổ sung 0
+- D/bien/stone__da_ha_b 0 bổ sung 0
+- D/bien/stone__phu_c2_a 3 bổ sung 0
+- D/bien/stone__phu_c3_a 0 bổ sung 0
+- D/bien/stone__vat_moc_c1 0 bổ sung 0
+- D/bien/stone__vat_moc_c2 2 bổ sung 0
+- D/bien/wood__cau_van_doc 2 bổ sung 0
+- D/bien/wood__cau_van_goc 1 bổ sung 0
+- D/bien/wood__cau_van_ngang 2 bổ sung 0
+- D/bien/wood__choi_ca 0 bổ sung 0
+- D/bien/wood__coc_cau_van 0 bổ sung 0
+- D/bien/wood__go_troi_a 0 bổ sung 0
+- D/bien/wood__go_troi_b 0 bổ sung 0
+- D/bien/wood__neo 0 bổ sung 0
+- D/bien/wood__phao 0 bổ sung 0
+- D/bien/wood__thung_hang 0 bổ sung 0
+- D/bien/wood__vat_moc_c3 0 bổ sung 0
+- D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua null bổ sung 0
+- D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua/png 1 bổ sung 0
+- D/dao_mai_rua/bark__re_da_troi_a 1 bổ sung 0
+- D/dao_mai_rua/bark__re_da_troi_b 1 bổ sung 0
+- D/dao_mai_rua/bark__vat_moc_cay_co_mai_than 3 bổ sung 0
+- D/dao_mai_rua/foliage__co_da_a 2 bổ sung 0
+- D/dao_mai_rua/foliage__co_da_b 1 bổ sung 0
+- D/dao_mai_rua/foliage__vat_moc_cay_co_mai_tan 1 bổ sung 0
+- D/dao_mai_rua/loi_khoa_doc null bổ sung 0
+- D/dao_mai_rua/loi_khoa_ngang null bổ sung 0
+- D/dao_mai_rua/loi_mo_doc null bổ sung 0
+- D/dao_mai_rua/loi_mo_ngang null bổ sung 0
+- D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua null bổ sung 0
+- D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua/png 1 bổ sung 0
+- D/dao_mai_rua/moc-1 null bổ sung 0
+- D/dao_mai_rua/moc-2 null bổ sung 0
+- D/dao_mai_rua/moc-3 null bổ sung 0
+- D/dao_mai_rua/moc-4 null bổ sung 0
+- D/dao_mai_rua/moc-5 null bổ sung 0
+- D/dao_mai_rua/phu null bổ sung 0
+- D/dao_mai_rua/sapling__bach_lun_a 1 bổ sung 0
+- D/dao_mai_rua/sapling__bach_lun_b 1 bổ sung 0
+- D/dao_mai_rua/stone__bia_dao_mai_rua null bổ sung 0
+- D/dao_mai_rua/stone__bia_dao_mai_rua/png 1 bổ sung 0
+- D/dao_mai_rua/stone__cau_mai_a_lan_can_sau 1 bổ sung 0
+- D/dao_mai_rua/stone__cau_mai_a_lan_can_truoc 1 bổ sung 0
+- D/dao_mai_rua/stone__cau_mai_a_mat 2 bổ sung 0
+- D/dao_mai_rua/stone__cau_mai_b_lan_can_sau 1 bổ sung 0
+- D/dao_mai_rua/stone__cau_mai_b_lan_can_truoc 1 bổ sung 0
+- D/dao_mai_rua/stone__cau_mai_b_mat 1 bổ sung 0
+- D/dao_mai_rua/stone__cot_da_phien_a 1 bổ sung 0
+- D/dao_mai_rua/stone__cot_da_phien_b 1 bổ sung 0
+- D/dao_mai_rua/stone__da_vay_mai_a 1 bổ sung 0
+- D/dao_mai_rua/stone__da_vay_mai_b 2 bổ sung 0
+- D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_doc 3 bổ sung 0
+- D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_ngang 1 bổ sung 0
+- D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_doc 1 bổ sung 0
+- D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_ngang 1 bổ sung 0
+- D/dao_mai_rua/stone__phu_dao_mai_rua 2 bổ sung 0
+- D/dao_mai_rua/stone__vat_moc_cot_nghieng 1 bổ sung 0
+- D/dao_mai_rua/stone__vat_moc_dau_rua 1 bổ sung 0
+- D/dao_mai_rua/stone__vat_moc_hoa_thach 2 bổ sung 0
+- D/dao_mai_rua/stone__vat_moc_mai_nut 1 bổ sung 0
+- D/dao_mai_rua/stone__vay_hoa_thach_a 1 bổ sung 0
+- D/dao_mai_rua/stone__vay_hoa_thach_b 1 bổ sung 0
+- D/dao_mai_rua/vat-1 null bổ sung 0
+- D/dao_mai_rua/vat-2 null bổ sung 0
+- D/dao_mai_rua/vat-3 null bổ sung 0
+- D/dao_mai_rua/vat-4 null bổ sung 0
+- D/dao_mai_rua/vat-5 null bổ sung 0
+- D/dao_mai_rua/vat-6 null bổ sung 0
+- D/dao_mai_rua/vat-7 null bổ sung 0
+- D/dinh_giong/accent__goi_y_loi_an_dinh_giong null bổ sung 0
+- D/dinh_giong/accent__goi_y_loi_an_dinh_giong/png 1 bổ sung 0
+- D/dinh_giong/foliage__co_gio_a 2 bổ sung 0
+- D/dinh_giong/foliage__co_gio_b 2 bổ sung 0
+- D/dinh_giong/foliage__vat_moc_to_may 1 bổ sung 0
+- D/dinh_giong/loi_khoa_doc null bổ sung 0
+- D/dinh_giong/loi_khoa_ngang null bổ sung 0
+- D/dinh_giong/loi_mo_doc null bổ sung 0
+- D/dinh_giong/loi_mo_ngang null bổ sung 0
+- D/dinh_giong/magic__suoi_hoi_dinh_giong null bổ sung 0
+- D/dinh_giong/magic__suoi_hoi_dinh_giong/png 1 bổ sung 0
+- D/dinh_giong/moc-1 null bổ sung 0
+- D/dinh_giong/moc-2 null bổ sung 0
+- D/dinh_giong/moc-3 null bổ sung 0
+- D/dinh_giong/moc-4 null bổ sung 0
+- D/dinh_giong/moc-5 null bổ sung 0
+- D/dinh_giong/phu null bổ sung 0
+- D/dinh_giong/sapling__thong_gio_a 1 bổ sung 0
+- D/dinh_giong/sapling__thong_gio_b 1 bổ sung 0
+- D/dinh_giong/stone__bia_dinh_giong null bổ sung 0
+- D/dinh_giong/stone__bia_dinh_giong/png 1 bổ sung 0
+- D/dinh_giong/stone__cot_thu_loi_a 1 bổ sung 0
+- D/dinh_giong/stone__cot_thu_loi_b 1 bổ sung 0
+- D/dinh_giong/stone__da_troi_a 1 bổ sung 0
+- D/dinh_giong/stone__da_troi_b 1 bổ sung 0
+- D/dinh_giong/stone__granit_a 1 bổ sung 0
+- D/dinh_giong/stone__granit_b 1 bổ sung 0
+- D/dinh_giong/stone__phu_dinh_giong 2 bổ sung 0
+- D/dinh_giong/stone__vat_moc_chim_gio 1 bổ sung 0
+- D/dinh_giong/stone__vat_moc_neo_xich 1 bổ sung 0
+- D/dinh_giong/stone__vat_moc_thu_loi_lon 1 bổ sung 0
+- D/dinh_giong/stone__vat_moc_vong_dong 2 bổ sung 0
+- D/dinh_giong/vat-1 null bổ sung 0
+- D/dinh_giong/vat-2 null bổ sung 0
+- D/dinh_giong/vat-3 null bổ sung 0
+- D/dinh_giong/vat-4 null bổ sung 0
+- D/dinh_giong/vat-5 null bổ sung 0
+- D/dinh_giong/vat-6 null bổ sung 0
+- D/dinh_giong/vat-7 null bổ sung 0
+- D/dinh_giong/wood__cau_day_a_lan_can_sau 1 bổ sung 0
+- D/dinh_giong/wood__cau_day_a_lan_can_truoc 2 bổ sung 0
+- D/dinh_giong/wood__cau_day_a_mat 1 bổ sung 0
+- D/dinh_giong/wood__cau_day_b_day_phai 1 bổ sung 0
+- D/dinh_giong/wood__cau_day_b_day_trai 1 bổ sung 0
+- D/dinh_giong/wood__cau_day_b_mat 1 bổ sung 0
+- D/dinh_giong/wood__cot_co_bac_a 1 bổ sung 0
+- D/dinh_giong/wood__cot_co_bac_b 1 bổ sung 0
+- D/dinh_giong/wood__loi_dinh_giong_duong_khoa_doc 1 bổ sung 0
+- D/dinh_giong/wood__loi_dinh_giong_duong_khoa_ngang 1 bổ sung 0
+- D/dinh_giong/wood__loi_dinh_giong_duong_mo_doc 1 bổ sung 0
+- D/dinh_giong/wood__loi_dinh_giong_duong_mo_ngang 1 bổ sung 0
+- D/hang_xoay_nuoc/accent__goi_y_loi_an_hang_xoay_nuoc 1 bổ sung 0
+- D/hang_xoay_nuoc/magic__suoi_hoi_hang_xoay_nuoc 1 bổ sung 0
+- D/hang_xoay_nuoc/stone__bia_hang_xoay_nuoc 3 bổ sung 1
+- D/hang_xoay_nuoc/stone__da_uot_a 3 bổ sung 1
+- D/hang_xoay_nuoc/stone__da_uot_b 3 bổ sung 0
+- D/hang_xoay_nuoc/stone__go_da_tron_a 1 bổ sung 0
+- D/hang_xoay_nuoc/stone__go_da_tron_b 3 bổ sung 1
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_doc 1 bổ sung 0
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_doc_vom 1 bổ sung 0
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_ngang 3 bổ sung 0
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_ngang_vom 3 bổ sung 0
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_doc 2 bổ sung 0
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_doc_vom 2 bổ sung 0
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_ngang 2 bổ sung 0
+- D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_ngang_vom 2 bổ sung 0
+- D/hang_xoay_nuoc/stone__mang_da_a 1 bổ sung 0
+- D/hang_xoay_nuoc/stone__mang_da_b 2 bổ sung 0
+- D/hang_xoay_nuoc/stone__nhu_ru_a 3 bổ sung 1
+- D/hang_xoay_nuoc/stone__nhu_ru_b 3 bổ sung 1
+- D/hang_xoay_nuoc/stone__phu_khu_an 3 bổ sung 0
+- D/hang_xoay_nuoc/stone__vat_moc_vom_xoay_oc 1 bổ sung 0
+- D/mau/bui_a null bổ sung 0
+- D/mau/bui_b null bổ sung 0
+- D/mau/bui_c null bổ sung 0
+- D/mau/cau_lan_can_sau null bổ sung 0
+- D/mau/cau_lan_can_truoc null bổ sung 0
+- D/mau/cau_mat null bổ sung 0
+- D/mau/cay_lon_a_tan null bổ sung 0
+- D/mau/cay_lon_a_than null bổ sung 0
+- D/mau/cay_lon_b_tan null bổ sung 0
+- D/mau/cay_lon_b_than null bổ sung 0
+- D/mau/cay_nho_a null bổ sung 0
+- D/mau/cay_nho_b null bổ sung 0
+- D/mau/cong_cot_phai null bổ sung 0
+- D/mau/cong_cot_trai null bổ sung 0
+- D/mau/cong_vom null bổ sung 0
+- D/mau/da_a null bổ sung 0
+- D/mau/da_b null bổ sung 0
+- D/mau/da_c null bổ sung 0
+- D/mau/goi_y_loi_an null bổ sung 0
+- D/mau/hoa_thap_a null bổ sung 0
+- D/mau/hoa_thap_b null bổ sung 0
+- D/mau/hoa_thap_c null bổ sung 0
+- D/mau/kho_vach_phai null bổ sung 0
+- D/mau/kho_vach_sau null bổ sung 0
+- D/mau/kho_vach_trai null bổ sung 0
+- D/mau/la_sen_a null bổ sung 0
+- D/mau/la_sen_b null bổ sung 0
+- D/mau/lau_say_a null bổ sung 0
+- D/mau/lau_say_b null bổ sung 0
+- D/mau/phu_khu_an null bổ sung 0
+- D/mau/soi_a null bổ sung 0
+- D/mau/soi_b null bổ sung 0
+- D/nui/foliage__bui_kho_a 0 bổ sung 0
+- D/nui/foliage__bui_kho_b 0 bổ sung 0
+- D/nui/foliage__bui_kho_c 0 bổ sung 0
+- D/nui/magic__tinh_the_quang_a 0 bổ sung 0
+- D/nui/magic__tinh_the_quang_b 0 bổ sung 0
+- D/nui/magic__tinh_the_quang_c 0 bổ sung 0
+- D/nui/sapling__thong_kho_a 0 bổ sung 0
+- D/nui/sapling__thong_kho_b 0 bổ sung 0
+- D/nui/stone__cau_da_lan_can_sau 0 bổ sung 0
+- D/nui/stone__cau_da_lan_can_truoc 0 bổ sung 0
+- D/nui/stone__cau_da_mat 0 bổ sung 0
+- D/nui/stone__cot_da_a 0 bổ sung 0
+- D/nui/stone__cot_da_b 0 bổ sung 0
+- D/nui/stone__da_tang_a 0 bổ sung 0
+- D/nui/stone__da_tang_b 0 bổ sung 0
+- D/nui/stone__da_tang_c 0 bổ sung 0
+- D/nui/stone__lo_ren_bo_hoang 1 bổ sung 0
+- D/nui/stone__phu_m1_a 0 bổ sung 0
+- D/nui/stone__phu_m2_a 0 bổ sung 0
+- D/nui/stone__phu_m3_a 0 bổ sung 0
+- D/nui/stone__phu_n4_a 0 bổ sung 0
+- D/nui/stone__phu_n5_a 3 bổ sung 0
+- D/nui/stone__soi_nui_a 0 bổ sung 0
+- D/nui/stone__soi_nui_b 0 bổ sung 0
+- D/nui/stone__vach_dau_phai 0 bổ sung 0
+- D/nui/stone__vach_dau_trai 0 bổ sung 0
+- D/nui/stone__vach_doan_a 0 bổ sung 0
+- D/nui/stone__vach_doan_b 0 bổ sung 0
+- D/nui/stone__vach_doan_c 0 bổ sung 0
+- D/nui/stone__vat_moc_m3 0 bổ sung 0
+- D/nui/stone__vat_moc_n4 0 bổ sung 0
+- D/nui/stone__vat_moc_n5 1 bổ sung 0
+- D/nui/wood__cau_go_nui 0 bổ sung 0
+- D/nui/wood__khung_chong_ham 1 bổ sung 0
+- D/nui/wood__ray_mo_doc 0 bổ sung 0
+- D/nui/wood__ray_mo_ngang 0 bổ sung 0
+- D/nui/wood__vat_moc_m1 0 bổ sung 0
+- D/nui/wood__vat_moc_m2 0 bổ sung 0
+- D/nui/wood__xe_gooong 0 bổ sung 0
+- D/rung/accent__nam_phat_sang_a 0 bổ sung 0
+- D/rung/accent__nam_phat_sang_b 0 bổ sung 0
+- D/rung/accent__nam_phat_sang_c 0 bổ sung 0
+- D/rung/bark__cay_chet_a 0 bổ sung 0
+- D/rung/bark__cay_chet_b 0 bổ sung 0
+- D/rung/bark__cay_lon_c_than 3 bổ sung 0
+- D/rung/bark__cay_ngap_a 3 bổ sung 0
+- D/rung/bark__cay_ngap_b 3 bổ sung 0
+- D/rung/bark__re_troi_a 0 bổ sung 0
+- D/rung/bark__re_troi_b 0 bổ sung 0
+- D/rung/bark__vat_moc_f1 2 bổ sung 0
+- D/rung/bark__vat_moc_f3 0 bổ sung 0
+- D/rung/bark__vat_moc_n2 0 bổ sung 0
+- D/rung/foliage__cay_lon_c_tan 1 bổ sung 0
+- D/rung/foliage__co_dam_a 2 bổ sung 0
+- D/rung/foliage__co_dam_b 3 bổ sung 0
+- D/rung/foliage__co_dam_c 3 bổ sung 1
+- D/rung/foliage__phu_f1_a 1 bổ sung 0
+- D/rung/foliage__phu_f2_a 2 bổ sung 0
+- D/rung/foliage__phu_f3_a 0 bổ sung 0
+- D/rung/foliage__phu_n1_a 0 bổ sung 0
+- D/rung/foliage__phu_n2_a 0 bổ sung 0
+- D/rung/foliage__phu_n3_a 1 bổ sung 0
+- D/rung/foliage__vat_moc_f1_tan 1 bổ sung 0
+- D/rung/sapling__nam_cao_a 0 bổ sung 0
+- D/rung/sapling__nam_cao_b 0 bổ sung 0
+- D/rung/sapling__vat_moc_n1 0 bổ sung 0
+- D/rung/stone__bac_da_thac 0 bổ sung 0
+- D/rung/stone__da_reu_uot_a 0 bổ sung 0
+- D/rung/stone__da_reu_uot_b 0 bổ sung 0
+- D/rung/stone__da_reu_uot_c 0 bổ sung 0
+- D/rung/stone__vat_moc_f2 2 bổ sung 0
+- D/rung/wood__cau_ngan 2 bổ sung 0
+- D/rung/wood__vat_moc_n3 1 bổ sung 0
+- D/tan-tich/foliage__bui_tan_tich_a 1 bổ sung 0
+- D/tan-tich/foliage__bui_tan_tich_b 1 bổ sung 0
+- D/tan-tich/foliage__bui_tan_tich_c 1 bổ sung 0
+- D/tan-tich/foliage__day_leo_tuong_a 3 bổ sung 0
+- D/tan-tich/foliage__day_leo_tuong_b 1 bổ sung 0
+- D/tan-tich/magic__den_rune_a 1 bổ sung 0
+- D/tan-tich/magic__den_rune_b 1 bổ sung 0
+- D/tan-tich/magic__vat_moc_r3 0 bổ sung 0
+- D/tan-tich/stone__bac_da_a 0 bổ sung 0
+- D/tan-tich/stone__bac_da_b 0 bổ sung 0
+- D/tan-tich/stone__be_tho 1 bổ sung 0
+- D/tan-tich/stone__cot_dung_a 1 bổ sung 0
+- D/tan-tich/stone__cot_dung_b 1 bổ sung 0
+- D/tan-tich/stone__cot_gay_a 1 bổ sung 0
+- D/tan-tich/stone__cot_gay_b 1 bổ sung 0
+- D/tan-tich/stone__cot_gay_c 1 bổ sung 0
+- D/tan-tich/stone__da_lat_vo_a 1 bổ sung 0
+- D/tan-tich/stone__da_lat_vo_b 2 bổ sung 0
+- D/tan-tich/stone__da_lat_vo_c 1 bổ sung 0
+- D/tan-tich/stone__phu_n6_a 0 bổ sung 0
+- D/tan-tich/stone__phu_r1_a 1 bổ sung 0
+- D/tan-tich/stone__phu_r2_a 0 bổ sung 0
+- D/tan-tich/stone__phu_r3_a 0 bổ sung 0
+- D/tan-tich/stone__tuong_dau_phai 1 bổ sung 0
+- D/tan-tich/stone__tuong_dau_trai 1 bổ sung 0
+- D/tan-tich/stone__tuong_doan_a 3 bổ sung 0
+- D/tan-tich/stone__tuong_doan_b 3 bổ sung 0
+- D/tan-tich/stone__tuong_doan_c 3 bổ sung 0
+- D/tan-tich/stone__tuong_doc_a 2 bổ sung 0
+- D/tan-tich/stone__tuong_doc_b 2 bổ sung 0
+- D/tan-tich/stone__tuong_nho_a 1 bổ sung 0
+- D/tan-tich/stone__tuong_nho_b 1 bổ sung 0
+- D/tan-tich/stone__vat_moc_n6 0 bổ sung 0
+- D/tan-tich/stone__vat_moc_r1 2 bổ sung 0
+- D/tan-tich/stone__vat_moc_r2 0 bổ sung 0
+- D/thanh_chim/accent__goi_y_loi_an_thanh_chim 2 bổ sung 0
+- D/thanh_chim/foliage__phu_khu_an 1 bổ sung 0
+- D/thanh_chim/magic__suoi_hoi_thanh_chim 2 bổ sung 0
+- D/thanh_chim/stone__bia_thanh_chim 1 bổ sung 0
+- D/thanh_chim/stone__cot_hau_a 2 bổ sung 0
+- D/thanh_chim/stone__cot_hau_b 1 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_khoa_doc 2 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_khoa_doc_vom 2 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_khoa_ngang 1 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_khoa_ngang_vom 1 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_mo_doc 2 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_mo_doc_vom 2 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_mo_ngang 1 bổ sung 0
+- D/thanh_chim/stone__loi_thanh_chim_mo_ngang_vom 1 bổ sung 0
+- D/thanh_chim/stone__tuong_chim_a 2 bổ sung 0
+- D/thanh_chim/stone__tuong_chim_b 1 bổ sung 0
+- D/thanh_chim/stone__tuong_rong_a 1 bổ sung 0
+- D/thanh_chim/stone__tuong_rong_b 1 bổ sung 0
+- D/thanh_chim/stone__vat_moc_cong_thanh_chim 2 bổ sung 0
+- D/thanh_chim/stone__vom_do_a 1 bổ sung 0
+- D/thanh_chim/stone__vom_do_b 3 bổ sung 1
+- D/thanh_den_tat/accent__goi_y_loi_an_thanh_den_tat 1 bổ sung 0
+- D/thanh_den_tat/foliage__phu_khu_an 1 bổ sung 0
+- D/thanh_den_tat/magic__den_duong_a_sang 1 bổ sung 0
+- D/thanh_den_tat/magic__den_duong_a_tat 1 bổ sung 0
+- D/thanh_den_tat/magic__den_duong_b_tat 1 bổ sung 0
+- D/thanh_den_tat/magic__suoi_hoi_thanh_den_tat 1 bổ sung 0
+- D/thanh_den_tat/stone__bac_them_a 1 bổ sung 0
+- D/thanh_den_tat/stone__bac_them_b 1 bổ sung 0
+- D/thanh_den_tat/stone__bia_thanh_den_tat 1 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_a_lan_can_sau 2 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_a_lan_can_truoc 2 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_a_mat 2 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_b_lan_can_sau 1 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_b_lan_can_truoc 1 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_b_mat 1 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_c_doc_lan_can_phai 2 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_c_doc_lan_can_trai 2 bổ sung 0
+- D/thanh_den_tat/stone__cau_cong_c_doc_mat 2 bổ sung 0
+- D/thanh_den_tat/stone__cong_pho_a_cot_phai 1 bổ sung 0
+- D/thanh_den_tat/stone__cong_pho_a_cot_trai 1 bổ sung 0
+- D/thanh_den_tat/stone__cong_pho_a_vom 1 bổ sung 0
+- D/thanh_den_tat/stone__cong_pho_b_cot_phai 1 bổ sung 0
+- D/thanh_den_tat/stone__cong_pho_b_cot_trai 1 bổ sung 0
+- D/thanh_den_tat/stone__cong_pho_b_vom 1 bổ sung 0
+- D/thanh_den_tat/stone__ghe_da_a 2 bổ sung 0
+- D/thanh_den_tat/stone__ghe_da_b 1 bổ sung 0
+- D/thanh_den_tat/stone__gieng_a 1 bổ sung 0
+- D/thanh_den_tat/stone__gieng_b 1 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_doc 2 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_doc_vom 2 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_ngang 1 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_ngang_vom 1 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_mo_doc 1 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_mo_doc_vom 1 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_mo_ngang 1 bổ sung 0
+- D/thanh_den_tat/stone__loi_thanh_den_tat_mo_ngang_vom 1 bổ sung 0
+- D/thanh_den_tat/stone__nha_ngoi_a_dau_phai 1 bổ sung 0
+- D/thanh_den_tat/stone__nha_ngoi_a_dau_trai 1 bổ sung 0
+- D/thanh_den_tat/stone__nha_ngoi_a_giua 1 bổ sung 0
+- D/thanh_den_tat/stone__nha_ngoi_b_dau_phai 1 bổ sung 0
+- D/thanh_den_tat/stone__nha_ngoi_b_dau_trai 1 bổ sung 0
+- D/thanh_den_tat/stone__nha_ngoi_b_giua 1 bổ sung 0
+- D/thanh_den_tat/stone__tuong_nho_a 1 bổ sung 0
+- D/thanh_den_tat/stone__tuong_nho_b 1 bổ sung 0
+- D/thanh_den_tat/stone__vat_moc_chan_thap_den 1 bổ sung 0
+- D/thanh_den_tat/stone__vat_moc_cong_thanh_lon 1 bổ sung 0
+- D/thanh_den_tat/stone__vat_moc_cua_thu_vien 1 bổ sung 0
+- D/thanh_den_tat/stone__vat_moc_dai_phun_can 1 bổ sung 0
+- D/thanh_den_tat/stone__vat_moc_thap_dong_ho 1 bổ sung 0
+- D/thanh_den_tat/wood__ke_hang_do_a 1 bổ sung 0
+- D/thanh_den_tat/wood__ke_hang_do_b 1 bổ sung 0
+- D/thanh_den_tat/wood__xe_day_hang_a 1 bổ sung 0
+- D/thanh_den_tat/wood__xe_day_hang_b 1 bổ sung 0
+- D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu null bổ sung 0
+- D/thung_khong_ngu/loi_khoa_doc null bổ sung 0
+- D/thung_khong_ngu/loi_khoa_ngang null bổ sung 0
+- D/thung_khong_ngu/loi_mo_doc null bổ sung 0
+- D/thung_khong_ngu/loi_mo_ngang null bổ sung 0
+- D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu null bổ sung 0
+- D/thung_khong_ngu/moc-1 null bổ sung 0
+- D/thung_khong_ngu/moc-2 null bổ sung 0
+- D/thung_khong_ngu/moc-3 null bổ sung 0
+- D/thung_khong_ngu/moc-4 null bổ sung 0
+- D/thung_khong_ngu/moc-5 null bổ sung 0
+- D/thung_khong_ngu/phu null bổ sung 0
+- D/thung_khong_ngu/stone__bia_thung_khong_ngu null bổ sung 0
+- D/thung_khong_ngu/vat-1 null bổ sung 0
+- D/thung_khong_ngu/vat-2 null bổ sung 0
+- D/thung_khong_ngu/vat-3 null bổ sung 0
+- D/thung_khong_ngu/vat-4 null bổ sung 0
+- D/thung_khong_ngu/vat-5 null bổ sung 0
+- D/thung_khong_ngu/vat-6 null bổ sung 0
+- D/thung_khong_ngu/vat-7 null bổ sung 0
+- D/thung_khong_ngu/vat-8 null bổ sung 0
+- D/xuong_tuong/accent__goi_y_loi_an_xuong_tuong 1 bổ sung 0
+- D/xuong_tuong/magic__suoi_hoi_xuong_tuong 1 bổ sung 0
+- D/xuong_tuong/stone__be_duc_bua_a 1 bổ sung 0
+- D/xuong_tuong/stone__be_duc_bua_b 1 bổ sung 0
+- D/xuong_tuong/stone__bia_xuong_tuong 2 bổ sung 0
+- D/xuong_tuong/stone__khoi_chong_a 1 bổ sung 0
+- D/xuong_tuong/stone__khoi_chong_b 1 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_khoa_doc 2 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_khoa_doc_vom 2 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_khoa_ngang 1 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_khoa_ngang_vom 1 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_mo_doc 1 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_mo_doc_vom 1 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_mo_ngang 1 bổ sung 0
+- D/xuong_tuong/stone__loi_xuong_tuong_mo_ngang_vom 1 bổ sung 0
+- D/xuong_tuong/stone__tuong_gan_xong 2 bổ sung 0
+- D/xuong_tuong/stone__tuong_khoi_tho 1 bổ sung 0
+- D/xuong_tuong/stone__tuong_nua_deo 1 bổ sung 0
+- D/xuong_tuong/stone__vat_moc_tuong_dang_do 1 bổ sung 0
+- D/xuong_tuong/wood__gian_giao_a 3 bổ sung 1
+- D/xuong_tuong/wood__gian_giao_b 1 bổ sung 0
+- D/xuong_tuong/wood__phu_khu_an 1 bổ sung 0
+- E/chung/accent__goi_y_loi_an_bien 0 bổ sung 0
+- E/chung/accent__goi_y_loi_an_nui 0 bổ sung 0
+- E/chung/accent__goi_y_loi_an_rung 1 bổ sung 0
+- E/chung/accent__goi_y_loi_an_tan_tich 1 bổ sung 0
+- E/chung/foliage__cong_lua_doan_doc 1 bổ sung 0
+- E/chung/foliage__cong_lua_doan_ngang 3 bổ sung 0
+- E/chung/foliage__cong_lua_mo_doc 2 bổ sung 0
+- E/chung/foliage__cong_lua_mo_ngang 3 bổ sung 0
+- E/chung/foliage__diem_thao_moc 2 bổ sung 0
+- E/chung/foliage__diem_thao_moc_het 1 bổ sung 0
+- E/chung/magic__banh_rang_chay 3 bổ sung 0
+- E/chung/magic__cong_anh_sang_doan_doc 3 bổ sung 0
+- E/chung/magic__cong_anh_sang_doan_ngang 3 bổ sung 1
+- E/chung/magic__cong_anh_sang_mo_doc 3 bổ sung 0
+- E/chung/magic__cong_anh_sang_mo_ngang 2 bổ sung 0
+- E/chung/magic__cong_bong_toi_doan_doc 1 bổ sung 0
+- E/chung/magic__cong_bong_toi_doan_ngang 3 bổ sung 0
+- E/chung/magic__cong_bong_toi_mo_doc 2 bổ sung 0
+- E/chung/magic__cong_bong_toi_mo_ngang 3 bổ sung 0
+- E/chung/magic__cong_dich_chuyen_bat 2 bổ sung 0
+- E/chung/magic__cong_nuoc_doan_doc 3 bổ sung 0
+- E/chung/magic__cong_nuoc_doan_ngang 3 bổ sung 0
+- E/chung/magic__cong_nuoc_mo_doc 1 bổ sung 0
+- E/chung/magic__cong_nuoc_mo_ngang 3 bổ sung 1
+- E/chung/magic__cong_sam_doan_doc 2 bổ sung 0
+- E/chung/magic__cong_sam_doan_ngang 1 bổ sung 0
+- E/chung/magic__cong_sam_mo_doc 2 bổ sung 0
+- E/chung/magic__cong_sam_mo_ngang 1 bổ sung 0
+- E/chung/magic__cot_thu_loi_sang 0 bổ sung 0
+- E/chung/magic__cot_thu_loi_tat 0 bổ sung 0
+- E/chung/magic__lo_lua_chay 0 bổ sung 0
+- E/chung/magic__lo_lua_tat 0 bổ sung 0
+- E/chung/magic__phien_sang_bat 0 bổ sung 0
+- E/chung/magic__ruong_an 1 bổ sung 0
+- E/chung/magic__ruong_an_mo 1 bổ sung 0
+- E/chung/magic__suoi_hoi_bien 0 bổ sung 0
+- E/chung/magic__suoi_hoi_nui 0 bổ sung 0
+- E/chung/magic__suoi_hoi_rung 2 bổ sung 0
+- E/chung/magic__suoi_hoi_tan_tich 1 bổ sung 0
+- E/chung/magic__trai_mo 2 bổ sung 0
+- E/chung/sapling__cong_thien_nhien_doan_doc 1 bổ sung 0
+- E/chung/sapling__cong_thien_nhien_doan_ngang 3 bổ sung 0
+- E/chung/sapling__cong_thien_nhien_mo_doc 2 bổ sung 0
+- E/chung/sapling__cong_thien_nhien_mo_ngang 1 bổ sung 0
+- E/chung/stone__banh_rang_dung 2 bổ sung 0
+- E/chung/stone__bia_bien 0 bổ sung 0
+- E/chung/stone__bia_nui 0 bổ sung 0
+- E/chung/stone__bia_rung 1 bổ sung 0
+- E/chung/stone__bia_tan_tich 1 bổ sung 0
+- E/chung/stone__cong_dat_doan_doc 1 bổ sung 0
+- E/chung/stone__cong_dat_doan_ngang 2 bổ sung 0
+- E/chung/stone__cong_dat_mo_doc 2 bổ sung 0
+- E/chung/stone__cong_dat_mo_ngang 1 bổ sung 0
+- E/chung/stone__cong_dich_chuyen_tat 3 bổ sung 0
+- E/chung/stone__cong_kim_loai_doan_doc 2 bổ sung 0
+- E/chung/stone__cong_kim_loai_doan_ngang 1 bổ sung 0
+- E/chung/stone__cong_kim_loai_mo_doc 1 bổ sung 0
+- E/chung/stone__cong_kim_loai_mo_ngang 1 bổ sung 0
+- E/chung/stone__diem_quang 2 bổ sung 0
+- E/chung/stone__diem_quang_het 1 bổ sung 0
+- E/chung/stone__loi_nui_duong_khoa_doc 0 bổ sung 0
+- E/chung/stone__loi_nui_duong_khoa_ngang 0 bổ sung 0
+- E/chung/stone__loi_nui_duong_mo_doc 0 bổ sung 0
+- E/chung/stone__loi_nui_duong_mo_ngang 0 bổ sung 0
+- E/chung/stone__loi_rung_ham_khoa_doc 3 bổ sung 1
+- E/chung/stone__loi_rung_ham_khoa_ngang 2 bổ sung 0
+- E/chung/stone__loi_rung_ham_mo_doc 3 bổ sung 0
+- E/chung/stone__loi_rung_ham_mo_ngang 2 bổ sung 0
+- E/chung/stone__loi_tan_tich_bac_khoa_doc 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_bac_khoa_ngang 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_bac_mo_doc 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_bac_mo_ngang 2 bổ sung 0
+- E/chung/stone__loi_tan_tich_duong_khoa_doc 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_duong_khoa_ngang 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_duong_mo_doc 2 bổ sung 0
+- E/chung/stone__loi_tan_tich_duong_mo_doc_vom 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_duong_mo_ngang 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_duong_mo_ngang_vom 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_ham_khoa_doc 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_ham_khoa_ngang 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_ham_mo_doc 2 bổ sung 0
+- E/chung/stone__loi_tan_tich_ham_mo_doc_vom 2 bổ sung 0
+- E/chung/stone__loi_tan_tich_ham_mo_ngang 1 bổ sung 0
+- E/chung/stone__loi_tan_tich_ham_mo_ngang_vom 1 bổ sung 0
+- E/chung/stone__phien_sang_tat 0 bổ sung 0
+- E/chung/stone__trai_dong 2 bổ sung 0
+- E/chung/wood__guong_nuoc_dung 1 bổ sung 0
+- E/chung/wood__guong_nuoc_quay 1 bổ sung 0
+- E/chung/wood__loi_bien_ben_khoa_doc 0 bổ sung 0
+- E/chung/wood__loi_bien_ben_khoa_ngang 0 bổ sung 0
+- E/chung/wood__loi_bien_ben_mo_doc 0 bổ sung 0
+- E/chung/wood__loi_bien_ben_mo_ngang 0 bổ sung 0
+- E/chung/wood__loi_bien_duong_khoa_doc 0 bổ sung 0
+- E/chung/wood__loi_bien_duong_khoa_ngang 0 bổ sung 0
+- E/chung/wood__loi_bien_duong_mo_doc 0 bổ sung 0
+- E/chung/wood__loi_bien_duong_mo_ngang 0 bổ sung 0
+- E/chung/wood__loi_nui_ham_khoa_doc 0 bổ sung 0
+- E/chung/wood__loi_nui_ham_khoa_ngang 0 bổ sung 0
+- E/chung/wood__loi_nui_ham_mo_doc 0 bổ sung 0
+- E/chung/wood__loi_nui_ham_mo_ngang 0 bổ sung 0
+- E/chung/wood__loi_rung_duong_khoa_doc 1 bổ sung 0
+- E/chung/wood__loi_rung_duong_khoa_ngang 1 bổ sung 0
+- E/chung/wood__loi_rung_duong_khoa_ngang_vom 1 bổ sung 0
+- E/chung/wood__loi_rung_duong_mo_doc 3 bổ sung 1
+- E/chung/wood__loi_rung_duong_mo_ngang 1 bổ sung 0
+- E/chung/wood__loi_rung_duong_mo_ngang_vom 1 bổ sung 0
+- E/chung/wood__ruong_bac 1 bổ sung 0
+- E/chung/wood__ruong_bac_mo 1 bổ sung 0
+- E/chung/wood__ruong_gia_nguy_trang 1 bổ sung 0
+- E/chung/wood__ruong_go 1 bổ sung 0
+- E/chung/wood__ruong_go_mo 1 bổ sung 0
+- E/chung/wood__ruong_vang 2 bổ sung 0
+- E/chung/wood__ruong_vang_mo 2 bổ sung 0
+- F/abyss_kraken {"corr_p1_attack_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_dodge_sheet": 3, "corr_p1_guard_sheet": 1, "corr_p1_hurt_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_intro_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p1_map": 1, "corr_p1_stun_sheet": 1, "corr_p1_ultimate_sheet": 3, "corr_p1_victory_sheet": 2, "corr_p2_attack_sheet": 1, "corr_p2_cast_sheet": 3, "corr_p2_guard_sheet": 1, "corr_p2_hurt_sheet": 1, "corr_p2_idle_sheet": 1, "corr_p2_ko_sheet": 2, "corr_p2_stun_sheet": 1, "corr_p2_transform_sheet": 1, "corr_p2_ultimate_sheet": 1} bổ sung 0
+- F/ancient_guardian {"corr_p1_attack_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_hurt_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_intro_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p1_map": 1, "corr_p1_stun_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_victory_sheet": 2, "corr_p2_attack_sheet": 3, "corr_p2_cast_sheet": 2, "corr_p2_guard_sheet": 2, "corr_p2_hurt_sheet": 1, "corr_p2_idle_sheet": 3, "corr_p2_ko_sheet": 2, "corr_p2_stun_sheet": 1, "corr_p2_transform_sheet": 1, "corr_p2_ultimate_sheet": 1} bổ sung 0
+- F/bell_angler {"corr_attack_sheet": 2, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 2, "corr_ko_sheet": 2, "corr_master": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1, "corr_sleep": 1, "corr_prowl": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/bell_tortoise {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 3, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 3, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 2} bổ sung 0
+- F/blind_stormbird {"pure_sheet": 1, "corr_master": 1, "corr_p1_map": 2, "corr_p2_master": 1, "corr_p1_intro_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_attack_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_hurt_sheet": 2, "corr_p1_stun_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p2_transform_sheet": 1, "corr_p2_idle_sheet": 2, "corr_p2_attack_sheet": 2, "corr_p2_guard_sheet": 1, "corr_p2_cast_sheet": 1, "corr_p2_hurt_sheet": 1, "corr_p2_stun_sheet": 2, "corr_p2_ultimate_sheet": 3, "corr_p2_ko_sheet": 1} bổ sung 0
+- F/bramble_boar {"corr_idle_sheet": 1, "corr_attack_sheet": 1, "corr_guard_sheet": 2, "corr_stun_sheet": 1, "corr_dodge_sheet": 1, "corr_hurt_sheet": 1, "corr_cast_sheet": 1, "corr_sacrifice_sheet": 1, "corr_victory_sheet": 1, "corr_ultimate_sheet": 1, "corr_ko_sheet": 1} bổ sung 0
+- F/brine_wraith {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 2, "corr_ultimate_sheet": 3, "corr_victory_sheet": 1} bổ sung 0
+- F/cairn_spirit {"corr_attack_sheet": 4, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 2, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 2, "pure_sheet": 2} bổ sung 0
+- F/chain_censer {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_master": 3, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "pure_sheet": 1, "corr_ko_sheet": 1, "corr_dodge_sheet": 2, "corr_sleep": 1, "corr_prowl": 1, "corr_victory_sheet": 1, "corr_sacrifice_sheet": 2} bổ sung 0
+- F/chimera_blackout {"corr_attack_sheet": 3, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1} bổ sung 0
+- F/chimera_first_wound {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 2, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 3, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sleep": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/chimera_forgewing {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/chimera_hollow_pack {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/chimera_idol_warden {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/chimera_nightterror {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 3, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 3, "corr_victory_sheet": 1} bổ sung 0
+- F/chimera_quakeback {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 3} bổ sung 0
+- F/chimera_tempest {"corr_attack_sheet": 2, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 4, "corr_victory_sheet": 1} bổ sung 0
+- F/chimera_thornfang {"corr_guard_sheet": 1, "corr_attack_sheet": 1, "corr_idle_sheet": 1, "corr_stun_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_prowl": 1, "corr_sleep": 1, "corr_victory_sheet": 1, "corr_hurt_sheet": 1, "corr_ko_sheet": 1} bổ sung 0
+- F/chimera_wreckmaw {"corr_attack_sheet": 2, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 3, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 3, "corr_master": 2, "corr_prowl_sleep_sheet": 3, "corr_stun_sheet": 2, "corr_ultimate_sheet": 1, "corr_victory_sheet": 2} bổ sung 0
+- F/cinder_vulture {"corr_master": 2, "pure_sheet": 2, "corr_attack_sheet": 1, "corr_idle_sheet": 1, "corr_cast_sheet": 1, "corr_stun_sheet": 1, "corr_guard_sheet": 3, "corr_hurt_sheet": 2, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_prowl": 1, "corr_sleep": 1, "corr_dodge_sheet": 2, "corr_ultimate_sheet": 1, "corr_sacrifice_sheet": 3} bổ sung 0
+- F/cliff_hawk {"corr_guard_sheet": 1, "corr_stun_sheet": 1, "corr_idle_sheet": 1, "corr_cast_sheet": 1, "corr_attack_sheet": 1, "corr_hurt_sheet": 1, "corr_ko_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "corr_dodge_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/cliff_rhino {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 2} bổ sung 0
+- F/cloud_puffer {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 2, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1, "pure_sheet": 2} bổ sung 0
+- F/concept/D02_vo_chua 3 bổ sung 0
+- F/concept/D03_cu_thach_moc_re 1 bổ sung 0
+- F/concept/D04_chim_bao_mu 1 bổ sung 0
+- F/concept/D05_buom_mat_ngu 3 bổ sung 0
+- F/concept/D06_ke_nuot_den 1 bổ sung 0
+- F/concept/D07_can_ve_giap_rong 1 bổ sung 0
+- F/concept/D08_can_ve_dan_mot_giong 1 bổ sung 0
+- F/concept/D09_can_ve_guong_meo 1 bổ sung 0
+- F/coral_eel {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 3, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1} bổ sung 0
+- F/dark_lamp_knight {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 2, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 3, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 3, "corr_ultimate_sheet": 1, "corr_victory_sheet": 2, "pure_sheet": 1} bổ sung 0
+- F/dew_frog {"corr_guard_sheet": 1, "corr_cast_sheet": 2, "corr_hurt_sheet": 1, "corr_attack_sheet": 1, "corr_stun_sheet": 1, "corr_idle_sheet": 1, "corr_ultimate_sheet": 1, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_sacrifice_sheet": 1, "corr_dodge_sheet": 1} bổ sung 0
+- F/drift_jelly {"corr_attack_sheet": 3, "corr_cast_sheet": 6, "corr_dodge_sheet": 2, "corr_guard_sheet": 2, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_ko_sheet": 3, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 3, "corr_stun_sheet": 3, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1} bổ sung 0
+- F/ember_fox {"corr_idle_sheet": 1, "corr_guard_sheet": 1, "corr_stun_sheet": 1, "corr_hurt_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/ember_idol {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/floating_mantis {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 2, "pure_sheet": 1} bổ sung 0
+- F/forest_wolf {"corr_idle_sheet": 1, "corr_guard_sheet": 1, "corr_attack_sheet": 1, "corr_hurt_sheet": 1, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_cast_sheet": 1, "corr_stun_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/fossil_snail {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 2, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1, "pure_sheet": 2} bổ sung 0
+- F/gale_sparrow {"corr_idle_sheet": 1, "corr_guard_sheet": 1, "corr_stun_sheet": 1, "corr_cast_sheet": 1, "corr_attack_sheet": 2, "corr_hurt_sheet": 1, "corr_sacrifice_sheet": 1, "corr_dodge_sheet": 1, "corr_victory_sheet": 1, "corr_ultimate_sheet": 1, "corr_ko_sheet": 1} bổ sung 0
+- F/glass_moth {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/guard_crooked_mirror {"corr_master": 1, "corr_idle_sheet": 1, "corr_attack_sheet": 2, "corr_guard_sheet": 1, "corr_cast_sheet": 1, "corr_hurt_sheet": 1, "corr_stun_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_prowl_sleep_sheet": 1} bổ sung 0
+- F/guard_hollow_armor {"corr_master": 1, "corr_idle_sheet": 2, "corr_attack_sheet": 1, "corr_guard_sheet": 1, "corr_cast_sheet": 2, "corr_hurt_sheet": 1, "corr_stun_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 2, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_prowl_sleep_sheet": 1} bổ sung 0
+- F/guard_one_voice {"corr_master": 1, "corr_idle_sheet": 1, "corr_attack_sheet": 1, "corr_guard_sheet": 1, "corr_cast_sheet": 1, "corr_hurt_sheet": 1, "corr_stun_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 2, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_prowl_sleep_sheet": 1} bổ sung 0
+- F/insomnia_bat {"corr_attack_sheet": 2, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/kite_ray {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 2, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/lamp_eater {"pure_sheet": 1, "corr_master": 1, "corr_p1_map": 1, "corr_p2_master": 1, "corr_p1_intro_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_attack_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_hurt_sheet": 1, "corr_p1_stun_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p2_transform_sheet": 2, "corr_p2_idle_sheet": 2, "corr_p2_attack_sheet": 1, "corr_p2_guard_sheet": 1, "corr_p2_cast_sheet": 1, "corr_p2_hurt_sheet": 1, "corr_p2_stun_sheet": 1, "corr_p2_ultimate_sheet": 2, "corr_p2_ko_sheet": 1} bổ sung 0
+- F/lamp_post_stork {"corr_attack_sheet": 2, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 2, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/lantern_snail {"corr_attack_sheet": 2, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/lava_newt {"corr_idle_sheet": 1, "corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_stun_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_ko_sheet": 1, "corr_victory_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/magma_drake {"corr_p1_cast_sheet": 1, "corr_p1_attack_sheet": 1, "corr_p1_guard_sheet": 2, "corr_p1_hurt_sheet": 1, "corr_p1_stun_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_intro_sheet": 1, "corr_p2_transform_sheet": 1, "corr_p2_idle_sheet": 1, "corr_p2_attack_sheet": 1, "corr_p2_guard_sheet": 1, "corr_p2_cast_sheet": 1, "corr_p2_hurt_sheet": 1, "corr_p2_stun_sheet": 1, "corr_p2_ultimate_sheet": 1, "corr_p2_ko_sheet": 1} bổ sung 0
+- F/mimic_coast {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 3, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/mimic_forest {"corr_attack_sheet": 1, "corr_idle_sheet": 1, "corr_guard_sheet": 1, "corr_stun_sheet": 1, "corr_dodge_sheet": 1, "corr_victory_sheet": 1, "corr_cast_sheet": 1, "corr_ko_sheet": 1, "corr_hurt_sheet": 1, "corr_ultimate_sheet": 1} bổ sung 0
+- F/mimic_mountain {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/mimic_ruins {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1} bổ sung 0
+- F/mossling {"corr_attack_sheet": 1, "corr_idle_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_stun_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 2, "corr_ko_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/mushroom_lurker {"corr_attack_sheet": 2, "corr_cast_sheet": 2, "corr_dodge_sheet": 2, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_ko_sheet": 1, "corr_master": 1, "corr_sacrifice_sheet": 1, "corr_sleep": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1, "pure_sheet": 2, "corr_prowl": 1} bổ sung 0
+- F/nightmare_stag {"corr_attack_sheet": 2, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 3, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 2, "pure_sheet": 1} bổ sung 0
+- F/old_treant {"corr_p1_attack_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_stun_sheet": 1, "corr_p1_hurt_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_intro_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p2_guard_sheet": 1, "corr_p2_transform_sheet": 2, "corr_p1_ultimate_sheet": 2, "corr_p2_idle_sheet": 1, "corr_p2_cast_sheet": 1, "corr_p2_attack_sheet": 2, "corr_p2_ko_sheet": 1, "corr_p2_hurt_sheet": 1, "corr_p2_stun_sheet": 1, "corr_p2_ultimate_sheet": 2} bổ sung 0
+- F/ore_golem {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_hurt_sheet": 1, "corr_guard_sheet": 1, "corr_stun_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/pebble_mole {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 2, "corr_prowl_sleep": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 2} bổ sung 0
+- F/reef_crab {"corr_attack_sheet": 3, "corr_cast_sheet": 2, "corr_dodge_sheet": 2, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 3} bổ sung 0
+- F/rock_beetle {"corr_attack_sheet": 1, "corr_ultimate_sheet": 1, "corr_dodge_sheet": 1, "corr_ko_sheet": 1, "corr_idle_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_sacrifice_sheet": 1, "corr_victory_sheet": 1, "corr_cast_sheet": 1, "corr_stun_sheet": 1} bổ sung 0
+- F/rod_crane {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 2, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/root_crawler {"corr_attack_sheet": 2, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 3, "corr_stun_sheet": 1, "corr_ultimate_sheet": 3, "corr_victory_sheet": 1, "pure_sheet": 2} bổ sung 0
+- F/rooted_colossus {"pure_sheet": 2, "corr_master": 1, "corr_p1_map": 1, "corr_p2_master": 1, "corr_p1_intro_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_attack_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_hurt_sheet": 2, "corr_p1_stun_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p2_transform_sheet": 2, "corr_p2_idle_sheet": 3, "corr_p2_attack_sheet": 1, "corr_p2_guard_sheet": 1, "corr_p2_cast_sheet": 3, "corr_p2_hurt_sheet": 1, "corr_p2_stun_sheet": 1, "corr_p2_ultimate_sheet": 2, "corr_p2_ko_sheet": 1} bổ sung 0
+- F/rune_wisp {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1} bổ sung 0
+- F/salt_gull {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 2, "corr_ultimate_sheet": 3, "corr_victory_sheet": 1} bổ sung 0
+- F/shadow_priest {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 1} bổ sung 0
+- F/shale_lizard {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 3, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/shell_knight {"corr_attack_sheet": 1, "corr_cast_sheet": 2, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 2, "corr_ultimate_sheet": 3, "corr_victory_sheet": 1} bổ sung 0
+- F/sleepless_moth {"pure_sheet": 3, "corr_master": 3, "corr_p1_map": 1, "corr_p2_master": 2, "corr_p1_intro_sheet": 1, "corr_p1_idle_sheet": 2, "corr_p1_attack_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_cast_sheet": 1, "corr_p1_hurt_sheet": 1, "corr_p1_stun_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p1_ko_sheet": 1, "corr_p2_transform_sheet": 1, "corr_p2_idle_sheet": 1, "corr_p2_attack_sheet": 3, "corr_p2_guard_sheet": 3, "corr_p2_cast_sheet": 1, "corr_p2_hurt_sheet": 3, "corr_p2_stun_sheet": 1, "corr_p2_ultimate_sheet": 3, "corr_p2_ko_sheet": 2, "pure_joyful": 1} bổ sung 0
+- F/snow_goat {"corr_guard_sheet": 2, "corr_stun_sheet": 1, "corr_cast_sheet": 1, "corr_hurt_sheet": 2, "corr_idle_sheet": 1, "corr_attack_sheet": 2, "corr_ko_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/soot_cat {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 2, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 2, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/spark_squirrel {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 2, "corr_hurt_sheet": 3, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 2, "pure_sheet": 2} bổ sung 0
+- F/stone_sentinel {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/storm_yak {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 2, "pure_sheet": 2} bổ sung 0
+- F/thistle_hedgehog {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/thorn_sprout {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_guard_sheet": 1, "corr_idle_sheet": 1, "corr_stun_sheet": 1, "corr_hurt_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 2, "corr_ko_sheet": 1, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/thunder_ram {"corr_idle_sheet": 1, "corr_hurt_sheet": 1, "corr_cast_sheet": 1, "corr_guard_sheet": 1, "corr_stun_sheet": 2, "corr_attack_sheet": 1, "corr_dodge_sheet": 1, "corr_ultimate_sheet": 1, "corr_ko_sheet": 1, "corr_victory_sheet": 2, "corr_sacrifice_sheet": 1} bổ sung 0
+- F/tide_wraith {"corr_attack_sheet": 6, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 3, "corr_ko_sheet": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 3, "corr_ultimate_sheet": 3, "corr_victory_sheet": 2} bổ sung 0
+- F/umbra_vessel {"corr_master": 1, "corr_p1_map": 1, "corr_p2_master": 1, "corr_p3_master": 1, "corr_p1_intro_sheet": 1, "corr_p1_idle_sheet": 1, "corr_p1_attack_sheet": 1, "corr_p1_guard_sheet": 1, "corr_p1_cast_sheet": 2, "corr_p1_hurt_sheet": 1, "corr_p1_stun_sheet": 1, "corr_p1_dodge_sheet": 1, "corr_p1_ultimate_sheet": 1, "corr_p1_victory_sheet": 1, "corr_p2_transform_sheet": 1, "corr_p2_idle_sheet": 1, "corr_p2_attack_sheet": 1, "corr_p2_guard_sheet": 1, "corr_p2_cast_sheet": 1, "corr_p2_hurt_sheet": 1, "corr_p2_stun_sheet": 1, "corr_p2_ultimate_sheet": 1, "corr_p3_transform_sheet": 2, "corr_p3_idle_sheet": 1, "corr_p3_attack_sheet": 1, "corr_p3_guard_sheet": 1, "corr_p3_cast_sheet": 1, "corr_p3_hurt_sheet": 1, "corr_p3_stun_sheet": 1, "corr_p3_ultimate_sheet": 1, "corr_p3_ko_sheet": 1} bổ sung 0
+- F/void_mite {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 2, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1} bổ sung 0
+- F/void_stalker {"corr_attack_sheet": 2, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 3} bổ sung 0
+- F/web_weaver {"corr_attack_sheet": 3, "corr_cast_sheet": 2, "corr_dodge_sheet": 2, "corr_guard_sheet": 6, "corr_hurt_sheet": 3, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_master": 1, "corr_prowl_sleep_sheet": 2, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 2, "corr_ultimate_sheet": 3, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/wick_mouse {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 1, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 2, "corr_stun_sheet": 1, "corr_ultimate_sheet": 1, "corr_victory_sheet": 1, "pure_sheet": 1} bổ sung 0
+- F/wolf_alpha {"corr_attack_sheet": 1, "corr_idle_sheet": 1, "corr_hurt_sheet": 1, "corr_stun_sheet": 1, "corr_sacrifice_sheet": 1, "corr_cast_sheet": 1, "corr_guard_sheet": 1, "corr_dodge_sheet": 1, "corr_victory_sheet": 1, "corr_ultimate_sheet": 1, "corr_ko_sheet": 1} bổ sung 0
+- F/yawn_toad {"corr_attack_sheet": 1, "corr_cast_sheet": 1, "corr_dodge_sheet": 1, "corr_guard_sheet": 1, "corr_hurt_sheet": 1, "corr_idle_sheet": 1, "corr_ko_sheet": 2, "corr_master": 1, "corr_prowl_sleep_sheet": 1, "corr_sacrifice_sheet": 1, "corr_stun_sheet": 1, "corr_ultimate_sheet": 2, "corr_victory_sheet": 2, "pure_sheet": 2} bổ sung 0
+- G/abyss_kraken 0 bổ sung 0
+- G/ancient_guardian 0 bổ sung 0
+- G/bell_angler 0 bổ sung 0
+- G/bell_tortoise 1 bổ sung 0
+- G/blind_stormbird 1 bổ sung 0
+- G/bramble_boar null bổ sung 0
+- G/brine_wraith 0 bổ sung 0
+- G/cairn_spirit 1 bổ sung 0
+- G/chain_censer 0 bổ sung 0
+- G/chimera_blackout 1 bổ sung 0
+- G/chimera_first_wound 2 bổ sung 0
+- G/chimera_forgewing 0 bổ sung 0
+- G/chimera_hollow_pack 3 bổ sung 1
+- G/chimera_idol_warden 0 bổ sung 0
+- G/chimera_nightterror 0 bổ sung 0
+- G/chimera_quakeback 1 bổ sung 0
+- G/chimera_tempest 1 bổ sung 0
+- G/chimera_thornfang 1 bổ sung 0
+- G/chimera_wreckmaw 0 bổ sung 0
+- G/cinder_vulture 0 bổ sung 0
+- G/cliff_hawk 0 bổ sung 0
+- G/cliff_rhino 1 bổ sung 0
+- G/cloud_puffer 1 bổ sung 0
+- G/coral_eel 0 bổ sung 0
+- G/dark_lamp_knight 1 bổ sung 0
+- G/dew_frog null bổ sung 0
+- G/drift_jelly 0 bổ sung 0
+- G/ember_fox null bổ sung 0
+- G/ember_idol 2 bổ sung 0
+- G/floating_mantis 1 bổ sung 0
+- G/forest_wolf null bổ sung 0
+- G/fossil_snail 1 bổ sung 0
+- G/gale_sparrow null bổ sung 0
+- G/glass_moth 1 bổ sung 0
+- G/guard_crooked_mirror 1 bổ sung 0
+- G/guard_hollow_armor 2 bổ sung 0
+- G/guard_one_voice 2 bổ sung 0
+- G/insomnia_bat 0 bổ sung 0
+- G/kite_ray 3 bổ sung 0
+- G/lamp_eater 1 bổ sung 0
+- G/lamp_post_stork 3 bổ sung 0
+- G/lantern_snail 0 bổ sung 0
+- G/lava_newt 0 bổ sung 0
+- G/magma_drake 0 bổ sung 0
+- G/mimic_coast 3 bổ sung 0
+- G/mimic_forest 0 bổ sung 0
+- G/mimic_mountain 0 bổ sung 0
+- G/mimic_ruins 0 bổ sung 0
+- G/mossling null bổ sung 0
+- G/mushroom_lurker 0 bổ sung 0
+- G/nightmare_stag 0 bổ sung 0
+- G/old_treant null bổ sung 0
+- G/ore_golem 0 bổ sung 0
+- G/pebble_mole 1 bổ sung 0
+- G/reef_crab 0 bổ sung 0
+- G/rock_beetle 0 bổ sung 0
+- G/rod_crane 1 bổ sung 0
+- G/root_crawler 1 bổ sung 0
+- G/rooted_colossus 1 bổ sung 0
+- G/rune_wisp 1 bổ sung 0
+- G/salt_gull 0 bổ sung 0
+- G/shadow_priest 0 bổ sung 0
+- G/shale_lizard 1 bổ sung 0
+- G/shell_knight 0 bổ sung 0
+- G/sleepless_moth 0 bổ sung 0
+- G/snow_goat 0 bổ sung 0
+- G/soot_cat 1 bổ sung 0
+- G/spark_squirrel 2 bổ sung 0
+- G/stone_sentinel 1 bổ sung 0
+- G/storm_yak 1 bổ sung 0
+- G/thistle_hedgehog 0 bổ sung 0
+- G/thorn_sprout null bổ sung 0
+- G/thunder_ram 0 bổ sung 0
+- G/tide_wraith 1 bổ sung 0
+- G/umbra_vessel 3 bổ sung 0
+- G/void_mite 2 bổ sung 0
+- G/void_stalker 3 bổ sung 0
+- G/web_weaver 0 bổ sung 0
+- G/wick_mouse 1 bổ sung 0
+- G/wolf_alpha null bổ sung 0
+- G/yawn_toad 0 bổ sung 0
+- H/abyss_kraken null bổ sung 0
+- H/ancient_guardian null bổ sung 0
+- H/bell_angler null bổ sung 0
+- H/bell_tortoise null bổ sung 0
+- H/blind_stormbird 0 bổ sung 0
+- H/bramble_boar null bổ sung 0
+- H/brine_wraith null bổ sung 0
+- H/cairn_spirit null bổ sung 0
+- H/chain_censer null bổ sung 0
+- H/chimera_blackout null bổ sung 0
+- H/chimera_first_wound null bổ sung 0
+- H/chimera_forgewing null bổ sung 0
+- H/chimera_hollow_pack null bổ sung 0
+- H/chimera_idol_warden null bổ sung 0
+- H/chimera_nightterror null bổ sung 0
+- H/chimera_quakeback null bổ sung 0
+- H/chimera_tempest null bổ sung 0
+- H/chimera_thornfang null bổ sung 0
+- H/chimera_wreckmaw null bổ sung 0
+- H/cinder_vulture null bổ sung 0
+- H/cliff_hawk null bổ sung 0
+- H/cliff_rhino null bổ sung 0
+- H/cloud_puffer null bổ sung 0
+- H/coral_eel null bổ sung 0
+- H/dark_lamp_knight null bổ sung 0
+- H/dew_frog null bổ sung 0
+- H/drift_jelly null bổ sung 0
+- H/ember_fox null bổ sung 0
+- H/ember_idol null bổ sung 0
+- H/floating_mantis null bổ sung 0
+- H/forest_wolf null bổ sung 0
+- H/fossil_snail null bổ sung 0
+- H/gale_sparrow null bổ sung 0
+- H/glass_moth null bổ sung 0
+- H/guard_crooked_mirror 0 bổ sung 0
+- H/guard_hollow_armor 0 bổ sung 0
+- H/guard_one_voice 0 bổ sung 0
+- H/insomnia_bat null bổ sung 0
+- H/kite_ray null bổ sung 0
+- H/lamp_eater 0 bổ sung 0
+- H/lamp_post_stork null bổ sung 0
+- H/lantern_snail null bổ sung 0
+- H/lava_newt null bổ sung 0
+- H/magma_drake null bổ sung 0
+- H/mimic_coast null bổ sung 0
+- H/mimic_forest null bổ sung 0
+- H/mimic_mountain null bổ sung 0
+- H/mimic_ruins null bổ sung 0
+- H/mossling null bổ sung 0
+- H/mushroom_lurker null bổ sung 0
+- H/nightmare_stag null bổ sung 0
+- H/old_treant null bổ sung 0
+- H/ore_golem null bổ sung 0
+- H/pebble_mole null bổ sung 0
+- H/reef_crab null bổ sung 0
+- H/rock_beetle null bổ sung 0
+- H/rod_crane null bổ sung 0
+- H/root_crawler null bổ sung 0
+- H/rooted_colossus 0 bổ sung 0
+- H/rune_wisp null bổ sung 0
+- H/salt_gull null bổ sung 0
+- H/shadow_priest null bổ sung 0
+- H/shale_lizard null bổ sung 0
+- H/shell_knight null bổ sung 0
+- H/sleepless_moth 0 bổ sung 0
+- H/snow_goat null bổ sung 0
+- H/soot_cat null bổ sung 0
+- H/spark_squirrel null bổ sung 0
+- H/stone_sentinel null bổ sung 0
+- H/storm_yak null bổ sung 0
+- H/thistle_hedgehog null bổ sung 0
+- H/thorn_sprout null bổ sung 0
+- H/thunder_ram null bổ sung 0
+- H/tide_wraith null bổ sung 0
+- H/umbra_vessel 0 bổ sung 0
+- H/void_mite null bổ sung 0
+- H/void_stalker null bổ sung 0
+- H/web_weaver null bổ sung 0
+- H/wick_mouse null bổ sung 0
+- H/wolf_alpha null bổ sung 0
+- H/yawn_toad null bổ sung 0
+- I/nen_darklamp_thuong 1 bổ sung 0
+- I/nen_darklamp_trum 2 bổ sung 0
+- I/nen_hollow_canve 3 bổ sung 0
+- I/nen_hollow_trumcuoi 2 bổ sung 0
+- I/nen_sleepless_thuong 0 bổ sung 0
+- I/nen_sleepless_trum 0 bổ sung 0
+- I/nen_storm_thuong 1 bổ sung 0
+- I/nen_storm_trum 1 bổ sung 0
+- I/nen_turtle_thuong 1 bổ sung 0
+- I/nen_turtle_trum 1 bổ sung 0
+- J/dao_mai_rua null bổ sung 0
+- J/dinh_giong null bổ sung 0
+- J/hang_xoay_nuoc null bổ sung 0
+- J/map_coast_sunken null bổ sung 0
+- J/map_coast_whirl null bổ sung 0
+- J/map_darklamp_citadel null bổ sung 0
+- J/map_darklamp_clock null bổ sung 0
+- J/map_darklamp_fountain null bổ sung 0
+- J/map_darklamp_library null bổ sung 0
+- J/map_darklamp_lighthouse null bổ sung 0
+- J/map_ruins_workshop null bổ sung 0
+- J/map_sleepless_gate null bổ sung 0
+- J/map_sleepless_hill null bổ sung 0
+- J/map_sleepless_loom null bổ sung 0
+- J/map_sleepless_shade null bổ sung 0
+- J/map_sleepless_village null bổ sung 0
+- J/map_storm_eyrie null bổ sung 0
+- J/map_storm_isles null bổ sung 0
+- J/map_storm_landing null bổ sung 0
+- J/map_storm_nest null bổ sung 0
+- J/map_storm_rods null bổ sung 0
+- J/map_turtle_crown null bổ sung 0
+- J/map_turtle_fossil null bổ sung 0
+- J/map_turtle_ridge null bổ sung 0
+- J/map_turtle_shore null bổ sung 0
+- J/map_turtle_slide null bổ sung 0
+- J/thanh_chim null bổ sung 0
+- J/thanh_den_tat null bổ sung 0
+- J/thung_khong_ngu null bổ sung 0
+- J/xuong_tuong null bổ sung 0
+- K/khoang_lang null bổ sung 0
+- K/the_hollow null bổ sung 0
+- L/chimera_blackout null bổ sung 0
+- L/chimera_first_wound null bổ sung 0
+- L/chimera_forgewing null bổ sung 0
+- L/chimera_hollow_pack null bổ sung 0
+- L/chimera_idol_warden null bổ sung 0
+- L/chimera_nightterror null bổ sung 0
+- L/chimera_quakeback null bổ sung 0
+- L/chimera_tempest null bổ sung 0
+- L/chimera_thornfang null bổ sung 0
+- L/chimera_wreckmaw null bổ sung 0
+- L/guard_crooked_mirror null bổ sung 0
+- L/guard_hollow_armor null bổ sung 0
+- L/guard_one_voice null bổ sung 0
+- L/umbra_vessel null bổ sung 0
+- L/void_mite null bổ sung 0
+- L/void_stalker null bổ sung 0
+- M/cau null bổ sung 0
+- M/chung null bổ sung 0
+- M/khoa null bổ sung 0
+- M/khung null bổ sung 0
+- M/nguon null bổ sung 0
+- M/nhom null bổ sung 0
+- M/thu null bổ sung 0
+- M/van null bổ sung 0
+- M/vat null bổ sung 0
+- M/vung null bổ sung 0
+- N/bao-cao null bổ sung 0
+- N/so null bổ sung 0
+- N/zip null bổ sung 0
