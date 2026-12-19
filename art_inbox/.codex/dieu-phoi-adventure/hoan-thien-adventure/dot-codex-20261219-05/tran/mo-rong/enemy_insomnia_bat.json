@@ -1,0 +1,424 @@
+{
+  "art": "enemy_insomnia_bat",
+  "realKey": "adv_enemy_insomnia_bat_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_insomnia_bat_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_attack_1",
+      "pt": {
+        "x": 109.8359375,
+        "y": 407.5859375
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_attack_2",
+      "pt": {
+        "x": 339.9140625,
+        "y": 398.53125
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_attack_3",
+      "pt": {
+        "x": 535.6796875,
+        "y": 394.2421875
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_attack_4",
+      "pt": {
+        "x": 842.484375,
+        "y": 391.859375
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_cast_1",
+      "pt": {
+        "x": 97.4453125,
+        "y": 926.6328125
+      },
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_cast_2",
+      "pt": {
+        "x": 348.96875,
+        "y": 906.6171875
+      },
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_cast_3",
+      "pt": {
+        "x": 596.203125,
+        "y": 910.90625
+      },
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_cast_4",
+      "pt": {
+        "x": 852.015625,
+        "y": 920.4375
+      },
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ultimate_1",
+      "pt": {
+        "x": 91.7265625,
+        "y": 1980.453125
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ultimate_2",
+      "pt": {
+        "x": 352.78125,
+        "y": 1937.5625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ultimate_3",
+      "pt": {
+        "x": 578.09375,
+        "y": 1947.09375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ultimate_4",
+      "pt": {
+        "x": 849.6328125,
+        "y": 1967.5859375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_sacrifice_1",
+      "pt": {
+        "x": 104.1171875,
+        "y": 2747.5859375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_sacrifice_2",
+      "pt": {
+        "x": 355.640625,
+        "y": 2725.6640625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_sacrifice_3",
+      "pt": {
+        "x": 596.203125,
+        "y": 2730.90625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_insomnia_bat_sacrifice_4",
+      "pt": {
+        "x": 859.1640625,
+        "y": 2754.734375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.000003140682714327259,
+  "fps": 17.97882170741559,
+  "ms": [
+    41.5,
+    38,
+    36.399999998509884,
+    33.80000000074506,
+    36.90000000037253,
+    39.19999999925494,
+    35.70000000111759,
+    39.79999999888241,
+    35.70000000111759,
+    37.79999999888241,
+    35.80000000074506,
+    35.09999999962747,
+    37
+  ]
+}

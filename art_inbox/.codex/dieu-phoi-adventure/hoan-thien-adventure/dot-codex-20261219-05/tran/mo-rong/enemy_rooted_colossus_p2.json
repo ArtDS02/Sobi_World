@@ -1,0 +1,348 @@
+{
+  "art": "enemy_rooted_colossus_p2",
+  "realKey": "adv_enemy_rooted_colossus_p2_idle_3",
+  "frames": [
+    {
+      "id": "adv_enemy_rooted_colossus_p2_transform_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_transform_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_transform_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_transform_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_attack_1",
+      "pt": {
+        "x": 99.828125,
+        "y": 759.0859375
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_attack_2",
+      "pt": {
+        "x": 309.890625,
+        "y": 755.51171875
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_attack_3",
+      "pt": {
+        "x": 585.00390625,
+        "y": 765.7578125
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_attack_4",
+      "pt": {
+        "x": 832.71484375,
+        "y": 761.23046875
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_cast_1",
+      "pt": {
+        "x": 93.15625,
+        "y": 1247.87109375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_cast_2",
+      "pt": {
+        "x": 349.4453125,
+        "y": 1221.8984375
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_cast_3",
+      "pt": {
+        "x": 595.7265625,
+        "y": 1245.96484375
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_cast_4",
+      "pt": {
+        "x": 852.96875,
+        "y": 1249.0625
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ultimate_1",
+      "pt": {
+        "x": 109.12109375,
+        "y": 2056.46484375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ultimate_2",
+      "pt": {
+        "x": 330.14453125,
+        "y": 2016.91015625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ultimate_3",
+      "pt": {
+        "x": 542.58984375,
+        "y": 2019.53125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ultimate_4",
+      "pt": {
+        "x": 833.90625,
+        "y": 2065.51953125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_rooted_colossus_p2_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.000002832810189142035,
+  "fps": 13.287312038986142,
+  "ms": [
+    64.30000000074506,
+    33.5,
+    34.40000000037253,
+    42.09999999962747,
+    38.59999999962747,
+    34.30000000074506,
+    48.399999998509884,
+    38.600000001490116,
+    40.69999999925494,
+    46.30000000074506,
+    56.899999998509884,
+    48,
+    53.5
+  ]
+}

@@ -1031173,5 +1031173,1399 @@
    "tran/master-du-81.jpg"
   ],
   "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "F/mushroom_lurker",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_mushroom_lurker": {
+     "khung": 44,
+     "it_nhat": 15015,
+     "diem": 16,
+     "sai_so": 2.3195788256882142e-06,
+     "fps": 50.25,
+     "anh": "tran/mo-rong/enemy_mushroom_lurker.jpg",
+     "sha": "4a3b0d304ea31b0ca0fd78781ef2f74db119590506e4f77b5180e36e924c5dd9"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_mushroom_lurker.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/cinder_vulture",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_cinder_vulture": {
+     "khung": 44,
+     "it_nhat": 12642,
+     "diem": 16,
+     "sai_so": 3.2013628986283784e-06,
+     "fps": 29.96484375,
+     "anh": "tran/mo-rong/enemy_cinder_vulture.jpg",
+     "sha": "3734bbf9d8661771b3226d49424c76dbecb09e72700d198b1280f93d4a8a5676"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_cinder_vulture.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/bell_angler",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_bell_angler": {
+     "khung": 44,
+     "it_nhat": 11231,
+     "diem": 16,
+     "sai_so": 2.6038437605640874e-06,
+     "fps": 21.645126342773438,
+     "anh": "tran/mo-rong/enemy_bell_angler.jpg",
+     "sha": "e7ea9c55631a140f20ba6b7bd3cdb97fd572a7480ac20e94da00b8d196ea97e3"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_bell_angler.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_thornfang",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_thornfang": {
+     "khung": 40,
+     "it_nhat": 11577,
+     "diem": 12,
+     "sai_so": 3.1410457144160542e-06,
+     "fps": 18.053412675857544,
+     "anh": "tran/mo-rong/enemy_chimera_thornfang.jpg",
+     "sha": "e362564c1655febd5e8e7127921b9b35bdc479b072fbee135a5d5d96df6551b6"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_thornfang.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/pebble_mole",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_pebble_mole": {
+     "khung": 44,
+     "it_nhat": 11814,
+     "diem": 16,
+     "sai_so": 2.98541427927243e-06,
+     "fps": 16.3662834726274,
+     "anh": "tran/mo-rong/enemy_pebble_mole.jpg",
+     "sha": "0829f2948b5cb7be8e430cee1c2ac85ddc614c8d5ea503a16c5c480b95bd490e"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_pebble_mole.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/shale_lizard",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_shale_lizard": {
+     "khung": 44,
+     "it_nhat": 8676,
+     "diem": 16,
+     "sai_so": 3.035505163923494e-06,
+     "fps": 16.935775840014685,
+     "anh": "tran/mo-rong/enemy_shale_lizard.jpg",
+     "sha": "cf9687a6e2d23b52473c1a10490718b1038fb55defb6389fdc41813daaba7edc"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_shale_lizard.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/fossil_snail",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_fossil_snail": {
+     "khung": 44,
+     "it_nhat": 11389,
+     "diem": 16,
+     "sai_so": 3.1575756078298375e-06,
+     "fps": 17.472905432506195,
+     "anh": "tran/mo-rong/enemy_fossil_snail.jpg",
+     "sha": "9d363212b6ed6d2bb23f82a4378bf369601522c21cfd50bb6e706e57b83d254a"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_fossil_snail.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/root_crawler",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_root_crawler": {
+     "khung": 44,
+     "it_nhat": 9263,
+     "diem": 16,
+     "sai_so": 3.1346085717664038e-06,
+     "fps": 17.44950697933855,
+     "anh": "tran/mo-rong/enemy_root_crawler.jpg",
+     "sha": "874f71239faee4b0ec33c4d6e72fcced710247dc3db9a99b6506ef229d83be31"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_root_crawler.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/cairn_spirit",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_cairn_spirit": {
+     "khung": 44,
+     "it_nhat": 10072,
+     "diem": 16,
+     "sai_so": 2.549290914265815e-06,
+     "fps": 18.07582056768134,
+     "anh": "tran/mo-rong/enemy_cairn_spirit.jpg",
+     "sha": "a2fcf9b86bf475d5e6fec44e141141ec16f7429571494dfab57cb0566d6e0cf0"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_cairn_spirit.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/cliff_rhino",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_cliff_rhino": {
+     "khung": 44,
+     "it_nhat": 10051,
+     "diem": 16,
+     "sai_so": 3.0774666889456234e-06,
+     "fps": 17.250736801990563,
+     "anh": "tran/mo-rong/enemy_cliff_rhino.jpg",
+     "sha": "d2ff13b40ed4cb1e45a341d9b9da4caa91c5997b41f1413955c9d0b93285d1f1"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_cliff_rhino.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/spark_squirrel",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_spark_squirrel": {
+     "khung": 44,
+     "it_nhat": 12900,
+     "diem": 16,
+     "sai_so": 3.262720852283955e-06,
+     "fps": 17.152654588339765,
+     "anh": "tran/mo-rong/enemy_spark_squirrel.jpg",
+     "sha": "ab48518f53fb66dfba3da45581da191180483ce92069143b6fd2ec1ad3686673"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_spark_squirrel.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/cloud_puffer",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_cloud_puffer": {
+     "khung": 44,
+     "it_nhat": 10499,
+     "diem": 16,
+     "sai_so": 2.752803210948482e-06,
+     "fps": 17.611276154455837,
+     "anh": "tran/mo-rong/enemy_cloud_puffer.jpg",
+     "sha": "2f7f4b488067b55c747792b4699891d823f15779a5430fea679f9fd3cb60a297"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_cloud_puffer.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/kite_ray",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_kite_ray": {
+     "khung": 44,
+     "it_nhat": 3293,
+     "diem": 16,
+     "sai_so": 3.208254969343562e-06,
+     "fps": 17.039132127661055,
+     "anh": "tran/mo-rong/enemy_kite_ray.jpg",
+     "sha": "52c58110cc830ae31b205db7c95642a9165d3daa0786ca84101f0d68c8d8a379"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_kite_ray.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/rod_crane",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_rod_crane": {
+     "khung": 44,
+     "it_nhat": 5464,
+     "diem": 16,
+     "sai_so": 3.2588389995897604e-06,
+     "fps": 16.985258866357007,
+     "anh": "tran/mo-rong/enemy_rod_crane.jpg",
+     "sha": "8dbbb3c7f8bd4f326acbb091b7f37125606faef230ca38e8e283c64df15e1890"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_rod_crane.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/floating_mantis",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_floating_mantis": {
+     "khung": 44,
+     "it_nhat": 10179,
+     "diem": 16,
+     "sai_so": 3.062327512071111e-06,
+     "fps": 17.43128108424436,
+     "anh": "tran/mo-rong/enemy_floating_mantis.jpg",
+     "sha": "73ea3ef04fb2a06df23db131de562e4196710d43945b8edfd9cb3063d5eea1bf"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_floating_mantis.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/insomnia_bat",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_insomnia_bat": {
+     "khung": 44,
+     "it_nhat": 4866,
+     "diem": 16,
+     "sai_so": 3.140682714327259e-06,
+     "fps": 17.97882170741559,
+     "anh": "tran/mo-rong/enemy_insomnia_bat.jpg",
+     "sha": "ba8079e33f3cf248cec8d3ebcaedf0edccbd00a0a841fb9570ada780e6c72f5a"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_insomnia_bat.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/lantern_snail",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_lantern_snail": {
+     "khung": 44,
+     "it_nhat": 8897,
+     "diem": 16,
+     "sai_so": 2.925186358034601e-06,
+     "fps": 16.616065407815952,
+     "anh": "tran/mo-rong/enemy_lantern_snail.jpg",
+     "sha": "b790180a744d076f16e622a2de6ffa436d72707155d6a10529c3ae1e3b4b833d"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_lantern_snail.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/web_weaver",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_web_weaver": {
+     "khung": 44,
+     "it_nhat": 9567,
+     "diem": 16,
+     "sai_so": 2.501814434442925e-06,
+     "fps": 16.851176945441765,
+     "anh": "tran/mo-rong/enemy_web_weaver.jpg",
+     "sha": "1baef7d17ce4242c8acbb06bc5bb478dfd9dd7826156c58985a877e52039953d"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_web_weaver.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/yawn_toad",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_yawn_toad": {
+     "khung": 44,
+     "it_nhat": 11892,
+     "diem": 16,
+     "sai_so": 2.7073464332522092e-06,
+     "fps": 16.515340273858243,
+     "anh": "tran/mo-rong/enemy_yawn_toad.jpg",
+     "sha": "04021c2b36e007c7becbfe0e3df02171c8cefd03f5fdce8ba77fd9b4a4d6a610"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_yawn_toad.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/thistle_hedgehog",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_thistle_hedgehog": {
+     "khung": 44,
+     "it_nhat": 12970,
+     "diem": 16,
+     "sai_so": 2.712654812255184e-06,
+     "fps": 16.545534178033947,
+     "anh": "tran/mo-rong/enemy_thistle_hedgehog.jpg",
+     "sha": "903088d33fcbb67f012b043086f54045baedabc77b9c3703ce332fb5084e7768"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_thistle_hedgehog.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/nightmare_stag",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_nightmare_stag": {
+     "khung": 44,
+     "it_nhat": 7340,
+     "diem": 16,
+     "sai_so": 3.197012064585972e-06,
+     "fps": 16.23014723135807,
+     "anh": "tran/mo-rong/enemy_nightmare_stag.jpg",
+     "sha": "cb1c80a47daf37b6267e704ec81778fcc3566c462266ce4befa5a9a098c3c094"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_nightmare_stag.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/wick_mouse",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_wick_mouse": {
+     "khung": 44,
+     "it_nhat": 7734,
+     "diem": 16,
+     "sai_so": 2.4671203959822266e-06,
+     "fps": 14.83453877242189,
+     "anh": "tran/mo-rong/enemy_wick_mouse.jpg",
+     "sha": "b682fdb341db075631b136c5b6272b3792be693046996f23bb144a392e99c694"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_wick_mouse.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/glass_moth",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_glass_moth": {
+     "khung": 44,
+     "it_nhat": 7542,
+     "diem": 16,
+     "sai_so": 2.922937751900672e-06,
+     "fps": 16.682022033461614,
+     "anh": "tran/mo-rong/enemy_glass_moth.jpg",
+     "sha": "c86cc1747bda6c382f6196866fcd89116b94063f558f4a7171d2fa97da20a219"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_glass_moth.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/lamp_post_stork",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_lamp_post_stork": {
+     "khung": 44,
+     "it_nhat": 6023,
+     "diem": 16,
+     "sai_so": 3.1990482764254884e-06,
+     "fps": 15.58460304536662,
+     "anh": "tran/mo-rong/enemy_lamp_post_stork.jpg",
+     "sha": "c5b48844b83d10d43ef6b6769a5e0f31150a690854897a379db5ab8c856f4723"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_lamp_post_stork.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/soot_cat",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_soot_cat": {
+     "khung": 44,
+     "it_nhat": 9534,
+     "diem": 16,
+     "sai_so": 2.381332050816814e-06,
+     "fps": 16.024815807323034,
+     "anh": "tran/mo-rong/enemy_soot_cat.jpg",
+     "sha": "7b75f81c62e97c030f708d8204acc9a2c45b0ec149f2c13db7d4b46aac9f4036"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_soot_cat.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/bell_tortoise",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_bell_tortoise": {
+     "khung": 44,
+     "it_nhat": 13995,
+     "diem": 16,
+     "sai_so": 2.9811174346542585e-06,
+     "fps": 14.369844168714405,
+     "anh": "tran/mo-rong/enemy_bell_tortoise.jpg",
+     "sha": "9c2c689a9389f56fe6939aeebfb8044a75f58162625e3c9284ad1be76fbb77fe"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_bell_tortoise.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_forgewing",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_forgewing": {
+     "khung": 40,
+     "it_nhat": 2779,
+     "diem": 12,
+     "sai_so": 2.2753098741334438e-06,
+     "fps": 14.824052256507292,
+     "anh": "tran/mo-rong/enemy_chimera_forgewing.jpg",
+     "sha": "628da4649c2e6d00e21ca054aced83c856998ee10265ee3f6d86831b0c3f9b67"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_forgewing.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_wreckmaw",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_wreckmaw": {
+     "khung": 40,
+     "it_nhat": 2204,
+     "diem": 12,
+     "sai_so": 2.37899506162654e-06,
+     "fps": 14.018547784285511,
+     "anh": "tran/mo-rong/enemy_chimera_wreckmaw.jpg",
+     "sha": "bf973024e9ca1123f7e2820e98d9bf09296772afe2ff53316d0ec84ed4e9b099"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_wreckmaw.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_idol_warden",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_idol_warden": {
+     "khung": 40,
+     "it_nhat": 4920,
+     "diem": 12,
+     "sai_so": 1.084463842600217e-06,
+     "fps": 12.83740928865369,
+     "anh": "tran/mo-rong/enemy_chimera_idol_warden.jpg",
+     "sha": "439ba6fcd35176a3ad9a5872c80a823f53c45ea117699e7d24c0231dbdfedce3"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_idol_warden.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_quakeback",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_quakeback": {
+     "khung": 40,
+     "it_nhat": 3680,
+     "diem": 12,
+     "sai_so": 2.5805512817875303e-06,
+     "fps": 12.63605528273808,
+     "anh": "tran/mo-rong/enemy_chimera_quakeback.jpg",
+     "sha": "51aeeacfb084cb909806b3ed9d5c6189055d7aac064d50fea89ac982ca62fa03"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_quakeback.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_tempest",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_tempest": {
+     "khung": 40,
+     "it_nhat": 2747,
+     "diem": 12,
+     "sai_so": 2.528009867232182e-06,
+     "fps": 13.299376400102885,
+     "anh": "tran/mo-rong/enemy_chimera_tempest.jpg",
+     "sha": "c04a828597f6fbe907d318a9ef23158b49f558d076804b6b1627639fb9c6fb2c"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_tempest.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_nightterror",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_nightterror": {
+     "khung": 40,
+     "it_nhat": 2413,
+     "diem": 12,
+     "sai_so": 2.500865618653358e-06,
+     "fps": 13.036130814095053,
+     "anh": "tran/mo-rong/enemy_chimera_nightterror.jpg",
+     "sha": "f59cd4a22f7736f48033fe15840bda12b9a132ac2ec818fdaf1b92465eff565d"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_nightterror.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_blackout",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_blackout": {
+     "khung": 40,
+     "it_nhat": 2977,
+     "diem": 12,
+     "sai_so": 2.3783993980234972e-06,
+     "fps": 13.843463265397263,
+     "anh": "tran/mo-rong/enemy_chimera_blackout.jpg",
+     "sha": "9872a5a38ed24dbf5ed7f67ff5bc6b3ab9b08306548e94d3eb57d5a408e73332"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_blackout.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_hollow_pack",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_hollow_pack": {
+     "khung": 40,
+     "it_nhat": 2668,
+     "diem": 12,
+     "sai_so": 2.64309647058667e-06,
+     "fps": 15.137970798817102,
+     "anh": "tran/mo-rong/enemy_chimera_hollow_pack.jpg",
+     "sha": "d383e29f15993b17d9c46f95f2b10de65a66d8af81e70472d3b95d80af58303f"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_hollow_pack.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/chimera_first_wound",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_chimera_first_wound": {
+     "khung": 40,
+     "it_nhat": 3949,
+     "diem": 12,
+     "sai_so": 2.4207183234543045e-06,
+     "fps": 16.047561073063225,
+     "anh": "tran/mo-rong/enemy_chimera_first_wound.jpg",
+     "sha": "61715c7caaec1b2f63c40ba49f2eb846c9ba5f00bc2860467149ce924f5c5b80"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_chimera_first_wound.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/void_mite",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_void_mite": {
+     "khung": 44,
+     "it_nhat": 6066,
+     "diem": 16,
+     "sai_so": 2.580848021096616e-06,
+     "fps": 14.457564827698548,
+     "anh": "tran/mo-rong/enemy_void_mite.jpg",
+     "sha": "a6b0ee65ace8a45e53abf1c2cdb4947b77eefeb65a85e880b45e8639c52599d6"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_void_mite.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/void_stalker",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_void_stalker": {
+     "khung": 44,
+     "it_nhat": 2390,
+     "diem": 16,
+     "sai_so": 2.96456634378083e-06,
+     "fps": 14.910401371263994,
+     "anh": "tran/mo-rong/enemy_void_stalker.jpg",
+     "sha": "d7e464d866bfb92d67b33cd9343d6b8cd9ea36df6b25f454a0ddb4f0edf915df"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_void_stalker.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/umbra_vessel",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_umbra_vessel": {
+     "khung": 40,
+     "it_nhat": 5324,
+     "diem": 12,
+     "sai_so": 2.5754433923424662e-06,
+     "fps": 14.7294629338765,
+     "anh": "tran/mo-rong/enemy_umbra_vessel.jpg",
+     "sha": "2254b2dd6cbe67c5bd5d1c7cbbf163967ff0a9e074db824c74bda63ecccbcbd3"
+    },
+    "enemy_umbra_vessel_p2": {
+     "khung": 32,
+     "it_nhat": 5581,
+     "diem": 12,
+     "sai_so": 2.277858313880944e-06,
+     "fps": 14.16440038142186,
+     "anh": "tran/mo-rong/enemy_umbra_vessel_p2.jpg",
+     "sha": "2bfc549d5bcc75c0a2299f1cd46859609f5d20bf2aacf5ee1e2caf0cf3a767e5"
+    },
+    "enemy_umbra_vessel_p3": {
+     "khung": 36,
+     "it_nhat": 4894,
+     "diem": 12,
+     "sai_so": 2.483459430680192e-06,
+     "fps": 14.803731410912349,
+     "anh": "tran/mo-rong/enemy_umbra_vessel_p3.jpg",
+     "sha": "59fdb46da3ddd038b4010b2a7710e9b48f130cf6c6b28913004394ecba5ec104"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_umbra_vessel.jpg",
+   "tran/mo-rong/enemy_umbra_vessel_p2.jpg",
+   "tran/mo-rong/enemy_umbra_vessel_p3.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/rooted_colossus",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_rooted_colossus": {
+     "khung": 44,
+     "it_nhat": 3972,
+     "diem": 12,
+     "sai_so": 3.0119537725412186e-06,
+     "fps": 14.957430641733986,
+     "anh": "tran/mo-rong/enemy_rooted_colossus.jpg",
+     "sha": "a74ece2fc84c16a07696ed58fda3da658552d6aa352d9aca13ad20c714b40cbf"
+    },
+    "enemy_rooted_colossus_p2": {
+     "khung": 36,
+     "it_nhat": 4073,
+     "diem": 12,
+     "sai_so": 2.832810189142035e-06,
+     "fps": 13.287312038986142,
+     "anh": "tran/mo-rong/enemy_rooted_colossus_p2.jpg",
+     "sha": "9af2b434b5ddfa64c173541447d30c5554fbd33ec8d1e092ef3536d02e9a5333"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_rooted_colossus.jpg",
+   "tran/mo-rong/enemy_rooted_colossus_p2.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/blind_stormbird",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_blind_stormbird": {
+     "khung": 44,
+     "it_nhat": 3115,
+     "diem": 12,
+     "sai_so": 2.2815991582881585e-06,
+     "fps": 14.34481357483546,
+     "anh": "tran/mo-rong/enemy_blind_stormbird.jpg",
+     "sha": "450d645c5862555fcb5e8a1144d1afc9a96a4043950c8fee3ffe4f288a19ae40"
+    },
+    "enemy_blind_stormbird_p2": {
+     "khung": 36,
+     "it_nhat": 3036,
+     "diem": 12,
+     "sai_so": 2.016856038119478e-06,
+     "fps": 12.962685252622087,
+     "anh": "tran/mo-rong/enemy_blind_stormbird_p2.jpg",
+     "sha": "d12667bcc3b69c79fdbf9d71989fb3165fe3571b3d2e2fbeefa3719360985ac8"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_blind_stormbird.jpg",
+   "tran/mo-rong/enemy_blind_stormbird_p2.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/sleepless_moth",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_sleepless_moth": {
+     "khung": 44,
+     "it_nhat": 2301,
+     "diem": 12,
+     "sai_so": 1.96488911194457e-06,
+     "fps": 13.183505880712458,
+     "anh": "tran/mo-rong/enemy_sleepless_moth.jpg",
+     "sha": "768e3567d3c70566d743b30b148a16d3b753486d45ce59e9e278891e164ee150"
+    },
+    "enemy_sleepless_moth_p2": {
+     "khung": 36,
+     "it_nhat": 2962,
+     "diem": 12,
+     "sai_so": 1.8932823055033578e-06,
+     "fps": 14.620562407569174,
+     "anh": "tran/mo-rong/enemy_sleepless_moth_p2.jpg",
+     "sha": "f1e10b98e013daee24b2d767cb6190be3515a627574a5aeac206a598b7cd5c92"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_sleepless_moth.jpg",
+   "tran/mo-rong/enemy_sleepless_moth_p2.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/lamp_eater",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_lamp_eater": {
+     "khung": 44,
+     "it_nhat": 4572,
+     "diem": 12,
+     "sai_so": 1.994452445410043e-06,
+     "fps": 16.996174765693247,
+     "anh": "tran/mo-rong/enemy_lamp_eater.jpg",
+     "sha": "0a0a182cb56ea286fc2f6e57f76ea515cc2693902055d00b8fc9b99c262cae0f"
+    },
+    "enemy_lamp_eater_p2": {
+     "khung": 36,
+     "it_nhat": 4279,
+     "diem": 12,
+     "sai_so": 1.6783079015481703e-06,
+     "fps": 17.98276122927684,
+     "anh": "tran/mo-rong/enemy_lamp_eater_p2.jpg",
+     "sha": "c97225d527de9454d9aa345cc748e93385859998b5d4790239a307e15aa24cc9"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_lamp_eater.jpg",
+   "tran/mo-rong/enemy_lamp_eater_p2.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/guard_hollow_armor",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_guard_hollow_armor": {
+     "khung": 40,
+     "it_nhat": 2436,
+     "diem": 12,
+     "sai_so": 2.5310338531794544e-06,
+     "fps": 18.961477393601164,
+     "anh": "tran/mo-rong/enemy_guard_hollow_armor.jpg",
+     "sha": "e89cf134433243257005303a566893b137a166d14356084ef9235ecd54a9f9be"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_guard_hollow_armor.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/guard_one_voice",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_guard_one_voice": {
+     "khung": 40,
+     "it_nhat": 3885,
+     "diem": 12,
+     "sai_so": 1.6272141265964938e-06,
+     "fps": 19.07749827542549,
+     "anh": "tran/mo-rong/enemy_guard_one_voice.jpg",
+     "sha": "be903b2d61796bd49609f52ccb64319d9caf831bb6dd85ff075bb7a38b96ad57"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_guard_one_voice.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/storm_yak",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_storm_yak": {
+     "khung": 44,
+     "it_nhat": 9100,
+     "diem": 16,
+     "sai_so": 3.2536329871104196e-06,
+     "fps": 19.76706958494513,
+     "anh": "tran/mo-rong/enemy_storm_yak.jpg",
+     "sha": "e7404477a76f26e8edf87ec97e306f56106a45d5f1d19137754bdc0979424c3d"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_storm_yak.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "battleDrawings.json",
+  "cong": "G3",
+  "ket_qua": "dat",
+  "so_do": {
+   "kiem": {
+    "enemy_dark_lamp_knight": {
+     "khung": 44,
+     "it_nhat": 8718,
+     "diem": 16,
+     "sai_so": 2.026421524883565e-06,
+     "fps": 19.243976641531635,
+     "anh": "tran/mo-rong/enemy_dark_lamp_knight.jpg",
+     "sha": "d1878afb5856f0892fc1ffee7b1dca0be6b0670c494c8e039081100ff222aac7"
+    }
+   },
+   "trong_danh_sach_dich": false
+  },
+  "nguong": "SHA nguồn, tất cả ô hiện trên sân, sai số biến đổi <0,001 px, điểm phát kiểm lại trên ảnh",
+  "bang_chung": [
+   "tran/mo-rong/kiem-anh.json",
+   "kiem/check-r2.log",
+   "kiem/e2e-r2.log",
+   "tran/mo-rong/enemy_dark_lamp_knight.jpg"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
  }
 ]

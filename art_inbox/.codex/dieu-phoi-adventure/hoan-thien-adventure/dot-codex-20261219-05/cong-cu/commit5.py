@@ -9,9 +9,10 @@ G=R/'kiem/cong-kiem.json'
 T=H/'TRANG-THAI.md'
 AUTH='chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)'
 def publish(paths,title,do=False):
- assert git('branch','--show-current')=='ui-popup-standard' and not git('diff','--cached','--name-only')
+ assert git('branch','--show-current')=='ui-popup-standard' and not git('diff','--cached','--no-renames','--name-only')
  names=sorted({rel(Path(x).resolve(),Path.cwd()) for x in paths})
- assert all(Path(x).is_file() and not x.startswith('../') and x!='-1.json' for x in names)
+ moved={x for x in git('ls-files','public/assets/props/adventure/battle').splitlines() if not Path(x).exists() and Path(x.replace('props/adventure/battle/','props/combat/adventure/')).is_file()}
+ assert all((Path(x).is_file() or x in moved) and not x.startswith('../') and x!='-1.json' for x in names)
  data=('\0'.join(names)+'\0').encode()
  def run(*args):
   v=subprocess.run(['git','--literal-pathspecs',*args,'--pathspec-from-file=-','--pathspec-file-nul'],input=data,capture_output=True)
@@ -24,6 +25,6 @@ def publish(paths,title,do=False):
  if not do:
   print([Path(x).name for x in files if Path(x).suffix not in ['.png','.jpg']][:70]);return
  run('add','-f')
- staged=git('diff','--cached','--name-only').splitlines()
+ staged=git('diff','--cached','--no-renames','--name-only').splitlines()
  assert sorted(files)==sorted(staged)
  print(run('commit','--only','-m',title).splitlines()[:2])

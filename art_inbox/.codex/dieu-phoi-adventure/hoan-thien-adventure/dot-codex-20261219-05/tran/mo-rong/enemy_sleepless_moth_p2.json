@@ -1,0 +1,348 @@
+{
+  "art": "enemy_sleepless_moth_p2",
+  "realKey": "adv_enemy_sleepless_moth_p2_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_sleepless_moth_p2_transform_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_transform_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_transform_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_transform_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_attack_1",
+      "pt": {
+        "x": 103.40234375,
+        "y": 724.296875
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_attack_2",
+      "pt": {
+        "x": 328.23828125,
+        "y": 713.57421875
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_attack_3",
+      "pt": {
+        "x": 577.37890625,
+        "y": 702.375
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_attack_4",
+      "pt": {
+        "x": 867.02734375,
+        "y": 736.92578125
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_cast_1",
+      "pt": {
+        "x": 98.16015625,
+        "y": 1230.71484375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_cast_2",
+      "pt": {
+        "x": 355.1640625,
+        "y": 1202.359375
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_cast_3",
+      "pt": {
+        "x": 597.87109375,
+        "y": 1224.51953125
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_cast_4",
+      "pt": {
+        "x": 850.82421875,
+        "y": 1230.71484375
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ultimate_1",
+      "pt": {
+        "x": 109.12109375,
+        "y": 2015.2421875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ultimate_2",
+      "pt": {
+        "x": 350.16015625,
+        "y": 1985.93359375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ultimate_3",
+      "pt": {
+        "x": 598.5859375,
+        "y": 2007.85546875
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ultimate_4",
+      "pt": {
+        "x": 855.828125,
+        "y": 2015.71875
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_sleepless_moth_p2_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.0000018932823055033578,
+  "fps": 14.620562407569174,
+  "ms": [
+    49,
+    33.100000001490116,
+    27.399999998509884,
+    29.100000001490116,
+    31.5,
+    26.799999998882413,
+    26.40000000037253,
+    29,
+    30.5,
+    26.90000000037253,
+    29,
+    32,
+    26.40000000037253
+  ]
+}

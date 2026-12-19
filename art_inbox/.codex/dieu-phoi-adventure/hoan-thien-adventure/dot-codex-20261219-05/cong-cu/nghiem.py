@@ -16,6 +16,10 @@ batch,test=sys.argv[1:3];directory=R/'tran'/batch
 pk=read(directory/'plan.json');summary=read(directory/'nhan.json')
 gs=read(G);st=read(S)
 active={e['art'] for e in read(Path('content/adventure/enemies.json'))['enemies']}
+if batch=='mo-rong':
+ move=read(directory/'doi-duong.json')
+ assert summary['sha_manifest']==move['truoc']
+ summary['sha_manifest']=move['sau']
 assert sha(manifest)==summary['sha_manifest'] and sha(meta)==summary['sha_data']
 assert read(R/f'kiem/e2e-{test}/.last-run.json')['status']=='passed'
 assert '2 passed' in (R/f'kiem/e2e-{test}.log').read_text('utf8')
@@ -24,7 +28,14 @@ files=[S,T,G,L,manifest,meta,Path('docs/maps/MAP_2D_LESSONS.md')]
 files.extend(Path(x) for x in ['src/areas/adventure/ui/battleFrames.ts',*['src/areas/adventure/scene/battle/'+z+'.ts' for z in ['BattleScene','battlePuppets','battleUnits','fxLines','fxPlayer','fxProps']]])
 files.extend(x for sub in [R/'cong-cu',R/'map',directory] for x in sub.rglob('*') if x.is_file() and x.suffix in ['.png','.jpg','.json','.py','.md','.txt','.js','.mjs'])
 files.extend(R/('kiem/'+kind+'-'+test+'.log') for kind in ['check','e2e','build'])
-for src,dest,digest in pk['files']:
+if batch=='mo-rong':
+ files.extend(R/'kiem'/x for x in ['san.json','san.jpg','chup-mo-rong.log'])
+ files.extend(Path(x) for x in git('ls-files','public/assets/props/adventure/battle').splitlines())
+ files.extend(R/f'kiem/{x}-mo-rong.log' for x in ['check','e2e','build'])
+ copies=[z for b in ['mau','chinh',batch] for z in read(R/f'tran/{b}/plan.json')['files']]
+else:copies=pk['files']
+for src,dest,digest in copies:
+ if batch=='mo-rong':dest=dest.replace(move['cu'],move['moi'])
  assert sha(Path(src))==sha(Path(dest))==digest
  files.append(Path(dest))
 files.extend(R/'tran'/i for i in ['chan-0.jpg','chan-1.jpg','chan.json','duyet.json','thu-nhan.json','doi-chieu-9.jpg'])

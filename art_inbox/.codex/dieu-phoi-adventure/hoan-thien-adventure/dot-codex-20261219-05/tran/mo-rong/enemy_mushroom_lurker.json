@@ -1,0 +1,424 @@
+{
+  "art": "enemy_mushroom_lurker",
+  "realKey": "adv_enemy_mushroom_lurker_idle_3",
+  "frames": [
+    {
+      "id": "adv_enemy_mushroom_lurker_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_cast_1",
+      "pt": {
+        "x": 96.015625,
+        "y": 468.109375
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_cast_2",
+      "pt": {
+        "x": 350.875,
+        "y": 430.9375
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_cast_3",
+      "pt": {
+        "x": 607.640625,
+        "y": 432.84375
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_cast_4",
+      "pt": {
+        "x": 858.6875,
+        "y": 447.140625
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_attack_1",
+      "pt": {
+        "x": 130.328125,
+        "y": 2314.796875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_attack_2",
+      "pt": {
+        "x": 325.140625,
+        "y": 2291.921875
+      },
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_attack_3",
+      "pt": {
+        "x": 559.984375,
+        "y": 2297.640625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_attack_4",
+      "pt": {
+        "x": 838.671875,
+        "y": 2306.21875
+      },
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_sacrifice_1",
+      "pt": {
+        "x": 93.15625,
+        "y": 2550.015625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_sacrifice_2",
+      "pt": {
+        "x": 356.59375,
+        "y": 2555.734375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_sacrifice_3",
+      "pt": {
+        "x": 606.6875,
+        "y": 2514.75
+      },
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_sacrifice_4",
+      "pt": {
+        "x": 866.3125,
+        "y": 2560.5
+      },
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_ultimate_1",
+      "pt": {
+        "x": 105.546875,
+        "y": 2818.59375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_ultimate_2",
+      "pt": {
+        "x": 348.96875,
+        "y": 2772.84375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_ultimate_3",
+      "pt": {
+        "x": 600.015625,
+        "y": 2775.703125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_mushroom_lurker_ultimate_4",
+      "pt": {
+        "x": 854.875,
+        "y": 2794.765625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.0000023195788256882142,
+  "fps": 50.25,
+  "ms": [
+    72.19999999925494,
+    50,
+    38.80000000074506,
+    38.5,
+    43.40000000037253,
+    51,
+    42.59999999962747,
+    36.19999999925494,
+    47.5,
+    44.20000000111759,
+    36.59999999962747,
+    37.59999999962747,
+    50.09999999962747
+  ]
+}

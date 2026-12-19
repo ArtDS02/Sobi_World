@@ -1,0 +1,424 @@
+{
+  "art": "enemy_dark_lamp_knight",
+  "realKey": "adv_enemy_dark_lamp_knight_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_dark_lamp_knight_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_attack_1",
+      "pt": {
+        "x": 169.40625,
+        "y": 443.328125
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_attack_2",
+      "pt": {
+        "x": 442.375,
+        "y": 454.2890625
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_attack_3",
+      "pt": {
+        "x": 575.234375,
+        "y": 409.4921875
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_attack_4",
+      "pt": {
+        "x": 950.1875,
+        "y": 477.1640625
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_cast_1",
+      "pt": {
+        "x": 133.6640625,
+        "y": 931.875
+      },
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_cast_2",
+      "pt": {
+        "x": 389.953125,
+        "y": 921.390625
+      },
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_cast_3",
+      "pt": {
+        "x": 642.90625,
+        "y": 940.453125
+      },
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_cast_4",
+      "pt": {
+        "x": 898.2421875,
+        "y": 938.546875
+      },
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ultimate_1",
+      "pt": {
+        "x": 157.4921875,
+        "y": 2026.203125
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ultimate_2",
+      "pt": {
+        "x": 428.5546875,
+        "y": 1887.5234375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ultimate_3",
+      "pt": {
+        "x": 621.9375,
+        "y": 2050.5078125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ultimate_4",
+      "pt": {
+        "x": 882.0390625,
+        "y": 1991.4140625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_sacrifice_1",
+      "pt": {
+        "x": 137.953125,
+        "y": 2756.1640625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_sacrifice_2",
+      "pt": {
+        "x": 385.6640625,
+        "y": 2745.203125
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_sacrifice_3",
+      "pt": {
+        "x": 641,
+        "y": 2763.7890625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_dark_lamp_knight_sacrifice_4",
+      "pt": {
+        "x": 893,
+        "y": 2760.453125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.000002026421524883565,
+  "fps": 19.243976641531635,
+  "ms": [
+    36.20000000111759,
+    28.59999999962747,
+    24.5,
+    24.5,
+    25.5,
+    26.199999999254942,
+    33.5,
+    25.90000000037253,
+    24.5,
+    26.199999999254942,
+    25.100000001490116,
+    24.5,
+    31.59999999962747
+  ]
+}
