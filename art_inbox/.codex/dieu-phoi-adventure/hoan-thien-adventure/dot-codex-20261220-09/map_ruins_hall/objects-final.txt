@@ -1,0 +1,30 @@
+objects of map_ruins_hall (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_r2_lightning     closed   vat/obj-chest_r2_lightning-closed.png   78x62    wood__chung__ruong_bac x1
+chest   chest_r2_lightning     open     vat/obj-chest_r2_lightning-open.png    78x64    wood__chung__ruong_bac_mo x1
+chest   chest_r2_dark          closed   vat/obj-chest_r2_dark-closed.png       80x65    wood__chung__ruong_go x1
+chest   chest_r2_dark          open     vat/obj-chest_r2_dark-open.png         80x66    wood__chung__ruong_go_mo x1
+chest   chest_r2_hidden        closed   vat/obj-chest_r2_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_r2_hidden        open     vat/obj-chest_r2_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_r2_vault         closed   vat/obj-chest_r2_vault-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_r2_vault         open     vat/obj-chest_r2_vault-open.png        80x66    wood__chung__ruong_go_mo x1
+gate    gate_r2_lightning      closed   vat/obj-gate_r2_lightning-closed.png   82x117   magic__chung__cong_sam_doan_ngang x1
+gate    gate_r2_lightning      open     vat/obj-gate_r2_lightning-open.png     58x35    magic__chung__cong_sam_mo_ngang x1
+gate    gate_r2_dark           closed   vat/obj-gate_r2_dark-closed.png       122x117   magic__chung__cong_bong_toi_doan_ngang x2
+gate    gate_r2_dark           open     vat/obj-gate_r2_dark-open.png          99x35    magic__chung__cong_bong_toi_mo_ngang x2
+spring  spring_r2              default  vat/obj-spring_r2-default.png         102x94    magic__chung__suoi_hoi_tan_tich x1
+npc     npc_r2_vault           default  vat/obj-npc_r2_vault-default.png       62x62    character__chung__traveler x1
+lore    lore_r2_threads        default  vat/obj-lore_r2_threads-default.png    79x101   stone__chung__bia_tan_tich x1
+portal  map_ruins_hall         off      vat/obj-map_ruins_hall-off.png        144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_ruins_hall         on       vat/obj-map_ruins_hall-on.png         144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_r2_west           locked   vat/obj-exit_r2_west-locked.png       116x119   stone__chung__loi_tan_tich_duong_khoa_doc x1
+exit    exit_r2_west           open     vat/obj-exit_r2_west-open.png         116x118   stone__chung__loi_tan_tich_duong_mo_doc x1
+exit    exit_r2_east           locked   vat/obj-exit_r2_east-locked.png       116x119   stone__chung__loi_tan_tich_duong_khoa_doc x1
+exit    exit_r2_east           open     vat/obj-exit_r2_east-open.png         116x118   stone__chung__loi_tan_tich_duong_mo_doc x1
+exit    exit_r2_south          locked   vat/obj-exit_r2_south-locked.png      144x94    stone__chung__loi_tan_tich_duong_khoa_ngang x1
+exit    exit_r2_south          open     vat/obj-exit_r2_south-open.png        144x94    stone__chung__loi_tan_tich_duong_mo_ngang x1
+exit    exit_r2_tunnels        locked   vat/obj-exit_r2_tunnels-locked.png    149x118   stone__chung__loi_tan_tich_ham_khoa_ngang x1
+exit    exit_r2_tunnels        open     vat/obj-exit_r2_tunnels-open.png      149x118   stone__chung__loi_tan_tich_ham_mo_ngang x1
+prop    prop_adv_lm_r2@50,8    default  vat/v024.png                          208x146   scene piece moc (retouched game art)
+26 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_ruins_hall\contact-sheet.png

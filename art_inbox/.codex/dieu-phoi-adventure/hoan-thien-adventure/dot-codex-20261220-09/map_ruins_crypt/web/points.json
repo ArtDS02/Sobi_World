@@ -1,0 +1,205 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1440,
+  "y": 800,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 820
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 1700,
+  "y": 574
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 1700,
+  "y": 689
+ },
+ {
+  "name": "cover_n6_a",
+  "x": 540,
+  "y": 1300
+ },
+ {
+  "name": "gate_n6_light · đóng",
+  "x": 700,
+  "y": 1320,
+  "opened": false
+ },
+ {
+  "name": "gate_n6_light · mở",
+  "x": 700,
+  "y": 1320,
+  "opened": true
+ },
+ {
+  "name": "exit_n6_west · đóng",
+  "x": 20,
+  "y": 840,
+  "opened": false
+ },
+ {
+  "name": "exit_n6_west · mở",
+  "x": 20,
+  "y": 840,
+  "opened": true
+ },
+ {
+  "name": "exit_n6_north · đóng",
+  "x": 1240,
+  "y": 20,
+  "opened": false
+ },
+ {
+  "name": "exit_n6_north · mở",
+  "x": 1240,
+  "y": 20,
+  "opened": true
+ },
+ {
+  "name": "exit_n6_east · đóng",
+  "x": 2860,
+  "y": 1240,
+  "opened": false
+ },
+ {
+  "name": "exit_n6_east · mở",
+  "x": 2860,
+  "y": 1240,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 140,
+  "y": 780,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 140,
+  "y": 780,
+  "opened": true
+ },
+ {
+  "name": "chest_n6_ossuary · đóng",
+  "x": 860,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "chest_n6_ossuary · mở",
+  "x": 860,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "chest_n6_vault · đóng",
+  "x": 620,
+  "y": 1340,
+  "opened": false
+ },
+ {
+  "name": "chest_n6_vault · mở",
+  "x": 620,
+  "y": 1340,
+  "opened": true
+ },
+ {
+  "name": "chest_n6_hall · đóng",
+  "x": 1660,
+  "y": 1340,
+  "opened": false
+ },
+ {
+  "name": "chest_n6_hall · mở",
+  "x": 1660,
+  "y": 1340,
+  "opened": true
+ },
+ {
+  "name": "chest_n6_entry · đóng",
+  "x": 340,
+  "y": 900,
+  "opened": false
+ },
+ {
+  "name": "chest_n6_entry · mở",
+  "x": 340,
+  "y": 900,
+  "opened": true
+ },
+ {
+  "name": "puzzle_n6_plate_a · đóng",
+  "x": 1220,
+  "y": 700,
+  "opened": false
+ },
+ {
+  "name": "puzzle_n6_plate_a · mở",
+  "x": 1220,
+  "y": 700,
+  "opened": true
+ },
+ {
+  "name": "puzzle_n6_plate_b · đóng",
+  "x": 2380,
+  "y": 1260,
+  "opened": false
+ },
+ {
+  "name": "puzzle_n6_plate_b · mở",
+  "x": 2380,
+  "y": 1260,
+  "opened": true
+ },
+ {
+  "name": "Bức tường cổ",
+  "x": 1240,
+  "y": 880
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 1220,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 2060,
+  "y": 1220
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 1500,
+  "y": 1060
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 1420,
+  "y": 300
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 1740,
+  "y": 780
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 2020,
+  "y": 940
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1460,
+  "y": 740
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 540,
+  "y": 820
+ }
+]

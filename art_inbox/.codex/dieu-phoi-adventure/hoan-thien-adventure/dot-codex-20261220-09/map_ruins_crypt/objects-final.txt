@@ -1,0 +1,29 @@
+objects of map_ruins_crypt (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_n6_ossuary       closed   vat/obj-chest_n6_ossuary-closed.png    78x58    wood__chung__ruong_vang x1
+chest   chest_n6_ossuary       open     vat/obj-chest_n6_ossuary-open.png      80x62    wood__chung__ruong_vang_mo x1
+chest   chest_n6_vault         closed   vat/obj-chest_n6_vault-closed.png      72x61    magic__chung__ruong_an x1
+chest   chest_n6_vault         open     vat/obj-chest_n6_vault-open.png        80x68    magic__chung__ruong_an_mo x1
+chest   chest_n6_hall          closed   vat/obj-chest_n6_hall-closed.png       78x62    wood__chung__ruong_bac x1
+chest   chest_n6_hall          open     vat/obj-chest_n6_hall-open.png         78x64    wood__chung__ruong_bac_mo x1
+chest   chest_n6_entry         closed   vat/obj-chest_n6_entry-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_n6_entry         open     vat/obj-chest_n6_entry-open.png        80x66    wood__chung__ruong_go_mo x1
+gate    gate_n6_light          closed   vat/obj-gate_n6_light-closed.png       59x315   magic__chung__cong_anh_sang_doan_doc x6
+gate    gate_n6_light          open     vat/obj-gate_n6_light-open.png         48x231   magic__chung__cong_anh_sang_mo_doc x6
+puzzle  puzzle_n6_plate_a      off      vat/obj-puzzle_n6_plate_a-off.png      64x46    stone__chung__phien_sang_tat x1
+puzzle  puzzle_n6_plate_a      on       vat/obj-puzzle_n6_plate_a-on.png       63x45    magic__chung__phien_sang_bat x1
+puzzle  puzzle_n6_plate_b      off      vat/obj-puzzle_n6_plate_b-off.png      64x46    stone__chung__phien_sang_tat x1
+puzzle  puzzle_n6_plate_b      on       vat/obj-puzzle_n6_plate_b-on.png       63x45    magic__chung__phien_sang_bat x1
+spring  spring_n6              default  vat/obj-spring_n6-default.png         102x94    magic__chung__suoi_hoi_tan_tich x1
+lore    lore_n6                default  vat/obj-lore_n6-default.png            79x101   stone__chung__bia_tan_tich x1
+portal  map_ruins_crypt        off      vat/obj-map_ruins_crypt-off.png       144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_ruins_crypt        on       vat/obj-map_ruins_crypt-on.png        144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_n6_west           locked   vat/obj-exit_n6_west-locked.png       116x119   stone__chung__loi_tan_tich_duong_khoa_doc x1
+exit    exit_n6_west           open     vat/obj-exit_n6_west-open.png         116x118   stone__chung__loi_tan_tich_duong_mo_doc x1
+exit    exit_n6_north          locked   vat/obj-exit_n6_north-locked.png      144x94    stone__chung__loi_tan_tich_duong_khoa_ngang x1
+exit    exit_n6_north          open     vat/obj-exit_n6_north-open.png        144x94    stone__chung__loi_tan_tich_duong_mo_ngang x1
+exit    exit_n6_east           locked   vat/obj-exit_n6_east-locked.png       116x119   stone__chung__loi_tan_tich_duong_khoa_doc x1
+exit    exit_n6_east           open     vat/obj-exit_n6_east-open.png         116x118   stone__chung__loi_tan_tich_duong_mo_doc x1
+prop    prop_adv_lm_n6@29,19   default  vat/v060.png                          208x178   scene piece moc (retouched game art)
+25 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_ruins_crypt\contact-sheet.png

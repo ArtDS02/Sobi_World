@@ -62,7 +62,22 @@
   ],
   "truoc_khi_dung": "chờ duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_ruins_crypt/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 35,
+    "missing": 0,
+    "monsters": 18,
+    "pieces": 123,
+    "objects": 25,
+    "water": 0,
+    "place": 1
+   },
+   "luoi": 123,
+   "ban_nhap": false
+  }
  },
  "B/map_coast_whirl": {
   "ten": "Hang Xoáy Nước",
@@ -164,7 +179,22 @@
   ],
   "truoc_khi_dung": "chờ duyệt",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_ruins_hall/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 30,
+    "missing": 0,
+    "monsters": 12,
+    "pieces": 110,
+    "objects": 26,
+    "water": 0,
+    "place": 0
+   },
+   "luoi": 3,
+   "ban_nhap": false
+  }
  },
  "B/map_forest_falls": {
   "ten": "Thác Rêu",
@@ -300,7 +330,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_ruins_sanctum/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 22,
+    "missing": 0,
+    "monsters": 9,
+    "pieces": 66,
+    "objects": 18,
+    "water": 0,
+    "place": 0
+   },
+   "luoi": 85,
+   "ban_nhap": false
+  }
  },
  "B/map_forest_hollow": {
   "ten": "Thung Nấm",
@@ -483,7 +528,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_ruins_workshop/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 31,
+    "missing": 0,
+    "monsters": 16,
+    "pieces": 122,
+    "objects": 19,
+    "water": 156,
+    "place": 0
+   },
+   "luoi": 45,
+   "ban_nhap": true
+  }
  },
  "B/map_sleepless_gate": {
   "ten": "Cửa Thung Mộng",
@@ -891,7 +951,22 @@
    "dot-codex-20261219-06/kiem/phu-thuoc.json#B/map_ruins_gate"
   ],
   "lenh_khoa": "PROMPT-CODEX-HOAN-THIEN §1A/B và khóa kế thừa B/map_ruins_gate",
-  "toan_bo": "giữ ảnh để duyệt admin"
+  "toan_bo": "giữ ảnh để duyệt admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_ruins_gate/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 29,
+    "missing": 0,
+    "monsters": 11,
+    "pieces": 114,
+    "objects": 24,
+    "water": 0,
+    "place": 0
+   },
+   "luoi": 26,
+   "ban_nhap": false
+  }
  },
  "A/map_coast_reef": {
   "ten": "Rạn San Hô",

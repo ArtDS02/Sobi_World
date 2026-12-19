@@ -1,0 +1,58 @@
+objects of map_ruins_gate (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_r1_crypt         closed   vat/obj-chest_r1_crypt-closed.png      78x62    wood__chung__ruong_bac x1
+chest   chest_r1_crypt         open     vat/obj-chest_r1_crypt-open.png        78x64    wood__chung__ruong_bac_mo x1
+chest   chest_r1_hidden        closed   vat/obj-chest_r1_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_r1_hidden        open     vat/obj-chest_r1_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_r1_court         closed   vat/obj-chest_r1_court-closed.png      80x65    wood__chung__ruong_go x1
+chest   chest_r1_court         open     vat/obj-chest_r1_court-open.png        80x66    wood__chung__ruong_go_mo x1
+chest   chest_r1_corner        closed   vat/obj-chest_r1_corner-closed.png     80x65    wood__chung__ruong_go x1
+chest   chest_r1_corner        open     vat/obj-chest_r1_corner-open.png       80x66    wood__chung__ruong_go_mo x1
+gate    gate_r1_light          closed   vat/obj-gate_r1_light-closed.png       80x166   magic__chung__cong_anh_sang_doan_doc x1
+gate    gate_r1_light          open     vat/obj-gate_r1_light-open.png         66x39    magic__chung__cong_anh_sang_mo_doc x1
+spring  spring_r1              default  vat/obj-spring_r1-default.png         102x94    magic__chung__suoi_hoi_tan_tich x1
+npc     npc_r1_altar           default  vat/obj-npc_r1_altar-default.png       62x62    character__chung__traveler x1
+lore    lore_r1_lamp           default  vat/obj-lore_r1_lamp-default.png       79x101   stone__chung__bia_tan_tich x1
+portal  map_ruins_gate         off      vat/obj-map_ruins_gate-off.png        144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_ruins_gate         on       vat/obj-map_ruins_gate-on.png         144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_r1_back           locked   vat/obj-exit_r1_back-locked.png       116x119   stone__chung__loi_tan_tich_duong_khoa_doc x1
+exit    exit_r1_back           open     vat/obj-exit_r1_back-open.png         116x118   stone__chung__loi_tan_tich_duong_mo_doc x1
+exit    exit_r1_east           locked   vat/obj-exit_r1_east-locked.png       144x94    stone__chung__loi_tan_tich_duong_khoa_ngang x1
+exit    exit_r1_east           open     vat/obj-exit_r1_east-open.png         144x94    stone__chung__loi_tan_tich_duong_mo_ngang x1
+exit    exit_r1_side           locked   vat/obj-exit_r1_side-locked.png       116x119   stone__chung__loi_tan_tich_duong_khoa_doc x1
+exit    exit_r1_side           open     vat/obj-exit_r1_side-open.png         116x118   stone__chung__loi_tan_tich_duong_mo_doc x1
+exit    exit_r1_pass           locked   vat/obj-exit_r1_pass-locked.png       144x94    stone__chung__loi_tan_tich_duong_khoa_ngang x1
+exit    exit_r1_pass           open     vat/obj-exit_r1_pass-open.png         144x94    stone__chung__loi_tan_tich_duong_mo_ngang x1
+prop    prop_adv_lm_r1@34,6    default  vat/v028.png                          168x272   scene piece moc (retouched game art)
+24 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_ruins_gate\contact-sheet.png
+g_r1_elite       closed=True  open=True  ok
+g_r1_a           closed=True  open=True  ok
+g_r1_b           closed=True  open=True  ok
+g_r1_c           closed=True  open=True  ok
+g_r1_d           closed=True  open=True  ok
+g_r1_e           closed=True  open=True  ok
+g_r1_f           closed=True  open=True  ok
+g_r1_g           closed=True  open=True  ok
+g_r1_h           closed=True  open=True  ok
+g_r1_i           closed=True  open=True  ok
+g_r1_j           closed=True  open=True  ok
+gate_r1_light    closed=False open=True  ok
+exit_r1_back     closed=True  open=True  ok
+exit_r1_east     closed=True  open=True  ok
+exit_r1_side     closed=True  open=True  ok
+exit_r1_pass     closed=True  open=True  ok
+npc_r1_altar     closed=True  open=True  ok
+chest_r1_crypt   closed=False open=True  ok
+chest_r1_hidden  closed=True  open=True  ok
+chest_r1_court   closed=True  open=True  ok
+chest_r1_corner  closed=True  open=True  ok
+spring_r1        closed=True  open=True  ok
+lore_r1_lamp     closed=True  open=True  ok
+cover_r1_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_mountain_peak closed=True  open=True  ok
+spawn_from_ruins_hall closed=True  open=True  ok
+spawn_from_mountain_pass closed=True  open=True  ok
+spawn_from_ruins_crypt closed=True  open=True  ok
+walk check: 29 places, 0 failing
