@@ -62,6 +62,9 @@ if phase=='D':
  label='D · N12 đạt 107/107 sau khi chỉnh lớp tối ngoài đường 6 map. Báo vị trí lúc dừng m2d dev ngay. 41 map, 1347 ảnh điểm duyệt, 81 loài. Phiếu tại tools/admin/data/adventure-review, không kèm phiếu cá nhân trong Git. Đã kiểm lại 4122 vị trí giả lập.'
  title='feat(admin): duyệt Adventure theo map, điểm chụp và hành động từng pha'
 if phase=='E':
+ files.extend(D9/'cong-cu'/file for file in ['final9.py','browser9.mjs','water9.mjs'])
+ files.extend([D9/'kiem/water-motion.json',D9/'catalog.json',D9/'maps-ui.jpg',D9/'actions-ui.jpg'])
+ files.extend([Path('src/areas/adventure/scene/rendererSwitch.ts'),Path('src/areas/adventure/scene/map2d/map2dGate.ts')])
  files.extend([D9/'kiem/ket-qua.json',Path('docs/maps/MAP_2D_LESSONS.md'),D9/'cong-cu/milestone9.py'])
  label=read(D9/'kiem/ket-qua.json')['moc']
  title='test(adventure): ghi kết quả kiểm cuối và các điểm cần duyệt'

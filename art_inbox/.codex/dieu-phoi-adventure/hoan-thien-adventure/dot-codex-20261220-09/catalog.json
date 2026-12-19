@@ -11,7 +11,7 @@
     "Hai mặt cầu sát nhau ở dòng suối phía đông điểm xuất phát."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "11/11 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "27 điểm · 0 lỗi đường đi · 0 lỗi map",
     "8 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
@@ -19,7 +19,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1124 tâm ô · 32/32 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 527 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.039 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.933, Cầu chính 0.832 · ngưỡng AUC 0,65",
@@ -34,23 +34,25 @@
    "name": "Rừng Sâu",
    "zone": "Rừng",
    "draft": false,
-   "notes": [],
+   "notes": [
+    "Có khung trên 25 ms khi đo FPS. Mở số liệu N13–N14 bên dưới."
+   ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "12/12 nhóm · lệch tối đa 0.3 ô · thiếu 0 vật",
     "30 điểm · 0 lỗi đường đi",
-    "9 cặp ảnh · diffCell trên nền thấp nhất 0.105 · 0 cờ",
-    "Electron · đi 334 px, lệch 0,2 px sau 3,5 giây. Đóng nhanh từng lệch trước khi sửa thời điểm báo dừng.",
+    "9 cặp ảnh · diffCell trên nền thấp nhất 0.105 · 0 cờ · Rừng Sâu đã thử đổi trạng thái, tải lại và so classic",
+    "Electron · báo vị trí ngay khi dừng. Đã kiểm ghi tự động và đóng nhanh trong thư mục tạm.",
     "Camera 1600 × 900 · hở 0 px trên 1128 tâm ô · 34/34 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Electron · không cắt đội tại các mép, góc và màn rộng đã thử",
-    "Nước · 620 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.096 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu · 8 chỗ rậm đã thử Electron",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.893, Xuất phát 0.889, Cầu chính 0.916 · ngưỡng AUC 0,65",
-    "Chưa chứng nhận 5 lượt trình duyệt",
-    "Chưa chứng nhận 5 lượt Electron",
-    "Dựng 767 ms, 6 lượt quay lại 564–893 ms, trả hết texture. Vượt 1,5 giây khi chặn mạng để đo đồng thời.",
+    "Trình duyệt RTX 3050 · tối thiểu / khung chậm nhất · 127.9 fps / 72.3 ms · 136.3 fps / 21.6 ms · 124.7 fps / 65.7 ms · 102.3 fps / 65.2 ms · 113.9 fps / 36.7 ms",
+    "Electron RTX 3050 · 1600 × 894 · 136 fps / 14.4 ms · 135.4 fps / 15.1 ms · 132 fps / 73.5 ms · 135.8 fps / 14.7 ms · 135.8 fps / 30.8 ms",
+    "6/6 lần tháo còn 0 texture. Đo riêng 767 ms, quay lại 564–893 ms. Lượt đo đồng thời có lần vào đầu 3.395 ms.",
     "Electron không cờ · không khởi tạo bộ vẽ 2D"
    ]
   },
@@ -64,7 +66,7 @@
     "Ranh tranh và lưới · 9 ô cần soi, đầu tiên [[15, 0], [16, 0], [17, 0]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "11/11 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "27 điểm · 0 lỗi đường đi · 0 lỗi map",
     "9 cặp ảnh · diffCell trên nền thấp nhất 0.069 · 0 cờ",
@@ -92,10 +94,11 @@
     "Ranh tranh và lưới · 36 ô cần soi, đầu tiên [[36, 0], [37, 0], [5, 1]].",
     "7 vị trí cần xem chân · g_mountain_foot_20, g_mountain_foot_15, g_mountain_foot_21",
     "Kiểm cổ hẹp dưới 4,5 ô · 4,478 ô phía nam",
-    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Xem đoạn sàn đá cạnh dòng dung nham và chỗ đặt cầu."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "22/22 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "34 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
@@ -103,7 +106,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1010 tâm ô · 36/36 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1643 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.083 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.87, Xuất phát 0.837, Cầu chính 0.925 · ngưỡng AUC 0,65",
@@ -123,7 +126,7 @@
     "Ranh tranh và lưới · 6 ô cần soi, đầu tiên [[32, 3], [40, 5], [40, 6]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "12/12 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "30 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
@@ -131,7 +134,7 @@
     "Camera 1600 × 900 · hở 0 px trên 600 tâm ô · 35/35 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 217 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.059 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.875, Xuất phát 0.888, Cầu chính 0.884 · ngưỡng AUC 0,65",
@@ -153,7 +156,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "23 điểm · 0 lỗi đường đi · 0 lỗi map",
     "8 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
@@ -161,7 +164,7 @@
     "Camera 1600 × 900 · hở 0 px trên 492 tâm ô · 31/31 ảnh",
     "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 91 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.067 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.842, Xuất phát 0.773, Cầu chính 0.817 · ngưỡng AUC 0,65",
@@ -181,7 +184,7 @@
     "Ranh tranh và lưới · 26 ô cần soi, đầu tiên [[32, 0], [33, 0], [1, 1]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "11/11 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "29 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
@@ -209,7 +212,7 @@
     "Ranh tranh và lưới · 3 ô cần soi, đầu tiên [[22, 27], [22, 28], [22, 29]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "12/12 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "30 điểm · 0 lỗi đường đi · 0 lỗi map",
     "11 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
@@ -237,7 +240,7 @@
     "Ranh tranh và lưới · 85 ô cần soi, đầu tiên [[1, 1], [2, 1], [3, 1]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "22 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.065 · 0 cờ",
@@ -267,7 +270,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "17/17 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "34 điểm · 0 lỗi đường đi · 0 lỗi map",
     "11 cặp ảnh · diffCell trên nền thấp nhất 0.051 · 0 cờ",
@@ -275,7 +278,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1020 tâm ô · 37/37 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 682 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.025 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.877, Cầu chính 0.725 · ngưỡng AUC 0,65",
@@ -295,7 +298,7 @@
     "Ranh tranh và lưới · 44 ô cần soi, đầu tiên [[39, 1], [39, 2], [32, 3]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "17/17 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "34 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.055 · 0 cờ",
@@ -303,7 +306,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1147 tâm ô · 35/35 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 630 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.127 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.909, Xuất phát 0.899, Cầu chính 0.867 · ngưỡng AUC 0,65",
@@ -323,7 +326,7 @@
     "Ranh tranh và lưới · 14 ô cần soi, đầu tiên [[14, 1], [78, 1], [53, 3]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "19/19 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "34 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
@@ -331,7 +334,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1666 tâm ô · 35/35 ảnh",
     "3200 × 900 · dư ngang 0 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1792 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.045 · cos 0.995 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.905, Cầu chính 0.949 · ngưỡng AUC 0,65",
@@ -353,7 +356,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "17/17 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "35 điểm · 0 lỗi đường đi · 0 lỗi map",
     "11 cặp ảnh · diffCell trên nền thấp nhất 0.061 · 0 cờ",
@@ -361,7 +364,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1101 tâm ô · 37/37 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1120 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.057 · cos 0.990 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.771, Xuất phát 0.688, Cầu chính 0.739 · ngưỡng AUC 0,65",
@@ -378,7 +381,7 @@
    "draft": false,
    "notes": [],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "35 điểm · 0 lỗi đường đi · 0 lỗi map",
     "11 cặp ảnh · diffCell trên nền thấp nhất 0.050 · 0 cờ",
@@ -386,7 +389,7 @@
     "Camera 1600 × 900 · hở 0 px trên 528 tâm ô · 36/36 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 972 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.064 · cos 0.990 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.807 · ngưỡng AUC 0,65",
@@ -409,7 +412,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "18/18 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "35 điểm · 0 lỗi đường đi · 0 lỗi map",
     "11 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
@@ -437,7 +440,7 @@
     "Ranh tranh và lưới · 33 ô cần soi, đầu tiên [[16, 1], [17, 1], [70, 9]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "12/12 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "29 điểm · 0 lỗi đường đi · 0 lỗi map",
     "9 cặp ảnh · diffCell trên nền thấp nhất 0.067 · 0 cờ",
@@ -445,7 +448,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1590 tâm ô · 33/33 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 2135 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.083 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.9, Xuất phát 0.945 · ngưỡng AUC 0,65",
@@ -465,7 +468,7 @@
     "Đối chiếu cụm sàn gỗ lớn và khoảng đi quanh rạn."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "30 điểm · 0 lỗi đường đi · 0 lỗi map",
     "9 cặp ảnh · diffCell trên nền thấp nhất 0.055 · 0 cờ",
@@ -473,7 +476,7 @@
     "Camera 1600 × 900 · hở 0 px trên 820 tâm ô · 33/33 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 2135 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.059 · cos 0.987 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.725, Xuất phát 0.708, Cầu chính 0.687 · ngưỡng AUC 0,65",
@@ -490,10 +493,11 @@
    "draft": false,
    "notes": [
     "Khu ẩn đã thông, hõm hầm lệch, giữ lượt cuối",
-    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[36, 0], [37, 0], [13, 6]]."
+    "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[36, 0], [37, 0], [13, 6]].",
+    "Soát chân sát mép nước ở giữa vịnh."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "10/10 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "23 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
@@ -501,7 +505,7 @@
     "Camera 1600 × 900 · hở 0 px trên 739 tâm ô · 29/29 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1705 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.062 · cos 0.995 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.886, Xuất phát 0.885 · ngưỡng AUC 0,65",
@@ -521,7 +525,7 @@
     "Ranh tranh và lưới · 73 ô cần soi, đầu tiên [[42, 0], [31, 1], [32, 1]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "14/14 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "36 điểm · 0 lỗi đường đi · 0 lỗi map",
     "11 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
@@ -529,7 +533,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1158 tâm ô · 39/39 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 275 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.065 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.918, Xuất phát 0.903, Cầu chính 0.93 · ngưỡng AUC 0,65",
@@ -549,7 +553,7 @@
     "Ranh tranh và lưới · 36 ô cần soi, đầu tiên [[25, 1], [26, 1], [55, 1]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "32 điểm · 0 lỗi đường đi · 0 lỗi map",
     "9 cặp ảnh · diffCell trên nền thấp nhất 0.059 · 0 cờ",
@@ -557,7 +561,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1195 tâm ô · 34/34 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 266 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.040 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.93, Xuất phát 0.929, Cầu chính 0.9 · ngưỡng AUC 0,65",
@@ -577,7 +581,7 @@
     "Ranh tranh và lưới · 19 ô cần soi, đầu tiên [[20, 2], [21, 4], [21, 5]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "20 điểm · 0 lỗi đường đi · 0 lỗi map",
     "5 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
@@ -585,7 +589,7 @@
     "Camera 1600 × 900 · hở 0 px trên 551 tâm ô · 25/25 ảnh",
     "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 432 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.049 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.92, Xuất phát 0.892, Cầu chính 0.89 · ngưỡng AUC 0,65",
@@ -605,7 +609,7 @@
     "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[32, 3], [31, 4], [62, 7]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "33 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.053 · 0 cờ",
@@ -613,7 +617,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1378 tâm ô · 35/35 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 2135 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.042 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.965, Cầu chính 0.873 · ngưỡng AUC 0,65",
@@ -633,7 +637,7 @@
     "Ranh tranh và lưới · 9 ô cần soi, đầu tiên [[48, 17], [44, 18], [45, 18]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "29 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
@@ -641,7 +645,7 @@
     "Camera 1600 × 900 · hở 0 px trên 720 tâm ô · 28/28 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 2074 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.046 · cos 0.985 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.973, Xuất phát 0.984 · ngưỡng AUC 0,65",
@@ -663,7 +667,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "31 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.054 · 0 cờ",
@@ -671,7 +675,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1043 tâm ô · 29/29 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 2006 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.096 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.74, Xuất phát 0.794 · ngưỡng AUC 0,65",
@@ -693,7 +697,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "31 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
@@ -701,7 +705,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1152 tâm ô · 30/30 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 304 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.042 · cos 0.993 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.98, Xuất phát 0.972, Cầu chính 0.977 · ngưỡng AUC 0,65",
@@ -721,7 +725,7 @@
     "Ranh tranh và lưới · 45 ô cần soi, đầu tiên [[55, 0], [23, 4], [41, 4]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "31 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.065 · 0 cờ",
@@ -729,7 +733,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1373 tâm ô · 30/30 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 244 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.055 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.964, Xuất phát 0.987, Cầu chính 0.988 · ngưỡng AUC 0,65",
@@ -749,7 +753,7 @@
     "Ranh tranh và lưới · 33 ô cần soi, đầu tiên [[15, 7], [16, 7], [17, 7]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "14/14 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "32 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.056 · 0 cờ",
@@ -757,7 +761,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1055 tâm ô · 36/36 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1705 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.060 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.931, Xuất phát 0.909, Cầu chính 0.909 · ngưỡng AUC 0,65",
@@ -777,7 +781,7 @@
     "Ranh tranh và lưới · 53 ô cần soi, đầu tiên [[20, 9], [21, 9], [22, 9]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "34 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.055 · 0 cờ",
@@ -785,7 +789,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1047 tâm ô · 36/36 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1643 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.061 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.944, Cầu chính 0.934 · ngưỡng AUC 0,65",
@@ -805,7 +809,7 @@
     "Ranh tranh và lưới · 6 ô cần soi, đầu tiên [[14, 7], [31, 11], [31, 16]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "18 điểm · 0 lỗi đường đi · 0 lỗi map",
     "5 cặp ảnh · diffCell trên nền thấp nhất 0.065 · 0 cờ",
@@ -813,7 +817,7 @@
     "Camera 1600 × 900 · hở 0 px trên 586 tâm ô · 24/24 ảnh",
     "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 246 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.088 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây · cos bước nguyên 0,879, kiểm hướng ở dải hẹp",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.945, Xuất phát 0.921 · ngưỡng AUC 0,65",
@@ -835,7 +839,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "36 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.053 · 0 cờ",
@@ -843,7 +847,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1269 tâm ô · 39/39 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1440 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.041 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "3 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.879, Cầu chính 0.887 · ngưỡng AUC 0,65",
@@ -865,7 +869,7 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "31 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.059 · 0 cờ",
@@ -873,7 +877,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1299 tâm ô · 31/31 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1855 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.058 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "3 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.955, Xuất phát 0.934, Cầu chính 0.953 · ngưỡng AUC 0,65",
@@ -893,10 +897,11 @@
     "Ranh tranh và lưới · 25 ô cần soi, đầu tiên [[8, 5], [42, 7], [48, 8]].",
     "8 vị trí cần xem chân · g_s1_j, g_s1_m, g_s1_c",
     "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
-    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Lớp đá phủ khu ẩn còn lộ mép chữ nhật."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "34 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
@@ -904,7 +909,7 @@
     "Camera 1600 × 900 · hở 0 px trên 996 tâm ô · 36/36 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1705 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.057 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.73, Xuất phát 0.853, Cầu chính 0.849 · ngưỡng AUC 0,65",
@@ -924,10 +929,11 @@
     "Ranh tranh và lưới · 27 ô cần soi, đầu tiên [[50, 3], [21, 4], [54, 4]].",
     "3 vị trí cần xem chân · g_s2_e, g_s2_m, g_s2_k",
     "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
-    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Lớp đá phủ khu ẩn còn lộ mép chữ nhật."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "14/14 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "33 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.062 · 0 cờ",
@@ -935,7 +941,7 @@
     "Camera 1600 × 900 · hở 0 px trên 837 tâm ô · 36/36 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1705 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.066 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.812, Xuất phát 0.838, Cầu chính 0.793 · ngưỡng AUC 0,65",
@@ -956,7 +962,7 @@
     "Soát mép đường với mây, đá đỡ và chân ở các đảo."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "18 điểm · 0 lỗi đường đi · 0 lỗi map",
     "5 cặp ảnh · diffCell trên nền thấp nhất 0.073 · 0 cờ",
@@ -964,7 +970,7 @@
     "Camera 1600 × 900 · hở 0 px trên 525 tâm ô · 24/24 ảnh",
     "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 984 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.072 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.781, Xuất phát 0.862 · ngưỡng AUC 0,65",
@@ -984,10 +990,11 @@
     "Ranh tranh và lưới · 68 ô cần soi, đầu tiên [[64, 6], [51, 7], [46, 8]].",
     "2 vị trí cần xem chân · g_s4_c, g_s4_a, g_s4_f",
     "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
-    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
+    "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+    "Lớp đá phủ khu ẩn còn lộ mép chữ nhật."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "34 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.061 · 0 cờ",
@@ -995,7 +1002,7 @@
     "Camera 1600 × 900 · hở 0 px trên 975 tâm ô · 37/37 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 2135 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.084 · cos 0.994 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "2 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.729, Xuất phát 0.77, Cầu chính 0.771 · ngưỡng AUC 0,65",
@@ -1016,7 +1023,7 @@
     "Soát mép đường với mây, đá đỡ và chân ở các đảo."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "29 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.062 · 0 cờ",
@@ -1024,7 +1031,7 @@
     "Camera 1600 × 900 · hở 0 px trên 911 tâm ô · 28/28 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 2135 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.067 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.714, Xuất phát 0.78 · ngưỡng AUC 0,65",
@@ -1044,7 +1051,7 @@
     "Ranh tranh và lưới · 130 ô cần soi, đầu tiên [[27, 8], [36, 8], [25, 9]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "13/13 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "32 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.057 · 0 cờ",
@@ -1052,7 +1059,7 @@
     "Camera 1600 × 900 · hở 0 px trên 886 tâm ô · 36/36 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1705 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.058 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.83, Xuất phát 0.816, Cầu chính 0.835 · ngưỡng AUC 0,65",
@@ -1072,7 +1079,7 @@
     "Ranh tranh và lưới · 2 ô cần soi, đầu tiên [[0, 12], [63, 22]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "15/15 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "33 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.067 · 0 cờ",
@@ -1080,7 +1087,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1023 tâm ô · 34/34 ảnh",
     "3200 × 900 · dư ngang 640 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 1485 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.076 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.927, Xuất phát 0.952 · ngưỡng AUC 0,65",
@@ -1100,7 +1107,7 @@
     "Ranh tranh và lưới · 123 ô cần soi, đầu tiên [[43, 1], [44, 1], [17, 2]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "9/9 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "20 điểm · 0 lỗi đường đi · 0 lỗi map",
     "6 cặp ảnh · diffCell trên nền thấp nhất 0.071 · 0 cờ",
@@ -1108,7 +1115,7 @@
     "Camera 1600 × 900 · hở 0 px trên 544 tâm ô · 26/26 ảnh",
     "3200 × 900 · dư ngang 1280 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 984 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.088 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.838 · ngưỡng AUC 0,65",
@@ -1128,7 +1135,7 @@
     "Ranh tranh và lưới · 42 ô cần soi, đầu tiên [[16, 0], [16, 1], [15, 7]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "33 điểm · 0 lỗi đường đi · 0 lỗi map",
     "10 cặp ảnh · diffCell trên nền thấp nhất 0.058 · 0 cờ",
@@ -1136,7 +1143,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1058 tâm ô · 34/34 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 588 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.091 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.941, Xuất phát 0.954 · ngưỡng AUC 0,65",
@@ -1156,7 +1163,7 @@
     "Ranh tranh và lưới · 1 ô cần soi, đầu tiên [[45, 21]]."
    ],
    "checks": [
-    "npm run check · mốc C đạt 2.902 phép thử · xem kết quả cuối ở kiem/ket-qua.json",
+    "npm run check · mốc D đạt 2.904 phép thử. Xem kiem/ket-qua.json.",
     "16/16 nhóm · lệch tối đa 0.0 ô · thiếu 0 vật",
     "30 điểm · 0 lỗi đường đi · 0 lỗi map",
     "7 cặp ảnh · diffCell trên nền thấp nhất 0.064 · 0 cờ",
@@ -1164,7 +1171,7 @@
     "Camera 1600 × 900 · hở 0 px trên 1110 tâm ô · 29/29 ảnh",
     "3200 × 900 · dư ngang 320 px · bước hàm mờ 0.0371 · cần đo màu thực",
     "Giới hạn đầu đội trưởng theo hàm game · vượt 0 px · cần kiểm cả đội",
-    "Nước · 54 ô dòng · cần đo chuyển động",
+    "Mẫu 384 × 384 · đổi sau 250 ms 0.080 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
     "1 khu che · soát 8 chỗ rậm · 32 bước mờ và hiện đơn điệu",
     "Đối chiếu nhãn với HUD thật",
     "Ảnh chụp xám · Toàn cảnh 0.963, Xuất phát 0.98, Cầu chính 0.965 · ngưỡng AUC 0,65",

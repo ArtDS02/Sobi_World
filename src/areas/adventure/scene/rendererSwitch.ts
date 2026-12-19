@@ -28,7 +28,7 @@ export class RendererSwitch implements MapRenderer {
   private active: MapRenderer;
   private map: AreaMap | null = null;
   /** The layered 2D map (dev flag `?dev&m2d` only): wins over the diorama for the map its pack draws. */
-  private readonly m2d = new Map2dGate();
+  private readonly layered = import.meta.env.DEV ? new Map2dGate() : null;
 
   constructor(
     private readonly scene: Phaser.Scene,
@@ -41,7 +41,7 @@ export class RendererSwitch implements MapRenderer {
 
   /** A close request can arrive before the normal rest debounce. Send the stopped position to the store on this frame. */
   reportOnStop(): boolean {
-    return import.meta.env.DEV && this.active === this.m2d.current;
+    return import.meta.env.DEV && this.active === this.layered?.current;
   }
 
   /** Whether `map` is drawn as a diorama now. */
@@ -58,7 +58,7 @@ export class RendererSwitch implements MapRenderer {
 
   /** The drawing `map` wants now. */
   private want(map: AreaMap): MapRenderer {
-    return this.m2d.wants(map) ? this.m2d.draw(this.scene, this.walker, this.deps) : this.pick(this.wants(map));
+    return this.layered?.wants(map) ? this.layered.draw(this.scene, this.walker, this.deps) : this.pick(this.wants(map));
   }
 
   /** Leaves the drawing in use and draws `map` with the one the settings call for. */
@@ -130,6 +130,6 @@ export class RendererSwitch implements MapRenderer {
   dispose() {
     this.classic.dispose();
     this.diorama?.dispose();
-    this.m2d.current?.dispose();
+    this.layered?.current?.dispose();
   }
 }

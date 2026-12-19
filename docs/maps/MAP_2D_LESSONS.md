@@ -164,6 +164,15 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Ở Đèo Gió và Thành Chìm, mẫu màu có sông dài khiến tranh đưa cả dòng xanh vào chỗ khe nóng hoặc vũng triều. Khi chọn mẫu, kiểm cả hình mặt nước lẫn màu. Đối chiếu chất liệu trước khi đặt hiệu ứng.
 - Ở Vực Sạt Lở, dải nước ngắn còn hai đầu vuông. Ở Thung Nấm, nền đã có đất bắc ngang nước. Kiểm hai đầu dải và chỗ đặt cầu trên tranh gốc trước khi đặt vật rời, tránh đặt hai lần.
 
+### 2026-12-20 · Soát nhiều gói 2D
+
+- Tàn Tích có ô đứng cạnh rương bị bước tỉa đường cụt xóa mất. Kiểm trên terrain đã xuất, giữ khoảng đứng bên cạnh vật và thử đường từ spawn khi cổng đóng lẫn mở. Chạy cả `mapIssues` và kiểm đường của gói.
+- Ở 6 map, đường trên đá và mây khó tách khỏi bờ khi xem xám. Làm dịu phần sáng ngoài đường bằng lớp tối rìa, chuyển mềm theo kích thước ô. Đo lại trên ảnh chụp từ camera thật ở từng điểm, gồm cả cầu nếu có. Không dùng một mặt nạ màu đất rừng để kết luận cho cát, mây và đá tối.
+- Đo sau khi đã sang Bìa Rừng thấy 157 texture mới, dễ tưởng Rừng Sâu chưa giải phóng. Đếm ngay sau khi tháo gói cũ, trước khi cài gói kế. Tách lượt đo tải khỏi lượt chặn mạng vì Playwright tắt cache khi chặn yêu cầu.
+- Đóng cửa sổ ngay sau khi dừng có thể ghi nhầm vị trí trước đó vì cảnh chờ 600 ms. Ở chế độ 2D dev, báo vị trí ngay khi đội dừng. Kiểm lại bằng thư mục tạm, so cả lúc chờ ghi tự động và khi đóng nhanh.
+- Gói WebP không đọc trực tiếp được bằng pngjs. Khi đo mặt nạ alpha bằng bộ kiểm cũ, giải mã đúng WebP của gói ra PNG tạm, vẫn nạp WebP trong game.
+- Tắt cờ lúc chạy vẫn có thể để lại mã bộ vẽ trong bản phát hành. Chặn cả chỗ tạo bộ chọn và chỗ nạp động bằng `import.meta.env.DEV`, rồi kiểm nội dung JS đã build, kể cả các tệp nạp sau.
+
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
 - Nướng sẵn vào ảnh: tông, khối sáng tối (sau khi lật), lớp chỉnh chung, bóng cố định vào nền. Để riêng: tha hóa, bóng

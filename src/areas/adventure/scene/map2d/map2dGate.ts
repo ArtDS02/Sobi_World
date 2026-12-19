@@ -41,6 +41,7 @@ export class Map2dGate {
   }
 
   private async prepare(base: string) {
+    if (!import.meta.env.DEV) return;
     try {
       const raw: unknown = JSON.parse(await (await fetch(`${base}/scene.json`)).text());
       const result = parsePack(raw);

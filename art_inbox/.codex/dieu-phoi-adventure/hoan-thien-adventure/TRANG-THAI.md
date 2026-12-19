@@ -486,6 +486,7 @@
 - 20/12 02:23 · C · 81 loài, 91 hồ sơ, 962 hành động, 3848 WebP. Chín ký hiệu và đồng hồ vòng phép. Giữ 3 bộ đã căn đợt 06. Kiểm trận thật trong tran/live. Mốc trước 90a46ed8.
 - 20/12 02:29 · C · 81 loài, 91 hồ sơ, 962 hành động, 3848 WebP. Chín ký hiệu và đồng hồ vòng phép. Giữ 3 bộ đã căn đợt 06. Kiểm trận thật trong tran/live. Mốc trước 90a46ed8.
 - 20/12 02:42 · D · N12 đạt 107/107 sau khi chỉnh lớp tối ngoài đường 6 map. Báo vị trí lúc dừng m2d dev ngay. 41 map, 1347 ảnh điểm duyệt, 81 loài. Phiếu tại tools/admin/data/adventure-review, không kèm phiếu cá nhân trong Git. Đã kiểm lại 4122 vị trí giả lập. Mốc trước 59dfd341.
+- 20/12 02:55 · E · C 59dfd341, D be13fc4a. Đã kiểm build, assets:release, E2E 2/2, admin, 107 ảnh xám, 36 mẫu nước, save tạm. Chưa chứng nhận đủ N1–N16 cho 41 map. Có khung chậm trên 25 ms. Duyệt tại /admin.html#/adventure-review. Số đo trong dot-codex-20261220-09/kiem/ket-qua.json. Mốc trước be13fc4a.
 ## SHA-256
 0c7332a84d089e97faeba9ca8e9a266753ea4d537f67bdbfbd32f41bc19b96b7  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
