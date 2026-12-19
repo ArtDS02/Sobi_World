@@ -295,6 +295,30 @@
      "cam >1%"
     ],
     "soi": "Đã có hõm ngay dưới bãi x310–361 y867–900, ứng với vách 33,25. Ô kích hoạt ở x12–13 y31 không đổi. Vân cát xiên lặp x450–950 y210–421. Ngưỡng §5 cam áp nguyên văn cả trên cát."
+   },
+   {
+    "id": "B/map_coast_cove",
+    "lan": 4,
+    "brief": "dot-codex-20261219-04/map/map_coast_cove/BRIEF.md",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-02/map/map_coast_cove/vat-lieu.png": "035c9a0b41ae60ffce8cae59c25c88d181dff9bfa0af738c2a086871580992f8",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-tran-coast.png": "4c8add9942f3fe85eaf1dcd40cfb2b8f834fa136c63ad7c28898cc3e48994f21",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/so-do-rung-sau.png": "b1dd177f2f823b415f964f22ed6a5186b543a25882eb3ea63ad98cc8394bd409",
+     "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_cove/ghep-mep/bac-ran.png": "5452808b4ffba4e2ea40caa02b432ea353902187db5d01bae650116d8dd543be"
+    },
+    "doi": "Chỉ giữ đủ bề rộng cát ở đầu túi tây bằng cách thu gờ đá về phía đá. Giữ nguyên hõm và tuyến.",
+    "them": "Keep the far western sandy pocket broad right to its blunt tip near x=2%, y=29% of the picture. At this tip leave uninterrupted pale sand from 22.4% to 34.4% of image height. The low rock rim folds back into the rock side above and below the sand without tapering this landing.",
+    "tep": "dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png",
+    "ket_qua": "truot",
+    "cong": "M1–3 trước lượt, C20–24 sơ đồ. M4 truot",
+    "prompt_sha": "c4b59ccc4199e688cb45cbc0b48c50d88b4d6bd48d53d8666e7e22219885f244",
+    "sha": "08804e96a789f9da201953b2f5b908f6bfc63972e09f02f0a2cac59f8cce91b9",
+    "loi": [
+     "chuẩn [1.25, 10.5, 90] px [32.65625, 274.4583333333333] = 3.485944976076555 < 4",
+     "Nước vào vùng đá đông bắc, cực trị (1302,179) px cách vùng nước trên sơ đồ 6,08 ô, đã soi 5 mẫu 13×13 và đối chiếu ảnh."
+    ],
+    "soi": "Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới."
    }
   ],
   "tai_xet": [
@@ -304,11 +328,17 @@
     "M4": "truot",
     "ly_do": "Bỏ trần cam cho cát. Túi tây thiếu bề rộng, chờ phiếu CP3, dừng vì 3/3."
    }
-  ]
+  ],
+  "ngoai_le_1912": {
+   "cap": 1,
+   "dung": 1,
+   "con": 0,
+   "ly_do": "Chỉ giữ đủ bề rộng cát ở đầu túi tây bằng cách thu gờ đá về phía đá. Giữ nguyên hõm và tuyến."
+  }
  },
  "B/map_mountain_foot": {
-  "luot": 2,
-  "con": 1,
+  "luot": 3,
+  "con": 0,
   "con_tung_anh": null,
   "luot_bo_sung": null,
   "con_bo_sung": null,
@@ -353,6 +383,31 @@
      "exit_m1_east [63.44497607655502, 9.0, 90] px [1657.5, 235.25] = 4.251569976076555 < 4.5"
     ],
     "soi": "Cửa nam y940 lấn đường. Hai rạch nham liền. Đá lặp vân chéo, khối bo ở góc trái x16–157 y332–478. Giữ lượt cuối theo M4."
+   },
+   {
+    "id": "B/map_mountain_foot",
+    "lan": 3,
+    "brief": "dot-codex-20261219-04/map/map_mountain_foot/BRIEF.md",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-02/map/map_mountain_foot/vat-lieu.png": "04a0f83148d499f8bed6aa6d82a18d0311f3e6b3538af04df4febb7ecc9c0817",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-tran-mountain.png": "f2bef46caa40362bac876288ca8929449df3333a96d1304a1c7c3793c88103c9",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/so-do-rung-sau.png": "b1dd177f2f823b415f964f22ed6a5186b543a25882eb3ea63ad98cc8394bd409",
+     "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_foot/ghep-mep/map_forest_marsh-6.png": "0c2d4c1b7ed01c7b2119fa71de327c39e86819a18f2694f8e5f026c2630ec6d3"
+    },
+    "doi": "Chỉ đổi bờ đá để gờ và bóng nằm trọn về phía đá, giữ đủ sàn.",
+    "them": "Recess the entire rock rim into the rock side: paint the chipped lip, bevel, contact shadow and dark flecks wholly within the stone. Let clean evenly lit soil reach the foot of the rock at full breadth, especially on the southeast bend around 89% across and 91% down and at the south and east exits.",
+    "tep": "dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png",
+    "ket_qua": "truot",
+    "cong": "M1–3 trước lượt, C20–24 sơ đồ. M4 truot",
+    "prompt_sha": "3fa37c7a630f538fd23380767d1f74a7763e1280b75b6a1585765e6a405869a9",
+    "sha": "3ff4697c45e61eabcfef7bf0d521ae2ae637175a39f00d404a9e350442e7fc39",
+    "loi": [
+     "chuẩn [38.875, 8.375, 90.0] px [1015.609375, 218.91319444444446] = 3.954694976076555 < 4.5",
+     "exit_m1_east [63.90430622009569, 9.0, 90] px [1669.5, 235.25] = 4.126569976076555 < 4.5",
+     "§5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền."
+    ],
+    "soi": "§5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền."
    }
   ],
   "tai_xet": [

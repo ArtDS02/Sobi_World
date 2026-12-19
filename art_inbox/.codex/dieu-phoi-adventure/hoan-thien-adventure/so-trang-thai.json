@@ -113,7 +113,10 @@
    "Chủ yêu cầu giữ, không dùng thêm lượt",
    "dot-codex-20261219-02/map/map_coast_cove/BRIEF.md",
    "dot-codex-20261219-02/map/map_coast_cove/sau-luot.json Đã có hõm ngay dưới bãi x310–361 y867–900, ứng với vách 33,25. Ô kích hoạt ở x12–13 y31 không đổi. Vân cát xiên lặp x450–950 y210–421. Ngưỡng §5 cam áp nguyên văn cả trên cát.",
-   "dot-codex-20261219-03/map/M5.md · Bỏ trần cam cho cát. Túi tây thiếu bề rộng, chờ phiếu CP3, dừng vì 3/3."
+   "dot-codex-20261219-03/map/M5.md · Bỏ trần cam cho cát. Túi tây thiếu bề rộng, chờ phiếu CP3, dừng vì 3/3.",
+   "dot-codex-20261219-04/map/map_coast_cove/BRIEF.md",
+   "dot-codex-20261219-04/map/map_coast_cove/sau-luot.json Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới.",
+   "dot-codex-20261219-04/map/m5.json · Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới."
   ]
  },
  "B/map_mountain_foot": {
@@ -127,7 +130,10 @@
    "Chủ yêu cầu giữ, không dùng thêm lượt",
    "dot-codex-20261219-02/map/map_mountain_foot/BRIEF.md",
    "dot-codex-20261219-02/map/map_mountain_foot/sau-luot.json Cửa nam y940 lấn đường. Hai rạch nham liền. Đá lặp vân chéo, khối bo ở góc trái x16–157 y332–478. Giữ lượt cuối theo M4.",
-   "dot-codex-20261219-03/map/M5.md · Đất đá đạt ngưỡng cam. Thiếu bề rộng, giữ lượt thứ ba theo M4."
+   "dot-codex-20261219-03/map/M5.md · Đất đá đạt ngưỡng cam. Thiếu bề rộng, giữ lượt thứ ba theo M4.",
+   "dot-codex-20261219-04/map/map_mountain_foot/BRIEF.md",
+   "dot-codex-20261219-04/map/map_mountain_foot/sau-luot.json §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền.",
+   "dot-codex-20261219-04/map/m5.json · §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền."
   ]
  },
  "B/map_ruins_sanctum": {
@@ -1004,7 +1010,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mossling",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/mossling": {
@@ -1037,7 +1044,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/thorn_sprout",
-   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/thorn_sprout": {
@@ -1070,7 +1078,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/gale_sparrow",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/gale_sparrow": {
@@ -1103,7 +1112,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ember_fox",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/ember_fox": {
@@ -1136,7 +1146,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/dew_frog",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/dew_frog": {
@@ -1169,7 +1180,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/forest_wolf",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/forest_wolf": {
@@ -1202,7 +1214,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/bramble_boar",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/bramble_boar": {
@@ -1235,7 +1248,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/wolf_alpha",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/wolf_alpha": {
@@ -1268,7 +1282,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mushroom_lurker",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/mushroom_lurker": {
@@ -1302,7 +1317,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/old_treant",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/old_treant": {
@@ -1335,7 +1351,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rock_beetle",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/rock_beetle": {
@@ -1369,7 +1386,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cliff_hawk",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/cliff_hawk": {
@@ -1403,7 +1421,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lava_newt",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/lava_newt": {
@@ -1437,7 +1456,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/snow_goat",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/snow_goat": {
@@ -1471,7 +1491,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ore_golem",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/ore_golem": {
@@ -1505,7 +1526,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/thunder_ram",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/thunder_ram": {
@@ -1539,7 +1561,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cinder_vulture",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/cinder_vulture": {
@@ -1573,7 +1596,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/magma_drake",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/magma_drake": {
@@ -1607,7 +1631,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/reef_crab",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/reef_crab": {
@@ -1641,7 +1666,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/salt_gull",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/salt_gull": {
@@ -1675,7 +1701,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/coral_eel",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/coral_eel": {
@@ -1709,7 +1736,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/drift_jelly",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/drift_jelly": {
@@ -1743,7 +1771,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/brine_wraith",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/brine_wraith": {
@@ -1777,7 +1806,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/shell_knight",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/shell_knight": {
@@ -1812,7 +1842,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/bell_angler",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/bell_angler": {
@@ -1847,7 +1878,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/abyss_kraken",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/abyss_kraken": {
@@ -1881,7 +1913,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/stone_sentinel",
-   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/stone_sentinel": {
@@ -1914,7 +1947,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rune_wisp",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/rune_wisp": {
@@ -1947,7 +1981,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/tide_wraith",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/tide_wraith": {
@@ -1980,7 +2015,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ember_idol",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/ember_idol": {
@@ -2013,7 +2049,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/shadow_priest",
-   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/shadow_priest": {
@@ -2047,7 +2084,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chain_censer",
-   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chain_censer": {
@@ -2081,7 +2119,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ancient_guardian",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/ancient_guardian": {
@@ -2115,7 +2154,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/pebble_mole",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/pebble_mole": {
@@ -2148,7 +2188,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/shale_lizard",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/shale_lizard": {
@@ -2181,7 +2222,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/fossil_snail",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/fossil_snail": {
@@ -2214,7 +2256,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/root_crawler",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/root_crawler": {
@@ -2247,7 +2290,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cairn_spirit",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/cairn_spirit": {
@@ -2280,7 +2324,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cliff_rhino",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/cliff_rhino": {
@@ -2314,7 +2359,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rooted_colossus",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/rooted_colossus": {
@@ -2349,7 +2395,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/spark_squirrel",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/spark_squirrel": {
@@ -2382,7 +2429,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cloud_puffer",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/cloud_puffer": {
@@ -2415,7 +2463,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/kite_ray",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/kite_ray": {
@@ -2448,7 +2497,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rod_crane",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/rod_crane": {
@@ -2481,7 +2531,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/floating_mantis",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/floating_mantis": {
@@ -2514,7 +2565,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/storm_yak",
-   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/storm_yak": {
@@ -2548,7 +2600,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/blind_stormbird",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/blind_stormbird": {
@@ -2583,7 +2636,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/insomnia_bat",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/insomnia_bat": {
@@ -2617,7 +2671,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lantern_snail",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/lantern_snail": {
@@ -2651,7 +2706,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/web_weaver",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/web_weaver": {
@@ -2685,7 +2741,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/yawn_toad",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/yawn_toad": {
@@ -2719,7 +2776,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/thistle_hedgehog",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/thistle_hedgehog": {
@@ -2753,7 +2811,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/nightmare_stag",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/nightmare_stag": {
@@ -2788,7 +2847,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/sleepless_moth",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/sleepless_moth": {
@@ -2823,7 +2883,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/wick_mouse",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/wick_mouse": {
@@ -2856,7 +2917,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/glass_moth",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/glass_moth": {
@@ -2889,7 +2951,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lamp_post_stork",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/lamp_post_stork": {
@@ -2924,7 +2987,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "T1–T8 không có cờ, chờ T9",
    "duyet/DUYET-T9.html · F/soot_cat",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/soot_cat": {
@@ -2958,7 +3022,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/bell_tortoise",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/bell_tortoise": {
@@ -2991,7 +3056,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/dark_lamp_knight",
-   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/dark_lamp_knight": {
@@ -3025,7 +3091,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lamp_eater",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/lamp_eater": {
@@ -3060,7 +3127,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_thornfang",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_thornfang": {
@@ -3093,7 +3161,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_forgewing",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_forgewing": {
@@ -3127,7 +3196,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_wreckmaw",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_wreckmaw": {
@@ -3161,7 +3231,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_idol_warden",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_idol_warden": {
@@ -3195,7 +3266,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_quakeback",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_quakeback": {
@@ -3228,7 +3300,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_tempest",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_tempest": {
@@ -3261,7 +3334,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_nightterror",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_nightterror": {
@@ -3295,7 +3369,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_blackout",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_blackout": {
@@ -3328,7 +3403,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_hollow_pack",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_hollow_pack": {
@@ -3362,7 +3438,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_first_wound",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/chimera_first_wound": {
@@ -3395,7 +3472,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/void_mite",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/void_mite": {
@@ -3428,7 +3506,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/void_stalker",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/void_stalker": {
@@ -3462,7 +3541,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/guard_hollow_armor",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/guard_hollow_armor": {
@@ -3498,7 +3578,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/guard_one_voice",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/guard_one_voice": {
@@ -3534,7 +3615,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/guard_crooked_mirror",
-   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/guard_crooked_mirror": {
@@ -3570,7 +3652,8 @@
    "Chờ xem chuyển động và thử trong game",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/umbra_vessel",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/umbra_vessel": {
@@ -3605,7 +3688,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_forest",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/mimic_forest": {
@@ -3639,7 +3723,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_mountain",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/mimic_mountain": {
@@ -3673,7 +3758,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_ruins",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/mimic_ruins": {
@@ -3707,7 +3793,8 @@
    "Giữ bộ cũ, duyệt chuyển động",
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_coast",
-   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json"
+   "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
   ]
  },
  "H/mimic_coast": {

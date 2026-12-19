@@ -1,0 +1,94 @@
+{
+ "source": "808e5bb10de6631a98ee4d7f2524c658a7cfcadf0a374193a215b47fdd7b2f36",
+ "guide": "035c9a0b41ae60ffce8cae59c25c88d181dff9bfa0af738c2a086871580992f8",
+ "sau": "95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab",
+ "khac": 0,
+ "lat": 267,
+ "du": 0.3125,
+ "tia_doc_lap": 267,
+ "kiem": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "moc": [
+  [
+   "cát dưới bóng tại ô kích hoạt (12–13,31)",
+   [
+    384,
+    992,
+    448,
+    1024
+   ],
+   2048
+  ],
+  [
+   "đá tối ở vách đầu tiên ngay dưới bãi y=33,25 theo A1",
+   [
+    384,
+    1064,
+    448,
+    1096
+   ],
+   2048
+  ]
+ ],
+ "cua": [
+  {
+   "id": "exit_n9_west",
+   "x": 16,
+   "y": 0,
+   "w": 4,
+   "h": 1,
+   "to": "map_coast_beach",
+   "arriveX": 54,
+   "arriveY": 38,
+   "kind": "shore",
+   "facing": "up",
+   "arrive": "spawn_from_coast_cove"
+  },
+  {
+   "id": "exit_n9_north",
+   "x": 53,
+   "y": 0,
+   "w": 4,
+   "h": 1,
+   "to": "map_coast_reef",
+   "arriveX": 19,
+   "arriveY": 38,
+   "kind": "shore",
+   "facing": "up",
+   "arrive": "spawn_from_coast_cove"
+  },
+  {
+   "x": 12,
+   "y": 31,
+   "w": 2,
+   "h": 1,
+   "id": "exit_c3_whirl",
+   "to": "map_coast_whirl",
+   "facing": "right",
+   "kind": "tunnel",
+   "arriveX": 1,
+   "arriveY": 20,
+   "arrive": "spawn_from_coast_cove"
+  },
+  {
+   "x": 63,
+   "y": 15,
+   "w": 1,
+   "h": 4,
+   "id": "exit_n9_east",
+   "to": "map_turtle_shore",
+   "facing": "right",
+   "kind": "trail",
+   "lock": "guardian",
+   "arriveX": 1,
+   "arriveY": 17,
+   "arrive": "spawn_from_coast_cove"
+  }
+ ],
+ "doi": "Keep the far western sandy pocket broad right to its blunt tip near x=2%, y=29% of the picture. At this tip leave uninterrupted pale sand from 22.4% to 34.4% of image height. The low rock rim folds back into the rock side above and below the sand without tapering this landing."
+}

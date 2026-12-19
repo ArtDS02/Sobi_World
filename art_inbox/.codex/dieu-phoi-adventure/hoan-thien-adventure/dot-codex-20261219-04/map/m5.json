@@ -1,0 +1,90 @@
+{
+ "ca": {
+  "B/map_mountain_foot": {
+   "tep": "dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png",
+   "sha": "3ff4697c45e61eabcfef7bf0d521ae2ae637175a39f00d404a9e350442e7fc39",
+   "M4": "truot",
+   "ly_do": {
+    "cung_truot": [],
+    "so_lat": 510,
+    "can_soi": 44,
+    "loi": [
+     "chuẩn [38.875, 8.375, 90.0] px [1015.609375, 218.91319444444446] = 3.954694976076555 < 4.5",
+     "exit_m1_east [63.90430622009569, 9.0, 90] px [1669.5, 235.25] = 4.126569976076555 < 4.5",
+     "§5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền."
+    ],
+    "ghi_chu": "§5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền.",
+    "mau": [
+     1602,
+     905093,
+     0.0017699838580123811
+    ]
+   },
+   "con": 0
+  },
+  "B/map_coast_beach": {
+   "id": "B/map_coast_beach",
+   "nguon": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
+   "mau": "cát · kết luận chủ CP3",
+   "cp3": null,
+   "so_lat": 597,
+   "co_mau_be_rong": 0,
+   "loi_hai_phep": [],
+   "M4": "chua_kiem",
+   "con": 0
+  },
+  "B/map_coast_cove": {
+   "tep": "dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png",
+   "sha": "08804e96a789f9da201953b2f5b908f6bfc63972e09f02f0a2cac59f8cce91b9",
+   "M4": "truot",
+   "ly_do": {
+    "cung_truot": [
+     {
+      "at": [
+       1.25,
+       10.5,
+       90
+      ],
+      "nhom": "chuẩn",
+      "px": [
+       32.65625,
+       274.4583333333333
+      ],
+      "mau": 3.485944976076555,
+      "duoi": 3.454694976076555,
+      "nguong": 4,
+      "bien": [
+       [
+        -1.8229166666666667,
+        1.8541666666666667
+       ],
+       [
+        -1.8229166666666667,
+        1.8541666666666667
+       ],
+       [
+        -1.6666666666666667,
+        1.8645833333333333
+       ]
+      ]
+     }
+    ],
+    "so_lat": 339,
+    "can_soi": 2,
+    "loi": [
+     "chuẩn [1.25, 10.5, 90] px [32.65625, 274.4583333333333] = 3.485944976076555 < 4"
+    ],
+    "ghi_chu": "Túi tây (1,25 / 10,5) ở (32,656 / 274,458) px dưới 4 ô ở cả hai phép đo. Hõm tối x312–360 y869–901 dưới ô kích hoạt. Còn vân xiên trên sân cát x300–850 y260–445. Chưa kết luận màu, chờ CP3 bản mới.",
+    "mau": "chờ CP3 mới, miễn trần cam",
+    "vat_lieu": "Nước vào vùng đá đông bắc, cực trị (1302,179) px cách vùng nước trên sơ đồ 6,08 ô, đã soi 5 mẫu 13×13 và đối chiếu ảnh."
+   },
+   "con": 0
+  }
+ },
+ "M5": {
+  "da_xac_nhan": 0,
+  "toi_da": 1,
+  "can": 2,
+  "co_phieu": false
+ }
+}

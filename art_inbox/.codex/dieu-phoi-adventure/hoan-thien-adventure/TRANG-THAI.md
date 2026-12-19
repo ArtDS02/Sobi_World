@@ -1,13 +1,13 @@
-# Adventure · G3 chờ CP1/CP2 · G5 dừng M5
-Đợt dot-codex-20261219-03. Chưa đủ §0. Đọc BAO-CAO.md và map/M5.md của đợt này.
-- Mốc trước commit ui-popup-standard 7ceb6128f3137a2ce28dfab14109aab402c69dbd. Commit kế của chỉ thị “art(adventure): tính lại M5 và kiểm bước xuất neo bộ trận”. Kiểm Git, SHA bên dưới, 167 SHA tep.tsv, 81 hồ sơ và 356 đường dẫn trước khi làm tiếp. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b.
-- Chưa nhận duyet/duyet-*.json, chỉ thấy 4 trang HTML. Tiếp theo nhập T9, cách ly, CP3, CP4 bằng validate/apply trên bản sao cổng mới ở đợt sau. Không ghi vào đợt cũ. Đọc ghi chú riêng về màu và hõm. Chưa tự duyệt.
-- G3 chạy khô bước xuất neo 81 loài, P1 khớp 26/26. Chờ T9 và cách ly, 7 loài cần soi thêm. Thử một loài đủ cổng trước. Giữ D02–D09, D05 theo §5. Chưa tích hợp.
-- Đất đá áp trần cam 1%, cát theo CP3. Hai ca thiếu bề rộng, tối đa 1/3. Giữ Chân Núi 1 lượt, Bãi và Vịnh 0. Không mở M5, CP5 hay 13 ngoại lệ. Chờ chủ quyết định. Lượt mới trong đợt này bằng 0.
+# Adventure · G3 chưa nhận phiếu · M5 tối đa 1/3 · dừng map
+Đợt dot-codex-20261219-04. Chưa đủ §0. Đọc BAO-CAO.md nếu có và kiem/phieu.json. G3 cần T9 và cách ly, thử 1 loài đủ cổng trước, còn 7 loài cần soi T3/T4. Không tự nhận.
+- Git ui-popup-standard trước commit 2539947e52fddec7e5457cb46c9e439599fc9abd, chỉ tiếp nhận commit chính chỉ thị. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm SHA, 167 SHA cũ, 81 hồ sơ, 356 đường dẫn và phiếu mới. Không chạy lại script ghi dữ liệu vào đợt cũ.
+- Chủ cho Chân Núi lượt 3, Vịnh thêm 1 riêng. Bãi chỉ thêm 1 nếu CP3 loại vì vân xiên. Không mở lại 13 ngoại lệ. Kết quả từng lượt trong so-luot.json. Trần cam chỉ áp đất đá. M5 cần ≥2/3 và CP3. Chưa mở lô.
 - [('chưa làm', 772), ('chờ duyệt', 100), ('đã duyệt', 51), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 7)]
+- Commit kế mốc có tên “art(adventure): thử nhận bộ trận và kiểm lại Chân Núi, Vịnh”. Chân Núi 3/3 và Vịnh 3/3 + 1/1 đã hết. Bãi chưa dùng lượt điều kiện. Phiếu cp3-04 chỉ cho hai bản mới.
 ## SHA-256
-e7dd1df1e9bb9051c34480c3d6673de39ae2cac3365a48ae127a9f5648541180  so-trang-thai.json
-215e39841c36b2fdab0badb76096e8a5f203cbc74c09e0de126e17a2cbaae49a  so-luot.json
+518d52828316dd6b8ec33cf1b79db149894693c423b068c4284d14cae7f4c56e  duyet/DUYET-CP3-04.html
+0a9ab7229de77439cc7d47ab60029b501ba35500d7134d299e849619c75f64d3  so-trang-thai.json
+8ccc33e204e9709178677de7f884721de0763f2fd05ca9dee48b74184f8420e4  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
 b3b8358f8fe5ec54457d90fe4c3fcf467c014b37433699a32b4e25c5d7c169f9  ../PROMPT-CODEX-HOAN-THIEN.txt
@@ -18,7 +18,7 @@ c3c06077f4a2e8cbd648ab9a57fe73e8d1dca2b3e94b53cb1bb98946fa90d30b  duyet/DUYET-CA
 4e6721d1d8fb17ef6b50f58bf63da8941f8ad6701f467832713a722be8ad7449  duyet/DUYET-CP4.html
 ecad35d8916178b066d8bb40f863560af8a5138740e6f2a76f186c58bbe408a6  duyet/DUYET-T9.html
 c3b2ed288a257e7a58df250851056952457c487c20526918892e6b256461b07e  dot-codex-20261219-02/BAO-CAO.md
-6ba4976ae7ee65a8a253f266efe7120a08ac18fea3c17193401dd99ac9dc41fa  ../../../../docs/maps/MAP_2D_LESSONS.md
+151896f35729c970b0f3a96eb4a00e5f126df4a12613e9b3f4d65ea9a90c1e43  ../../../../docs/maps/MAP_2D_LESSONS.md
 8913cab0c3a26249dd16d6d0b648d1f2a348ba9843768f8ae95ac200ac976852  dot-codex-20261219-02/kiem/u6.json
 365199f2ca37d4dd466c6a092cd20ca50634cb581b1d91f22e8bb784676afa35  dot-codex-20261219-02/kiem/trang.json
 be870f586c705dffa818b7ab07fda7a978998d1216822e82eb3359ad0ddc50f4  dot-codex-20261219-02/tran/phan-loai.tsv
@@ -39,6 +39,50 @@ bf5ef6740a4da5d58a542a338575cad0db2b6c7c30eff410eb47bd70868d4a73  dot-codex-2026
 a7670be5641bd5d594cd4e4594c6a7dd33320c11296a0bab4a35fb0e5f31c26c  dot-codex-20261219-03/tran/cho-t9.json
 a1f236a53cd7b5e1d6255ae652ca2b5994185bdef48f014299bcdd106a6d1d03  ../dot-codex-20261219-01/cong-cu/neo.py
 d923e6e1e80f9befca251f9675ff11cb3b75c6bb83c070f1f909a0dbbd935f01  ../dot-20261216-01/M0/xuat_tran.py
+f8a18f73dc5e29241ab9603be593bd0b28a72e15855438854d596fcc6317dc97  dot-codex-20261219-04/BAO-CAO.md
+4a099b77aca5f2e18f82308a8c3abb9728454852c5961a5a8e2e39c209276d9b  dot-codex-20261219-04/cong-cu/do.py
+1f27a287bd17384569eefe96143d9725e56abaed3230b5f194e42c3841cc0948  dot-codex-20261219-04/cong-cu/dot4.py
+bf3b5a33608a5b9e7101095d80c6faa37a121ffa958a6a4c2e4eb8752af502c6  dot-codex-20261219-04/cong-cu/nhan_thu.py
+e48d3e3c5ec862fc4d3ef5ff29cd7de6a3338834ab1fde1f429e1184b16764b2  dot-codex-20261219-04/cong-cu/nhap.py
+2c83d41c4582d570e6066acf2811760e7989dd2f9fe3b36d2ff77b3702b83803  dot-codex-20261219-04/cong-cu/sau.py
+87727002b4c5e9dbafdcaeaddc02f5db3114fbe6f8c899bd0d7e19242944c963  dot-codex-20261219-04/cong-cu/truoc.py
+8288e6c41a905e6ae60bf3d26c44b6d6ffc6fb2643d06d5c95990f6ab2a60dab  dot-codex-20261219-04/cong-cu/xem.py
+e2161f54e95bd38c248421d7efd7ac2e34b1776b6b2b50cf476298967a2a36e5  dot-codex-20261219-04/kiem/cong-kiem.json
+ca3b4df6141ba8bf32e0b73d2c1ef8dcfd3391f325b1d21cd2a4fad716380e3f  dot-codex-20261219-04/kiem/cp3-04-goi.json
+5a26dd447cf69fe7fa340251a6c0fc8299557a95eba0543947eed4b11039b0da  dot-codex-20261219-04/kiem/moc.json
+44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a  dot-codex-20261219-04/kiem/phieu.json
+27f6965380b021a9b5b937221e79723f7485ee9b487e34b91627bb25adbcf9c4  dot-codex-20261219-04/map/m5.json
+5a07d1d409f4942c015498c84922c648fcef741b4fa2fbff308efc0d3e9a2fdf  dot-codex-20261219-04/map/map_coast_cove/BRIEF.md
+5771eba693eec14bfa0bd3e03ca14bfffea35fd88ba3aafd386185bca0740657  dot-codex-20261219-04/map/map_coast_cove/do.json
+08804e96a789f9da201953b2f5b908f6bfc63972e09f02f0a2cac59f8cce91b9  dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png
+d472ad7438828bea2eee28b8808dc98028ff077b5138078114d2488b164ccb50  dot-codex-20261219-04/map/map_coast_cove/hoc-sang.png
+537748713a13c78670e24b56379655a9056456b80d5295dc865f577977feb941  dot-codex-20261219-04/map/map_coast_cove/hoc-toi.png
+66e0f6048a2daa871af269fc63a714e1315b7090d735d00cc605b7a9b494b478  dot-codex-20261219-04/map/map_coast_cove/kiem-hoc.json
+981dcbe1840d3cd61590d2242ea58c68c697a26411b4dd10e7e8c63f7483a4d9  dot-codex-20261219-04/map/map_coast_cove/kiem-lab-lat.json
+c4b59ccc4199e688cb45cbc0b48c50d88b4d6bd48d53d8666e7e22219885f244  dot-codex-20261219-04/map/map_coast_cove/prompt.json
+352f5b74f6f5ddaa5fa23e19058f7002e9cd901cfed2a90dedf0fb85fe0208d7  dot-codex-20261219-04/map/map_coast_cove/sau-luot.json
+95ce6d4bc930f83a043ebc5bf2ffd2636d92fecee5deedfb348c7ee7c99a58ab  dot-codex-20261219-04/map/map_coast_cove/sau.png
+d83443bd7f722d9fcf229fd00e9755cb7f4c3060ef7207467769dd374ad8c25b  dot-codex-20261219-04/map/map_coast_cove/soi-sang.jpg
+b553bac12729d9450c9f91a3b8f5605e9217f1421ee850c2eb1859836ea05151  dot-codex-20261219-04/map/map_coast_cove/soi-toi.jpg
+cffa0b86f92bc0f6cd98f91efaa1b52f587723aa75444a5c02c36bca08a77f7f  dot-codex-20261219-04/map/map_coast_cove/truoc.json
+ec056fc272d54e7bb4497eaf52b8ac0ce12fbfde338da85e4c4a55492a96f66a  dot-codex-20261219-04/map/map_coast_cove/va-cham.png
+f6b8aa4ba81dfd4a06941b3f29d9f781689826a619aa15add1b432d51a52ea87  dot-codex-20261219-04/map/map_coast_cove/vat-lieu.json
+6c67037a07505da678b124e358ebb43eeea138a3cfc451d973f9feccac9d7fe7  dot-codex-20261219-04/map/map_coast_cove/xam.png
+e5fc9e980d7b7a1dc5e4606bc58078c1a23a1205ef6c7792eaa4bad28ed80a73  dot-codex-20261219-04/map/map_mountain_foot/BRIEF.md
+d0756af9d0cdc4a333213016aba31a3fd83d8fd0131508981bde40c86a8153ab  dot-codex-20261219-04/map/map_mountain_foot/do.json
+3ff4697c45e61eabcfef7bf0d521ae2ae637175a39f00d404a9e350442e7fc39  dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png
+0eb1bd0d6fad6ec306211d95437dc82414becd2d35c37c7b18f7f6f0e667a804  dot-codex-20261219-04/map/map_mountain_foot/kiem-lab-lat.json
+3fa37c7a630f538fd23380767d1f74a7763e1280b75b6a1585765e6a405869a9  dot-codex-20261219-04/map/map_mountain_foot/prompt.json
+09c00664d94f2685e54db755d6db33e43283307676435bef22e3c5b09abb4e80  dot-codex-20261219-04/map/map_mountain_foot/sau-luot.json
+c0b6fec211c1194b62262ec79fcd7750332302f8721ff0a617b427034d95aa43  dot-codex-20261219-04/map/map_mountain_foot/sau.png
+a855f1a84e005a271aed2f4700e546ecb5fd228c2adff7520589479525c44883  dot-codex-20261219-04/map/map_mountain_foot/soi-sang.jpg
+7829549648fbc76a2ff51cee67c14bfd5b543b2e7ac973f91beaeebae6ffd9e1  dot-codex-20261219-04/map/map_mountain_foot/soi-toi.jpg
+e0592e67958be6c1842d944631d3cecff1a993751c7b48eaa494ed688fd04dcc  dot-codex-20261219-04/map/map_mountain_foot/truoc.json
+0f4d839cef72213236fb971514c21337f9e1d79806ce267b4c29db4ea05e90ac  dot-codex-20261219-04/map/map_mountain_foot/va-cham.png
+5778327459b6c264ea3c132a88bd6e708d829464b6a07387b972870eb6f6a58a  dot-codex-20261219-04/map/map_mountain_foot/vat-lieu.json
+6a18465b37cacfa854fda4e30f0dc437ee5f0da1e8eb3b3a4946fc8b9646f554  dot-codex-20261219-04/map/map_mountain_foot/xam.png
+ac9c5c6cae640a93318828b9e5d2a9bcf64dac749dc3e7cd2659f98ec6e28620  dot-codex-20261219-04/tran/thu-meo.json
+f65432d77baf2bb8613893081c85672fd5d541cd282a9e4fd55a903c851c56b1  dot-codex-20261219-04/tran/thu-nhan.json
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
 - A/map_coast_beach null bổ sung 0
@@ -83,7 +127,7 @@ d923e6e1e80f9befca251f9675ff11cb3b75c6bb83c070f1f909a0dbbd935f01  ../dot-2026121
 - A/map_turtle_shore null bổ sung 0
 - A/map_turtle_slide null bổ sung 0
 - B/map_coast_beach 3 bổ sung 0
-- B/map_coast_cove 3 bổ sung 0
+- B/map_coast_cove 3 bổ sung 0 ngoại lệ 19/12 {'cap': 1, 'dung': 1, 'con': 0, 'ly_do': 'Chỉ giữ đủ bề rộng cát ở đầu túi tây bằng cách thu gờ đá về phía đá. Giữ nguyên hõm và tuyến.'}
 - B/map_coast_reef 1 bổ sung 0
 - B/map_coast_sunken 0 bổ sung 0
 - B/map_coast_whirl 1 bổ sung 0
@@ -98,7 +142,7 @@ d923e6e1e80f9befca251f9675ff11cb3b75c6bb83c070f1f909a0dbbd935f01  ../dot-2026121
 - B/map_forest_heart 1 bổ sung 0
 - B/map_forest_hollow 0 bổ sung 0
 - B/map_forest_marsh 3 bổ sung 0
-- B/map_mountain_foot 2 bổ sung 0
+- B/map_mountain_foot 3 bổ sung 0
 - B/map_mountain_mine 1 bổ sung 0
 - B/map_mountain_pass 0 bổ sung 0
 - B/map_mountain_peak null bổ sung 0
