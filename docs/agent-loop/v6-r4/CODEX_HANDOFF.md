@@ -8,14 +8,17 @@ Bạn tiếp nhận việc **V6 R4** của game Sobi World (Electron + Vite + Ty
 
 ## 0. Đọc trước, theo thứ tự
 
-1. `CLAUDE.md` và `docs/AGENT_RULES.md`. Đặc biệt §9 về bản quyền (mọi hình phải là thiết kế gốc) và §10 về animation skill.
-2. `docs/SKILL_ANIMATION_STANDARD.md`: §3 (quy tắc hình), §4 (chất liệu từng hệ), §5 (chuẩn code), §6 (cỡ và nhịp), §7 (thước chấm 5 tiêu chí × 0–2).
-3. `docs/decisions/094-v6-r4-dan-dung-va-bo-phan-da-duyet.md`: cách làm R4 mà chủ dự án đã duyệt.
-4. `docs/agent-loop/v6-r4/design.md` §A, gồm danh sách KHÔNG ĐƯỢC 1–11 dùng cho mọi skill, và §C.
-5. `docs/agent-loop/v6-r4/design-L2.md`, **Phụ lục G – KỸ THUẬT VẼ**. Đây là thư viện kỹ thuật đã chứng minh đạt điểm, cùng danh sách kỹ thuật bị cấm.
-6. `docs/agent-loop/v6-r4/STATE.md`: mục "Kế hoạch lô" (14 lô theo hệ) và vài dòng cuối của Nhật ký.
-7. `docs/animation/vfx3d/SCORES.md`, mục "V6 R4": điểm và chỗ còn yếu của từng skill đã làm.
-8. Hồ sơ từng skill ở `docs/animation/vfx3d/v6/v6_NNN.md`: mô tả, PHẢI THẤY, nhịp.
+**Chuẩn làm việc bắt buộc là `docs/animation/V6_R4_STANDARD.md`.** Văn bản này có ngưỡng, bốn pha đo được, yêu cầu theo loại đòn, kỹ thuật vẽ theo từng hệ, danh sách KHÔNG ĐƯỢC, thước tự chấm có mốc hiệu chỉnh, mẫu hợp đồng và danh sách kiểm trước commit. Đọc kỹ toàn bộ trước khi viết dòng code nào. Các mục §4–§6 bên dưới chỉ là tóm tắt; khi khác nhau, theo chuẩn.
+
+1. `docs/animation/V6_R4_STANDARD.md` (đọc hết).
+2. `CLAUDE.md` và `docs/AGENT_RULES.md`. Đặc biệt §9 về bản quyền (mọi hình phải là thiết kế gốc) và §10 về animation skill.
+3. `docs/SKILL_ANIMATION_STANDARD.md`: §3 (quy tắc hình), §4 (chất liệu từng hệ), §5 (chuẩn code), §6 (cỡ và nhịp), §7 (thước chấm 5 tiêu chí × 0–2).
+4. `docs/decisions/094-v6-r4-dan-dung-va-bo-phan-da-duyet.md`: cách làm R4 mà chủ dự án đã duyệt.
+5. `docs/agent-loop/v6-r4/design.md` §A, gồm danh sách KHÔNG ĐƯỢC 1–11 dùng cho mọi skill, và §C.
+6. `docs/agent-loop/v6-r4/design-L2.md`, **Phụ lục G – KỸ THUẬT VẼ**. Đây là thư viện kỹ thuật đã chứng minh đạt điểm, cùng danh sách kỹ thuật bị cấm.
+7. `docs/agent-loop/v6-r4/STATE.md`: mục "Kế hoạch lô" (14 lô theo hệ) và vài dòng cuối của Nhật ký.
+8. `docs/animation/vfx3d/SCORES.md`, mục "V6 R4": điểm và chỗ còn yếu của từng skill đã làm.
+9. Hồ sơ từng skill ở `docs/animation/vfx3d/v6/v6_NNN.md`: mô tả, PHẢI THẤY, nhịp.
 
 ## 1. Trạng thái khi bàn giao (2026-12-19)
 
@@ -46,12 +49,11 @@ Bạn tiếp nhận việc **V6 R4** của game Sobi World (Electron + Vite + Ty
    - PHẢI THẤY theo từng mốc ms, có số đo (% bề ngang khung 1600 px, số vật, độ lệch giữa các đích);
    - mốc `--abs` cho mọi nhánh: cast, `_plus`, `_tell`, `_proc`.
 2. **Dựng.** Chỉ ghép từ bộ phần đã duyệt (`stormParts`, `waterParts`, `flameParts`, `plantParts`, `stoneParts`, `steelParts`, `glowParts`, `shadeParts`, `riftParts`, `boonParts`) cộng phần chung (`atlas`, `quads`, `lines`, `fxKit`, `glsl`, `effectParts`) và các phần r4 đã đạt (xem §5).
-3. **Chụp sau lần sửa cuối**, mỗi vòng vào một thư mục mới:
-   `npx tsx scripts/animation/shots.ts v6_NNN --gpu --port 5401 --out art_inbox/agent-loop/v6-r4/<lô>/v<k> --abs <các mốc>`
+3. **Chụp sau lần sửa cuối**, mỗi vòng vào một thư mục mới. Lấy lệnh chụp với mốc chuẩn bằng `npx tsx scripts/animation/v6Marks.ts v6_NNN,v6_NNN_plus --out art_inbox/agent-loop/v6-r4/<lô>/v<k> --port 5401` rồi chạy đúng lệnh nó in ra. Có thể thêm mốc nhưng không bớt.
    Sau đó ghép sheet: `python -I scripts/animation/reviewSheet.py <thư mục> <thư mục> v6_NNN v6_NNN_plus …`
    Mốc phải phủ đủ bốn pha. Với T4, pha tụ bắt đầu chụp từ 500 ms vì cutin che 0–400 ms.
-4. **Tự soát ảnh ở cỡ đầy đủ**, không kết luận từ ảnh thu nhỏ. So cạnh với sheet R3 `art_inbox/.codex/v6-review/r3/<id>_sheet.jpg` (nếu thiếu thì tạo lại bằng `npx tsx scripts/animation/v6Shots.ts N N --branches`) và với skill r4 đã đạt cùng hệ.
-5. **Chấm trung thực theo §7.** Mở file và dùng đúng 5 tiêu chí: Đúng mô tả · Đọc được ở cỡ nhỏ · Chuyển động · Chất liệu & màu · Hiệu năng & an toàn. **Ngưỡng ≥ 7,5 cho mọi khóa và ≥ R3 + 2.** Chủ dự án đã từ chối hạ ngưỡng; không đề xuất hạ nữa. Dưới ngưỡng thì sửa. Lỗi về hình xấu thì **đổi kỹ thuật vẽ, không chỉ chỉnh số**. Sau tối đa 3 vòng mà vẫn trượt thì dừng skill đó, commit bản tốt nhất và báo chủ dự án.
+4. **Đo khách quan:** `python -I scripts/animation/frameStats.py <thư mục> <id…> --t4 <các id T4>` phải thoát 0, tức là không có khung cháy trắng. **Tự soát ảnh ở cỡ đầy đủ**, không kết luận từ ảnh thu nhỏ. So cạnh với sheet R3 `art_inbox/.codex/v6-review/r3/<id>_sheet.jpg` (nếu thiếu thì tạo lại bằng `npx tsx scripts/animation/v6Shots.ts N N --branches`, nhưng **chỉ trước khi** đăng ký bản R4 của skill N, vì script này chụp hiệu ứng đang chạy và sẽ ghi đè mốc R3) và với skill r4 đã đạt cùng hệ.
+5. **Chấm trung thực theo §8 của `V6_R4_STANDARD.md`** (thước SAS §7 đã hiệu chỉnh, có ảnh mốc từng mức điểm). Mở file và dùng đúng 5 tiêu chí: Đúng mô tả · Đọc được ở cỡ nhỏ · Chuyển động · Chất liệu & màu · Hiệu năng & an toàn. **Ngưỡng ≥ 7,5 cho mọi khóa và ≥ R3 + 2.** Chủ dự án đã từ chối hạ ngưỡng; không đề xuất hạ nữa. Dưới ngưỡng thì sửa. Lỗi về hình xấu thì **đổi kỹ thuật vẽ, không chỉ chỉnh số**. Sau tối đa 3 vòng mà vẫn trượt thì dừng skill đó, commit bản tốt nhất và báo chủ dự án.
 6. **Đo FPS** cho skill nặng nhất của mỗi lô: `npx tsx scripts/animation/fps.ts v6_NNN --port 5402`. Yêu cầu ≥ 50 FPS trên RTX 3050; bộ hiện tại chạy khoảng 60.
 7. **Trước mỗi commit**, `npm run check` phải xanh. Lint ở `audit_tools/` là đỏ sẵn, không phải lỗi của việc này. Có thể chạy riêng `npm run typecheck`, `npm run lint`, `npm run guard`, `npm run assets:check`, `npm run test`.
 8. **Commit** mỗi nhóm đạt một commit: `feat(fx): v6-r4 L<n> - <số> <tên> rebuilt (review x,y)`. Sheet thu về bề ngang 3200 px rồi lưu vào `docs/animation/vfx3d/v6/r4/`. Thêm dòng vào mục V6 R4 trong `SCORES.md` và một dòng vào `STATE.md`. Hết mỗi lô: thêm một mục vào `docs/PROGRESS.md` (✅ / 🧪 / ⚠️ / 👉) và gửi chủ dự án tấm so R3 (trên) / R4 (dưới). **Chỉ push khi chủ dự án yêu cầu.**
