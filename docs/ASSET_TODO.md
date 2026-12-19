@@ -5,7 +5,7 @@
 > **Chính sách (decision 017, gameplay trước, art sau):** danh sách này là backlog của **GĐ14** (art, animation, VFX, âm thanh). Các giai đoạn gameplay GĐ10–GĐ13 chỉ **thêm dòng** vào đây và dùng placeholder; không làm art, và không quay lại phase đã nghiệm thu để làm art hay polish UI. Ảnh tham khảo: `asset/reference/<area>/` (README ở đó). Kế hoạch batch GĐ14 (decision 022): `asset/batches/README.md`.
 
 ## Adventure · 19/12/2026
-Đã kiểm 81/81 bộ, 962 hành động, 3.848 khung và 1.312 điểm phát. Đã nối 33 bộ có địch trong game. 48 bộ chưa có địch tương ứng, 8 nền mới chỉ duyệt tĩnh. Chân Núi U9-3 trượt B3b. Dừng làm map theo B4. Khi mở lại phải kiểm lớp, tông và lối đi trên nền đích. Xem [sổ đợt 06](../art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/TRANG-THAI.md).
+Đã kiểm 81/81 bộ, 962 hành động, 3.848 khung WebP 90 và 1.312 điểm phát. Giữ 33 bộ đang dùng, 48 bộ không thêm gameplay, 8 nền mới duyệt tĩnh. M5 0/3, chưa mở lô map. Chờ xử lý bờ nham, vũng nước và ô chặn Vịnh trước khi kiểm lớp và tông trên nền đích. Xem [đợt 07](../art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/BAO-CAO.md).
 
 ## Khung popup mới (docs/UI_POPUP_STANDARD.md)
 The new frame is plain CSS and works without art. Wanted later (original designs, transparent PNG, through the manifest):

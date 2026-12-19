@@ -1,7 +1,7 @@
 # PROGRESS — Sobi World
 
 ## Trạng thái hiện tại
-**Adventure · 19/12/2026** Đã nối tranh theo khung cho 33/33 mã địch. Chụp 37 pha trận thật. 48 bộ khác chỉ thử riêng. Chân Núi U9-3 qua phần tranh, trượt lưới ở mép tây và nam. Dừng map theo B4. Giữ PNG và địa hình game. Xem [quyết định 098](decisions/098-adventure-kiem-tranh-va-tran.md).
+**Adventure · 19/12/2026** Đã chuyển 3.848 khung của 81 bộ sang WebP 90, lưu PNG gốc trong art_inbox. Giữ 33 địch đang dùng và 48 bộ dự phòng. Ba ca map hết lượt, cả ba trượt lưới B3b. Giữ nguyên map trong game. Xem [quyết định 099](decisions/099-adventure-webp-va-luoi.md).
 
 **Đợt đồng bộ nét Garden (decision 066, nhánh `ui-popup-standard`)** đã kiểm Garden và Cloud trong sandbox, Aquarium qua năm cấp bể và Sảnh qua năm cổng. Farm đã đồng bộ công trình, đạo cụ và 87 giống heo chơi được. Adventure đã kiểm Cá Betta, đạo cụ và khách lữ hành, bước đi của So/Bi, cùng quái Rừng, Núi, Tàn Tích, bốn thủ lĩnh, tám quái Bờ Biển Muối, 19 heo có rig chiến đấu, Cá Nóc và chín chân dung Thủ hộ. Đã đồng bộ biển, bảng Trại, khung tranh Thủ hộ và thay 21 hình giữ chỗ của vật phẩm Adventure. Đã đồng bộ ba lõi trùm và Cuộn Kỹ Năng trong Kho. Đã đồng bộ nền sân trận Núi, Tàn Tích và Bờ Biển Muối. Đã đồng bộ cổng dịch chuyển, bia cổ và điểm hái đào trong bản đồ 2D. Các mẫu ở decision 067–087 do Codex tạm chọn, chờ chủ dự án duyệt. Mục cảnh Garden/Cloud theo bậc đang tắt. Tiến độ từng đợt và ảnh đối chiếu ở `art_inbox/.codex/redo/TIEN-DO.md`.
 

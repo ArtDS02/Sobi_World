@@ -1,0 +1,290 @@
+[
+ {
+  "tep": "adv_enemy_mossling_idle_1.png",
+  "k": "mossling",
+  "side": 512,
+  "limit": 512,
+  "sha": "617603bfa0f55cbc3cabb6caea8a395ea84c65cf2e59b32ac45fd1eb52253c1f",
+  "webp": "6ab71a4abaf793599eadeedea84816821914b61750bba3b3cd5eb711f9d7d1be",
+  "bytes": [
+   225761,
+   52594
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_idle_2.png",
+  "k": "mossling",
+  "side": 512,
+  "limit": 512,
+  "sha": "230f05fc3d8d919d7e591ba971633b54d7a7b448b6536e97c7fdfdf0466d2636",
+  "webp": "c849066ff9493377f59042c51b255b97092fceed902275952e00c9ec751a0996",
+  "bytes": [
+   229907,
+   54484
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_idle_3.png",
+  "k": "mossling",
+  "side": 512,
+  "limit": 512,
+  "sha": "2485c32885edd55432613609ec283c9869996beab7947dfd0fb592a61f6194ea",
+  "webp": "3c02b74dec9b355f860c0373b631ebd22efe4350466d0c0be1e4b6f1229c6c49",
+  "bytes": [
+   220468,
+   53020
+  ]
+ },
+ {
+  "tep": "adv_enemy_mossling_idle_4.png",
+  "k": "mossling",
+  "side": 512,
+  "limit": 512,
+  "sha": "327290f848d34e4c9e59640da3906b8dfb0fc6acf6dde665c0a8ebe65e7a734e",
+  "webp": "1c3735add0e0a7dd63ae353c5f6622d8f9918cefbfacc810d83d78c7b1814c9c",
+  "bytes": [
+   221657,
+   52658
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_1.png",
+  "k": "forest_wolf",
+  "side": 512,
+  "limit": 512,
+  "sha": "a8d1e641d5665fb6f54d95b9b83df673fb579593026e34ba25dc4b2223f2a64c",
+  "webp": "f42fe607b251c9cf3fca0da2610cabd1c7917e79e4e30aea9a7e282d44aaa6b3",
+  "bytes": [
+   169806,
+   37560
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_2.png",
+  "k": "forest_wolf",
+  "side": 512,
+  "limit": 512,
+  "sha": "5ca2740bd7431310f5f2a02aba73015d08534611f22bad3be26492eb66e09b70",
+  "webp": "1204eda15b58711c8d30b20b16c0f3bc632cab4379491313545b502a1115320a",
+  "bytes": [
+   173577,
+   39526
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_3.png",
+  "k": "forest_wolf",
+  "side": 512,
+  "limit": 512,
+  "sha": "f027763b69911f4afb7ebb3cefbb9116203e9a80ae10a521bea6efc0186a3293",
+  "webp": "b3dcabf8f836e2c31a611799c9b7ca468494c5b7069a474da8da40a73747eab1",
+  "bytes": [
+   169714,
+   38896
+  ]
+ },
+ {
+  "tep": "adv_enemy_forest_wolf_idle_4.png",
+  "k": "forest_wolf",
+  "side": 512,
+  "limit": 512,
+  "sha": "33d143036792d508197f808c152eac3e10a7ac8865eaedadd76cc3ec2a35322f",
+  "webp": "87cd4532af912270950078b6cdd0db2bf71895d9807e215e2c1330a874c43861",
+  "bytes": [
+   170872,
+   39268
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_1.png",
+  "k": "old_treant",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "75ff6a2cd53eb1b7f92dcd55b51b38bad9f2c535b06eb8a48dd8f71cd0a108d8",
+  "webp": "637a9cb7a6af8a8977af546f7670069d26b192976429e9488ac54f32dd8a9623",
+  "bytes": [
+   744131,
+   191100
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_2.png",
+  "k": "old_treant",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "0a194b14fedaa5797deb085bd8aebd44abf60a68a531b6f3692acb5b4de97026",
+  "webp": "6f2e71383d4ffb2e83dd08a224ed944609482c1582154e39fb4c1711e574fed5",
+  "bytes": [
+   770006,
+   196516
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_3.png",
+  "k": "old_treant",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "60e1bacef8a2d5572c14299257b40cb8ae8e6209517462cbce529b24fd669af2",
+  "webp": "9619007158720ab4bb2ce0a9a6498ffc7ce3ccc615aa2c9f8907df9acef1fe17",
+  "bytes": [
+   743008,
+   190020
+  ]
+ },
+ {
+  "tep": "adv_enemy_old_treant_idle_4.png",
+  "k": "old_treant",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "8d6f09fbde4750a9979e145fe583746234eb5c477594096ed1e6d1738a64dc83",
+  "webp": "211d543eacc4d9e6a10a60ec4f6b4da377340ca68821b20ad9653858dd2fae7e",
+  "bytes": [
+   749957,
+   190918
+  ]
+ },
+ {
+  "tep": "adv_enemy_shadow_priest_idle_1.png",
+  "k": "shadow_priest",
+  "side": 512,
+  "limit": 512,
+  "sha": "1f332307614c6f706f02a6a1e65dba64045695be1a62d512fbe0973b82c121ff",
+  "webp": "c510103cebd43b6ac20866127a17e8f28735d37bcedbf73eabbaf2ae1b532d66",
+  "bytes": [
+   229991,
+   54452
+  ]
+ },
+ {
+  "tep": "adv_enemy_shadow_priest_idle_2.png",
+  "k": "shadow_priest",
+  "side": 512,
+  "limit": 512,
+  "sha": "1f004782bcfa9c5c999de41e4f25b18dcd66d61db12eafd31a5048991b5e0106",
+  "webp": "1993393a11c5674efce09a050a0f262003bcced53a9d4dfa863ae31f92e59dd3",
+  "bytes": [
+   237972,
+   53974
+  ]
+ },
+ {
+  "tep": "adv_enemy_shadow_priest_idle_3.png",
+  "k": "shadow_priest",
+  "side": 512,
+  "limit": 512,
+  "sha": "86c89f2cb55dc864ed8553305e8f23bb42572899f284700d8c3c3fee7c356022",
+  "webp": "5bba15315c1c97f97be4dd726c77bbb735f2684c3b2607df6bdc5e8a6053c895",
+  "bytes": [
+   220777,
+   49314
+  ]
+ },
+ {
+  "tep": "adv_enemy_shadow_priest_idle_4.png",
+  "k": "shadow_priest",
+  "side": 512,
+  "limit": 512,
+  "sha": "9b0093dd5e6b6d0c15c1017c8afd4c786226fce780d222a3f44d91ca283e72a0",
+  "webp": "63f51cf4744e78a57137bf3f328367a281edca72f11a22dbe8340f998d783c26",
+  "bytes": [
+   226400,
+   51442
+  ]
+ },
+ {
+  "tep": "adv_enemy_salt_gull_idle_1.png",
+  "k": "salt_gull",
+  "side": 512,
+  "limit": 512,
+  "sha": "107f1c8a8e471d63036b086034f3f82e16c2d12b5c892fea9c8d41f0a3b16ce2",
+  "webp": "e8a1afa025939bb256783652cd7f087635f23763f08e6da32f50fb30cf3cbc01",
+  "bytes": [
+   246476,
+   60856
+  ]
+ },
+ {
+  "tep": "adv_enemy_salt_gull_idle_2.png",
+  "k": "salt_gull",
+  "side": 512,
+  "limit": 512,
+  "sha": "17a69be1bdaef982b03e5ca9b5f8919916f6053d2e780943bb5e21c17b31faf8",
+  "webp": "37811e9a002cb43bf907117f66df579faf604eb88a93905d3abf82465c640247",
+  "bytes": [
+   225357,
+   52184
+  ]
+ },
+ {
+  "tep": "adv_enemy_salt_gull_idle_3.png",
+  "k": "salt_gull",
+  "side": 512,
+  "limit": 512,
+  "sha": "f333439f7f377ab2bc95e8872df4c6d688e1f375b3aaffb210300fc6d2166fbf",
+  "webp": "008387c49d1aa408572fecc04c89c4d269c6fb9429edb2e2397e386e7bbaa16d",
+  "bytes": [
+   184054,
+   42388
+  ]
+ },
+ {
+  "tep": "adv_enemy_salt_gull_idle_4.png",
+  "k": "salt_gull",
+  "side": 512,
+  "limit": 512,
+  "sha": "0247fc6976ed2114fda540878fc46f1ff83cea7f873fde2b44f9f21a02407767",
+  "webp": "0029bf36fb69af2bfc4f4de210bcf8cdb319fc3ac96e70bef66f54bb715d8506",
+  "bytes": [
+   195473,
+   45264
+  ]
+ },
+ {
+  "tep": "adv_enemy_abyss_kraken_idle_1.png",
+  "k": "abyss_kraken",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "a0cecd33b611a4f80bf8254797f58cfa2b4f8b3521bd25ca1c77801d470d4f49",
+  "webp": "b48df5a0f323775c55b854066abbc6217e9aedb052559b20ec1db898b174f0fb",
+  "bytes": [
+   882019,
+   163368
+  ]
+ },
+ {
+  "tep": "adv_enemy_abyss_kraken_idle_2.png",
+  "k": "abyss_kraken",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "ac8693db3546040b93f9318a813fbf6f50f046a6284a2f55724e299bb294816a",
+  "webp": "207f175fd7cf5ebebfa189212403a91f921a9cf4af75d4710cc87aa9ca3e35c0",
+  "bytes": [
+   919601,
+   169564
+  ]
+ },
+ {
+  "tep": "adv_enemy_abyss_kraken_idle_3.png",
+  "k": "abyss_kraken",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "9c1df4205cd2fe7ba17fa752324ed32780438b23a4082cf64d0aeb28f4d61216",
+  "webp": "83151394ffbe95cdcc2320a52b64fd3ef728aba9131af3b5d62bc499799fd697",
+  "bytes": [
+   745524,
+   126890
+  ]
+ },
+ {
+  "tep": "adv_enemy_abyss_kraken_idle_4.png",
+  "k": "abyss_kraken",
+  "side": 1024,
+  "limit": 1024,
+  "sha": "61a5f49d47598f3fa18ea3162b8f836b21ad605d09a223cb7de7f1eab1bcd15e",
+  "webp": "27977fc598b0ab25931cb9159cf4fdaff614362c6d49b85a8d071bc382f3d64d",
+  "bytes": [
+   717807,
+   124450
+  ]
+ }
+]

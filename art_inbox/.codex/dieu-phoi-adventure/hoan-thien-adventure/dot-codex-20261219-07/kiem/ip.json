@@ -1,0 +1,3118 @@
+{
+ "tep": {
+  "content/adventure/area.json": {
+   "sha": "dcab51c8f01334b99af4ac47d7b5855a4255f275b2c68d2ee2cb43366e6794f2",
+   "co": [],
+   "ky_tu": 1306
+  },
+  "content/adventure/art_extents.json": {
+   "sha": "ef599f3a8ede960941b7c5e59d7328da31a4a80c474e6df22b175ab1b5ad87d0",
+   "co": [],
+   "ky_tu": 3108
+  },
+  "content/adventure/balance.json": {
+   "sha": "f598ee4609afb46e8a82de9399692db6e9aafde50a0f12b5900243ea7a520fb9",
+   "co": [],
+   "ky_tu": 3564
+  },
+  "content/adventure/battle_fx.json": {
+   "sha": "d46a76308812610199631cfa92194960e36fb18e0964296fc977fb4d9bf9c01d",
+   "co": [],
+   "ky_tu": 203598
+  },
+  "content/adventure/classes.json": {
+   "sha": "e8b3c215ed55db5df354974b2d36c756e02c464f027b69d1dd9ac32ba56a055b",
+   "co": [],
+   "ky_tu": 7009
+  },
+  "content/adventure/elements.json": {
+   "sha": "bbbe1a4e5c1f2dc9d68ee67c00c2af3323b36b8cccdad0e76523b7ff64468567",
+   "co": [],
+   "ky_tu": 2763
+  },
+  "content/adventure/enemies.json": {
+   "sha": "8200163a32cade7761ab8667a3b911b4015ce7469d2a2e322bdb002f04a71f58",
+   "co": [],
+   "ky_tu": 15315
+  },
+  "content/adventure/engagement.json": {
+   "sha": "da7cf21943c2bf2de3953cbf5c096259797990a67cf55fb1452a33a4bbd52b0e",
+   "co": [],
+   "ky_tu": 14390
+  },
+  "content/adventure/equipment.json": {
+   "sha": "6067e3bb5410baf8e427a98745010494f498b8872bf036dff7d42cfe28dccef2",
+   "co": [],
+   "ky_tu": 3580
+  },
+  "content/adventure/lineages.json": {
+   "sha": "9bacf159926032c4d458d1333a1322dfcbc263a5de619b2c13ab90cd71cfc8b9",
+   "co": [],
+   "ky_tu": 5011
+  },
+  "content/adventure/maps.json": {
+   "sha": "5018b93f5eb8b26982b6985c4ff0fd7ee3a8e0933589cf9f67716ad9682c94c3",
+   "co": [],
+   "ky_tu": 179150
+  },
+  "content/adventure/props.json": {
+   "sha": "69878b77f63a64663ad3b02ab5a741d0587dea3b29efcf32c65ed3ee5822cf76",
+   "co": [],
+   "ky_tu": 4954
+  },
+  "content/adventure/reactions.json": {
+   "sha": "3599ba587814076e93d6dc772e6b58d074cf8cebf5c1a9c5af7daf3b05cd5dfe",
+   "co": [],
+   "ky_tu": 2445
+  },
+  "content/adventure/scenery.json": {
+   "sha": "96f9a6cf30302208051259021f5c1dfacb3126fcd23365d5862df961b056fc03",
+   "co": [],
+   "ky_tu": 1586
+  },
+  "content/adventure/skills.json": {
+   "sha": "d54e6a247d12b9b9732a0ef470e654e7eb4b7e90ff5c2d0af28b6ba4153bea08",
+   "co": [],
+   "ky_tu": 41582
+  },
+  "content/adventure/statuses.json": {
+   "sha": "553f2cb41f582d09ece714c8cf643b51c7fed3066ec42ad9068bea50487a278d",
+   "co": [],
+   "ky_tu": 7677
+  },
+  "content/adventure/workshop.json": {
+   "sha": "a68ebffd28b54725e6719a035c514113e5c59d1e367e30aa01b3548ba1bff275",
+   "co": [],
+   "ky_tu": 1463
+  },
+  "content/adventure/zones.json": {
+   "sha": "650bc73e0d6ad70e32efb73a899ab12ffd2c75fe122dc916f73e39f1fbce41fa",
+   "co": [],
+   "ky_tu": 14315
+  },
+  "src/areas/adventure/feedback.ts": {
+   "sha": "60e4cba961abf1ce8a6663ed0ab277223aaec0f333dda693e5aef19d504ba48f",
+   "co": [],
+   "ky_tu": 7271
+  },
+  "src/areas/adventure/index.ts": {
+   "sha": "90871d58eea56a84c5d550ce0f7feaa3c44164f7e523e2a8411e4619ba68eb8d",
+   "co": [],
+   "ky_tu": 1766
+  },
+  "src/areas/adventure/stage.ts": {
+   "sha": "10d6288fdaf56fbac17a6b42d465ca9ca19a13d87856ae3d1fc5ee0165bf00ef",
+   "co": [],
+   "ky_tu": 537
+  },
+  "src/areas/adventure/logic/arena.ts": {
+   "sha": "55e9409325cbb49a4c9a5ffb1b98edebec38f995cf8f44062f8f529604651ab7",
+   "co": [],
+   "ky_tu": 383
+  },
+  "src/areas/adventure/logic/art.ts": {
+   "sha": "b2275245c65a9df1128cdf2fda82f85227676533cbbb5856c06a9fd50b1111e2",
+   "co": [],
+   "ky_tu": 3751
+  },
+  "src/areas/adventure/logic/battleSim.ts": {
+   "sha": "5589385823ffa64d1fe86acd74e74e2113169c6734b171600700435ee41ec1b6",
+   "co": [],
+   "ky_tu": 9886
+  },
+  "src/areas/adventure/logic/bonds.ts": {
+   "sha": "bbf58116e53bc549798e1e587956f71fdf0d80dd6c718011c6f9dc7af0c47346",
+   "co": [],
+   "ky_tu": 4005
+  },
+  "src/areas/adventure/logic/encounter.ts": {
+   "sha": "9aa282a101f7b2334e7cd66a5a262054420cabdfb91684eaeecee9b151660119",
+   "co": [],
+   "ky_tu": 3329
+  },
+  "src/areas/adventure/logic/events.ts": {
+   "sha": "fd0244a1c85217398c19c7bdb1bbad7aaf58a927fc2cf12ff39f751dbf3d6ca8",
+   "co": [],
+   "ky_tu": 5137
+  },
+  "src/areas/adventure/logic/fighters.ts": {
+   "sha": "a08fdb1ab0514d306075afa0ab6faf3362d0850d6b66ecc5e0a7cf69adf88703",
+   "co": [],
+   "ky_tu": 6199
+  },
+  "src/areas/adventure/logic/foes.ts": {
+   "sha": "4f0fabb2f7fc9b8d72ad06d1f403eab2d441557bddc52d9e16f7bb2c1ce9db29",
+   "co": [],
+   "ky_tu": 7479
+  },
+  "src/areas/adventure/logic/foeSizes.ts": {
+   "sha": "bf99d88eb40074e412c052f18d7840d4426ae4f5feee4ff1a4ff470ff7014f53",
+   "co": [],
+   "ky_tu": 3741
+  },
+  "src/areas/adventure/logic/fog.ts": {
+   "sha": "5f834879af9c7df7e09823a972d2c547516c50da34019ccb872fa3ce7039b43b",
+   "co": [],
+   "ky_tu": 2882
+  },
+  "src/areas/adventure/logic/mapGraph.ts": {
+   "sha": "d54b3354f4f46d25ddddec7bf7150971e1e2b4886628dfd4cae5e2c347d9f76e",
+   "co": [],
+   "ky_tu": 2066
+  },
+  "src/areas/adventure/logic/maps.ts": {
+   "sha": "c23edca61d83b401d9b114ead4b9dfc446cdf319b5b49d95b4544fecd84e09e9",
+   "co": [],
+   "ky_tu": 16010
+  },
+  "src/areas/adventure/logic/migrations.ts": {
+   "sha": "c98968435d54a5b08fd23ae84edab59df7fab3c749fac9553795b17ed8392b5a",
+   "co": [],
+   "ky_tu": 6210
+  },
+  "src/areas/adventure/logic/progress.ts": {
+   "sha": "fcd0c7b6683cc90c66df511ff1fb972519e769e332529c40185c257dad6a943f",
+   "co": [],
+   "ky_tu": 1583
+  },
+  "src/areas/adventure/logic/rewind.ts": {
+   "sha": "6ec8f6806c1a9131aac3e95616f69fc58b841f9afbd729d8d458c3268f6038b6",
+   "co": [],
+   "ky_tu": 1176
+  },
+  "src/areas/adventure/logic/rift.ts": {
+   "sha": "a8feb89ef50051b74401b3876e0cd2ea0d54a8fe7af67e26a6ed605f5d9015ee",
+   "co": [],
+   "ky_tu": 4869
+  },
+  "src/areas/adventure/logic/scenery.ts": {
+   "sha": "3516dbb511dab0f79623a719ec168e5ef27b45ca17dc3196040e20e6732462f4",
+   "co": [],
+   "ky_tu": 2768
+  },
+  "src/areas/adventure/logic/simulate.ts": {
+   "sha": "85783fec29d50fa700c264076416c2753834f2cd980b9b9d4458d84e19c80b0c",
+   "co": [],
+   "ky_tu": 4333
+  },
+  "src/areas/adventure/logic/state.ts": {
+   "sha": "d41e760e9206b450815138f2a2c3eb473c5f28c51984d1633fe5aa6e026cc867",
+   "co": [],
+   "ky_tu": 13795
+  },
+  "src/areas/adventure/logic/suggest.ts": {
+   "sha": "07b9f411c500f48a7628045444e5462babe13a547adb4a8c9a580f440dc175bd",
+   "co": [],
+   "ky_tu": 1015
+  },
+  "src/areas/adventure/logic/summary.ts": {
+   "sha": "60c3610684753265cc5c839885f41afa5ef0939ee9ddbe170739ac5287f15e8f",
+   "co": [],
+   "ky_tu": 1086
+  },
+  "src/areas/adventure/logic/touch.ts": {
+   "sha": "9ce5438ee313f992eff26bc7a548b59bdeece37d8f3371ad0fb51d1df3a66913",
+   "co": [],
+   "ky_tu": 1969
+  },
+  "src/areas/adventure/logic/tree.ts": {
+   "sha": "72a984c4ca56dd8452b1956b6de8a2985503ecc522046ea56fe794a062816ae8",
+   "co": [],
+   "ky_tu": 3300
+  },
+  "src/areas/adventure/logic/variants.ts": {
+   "sha": "1efa648f27c875d462bc8b765fae39244b8a1c71a4cd68cacd4214b2c0a6e8d3",
+   "co": [],
+   "ky_tu": 4670
+  },
+  "src/areas/adventure/logic/walkMotion.ts": {
+   "sha": "8f65efb7a0b41c0c2da6363844fc2792b3df84174e331914d897bc6d2225d0dd",
+   "co": [],
+   "ky_tu": 6317
+  },
+  "src/areas/adventure/logic/worldEvents.ts": {
+   "sha": "5395c520a92618eb6414d621b2c039af1e71d45f31a40fc0871436862bf21c90",
+   "co": [],
+   "ky_tu": 2436
+  },
+  "src/areas/adventure/scene/AdventureScene.ts": {
+   "sha": "e6a1e13a1ba57b981c3e9bf2eebd6fccc9b0596c9b75e3d63aa3a338a96dc171",
+   "co": [],
+   "ky_tu": 14446
+  },
+  "src/areas/adventure/scene/battleAmbient.ts": {
+   "sha": "4878ea625dbb7d4e1ee9e27fbb6d666acf8c0ea443a33286c13fc7c530003e22",
+   "co": [],
+   "ky_tu": 5713
+  },
+  "src/areas/adventure/scene/battleAmbientRecipes.ts": {
+   "sha": "0d0186f060cbf96577617df8dccc47f92f3a8fef250dd11a5854044255836fb4",
+   "co": [],
+   "ky_tu": 4838
+  },
+  "src/areas/adventure/scene/battleAmbientTextures.ts": {
+   "sha": "04c8e35338c8cc13d5eb0a1ff8c6eccb38fa7e35199c43d3f87d2203f4c99240",
+   "co": [],
+   "ky_tu": 1531
+  },
+  "src/areas/adventure/scene/classicRenderer.ts": {
+   "sha": "f6699b1ee3162fd582a0adf85fbe5bde35055f8c86468935294a1a6cecd0f1aa",
+   "co": [],
+   "ky_tu": 3559
+  },
+  "src/areas/adventure/scene/coverUnder.ts": {
+   "sha": "f0f54887de60d4072cfa2961be8cd9646def0829839f2ac2b7d5c510633b7696",
+   "co": [],
+   "ky_tu": 455
+  },
+  "src/areas/adventure/scene/decals.ts": {
+   "sha": "7997d5615c36d365625a774429ad5c5d688984c2575a523337e055d14ba50114",
+   "co": [],
+   "ky_tu": 5903
+  },
+  "src/areas/adventure/scene/foeMarks.ts": {
+   "sha": "5153899ef8d5d359b2a592eb2311ec199ddd42659305374b3d82d584105c826f",
+   "co": [],
+   "ky_tu": 6230
+  },
+  "src/areas/adventure/scene/foeTouch.ts": {
+   "sha": "ef67434b1fb581ee0889042d39386fd86005c67384897711464da021f4f77208",
+   "co": [],
+   "ky_tu": 1119
+  },
+  "src/areas/adventure/scene/mapCamera.ts": {
+   "sha": "99a9f2bda21935c3e94cb19ff6251907cef27a819a103157cf12a2f42040849f",
+   "co": [],
+   "ky_tu": 2762
+  },
+  "src/areas/adventure/scene/mapCliffs.ts": {
+   "sha": "6a54adde284679abd8399263da12df2491140239a7a2052403db010f944dc3fd",
+   "co": [],
+   "ky_tu": 4847
+  },
+  "src/areas/adventure/scene/mapCorruption.ts": {
+   "sha": "4d252fb1102a02e741105598d72de37d4b25b47bbf454cf1b4ef594da60ab608",
+   "co": [],
+   "ky_tu": 2532
+  },
+  "src/areas/adventure/scene/mapCovers.ts": {
+   "sha": "befa39f6d0b716e24b0eb5901c3f86cd22780b439fa05d1f13341213aa3fd9a2",
+   "co": [],
+   "ky_tu": 3942
+  },
+  "src/areas/adventure/scene/mapDepth.ts": {
+   "sha": "7a7c249c44b07e74f665687886350507e97a4e18e523a870b92216b1e07dd481",
+   "co": [],
+   "ky_tu": 11323
+  },
+  "src/areas/adventure/scene/mapDepthKit.ts": {
+   "sha": "546c87619aeded97fe084236cd44398427b647779e1b6d08f6ae01b34fc47c92",
+   "co": [],
+   "ky_tu": 3857
+  },
+  "src/areas/adventure/scene/mapGround.ts": {
+   "sha": "4817aab1bbc60f55a666345cc6bdcb34d19e2972640e53cdee479924bc9597fb",
+   "co": [],
+   "ky_tu": 3229
+  },
+  "src/areas/adventure/scene/mapGroups.ts": {
+   "sha": "2a123962d4ba67eb2c30bb078c500a542ec61135d370c4d74ab7d38fabe91ff8",
+   "co": [],
+   "ky_tu": 2497
+  },
+  "src/areas/adventure/scene/mapKit.ts": {
+   "sha": "f78408f2523c90dd443d93f93ebf4c2c352f58340196ca53b8f479d508733d30",
+   "co": [],
+   "ky_tu": 12570
+  },
+  "src/areas/adventure/scene/mapLook.ts": {
+   "sha": "faffac8f4d2186ee0b3253d367486de9cb4ec493aaef64576842c5523e7a291a",
+   "co": [],
+   "ky_tu": 389
+  },
+  "src/areas/adventure/scene/mapRenderer.ts": {
+   "sha": "8a1f40edeb43ff5e45d59c48c66d02619b321d745d21880fa17e9c549158c324",
+   "co": [],
+   "ky_tu": 2489
+  },
+  "src/areas/adventure/scene/mapScene.ts": {
+   "sha": "95f3bf55e15e53cf3f03606b2290b8ada9c4505bf59b2d6c69cfa4ebeca06b33",
+   "co": [],
+   "ky_tu": 3613
+  },
+  "src/areas/adventure/scene/mapScenery.ts": {
+   "sha": "c0237b4e7f5a552c2aae6bb82a03b846888fedc40fa1cd127566533f7317cfad",
+   "co": [],
+   "ky_tu": 2235
+  },
+  "src/areas/adventure/scene/mapVfx.ts": {
+   "sha": "9a683dde1f1cb23069879887e4fdeb8bc2f1023a36017840049bfff6934f3660",
+   "co": [],
+   "ky_tu": 3486
+  },
+  "src/areas/adventure/scene/mapView.ts": {
+   "sha": "1fdb016af4ceaa9021559f43953f63b433662bf73f8b74e44907e9f776b2a7e0",
+   "co": [],
+   "ky_tu": 16788
+  },
+  "src/areas/adventure/scene/rendererSwitch.ts": {
+   "sha": "d8e2cdef7a1a78366cc64b214b8832c2a7d5179f297cc8455956aa0dbeddd27f",
+   "co": [],
+   "ky_tu": 4541
+  },
+  "src/areas/adventure/scene/sceneMarks.ts": {
+   "sha": "4e00c5ecc88585ff8212556b97995695e5279bab3566d3b3ac9184830762c594",
+   "co": [],
+   "ky_tu": 7435
+  },
+  "src/areas/adventure/scene/sceneState.ts": {
+   "sha": "ddff921a4c2cb41bb45e6844ad55bc50b8573868fa3631bd859d9223743051be",
+   "co": [],
+   "ky_tu": 3682
+  },
+  "src/areas/adventure/scene/secretFx.ts": {
+   "sha": "e3a8dcd799474008d086c27e967185a74cf6d45ea055f9dd1e513cc85d1548ef",
+   "co": [],
+   "ky_tu": 4853
+  },
+  "src/areas/adventure/scene/walker.ts": {
+   "sha": "21f4f519a75e4a9b8358c30749fa426a51fb86cd590674763f829e1273462e8d",
+   "co": [],
+   "ky_tu": 10829
+  },
+  "src/areas/adventure/ui/adventureDialogs.ts": {
+   "sha": "c623a75fea4a3b206d4872d277b5c2659b4ece4c1e76b485b972ec236ed2bd1b",
+   "co": [],
+   "ky_tu": 14887
+  },
+  "src/areas/adventure/ui/adventureHud.ts": {
+   "sha": "c5b50efd41a9794f4213af3af5f24639be1af4980aadd660bee7192cc1c7d757",
+   "co": [],
+   "ky_tu": 1596
+  },
+  "src/areas/adventure/ui/adventureUi.ts": {
+   "sha": "ba175cb8267fbc83571aeae2ab41cdca67ab01703f36071f330b258a6c109b45",
+   "co": [],
+   "ky_tu": 14220
+  },
+  "src/areas/adventure/ui/adviceVm.ts": {
+   "sha": "f1a94ab525c95a7acbae8d5c43cb667f2a3441b9e415d0176b351166497fa599",
+   "co": [],
+   "ky_tu": 2179
+  },
+  "src/areas/adventure/ui/battleCommand.ts": {
+   "sha": "7eabfb12a66c7255601fdae3ef43d2b25f233bb45ef03fba0b3afa4c89b5f240",
+   "co": [],
+   "ky_tu": 1497
+  },
+  "src/areas/adventure/ui/battleDock.ts": {
+   "sha": "f226b563d0404365d625d3a763edec936a02ee596c976bfdec55de18d6b15737",
+   "co": [],
+   "ky_tu": 7352
+  },
+  "src/areas/adventure/ui/battleField.ts": {
+   "sha": "b8b906b9846d3ea4c090741fad348c0c2235b620c5043bfc54001ec9058dfa50",
+   "co": [],
+   "ky_tu": 11785
+  },
+  "src/areas/adventure/ui/battleFloaters.ts": {
+   "sha": "bc46a0f9bb5cde641c63a69bdec097a9578b18df84c07112a2a1b1fc7575875e",
+   "co": [],
+   "ky_tu": 5390
+  },
+  "src/areas/adventure/ui/battleFrames.ts": {
+   "sha": "d8b2c355705c8306f0cb3d9a7062db5c4d4735226d8130c50c363fb17cdad761",
+   "co": [],
+   "ky_tu": 3413
+  },
+  "src/areas/adventure/ui/battleFxView.ts": {
+   "sha": "4e79befb572332a722bf7ac33205735da84e16fe6a8aae3a9f7117c3bdc4ecad",
+   "co": [],
+   "ky_tu": 4468
+  },
+  "src/areas/adventure/ui/battleHud.ts": {
+   "sha": "e43de8204083b4a62c3ef20dbd30d82713e4d3db83d8d2512bbb9249a77cbe98",
+   "co": [],
+   "ky_tu": 2788
+  },
+  "src/areas/adventure/ui/battleLog.ts": {
+   "sha": "cd3d08578b7d882a95c01d156264073cf24991d75b41288a80b219ab64847c40",
+   "co": [],
+   "ky_tu": 2600
+  },
+  "src/areas/adventure/ui/battleMotion.ts": {
+   "sha": "ad0855835c31bb5629136a4d37401c626824fcddf02103248046ca8a4409af87",
+   "co": [],
+   "ky_tu": 12499
+  },
+  "src/areas/adventure/ui/battleMoves.ts": {
+   "sha": "a4580ea7bca6575db5b35acce1b3412f3f659789da31f6f7e581284d437f4ed6",
+   "co": [],
+   "ky_tu": 11322
+  },
+  "src/areas/adventure/ui/battlePerf.ts": {
+   "sha": "218129955161125a356388003ba9414ee7d1aa88e0aefd6a262011421d44b3b1",
+   "co": [],
+   "ky_tu": 6313
+  },
+  "src/areas/adventure/ui/battlePhase.ts": {
+   "sha": "30cb331585ad4ae49f45746223b81a6de34a12ae561fc0c042754afe2c3e0206",
+   "co": [],
+   "ky_tu": 1626
+  },
+  "src/areas/adventure/ui/battlePlan.ts": {
+   "sha": "ae347d7ce63b06cedb9961e9b730af208e523908335773a7e117865a57f2d715",
+   "co": [],
+   "ky_tu": 8411
+  },
+  "src/areas/adventure/ui/battlePose.ts": {
+   "sha": "54edf35ec6c273ce74584d5e88d082124fed024b4af3cef22aa1cca5c8f0cb2e",
+   "co": [],
+   "ky_tu": 13502
+  },
+  "src/areas/adventure/ui/battleScript.ts": {
+   "sha": "c29caa334e00d8b127ad1a9a4d517b72784145fad6610471f8fcf4e94d47ec4e",
+   "co": [],
+   "ky_tu": 11748
+  },
+  "src/areas/adventure/ui/battleStageVm.ts": {
+   "sha": "a40c98543b3f3bd91a4ccf1e45095f53b4de89b2243d986132667ac27e444e60",
+   "co": [],
+   "ky_tu": 2008
+  },
+  "src/areas/adventure/ui/battleView.ts": {
+   "sha": "254ca00227bfe2a665d5a37735397355b38e6c03b76220f89828dc455b4cdfb1",
+   "co": [],
+   "ky_tu": 6631
+  },
+  "src/areas/adventure/ui/battleVm.ts": {
+   "sha": "244e512fc53d6852ab3a265c470d5d1e28e383308258af3d685aa2f21ff7b3f2",
+   "co": [],
+   "ky_tu": 14551
+  },
+  "src/areas/adventure/ui/buffLanguage.ts": {
+   "sha": "d497aea18c7afe27213de59d01104741f983022b316449a281553761152c551f",
+   "co": [],
+   "ky_tu": 3174
+  },
+  "src/areas/adventure/ui/campCards.ts": {
+   "sha": "bfccddb86d5cf92be3be5d6193d4a331fd56abeb42961e192edbf12feca5c7e5",
+   "co": [],
+   "ky_tu": 4488
+  },
+  "src/areas/adventure/ui/campView.ts": {
+   "sha": "80a70b20aaf08dc3593ffea170015cfb063a1641370f79e14a2a82d3fa53ebcf",
+   "co": [],
+   "ky_tu": 13357
+  },
+  "src/areas/adventure/ui/campVm.ts": {
+   "sha": "da4e163c7268243e8766bf44584ac8aae5744af7ed885a6e41e72136fe3c05b6",
+   "co": [],
+   "ky_tu": 8264
+  },
+  "src/areas/adventure/ui/castTracks.ts": {
+   "sha": "7cddc2fd8f182ca229e9a48242315c3a683ac0a3bf8b6f1b9f91e89485ea9afb",
+   "co": [],
+   "ky_tu": 5682
+  },
+  "src/areas/adventure/ui/exploreBubble.ts": {
+   "sha": "fc3d24f41900e505eab2fd5aaa09f765c7f5505ba42eccd88049ff07eaa59300",
+   "co": [],
+   "ky_tu": 5249
+  },
+  "src/areas/adventure/ui/exploreHud.ts": {
+   "sha": "95b54051d7b15dcebd677f156a75646ddb22ba421f5d29fc6301dfe76e733e59",
+   "co": [],
+   "ky_tu": 2622
+  },
+  "src/areas/adventure/ui/exploreHudFx.ts": {
+   "sha": "e4e20f99a95e92d183133ae838fee01d8782e0cef5587bbb8dc3c7b8d55bc478",
+   "co": [],
+   "ky_tu": 6795
+  },
+  "src/areas/adventure/ui/exploreHudMenu.ts": {
+   "sha": "0dcddaef1cd533a60df3475468ea7c2403b1797d026264054e82920fc1f8419f",
+   "co": [],
+   "ky_tu": 2355
+  },
+  "src/areas/adventure/ui/exploreHudMotion.ts": {
+   "sha": "5ee1f9ed107a6c00a7603257c691ec8ab5c91e26cefc6ed3152c4b3f847bc343",
+   "co": [],
+   "ky_tu": 3293
+  },
+  "src/areas/adventure/ui/exploreHudRight.ts": {
+   "sha": "32ddff968b411d7ed9913aaf911c0276c2a86a13e38e511e39cfb38aff66fdda",
+   "co": [],
+   "ky_tu": 5909
+  },
+  "src/areas/adventure/ui/exploreHudVm.ts": {
+   "sha": "73565c44ecc8bb97d44e020d9c66b5b4f90fe59e35d76697d5fe384c44762285",
+   "co": [],
+   "ky_tu": 6963
+  },
+  "src/areas/adventure/ui/exploreView.ts": {
+   "sha": "3e990d4a162b6566169385f90a9d182bd2d7232542689fccd2e23f3b3213d04a",
+   "co": [],
+   "ky_tu": 8920
+  },
+  "src/areas/adventure/ui/exploreVm.ts": {
+   "sha": "0b15be57508b30b23c8be5226da824cccf87d84c68d5ad6fdd0069f84beed99d",
+   "co": [],
+   "ky_tu": 9142
+  },
+  "src/areas/adventure/ui/fighterVm.ts": {
+   "sha": "34d1efe107bd67454f96e2021d158c39a85b2f0ef9d12961f59623b29533c118",
+   "co": [],
+   "ky_tu": 13519
+  },
+  "src/areas/adventure/ui/motionProfiles.ts": {
+   "sha": "1d569f71ca66c8ce1b3bba5e4db9c12a89bf3d6427c908cd350bab4f16ae0b24",
+   "co": [],
+   "ky_tu": 5883
+  },
+  "src/areas/adventure/ui/poseKit.ts": {
+   "sha": "b90271b382c087f4d1b6800b1ce0b34cd137eebb155e8d8dc2d21c4b3ac2be1b",
+   "co": [],
+   "ky_tu": 1862
+  },
+  "src/areas/adventure/ui/propMotion.ts": {
+   "sha": "9409616ce0dae56651e13dd4a69e68697a55a0587bb67a544811c692fb874daf",
+   "co": [],
+   "ky_tu": 4079
+  },
+  "src/areas/adventure/ui/reportView.ts": {
+   "sha": "352104d1a259edeb804d2956aa80ca6c810611e0af35c661b869e74645fac91e",
+   "co": [],
+   "ky_tu": 9649
+  },
+  "src/areas/adventure/ui/reportVm.ts": {
+   "sha": "9f4cf1d2b2d9bb42a155d0991dbaca1ece7525d558fa05a5b7c54fbf05b85630",
+   "co": [],
+   "ky_tu": 3310
+  },
+  "src/areas/adventure/ui/ribbonMotion.ts": {
+   "sha": "3b60ebd77139834b356856d5c02b6edb9c0e7ed007200207e044a49b982a9df8",
+   "co": [],
+   "ky_tu": 1947
+  },
+  "src/areas/adventure/ui/riftVm.ts": {
+   "sha": "aca5f3d5a7ca87e9a2ae475cd73fd301c4a5435c6ba0999aa0f451361c8116ee",
+   "co": [],
+   "ky_tu": 5128
+  },
+  "src/areas/adventure/ui/sceneVm.ts": {
+   "sha": "54d3f8cef2752dabd8dbe0f75166553aacb758d8891478b932b7289bf00dcfeb",
+   "co": [],
+   "ky_tu": 5001
+  },
+  "src/areas/adventure/ui/sheetTree.ts": {
+   "sha": "47bf7d31108a70ee96e75a71d657b230db173def3ce2f722f6d221ef3c4b6d2c",
+   "co": [],
+   "ky_tu": 4870
+  },
+  "src/areas/adventure/ui/skillBookFilters.ts": {
+   "sha": "44bb78249ecbc81da9e1de3750c5229e4369b9cf776ce7ad431f9667e071bff1",
+   "co": [],
+   "ky_tu": 4980
+  },
+  "src/areas/adventure/ui/skillBookKit.ts": {
+   "sha": "d8219f7d4b9cedc5a5bff6aca8f3cbe015d1c6884d71f3eb02fa015044b8a8b3",
+   "co": [],
+   "ky_tu": 2433
+  },
+  "src/areas/adventure/ui/skillBookView.ts": {
+   "sha": "008585453f832e06a76a588baf93707adb7ebfc2410694fad74b8ea1e08755e1",
+   "co": [],
+   "ky_tu": 10267
+  },
+  "src/areas/adventure/ui/skillBookVm.ts": {
+   "sha": "e4ea52e8cf99400a2218dea6bc3c4b0ffbcd0888fd95a8077aae6f039b185ee3",
+   "co": [],
+   "ky_tu": 12991
+  },
+  "src/areas/adventure/ui/skillDiscovery.ts": {
+   "sha": "ffc1855fbc12e6033bce0d2159f18184a0906fd741e5f02115e2893301b888c1",
+   "co": [],
+   "ky_tu": 2988
+  },
+  "src/areas/adventure/ui/statusDelta.ts": {
+   "sha": "c314bbfa3477daff1c260b1b0caef8ed52311e7d45dc9e493a9dc018def8dcc8",
+   "co": [],
+   "ky_tu": 1125
+  },
+  "src/areas/adventure/ui/tripResultVm.ts": {
+   "sha": "fe92960824c09a6a4c347935c8361aac93b4eb422d8851330816e5e5c03e09bf",
+   "co": [],
+   "ky_tu": 1875
+  },
+  "src/areas/adventure/ui/turnBarMotion.ts": {
+   "sha": "862205176dceee640717692f89599f08b5ff402cc8d037a47fb23a7bc5125116",
+   "co": [],
+   "ky_tu": 1604
+  },
+  "src/areas/adventure/ui/viewKit.ts": {
+   "sha": "9a58afd6fc6b88c007cfea5d3b8310227bfdbaa991e5dd194a02e9ff05400d10",
+   "co": [],
+   "ky_tu": 13236
+  },
+  "src/areas/adventure/ui/vmKit.ts": {
+   "sha": "2c1041071ca23cd178a4e91f96d488392a0f8f39030267a4e40fdc6088acdde7",
+   "co": [],
+   "ky_tu": 4063
+  },
+  "src/areas/adventure/ui/workshopView.ts": {
+   "sha": "c91917885ff03af21efe258395cf69849109188ed5133fdfd2f0d1e1362d5a86",
+   "co": [],
+   "ky_tu": 4634
+  },
+  "src/areas/adventure/ui/workshopVm.ts": {
+   "sha": "30b30967007ded7d73eef17105838f102c64b7c41424147a92ffcf095dff198a",
+   "co": [],
+   "ky_tu": 5224
+  },
+  "src/areas/adventure/logic/actions/battle.ts": {
+   "sha": "b21226212412f9b8bdaabcfccbf57726e0ee6806f8e34f3ae07e3087b54828e7",
+   "co": [],
+   "ky_tu": 11404
+  },
+  "src/areas/adventure/logic/actions/camp.ts": {
+   "sha": "94c7ae2f57e9948f33b9a62ed4203a21f87ef3b5f711ff466e78e76e8f27cfc6",
+   "co": [],
+   "ky_tu": 5333
+  },
+  "src/areas/adventure/logic/actions/explore.ts": {
+   "sha": "c4db430e9c741081849284e0936301a318fb8fe1efd74b99d8c247c9ac47ccf2",
+   "co": [],
+   "ky_tu": 14664
+  },
+  "src/areas/adventure/logic/actions/growth.ts": {
+   "sha": "dbf4ac39a7e27b6c074021e68545a40025a0d8cb2ac372b4e2200246a7379a05",
+   "co": [],
+   "ky_tu": 9081
+  },
+  "src/areas/adventure/logic/actions/kit.ts": {
+   "sha": "53b31bfc3cc5d6ac91e80fbd0892a2813698c4012e723eedaaf2f0fa4a78f470",
+   "co": [],
+   "ky_tu": 4028
+  },
+  "src/areas/adventure/logic/actions/rift.ts": {
+   "sha": "59992c0124fb13f0c2dee822adfb5b92277742af1b2983f9068ddb42db4247ac",
+   "co": [],
+   "ky_tu": 6908
+  },
+  "src/areas/adventure/logic/actions/run.ts": {
+   "sha": "75554b400c78ca3fc0233d7ceb4e1a88ca2675e138a60d39771428f4c81804dc",
+   "co": [],
+   "ky_tu": 603
+  },
+  "src/areas/adventure/logic/actions/secrets.ts": {
+   "sha": "0635b7e6c73361b7224e8e78fd7a990762b90c4db76b88b709950f53539691c2",
+   "co": [],
+   "ky_tu": 2868
+  },
+  "src/areas/adventure/logic/actions/start.ts": {
+   "sha": "b982095e4c9baee5ab6464844e33150df10e8b8dcd7abf58556e93d97d6f6072",
+   "co": [],
+   "ky_tu": 4428
+  },
+  "src/areas/adventure/logic/actions/sweep.ts": {
+   "sha": "269bb41b9fae1e61e66a03dc665be242ea01f8aab92cecce8c89a37691aa59f4",
+   "co": [],
+   "ky_tu": 3256
+  },
+  "src/areas/adventure/logic/actions/trip.ts": {
+   "sha": "56dd4d75202c414f19aa4427f384af081d4dac5e9964aca5994e8433f4b3d5bb",
+   "co": [],
+   "ky_tu": 13992
+  },
+  "src/areas/adventure/logic/actions/workshop.ts": {
+   "sha": "5b28682d982ce27cdf4e15e749a00e791ba362b24628683cf4817915274f6734",
+   "co": [],
+   "ky_tu": 5893
+  },
+  "src/areas/adventure/logic/config/content.ts": {
+   "sha": "a4407fd1bace91792c29966c333e388adae881bdab4744b905934e6e401fe2ec",
+   "co": [],
+   "ky_tu": 18629
+  },
+  "src/areas/adventure/logic/map2d/bind.ts": {
+   "sha": "9e64343c29dcbabbda34247833d5531696f2a257b4aa279ed70a5bc1f6c39a17",
+   "co": [],
+   "ky_tu": 3327
+  },
+  "src/areas/adventure/logic/map2d/edge.ts": {
+   "sha": "06cf3a8c05bac6c0261f4735c28e4ac5137fee52fdc01d64edccf13abe493f94",
+   "co": [],
+   "ky_tu": 2767
+  },
+  "src/areas/adventure/logic/map2d/flag.ts": {
+   "sha": "60c8191fbfbb76038a23049f1e6ffe3c2a74cf1bc050ae0db44b93b45a5dd1f8",
+   "co": [],
+   "ky_tu": 1779
+  },
+  "src/areas/adventure/logic/map2d/foes.ts": {
+   "sha": "20925d3cb2f7920abe77cecadfb31bbe7a62795cbc46f97c6190ab94199d2a56",
+   "co": [],
+   "ky_tu": 1119
+  },
+  "src/areas/adventure/logic/map2d/grid.ts": {
+   "sha": "7d70e03d295cb2d72dcfbf7e15e01af4d6445d5ec37a5493a517317cfe3a9cb3",
+   "co": [],
+   "ky_tu": 2243
+  },
+  "src/areas/adventure/logic/map2d/layers.ts": {
+   "sha": "7bd74ccb5603b3d7a82a39c02d1cc8a25aa6f2363291f2dbdc868a0bcfc7d088",
+   "co": [],
+   "ky_tu": 7387
+  },
+  "src/areas/adventure/logic/map2d/objectState.ts": {
+   "sha": "5ad20dead13c391beda4e157bff49a96cb6d415d0931bbe391e3ae8c7c19e6f0",
+   "co": [],
+   "ky_tu": 2206
+  },
+  "src/areas/adventure/logic/map2d/pack.ts": {
+   "sha": "0bf03f8e29968191d85324cde1388b108f245abb8d5837fe8e787bcee2aa64eb",
+   "co": [],
+   "ky_tu": 8128
+  },
+  "src/areas/adventure/logic/map2d/water.ts": {
+   "sha": "2f0d11e15afb551a67052987b42dc526cd20028d7c2444155dec17a1652e8a8a",
+   "co": [],
+   "ky_tu": 3777
+  },
+  "src/areas/adventure/logic/map2d/waterFall.ts": {
+   "sha": "f12f960fb6e0cd6dba1502c874a88b835c454c91fb95d0a207eb3dac5542dae5",
+   "co": [],
+   "ky_tu": 5692
+  },
+  "src/areas/adventure/logic/map2d/waterMotion.ts": {
+   "sha": "e93c85314f82984392881068fd1b52ebbf0b3bbaa9230a169d12822f6a836c8a",
+   "co": [],
+   "ky_tu": 8716
+  },
+  "src/areas/adventure/logic/map2d/words.ts": {
+   "sha": "69d3bf6251f966de60e1f10df228bcf0ab198bee9b565d91147e80e7c916ba4d",
+   "co": [],
+   "ky_tu": 1381
+  },
+  "src/areas/adventure/logic/save/lens.ts": {
+   "sha": "4935c6767e11b6378f26a59fc4db4f915aec0222b3a667efbb65813e2cee6d19",
+   "co": [],
+   "ky_tu": 729
+  },
+  "src/areas/adventure/scene/battle/battlePuppets.ts": {
+   "sha": "056e8ff096a255647277fd1b21bf6d1cecd1f398e6ff72574fdd1762be3ccdda",
+   "co": [],
+   "ky_tu": 4327
+  },
+  "src/areas/adventure/scene/battle/BattleScene.ts": {
+   "sha": "e2adbd6802f0208bb075cedca5af442f7a0412adeda735a2a490ccfbf7ee114a",
+   "co": [],
+   "ky_tu": 15066
+  },
+  "src/areas/adventure/scene/battle/battleUnits.ts": {
+   "sha": "fd33f2b0f6de97d79912052a4add275f2a95769f7ebf68b4aa0eead79a2f97e8",
+   "co": [],
+   "ky_tu": 11875
+  },
+  "src/areas/adventure/scene/battle/fxActs.ts": {
+   "sha": "a5e3e7a437e757bcff34e69a57eaae06415ab4aa9827c703fbfc4d1013a348cc",
+   "co": [],
+   "ky_tu": 14851
+  },
+  "src/areas/adventure/scene/battle/fxBursts.ts": {
+   "sha": "12d186942f5b91ed3fa57b30b471bf03c03e61195679c84d1752852f3b52b2c3",
+   "co": [],
+   "ky_tu": 5237
+  },
+  "src/areas/adventure/scene/battle/fxCutin.ts": {
+   "sha": "ec9a34ad4c543fab2f405cef49ae6144e7f3c224795b5840e6d7c868d1be8d36",
+   "co": [],
+   "ky_tu": 5131
+  },
+  "src/areas/adventure/scene/battle/fxGhosts.ts": {
+   "sha": "fc5d422481103e54971fbb2a01707963728c255580b2404d267d95e54d1d4f14",
+   "co": [],
+   "ky_tu": 846
+  },
+  "src/areas/adventure/scene/battle/fxLines.ts": {
+   "sha": "597cd6f4d55e48561080ea809cbe4c8ce5b8fcf6a095a41caa5feab61e3fab59",
+   "co": [],
+   "ky_tu": 3700
+  },
+  "src/areas/adventure/scene/battle/fxPlayer.ts": {
+   "sha": "8d0f2c6def9ececb5514683204b94973509bc53c26373cf94573b6cca9f33984",
+   "co": [],
+   "ky_tu": 14726
+  },
+  "src/areas/adventure/scene/battle/fxProps.ts": {
+   "sha": "73b91543a80c89275963e23e2aa44ccf956fa1bf7cb8a306e00d66143185128b",
+   "co": [],
+   "ky_tu": 6464
+  },
+  "src/areas/adventure/scene/battle/fxRibbon.ts": {
+   "sha": "4ee09f0a0cd800412a947820178f7ef6608d9e2670df4907c8ae7ec012305063",
+   "co": [],
+   "ky_tu": 2770
+  },
+  "src/areas/adventure/scene/battle/fxRipple.ts": {
+   "sha": "57c44922aab7e85e56685169a81c9689833a368f96ddb48e121e1e5bcd0a59d7",
+   "co": [],
+   "ky_tu": 3723
+  },
+  "src/areas/adventure/scene/battle/fxStrokes.ts": {
+   "sha": "6f39cd91c61fb49d804989d6bcded52fc3da6738479439edf8244052b2f59887",
+   "co": [],
+   "ky_tu": 3684
+  },
+  "src/areas/adventure/scene/battle/fxTextures.ts": {
+   "sha": "057315f1c93e0e935e0a4436d9c051f1d503f4ba7d080bf2c3bec8218da90419",
+   "co": [],
+   "ky_tu": 8110
+  },
+  "src/areas/adventure/scene/battle/screenFx.ts": {
+   "sha": "6591c09d721418db9ae3c4608997ca2f39dc752af650ff737f3b932b093f25f2",
+   "co": [],
+   "ky_tu": 5797
+  },
+  "src/areas/adventure/scene/battle/statusBadges.ts": {
+   "sha": "898934c076e77ecb2e054faa6dacd15e152f33ac551ba8cb63b73b733a06ab34",
+   "co": [],
+   "ky_tu": 9243
+  },
+  "src/areas/adventure/scene/battle/stripTiming.ts": {
+   "sha": "079ab12679aff02da438c118e5bcb8d2b141845681848e9a2f51dc68d8282361",
+   "co": [],
+   "ky_tu": 1347
+  },
+  "src/areas/adventure/scene/battle/turnMarker.ts": {
+   "sha": "5383b1b1d88482470e00ba54ba34b30e9b63b5d7ffb55b708e5c072795fe122d",
+   "co": [],
+   "ky_tu": 2121
+  },
+  "src/areas/adventure/scene/diorama/artKit.ts": {
+   "sha": "d1c450b09bfdb2f8dd99fedb0f18f1eb429ec6ad71fd6250a204860b83f73db4",
+   "co": [],
+   "ky_tu": 1573
+  },
+  "src/areas/adventure/scene/diorama/barriers.ts": {
+   "sha": "77d6e402f5dafa2886ef601680acae769816db1b68f69ddb4fd4e675d7d70ce5",
+   "co": [],
+   "ky_tu": 3586
+  },
+  "src/areas/adventure/scene/diorama/birds.ts": {
+   "sha": "aded566cf2baa2fbb02dffd613b3533d749c276c553233538a3cfee7dab92572",
+   "co": [],
+   "ky_tu": 2758
+  },
+  "src/areas/adventure/scene/diorama/blockers.ts": {
+   "sha": "df191e61d3ce0944ab549d16442b5a7abb8eb8432a9689c108dc70bab75728ee",
+   "co": [],
+   "ky_tu": 8793
+  },
+  "src/areas/adventure/scene/diorama/burstDriver.ts": {
+   "sha": "016046f2f48899f21e15094cf7773788dc3d14229e69fae848a4b66391b11be0",
+   "co": [],
+   "ky_tu": 1591
+  },
+  "src/areas/adventure/scene/diorama/bursts.ts": {
+   "sha": "f15f13266560fb0400d41e93aab40b2fdb2dd85448daaf78a9a2d3241fdada2c",
+   "co": [],
+   "ky_tu": 2551
+  },
+  "src/areas/adventure/scene/diorama/canopyCover.ts": {
+   "sha": "94448521f383f58e26f9fbf73cecf8384f83b2102a25db8a349475730262f8f1",
+   "co": [],
+   "ky_tu": 3066
+  },
+  "src/areas/adventure/scene/diorama/cards.ts": {
+   "sha": "655da15db8e755f39b6d784deed7ba852d8edb47fff85ce894b94be3b105e175",
+   "co": [],
+   "ky_tu": 14651
+  },
+  "src/areas/adventure/scene/diorama/contracts.ts": {
+   "sha": "cec6cd40c4906f961171606864bbf8c4520c3327415ad43e03ecd19fb79df48a",
+   "co": [],
+   "ky_tu": 13326
+  },
+  "src/areas/adventure/scene/diorama/cracks.ts": {
+   "sha": "ef3fa75ca7d57e9e0e7014e7e5eab78b0e382a049de1c62d8ac5b31c8e7af30c",
+   "co": [],
+   "ky_tu": 1614
+  },
+  "src/areas/adventure/scene/diorama/decks.ts": {
+   "sha": "c2bce30ced9d792ebd3e58715ffe34299b98dfde70609109267e7bf7ce726321",
+   "co": [],
+   "ky_tu": 2592
+  },
+  "src/areas/adventure/scene/diorama/details.ts": {
+   "sha": "ff1a9dd52cc3498346aae704ddb4814ca58a19a232365363ca681021593738d1",
+   "co": [],
+   "ky_tu": 11527
+  },
+  "src/areas/adventure/scene/diorama/devGridKey.ts": {
+   "sha": "23540c39f15cde18acf7143c521cdfd6bced3219f427abf5cdb76e2234aee129",
+   "co": [],
+   "ky_tu": 1772
+  },
+  "src/areas/adventure/scene/diorama/dioramaOverlay.ts": {
+   "sha": "42a99f0c3e2269c3be40365242eb3fef29c67e043ad68aacf86ffd6855c0e836",
+   "co": [],
+   "ky_tu": 2962
+  },
+  "src/areas/adventure/scene/diorama/dioramaRenderer.ts": {
+   "sha": "66f2409dda1a83eebdb709bc14af1200f940e4648bf01fc614cde7a99d5409bd",
+   "co": [],
+   "ky_tu": 11191
+  },
+  "src/areas/adventure/scene/diorama/dioramaView.ts": {
+   "sha": "fd921688cc793a5220a894645942cadb93e139bbc466fadf3cc479321d42e9f7",
+   "co": [],
+   "ky_tu": 15824
+  },
+  "src/areas/adventure/scene/diorama/disposeTextures.ts": {
+   "sha": "b8999ab83c7d8e175140754641675c00b2335806affeece8ee6a5092ffd14605",
+   "co": [],
+   "ky_tu": 569
+  },
+  "src/areas/adventure/scene/diorama/disposeTree.ts": {
+   "sha": "90337c474a7129148db9314dc953a917e4a9473c6ef1911b588a854586a31f44",
+   "co": [],
+   "ky_tu": 437
+  },
+  "src/areas/adventure/scene/diorama/dressing.ts": {
+   "sha": "1e31fa60da9607fe5cdcf5e4028f89b01079200455c2fd7a6deeaa1bab563899",
+   "co": [],
+   "ky_tu": 4232
+  },
+  "src/areas/adventure/scene/diorama/dressThings.ts": {
+   "sha": "9cc80b064d58dc5c2192e9c17b12abd8fa3cb514363f5f9bae7b6e8fb84c1995",
+   "co": [],
+   "ky_tu": 16716
+  },
+  "src/areas/adventure/scene/diorama/dressTrees.ts": {
+   "sha": "eea19af7e385d4e2ec5ee3b83e341e0f8f3105ec3cf3941db18dd102ba238ccf",
+   "co": [],
+   "ky_tu": 6902
+  },
+  "src/areas/adventure/scene/diorama/extraArt.ts": {
+   "sha": "562d496d90f4fb82bed868fcc1de58ac7ed0b2839a5fd8e46ff29b54c309f7b5",
+   "co": [],
+   "ky_tu": 5247
+  },
+  "src/areas/adventure/scene/diorama/field.ts": {
+   "sha": "9b614cc9daee484aa980c594d1c54ac320093c1db764179876395e4e23072285",
+   "co": [],
+   "ky_tu": 12230
+  },
+  "src/areas/adventure/scene/diorama/foes.ts": {
+   "sha": "705edf5be0ead775251571a8f25889fb6918c5b38a93cf42c66f6d26b961a180",
+   "co": [],
+   "ky_tu": 9884
+  },
+  "src/areas/adventure/scene/diorama/followCam.ts": {
+   "sha": "cee2fd960ba31e480e7ae77ff7deaf53f2885dca568cb0f38a107895f8fcbc2d",
+   "co": [],
+   "ky_tu": 3000
+  },
+  "src/areas/adventure/scene/diorama/gpuProbe.ts": {
+   "sha": "3d9cfbaa72845662935a279f6d9c4472c5f09bbdbf55331c76326b5cc0779d29",
+   "co": [],
+   "ky_tu": 1046
+  },
+  "src/areas/adventure/scene/diorama/ground.ts": {
+   "sha": "b8ec9022ecac42c431a47421cec6aff657613a8ddcfd4bb839fd9b791b9ef24f",
+   "co": [],
+   "ky_tu": 15057
+  },
+  "src/areas/adventure/scene/diorama/groundPaint.ts": {
+   "sha": "11287d0ea70893f5bacb2af60d66c23f60bbe20ff3b7d6f2f03dbaeba0f2f4c8",
+   "co": [],
+   "ky_tu": 6980
+  },
+  "src/areas/adventure/scene/diorama/inkPool.ts": {
+   "sha": "7ba63664dec183f194e3b3da8740f0c93a274aa4ad7605ed347fc199d6892893",
+   "co": [],
+   "ky_tu": 1316
+  },
+  "src/areas/adventure/scene/diorama/kinds.ts": {
+   "sha": "d8b7d72d10bffd98124f1dc823c48c166d7a871aeb33195324eb3709a1f7fc5c",
+   "co": [],
+   "ky_tu": 406
+  },
+  "src/areas/adventure/scene/diorama/landmarkGlow.ts": {
+   "sha": "db3f3fa975f06fe30417d0e93375ee8795ce43e275ede08e1e12af72d9af0b63",
+   "co": [],
+   "ky_tu": 3666
+  },
+  "src/areas/adventure/scene/diorama/life.ts": {
+   "sha": "02e4f0db9466078b3289b53f7322d6ff396f689a81936388157ad9a3b697a78b",
+   "co": [],
+   "ky_tu": 7564
+  },
+  "src/areas/adventure/scene/diorama/look.ts": {
+   "sha": "f17ea0e0229532967d930c6f79ec8b33caa2b013ad78a5a6513078fa4b59aad5",
+   "co": [],
+   "ky_tu": 9229
+  },
+  "src/areas/adventure/scene/diorama/marshLife.ts": {
+   "sha": "e5147ada8beb901f07ead20ffbf15e81f1ce2925b0bbc414cc3e884622ddc539",
+   "co": [],
+   "ky_tu": 3642
+  },
+  "src/areas/adventure/scene/diorama/mist.ts": {
+   "sha": "075a3da9bb8d7cf8b5f4fde5e829b48c8a9e4d84a851822e28eee0d403243b67",
+   "co": [],
+   "ky_tu": 5975
+  },
+  "src/areas/adventure/scene/diorama/mushrooms.ts": {
+   "sha": "718bcf33c5703bfa0f5abf64a1d0957e1e1a7a52d3f3853b3fc71dbb08b431fb",
+   "co": [],
+   "ky_tu": 1798
+  },
+  "src/areas/adventure/scene/diorama/noise.ts": {
+   "sha": "f32d5b37d03173c0712fe6cf3b9621c09c74cc6b1d39b755bc63f6a7c665849f",
+   "co": [],
+   "ky_tu": 1880
+  },
+  "src/areas/adventure/scene/diorama/occlusionProbe.ts": {
+   "sha": "733baac9473b54a24afeb267a3b349f7a040767c4bd7bd28ab6b9192384dab1e",
+   "co": [],
+   "ky_tu": 3936
+  },
+  "src/areas/adventure/scene/diorama/party.ts": {
+   "sha": "d736819a56c387dc40df4d6cf6ef8a203f5f28ddecdcc35758f662efc96522cd",
+   "co": [],
+   "ky_tu": 8887
+  },
+  "src/areas/adventure/scene/diorama/plateau.ts": {
+   "sha": "1a9c4d2f188da1a66095900789b817fd8f3a61a1c57d8cf141e548f9c56ff5c2",
+   "co": [],
+   "ky_tu": 7388
+  },
+  "src/areas/adventure/scene/diorama/quality.ts": {
+   "sha": "456dab4d8b1590508e0840b2aef7b736156047c06032917f748930eab8f8965c",
+   "co": [],
+   "ky_tu": 3563
+  },
+  "src/areas/adventure/scene/diorama/spores.ts": {
+   "sha": "d88313fcffd909bb7338d49ca67ebfe2bec9df264ce90a9e9324a96df062baf9",
+   "co": [],
+   "ky_tu": 2776
+  },
+  "src/areas/adventure/scene/diorama/spriteEdge.ts": {
+   "sha": "077ac9e68886c6866ee555c0d3fd7854b7117a089a353393cda4480c7b40772a",
+   "co": [],
+   "ky_tu": 3259
+  },
+  "src/areas/adventure/scene/diorama/spriteLight.ts": {
+   "sha": "04e0f6aa296b8a56e6f2bb6425e935ab2ce218111be931d7cf79b1c37fcba3e4",
+   "co": [],
+   "ky_tu": 5927
+  },
+  "src/areas/adventure/scene/diorama/sunShafts.ts": {
+   "sha": "d10dfe62517a9deb8bd9f5ca7b8ad22e8ac27f447402887ff3d10b057384ffb4",
+   "co": [],
+   "ky_tu": 8069
+  },
+  "src/areas/adventure/scene/diorama/textures.ts": {
+   "sha": "59ea25dbf293e28e097a42ebb5b9c2926e8ec49aa78fbb8d6eb2cfdc163a5e5d",
+   "co": [],
+   "ky_tu": 10968
+  },
+  "src/areas/adventure/scene/diorama/viewTypes.ts": {
+   "sha": "92dffb20d21c89b7fd9f73e79aabf6b12f348dcdb60480c69bee99a3adf430c6",
+   "co": [],
+   "ky_tu": 1069
+  },
+  "src/areas/adventure/scene/diorama/water.ts": {
+   "sha": "e3b251287d7c4443419e6a027a854218006e383eaff5754f34fb89bf87cc721b",
+   "co": [],
+   "ky_tu": 5475
+  },
+  "src/areas/adventure/scene/diorama/waterfall.ts": {
+   "sha": "e391acb229c7a7c4d07bf635cf40a666c0b19d03719ce89090c38e919131c633",
+   "co": [],
+   "ky_tu": 13334
+  },
+  "src/areas/adventure/scene/map2d/alphaMasks.ts": {
+   "sha": "a18b0fe7735c2e1c461c834666249485af6b7155cdb064e87626c9d255858b2b",
+   "co": [],
+   "ky_tu": 2743
+  },
+  "src/areas/adventure/scene/map2d/edgeFill.ts": {
+   "sha": "41852c6ae084415b6e6266e47d6170701f0afcb7c03bca8c773e71af4a648394",
+   "co": [],
+   "ky_tu": 3498
+  },
+  "src/areas/adventure/scene/map2d/frameProfile.ts": {
+   "sha": "532da0b38195796d868422926a2885938cbdde95f31f24daca46682f076b3936",
+   "co": [],
+   "ky_tu": 1670
+  },
+  "src/areas/adventure/scene/map2d/map2dCamera.ts": {
+   "sha": "f802a952312d2cd163997f0d065db2271eef7ebfe2545de1d2396dfbee67b12d",
+   "co": [],
+   "ky_tu": 2417
+  },
+  "src/areas/adventure/scene/map2d/map2dGate.ts": {
+   "sha": "f794ef8d14cb67cd864d6fdf7b3acf30d124e93c4b7d2ab1555604380b505349",
+   "co": [],
+   "ky_tu": 3150
+  },
+  "src/areas/adventure/scene/map2d/map2dRenderer.ts": {
+   "sha": "79c84ae30ed9bdee25cde8d803ac86dc2a685803b2f916dc8a1371daecceeef5",
+   "co": [],
+   "ky_tu": 11279
+  },
+  "src/areas/adventure/scene/map2d/map2dState.ts": {
+   "sha": "38d10e510c1d56c6a9447e5e5c86434ce6419063092cbb566d619fb11383046c",
+   "co": [],
+   "ky_tu": 1207
+  },
+  "src/areas/adventure/scene/map2d/objectLayer.ts": {
+   "sha": "94f72541baed23d67afca56f93e262e95701ddb88ddbead8fd07b875e21d6720",
+   "co": [],
+   "ky_tu": 9266
+  },
+  "src/areas/adventure/scene/map2d/packPictures.ts": {
+   "sha": "f27724c1a0288b542d33a5c4111f88dce14ec309030d3b4235b34a321392df40",
+   "co": [],
+   "ky_tu": 3413
+  },
+  "src/areas/adventure/scene/map2d/packView.ts": {
+   "sha": "6c194aef7fa40d9b795c07e4134dc9bf219237b9d87f86d2785d99211cfd2494",
+   "co": [],
+   "ky_tu": 10554
+  },
+  "src/areas/adventure/scene/map2d/pilotScene.ts": {
+   "sha": "0a8601ab4e63c79762c4bc715dc20e155a1c7eb7dfad6223540ac9aafd8b0020",
+   "co": [],
+   "ky_tu": 9161
+  },
+  "src/areas/adventure/scene/map2d/stateLayer.ts": {
+   "sha": "9cc5133890690e5f88eedab9814af636eb1fa32c1c7fe9f31a082f199bc01fd6",
+   "co": [],
+   "ky_tu": 6828
+  },
+  "src/areas/adventure/scene/map2d/waterFallGlsl.ts": {
+   "sha": "0630ef9389718428e8f70ac32e9d40a9c9f70db00e3f54eafa9d8ccade7a989c",
+   "co": [],
+   "ky_tu": 3172
+  },
+  "src/areas/adventure/scene/map2d/waterLayer.ts": {
+   "sha": "bb161cb4871a4213b5880a6bdc5c6ee35ca2fafde3c9e5af31e6999e55ffc99f",
+   "co": [],
+   "ky_tu": 2598
+  },
+  "src/areas/adventure/scene/map2d/waterPipeline.ts": {
+   "sha": "96d6379ac030af9e897573bd2a3eea51650b6b759fac36bc60063d88e563f518",
+   "co": [],
+   "ky_tu": 7661
+  },
+  "src/areas/adventure/scene/battle/vfx3d/atlas.ts": {
+   "sha": "7755331cdf0fde7a57c7818bb7476578fef36c4f82e81e4c6aca0ac62db59558",
+   "co": [],
+   "ky_tu": 8888
+  },
+  "src/areas/adventure/scene/battle/vfx3d/boonParts.ts": {
+   "sha": "667ffaed3e0890069b36631f4e501647dbfda28a5f4277df96616b880348f771",
+   "co": [],
+   "ky_tu": 7601
+  },
+  "src/areas/adventure/scene/battle/vfx3d/boonSpecial.ts": {
+   "sha": "1fa192cc92adc2842043ea50fa1ff017b6dae940685ae22b238b048739135d1b",
+   "co": [],
+   "ky_tu": 6906
+  },
+  "src/areas/adventure/scene/battle/vfx3d/boonTeam.ts": {
+   "sha": "b6084b1d126071f925c8783d9bbd35e9207797d356e1ea0aac807b3cd9559b8d",
+   "co": [],
+   "ky_tu": 9883
+  },
+  "src/areas/adventure/scene/battle/vfx3d/boonUp.ts": {
+   "sha": "44c9a713fe4c5c92c95e4e953d24dcec27892a556d73591082cf4efcb54bb68d",
+   "co": [],
+   "ky_tu": 8946
+  },
+  "src/areas/adventure/scene/battle/vfx3d/classArea.ts": {
+   "sha": "61bf95e06bc1734fe9de8b6cec00eee585e558744bef78f7fc935c20b71cafdc",
+   "co": [],
+   "ky_tu": 11568
+  },
+  "src/areas/adventure/scene/battle/vfx3d/classCast.ts": {
+   "sha": "b5de1c72fe5eda2b424c4a13e9a92c95ddc28453b6e393336834a241fa9a832e",
+   "co": [],
+   "ky_tu": 6458
+  },
+  "src/areas/adventure/scene/battle/vfx3d/classHit.ts": {
+   "sha": "139ec29f0e5dce6089a4e9776ed65273ba3f0291a971637acb3676e62c41f141",
+   "co": [],
+   "ky_tu": 8348
+  },
+  "src/areas/adventure/scene/battle/vfx3d/effectParts.ts": {
+   "sha": "aa15fe763d4d2a2b9714a6631a7f551158630ef86c3b77f37320329844828405",
+   "co": [],
+   "ky_tu": 6933
+  },
+  "src/areas/adventure/scene/battle/vfx3d/effects.ts": {
+   "sha": "fd8f81ae62fc5571750917513a8a944122a768051a1dcb17812e4d20fab3b37f",
+   "co": [],
+   "ky_tu": 6496
+  },
+  "src/areas/adventure/scene/battle/vfx3d/fireArea.ts": {
+   "sha": "b38e2a9b6bd22b0729ec36052fe47b899e9188420c05f0d7e4952f832a16bdcc",
+   "co": [],
+   "ky_tu": 12454
+  },
+  "src/areas/adventure/scene/battle/vfx3d/fireHits.ts": {
+   "sha": "fe780e01b91bc6ddff55438024fc1098cc76900a4914e79566d4400989fcd793",
+   "co": [],
+   "ky_tu": 12208
+  },
+  "src/areas/adventure/scene/battle/vfx3d/fireUlts.ts": {
+   "sha": "70124f8a1acfed614216fd85b18c2f9b709dfd952eeac22cf29c1bbd55343660",
+   "co": [],
+   "ky_tu": 8042
+  },
+  "src/areas/adventure/scene/battle/vfx3d/flameParts.ts": {
+   "sha": "4289afa4ac4740b8e04dd9cc70fb553b77b70b5ff83d35cca2fc88f9d6a8b3e6",
+   "co": [],
+   "ky_tu": 7861
+  },
+  "src/areas/adventure/scene/battle/vfx3d/frostFx.ts": {
+   "sha": "1d5e3b6a21d0a5c9605f6fdb0b6f4660404b9ca6067cc9c9d69a5fb3dd4211b4",
+   "co": [],
+   "ky_tu": 7671
+  },
+  "src/areas/adventure/scene/battle/vfx3d/fxKit.ts": {
+   "sha": "659c4a1483989cf67607ffecd87f452c49f3910085b3a130c66f493a9d6e89e5",
+   "co": [],
+   "ky_tu": 7089
+  },
+  "src/areas/adventure/scene/battle/vfx3d/glowExtra.ts": {
+   "sha": "006adcb2c2ab6111b22eae11de2f85bf3eaff9356cb35848dfb2f68e48f4d474",
+   "co": [],
+   "ky_tu": 9393
+  },
+  "src/areas/adventure/scene/battle/vfx3d/glowFx.ts": {
+   "sha": "afe5d3928e7e5a1730c1945829e163102bff495ae31baa69d3f127289753ff1a",
+   "co": [],
+   "ky_tu": 9323
+  },
+  "src/areas/adventure/scene/battle/vfx3d/glowParts.ts": {
+   "sha": "cf8a401705670b1f4e67b1b47f43b86ef48ddfbc0b04b601b750a5589bf4e685",
+   "co": [],
+   "ky_tu": 7837
+  },
+  "src/areas/adventure/scene/battle/vfx3d/glsl.ts": {
+   "sha": "4f4565f9cede6dc8958c85b71c192e3263235214a7d05aceefb066a407748b01",
+   "co": [],
+   "ky_tu": 2406
+  },
+  "src/areas/adventure/scene/battle/vfx3d/guardFx.ts": {
+   "sha": "e06aecf022e47858a5a4645f9cc04954e07cbb7b6594b043ae6d803e07b3c731",
+   "co": [],
+   "ky_tu": 8407
+  },
+  "src/areas/adventure/scene/battle/vfx3d/guardTeam.ts": {
+   "sha": "15adf14101369726b042ef431b70e3258c37af2e2492fed08b58b83578d392b3",
+   "co": [],
+   "ky_tu": 6333
+  },
+  "src/areas/adventure/scene/battle/vfx3d/lines.ts": {
+   "sha": "160ac3daa0f89b46d9cd818e897ca1506bf587ffa9b65abd2b96a25c9e800afe",
+   "co": [],
+   "ky_tu": 6730
+  },
+  "src/areas/adventure/scene/battle/vfx3d/mendArea.ts": {
+   "sha": "d5dbd5ca59f7c139758ae1c4875a2220fa06c8aa6b164a7ade9c39f38ca81598",
+   "co": [],
+   "ky_tu": 10249
+  },
+  "src/areas/adventure/scene/battle/vfx3d/mendFx.ts": {
+   "sha": "e729695035040995a5af93b8da7d6171c528a904cc5d9df0e2228c6417c9590f",
+   "co": [],
+   "ky_tu": 11559
+  },
+  "src/areas/adventure/scene/battle/vfx3d/phoenixFx.ts": {
+   "sha": "103f19e7d6bd7c244ad92935a040a7a324ab5d24d0285d1b491bba5ad211c132",
+   "co": [],
+   "ky_tu": 11111
+  },
+  "src/areas/adventure/scene/battle/vfx3d/phoenixParts.ts": {
+   "sha": "02c4cb9191c6c176dc63f398b07ed23a3a097e726a6630c9a7b3cbd922ceb9c5",
+   "co": [],
+   "ky_tu": 10768
+  },
+  "src/areas/adventure/scene/battle/vfx3d/plantArea.ts": {
+   "sha": "5019b08180de11c934eaf5a330b220f16f30edfe4592782a752550a943ded58c",
+   "co": [],
+   "ky_tu": 13382
+  },
+  "src/areas/adventure/scene/battle/vfx3d/plantHits.ts": {
+   "sha": "6cf4e62a903029aec006fa716dd499e2d05ddd7b1b5321799aab3967c42df907",
+   "co": [],
+   "ky_tu": 10569
+  },
+  "src/areas/adventure/scene/battle/vfx3d/plantParts.ts": {
+   "sha": "be292214f4a7210ab88373a0260f3563b399bca5f6dae58c0bbec8db429843f1",
+   "co": [],
+   "ky_tu": 7227
+  },
+  "src/areas/adventure/scene/battle/vfx3d/post3d.ts": {
+   "sha": "758a867f57c58e17febad4bad8513ff107d00e18ab2621afcbc7547312e67b0c",
+   "co": [],
+   "ky_tu": 6748
+  },
+  "src/areas/adventure/scene/battle/vfx3d/quads.ts": {
+   "sha": "a3639f58335b10ca8cd9f1900c1d485a08439164561c992c688facecb39c34bf",
+   "co": [],
+   "ky_tu": 4469
+  },
+  "src/areas/adventure/scene/battle/vfx3d/riftExtra.ts": {
+   "sha": "2fee7bcf33b37780b6653ea0453a8ec20b427fd81cd21b22302b5da1d9c40520",
+   "co": [],
+   "ky_tu": 8765
+  },
+  "src/areas/adventure/scene/battle/vfx3d/riftFx.ts": {
+   "sha": "aba936cebbfe61d0d5ae0012bd9b4b306894a0d2ae49617eec9c5ee5daa98aed",
+   "co": [],
+   "ky_tu": 7530
+  },
+  "src/areas/adventure/scene/battle/vfx3d/riftParts.ts": {
+   "sha": "2385a6ff4d57d03d4ecb923ef3972670562f33ce99a69a06dd75a13fb3799690",
+   "co": [],
+   "ky_tu": 6936
+  },
+  "src/areas/adventure/scene/battle/vfx3d/riftUlts.ts": {
+   "sha": "d79a0bac62abcb3002afc1ac193a872b02833cbc207c822b2c7ae64a917f081d",
+   "co": [],
+   "ky_tu": 10218
+  },
+  "src/areas/adventure/scene/battle/vfx3d/shadeArea.ts": {
+   "sha": "c6ea4519053fa0ee7f78d35a08f8d8b5b7eb82ce4a7fbcb15ecec51bdb97c1a2",
+   "co": [],
+   "ky_tu": 11480
+  },
+  "src/areas/adventure/scene/battle/vfx3d/shadeFx.ts": {
+   "sha": "ab69e1227741b256de9d7d49ee4f752183f6e886f4645c69019063010b974ded",
+   "co": [],
+   "ky_tu": 14572
+  },
+  "src/areas/adventure/scene/battle/vfx3d/shadeParts.ts": {
+   "sha": "d750d1ac4ce41a164e6e52dc40cd2b8b08e4e8737d4bebbcf92848e391661f20",
+   "co": [],
+   "ky_tu": 8244
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stage3d.ts": {
+   "sha": "39cfcf34fdd8d7cab0f089ad680ea21f0269545d35d000be5b0fe35701701336",
+   "co": [],
+   "ky_tu": 12731
+  },
+  "src/areas/adventure/scene/battle/vfx3d/steelExtra.ts": {
+   "sha": "0485dfa61c28a3a6a2b34acc96c7c2cd6f382b93c38f12e1417602def8856dfc",
+   "co": [],
+   "ky_tu": 7413
+  },
+  "src/areas/adventure/scene/battle/vfx3d/steelFist.ts": {
+   "sha": "67eb01f3c8e03c624af6a9d94d1de74e051880132b5d495f484e711f1537af8a",
+   "co": [],
+   "ky_tu": 4165
+  },
+  "src/areas/adventure/scene/battle/vfx3d/steelFx.ts": {
+   "sha": "8862b12ec41af4ee7e9862b0a0069cfb7aafa83a6ed63e5c3fea1dc907572520",
+   "co": [],
+   "ky_tu": 12302
+  },
+  "src/areas/adventure/scene/battle/vfx3d/steelParts.ts": {
+   "sha": "5b3c80a42502fd4995b780ce49906334d35c383428ac4d0478ec39a3a14094db",
+   "co": [],
+   "ky_tu": 7754
+  },
+  "src/areas/adventure/scene/battle/vfx3d/steelUlt.ts": {
+   "sha": "7651c0257e35b381ecc3657befaf3818f169e5613fc542e4b2529b2437b167c2",
+   "co": [],
+   "ky_tu": 11728
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stoneExtra.ts": {
+   "sha": "5df5cbf7da070ed5f40bc5703fe823394268c1436d55e0aaaca8e0ca298d1db3",
+   "co": [],
+   "ky_tu": 7810
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stoneFx.ts": {
+   "sha": "05484a032d1506e38e239836ec2248466b62d41da1df95b2f0b88cbb6c9cf33f",
+   "co": [],
+   "ky_tu": 10788
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stoneParts.ts": {
+   "sha": "f08fbe73fe5053ffb1313369c377c4ab4c8098ae343412f26c4a99e9632d592d",
+   "co": [],
+   "ky_tu": 7623
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stoneSeal.ts": {
+   "sha": "55812ac058db131786063d2a8ea0d0c4be0c7dd18702d3c0d77ba71015075fab",
+   "co": [],
+   "ky_tu": 4952
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stormArea.ts": {
+   "sha": "280d02d2d35dd71d781ea5f09b0cbb0c591691025817f49c97aa602964b8b450",
+   "co": [],
+   "ky_tu": 8975
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stormFx.ts": {
+   "sha": "3dceaa386b4b1432764274b96a53b0f6e820d33cdd4646baa6dc6eb1222fad26",
+   "co": [],
+   "ky_tu": 9908
+  },
+  "src/areas/adventure/scene/battle/vfx3d/stormParts.ts": {
+   "sha": "1c5e960decdf74ea1919f8ad1729e4bbf32519bfe0841188ad5f0065b2749596",
+   "co": [],
+   "ky_tu": 10785
+  },
+  "src/areas/adventure/scene/battle/vfx3d/supportUlts.ts": {
+   "sha": "1ecae1a6e6e9ec251d5cac91ce415377f7e6d39e21ee2d80999ce7118a1ebc4f",
+   "co": [],
+   "ky_tu": 12509
+  },
+  "src/areas/adventure/scene/battle/vfx3d/tridentSea.ts": {
+   "sha": "19574d2901be3d00a0b906d8dc5720ae6887be70b90d34ddfc8fe5efafe06249",
+   "co": [],
+   "ky_tu": 12343
+  },
+  "src/areas/adventure/scene/battle/vfx3d/waterExtra.ts": {
+   "sha": "de081dbb0b90a2e78c859df0d5ed6b667c9915ac32b645f24a170790372986c3",
+   "co": [],
+   "ky_tu": 6579
+  },
+  "src/areas/adventure/scene/battle/vfx3d/waterFx.ts": {
+   "sha": "045b92501a82ef37d64306a7a88d5acca58f94a922ced5390a6e9ca87051fa0b",
+   "co": [],
+   "ky_tu": 10742
+  },
+  "src/areas/adventure/scene/battle/vfx3d/waterParts.ts": {
+   "sha": "e125c4b7020fad0cd01f08d8c62d0fc655a4de8010f634f02929389c97f2ab56",
+   "co": [],
+   "ky_tu": 10422
+  },
+  "src/areas/adventure/scene/diorama/geo/blockGrid.ts": {
+   "sha": "a53738baa2b1bce5a6441832667c6f5acfe9b7c59e99a82a29faf0f151c1e343",
+   "co": [],
+   "ky_tu": 3160
+  },
+  "src/areas/adventure/scene/diorama/geo/canopyGeo.ts": {
+   "sha": "b3bf0ec91252163825bb6118d07c7223f7a8ad8d5bd1f1e07d97fa74031a2d36",
+   "co": [],
+   "ky_tu": 11767
+  },
+  "src/areas/adventure/scene/diorama/geo/canopyLayout.ts": {
+   "sha": "93ce9f8c927727348575a31518ad778c4020146bd53ce6a7d6386bc02502c085",
+   "co": [],
+   "ky_tu": 14605
+  },
+  "src/areas/adventure/scene/diorama/geo/coverFade.ts": {
+   "sha": "4b92d8eab631c6d8ece9c583532a56005bd31792b6005af0cc0e4ce9b7d099e3",
+   "co": [],
+   "ky_tu": 2502
+  },
+  "src/areas/adventure/scene/diorama/geo/dressGeo.ts": {
+   "sha": "db47b3b42528d72612d1ac80e26b8e230eacdb9e45b42bc1f517a32c2d6ca6de",
+   "co": [],
+   "ky_tu": 6335
+  },
+  "src/areas/adventure/scene/diorama/geo/instances.ts": {
+   "sha": "2fe774fb903f2c142c785302f783232a76e08cda6c6d1e8314f557b9fef01f08",
+   "co": [],
+   "ky_tu": 14576
+  },
+  "src/areas/adventure/scene/diorama/geo/light.ts": {
+   "sha": "cef0c1c571e0ba4be6d7a26141ab1b73addf4f68229f2ce7e873fe695bd1b6d4",
+   "co": [],
+   "ky_tu": 1453
+  },
+  "src/areas/adventure/scene/diorama/geo/lilies.ts": {
+   "sha": "98f73f30e56d3a2ab2d4b3cb7372508437431d68c94368e3dc69f5cccdd2b835",
+   "co": [],
+   "ky_tu": 2073
+  },
+  "src/areas/adventure/scene/diorama/geo/outline.ts": {
+   "sha": "2ff6e3ae0da5ed3573d8485d6d20c8d0961c4e1d6c4a7c5f851bfc8137b7187d",
+   "co": [],
+   "ky_tu": 5711
+  },
+  "src/areas/adventure/scene/diorama/geo/overlap.ts": {
+   "sha": "bc123a3fe2f1b9c9cf7645d2109f763e00869f5dded3bb0f7fcd141f9f406e17",
+   "co": [],
+   "ky_tu": 9671
+  },
+  "src/areas/adventure/scene/diorama/geo/palette.ts": {
+   "sha": "5a738fd9a169e5a39e12ce29d4fef5bca550ff37a006cdaa3b5352bbd21c149d",
+   "co": [],
+   "ky_tu": 997
+  },
+  "src/areas/adventure/scene/diorama/geo/placeRules.ts": {
+   "sha": "7354e49e37c03f8dccec395815240263ec6023fcb6dbd1d491256e233c4f31b5",
+   "co": [],
+   "ky_tu": 17115
+  },
+  "src/areas/adventure/scene/diorama/geo/probe.ts": {
+   "sha": "01d33ad2d885f1c066cd8843e7e3d2cbb274a4cfea89c088ae8ddc4a2d19b6ab",
+   "co": [],
+   "ky_tu": 2352
+  },
+  "src/areas/adventure/scene/diorama/geo/puffDepth.ts": {
+   "sha": "c7fe70ba654407174a499acc445c7ec98ff6d6fb63f30a0353201f9909f0b645",
+   "co": [],
+   "ky_tu": 3803
+  },
+  "src/areas/adventure/scene/diorama/geo/puffShader.ts": {
+   "sha": "56336ad696752dac4cc65d374980ad3335513dc46fd8cf078a3e8684c61f7c31",
+   "co": [],
+   "ky_tu": 14829
+  },
+  "src/areas/adventure/scene/diorama/geo/toon.ts": {
+   "sha": "1d9071932a388ead91bb29e0573f1bb652b44ea6354ced216164c8d4ca4b8a18",
+   "co": [],
+   "ky_tu": 13725
+  },
+  "src/areas/adventure/scene/diorama/geo/wind.ts": {
+   "sha": "b1d18301dc0c19e3fd009b200e737dc2b51bde421593c5249e9cb1a3756e2413",
+   "co": [],
+   "ky_tu": 2962
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/bush.ts": {
+   "sha": "6973ec69c8355c727a2af1d628e613165411662c52367760a2c5b50d7b73de01",
+   "co": [],
+   "ky_tu": 5479
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/chest.ts": {
+   "sha": "4224fdd535312aee9411b39a44a62f15851d04fb7dde1aa1ef10563f5e199815",
+   "co": [],
+   "ky_tu": 3780
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/crown.ts": {
+   "sha": "d9ea9b51c8881d54c6a9e0261129d69a4b1a44efa7201892fe5e1d9e71bf263b",
+   "co": [],
+   "ky_tu": 17608
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/crownTones.ts": {
+   "sha": "c3ea8b49cc04b93616a97e5f82413fa8fc14d88d791d412d704aa86c8dc75024",
+   "co": [],
+   "ky_tu": 6860
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/puffs.ts": {
+   "sha": "42ce70a581680478a5590d52cc342cd9e00d4f17f746ade18f89242fa5790b63",
+   "co": [],
+   "ky_tu": 13057
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/rock.ts": {
+   "sha": "6b2b93d1c53fe45092f451f2d10390536cda0307c42fc480c49d0fbd77a5b6d1",
+   "co": [],
+   "ky_tu": 6333
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/roots.ts": {
+   "sha": "e098addf427e0d619fe3cfeaeb341efc6a601c9b35f54faad55729ad0f24a7f0",
+   "co": [],
+   "ky_tu": 2024
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/shape.ts": {
+   "sha": "d9b63942724a2d42ff8bc550746917a345ab510df7bfb142a5474019b6db604a",
+   "co": [],
+   "ky_tu": 10889
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/small.ts": {
+   "sha": "2c62d1c314e373aaca256b5e46fcdae29cc37212f8bec1316f605c64eaf55ae8",
+   "co": [],
+   "ky_tu": 6085
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/tree.ts": {
+   "sha": "35a99b9da4b94a1a32656d889ab9b9d8e6624c5f6e830f46d49d9ab2715ff48d",
+   "co": [],
+   "ky_tu": 18397
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/variants.ts": {
+   "sha": "781a5dcf1472e24ad9180f424f6b1f71ea102b1981d11834f322ce3f12f1937f",
+   "co": [],
+   "ky_tu": 9149
+  },
+  "src/areas/adventure/scene/diorama/geo/kit/young.ts": {
+   "sha": "e62153250ca64d5ad52ab535690cad1124bcac9ed8efca23dabcb32905ed12a1",
+   "co": [],
+   "ky_tu": 3813
+  },
+  "src/areas/adventure/ui/battleDrawings.json": {
+   "sha": "5df41872eff60ededf3a9b3964c4faca51ec80e68c6c2b762ba9e84a38dd4ee4",
+   "co": [],
+   "ky_tu": 170830
+  },
+  "tests/e2e/adventure.spec.ts": {
+   "sha": "df5fccaceca5e88ac027d129a1b4eeef08f485ec025ee65782210c5e30d99870",
+   "co": [],
+   "ky_tu": 7006
+  },
+  "docs/ASSET_TODO.md": {
+   "sha": "123a09e3e5a4bf11595126beccc0bf4df32884567ed7d21d46118fc9b9111b47",
+   "co": [],
+   "ky_tu": 30062
+  },
+  "docs/decisions/097-adventure-khung-va-nen.md": {
+   "sha": "0eeb01663e1acbf5722e07d42ddf3a6050320a4aa3317fad3870aa71dd2debef",
+   "co": [],
+   "ky_tu": 998
+  },
+  "docs/maps/MAP_2D_LESSONS.md": {
+   "sha": "5a45a2c51bca8ae40d2816e132d95731b642a780bfb059b171f7ceb822f07fda",
+   "co": [],
+   "ky_tu": 20106
+  },
+  "src/i18n/vi.ts": {
+   "sha": "ab80742b796d93ab4811e024a43d0e438d0bd9120d2ec4367670a7e9220142e1",
+   "co": [],
+   "ky_tu": 2504
+  },
+  "src/i18n/en/partA.ts": {
+   "sha": "327bb3d0d89906e669ffd22a0a55811eb8f982ef5d2f159f7c5a091bf425ac4e",
+   "co": [],
+   "ky_tu": 543
+  },
+  "src/i18n/en/partB.ts": {
+   "sha": "7bf17861c310a3c8ea6f235802ae214929216775093ee56824ca25d07e502b30",
+   "co": [],
+   "ky_tu": 511
+  },
+  "src/i18n/en/partC.ts": {
+   "sha": "5f5fdbf073ca7cd983b5e9ee34058e138244a114a6792de8407ce4aeb2432d14",
+   "co": [],
+   "ky_tu": 3134
+  },
+  "src/i18n/en/partD.ts": {
+   "sha": "97a2309ef1ed659c3542ddea7630981efc1f97c3206fe417891da57b64fe5c5b",
+   "co": [],
+   "ky_tu": 333
+  },
+  "content/i18n/en.json": {
+   "sha": "9f90dae9be9c52a2fe30e86beea83ac7c26b84226ccd2b05acab2829ec6ff82b",
+   "co": [],
+   "ky_tu": 6865
+  },
+  "public/assets/manifest/assets.json": {
+   "sha": "6dd8cf83d44df1fd533405aea9eaa582ac73910b3f01e84469ab3ac07abec904",
+   "co": [],
+   "ky_tu": 584968
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/mushroom_lurker/prompt-da-dung.txt": {
+   "sha": "118939e7494f359e8a9884b8b85790152f1ac9a26d522967a2e6ed9c1621cf85",
+   "co": [],
+   "ky_tu": 3871
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/cinder_vulture/prompt-da-dung.txt": {
+   "sha": "b910dc6cc9405f82b789d6805eba77afb670b8ef70e4c08d9c2e7ab5866f1f15",
+   "co": [],
+   "ky_tu": 25830
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/bell_angler/prompt-da-dung.txt": {
+   "sha": "3b7e5939236b66cbd243bffbc9288737a5d088391cf6152e2810533547ea4685",
+   "co": [],
+   "ky_tu": 7751
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/04/chain_censer/prompt-da-dung.txt": {
+   "sha": "6ab44a98c2e52c424c4d2467a6eecf6d46a6244af46ce0e50d019ec50667af46",
+   "co": [],
+   "ky_tu": 18494
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/mossling/prompt-da-dung.txt": {
+   "sha": "2ddcffe75bfca966a4698d02aaa9bed9262ef53df33457069721b81a1d63ce86",
+   "co": [],
+   "ky_tu": 28129
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/thorn_sprout/prompt-da-dung.txt": {
+   "sha": "31778a02259248635776f9fc885bbd7ee3cc416a85e83faf0a8a3b47c9bfeeef",
+   "co": [],
+   "ky_tu": 26207
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/gale_sparrow/prompt-da-dung.txt": {
+   "sha": "270ec0d0f5d6dbe0aed340ac6cf247e5225214c81509e1877eff4ff2b26bbc4d",
+   "co": [],
+   "ky_tu": 28639
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/ember_fox/prompt-da-dung.txt": {
+   "sha": "072dc2f29acfcc7b49a6840a8e4b0ac0ab30e4c21a83870bc8c8ed52035353fd",
+   "co": [],
+   "ky_tu": 27566
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/dew_frog/prompt-da-dung.txt": {
+   "sha": "3ee885953385ab81fad8375744d1351c3a1a34e394cf58a1146589dbc35db0d1",
+   "co": [],
+   "ky_tu": 26593
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/00/forest_wolf/prompt-da-dung.txt": {
+   "sha": "ae5f38e850b19fe5c50cadda7ea84fce542a104502d29b881bd488ae3e1c2487",
+   "co": [],
+   "ky_tu": 31235
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/bramble_boar/prompt-da-dung.txt": {
+   "sha": "00afe83040d108cbdf9de5ca2089e49b90c854044d11beea676561b638a1f1ba",
+   "co": [],
+   "ky_tu": 19455
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/01/wolf_alpha/prompt-da-dung.txt": {
+   "sha": "2fc69fe748735d8ca5ac9b6b5b98bb6173b5b7181841ed12938b8d9d7df0cba0",
+   "co": [],
+   "ky_tu": 24053
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/00/old_treant/prompt-da-dung.txt": {
+   "sha": "172df55f0f776e65d03ca885aef292380e1141937f9916203c08eac6da4c35b2",
+   "co": [],
+   "ky_tu": 72891
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_thornfang/prompt-da-dung.txt": {
+   "sha": "6b2e78ad34aa1bb99625b868378c36498d1857ac9836498c1f8cacff423e42dd",
+   "co": [],
+   "ky_tu": 15761
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/11/mimic_forest/prompt-da-dung.txt": {
+   "sha": "53eeeebe1a581c1aae01415362fc414e19642feef9bb8bf40fa6b851a78ab205",
+   "co": [],
+   "ky_tu": 21062
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/rock_beetle/prompt-da-dung.txt": {
+   "sha": "7257ecfebc36939acff37b1a1a09cf2a8ca585b363ad9012f35fcde95b275ee6",
+   "co": [],
+   "ky_tu": 24447
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/cliff_hawk/prompt-da-dung.txt": {
+   "sha": "f2c6630646574b440885b6939661c0a8b6326719b981077f2f219959e6ff51ed",
+   "co": [],
+   "ky_tu": 27068
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/lava_newt/prompt-da-dung.txt": {
+   "sha": "1e5301d01c03ebe0584009078b818312a3fc8513acc28a89981f51dac04045dd",
+   "co": [],
+   "ky_tu": 24973
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/snow_goat/prompt-da-dung.txt": {
+   "sha": "f2fa891a094acd922b67a08042b6b31ac16e1f0148b83fffa4c18f0e32aea422",
+   "co": [],
+   "ky_tu": 25349
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/ore_golem/prompt-da-dung.txt": {
+   "sha": "01db185d37b2e096743ed10abf101dfbd49b96befffe524aa13a3ab94640053a",
+   "co": [],
+   "ky_tu": 25057
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/thunder_ram/prompt-da-dung.txt": {
+   "sha": "db93985d3f4f2e543fa9270953e5beb739f1834c0e01f334eb070589afdb5dea",
+   "co": [],
+   "ky_tu": 26373
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/02/magma_drake/prompt-da-dung.txt": {
+   "sha": "4454e015138f7a43236c488966c10e99ac2c42d4d388701f935caf3ecd898f97",
+   "co": [],
+   "ky_tu": 56103
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/05/pebble_mole/prompt-da-dung.txt": {
+   "sha": "6f278019dd958335ec575702e0a3db46242532c95d77fdc0cf0743de3da5d9d3",
+   "co": [],
+   "ky_tu": 12814
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/05/shale_lizard/prompt-da-dung.txt": {
+   "sha": "567d4332817cc9a310d63a3dd847a671b4e69bff944f43e0f1799a406a08de53",
+   "co": [],
+   "ky_tu": 11976
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/05/fossil_snail/prompt-da-dung.txt": {
+   "sha": "5ce39775f587e7624e3fd22a9b1f1269f9f124f1c56cf4844c01b473811b2a38",
+   "co": [],
+   "ky_tu": 34722
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/05/root_crawler/prompt-da-dung.txt": {
+   "sha": "4a49a698deb36e4d9850fb967eb4ffaebbf8349445f3a8b78e021e001f30ae66",
+   "co": [],
+   "ky_tu": 45231
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/05/cairn_spirit/prompt-da-dung.txt": {
+   "sha": "071726faf56beb45dd4775cd22153abc371deacb6c93720b9e46e391b8d00c96",
+   "co": [],
+   "ky_tu": 55810
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/05/cliff_rhino/prompt-da-dung.txt": {
+   "sha": "2d410a6450d112597d95b987f59889522beb8b6cf2bcf091f9c412ad9b797159",
+   "co": [],
+   "ky_tu": 25818
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/06/spark_squirrel/prompt-da-dung.txt": {
+   "sha": "857ad5da26470be9ee1ab4bf0c52897417e0fcf996375f8d79d0da4e613faf18",
+   "co": [],
+   "ky_tu": 39843
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/06/cloud_puffer/prompt-da-dung.txt": {
+   "sha": "b807e374af363ee6783b710b3cf60b53658f3a28dd024ca1d9eebdebb539f185",
+   "co": [],
+   "ky_tu": 37306
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/06/kite_ray/prompt-da-dung.txt": {
+   "sha": "bc2bc58e9b162546091a8abf23b778e737d6d3658285999f33599d779c12cda4",
+   "co": [],
+   "ky_tu": 32549
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/06/rod_crane/prompt-da-dung.txt": {
+   "sha": "5f116c5428b2058bf55ac9e9788b43749536cee9992d2b115de315c66cac483d",
+   "co": [],
+   "ky_tu": 33135
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/06/floating_mantis/prompt-da-dung.txt": {
+   "sha": "f15a90e96f7735ba5162a458d3b6cae33953756e7d8d7dbe4896f6e034d09e42",
+   "co": [],
+   "ky_tu": 33866
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/06/storm_yak/prompt-da-dung.txt": {
+   "sha": "1db80e5d2e16d093b3969555d13ff31ed0dbbe1cdf89f73a5686fa7e4754b668",
+   "co": [],
+   "ky_tu": 31453
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/07/insomnia_bat/prompt-da-dung.txt": {
+   "sha": "9e53640479cc8a4c462306df558043cd6d4bf32423556dc1b61441fe9dcbe584",
+   "co": [],
+   "ky_tu": 35804
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/07/lantern_snail/prompt-da-dung.txt": {
+   "sha": "da991b8eac5132cbf4e54839fb5e65dd422db28d6ac3f936c2f4781d7274cd5c",
+   "co": [],
+   "ky_tu": 37687
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/07/web_weaver/prompt-da-dung.txt": {
+   "sha": "34a5867652902cac7b589151ef0a261f63e0080bdcca58c9682d13049aa93e0b",
+   "co": [],
+   "ky_tu": 75579
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/07/yawn_toad/prompt-da-dung.txt": {
+   "sha": "1ef107854d1e83dfdedacf21b4d8e5fa4ea892155ba948ceaa2d6de3f8b8af8e",
+   "co": [],
+   "ky_tu": 39821
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/07/thistle_hedgehog/prompt-da-dung.txt": {
+   "sha": "187cdebf524659594a99bcecb2b9420c5534206dcdb45e84e2546e307ea508f2",
+   "co": [],
+   "ky_tu": 29269
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/07/nightmare_stag/prompt-da-dung.txt": {
+   "sha": "83149628220016794b8481a723b6f3b94505794ffa2afe71ffe30f6b094b9ca9",
+   "co": [],
+   "ky_tu": 42257
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/08/wick_mouse/prompt-da-dung.txt": {
+   "sha": "e67f035de327a60cf81dea92b69e8eaa8232bad251ceeb83f945cdc2a39fd1e3",
+   "co": [],
+   "ky_tu": 35459
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/08/glass_moth/prompt-da-dung.txt": {
+   "sha": "73d2b7d579369fd41017f1bda597544af1ef762fb35ad15d57e702bb31c11dd6",
+   "co": [],
+   "ky_tu": 28498
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/08/lamp_post_stork/prompt-da-dung.txt": {
+   "sha": "75a21a14cbafadba2d00a49731c292dcbc56b94ad8eb4fb7c0a060f5e0620def",
+   "co": [],
+   "ky_tu": 36206
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/08/soot_cat/prompt-da-dung.txt": {
+   "sha": "fc7e2e90359582d24c67addb07ed2a413e6b991ed2340543acee35f316608258",
+   "co": [],
+   "ky_tu": 35418
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/08/bell_tortoise/prompt-da-dung.txt": {
+   "sha": "1b74533e60550243274294926fb73209e75db0fe81d154eab41bb5a4f5f91025",
+   "co": [],
+   "ky_tu": 46337
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/08/dark_lamp_knight/prompt-da-dung.txt": {
+   "sha": "21510e6863de89d4a40921f2e7ac781166be4bfb60e62f2b45fecaf660291ec9",
+   "co": [],
+   "ky_tu": 53963
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_forgewing/prompt-da-dung.txt": {
+   "sha": "a7468424c4d1ea0c26b9119adf62b47c8068e623222fb2cca81abf81dd642ade",
+   "co": [],
+   "ky_tu": 29852
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_wreckmaw/prompt-da-dung.txt": {
+   "sha": "27df25902fad0410c245a26bf44524fee1201dc659e3174f7944533f58227956",
+   "co": [],
+   "ky_tu": 57431
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_idol_warden/prompt-da-dung.txt": {
+   "sha": "882bb5693d09e9545d02089574f411748d502c82809264ed469bcbe78ceeed3c",
+   "co": [],
+   "ky_tu": 30986
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_quakeback/prompt-da-dung.txt": {
+   "sha": "439581f6190c2d6c8c2ac62fba7e0dbb37e89b614a874363b85acf3ac048e16d",
+   "co": [],
+   "ky_tu": 29112
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_tempest/prompt-da-dung.txt": {
+   "sha": "7c26b652dcde91112be19238aca45b3babc65261312935d5eec25ea355c91f66",
+   "co": [],
+   "ky_tu": 36021
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_nightterror/prompt-da-dung.txt": {
+   "sha": "8903f7b69d4487fbe460a8a271c271b105983d32c03a7119228675c38c519936",
+   "co": [],
+   "ky_tu": 42158
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_blackout/prompt-da-dung.txt": {
+   "sha": "f29b76bca3d8a78e90a26c55139d257ed705eb970745574491dadbd02eb9fdc4",
+   "co": [],
+   "ky_tu": 33068
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_hollow_pack/prompt-da-dung.txt": {
+   "sha": "241b0e1b251a00fce42ccfda183122f2f16d6cf3e76334edd9d5ad88cc943b40",
+   "co": [],
+   "ky_tu": 25056
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/09/chimera_first_wound/prompt-da-dung.txt": {
+   "sha": "023d3cbbb3b1e90e84d3fa5e244d75aa77298d8822b5b7b52db8c62ca7e43013",
+   "co": [],
+   "ky_tu": 39924
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/10/void_mite/prompt-da-dung.txt": {
+   "sha": "3f19177bcd9375872b9e1c6125cec1da96689f68a0671bdd986cb4b4834e9ba7",
+   "co": [],
+   "ky_tu": 30433
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/10/void_stalker/prompt-da-dung.txt": {
+   "sha": "8bf5bf8b6a0c7e9da50c9f64a7cc296a203f8cebde9a47b021b697ed20683c63",
+   "co": [],
+   "ky_tu": 45098
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/11/mimic_mountain/prompt-da-dung.txt": {
+   "sha": "91a0a682d17fe94f8e5f984d06bc26962f47ffe7112775f869b12787992f11d8",
+   "co": [],
+   "ky_tu": 31506
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/reef_crab/prompt-da-dung.txt": {
+   "sha": "e5fb8fe7c76d80353b931b2f2b6561bb736a159d234d0eef601ff50cc1bc88df",
+   "co": [],
+   "ky_tu": 48344
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/salt_gull/prompt-da-dung.txt": {
+   "sha": "048cbd3c0003014362f9573c56ee8376d1b243b4fd32c042bef2a3b0ef524715",
+   "co": [],
+   "ky_tu": 39957
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/coral_eel/prompt-da-dung.txt": {
+   "sha": "743e752b265ad3a4a677a16b342ef41c7bb0931cc894f650f8b38d7d1c0260a5",
+   "co": [],
+   "ky_tu": 35150
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/04/stone_sentinel/prompt-da-dung.txt": {
+   "sha": "4e14978eb7fd412917490ab334e17a49b922565f5839e6e2a757807e097a2e3c",
+   "co": [],
+   "ky_tu": 31836
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/11/mimic_coast/prompt-da-dung.txt": {
+   "sha": "bdd8e0a183ad9b84372868c907a6d50cd26a551aa8eff138892d0ce31d41450c",
+   "co": [],
+   "ky_tu": 41334
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/04/rune_wisp/prompt-da-dung.txt": {
+   "sha": "67f24644206508528d7a7e1679e436bafe493975c08236f4205635b50cd79248",
+   "co": [],
+   "ky_tu": 42728
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/drift_jelly/prompt-da-dung.txt": {
+   "sha": "67d81f6e4d701ea8d96703792ffffbc5523698605e33f5d3799cc5c8214aee04",
+   "co": [],
+   "ky_tu": 83405
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/11/mimic_ruins/prompt-da-dung.txt": {
+   "sha": "73e97ae8894394428fe3aa7892215d746131a2507e264be6dcebc11a40e96257",
+   "co": [],
+   "ky_tu": 37883
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/brine_wraith/prompt-da-dung.txt": {
+   "sha": "2adf784382635c2a8d2bc3ba5f2242f88645219ea34b13abb9a42145f84d6940",
+   "co": [],
+   "ky_tu": 42133
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/04/tide_wraith/prompt-da-dung.txt": {
+   "sha": "56d1212fb315ef044cadda410f290f2bdf500fe28bd1cb7424ec6d93d1817811",
+   "co": [],
+   "ky_tu": 70841
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/04/ember_idol/prompt-da-dung.txt": {
+   "sha": "45cf15d9badb272310f9f6ec6164e3c8866a1386d59ccf22d603f5a61f225912",
+   "co": [],
+   "ky_tu": 39290
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/abyss_kraken/prompt-da-dung.txt": {
+   "sha": "254b61aa1ce490ec508e22c66e9db767c72aa116d8b6abfef47d6ace273c553f",
+   "co": [],
+   "ky_tu": 103616
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/03/shell_knight/prompt-da-dung.txt": {
+   "sha": "a49420ec8ebc03a2fb06a69bb98421490a74087390f6cdd85ccd159f2f515673",
+   "co": [],
+   "ky_tu": 44486
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/04/shadow_priest/prompt-da-dung.txt": {
+   "sha": "d3c0e6dcd54a97866988ea5c2bbb2c831cae252378a55baa49dad743178f19db",
+   "co": [],
+   "ky_tu": 47700
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/04/ancient_guardian/prompt-da-dung.txt": {
+   "sha": "18d48ec2819d6c473d7a14468e419119a443d3251148e949e7eedced36c3bf0a",
+   "co": [],
+   "ky_tu": 106113
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/10/umbra_vessel/prompt-da-dung.txt": {
+   "sha": "41d95ea9f8f24d5b234cb8f80d111d5b923260c31d6a3266dec24dcf29a2c141",
+   "co": [],
+   "ky_tu": 68895
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/05/rooted_colossus/prompt-da-dung.txt": {
+   "sha": "fe51a948743602c625bdcd87e502c79441529239f0590cf7d09f4031502cacb7",
+   "co": [],
+   "ky_tu": 79721
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/06/blind_stormbird/prompt-da-dung.txt": {
+   "sha": "d113d7fa34f14113112c253c897c6f6f1bdfb11dcd50c3183dbeb408048552ef",
+   "co": [],
+   "ky_tu": 77494
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/07/sleepless_moth/prompt-da-dung.txt": {
+   "sha": "50c026e22f4b35ac6b818478999e7e0f49b5a012ad25d8ba05365cc881767d02",
+   "co": [],
+   "ky_tu": 122866
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/08/lamp_eater/prompt-da-dung.txt": {
+   "sha": "1dc520ea82fb8312c2601509bb3edbd997a102d41d10b3f5cadea716c02d9765",
+   "co": [],
+   "ky_tu": 78283
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/10/guard_hollow_armor/prompt-da-dung.txt": {
+   "sha": "64b7a121dfd38513c90cc2dc34808f728b1f1692863acfe4d8027c1e9d3d2885",
+   "co": [],
+   "ky_tu": 37898
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/10/guard_one_voice/prompt-da-dung.txt": {
+   "sha": "370dfbce03a57f53b238ee151dfe04b56f936a9d01e0e39c63b3487f9a6fedd8",
+   "co": [],
+   "ky_tu": 32258
+  },
+  "art_inbox/.codex/sobi-monsters/ket-qua/10/guard_crooked_mirror/prompt-da-dung.txt": {
+   "sha": "4c7cc59eaed7d66794cbfaf7415888303ff2eef728c12c06bcb3ffcded5bfaef",
+   "co": [],
+   "ky_tu": 33438
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/B2.txt": {
+   "sha": "e171ca628760d0c2b8338741b33a19f26b3ec0c2908ceb13ad696229bef4726c",
+   "co": [],
+   "ky_tu": 2471
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_cove/B2.txt": {
+   "sha": "5eb20aeac66750ebc33a76b027ea294a647e42f164ec56e64a26241c71b1849a",
+   "co": [],
+   "ky_tu": 2483
+  },
+  "docs/decisions/099-adventure-webp-va-luoi.md": {
+   "sha": "d2efc188a539f700b11bcfcefe366287c783e34c8fb15bc038186d9b79a33d84",
+   "co": [],
+   "ky_tu": 969
+  },
+  "scripts/assets/check.ts": {
+   "sha": "e647c59d0861e3e23a5acc9e46ac6093b169afe507faae7b3042b7b0086a1bdd",
+   "co": [],
+   "ky_tu": 13196
+  },
+  "src/core/assets/manifestSchema.ts": {
+   "sha": "93e63687f6a0089b8533e8a4a2e6bab6a92f2f3757cdfc221b16ce86b3c0af34",
+   "co": [],
+   "ky_tu": 4401
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/U9-1/prompt.json": {
+   "sha": "ea5a149164c49ae46c6c29039d30ce321b6a72aaec5ae6eed6f954a226f9c364",
+   "co": [],
+   "ky_tu": 2793
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/U9-2/prompt.json": {
+   "sha": "e8813fbd3ad19510750b63b5e0b0284419e648f926c88423e475d89515fc2d03",
+   "co": [],
+   "ky_tu": 3020
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/U9-3/prompt.json": {
+   "sha": "c78131f5249c62fdfc0cd63e9708313e8b2c69a18609cc048babf1b96d5e9ae0",
+   "co": [],
+   "ky_tu": 3180
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_cove/U9-1/prompt.json": {
+   "sha": "c0fd2b6eace5d5d067d31fe489f6898189657e2c722bee1320c9a2093902d08c",
+   "co": [],
+   "ky_tu": 2804
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_cove/U9-2/prompt.json": {
+   "sha": "01d3f1512cc30e2a8250890f8ee58a66dbeaa76fc9d21ad1fa51c0552e881534",
+   "co": [],
+   "ky_tu": 3017
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_cove/U9-3/prompt.json": {
+   "sha": "868c1a97a8b93b6c847977004d18ef61b052b68bdfd337c7ae762f3b48f77cc9",
+   "co": [],
+   "ky_tu": 3207
+  },
+  "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_mountain_foot/U9-4/prompt.json": {
+   "sha": "9b6da5f410caab8d8df60a4e36c1ca5d9bab49a0cfa69246165ae9aac6c5435a",
+   "co": [],
+   "ky_tu": 4537
+  },
+  "docs/decisions/098-adventure-kiem-tranh-va-tran.md": {
+   "sha": "10d8503fde1fb4870f5dbe501e47a7000711e0af0bc53f0a18cf0b17b2ed0781",
+   "co": [],
+   "ky_tu": 1166
+  }
+ },
+ "id": {
+  "B/map_coast_reef": "Rạn San Hô",
+  "B/map_mountain_tunnels": "Đường Hầm Cổ",
+  "B/map_ruins_crypt": "Hầm Mộ Rune",
+  "B/map_coast_whirl": "Hang Xoáy Nước",
+  "B/map_mountain_mine": "Mỏ Quặng Bỏ Hoang",
+  "B/map_forest_heart": "Lõi Rừng",
+  "B/map_ruins_hall": "Hành Lang Rune",
+  "B/map_forest_falls": "Thác Rêu",
+  "B/map_darklamp_citadel": "Cổng Thành Lớn",
+  "B/map_coast_cove": "Vịnh Đắm Tàu",
+  "B/map_mountain_foot": "Chân Núi",
+  "B/map_ruins_sanctum": "Điện Phong Ấn",
+  "B/map_forest_hollow": "Thung Nấm",
+  "B/map_mountain_pass": "Đèo Gió",
+  "B/map_coast_beach": "Bãi Vỏ Sò",
+  "B/map_darklamp_clock": "Phố Đồng Hồ Tắt",
+  "B/map_darklamp_fountain": "Quảng Trường Đài Cạn",
+  "B/map_darklamp_library": "Thư Viện Chìm",
+  "B/map_coast_sunken": "Thành Chìm",
+  "B/map_ruins_workshop": "Xưởng Tượng",
+  "B/map_sleepless_gate": "Cửa Thung Mộng",
+  "B/map_sleepless_loom": "Bãi Khung Dệt",
+  "B/map_sleepless_hill": "Đồi Đồng Hồ Cát",
+  "B/map_sleepless_village": "Làng Mộng",
+  "B/map_sleepless_shade": "Rừng Bóng",
+  "B/map_storm_landing": "Bến Gió Lên",
+  "B/map_storm_isles": "Quần Đảo Neo Xích",
+  "B/map_storm_eyrie": "Đài Chim Gió",
+  "B/map_storm_nest": "Tổ Mây",
+  "B/map_storm_rods": "Cột Thu Lôi",
+  "B/map_turtle_shore": "Bờ Mai Nứt",
+  "B/map_turtle_ridge": "Sống Lưng Rùa",
+  "B/map_turtle_crown": "Ngọn Cây Mai",
+  "B/map_turtle_fossil": "Hốc Hóa Thạch",
+  "B/map_turtle_slide": "Vực Sạt Lở",
+  "B/map_mountain_peak": "Đỉnh Dung Nham",
+  "B/map_forest_deep": "Rừng Sâu",
+  "B/map_darklamp_lighthouse": "Tháp Hải Đăng",
+  "B/map_forest_edge": "Bìa Rừng",
+  "B/map_forest_marsh": "Đầm Sương",
+  "B/map_ruins_gate": "Cổng Tàn Tích",
+  "A/map_coast_reef": "Rạn San Hô",
+  "A/map_mountain_tunnels": "Đường Hầm Cổ",
+  "A/map_ruins_crypt": "Hầm Mộ Rune",
+  "A/map_coast_whirl": "Hang Xoáy Nước",
+  "A/map_mountain_mine": "Mỏ Quặng Bỏ Hoang",
+  "A/map_forest_heart": "Lõi Rừng",
+  "A/map_ruins_hall": "Hành Lang Rune",
+  "A/map_forest_falls": "Thác Rêu",
+  "A/map_darklamp_citadel": "Cổng Thành Lớn",
+  "A/map_coast_cove": "Vịnh Đắm Tàu",
+  "A/map_mountain_foot": "Chân Núi",
+  "A/map_ruins_sanctum": "Điện Phong Ấn",
+  "A/map_forest_hollow": "Thung Nấm",
+  "A/map_mountain_pass": "Đèo Gió",
+  "A/map_coast_beach": "Bãi Vỏ Sò",
+  "A/map_darklamp_clock": "Phố Đồng Hồ Tắt",
+  "A/map_darklamp_fountain": "Quảng Trường Đài Cạn",
+  "A/map_darklamp_library": "Thư Viện Chìm",
+  "A/map_coast_sunken": "Thành Chìm",
+  "A/map_ruins_workshop": "Xưởng Tượng",
+  "A/map_sleepless_gate": "Cửa Thung Mộng",
+  "A/map_sleepless_loom": "Bãi Khung Dệt",
+  "A/map_sleepless_hill": "Đồi Đồng Hồ Cát",
+  "A/map_sleepless_village": "Làng Mộng",
+  "A/map_sleepless_shade": "Rừng Bóng",
+  "A/map_storm_landing": "Bến Gió Lên",
+  "A/map_storm_isles": "Quần Đảo Neo Xích",
+  "A/map_storm_eyrie": "Đài Chim Gió",
+  "A/map_storm_nest": "Tổ Mây",
+  "A/map_storm_rods": "Cột Thu Lôi",
+  "A/map_turtle_shore": "Bờ Mai Nứt",
+  "A/map_turtle_ridge": "Sống Lưng Rùa",
+  "A/map_turtle_crown": "Ngọn Cây Mai",
+  "A/map_turtle_fossil": "Hốc Hóa Thạch",
+  "A/map_turtle_slide": "Vực Sạt Lở",
+  "A/map_mountain_peak": "Đỉnh Dung Nham",
+  "A/map_forest_deep": "Rừng Sâu",
+  "A/map_darklamp_lighthouse": "Tháp Hải Đăng",
+  "A/map_forest_edge": "Bìa Rừng",
+  "A/map_forest_marsh": "Đầm Sương",
+  "A/map_ruins_gate": "Cổng Tàn Tích",
+  "C/dao_mai_rua": "Đảo Mai Rùa",
+  "C/dinh_giong": "Đỉnh Giông Trôi",
+  "C/thung_khong_ngu": "Thung Lũng Không Ngủ",
+  "C/thanh_den_tat": "Thành Đèn Tắt",
+  "C/thanh_chim": "Thành Chìm",
+  "C/hang_xoay_nuoc": "Hang Xoáy Nước",
+  "C/xuong_tuong": "Xưởng Tượng",
+  "C/the_hollow": "The Hollow",
+  "C/khoang_lang": "Khoảng Lặng",
+  "F/mossling": "Rêu Con",
+  "H/mossling": "Rêu Con",
+  "G/mossling": "Rêu Con",
+  "F/thorn_sprout": "Mầm Gai",
+  "H/thorn_sprout": "Mầm Gai",
+  "G/thorn_sprout": "Mầm Gai",
+  "F/gale_sparrow": "Chim Sẻ Sấm",
+  "H/gale_sparrow": "Chim Sẻ Sấm",
+  "G/gale_sparrow": "Chim Sẻ Sấm",
+  "F/ember_fox": "Cáo Lửa",
+  "H/ember_fox": "Cáo Lửa",
+  "G/ember_fox": "Cáo Lửa",
+  "F/dew_frog": "Ếch Sương",
+  "H/dew_frog": "Ếch Sương",
+  "G/dew_frog": "Ếch Sương",
+  "F/forest_wolf": "Sói Đêm",
+  "H/forest_wolf": "Sói Đêm",
+  "G/forest_wolf": "Sói Đêm",
+  "F/bramble_boar": "Heo Rừng Gai",
+  "H/bramble_boar": "Heo Rừng Gai",
+  "G/bramble_boar": "Heo Rừng Gai",
+  "F/wolf_alpha": "Sói Đầu Đàn",
+  "H/wolf_alpha": "Sói Đầu Đàn",
+  "G/wolf_alpha": "Sói Đầu Đàn",
+  "F/mushroom_lurker": "Nấm Rình Mồi",
+  "H/mushroom_lurker": "Nấm Rình Mồi",
+  "G/mushroom_lurker": "Nấm Rình Mồi",
+  "F/old_treant": "Cổ Thụ Giận Dữ",
+  "H/old_treant": "Cổ Thụ Giận Dữ",
+  "G/old_treant": "Cổ Thụ Giận Dữ",
+  "F/rock_beetle": "Bọ Giáp Thép",
+  "H/rock_beetle": "Bọ Giáp Thép",
+  "G/rock_beetle": "Bọ Giáp Thép",
+  "F/cliff_hawk": "Ưng Vách Đá",
+  "H/cliff_hawk": "Ưng Vách Đá",
+  "G/cliff_hawk": "Ưng Vách Đá",
+  "F/lava_newt": "Kỳ Nhông Dung Nham",
+  "H/lava_newt": "Kỳ Nhông Dung Nham",
+  "G/lava_newt": "Kỳ Nhông Dung Nham",
+  "F/snow_goat": "Dê Tuyết",
+  "H/snow_goat": "Dê Tuyết",
+  "G/snow_goat": "Dê Tuyết",
+  "F/ore_golem": "Người Đá Quặng",
+  "H/ore_golem": "Người Đá Quặng",
+  "G/ore_golem": "Người Đá Quặng",
+  "F/thunder_ram": "Cừu Sừng Sấm",
+  "H/thunder_ram": "Cừu Sừng Sấm",
+  "G/thunder_ram": "Cừu Sừng Sấm",
+  "F/cinder_vulture": "Kền Kền Tro",
+  "H/cinder_vulture": "Kền Kền Tro",
+  "G/cinder_vulture": "Kền Kền Tro",
+  "F/magma_drake": "Rồng Dung Nham",
+  "H/magma_drake": "Rồng Dung Nham",
+  "G/magma_drake": "Rồng Dung Nham",
+  "F/reef_crab": "Cua Rạn",
+  "H/reef_crab": "Cua Rạn",
+  "G/reef_crab": "Cua Rạn",
+  "F/salt_gull": "Mòng Biển Muối",
+  "H/salt_gull": "Mòng Biển Muối",
+  "G/salt_gull": "Mòng Biển Muối",
+  "F/coral_eel": "Lươn San Hô",
+  "H/coral_eel": "Lươn San Hô",
+  "G/coral_eel": "Lươn San Hô",
+  "F/drift_jelly": "Sứa Trôi",
+  "H/drift_jelly": "Sứa Trôi",
+  "G/drift_jelly": "Sứa Trôi",
+  "F/brine_wraith": "Hồn Nước Mặn",
+  "H/brine_wraith": "Hồn Nước Mặn",
+  "G/brine_wraith": "Hồn Nước Mặn",
+  "F/shell_knight": "Hiệp Sĩ Vỏ Ốc",
+  "H/shell_knight": "Hiệp Sĩ Vỏ Ốc",
+  "G/shell_knight": "Hiệp Sĩ Vỏ Ốc",
+  "F/bell_angler": "Cá Chuông Chìm",
+  "H/bell_angler": "Cá Chuông Chìm",
+  "G/bell_angler": "Cá Chuông Chìm",
+  "F/abyss_kraken": "Bạch Tuộc Vực Thẳm",
+  "H/abyss_kraken": "Bạch Tuộc Vực Thẳm",
+  "G/abyss_kraken": "Bạch Tuộc Vực Thẳm",
+  "F/stone_sentinel": "Lính Gác Đá",
+  "H/stone_sentinel": "Lính Gác Đá",
+  "G/stone_sentinel": "Lính Gác Đá",
+  "F/rune_wisp": "Hồn Rune",
+  "H/rune_wisp": "Hồn Rune",
+  "G/rune_wisp": "Hồn Rune",
+  "F/tide_wraith": "Hồn Ma Thủy Triều",
+  "H/tide_wraith": "Hồn Ma Thủy Triều",
+  "G/tide_wraith": "Hồn Ma Thủy Triều",
+  "F/ember_idol": "Tượng Lửa",
+  "H/ember_idol": "Tượng Lửa",
+  "G/ember_idol": "Tượng Lửa",
+  "F/shadow_priest": "Thầy Tế Bóng Tối",
+  "H/shadow_priest": "Thầy Tế Bóng Tối",
+  "G/shadow_priest": "Thầy Tế Bóng Tối",
+  "F/chain_censer": "Lư Xích",
+  "H/chain_censer": "Lư Xích",
+  "G/chain_censer": "Lư Xích",
+  "F/ancient_guardian": "Hộ Pháp Cổ Đại",
+  "H/ancient_guardian": "Hộ Pháp Cổ Đại",
+  "G/ancient_guardian": "Hộ Pháp Cổ Đại",
+  "F/pebble_mole": "Chuột Chũi Sỏi",
+  "H/pebble_mole": "Chuột Chũi Sỏi",
+  "G/pebble_mole": "Chuột Chũi Sỏi",
+  "F/shale_lizard": "Thằn Lằn Phiến",
+  "H/shale_lizard": "Thằn Lằn Phiến",
+  "G/shale_lizard": "Thằn Lằn Phiến",
+  "F/fossil_snail": "Ốc Hóa Thạch",
+  "H/fossil_snail": "Ốc Hóa Thạch",
+  "G/fossil_snail": "Ốc Hóa Thạch",
+  "F/root_crawler": "Rễ Bò",
+  "H/root_crawler": "Rễ Bò",
+  "G/root_crawler": "Rễ Bò",
+  "F/cairn_spirit": "Hồn Đá Chồng",
+  "H/cairn_spirit": "Hồn Đá Chồng",
+  "G/cairn_spirit": "Hồn Đá Chồng",
+  "F/cliff_rhino": "Tê Giác Vách Đá",
+  "H/cliff_rhino": "Tê Giác Vách Đá",
+  "G/cliff_rhino": "Tê Giác Vách Đá",
+  "F/rooted_colossus": "Cự Thạch Mọc Rễ",
+  "H/rooted_colossus": "Cự Thạch Mọc Rễ",
+  "G/rooted_colossus": "Cự Thạch Mọc Rễ",
+  "F/spark_squirrel": "Sóc Tĩnh Điện",
+  "H/spark_squirrel": "Sóc Tĩnh Điện",
+  "G/spark_squirrel": "Sóc Tĩnh Điện",
+  "F/cloud_puffer": "Mây Phồng",
+  "H/cloud_puffer": "Mây Phồng",
+  "G/cloud_puffer": "Mây Phồng",
+  "F/kite_ray": "Đuối Diều",
+  "H/kite_ray": "Đuối Diều",
+  "G/kite_ray": "Đuối Diều",
+  "F/rod_crane": "Hạc Cột Thu Lôi",
+  "H/rod_crane": "Hạc Cột Thu Lôi",
+  "G/rod_crane": "Hạc Cột Thu Lôi",
+  "F/floating_mantis": "Bọ Ngựa Đá Bay",
+  "H/floating_mantis": "Bọ Ngựa Đá Bay",
+  "G/floating_mantis": "Bọ Ngựa Đá Bay",
+  "F/storm_yak": "Bò Rừng Giông",
+  "H/storm_yak": "Bò Rừng Giông",
+  "G/storm_yak": "Bò Rừng Giông",
+  "F/blind_stormbird": "Chim Bão Mù",
+  "H/blind_stormbird": "Chim Bão Mù",
+  "G/blind_stormbird": "Chim Bão Mù",
+  "F/insomnia_bat": "Dơi Thức Đêm",
+  "H/insomnia_bat": "Dơi Thức Đêm",
+  "G/insomnia_bat": "Dơi Thức Đêm",
+  "F/lantern_snail": "Ốc Đèn Mơ",
+  "H/lantern_snail": "Ốc Đèn Mơ",
+  "G/lantern_snail": "Ốc Đèn Mơ",
+  "F/web_weaver": "Nhện Dệt Mộng",
+  "H/web_weaver": "Nhện Dệt Mộng",
+  "G/web_weaver": "Nhện Dệt Mộng",
+  "F/yawn_toad": "Cóc Ngáp",
+  "H/yawn_toad": "Cóc Ngáp",
+  "G/yawn_toad": "Cóc Ngáp",
+  "F/thistle_hedgehog": "Nhím Mất Giấc",
+  "H/thistle_hedgehog": "Nhím Mất Giấc",
+  "G/thistle_hedgehog": "Nhím Mất Giấc",
+  "F/nightmare_stag": "Hươu Ác Mộng",
+  "H/nightmare_stag": "Hươu Ác Mộng",
+  "G/nightmare_stag": "Hươu Ác Mộng",
+  "F/sleepless_moth": "Bướm Đêm Mất Ngủ",
+  "H/sleepless_moth": "Bướm Đêm Mất Ngủ",
+  "G/sleepless_moth": "Bướm Đêm Mất Ngủ",
+  "F/wick_mouse": "Chuột Bấc",
+  "H/wick_mouse": "Chuột Bấc",
+  "G/wick_mouse": "Chuột Bấc",
+  "F/glass_moth": "Ngài Kính",
+  "H/glass_moth": "Ngài Kính",
+  "G/glass_moth": "Ngài Kính",
+  "F/lamp_post_stork": "Cò Cột Đèn",
+  "H/lamp_post_stork": "Cò Cột Đèn",
+  "G/lamp_post_stork": "Cò Cột Đèn",
+  "F/soot_cat": "Mèo Muội",
+  "H/soot_cat": "Mèo Muội",
+  "G/soot_cat": "Mèo Muội",
+  "F/bell_tortoise": "Rùa Chuông",
+  "H/bell_tortoise": "Rùa Chuông",
+  "G/bell_tortoise": "Rùa Chuông",
+  "F/dark_lamp_knight": "Kỵ Sĩ Đèn Tắt",
+  "H/dark_lamp_knight": "Kỵ Sĩ Đèn Tắt",
+  "G/dark_lamp_knight": "Kỵ Sĩ Đèn Tắt",
+  "F/lamp_eater": "Kẻ Nuốt Đèn",
+  "H/lamp_eater": "Kẻ Nuốt Đèn",
+  "G/lamp_eater": "Kẻ Nuốt Đèn",
+  "F/chimera_thornfang": "Nanh Gai",
+  "H/chimera_thornfang": "Nanh Gai",
+  "G/chimera_thornfang": "Nanh Gai",
+  "F/chimera_forgewing": "Cánh Lò",
+  "H/chimera_forgewing": "Cánh Lò",
+  "G/chimera_forgewing": "Cánh Lò",
+  "F/chimera_wreckmaw": "Hàm Tàu Đắm",
+  "H/chimera_wreckmaw": "Hàm Tàu Đắm",
+  "G/chimera_wreckmaw": "Hàm Tàu Đắm",
+  "F/chimera_idol_warden": "Tượng Ba Mặt",
+  "H/chimera_idol_warden": "Tượng Ba Mặt",
+  "G/chimera_idol_warden": "Tượng Ba Mặt",
+  "F/chimera_quakeback": "Lưng Địa Chấn",
+  "H/chimera_quakeback": "Lưng Địa Chấn",
+  "G/chimera_quakeback": "Lưng Địa Chấn",
+  "F/chimera_tempest": "Quái Thú Giông",
+  "H/chimera_tempest": "Quái Thú Giông",
+  "G/chimera_tempest": "Quái Thú Giông",
+  "F/chimera_nightterror": "Cơn Mộng Dữ",
+  "H/chimera_nightterror": "Cơn Mộng Dữ",
+  "G/chimera_nightterror": "Cơn Mộng Dữ",
+  "F/chimera_blackout": "Bóng Tắt Đèn",
+  "H/chimera_blackout": "Bóng Tắt Đèn",
+  "G/chimera_blackout": "Bóng Tắt Đèn",
+  "F/chimera_hollow_pack": "Bầy Hợp Thể",
+  "H/chimera_hollow_pack": "Bầy Hợp Thể",
+  "G/chimera_hollow_pack": "Bầy Hợp Thể",
+  "F/chimera_first_wound": "Vết Nứt Đầu Tiên",
+  "H/chimera_first_wound": "Vết Nứt Đầu Tiên",
+  "G/chimera_first_wound": "Vết Nứt Đầu Tiên",
+  "F/void_mite": "Ký Sinh Hư Không",
+  "H/void_mite": "Ký Sinh Hư Không",
+  "G/void_mite": "Ký Sinh Hư Không",
+  "F/void_stalker": "Kẻ Rình Hư Không",
+  "H/void_stalker": "Kẻ Rình Hư Không",
+  "G/void_stalker": "Kẻ Rình Hư Không",
+  "F/guard_hollow_armor": "Giáp Rỗng",
+  "H/guard_hollow_armor": "Giáp Rỗng",
+  "G/guard_hollow_armor": "Giáp Rỗng",
+  "F/guard_one_voice": "Đàn Một Giọng",
+  "H/guard_one_voice": "Đàn Một Giọng",
+  "G/guard_one_voice": "Đàn Một Giọng",
+  "F/guard_crooked_mirror": "Gương Méo",
+  "H/guard_crooked_mirror": "Gương Méo",
+  "G/guard_crooked_mirror": "Gương Méo",
+  "F/umbra_vessel": "Vỏ Chứa Của Umbra",
+  "H/umbra_vessel": "Vỏ Chứa Của Umbra",
+  "G/umbra_vessel": "Vỏ Chứa Của Umbra",
+  "F/mimic_forest": "Rương Giả (Rừng)",
+  "H/mimic_forest": "Rương Giả (Rừng)",
+  "G/mimic_forest": "Rương Giả (Rừng)",
+  "F/mimic_mountain": "Rương Giả (Núi)",
+  "H/mimic_mountain": "Rương Giả (Núi)",
+  "G/mimic_mountain": "Rương Giả (Núi)",
+  "F/mimic_ruins": "Rương Giả (Tàn Tích)",
+  "H/mimic_ruins": "Rương Giả (Tàn Tích)",
+  "G/mimic_ruins": "Rương Giả (Tàn Tích)",
+  "F/mimic_coast": "Rương Giả (Biển)",
+  "H/mimic_coast": "Rương Giả (Biển)",
+  "G/mimic_coast": "Rương Giả (Biển)",
+  "I/nen_turtle_thuong": "nen_turtle_thuong",
+  "I/nen_turtle_trum": "nen_turtle_trum",
+  "I/nen_storm_thuong": "nen_storm_thuong",
+  "I/nen_storm_trum": "nen_storm_trum",
+  "I/nen_sleepless_thuong": "nen_sleepless_thuong",
+  "I/nen_sleepless_trum": "nen_sleepless_trum",
+  "I/nen_darklamp_thuong": "nen_darklamp_thuong",
+  "I/nen_darklamp_trum": "nen_darklamp_trum",
+  "I/nen_hollow_canve": "nen_hollow_canve",
+  "I/nen_hollow_trumcuoi": "nen_hollow_trumcuoi",
+  "D/rung/bark__cay_lon_c_than": "bark__cay_lon_c_than",
+  "D/rung/foliage__cay_lon_c_tan": "foliage__cay_lon_c_tan",
+  "D/rung/bark__cay_chet_a": "bark__cay_chet_a",
+  "D/rung/bark__cay_chet_b": "bark__cay_chet_b",
+  "D/rung/bark__re_troi_a": "bark__re_troi_a",
+  "D/rung/bark__re_troi_b": "bark__re_troi_b",
+  "D/rung/accent__nam_phat_sang_a": "accent__nam_phat_sang_a",
+  "D/rung/accent__nam_phat_sang_b": "accent__nam_phat_sang_b",
+  "D/rung/accent__nam_phat_sang_c": "accent__nam_phat_sang_c",
+  "D/rung/sapling__nam_cao_a": "sapling__nam_cao_a",
+  "D/rung/sapling__nam_cao_b": "sapling__nam_cao_b",
+  "D/rung/stone__da_reu_uot_a": "stone__da_reu_uot_a",
+  "D/rung/stone__da_reu_uot_b": "stone__da_reu_uot_b",
+  "D/rung/stone__da_reu_uot_c": "stone__da_reu_uot_c",
+  "D/rung/foliage__co_dam_a": "foliage__co_dam_a",
+  "D/rung/foliage__co_dam_b": "foliage__co_dam_b",
+  "D/rung/foliage__co_dam_c": "foliage__co_dam_c",
+  "D/rung/bark__cay_ngap_a": "bark__cay_ngap_a",
+  "D/rung/bark__cay_ngap_b": "bark__cay_ngap_b",
+  "D/rung/wood__cau_ngan": "wood__cau_ngan",
+  "D/rung/stone__bac_da_thac": "stone__bac_da_thac",
+  "D/rung/bark__vat_moc_f1": "bark__vat_moc_f1",
+  "D/rung/stone__vat_moc_f2": "stone__vat_moc_f2",
+  "D/rung/bark__vat_moc_f3": "bark__vat_moc_f3",
+  "D/rung/sapling__vat_moc_n1": "sapling__vat_moc_n1",
+  "D/rung/bark__vat_moc_n2": "bark__vat_moc_n2",
+  "D/rung/wood__vat_moc_n3": "wood__vat_moc_n3",
+  "D/rung/foliage__phu_f1_a": "foliage__phu_f1_a",
+  "D/rung/foliage__phu_f2_a": "foliage__phu_f2_a",
+  "D/rung/foliage__phu_f3_a": "foliage__phu_f3_a",
+  "D/rung/foliage__phu_n1_a": "foliage__phu_n1_a",
+  "D/rung/foliage__phu_n2_a": "foliage__phu_n2_a",
+  "D/rung/foliage__phu_n3_a": "foliage__phu_n3_a",
+  "D/tan-tich/stone__cot_dung_a": "stone__cot_dung_a",
+  "D/tan-tich/stone__cot_dung_b": "stone__cot_dung_b",
+  "D/tan-tich/stone__cot_gay_a": "stone__cot_gay_a",
+  "D/tan-tich/stone__cot_gay_b": "stone__cot_gay_b",
+  "D/tan-tich/stone__cot_gay_c": "stone__cot_gay_c",
+  "D/tan-tich/stone__tuong_doan_a": "stone__tuong_doan_a",
+  "D/tan-tich/stone__tuong_doan_b": "stone__tuong_doan_b",
+  "D/tan-tich/stone__tuong_doan_c": "stone__tuong_doan_c",
+  "D/tan-tich/stone__tuong_dau_trai": "stone__tuong_dau_trai",
+  "D/tan-tich/stone__tuong_dau_phai": "stone__tuong_dau_phai",
+  "D/tan-tich/stone__tuong_doc_a": "stone__tuong_doc_a",
+  "D/tan-tich/stone__tuong_doc_b": "stone__tuong_doc_b",
+  "D/tan-tich/stone__bac_da_a": "stone__bac_da_a",
+  "D/tan-tich/stone__bac_da_b": "stone__bac_da_b",
+  "D/tan-tich/stone__tuong_nho_a": "stone__tuong_nho_a",
+  "D/tan-tich/stone__tuong_nho_b": "stone__tuong_nho_b",
+  "D/tan-tich/stone__be_tho": "stone__be_tho",
+  "D/tan-tich/magic__den_rune_a": "magic__den_rune_a",
+  "D/tan-tich/magic__den_rune_b": "magic__den_rune_b",
+  "D/tan-tich/stone__da_lat_vo_a": "stone__da_lat_vo_a",
+  "D/tan-tich/stone__da_lat_vo_b": "stone__da_lat_vo_b",
+  "D/tan-tich/stone__da_lat_vo_c": "stone__da_lat_vo_c",
+  "D/tan-tich/foliage__day_leo_tuong_a": "foliage__day_leo_tuong_a",
+  "D/tan-tich/foliage__day_leo_tuong_b": "foliage__day_leo_tuong_b",
+  "D/tan-tich/foliage__bui_tan_tich_a": "foliage__bui_tan_tich_a",
+  "D/tan-tich/foliage__bui_tan_tich_b": "foliage__bui_tan_tich_b",
+  "D/tan-tich/foliage__bui_tan_tich_c": "foliage__bui_tan_tich_c",
+  "D/tan-tich/stone__vat_moc_r1": "stone__vat_moc_r1",
+  "D/tan-tich/stone__vat_moc_r2": "stone__vat_moc_r2",
+  "D/tan-tich/magic__vat_moc_r3": "magic__vat_moc_r3",
+  "D/tan-tich/stone__vat_moc_n6": "stone__vat_moc_n6",
+  "D/tan-tich/stone__phu_r1_a": "stone__phu_r1_a",
+  "D/tan-tich/stone__phu_r2_a": "stone__phu_r2_a",
+  "D/tan-tich/stone__phu_r3_a": "stone__phu_r3_a",
+  "D/tan-tich/stone__phu_n6_a": "stone__phu_n6_a",
+  "D/bien/bark__co_than_a": "bark__co_than_a",
+  "D/bien/foliage__co_tan_a": "foliage__co_tan_a",
+  "D/bien/bark__co_than_b": "bark__co_than_b",
+  "D/bien/foliage__co_tan_b": "foliage__co_tan_b",
+  "D/bien/foliage__bui_bien_a": "foliage__bui_bien_a",
+  "D/bien/foliage__bui_bien_b": "foliage__bui_bien_b",
+  "D/bien/foliage__bui_bien_c": "foliage__bui_bien_c",
+  "D/bien/stone__da_bo_a": "stone__da_bo_a",
+  "D/bien/stone__da_bo_b": "stone__da_bo_b",
+  "D/bien/stone__da_bo_c": "stone__da_bo_c",
+  "D/bien/stone__da_ha_a": "stone__da_ha_a",
+  "D/bien/stone__da_ha_b": "stone__da_ha_b",
+  "D/bien/accent__san_ho_a": "accent__san_ho_a",
+  "D/bien/accent__san_ho_b": "accent__san_ho_b",
+  "D/bien/accent__san_ho_c": "accent__san_ho_c",
+  "D/bien/accent__vo_so_a": "accent__vo_so_a",
+  "D/bien/accent__vo_so_b": "accent__vo_so_b",
+  "D/bien/accent__rong_kho_a": "accent__rong_kho_a",
+  "D/bien/wood__go_troi_a": "wood__go_troi_a",
+  "D/bien/wood__go_troi_b": "wood__go_troi_b",
+  "D/bien/wood__cau_van_ngang": "wood__cau_van_ngang",
+  "D/bien/wood__cau_van_doc": "wood__cau_van_doc",
+  "D/bien/wood__cau_van_goc": "wood__cau_van_goc",
+  "D/bien/wood__coc_cau_van": "wood__coc_cau_van",
+  "D/bien/wood__neo": "wood__neo",
+  "D/bien/wood__phao": "wood__phao",
+  "D/bien/wood__thung_hang": "wood__thung_hang",
+  "D/bien/wood__choi_ca": "wood__choi_ca",
+  "D/bien/stone__vat_moc_c1": "stone__vat_moc_c1",
+  "D/bien/stone__vat_moc_c2": "stone__vat_moc_c2",
+  "D/bien/wood__vat_moc_c3": "wood__vat_moc_c3",
+  "D/bien/foliage__phu_c1_a": "foliage__phu_c1_a",
+  "D/bien/stone__phu_c2_a": "stone__phu_c2_a",
+  "D/bien/stone__phu_c3_a": "stone__phu_c3_a",
+  "D/nui/stone__da_tang_a": "stone__da_tang_a",
+  "D/nui/stone__da_tang_b": "stone__da_tang_b",
+  "D/nui/stone__da_tang_c": "stone__da_tang_c",
+  "D/nui/stone__cot_da_a": "stone__cot_da_a",
+  "D/nui/stone__cot_da_b": "stone__cot_da_b",
+  "D/nui/stone__vach_doan_a": "stone__vach_doan_a",
+  "D/nui/stone__vach_doan_b": "stone__vach_doan_b",
+  "D/nui/stone__vach_doan_c": "stone__vach_doan_c",
+  "D/nui/stone__vach_dau_trai": "stone__vach_dau_trai",
+  "D/nui/stone__vach_dau_phai": "stone__vach_dau_phai",
+  "D/nui/sapling__thong_kho_a": "sapling__thong_kho_a",
+  "D/nui/sapling__thong_kho_b": "sapling__thong_kho_b",
+  "D/nui/foliage__bui_kho_a": "foliage__bui_kho_a",
+  "D/nui/foliage__bui_kho_b": "foliage__bui_kho_b",
+  "D/nui/foliage__bui_kho_c": "foliage__bui_kho_c",
+  "D/nui/stone__soi_nui_a": "stone__soi_nui_a",
+  "D/nui/stone__soi_nui_b": "stone__soi_nui_b",
+  "D/nui/magic__tinh_the_quang_a": "magic__tinh_the_quang_a",
+  "D/nui/magic__tinh_the_quang_b": "magic__tinh_the_quang_b",
+  "D/nui/magic__tinh_the_quang_c": "magic__tinh_the_quang_c",
+  "D/nui/wood__ray_mo_ngang": "wood__ray_mo_ngang",
+  "D/nui/wood__ray_mo_doc": "wood__ray_mo_doc",
+  "D/nui/wood__xe_gooong": "wood__xe_gooong",
+  "D/nui/wood__khung_chong_ham": "wood__khung_chong_ham",
+  "D/nui/stone__lo_ren_bo_hoang": "stone__lo_ren_bo_hoang",
+  "D/nui/stone__cau_da_mat": "stone__cau_da_mat",
+  "D/nui/stone__cau_da_lan_can_sau": "stone__cau_da_lan_can_sau",
+  "D/nui/stone__cau_da_lan_can_truoc": "stone__cau_da_lan_can_truoc",
+  "D/nui/wood__cau_go_nui": "wood__cau_go_nui",
+  "D/nui/wood__vat_moc_m1": "wood__vat_moc_m1",
+  "D/nui/wood__vat_moc_m2": "wood__vat_moc_m2",
+  "D/nui/stone__vat_moc_m3": "stone__vat_moc_m3",
+  "D/nui/stone__vat_moc_n4": "stone__vat_moc_n4",
+  "D/nui/stone__vat_moc_n5": "stone__vat_moc_n5",
+  "D/nui/stone__phu_m1_a": "stone__phu_m1_a",
+  "D/nui/stone__phu_m2_a": "stone__phu_m2_a",
+  "D/nui/stone__phu_m3_a": "stone__phu_m3_a",
+  "D/nui/stone__phu_n4_a": "stone__phu_n4_a",
+  "D/nui/stone__phu_n5_a": "stone__phu_n5_a",
+  "E/chung/wood__ruong_go": "wood__ruong_go",
+  "E/chung/wood__ruong_go_mo": "wood__ruong_go_mo",
+  "E/chung/wood__ruong_bac": "wood__ruong_bac",
+  "E/chung/wood__ruong_bac_mo": "wood__ruong_bac_mo",
+  "E/chung/wood__ruong_vang": "wood__ruong_vang",
+  "E/chung/wood__ruong_vang_mo": "wood__ruong_vang_mo",
+  "E/chung/magic__ruong_an": "magic__ruong_an",
+  "E/chung/magic__ruong_an_mo": "magic__ruong_an_mo",
+  "E/chung/wood__ruong_gia_nguy_trang": "wood__ruong_gia_nguy_trang",
+  "E/chung/stone__cong_dich_chuyen_tat": "stone__cong_dich_chuyen_tat",
+  "E/chung/magic__cong_dich_chuyen_bat": "magic__cong_dich_chuyen_bat",
+  "E/chung/sapling__cong_thien_nhien_doan_ngang": "sapling__cong_thien_nhien_doan_ngang",
+  "E/chung/sapling__cong_thien_nhien_doan_doc": "sapling__cong_thien_nhien_doan_doc",
+  "E/chung/sapling__cong_thien_nhien_mo_ngang": "sapling__cong_thien_nhien_mo_ngang",
+  "E/chung/sapling__cong_thien_nhien_mo_doc": "sapling__cong_thien_nhien_mo_doc",
+  "E/chung/stone__cong_dat_doan_ngang": "stone__cong_dat_doan_ngang",
+  "E/chung/stone__cong_dat_doan_doc": "stone__cong_dat_doan_doc",
+  "E/chung/stone__cong_dat_mo_ngang": "stone__cong_dat_mo_ngang",
+  "E/chung/stone__cong_dat_mo_doc": "stone__cong_dat_mo_doc",
+  "E/chung/foliage__cong_lua_doan_ngang": "foliage__cong_lua_doan_ngang",
+  "E/chung/foliage__cong_lua_doan_doc": "foliage__cong_lua_doan_doc",
+  "E/chung/foliage__cong_lua_mo_ngang": "foliage__cong_lua_mo_ngang",
+  "E/chung/foliage__cong_lua_mo_doc": "foliage__cong_lua_mo_doc",
+  "E/chung/magic__cong_nuoc_doan_ngang": "magic__cong_nuoc_doan_ngang",
+  "E/chung/magic__cong_nuoc_doan_doc": "magic__cong_nuoc_doan_doc",
+  "E/chung/magic__cong_nuoc_mo_ngang": "magic__cong_nuoc_mo_ngang",
+  "E/chung/magic__cong_nuoc_mo_doc": "magic__cong_nuoc_mo_doc",
+  "E/chung/magic__cong_bong_toi_doan_ngang": "magic__cong_bong_toi_doan_ngang",
+  "E/chung/magic__cong_bong_toi_doan_doc": "magic__cong_bong_toi_doan_doc",
+  "E/chung/magic__cong_bong_toi_mo_ngang": "magic__cong_bong_toi_mo_ngang",
+  "E/chung/magic__cong_bong_toi_mo_doc": "magic__cong_bong_toi_mo_doc",
+  "E/chung/magic__cong_anh_sang_doan_ngang": "magic__cong_anh_sang_doan_ngang",
+  "E/chung/magic__cong_anh_sang_doan_doc": "magic__cong_anh_sang_doan_doc",
+  "E/chung/magic__cong_anh_sang_mo_ngang": "magic__cong_anh_sang_mo_ngang",
+  "E/chung/magic__cong_anh_sang_mo_doc": "magic__cong_anh_sang_mo_doc",
+  "E/chung/magic__cong_sam_doan_ngang": "magic__cong_sam_doan_ngang",
+  "E/chung/magic__cong_sam_doan_doc": "magic__cong_sam_doan_doc",
+  "E/chung/magic__cong_sam_mo_ngang": "magic__cong_sam_mo_ngang",
+  "E/chung/magic__cong_sam_mo_doc": "magic__cong_sam_mo_doc",
+  "E/chung/stone__cong_kim_loai_doan_ngang": "stone__cong_kim_loai_doan_ngang",
+  "E/chung/stone__cong_kim_loai_doan_doc": "stone__cong_kim_loai_doan_doc",
+  "E/chung/stone__cong_kim_loai_mo_ngang": "stone__cong_kim_loai_mo_ngang",
+  "E/chung/stone__cong_kim_loai_mo_doc": "stone__cong_kim_loai_mo_doc",
+  "E/chung/wood__loi_rung_duong_mo_ngang": "wood__loi_rung_duong_mo_ngang",
+  "E/chung/wood__loi_rung_duong_mo_doc": "wood__loi_rung_duong_mo_doc",
+  "E/chung/wood__loi_rung_duong_khoa_ngang": "wood__loi_rung_duong_khoa_ngang",
+  "E/chung/wood__loi_rung_duong_khoa_doc": "wood__loi_rung_duong_khoa_doc",
+  "E/chung/stone__loi_rung_ham_mo_ngang": "stone__loi_rung_ham_mo_ngang",
+  "E/chung/stone__loi_rung_ham_mo_doc": "stone__loi_rung_ham_mo_doc",
+  "E/chung/stone__loi_rung_ham_khoa_ngang": "stone__loi_rung_ham_khoa_ngang",
+  "E/chung/stone__loi_rung_ham_khoa_doc": "stone__loi_rung_ham_khoa_doc",
+  "E/chung/stone__loi_nui_duong_mo_ngang": "stone__loi_nui_duong_mo_ngang",
+  "E/chung/stone__loi_nui_duong_mo_doc": "stone__loi_nui_duong_mo_doc",
+  "E/chung/stone__loi_nui_duong_khoa_ngang": "stone__loi_nui_duong_khoa_ngang",
+  "E/chung/stone__loi_nui_duong_khoa_doc": "stone__loi_nui_duong_khoa_doc",
+  "E/chung/wood__loi_nui_ham_mo_ngang": "wood__loi_nui_ham_mo_ngang",
+  "E/chung/wood__loi_nui_ham_mo_doc": "wood__loi_nui_ham_mo_doc",
+  "E/chung/wood__loi_nui_ham_khoa_ngang": "wood__loi_nui_ham_khoa_ngang",
+  "E/chung/wood__loi_nui_ham_khoa_doc": "wood__loi_nui_ham_khoa_doc",
+  "E/chung/stone__loi_tan_tich_duong_mo_ngang": "stone__loi_tan_tich_duong_mo_ngang",
+  "E/chung/stone__loi_tan_tich_duong_mo_doc": "stone__loi_tan_tich_duong_mo_doc",
+  "E/chung/stone__loi_tan_tich_duong_khoa_ngang": "stone__loi_tan_tich_duong_khoa_ngang",
+  "E/chung/stone__loi_tan_tich_duong_khoa_doc": "stone__loi_tan_tich_duong_khoa_doc",
+  "E/chung/stone__loi_tan_tich_bac_mo_ngang": "stone__loi_tan_tich_bac_mo_ngang",
+  "E/chung/stone__loi_tan_tich_bac_mo_doc": "stone__loi_tan_tich_bac_mo_doc",
+  "E/chung/stone__loi_tan_tich_bac_khoa_ngang": "stone__loi_tan_tich_bac_khoa_ngang",
+  "E/chung/stone__loi_tan_tich_bac_khoa_doc": "stone__loi_tan_tich_bac_khoa_doc",
+  "E/chung/stone__loi_tan_tich_ham_mo_ngang": "stone__loi_tan_tich_ham_mo_ngang",
+  "E/chung/stone__loi_tan_tich_ham_mo_doc": "stone__loi_tan_tich_ham_mo_doc",
+  "E/chung/stone__loi_tan_tich_ham_khoa_ngang": "stone__loi_tan_tich_ham_khoa_ngang",
+  "E/chung/stone__loi_tan_tich_ham_khoa_doc": "stone__loi_tan_tich_ham_khoa_doc",
+  "E/chung/wood__loi_bien_duong_mo_ngang": "wood__loi_bien_duong_mo_ngang",
+  "E/chung/wood__loi_bien_duong_mo_doc": "wood__loi_bien_duong_mo_doc",
+  "E/chung/wood__loi_bien_duong_khoa_ngang": "wood__loi_bien_duong_khoa_ngang",
+  "E/chung/wood__loi_bien_duong_khoa_doc": "wood__loi_bien_duong_khoa_doc",
+  "E/chung/wood__loi_bien_ben_mo_ngang": "wood__loi_bien_ben_mo_ngang",
+  "E/chung/wood__loi_bien_ben_mo_doc": "wood__loi_bien_ben_mo_doc",
+  "E/chung/wood__loi_bien_ben_khoa_ngang": "wood__loi_bien_ben_khoa_ngang",
+  "E/chung/wood__loi_bien_ben_khoa_doc": "wood__loi_bien_ben_khoa_doc",
+  "E/chung/magic__suoi_hoi_rung": "magic__suoi_hoi_rung",
+  "E/chung/magic__suoi_hoi_tan_tich": "magic__suoi_hoi_tan_tich",
+  "E/chung/magic__suoi_hoi_nui": "magic__suoi_hoi_nui",
+  "E/chung/magic__suoi_hoi_bien": "magic__suoi_hoi_bien",
+  "E/chung/stone__bia_rung": "stone__bia_rung",
+  "E/chung/stone__bia_tan_tich": "stone__bia_tan_tich",
+  "E/chung/stone__bia_nui": "stone__bia_nui",
+  "E/chung/stone__bia_bien": "stone__bia_bien",
+  "E/chung/accent__goi_y_loi_an_rung": "accent__goi_y_loi_an_rung",
+  "E/chung/accent__goi_y_loi_an_tan_tich": "accent__goi_y_loi_an_tan_tich",
+  "E/chung/accent__goi_y_loi_an_nui": "accent__goi_y_loi_an_nui",
+  "E/chung/accent__goi_y_loi_an_bien": "accent__goi_y_loi_an_bien",
+  "E/chung/magic__lo_lua_tat": "magic__lo_lua_tat",
+  "E/chung/magic__lo_lua_chay": "magic__lo_lua_chay",
+  "E/chung/wood__guong_nuoc_dung": "wood__guong_nuoc_dung",
+  "E/chung/wood__guong_nuoc_quay": "wood__guong_nuoc_quay",
+  "E/chung/magic__cot_thu_loi_tat": "magic__cot_thu_loi_tat",
+  "E/chung/magic__cot_thu_loi_sang": "magic__cot_thu_loi_sang",
+  "E/chung/stone__banh_rang_dung": "stone__banh_rang_dung",
+  "E/chung/magic__banh_rang_chay": "magic__banh_rang_chay",
+  "E/chung/stone__phien_sang_tat": "stone__phien_sang_tat",
+  "E/chung/magic__phien_sang_bat": "magic__phien_sang_bat",
+  "E/chung/stone__trai_dong": "stone__trai_dong",
+  "E/chung/magic__trai_mo": "magic__trai_mo",
+  "E/chung/foliage__diem_thao_moc": "foliage__diem_thao_moc",
+  "E/chung/foliage__diem_thao_moc_het": "foliage__diem_thao_moc_het",
+  "E/chung/stone__diem_quang": "stone__diem_quang",
+  "E/chung/stone__diem_quang_het": "stone__diem_quang_het",
+  "E/chung/stone__loi_tan_tich_duong_mo_doc_vom": "stone__loi_tan_tich_duong_mo_doc_vom",
+  "E/chung/stone__loi_tan_tich_duong_mo_ngang_vom": "stone__loi_tan_tich_duong_mo_ngang_vom",
+  "E/chung/stone__loi_tan_tich_ham_mo_doc_vom": "stone__loi_tan_tich_ham_mo_doc_vom",
+  "E/chung/stone__loi_tan_tich_ham_mo_ngang_vom": "stone__loi_tan_tich_ham_mo_ngang_vom",
+  "E/chung/wood__loi_rung_duong_khoa_ngang_vom": "wood__loi_rung_duong_khoa_ngang_vom",
+  "E/chung/wood__loi_rung_duong_mo_ngang_vom": "wood__loi_rung_duong_mo_ngang_vom",
+  "D/hang_xoay_nuoc/accent__goi_y_loi_an_hang_xoay_nuoc": "accent__goi_y_loi_an_hang_xoay_nuoc",
+  "D/hang_xoay_nuoc/magic__suoi_hoi_hang_xoay_nuoc": "magic__suoi_hoi_hang_xoay_nuoc",
+  "D/hang_xoay_nuoc/stone__da_uot_b": "stone__da_uot_b",
+  "D/hang_xoay_nuoc/stone__go_da_tron_a": "stone__go_da_tron_a",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_doc": "stone__loi_hang_xoay_nuoc_khoa_doc",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_doc_vom": "stone__loi_hang_xoay_nuoc_khoa_doc_vom",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_ngang": "stone__loi_hang_xoay_nuoc_khoa_ngang",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_khoa_ngang_vom": "stone__loi_hang_xoay_nuoc_khoa_ngang_vom",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_doc": "stone__loi_hang_xoay_nuoc_mo_doc",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_doc_vom": "stone__loi_hang_xoay_nuoc_mo_doc_vom",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_ngang": "stone__loi_hang_xoay_nuoc_mo_ngang",
+  "D/hang_xoay_nuoc/stone__loi_hang_xoay_nuoc_mo_ngang_vom": "stone__loi_hang_xoay_nuoc_mo_ngang_vom",
+  "D/hang_xoay_nuoc/stone__mang_da_a": "stone__mang_da_a",
+  "D/hang_xoay_nuoc/stone__mang_da_b": "stone__mang_da_b",
+  "D/hang_xoay_nuoc/stone__phu_khu_an": "stone__phu_khu_an",
+  "D/hang_xoay_nuoc/stone__vat_moc_vom_xoay_oc": "stone__vat_moc_vom_xoay_oc",
+  "D/rung/foliage__vat_moc_f1_tan": "foliage__vat_moc_f1_tan",
+  "D/thanh_chim/accent__goi_y_loi_an_thanh_chim": "accent__goi_y_loi_an_thanh_chim",
+  "D/thanh_chim/foliage__phu_khu_an": "foliage__phu_khu_an",
+  "D/thanh_chim/magic__suoi_hoi_thanh_chim": "magic__suoi_hoi_thanh_chim",
+  "D/thanh_chim/stone__bia_thanh_chim": "stone__bia_thanh_chim",
+  "D/thanh_chim/stone__cot_hau_a": "stone__cot_hau_a",
+  "D/thanh_chim/stone__cot_hau_b": "stone__cot_hau_b",
+  "D/thanh_chim/stone__loi_thanh_chim_khoa_doc": "stone__loi_thanh_chim_khoa_doc",
+  "D/thanh_chim/stone__loi_thanh_chim_khoa_doc_vom": "stone__loi_thanh_chim_khoa_doc_vom",
+  "D/thanh_chim/stone__loi_thanh_chim_khoa_ngang": "stone__loi_thanh_chim_khoa_ngang",
+  "D/thanh_chim/stone__loi_thanh_chim_khoa_ngang_vom": "stone__loi_thanh_chim_khoa_ngang_vom",
+  "D/thanh_chim/stone__loi_thanh_chim_mo_doc": "stone__loi_thanh_chim_mo_doc",
+  "D/thanh_chim/stone__loi_thanh_chim_mo_doc_vom": "stone__loi_thanh_chim_mo_doc_vom",
+  "D/thanh_chim/stone__loi_thanh_chim_mo_ngang": "stone__loi_thanh_chim_mo_ngang",
+  "D/thanh_chim/stone__loi_thanh_chim_mo_ngang_vom": "stone__loi_thanh_chim_mo_ngang_vom",
+  "D/thanh_chim/stone__tuong_chim_a": "stone__tuong_chim_a",
+  "D/thanh_chim/stone__tuong_chim_b": "stone__tuong_chim_b",
+  "D/thanh_chim/stone__tuong_rong_a": "stone__tuong_rong_a",
+  "D/thanh_chim/stone__tuong_rong_b": "stone__tuong_rong_b",
+  "D/thanh_chim/stone__vat_moc_cong_thanh_chim": "stone__vat_moc_cong_thanh_chim",
+  "D/thanh_chim/stone__vom_do_a": "stone__vom_do_a",
+  "D/thanh_den_tat/accent__goi_y_loi_an_thanh_den_tat": "accent__goi_y_loi_an_thanh_den_tat",
+  "D/thanh_den_tat/foliage__phu_khu_an": "foliage__phu_khu_an",
+  "D/thanh_den_tat/magic__den_duong_a_sang": "magic__den_duong_a_sang",
+  "D/thanh_den_tat/magic__den_duong_a_tat": "magic__den_duong_a_tat",
+  "D/thanh_den_tat/magic__den_duong_b_tat": "magic__den_duong_b_tat",
+  "D/thanh_den_tat/magic__suoi_hoi_thanh_den_tat": "magic__suoi_hoi_thanh_den_tat",
+  "D/thanh_den_tat/stone__bac_them_a": "stone__bac_them_a",
+  "D/thanh_den_tat/stone__bac_them_b": "stone__bac_them_b",
+  "D/thanh_den_tat/stone__bia_thanh_den_tat": "stone__bia_thanh_den_tat",
+  "D/thanh_den_tat/stone__cau_cong_a_lan_can_sau": "stone__cau_cong_a_lan_can_sau",
+  "D/thanh_den_tat/stone__cau_cong_a_lan_can_truoc": "stone__cau_cong_a_lan_can_truoc",
+  "D/thanh_den_tat/stone__cau_cong_a_mat": "stone__cau_cong_a_mat",
+  "D/thanh_den_tat/stone__cau_cong_b_lan_can_sau": "stone__cau_cong_b_lan_can_sau",
+  "D/thanh_den_tat/stone__cau_cong_b_lan_can_truoc": "stone__cau_cong_b_lan_can_truoc",
+  "D/thanh_den_tat/stone__cau_cong_b_mat": "stone__cau_cong_b_mat",
+  "D/thanh_den_tat/stone__cau_cong_c_doc_lan_can_phai": "stone__cau_cong_c_doc_lan_can_phai",
+  "D/thanh_den_tat/stone__cau_cong_c_doc_lan_can_trai": "stone__cau_cong_c_doc_lan_can_trai",
+  "D/thanh_den_tat/stone__cau_cong_c_doc_mat": "stone__cau_cong_c_doc_mat",
+  "D/thanh_den_tat/stone__cong_pho_a_cot_phai": "stone__cong_pho_a_cot_phai",
+  "D/thanh_den_tat/stone__cong_pho_a_cot_trai": "stone__cong_pho_a_cot_trai",
+  "D/thanh_den_tat/stone__cong_pho_a_vom": "stone__cong_pho_a_vom",
+  "D/thanh_den_tat/stone__cong_pho_b_cot_phai": "stone__cong_pho_b_cot_phai",
+  "D/thanh_den_tat/stone__cong_pho_b_cot_trai": "stone__cong_pho_b_cot_trai",
+  "D/thanh_den_tat/stone__cong_pho_b_vom": "stone__cong_pho_b_vom",
+  "D/thanh_den_tat/stone__ghe_da_a": "stone__ghe_da_a",
+  "D/thanh_den_tat/stone__ghe_da_b": "stone__ghe_da_b",
+  "D/thanh_den_tat/stone__gieng_a": "stone__gieng_a",
+  "D/thanh_den_tat/stone__gieng_b": "stone__gieng_b",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_doc": "stone__loi_thanh_den_tat_khoa_doc",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_doc_vom": "stone__loi_thanh_den_tat_khoa_doc_vom",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_ngang": "stone__loi_thanh_den_tat_khoa_ngang",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_khoa_ngang_vom": "stone__loi_thanh_den_tat_khoa_ngang_vom",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_doc": "stone__loi_thanh_den_tat_mo_doc",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_doc_vom": "stone__loi_thanh_den_tat_mo_doc_vom",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_ngang": "stone__loi_thanh_den_tat_mo_ngang",
+  "D/thanh_den_tat/stone__loi_thanh_den_tat_mo_ngang_vom": "stone__loi_thanh_den_tat_mo_ngang_vom",
+  "D/thanh_den_tat/stone__nha_ngoi_a_dau_phai": "stone__nha_ngoi_a_dau_phai",
+  "D/thanh_den_tat/stone__nha_ngoi_a_dau_trai": "stone__nha_ngoi_a_dau_trai",
+  "D/thanh_den_tat/stone__nha_ngoi_a_giua": "stone__nha_ngoi_a_giua",
+  "D/thanh_den_tat/stone__nha_ngoi_b_dau_phai": "stone__nha_ngoi_b_dau_phai",
+  "D/thanh_den_tat/stone__nha_ngoi_b_dau_trai": "stone__nha_ngoi_b_dau_trai",
+  "D/thanh_den_tat/stone__nha_ngoi_b_giua": "stone__nha_ngoi_b_giua",
+  "D/thanh_den_tat/stone__tuong_nho_a": "stone__tuong_nho_a",
+  "D/thanh_den_tat/stone__tuong_nho_b": "stone__tuong_nho_b",
+  "D/thanh_den_tat/stone__vat_moc_chan_thap_den": "stone__vat_moc_chan_thap_den",
+  "D/thanh_den_tat/stone__vat_moc_cong_thanh_lon": "stone__vat_moc_cong_thanh_lon",
+  "D/thanh_den_tat/stone__vat_moc_cua_thu_vien": "stone__vat_moc_cua_thu_vien",
+  "D/thanh_den_tat/stone__vat_moc_dai_phun_can": "stone__vat_moc_dai_phun_can",
+  "D/thanh_den_tat/stone__vat_moc_thap_dong_ho": "stone__vat_moc_thap_dong_ho",
+  "D/thanh_den_tat/wood__ke_hang_do_a": "wood__ke_hang_do_a",
+  "D/thanh_den_tat/wood__ke_hang_do_b": "wood__ke_hang_do_b",
+  "D/thanh_den_tat/wood__xe_day_hang_a": "wood__xe_day_hang_a",
+  "D/thanh_den_tat/wood__xe_day_hang_b": "wood__xe_day_hang_b",
+  "D/xuong_tuong/accent__goi_y_loi_an_xuong_tuong": "accent__goi_y_loi_an_xuong_tuong",
+  "D/xuong_tuong/magic__suoi_hoi_xuong_tuong": "magic__suoi_hoi_xuong_tuong",
+  "D/xuong_tuong/stone__be_duc_bua_a": "stone__be_duc_bua_a",
+  "D/xuong_tuong/stone__be_duc_bua_b": "stone__be_duc_bua_b",
+  "D/xuong_tuong/stone__bia_xuong_tuong": "stone__bia_xuong_tuong",
+  "D/xuong_tuong/stone__khoi_chong_a": "stone__khoi_chong_a",
+  "D/xuong_tuong/stone__khoi_chong_b": "stone__khoi_chong_b",
+  "D/xuong_tuong/stone__loi_xuong_tuong_khoa_doc": "stone__loi_xuong_tuong_khoa_doc",
+  "D/xuong_tuong/stone__loi_xuong_tuong_khoa_doc_vom": "stone__loi_xuong_tuong_khoa_doc_vom",
+  "D/xuong_tuong/stone__loi_xuong_tuong_khoa_ngang": "stone__loi_xuong_tuong_khoa_ngang",
+  "D/xuong_tuong/stone__loi_xuong_tuong_khoa_ngang_vom": "stone__loi_xuong_tuong_khoa_ngang_vom",
+  "D/xuong_tuong/stone__loi_xuong_tuong_mo_doc": "stone__loi_xuong_tuong_mo_doc",
+  "D/xuong_tuong/stone__loi_xuong_tuong_mo_doc_vom": "stone__loi_xuong_tuong_mo_doc_vom",
+  "D/xuong_tuong/stone__loi_xuong_tuong_mo_ngang": "stone__loi_xuong_tuong_mo_ngang",
+  "D/xuong_tuong/stone__loi_xuong_tuong_mo_ngang_vom": "stone__loi_xuong_tuong_mo_ngang_vom",
+  "D/xuong_tuong/stone__tuong_gan_xong": "stone__tuong_gan_xong",
+  "D/xuong_tuong/stone__tuong_khoi_tho": "stone__tuong_khoi_tho",
+  "D/xuong_tuong/stone__tuong_nua_deo": "stone__tuong_nua_deo",
+  "D/xuong_tuong/stone__vat_moc_tuong_dang_do": "stone__vat_moc_tuong_dang_do",
+  "D/xuong_tuong/wood__gian_giao_b": "wood__gian_giao_b",
+  "D/xuong_tuong/wood__phu_khu_an": "wood__phu_khu_an",
+  "D/thanh_chim/stone__vom_do_b": "stone__vom_do_b",
+  "D/xuong_tuong/wood__gian_giao_a": "wood__gian_giao_a",
+  "D/hang_xoay_nuoc/stone__da_uot_a": "stone__da_uot_a",
+  "D/hang_xoay_nuoc/stone__go_da_tron_b": "stone__go_da_tron_b",
+  "D/hang_xoay_nuoc/stone__bia_hang_xoay_nuoc": "stone__bia_hang_xoay_nuoc",
+  "D/hang_xoay_nuoc/stone__nhu_ru_a": "stone__nhu_ru_a",
+  "D/hang_xoay_nuoc/stone__nhu_ru_b": "stone__nhu_ru_b",
+  "D/mau/bui_a": "bui_a",
+  "D/mau/bui_b": "bui_b",
+  "D/mau/bui_c": "bui_c",
+  "D/mau/cau_lan_can_sau": "cau_lan_can_sau",
+  "D/mau/cau_lan_can_truoc": "cau_lan_can_truoc",
+  "D/mau/cau_mat": "cau_mat",
+  "D/mau/cay_lon_a_tan": "cay_lon_a_tan",
+  "D/mau/cay_lon_a_than": "cay_lon_a_than",
+  "D/mau/cay_lon_b_tan": "cay_lon_b_tan",
+  "D/mau/cay_lon_b_than": "cay_lon_b_than",
+  "D/mau/cay_nho_a": "cay_nho_a",
+  "D/mau/cay_nho_b": "cay_nho_b",
+  "D/mau/cong_cot_phai": "cong_cot_phai",
+  "D/mau/cong_cot_trai": "cong_cot_trai",
+  "D/mau/cong_vom": "cong_vom",
+  "D/mau/da_a": "da_a",
+  "D/mau/da_b": "da_b",
+  "D/mau/da_c": "da_c",
+  "D/mau/goi_y_loi_an": "goi_y_loi_an",
+  "D/mau/hoa_thap_a": "hoa_thap_a",
+  "D/mau/hoa_thap_b": "hoa_thap_b",
+  "D/mau/hoa_thap_c": "hoa_thap_c",
+  "D/mau/kho_vach_phai": "kho_vach_phai",
+  "D/mau/kho_vach_sau": "kho_vach_sau",
+  "D/mau/kho_vach_trai": "kho_vach_trai",
+  "D/mau/lau_say_a": "lau_say_a",
+  "D/mau/lau_say_b": "lau_say_b",
+  "D/mau/la_sen_a": "la_sen_a",
+  "D/mau/la_sen_b": "la_sen_b",
+  "D/mau/phu_khu_an": "phu_khu_an",
+  "D/mau/soi_a": "soi_a",
+  "D/mau/soi_b": "soi_b",
+  "D/dao_mai_rua/vat-1": "đá vảy mai đứng 1,5–3 ô",
+  "D/dao_mai_rua/vat-2": "cột đá phiến",
+  "D/dao_mai_rua/vat-3": "cây bách lùn gió biển 4–5 ô",
+  "D/dao_mai_rua/vat-4": "bụi cỏ đá",
+  "D/dao_mai_rua/vat-5": "rễ đá trồi (rễ thường, không tha hóa)",
+  "D/dao_mai_rua/vat-6": "mảnh vảy hóa thạch nằm",
+  "D/dao_mai_rua/vat-7": "cầu đá phẳng qua khe nứt (mặt + lan can)",
+  "D/dao_mai_rua/moc-1": "mảng mai nứt dựng đứng",
+  "D/dao_mai_rua/moc-2": "đầu rùa đá ngủ (mõm và mắt nhắm, phần lớn chìm đất)",
+  "D/dao_mai_rua/moc-3": "cây cổ mọc trên mai",
+  "D/dao_mai_rua/moc-4": "Hốc Hóa Thạch: bộ xương đá vảy cổ (đá hóa thạch, không xương thật)",
+  "D/dao_mai_rua/moc-5": "Vực Sạt Lở: cột mốc nghiêng sắp đổ",
+  "D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua": "magic__suoi_hoi_dao_mai_rua",
+  "D/dao_mai_rua/stone__bia_dao_mai_rua": "stone__bia_dao_mai_rua",
+  "D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua": "accent__goi_y_loi_an_dao_mai_rua",
+  "D/dao_mai_rua/loi_mo_ngang": "loi_mo_ngang",
+  "D/dao_mai_rua/loi_mo_doc": "loi_mo_doc",
+  "D/dao_mai_rua/loi_khoa_ngang": "loi_khoa_ngang",
+  "D/dao_mai_rua/loi_khoa_doc": "loi_khoa_doc",
+  "D/dao_mai_rua/phu": "Lớp phủ 8 × 6 ô",
+  "D/dinh_giong/vat-1": "tảng granit",
+  "D/dinh_giong/vat-2": "cột thu lôi đá cổ (cột đá có chóp kim loại cũ)",
+  "D/dinh_giong/vat-3": "cây thông gió uốn 4–5 ô",
+  "D/dinh_giong/vat-4": "bụi cỏ gió",
+  "D/dinh_giong/vat-5": "cột cờ vải bạc màu",
+  "D/dinh_giong/vat-6": "cầu dây ván qua biển mây (mặt + dây hai bên)",
+  "D/dinh_giong/vat-7": "mảnh đá trôi nhỏ (vẽ như đá tảng, game cho bồng bềnh)",
+  "D/dinh_giong/moc-1": "cột thu lôi khổng lồ",
+  "D/dinh_giong/moc-2": "tảng núi trôi nhỏ neo xích",
+  "D/dinh_giong/moc-3": "tượng chim đá gió",
+  "D/dinh_giong/moc-4": "Tổ Mây: tổ cỏ lớn của heo mây",
+  "D/dinh_giong/moc-5": "Cột Thu Lôi: vòng cột đồng",
+  "D/dinh_giong/magic__suoi_hoi_dinh_giong": "magic__suoi_hoi_dinh_giong",
+  "D/dinh_giong/stone__bia_dinh_giong": "stone__bia_dinh_giong",
+  "D/dinh_giong/accent__goi_y_loi_an_dinh_giong": "accent__goi_y_loi_an_dinh_giong",
+  "D/dinh_giong/loi_mo_ngang": "loi_mo_ngang",
+  "D/dinh_giong/loi_mo_doc": "loi_mo_doc",
+  "D/dinh_giong/loi_khoa_ngang": "loi_khoa_ngang",
+  "D/dinh_giong/loi_khoa_doc": "loi_khoa_doc",
+  "D/dinh_giong/phu": "Lớp phủ 8 × 6 ô",
+  "D/thung_khong_ngu/vat-1": "cây lá tím bạc (thân + tán) 6–7 ô",
+  "D/thung_khong_ngu/vat-2": "cây con",
+  "D/thung_khong_ngu/vat-3": "bụi lá chàm",
+  "D/thung_khong_ngu/vat-4": "nấm đèn ngủ (tắt)",
+  "D/thung_khong_ngu/vat-5": "mạng chỉ bạc giăng giữa hai cành (lớp 3)",
+  "D/thung_khong_ngu/vat-6": "đá rêu chàm",
+  "D/thung_khong_ngu/vat-7": "lồng đèn mộng treo (tắt)",
+  "D/thung_khong_ngu/vat-8": "cầu gỗ đen",
+  "D/thung_khong_ngu/moc-1": "gốc cây mộng rỗng",
+  "D/thung_khong_ngu/moc-2": "khung dệt đêm đứt chỉ",
+  "D/thung_khong_ngu/moc-3": "đá đồng hồ cát",
+  "D/thung_khong_ngu/moc-4": "Làng Mộng: chòi ngủ treo trên cây",
+  "D/thung_khong_ngu/moc-5": "Rừng Bóng: vòm cành khép",
+  "D/thung_khong_ngu/magic__suoi_hoi_thung_khong_ngu": "magic__suoi_hoi_thung_khong_ngu",
+  "D/thung_khong_ngu/stone__bia_thung_khong_ngu": "stone__bia_thung_khong_ngu",
+  "D/thung_khong_ngu/accent__goi_y_loi_an_thung_khong_ngu": "accent__goi_y_loi_an_thung_khong_ngu",
+  "D/thung_khong_ngu/loi_mo_ngang": "loi_mo_ngang",
+  "D/thung_khong_ngu/loi_mo_doc": "loi_mo_doc",
+  "D/thung_khong_ngu/loi_khoa_ngang": "loi_khoa_ngang",
+  "D/thung_khong_ngu/loi_khoa_doc": "loi_khoa_doc",
+  "D/thung_khong_ngu/phu": "Lớp phủ 8 × 6 ô",
+  "M/vat": "354 PNG có hồ sơ",
+  "M/chung": "45 vật chung hai nền",
+  "M/cau": "Hai nhịp mẫu",
+  "M/van": "Bốn nhịp Rạn",
+  "D/dao_mai_rua/stone__da_vay_mai_a": "stone__da_vay_mai_a",
+  "D/dao_mai_rua/stone__da_vay_mai_b": "stone__da_vay_mai_b",
+  "D/dao_mai_rua/stone__cot_da_phien_a": "stone__cot_da_phien_a",
+  "D/dao_mai_rua/stone__cot_da_phien_b": "stone__cot_da_phien_b",
+  "D/dao_mai_rua/sapling__bach_lun_a": "sapling__bach_lun_a",
+  "D/dao_mai_rua/sapling__bach_lun_b": "sapling__bach_lun_b",
+  "D/dao_mai_rua/foliage__co_da_a": "foliage__co_da_a",
+  "D/dao_mai_rua/foliage__co_da_b": "foliage__co_da_b",
+  "D/dao_mai_rua/bark__re_da_troi_a": "bark__re_da_troi_a",
+  "D/dao_mai_rua/bark__re_da_troi_b": "bark__re_da_troi_b",
+  "D/dao_mai_rua/stone__vay_hoa_thach_a": "stone__vay_hoa_thach_a",
+  "D/dao_mai_rua/stone__vay_hoa_thach_b": "stone__vay_hoa_thach_b",
+  "D/dao_mai_rua/stone__vat_moc_mai_nut": "stone__vat_moc_mai_nut",
+  "D/dao_mai_rua/stone__vat_moc_dau_rua": "stone__vat_moc_dau_rua",
+  "D/dao_mai_rua/bark__vat_moc_cay_co_mai_than": "bark__vat_moc_cay_co_mai_than",
+  "D/dao_mai_rua/foliage__vat_moc_cay_co_mai_tan": "foliage__vat_moc_cay_co_mai_tan",
+  "D/dao_mai_rua/stone__vat_moc_hoa_thach": "stone__vat_moc_hoa_thach",
+  "D/dao_mai_rua/stone__vat_moc_cot_nghieng": "stone__vat_moc_cot_nghieng",
+  "D/dao_mai_rua/stone__cau_mai_a_mat": "stone__cau_mai_a_mat",
+  "D/dao_mai_rua/stone__cau_mai_a_lan_can_sau": "stone__cau_mai_a_lan_can_sau",
+  "D/dao_mai_rua/stone__cau_mai_a_lan_can_truoc": "stone__cau_mai_a_lan_can_truoc",
+  "D/dao_mai_rua/stone__cau_mai_b_mat": "stone__cau_mai_b_mat",
+  "D/dao_mai_rua/stone__cau_mai_b_lan_can_sau": "stone__cau_mai_b_lan_can_sau",
+  "D/dao_mai_rua/stone__cau_mai_b_lan_can_truoc": "stone__cau_mai_b_lan_can_truoc",
+  "D/dao_mai_rua/magic__suoi_hoi_dao_mai_rua/png": "magic__suoi_hoi_dao_mai_rua",
+  "D/dao_mai_rua/stone__bia_dao_mai_rua/png": "stone__bia_dao_mai_rua",
+  "D/dao_mai_rua/accent__goi_y_loi_an_dao_mai_rua/png": "accent__goi_y_loi_an_dao_mai_rua",
+  "D/dao_mai_rua/stone__phu_dao_mai_rua": "stone__phu_dao_mai_rua",
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_ngang": "stone__loi_dao_mai_rua_duong_mo_ngang",
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_mo_doc": "stone__loi_dao_mai_rua_duong_mo_doc",
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_ngang": "stone__loi_dao_mai_rua_duong_khoa_ngang",
+  "D/dao_mai_rua/stone__loi_dao_mai_rua_duong_khoa_doc": "stone__loi_dao_mai_rua_duong_khoa_doc",
+  "D/dinh_giong/stone__granit_a": "stone__granit_a",
+  "D/dinh_giong/stone__granit_b": "stone__granit_b",
+  "D/dinh_giong/stone__cot_thu_loi_a": "stone__cot_thu_loi_a",
+  "D/dinh_giong/stone__cot_thu_loi_b": "stone__cot_thu_loi_b",
+  "D/dinh_giong/sapling__thong_gio_a": "sapling__thong_gio_a",
+  "D/dinh_giong/sapling__thong_gio_b": "sapling__thong_gio_b",
+  "D/dinh_giong/foliage__co_gio_a": "foliage__co_gio_a",
+  "D/dinh_giong/foliage__co_gio_b": "foliage__co_gio_b",
+  "D/dinh_giong/wood__cot_co_bac_a": "wood__cot_co_bac_a",
+  "D/dinh_giong/wood__cot_co_bac_b": "wood__cot_co_bac_b",
+  "D/dinh_giong/stone__da_troi_a": "stone__da_troi_a",
+  "D/dinh_giong/stone__da_troi_b": "stone__da_troi_b",
+  "D/dinh_giong/stone__vat_moc_thu_loi_lon": "stone__vat_moc_thu_loi_lon",
+  "D/dinh_giong/stone__vat_moc_neo_xich": "stone__vat_moc_neo_xich",
+  "D/dinh_giong/stone__vat_moc_chim_gio": "stone__vat_moc_chim_gio",
+  "D/dinh_giong/foliage__vat_moc_to_may": "foliage__vat_moc_to_may",
+  "D/dinh_giong/stone__vat_moc_vong_dong": "stone__vat_moc_vong_dong",
+  "D/dinh_giong/wood__cau_day_a_mat": "wood__cau_day_a_mat",
+  "D/dinh_giong/wood__cau_day_a_lan_can_sau": "wood__cau_day_a_lan_can_sau",
+  "D/dinh_giong/wood__cau_day_a_lan_can_truoc": "wood__cau_day_a_lan_can_truoc",
+  "D/dinh_giong/wood__cau_day_b_mat": "wood__cau_day_b_mat",
+  "D/dinh_giong/wood__cau_day_b_day_trai": "wood__cau_day_b_day_trai",
+  "D/dinh_giong/wood__cau_day_b_day_phai": "wood__cau_day_b_day_phai",
+  "D/dinh_giong/magic__suoi_hoi_dinh_giong/png": "magic__suoi_hoi_dinh_giong",
+  "D/dinh_giong/stone__bia_dinh_giong/png": "stone__bia_dinh_giong",
+  "D/dinh_giong/accent__goi_y_loi_an_dinh_giong/png": "accent__goi_y_loi_an_dinh_giong",
+  "D/dinh_giong/stone__phu_dinh_giong": "stone__phu_dinh_giong",
+  "D/dinh_giong/wood__loi_dinh_giong_duong_mo_ngang": "wood__loi_dinh_giong_duong_mo_ngang",
+  "D/dinh_giong/wood__loi_dinh_giong_duong_mo_doc": "wood__loi_dinh_giong_duong_mo_doc",
+  "D/dinh_giong/wood__loi_dinh_giong_duong_khoa_ngang": "wood__loi_dinh_giong_duong_khoa_ngang",
+  "D/dinh_giong/wood__loi_dinh_giong_duong_khoa_doc": "wood__loi_dinh_giong_duong_khoa_doc",
+  "J/map_darklamp_clock": "Phố Đồng Hồ Tắt",
+  "J/map_darklamp_fountain": "Quảng Trường Đài Cạn",
+  "J/map_darklamp_citadel": "Cổng Thành Lớn",
+  "J/map_darklamp_library": "Thư Viện Chìm",
+  "J/map_darklamp_lighthouse": "Tháp Hải Đăng",
+  "J/map_coast_sunken": "Thành Chìm",
+  "J/map_coast_whirl": "Hang Xoáy Nước",
+  "J/map_ruins_workshop": "Xưởng Tượng",
+  "J/map_sleepless_gate": "Cửa Thung Mộng",
+  "J/map_sleepless_loom": "Bãi Khung Dệt",
+  "J/map_sleepless_hill": "Đồi Đồng Hồ Cát",
+  "J/map_sleepless_village": "Làng Mộng",
+  "J/map_sleepless_shade": "Rừng Bóng",
+  "J/map_storm_landing": "Bến Gió Lên",
+  "J/map_storm_isles": "Quần Đảo Neo Xích",
+  "J/map_storm_eyrie": "Đài Chim Gió",
+  "J/map_storm_nest": "Tổ Mây",
+  "J/map_storm_rods": "Cột Thu Lôi",
+  "J/map_turtle_shore": "Bờ Mai Nứt",
+  "J/map_turtle_ridge": "Sống Lưng Rùa",
+  "J/map_turtle_crown": "Ngọn Cây Mai",
+  "J/map_turtle_fossil": "Hốc Hóa Thạch",
+  "J/map_turtle_slide": "Vực Sạt Lở",
+  "J/thanh_chim": "Thành Chìm",
+  "J/hang_xoay_nuoc": "Hang Xoáy Nước",
+  "J/xuong_tuong": "Xưởng Tượng",
+  "J/thanh_den_tat": "Thành Đèn Tắt",
+  "J/dinh_giong": "Đỉnh Giông Trôi",
+  "J/dao_mai_rua": "Đảo Mai Rùa",
+  "J/thung_khong_ngu": "Thung Lũng Không Ngủ",
+  "K/khoang_lang": "Khoảng Lặng",
+  "K/the_hollow": "The Hollow",
+  "L/chimera_thornfang": "Nanh Gai",
+  "L/chimera_forgewing": "Cánh Lò",
+  "L/chimera_wreckmaw": "Hàm Tàu Đắm",
+  "L/chimera_idol_warden": "Tượng Ba Mặt",
+  "L/chimera_quakeback": "Lưng Địa Chấn",
+  "L/chimera_tempest": "Quái Thú Giông",
+  "L/chimera_nightterror": "Cơn Mộng Dữ",
+  "L/chimera_blackout": "Bóng Tắt Đèn",
+  "L/chimera_hollow_pack": "Bầy Hợp Thể",
+  "L/chimera_first_wound": "Vết Nứt Đầu Tiên",
+  "L/void_mite": "Ký Sinh Hư Không",
+  "L/void_stalker": "Kẻ Rình Hư Không",
+  "L/guard_hollow_armor": "Giáp Rỗng",
+  "L/guard_one_voice": "Đàn Một Giọng",
+  "L/guard_crooked_mirror": "Gương Méo",
+  "L/umbra_vessel": "Vỏ Chứa Của Umbra",
+  "M/khung": "Khung và điểm phát",
+  "M/nhom": "Nhịp chuyển động",
+  "M/vung": "Năm tranh, ba khóa, C23",
+  "M/thu": "Ba ca thử",
+  "M/khoa": "Ba map khóa",
+  "M/nguon": "Nguồn D và E/F",
+  "N/so": "Sổ công việc",
+  "N/bao-cao": "Bàn giao",
+  "N/zip": "Sao lưu",
+  "F/concept/D02_vo_chua": "Vỏ Chứa Của Umbra",
+  "F/concept/D03_cu_thach_moc_re": "Cự Thạch Mọc Rễ",
+  "F/concept/D04_chim_bao_mu": "Chim Bão Mù",
+  "F/concept/D05_buom_mat_ngu": "Bướm Đêm Mất Ngủ",
+  "F/concept/D06_ke_nuot_den": "Kẻ Nuốt Đèn",
+  "F/concept/D07_can_ve_giap_rong": "Giáp Rỗng",
+  "F/concept/D08_can_ve_dan_mot_giong": "Đàn Một Giọng",
+  "F/concept/D09_can_ve_guong_meo": "Gương Méo"
+ },
+ "nhan_dien": []
+}

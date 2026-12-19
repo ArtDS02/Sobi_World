@@ -144,6 +144,13 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Chân Núi U9-2 mặt đất mịn hơn nhưng túi trái vẫn ra hình ô ở x14–175 y320–482 | Lớp màu loang chỉ làm dịu vân. Bờ ô vẫn đọc thành bốn cạnh ở ảnh xám | Riêng bờ đất nên có vết xói lõm và chân đá lệch, tránh đường bao bốn cạnh |
 | Chân Núi U9-3 bớt ô vuông nhưng vân xiên cùng hướng còn rõ trên nền và đá | Mô tả bờ xói thay được hình túi trái, không đổi sự lặp nét giữa vật liệu. 151/155 mẫu sàn và 91/102 mẫu đá cùng chiều | Xem cả 960, 1920 và ảnh xám, đo sai phân hai hướng trên nhiều vùng để định vị vân trước khi xét lưới |
 | Loại tranh vì có vân mà mẫu Rừng Sâu cũng có | Chưa đo mẫu gốc để hiệu chuẩn | Cổng thẩm mỹ phải đặt tương đối so với mẫu đã duyệt, đo trên chính mẫu trước khi dùng làm ngưỡng. |
+- Chân Núi U9-4 · Hai cổ cũ đã đủ, nhưng còn 4 lát hẹp dù nới tối đa. Tại (38,125 / 17,125) khoảng px (996,448) chỉ 4 ô, tại (25,875 / 25,375) px (676,663) gần cầu chỉ 4,046875. Phải chừa đất cho cả hai phía nham và đầu cầu.
+- Bãi Vỏ Sò U9-1 · Cửa nam (52,39) px (1219,929) chỉ 42,0625% cát, P3 44%. Bọt sóng và nước phủ quá nửa. Atlas báo exitBlocked. Cần kéo cát qua hẳn khung dưới.
+- Vịnh Đắm Tàu U9-1 · Mũi giữa co vào làm (47,27) px (1241,719) của g_c3_e rơi trên đá và nước, cả hai phép đo cho 0% cát. Mép (57,0) cũng thiếu. Cần nới bờ phía đông của các mũi cát.
+- Bãi Vỏ Sò U9-2 · Vân vùng px (765,483) và toàn bãi nhất hướng 0,546341 vượt 0,538 dù biên độ thấp. Giảm nét kéo dài, chuyển sang chấm loang.
+- Vịnh Đắm Tàu U9-2 · Nhất hướng 0,560612 vượt 0,538, xem px (356,384). Cần tản hướng cọ trên cát và soi kỹ túi x416–580 y748–905.
+- Bãi Vỏ Sò U9-3 · Tại (46,375 / 22,125) px (1077,520), bờ đá đối diện vũng nhỏ chỉ chừa 2,453125 ô, P3 giao tia 2,467265. 31 phương án giữ ít nhất 6/10 ô nước đều thiếu rộng. Cần rút mũi đá phía trên vũng.
+- Vịnh Đắm Tàu U9-3 · Nắn 94 ô trên bản sao, đủ C20–C24 và P3 rộng 4,762208 ô. Ô chặn (34,9) px (901,248) ngay sát lối chính và NPC (34,10) trông 100% như cát. Mở ô này làm mất lỗ chặn duy nhất. Cần thể hiện gờ đá chìm riêng ở đây.
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.

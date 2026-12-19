@@ -334,7 +334,66 @@
    "dung": 1,
    "con": 0,
    "ly_do": "Chỉ giữ đủ bề rộng cát ở đầu túi tây bằng cách thu gờ đá về phía đá. Giữ nguyên hõm và tuyến."
-  }
+  },
+  "U9": [
+   {
+    "id": "B/map_coast_cove",
+    "lan": 1,
+    "brief": "dot-codex-20261219-07/map/map_coast_cove/U9-1/BRIEF.md",
+    "prompt": "dot-codex-20261219-07/map/map_coast_cove/U9-1/prompt.json",
+    "prompt_sha": "c0fd2b6eace5d5d067d31fe489f6898189657e2c722bee1320c9a2093902d08c",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_cove/so-do.png": "c23f8e8ee36c4f5af0ccde165a7ba286551b9abb52ee93789a901539232fb668",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Vịnh đã trượt các bản cũ. Khởi đầu U9 với sơ đồ lượn nhẹ, đánh dấu hõm A1 bằng cát ẩm.",
+    "them": "",
+    "ket_qua": "truot",
+    "cong": "B3b",
+    "tep": "dot-codex-20261219-07/map/map_coast_cove/U9-1/goc.png",
+    "sha": "022d79104fbe79a36c053f668bcef89b32de67450427afb74164b5c0ae1f32c6",
+    "bang_chung": "dot-codex-20261219-07/map/map_coast_cove/U9-1/soi.md",
+    "soi": "Cát ấm, hõm nhỏ rõ. Nước liền mạch, gờ đá vát, không góc bo đều, không vật đứng. Vân mờ hơn mẫu ở cả hai cỡ. Mũi giữa co vào làm (47,27) px (1241,719) của g_c3_e rơi trên đá và nước, cả hai phép đo cho 0% cát. Mép (57,0) cũng thiếu. Cần nới bờ phía đông của các mũi cát."
+   },
+   {
+    "id": "B/map_coast_cove",
+    "lan": 2,
+    "brief": "dot-codex-20261219-07/map/map_coast_cove/U9-2/BRIEF.md",
+    "prompt": "dot-codex-20261219-07/map/map_coast_cove/U9-2/prompt.json",
+    "prompt_sha": "01d3f1512cc30e2a8250890f8ee58a66dbeaa76fc9d21ad1fa51c0552e881534",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_cove/so-do.png": "c23f8e8ee36c4f5af0ccde165a7ba286551b9abb52ee93789a901539232fb668",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Chỉ thay độ vươn sang đông của các mũi cát.",
+    "them": "Bồi thêm cát khô dọc phía phải các mũi cát, nhất là bán đảo giữa cần nở rộng sang phải trùm hẳn lên x47 y27 và x43 y20. Cát bắc chạm mép trên qua x57. Mỗi vị trí này nằm sâu trong nền cát, cách nước và đá một ô.",
+    "ket_qua": "truot",
+    "cong": "B3a",
+    "tep": "dot-codex-20261219-07/map/map_coast_cove/U9-2/goc.png",
+    "sha": "b02e93d9021146f57f50890f50ec72f540a1874e8965377098acac079e4aa52f",
+    "bang_chung": "dot-codex-20261219-07/map/map_coast_cove/U9-2/soi.md",
+    "soi": "Nước rõ, cát ấm, vân chéo cùng hướng ở hai cỡ và túi sát hầm còn bo. Nhất hướng 0,560612 vượt 0,538, xem px (356,384). Cần tản hướng cọ trên cát và soi kỹ túi x416–580 y748–905."
+   },
+   {
+    "id": "B/map_coast_cove",
+    "lan": 3,
+    "brief": "dot-codex-20261219-07/map/map_coast_cove/U9-3/BRIEF.md",
+    "prompt": "dot-codex-20261219-07/map/map_coast_cove/U9-3/prompt.json",
+    "prompt_sha": "868c1a97a8b93b6c847977004d18ef61b052b68bdfd337c7ae762f3b48f77cc9",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_cove/so-do.png": "c23f8e8ee36c4f5af0ccde165a7ba286551b9abb52ee93789a901539232fb668",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Chỉ đổi cách đặt nét trên cát.",
+    "them": "Với lớp cát, đặt cọ bằng cách chạm màu lan ra xung quanh, rìa loang mềm không đều và chấm mờ xen kẽ cỡ lớn nhỏ. Đổi hướng ngẫu nhiên sau từng nét, bỏ hẳn các nét kéo dài để mặt cát êm mắt.",
+    "ket_qua": "truot",
+    "cong": "B3b",
+    "tep": "dot-codex-20261219-07/map/map_coast_cove/U9-3/goc.png",
+    "sha": "5bf4230fc2505bb34bfa54602bcb4a3f3387908539ef6ca9ecc910bf8da17c61",
+    "bang_chung": "dot-codex-20261219-07/map/map_coast_cove/U9-3/soi.md",
+    "soi": "Cát loang dịu, nước liền, hõm A1 trống, bờ gãy tự nhiên, không vật đứng hay chữ. Vân mịn không vượt mẫu. Nắn 94 ô trên bản sao, đủ C20–C24 và P3 rộng 4,762208 ô. Ô chặn (34,9) px (901,248) ngay sát lối chính và NPC (34,10) trông 100% như cát. Mở ô này làm mất lỗ chặn duy nhất. Cần thể hiện gờ đá chìm riêng ở đây."
+   }
+  ]
  },
  "B/map_mountain_foot": {
   "luot": 3,
@@ -490,6 +549,25 @@
      "B3b": "truot",
      "tep": "dot-codex-20261219-06/map/M5.md"
     }
+   },
+   {
+    "id": "B/map_mountain_foot",
+    "lan": 4,
+    "brief": "dot-codex-20261219-07/map/map_mountain_foot/U9-4/BRIEF.md",
+    "prompt": "dot-codex-20261219-07/map/map_mountain_foot/U9-4/prompt.json",
+    "prompt_sha": "9b6da5f410caab8d8df60a4e36c1ca5d9bab49a0cfa69246165ae9aac6c5435a",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_mountain_foot/so-do.png": "b55ac1825dc74f4bceafd84be9c21233a6f8a3b79234a7e890e7eb7dab08c24d",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Chỉ nới bờ phía trong tại hai cổ hẹp tây và nam, không thay cửa atlas.",
+    "them": "Lưu ý duy nhất về bề rộng theo ảnh bố cục đã nới phía trong: giữ mép ngoài các cửa, cho nền đất hồng mịn phình mềm vào trong vách tại hai chỗ thắt, gần cửa tây (x5 y23) và gần cửa nam (x44–45 y30). Mặt đi ở hai điểm này cần rộng thoáng, trọn màu đất, cửa không lệch và bờ xói vẫn tự nhiên.",
+    "ket_qua": "truot",
+    "cong": "B3b",
+    "tep": "dot-codex-20261219-07/map/map_mountain_foot/U9-4/goc.png",
+    "sha": "ff9ec27bdac3ea9b9a3c29f69b67ad310007c5b73e3ac9fecc03d38fe52887fc",
+    "bang_chung": "dot-codex-20261219-07/map/map_mountain_foot/U9-4/soi.md",
+    "soi": "Túi tây vát xiên, đá đan vào bờ, không khối bo, màu tro phân biệt được lối, vân không đậm hơn mẫu. Hai rạch nham liền theo P3, không vật và chữ. Hai cổ cũ đã đủ, nhưng còn 4 lát hẹp dù nới tối đa. Tại (38,125 / 17,125) khoảng px (996,448) chỉ 4 ô, tại (25,875 / 25,375) px (676,663) gần cầu chỉ 4,046875. Phải chừa đất cho cả hai phía nham và đầu cầu."
    }
   ]
  },
@@ -685,6 +763,65 @@
     "sha": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
     "M4": "chua_kiem",
     "ly_do": "Bỏ trần cam cho cát. Bề rộng đủ, chờ phiếu CP3 về màu và hình. Dừng vì 3/3, chưa kết luận đạt."
+   }
+  ],
+  "U9": [
+   {
+    "id": "B/map_coast_beach",
+    "lan": 1,
+    "brief": "dot-codex-20261219-07/map/map_coast_beach/U9-1/BRIEF.md",
+    "prompt": "dot-codex-20261219-07/map/map_coast_beach/U9-1/prompt.json",
+    "prompt_sha": "ea5a149164c49ae46c6c29039d30ce321b6a72aaec5ae6eed6f954a226f9c364",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/so-do.png": "462feb69924cd2269c59d0ccb220c75169027f901c1b6cd89d16f73726c74d0a",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Bãi đã trượt các bản cũ. Khởi đầu U9 với sơ đồ lượn nhẹ và cát kem thoáng.",
+    "them": "",
+    "ket_qua": "truot",
+    "cong": "B3b",
+    "tep": "dot-codex-20261219-07/map/map_coast_beach/U9-1/goc.png",
+    "sha": "d65575dcbe9867a4bc907c40fac39c8c95576df00c120d41a93a25e55bf3dd0d",
+    "bang_chung": "dot-codex-20261219-07/map/map_coast_beach/U9-1/soi.md",
+    "soi": "Cát mật nhạt, đường rộng sáng, gờ tan vào bờ. Hai vũng và biển rõ, không vật đứng hay ô bo đều. Vân chìm hơn mẫu ở hai cỡ. Cửa nam (52,39) px (1219,929) chỉ 42,0625% cát, P3 44%. Bọt sóng và nước phủ quá nửa. Atlas báo exitBlocked. Cần kéo cát qua hẳn khung dưới."
+   },
+   {
+    "id": "B/map_coast_beach",
+    "lan": 2,
+    "brief": "dot-codex-20261219-07/map/map_coast_beach/U9-2/BRIEF.md",
+    "prompt": "dot-codex-20261219-07/map/map_coast_beach/U9-2/prompt.json",
+    "prompt_sha": "e8813fbd3ad19510750b63b5e0b0284419e648f926c88423e475d89515fc2d03",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/so-do.png": "462feb69924cd2269c59d0ccb220c75169027f901c1b6cd89d16f73726c74d0a",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Chỉ thay cách cát chạm cạnh dưới ở cửa nam.",
+    "them": "Ở cửa NAM, cho doi cát x51–57 vươn xa ra ngoài mép dưới khung tranh, hai bờ mở loe ra trước khi ra khỏi khung. Suốt dải x52–56 ở đáy ảnh là cát khô hoàn toàn, bọt sóng dạt sang hai bên, tuyệt đối không lượn vào dưới chân lối.",
+    "ket_qua": "truot",
+    "cong": "B3a",
+    "tep": "dot-codex-20261219-07/map/map_coast_beach/U9-2/goc.png",
+    "sha": "a1fe521c00e34ce3260183170e432258719309b05815e5a6b2d3819d0016e999",
+    "bang_chung": "dot-codex-20261219-07/map/map_coast_beach/U9-2/soi.md",
+    "soi": "Cửa nam loe đúng ý. Màu cát đạt. Đường vân chéo vẫn thấy ở giữa bãi khi soi hai cỡ. Vân vùng px (765,483) và toàn bãi nhất hướng 0,546341 vượt 0,538 dù biên độ thấp. Giảm nét kéo dài, chuyển sang chấm loang."
+   },
+   {
+    "id": "B/map_coast_beach",
+    "lan": 3,
+    "brief": "dot-codex-20261219-07/map/map_coast_beach/U9-3/BRIEF.md",
+    "prompt": "dot-codex-20261219-07/map/map_coast_beach/U9-3/prompt.json",
+    "prompt_sha": "c78131f5249c62fdfc0cd63e9708313e8b2c69a18609cc048babf1b96d5e9ae0",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/map/map_coast_beach/so-do.png": "462feb69924cd2269c59d0ccb220c75169027f901c1b6cd89d16f73726c74d0a",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Chỉ đổi cách đặt nét trên cát.",
+    "them": "Trên cát, dùng kỹ thuật chấm màu loang tròn mềm nhiều cỡ, xoay cọ ngẫu nhiên sau mỗi lần chạm. Màu chỉ thấm nhẹ ra mọi phía, không kéo cọ thành vệt dài dù mờ.",
+    "ket_qua": "truot",
+    "cong": "B3b",
+    "tep": "dot-codex-20261219-07/map/map_coast_beach/U9-3/goc.png",
+    "sha": "747f5a9f8fbd7f05519eb8850c5fcac4c3724867f33573430db454c0f80d2fb2",
+    "bang_chung": "dot-codex-20261219-07/map/map_coast_beach/U9-3/soi.md",
+    "soi": "Cát lúa mì, hai vũng nước, bờ xói tự nhiên và cửa nam đã mở. Đáy túi bắc thuôn lệch. Vân cọ phân tán không lấn mẫu. Tại (46,375 / 22,125) px (1077,520), bờ đá đối diện vũng nhỏ chỉ chừa 2,453125 ô, P3 giao tia 2,467265. 31 phương án giữ ít nhất 6/10 ô nước đều thiếu rộng. Cần rút mũi đá phía trên vũng."
    }
   ]
  },

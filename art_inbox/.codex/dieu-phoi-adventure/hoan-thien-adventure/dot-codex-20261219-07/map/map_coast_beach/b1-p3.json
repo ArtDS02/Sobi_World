@@ -1,0 +1,32 @@
+{
+ "streaks": [
+  91,
+  71
+ ],
+ "atlas": [
+  [
+   "map_coast_beach",
+   "map_coast_cove",
+   "S",
+   36,
+   []
+  ],
+  [
+   "map_coast_beach",
+   "map_coast_reef",
+   "E",
+   40,
+   []
+  ],
+  [
+   "map_coast_beach",
+   "map_forest_marsh",
+   "W",
+   40,
+   []
+  ]
+ ],
+ "tam_cu": 1843,
+ "nuoc": 6,
+ "loi": 0
+}

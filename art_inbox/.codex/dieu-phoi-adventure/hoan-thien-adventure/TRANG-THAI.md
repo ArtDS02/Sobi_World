@@ -1,7 +1,14 @@
-# Adventure · Đợt 06 · 19/12/2026
-- Mốc ui-popup-standard abcd02ba886574b6aa0e4a616cbed96b998b7442 trước commit. U8.2 chỉ đọc bc1730b4. Không push.
-- G8 đã kiểm, chưa xong §0. Báo cáo dot-codex-20261219-06/BAO-CAO.md. Chờ QĐ6, B4 hết lượt Chân Núi và chưa có gameplay cho 48 loài, 8 nền. Không push.
-- [('dừng, chờ chủ', 854), ('đã tích hợp', 66), ('khóa theo lệnh chủ', 21)]
+# Adventure · Đợt 07 · 19/12/2026
+- Mốc ui-popup-standard ea5d1fa8ee67405fd2ae6676d224bfe34148a827 trước commit. U8.2 chỉ đọc bc1730b4. Không push.
+- M5 0/3. Chờ cấp thêm 1 lượt mỗi ca, lý do trong map/M5.md. G6–7 chưa mở. 81 bộ WebP, 33 dùng thật, 48 dự phòng. Xem dot-codex-20261219-07/BAO-CAO.md.
+- [('dừng, chờ chủ', 758), ('khóa theo lệnh chủ', 117), ('đã tích hợp', 66)]
+
+Quyết định của tôi:
+1) Dung lượng: chọn C WebP 90. Giữ PNG gốc trong art_inbox. Trước khi thay, chụp trận thật so viền và chi tiết với bản PNG trên ít nhất 5 loài; lỗi thấy rõ thì báo, không thay. Không push, không viết lại lịch sử Git.
+2) Chân Núi: trước khi dùng lượt, thử nắn lưới ở hai cổ hẹp trong luật lệch tranh–lưới (ô đi được trông như đá dưới 50%), giữ mép atlas. Nếu vẫn dưới 4,5 ô thì cấp thêm 1 lượt theo đề xuất M5.
+3) Mở luôn Bãi Vỏ Sò và Vịnh Đắm Tàu theo cách U9 (chấm lại trước, tối đa 3 lượt mỗi ca), không chờ Chân Núi. Mở lô khi ≥ 2/3 ca đạt.
+4) 48 bộ trận chưa có quái trong enemies.json: giữ nguyên, không thêm gameplay.
+Xác nhận phạm vi: Đổi định dạng cả 81 bộ, giữ PNG gốc và không thêm gameplay.
 
 BỔ SUNG 2 CHO PROMPT-CODEX-HOAN-THIEN.txt (chủ dự án, 2026-12-19, sau mốc 953696d6)
 
@@ -191,8 +198,8 @@ Vẫn giữ:
 
 ## SHA-256
 518d52828316dd6b8ec33cf1b79db149894693c423b068c4284d14cae7f4c56e  duyet/DUYET-CP3-04.html
-7f434907f5add222cafe588e96a3ea7301c70c615a56b567f2a6bb453660bd79  so-trang-thai.json
-74b8f0c8c057173e139aed33f10fd97e5bc2a86f864519ea5764ef8d20ca3af3  so-luot.json
+d475480727e3b75a9bbf4eb9d041bb51f4720b7ba72e2eee4cda646a56f57986  so-trang-thai.json
+debe895d59cae6cd096c8fb0e4ceed3f096f0a83d3a043fece9b710adfbb3157  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
 b3b8358f8fe5ec54457d90fe4c3fcf467c014b37433699a32b4e25c5d7c169f9  ../PROMPT-CODEX-HOAN-THIEN.txt
@@ -203,7 +210,7 @@ c3c06077f4a2e8cbd648ab9a57fe73e8d1dca2b3e94b53cb1bb98946fa90d30b  duyet/DUYET-CA
 4e6721d1d8fb17ef6b50f58bf63da8941f8ad6701f467832713a722be8ad7449  duyet/DUYET-CP4.html
 ecad35d8916178b066d8bb40f863560af8a5138740e6f2a76f186c58bbe408a6  duyet/DUYET-T9.html
 c3b2ed288a257e7a58df250851056952457c487c20526918892e6b256461b07e  dot-codex-20261219-02/BAO-CAO.md
-08b123adda20de7f796d9f36e2766a521f95d1592f4f6ab32f40c783d7e24d50  ../../../../docs/maps/MAP_2D_LESSONS.md
+5a45a2c51bca8ae40d2816e132d95731b642a780bfb059b171f7ceb822f07fda  ../../../../docs/maps/MAP_2D_LESSONS.md
 8913cab0c3a26249dd16d6d0b648d1f2a348ba9843768f8ae95ac200ac976852  dot-codex-20261219-02/kiem/u6.json
 365199f2ca37d4dd466c6a092cd20ca50634cb581b1d91f22e8bb784676afa35  dot-codex-20261219-02/kiem/trang.json
 be870f586c705dffa818b7ab07fda7a978998d1216822e82eb3359ad0ddc50f4  dot-codex-20261219-02/tran/phan-loai.tsv
@@ -283,7 +290,7 @@ ac64936b15b9d264efb6e4627a1fecadff44892cdb67b2699ba9c1281a8676f1  dot-codex-2026
 b83c695679e5533d717822204d320df7f8a4caf7f4ee620a4a3e5d53dfda1e10  dot-codex-20261219-05/map/B4.md
 ff632410b0d8b435a2b05471b04453b74472e43a44735590eb3308b386be1218  dot-codex-20261219-05/map/cong-kiem.json
 d03beafc6ebfff9401414c441faa4054286b3c692f293861428c09c2f66881c7  dot-codex-20261219-05/tran/mau/kiem-anh.json
-d1e35773cedc86bda1c30db5055c62cbf67e6ff9567ab352d89d643502433561  ../../../../public/assets/manifest/assets.json
+6dd8cf83d44df1fd533405aea9eaa582ac73910b3f01e84469ab3ac07abec904  ../../../../public/assets/manifest/assets.json
 5df41872eff60ededf3a9b3964c4faca51ec80e68c6c2b762ba9e84a38dd4ee4  ../../../../src/areas/adventure/ui/battleDrawings.json
 64f4aa52162a3afcca6ba7b20595d1c4637f54b3699c2fe4bc605ec929c60b84  dot-codex-20261219-05/tran/chan.json
 1df4791c64ec8b729b3cf715b62654c2f9b061911b025dc33a4be4657b81a830  dot-codex-20261219-05/tran/chinh/kiem-anh.json
@@ -348,8 +355,8 @@ c2c1f876dc5909d3e8eed636c6b749e3c46d76ff217d961dc266f339080982d9  dot-codex-2026
 3052a532c822021101eb5c15d69df5d7ad1d1b34d34f30b180ddf12f2d02a584  dot-codex-20261219-06/tran/bo4/plan.json
 054b615eae01624beed78bb164c4ca8a95ddc7d62998d6c95d336727e6ad8553  dot-codex-20261219-06/map/so.json
 3f8bf9e32a17d0e8f27087b9037aab4b5e85b2eae138281fd1d1afd9953fbd82  dot-codex-20261219-06/map/cham.json
-af69bbf01a9051754a26f7c0e426d1f0cd08c392699aa29f21a7394c2ae5eba1  ../../../../docs/PROGRESS.md
-7a2b7cbfa7810b39550d9cb7c14ab04f9a3f79cc1245869ced9566e81a565199  ../../../../docs/ASSET_TODO.md
+0dd5abc104202d0753ff3315435c40fd310e7506b256670b5c9fa69e57b750fa  ../../../../docs/PROGRESS.md
+123a09e3e5a4bf11595126beccc0bf4df32884567ed7d21d46118fc9b9111b47  ../../../../docs/ASSET_TODO.md
 10d8503fde1fb4870f5dbe501e47a7000711e0af0bc53f0a18cf0b17b2ed0781  ../../../../docs/decisions/098-adventure-kiem-tranh-va-tran.md
 857fbf4ff4fef68bb6fa6163ffc740d4afc85963a34b4ac607502451e8b5f577  dot-codex-20261219-06/map/b3b/ket.json
 7b4bc631685784223465c09ccf6b4d7afbac66075d9858c2f3a10704b69af4fd  dot-codex-20261219-06/map/b3b/di.json
@@ -363,8 +370,168 @@ bb4a1a815622ce8981cdbe44d4e6d8f8ca8e93c98b78b6f3e027ed959864ae36  dot-codex-2026
 2c62b1a8c001ce956f794697a9526e77ee769f62c15935256884749380893856  dot-codex-20261219-06/BAO-CAO.md
 6e71895d4c675baee4100fa259db54f002ee6e06f65d71eddfee0e71303bd2ef  dot-codex-20261219-06/kiem/check-g8.log
 d323320f15fca09334b992c0dde18e9166461e465a0c382ce35c69510dbf1eeb  dot-codex-20261219-06/kiem/release.log
+31bb4a9697148ec99416afe1f634f57ecf281194db6f0a3699736e4fa66f4bc9  dot-codex-20261219-07/kiem/cong-kiem.json
+137092db82d2a7e10709dc3f2ebcddba98a280492c147fda54414de37de2fc38  dot-codex-20261219-07/QUYET-DINH.txt
+d4654562a14c631a0dc604322abbc929694660322e918b57c42a9ecefe2b778e  dot-codex-20261219-07/nen/nguon.json
+874105a67063b636e674259caed146d0cbfc23bca18c15f6d7f64dca4fb3b164  dot-codex-20261219-07/map/nan.json
+9b6da5f410caab8d8df60a4e36c1ca5d9bab49a0cfa69246165ae9aac6c5435a  dot-codex-20261219-07/map/map_mountain_foot/U9-4/prompt.json
+9abd0062a188a7c03262cb015034f15d3a0086c1ae8052364966ae5c0c967d89  dot-codex-20261219-07/map/map_mountain_foot/U9-4/BRIEF.md
+a73ce3502c691c4f2abd8351c43bfcbf60a39c3b976052f34f853daa3b325913  dot-codex-20261219-07/map/map_mountain_foot/b1.json
+fb3e068270f664c3e2886215560bfaa05f0fad143bf72a51d41c6077f9d873a8  dot-codex-20261219-07/map/map_mountain_foot/b1-p3.json
+b55ac1825dc74f4bceafd84be9c21233a6f8a3b79234a7e890e7eb7dab08c24d  dot-codex-20261219-07/map/map_mountain_foot/so-do.png
+2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0  ../../tron-bo-adventure/tham-chieu/nen-rung-sau.png
+e49235d61e293a444add1503e3b4bbcc78d91282e867aab6e42e6f5cd9553eef  dot-codex-20261219-07/nen/vien/SO.md
+03ff9b45ee73a8774a8f0b5695168bfa2abe5fb3b40434b09327ccf8c29a29e5  dot-codex-20261219-07/nen/vien/ssim.json
+41f76a15197a3986ade51b71990db5510ab206948c955423927e9d4fd274e5a1  dot-codex-20261219-07/nen/goi.json
+07048f81afb6a5b0f1ba108c76c9319694ad9ff76be4a37df891bce20219f4f3  dot-codex-20261219-07/nen/ket.json
+ea5a149164c49ae46c6c29039d30ce321b6a72aaec5ae6eed6f954a226f9c364  dot-codex-20261219-07/map/map_coast_beach/U9-1/prompt.json
+6ffb1cd02e11db1cf0a1beba9b8d55fffb2d4013d1fce394be39fedb8c248c2b  dot-codex-20261219-07/map/map_coast_beach/U9-1/BRIEF.md
+c1f10fcfa90ff06f1bb16595e2c2020aa185acbbb425ae4edf902c72037c7c53  dot-codex-20261219-07/map/map_coast_beach/b1.json
+0163ec9fce68d7036a33e90b9da2aea0c2533fb179b9c9ad531327372b7b2b98  dot-codex-20261219-07/map/map_coast_beach/b1-p3.json
+462feb69924cd2269c59d0ccb220c75169027f901c1b6cd89d16f73726c74d0a  dot-codex-20261219-07/map/map_coast_beach/so-do.png
+c0fd2b6eace5d5d067d31fe489f6898189657e2c722bee1320c9a2093902d08c  dot-codex-20261219-07/map/map_coast_cove/U9-1/prompt.json
+ba3bfd58c3811bbac897eb64ec3d51fc6e5fd94aed289fe29b04128066f06696  dot-codex-20261219-07/map/map_coast_cove/U9-1/BRIEF.md
+6605a6ef34a6b892bee118d8c9de30f79d592a51466f7ab7684ae7b8f30aac50  dot-codex-20261219-07/map/map_coast_cove/b1.json
+cf10d8e29bd71abe6c6ab11c12dbdf51f61938d67073955de8cea519f8af5a26  dot-codex-20261219-07/map/map_coast_cove/b1-p3.json
+c23f8e8ee36c4f5af0ccde165a7ba286551b9abb52ee93789a901539232fb668  dot-codex-20261219-07/map/map_coast_cove/so-do.png
+ff9ec27bdac3ea9b9a3c29f69b67ad310007c5b73e3ac9fecc03d38fe52887fc  dot-codex-20261219-07/map/map_mountain_foot/U9-4/goc.png
+5c8da0d477b80ace38dfb95f98f39dc7691ccbffc624304c97c6a0d18b74c6bb  dot-codex-20261219-07/map/map_mountain_foot/U9-4/so.json
+9e565c09692bcec61f6c16f619d9f4061b4089799a862096daa3dad9bf49b4d7  dot-codex-20261219-07/map/map_mountain_foot/U9-4/qd3.json
+302d755936826c0a314dfe14e1f88d9fd6101b7131d7110e99fbf9e5c45ac63d  dot-codex-20261219-07/map/map_mountain_foot/U9-4/toi.jpg
+b580057b7857f4fbd5d1cb7a71de342922997543f478d6367ae4a5c3d5e52a6b  dot-codex-20261219-07/map/map_mountain_foot/U9-4/sang.jpg
+a670c4da09c78b85ad9a484438a0a2614e35916fe0faed9e9c0c4a3a5424b7dc  dot-codex-20261219-07/map/map_mountain_foot/U9-4/xam.jpg
+81eb461bd06560787558ed4d7745114cf2408d6717115172a5398db54ef4c0e6  dot-codex-20261219-07/map/map_mountain_foot/U9-4/-1-960.png
+8a423c11fed073d6663aaa0051fe2a7e5fe462b68eadfb31ed17b3692dfeeece  dot-codex-20261219-07/map/map_mountain_foot/U9-4/-1-1920.png
+e3f5de57f63210dab447031d576b3dd678aa6a92820c0c013118a3fe7c1c66dd  dot-codex-20261219-07/map/map_mountain_foot/U9-4/b3b/ket.json
+26e79a7882bef056153d64eca9f6a0dc6630ec53c67aad01f30e4b6797bc5e9d  dot-codex-20261219-07/map/map_mountain_foot/U9-4/b3b/di.json
+90d591a3cf132b77e1013c9e69067cbdfc628918d0c0fedce2f7eb62ca1a80f2  dot-codex-20261219-07/map/map_mountain_foot/U9-4/b3b/atlas.png
+ea0beb23aa6acf2f72c7b7cc6f92dafffe2c0d5610fdb94de82ea61e71971c4a  dot-codex-20261219-07/map/map_mountain_foot/U9-4/b3b/game.png
+9956e822789a1b18149004907f3972fb00da1ecb95e99d0c7d5f5d3c0422da19  dot-codex-20261219-07/map/map_mountain_foot/U9-4/b3b/luoi.png
+7c815f224d17e3bb7faabcee4077891bbeab2ef05820fd2b2362518a73faf839  dot-codex-20261219-07/map/map_mountain_foot/U9-4/b3b/thu-m1.json
+0efc2f8dd0fc5d3ce3febad3c8432af2d6462bafa006eb1c2058c5fd616da0c7  dot-codex-20261219-07/map/map_mountain_foot/U9-4/p3.json
+5883b94eff74b9e7d34919c1687b22faa65cb8b83105688a3f43baa000fe32ff  dot-codex-20261219-07/map/map_mountain_foot/U9-4/soi.md
+d65575dcbe9867a4bc907c40fac39c8c95576df00c120d41a93a25e55bf3dd0d  dot-codex-20261219-07/map/map_coast_beach/U9-1/goc.png
+5b19e9bd03568f4c430c497501f73cbb3f9bfcae6e3f7fee74dc4aa1d779ad7b  dot-codex-20261219-07/map/map_coast_beach/U9-1/so.json
+ec87ebc3a4d1021b21e39cbedc71b61addd7c9f10d9731078b8ec7c2bc8fd242  dot-codex-20261219-07/map/map_coast_beach/U9-1/qd3.json
+ceb78831568102abdeeaf857df1c1d5e21553f6500361d10af5dac942a40ac5c  dot-codex-20261219-07/map/map_coast_beach/U9-1/toi.jpg
+f45d871b24cd08e97fc9600697302db30f98dfcd3ca099d7e2466b9c92f073d4  dot-codex-20261219-07/map/map_coast_beach/U9-1/sang.jpg
+b8a67a2d8f21aa0cf6ba0866a419d26d0597696b8dca264e13cd381e996355c5  dot-codex-20261219-07/map/map_coast_beach/U9-1/xam.jpg
+81feb7a254d1c95a2c1b2fd3b5b690b8857729e4030f546d825b93b142abc0cc  dot-codex-20261219-07/map/map_coast_beach/U9-1/-1-960.png
+95d4b41c47fccda3818799af0c2c076e255144b8d3c92885819a526ae5bff5a2  dot-codex-20261219-07/map/map_coast_beach/U9-1/-1-1920.png
+55d7691dea125cad5fa4a1a139fcdb75325f341ae72dc1b8f03e9bcbfc8d061e  dot-codex-20261219-07/map/map_coast_beach/U9-1/b3b/ket.json
+b1db115175fcf27f3ee41a2c14bddfc46a576271149ecd00f531bfa9b45e76ad  dot-codex-20261219-07/map/map_coast_beach/U9-1/b3b/di.json
+088eeaf11e88deb40f26d909704f3fc9c70d60e7a64d5e54c47e069212bb113d  dot-codex-20261219-07/map/map_coast_beach/U9-1/b3b/atlas.png
+4c200665c522f0e9ec96c77258210e567460e3af569a4b52527f75ac7cea7f94  dot-codex-20261219-07/map/map_coast_beach/U9-1/b3b/game.png
+2f1d374eb4e69814fd71299368d94b85fd4c1c22616e062adf4a96b6459fc534  dot-codex-20261219-07/map/map_coast_beach/U9-1/b3b/luoi.png
+8a871fecfda643f55d22aada2c2fcee8f565aea8de65391c44d8471bdd0c4b69  dot-codex-20261219-07/map/map_coast_beach/U9-1/b3b/thu-m1.json
+62424ce2baa806ecd5c0d2204efad869ce99b856fe8af5f3480efd2f85bdc682  dot-codex-20261219-07/map/map_coast_beach/U9-1/mep.json
+9f3c45b42f61ba809ca52de03a9b3fe856f5396104dde8ccb27ff6d77bfd1e3f  dot-codex-20261219-07/map/map_coast_beach/U9-1/mep.png
+c3bd62a941c17e86b797368d7d4a189acafaa473ddfb51018e90c7144afe11c8  dot-codex-20261219-07/map/map_coast_beach/U9-1/soi.md
+022d79104fbe79a36c053f668bcef89b32de67450427afb74164b5c0ae1f32c6  dot-codex-20261219-07/map/map_coast_cove/U9-1/goc.png
+7ee6ff15ea01a82e1fd2a387c2c7d63f3ca94d3589a01d16213466cfa1cc6e23  dot-codex-20261219-07/map/map_coast_cove/U9-1/so.json
+cf7e2d775f2487a2fd16dbcceeed4fab2680826d8083adb9e03e002b8305218e  dot-codex-20261219-07/map/map_coast_cove/U9-1/qd3.json
+9fc651f41490b218edca34d3e5064a3f375cbc937a9c64f1c049361d8e517d7b  dot-codex-20261219-07/map/map_coast_cove/U9-1/toi.jpg
+42eb25178e4b39645b32b3a956cb2c62d725af3b87ebe4291d33f933f3deec88  dot-codex-20261219-07/map/map_coast_cove/U9-1/sang.jpg
+cae7d7b81b26978002bbcd8821ccfca5d9fb1f3df53dba5097786a9c54d09bbe  dot-codex-20261219-07/map/map_coast_cove/U9-1/xam.jpg
+4ee44a225af68fd78e07f9c6aa89f7fec90e3b227335e9ea9c04a30a6665833a  dot-codex-20261219-07/map/map_coast_cove/U9-1/-1-960.png
+711316c0d628866afcdd207e0df2b64aacb6ddf8bf288c2c829683ad0241cca6  dot-codex-20261219-07/map/map_coast_cove/U9-1/-1-1920.png
+9d984825765f2be2bbc388e12088c515cc5617cb6c0aa2f4a44e5d2dbc571962  dot-codex-20261219-07/map/map_coast_cove/U9-1/b3b/ket.json
+8eee326ae39a422c2865c2f9a2980ebe18b093460848b2408b61706bb3a053e0  dot-codex-20261219-07/map/map_coast_cove/U9-1/b3b/di.json
+04cf06f09d2d111f198ed2b7ceddcbf7c9d8095a7f7cc88024139f40ba09dd3f  dot-codex-20261219-07/map/map_coast_cove/U9-1/b3b/atlas.png
+1386a432fb555f57e56d67afda1dfda0778a159b0579e6c0dfe9c1de4d4ca6bf  dot-codex-20261219-07/map/map_coast_cove/U9-1/b3b/game.png
+d2ab23736fb492acfc262d5a5998a99bc1e991d5ee082023b00d1e0155716fcc  dot-codex-20261219-07/map/map_coast_cove/U9-1/b3b/luoi.png
+c964442da761aac8ebc4cf671caeb09bfa820e9ae4ee535978ca366d6cfddcfa  dot-codex-20261219-07/map/map_coast_cove/U9-1/b3b/thu-m1.json
+1d11e0521d665d1eafe793566498e7c23ffdda3533bcf8335a542880c484990b  dot-codex-20261219-07/map/map_coast_cove/U9-1/mep.json
+2b0ea060309db5bdbbd991b8f59162e979a3aa5cd3c00580c7c753ad4677be8d  dot-codex-20261219-07/map/map_coast_cove/U9-1/mep.png
+139155ee388fe4be1e387a651d5fabfb64572e0a75e5ba5535f8523e2c3e77b2  dot-codex-20261219-07/map/map_coast_cove/U9-1/soi.md
+e8813fbd3ad19510750b63b5e0b0284419e648f926c88423e475d89515fc2d03  dot-codex-20261219-07/map/map_coast_beach/U9-2/prompt.json
+0481155c9bb9bc7bce11c6154d23a227682a4e922586705fd6f04a33371c95ed  dot-codex-20261219-07/map/map_coast_beach/U9-2/BRIEF.md
+01d3f1512cc30e2a8250890f8ee58a66dbeaa76fc9d21ad1fa51c0552e881534  dot-codex-20261219-07/map/map_coast_cove/U9-2/prompt.json
+b1590d06f5ae6326e285d97dc34f573e3fcdf2b769aad0f12ab7aa82dce55cde  dot-codex-20261219-07/map/map_coast_cove/U9-2/BRIEF.md
+a1fe521c00e34ce3260183170e432258719309b05815e5a6b2d3819d0016e999  dot-codex-20261219-07/map/map_coast_beach/U9-2/goc.png
+d10e73e5da21f646a0abe0c2ba46e3775f554432f8bd262a43fdfc6a42e3da46  dot-codex-20261219-07/map/map_coast_beach/U9-2/so.json
+b35ed991338f545ef498b4d303f818c84f19df77d6468bd0310aec9134aa8bbc  dot-codex-20261219-07/map/map_coast_beach/U9-2/qd3.json
+e4ac34d0b63f64b0215ef46024c627cf7527c13a54f04a92067bcef7c7d49976  dot-codex-20261219-07/map/map_coast_beach/U9-2/toi.jpg
+6de350cd3b3b43ff86a2dccae81e442cf5408b6955e5b95aa5868958def3c39b  dot-codex-20261219-07/map/map_coast_beach/U9-2/sang.jpg
+44b4debd1fb3cc00d9fadee132c4c26a87adf2ae34cbe5260ecbb053375be0a1  dot-codex-20261219-07/map/map_coast_beach/U9-2/xam.jpg
+615046219e77218a8dfd991e3f3bba6d8945bed8bd61b5f9042c15e2020b9c20  dot-codex-20261219-07/map/map_coast_beach/U9-2/-1-960.png
+b7e4e1598e245ebf670143d753fe0aff20c953391af642804c1ecce72b3d2779  dot-codex-20261219-07/map/map_coast_beach/U9-2/-1-1920.png
+79cbf607f99cd3c5df2615d9eb81c9c58a435d5c0c6a1ee9d2ec7734a7f8a677  dot-codex-20261219-07/map/map_coast_beach/U9-2/soi.md
+c78131f5249c62fdfc0cd63e9708313e8b2c69a18609cc048babf1b96d5e9ae0  dot-codex-20261219-07/map/map_coast_beach/U9-3/prompt.json
+21fa4ec292ca61ee6d50ac4245daf9a27aa31e41f0a7475b171d749c0378fb66  dot-codex-20261219-07/map/map_coast_beach/U9-3/BRIEF.md
+b02e93d9021146f57f50890f50ec72f540a1874e8965377098acac079e4aa52f  dot-codex-20261219-07/map/map_coast_cove/U9-2/goc.png
+95f4eb79544ea2103b8cbbb2ef42c1d4927764e28c474248d9d31d146abaf659  dot-codex-20261219-07/map/map_coast_cove/U9-2/so.json
+2df8e59a8644218f42637e8f3b41110d42bcf8b7cfce7aaf2f65ec507fb8f4b5  dot-codex-20261219-07/map/map_coast_cove/U9-2/qd3.json
+f2577e65b25fd5927d84af40f642483b244fd900bbba823f7a9db176d83d864e  dot-codex-20261219-07/map/map_coast_cove/U9-2/toi.jpg
+cbd999d7db1e0e894bc6ff2ac904809b7a6549169129abd36f2753475b8bf735  dot-codex-20261219-07/map/map_coast_cove/U9-2/sang.jpg
+27043974a0b61dbe1a51c260b8dc60417497ae94ae03b17446faf01215da0214  dot-codex-20261219-07/map/map_coast_cove/U9-2/xam.jpg
+f986ee52f2b5c35f9d8da17e4b4abc5c975cd10d27f766eea2257424c85a578e  dot-codex-20261219-07/map/map_coast_cove/U9-2/-1-960.png
+0c498d3877add0b7945a959bf6bffc58a18c6dffb3dcbe80ffeb905b3286480f  dot-codex-20261219-07/map/map_coast_cove/U9-2/-1-1920.png
+a81e8b961015fe729e655fb47bbbd5630591b49a470b9e08c53123ec5b674a39  dot-codex-20261219-07/map/map_coast_cove/U9-2/soi.md
+868c1a97a8b93b6c847977004d18ef61b052b68bdfd337c7ae762f3b48f77cc9  dot-codex-20261219-07/map/map_coast_cove/U9-3/prompt.json
+ae8da94fce92d9cb02bf324d6d69551f0c6c48fafe402839c1dbd0b56787c70c  dot-codex-20261219-07/map/map_coast_cove/U9-3/BRIEF.md
+747f5a9f8fbd7f05519eb8850c5fcac4c3724867f33573430db454c0f80d2fb2  dot-codex-20261219-07/map/map_coast_beach/U9-3/goc.png
+2ffddea9f9cf5fb1a923a05119df3dd87208846c2d91d60f61de62086fb0afc1  dot-codex-20261219-07/map/map_coast_beach/U9-3/so.json
+66276c71c25718ad1c5f6624a4720109ef1ce44a942e735b328cce437e6e9715  dot-codex-20261219-07/map/map_coast_beach/U9-3/qd3.json
+63006c1e41a0ebadbafe65f77b35c1a43fac4318c4391684fb095bc2bc2b9bbb  dot-codex-20261219-07/map/map_coast_beach/U9-3/toi.jpg
+6893ec5301617873e4fc2d70fcd02eecf8a2b6057c5b5b142ace87b02b8b3087  dot-codex-20261219-07/map/map_coast_beach/U9-3/sang.jpg
+1f9ef96dff83e660c36217b348118c0ea2572724840613d76ce1e45224030ebc  dot-codex-20261219-07/map/map_coast_beach/U9-3/xam.jpg
+94c13522ac10bd220be520a32f5ddea1266e15dc8c85f84c211fb279ec892f1d  dot-codex-20261219-07/map/map_coast_beach/U9-3/-1-960.png
+67f3c1bb6d05025d7171ef4b6e016c19c387b87fa911a160e00452a1a6858e2b  dot-codex-20261219-07/map/map_coast_beach/U9-3/-1-1920.png
+bad1f895e323a89856a9170d5b56301d0350e452afea979d279fc5e4450679d0  dot-codex-20261219-07/map/map_coast_beach/U9-3/b3b/ket.json
+061043da42574bd79776c60516c47adfcaae3c4070f79431fb0b5e1bde6650da  dot-codex-20261219-07/map/map_coast_beach/U9-3/b3b/di.json
+030c0cce65b8abc1f9381e4c8edd142660c76538e86cebb39d57cd226b315842  dot-codex-20261219-07/map/map_coast_beach/U9-3/b3b/atlas.png
+7c97bc670a59d3056b40eacbf8bb8961b4e42859f7623ab1500187d235bdf2db  dot-codex-20261219-07/map/map_coast_beach/U9-3/b3b/game.png
+887a66fce4289b5e0c823167b579a32cb2b6de4dc2d9215e46ca32d1814ba30c  dot-codex-20261219-07/map/map_coast_beach/U9-3/b3b/luoi.png
+4aba21ac725e2644ebe500819ff17dba9fcb25eb464d0caf46ebeff9772254ba  dot-codex-20261219-07/map/map_coast_beach/U9-3/b3b/thu-m1.json
+ab76fa8fb174d05b2a1a40afa3cc589bcc0e23aef92e6bf70796e68271637ae4  dot-codex-20261219-07/map/map_coast_beach/U9-3/mep.json
+15f70618250efd4c39fd44b89dcc050613fef5006ecc22cc56f48235cdacf691  dot-codex-20261219-07/map/map_coast_beach/U9-3/nan/ket.json
+8c13a44f4fde2517d83f69aa239506ec44b5e6cc65609f89cef3b28e737a4950  dot-codex-20261219-07/map/map_coast_beach/U9-3/nan/di.json
+baa6ecff0f087a9ad3dbd02669d6b1e52725b4b82fdbd6fa5cd3a16cd3d4c887  dot-codex-20261219-07/map/map_coast_beach/U9-3/nan/luoi.png
+2631b0887c778c103ea3a7e1992f9cd3caaba41a53edee808b3ce4359096aa94  dot-codex-20261219-07/map/map_coast_beach/U9-3/nan/thu-m1.json
+fefa1e824cd20b5dd8e5008e2b743b9d571471e00d979678d61de6a811481b24  dot-codex-20261219-07/map/map_coast_beach/U9-3/nan/p3.json
+dc7e3301f74520470ed1720cb191a62517c09bce5e8e921dacdffee905592216  dot-codex-20261219-07/map/map_coast_beach/U9-3/nan/do.json
+662f9958a3250d7caf770c6d69819a3b5f626119ff64a97397fe941937af16b8  dot-codex-20261219-07/map/map_coast_beach/U9-3/nan/sau.png
+58e474200df9484394ec464d1b4287098f90e5bf043884749ae0af8e01c7e991  dot-codex-20261219-07/map/map_coast_beach/U9-3/soi.md
+5bf4230fc2505bb34bfa54602bcb4a3f3387908539ef6ca9ecc910bf8da17c61  dot-codex-20261219-07/map/map_coast_cove/U9-3/goc.png
+4948e7bce85770ab262a08c1f7f41ab15ae16b05faf3aa82ed68104e483e43b1  dot-codex-20261219-07/map/map_coast_cove/U9-3/so.json
+896906b4513afa82b8a4e6c7e10ac0673fb9f2c668f482eb2f03cbc18ca307a7  dot-codex-20261219-07/map/map_coast_cove/U9-3/qd3.json
+5f565e9cd585205291d096eb1ddee186224564e2d4763f413c5f51788e41269d  dot-codex-20261219-07/map/map_coast_cove/U9-3/toi.jpg
+9f70b2aa47987ed0170548d437446cf0f9aa47c5f52571dab1c7272fdd6e9770  dot-codex-20261219-07/map/map_coast_cove/U9-3/sang.jpg
+aa74c7dcab94dc54e412c0c7a728a1552d5eb06f7bc0aeee6d681e8fc23479bd  dot-codex-20261219-07/map/map_coast_cove/U9-3/xam.jpg
+98ee00eb27ce38269b95d55354a89bdf2f7e09692a4754fd479aca4adced4312  dot-codex-20261219-07/map/map_coast_cove/U9-3/-1-960.png
+b472096d0517dd36b8ff85651aadb5431b8f4d3ba7da8088438677c41f0a5e4a  dot-codex-20261219-07/map/map_coast_cove/U9-3/-1-1920.png
+b9dffe7c01e892c5e21625eaa1f46498ca8977f32adaa09ea857b38dc1af89be  dot-codex-20261219-07/map/map_coast_cove/U9-3/b3b/ket.json
+b617a898b09250e8c38b06e9c441c88b00d40e11f3e222bf384bb8c93954d096  dot-codex-20261219-07/map/map_coast_cove/U9-3/b3b/di.json
+a8bef38e143753d53adb4bf2319020965ffa6fb597455e1c5cbab5a387c8a39d  dot-codex-20261219-07/map/map_coast_cove/U9-3/b3b/atlas.png
+efef081cde041e7a62c6076c35bf73d40c4c6ecfd3647edaea3825d22fa6a59e  dot-codex-20261219-07/map/map_coast_cove/U9-3/b3b/game.png
+3dccf0cb2c78ec91c21952dcd0fea88cf7d3982befb6f7e44eb092a2901afae2  dot-codex-20261219-07/map/map_coast_cove/U9-3/b3b/luoi.png
+1b14a91f004fb584980c4bae4db9929f61dc0c7b345f75a728f5e40f36e5ec26  dot-codex-20261219-07/map/map_coast_cove/U9-3/b3b/thu-m1.json
+5f664b062f3218e4720380b83fedc60634ed9575049161b420bf126a1c12ef09  dot-codex-20261219-07/map/map_coast_cove/U9-3/mep.json
+c2a775100aacba18eb69a70fc8cec51605bb30c11b6168e5d3c07e4781676049  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/ket.json
+73a9e0b3dbc7fff65fc4c5c6b37f4944f51386caed6a5f44c76e2629da908b0d  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/di.json
+7737d1e763fd533ee02c615da80817e18f95b83adb2d8e614aa029518e7ec534  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/luoi.png
+ec8b06db740445d9d96b748aebab9db934edf89626561452dc16c558d24c3ed6  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/thu-m1.json
+40ea5419489e8c9f3df734f1a2c4c2446fac0fe28ec2a6980e141fcaf34c25b4  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/p3.json
+a704f5c0b4acebc496d31b570f256c14a099e7403834f41432d37a51ffb7c33d  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/do.json
+55dcad536030455c4a52dd4cc62bb47ce1e91e608d599ff0a1dd41df54d85e6f  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/sau.png
+451fed716466b3dec3171ff77258555200b4a26ebe5055b83eb6c6841e59f600  dot-codex-20261219-07/map/map_coast_cove/U9-3/sat/co.png
+7b51981658b17e50c2bf869fa4c8768e62de0cd830bece0658cfba27c50e41d0  dot-codex-20261219-07/map/map_coast_cove/U9-3/soi.md
+d2efc188a539f700b11bcfcefe366287c783e34c8fb15bc038186d9b79a33d84  ../../../../docs/decisions/099-adventure-webp-va-luoi.md
+163c2718b9f41a9f2c0ce13d3ff5cc6b2c7db8ea7343848721ecd2c5e12a1616  dot-codex-20261219-07/map/M5.md
+f72a84b3ccc363e9539c280e8b083ef22345614915efe39b08f41c6b79540694  dot-codex-20261219-07/BAO-CAO.md
+957c75a49f318f2059a06fd41989fc8acfff05781a12d120602b3f3387ef3aff  dot-codex-20261219-07/kiem/phu-thuoc.json
+658547ae36e4471854afe62ef4be0409afc6192828a0e04dddf6ffc0f7ead888  dot-codex-20261219-07/kiem/ip.json
+24328e2f0075d102a67fab4e4b0e6dabf33377e203c8aaeae30eb90932390e55  dot-codex-20261219-07/kiem/check-g8.log
+7251b3403d3546b674e6939eff4985f20e2b120563b7e07abe84f468d5bea3d9  dot-codex-20261219-07/kiem/e2e-schema.log
+d323320f15fca09334b992c0dde18e9166461e465a0c382ce35c69510dbf1eeb  dot-codex-20261219-07/kiem/release.log
+eaf2cc40b6bc9170a6d08512beeedff9b544f59c92ca755c7d89813dbad7475d  dot-codex-20261219-07/nen/doi-chieu.json
+0236205a4b9b9cc2de0c5a8ce58f6a3ef52a50900925975ca24bd4cbfc7ff0ae  dot-codex-20261219-07/nen/sau/ket-qua-6.json
+e647c59d0861e3e23a5acc9e46ac6093b169afe507faae7b3042b7b0086a1bdd  ../../../../scripts/assets/check.ts
+93e63687f6a0089b8533e8a4a2e6bab6a92f2f3757cdfc221b16ce86b3c0af34  ../../../../src/core/assets/manifestSchema.ts
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
+Đợt 07 dùng 7 lượt. Chân Núi U9-4, Bãi U9-1..3, Vịnh U9-1..3. Tổng từ Bổ sung 1 là 11 gồm 10 U9 và 1 Kỵ Sĩ. Hết lượt cả 3 ca, lô chưa mở.
 Đợt 06 dùng 0 lượt. Từ Bổ sung 1 dùng 4 lượt (Chân Núi 3, Kỵ Sĩ 1).
 Đợt 05 dùng 4 lượt. B/map_mountain_foot U9 1–3 và F/dark_lamp_knight corr_sacrifice_sheet 2/3. Không mở lại 13 ngoại lệ.
 - A/map_coast_beach null bổ sung 0

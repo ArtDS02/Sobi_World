@@ -1,0 +1,675 @@
+{
+ "checks": [
+  false,
+  false,
+  true,
+  true,
+  false
+ ],
+ "rapport": {
+  "cuts": 398,
+  "closest": {
+   "at": [
+    46.125,
+    21.875,
+    66.8
+   ],
+   "limit": 4.5,
+   "grid": 2.171875,
+   "png": 2.171875,
+   "tags": []
+  },
+  "site": null,
+  "errors": [
+   {
+    "at": [
+     48.125,
+     9.625,
+     158.74
+    ],
+    "limit": 4.5,
+    "grid": 4.296875,
+    "png": 4.296875,
+    "tags": [],
+    "samples": 2,
+    "diagonal": true,
+    "export": false
+   },
+   {
+    "at": [
+     45.875,
+     22.125,
+     67.15
+    ],
+    "limit": 4.5,
+    "grid": 2.171875,
+    "png": 2.171875,
+    "tags": [],
+    "samples": 8,
+    "diagonal": true,
+    "export": false
+   },
+   {
+    "at": [
+     51.875,
+     23.375,
+     155.91
+    ],
+    "limit": 4.5,
+    "grid": 4.375,
+    "png": 4.375,
+    "tags": [],
+    "samples": 2,
+    "diagonal": true,
+    "export": false
+   }
+  ],
+  "grid_errors": [
+   {
+    "at": [
+     48.125,
+     9.625,
+     158.74
+    ],
+    "limit": 4.5,
+    "grid": 4.296875,
+    "png": 4.296875,
+    "tags": [],
+    "samples": 2,
+    "diagonal": true,
+    "export": false
+   },
+   {
+    "at": [
+     45.875,
+     22.125,
+     67.15
+    ],
+    "limit": 4.5,
+    "grid": 2.171875,
+    "png": 2.171875,
+    "tags": [],
+    "samples": 8,
+    "diagonal": true,
+    "export": false
+   },
+   {
+    "at": [
+     51.875,
+     23.375,
+     155.91
+    ],
+    "limit": 4.5,
+    "grid": 4.375,
+    "png": 4.375,
+    "tags": [],
+    "samples": 2,
+    "diagonal": true,
+    "export": false
+   }
+  ],
+  "land_changed": [],
+  "water_changed": [],
+  "topology": [
+   [
+    1,
+    3
+   ],
+   [
+    1,
+    3
+   ]
+  ],
+  "water": [
+   [
+    6,
+    0
+   ],
+   [
+    6,
+    0
+   ]
+  ],
+  "features": [
+   {
+    "kind": "gates",
+    "id": "gate_c1_coral",
+    "rect": [
+     61,
+     22,
+     8,
+     1
+    ],
+    "samples": 6,
+    "worst": {
+     "at": [
+      66.375,
+      21.375,
+      55.39
+     ],
+     "limit": 4.5,
+     "grid": 5.75,
+     "png": 5.75,
+     "tags": [
+      "gates"
+     ]
+    },
+    "entry_cells": 16,
+    "lost_entries": []
+   },
+   {
+    "kind": "covers",
+    "id": "cover_c1_a",
+    "rect": [
+     3,
+     24,
+     12,
+     8
+    ],
+    "samples": 6,
+    "worst": {
+     "at": [
+      4.125,
+      32.875,
+      21.89
+     ],
+     "limit": 4.5,
+     "grid": 9.078125,
+     "png": 9.078125,
+     "tags": [
+      "covers"
+     ]
+    },
+    "entry_cells": 40,
+    "lost_entries": []
+   },
+   {
+    "kind": "exits",
+    "id": "exit_n7_west",
+    "rect": [
+     0,
+     15,
+     1,
+     4
+    ],
+    "samples": 9,
+    "worst": {
+     "at": [
+      0.875,
+      17.375,
+      90
+     ],
+     "limit": 4.5,
+     "grid": 5.0,
+     "png": 5.0,
+     "tags": [
+      "exits"
+     ]
+    },
+    "entry_cells": 5,
+    "lost_entries": []
+   },
+   {
+    "kind": "exits",
+    "id": "exit_n7_east",
+    "rect": [
+     71,
+     13,
+     1,
+     4
+    ],
+    "samples": 9,
+    "worst": {
+     "at": [
+      70.875,
+      15.375,
+      94.07
+     ],
+     "limit": 4.5,
+     "grid": 5.0,
+     "png": 5.0,
+     "tags": [
+      "exits"
+     ]
+    },
+    "entry_cells": 5,
+    "lost_entries": []
+   },
+   {
+    "kind": "exits",
+    "id": "exit_n7_dock",
+    "rect": [
+     52,
+     39,
+     4,
+     1
+    ],
+    "samples": 9,
+    "worst": {
+     "at": [
+      54.375,
+      38.375,
+      175.93
+     ],
+     "limit": 4.5,
+     "grid": 5.0,
+     "png": 5.0,
+     "tags": [
+      "exits"
+     ]
+    },
+    "entry_cells": 5,
+    "lost_entries": []
+   }
+  ],
+  "same_links": true,
+  "stair_lost": [],
+  "special": {
+   "gates": 6,
+   "covers": 6,
+   "exits": 27,
+   "bank": 0,
+   "stairs": 60
+  }
+ },
+ "old": [
+  3,
+  3
+ ],
+ "new": [
+  1,
+  3
+ ],
+ "thin": [
+  false,
+  {
+   "missing": [],
+   "thin5_main": 4,
+   "pockets": 15,
+   "largest_pocket": 7,
+   "at": [
+    [
+     46,
+     19
+    ],
+    [
+     46,
+     20
+    ],
+    [
+     46,
+     21
+    ],
+    [
+     46,
+     22
+    ]
+   ]
+  }
+ ],
+ "lat": [
+  [
+   47.875,
+   9.375,
+   157.5,
+   4.5,
+   4.328125
+  ],
+  [
+   48.125,
+   9.625,
+   158.74,
+   4.5,
+   4.296875
+  ],
+  [
+   46.875,
+   21.625,
+   62.92,
+   4.5,
+   3.46875
+  ],
+  [
+   47.125,
+   21.625,
+   63.59,
+   4.5,
+   4.0625
+  ],
+  [
+   46.125,
+   21.875,
+   66.8,
+   4.5,
+   2.171875
+  ],
+  [
+   46.375,
+   21.875,
+   67.15,
+   4.5,
+   2.1875
+  ],
+  [
+   46.625,
+   21.875,
+   65.18,
+   4.5,
+   2.71875
+  ],
+  [
+   45.375,
+   22.125,
+   70.43,
+   4.5,
+   4.109375
+  ],
+  [
+   45.625,
+   22.125,
+   66.8,
+   4.5,
+   2.171875
+  ],
+  [
+   45.875,
+   22.125,
+   67.15,
+   4.5,
+   2.171875
+  ],
+  [
+   51.875,
+   23.375,
+   155.91,
+   4.5,
+   4.375
+  ],
+  [
+   52.125,
+   23.625,
+   155.12,
+   4.5,
+   4.40625
+  ]
+ ],
+ "history": {
+  "baseline-u7": [
+   [
+    51.875,
+    23.375,
+    162.65,
+    4.5,
+    4.3125
+   ],
+   [
+    51.875,
+    23.625,
+    164.34,
+    4.5,
+    4.265625
+   ]
+  ],
+  "metrics-u8": [
+   [
+    51.875,
+    23.625,
+    164.05,
+    4.5,
+    4.234375
+   ]
+  ]
+ },
+ "upper": [],
+ "atlas": [
+  [
+   "map_coast_beach",
+   "map_coast_cove",
+   36,
+   []
+  ],
+  [
+   "map_coast_beach",
+   "map_coast_reef",
+   40,
+   []
+  ],
+  [
+   "map_coast_beach",
+   "map_forest_marsh",
+   40,
+   []
+  ]
+ ],
+ "atlasCheck": "no new problems\n",
+ "lech_di": [],
+ "lech_chan": [
+  [
+   7,
+   0
+  ],
+  [
+   8,
+   0
+  ],
+  [
+   43,
+   0
+  ],
+  [
+   44,
+   0
+  ],
+  [
+   45,
+   0
+  ],
+  [
+   39,
+   1
+  ],
+  [
+   19,
+   2
+  ],
+  [
+   39,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   56,
+   3
+  ],
+  [
+   28,
+   6
+  ],
+  [
+   13,
+   7
+  ],
+  [
+   55,
+   7
+  ],
+  [
+   12,
+   8
+  ],
+  [
+   44,
+   8
+  ],
+  [
+   25,
+   10
+  ],
+  [
+   64,
+   16
+  ],
+  [
+   46,
+   18
+  ],
+  [
+   69,
+   19
+  ],
+  [
+   2,
+   21
+  ],
+  [
+   46,
+   23
+  ],
+  [
+   68,
+   23
+  ],
+  [
+   49,
+   24
+  ],
+  [
+   68,
+   24
+  ],
+  [
+   46,
+   25
+  ],
+  [
+   47,
+   25
+  ],
+  [
+   48,
+   25
+  ],
+  [
+   68,
+   27
+  ],
+  [
+   0,
+   28
+  ],
+  [
+   22,
+   28
+  ],
+  [
+   24,
+   28
+  ],
+  [
+   25,
+   28
+  ],
+  [
+   0,
+   29
+  ],
+  [
+   0,
+   30
+  ],
+  [
+   0,
+   31
+  ],
+  [
+   29,
+   33
+  ],
+  [
+   33,
+   33
+  ],
+  [
+   39,
+   33
+  ],
+  [
+   40,
+   33
+  ],
+  [
+   16,
+   34
+  ],
+  [
+   52,
+   34
+  ],
+  [
+   0,
+   35
+  ],
+  [
+   61,
+   35
+  ],
+  [
+   62,
+   35
+  ],
+  [
+   58,
+   36
+  ],
+  [
+   51,
+   37
+  ],
+  [
+   57,
+   37
+  ],
+  [
+   51,
+   38
+  ],
+  [
+   57,
+   38
+  ],
+  [
+   58,
+   38
+  ],
+  [
+   50,
+   39
+  ],
+  [
+   51,
+   39
+  ],
+  [
+   57,
+   39
+  ],
+  [
+   58,
+   39
+  ],
+  [
+   59,
+   39
+  ]
+ ],
+ "sha": {
+  "E:\\AI_Project\\Sobi_World\\art_inbox\\.codex\\dieu-phoi-adventure\\hoan-thien-adventure\\dot-codex-20261219-07\\map\\map_coast_beach\\U9-3\\goc.png": "747f5a9f8fbd7f05519eb8850c5fcac4c3724867f33573430db454c0f80d2fb2",
+  "C:\\Users\\Admin\\.codex\\worktrees\\u8-map-geometry\\Sobi_World\\content\\adventure\\maps.json": "5018b93f5eb8b26982b6985c4ff0fd7ee3a8e0933589cf9f67716ad9682c94c3",
+  "C:\\Users\\Admin\\.codex\\worktrees\\u8-map-geometry\\Sobi_World\\docs\\maps\\atlas\\maps_draft.json": "91a0cd4ddd57d3d29699543dd3fe8fef4ea650e9808c7c5298dc829b5930ccd7",
+  "C:\\Users\\Admin\\.codex\\worktrees\\u8-map-geometry\\Sobi_World\\docs\\maps\\atlas\\maps_new.json": "0201b4fec7675674d68715b004347c10d662042047280e41cc18ebd0c39231a3",
+  "content\\adventure\\maps.json": "5018b93f5eb8b26982b6985c4ff0fd7ee3a8e0933589cf9f67716ad9682c94c3"
+ }
+}

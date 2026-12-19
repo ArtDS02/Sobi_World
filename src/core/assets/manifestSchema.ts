@@ -53,15 +53,21 @@ export const fxRowSchema = z.object({
   particle: z.boolean().optional(),
 });
 
+// Adventure battle frames are the only props delivered as WebP. Other paths keep the standard extensions.
+const battleFramePath = z.string().regex(/^props\/combat\/adventure\/[a-z0-9_]+\/adv_enemy_[a-z0-9_]+_[1-4]\.webp$/);
+
 export const propRowSchema = z
   .object({
     ...base,
-    asset: assetPath.optional(),
+    asset: z.union([assetPath, battleFramePath]).optional(),
     states: z.record(assetIdSchema, assetPath).optional(),
     seasons: seasonFiles,
   })
   .refine((r) => (r.asset === undefined) !== (r.states === undefined), {
     message: 'a prop has either `asset` or `states`',
+  })
+  .refine((r) => !r.asset?.endsWith('.webp') || r.asset.endsWith(`/${r.id}.webp`), {
+    message: 'the battle frame filename must match its id',
   });
 
 export const buildingRowSchema = z.object({

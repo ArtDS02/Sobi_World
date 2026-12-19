@@ -1,0 +1,145 @@
+{
+ "source": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_coast_beach.png",
+ "sha": "0385aac3212c5b9ee62f42e98f6ed94866e25da1b886cf16a40bdf80906c4962",
+ "material": "17bd665c18ee4602c30d16019cd5872bb86eb0036430ac4506459c6c9a84d616",
+ "seed": 27,
+ "guide": "462feb69924cd2269c59d0ccb220c75169027f901c1b6cd89d16f73726c74d0a",
+ "palette": "{(226, 140, 70): (211, 155, 109), (206, 178, 140): (203, 149, 106), (158, 134, 104): (203, 149, 105), (150, 150, 104): (219, 161, 113), (70, 44, 34): (74, 48, 33), (66, 108, 160): (56, 79, 97), (60, 96, 92): (71, 64, 43)}",
+ "du_yeu_cau": 0.4,
+ "du_tb": 0.3975931469758218,
+ "them_px": 166811,
+ "mat_px": 0,
+ "doi_mep": 0,
+ "topo": [
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   3
+  ]
+ ],
+ "lien_thong": true,
+ "thang": [
+  [
+   91,
+   1526,
+   518
+  ],
+  [
+   71,
+   626,
+   1733
+  ]
+ ],
+ "vat": {
+  "exits": [
+   {
+    "id": "exit_n7_west",
+    "x": 0,
+    "y": 15,
+    "w": 1,
+    "h": 4,
+    "to": "map_forest_marsh",
+    "arriveX": 78,
+    "arriveY": 17,
+    "kind": "trail",
+    "facing": "left",
+    "arrive": "spawn_from_coast_beach"
+   },
+   {
+    "id": "exit_n7_east",
+    "x": 71,
+    "y": 13,
+    "w": 1,
+    "h": 4,
+    "to": "map_coast_reef",
+    "arriveX": 1,
+    "arriveY": 15,
+    "kind": "trail",
+    "facing": "right",
+    "arrive": "spawn_from_coast_beach"
+   },
+   {
+    "id": "exit_n7_dock",
+    "x": 52,
+    "y": 39,
+    "w": 4,
+    "h": 1,
+    "to": "map_coast_cove",
+    "arriveX": 18,
+    "arriveY": 1,
+    "kind": "shore",
+    "facing": "down",
+    "arrive": "spawn_from_coast_beach"
+   }
+  ],
+  "chests": [
+   {
+    "id": "chest_c1_nook",
+    "x": 68,
+    "y": 20,
+    "table": "treasure_coast",
+    "type": "silver"
+   },
+   {
+    "id": "chest_c1_hidden",
+    "x": 8,
+    "y": 28,
+    "table": "treasure_coast",
+    "type": "hidden"
+   },
+   {
+    "id": "chest_c1_dune",
+    "x": 34,
+    "y": 18,
+    "table": "chest_wood_coast",
+    "type": "wood"
+   },
+   {
+    "id": "chest_c1_shore",
+    "x": 26,
+    "y": 25,
+    "table": "chest_wood_coast",
+    "type": "wood"
+   }
+  ],
+  "gates": [
+   {
+    "id": "gate_c1_coral",
+    "x": 61,
+    "y": 22,
+    "w": 8,
+    "h": 1,
+    "element": "EARTH"
+   }
+  ],
+  "npcs": [
+   {
+    "id": "npc_c1_fisher",
+    "x": 58,
+    "y": 26,
+    "event": "event_shrine"
+   }
+  ],
+  "portal": {
+   "x": 2,
+   "y": 12
+  },
+  "covers": [
+   {
+    "id": "cover_c1_a",
+    "x": 3,
+    "y": 24,
+    "w": 12,
+    "h": 8,
+    "look": "canopy"
+   }
+  ]
+ },
+ "min_main": 5.34375,
+ "min_side": 8.5625,
+ "thieu": [],
+ "ok": true
+}

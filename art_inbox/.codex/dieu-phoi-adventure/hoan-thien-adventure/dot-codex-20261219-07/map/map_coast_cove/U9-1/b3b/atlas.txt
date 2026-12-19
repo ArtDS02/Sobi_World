@@ -1,0 +1,26 @@
+terrain of map_coast_cove (64x36 tiles) from scene walk block
+[1] painting colour classes (earth: red-green > 28, water: blue-red > 18); bridge decks left out
+  PASS traced areas               walk area is earth                 99.3 % (1897667 / 1910900 px)
+  FAIL traced areas               blocked, outside water, is earth   25.1 % (105384 / 419031 px)
+  PASS 10 px grid after footings  walk area is earth                 99.3 % (1897667 / 1910900 px)
+  FAIL 10 px grid after footings  blocked, outside water, is earth   25.1 % (105384 / 419031 px)
+[2] road widths in tiles
+[tiles] blocked -> walkable: 76 ; walkable -> blocked: 28 ; any character changed: 104 ; walkable now: 1199
+  blocked -> walkable (x per row) y4: 15,30; y5: 15,30; y6: 15,45,50,51,52; y7: 3,11,12,15,51; y8: 13,14,15,51; y9: 34; y11: 53; y12: 57; y13: 5,57; y14: 57; y15: 5,57; y16: 5,58; y17: 6,58; y18: 7,58; y19: 9,58; y20: 9,10,60,61,62; y21: 9; y22: 7,8; y23: 5; y24: 4; y25: 4; y26: 4; y27: 4,9,17,18; y28: 4,9,18; y29: 5,6,9,16; y30: 9,15,16; y31: 9,16,53; y32: 9,16,53,60; y33: 10,11,12,13,55,56,57,58,59
+  walkable -> blocked (x per row) y0: 57; y2: 9; y3: 9; y5: 20; y6: 20; y9: 44; y17: 29,30,31; y18: 28; y19: 27,42; y20: 25,43; y21: 24; y22: 24,46; y23: 24,47; y24: 23; y25: 23; y26: 23; y27: 22,46,47; y28: 45,46; y29: 21
+[rules] tiles blocked by a solid footing (pin): 0: none
+  spurs blocked: 7: 2,3 48,6 51,10 24,23 34,25 22,32 19,34
+  footing centres on a walkable tile: 0 of 0 ; of the solid ones: 0 of 0
+  characters kept by the keep-old rule that do not match the painting: '=' off a deck 0, '~' on a tile that is mostly not water 37, mostly water but not '~' 255; deck tiles '=' 0
+[objects] to move: 2 of 32
+  g_c3_e (group 1x1) at 47,27: blocked tiles 47,27 -> proposed 47,26 (moves 1.0 tiles, 0% under other pictures)
+  g_c3_h (group 1x1) at 43,20: blocked tiles 43,20 -> proposed 42,20 (moves 1.0 tiles, 0% under other pictures)
+[reach] objects where maps.json has them today, new terrain:
+  FAIL g_c3_e: not reachable with the gates closed
+  FAIL g_c3_h: not reachable with the gates closed
+  reach: 32 objects checked with the gates closed, 2 failing (chest_f2_vines, chest_f2_boulder must be locked)
+[orphans] walkable tiles nobody reaches with every gate open (proposed layout): 64: 58,25 59,25 60,25 61,25 62,25 58,26 59,26 60,26 61,26 62,26 57,27 58,27 59,27 60,27 61,27 62,27 54,28 55,28 56,28 57,28 58,28 59,28 60,28 61,28 62,28 54,29 55,29 56,29 57,29 58,29 59,29 60,29 61,29 62,29 54,30 55,30 56,30 57,30 58,30 59,30 60,30 61,30 53,31 54,31 55,31 56,31 57,31 58,31 59,31 60,31 61,31 53,32 54,32 55,32 56,32 57,32 58,32 59,32 60,32 55,33 56,33 57,33 58,33 59,33
+[reach] with the proposed tiles applied, new terrain:
+  reach: 32 objects checked with the gates closed, 0 failing (chest_f2_vines, chest_f2_boulder must be locked)
+  FAIL chest_f2_hidden under cover_c3_a
+write: 104 tiles of map_coast_cove changed in E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261219-07\map\map_coast_cove\U9-1\b3b\thu.json

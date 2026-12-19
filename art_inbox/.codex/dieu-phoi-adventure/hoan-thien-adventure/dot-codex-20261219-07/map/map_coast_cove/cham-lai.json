@@ -1,0 +1,90 @@
+[
+ {
+  "i": 10,
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_cove/goc/U82-1.png",
+  "sha": "64797f0d32dec961c40008fb1ff1592ca0696ee20eedc85a9c24353d4f08bc40",
+  "vung": [
+   1031,
+   572
+  ],
+  "px": [
+   502,
+   800
+  ],
+  "huong": 0.7934502471533017,
+  "bien_do": 22.34296873710208,
+  "dat_so": false,
+  "mau_fft": 1942,
+  "fft": 0.7227637060114516,
+  "rms": 3.6929753455418024,
+  "nhan_xet": "Túi cát nam vuông bo. Lối tây bắc bị thay một phần bằng đá, chênh màu cát thành vệt ranh cứng. Vân vượt ngưỡng QĐ3. So ảnh cắt 960 và 1920.",
+  "id": "B/map_coast_cove",
+  "B3a": "truot"
+ },
+ {
+  "i": 11,
+  "tep": "../../dot-20261216-01/A1/map_coast_cove/goc/U82-2.png",
+  "sha": "148ae40eee3fef01f399951342b81efe939c82344dd7b479164d7a437008f237",
+  "vung": [
+   969,
+   356
+  ],
+  "px": [
+   514,
+   824
+  ],
+  "huong": 0.8684573864120453,
+  "bien_do": 22.054073213067763,
+  "dat_so": false,
+  "mau_fft": 2083,
+  "fft": 0.779226935856658,
+  "rms": 3.975761946144568,
+  "nhan_xet": "Khối cát bo dưới trái, vân xiên khắp cát và nước. Màu cát ấm phù hợp. Vân vượt ngưỡng QĐ3. So ảnh cắt 960 và 1920.",
+  "id": "B/map_coast_cove",
+  "B3a": "truot"
+ },
+ {
+  "i": 12,
+  "tep": "../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png",
+  "sha": "e7889de03bfe0f16fb8689fb3377c3336bd4fefd99e5f29a871c9003564ccf5a",
+  "vung": [
+   602,
+   425
+  ],
+  "px": [
+   516,
+   824
+  ],
+  "huong": 0.8294201872430043,
+  "bien_do": 19.755865818573707,
+  "dat_so": false,
+  "mau_fft": 2369,
+  "fft": 0.7428958568932648,
+  "rms": 3.4645317777108198,
+  "nhan_xet": "Cát ấm, thấy đường và hõm, nhưng sân cát và nước có vân đồng hướng. Khối bo ở túi phía nam. Vân vượt ngưỡng QĐ3. So ảnh cắt 960 và 1920.",
+  "id": "B/map_coast_cove",
+  "B3a": "truot"
+ },
+ {
+  "i": 13,
+  "tep": "../dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png",
+  "sha": "08804e96a789f9da201953b2f5b908f6bfc63972e09f02f0a2cac59f8cce91b9",
+  "vung": [
+   679,
+   300
+  ],
+  "px": [
+   510,
+   822
+  ],
+  "huong": 0.8368814982832063,
+  "bien_do": 18.65439811470947,
+  "dat_so": false,
+  "mau_fft": 3095,
+  "fft": 0.7516778209054491,
+  "rms": 3.298475191449111,
+  "nhan_xet": "Cát ấm, có hõm phía nam. Lặp vân xiên trên cát, nước lấn vào bờ đá đông bắc, túi nam bo vuông. Vân vượt ngưỡng QĐ3. So ảnh cắt 960 và 1920.",
+  "id": "B/map_coast_cove",
+  "B3a": "truot"
+ }
+]

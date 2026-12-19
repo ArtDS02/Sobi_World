@@ -1,0 +1,22 @@
+terrain of map_coast_cove (64x36 tiles) from scene walk block
+[1] painting colour classes (earth: red-green > 28, water: blue-red > 18); bridge decks left out
+  PASS traced areas               walk area is earth                 99.7 % (1964813 / 1970100 px)
+  FAIL traced areas               blocked, outside water, is earth   28.1 % (159223 / 565855 px)
+  PASS 10 px grid after footings  walk area is earth                 99.7 % (1964813 / 1970100 px)
+  FAIL 10 px grid after footings  blocked, outside water, is earth   28.1 % (159223 / 565855 px)
+[2] road widths in tiles
+[tiles] blocked -> walkable: 89 ; walkable -> blocked: 7 ; any character changed: 96 ; walkable now: 1233
+  blocked -> walkable (x per row) y1: 2; y2: 2; y3: 2; y4: 15,61; y5: 15; y6: 15,21,22,23,24,26,27,28,45,46,49,50,51,52,62; y7: 3,11,12,15; y8: 13,14,15,51; y9: 34,51; y10: 42,51; y11: 52,53; y12: 1,55,56,57; y13: 5,57; y14: 57; y15: 5; y16: 5,58; y17: 6; y18: 7,58; y19: 9,58; y20: 10; y21: 9; y22: 8; y23: 5; y24: 4; y25: 4; y27: 4,9,18; y28: 4,9,19; y29: 5,6,7,8,9; y30: 9,15,16,53,62; y31: 8,9,16,53; y32: 8,9,16,60; y33: 9,10,11,12,13,16; y34: 18,19,20
+  walkable -> blocked (x per row) y17: 31; y20: 25; y23: 24; y24: 23; y25: 23; y26: 23; y27: 22
+[rules] tiles blocked by a solid footing (pin): 0: none
+  spurs blocked: 6: 2,13 60,20 6,22 34,25 22,32 58,33
+  footing centres on a walkable tile: 0 of 0 ; of the solid ones: 0 of 0
+  characters kept by the keep-old rule that do not match the painting: '=' off a deck 0, '~' on a tile that is mostly not water 58, mostly water but not '~' 167; deck tiles '=' 0
+[objects] to move: 0 of 32
+[reach] objects where maps.json has them today, new terrain:
+  reach: 32 objects checked with the gates closed, 0 failing (chest_f2_vines, chest_f2_boulder must be locked)
+[orphans] walkable tiles nobody reaches with every gate open (proposed layout): 61: 46,22 58,25 59,25 60,25 61,25 62,25 58,26 59,26 60,26 61,26 62,26 57,27 58,27 59,27 60,27 61,27 62,27 54,28 55,28 56,28 57,28 58,28 59,28 60,28 61,28 62,28 54,29 55,29 56,29 57,29 58,29 59,29 60,29 61,29 62,29 53,30 54,30 55,30 56,30 57,30 58,30 59,30 60,30 61,30 62,30 53,31 54,31 55,31 56,31 57,31 58,31 59,31 60,31 61,31 54,32 55,32 56,32 57,32 58,32 59,32 60,32
+[reach] with the proposed tiles applied, new terrain:
+  reach: 32 objects checked with the gates closed, 0 failing (chest_f2_vines, chest_f2_boulder must be locked)
+  FAIL chest_f2_hidden under cover_c3_a
+write: 96 tiles of map_coast_cove changed in E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261219-07\map\map_coast_cove\U9-3\b3b\thu.json
