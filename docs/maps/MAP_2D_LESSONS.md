@@ -134,7 +134,7 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Rương hốc Bãi Vỏ Sò đi vòng được từ cửa đông | Nở bãi sát tường ngăn cổng | Kiểm lại khả năng tới từng vật trước và sau khi mở cổng, giữ vách giữa cửa đông và hốc rương |
 | Thành Chìm đổi số lỗ kín từ 2 lên 3 dù tâm ô không đổi | Nới 84 px xuyên qua dải vách mỏng tại (1905,779) trên sơ đồ 32 px/ô | Đo cả liên thông phần đi được và phần bù theo C21. Thử bờ đối diện rồi kiểm lại C20–C24 |
 | Chân Núi hụt bề rộng ở lát (56,875 / 32,875) dù sơ đồ có dự phòng | Ranh đá và sàn cho cận dưới 4,07969 ô theo màu và 4,45469 ô theo biên Lab | Đo lại mọi lát và 24 hàng từ mép vào sau trừ 2 px. Ghi cả hai phép đo khi cửa nam có cảnh báo màu nhưng Lab không xác nhận |
-| Bãi Vỏ Sò còn vân xiên toàn sân và cờ cam diện rộng dù lối cạnh ao đủ rộng | Đổi màu hướng dẫn không triệt được vân lặp. Dải Hue 20–70° và S > 0,45 cũng bắt màu cát ấm | Soi vân ở nhiều vùng. Báo riêng tỷ lệ cát vào ngưỡng và ảnh xám, giữ nguyên cổng màu khi chưa có quyết định |
+| Bãi Vỏ Sò còn vân xiên toàn sân và cờ cam diện rộng dù lối cạnh ao đủ rộng | Đổi màu hướng dẫn không triệt được vân lặp. Dải Hue 20–70° và S > 0,45 cũng bắt màu cát ấm | Theo quyết định chủ dự án ngày 19/12/2026, ngưỡng sắc cam bão hòa ≤ 1% chỉ áp cho nền đất đá như Chân Núi. Với cát biển ở Bãi và Vịnh, lấy kết luận màu từ phiếu CP3 của chủ. Vẫn kiểm riêng vân lặp, khối bo, mép và bề rộng |
 | Vịnh Đắm Tàu có hõm đúng vách nhưng túi tây vẫn hẹp | Các lát chuẩn bỏ qua đầu túi tại (1,25 / 10,5). Mép cát vát sát vách làm giảm bề rộng | Đo thêm lát dọc đầu túi trên cả sơ đồ và tranh. Phân biệt ô kích hoạt x=12–13 y=31 với đá tối ở vách y=33,25 |
 
 ## 6b. Dựng thử trong game

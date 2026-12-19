@@ -1,14 +1,13 @@
-# Adventure · CP1–CP4 · chờ chủ
-Đợt dot-codex-20261219-02. Chưa đủ §0. Không tự nhận ảnh.
-- Kế tiếp — Đọc BAO-CAO.md, kiểm Git/SHA, nhập phiếu. G3 thử 1 loài sau đủ cổng. M5 0/3, không mở lô.
-- Chờ chủ — T9, cách ly, CP3 gồm hình học và hõm, CP4 sáu tranh. Xác nhận phụ thuộc, ngưỡng cam cho cát. Chân Núi còn 1, giữ theo M4.
+# Adventure · G3 chờ CP1/CP2 · G5 dừng M5
+Đợt dot-codex-20261219-03. Chưa đủ §0. Đọc BAO-CAO.md và map/M5.md của đợt này.
+- Mốc trước commit ui-popup-standard 7ceb6128f3137a2ce28dfab14109aab402c69dbd. Commit kế của chỉ thị “art(adventure): tính lại M5 và kiểm bước xuất neo bộ trận”. Kiểm Git, SHA bên dưới, 167 SHA tep.tsv, 81 hồ sơ và 356 đường dẫn trước khi làm tiếp. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b.
+- Chưa nhận duyet/duyet-*.json, chỉ thấy 4 trang HTML. Tiếp theo nhập T9, cách ly, CP3, CP4 bằng validate/apply trên bản sao cổng mới ở đợt sau. Không ghi vào đợt cũ. Đọc ghi chú riêng về màu và hõm. Chưa tự duyệt.
+- G3 chạy khô bước xuất neo 81 loài, P1 khớp 26/26. Chờ T9 và cách ly, 7 loài cần soi thêm. Thử một loài đủ cổng trước. Giữ D02–D09, D05 theo §5. Chưa tích hợp.
+- Đất đá áp trần cam 1%, cát theo CP3. Hai ca thiếu bề rộng, tối đa 1/3. Giữ Chân Núi 1 lượt, Bãi và Vịnh 0. Không mở M5, CP5 hay 13 ngoại lệ. Chờ chủ quyết định. Lượt mới trong đợt này bằng 0.
 - [('chưa làm', 772), ('chờ duyệt', 100), ('đã duyệt', 51), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 7)]
-- Git ui-popup-standard, mốc trước commit db6cc55a8d27dba227bb21d4bb8fa1dc0b576014. Nếu có commit kế tiếp của chính chỉ thị, đối chiếu lịch sử, nội dung và cây Git trước khi tiếp tục.
-- U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm lại moc.json, 167 SHA của tep.tsv, git status, git diff và hồ sơ trước khi nhập duyet/duyet-*.json.
-- Khóa theo §1A/B, 13 ngoại lệ không mở. Giữ D02–09, D05 theo §5 G2. Chờ CP1 trước G3, CP3 và ≥2/3 trước lô. Chưa mở CP5.
 ## SHA-256
-20014310c232b2b33e50aa4f9cf53a2cd56b70c67ff81e429bd1247072f10f08  so-trang-thai.json
-73e1408969fe08d1084e53670c2c43d6efb53bc799c7c6bc3f034cde0bb61f5a  so-luot.json
+e7dd1df1e9bb9051c34480c3d6673de39ae2cac3365a48ae127a9f5648541180  so-trang-thai.json
+215e39841c36b2fdab0badb76096e8a5f203cbc74c09e0de126e17a2cbaae49a  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
 b3b8358f8fe5ec54457d90fe4c3fcf467c014b37433699a32b4e25c5d7c169f9  ../PROMPT-CODEX-HOAN-THIEN.txt
@@ -18,6 +17,28 @@ c3c06077f4a2e8cbd648ab9a57fe73e8d1dca2b3e94b53cb1bb98946fa90d30b  duyet/DUYET-CA
 8189e454b8264b7e89d62c965f00ed5163bff32bb1a83ba414ea3328e048d67c  duyet/DUYET-CP3.html
 4e6721d1d8fb17ef6b50f58bf63da8941f8ad6701f467832713a722be8ad7449  duyet/DUYET-CP4.html
 ecad35d8916178b066d8bb40f863560af8a5138740e6f2a76f186c58bbe408a6  duyet/DUYET-T9.html
+c3b2ed288a257e7a58df250851056952457c487c20526918892e6b256461b07e  dot-codex-20261219-02/BAO-CAO.md
+6ba4976ae7ee65a8a253f266efe7120a08ac18fea3c17193401dd99ac9dc41fa  ../../../../docs/maps/MAP_2D_LESSONS.md
+8913cab0c3a26249dd16d6d0b648d1f2a348ba9843768f8ae95ac200ac976852  dot-codex-20261219-02/kiem/u6.json
+365199f2ca37d4dd466c6a092cd20ca50634cb581b1d91f22e8bb784676afa35  dot-codex-20261219-02/kiem/trang.json
+be870f586c705dffa818b7ab07fda7a978998d1216822e82eb3359ad0ddc50f4  dot-codex-20261219-02/tran/phan-loai.tsv
+4a191b992ad5d26a256b689c68bb9168a51042e20309ebc98bceb3405a44cba2  dot-codex-20261219-02/kiem/cach-ly-goi.json
+29e52ff33b542f54ca1dc8a348066b9dd0c0f9cc75cce95cec0de26d7c678284  dot-codex-20261219-02/kiem/cp3-goi.json
+a247a1e9d162db188249db45a541c933861f77710f55722c4ff6a57e7bcf418f  dot-codex-20261219-02/kiem/cp4-goi.json
+8537af016083f933c90887a3fdb61e5484fb35be57c26c981affc9c0aea5528f  dot-codex-20261219-02/kiem/t9-goi.json
+d207d65c3e91ff415fe1691dc4bb36e27342c5d3ccec6a69057db91348ed27c5  dot-codex-20261219-03/BAO-CAO.md
+f168011f092e2a32b1cafc8c26cda5e27038e5cc460300fdb969f981d9a38347  dot-codex-20261219-03/cong-cu/tiep.py
+7c0b5f289925ea06d628c7072037b01a793bddd45b920b0106f80fea3cd7a815  dot-codex-20261219-03/cong-cu/xuat_tran.py
+6af1405f99cabaaef6424981810a05f365abd9de94a5d6f033000e4f3d4179d9  dot-codex-20261219-03/kiem/cong-kiem.json
+ee3b08d078d88e7d57c491f127f4fc09a147e4188f0080bc51aa6cc4b78bdb06  dot-codex-20261219-03/kiem/moc.json
+44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a  dot-codex-20261219-03/kiem/phieu.json
+88a540777ab4ec19b6f1f03fdd910fe0087e1587a3e21f1b67f8c5242c02d775  dot-codex-20261219-03/kiem/thu-mot.json
+5288a8a1ed1525826c55144ba3cab1aff99b349b3d458f1a576b41df5199a9ab  dot-codex-20261219-03/kiem/thu-xuat.json
+bf5ef6740a4da5d58a542a338575cad0db2b6c7c30eff410eb47bd70868d4a73  dot-codex-20261219-03/map/m5.json
+6ca2d276895a6aa36fe0e22f5e4bad6613b72da994879d3fac8dc27e85fbe4bf  dot-codex-20261219-03/map/M5.md
+a7670be5641bd5d594cd4e4594c6a7dd33320c11296a0bab4a35fb0e5f31c26c  dot-codex-20261219-03/tran/cho-t9.json
+a1f236a53cd7b5e1d6255ae652ca2b5994185bdef48f014299bcdd106a6d1d03  ../dot-codex-20261219-01/cong-cu/neo.py
+d923e6e1e80f9befca251f9675ff11cb3b75c6bb83c070f1f909a0dbbd935f01  ../dot-20261216-01/M0/xuat_tran.py
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
 - A/map_coast_beach null bổ sung 0
@@ -961,14 +982,3 @@ ecad35d8916178b066d8bb40f863560af8a5138740e6f2a76f186c58bbe408a6  duyet/DUYET-T9
 - N/bao-cao null bổ sung 0
 - N/so null bổ sung 0
 - N/zip null bổ sung 0
-
-## Mốc bổ sung · commit kế db6cc55a là gói duyệt, xác minh bằng git log và git diff HEAD trước khi tiếp tục
-c3b2ed288a257e7a58df250851056952457c487c20526918892e6b256461b07e  dot-codex-20261219-02/BAO-CAO.md
-9760af8f612d06931857c6eeed54fe8e689ae9073f02fdab21be2282bd684ad0  ../../../../docs/maps/MAP_2D_LESSONS.md
-8913cab0c3a26249dd16d6d0b648d1f2a348ba9843768f8ae95ac200ac976852  dot-codex-20261219-02/kiem/u6.json
-365199f2ca37d4dd466c6a092cd20ca50634cb581b1d91f22e8bb784676afa35  dot-codex-20261219-02/kiem/trang.json
-be870f586c705dffa818b7ab07fda7a978998d1216822e82eb3359ad0ddc50f4  dot-codex-20261219-02/tran/phan-loai.tsv
-4a191b992ad5d26a256b689c68bb9168a51042e20309ebc98bceb3405a44cba2  dot-codex-20261219-02/kiem/cach-ly-goi.json
-29e52ff33b542f54ca1dc8a348066b9dd0c0f9cc75cce95cec0de26d7c678284  dot-codex-20261219-02/kiem/cp3-goi.json
-a247a1e9d162db188249db45a541c933861f77710f55722c4ff6a57e7bcf418f  dot-codex-20261219-02/kiem/cp4-goi.json
-8537af016083f933c90887a3fdb61e5484fb35be57c26c981affc9c0aea5528f  dot-codex-20261219-02/kiem/t9-goi.json

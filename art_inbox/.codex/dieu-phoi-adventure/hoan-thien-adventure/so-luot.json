@@ -296,6 +296,14 @@
     ],
     "soi": "Đã có hõm ngay dưới bãi x310–361 y867–900, ứng với vách 33,25. Ô kích hoạt ở x12–13 y31 không đổi. Vân cát xiên lặp x450–950 y210–421. Ngưỡng §5 cam áp nguyên văn cả trên cát."
    }
+  ],
+  "tai_xet": [
+   {
+    "tep": "dot-codex-20261219-03/map/m5.json",
+    "sha": "e7889de03bfe0f16fb8689fb3377c3336bd4fefd99e5f29a871c9003564ccf5a",
+    "M4": "truot",
+    "ly_do": "Bỏ trần cam cho cát. Túi tây thiếu bề rộng, chờ phiếu CP3, dừng vì 3/3."
+   }
   ]
  },
  "B/map_mountain_foot": {
@@ -345,6 +353,14 @@
      "exit_m1_east [63.44497607655502, 9.0, 90] px [1657.5, 235.25] = 4.251569976076555 < 4.5"
     ],
     "soi": "Cửa nam y940 lấn đường. Hai rạch nham liền. Đá lặp vân chéo, khối bo ở góc trái x16–157 y332–478. Giữ lượt cuối theo M4."
+   }
+  ],
+  "tai_xet": [
+   {
+    "tep": "dot-codex-20261219-03/map/m5.json",
+    "sha": "2762fd4a7f22b50532a04e32d6af133a1525e4a78469b2bcef8132f0f2b40a0a",
+    "M4": "truot",
+    "ly_do": "Đất đá đạt ngưỡng cam. Thiếu bề rộng, giữ lượt thứ ba theo M4."
    }
   ]
  },
@@ -532,6 +548,14 @@
      "cam >1%"
     ],
     "soi": "Vân cát chéo lặp trên sân x250–940 y360–540. Túi cát chữ nhật bo ở x1328–1456 y42–165. Ngưỡng §5 cam áp nguyên văn cả trên cát. Cửa và 104 lát ao đủ bề rộng."
+   }
+  ],
+  "tai_xet": [
+   {
+    "tep": "dot-codex-20261219-03/map/m5.json",
+    "sha": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
+    "M4": "chua_kiem",
+    "ly_do": "Bỏ trần cam cho cát. Bề rộng đủ, chờ phiếu CP3 về màu và hình. Dừng vì 3/3, chưa kết luận đạt."
    }
   ]
  },

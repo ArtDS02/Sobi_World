@@ -1,0 +1,548 @@
+{
+ "khung": {
+  "mushroom_lurker": [
+   44,
+   16
+  ],
+  "cinder_vulture": [
+   44,
+   16
+  ],
+  "bell_angler": [
+   44,
+   16
+  ],
+  "chain_censer": [
+   44,
+   16
+  ],
+  "mossling": [
+   44,
+   16
+  ],
+  "thorn_sprout": [
+   44,
+   16
+  ],
+  "gale_sparrow": [
+   44,
+   16
+  ],
+  "ember_fox": [
+   44,
+   16
+  ],
+  "dew_frog": [
+   44,
+   16
+  ],
+  "forest_wolf": [
+   44,
+   16
+  ],
+  "bramble_boar": [
+   44,
+   16
+  ],
+  "wolf_alpha": [
+   44,
+   16
+  ],
+  "old_treant": [
+   80,
+   24
+  ],
+  "chimera_thornfang": [
+   40,
+   12
+  ],
+  "mimic_forest": [
+   40,
+   12
+  ],
+  "rock_beetle": [
+   44,
+   16
+  ],
+  "cliff_hawk": [
+   44,
+   16
+  ],
+  "lava_newt": [
+   44,
+   16
+  ],
+  "snow_goat": [
+   44,
+   16
+  ],
+  "ore_golem": [
+   44,
+   16
+  ],
+  "thunder_ram": [
+   44,
+   16
+  ],
+  "magma_drake": [
+   80,
+   24
+  ],
+  "pebble_mole": [
+   44,
+   16
+  ],
+  "shale_lizard": [
+   44,
+   16
+  ],
+  "fossil_snail": [
+   44,
+   16
+  ],
+  "root_crawler": [
+   44,
+   16
+  ],
+  "cairn_spirit": [
+   44,
+   16
+  ],
+  "cliff_rhino": [
+   44,
+   16
+  ],
+  "spark_squirrel": [
+   44,
+   16
+  ],
+  "cloud_puffer": [
+   44,
+   16
+  ],
+  "kite_ray": [
+   44,
+   16
+  ],
+  "rod_crane": [
+   44,
+   16
+  ],
+  "floating_mantis": [
+   44,
+   16
+  ],
+  "storm_yak": [
+   44,
+   16
+  ],
+  "insomnia_bat": [
+   44,
+   16
+  ],
+  "lantern_snail": [
+   44,
+   16
+  ],
+  "web_weaver": [
+   44,
+   16
+  ],
+  "yawn_toad": [
+   44,
+   16
+  ],
+  "thistle_hedgehog": [
+   44,
+   16
+  ],
+  "nightmare_stag": [
+   44,
+   16
+  ],
+  "wick_mouse": [
+   44,
+   16
+  ],
+  "glass_moth": [
+   44,
+   16
+  ],
+  "lamp_post_stork": [
+   44,
+   16
+  ],
+  "soot_cat": [
+   44,
+   16
+  ],
+  "bell_tortoise": [
+   44,
+   16
+  ],
+  "dark_lamp_knight": [
+   44,
+   16
+  ],
+  "chimera_forgewing": [
+   40,
+   12
+  ],
+  "chimera_wreckmaw": [
+   40,
+   12
+  ],
+  "chimera_idol_warden": [
+   40,
+   12
+  ],
+  "chimera_quakeback": [
+   40,
+   12
+  ],
+  "chimera_tempest": [
+   40,
+   12
+  ],
+  "chimera_nightterror": [
+   40,
+   12
+  ],
+  "chimera_blackout": [
+   40,
+   12
+  ],
+  "chimera_hollow_pack": [
+   40,
+   12
+  ],
+  "chimera_first_wound": [
+   40,
+   12
+  ],
+  "void_mite": [
+   44,
+   16
+  ],
+  "void_stalker": [
+   44,
+   16
+  ],
+  "mimic_mountain": [
+   40,
+   12
+  ],
+  "reef_crab": [
+   44,
+   16
+  ],
+  "salt_gull": [
+   44,
+   16
+  ],
+  "coral_eel": [
+   44,
+   16
+  ],
+  "stone_sentinel": [
+   44,
+   16
+  ],
+  "mimic_coast": [
+   40,
+   12
+  ],
+  "rune_wisp": [
+   44,
+   16
+  ],
+  "drift_jelly": [
+   44,
+   16
+  ],
+  "mimic_ruins": [
+   40,
+   12
+  ],
+  "brine_wraith": [
+   44,
+   16
+  ],
+  "tide_wraith": [
+   44,
+   16
+  ],
+  "ember_idol": [
+   44,
+   16
+  ],
+  "abyss_kraken": [
+   80,
+   24
+  ],
+  "shell_knight": [
+   44,
+   16
+  ],
+  "shadow_priest": [
+   44,
+   16
+  ],
+  "ancient_guardian": [
+   80,
+   24
+  ],
+  "umbra_vessel": [
+   108,
+   36
+  ],
+  "rooted_colossus": [
+   80,
+   24
+  ],
+  "blind_stormbird": [
+   80,
+   24
+  ],
+  "sleepless_moth": [
+   80,
+   24
+  ],
+  "lamp_eater": [
+   80,
+   24
+  ],
+  "guard_hollow_armor": [
+   40,
+   12
+  ],
+  "guard_one_voice": [
+   40,
+   12
+  ],
+  "guard_crooked_mirror": [
+   40,
+   12
+  ]
+ },
+ "duong": [
+  [
+   "chimera_tempest_corr_ultimate_1.png",
+   30,
+   0,
+   [
+    635,
+    792
+   ]
+  ],
+  [
+   "shadow_priest_corr_stun_1.png",
+   32,
+   0,
+   null
+  ],
+  [
+   "shadow_priest_corr_stun_3.png",
+   37,
+   0,
+   null
+  ],
+  [
+   "shadow_priest_corr_stun_4.png",
+   25,
+   0,
+   null
+  ],
+  [
+   "shadow_priest_corr_ultimate_2.png",
+   52,
+   0,
+   [
+    402,
+    103
+   ]
+  ],
+  [
+   "umbra_vessel_corr_p1_cast_1.png",
+   -84,
+   0,
+   [
+    738,
+    776
+   ]
+  ],
+  [
+   "umbra_vessel_corr_p2_cast_1.png",
+   -112,
+   0,
+   [
+    700,
+    787
+   ]
+  ],
+  [
+   "umbra_vessel_corr_p3_cast_1.png",
+   -89,
+   0,
+   [
+    723,
+    780
+   ]
+  ],
+  [
+   "umbra_vessel_corr_p3_cast_2.png",
+   -88,
+   0,
+   [
+    724,
+    661
+   ]
+  ],
+  [
+   "umbra_vessel_corr_p3_cast_3.png",
+   -88,
+   0,
+   [
+    727,
+    744
+   ]
+  ],
+  [
+   "rooted_colossus_corr_p1_cast_1.png",
+   -62,
+   0,
+   [
+    668,
+    732
+   ]
+  ],
+  [
+   "rooted_colossus_corr_p1_ultimate_1.png",
+   -108,
+   0,
+   [
+    701,
+    824
+   ]
+  ],
+  [
+   "rooted_colossus_corr_p1_ultimate_2.png",
+   -108,
+   0,
+   [
+    721,
+    711
+   ]
+  ],
+  [
+   "rooted_colossus_corr_p2_cast_1.png",
+   -55,
+   0,
+   [
+    696,
+    779
+   ]
+  ],
+  [
+   "rooted_colossus_corr_p2_ultimate_1.png",
+   -116,
+   0,
+   [
+    629,
+    899
+   ]
+  ],
+  [
+   "lamp_eater_corr_p1_cast_2.png",
+   -45,
+   0,
+   [
+    641,
+    682
+   ]
+  ],
+  [
+   "lamp_eater_corr_p1_cast_3.png",
+   -80,
+   0,
+   [
+    643,
+    721
+   ]
+  ],
+  [
+   "lamp_eater_corr_p1_ultimate_1.png",
+   -56,
+   0,
+   [
+    596,
+    667
+   ]
+  ],
+  [
+   "lamp_eater_corr_p1_ultimate_2.png",
+   -55,
+   0,
+   [
+    592,
+    624
+   ]
+  ],
+  [
+   "lamp_eater_corr_p2_cast_1.png",
+   -94,
+   0,
+   [
+    531,
+    857
+   ]
+  ],
+  [
+   "lamp_eater_corr_p2_cast_2.png",
+   -52,
+   0,
+   [
+    548,
+    801
+   ]
+  ],
+  [
+   "lamp_eater_corr_p2_ultimate_1.png",
+   -44,
+   0,
+   [
+    572,
+    839
+   ]
+  ],
+  [
+   "lamp_eater_corr_p2_ultimate_2.png",
+   -57,
+   0,
+   [
+    558,
+    825
+   ]
+  ],
+  [
+   "guard_crooked_mirror_corr_stun_1.png",
+   58,
+   0,
+   null
+  ],
+  [
+   "guard_crooked_mirror_corr_stun_2.png",
+   31,
+   0,
+   null
+  ],
+  [
+   "guard_crooked_mirror_corr_stun_4.png",
+   69,
+   0,
+   null
+  ]
+ ],
+ "am": 1587,
+ "nguon_neo": "a1f236a53cd7b5e1d6255ae652ca2b5994185bdef48f014299bcdd106a6d1d03"
+}
