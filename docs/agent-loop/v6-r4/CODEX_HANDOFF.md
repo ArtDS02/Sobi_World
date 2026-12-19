@@ -6,6 +6,14 @@
 
 Bạn tiếp nhận việc **V6 R4** của game Sobi World (Electron + Vite + TypeScript + Phaser + lớp VFX Three.js). Việc là nâng animation của 133 skill V6 lên chuẩn đã duyệt: **đẹp, sinh động, uy lực**, và mỗi skill phải đủ **bốn pha: tụ lực → thi triển → bùng nổ → giảm dần**, không vội. Trả lời và báo cáo cho chủ dự án bằng **tiếng Việt**, theo mẫu ở `docs/AGENT_RULES.md` §7. Comment trong code viết bằng tiếng Anh.
 
+## 0a. Máy mới (làm một lần)
+
+- `git fetch && git switch v6-r4 && git pull`, rồi `npm ci`.
+- Cần Python 3 có Pillow (`python -m pip install pillow`) để chạy `reviewSheet.py` và `frameStats.py`; cần Chrome hoặc Edge (công cụ chụp dùng trình duyệt có sẵn trên máy).
+- Kiểm môi trường: `npm run check` phải xanh, trừ lint đỏ sẵn ở `audit_tools/`. Chạy thử `npx tsx scripts/animation/v6Marks.ts v6_043`, rồi chạy lệnh nó in ra với `--out art_inbox/check`. Phải ra 9 ảnh 1600 × 900.
+- `art_inbox/` không có trong git, nên ảnh chụp từng vòng của máy cũ không có ở đây. Tóm tắt lỗi và điểm của các skill đang dở nằm trong `STATE.md`, đủ để làm tiếp. Ảnh R3 gốc của 038–050 có trong `docs/animation/vfx3d/v6/r3/`. Với skill chưa làm lại, chụp R3 bằng `npx tsx scripts/animation/v6Shots.ts N N --only=N --branches` **trước khi** đăng ký bản R4 của skill đó.
+- FPS: ngưỡng 50 tính trên RTX 3050. Máy khác GPU thì ghi tên adapter trong báo cáo; nếu máy yếu hơn mà dưới 50, báo chủ dự án, không tự cắt hình.
+
 ## 0. Đọc trước, theo thứ tự
 
 **Chuẩn làm việc bắt buộc là `docs/animation/V6_R4_STANDARD.md`.** Văn bản này có ngưỡng, bốn pha đo được, yêu cầu theo loại đòn, kỹ thuật vẽ theo từng hệ, danh sách KHÔNG ĐƯỢC, thước tự chấm có mốc hiệu chỉnh, mẫu hợp đồng và danh sách kiểm trước commit. Đọc kỹ toàn bộ trước khi viết dòng code nào. Các mục §4–§6 bên dưới chỉ là tóm tắt; khi khác nhau, theo chuẩn.
@@ -52,7 +60,7 @@ Bạn tiếp nhận việc **V6 R4** của game Sobi World (Electron + Vite + Ty
 3. **Chụp sau lần sửa cuối**, mỗi vòng vào một thư mục mới. Lấy lệnh chụp với mốc chuẩn bằng `npx tsx scripts/animation/v6Marks.ts v6_NNN,v6_NNN_plus --out art_inbox/agent-loop/v6-r4/<lô>/v<k> --port 5401` rồi chạy đúng lệnh nó in ra. Có thể thêm mốc nhưng không bớt.
    Sau đó ghép sheet: `python -I scripts/animation/reviewSheet.py <thư mục> <thư mục> v6_NNN v6_NNN_plus …`
    Mốc phải phủ đủ bốn pha. Với T4, pha tụ bắt đầu chụp từ 500 ms vì cutin che 0–400 ms.
-4. **Đo khách quan:** `python -I scripts/animation/frameStats.py <thư mục> <id…> --t4 <các id T4>` phải thoát 0, tức là không có khung cháy trắng. **Tự soát ảnh ở cỡ đầy đủ**, không kết luận từ ảnh thu nhỏ. So cạnh với sheet R3 `art_inbox/.codex/v6-review/r3/<id>_sheet.jpg` (nếu thiếu thì tạo lại bằng `npx tsx scripts/animation/v6Shots.ts N N --branches`, nhưng **chỉ trước khi** đăng ký bản R4 của skill N, vì script này chụp hiệu ứng đang chạy và sẽ ghi đè mốc R3) và với skill r4 đã đạt cùng hệ.
+4. **Đo khách quan:** `python -I scripts/animation/frameStats.py <thư mục> <id…> --t4 <các id T4>` phải thoát 0, tức là không có khung cháy trắng. **Tự soát ảnh ở cỡ đầy đủ**, không kết luận từ ảnh thu nhỏ. So cạnh với sheet R3: với 038–050 dùng `docs/animation/vfx3d/v6/r3/<id>_sheet.jpg` (có trong git); với các khóa khác dùng `art_inbox/.codex/v6-review/r3/<id>_sheet.jpg` (nếu thiếu thì tạo lại bằng `npx tsx scripts/animation/v6Shots.ts N N --branches`, nhưng **chỉ trước khi** đăng ký bản R4 của skill N, vì script này chụp hiệu ứng đang chạy và sẽ ghi đè mốc R3) và với skill r4 đã đạt cùng hệ.
 5. **Chấm trung thực theo §8 của `V6_R4_STANDARD.md`** (thước SAS §7 đã hiệu chỉnh, có ảnh mốc từng mức điểm). Mở file và dùng đúng 5 tiêu chí: Đúng mô tả · Đọc được ở cỡ nhỏ · Chuyển động · Chất liệu & màu · Hiệu năng & an toàn. **Ngưỡng ≥ 7,5 cho mọi khóa và ≥ R3 + 2.** Chủ dự án đã từ chối hạ ngưỡng; không đề xuất hạ nữa. Dưới ngưỡng thì sửa. Lỗi về hình xấu thì **đổi kỹ thuật vẽ, không chỉ chỉnh số**. Sau tối đa 3 vòng mà vẫn trượt thì dừng skill đó, commit bản tốt nhất và báo chủ dự án.
 6. **Đo FPS** cho skill nặng nhất của mỗi lô: `npx tsx scripts/animation/fps.ts v6_NNN --port 5402`. Yêu cầu ≥ 50 FPS trên RTX 3050; bộ hiện tại chạy khoảng 60.
 7. **Trước mỗi commit**, `npm run check` phải xanh. Lint ở `audit_tools/` là đỏ sẵn, không phải lỗi của việc này. Có thể chạy riêng `npm run typecheck`, `npm run lint`, `npm run guard`, `npm run assets:check`, `npm run test`.

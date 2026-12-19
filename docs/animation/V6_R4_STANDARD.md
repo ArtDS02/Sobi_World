@@ -116,7 +116,7 @@ Chỉ ghép từ bộ phần đã duyệt (`vfx3d/*Parts.ts`), phần chung (`at
 3. **Sheet:** `python -I scripts/animation/reviewSheet.py <dir> <dir> <id…>`.
 4. **Cháy trắng:** `python -I scripts/animation/frameStats.py <dir> <id…> --t4 <các id T4>`. Lệnh phải thoát 0.
 5. **FPS:** `npx tsx scripts/animation/fps.ts <id nặng nhất> --port <n>` phải ≥ 50, và in tên adapter.
-6. **Mốc R3 (TRƯỚC):** `art_inbox/.codex/v6-review/r3/<id>_sheet.jpg`. ⚠️ `scripts/animation/v6Shots.ts` chụp **hiệu ứng đang chạy** và ghi vào thư mục r3. Chỉ chạy nó (`--only=N --branches`) **trước khi** đăng ký bản R4 của skill N, nếu không sẽ ghi đè mốc R3 bằng ảnh R4.
+6. **Mốc R3 (TRƯỚC):** `art_inbox/.codex/v6-review/r3/<id>_sheet.jpg` (chỉ có trên máy đã chụp, không nằm trong git). Riêng các khóa 038–050 (đã làm hoặc đang làm R4, không tạo lại R3 được nữa) có bản lưu trong git ở `docs/animation/vfx3d/v6/r3/`. ⚠️ `scripts/animation/v6Shots.ts` chụp **hiệu ứng đang chạy** và ghi vào thư mục r3. Chỉ chạy nó (`--only=N --branches`) **trước khi** đăng ký bản R4 của skill N, nếu không sẽ ghi đè mốc R3 bằng ảnh R4.
 7. **Xem ảnh ở cỡ đầy đủ** (png 1600 × 900), không kết luận từ sheet thu nhỏ. Đo % bề ngang bằng tọa độ pixel.
 
 ---
