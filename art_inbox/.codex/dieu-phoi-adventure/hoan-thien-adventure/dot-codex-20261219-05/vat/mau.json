@@ -1,0 +1,73 @@
+{
+ "E/chung/wood__ruong_go": {
+  "id": "E/chung/wood__ruong_go",
+  "tep": "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/ket-qua/canh-quan/chung/wood__ruong_go.png",
+  "sha": "c20599fe6fe2ce0e71eabc96ad7d97ba2ce90cc405cbbffb48314ecf08f8764a",
+  "mode": "RGBA",
+  "co": [
+   128,
+   112
+  ],
+  "hop": [
+   8,
+   11,
+   120,
+   104
+  ],
+  "le": [
+   8,
+   11,
+   8,
+   8
+  ],
+  "ho_so": {
+   "file": "wood__ruong_go.png",
+   "lop": 2,
+   "co_o": [
+    1.4,
+    1.2
+   ],
+   "chan": [
+    64,
+    104
+   ],
+   "o_chiem": [
+    1,
+    0.75
+   ],
+   "nhom_cao": "thap",
+   "bong": "tron",
+   "lay": false,
+   "ghep_voi": null,
+   "lech_ghep": [
+    0,
+    0
+   ],
+   "trang_thai": "dong"
+  },
+  "dich": [
+   128,
+   112
+  ],
+  "nen": "B/map_forest_deep",
+  "nen_do": [
+   85,
+   123,
+   79
+  ],
+  "loai": "wood",
+  "do": [
+   81,
+   114,
+   76
+  ],
+  "tran": [
+   "98.175",
+   "131.7330",
+   "95.3925"
+  ],
+  "vuot": [],
+  "anh": "vat/mau-0.jpg",
+  "o": 1
+ }
+}

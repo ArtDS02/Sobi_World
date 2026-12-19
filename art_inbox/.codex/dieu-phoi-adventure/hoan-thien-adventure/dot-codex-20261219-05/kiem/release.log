@@ -1,0 +1,5 @@
+
+> sobi-world@0.13.0 assets:release
+> tsx scripts/assets-check.ts --release
+
+assets:release OK — every row is production or final, audio credited

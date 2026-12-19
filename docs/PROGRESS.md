@@ -1,6 +1,8 @@
 # PROGRESS — Sobi World
 
 ## Trạng thái hiện tại
+**Adventure · 19/12/2026** Đã nối bộ tranh theo khung và điểm phát cho 32/33 mã địch hiện có. Thầy Tế Bóng Tối vẫn dùng hình cũ. Thử riêng 46 bộ chưa có đối tượng gameplay. Chân Núi U9 trượt 3/3 vì vân xiên lặp, dừng map theo B4. Giữ nguyên địa hình. Xem [quyết định 097](decisions/097-adventure-khung-va-nen.md).
+
 **Đợt đồng bộ nét Garden (decision 066, nhánh `ui-popup-standard`)** đã kiểm Garden và Cloud trong sandbox, Aquarium qua năm cấp bể và Sảnh qua năm cổng. Farm đã đồng bộ công trình, đạo cụ và 87 giống heo chơi được. Adventure đã kiểm Cá Betta, đạo cụ và khách lữ hành, bước đi của So/Bi, cùng quái Rừng, Núi, Tàn Tích, bốn thủ lĩnh, tám quái Bờ Biển Muối, 19 heo có rig chiến đấu, Cá Nóc và chín chân dung Thủ hộ. Đã đồng bộ biển, bảng Trại, khung tranh Thủ hộ và thay 21 hình giữ chỗ của vật phẩm Adventure. Đã đồng bộ ba lõi trùm và Cuộn Kỹ Năng trong Kho. Đã đồng bộ nền sân trận Núi, Tàn Tích và Bờ Biển Muối. Đã đồng bộ cổng dịch chuyển, bia cổ và điểm hái đào trong bản đồ 2D. Các mẫu ở decision 067–087 do Codex tạm chọn, chờ chủ dự án duyệt. Mục cảnh Garden/Cloud theo bậc đang tắt. Tiến độ từng đợt và ảnh đối chiếu ở `art_inbox/.codex/redo/TIEN-DO.md`.
 
 **Giai đoạn:** GĐ14 đang làm — art, animation, VFX, âm thanh. Chuỗi nhánh: `phase-14-art` (tách từ `main`) → `phase-14-unity-studio` → `overnight-hardening` (đang làm, decision 052). **Toàn bộ GĐ14 chưa merge `main`** (`main` dừng ở GĐ13, 2026-10-11; `overnight-hardening` hơn `main` 205 commit, 2026-11-09). GĐ13 đã merge `main` (gameplay freeze, decision 021); phiên bản 0.13.0.
