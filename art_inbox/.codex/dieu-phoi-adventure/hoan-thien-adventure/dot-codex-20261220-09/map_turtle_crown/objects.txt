@@ -1,0 +1,39 @@
+objects of map_turtle_crown (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_t3_boss          closed   vat/obj-chest_t3_boss-closed.png       78x58    wood__chung__ruong_vang x1
+chest   chest_t3_boss          open     vat/obj-chest_t3_boss-open.png         80x62    wood__chung__ruong_vang_mo x1
+chest   chest_t3_hidden        closed   vat/obj-chest_t3_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_t3_hidden        open     vat/obj-chest_t3_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_t3_a             closed   vat/obj-chest_t3_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_t3_a             open     vat/obj-chest_t3_a-open.png            80x66    wood__chung__ruong_go_mo x1
+spring  spring_t3              default  vat/obj-spring_t3-default.png          94x88    magic__dao_mai_rua__suoi_hoi_dao_mai_rua x1
+lore    lore_t3_tree           default  vat/obj-lore_t3_tree-default.png       76x91    stone__dao_mai_rua__bia_dao_mai_rua x1
+portal  map_turtle_crown       off      vat/obj-map_turtle_crown-off.png      144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_turtle_crown       on       vat/obj-map_turtle_crown-on.png       144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_t3_w              locked   vat/obj-exit_t3_w-locked.png          176x567   stone__dao_mai_rua__loi_dao_mai_rua_duong_khoa_doc x1
+exit    exit_t3_w              open     vat/obj-exit_t3_w-open.png            176x592   stone__dao_mai_rua__loi_dao_mai_rua_duong_mo_doc x1
+exit    exit_t3_e              locked   vat/obj-exit_t3_e-locked.png          176x567   stone__dao_mai_rua__loi_dao_mai_rua_duong_khoa_doc x1
+exit    exit_t3_e              open     vat/obj-exit_t3_e-open.png            176x592   stone__dao_mai_rua__loi_dao_mai_rua_duong_mo_doc x1
+14 pictures, 0 missing
+contact sheet 1680x1400 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_turtle_crown\contact-sheet.png
+g_t3_a           closed=True  open=True  ok
+g_t3_b           closed=True  open=True  ok
+g_t3_c           closed=True  open=True  ok
+g_t3_d           closed=True  open=True  ok
+g_t3_e           closed=True  open=True  ok
+g_t3_f           closed=True  open=True  ok
+g_t3_g           closed=True  open=True  ok
+g_t3_h           closed=True  open=True  ok
+g_t3_boss        closed=True  open=True  ok
+exit_t3_w        closed=True  open=True  ok
+exit_t3_e        closed=True  open=True  ok
+chest_t3_boss    closed=True  open=True  ok
+chest_t3_hidden  closed=True  open=True  ok
+chest_t3_a       closed=True  open=True  ok
+spring_t3        closed=True  open=True  ok
+lore_t3_tree     closed=True  open=True  ok
+cover_t3_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_darklamp_clock closed=True  open=True  ok
+spawn_from_turtle_ridge closed=True  open=True  ok
+walk check: 20 places, 0 failing

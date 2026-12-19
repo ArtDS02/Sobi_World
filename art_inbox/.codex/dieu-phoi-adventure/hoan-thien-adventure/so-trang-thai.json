@@ -1021,7 +1021,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_turtle_shore/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 32,
+    "missing": 0,
+    "monsters": 13,
+    "pieces": 85,
+    "objects": 25,
+    "water": 423,
+    "place": 0
+   },
+   "luoi": 130,
+   "ban_nhap": true
+  }
  },
  "B/map_turtle_ridge": {
   "ten": "Sống Lưng Rùa",
@@ -1039,7 +1054,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_turtle_ridge/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 33,
+    "missing": 0,
+    "monsters": 15,
+    "pieces": 104,
+    "objects": 24,
+    "water": 290,
+    "place": 0
+   },
+   "luoi": 2,
+   "ban_nhap": true
+  }
  },
  "B/map_turtle_crown": {
   "ten": "Ngọn Cây Mai",
@@ -1057,7 +1087,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_turtle_crown/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 20,
+    "missing": 0,
+    "monsters": 9,
+    "pieces": 37,
+    "objects": 14,
+    "water": 456,
+    "place": 0
+   },
+   "luoi": 123,
+   "ban_nhap": true
+  }
  },
  "B/map_turtle_fossil": {
   "ten": "Hốc Hóa Thạch",
@@ -1075,7 +1120,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_turtle_fossil/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 33,
+    "missing": 0,
+    "monsters": 16,
+    "pieces": 122,
+    "objects": 25,
+    "water": 66,
+    "place": 0
+   },
+   "luoi": 42,
+   "ban_nhap": true
+  }
  },
  "B/map_turtle_slide": {
   "ten": "Vực Sạt Lở",
@@ -1093,7 +1153,22 @@
   ],
   "truoc_khi_dung": "chưa làm",
   "ly_do_dung": "M5 0/3 · Chưa mở G6. Chưa nhận nền/lưới.",
-  "toan_bo": "đã nhận ảnh, chờ xem trên admin"
+  "toan_bo": "đã nhận ảnh, chờ xem trên admin",
+  "goi_2d": {
+   "duong_dan": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_turtle_slide/web",
+   "kiem": {
+    "walk": 0,
+    "checks": 30,
+    "missing": 0,
+    "monsters": 16,
+    "pieces": 122,
+    "objects": 19,
+    "water": 25,
+    "place": 0
+   },
+   "luoi": 1,
+   "ban_nhap": true
+  }
  },
  "B/map_mountain_peak": {
   "ten": "Đỉnh Dung Nham",

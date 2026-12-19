@@ -1,0 +1,62 @@
+objects of map_turtle_shore (all pictures are temporary game art, see docs/ASSET_TODO.md)
+kind    id                     state    file in pack                              size  from
+chest   chest_t1_a             closed   vat/obj-chest_t1_a-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_t1_a             open     vat/obj-chest_t1_a-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_t1_b             closed   vat/obj-chest_t1_b-closed.png          80x65    wood__chung__ruong_go x1
+chest   chest_t1_b             open     vat/obj-chest_t1_b-open.png            80x66    wood__chung__ruong_go_mo x1
+chest   chest_t1_c             closed   vat/obj-chest_t1_c-closed.png          78x62    wood__chung__ruong_bac x1
+chest   chest_t1_c             open     vat/obj-chest_t1_c-open.png            78x64    wood__chung__ruong_bac_mo x1
+chest   chest_t1_hidden        closed   vat/obj-chest_t1_hidden-closed.png     72x61    magic__chung__ruong_an x1
+chest   chest_t1_hidden        open     vat/obj-chest_t1_hidden-open.png       80x68    magic__chung__ruong_an_mo x1
+chest   chest_t1_pocket        closed   vat/obj-chest_t1_pocket-closed.png     78x62    wood__chung__ruong_bac x1
+chest   chest_t1_pocket        open     vat/obj-chest_t1_pocket-open.png       78x64    wood__chung__ruong_bac_mo x1
+node    herb_t1_a              default  vat/obj-herb_t1_a-default.png          59x52    foliage__chung__diem_thao_moc x1
+node    ore_t1_b               default  vat/obj-ore_t1_b-default.png           53x42    stone__chung__diem_quang x1
+gate    gate_t1_water          closed   vat/obj-gate_t1_water-closed.png      242x117   magic__chung__cong_nuoc_doan_ngang x5
+gate    gate_t1_water          open     vat/obj-gate_t1_water-open.png        218x35    magic__chung__cong_nuoc_mo_ngang x5
+spring  spring_t1              default  vat/obj-spring_t1-default.png          94x88    magic__dao_mai_rua__suoi_hoi_dao_mai_rua x1
+npc     npc_t1_guide           default  vat/obj-npc_t1_guide-default.png       62x62    character__chung__traveler x1
+lore    lore_t1_crack          default  vat/obj-lore_t1_crack-default.png      76x91    stone__dao_mai_rua__bia_dao_mai_rua x1
+portal  map_turtle_shore       off      vat/obj-map_turtle_shore-off.png      144x168   stone__chung__cong_dich_chuyen_tat x1
+portal  map_turtle_shore       on       vat/obj-map_turtle_shore-on.png       144x168   magic__chung__cong_dich_chuyen_bat x1
+exit    exit_t1_w              locked   vat/obj-exit_t1_w-locked.png          176x567   stone__dao_mai_rua__loi_dao_mai_rua_duong_khoa_doc x1
+exit    exit_t1_w              open     vat/obj-exit_t1_w-open.png            176x592   stone__dao_mai_rua__loi_dao_mai_rua_duong_mo_doc x1
+exit    exit_t1_e              locked   vat/obj-exit_t1_e-locked.png          176x567   stone__dao_mai_rua__loi_dao_mai_rua_duong_khoa_doc x1
+exit    exit_t1_e              open     vat/obj-exit_t1_e-open.png            176x592   stone__dao_mai_rua__loi_dao_mai_rua_duong_mo_doc x1
+exit    exit_t1_s              locked   vat/obj-exit_t1_s-locked.png          216x132   stone__dao_mai_rua__loi_dao_mai_rua_duong_khoa_ngang x1
+exit    exit_t1_s              open     vat/obj-exit_t1_s-open.png            216x131   stone__dao_mai_rua__loi_dao_mai_rua_duong_mo_ngang x1
+25 pictures, 0 missing
+contact sheet 1680x2450 -> E:\AI_Project\Sobi_World\art_inbox\.codex\dieu-phoi-adventure\hoan-thien-adventure\dot-codex-20261220-09\map_turtle_shore\contact-sheet.png
+g_t1_a           closed=True  open=True  ok
+g_t1_b           closed=True  open=True  ok
+g_t1_c           closed=True  open=True  ok
+g_t1_d           closed=True  open=True  ok
+g_t1_e           closed=True  open=True  ok
+g_t1_f           closed=True  open=True  ok
+g_t1_g           closed=True  open=True  ok
+g_t1_h           closed=True  open=True  ok
+g_t1_i           closed=True  open=True  ok
+g_t1_j           closed=True  open=True  ok
+g_t1_k           closed=True  open=True  ok
+g_t1_l           closed=True  open=True  ok
+g_t1_elite       closed=True  open=True  ok
+gate_t1_water    closed=False open=True  ok
+exit_t1_w        closed=True  open=True  ok
+exit_t1_e        closed=True  open=True  ok
+exit_t1_s        closed=True  open=True  ok
+npc_t1_guide     closed=True  open=True  ok
+chest_t1_a       closed=True  open=True  ok
+chest_t1_b       closed=True  open=True  ok
+chest_t1_c       closed=True  open=True  ok
+chest_t1_hidden  closed=True  open=True  ok
+chest_t1_pocket  closed=False open=True  ok
+spring_t1        closed=True  open=True  ok
+herb_t1_a        closed=True  open=True  ok
+ore_t1_b         closed=True  open=True  ok
+lore_t1_crack    closed=True  open=True  ok
+cover_t1_a       closed=True  open=True  ok
+portal           closed=True  open=True  ok
+spawn_from_turtle_ridge closed=True  open=True  ok
+spawn_from_turtle_fossil closed=True  open=True  ok
+spawn_from_coast_cove closed=True  open=True  ok
+walk check: 32 places, 0 failing

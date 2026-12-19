@@ -482,8 +482,9 @@
 - 20/12 02:12 · B · darklamp · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 435ace16.
 - 20/12 02:14 · B · sleepless · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 2c7b44b2.
 - 20/12 02:17 · B · storm · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 146754d2.
+- 20/12 02:20 · B · turtle · 5 gói xem dev, đã kiểm gói, đối tượng, mô phỏng đi và atlas. Còn soát hình và cổng N trong admin. Mốc trước 72723465.
 ## SHA-256
-81d4959f5e2c83eef09729c6c954273963fc13dc76518682f433cb1358fbf239  so-trang-thai.json
+e149677192ddf8765419eeffd605e17bd5ad08b73574c26f75e86442ed9f1ad1  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

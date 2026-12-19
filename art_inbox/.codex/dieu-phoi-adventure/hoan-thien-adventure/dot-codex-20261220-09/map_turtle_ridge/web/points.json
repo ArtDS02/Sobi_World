@@ -1,0 +1,193 @@
+[
+ {
+  "name": "Toàn cảnh",
+  "x": 1280,
+  "y": 720,
+  "whole": true
+ },
+ {
+  "name": "Xuất phát",
+  "x": 100,
+  "y": 420
+ },
+ {
+  "name": "Sau vật lớn",
+  "x": 140,
+  "y": 1214
+ },
+ {
+  "name": "Trước vật lớn",
+  "x": 140,
+  "y": 1329
+ },
+ {
+  "name": "cover_t2_a",
+  "x": 480,
+  "y": 1160
+ },
+ {
+  "name": "gate_t2_earth · đóng",
+  "x": 220,
+  "y": 940,
+  "opened": false
+ },
+ {
+  "name": "gate_t2_earth · mở",
+  "x": 220,
+  "y": 940,
+  "opened": true
+ },
+ {
+  "name": "exit_t2_w · đóng",
+  "x": 20,
+  "y": 400,
+  "opened": false
+ },
+ {
+  "name": "exit_t2_w · mở",
+  "x": 20,
+  "y": 400,
+  "opened": true
+ },
+ {
+  "name": "exit_t2_e · đóng",
+  "x": 2540,
+  "y": 800,
+  "opened": false
+ },
+ {
+  "name": "exit_t2_e · mở",
+  "x": 2540,
+  "y": 800,
+  "opened": true
+ },
+ {
+  "name": "exit_t2_s · đóng",
+  "x": 1600,
+  "y": 1420,
+  "opened": false
+ },
+ {
+  "name": "exit_t2_s · mở",
+  "x": 1600,
+  "y": 1420,
+  "opened": true
+ },
+ {
+  "name": "Dịch chuyển · đóng",
+  "x": 140,
+  "y": 540,
+  "opened": false
+ },
+ {
+  "name": "Dịch chuyển · mở",
+  "x": 140,
+  "y": 540,
+  "opened": true
+ },
+ {
+  "name": "chest_t2_a · đóng",
+  "x": 100,
+  "y": 300,
+  "opened": false
+ },
+ {
+  "name": "chest_t2_a · mở",
+  "x": 100,
+  "y": 300,
+  "opened": true
+ },
+ {
+  "name": "chest_t2_b · đóng",
+  "x": 1460,
+  "y": 1100,
+  "opened": false
+ },
+ {
+  "name": "chest_t2_b · mở",
+  "x": 1460,
+  "y": 1100,
+  "opened": true
+ },
+ {
+  "name": "chest_t2_c · đóng",
+  "x": 2460,
+  "y": 620,
+  "opened": false
+ },
+ {
+  "name": "chest_t2_c · mở",
+  "x": 2460,
+  "y": 620,
+  "opened": true
+ },
+ {
+  "name": "chest_t2_hidden · đóng",
+  "x": 500,
+  "y": 1140,
+  "opened": false
+ },
+ {
+  "name": "chest_t2_hidden · mở",
+  "x": 500,
+  "y": 1140,
+  "opened": true
+ },
+ {
+  "name": "chest_t2_plateau · đóng",
+  "x": 1340,
+  "y": 620,
+  "opened": false
+ },
+ {
+  "name": "chest_t2_plateau · mở",
+  "x": 1340,
+  "y": 620,
+  "opened": true
+ },
+ {
+  "name": "Đầu rùa đá ngủ",
+  "x": 2220,
+  "y": 240
+ },
+ {
+  "name": "Chỗ rậm 1",
+  "x": 2220,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 2",
+  "x": 2100,
+  "y": 1140
+ },
+ {
+  "name": "Chỗ rậm 3",
+  "x": 500,
+  "y": 820
+ },
+ {
+  "name": "Chỗ rậm 4",
+  "x": 380,
+  "y": 380
+ },
+ {
+  "name": "Chỗ rậm 5",
+  "x": 140,
+  "y": 260
+ },
+ {
+  "name": "Chỗ rậm 6",
+  "x": 1060,
+  "y": 860
+ },
+ {
+  "name": "Chỗ rậm 7",
+  "x": 1020,
+  "y": 460
+ },
+ {
+  "name": "Chỗ rậm 8",
+  "x": 1220,
+  "y": 1100
+ }
+]

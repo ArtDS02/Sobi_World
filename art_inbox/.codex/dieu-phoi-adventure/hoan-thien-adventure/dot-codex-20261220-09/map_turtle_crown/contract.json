@@ -1,0 +1,33 @@
+{
+ "name": "Ngọn Cây Mai",
+ "focus": "tán cây cổ",
+ "landmark": {
+  "nameVi": "Cây cổ trên mai",
+  "x": 21,
+  "y": 2,
+  "w": 6,
+  "h": 5,
+  "map": "map_turtle_crown"
+ },
+ "water": "biển quanh mai trôi về đông",
+ "direction": [
+  1,
+  0
+ ],
+ "count": {
+  "groups": 9,
+  "chests": 3,
+  "nodes": 0,
+  "gates": 0,
+  "exits": 2,
+  "springs": 1,
+  "npcs": 0,
+  "puzzles": 0,
+  "covers": 1,
+  "lore": 1,
+  "shrine": 0,
+  "portal": 1,
+  "landmark": 1
+ },
+ "game": false
+}

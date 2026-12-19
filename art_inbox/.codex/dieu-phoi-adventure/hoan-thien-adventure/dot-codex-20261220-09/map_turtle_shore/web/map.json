@@ -1,0 +1,575 @@
+{
+ "id": "map_turtle_shore",
+ "zoneId": "zone_turtle",
+ "nameVi": "Bờ Mai Nứt",
+ "corruption": 20,
+ "tile": 40,
+ "cols": 64,
+ "rows": 36,
+ "terrain": [
+  "~~~~~~~###~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~~~~~~~~~~~~~",
+  "~~~~~~~###~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~~~~~###~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+  "~~~#################~~~~~################~~~~~#~~~~~~~~~~~~~~~~~",
+  "####################~~~~~################~~~~####~~~~~~~~~~~~~~~",
+  "####################~~~~~#####F##########~~~~###########~#######",
+  "####################~~~~~#FFFF###########~~~~###################",
+  "###################~~~~~~FF....####F#####~~~~###################",
+  "########F#########~~~~~~F......####...,,=====,,,,,,,,,,,,,,,,,,,",
+  "#####FFF#FFF######~~~~~~F......####..,,,=====,,,,,,,,,,,,,,,,,,,",
+  "###F#........####~~~~~~F#,,,,,,####,,,,,=====,,,,,,,,,,,,,,,,,,,",
+  "###F..........###~~~~~###,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,,",
+  "##F#..........F##~~~~~###,,,,,,,,,,,,,,,=====,,#,,,,,,,,,,,,,#,,",
+  "###F..........###~~~~###,,,,,,,,,,,,,,,,,~~~~####...,,,,,...####",
+  "###FF......#FF###~~~~###,,,,,,,,,,,,,,,,,~~~~~###...,,,,,...####",
+  ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,,#~~~~~##....,,,,,...####",
+  ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,##~~~~~~#....,,,,,....###",
+  ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,###~~~~~##...,,,,,....###",
+  ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,###~~~~~##...,,,,,....###",
+  ",,#,,,,,,,,,,,,,=====,,,,,,,,,,#,,,,,,,####~~~~~#...,,,,,....###",
+  "####........,,,,,~~~~#,,,,,##..###,,,,,,###~~~~~....,,,,,...####",
+  "####........,,,,#~~~~~,,,,,#########,,,,###~~~~~....,,,,,,######",
+  "####........,,,,#~~~~~#,,,,,,.#####,,,,####~~~~~.........#FF####",
+  "####........,,,,#~~~~~~,,,,,,,,#,,,,,,,####~~~~~..........#F####",
+  "###.........,,,,##~~~~~,,,,,,,,,,,,,,,####~~~~~~F##.......##F###",
+  "###.........,,,,,#~~~~~~,,,,,,,,,,,,,,,###~~~~~##F#.......#F####",
+  "####........,,,,,##~~~~~,,,,,,,,,,,,,,,##~~~~~~##FF#####..FF####",
+  "#####.......,,,,###~~~~~####,,,,,,,,#####~~~~~#####FFF#FFF######",
+  "######......,,,,###~~~~~FFFFFF....sFFFFF#~~~~~########F#########",
+  "######......,,,,###~~~~~###..........####~~~~~##################",
+  "##########..,,,,##~~~~~~##...........####~~~~~##################",
+  "#####~######,,,,##~~~~~###...........####~~~~~##################",
+  "#~~~~~~~~~##,,,,~~~~~~~###...........#####~~~~~#################",
+  "~~~~~~~~~~~#,,,,~~~~~~#####....####..#####~~~~~#################",
+  "#~~~~~~~~~##,,,,,~~~~~####################~~~~~#################",
+  "#####~######,,,,,~~~~######################~~~~#################"
+ ],
+ "spawn": {
+  "x": 2,
+  "y": 17
+ },
+ "spawns": [
+  {
+   "id": "spawn_from_turtle_ridge",
+   "nameVi": "Từ Sống Lưng Rùa",
+   "x": 62,
+   "y": 10,
+   "facing": "left"
+  },
+  {
+   "id": "spawn_from_turtle_fossil",
+   "nameVi": "Từ Hốc Hóa Thạch",
+   "x": 14,
+   "y": 34,
+   "facing": "up"
+  },
+  {
+   "id": "spawn_from_coast_cove",
+   "nameVi": "Từ Vịnh Đắm Tàu",
+   "x": 1,
+   "y": 17,
+   "facing": "right"
+  }
+ ],
+ "portal": {
+  "x": 5,
+  "y": 21
+ },
+ "exits": [
+  {
+   "x": 0,
+   "y": 15,
+   "w": 1,
+   "h": 4,
+   "id": "exit_t1_w",
+   "to": "map_coast_cove",
+   "facing": "left",
+   "kind": "trail",
+   "arriveX": 62,
+   "arriveY": 17,
+   "arrive": "spawn_from_turtle_shore"
+  },
+  {
+   "x": 63,
+   "y": 8,
+   "w": 1,
+   "h": 4,
+   "id": "exit_t1_e",
+   "to": "map_turtle_ridge",
+   "lock": "guardian",
+   "facing": "right",
+   "kind": "trail",
+   "arriveX": 1,
+   "arriveY": 10,
+   "arrive": "spawn_from_turtle_shore"
+  },
+  {
+   "x": 12,
+   "y": 35,
+   "w": 4,
+   "h": 1,
+   "id": "exit_t1_s",
+   "to": "map_turtle_fossil",
+   "facing": "down",
+   "kind": "trail",
+   "arriveX": 14,
+   "arriveY": 1,
+   "arrive": "spawn_from_turtle_shore"
+  }
+ ],
+ "props": [],
+ "groups": [
+  {
+   "id": "g_t1_a",
+   "x": 8,
+   "y": 10,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_b",
+   "x": 12,
+   "y": 13,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_c",
+   "x": 10,
+   "y": 24,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_d",
+   "x": 7,
+   "y": 28,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_e",
+   "x": 27,
+   "y": 9,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_f",
+   "x": 26,
+   "y": 13,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_g",
+   "x": 31,
+   "y": 25,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_h",
+   "x": 36,
+   "y": 23,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_i",
+   "x": 49,
+   "y": 15,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_j",
+   "x": 56,
+   "y": 15,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_k",
+   "x": 48,
+   "y": 22,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_root_crawler",
+      "enemy_shale_lizard"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_l",
+   "x": 51,
+   "y": 24,
+   "kind": "normal",
+   "pool": [
+    {
+     "weight": 3,
+     "enemies": [
+      "enemy_pebble_mole"
+     ]
+    },
+    {
+     "weight": 2,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    },
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_pebble_mole",
+      "enemy_root_crawler"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "g_t1_elite",
+   "x": 56,
+   "y": 10,
+   "kind": "elite",
+   "pool": [
+    {
+     "weight": 1,
+     "enemies": [
+      "enemy_cliff_rhino",
+      "enemy_pebble_mole"
+     ]
+    }
+   ],
+   "gift": {
+    "item_adv_exp_small": 4,
+    "item_potion_mana": 2
+   }
+  }
+ ],
+ "chests": [
+  {
+   "id": "chest_t1_a",
+   "x": 5,
+   "y": 12,
+   "table": "chest_wood_mountain",
+   "type": "wood"
+  },
+  {
+   "id": "chest_t1_b",
+   "x": 25,
+   "y": 21,
+   "table": "chest_wood_mountain",
+   "type": "wood"
+  },
+  {
+   "id": "chest_t1_c",
+   "x": 58,
+   "y": 14,
+   "table": "treasure_mountain",
+   "type": "silver"
+  },
+  {
+   "id": "chest_t1_hidden",
+   "x": 55,
+   "y": 23,
+   "table": "treasure_mountain",
+   "type": "hidden"
+  },
+  {
+   "id": "chest_t1_pocket",
+   "x": 31,
+   "y": 31,
+   "table": "treasure_mountain",
+   "type": "silver"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "herb_t1_a",
+   "x": 9,
+   "y": 11,
+   "kind": "herb",
+   "table": "herbs"
+  },
+  {
+   "id": "ore_t1_b",
+   "x": 60,
+   "y": 17,
+   "kind": "ore",
+   "table": "ore_vein"
+  }
+ ],
+ "gates": [
+  {
+   "id": "gate_t1_water",
+   "x": 30,
+   "y": 28,
+   "w": 5,
+   "h": 1,
+   "element": "WATER"
+  }
+ ],
+ "covers": [
+  {
+   "id": "cover_t1_a",
+   "x": 52,
+   "y": 21,
+   "w": 7,
+   "h": 6,
+   "look": "rock"
+  }
+ ],
+ "puzzles": [],
+ "springs": [
+  {
+   "id": "spring_t1",
+   "x": 7,
+   "y": 24
+  }
+ ],
+ "npcs": [
+  {
+   "id": "npc_t1_guide",
+   "x": 27,
+   "y": 24,
+   "event": "event_draft_t1"
+  }
+ ],
+ "lore": [
+  {
+   "id": "lore_t1_crack",
+   "x": 29,
+   "y": 12,
+   "textVi": "Mai rùa nứt thành ba mảng, biển nông xanh ngọc chảy qua các khe. Người xưa gọi đây là nơi con rùa thở."
+  }
+ ]
+}
