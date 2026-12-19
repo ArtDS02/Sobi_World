@@ -1045,7 +1045,7 @@
  },
  "F/thorn_sprout": {
   "ten": "Mầm Gai",
-  "trang_thai": "đang làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thorn_sprout",
@@ -1055,8 +1055,12 @@
    "duyet/DUYET-T9.html · F/thorn_sprout",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
-   "dot-codex-20261219-05/tran/duyet.json · CP1 · thorn_sprout/cast"
-  ]
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · thorn_sprout/cast",
+   "dot-codex-20261219-05/tran/chan.json · Nhận đủ SHA, không đổi tệp. Ô 3 Mầm Gai mở thế trụ khi phóng dây. Chân sau x66–141 và x57–129 ở hai ô lấy lực 3 và 1, trở về x116–188 ở ô 4 so với nghỉ x122–188. Biên trước chỉ lùi 12 px khi chân sau mở 56 px. Độ rộng thế trụ tăng từ 230 lên 274 px, hai chân không trôi cùng nhau.",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
  },
  "H/thorn_sprout": {
   "ten": "Mầm Gai",
@@ -1080,7 +1084,7 @@
  },
  "F/gale_sparrow": {
   "ten": "Chim Sẻ Sấm",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/gale_sparrow",
@@ -1091,7 +1095,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1118,7 +1123,7 @@
  },
  "F/ember_fox": {
   "ten": "Cáo Lửa",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ember_fox",
@@ -1129,7 +1134,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1156,7 +1162,7 @@
  },
  "F/dew_frog": {
   "ten": "Ếch Sương",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/dew_frog",
@@ -1167,7 +1173,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1194,7 +1201,7 @@
  },
  "F/forest_wolf": {
   "ten": "Sói Đêm",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/forest_wolf",
@@ -1205,7 +1212,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1232,7 +1240,7 @@
  },
  "F/bramble_boar": {
   "ten": "Heo Rừng Gai",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/bramble_boar",
@@ -1243,7 +1251,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1270,7 +1279,7 @@
  },
  "F/wolf_alpha": {
   "ten": "Sói Đầu Đàn",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/wolf_alpha",
@@ -1281,7 +1290,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1347,7 +1357,7 @@
  },
  "F/old_treant": {
   "ten": "Cổ Thụ Giận Dữ",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/old_treant",
@@ -1358,7 +1368,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1385,7 +1396,7 @@
  },
  "F/rock_beetle": {
   "ten": "Bọ Giáp Thép",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rock_beetle",
@@ -1396,7 +1407,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1424,7 +1436,7 @@
  },
  "F/cliff_hawk": {
   "ten": "Ưng Vách Đá",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cliff_hawk",
@@ -1435,7 +1447,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1463,7 +1476,7 @@
  },
  "F/lava_newt": {
   "ten": "Kỳ Nhông Dung Nham",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lava_newt",
@@ -1474,7 +1487,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1502,7 +1516,7 @@
  },
  "F/snow_goat": {
   "ten": "Dê Tuyết",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/snow_goat",
@@ -1513,7 +1527,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1541,7 +1556,7 @@
  },
  "F/ore_golem": {
   "ten": "Người Đá Quặng",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ore_golem",
@@ -1552,7 +1567,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1580,7 +1596,7 @@
  },
  "F/thunder_ram": {
   "ten": "Cừu Sừng Sấm",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thunder_ram",
@@ -1591,7 +1607,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1658,7 +1675,7 @@
  },
  "F/magma_drake": {
   "ten": "Rồng Dung Nham",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/magma_drake",
@@ -1669,7 +1686,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1697,7 +1715,7 @@
  },
  "F/reef_crab": {
   "ten": "Cua Rạn",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/reef_crab",
@@ -1708,7 +1726,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1736,7 +1755,7 @@
  },
  "F/salt_gull": {
   "ten": "Mòng Biển Muối",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/salt_gull",
@@ -1747,7 +1766,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1775,7 +1795,7 @@
  },
  "F/coral_eel": {
   "ten": "Lươn San Hô",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/coral_eel",
@@ -1786,7 +1806,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1814,7 +1835,7 @@
  },
  "F/drift_jelly": {
   "ten": "Sứa Trôi",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/drift_jelly",
@@ -1825,7 +1846,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1853,7 +1875,7 @@
  },
  "F/brine_wraith": {
   "ten": "Hồn Nước Mặn",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/brine_wraith",
@@ -1864,7 +1886,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1892,7 +1915,7 @@
  },
  "F/shell_knight": {
   "ten": "Hiệp Sĩ Vỏ Ốc",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shell_knight",
@@ -1903,7 +1926,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -1972,7 +1996,7 @@
  },
  "F/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/abyss_kraken",
@@ -1983,7 +2007,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2011,7 +2036,7 @@
  },
  "F/stone_sentinel": {
   "ten": "Lính Gác Đá",
-  "trang_thai": "đang làm",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/stone_sentinel",
@@ -2021,8 +2046,12 @@
    "duyet/DUYET-T9.html · F/stone_sentinel",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
-   "dot-codex-20261219-05/tran/duyet.json · CP1 · stone_sentinel/attack"
-  ]
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · stone_sentinel/attack",
+   "dot-codex-20261219-05/tran/chan.json · Nhận đủ SHA, không đổi tệp. Ô 4 chân sau x186–251 so với x189–249, chân trước duỗi sang x286–345 khi thu giáo. Cạnh khiên tới x170 ở dáng nghỉ. Đúng tư thế ghìm trên chân duỗi ghi trong brief.",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
  },
  "H/stone_sentinel": {
   "ten": "Lính Gác Đá",
@@ -2046,7 +2075,7 @@
  },
  "F/rune_wisp": {
   "ten": "Hồn Rune",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rune_wisp",
@@ -2057,7 +2086,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2084,7 +2114,7 @@
  },
  "F/tide_wraith": {
   "ten": "Hồn Ma Thủy Triều",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/tide_wraith",
@@ -2095,7 +2125,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2122,7 +2153,7 @@
  },
  "F/ember_idol": {
   "ten": "Tượng Lửa",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ember_idol",
@@ -2133,7 +2164,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2232,7 +2264,7 @@
  },
  "F/ancient_guardian": {
   "ten": "Hộ Pháp Cổ Đại",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ancient_guardian",
@@ -2243,7 +2275,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -2730,7 +2763,7 @@
  },
  "F/storm_yak": {
   "ten": "Bò Rừng Giông",
-  "trang_thai": "đang làm",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/storm_yak",
@@ -2740,8 +2773,11 @@
    "duyet/DUYET-T9.html · F/storm_yak",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
-   "dot-codex-20261219-05/tran/duyet.json · CP1 · storm_yak/attack"
-  ]
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · storm_yak/attack",
+   "dot-codex-20261219-05/tran/chan.json · Nhận đủ SHA, không đổi tệp. Ô 4 hãm đà sau cú húc như brief. Móng sau đứng x89–132 so với x90–131, móng trước chống ra x295–349. Đuôi rủ lọt dải 12% ở dáng nghỉ. Thân và đầu ngẩng lên trên chân trụ khi hãm."
+  ],
+  "nguoi_kiem": "Codex",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)"
  },
  "H/storm_yak": {
   "ten": "Bò Rừng Giông",
@@ -3284,7 +3320,8 @@
    "duyet/DUYET-T9.html · F/dark_lamp_knight",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
-   "dot-codex-20261219-05/tran/duyet.json · CP1 · dark_lamp_knight/sacrifice"
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · dark_lamp_knight/sacrifice",
+   "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/BRIEF.md"
   ]
  },
  "H/dark_lamp_knight": {
@@ -3972,7 +4009,7 @@
  },
  "F/mimic_forest": {
   "ten": "Rương Giả (Rừng)",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_forest",
@@ -3983,7 +4020,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4011,7 +4049,7 @@
  },
  "F/mimic_mountain": {
   "ten": "Rương Giả (Núi)",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_mountain",
@@ -4022,7 +4060,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4050,7 +4089,7 @@
  },
  "F/mimic_ruins": {
   "ten": "Rương Giả (Tàn Tích)",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_ruins",
@@ -4061,7 +4100,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"
@@ -4089,7 +4129,7 @@
  },
  "F/mimic_coast": {
   "ten": "Rương Giả (Biển)",
-  "trang_thai": "đã duyệt",
+  "trang_thai": "đã tích hợp",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_coast",
@@ -4100,7 +4140,8 @@
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
    "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
    "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
-   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên",
+   "dot-codex-20261219-05/tran/chinh/kiem-anh.json · Có trong enemies.json, nối theo mã art"
   ],
   "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
   "nguoi_kiem": "Codex"

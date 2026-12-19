@@ -1,0 +1,412 @@
+{
+  "art": "enemy_abyss_kraken",
+  "realKey": "adv_enemy_abyss_kraken_idle_3",
+  "frames": [
+    {
+      "id": "adv_enemy_abyss_kraken_intro_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_intro_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_intro_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_intro_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_attack_1",
+      "pt": {
+        "x": 78.859375,
+        "y": 680.69140625
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_attack_2",
+      "pt": {
+        "x": 293.44921875,
+        "y": 665.203125
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_attack_3",
+      "pt": {
+        "x": 534.48828125,
+        "y": 698.5625
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_attack_4",
+      "pt": {
+        "x": 807.45703125,
+        "y": 688.79296875
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_cast_1",
+      "pt": {
+        "x": 106.5,
+        "y": 1230.23828125
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_cast_2",
+      "pt": {
+        "x": 369.22265625,
+        "y": 1210.69921875
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_cast_3",
+      "pt": {
+        "x": 602.3984375,
+        "y": 1201.40625
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_cast_4",
+      "pt": {
+        "x": 868.6953125,
+        "y": 1199.9765625
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ultimate_1",
+      "pt": {
+        "x": 101.01953125,
+        "y": 2280.484375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ultimate_2",
+      "pt": {
+        "x": 370.17578125,
+        "y": 2229.4921875
+      },
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ultimate_3",
+      "pt": {
+        "x": 577.140625,
+        "y": 2235.92578125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ultimate_4",
+      "pt": {
+        "x": 866.7890625,
+        "y": 2274.765625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_abyss_kraken_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.0000030917502426628426,
+  "fps": 15.493666573745287,
+  "ms": [
+    212.09999999962747,
+    92.79999999888241,
+    65.10000000149012,
+    46.69999999925494,
+    48.59999999962747,
+    47,
+    47.5,
+    48.20000000111759,
+    52.399999998509884,
+    43.40000000037253,
+    40.90000000037253,
+    48.09999999962747,
+    45
+  ]
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "file": "dark_lamp_knight_corr_sacrifice_1.png",
+  "hanh_dong": "sacrifice",
+  "o": 1,
+  "chan": [
+   256,
+   492
+  ],
+  "diem_phat": [
+   254,
+   293
+  ]
+ },
+ {
+  "file": "dark_lamp_knight_corr_sacrifice_2.png",
+  "hanh_dong": "sacrifice",
+  "o": 2,
+  "chan": [
+   256,
+   492
+  ],
+  "diem_phat": [
+   263,
+   270
+  ]
+ },
+ {
+  "file": "dark_lamp_knight_corr_sacrifice_3.png",
+  "hanh_dong": "sacrifice",
+  "o": 3,
+  "chan": [
+   256,
+   492
+  ],
+  "diem_phat": [
+   256,
+   309
+  ]
+ },
+ {
+  "file": "dark_lamp_knight_corr_sacrifice_4.png",
+  "hanh_dong": "sacrifice",
+  "o": 4,
+  "chan": [
+   256,
+   492
+  ],
+  "diem_phat": [
+   256,
+   302
+  ]
+ }
+]

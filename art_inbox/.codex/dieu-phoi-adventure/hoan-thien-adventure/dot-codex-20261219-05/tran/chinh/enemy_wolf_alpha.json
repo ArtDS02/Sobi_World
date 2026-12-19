@@ -1,0 +1,424 @@
+{
+  "art": "enemy_wolf_alpha",
+  "realKey": "adv_enemy_wolf_alpha_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_wolf_alpha_attack_1",
+      "pt": {
+        "x": 98.3984375,
+        "y": 234.796875
+      },
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_attack_2",
+      "pt": {
+        "x": 328,
+        "y": 230.03125
+      },
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_attack_3",
+      "pt": {
+        "x": 542.3515625,
+        "y": 230.984375
+      },
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_attack_4",
+      "pt": {
+        "x": 846.296875,
+        "y": 232.890625
+      },
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_sacrifice_1",
+      "pt": {
+        "x": 113.171875,
+        "y": 1244.296875
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_sacrifice_2",
+      "pt": {
+        "x": 360.40625,
+        "y": 1237.625
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_sacrifice_3",
+      "pt": {
+        "x": 596.203125,
+        "y": 1209.03125
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_sacrifice_4",
+      "pt": {
+        "x": 857.734375,
+        "y": 1240.484375
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_cast_1",
+      "pt": {
+        "x": 51.21875,
+        "y": 1503.34375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_cast_2",
+      "pt": {
+        "x": 316.0859375,
+        "y": 1469.03125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_cast_3",
+      "pt": {
+        "x": 551.40625,
+        "y": 1459.5
+      },
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_cast_4",
+      "pt": {
+        "x": 816.75,
+        "y": 1467.125
+      },
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ultimate_1",
+      "pt": {
+        "x": 58.84375,
+        "y": 2560.0234375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ultimate_2",
+      "pt": {
+        "x": 314.65625,
+        "y": 2517.609375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ultimate_3",
+      "pt": {
+        "x": 577.140625,
+        "y": 2476.625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ultimate_4",
+      "pt": {
+        "x": 818.65625,
+        "y": 2501.40625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_wolf_alpha_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.000002799556656463187,
+  "fps": 18.19990263413638,
+  "ms": [
+    45.30000000074506,
+    36.40000000037253,
+    34,
+    32.59999999962747,
+    31.40000000037253,
+    32.19999999925494,
+    31.5,
+    32,
+    29.699999999254942,
+    32.90000000037253,
+    31.90000000037253,
+    30.199999999254942,
+    31.90000000037253
+  ]
+}

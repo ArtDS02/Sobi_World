@@ -1,0 +1,424 @@
+{
+  "art": "enemy_ore_golem",
+  "realKey": "adv_enemy_ore_golem_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_ore_golem_attack_1",
+      "pt": {
+        "x": 177.984375,
+        "y": 149.96875
+      },
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_attack_2",
+      "pt": {
+        "x": 433.796875,
+        "y": 173.796875
+      },
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_attack_3",
+      "pt": {
+        "x": 552.359375,
+        "y": 186.1875
+      },
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_attack_4",
+      "pt": {
+        "x": 933.984375,
+        "y": 170.9375
+      },
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_cast_1",
+      "pt": {
+        "x": 159.875,
+        "y": 481.453125
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_cast_2",
+      "pt": {
+        "x": 425.21875,
+        "y": 465.25
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_cast_3",
+      "pt": {
+        "x": 606.6875,
+        "y": 409.015625
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_cast_4",
+      "pt": {
+        "x": 928.265625,
+        "y": 449.046875
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ultimate_1",
+      "pt": {
+        "x": 153.203125,
+        "y": 2296.6875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ultimate_2",
+      "pt": {
+        "x": 414.734375,
+        "y": 2261.421875
+      },
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ultimate_3",
+      "pt": {
+        "x": 694.375,
+        "y": 2158.9609375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_ultimate_4",
+      "pt": {
+        "x": 922.546875,
+        "y": 2264.28125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_sacrifice_1",
+      "pt": {
+        "x": 166.546875,
+        "y": 2798.578125
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_sacrifice_2",
+      "pt": {
+        "x": 413.78125,
+        "y": 2794.765625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_sacrifice_3",
+      "pt": {
+        "x": 688.65625,
+        "y": 2760.453125
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_ore_golem_sacrifice_4",
+      "pt": {
+        "x": 919.6875,
+        "y": 2790
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.000002580479576877693,
+  "fps": 17.165452825545998,
+  "ms": [
+    35.69999999925494,
+    29.700000001117587,
+    29.899999998509884,
+    29.300000000745058,
+    31.40000000037253,
+    30.09999999962747,
+    30.5,
+    37.80000000074506,
+    36.19999999925494,
+    33.59999999962747,
+    35.5,
+    47.20000000111759,
+    40.59999999962747
+  ]
+}

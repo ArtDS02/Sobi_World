@@ -1,0 +1,246 @@
+[
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "dark_lamp_knight_corr_sacrifice_1.png",
+  "o": 1,
+  "sheet": [
+   141,
+   36,
+   491,
+   554
+  ],
+  "le": 36,
+  "scale": 0.7818532818532818,
+  "xy": [
+   121,
+   87,
+   395,
+   492
+  ],
+  "dx": 0,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    254,
+    293
+   ],
+   "rear": 134,
+   "ref": 134,
+   "w": 263,
+   "dc": "2753112219/477584296",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 491,
+  "margin": 20,
+  "ratio": "1",
+  "flat": [],
+  "semi": "403/5498",
+  "dist2": 0,
+  "diem": [
+   254,
+   293
+  ],
+  "steps": [
+   "8570455/215648",
+   "9845681/218764",
+   "2946536/57423"
+  ],
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "dark_lamp_knight_corr_sacrifice_2.png",
+  "o": 2,
+  "sheet": [
+   780,
+   36,
+   1118,
+   554
+  ],
+  "le": 36,
+  "scale": 0.7818532818532818,
+  "xy": [
+   131,
+   87,
+   395,
+   492
+  ],
+  "dx": 0,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    263,
+    270
+   ],
+   "rear": 134,
+   "ref": 134,
+   "w": 263,
+   "dc": "13711748365/1147233464",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 491,
+  "margin": 20,
+  "ratio": "1",
+  "flat": [],
+  "semi": "3297/47456",
+  "dist2": 0,
+  "diem": [
+   263,
+   270
+  ],
+  "steps": [
+   "8570455/215648",
+   "9845681/218764",
+   "2946536/57423"
+  ],
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "dark_lamp_knight_corr_sacrifice_3.png",
+  "o": 3,
+  "sheet": [
+   82,
+   663,
+   491,
+   1181
+  ],
+  "le": 55,
+  "scale": 0.7818532818532818,
+  "xy": [
+   75,
+   87,
+   395,
+   492
+  ],
+  "dx": 0,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    256,
+    309
+   ],
+   "rear": 134,
+   "ref": 134,
+   "w": 263,
+   "dc": "10788860743/1177367176",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 491,
+  "margin": 20,
+  "ratio": "1",
+  "flat": [],
+  "semi": "1720/24369",
+  "dist2": 0,
+  "diem": [
+   256,
+   309
+  ],
+  "steps": [
+   "8570455/215648",
+   "9845681/218764",
+   "2946536/57423"
+  ],
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ },
+ {
+  "id": "F/dark_lamp_knight",
+  "tep": "dark_lamp_knight_corr_sacrifice_4.png",
+  "o": 4,
+  "sheet": [
+   773,
+   663,
+   1118,
+   1181
+  ],
+  "le": 55,
+  "scale": 0.7818532818532818,
+  "xy": [
+   125,
+   87,
+   395,
+   492
+  ],
+  "dx": 0,
+  "neo": {
+   "x": 0,
+   "y": 0,
+   "dx": 0,
+   "diem": [
+    256,
+    302
+   ],
+   "rear": 134,
+   "ref": 134,
+   "w": 263,
+   "dc": "6193323979/1188579720",
+   "hit": false,
+   "hold": false,
+   "safe": false
+  },
+  "foot": 491,
+  "margin": 20,
+  "ratio": "1",
+  "flat": [],
+  "semi": "3553/49240",
+  "dist2": 0,
+  "diem": [
+   256,
+   302
+  ],
+  "steps": [
+   "8570455/215648",
+   "9845681/218764",
+   "2946536/57423"
+  ],
+  "T": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ]
+ }
+]

@@ -1,0 +1,424 @@
+{
+  "art": "enemy_bramble_boar",
+  "realKey": "adv_enemy_bramble_boar_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_bramble_boar_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_attack_1",
+      "pt": {
+        "x": 58.84375,
+        "y": 459.53125
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_attack_2",
+      "pt": {
+        "x": 287.015625,
+        "y": 450
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_attack_3",
+      "pt": {
+        "x": 530.4375,
+        "y": 455.71875
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_attack_4",
+      "pt": {
+        "x": 798.640625,
+        "y": 450
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_cast_1",
+      "pt": {
+        "x": 70.28125,
+        "y": 1523.359375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_cast_2",
+      "pt": {
+        "x": 328.953125,
+        "y": 1502.390625
+      },
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_cast_3",
+      "pt": {
+        "x": 581.90625,
+        "y": 1486.1875
+      },
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_cast_4",
+      "pt": {
+        "x": 832,
+        "y": 1506.203125
+      },
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_sacrifice_1",
+      "pt": {
+        "x": 85.53125,
+        "y": 1792.890625
+      },
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_sacrifice_2",
+      "pt": {
+        "x": 332.765625,
+        "y": 1770.015625
+      },
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_sacrifice_3",
+      "pt": {
+        "x": 578.09375,
+        "y": 1731.890625
+      },
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_sacrifice_4",
+      "pt": {
+        "x": 841.53125,
+        "y": 1786.21875
+      },
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ultimate_1",
+      "pt": {
+        "x": 76,
+        "y": 2317.65625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ultimate_2",
+      "pt": {
+        "x": 333.71875,
+        "y": 2288.109375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ultimate_3",
+      "pt": {
+        "x": 579.046875,
+        "y": 2253.796875
+      },
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ultimate_4",
+      "pt": {
+        "x": 833.90625,
+        "y": 2287.15625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_bramble_boar_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.0000031789665737582823,
+  "fps": 19.066435873508453,
+  "ms": [
+    45.09999999962747,
+    39.40000000037253,
+    38.79999999888241,
+    33.09999999962747,
+    34.20000000111759,
+    32.69999999925494,
+    34.20000000111759,
+    34.19999999925494,
+    33.09999999962747,
+    31.200000001117587,
+    33.59999999962747,
+    31,
+    29.5
+  ]
+}

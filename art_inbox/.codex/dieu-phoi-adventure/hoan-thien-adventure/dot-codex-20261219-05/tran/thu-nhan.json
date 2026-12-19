@@ -74,7 +74,10 @@
   "sleepless_moth",
   "lamp_eater",
   "guard_hollow_armor",
-  "guard_one_voice"
+  "guard_one_voice",
+  "thorn_sprout",
+  "storm_yak",
+  "stone_sentinel"
  ],
  "loai": {
   "mushroom_lurker": {
@@ -408,33 +411,7 @@
     },
     {
      "id": "thorn_sprout/cast",
-     "con_thieu": [
-      [
-       "thorn_sprout_corr_cast_1.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "thorn_sprout_corr_cast_2.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "thorn_sprout_corr_cast_3.png",
-       "T3",
-       "truot"
-      ],
-      [
-       "thorn_sprout_corr_cast_3.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "thorn_sprout_corr_cast_4.png",
-       "T9",
-       "chua_kiem"
-      ]
-     ]
+     "con_thieu": []
     },
     {
      "id": "thorn_sprout/dodge",
@@ -469,7 +446,7 @@
      "con_thieu": []
     }
    ],
-   "du_cong": false
+   "du_cong": true
   },
   "gale_sparrow": {
    "so_khung": 44,
@@ -2037,33 +2014,7 @@
     },
     {
      "id": "storm_yak/attack",
-     "con_thieu": [
-      [
-       "storm_yak_corr_attack_1.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "storm_yak_corr_attack_2.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "storm_yak_corr_attack_3.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "storm_yak_corr_attack_4.png",
-       "T3",
-       "truot"
-      ],
-      [
-       "storm_yak_corr_attack_4.png",
-       "T9",
-       "chua_kiem"
-      ]
-     ]
+     "con_thieu": []
     },
     {
      "id": "storm_yak/cast",
@@ -2102,7 +2053,7 @@
      "con_thieu": []
     }
    ],
-   "du_cong": false
+   "du_cong": true
   },
   "insomnia_bat": {
    "so_khung": 44,
@@ -3624,33 +3575,7 @@
     },
     {
      "id": "stone_sentinel/attack",
-     "con_thieu": [
-      [
-       "stone_sentinel_corr_attack_1.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "stone_sentinel_corr_attack_2.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "stone_sentinel_corr_attack_3.png",
-       "T9",
-       "chua_kiem"
-      ],
-      [
-       "stone_sentinel_corr_attack_4.png",
-       "T3",
-       "truot"
-      ],
-      [
-       "stone_sentinel_corr_attack_4.png",
-       "T9",
-       "chua_kiem"
-      ]
-     ]
+     "con_thieu": []
     },
     {
      "id": "stone_sentinel/cast",
@@ -3689,7 +3614,7 @@
      "con_thieu": []
     }
    ],
-   "du_cong": false
+   "du_cong": true
   },
   "mimic_coast": {
    "so_khung": 40,

@@ -1,0 +1,424 @@
+{
+  "art": "enemy_gale_sparrow",
+  "realKey": "adv_enemy_gale_sparrow_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_gale_sparrow_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_cast_1",
+      "pt": {
+        "x": 65.515625,
+        "y": 929.015625
+      },
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_cast_2",
+      "pt": {
+        "x": 339.4375,
+        "y": 912.8125
+      },
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_cast_3",
+      "pt": {
+        "x": 581.90625,
+        "y": 909
+      },
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_cast_4",
+      "pt": {
+        "x": 838.671875,
+        "y": 915.671875
+      },
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_sacrifice_1",
+      "pt": {
+        "x": 78.859375,
+        "y": 1447.109375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_sacrifice_2",
+      "pt": {
+        "x": 329.90625,
+        "y": 1428.046875
+      },
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_sacrifice_3",
+      "pt": {
+        "x": 585.71875,
+        "y": 1408.03125
+      },
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_sacrifice_4",
+      "pt": {
+        "x": 832.953125,
+        "y": 1438.53125
+      },
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_attack_1",
+      "pt": {
+        "x": 71.234375,
+        "y": 1968.0625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_attack_2",
+      "pt": {
+        "x": 319.421875,
+        "y": 1946.140625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_attack_3",
+      "pt": {
+        "x": 550.453125,
+        "y": 1950.90625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_attack_4",
+      "pt": {
+        "x": 819.609375,
+        "y": 1956.625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ultimate_1",
+      "pt": {
+        "x": 77.90625,
+        "y": 2506.171875
+      },
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ultimate_2",
+      "pt": {
+        "x": 342.296875,
+        "y": 2457.5625
+      },
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ultimate_3",
+      "pt": {
+        "x": 580.4765625,
+        "y": 2442.7890625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ultimate_4",
+      "pt": {
+        "x": 838.671875,
+        "y": 2470.90625
+      },
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_gale_sparrow_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.0000027430814793153045,
+  "fps": 51,
+  "ms": [
+    66.5,
+    36.59999999962747,
+    37.5,
+    30.100000001490116,
+    37.69999999925494,
+    30.09999999962747,
+    33.80000000074506,
+    33.19999999925494,
+    30.200000001117587,
+    41.899999998509884,
+    30.100000001490116,
+    30.5,
+    39.29999999888241
+  ]
+}

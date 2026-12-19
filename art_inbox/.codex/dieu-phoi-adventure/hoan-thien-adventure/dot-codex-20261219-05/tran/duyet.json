@@ -566,14 +566,16 @@
   "id": "thorn_sprout/cast",
   "i": 56,
   "anh": "tran/t9/01.jpg",
-  "nhan_xet": "Giữ lại. dây leo duỗi, thân rộng hơn, chưa tách được chân khỏi lá. cast ô 3, dư mép sau/trước [-19, 19] px",
-  "ket_qua": "chua_kiem",
-  "can_soi": {
+  "nhan_xet": "Ô 3 Mầm Gai mở thế trụ khi phóng dây. Chân sau x66–141 và x57–129 ở hai ô lấy lực 3 và 1, trở về x116–188 ở ô 4 so với nghỉ x122–188. Biên trước chỉ lùi 12 px khi chân sau mở 56 px. Độ rộng thế trụ tăng từ 230 lên 274 px, hai chân không trôi cùng nhau.",
+  "ket_qua": "dat",
+  "can_soi": {},
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "co_cu": {
    "thorn_sprout_corr_cast_3.png": [
     "T3"
    ]
-  },
-  "nguoi_kiem": "Codex (chủ ủy quyền)"
+  }
  },
  "thorn_sprout/dodge": {
   "id": "thorn_sprout/dodge",
@@ -3799,14 +3801,16 @@
   "id": "storm_yak/attack",
   "i": 379,
   "anh": "tran/t9/12.jpg",
-  "nhan_xet": "Giữ lại. bước chân sau cú húc, chưa rõ trôi khi trở về. attack ô 4, dư mép sau/trước [-13, 14] px",
-  "ket_qua": "chua_kiem",
-  "can_soi": {
+  "nhan_xet": "Ô 4 hãm đà sau cú húc như brief. Móng sau đứng x89–132 so với x90–131, móng trước chống ra x295–349. Đuôi rủ lọt dải 12% ở dáng nghỉ. Thân và đầu ngẩng lên trên chân trụ khi hãm.",
+  "ket_qua": "dat",
+  "can_soi": {},
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "co_cu": {
    "storm_yak_corr_attack_4.png": [
     "T3"
    ]
-  },
-  "nguoi_kiem": "Codex (chủ ủy quyền)"
+  }
  },
  "storm_yak/cast": {
   "id": "storm_yak/cast",
@@ -6791,14 +6795,16 @@
   "id": "stone_sentinel/attack",
   "i": 677,
   "anh": "tran/t9/22.jpg",
-  "nhan_xet": "Giữ lại. thu giáo về, chân còn lệch so với nghỉ. attack ô 4, dư mép sau/trước [14, 19] px",
-  "ket_qua": "chua_kiem",
-  "can_soi": {
+  "nhan_xet": "Ô 4 chân sau x186–251 so với x189–249, chân trước duỗi sang x286–345 khi thu giáo. Cạnh khiên tới x170 ở dáng nghỉ. Đúng tư thế ghìm trên chân duỗi ghi trong brief.",
+  "ket_qua": "dat",
+  "can_soi": {},
+  "nguoi_kiem": "Codex (chủ ủy quyền)",
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "co_cu": {
    "stone_sentinel_corr_attack_4.png": [
     "T3"
    ]
-  },
-  "nguoi_kiem": "Codex (chủ ủy quyền)"
+  }
  },
  "stone_sentinel/cast": {
   "id": "stone_sentinel/cast",

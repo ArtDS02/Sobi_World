@@ -8688,7 +8688,7 @@
    "corr_ko_sheet": 1,
    "corr_master": 1,
    "corr_prowl_sleep_sheet": 3,
-   "corr_sacrifice_sheet": 1,
+   "corr_sacrifice_sheet": 2,
    "corr_stun_sheet": 3,
    "corr_ultimate_sheet": 1,
    "corr_victory_sheet": 2,
@@ -8705,7 +8705,7 @@
    "corr_ko_sheet": 2,
    "corr_master": 2,
    "corr_prowl_sleep_sheet": 0,
-   "corr_sacrifice_sheet": 2,
+   "corr_sacrifice_sheet": 1,
    "corr_stun_sheet": 0,
    "corr_ultimate_sheet": 2,
    "corr_victory_sheet": 1,
@@ -8726,7 +8726,25 @@
    }
   ],
   "lich_su": "../dot-20261216-01/SO-CONG-VIEC.json#F/dark_lamp_knight",
-  "moi": []
+  "moi": [
+   {
+    "id": "F/dark_lamp_knight",
+    "sheet": "corr_sacrifice_sheet",
+    "lan": 2,
+    "brief": "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/BRIEF.md",
+    "prompt": "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/prompt.txt",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/sobi-monsters/ket-qua/08/dark_lamp_knight/cat/dark_lamp_knight_corr_master.png": "c918a499e0df8d42fe75d1a1c8224449ac9eac994d5eeb44eb12930dd85efc1d",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/combat-clip-demo/void-pangolin/enemy_void_pangolin_sacrifice_sheet.png": "2ee95e734fe854ba884e30a9c6e9a95bbe0c3b6d9662c3959e84d9c2776319db",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-chuan/forest_wolf_corr_master.png": "bd9fbe4426c512c10b651af6e4db287b91fa4e65e0c282edca09d4c3cd4f1778"
+    },
+    "doi": "Foot placement correction only: use the same wide planted stance as image 1 throughout. Keep both metal boots and the lamp base in fixed positions relative to each cell, with the same large gap between boots in every panel. The action happens above the knees.",
+    "tep": "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/dark_lamp_knight_corr_sacrifice_sheet-2.png",
+    "ket_qua": "T1–T8 đạt, đã soi dải T9. Chờ kiểm hồ sơ nhận",
+    "sha256": "194358051deca5413133a0690e556c37b9117e5d0f177f189023c26355a5fdd2",
+    "cong": "dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/do.json"
+   }
+  ]
  },
  "H/dark_lamp_knight": {
   "luot": null,

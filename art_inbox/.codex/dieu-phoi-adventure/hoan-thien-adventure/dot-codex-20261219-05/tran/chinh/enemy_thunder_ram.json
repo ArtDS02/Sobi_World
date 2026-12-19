@@ -1,0 +1,424 @@
+{
+  "art": "enemy_thunder_ram",
+  "realKey": "adv_enemy_thunder_ram_idle_3",
+  "frames": [
+    {
+      "id": "adv_enemy_thunder_ram_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_cast_1",
+      "pt": {
+        "x": 46.453125,
+        "y": 732.875
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_cast_2",
+      "pt": {
+        "x": 306.078125,
+        "y": 689.984375
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_cast_3",
+      "pt": {
+        "x": 546.640625,
+        "y": 651.859375
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_cast_4",
+      "pt": {
+        "x": 809.125,
+        "y": 685.21875
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_attack_1",
+      "pt": {
+        "x": 53.125,
+        "y": 1194.734375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_attack_2",
+      "pt": {
+        "x": 291.78125,
+        "y": 1190.921875
+      },
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_attack_3",
+      "pt": {
+        "x": 535.203125,
+        "y": 1211.890625
+      },
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_attack_4",
+      "pt": {
+        "x": 799.59375,
+        "y": 1199.5
+      },
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ultimate_1",
+      "pt": {
+        "x": 74.09375,
+        "y": 1790.984375
+      },
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ultimate_2",
+      "pt": {
+        "x": 321.328125,
+        "y": 1731.890625
+      },
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ultimate_3",
+      "pt": {
+        "x": 574.28125,
+        "y": 1689
+      },
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ultimate_4",
+      "pt": {
+        "x": 822.46875,
+        "y": 1714.734375
+      },
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_sacrifice_1",
+      "pt": {
+        "x": 128.421875,
+        "y": 2576.2265625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_sacrifice_2",
+      "pt": {
+        "x": 367.5546875,
+        "y": 2570.984375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_sacrifice_3",
+      "pt": {
+        "x": 550.453125,
+        "y": 2540.9609375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_sacrifice_4",
+      "pt": {
+        "x": 873.9375,
+        "y": 2573.84375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_thunder_ram_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.000003082885377617529,
+  "fps": 16.99167541077722,
+  "ms": [
+    50.19999999925494,
+    45.80000000074506,
+    41.5,
+    47.59999999962747,
+    41.40000000037253,
+    43.40000000037253,
+    37,
+    43.79999999888241,
+    43.100000001490116,
+    49.59999999962747,
+    41.90000000037253,
+    37.19999999925494,
+    39.80000000074506
+  ]
+}

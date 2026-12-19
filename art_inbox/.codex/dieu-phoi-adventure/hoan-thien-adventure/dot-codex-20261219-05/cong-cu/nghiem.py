@@ -27,6 +27,9 @@ files.extend(R/('kiem/'+kind+'-'+test+'.log') for kind in ['check','e2e','build'
 for src,dest,digest in pk['files']:
  assert sha(Path(src))==sha(Path(dest))==digest
  files.append(Path(dest))
+files.extend(R/'tran'/i for i in ['chan-0.jpg','chan-1.jpg','chan.json','duyet.json','thu-nhan.json','doi-chieu-9.jpg'])
+if batch=='chinh':
+ files.extend(x for x in (R/'tran/dark_lamp_knight').rglob('*') if x.is_file() and x.suffix in ['.png','.txt','.md','.json'])
 def validate():
  results={}
  for art,profile in pk['profiles'].items():

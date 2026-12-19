@@ -1,9 +1,9 @@
 # Adventure · G1–G3 và U9 · dot-codex-20261219-05
 Áp dụng Bổ sung 1. Không chờ phiếu. Phiếu chủ về sau được ưu tiên. Chưa đủ §0.
-- Mốc ui-popup-standard 0128c89162f3b4268b86afc16d24dc6ecbe9ac44 trước commit đợt này. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm Git và SHA trước khi tiếp tục.
-- Dừng nhánh map B4 · Chân Núi U9 3/3 trượt B3a vì vân xiên lặp cả ba lần. Bãi 0, Vịnh 0. M5 0/3, chưa mở B3b hay lô map. G3 · Đã kiểm mau trong BattleScene, xem tran/mau/kiem-anh.json. Tiếp theo phân xử 9 hành động rồi nối gói đang chơi.
+- Mốc ui-popup-standard 8486333974a6601cf7e1bedaea421672934ca43b trước commit đợt này. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm Git và SHA trước khi tiếp tục.
+- Dừng nhánh map B4 · Chân Núi U9 3/3 trượt B3a vì vân xiên lặp cả ba lần. Bãi 0, Vịnh 0. M5 0/3, chưa mở B3b hay lô map. G3 · 32/33 loài có gameplay đã tích hợp. Kỵ Sĩ lượt 2/3 qua đo và soi, tiếp theo kiểm hồ sơ nhận. Còn 4 bộ chờ kết luận toàn bộ.
 - 356 tệp giữ ngoài. Khóa 13 ngoại lệ và D02–D09, giữ luật D05.
-- [('chưa làm', 772), ('đã duyệt', 124), ('chờ duyệt', 19), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 7), ('đang làm', 7), ('đã tích hợp', 1)]
+- [('chưa làm', 772), ('đã duyệt', 96), ('đã tích hợp', 32), ('chờ duyệt', 19), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 7), ('đang làm', 4)]
 ## Quyết định nguyên văn
 QUYẾT ĐỊNH 1 — CHỦ ỦY QUYỀN DUYỆT, KHÔNG DỪNG CHỜ PHIẾU NỮA
 ======================================================================
@@ -99,8 +99,8 @@ Vẫn giữ:
 
 ## SHA-256
 518d52828316dd6b8ec33cf1b79db149894693c423b068c4284d14cae7f4c56e  duyet/DUYET-CP3-04.html
-bdce1a8f5da1e9cddd8f4b3912dcd371e03e7a8952f174b11d82ad01e810c094  so-trang-thai.json
-a2ddc00e0e5eb73abcad07bf7a05e300cd55434a98d92c65965f76c62537c60d  so-luot.json
+18771febcb587add8953302b0e1284e54f59be215b23bc0f8314628ea4918367  so-trang-thai.json
+736edeb40b0efbfcf82a987b3390933add271f72e6ece5c0c22695026fc8780b  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
 b3b8358f8fe5ec54457d90fe4c3fcf467c014b37433699a32b4e25c5d7c169f9  ../PROMPT-CODEX-HOAN-THIEN.txt
@@ -177,12 +177,12 @@ e0592e67958be6c1842d944631d3cecff1a993751c7b48eaa494ed688fd04dcc  dot-codex-2026
 ac9c5c6cae640a93318828b9e5d2a9bcf64dac749dc3e7cd2659f98ec6e28620  dot-codex-20261219-04/tran/thu-meo.json
 f65432d77baf2bb8613893081c85672fd5d541cd282a9e4fd55a903c851c56b1  dot-codex-20261219-04/tran/thu-nhan.json
 bb1bc4b9ac3298e406594110ff43d0781e4cf0197b43270e3c356c53d58452da  ../PROMPT-CODEX-HOAN-THIEN-BO-SUNG-1.txt
-60c503f0b482d8d95d78cea3a3b6e7fed27654ad8a2f92675e28f3d141a7e099  dot-codex-20261219-05/kiem/cong-kiem.json
+76405a47e053c8bbd928ac0ba02989764e79e022264f4f963473e4be75c3c448  dot-codex-20261219-05/kiem/cong-kiem.json
 1896d5475d24ab08badf4472bfff50003297a4234782fa7aae43e60fedd437c4  dot-codex-20261219-05/kiem/moc.json
-419b43d6d10937439054192bdf67e312a463273d55cf79e5df6a5ff4ed409dec  dot-codex-20261219-05/tran/duyet.json
+bd5e16babfcdbe5f5344cfd13d8c5382a82900f4de7979c0d657751f54ea02cb  dot-codex-20261219-05/tran/duyet.json
 e3c5bc9973c1854806cab12be6c05b28f140cfc87db57002fb2632e26ffcd7f0  dot-codex-20261219-05/tran/t9.json
 3e7bb5bc1254c177286bef92188b031f456121e5696d66a7c965b365665eb6e6  dot-codex-20261219-05/tran/da-nhan.json
-d88b537b44aebaeba9c27c3da1149be30f3f4d03e41f04748ac9f4bde20aaf50  dot-codex-20261219-05/tran/thu-nhan.json
+f426e607f69f7cad74340093c109b4120a2a5724f6e72da3355ef45ced5ace17  dot-codex-20261219-05/tran/thu-nhan.json
 4b7e0aea54abe8c95c6afb1d031597c4e93d3b79ad1ec20e8319e4d4c919bb51  ../../sobi-monsters/ket-qua/08/soot_cat/cat/soot_cat_corr_idle_1.png
 3fef6370cd04b479b132a3354d97e7079b293cdad7b3e0174b4406688625c2ec  ../../sobi-monsters/ket-qua/08/soot_cat/cat/soot_cat_corr_idle_2.png
 ac779120abac5dd12c62bc544c7a3005147bd940617062193d34b93017b075ae  ../../sobi-monsters/ket-qua/08/soot_cat/cat/soot_cat_corr_idle_3.png
@@ -191,8 +191,12 @@ ac64936b15b9d264efb6e4627a1fecadff44892cdb67b2699ba9c1281a8676f1  dot-codex-2026
 b83c695679e5533d717822204d320df7f8a4caf7f4ee620a4a3e5d53dfda1e10  dot-codex-20261219-05/map/B4.md
 ff632410b0d8b435a2b05471b04453b74472e43a44735590eb3308b386be1218  dot-codex-20261219-05/map/cong-kiem.json
 d03beafc6ebfff9401414c441faa4054286b3c692f293861428c09c2f66881c7  dot-codex-20261219-05/tran/mau/kiem-anh.json
-e62e959adb0bc21a10b65dc9e5999e6c73eaf85561551bd0355cfee4d57c5c15  ../../../../public/assets/manifest/assets.json
-f1d08c77be9665f6b9ab1fed373b9c72c36c689b69d74166ee2e6f39e6b90729  ../../../../src/areas/adventure/ui/battleDrawings.json
+91b079f3e7e00838d7cb5a34bc9ea83ec1c653ff4ce118439b4930133ceac634  ../../../../public/assets/manifest/assets.json
+cd297352e1b0fa8cc385f662dbd394423ae8b9cc83998955606edb4a25dbe894  ../../../../src/areas/adventure/ui/battleDrawings.json
+64f4aa52162a3afcca6ba7b20595d1c4637f54b3699c2fe4bc605ec929c60b84  dot-codex-20261219-05/tran/chan.json
+1df4791c64ec8b729b3cf715b62654c2f9b061911b025dc33a4be4657b81a830  dot-codex-20261219-05/tran/chinh/kiem-anh.json
+194358051deca5413133a0690e556c37b9117e5d0f177f189023c26355a5fdd2  dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/dark_lamp_knight_corr_sacrifice_sheet-2.png
+58cf16887c1251810c69ed6243d249ac711ef5db86f42fb6d813dbc3f82292d1  dot-codex-20261219-05/tran/dark_lamp_knight/sacrifice-2/do.json
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
 - A/map_coast_beach null bổ sung 0

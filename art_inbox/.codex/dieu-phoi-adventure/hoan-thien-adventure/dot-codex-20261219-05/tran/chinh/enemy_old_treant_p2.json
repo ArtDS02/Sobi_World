@@ -1,0 +1,348 @@
+{
+  "art": "enemy_old_treant_p2",
+  "realKey": "adv_enemy_old_treant_p2_idle_2",
+  "frames": [
+    {
+      "id": "adv_enemy_old_treant_p2_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_cast_1",
+      "pt": {
+        "x": 64.5625,
+        "y": 746.21875
+      },
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_cast_2",
+      "pt": {
+        "x": 350.16015625,
+        "y": 727.87109375
+      },
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_cast_3",
+      "pt": {
+        "x": 556.41015625,
+        "y": 724.53515625
+      },
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_cast_4",
+      "pt": {
+        "x": 835.8125,
+        "y": 731.68359375
+      },
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_transform_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_transform_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_transform_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_transform_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_attack_1",
+      "pt": {
+        "x": 76,
+        "y": 1984.50390625
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_attack_2",
+      "pt": {
+        "x": 284.15625,
+        "y": 1976.40234375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_attack_3",
+      "pt": {
+        "x": 536.6328125,
+        "y": 2041.21484375
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_attack_4",
+      "pt": {
+        "x": 795.54296875,
+        "y": 1998.80078125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ultimate_1",
+      "pt": {
+        "x": 67.18359375,
+        "y": 2278.33984375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ultimate_2",
+      "pt": {
+        "x": 304.41015625,
+        "y": 2242.12109375
+      },
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ultimate_3",
+      "pt": {
+        "x": 553.55078125,
+        "y": 2212.09765625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_old_treant_p2_ultimate_4",
+      "pt": {
+        "x": 802.69140625,
+        "y": 2249.03125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    }
+  ],
+  "points": 12,
+  "maxError": 0.000003083932510179789,
+  "fps": 15.40394208135109,
+  "ms": [
+    57.90000000037253,
+    39.29999999888241,
+    28.90000000037253,
+    32.09999999962747,
+    32.100000001490116,
+    33.399999998509884,
+    29.40000000037253,
+    31.09999999962747,
+    31.200000001117587,
+    29.59999999962747,
+    32.19999999925494,
+    30.700000001117587,
+    32.09999999962747
+  ]
+}

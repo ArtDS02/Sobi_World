@@ -1,0 +1,424 @@
+{
+  "art": "enemy_thorn_sprout",
+  "realKey": "adv_enemy_thorn_sprout_idle_3",
+  "frames": [
+    {
+      "id": "adv_enemy_thorn_sprout_attack_1",
+      "pt": {
+        "x": 59.796875,
+        "y": 198.578125
+      },
+      "feet": {
+        "x": 137,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_attack_2",
+      "pt": {
+        "x": 289.875,
+        "y": 174.75
+      },
+      "feet": {
+        "x": 389,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_attack_3",
+      "pt": {
+        "x": 536.15625,
+        "y": 184.28125
+      },
+      "feet": {
+        "x": 641,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_attack_4",
+      "pt": {
+        "x": 798.640625,
+        "y": 179.515625
+      },
+      "feet": {
+        "x": 893,
+        "y": 251
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_cast_1",
+      "pt": {
+        "x": 47.40625,
+        "y": 476.6875
+      },
+      "feet": {
+        "x": 137,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_cast_2",
+      "pt": {
+        "x": 294.640625,
+        "y": 460.484375
+      },
+      "feet": {
+        "x": 389,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_cast_3",
+      "pt": {
+        "x": 562.3671875,
+        "y": 420.9296875
+      },
+      "feet": {
+        "x": 641,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_cast_4",
+      "pt": {
+        "x": 798.640625,
+        "y": 462.390625
+      },
+      "feet": {
+        "x": 893,
+        "y": 511
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_guard_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_guard_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_guard_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_guard_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 771
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_idle_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_idle_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_idle_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_idle_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1031
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_stun_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_stun_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_stun_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_stun_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1291
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_hurt_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_hurt_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_hurt_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_hurt_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1551
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_dodge_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_dodge_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_dodge_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_dodge_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 1811
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ultimate_1",
+      "pt": {
+        "x": 45.5,
+        "y": 2028.109375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ultimate_2",
+      "pt": {
+        "x": 308.9375,
+        "y": 2010
+      },
+      "feet": {
+        "x": 389,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ultimate_3",
+      "pt": {
+        "x": 570.9453125,
+        "y": 1979.9765625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ultimate_4",
+      "pt": {
+        "x": 804.359375,
+        "y": 2012.859375
+      },
+      "feet": {
+        "x": 893,
+        "y": 2071
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ko_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ko_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ko_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_ko_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2331
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_victory_1",
+      "pt": null,
+      "feet": {
+        "x": 137,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_victory_2",
+      "pt": null,
+      "feet": {
+        "x": 389,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_victory_3",
+      "pt": null,
+      "feet": {
+        "x": 641,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_victory_4",
+      "pt": null,
+      "feet": {
+        "x": 893,
+        "y": 2591
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_sacrifice_1",
+      "pt": {
+        "x": 168.453125,
+        "y": 2792.859375
+      },
+      "feet": {
+        "x": 137,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_sacrifice_2",
+      "pt": {
+        "x": 417.59375,
+        "y": 2786.1875
+      },
+      "feet": {
+        "x": 389,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_sacrifice_3",
+      "pt": {
+        "x": 681.984375,
+        "y": 2778.5625
+      },
+      "feet": {
+        "x": 641,
+        "y": 2851
+      }
+    },
+    {
+      "id": "adv_enemy_thorn_sprout_sacrifice_4",
+      "pt": {
+        "x": 926.359375,
+        "y": 2799.53125
+      },
+      "feet": {
+        "x": 893,
+        "y": 2851
+      }
+    }
+  ],
+  "points": 16,
+  "maxError": 0.00000303599840892628,
+  "fps": 14.262714385423207,
+  "ms": [
+    46.399999998509884,
+    37.100000001490116,
+    44,
+    37.19999999925494,
+    40.5,
+    39,
+    43.5,
+    41.09999999962747,
+    38,
+    40.20000000111759,
+    44.29999999888241,
+    38.30000000074506,
+    43.59999999962747
+  ]
+}
