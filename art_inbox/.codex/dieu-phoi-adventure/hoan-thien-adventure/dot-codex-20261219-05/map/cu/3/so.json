@@ -1,0 +1,33 @@
+{
+ "ten": "map_mountain_foot",
+ "tep": "../../dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png",
+ "sha": "3ff4697c45e61eabcfef7bf0d521ae2ae637175a39f00d404a9e350442e7fc39",
+ "co": [
+  1672,
+  941
+ ],
+ "luoi": [
+  64,
+  36
+ ],
+ "cam": [
+  1056,
+  845913,
+  0.0012483553273208946
+ ],
+ "goc": 160,
+ "huong": 0.5567790851023743,
+ "sang": [
+  120.0,
+  80.0
+ ],
+ "mau": "đất đá ≤1%",
+ "nham39": [
+  0,
+  true
+ ],
+ "nham26": [
+  0,
+  true
+ ]
+}

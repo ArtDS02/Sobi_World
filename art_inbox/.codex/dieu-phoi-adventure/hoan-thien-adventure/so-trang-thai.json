@@ -121,7 +121,7 @@
  },
  "B/map_mountain_foot": {
   "ten": "Chân Núi",
-  "trang_thai": "dừng, chờ chủ",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#B/map_mountain_foot",
@@ -133,7 +133,8 @@
    "dot-codex-20261219-03/map/M5.md · Đất đá đạt ngưỡng cam. Thiếu bề rộng, giữ lượt thứ ba theo M4.",
    "dot-codex-20261219-04/map/map_mountain_foot/BRIEF.md",
    "dot-codex-20261219-04/map/map_mountain_foot/sau-luot.json §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền.",
-   "dot-codex-20261219-04/map/m5.json · §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền."
+   "dot-codex-20261219-04/map/m5.json · §5.6 còn mảng đất vuông bo ở (18–163,333–477) px, ô (3,5 / 15,5) và vân xiên ở cả đá lẫn sàn. Cửa nam đủ theo màu. 44 lát có cờ màu nhưng Lab không xác nhận thiếu rộng. Hai rạch nham liền.",
+   "dot-codex-20261219-05/map/map_mountain_foot/U9-1/BRIEF.md · B1 và B2"
   ]
  },
  "B/map_ruins_sanctum": {
@@ -1002,7 +1003,7 @@
  },
  "F/mossling": {
   "ten": "Rêu Con",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mossling",
@@ -1011,8 +1012,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mossling",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/mossling": {
   "ten": "Rêu Con",
@@ -1036,7 +1041,7 @@
  },
  "F/thorn_sprout": {
   "ten": "Mầm Gai",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thorn_sprout",
@@ -1045,7 +1050,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/thorn_sprout",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · thorn_sprout/cast"
   ]
  },
  "H/thorn_sprout": {
@@ -1070,7 +1076,7 @@
  },
  "F/gale_sparrow": {
   "ten": "Chim Sẻ Sấm",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/gale_sparrow",
@@ -1079,8 +1085,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/gale_sparrow",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/gale_sparrow": {
   "ten": "Chim Sẻ Sấm",
@@ -1104,7 +1114,7 @@
  },
  "F/ember_fox": {
   "ten": "Cáo Lửa",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ember_fox",
@@ -1113,8 +1123,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ember_fox",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/ember_fox": {
   "ten": "Cáo Lửa",
@@ -1138,7 +1152,7 @@
  },
  "F/dew_frog": {
   "ten": "Ếch Sương",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/dew_frog",
@@ -1147,8 +1161,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/dew_frog",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/dew_frog": {
   "ten": "Ếch Sương",
@@ -1172,7 +1190,7 @@
  },
  "F/forest_wolf": {
   "ten": "Sói Đêm",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/forest_wolf",
@@ -1181,8 +1199,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/forest_wolf",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/forest_wolf": {
   "ten": "Sói Đêm",
@@ -1206,7 +1228,7 @@
  },
  "F/bramble_boar": {
   "ten": "Heo Rừng Gai",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/bramble_boar",
@@ -1215,8 +1237,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/bramble_boar",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/bramble_boar": {
   "ten": "Heo Rừng Gai",
@@ -1240,7 +1266,7 @@
  },
  "F/wolf_alpha": {
   "ten": "Sói Đầu Đàn",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/wolf_alpha",
@@ -1249,8 +1275,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/wolf_alpha",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/wolf_alpha": {
   "ten": "Sói Đầu Đàn",
@@ -1274,7 +1304,7 @@
  },
  "F/mushroom_lurker": {
   "ten": "Nấm Rình Mồi",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mushroom_lurker",
@@ -1283,8 +1313,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mushroom_lurker",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/mushroom_lurker": {
   "ten": "Nấm Rình Mồi",
@@ -1309,7 +1343,7 @@
  },
  "F/old_treant": {
   "ten": "Cổ Thụ Giận Dữ",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/old_treant",
@@ -1318,8 +1352,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/old_treant",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/old_treant": {
   "ten": "Cổ Thụ Giận Dữ",
@@ -1343,7 +1381,7 @@
  },
  "F/rock_beetle": {
   "ten": "Bọ Giáp Thép",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rock_beetle",
@@ -1352,8 +1390,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rock_beetle",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/rock_beetle": {
   "ten": "Bọ Giáp Thép",
@@ -1378,7 +1420,7 @@
  },
  "F/cliff_hawk": {
   "ten": "Ưng Vách Đá",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cliff_hawk",
@@ -1387,8 +1429,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cliff_hawk",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/cliff_hawk": {
   "ten": "Ưng Vách Đá",
@@ -1413,7 +1459,7 @@
  },
  "F/lava_newt": {
   "ten": "Kỳ Nhông Dung Nham",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lava_newt",
@@ -1422,8 +1468,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lava_newt",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/lava_newt": {
   "ten": "Kỳ Nhông Dung Nham",
@@ -1448,7 +1498,7 @@
  },
  "F/snow_goat": {
   "ten": "Dê Tuyết",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/snow_goat",
@@ -1457,8 +1507,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/snow_goat",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/snow_goat": {
   "ten": "Dê Tuyết",
@@ -1483,7 +1537,7 @@
  },
  "F/ore_golem": {
   "ten": "Người Đá Quặng",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ore_golem",
@@ -1492,8 +1546,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ore_golem",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/ore_golem": {
   "ten": "Người Đá Quặng",
@@ -1518,7 +1576,7 @@
  },
  "F/thunder_ram": {
   "ten": "Cừu Sừng Sấm",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thunder_ram",
@@ -1527,8 +1585,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/thunder_ram",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/thunder_ram": {
   "ten": "Cừu Sừng Sấm",
@@ -1553,7 +1615,7 @@
  },
  "F/cinder_vulture": {
   "ten": "Kền Kền Tro",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cinder_vulture",
@@ -1562,8 +1624,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cinder_vulture",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/cinder_vulture": {
   "ten": "Kền Kền Tro",
@@ -1588,7 +1654,7 @@
  },
  "F/magma_drake": {
   "ten": "Rồng Dung Nham",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/magma_drake",
@@ -1597,8 +1663,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/magma_drake",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/magma_drake": {
   "ten": "Rồng Dung Nham",
@@ -1623,7 +1693,7 @@
  },
  "F/reef_crab": {
   "ten": "Cua Rạn",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/reef_crab",
@@ -1632,8 +1702,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/reef_crab",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/reef_crab": {
   "ten": "Cua Rạn",
@@ -1658,7 +1732,7 @@
  },
  "F/salt_gull": {
   "ten": "Mòng Biển Muối",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/salt_gull",
@@ -1667,8 +1741,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/salt_gull",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/salt_gull": {
   "ten": "Mòng Biển Muối",
@@ -1693,7 +1771,7 @@
  },
  "F/coral_eel": {
   "ten": "Lươn San Hô",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/coral_eel",
@@ -1702,8 +1780,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/coral_eel",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/coral_eel": {
   "ten": "Lươn San Hô",
@@ -1728,7 +1810,7 @@
  },
  "F/drift_jelly": {
   "ten": "Sứa Trôi",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/drift_jelly",
@@ -1737,8 +1819,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/drift_jelly",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/drift_jelly": {
   "ten": "Sứa Trôi",
@@ -1763,7 +1849,7 @@
  },
  "F/brine_wraith": {
   "ten": "Hồn Nước Mặn",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/brine_wraith",
@@ -1772,8 +1858,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/brine_wraith",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/brine_wraith": {
   "ten": "Hồn Nước Mặn",
@@ -1798,7 +1888,7 @@
  },
  "F/shell_knight": {
   "ten": "Hiệp Sĩ Vỏ Ốc",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shell_knight",
@@ -1807,8 +1897,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/shell_knight",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/shell_knight": {
   "ten": "Hiệp Sĩ Vỏ Ốc",
@@ -1833,7 +1927,7 @@
  },
  "F/bell_angler": {
   "ten": "Cá Chuông Chìm",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/bell_angler",
@@ -1843,8 +1937,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/bell_angler",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/bell_angler": {
   "ten": "Cá Chuông Chìm",
@@ -1870,7 +1968,7 @@
  },
  "F/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/abyss_kraken",
@@ -1879,8 +1977,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/abyss_kraken",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
@@ -1905,7 +2007,7 @@
  },
  "F/stone_sentinel": {
   "ten": "Lính Gác Đá",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/stone_sentinel",
@@ -1914,7 +2016,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/stone_sentinel",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · stone_sentinel/attack"
   ]
  },
  "H/stone_sentinel": {
@@ -1939,7 +2042,7 @@
  },
  "F/rune_wisp": {
   "ten": "Hồn Rune",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rune_wisp",
@@ -1948,8 +2051,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rune_wisp",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/rune_wisp": {
   "ten": "Hồn Rune",
@@ -1973,7 +2080,7 @@
  },
  "F/tide_wraith": {
   "ten": "Hồn Ma Thủy Triều",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/tide_wraith",
@@ -1982,8 +2089,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/tide_wraith",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/tide_wraith": {
   "ten": "Hồn Ma Thủy Triều",
@@ -2007,7 +2118,7 @@
  },
  "F/ember_idol": {
   "ten": "Tượng Lửa",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ember_idol",
@@ -2016,8 +2127,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ember_idol",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/ember_idol": {
   "ten": "Tượng Lửa",
@@ -2041,7 +2156,7 @@
  },
  "F/shadow_priest": {
   "ten": "Thầy Tế Bóng Tối",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shadow_priest",
@@ -2050,7 +2165,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/shadow_priest",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · shadow_priest/cast, shadow_priest/hurt, shadow_priest/ultimate"
   ]
  },
  "H/shadow_priest": {
@@ -2076,7 +2192,7 @@
  },
  "F/chain_censer": {
   "ten": "Lư Xích",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chain_censer",
@@ -2085,7 +2201,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chain_censer",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · chain_censer/cast"
   ]
  },
  "H/chain_censer": {
@@ -2111,7 +2228,7 @@
  },
  "F/ancient_guardian": {
   "ten": "Hộ Pháp Cổ Đại",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/ancient_guardian",
@@ -2120,8 +2237,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/ancient_guardian",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/ancient_guardian": {
   "ten": "Hộ Pháp Cổ Đại",
@@ -2146,7 +2267,7 @@
  },
  "F/pebble_mole": {
   "ten": "Chuột Chũi Sỏi",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/pebble_mole",
@@ -2155,8 +2276,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/pebble_mole",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/pebble_mole": {
   "ten": "Chuột Chũi Sỏi",
@@ -2180,7 +2305,7 @@
  },
  "F/shale_lizard": {
   "ten": "Thằn Lằn Phiến",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/shale_lizard",
@@ -2189,8 +2314,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/shale_lizard",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/shale_lizard": {
   "ten": "Thằn Lằn Phiến",
@@ -2214,7 +2343,7 @@
  },
  "F/fossil_snail": {
   "ten": "Ốc Hóa Thạch",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/fossil_snail",
@@ -2223,8 +2352,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/fossil_snail",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/fossil_snail": {
   "ten": "Ốc Hóa Thạch",
@@ -2248,7 +2381,7 @@
  },
  "F/root_crawler": {
   "ten": "Rễ Bò",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/root_crawler",
@@ -2257,8 +2390,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/root_crawler",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/root_crawler": {
   "ten": "Rễ Bò",
@@ -2282,7 +2419,7 @@
  },
  "F/cairn_spirit": {
   "ten": "Hồn Đá Chồng",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cairn_spirit",
@@ -2291,8 +2428,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cairn_spirit",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/cairn_spirit": {
   "ten": "Hồn Đá Chồng",
@@ -2316,7 +2457,7 @@
  },
  "F/cliff_rhino": {
   "ten": "Tê Giác Vách Đá",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cliff_rhino",
@@ -2325,8 +2466,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cliff_rhino",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/cliff_rhino": {
   "ten": "Tê Giác Vách Đá",
@@ -2350,7 +2495,7 @@
  },
  "F/rooted_colossus": {
   "ten": "Cự Thạch Mọc Rễ",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rooted_colossus",
@@ -2360,8 +2505,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rooted_colossus",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/rooted_colossus": {
   "ten": "Cự Thạch Mọc Rễ",
@@ -2387,7 +2536,7 @@
  },
  "F/spark_squirrel": {
   "ten": "Sóc Tĩnh Điện",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/spark_squirrel",
@@ -2396,8 +2545,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/spark_squirrel",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/spark_squirrel": {
   "ten": "Sóc Tĩnh Điện",
@@ -2421,7 +2574,7 @@
  },
  "F/cloud_puffer": {
   "ten": "Mây Phồng",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/cloud_puffer",
@@ -2430,8 +2583,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/cloud_puffer",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/cloud_puffer": {
   "ten": "Mây Phồng",
@@ -2455,7 +2612,7 @@
  },
  "F/kite_ray": {
   "ten": "Đuối Diều",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/kite_ray",
@@ -2464,8 +2621,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/kite_ray",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/kite_ray": {
   "ten": "Đuối Diều",
@@ -2489,7 +2650,7 @@
  },
  "F/rod_crane": {
   "ten": "Hạc Cột Thu Lôi",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/rod_crane",
@@ -2498,8 +2659,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/rod_crane",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/rod_crane": {
   "ten": "Hạc Cột Thu Lôi",
@@ -2523,7 +2688,7 @@
  },
  "F/floating_mantis": {
   "ten": "Bọ Ngựa Đá Bay",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/floating_mantis",
@@ -2532,8 +2697,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/floating_mantis",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/floating_mantis": {
   "ten": "Bọ Ngựa Đá Bay",
@@ -2557,7 +2726,7 @@
  },
  "F/storm_yak": {
   "ten": "Bò Rừng Giông",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/storm_yak",
@@ -2566,7 +2735,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/storm_yak",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · storm_yak/attack"
   ]
  },
  "H/storm_yak": {
@@ -2591,7 +2761,7 @@
  },
  "F/blind_stormbird": {
   "ten": "Chim Bão Mù",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/blind_stormbird",
@@ -2601,8 +2771,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/blind_stormbird",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/blind_stormbird": {
   "ten": "Chim Bão Mù",
@@ -2628,7 +2802,7 @@
  },
  "F/insomnia_bat": {
   "ten": "Dơi Thức Đêm",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/insomnia_bat",
@@ -2637,8 +2811,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/insomnia_bat",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/insomnia_bat": {
   "ten": "Dơi Thức Đêm",
@@ -2663,7 +2841,7 @@
  },
  "F/lantern_snail": {
   "ten": "Ốc Đèn Mơ",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lantern_snail",
@@ -2672,8 +2850,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lantern_snail",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/lantern_snail": {
   "ten": "Ốc Đèn Mơ",
@@ -2698,7 +2880,7 @@
  },
  "F/web_weaver": {
   "ten": "Nhện Dệt Mộng",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/web_weaver",
@@ -2707,8 +2889,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/web_weaver",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/web_weaver": {
   "ten": "Nhện Dệt Mộng",
@@ -2733,7 +2919,7 @@
  },
  "F/yawn_toad": {
   "ten": "Cóc Ngáp",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/yawn_toad",
@@ -2742,8 +2928,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/yawn_toad",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/yawn_toad": {
   "ten": "Cóc Ngáp",
@@ -2768,7 +2958,7 @@
  },
  "F/thistle_hedgehog": {
   "ten": "Nhím Mất Giấc",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/thistle_hedgehog",
@@ -2777,8 +2967,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/thistle_hedgehog",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/thistle_hedgehog": {
   "ten": "Nhím Mất Giấc",
@@ -2803,7 +2997,7 @@
  },
  "F/nightmare_stag": {
   "ten": "Hươu Ác Mộng",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/nightmare_stag",
@@ -2812,8 +3006,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/nightmare_stag",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/nightmare_stag": {
   "ten": "Hươu Ác Mộng",
@@ -2838,7 +3036,7 @@
  },
  "F/sleepless_moth": {
   "ten": "Bướm Đêm Mất Ngủ",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/sleepless_moth",
@@ -2848,8 +3046,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/sleepless_moth",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/sleepless_moth": {
   "ten": "Bướm Đêm Mất Ngủ",
@@ -2875,7 +3077,7 @@
  },
  "F/wick_mouse": {
   "ten": "Chuột Bấc",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/wick_mouse",
@@ -2884,8 +3086,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/wick_mouse",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/wick_mouse": {
   "ten": "Chuột Bấc",
@@ -2909,7 +3115,7 @@
  },
  "F/glass_moth": {
   "ten": "Ngài Kính",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/glass_moth",
@@ -2918,8 +3124,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/glass_moth",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/glass_moth": {
   "ten": "Ngài Kính",
@@ -2943,7 +3153,7 @@
  },
  "F/lamp_post_stork": {
   "ten": "Cò Cột Đèn",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lamp_post_stork",
@@ -2952,8 +3162,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lamp_post_stork",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/lamp_post_stork": {
   "ten": "Cò Cột Đèn",
@@ -2977,7 +3191,7 @@
  },
  "F/soot_cat": {
   "ten": "Mèo Muội",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/soot_cat",
@@ -2988,8 +3202,12 @@
    "T1–T8 không có cờ, chờ T9",
    "duyet/DUYET-T9.html · F/soot_cat",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP2 · đạt",
+   "dot-codex-20261219-05/tran/da-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/soot_cat": {
   "ten": "Mèo Muội",
@@ -3014,7 +3232,7 @@
  },
  "F/bell_tortoise": {
   "ten": "Rùa Chuông",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/bell_tortoise",
@@ -3023,8 +3241,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/bell_tortoise",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/bell_tortoise": {
   "ten": "Rùa Chuông",
@@ -3048,7 +3270,7 @@
  },
  "F/dark_lamp_knight": {
   "ten": "Kỵ Sĩ Đèn Tắt",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/dark_lamp_knight",
@@ -3057,7 +3279,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/dark_lamp_knight",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · dark_lamp_knight/sacrifice"
   ]
  },
  "H/dark_lamp_knight": {
@@ -3082,7 +3305,7 @@
  },
  "F/lamp_eater": {
   "ten": "Kẻ Nuốt Đèn",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/lamp_eater",
@@ -3092,8 +3315,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/lamp_eater",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/lamp_eater": {
   "ten": "Kẻ Nuốt Đèn",
@@ -3119,7 +3346,7 @@
  },
  "F/chimera_thornfang": {
   "ten": "Nanh Gai",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_thornfang",
@@ -3128,8 +3355,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_thornfang",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_thornfang": {
   "ten": "Nanh Gai",
@@ -3153,7 +3384,7 @@
  },
  "F/chimera_forgewing": {
   "ten": "Cánh Lò",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_forgewing",
@@ -3162,8 +3393,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_forgewing",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_forgewing": {
   "ten": "Cánh Lò",
@@ -3188,7 +3423,7 @@
  },
  "F/chimera_wreckmaw": {
   "ten": "Hàm Tàu Đắm",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_wreckmaw",
@@ -3197,8 +3432,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_wreckmaw",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_wreckmaw": {
   "ten": "Hàm Tàu Đắm",
@@ -3223,7 +3462,7 @@
  },
  "F/chimera_idol_warden": {
   "ten": "Tượng Ba Mặt",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_idol_warden",
@@ -3232,8 +3471,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_idol_warden",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_idol_warden": {
   "ten": "Tượng Ba Mặt",
@@ -3258,7 +3501,7 @@
  },
  "F/chimera_quakeback": {
   "ten": "Lưng Địa Chấn",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_quakeback",
@@ -3267,8 +3510,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_quakeback",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_quakeback": {
   "ten": "Lưng Địa Chấn",
@@ -3292,7 +3539,7 @@
  },
  "F/chimera_tempest": {
   "ten": "Quái Thú Giông",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_tempest",
@@ -3301,8 +3548,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_tempest",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_tempest": {
   "ten": "Quái Thú Giông",
@@ -3326,7 +3577,7 @@
  },
  "F/chimera_nightterror": {
   "ten": "Cơn Mộng Dữ",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_nightterror",
@@ -3335,8 +3586,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_nightterror",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_nightterror": {
   "ten": "Cơn Mộng Dữ",
@@ -3361,7 +3616,7 @@
  },
  "F/chimera_blackout": {
   "ten": "Bóng Tắt Đèn",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_blackout",
@@ -3370,8 +3625,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_blackout",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_blackout": {
   "ten": "Bóng Tắt Đèn",
@@ -3395,7 +3654,7 @@
  },
  "F/chimera_hollow_pack": {
   "ten": "Bầy Hợp Thể",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_hollow_pack",
@@ -3404,8 +3663,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_hollow_pack",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_hollow_pack": {
   "ten": "Bầy Hợp Thể",
@@ -3430,7 +3693,7 @@
  },
  "F/chimera_first_wound": {
   "ten": "Vết Nứt Đầu Tiên",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/chimera_first_wound",
@@ -3439,8 +3702,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/chimera_first_wound",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/chimera_first_wound": {
   "ten": "Vết Nứt Đầu Tiên",
@@ -3464,7 +3731,7 @@
  },
  "F/void_mite": {
   "ten": "Ký Sinh Hư Không",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/void_mite",
@@ -3473,8 +3740,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/void_mite",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/void_mite": {
   "ten": "Ký Sinh Hư Không",
@@ -3498,7 +3769,7 @@
  },
  "F/void_stalker": {
   "ten": "Kẻ Rình Hư Không",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/void_stalker",
@@ -3507,8 +3778,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/void_stalker",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/void_stalker": {
   "ten": "Kẻ Rình Hư Không",
@@ -3532,7 +3807,7 @@
  },
  "F/guard_hollow_armor": {
   "ten": "Giáp Rỗng",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/guard_hollow_armor",
@@ -3542,8 +3817,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/guard_hollow_armor",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/guard_hollow_armor": {
   "ten": "Giáp Rỗng",
@@ -3569,7 +3848,7 @@
  },
  "F/guard_one_voice": {
   "ten": "Đàn Một Giọng",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/guard_one_voice",
@@ -3579,8 +3858,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/guard_one_voice",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/guard_one_voice": {
   "ten": "Đàn Một Giọng",
@@ -3606,7 +3889,7 @@
  },
  "F/guard_crooked_mirror": {
   "ten": "Gương Méo",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đang làm",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/guard_crooked_mirror",
@@ -3616,7 +3899,8 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/guard_crooked_mirror",
    "dot-codex-20261219-03/tran/cho-t9.json · Cần soi T3/T4 và chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · guard_crooked_mirror/hurt"
   ]
  },
  "H/guard_crooked_mirror": {
@@ -3643,7 +3927,7 @@
  },
  "F/umbra_vessel": {
   "ten": "Vỏ Chứa Của Umbra",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/umbra_vessel",
@@ -3653,8 +3937,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/umbra_vessel",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/umbra_vessel": {
   "ten": "Vỏ Chứa Của Umbra",
@@ -3680,7 +3968,7 @@
  },
  "F/mimic_forest": {
   "ten": "Rương Giả (Rừng)",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_forest",
@@ -3689,8 +3977,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_forest",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/mimic_forest": {
   "ten": "Rương Giả (Rừng)",
@@ -3715,7 +4007,7 @@
  },
  "F/mimic_mountain": {
   "ten": "Rương Giả (Núi)",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_mountain",
@@ -3724,8 +4016,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_mountain",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/mimic_mountain": {
   "ten": "Rương Giả (Núi)",
@@ -3750,7 +4046,7 @@
  },
  "F/mimic_ruins": {
   "ten": "Rương Giả (Tàn Tích)",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_ruins",
@@ -3759,8 +4055,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_ruins",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/mimic_ruins": {
   "ten": "Rương Giả (Tàn Tích)",
@@ -3785,7 +4085,7 @@
  },
  "F/mimic_coast": {
   "ten": "Rương Giả (Biển)",
-  "trang_thai": "chờ duyệt",
+  "trang_thai": "đã duyệt",
   "ban_dau": "chưa làm",
   "bang_chung": [
    "../dot-20261216-01/SO-CONG-VIEC.json#F/mimic_coast",
@@ -3794,8 +4094,12 @@
    "G1 · tran/phan-loai.tsv và T9",
    "duyet/DUYET-T9.html · F/mimic_coast",
    "dot-codex-20261219-03/tran/cho-t9.json · Chờ T9 · dot-codex-20261219-03/kiem/thu-xuat.json",
-   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu"
-  ]
+   "dot-codex-20261219-04/tran/thu-nhan.json · G3 chạy khô, chưa có phiếu",
+   "dot-codex-20261219-05/tran/duyet.json · CP1 · đạt",
+   "dot-codex-20261219-05/tran/thu-nhan.json · nhận bộ gốc, JSON giữ nguyên"
+  ],
+  "nguon_duyet": "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)",
+  "nguoi_kiem": "Codex"
  },
  "H/mimic_coast": {
   "ten": "Rương Giả (Biển)",

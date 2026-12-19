@@ -23,7 +23,7 @@ ghép và nhật ký lỗi; file chuẩn giữ luật cứng, hợp đồng, s�
 
 Thứ tự làm, mỗi bước chủ dự án duyệt rồi mới sang bước sau (đỡ tốn lượt vẽ):
 1. Sơ đồ khối **chỉ có địa hình**: không chữ, không lưới, không vật đứng, đường mép lượn nhẹ. Sân đừng vẽ thành
-   hình chữ nhật vuông vức, vì tranh sẽ chép theo.
+   hình chữ nhật vuông vức, vì tranh sẽ chép theo. Với U9, thêm 0,4 ô về phía chặn, giữ liên thông, mọi ô đi cũ, ô lối ra và vị trí đối tượng. Kiểm biên thẳng không quá 3 ô.
 2. Vẽ nền (mẫu prompt: `art_inbox/.codex/map-2d/PROMPT-NEN.md`). Tối đa 3 lần, hỏng thì vẽ lại cả tấm.
 3. Vẽ vật rời, rồi ghép thử bằng script (không tốn lượt vẽ).
 4. **Đồng bộ tông** (§2) → xếp chỗ (§3) → tô khối và đổ bóng (§4) → soát (§5).
@@ -133,12 +133,13 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 | Nước đúng mép nhưng rời chân thác ở hàng 19 | Kiểm mép không kiểm dòng chảy trong map | C19 đi từ nguồn qua thác và dưới cầu đến ba ô cuối, so đúng cột 38–40 theo tranh Rừng Sâu. Chỉ ảnh atlas thể hiện ngoại lệ ở phía map khóa |
 | Rương hốc Bãi Vỏ Sò đi vòng được từ cửa đông | Nở bãi sát tường ngăn cổng | Kiểm lại khả năng tới từng vật trước và sau khi mở cổng, giữ vách giữa cửa đông và hốc rương |
 | Thành Chìm đổi số lỗ kín từ 2 lên 3 dù tâm ô không đổi | Nới 84 px xuyên qua dải vách mỏng tại (1905,779) trên sơ đồ 32 px/ô | Đo cả liên thông phần đi được và phần bù theo C21. Thử bờ đối diện rồi kiểm lại C20–C24 |
-| Chân Núi hụt bề rộng ở lát (56,875 / 32,875) dù sơ đồ có dự phòng | Ranh đá và sàn cho cận dưới 4,07969 ô theo màu và 4,45469 ô theo biên Lab | Đo lại mọi lát và 24 hàng từ mép vào sau trừ 2 px. Ghi cả hai phép đo khi cửa nam có cảnh báo màu nhưng Lab không xác nhận |
-| Bãi Vỏ Sò còn vân xiên toàn sân và cờ cam diện rộng dù lối cạnh ao đủ rộng | Đổi màu hướng dẫn không triệt được vân lặp. Dải Hue 20–70° và S > 0,45 cũng bắt màu cát ấm | Theo quyết định chủ dự án ngày 19/12/2026, ngưỡng sắc cam bão hòa ≤ 1% chỉ áp cho nền đất đá như Chân Núi. Với cát biển ở Bãi và Vịnh, lấy kết luận màu từ phiếu CP3 của chủ. Vẫn kiểm riêng vân lặp, khối bo, mép và bề rộng |
-| Vịnh Đắm Tàu có hõm đúng vách nhưng túi tây vẫn hẹp | Các lát chuẩn bỏ qua đầu túi tại (1,25 / 10,5). Mép cát vát sát vách làm giảm bề rộng | Đo thêm lát dọc đầu túi trên cả sơ đồ và tranh. Phân biệt ô kích hoạt x=12–13 y=31 với đá tối ở vách y=33,25 |
+| Chân Núi hụt bề rộng ở lát (56,875 / 32,875) dù sơ đồ có dự phòng | Ranh đá và sàn cho cận dưới 4,07969 ô theo màu và 4,45469 ô theo biên Lab | U8.2 từng đo các lát trên tranh. Sang U9 đo lối chính ≥ 4,5 ô trên lưới cuối và kiểm diện tích vùng chặn theo từng ô |
+| Bãi Vỏ Sò còn vân xiên toàn sân và cờ cam diện rộng dù lối cạnh ao đủ rộng | Đổi màu hướng dẫn không triệt được vân lặp. Dải Hue 20–70° và S > 0,45 cũng bắt màu cát ấm | Theo quyết định chủ dự án ngày 19/12/2026, ngưỡng sắc cam bão hòa ≤ 1% chỉ áp cho nền đất đá như Chân Núi. Với cát biển ở Bãi và Vịnh, soi màu bằng mắt theo ủy quyền, ưu tiên phiếu chủ nếu có. Vẫn kiểm riêng vân lặp, khối bo, mép và bề rộng |
+| Vịnh Đắm Tàu có hõm đúng vách nhưng túi tây vẫn hẹp | Các lát chuẩn bỏ qua đầu túi tại (1,25 / 10,5). Mép cát vát sát vách làm giảm bề rộng | Kiểm đầu túi trên lưới cuối và đối chiếu diện tích từng ô với tranh. Phân biệt ô kích hoạt x=12–13 y=31 với đá tối ở vách y=33,25 |
 | Chân Núi vẫn có mảng đất vuông bo giữa bên trái dù đã đẩy gờ đá vào trong | Đường bao túi riêng còn đọc thành hình chữ nhật ở x18–163 y333–477. Cờ màu có thể bắt bóng ở mép khác với biên Lab | Soi riêng các túi cô lập trên tranh và ảnh xám. Giữ hai phép đo tách biệt và không tự bỏ cờ màu khi chưa phân xử |
 | Vịnh vẫn bị vát đầu túi tây dù prompt đã cho dải cát theo phần trăm | Ở x=1,25 ô, sơ đồ rộng 4,3125 nhưng nét đá hai đầu chỉ để lại cận dưới 3,486 ô theo màu và 3,455 theo Lab | Đo cả phần thu ở chóp thay vì chỉ đo thân túi. Khi xét nới, kiểm lại giới hạn giữ nguyên mép ngoài, tâm ô, cửa và liên thông trước khi duyệt sơ đồ |
 | Nước Vịnh ăn sâu vào khối đá phía đông bắc | Điểm (1302,179) px thành nước trong khi hướng dẫn là đá. Cả hai đều không đi được nên biên đi bộ không phát hiện | Đo lệch riêng từng vật liệu, kiểm bằng mảng lân cận và so hai ảnh tại cực trị trước khi kết luận |
+| Ba ca U8.2, 10 lượt, 0 đạt (Chân Núi 3, Bãi 3, Vịnh 4) | Sơ đồ khối bo và phép đo tranh sát ngưỡng khiến viền vẽ 1–2 px cũng làm trượt lối | Không bảo mô hình tô đè/khớp chính xác sơ đồ khối; sơ đồ phải lượn nhẹ và có dư; bề rộng đo trên lưới cuối, không trên pixel tranh. |
 
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.

@@ -1,0 +1,47 @@
+{
+ "dry": [
+  1367184,
+  1528458
+ ],
+ "them": 161274,
+ "tam_cu": 1247,
+ "doi_mep": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "duong_thang": [
+  67,
+  62
+ ],
+ "nham": 8,
+ "atlas": [
+  [
+   "map_forest_heart",
+   "map_mountain_foot",
+   "E",
+   27,
+   []
+  ],
+  [
+   "map_forest_marsh",
+   "map_mountain_foot",
+   "S",
+   40,
+   []
+  ],
+  [
+   "map_mountain_foot",
+   "map_mountain_pass",
+   "S",
+   64,
+   []
+  ]
+ ],
+ "loi": 0
+}

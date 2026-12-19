@@ -417,6 +417,23 @@
     "M4": "truot",
     "ly_do": "Đất đá đạt ngưỡng cam. Thiếu bề rộng, giữ lượt thứ ba theo M4."
    }
+  ],
+  "U9": [
+   {
+    "id": "B/map_mountain_foot",
+    "lan": 1,
+    "brief": "dot-codex-20261219-05/map/map_mountain_foot/U9-1/BRIEF.md",
+    "prompt": "dot-codex-20261219-05/map/map_mountain_foot/U9-1/prompt.json",
+    "prompt_sha": "41c8151ecdaa96f279a6014d5ef9cfe1033d5a05feea638471ee853f2a1f559d",
+    "nguon": {
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+     "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+    },
+    "doi": "Ca đầu U9 theo B1–B2, hướng dẫn vật liệu và phong cách Rừng Sâu.",
+    "them": "",
+    "ket_qua": "da_ghi_truoc",
+    "cong": "B1, P3, M1, B2 đạt"
+   }
   ]
  },
  "B/map_ruins_sanctum": {

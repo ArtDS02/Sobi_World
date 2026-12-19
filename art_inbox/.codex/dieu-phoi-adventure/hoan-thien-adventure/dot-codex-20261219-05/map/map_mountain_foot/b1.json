@@ -1,0 +1,153 @@
+{
+ "source": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_mountain_foot.png",
+ "sha": "a6232c938406ac33385ef50df9235db12e2741c414a9c25335d9a4105a663d10",
+ "material": "5778327459b6c264ea3c132a88bd6e708d829464b6a07387b972870eb6f6a58a",
+ "seed": 19,
+ "guide": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+ "palette": "{(214, 84, 40): (204, 67, 25), (226, 140, 70): (162, 115, 104), (206, 178, 140): (156, 111, 101), (158, 134, 104): (156, 111, 100), (150, 150, 104): (168, 120, 108), (92, 84, 100): (83, 70, 79), (70, 44, 34): (82, 56, 47)}",
+ "du_yeu_cau": 0.4,
+ "du_tb": 0.40218757481446016,
+ "them_px": 161274,
+ "mat_px": 0,
+ "doi_mep": 0,
+ "topo": [
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   0
+  ]
+ ],
+ "lien_thong": true,
+ "thang": [
+  [
+   67,
+   304,
+   360
+  ],
+  [
+   62,
+   1042,
+   1961
+  ]
+ ],
+ "vat": {
+  "exits": [
+   {
+    "id": "exit_m1_back",
+    "x": 0,
+    "y": 20,
+    "w": 1,
+    "h": 4,
+    "to": "map_forest_heart",
+    "arriveX": 46,
+    "arriveY": 22,
+    "facing": "left",
+    "kind": "trail",
+    "arrive": "spawn_from_mountain_foot"
+   },
+   {
+    "id": "exit_m1_east",
+    "x": 63,
+    "y": 8,
+    "w": 1,
+    "h": 2,
+    "to": "map_mountain_mine",
+    "arriveX": 1,
+    "arriveY": 10,
+    "lock": "guardian",
+    "facing": "right",
+    "kind": "trail",
+    "arrive": "spawn_from_mountain_foot"
+   },
+   {
+    "id": "exit_m1_north",
+    "x": 44,
+    "y": 35,
+    "w": 4,
+    "h": 1,
+    "to": "map_mountain_pass",
+    "arriveX": 46,
+    "arriveY": 1,
+    "facing": "down",
+    "kind": "trail",
+    "arrive": "spawn_from_mountain_foot"
+   }
+  ],
+  "chests": [
+   {
+    "id": "chest_m1_ledge",
+    "x": 14,
+    "y": 3,
+    "table": "treasure_mountain",
+    "type": "silver"
+   },
+   {
+    "id": "chest_m1_hidden",
+    "x": 28,
+    "y": 34,
+    "table": "treasure_mountain",
+    "type": "hidden"
+   },
+   {
+    "id": "chest_m1_terrace",
+    "x": 22,
+    "y": 16,
+    "table": "chest_wood_mountain",
+    "type": "wood"
+   },
+   {
+    "id": "chest_m1_camp",
+    "x": 14,
+    "y": 30,
+    "table": "chest_wood_mountain",
+    "type": "wood"
+   },
+   {
+    "id": "chest_mountain_foot_5",
+    "x": 41,
+    "y": 34,
+    "table": "treasure_mountain",
+    "type": "hidden"
+   }
+  ],
+  "gates": [
+   {
+    "id": "gate_m1_metal",
+    "x": 6,
+    "y": 5,
+    "w": 1,
+    "h": 5,
+    "element": "METAL"
+   }
+  ],
+  "npcs": [
+   {
+    "id": "npc_m1_miner",
+    "x": 16,
+    "y": 24,
+    "event": "event_miner"
+   }
+  ],
+  "portal": {
+   "x": 3,
+   "y": 27
+  },
+  "covers": [
+   {
+    "id": "cover_m1_a",
+    "x": 25,
+    "y": 30,
+    "w": 8,
+    "h": 6,
+    "look": "rock"
+   }
+  ]
+ },
+ "min_main": 5.0,
+ "min_side": 4.546875,
+ "thieu": [],
+ "ok": true
+}

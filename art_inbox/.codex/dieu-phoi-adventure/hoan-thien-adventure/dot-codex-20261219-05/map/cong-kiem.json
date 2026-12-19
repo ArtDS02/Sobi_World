@@ -1,0 +1,1362 @@
+[
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "../../../dot-20261216-01/A1/map_mountain_foot/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_mountain_foot",
+   "tep": "../../../dot-20261216-01/A1/map_mountain_foot/goc/U82-1.png",
+   "sha": "dc8f03f37306a84801e0fbefc2585807b4ddfc82415e2da28a36c23145b812bf",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    36981,
+    845913,
+    0.04371726170421781
+   ],
+   "goc": 160,
+   "huong": 0.5284692760905201,
+   "sang": [
+    128.0,
+    76.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nham39": [
+    0,
+    true
+   ],
+   "nham26": [
+    0,
+    true
+   ],
+   "nhan_xet": "Đất dốc trên trái thành cam và ô liu, mép sân cắt thẳng. Cả hai rạch nham liền.",
+   "px": [
+    270,
+    204
+   ],
+   "o": [
+    10.334928229665072,
+    7.804463336875664
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/1/so.json",
+   "cu/1/toi.jpg",
+   "cu/1/sang.jpg",
+   "cu/1/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "../../../dot-20261216-01/A1/map_mountain_foot/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/1/so.json",
+   "cu/1/toi.jpg",
+   "cu/1/sang.jpg",
+   "cu/1/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "../../dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_mountain_foot",
+   "tep": "../../dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png",
+   "sha": "2762fd4a7f22b50532a04e32d6af133a1525e4a78469b2bcef8132f0f2b40a0a",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    14,
+    845913,
+    1.6550165324330044e-05
+   ],
+   "goc": 160,
+   "huong": 0.524552695100922,
+   "sang": [
+    122.0,
+    81.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nham39": [
+    0,
+    true
+   ],
+   "nham26": [
+    0,
+    true
+   ],
+   "nhan_xet": "Túi đất tây tách biệt lộ hình vuông bo, vân đá và lớp đất lặp xiên. Hai rạch nham liền.",
+   "px": [
+    95,
+    408
+   ],
+   "o": [
+    3.6363636363636362,
+    15.608926673751329
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/2/so.json",
+   "cu/2/toi.jpg",
+   "cu/2/sang.jpg",
+   "cu/2/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "../../dot-codex-20261219-02/map/map_mountain_foot/goc/U82-2.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/2/so.json",
+   "cu/2/toi.jpg",
+   "cu/2/sang.jpg",
+   "cu/2/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "../../dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_mountain_foot",
+   "tep": "../../dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png",
+   "sha": "3ff4697c45e61eabcfef7bf0d521ae2ae637175a39f00d404a9e350442e7fc39",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    1056,
+    845913,
+    0.0012483553273208946
+   ],
+   "goc": 160,
+   "huong": 0.5567790851023743,
+   "sang": [
+    120.0,
+    80.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nham39": [
+    0,
+    true
+   ],
+   "nham26": [
+    0,
+    true
+   ],
+   "nhan_xet": "Khối bo ở giữa trái vẫn rõ. Cả đá và sàn cùng vân xiên. Hai rạch nham liền.",
+   "px": [
+    98,
+    404
+   ],
+   "o": [
+    3.751196172248804,
+    15.455897980871413
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/3/so.json",
+   "cu/3/toi.jpg",
+   "cu/3/sang.jpg",
+   "cu/3/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "../../dot-codex-20261219-04/map/map_mountain_foot/goc/U82-3.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/3/so.json",
+   "cu/3/toi.jpg",
+   "cu/3/sang.jpg",
+   "cu/3/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "../../../dot-20261216-01/A1/map_coast_beach/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_beach",
+   "tep": "../../../dot-20261216-01/A1/map_coast_beach/goc/U82-1.png",
+   "sha": "870f57b9005359466075c2e3d041de760089c60076e4d17b15ff6144603c36e1",
+   "co": [
+    1683,
+    935
+   ],
+   "luoi": [
+    72,
+    40
+   ],
+   "cam": [
+    991529,
+    1007999,
+    0.9836606980760894
+   ],
+   "goc": 160,
+   "huong": 0.6680904781939362,
+   "sang": [
+    144.0,
+    72.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Màu cam và xanh có hình ký hiệu còn ở đoạn dốc bắc, trái màu cát ấm phần giữa.",
+   "px": [
+    346,
+    114
+   ],
+   "o": [
+    14.802139037433156,
+    4.877005347593583
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/4/so.json",
+   "cu/4/toi.jpg",
+   "cu/4/sang.jpg",
+   "cu/4/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "../../../dot-20261216-01/A1/map_coast_beach/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/4/so.json",
+   "cu/4/toi.jpg",
+   "cu/4/sang.jpg",
+   "cu/4/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "../../../dot-20261216-01/A1/map_coast_beach/goc/U82-2.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_beach",
+   "tep": "../../../dot-20261216-01/A1/map_coast_beach/goc/U82-2.png",
+   "sha": "c8c6718d2b6a53a831b3fe3419bef74350ca2027928c6e59529c2cfe7350f7ba",
+   "co": [
+    1683,
+    935
+   ],
+   "luoi": [
+    72,
+    40
+   ],
+   "cam": [
+    995634,
+    1007999,
+    0.9877331227511138
+   ],
+   "goc": 160,
+   "huong": 0.6473207597862793,
+   "sang": [
+    160.0,
+    72.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Túi cát vuông bo phía bắc. Góc tây bắc còn dải màu cam và xanh, cát còn lại đọc rõ.",
+   "px": [
+    1391,
+    100
+   ],
+   "o": [
+    59.50802139037433,
+    4.278074866310161
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/5/so.json",
+   "cu/5/toi.jpg",
+   "cu/5/sang.jpg",
+   "cu/5/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "../../../dot-20261216-01/A1/map_coast_beach/goc/U82-2.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/5/so.json",
+   "cu/5/toi.jpg",
+   "cu/5/sang.jpg",
+   "cu/5/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "../../dot-codex-20261219-02/map/map_coast_beach/goc/U82-3.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_beach",
+   "tep": "../../dot-codex-20261219-02/map/map_coast_beach/goc/U82-3.png",
+   "sha": "1b1ce8cef3f8bbe6b05202769b37fbc4492d50a174d0d537df16a880feee4311",
+   "co": [
+    1683,
+    935
+   ],
+   "luoi": [
+    72,
+    40
+   ],
+   "cam": [
+    1001349,
+    1007999,
+    0.993402771232908
+   ],
+   "goc": 160,
+   "huong": 0.6582322861487124,
+   "sang": [
+    162.0,
+    72.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Màu cát ấm phù hợp nhưng túi cát góc đông bắc vuông bo và sân rộng có vân xiên lặp cả vùng.",
+   "px": [
+    1398,
+    105
+   ],
+   "o": [
+    59.80748663101604,
+    4.491978609625669
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/6/so.json",
+   "cu/6/toi.jpg",
+   "cu/6/sang.jpg",
+   "cu/6/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_beach",
+  "tep": "../../dot-codex-20261219-02/map/map_coast_beach/goc/U82-3.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/6/so.json",
+   "cu/6/toi.jpg",
+   "cu/6/sang.jpg",
+   "cu/6/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_cove/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_cove",
+   "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_cove/goc/U82-1.png",
+   "sha": "64797f0d32dec961c40008fb1ff1592ca0696ee20eedc85a9c24353d4f08bc40",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    236904,
+    786836,
+    0.30108434286179075
+   ],
+   "goc": 160,
+   "huong": 0.596468084558838,
+   "sang": [
+    143.0,
+    73.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Túi cát nam vuông bo. Lối tây bắc bị thay một phần bằng đá, chênh màu cát thành vệt ranh cứng.",
+   "px": [
+    502,
+    800
+   ],
+   "o": [
+    19.215311004784688,
+    30.605738575982997
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/7/so.json",
+   "cu/7/toi.jpg",
+   "cu/7/sang.jpg",
+   "cu/7/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_cove/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/7/so.json",
+   "cu/7/toi.jpg",
+   "cu/7/sang.jpg",
+   "cu/7/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "../../../dot-20261216-01/A1/map_coast_cove/goc/U82-2.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_cove",
+   "tep": "../../../dot-20261216-01/A1/map_coast_cove/goc/U82-2.png",
+   "sha": "148ae40eee3fef01f399951342b81efe939c82344dd7b479164d7a437008f237",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    674230,
+    786836,
+    0.856887585214708
+   ],
+   "goc": 160,
+   "huong": 0.7143871864466461,
+   "sang": [
+    165.0,
+    77.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Khối cát bo dưới trái, vân xiên khắp cát và nước. Màu cát ấm phù hợp.",
+   "px": [
+    514,
+    824
+   ],
+   "o": [
+    19.67464114832536,
+    31.523910733262486
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/8/so.json",
+   "cu/8/toi.jpg",
+   "cu/8/sang.jpg",
+   "cu/8/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "../../../dot-20261216-01/A1/map_coast_cove/goc/U82-2.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/8/so.json",
+   "cu/8/toi.jpg",
+   "cu/8/sang.jpg",
+   "cu/8/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "../../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_cove",
+   "tep": "../../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png",
+   "sha": "e7889de03bfe0f16fb8689fb3377c3336bd4fefd99e5f29a871c9003564ccf5a",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    701611,
+    786836,
+    0.8916864505436966
+   ],
+   "goc": 160,
+   "huong": 0.63373443209085,
+   "sang": [
+    173.0,
+    77.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Cát ấm, thấy đường và hõm, nhưng sân cát và nước có vân đồng hướng. Khối bo ở túi phía nam.",
+   "px": [
+    516,
+    824
+   ],
+   "o": [
+    19.751196172248804,
+    31.523910733262486
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/9/so.json",
+   "cu/9/toi.jpg",
+   "cu/9/sang.jpg",
+   "cu/9/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "../../dot-codex-20261219-02/map/map_coast_cove/goc/U82-3.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/9/so.json",
+   "cu/9/toi.jpg",
+   "cu/9/sang.jpg",
+   "cu/9/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "../../dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_cove",
+   "tep": "../../dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png",
+   "sha": "08804e96a789f9da201953b2f5b908f6bfc63972e09f02f0a2cac59f8cce91b9",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    756847,
+    786836,
+    0.9618865939026684
+   ],
+   "goc": 160,
+   "huong": 0.6258745503938203,
+   "sang": [
+    173.0,
+    73.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Cát ấm, có hõm phía nam. Lặp vân xiên trên cát, nước lấn vào bờ đá đông bắc, túi nam bo vuông.",
+   "px": [
+    510,
+    822
+   ],
+   "o": [
+    19.52153110047847,
+    31.44739638682253
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/10/so.json",
+   "cu/10/toi.jpg",
+   "cu/10/sang.jpg",
+   "cu/10/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_cove",
+  "tep": "../../dot-codex-20261219-04/map/map_coast_cove/goc/U82-4.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/10/so.json",
+   "cu/10/toi.jpg",
+   "cu/10/sang.jpg",
+   "cu/10/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_ruins_crypt",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_crypt/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_ruins_crypt",
+   "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_crypt/goc/U82-1.png",
+   "sha": "16ba1c3b8af96a1230b02d37ec85e9c0cefb9da8e54148757ffe9be373219bb1",
+   "co": [
+    1683,
+    935
+   ],
+   "luoi": [
+    72,
+    40
+   ],
+   "cam": [
+    0,
+    658697,
+    0.0
+   ],
+   "goc": 0,
+   "huong": 0.5710377614252679,
+   "sang": [
+    127.0,
+    74.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nhan_xet": "Hai vách song song ở tây bắc cắt thành trụ chữ nhật, nền đá có vân chéo lặp.",
+   "px": [
+    208,
+    192
+   ],
+   "o": [
+    8.898395721925134,
+    8.213903743315509
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/11/so.json",
+   "cu/11/toi.jpg",
+   "cu/11/sang.jpg",
+   "cu/11/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_ruins_crypt",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_crypt/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/11/so.json",
+   "cu/11/toi.jpg",
+   "cu/11/sang.jpg",
+   "cu/11/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_whirl",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_whirl/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_coast_whirl",
+   "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_whirl/goc/U82-1.png",
+   "sha": "c936e2d40746c1eb87e26a741ff49aa45a8cbc4d51c4db958443cecb12b096c5",
+   "co": [
+    1683,
+    935
+   ],
+   "luoi": [
+    72,
+    40
+   ],
+   "cam": [
+    81593,
+    648895,
+    0.12574145277741391
+   ],
+   "goc": 160,
+   "huong": 0.467422854402877,
+   "sang": [
+    166.0,
+    52.0
+   ],
+   "mau": "mắt",
+   "nhan_xet": "Cát sáng tách được nước, nhưng mảng xám bên phải hình chữ nhật bo, ở giữa hồ cũng lộ khối vuông.",
+   "px": [
+    1415,
+    445
+   ],
+   "o": [
+    60.53475935828877,
+    19.037433155080215
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/12/so.json",
+   "cu/12/toi.jpg",
+   "cu/12/sang.jpg",
+   "cu/12/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_coast_whirl",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-a/map_coast_whirl/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/12/so.json",
+   "cu/12/toi.jpg",
+   "cu/12/sang.jpg",
+   "cu/12/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_mine",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_mine/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_mountain_mine",
+   "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_mine/goc/U82-1.png",
+   "sha": "7fa558c21803bef7a74b1a226fa263a600560c8bf1ec31e41915c3e9923a05b0",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    0,
+    586289,
+    0.0
+   ],
+   "goc": 0,
+   "huong": 0.3886883271928497,
+   "sang": [
+    116.0,
+    65.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nhan_xet": "Túi đất chữ nhật kéo dài ở tây nam, nham trên có vai vuông rõ.",
+   "px": [
+    586,
+    779
+   ],
+   "o": [
+    22.43062200956938,
+    29.802337938363443
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/13/so.json",
+   "cu/13/toi.jpg",
+   "cu/13/sang.jpg",
+   "cu/13/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_mine",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_mountain_mine/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/13/so.json",
+   "cu/13/toi.jpg",
+   "cu/13/sang.jpg",
+   "cu/13/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_forest_heart",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_forest_heart/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_forest_heart",
+   "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_forest_heart/goc/U82-1.png",
+   "sha": "eb3bd1639a79f0bb15d039ecc3dc1662cadd127debb5e1c5f06f97ab0c423143",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    48,
+    27
+   ],
+   "cam": [
+    9272,
+    874038,
+    0.010608234424590236
+   ],
+   "goc": 0,
+   "huong": 0.4188995072939176,
+   "sang": [
+    116.0,
+    62.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nhan_xet": "Ô đất tách biệt góc đông bắc có bốn cạnh thẳng bo góc, đường chính và mùn còn phân biệt được.",
+   "px": [
+    1508,
+    110
+   ],
+   "o": [
+    43.291866028708135,
+    3.1562167906482466
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/14/so.json",
+   "cu/14/toi.jpg",
+   "cu/14/sang.jpg",
+   "cu/14/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_forest_heart",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-chinh/map_forest_heart/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/14/so.json",
+   "cu/14/toi.jpg",
+   "cu/14/sang.jpg",
+   "cu/14/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_ruins_hall",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_hall/goc/U82-1.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "map_ruins_hall",
+   "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_hall/goc/U82-1.png",
+   "sha": "8884527a55e83770bf7e112e414ef6adb5bed2f5398e60a6d9fa70e38aab19ff",
+   "co": [
+    1672,
+    941
+   ],
+   "luoi": [
+    64,
+    36
+   ],
+   "cam": [
+    0,
+    813094,
+    0.0
+   ],
+   "goc": 0,
+   "huong": 0.5150778680733785,
+   "sang": [
+    134.0,
+    82.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nhan_xet": "Mảng đất vuông bo sát bắc, trục giữa có viền đất hai màu cắt thẳng.",
+   "px": [
+    850,
+    87
+   ],
+   "o": [
+    32.535885167464116,
+    3.328374070138151
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/15/so.json",
+   "cu/15/toi.jpg",
+   "cu/15/sang.jpg",
+   "cu/15/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_ruins_hall",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/map_ruins_hall/goc/U82-1.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/15/so.json",
+   "cu/15/toi.jpg",
+   "cu/15/sang.jpg",
+   "cu/15/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "C/thung_khong_ngu",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/zone_thung_khong_ngu/goc/U82-2.png",
+  "cong": "B3a",
+  "ket_qua": "truot",
+  "so_do": {
+   "ten": "zone_thung_khong_ngu",
+   "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/zone_thung_khong_ngu/goc/U82-2.png",
+   "sha": "e1c6d0b79e7291b84b8901d85ba09d1835208162e324701a724e8ac8db6b5014",
+   "co": [
+    1654,
+    951
+   ],
+   "luoi": [
+    40,
+    23
+   ],
+   "cam": [
+    624,
+    1028194,
+    0.0006068893613462051
+   ],
+   "goc": 160,
+   "huong": 0.43596937340197606,
+   "sang": [
+    93.0,
+    52.0
+   ],
+   "mau": "đất đá ≤1%",
+   "nhan_xet": "Khe tối hai mép thẳng song song gần hết chiều cao, các sân chia khối bo. Giữ bản theo lệnh chủ.",
+   "px": [
+    738,
+    352
+   ],
+   "o": [
+    17.84764207980653,
+    8.513144058885384
+   ],
+   "B3a": "truot",
+   "B3b": "chua_kiem"
+  },
+  "nguong": "Bổ sung 1 · B3a · không khối bo, biên thẳng, màu ký hiệu hay vân lặp",
+  "bang_chung": [
+   "cu/16/so.json",
+   "cu/16/toi.jpg",
+   "cu/16/sang.jpg",
+   "cu/16/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "C/thung_khong_ngu",
+  "tep": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/.codex/tron-bo-adventure-u82/phien-b/zone_thung_khong_ngu/goc/U82-2.png",
+  "cong": "B3b",
+  "ket_qua": "chua_kiem",
+  "so_do": "Dừng từ B3a, chưa chọn tranh lập hồ sơ cảnh",
+  "nguong": "Lưới chơi thật theo B3b",
+  "bang_chung": [
+   "cu/16/so.json",
+   "cu/16/toi.jpg",
+   "cu/16/sang.jpg",
+   "cu/16/xam.jpg"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/so-do.png",
+  "cong": "B1",
+  "ket_qua": "dat",
+  "so_do": {
+   "source": "C:/Users/Admin/.codex/worktrees/u8-map-geometry/Sobi_World/art_inbox/agent-loop/new-map-layouts/U8.2/v1/so-do/map_mountain_foot.png",
+   "sha": "a6232c938406ac33385ef50df9235db12e2741c414a9c25335d9a4105a663d10",
+   "material": "5778327459b6c264ea3c132a88bd6e708d829464b6a07387b972870eb6f6a58a",
+   "seed": 19,
+   "guide": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+   "palette": "{(214, 84, 40): (204, 67, 25), (226, 140, 70): (162, 115, 104), (206, 178, 140): (156, 111, 101), (158, 134, 104): (156, 111, 100), (150, 150, 104): (168, 120, 108), (92, 84, 100): (83, 70, 79), (70, 44, 34): (82, 56, 47)}",
+   "du_yeu_cau": 0.4,
+   "du_tb": 0.40218757481446016,
+   "them_px": 161274,
+   "mat_px": 0,
+   "doi_mep": 0,
+   "topo": [
+    [
+     2,
+     0
+    ],
+    [
+     2,
+     0
+    ]
+   ],
+   "lien_thong": true,
+   "thang": [
+    [
+     67,
+     304,
+     360
+    ],
+    [
+     62,
+     1042,
+     1961
+    ]
+   ],
+   "vat": {
+    "exits": [
+     {
+      "id": "exit_m1_back",
+      "x": 0,
+      "y": 20,
+      "w": 1,
+      "h": 4,
+      "to": "map_forest_heart",
+      "arriveX": 46,
+      "arriveY": 22,
+      "facing": "left",
+      "kind": "trail",
+      "arrive": "spawn_from_mountain_foot"
+     },
+     {
+      "id": "exit_m1_east",
+      "x": 63,
+      "y": 8,
+      "w": 1,
+      "h": 2,
+      "to": "map_mountain_mine",
+      "arriveX": 1,
+      "arriveY": 10,
+      "lock": "guardian",
+      "facing": "right",
+      "kind": "trail",
+      "arrive": "spawn_from_mountain_foot"
+     },
+     {
+      "id": "exit_m1_north",
+      "x": 44,
+      "y": 35,
+      "w": 4,
+      "h": 1,
+      "to": "map_mountain_pass",
+      "arriveX": 46,
+      "arriveY": 1,
+      "facing": "down",
+      "kind": "trail",
+      "arrive": "spawn_from_mountain_foot"
+     }
+    ],
+    "chests": [
+     {
+      "id": "chest_m1_ledge",
+      "x": 14,
+      "y": 3,
+      "table": "treasure_mountain",
+      "type": "silver"
+     },
+     {
+      "id": "chest_m1_hidden",
+      "x": 28,
+      "y": 34,
+      "table": "treasure_mountain",
+      "type": "hidden"
+     },
+     {
+      "id": "chest_m1_terrace",
+      "x": 22,
+      "y": 16,
+      "table": "chest_wood_mountain",
+      "type": "wood"
+     },
+     {
+      "id": "chest_m1_camp",
+      "x": 14,
+      "y": 30,
+      "table": "chest_wood_mountain",
+      "type": "wood"
+     },
+     {
+      "id": "chest_mountain_foot_5",
+      "x": 41,
+      "y": 34,
+      "table": "treasure_mountain",
+      "type": "hidden"
+     }
+    ],
+    "gates": [
+     {
+      "id": "gate_m1_metal",
+      "x": 6,
+      "y": 5,
+      "w": 1,
+      "h": 5,
+      "element": "METAL"
+     }
+    ],
+    "npcs": [
+     {
+      "id": "npc_m1_miner",
+      "x": 16,
+      "y": 24,
+      "event": "event_miner"
+     }
+    ],
+    "portal": {
+     "x": 3,
+     "y": 27
+    },
+    "covers": [
+     {
+      "id": "cover_m1_a",
+      "x": 25,
+      "y": 30,
+      "w": 8,
+      "h": 6,
+      "look": "rock"
+     }
+    ]
+   },
+   "min_main": 5.0,
+   "min_side": 4.546875,
+   "thieu": [],
+   "ok": true
+  },
+  "nguong": "Nới 0,4 ô, lượn dưới một ô, giữ vùng đi, liên thông, vật, ô mép. Biên ≤96 px, chính ≥4,8 ô.",
+  "bang_chung": [
+   "map_mountain_foot/truoc.png",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1.json",
+   "so_do.py"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/so-do.png",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": {
+   "dry": [
+    1367184,
+    1528458
+   ],
+   "them": 161274,
+   "tam_cu": 1247,
+   "doi_mep": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "duong_thang": [
+    67,
+    62
+   ],
+   "nham": 8,
+   "atlas": [
+    [
+     "map_forest_heart",
+     "map_mountain_foot",
+     "E",
+     27,
+     []
+    ],
+    [
+     "map_forest_marsh",
+     "map_mountain_foot",
+     "S",
+     40,
+     []
+    ],
+    [
+     "map_mountain_foot",
+     "map_mountain_pass",
+     "S",
+     64,
+     []
+    ]
+   ],
+   "loi": 0
+  },
+  "nguong": "Giải lại theo kênh R, tâm terrain, so Euler và ghép vùng hai chiều, nhóm chuỗi biên, kiểm atlas.",
+  "bang_chung": [
+   "map_mountain_foot/b1-p3.json",
+   "p3_b1.py",
+   "atlas.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-1/prompt.json",
+  "cong": "M1",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "41c8151ecdaa96f279a6014d5ef9cfe1033d5a05feea638471ee853f2a1f559d",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Ca đầu U9 theo B1–B2, hướng dẫn vật liệu và phong cách Rừng Sâu."
+  },
+  "nguong": "Bảng đối chiếu LESSONS, STANDARD và kiểm hình hướng dẫn",
+  "bang_chung": [
+   "map_mountain_foot/U9-1/BRIEF.md",
+   "map_mountain_foot/U9-1/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-1/prompt.json",
+  "cong": "B2",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "41c8151ecdaa96f279a6014d5ef9cfe1033d5a05feea638471ee853f2a1f559d",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Ca đầu U9 theo B1–B2, hướng dẫn vật liệu và phong cách Rừng Sâu."
+  },
+  "nguong": "Hai tham chiếu, bảng vật liệu, phạm vi, tọa độ, không cụm cấm",
+  "bang_chung": [
+   "map_mountain_foot/U9-1/BRIEF.md",
+   "map_mountain_foot/U9-1/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ },
+ {
+  "id": "B/map_mountain_foot",
+  "tep": "map_mountain_foot/U9-1/prompt.json",
+  "cong": "P3",
+  "ket_qua": "dat",
+  "so_do": {
+   "sha": "41c8151ecdaa96f279a6014d5ef9cfe1033d5a05feea638471ee853f2a1f559d",
+   "nguon": {
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-05/map/map_mountain_foot/so-do.png": "ed5857e70d8e5160e9aa7ee78011b60dd973f3d94e32b816aa44b06a0f5039fb",
+    "E:/AI_Project/Sobi_World/art_inbox/.codex/tron-bo-adventure/tham-chieu/nen-rung-sau.png": "2a88130899b26636f3f290e6a3b031451d49812178f0312cee2d2bdb03085fb0"
+   },
+   "doi": "Ca đầu U9 theo B1–B2, hướng dẫn vật liệu và phong cách Rừng Sâu."
+  },
+  "nguong": "Kiểm tay theo vị trí thực của hai rạch và cửa trên ảnh, đối chiếu nguồn với B1 và SHA ảnh phong cách",
+  "bang_chung": [
+   "map_mountain_foot/U9-1/BRIEF.md",
+   "map_mountain_foot/U9-1/prompt.json",
+   "map_mountain_foot/so-do.png",
+   "map_mountain_foot/b1-p3.json",
+   "../../../../tron-bo-adventure/tham-chieu/nen-rung-sau.png"
+  ],
+  "nguoi_kiem": "Codex"
+ }
+]

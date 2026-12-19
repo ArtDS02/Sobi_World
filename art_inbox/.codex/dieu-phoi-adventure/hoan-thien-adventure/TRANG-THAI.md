@@ -1,13 +1,106 @@
-# Adventure · G3 chưa nhận phiếu · M5 tối đa 1/3 · dừng map
-Đợt dot-codex-20261219-04. Chưa đủ §0. Đọc BAO-CAO.md nếu có và kiem/phieu.json. G3 cần T9 và cách ly, thử 1 loài đủ cổng trước, còn 7 loài cần soi T3/T4. Không tự nhận.
-- Git ui-popup-standard trước commit 2539947e52fddec7e5457cb46c9e439599fc9abd, chỉ tiếp nhận commit chính chỉ thị. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm SHA, 167 SHA cũ, 81 hồ sơ, 356 đường dẫn và phiếu mới. Không chạy lại script ghi dữ liệu vào đợt cũ.
-- Chủ cho Chân Núi lượt 3, Vịnh thêm 1 riêng. Bãi chỉ thêm 1 nếu CP3 loại vì vân xiên. Không mở lại 13 ngoại lệ. Kết quả từng lượt trong so-luot.json. Trần cam chỉ áp đất đá. M5 cần ≥2/3 và CP3. Chưa mở lô.
-- [('chưa làm', 772), ('chờ duyệt', 100), ('đã duyệt', 51), ('khóa theo lệnh chủ', 11), ('dừng, chờ chủ', 7)]
-- Commit kế mốc có tên “art(adventure): thử nhận bộ trận và kiểm lại Chân Núi, Vịnh”. Chân Núi 3/3 và Vịnh 3/3 + 1/1 đã hết. Bãi chưa dùng lượt điều kiện. Phiếu cp3-04 chỉ cho hai bản mới.
+# Adventure · G1–G3 và U9 · dot-codex-20261219-05
+Áp dụng Bổ sung 1. Không chờ phiếu. Phiếu chủ về sau được ưu tiên. Chưa đủ §0.
+- Mốc ui-popup-standard f442e6f616133ac46f52f85faf03b143c2416393 trước commit đợt này. U8.2 chỉ đọc bc1730b4c50431a7c08d767a9abb7539ccf8207b. Kiểm Git và SHA trước khi tiếp tục.
+- G3 đã nhận 74 bộ, thay 4 khung Mèo Muội theo tran/da-nhan.json. 7 loài còn cờ. Kế tiếp thử mossling. Chân Núi U9-1 đã ghi sổ trước lượt, B1 và B2 đạt.
+- 356 tệp giữ ngoài. Khóa 13 ngoại lệ và D02–D09, giữ luật D05.
+- [('chưa làm', 772), ('đã duyệt', 125), ('chờ duyệt', 19), ('khóa theo lệnh chủ', 11), ('đang làm', 8), ('dừng, chờ chủ', 6)]
+## Quyết định nguyên văn
+QUYẾT ĐỊNH 1 — CHỦ ỦY QUYỀN DUYỆT, KHÔNG DỪNG CHỜ PHIẾU NỮA
+======================================================================
+Lời chủ dự án: "Xem như là tôi duyệt tất cả rồi đi, tôi tin kết quả Codex làm."
+
+Áp dụng:
+- Không chờ tệp duyet-*.json nữa. Các trang DUYET-*.html giữ lại để chủ xem lại sau nếu muốn. Nếu sau này có phiếu của chủ, phiếu đó thắng.
+- Hạng mục được ghi "đã duyệt" khi đạt đủ cả ba điều:
+  (1) qua mọi cổng tự động áp dụng cho nó (T1–T8, M, V, N tùy loại);
+  (2) qua kiểm độc lập P3, tức một phép đo khác với phép đo đã dùng;
+  (3) Codex soi bằng mắt trên ảnh và đồng ý.
+  Khi ghi, đặt nguon_duyet = "chủ ủy quyền 2026-12-19 (dựa trên kết quả kiểm của Codex)", nguoi_kiem = "Codex".
+- Hạng mục trượt cổng, "chưa phân xử", hoặc chính Codex đánh "Lỗi" thì KHÔNG được duyệt theo ủy quyền. Xử lý như bình thường: sửa kỹ thuật, dùng lượt theo §1A, hoặc ghi "dừng, chờ chủ".
+- T9 (chuyển động) do Codex kết luận thay mắt chủ. Mỗi hành động phải có đủ ba thứ:
+  a) số đo bước liền kề và bước quay vòng trong ngưỡng §8 (T6);
+  b) dải ảnh 4 ô + onion trên 2 nền, Codex xem và ghi nhận xét ngắn;
+  c) không có cờ T3/T4/T5 còn mở.
+  Ghi T9 = "dat" với nguoi_kiem = "Codex (chủ ủy quyền)". Không đủ ba thứ thì T9 = "chua_kiem".
+- Cách ly 356 tệp ngoài hồ sơ: coi như chủ xác nhận GIỮ NGOÀI GAME. Không xóa, không tích hợp.
+- Các điểm duyệt CP1–CP4: không dừng chờ chủ. Đạt điều kiện trên thì đi tiếp.
+- CP5 (chơi thử): thay bằng nghiệm thu tự động trong game, gồm e2e Adventure, ảnh chụp từng map và từng bộ trận, FPS, đi thử theo kịch bản (tới mọi lối ra, rương, cổng). Cuối cùng ghi một danh sách ngắn "chủ nên tự chơi thử" (tối đa 10 chỗ rủi ro nhất). Danh sách này không chặn tiến độ.
+- Vẫn giữ: không vẽ lại ảnh đã duyệt trước đây, D02–D09, luật D05, 13 lượt ngoại lệ đóng, Cổng Ánh sáng / vòm gỗ / khóa gỗ khóa.
+
+======================================================================
+QUYẾT ĐỊNH 2 — ĐỔI CÁCH LÀM TRANH NỀN MAP (chủ giao Claude quyết)
+======================================================================
+Lời chủ dự án: "tôi cho phép bạn tự quyết." Claude quyết như sau.
+
+Vì sao đổi: cả 3 ca thử dùng hết 10 lượt mà 0 ca đạt. Nguyên nhân là cách làm, không phải số lượt:
+- Prompt U8.2 bảo "tô đè ảnh 1 tại chỗ, khớp CHÍNH XÁC từng đường biên" trên một sơ đồ gồm các khối bo tròn. Mô hình chép luôn các khối bo, nên tranh lộ khối và vân một hướng.
+- Bề rộng lối đi lại được đo trên chính tranh, sát ngưỡng, nên viền vẽ lấn 1–2 px là trượt.
+- Cả hai điểm đều làm NGƯỢC với chuẩn đã duyệt:
+  - docs\maps\MAP_2D_LESSONS.md §1 bước 1: sơ đồ "đường mép lượn nhẹ, sân đừng vẽ thành hình chữ nhật".
+  - Mẫu prompt Rừng Sâu art_inbox\.codex\map-2d\PROMPT-NEN.md: sơ đồ là "bố cục bắt buộc… không chép đường lượn đều đặn từng pixel", có ảnh tham chiếu phong cách.
+  - MAP_2D_STANDARD §1 luật 1 và quy trình bước 2–3: va chạm lấy từ content\adventure\maps.json, vùng đi vẽ theo tranh, terrain.py so tranh với maps.json rồi mới ghi terrain.
+
+Cách làm mới (thay §1B, G4, G5, G6 phần tranh nền, và cổng M2–M4 trong CHUAN-KY-THUAT.md §8.2):
+
+B1. Sơ đồ hướng dẫn "lượn nhẹ" (script, không tốn lượt, không phải art ship):
+- Từ hình học U8.2 (đọc từ worktree, không sửa nó) dựng sơ đồ mới:
+  - bo mép tự nhiên, có lượn ở thang dưới 1 ô;
+  - vùng đi được nới rộng THÊM 0,4 ô về phía vùng chặn để tranh có chỗ dư.
+  - Không thu hẹp ô đi được nào. Không đổi liên thông. Không đổi ô lối ra trên lưới atlas. Không đổi ô của rương, cổng, NPC, portal, khu ẩn.
+- Màu trong sơ đồ là màu vật liệu (cách của dot-claude-20261217-01\cong-cu\so_do_vat_lieu.py), không phải màu ký hiệu.
+- Kiểm script:
+  - mọi ô đi được cũ vẫn nằm trong vùng đi được của sơ đồ mới;
+  - liên thông giữ nguyên;
+  - không còn đoạn biên thẳng dài quá 3 ô;
+  - ảnh trước/sau.
+
+B2. Prompt vẽ theo đúng khung PROMPT-NEN.md (bản Rừng Sâu đã duyệt), viết riêng cho từng map:
+- Bảng tham chiếu "dùng để làm gì / KHÔNG dùng để làm gì":
+  - sơ đồ B1 = bố cục bắt buộc, không chép từng pixel, không lấy màu phẳng;
+  - một tranh đã duyệt cùng vùng (hoặc tranh Rừng Sâu chuẩn) = phong cách.
+- Bảng màu → vật liệu, bảng tọa độ vùng chính (lối đi rộng ≥ 4,8 ô), mục "Được / Không được vẽ".
+- CẤM các cụm "paint in place", "trace", "exactly aligned", "keep every border".
+- Tranh chỉ có mặt đất liền, đúng LESSONS §1: không cây, cầu, cổng, rương…
+
+B3. Nghiệm thu tách hai phần:
+(a) Tranh (mắt + đo màu), theo LESSONS §5 và các N-cổng nhìn được:
+    - không lộ khối bo tròn hay biên thẳng;
+    - không vân một hướng lặp khắp tranh;
+    - đá/đất không mang màu ký hiệu (trần cam 1% chỉ cho đất đá; cát xét bằng mắt);
+    - lối đi nhìn ra là lối đi;
+    - nước, nham liền mạch.
+(b) Lưới chơi (gameplay):
+    - dựng hồ sơ cảnh scripts\art\map2d\scenes\<map>.json với vùng đi vẽ theo tranh;
+    - chạy terrain.py so tranh với maps.json, ra ảnh đối chiếu;
+    - lưới cuối phải đạt: lối chính ≥ 4,5 ô; C20–C24; lối ra trùng ô atlas; mọi đối tượng trên ô tới được; atlasCheck không lỗi mới; test tới được; save cũ còn chơi được (người đứng ô chặn dời về ô tới được gần nhất).
+    - Lệch giữa tranh và lưới: không ô đi được nào có hơn 50% diện tích trông như vùng chặn, và không ô chặn nào trên lối chính trông như đi được.
+    - Bề rộng đo trên LƯỚI CUỐI, không đo trên pixel tranh. Ngưỡng 4,5 ô không nới.
+- Chỉ ghi terrain vào content\adventure\maps.json ở bước tích hợp G7, mỗi lần một map, theo MAP_2D_STANDARD.
+
+B4. Lượt cho cách làm mới:
+- Chấm lại trước, không tốn lượt: các tranh đã có của Bãi, Vịnh, Chân Núi và các tranh "chờ xem", theo B3. Tranh nào đạt thì dùng luôn.
+- Ca mẫu: Chân Núi, tối đa 3 lượt mới. Mỗi lượt chỉ đổi một điều so với lượt trước, ghi sổ trước khi dùng.
+- Chân Núi đạt → Bãi và Vịnh, mỗi ca tối đa 3 lượt mới (nếu chưa đạt ở bước chấm lại).
+- Chân Núi hết 3 lượt mà chưa đạt → dừng nhánh map, ghi rõ lỗi lặp lại, báo trong TRANG-THAI.md. Không tự mở thêm.
+- Mở lô khi ≥ 2/3 ca đạt theo B3. Thử 1 map trước (P2). Mỗi map tối đa 3 lượt theo cách mới.
+- Ghi trong so-luot.json:
+  - lượt cách mới tính thành chuỗi riêng "U9" cho từng ID;
+  - lượt U8.2 cũ giữ nguyên lịch sử, không xóa, không đặt lại;
+  - tổng số lượt dùng từ bổ sung này phải báo ở cuối mỗi phiên.
+
+B5. Ghi bài học vào docs\maps\MAP_2D_LESSONS.md §6 ngay trong phiên:
+- "Không bảo mô hình tô đè/khớp chính xác sơ đồ khối; sơ đồ phải lượn nhẹ và có dư; bề rộng đo trên lưới cuối, không trên pixel tranh."
+- Kèm số liệu 3 ca U8.2 (10 lượt, 0 đạt).
+
+Vẫn giữ:
+- Map đã duyệt hoặc đang khóa (Đỉnh Giông Trôi, Bìa Rừng, Đầm Sương, Cổng Tàn Tích, Đỉnh Dung Nham và các map phụ thuộc) không vẽ lại, không đổi lưới.
+- Đảo Mai Rùa mới duyệt phong cách. Thung Lũng Không Ngủ giữ.
+- Không sửa worktree U8.2. Không merge hay push.
+
 ## SHA-256
 518d52828316dd6b8ec33cf1b79db149894693c423b068c4284d14cae7f4c56e  duyet/DUYET-CP3-04.html
-0a9ab7229de77439cc7d47ab60029b501ba35500d7134d299e849619c75f64d3  so-trang-thai.json
-8ccc33e204e9709178677de7f884721de0763f2fd05ca9dee48b74184f8420e4  so-luot.json
+96287f340cf2eb768084d9663e569fd22d1042fae20f2ee6c154004f8e03d384  so-trang-thai.json
+7edfb001000e0d5e35247bbb93ad31428e984033e6bd7b0b90b846bdd2fc2d92  so-luot.json
 36f8d3e79bb1792e4b4baaf53d35cd2722b545c5c35b4fc93a7c92047c6833bb  dot-codex-20261219-02/kiem/cong-kiem.json
 b62eb3e67c6705ac10c7280f8452da47506d0748430b462ada24c8bf272f951d  ../dot-20261216-01/SO-CONG-VIEC.json
 b3b8358f8fe5ec54457d90fe4c3fcf467c014b37433699a32b4e25c5d7c169f9  ../PROMPT-CODEX-HOAN-THIEN.txt
@@ -18,7 +111,7 @@ c3c06077f4a2e8cbd648ab9a57fe73e8d1dca2b3e94b53cb1bb98946fa90d30b  duyet/DUYET-CA
 4e6721d1d8fb17ef6b50f58bf63da8941f8ad6701f467832713a722be8ad7449  duyet/DUYET-CP4.html
 ecad35d8916178b066d8bb40f863560af8a5138740e6f2a76f186c58bbe408a6  duyet/DUYET-T9.html
 c3b2ed288a257e7a58df250851056952457c487c20526918892e6b256461b07e  dot-codex-20261219-02/BAO-CAO.md
-151896f35729c970b0f3a96eb4a00e5f126df4a12613e9b3f4d65ea9a90c1e43  ../../../../docs/maps/MAP_2D_LESSONS.md
+c7269da17859c2128cfc63998f439df087435185438360455972bdefe2b65719  ../../../../docs/maps/MAP_2D_LESSONS.md
 8913cab0c3a26249dd16d6d0b648d1f2a348ba9843768f8ae95ac200ac976852  dot-codex-20261219-02/kiem/u6.json
 365199f2ca37d4dd466c6a092cd20ca50634cb581b1d91f22e8bb784676afa35  dot-codex-20261219-02/kiem/trang.json
 be870f586c705dffa818b7ab07fda7a978998d1216822e82eb3359ad0ddc50f4  dot-codex-20261219-02/tran/phan-loai.tsv
@@ -83,6 +176,17 @@ e0592e67958be6c1842d944631d3cecff1a993751c7b48eaa494ed688fd04dcc  dot-codex-2026
 6a18465b37cacfa854fda4e30f0dc437ee5f0da1e8eb3b3a4946fc8b9646f554  dot-codex-20261219-04/map/map_mountain_foot/xam.png
 ac9c5c6cae640a93318828b9e5d2a9bcf64dac749dc3e7cd2659f98ec6e28620  dot-codex-20261219-04/tran/thu-meo.json
 f65432d77baf2bb8613893081c85672fd5d541cd282a9e4fd55a903c851c56b1  dot-codex-20261219-04/tran/thu-nhan.json
+bb1bc4b9ac3298e406594110ff43d0781e4cf0197b43270e3c356c53d58452da  ../PROMPT-CODEX-HOAN-THIEN-BO-SUNG-1.txt
+2580c1e78c5e69b80953048a70fa1929e534fd49d969469924321b692f533662  dot-codex-20261219-05/kiem/cong-kiem.json
+1896d5475d24ab08badf4472bfff50003297a4234782fa7aae43e60fedd437c4  dot-codex-20261219-05/kiem/moc.json
+419b43d6d10937439054192bdf67e312a463273d55cf79e5df6a5ff4ed409dec  dot-codex-20261219-05/tran/duyet.json
+e3c5bc9973c1854806cab12be6c05b28f140cfc87db57002fb2632e26ffcd7f0  dot-codex-20261219-05/tran/t9.json
+3e7bb5bc1254c177286bef92188b031f456121e5696d66a7c965b365665eb6e6  dot-codex-20261219-05/tran/da-nhan.json
+d88b537b44aebaeba9c27c3da1149be30f3f4d03e41f04748ac9f4bde20aaf50  dot-codex-20261219-05/tran/thu-nhan.json
+4b7e0aea54abe8c95c6afb1d031597c4e93d3b79ad1ec20e8319e4d4c919bb51  ../../sobi-monsters/ket-qua/08/soot_cat/cat/soot_cat_corr_idle_1.png
+3fef6370cd04b479b132a3354d97e7079b293cdad7b3e0174b4406688625c2ec  ../../sobi-monsters/ket-qua/08/soot_cat/cat/soot_cat_corr_idle_2.png
+ac779120abac5dd12c62bc544c7a3005147bd940617062193d34b93017b075ae  ../../sobi-monsters/ket-qua/08/soot_cat/cat/soot_cat_corr_idle_3.png
+e062d46679b6ffc0f001641ea5dd01febd2778396aa33258e3d71e3421240b34  ../../sobi-monsters/ket-qua/08/soot_cat/cat/soot_cat_corr_idle_4.png
 
 ## Lượt dùng theo ID, chi tiết gốc và phần còn trong so-luot.json
 - A/map_coast_beach null bổ sung 0
