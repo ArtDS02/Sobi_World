@@ -1,0 +1,1927 @@
+{
+ "run": "browser",
+ "gpu": "high",
+ "rows": [
+  {
+   "tag": "map_forest_edge",
+   "heap": {
+    "usedSize": 46526984,
+    "totalSize": 87539712,
+    "embedderHeapUsedSize": 24349760,
+    "backingStorageSize": 70872081
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 4148,
+    "jsEventListeners": 4862
+   },
+   "byTag": {},
+   "byStack": []
+  },
+  {
+   "tag": "map_forest_edge-end",
+   "heap": {
+    "usedSize": 54553628,
+    "totalSize": 102219776,
+    "embedderHeapUsedSize": 23194280,
+    "backingStorageSize": 68460910
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 7514,
+    "jsEventListeners": 4919
+   },
+   "byTag": {
+    "i": 5032,
+    "span": 4754,
+    "button": 1796,
+    "div": 1501,
+    "img": 2358,
+    "b": 1230,
+    "small": 1202,
+    "nav": 84,
+    "p": 40,
+    "cloneNode": 114,
+    "createElementNS": 84,
+    "kbd": 18
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     29
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16)",
+     12
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     7
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:15) Object.render (sideMenu.ts:99:4) refresh (aquariumUi.ts:160:8) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) renderBottom (aquariumUi.ts:74:87) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) areaHud.ts:40:27 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) draw (sideMenu.ts:67:16) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) hudLevel (areaHud.ts:21:241) renderHud (gardenUi.ts:100:114) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:11:9) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:113:38) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:137:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (gardenUi.ts:100:10) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudLevel (areaHud.ts:21:5) renderHud (aquariumUi.ts:57:183) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) actionButton (viewKit.ts:29:9) renderExplore (exploreView.ts:113:69) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:14:5) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3) gameStore.ts:136:54",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:120:181) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) iconOf (viewKit.ts:48:9) renderExplore (exploreView.ts:120:148) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:47:5 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) hudPills (areaHud.ts:34:39) renderHud (cloudUi.ts:89:50) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3) gameStore.ts:136:54",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (aquariumUi.ts:57:118) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (cloudUi.ts:188:8) refresh (cloudUi.ts:230:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:47:70 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_deep",
+   "heap": {
+    "usedSize": 47242060,
+    "totalSize": 106676224,
+    "embedderHeapUsedSize": 21505488,
+    "backingStorageSize": 97319136
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 2521,
+    "jsEventListeners": 4525
+   },
+   "byTag": {
+    "i": 5117,
+    "span": 4927,
+    "button": 1865,
+    "div": 1573,
+    "img": 2446,
+    "b": 1275,
+    "small": 1246,
+    "nav": 87,
+    "p": 42,
+    "cloneNode": 124,
+    "createElementNS": 90,
+    "kbd": 18,
+    "getImageData": 729,
+    "canvas": 4
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     30
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16)",
+     12
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:15) Object.render (sideMenu.ts:99:4) refresh (aquariumUi.ts:160:8) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) renderBottom (aquariumUi.ts:74:87) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) areaHud.ts:40:27 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) draw (sideMenu.ts:67:16) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "small el (dom.ts:2:24) hudLevel (areaHud.ts:21:241) renderHud (gardenUi.ts:100:114) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:11:9) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:113:38) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "cloneNode samePart (dom.ts:49:119) patch (dom.ts:28:72) adventureUi.ts:137:49 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "createElementNS bellIcon (guideLayer.ts:167:23) bellView (guideLayer.ts:77:6) Object.sync (guideLayer.ts:116:23) render (app.ts:266:10) store.ts:25:45 devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (gardenUi.ts:100:10) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudLevel (areaHud.ts:21:5) renderHud (aquariumUi.ts:57:183) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) actionButton (viewKit.ts:29:9) renderExplore (exploreView.ts:113:69) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:14:5) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3) gameStore.ts:136:54",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "kbd el (dom.ts:2:24) renderExplore (exploreView.ts:120:181) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16) AdventureScene.updateFocus (AdventureScene.ts:260:21)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) iconOf (viewKit.ts:48:9) renderExplore (exploreView.ts:120:148) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     1
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:47:5 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     1
+    ],
+    [
+     "div el (dom.ts:2:24) hudPills (areaHud.ts:34:39) renderHud (cloudUi.ts:89:50) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3) gameStore.ts:136:54",
+     1
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (aquariumUi.ts:57:118) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (cloudUi.ts:188:8) refresh (cloudUi.ts:230:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     1
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_deep-end",
+   "heap": {
+    "usedSize": 50766536,
+    "totalSize": 108511232,
+    "embedderHeapUsedSize": 41318232,
+    "backingStorageSize": 97854155
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 29542,
+    "jsEventListeners": 6589
+   },
+   "byTag": {
+    "i": 11980,
+    "span": 10204,
+    "button": 3867,
+    "div": 3270,
+    "img": 5073,
+    "b": 2645,
+    "small": 2580,
+    "nav": 180,
+    "p": 89,
+    "cloneNode": 260,
+    "createElementNS": 183,
+    "kbd": 38,
+    "getImageData": 729,
+    "canvas": 4
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     72
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16)",
+     25
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     12
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     10
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     10
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     8
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     8
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     6
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10)",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) adventureUi.ts:33:49",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) renderBottom (aquariumUi.ts:74:87) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) areaHud.ts:40:27 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) buildDock (areaHud.ts:117:6) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:15) Object.render (sideMenu.ts:99:4) refresh (aquariumUi.ts:160:8) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:47:5 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (aquariumUi.ts:57:10) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:14:5) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:110:11) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) renderExplore (exploreView.ts:120:62) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (cloudUi.ts:89:193) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:134:6 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_heart",
+   "heap": {
+    "usedSize": 46758116,
+    "totalSize": 109297664,
+    "embedderHeapUsedSize": 42482144,
+    "backingStorageSize": 99710572
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 29724,
+    "jsEventListeners": 6613
+   },
+   "byTag": {
+    "i": 12043,
+    "span": 10216,
+    "button": 3879,
+    "div": 3299,
+    "img": 5087,
+    "b": 2652,
+    "small": 2581,
+    "nav": 180,
+    "p": 91,
+    "cloneNode": 268,
+    "createElementNS": 186,
+    "kbd": 39,
+    "getImageData": 853,
+    "canvas": 5
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     73
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16)",
+     25
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     12
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     10
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     10
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     8
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     8
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     6
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10)",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) adventureUi.ts:33:49",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) renderBottom (aquariumUi.ts:74:87) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) areaHud.ts:40:27 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) buildDock (areaHud.ts:117:6) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     2
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:15) Object.render (sideMenu.ts:99:4) refresh (aquariumUi.ts:160:8) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:47:5 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (aquariumUi.ts:57:10) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) hudPill (areaHud.ts:14:5) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:110:11) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) renderExplore (exploreView.ts:120:62) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) round (exploreHudRight.ts:25:9) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (cloudUi.ts:89:193) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:134:6 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "map_forest_heart-end",
+   "heap": {
+    "usedSize": 58733772,
+    "totalSize": 110346240,
+    "embedderHeapUsedSize": 56530384,
+    "backingStorageSize": 100028711
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 50177,
+    "jsEventListeners": 8339
+   },
+   "byTag": {
+    "i": 15620,
+    "span": 14544,
+    "button": 5555,
+    "div": 4823,
+    "img": 7289,
+    "b": 3804,
+    "small": 3654,
+    "nav": 255,
+    "p": 140,
+    "cloneNode": 404,
+    "createElementNS": 270,
+    "kbd": 69,
+    "getImageData": 853,
+    "canvas": 5
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     91
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16)",
+     33
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     16
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     15
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     14
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     14
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     13
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     12
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     10
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     8
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     8
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     8
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     7
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     6
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     6
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) adventureUi.ts:33:49",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:15) Object.render (sideMenu.ts:99:4) refresh (aquariumUi.ts:160:8) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) renderBottom (aquariumUi.ts:74:87) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) areaHud.ts:40:27 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) buildDock (areaHud.ts:117:6) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:113:38) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:47:5 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (aquariumUi.ts:57:10) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     2
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "map_mountain_foot",
+   "heap": {
+    "usedSize": 52986608,
+    "totalSize": 112705536,
+    "embedderHeapUsedSize": 60759264,
+    "backingStorageSize": 102250977
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 51067,
+    "jsEventListeners": 8439
+   },
+   "byTag": {
+    "i": 15721,
+    "span": 14724,
+    "button": 5629,
+    "div": 4908,
+    "img": 7385,
+    "b": 3854,
+    "small": 3697,
+    "nav": 258,
+    "p": 143,
+    "cloneNode": 416,
+    "createElementNS": 276,
+    "kbd": 71,
+    "getImageData": 1085,
+    "canvas": 29
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     91
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16)",
+     33
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     17
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     15
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     14
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     14
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     13
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     12
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     10
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     10
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     8
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     8
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     8
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     7
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     6
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     6
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     6
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     5
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     5
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     5
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     4
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     4
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     4
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) adventureUi.ts:33:49",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:15) Object.render (sideMenu.ts:99:4) refresh (aquariumUi.ts:160:8) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) renderBottom (aquariumUi.ts:74:87) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) areaHud.ts:40:27 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) buildDock (areaHud.ts:117:6) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "button el (dom.ts:2:24) draw (sideMenu.ts:70:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     2
+    ],
+    [
+     "b el (dom.ts:2:24) hudPill (areaHud.ts:14:71) renderHud (gardenUi.ts:100:60) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "nav el (dom.ts:2:24) hudNav (areaHud.ts:37:9) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     2
+    ],
+    [
+     "p el (dom.ts:2:24) renderExplore (exploreView.ts:113:38) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     2
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:47:5 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33) tick (gameStore.ts:127:3)",
+     2
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (aquariumUi.ts:57:10) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     2
+    ]
+   ]
+  },
+  {
+   "tag": "map_mountain_foot-end",
+   "heap": {
+    "usedSize": 74182396,
+    "totalSize": 114802688,
+    "embedderHeapUsedSize": 82453912,
+    "backingStorageSize": 102816906
+   },
+   "dom": {
+    "documents": 1,
+    "nodes": 80358,
+    "jsEventListeners": 10597
+   },
+   "byTag": {
+    "i": 23934,
+    "span": 20209,
+    "button": 7723,
+    "div": 6731,
+    "img": 10140,
+    "b": 5295,
+    "small": 5064,
+    "nav": 354,
+    "p": 197,
+    "cloneNode": 560,
+    "createElementNS": 372,
+    "kbd": 102,
+    "getImageData": 1085,
+    "canvas": 29
+   },
+   "byStack": [
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45",
+     136
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) Object.focus (adventureUi.ts:187:16)",
+     53
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     23
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     21
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:67:13) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     19
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:70:48) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     17
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     17
+    ],
+    [
+     "b el (dom.ts:2:24) seedCard (areaHud.ts:70:82) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     15
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     14
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     13
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     10
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:6:32) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     10
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:70:6) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "button el (dom.ts:2:24) seedCard (areaHud.ts:54:9) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:14) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     9
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:76:18) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     9
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) actionCard (areaHud.ts:92:47) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10)",
+     8
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) memberDot (exploreHud.ts:23:54) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     8
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     8
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     8
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     7
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) seedCard (areaHud.ts:79:5) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     7
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     7
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     7
+    ],
+    [
+     "button el (dom.ts:2:24) miniButton (exploreHudRight.ts:59:39) whereCluster (exploreHudRight.ts:119:7) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3)",
+     7
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     7
+    ],
+    [
+     "getImageData AlphaMasks.mask (alphaMasks.ts:50:22) AlphaMasks.warm (alphaMasks.ts:31:9) PackView.warmMasks (packView.ts:172:22) Map2dRenderer.frame (map2dRenderer.ts:194:49) RendererSwitch.frame (rendererSwitch.ts:74:15) AdventureScene.update (AdventureScene.ts:225:20) Systems.step (phaser.js SceneManager.update (phaser.js Game.step (phaser.js",
+     7
+    ],
+    [
+     "i el (dom.ts:2:24) minimap (exploreView.ts:43:15) renderExplore (exploreView.ts:94:10) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) adventureUi.ts:33:49",
+     7
+    ],
+    [
+     "small el (dom.ts:2:24) seedCard (areaHud.ts:73:17) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45",
+     7
+    ],
+    [
+     "span el (dom.ts:2:24) seedCard (areaHud.ts:73:79) areaHud.ts:124:27 Array.map (<anonymous>) buildDock (areaHud.ts:124:16) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45",
+     6
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:5) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     6
+    ],
+    [
+     "button el (dom.ts:2:24) actionCard (areaHud.ts:84:9) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     6
+    ],
+    [
+     "span el (dom.ts:2:24) actionCard (areaHud.ts:92:70) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     6
+    ],
+    [
+     "div el (dom.ts:2:24) memberDot (exploreHud.ts:16:9) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     6
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) areaHud.ts:131:5 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     5
+    ],
+    [
+     "i el (dom.ts:2:24) bar (exploreHud.ts:9:4) memberDot (exploreHud.ts:27:38) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2)",
+     5
+    ],
+    [
+     "span el (dom.ts:2:24) memberDot (exploreHud.ts:23:5) exploreHud.ts:48:87 Array.map (<anonymous>) partyCluster (exploreHud.ts:48:73) renderExplore (exploreView.ts:87:9) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     5
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:125:106 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (cloudUi.ts:104:10) refresh (cloudUi.ts:232:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     4
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) icon (exploreHudRight.ts:18:34) round (exploreHudRight.ts:34:5) whereCluster (exploreHudRight.ts:97:83) renderExplore (exploreView.ts:89:3) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26",
+     4
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3)",
+     4
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) draw (sideMenu.ts:80:6) Object.render (sideMenu.ts:99:4) renderMenu (gardenUi.ts:191:8) refresh (gardenUi.ts:233:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "i el (dom.ts:2:24) draw (sideMenu.ts:83:15) Object.render (sideMenu.ts:99:4) refresh (aquariumUi.ts:160:8) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35)",
+     3
+    ],
+    [
+     "span el (dom.ts:2:24) renderBottom (aquariumUi.ts:74:87) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) renderHud (aquariumUi.ts:57:10) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34) Object.move (adventureUi.ts:171:35) AdventureScene.saveNow (AdventureScene.ts:298:21)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) hudPill (areaHud.ts:14:47) renderHud (cloudUi.ts:89:112) refresh (cloudUi.ts:231:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) renderExplore (exploreView.ts:110:11) adventureUi.ts:137:160 keepScroll (viewKit.ts:86:2) adventureUi.ts:137:26 slideTurns (viewKit.ts:114:2) render (adventureUi.ts:137:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) draw (sideMenu.ts:67:16) Object.render (sideMenu.ts:99:4) renderMenu (cloudUi.ts:188:8) refresh (cloudUi.ts:230:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "button el (dom.ts:2:24) areaHud.ts:40:27 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (aquariumUi.ts:57:197) refresh (aquariumUi.ts:158:14) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4)",
+     3
+    ],
+    [
+     "small el (dom.ts:2:24) actionCard (areaHud.ts:95:12) Array.map (<anonymous>) areaHud.ts:134:56 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) buildDock (areaHud.ts:117:6) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33) Object.dispatch (gameStore.ts:271:4) dispatch (adventureUi.ts:77:34)",
+     3
+    ],
+    [
+     "img el (dom.ts:2:24) art (icon.ts:27:9) areaHud.ts:47:46 Array.map (<anonymous>) hudNav (areaHud.ts:40:16) renderHud (gardenUi.ts:100:144) refresh (gardenUi.ts:235:14) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:134:6 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (gardenUi.ts:115:10) refresh (gardenUi.ts:236:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ],
+    [
+     "div el (dom.ts:2:24) areaHud.ts:134:6 Array.map (<anonymous>) buildDock (areaHud.ts:125:95) areaDock (areaHud.ts:109:15) renderBottom (aquariumUi.ts:86:10) refresh (aquariumUi.ts:159:3) devFx.ts:68:45 set (gameStore.ts:41:33)",
+     3
+    ]
+   ]
+  }
+ ],
+ "loop": 0.809,
+ "power": "Online",
+ "adapter": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3050 (0x00002584) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+}

@@ -45,7 +45,7 @@ try{
    };
    for(const m of ['createElement','createElementNS','createDocumentFragment','createTextNode'])wrap(Document.prototype,m);
    for(const m of ['appendChild','cloneNode','replaceChild'])wrap(Node.prototype,m);
-   
+
    wrap(window,'getComputedStyle');
    wrap(CanvasRenderingContext2D.prototype,'getImageData');
    window.counts=()=>({byTag,byStack:Object.entries(byStack).sort((a,b)=>b[1]-a[1]).slice(0,60)});

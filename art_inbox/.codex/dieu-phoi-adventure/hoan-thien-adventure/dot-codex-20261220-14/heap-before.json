@@ -1,0 +1,297 @@
+{
+  "stats": {
+    "usedSize": 45807352,
+    "totalSize": 77316096,
+    "embedderHeapUsedSize": 22592656,
+    "backingStorageSize": 160872747
+  },
+  "after": {
+    "usedSize": 40850100,
+    "totalSize": 42450944,
+    "embedderHeapUsedSize": 21883256,
+    "backingStorageSize": 159396022
+  },
+  "top": [
+    {
+      "name": "system / JSArrayBufferData",
+      "n": 383,
+      "bytes": 105508183
+    },
+    {
+      "name": "system / ExternalStringData",
+      "n": 4749,
+      "bytes": 89408688
+    },
+    {
+      "name": "code",
+      "n": 181965,
+      "bytes": 14141160
+    },
+    {
+      "name": "array",
+      "n": 117598,
+      "bytes": 6145612
+    },
+    {
+      "name": "string",
+      "n": 170604,
+      "bytes": 5364800
+    },
+    {
+      "name": "blink::ImageResource",
+      "n": 1511,
+      "bytes": 4678056
+    },
+    {
+      "name": "blink::HeapHashTableBacking<blink::HashTable<std::pair<blink::String, blink::TextDirection>, blink::KeyValuePair<std::pair<blink::String, blink::TextDirection>, blink::FrameShapeCache::ShapeEntry>, blink::KeyValuePairExtractor, blink::HashMapValueTraits<blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HashTraits<blink::FrameShapeCache::ShapeEntry>>, blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HeapAllocator>>",
+      "n": 162,
+      "bytes": 3285776
+    },
+    {
+      "name": "Object",
+      "n": 107413,
+      "bytes": 3081984
+    },
+    {
+      "name": "XMLHttpRequest",
+      "n": 1457,
+      "bytes": 2377824
+    },
+    {
+      "name": "object shape",
+      "n": 46164,
+      "bytes": 2350584
+    },
+    {
+      "name": "Array",
+      "n": 109163,
+      "bytes": 1746608
+    },
+    {
+      "name": "closure",
+      "n": 49026,
+      "bytes": 1411840
+    },
+    {
+      "name": "blink::NetworkResourcesData::ResourceData",
+      "n": 4153,
+      "bytes": 1229288
+    },
+    {
+      "name": "blink::HeapHashTableBacking<blink::HashTable<std::pair<blink::String, blink::TextDirection>, blink::KeyValuePair<std::pair<blink::String, blink::TextDirection>, blink::FrameShapeCache::NodeEntry>, blink::KeyValuePairExtractor, blink::HashMapValueTraits<blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HashTraits<blink::FrameShapeCache::NodeEntry>>, blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HeapAllocator>>",
+      "n": 162,
+      "bytes": 987408
+    },
+    {
+      "name": "concatenated string",
+      "n": 38515,
+      "bytes": 770300
+    },
+    {
+      "name": "number",
+      "n": 94924,
+      "bytes": 664428
+    },
+    {
+      "name": "system / PropertyArray",
+      "n": 16746,
+      "bytes": 603704
+    },
+    {
+      "name": "JSModuleScript",
+      "n": 1113,
+      "bytes": 507528
+    },
+    {
+      "name": "blink::ImmutableCSSPropertyValueSet",
+      "n": 2958,
+      "bytes": 495264
+    },
+    {
+      "name": "CanvasRenderingContext2D",
+      "n": 224,
+      "bytes": 424608
+    },
+    {
+      "name": "blink::PlainTextNode",
+      "n": 229,
+      "bytes": 283960
+    },
+    {
+      "name": "Frame",
+      "n": 2358,
+      "bytes": 264096
+    },
+    {
+      "name": "blink::UniqueElementData",
+      "n": 2306,
+      "bytes": 258272
+    },
+    {
+      "name": "ModuleMap::Entry",
+      "n": 1113,
+      "bytes": 258216
+    },
+    {
+      "name": "blink::XHRReplayData",
+      "n": 1457,
+      "bytes": 256432
+    }
+  ],
+  "groups": [
+    {
+      "path": "CanvasTexture.frames/Object.__BASE/Frame.texture/CanvasTexture.buffer/native./",
+      "n": 135,
+      "bytes": 96986320
+    },
+    {
+      "path": "Object.__BASE/Frame.source/TextureSource.texture/CanvasTexture.buffer/native./",
+      "n": 82,
+      "bytes": 3479492
+    },
+    {
+      "path": "PipelineManager.pipelines/Map.entries/Object.PointLightPipeline/PointLightPipeline.vertexData/ArrayBuffer./",
+      "n": 1,
+      "bytes": 983040
+    },
+    {
+      "path": "Events.removedfromscene/EE.context/Image.pipeline/MultiPipeline.vertexData/native./",
+      "n": 1,
+      "bytes": 688128
+    },
+    {
+      "path": "PipelineManager.pipelines/Map.entries/Object.SinglePipeline/SinglePipeline.vertexData/ArrayBuffer./",
+      "n": 1,
+      "bytes": 688128
+    },
+    {
+      "path": "PipelineManager.pipelines/Map.entries/Object.Light2D/LightPipeline.vertexData/ArrayBuffer./",
+      "n": 1,
+      "bytes": 688128
+    },
+    {
+      "path": "PipelineManager.pipelines/Map.entries/Object.MobilePipeline/MobilePipeline.vertexData/ArrayBuffer./",
+      "n": 1,
+      "bytes": 688128
+    },
+    {
+      "path": "Map2dGate.renderer/Map2dRenderer.water/WaterLayer.pipeline/WaterPipeline.vertexData/ArrayBuffer./",
+      "n": 1,
+      "bytes": 688128
+    },
+    {
+      "path": "Map./array./Object.a/Uint8Array./ArrayBuffer./",
+      "n": 107,
+      "bytes": 351591
+    },
+    {
+      "path": "Events.removedfromscene/EE.context/Image.texture/CanvasTexture.buffer/native./",
+      "n": 2,
+      "bytes": 121632
+    },
+    {
+      "path": "Events.addedtoscene/EE.context/Image.texture/CanvasTexture.buffer/native./",
+      "n": 1,
+      "bytes": 77312
+    },
+    {
+      "path": "PipelineManager.pipelines/Map.entries/Object.RopePipeline/RopePipeline.vertexData/ArrayBuffer./",
+      "n": 1,
+      "bytes": 43008
+    }
+  ],
+  "largest": [
+    [
+      1517824,
+      1
+    ],
+    [
+      1048576,
+      87
+    ],
+    [
+      983040,
+      1
+    ],
+    [
+      886144,
+      1
+    ],
+    [
+      688128,
+      5
+    ],
+    [
+      627264,
+      1
+    ],
+    [
+      583424,
+      1
+    ],
+    [
+      574464,
+      1
+    ],
+    [
+      393984,
+      1
+    ],
+    [
+      377024,
+      1
+    ]
+  ],
+  "render": [
+    [
+      "UtilityPipeline",
+      96,
+      6
+    ],
+    [
+      "MultiPipeline",
+      688128,
+      24576
+    ],
+    [
+      "BitmapMaskPipeline",
+      48,
+      6
+    ],
+    [
+      "SinglePipeline",
+      688128,
+      24576
+    ],
+    [
+      "RopePipeline",
+      43008,
+      1536
+    ],
+    [
+      "Light2D",
+      688128,
+      24576
+    ],
+    [
+      "PointLightPipeline",
+      983040,
+      24576
+    ],
+    [
+      "MobilePipeline",
+      688128,
+      24576
+    ],
+    [
+      "FxPipeline",
+      168,
+      6
+    ],
+    [
+      "M2dWater",
+      688128,
+      24576
+    ]
+  ]
+}
