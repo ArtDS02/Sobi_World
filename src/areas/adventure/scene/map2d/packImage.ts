@@ -17,7 +17,9 @@ type TransformValues = {
 };
 const sprite = new Phaser.GameObjects.Components.TransformMatrix();
 const screen = new Phaser.GameObjects.Components.TransformMatrix();
-const tint = Phaser.Renderer.WebGL.Utils.getTintAppendFloatAlpha;
+// Keep the packed value signed until Uint32Array stores it. This avoids
+// boxing four large unsigned numbers per visible quad.
+const tint = (rgb: number, alpha: number) => ((alpha * 255) << 24) | rgb;
 const corners = [0, 1, 2, 0, 2, 3];
 
 class PackImage extends Phaser.GameObjects.Image {
@@ -60,11 +62,35 @@ class PackImage extends Phaser.GameObjects.Image {
     const ay = f.y - (src._displayOriginY ?? src.displayOriginY);
     const x = camera.roundPixels ? Math.floor(src.x) : src.x;
     const y = camera.roundPixels ? Math.floor(src.y) : src.y;
-    sprite.applyITRS(x, y, src.rotation, src._scaleX ?? src.scaleX, src._scaleY ?? src.scaleY);
-    sprite.e -= camera.scrollX * src.scrollFactorX;
-    sprite.f -= camera.scrollY * src.scrollFactorY;
-    camera.matrix.multiply(sprite, screen);
-    const q = screen.setQuad(ax, ay, ax + f.cutWidth, ay + f.cutHeight, camera.renderRoundPixels);
+    const sx = src._scaleX ?? src.scaleX;
+    const sy = src._scaleY ?? src.scaleY;
+    const m = camera.matrix.matrix;
+    const q = screen.quad;
+    if (src.rotation === 0 && m[1] === 0 && m[2] === 0) {
+      // Axis-aligned sprites share two screen coordinates per axis.
+      // Match Phaser's Float32 writes at every matrix boundary, including
+      // translation before scroll and the common pixel snap offset.
+      const tx = Math.fround(Math.fround(x) - camera.scrollX * src.scrollFactorX);
+      const ty = Math.fround(Math.fround(y) - camera.scrollY * src.scrollFactorY);
+      const dx = Math.fround(tx * m[0]! + m[4]!);
+      const dy = Math.fround(ty * m[3]! + m[5]!);
+      const scaleX = Math.fround(Math.fround(sx) * m[0]!);
+      const scaleY = Math.fround(Math.fround(sy) * m[3]!);
+      const left = ax * scaleX + dx;
+      const top = ay * scaleY + dy;
+      const x0 = camera.renderRoundPixels ? Math.floor(left + 0.5) : left;
+      const y0 = camera.renderRoundPixels ? Math.floor(top + 0.5) : top;
+      q[0] = q[2] = x0;
+      q[1] = q[7] = y0;
+      q[4] = q[6] = (ax + f.cutWidth) * scaleX + dx + (x0 - left);
+      q[3] = q[5] = (ay + f.cutHeight) * scaleY + dy + (y0 - top);
+    } else {
+      sprite.applyITRS(x, y, src.rotation, sx, sy);
+      sprite.e -= camera.scrollX * src.scrollFactorX;
+      sprite.f -= camera.scrollY * src.scrollFactorY;
+      camera.matrix.multiply(sprite, screen);
+      screen.setQuad(ax, ay, ax + f.cutWidth, ay + f.cutHeight, camera.renderRoundPixels);
+    }
     const a = camera.alpha;
     const buf = pipe.vertexViewF32;
     const colors = pipe.vertexViewU32;

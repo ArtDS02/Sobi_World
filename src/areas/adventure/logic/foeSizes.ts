@@ -29,7 +29,11 @@ export const towers = (rank: FoeRank | null | undefined): boolean => !!rank && T
 export const sideFit = (shape: number): number => Math.min(1, AB.foes.sizeLimit / Math.sqrt(shape), AB.foes.sizeLimit * Math.sqrt(shape));
 
 /** The art a later phase belongs to: a boss keeps one body scale through its phases. */
-export const baseArt = (art: string): string => Object.entries(BATTLE_FX.creatures).find(([, c]) => c.phases?.includes(art))?.[0] ?? art;
+const phaseBase = new Map<string, string>();
+for (const [id, creature] of Object.entries(BATTLE_FX.creatures)) {
+  for (const phase of creature.phases ?? []) if (!phaseBase.has(phase)) phaseBase.set(phase, id);
+}
+export const baseArt = (art: string): string => phaseBase.get(art) ?? art;
 
 export interface MapDrawing {
   /** The drawn width and height, tiles. */

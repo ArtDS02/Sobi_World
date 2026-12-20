@@ -26,8 +26,11 @@ export function groupReach(map: AreaMap, g: Pick<MapGroup, 'kind' | 'disguise' |
 
 /** Is `p` close enough to touch the group: inside the oval of its reach (smaller while it sleeps), widened by `slack` px. */
 export function inTouch(map: AreaMap, g: MapGroup, art: string, p: Vec, asleep: boolean, slack = 0): boolean {
-  const at = groupPosition(map, g);
-  const r = groupReach(map, g, art);
+  return inReach(groupPosition(map, g), groupReach(map, g, art), p, asleep, slack);
+}
+
+/** Shared with the scene, which can keep the static centres and radii. */
+export function inReach(at: Vec, r: Vec, p: Vec, asleep: boolean, slack = 0): boolean {
   const k = asleep ? AB.foes.sleepTouch : 1;
   return Math.hypot((p.x - at.x) / (r.x * k + slack), (p.y - at.y) / (r.y * k + slack)) < 1;
 }

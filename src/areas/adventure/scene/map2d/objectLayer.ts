@@ -21,6 +21,7 @@ import type { AdventureSceneState, SceneGroup } from '../sceneState';
 const PACK_SHADOW_DEPTH = -25;
 
 interface FoeView {
+  visible?: boolean;
   parts?: Phaser.GameObjects.GameObject[];
   /** The art id and look this picture was built for: another enemy (a new trip) or a mimic gone makes a new one. */
   art: string;
@@ -30,7 +31,7 @@ interface FoeView {
   sy: number;
   phase: number;
   shadow: Phaser.GameObjects.Image | Phaser.GameObjects.Ellipse;
-  /** Where the baked shadow picture lies when its creature stands at its own feet (a shadow moves with the group). */
+  /** Offset of the baked shadow from the group's feet. */
   shadowFrom: { x: number; y: number } | null;
   label: Phaser.GameObjects.Container;
   title: string | null;
@@ -91,7 +92,7 @@ export class ObjectLayer {
       size = piece.h / t;
       ratio = piece.w / piece.h;
       shadow = packImage(scene, monster.sx, monster.sy, packKey(monster.shadow)).setOrigin(0).setDepth(PACK_SHADOW_DEPTH);
-      shadowFrom = { x: piece.x, y: piece.y };
+      shadowFrom = { x: monster.sx + 6 - piece.x, y: monster.sy + 6 - piece.y };
     } else {
       img = packImage(scene, 0, 0, g.disguised ? mimic : this.key(g.art)).setOrigin(0.5, 1);
       size = g.disguised ? 1 : g.size;
@@ -149,8 +150,10 @@ export class ObjectLayer {
   }
 
   private place(view: FoeView, g: SceneGroup, at: { x: number; y: number }, pos: { x: number; y: number }, time: number, still: boolean, tag: boolean) {
-    for (const o of this.all(view)) (o as Phaser.GameObjects.Image).setVisible(!g.defeated);
-    view.label.setVisible(false);
+    if (view.visible !== !g.defeated) {
+      view.visible = !g.defeated;
+      for (const o of this.all(view)) (o as Phaser.GameObjects.Image).setVisible(view.visible);
+    }
     if (g.defeated) return;
     // Groups stand still and breathe: a slow squash and stretch on each one's own beat; a sleeping one slower, under its Zzz.
     const beat = still ? 0 : Math.sin(time / ((g.asleep ? 1500 : 760) + view.phase * 9) + view.phase);
@@ -160,10 +163,11 @@ export class ObjectLayer {
     img.setPosition(at.x, at.y + 6).setScale(view.sx * (1 - 0.018 * beat), view.sy * (1 + 0.035 * beat));
     placeMarks(view.marks, at, img.displayWidth, still ? 0 : Math.sin(time / 420 + view.phase));
     if (view.shadowFrom && view.shadow instanceof Phaser.GameObjects.Image) {
-      const m = this.pack.monsters.find((x) => x.id === g.id);
-      if (m) view.shadow.setPosition(m.sx + at.x + 6 - view.shadowFrom.x, m.sy + at.y + 6 - view.shadowFrom.y);
+      view.shadow.setPosition(at.x + view.shadowFrom.x, at.y + view.shadowFrom.y);
     } else view.shadow.setPosition(at.x, at.y + 4).setScale(1 - 0.06 * beat, 1);
-    if (Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile && !g.disguised && tag) view.label.setPosition(at.x, at.y - img.displayHeight - 4).setVisible(true);
+    const show = tag && !g.disguised && Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile;
+    if (view.label.visible !== show) view.label.setVisible(show);
+    if (show) view.label.setPosition(at.x, at.y - img.displayHeight - 4);
   }
 
   /** The glint over chest `id` at strength `k` (0 = none). */
@@ -173,7 +177,10 @@ export class ObjectLayer {
 
   setVisible(on: boolean) {
     this.shown = on;
-    for (const f of this.foes.values()) for (const o of this.all(f)) (o as Phaser.GameObjects.Image).setVisible(on);
+    for (const f of this.foes.values()) {
+      f.visible = on;
+      for (const o of this.all(f)) (o as Phaser.GameObjects.Image).setVisible(on);
+    }
     for (const sp of this.sparkles.values()) sp.setVisible(on);
   }
 
