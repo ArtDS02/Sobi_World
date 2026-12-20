@@ -40,6 +40,9 @@ Theo các tài liệu đã xem, game chưa có hồi kết chơi được.
 | Vỏ chứa của Umbra là người bạn nhỏ mất tích ở đầu truyện; trận cuối thành cuộc giải cứu | ✅ Q1 |
 
 ### 2.3. Cách kể và cutscene
+> **20/12/2026:** cutscene là tranh nhiều lớp có chuyển động bằng code, kể toàn bộ truyện Sobi World và Adventure. Xem
+> [decision 100](decisions/100-cutscene-tranh-chuyen-dong.md).
+
 ✅ Có tranh cho: cốt truyện, cutscene khi vào khu mới, khi thắng trùm và giải thoát sinh vật, và các phần truyện ẩn
 trong map mở dần khi lấy mảnh nguyên tố.
 

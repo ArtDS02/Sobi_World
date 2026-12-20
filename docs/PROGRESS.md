@@ -18,6 +18,10 @@
 
 ## Nhật ký
 
+### 2026-12-20 — Hướng cutscene bằng tranh có chuyển động (decision 100)
+- Chủ dự án cân nhắc video Kling 4.5 (ước tính 400–1.000 USD, 165–275 MB) rồi chọn tranh. Ghi [decision 100](decisions/100-cutscene-tranh-chuyen-dong.md): kể toàn bộ truyện Sobi World và Adventure bằng khoảng 50 cutscene, 150 tranh nhiều lớp chuyển động bằng code (thị sai, hạt, ánh sáng, rig), WebP 90 1920×1080 trần 120 MB, không lộ truyện trước, bỏ qua và xem lại được, phần code làm sau.
+- Chỉ đổi tài liệu, chưa đổi code, content hay save. Chờ chủ dự án duyệt các mục §5.
+
 ### 2026-12-13 — Sơ đồ Adventure U7 trên ui-popup-standard
 - Khi làm mềm sơ đồ, ba ô cầu (39,6–8) của Chân Núi và (24,17) của Đỉnh Dung Nham bị đất lấp. Kiểm tâm ô trên cả hai bản xuất. Nếu thiếu cầu hoặc nước chạm mép, giảm bán kính làm mềm lớp nước và cầu, kiểm lại rồi mới giao.
 - Tập hiện hữu gồm 18 map cũ và 23 map nháp. Giữ terrain Rừng Sâu, Bìa Rừng, Đầm Sương, Cổng Tàn Tích. Sửa 37 sơ đồ còn lại, không thêm map. Đã sinh lại A-map và 40 brief ngoài Rừng Sâu.

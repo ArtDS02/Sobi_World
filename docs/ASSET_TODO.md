@@ -7,6 +7,9 @@
 ## Adventure · 19/12/2026
 Đã kiểm 81/81 bộ, 962 hành động, 3.848 khung WebP 90 và 1.312 điểm phát. Giữ 33 bộ đang dùng, 48 bộ không thêm gameplay, 8 nền mới duyệt tĩnh. M5 0/3, chưa mở lô map. Chờ xử lý bờ nham, vũng nước và ô chặn Vịnh trước khi kiểm lớp và tông trên nền đích. Xem [đợt 07](../art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-07/BAO-CAO.md).
 
+## Cutscene kể chuyện bằng tranh (decision 100) · 20/12/2026
+Chưa có cutscene nào. Cần khoảng 50 cutscene, 150 tranh, mỗi tranh 3–5 lớp WebP 90 ở 1920×1080: kịch bản, bảng nhân vật khóa, tranh tổng và các lớp vẽ bằng Gemini. Danh mục, bộ chuyển động và quy trình ở [decision 100](decisions/100-cutscene-tranh-chuyen-dong.md).
+
 ## Khung popup mới (docs/UI_POPUP_STANDARD.md)
 The new frame is plain CSS and works without art. Wanted later (original designs, transparent PNG, through the manifest):
 - **Title plaque:** painted wooden board, stretchable (9-slice), with an end cap.
