@@ -254,10 +254,10 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
           assets: assets.registry,
           now: () => clock.now(),
           onPick,
-          firstScene: loadingFlow.firstScene,
-          onLoadProgress: loadingFlow.onLoadProgress,
+          firstScene: loadingFlow.firstScene, onLoadProgress: loadingFlow.onLoadProgress,
         },
         [plaza, garden, aquarium, cloud, adventure, new BattleScene({ read: () => overlays.adventureUi.battleStage(), image: manifestImages(assets.registry) })],
+        trial?.reviewFps,
       );
       const view = farmView;
       loadingFlow.watchPlaza(view);

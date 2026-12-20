@@ -503,8 +503,9 @@
 - 20/12 13:19 · Lưới dev · xử lý 1.139 ô trên 37 map. Chặn thêm 312 ô, nối mặt đi 254 ô, giữ 542 ô nền/cầu và 31 ô bị vật chặn. Đã so 78 tổ hợp cổng, 4.122 vị trí mỗi chế độ. Xem dot-codex-20261220-11/cells.json. Tiếp theo N13–N15. Mốc trước 5c035987.
 - 20/12 14:04 · Đã đo N13–N15 · 5 phiên riêng mỗi môi trường, 1.347 điểm/phiên. RTX 3050 dựng tối đa 649 ms, 41/41 map trong 1.500 ms. 246/246 lần rời map còn 0 texture. N13–14 còn mẫu vượt 25 ms, thiếu RTX 2060 và GPU tích hợp. Đã xử lý 1.139 ô. Duyệt qua npm run admin, xem dot-codex-20261220-11/NGHIEM-THU.md. Giữ cờ dev, không push. Mốc trước 125aef3f.
 - 20/12 14:08 · Đã bổ sung 28 điểm ưu tiên kiểm N13–N14 và số liệu N15 trong dot-codex-20261220-11/NGHIEM-THU.md. Xem So khớp lưới và Chơi thử qua npm run admin. Đã kiểm assets:release và 2 E2E. Không push. Mốc trước 8f922afc.
+- 20/12 15:23 · Từ 46203faf · Tối ưu N13–N14 ở bản thử. Gộp ô bản đồ nhỏ, giữ dữ liệu theo trạng thái và thời tiết, dùng hẹn giờ Phaser 165 FPS trong adventureReview. Đo khung postrender. Tiếp theo chốt số liệu tại dot-codex-20261220-12. Mốc trước 46203faf.
 ## SHA-256
-4d288f078c9d3eaebbd026797aec8796a9ade2b5f175f3bb2edbb2143c576fbb  so-trang-thai.json
+675695a48958205f5a91c96305148a206b9912d22d0b167223c1f0cd4cbda20c  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

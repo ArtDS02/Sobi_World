@@ -9,6 +9,10 @@ import { mulberry32 } from '../core/rng';
 import type { Platform } from '../platform';
 import { SAVE_CODEC } from './saveCodec';
 
+// Use Phaser's timer in the review shell. An uncapped browser can issue thousands
+// of animation callbacks per second, while hidden Electron windows can receive only one.
+export const reviewFps = { target: 165, forceSetTimeOut: true };
+
 function member(id: string, family: string): RosterEntry {
   const artId = 'pig_' + id;
   return {

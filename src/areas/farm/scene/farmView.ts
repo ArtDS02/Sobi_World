@@ -73,7 +73,7 @@ export interface FarmView {
 }
 
 /** Other scenes of the same canvas (the plaza), built by the app; the farm never imports them. */
-export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: Phaser.Scene[] = []): FarmView {
+export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: Phaser.Scene[] = [], fps?: Phaser.Types.Core.FPSConfig): FarmView {
   const bridge: FarmBridge = {
     selectedId: null,
     refresh: () => {},
@@ -82,7 +82,9 @@ export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: P
     seasonPreview: null,
   };
   const scenes = [new BootScene(), new PreloadScene(deps, bridge), new MainFarmScene(deps, bridge), ...extraScenes];
-  const game = new Phaser.Game(phaserConfig(host, FARM_LAYOUT, scenes));
+  const config = phaserConfig(host, FARM_LAYOUT, scenes);
+  if (fps) config.fps = fps;
+  const game = new Phaser.Game(config);
   let visible = true;
   // The canvas takes the host's size (never 0: a hidden host keeps the last size).
   const fitHost = () => {

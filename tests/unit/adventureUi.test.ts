@@ -15,7 +15,8 @@ import { resultVm } from '../../src/areas/adventure/ui/tripResultVm';
 import { campVm, startReason, teamWarnings, zoneCards } from '../../src/areas/adventure/ui/campVm';
 import { exploreVm, minimapVm } from '../../src/areas/adventure/ui/exploreVm';
 import { fighterCardVm, sheetVm } from '../../src/areas/adventure/ui/fighterVm';
-import { sceneVm } from '../../src/areas/adventure/ui/sceneVm';
+import { reviewSceneReader, sceneVm } from '../../src/areas/adventure/ui/sceneVm';
+import { minimapRects } from '../../src/areas/adventure/ui/minimapRects';
 import { setFishPurpose } from '../../src/areas/aquarium/logic/actions/care';
 import { aquariumOf, withAquarium } from '../../src/areas/aquarium/logic/save/lens';
 import type { Fish } from '../../src/areas/aquarium/logic/state';
@@ -147,6 +148,39 @@ describe('view-models', () => {
     expect(teamWarnings(camp.fighters, camp.zones[0]).some((x) => x.includes('hồi máu'))).toBe(false);
     expect(startReason(w, [entry], 'zone_forest', undefined, [], T0)).toBeTruthy();
     expect(startReason(w, [entry], 'zone_forest', undefined, [entry.key], T0)).toBeNull();
+  });
+
+  it('coalesces the review minimap without changing fog, gaps, terrain or markers', () => {
+    const w = ok(startRun(world(), { zoneId: 'zone_forest', keys: [entry.key], roster: [entry] }, ctxAt(T0)));
+    const actual = minimapVm(w, adventureOf(w).run!)!.tiles;
+    for (const tiles of [actual, ['ff.~GCcP>', 'ff.~G##P>', '.f.~G..P>', 'ff..G..P>']]) {
+      const grid = tiles.map(row => Array<string>(row.length).fill('.'));
+      for (const r of minimapRects(tiles)) {
+        expect(r.tile).not.toBe('.');
+        for (let y = r.y; y < r.y + r.h; y++) for (let x = r.x; x < r.x + r.w; x++) {
+          if (grid[y]![x] !== '.') throw new Error('overlapping cells');
+          grid[y]![x] = r.tile;
+        }
+      }
+      expect(grid.map(row => row.join(''))).toEqual(tiles);
+    }
+    expect(minimapRects(actual).length).toBeLessThan(actual.join('').length / 4);
+  });
+
+  it('reuses one review snapshot while tracking pause, sunlight, map changes and the world clock', () => {
+    const read = reviewSceneReader();
+    const w = ok(startRun(world(), { zoneId: 'zone_forest', keys: [entry.key], roster: [entry] }, ctxAt(T0)));
+    const first = read(w, T0, false, 'zone_forest')!;
+    expect(read(w, T0, true, 'zone_forest')!.groups).toBe(first.groups);
+    for (let i = 0; i < 48; i++) {
+      const now = T0 + i * 30 * 60_000;
+      expect(read(w, now, i % 2 === 0, 'zone_forest')).toEqual(sceneVm(w, now, i % 2 === 0, 'zone_forest'));
+    }
+    expect(read(null, T0, false, 'zone_forest')).toBeNull();
+    const camp = world();
+    for (const zone of ['zone_forest', 'zone_mountain']) {
+      expect(read(camp, T0, false, zone)).toEqual(sceneVm(camp, T0, false, zone));
+    }
   });
 
   it('on the map: the prompt says what Space does or why not; the small map; the scene state', () => {

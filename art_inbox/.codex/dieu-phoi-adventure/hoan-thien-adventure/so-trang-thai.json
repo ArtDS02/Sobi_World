@@ -38,7 +38,8 @@
    "duong_dan": "#/adventure-review/maps/map_coast_reef"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_mountain_tunnels": {
   "ten": "Đường Hầm Cổ",
@@ -76,7 +77,8 @@
    "duong_dan": "#/adventure-review/maps/map_mountain_tunnels"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_ruins_crypt": {
   "ten": "Hầm Mộ Rune",
@@ -122,7 +124,8 @@
    "duong_dan": "#/adventure-review/maps/map_ruins_crypt"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_coast_whirl": {
   "ten": "Hang Xoáy Nước",
@@ -168,7 +171,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_mountain_mine": {
   "ten": "Mỏ Quặng Bỏ Hoang",
@@ -211,7 +215,8 @@
    "duong_dan": "#/adventure-review/maps/map_mountain_mine"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_forest_heart": {
   "ten": "Lõi Rừng",
@@ -254,7 +259,8 @@
    "duong_dan": "#/adventure-review/maps/map_forest_heart"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_ruins_hall": {
   "ten": "Hành Lang Rune",
@@ -297,7 +303,8 @@
    "duong_dan": "#/adventure-review/maps/map_ruins_hall"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_forest_falls": {
   "ten": "Thác Rêu",
@@ -338,7 +345,8 @@
    "duong_dan": "#/adventure-review/maps/map_forest_falls"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_darklamp_citadel": {
   "ten": "Cổng Thành Lớn",
@@ -381,7 +389,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_coast_cove": {
   "ten": "Vịnh Đắm Tàu",
@@ -435,7 +444,8 @@
    "duong_dan": "#/adventure-review/maps/map_coast_cove"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_mountain_foot": {
   "ten": "Chân Núi",
@@ -489,7 +499,8 @@
    "duong_dan": "#/adventure-review/maps/map_mountain_foot"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_ruins_sanctum": {
   "ten": "Điện Phong Ấn",
@@ -532,7 +543,8 @@
    "duong_dan": "#/adventure-review/maps/map_ruins_sanctum"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_forest_hollow": {
   "ten": "Thung Nấm",
@@ -577,7 +589,8 @@
    "duong_dan": "#/adventure-review/maps/map_forest_hollow"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_mountain_pass": {
   "ten": "Đèo Gió",
@@ -622,7 +635,8 @@
    "duong_dan": "#/adventure-review/maps/map_mountain_pass"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_coast_beach": {
   "ten": "Bãi Vỏ Sò",
@@ -674,7 +688,8 @@
    "duong_dan": "#/adventure-review/maps/map_coast_beach"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_darklamp_clock": {
   "ten": "Phố Đồng Hồ Tắt",
@@ -718,7 +733,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_darklamp_fountain": {
   "ten": "Quảng Trường Đài Cạn",
@@ -762,7 +778,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_darklamp_library": {
   "ten": "Thư Viện Chìm",
@@ -806,7 +823,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_coast_sunken": {
   "ten": "Thành Chìm",
@@ -852,7 +870,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_ruins_workshop": {
   "ten": "Xưởng Tượng",
@@ -896,7 +915,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_sleepless_gate": {
   "ten": "Cửa Thung Mộng",
@@ -939,7 +959,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_sleepless_loom": {
   "ten": "Bãi Khung Dệt",
@@ -982,7 +1003,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_sleepless_hill": {
   "ten": "Đồi Đồng Hồ Cát",
@@ -1025,7 +1047,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_sleepless_village": {
   "ten": "Làng Mộng",
@@ -1070,7 +1093,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_sleepless_shade": {
   "ten": "Rừng Bóng",
@@ -1115,7 +1139,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_storm_landing": {
   "ten": "Bến Gió Lên",
@@ -1162,7 +1187,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_storm_isles": {
   "ten": "Quần Đảo Neo Xích",
@@ -1209,7 +1235,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_storm_eyrie": {
   "ten": "Đài Chim Gió",
@@ -1254,7 +1281,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_storm_nest": {
   "ten": "Tổ Mây",
@@ -1301,7 +1329,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_storm_rods": {
   "ten": "Cột Thu Lôi",
@@ -1346,7 +1375,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_turtle_shore": {
   "ten": "Bờ Mai Nứt",
@@ -1390,7 +1420,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_turtle_ridge": {
   "ten": "Sống Lưng Rùa",
@@ -1434,7 +1465,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_turtle_crown": {
   "ten": "Ngọn Cây Mai",
@@ -1478,7 +1510,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_turtle_fossil": {
   "ten": "Hốc Hóa Thạch",
@@ -1522,7 +1555,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_turtle_slide": {
   "ten": "Vực Sạt Lở",
@@ -1566,7 +1600,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_mountain_peak": {
   "ten": "Đỉnh Dung Nham",
@@ -1610,7 +1645,8 @@
    "duong_dan": "#/adventure-review/maps/map_mountain_peak"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_forest_deep": {
   "ten": "Rừng Sâu",
@@ -1633,7 +1669,8 @@
    "duong_dan": "#/adventure-review/maps/map_forest_deep"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_darklamp_lighthouse": {
   "ten": "Tháp Hải Đăng",
@@ -1676,7 +1713,8 @@
   },
   "game_10": "dev",
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_forest_edge": {
   "ten": "Bìa Rừng",
@@ -1718,7 +1756,8 @@
    "duong_dan": "#/adventure-review/maps/map_forest_edge"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_forest_marsh": {
   "ten": "Đầm Sương",
@@ -1759,7 +1798,8 @@
    "duong_dan": "#/adventure-review/maps/map_forest_marsh"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "B/map_ruins_gate": {
   "ten": "Cổng Tàn Tích",
@@ -1800,7 +1840,8 @@
    "duong_dan": "#/adventure-review/maps/map_ruins_gate"
   },
   "kiem_10": "dot-codex-20261220-10/kiem.json",
-  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md"
+  "kiem_11": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-11/NGHIEM-THU.md",
+  "kiem_12": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-12/tool/fps12.mjs"
  },
  "A/map_coast_reef": {
   "ten": "Rạn San Hô",

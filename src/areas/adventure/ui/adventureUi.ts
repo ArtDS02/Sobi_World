@@ -30,7 +30,8 @@ import { createHudMenu } from './exploreHudMenu';
 import { exploreScreen } from './exploreHudVm';
 import { renderDone, renderExplore, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
-import { sceneVm } from './sceneVm';
+import { reviewSceneReader, sceneVm } from './sceneVm';
+import { trialMap } from '../logic/config/reviewScope';
 import { dragScroll, keepScroll, slideTurns, type UiState, type ViewCtx } from './viewKit';
 import type { AdventureRun } from './vmKit';
 
@@ -197,6 +198,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     return w && run?.phase === 'explore' && !run.rift ? w : null;
   };
 
+  const readScene = import.meta.env.DEV && trialMap() ? reviewSceneReader() : sceneVm;
   const scene: SceneReport = {
     move(pos) {
       lastPos = pos;
@@ -277,7 +279,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     guideShape: () => { const w = world(); return active && !!w && exploreScreen(adventureOf(w).run) ? 'compact' : false; },
     toggleHud,
     autoStep,
-    sceneState: () => (active ? sceneVm(world(), d.now(), dialogs.isOpen() || (d.paused?.() ?? false), state.zoneId) : null),
+    sceneState: () => (active ? readScene(world(), d.now(), dialogs.isOpen() || (d.paused?.() ?? false), state.zoneId) : null),
     scene,
     battleStage: () => {
       if (!active) return null;

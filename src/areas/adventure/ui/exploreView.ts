@@ -10,6 +10,8 @@ import { closeRun, collectLoot } from '../logic/actions/camp';
 import { returnToCamp, seeTip } from '../logic/actions/explore';
 import { riftNext } from '../logic/actions/rift';
 import { ENGAGEMENT } from '../logic/config/content';
+import { trialMap } from '../logic/config/reviewScope';
+import { minimapRects } from './minimapRects';
 import { adventureOf } from '../logic/save/lens';
 import { lossAdvice } from './adviceVm';
 import { hudVm } from './campVm';
@@ -28,7 +30,11 @@ function minimap(ctx: ViewCtx): HTMLElement | null {
   const m = run ? minimapVm(ctx.world, run) : null;
   if (!m) return null;
   const cells: HTMLElement[] = [];
-  m.tiles.forEach((row, y) =>
+  if (import.meta.env.DEV && trialMap()) {
+    for (const { x, y, w, h, tile } of minimapRects(m.tiles)) {
+      cells.push(el('i', { attrs: { style: `grid-column:${x + 1}/span ${w};grid-row:${y + 1}/span ${h};background:${MINI_COLOUR[tile] ?? '#000'}` } }));
+    }
+  } else m.tiles.forEach((row, y) =>
     [...row].forEach((c, x) => {
       if (c === '.') return;
       cells.push(el('i', { attrs: { style: `grid-column:${x + 1};grid-row:${y + 1};background:${MINI_COLOUR[c] ?? '#000'}` } }));

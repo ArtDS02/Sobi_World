@@ -20,6 +20,31 @@ export function skyOf(now: number, dayOffsetMs: number): AdventureSceneState['sk
   return isNight(now + HOUR_MS, dayOffsetMs, TIME) ? 'golden' : 'day';
 }
 
+/** One immutable store snapshot can span hundreds of review frames. The clock, pause
+ * state, ambient light and the weather that controls group presence are live inputs. */
+export function reviewSceneReader(): typeof sceneVm {
+  let snapshot: WorldSave | null = null;
+  let previous: AdventureSceneState | null = null;
+  let lastZone = '';
+  let raining = false;
+  return (world, now, paused, zoneId) => {
+    if (!world) {
+      snapshot = previous = null;
+      return null;
+    }
+    const offset = localOffsetMs(now);
+    const rain = foeSky(world, now, offset).rain;
+    if (world === snapshot && lastZone === zoneId && previous && rain === raining && previous.sky === skyOf(now, offset)) {
+      return { ...previous, now, paused };
+    }
+    snapshot = world;
+    lastZone = zoneId;
+    raining = rain;
+    previous = sceneVm(world, now, paused, zoneId);
+    return previous;
+  };
+}
+
 export function sceneVm(world: WorldSave | null, now: number, paused: boolean, zoneId: string): AdventureSceneState | null {
   if (!world) return null;
   const a = adventureOf(world);
