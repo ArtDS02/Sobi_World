@@ -500,8 +500,9 @@
 - 20/12 11:41 · 23 map · turtle · Map Builder đã kiểm 23 map thêm, 4 khu mới, 36 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước e9cb5908.
 - 20/12 12:47 · 23 map · duyệt cả 41 map qua npm run admin, đủ 8 khu 69 quái dev. 40 map đạt 14/16, 1 map đạt 13/16. Còn 1.139 ô, N13–14 cần đo đúng GPU, N15 Rừng Sâu còn lần 1.783 ms. Chi tiết tại dot-codex-20261220-10/NGHIEM-THU.md. Không mở bản thường, không push. Mốc trước 97e4dc10.
 - 20/12 12:50 · Đã lọc hiệu ứng của bốn trùm khỏi chế độ thường sau khi kiểm battleFx. Đối chiếu N1–N16 và 4.122 vị trí trong dot-codex-20261220-10/NGHIEM-THU.md. Mốc trước 97e4dc10.
+- 20/12 13:19 · Lưới dev · xử lý 1.139 ô trên 37 map. Chặn thêm 312 ô, nối mặt đi 254 ô, giữ 542 ô nền/cầu và 31 ô bị vật chặn. Đã so 78 tổ hợp cổng, 4.122 vị trí mỗi chế độ. Xem dot-codex-20261220-11/cells.json. Tiếp theo N13–N15. Mốc trước 5c035987.
 ## SHA-256
-82a6123b8d8ee08d5491c3355494fcdd508d2443a15cda6a6ebad1fee39ae3de  so-trang-thai.json
+9f13d6ebaf7c55ce4e64585dd655eeb7ec8777ed3357c0ad0b255bea461c0f0c  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

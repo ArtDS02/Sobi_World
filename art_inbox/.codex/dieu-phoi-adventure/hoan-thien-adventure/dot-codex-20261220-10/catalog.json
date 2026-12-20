@@ -8,14 +8,14 @@
       "notes": [
         "y26,27 lối ẩn 1,58 và 1,52 ô. U7-3 tây bắc 3,69, thêm lối giả",
         "Hai mặt cầu sát nhau ở dòng suối phía đông điểm xuất phát.",
-        "So khớp lưới · 11 ô đã chỉnh màu xanh, 29 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 11 ô chặn thêm, 7 ô bổ sung mặt đi, 9 ô nền hoặc cầu hiện hữu, 2 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 11 nhóm · lệch nhiều nhất 0.0 ô",
-        "27 điểm · 0 lỗi đường đi · vào trận g_f1_elite",
+        "27 điểm · 0 lỗi đường đi · vào trận g_f1_elite · đã so 2 tổ hợp cổng",
         "8 cặp ảnh · diffCell nhỏ nhất 0.0537 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 22",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 44",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00977",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -34,147 +34,147 @@
         [
           35,
           0,
-          0
+          2
         ],
         [
           36,
           0,
-          0
+          2
         ],
         [
           13,
           7,
-          0
+          1
         ],
         [
           18,
           7,
-          0
+          4
         ],
         [
           24,
           7,
-          0
+          3
         ],
         [
           13,
           8,
-          0
+          1
         ],
         [
           18,
           8,
-          0
+          1
         ],
         [
           19,
           8,
-          0
+          1
         ],
         [
           24,
           13,
-          0
+          1
         ],
         [
           47,
           13,
-          0
+          1
         ],
         [
           0,
           15,
-          0
+          2
         ],
         [
           24,
           15,
-          0
+          2
         ],
         [
           51,
           15,
-          0
+          2
         ],
         [
           0,
           16,
-          0
+          2
         ],
         [
           25,
           16,
-          0
+          1
         ],
         [
           26,
           16,
-          0
+          4
         ],
         [
           27,
           16,
-          0
+          4
         ],
         [
           0,
           17,
-          0
+          2
         ],
         [
           0,
           18,
-          0
+          2
         ],
         [
           0,
           19,
-          0
+          2
         ],
         [
           25,
           19,
-          0
+          1
         ],
         [
           30,
           20,
-          0
+          1
         ],
         [
           27,
           21,
-          0
+          4
         ],
         [
           27,
           22,
-          0
+          4
         ],
         [
           35,
           26,
-          0
+          4
         ],
         [
           29,
           27,
-          0
+          3
         ],
         [
           20,
           32,
-          0
+          1
         ],
         [
           17,
           33,
-          0
+          4
         ],
         [
           36,
           34,
-          0
+          1
         ],
         [
           11,
@@ -270,13 +270,13 @@
       "draft": false,
       "notes": [
         "Cổ phụ sát 4 ô và mép đông lấn tâm hàng 25.",
-        "So khớp lưới · 0 ô đã chỉnh màu xanh, 9 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 0 ô chặn thêm, 5 ô bổ sung mặt đi, 4 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "13 vật · 11 nhóm · lệch nhiều nhất 0.0 ô",
-        "27 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_f3_boss",
+        "27 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_f3_boss · đã so 2 tổ hợp cổng",
         "9 cặp ảnh · diffCell nhỏ nhất 0.0689 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 0",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -292,52 +292,52 @@
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
       "dev": false,
-      "connected": false,
+      "connected": true,
       "cells": [
         [
           15,
           0,
-          0
+          2
         ],
         [
           16,
           0,
-          0
+          2
         ],
         [
           17,
           0,
-          0
+          2
         ],
         [
           0,
           13,
-          0
+          4
         ],
         [
           47,
           13,
-          0
+          4
         ],
         [
           0,
           14,
-          0
+          2
         ],
         [
           47,
           14,
-          0
+          4
         ],
         [
           0,
           15,
-          0
+          4
         ],
         [
           34,
           26,
-          0
+          4
         ]
       ]
     },
@@ -352,14 +352,14 @@
         "Kiểm cổ hẹp dưới 4,5 ô · 4,478 ô phía nam",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "Xem đoạn sàn đá cạnh dòng dung nham và chỗ đặt cầu.",
-        "So khớp lưới · 4 ô đã chỉnh màu xanh, 26 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 3 ô chặn thêm, 11 ô bổ sung mặt đi, 12 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "16 vật · 22 nhóm · lệch nhiều nhất 0.0 ô",
-        "34 điểm · 0 lỗi đường đi · vào trận g_m1_elite",
+        "34 điểm · 0 lỗi đường đi · vào trận g_m1_elite · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0577 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 6",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 12",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01026",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -378,132 +378,132 @@
         [
           36,
           0,
-          0
+          2
         ],
         [
           37,
           0,
-          0
+          2
         ],
         [
           6,
           1,
-          0
+          2
         ],
         [
           7,
           1,
-          0
+          2
         ],
         [
           7,
           2,
-          0
+          2
         ],
         [
           21,
           4,
-          0
+          4
         ],
         [
           21,
           5,
-          0
+          2
         ],
         [
           2,
           8,
-          0
+          4
         ],
         [
           39,
           8,
-          0
+          1
         ],
         [
           1,
           9,
-          0
+          2
         ],
         [
           2,
           9,
-          0
+          2
         ],
         [
           39,
           9,
-          0
+          4
         ],
         [
           1,
           10,
-          0
+          2
         ],
         [
           2,
           10,
-          0
+          2
         ],
         [
           0,
           28,
-          0
+          2
         ],
         [
           0,
           29,
-          0
+          2
         ],
         [
           24,
           32,
-          0
+          1
         ],
         [
           25,
           32,
-          0
+          1
         ],
         [
           36,
           35,
-          0
+          4
         ],
         [
           37,
           35,
-          0
+          4
         ],
         [
           38,
           35,
-          0
+          4
         ],
         [
           39,
           35,
-          0
+          4
         ],
         [
           40,
           35,
-          0
+          4
         ],
         [
           41,
           35,
-          0
+          4
         ],
         [
           51,
           35,
-          0
+          4
         ],
         [
           52,
           35,
-          0
+          4
         ],
         [
           39,
@@ -534,12 +534,12 @@
       "draft": false,
       "notes": [
         "Viền dung nham và mặt cầu dưới.",
-        "So khớp lưới · 2 ô đã chỉnh màu xanh, 3 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 0 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "15 vật · 12 nhóm · lệch nhiều nhất 0.0 ô",
-        "30 điểm · 0 lỗi đường đi · vào trận g_m2_elite",
+        "30 điểm · 0 lỗi đường đi · vào trận g_m2_elite · đã so 4 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0541 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 4",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -560,17 +560,17 @@
         [
           40,
           6,
-          0
+          2
         ],
         [
           44,
           6,
-          0
+          2
         ],
         [
           38,
           20,
-          0
+          2
         ],
         [
           38,
@@ -593,14 +593,14 @@
         "Cột 287",
         "1 vị trí cần xem chân · g_m3_f, g_m3_boss, g_m3_a",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 2 ô đã chỉnh màu xanh, 16 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 2 ô chặn thêm, 12 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "12 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
-        "23 điểm · 0 lỗi đường đi · vào trận g_m3_boss",
+        "23 điểm · 0 lỗi đường đi · vào trận g_m3_boss · đã so 2 tổ hợp cổng",
         "8 cặp ảnh · diffCell nhỏ nhất 0.0541 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 4",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 6",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01397",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -619,82 +619,82 @@
         [
           14,
           11,
-          0
+          4
         ],
         [
           21,
           12,
-          0
+          1
         ],
         [
           22,
           12,
-          0
+          1
         ],
         [
           20,
           13,
-          0
+          4
         ],
         [
           21,
           13,
-          0
+          4
         ],
         [
           22,
           13,
-          0
+          3
         ],
         [
           23,
           13,
-          0
+          4
         ],
         [
           24,
           13,
-          0
+          4
         ],
         [
           45,
           13,
-          0
+          4
         ],
         [
           46,
           13,
-          0
+          4
         ],
         [
           47,
           13,
-          0
+          4
         ],
         [
           21,
           14,
-          0
+          4
         ],
         [
           22,
           14,
-          0
+          4
         ],
         [
           46,
           14,
-          0
+          4
         ],
         [
           47,
           14,
-          0
+          4
         ],
         [
           13,
           15,
-          0
+          2
         ],
         [
           45,
@@ -715,14 +715,14 @@
       "draft": false,
       "notes": [
         "y24,5 lối tây 1,39 ô. U7-3 rộng 3,54, lệch 1,66",
-        "So khớp lưới · 6 ô đã chỉnh màu xanh, 17 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 2 ô chặn thêm, 4 ô bổ sung mặt đi, 10 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 11 nhóm · lệch nhiều nhất 0.0 ô",
-        "29 điểm · 0 lỗi đường đi · vào trận g_r1_elite",
+        "29 điểm · 0 lỗi đường đi · vào trận g_r1_elite · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0644 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 7",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 11",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01759",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -741,87 +741,87 @@
         [
           32,
           0,
-          0
+          2
         ],
         [
           33,
           0,
-          0
+          2
         ],
         [
           1,
           1,
-          0
+          2
         ],
         [
           40,
           1,
-          0
+          3
         ],
         [
           41,
           1,
-          0
+          2
         ],
         [
           45,
           1,
-          0
+          2
         ],
         [
           47,
           1,
-          0
+          2
         ],
         [
           38,
           2,
-          0
+          2
         ],
         [
           42,
           8,
-          0
+          2
         ],
         [
           3,
           30,
-          0
+          2
         ],
         [
           59,
           31,
-          0
+          1
         ],
         [
           0,
           32,
-          0
+          4
         ],
         [
           0,
           33,
-          0
+          4
         ],
         [
           35,
           33,
-          0
+          1
         ],
         [
           26,
           34,
-          0
+          2
         ],
         [
           26,
           35,
-          0
+          4
         ],
         [
           27,
           35,
-          0
+          4
         ],
         [
           3,
@@ -862,14 +862,14 @@
       "draft": false,
       "notes": [
         "Hõm tối cửa bắc và màu ghép mép tây.",
-        "So khớp lưới · 1 ô đã chỉnh màu xanh, 2 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 2 ô chặn thêm, 0 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "16 vật · 12 nhóm · lệch nhiều nhất 0.0 ô",
-        "31 điểm · 0 lỗi đường đi · vào trận g_r2_elite",
+        "31 điểm · 0 lỗi đường đi · vào trận g_r2_elite · đã so 4 tổ hợp cổng",
         "12 cặp ảnh · diffCell nhỏ nhất 0.0642 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 2",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 6",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.02246",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -888,12 +888,12 @@
         [
           22,
           28,
-          0
+          1
         ],
         [
           22,
           29,
-          0
+          1
         ],
         [
           22,
@@ -909,12 +909,12 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 4 ô đã chỉnh màu xanh, 37 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 0 ô bổ sung mặt đi, 35 ô nền hoặc cầu hiện hữu, 2 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "12 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
-        "23 điểm · 0 lỗi đường đi · vào trận g_r3_boss",
+        "23 điểm · 0 lỗi đường đi · vào trận g_r3_boss · đã so 2 tổ hợp cổng",
         "8 cặp ảnh · diffCell nhỏ nhất 0.0648 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 8",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -935,187 +935,187 @@
         [
           3,
           1,
-          0
+          2
         ],
         [
           5,
           1,
-          0
+          2
         ],
         [
           3,
           2,
-          0
+          2
         ],
         [
           8,
           3,
-          0
+          2
         ],
         [
           13,
           4,
-          0
+          2
         ],
         [
           9,
           7,
-          0
+          2
         ],
         [
           23,
           8,
-          0
+          2
         ],
         [
           24,
           8,
-          0
+          2
         ],
         [
           25,
           8,
-          0
+          2
         ],
         [
           26,
           9,
-          0
+          2
         ],
         [
           26,
           10,
-          0
+          2
         ],
         [
           5,
           11,
-          0
+          2
         ],
         [
           3,
           12,
-          0
+          2
         ],
         [
           5,
           12,
-          0
+          2
         ],
         [
           19,
           13,
-          0
+          2
         ],
         [
           29,
           13,
-          0
+          2
         ],
         [
           35,
           13,
-          0
+          3
         ],
         [
           40,
           13,
-          0
+          2
         ],
         [
           42,
           13,
-          0
+          2
         ],
         [
           35,
           14,
-          0
+          2
         ],
         [
           36,
           14,
-          0
+          2
         ],
         [
           21,
           15,
-          0
+          2
         ],
         [
           21,
           16,
-          0
+          2
         ],
         [
           11,
           17,
-          0
+          2
         ],
         [
           12,
           17,
-          0
+          2
         ],
         [
           13,
           17,
-          0
+          2
         ],
         [
           22,
           17,
-          0
+          2
         ],
         [
           24,
           20,
-          0
+          2
         ],
         [
           25,
           20,
-          0
+          2
         ],
         [
           4,
           21,
-          0
+          2
         ],
         [
           4,
           22,
-          0
+          2
         ],
         [
           5,
           22,
-          0
+          2
         ],
         [
           6,
           22,
-          0
+          3
         ],
         [
           8,
           22,
-          0
+          2
         ],
         [
           8,
           23,
-          0
+          2
         ],
         [
           22,
           23,
-          0
+          2
         ],
         [
           8,
           24,
-          0
+          2
         ],
         [
           24,
@@ -1148,14 +1148,14 @@
         "Lô thử 0/3 < 2/3",
         "4 vị trí cần xem chân · g_n1_f, g_n1_h, g_n1_j",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 32 ô đã chỉnh màu xanh, 118 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 63 ô chặn thêm, 51 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 4 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "15 vật · 17 nhóm · lệch nhiều nhất 0.0 ô",
-        "34 điểm · 0 lỗi đường đi · vào trận g_n1_boss",
+        "34 điểm · 0 lỗi đường đi · vào trận g_n1_boss · đã so 2 tổ hợp cổng",
         "11 cặp ảnh · diffCell nhỏ nhất 0.0508 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 63",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 185",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00858",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -1174,592 +1174,592 @@
         [
           32,
           1,
-          0
+          4
         ],
         [
           24,
           5,
-          0
+          1
         ],
         [
           36,
           5,
-          0
+          4
         ],
         [
           37,
           5,
-          0
+          4
         ],
         [
           38,
           5,
-          0
+          4
         ],
         [
           40,
           5,
-          0
+          4
         ],
         [
           41,
           5,
-          0
+          3
         ],
         [
           42,
           5,
-          0
+          1
         ],
         [
           24,
           6,
-          0
+          1
         ],
         [
           38,
           6,
-          0
+          4
         ],
         [
           39,
           6,
-          0
+          4
         ],
         [
           40,
           6,
-          0
+          4
         ],
         [
           41,
           6,
-          0
+          4
         ],
         [
           23,
           7,
-          0
+          1
         ],
         [
           33,
           7,
-          0
+          1
         ],
         [
           34,
           7,
-          0
+          1
         ],
         [
           36,
           7,
-          0
+          1
         ],
         [
           37,
           7,
-          0
+          4
         ],
         [
           38,
           7,
-          0
+          4
         ],
         [
           39,
           7,
-          0
+          4
         ],
         [
           56,
           7,
-          0
+          1
         ],
         [
           36,
           8,
-          0
+          1
         ],
         [
           35,
           9,
-          0
+          1
         ],
         [
           37,
           9,
-          0
+          4
         ],
         [
           38,
           9,
-          0
+          1
         ],
         [
           39,
           9,
-          0
+          1
         ],
         [
           55,
           9,
-          0
+          4
         ],
         [
           56,
           9,
-          0
+          4
         ],
         [
           57,
           9,
-          0
+          1
         ],
         [
           34,
           10,
-          0
+          1
         ],
         [
           37,
           10,
-          0
+          4
         ],
         [
           43,
           10,
-          0
+          1
         ],
         [
           44,
           10,
-          0
+          1
         ],
         [
           45,
           10,
-          0
+          1
         ],
         [
           33,
           11,
-          0
+          1
         ],
         [
           37,
           11,
-          0
+          1
         ],
         [
           46,
           11,
-          0
+          1
         ],
         [
           11,
           12,
-          0
+          4
         ],
         [
           12,
           12,
-          0
+          4
         ],
         [
           13,
           12,
-          0
+          4
         ],
         [
           14,
           12,
-          0
+          4
         ],
         [
           15,
           12,
-          0
+          3
         ],
         [
           33,
           12,
-          0
+          1
         ],
         [
           34,
           12,
-          0
+          4
         ],
         [
           15,
           13,
-          0
+          1
         ],
         [
           16,
           13,
-          0
+          1
         ],
         [
           17,
           13,
-          0
+          1
         ],
         [
           32,
           13,
-          0
+          1
         ],
         [
           61,
           13,
-          0
+          1
         ],
         [
           62,
           13,
-          0
+          4
         ],
         [
           63,
           13,
-          0
+          4
         ],
         [
           30,
           14,
-          0
+          1
         ],
         [
           60,
           14,
-          0
+          1
         ],
         [
           61,
           14,
-          0
+          1
         ],
         [
           28,
           15,
-          0
+          1
         ],
         [
           30,
           15,
-          0
+          4
         ],
         [
           31,
           15,
-          0
+          4
         ],
         [
           32,
           15,
-          0
+          4
         ],
         [
           57,
           15,
-          0
+          1
         ],
         [
           15,
           16,
-          0
+          4
         ],
         [
           16,
           16,
-          0
+          1
         ],
         [
           17,
           16,
-          0
+          1
         ],
         [
           29,
           16,
-          0
+          4
         ],
         [
           30,
           16,
-          0
+          4
         ],
         [
           55,
           16,
-          0
+          4
         ],
         [
           56,
           16,
-          0
+          4
         ],
         [
           16,
           17,
-          0
+          1
         ],
         [
           17,
           17,
-          0
+          1
         ],
         [
           22,
           17,
-          0
+          1
         ],
         [
           23,
           17,
-          0
+          1
         ],
         [
           28,
           17,
-          0
+          4
         ],
         [
           55,
           17,
-          0
+          4
         ],
         [
           25,
           18,
-          0
+          1
         ],
         [
           55,
           20,
-          0
+          4
         ],
         [
           20,
           22,
-          0
+          1
         ],
         [
           21,
           22,
-          0
+          4
         ],
         [
           51,
           22,
-          0
+          1
         ],
         [
           52,
           22,
-          0
+          1
         ],
         [
           22,
           23,
-          0
+          4
         ],
         [
           26,
           23,
-          0
+          1
         ],
         [
           53,
           23,
-          0
+          1
         ],
         [
           20,
           24,
-          0
+          1
         ],
         [
           48,
           24,
-          0
+          4
         ],
         [
           49,
           24,
-          0
+          1
         ],
         [
           50,
           24,
-          0
+          1
         ],
         [
           17,
           25,
-          0
+          1
         ],
         [
           19,
           25,
-          0
+          1
         ],
         [
           20,
           25,
-          0
+          1
         ],
         [
           25,
           25,
-          0
+          4
         ],
         [
           44,
           26,
-          0
+          1
         ],
         [
           18,
           27,
-          0
+          4
         ],
         [
           43,
           27,
-          0
+          1
         ],
         [
           44,
           27,
-          0
+          1
         ],
         [
           45,
           27,
-          0
+          4
         ],
         [
           46,
           27,
-          0
+          4
         ],
         [
           16,
           28,
-          0
+          1
         ],
         [
           18,
           28,
-          0
+          4
         ],
         [
           44,
           28,
-          0
+          1
         ],
         [
           46,
           28,
-          0
+          4
         ],
         [
           47,
           28,
-          0
+          3
         ],
         [
           56,
           28,
-          0
+          4
         ],
         [
           57,
           28,
-          0
+          4
         ],
         [
           18,
           29,
-          0
+          4
         ],
         [
           19,
           29,
-          0
+          4
         ],
         [
           44,
           29,
-          0
+          1
         ],
         [
           54,
           29,
-          0
+          1
         ],
         [
           55,
           29,
-          0
+          1
         ],
         [
           56,
           29,
-          0
+          4
         ],
         [
           57,
           29,
-          0
+          3
         ],
         [
           19,
           30,
-          0
+          4
         ],
         [
           20,
           30,
-          0
+          4
         ],
         [
           44,
           30,
-          0
+          4
         ],
         [
           56,
           30,
-          0
+          1
         ],
         [
           57,
           30,
-          0
+          1
         ],
         [
           44,
           33,
-          0
+          1
         ],
         [
           45,
           33,
-          0
+          1
         ],
         [
           44,
           34,
-          0
+          1
         ],
         [
           45,
           34,
-          0
+          1
         ],
         [
           58,
@@ -1930,15 +1930,15 @@
       "draft": false,
       "notes": [
         "Suối nam lấn cột 41, chéo cổng 4,406 ô.",
-        "So khớp lưới · 4 ô đã chỉnh màu xanh, 30 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 10 ô chặn thêm, 11 ô bổ sung mặt đi, 9 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 17 nhóm · lệch nhiều nhất 0.0 ô",
-        "34 điểm · 0 lỗi đường đi · vào trận g_n2_boss",
+        "34 điểm · 0 lỗi đường đi · vào trận g_n2_boss · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0555 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 8",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 24",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01035",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -1957,152 +1957,152 @@
         [
           39,
           2,
-          0
+          2
         ],
         [
           63,
           5,
-          0
+          2
         ],
         [
           64,
           5,
-          0
+          2
         ],
         [
           10,
           6,
-          0
+          2
         ],
         [
           37,
           7,
-          0
+          4
         ],
         [
           38,
           7,
-          0
+          4
         ],
         [
           10,
           8,
-          0
+          2
         ],
         [
           48,
           10,
-          0
+          1
         ],
         [
           49,
           10,
-          0
+          1
         ],
         [
           48,
           11,
-          0
+          1
         ],
         [
           36,
           12,
-          0
+          1
         ],
         [
           39,
           12,
-          0
+          2
         ],
         [
           19,
           13,
-          0
+          2
         ],
         [
           39,
           13,
-          0
+          2
         ],
         [
           19,
           14,
-          0
+          2
         ],
         [
           39,
           15,
-          0
+          4
         ],
         [
           39,
           16,
-          0
+          4
         ],
         [
           36,
           19,
-          0
+          4
         ],
         [
           37,
           19,
-          0
+          4
         ],
         [
           38,
           19,
-          0
+          4
         ],
         [
           39,
           25,
-          0
+          1
         ],
         [
           40,
           25,
-          0
+          4
         ],
         [
           39,
           26,
-          0
+          1
         ],
         [
           40,
           28,
-          0
+          1
         ],
         [
           40,
           29,
-          0
+          1
         ],
         [
           48,
           30,
-          0
+          4
         ],
         [
           51,
           35,
-          0
+          1
         ],
         [
           52,
           35,
-          0
+          1
         ],
         [
           24,
           39,
-          0
+          4
         ],
         [
           25,
           39,
-          0
+          4
         ],
         [
           39,
@@ -2133,14 +2133,14 @@
       "draft": false,
       "notes": [
         "x42 nam hồ 3,48 ô. U7-3 còn 4,37",
-        "So khớp lưới · 5 ô đã chỉnh màu xanh, 6 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 2 ô chặn thêm, 1 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 19 nhóm · lệch nhiều nhất 0.0 ô",
-        "34 điểm · 0 lỗi đường đi · vào trận g_n3_elite",
+        "34 điểm · 0 lỗi đường đi · vào trận g_n3_elite · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0544 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 8",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 12",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00867",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -2159,32 +2159,32 @@
         [
           78,
           1,
-          0
+          2
         ],
         [
           53,
           3,
-          0
+          2
         ],
         [
           0,
           28,
-          0
+          2
         ],
         [
           52,
           32,
-          0
+          1
         ],
         [
           44,
           37,
-          0
+          1
         ],
         [
           41,
           38,
-          0
+          4
         ],
         [
           38,
@@ -2222,15 +2222,15 @@
         "Lô thử 0/3 < 2/3",
         "2 vị trí cần xem chân · g_n4_h, g_n4_mimic, g_n4_g",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 61 ô đã chỉnh màu xanh, 144 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 33 ô chặn thêm, 20 ô bổ sung mặt đi, 87 ô nền hoặc cầu hiện hữu, 4 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "17 vật · 17 nhóm · lệch nhiều nhất 0.0 ô",
-        "36 điểm · 0 lỗi đường đi · vào trận g_n4_boss",
+        "36 điểm · 0 lỗi đường đi · vào trận g_n4_boss · đã so 2 tổ hợp cổng",
         "12 cặp ảnh · diffCell nhỏ nhất 0.0606 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 122",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 188",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01305",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -2249,722 +2249,722 @@
         [
           50,
           0,
-          0
+          2
         ],
         [
           51,
           0,
-          0
+          2
         ],
         [
           1,
           1,
-          0
+          2
         ],
         [
           2,
           1,
-          0
+          2
         ],
         [
           5,
           1,
-          0
+          2
         ],
         [
           6,
           1,
-          0
+          2
         ],
         [
           10,
           1,
-          0
+          2
         ],
         [
           11,
           1,
-          0
+          2
         ],
         [
           14,
           1,
-          0
+          2
         ],
         [
           15,
           1,
-          0
+          2
         ],
         [
           16,
           1,
-          0
+          2
         ],
         [
           17,
           1,
-          0
+          2
         ],
         [
           18,
           1,
-          0
+          2
         ],
         [
           50,
           1,
-          0
+          2
         ],
         [
           51,
           1,
-          0
+          2
         ],
         [
           52,
           1,
-          0
+          4
         ],
         [
           1,
           2,
-          0
+          2
         ],
         [
           2,
           2,
-          0
+          2
         ],
         [
           4,
           2,
-          0
+          2
         ],
         [
           5,
           2,
-          0
+          2
         ],
         [
           6,
           2,
-          0
+          2
         ],
         [
           7,
           2,
-          0
+          2
         ],
         [
           14,
           2,
-          0
+          2
         ],
         [
           17,
           2,
-          0
+          2
         ],
         [
           18,
           2,
-          0
+          4
         ],
         [
           50,
           2,
-          0
+          2
         ],
         [
           51,
           2,
-          0
+          2
         ],
         [
           52,
           2,
-          0
+          2
         ],
         [
           2,
           3,
-          0
+          2
         ],
         [
           14,
           3,
-          0
+          2
         ],
         [
           49,
           3,
-          0
+          2
         ],
         [
           50,
           3,
-          0
+          2
         ],
         [
           1,
           4,
-          0
+          2
         ],
         [
           16,
           4,
-          0
+          2
         ],
         [
           49,
           4,
-          0
+          4
         ],
         [
           50,
           4,
-          0
+          4
         ],
         [
           1,
           5,
-          0
+          2
         ],
         [
           15,
           5,
-          0
+          2
         ],
         [
           16,
           5,
-          0
+          2
         ],
         [
           50,
           5,
-          0
+          2
         ],
         [
           50,
           6,
-          0
+          2
         ],
         [
           51,
           6,
-          0
+          2
         ],
         [
           21,
           7,
-          0
+          2
         ],
         [
           48,
           7,
-          0
+          2
         ],
         [
           15,
           8,
-          0
+          2
         ],
         [
           16,
           8,
-          0
+          2
         ],
         [
           17,
           8,
-          0
+          2
         ],
         [
           18,
           8,
-          0
+          2
         ],
         [
           19,
           8,
-          0
+          1
         ],
         [
           20,
           8,
-          0
+          4
         ],
         [
           21,
           8,
-          0
+          4
         ],
         [
           22,
           8,
-          0
+          2
         ],
         [
           23,
           8,
-          0
+          2
         ],
         [
           44,
           8,
-          0
+          1
         ],
         [
           45,
           8,
-          0
+          2
         ],
         [
           12,
           9,
-          0
+          2
         ],
         [
           13,
           9,
-          0
+          2
         ],
         [
           14,
           9,
-          0
+          2
         ],
         [
           18,
           9,
-          0
+          2
         ],
         [
           19,
           9,
-          0
+          2
         ],
         [
           20,
           9,
-          0
+          2
         ],
         [
           21,
           9,
-          0
+          1
         ],
         [
           44,
           9,
-          0
+          1
         ],
         [
           1,
           10,
-          0
+          2
         ],
         [
           44,
           10,
-          0
+          2
         ],
         [
           1,
           11,
-          0
+          2
         ],
         [
           2,
           11,
-          0
+          4
         ],
         [
           1,
           12,
-          0
+          2
         ],
         [
           2,
           12,
-          0
+          2
         ],
         [
           31,
           12,
-          0
+          2
         ],
         [
           32,
           12,
-          0
+          4
         ],
         [
           64,
           12,
-          0
+          2
         ],
         [
           31,
           13,
-          0
+          2
         ],
         [
           32,
           13,
-          0
+          2
         ],
         [
           33,
           13,
-          0
+          2
         ],
         [
           1,
           14,
-          0
+          1
         ],
         [
           2,
           14,
-          0
+          1
         ],
         [
           1,
           15,
-          0
+          1
         ],
         [
           2,
           15,
-          0
+          2
         ],
         [
           9,
           15,
-          0
+          2
         ],
         [
           8,
           16,
-          0
+          1
         ],
         [
           9,
           16,
-          0
+          1
         ],
         [
           42,
           20,
-          0
+          2
         ],
         [
           49,
           20,
-          0
+          2
         ],
         [
           25,
           21,
-          0
+          1
         ],
         [
           31,
           21,
-          0
+          2
         ],
         [
           49,
           21,
-          0
+          2
         ],
         [
           52,
           21,
-          0
+          4
         ],
         [
           52,
           22,
-          0
+          4
         ],
         [
           53,
           22,
-          0
+          2
         ],
         [
           59,
           24,
-          0
+          2
         ],
         [
           60,
           24,
-          0
+          4
         ],
         [
           61,
           24,
-          0
+          1
         ],
         [
           62,
           24,
-          0
+          1
         ],
         [
           63,
           24,
-          0
+          4
         ],
         [
           64,
           24,
-          0
+          4
         ],
         [
           65,
           24,
-          0
+          1
         ],
         [
           66,
           24,
-          0
+          1
         ],
         [
           60,
           25,
-          0
+          2
         ],
         [
           25,
           26,
-          0
+          1
         ],
         [
           30,
           27,
-          0
+          1
         ],
         [
           31,
           27,
-          0
+          1
         ],
         [
           41,
           27,
-          0
+          1
         ],
         [
           42,
           27,
-          0
+          1
         ],
         [
           43,
           28,
-          0
+          4
         ],
         [
           44,
           28,
-          0
+          2
         ],
         [
           42,
           29,
-          0
+          2
         ],
         [
           43,
           29,
-          0
+          2
         ],
         [
           45,
           29,
-          0
+          4
         ],
         [
           20,
           30,
-          0
+          2
         ],
         [
           21,
           30,
-          0
+          1
         ],
         [
           27,
           30,
-          0
+          2
         ],
         [
           28,
           30,
-          0
+          2
         ],
         [
           46,
           30,
-          0
+          2
         ],
         [
           47,
           30,
-          0
+          2
         ],
         [
           19,
           31,
-          0
+          1
         ],
         [
           20,
           31,
-          0
+          1
         ],
         [
           21,
           31,
-          0
+          1
         ],
         [
           27,
           31,
-          0
+          2
         ],
         [
           28,
           31,
-          0
+          2
         ],
         [
           19,
           32,
-          0
+          1
         ],
         [
           20,
           32,
-          0
+          1
         ],
         [
           21,
           32,
-          0
+          1
         ],
         [
           57,
           32,
-          0
+          1
         ],
         [
           19,
           33,
-          0
+          2
         ],
         [
           20,
           33,
-          0
+          1
         ],
         [
           21,
           33,
-          0
+          1
         ],
         [
           25,
           33,
-          0
+          4
         ],
         [
           19,
           34,
-          0
+          2
         ],
         [
           20,
           34,
-          0
+          2
         ],
         [
           21,
           34,
-          0
+          1
         ],
         [
           19,
           35,
-          0
+          3
         ],
         [
           20,
           35,
-          0
+          3
         ],
         [
           21,
           35,
-          0
+          1
         ],
         [
           17,
           36,
-          0
+          2
         ],
         [
           18,
           36,
-          0
+          2
         ],
         [
           19,
           36,
-          0
+          3
         ],
         [
           20,
           36,
-          0
+          3
         ],
         [
           21,
           36,
-          0
+          1
         ],
         [
           19,
           37,
-          0
+          1
         ],
         [
           20,
           37,
-          0
+          4
         ],
         [
           21,
           37,
-          0
+          4
         ],
         [
           20,
           38,
-          0
+          4
         ],
         [
           20,
           39,
-          0
+          4
         ],
         [
           9,
@@ -3311,14 +3311,14 @@
         "1 vị trí cần xem chân · g_n6_a, g_n6_boss, g_n6_elite",
         "Kiểm cổ hẹp dưới 4,5 ô · 4,405 ô",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 20 ô đã chỉnh màu xanh, 103 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 78 ô chặn thêm, 25 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 18 nhóm · lệch nhiều nhất 0.0 ô",
-        "35 điểm · 0 lỗi đường đi · vào trận g_n6_elite",
+        "35 điểm · 0 lỗi đường đi · vào trận g_n6_elite · đã so 2 tổ hợp cổng",
         "11 cặp ảnh · diffCell nhỏ nhất 0.0543 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 40",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 196",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01214",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -3337,517 +3337,517 @@
         [
           7,
           2,
-          0
+          1
         ],
         [
           8,
           2,
-          0
+          1
         ],
         [
           9,
           2,
-          0
+          1
         ],
         [
           19,
           2,
-          0
+          1
         ],
         [
           7,
           3,
-          0
+          4
         ],
         [
           9,
           3,
-          0
+          1
         ],
         [
           16,
           3,
-          0
+          1
         ],
         [
           18,
           3,
-          0
+          4
         ],
         [
           19,
           3,
-          0
+          1
         ],
         [
           7,
           4,
-          0
+          4
         ],
         [
           8,
           4,
-          0
+          4
         ],
         [
           9,
           4,
-          0
+          1
         ],
         [
           10,
           4,
-          0
+          1
         ],
         [
           16,
           4,
-          0
+          1
         ],
         [
           17,
           4,
-          0
+          4
         ],
         [
           18,
           4,
-          0
+          4
         ],
         [
           19,
           4,
-          0
+          1
         ],
         [
           7,
           5,
-          0
+          1
         ],
         [
           8,
           5,
-          0
+          1
         ],
         [
           9,
           5,
-          0
+          1
         ],
         [
           10,
           5,
-          0
+          1
         ],
         [
           16,
           5,
-          0
+          1
         ],
         [
           17,
           5,
-          0
+          1
         ],
         [
           18,
           5,
-          0
+          4
         ],
         [
           19,
           5,
-          0
+          4
         ],
         [
           7,
           6,
-          0
+          1
         ],
         [
           8,
           6,
-          0
+          1
         ],
         [
           9,
           6,
-          0
+          1
         ],
         [
           10,
           6,
-          0
+          1
         ],
         [
           16,
           6,
-          0
+          1
         ],
         [
           17,
           6,
-          0
+          1
         ],
         [
           18,
           6,
-          0
+          4
         ],
         [
           19,
           6,
-          0
+          4
         ],
         [
           7,
           7,
-          0
+          1
         ],
         [
           8,
           7,
-          0
+          1
         ],
         [
           9,
           7,
-          0
+          1
         ],
         [
           10,
           7,
-          0
+          1
         ],
         [
           16,
           7,
-          0
+          1
         ],
         [
           17,
           7,
-          0
+          1
         ],
         [
           18,
           7,
-          0
+          1
         ],
         [
           19,
           7,
-          0
+          1
         ],
         [
           7,
           8,
-          0
+          1
         ],
         [
           8,
           8,
-          0
+          1
         ],
         [
           9,
           8,
-          0
+          1
         ],
         [
           10,
           8,
-          0
+          1
         ],
         [
           16,
           8,
-          0
+          1
         ],
         [
           17,
           8,
-          0
+          1
         ],
         [
           18,
           8,
-          0
+          1
         ],
         [
           19,
           8,
-          0
+          1
         ],
         [
           7,
           9,
-          0
+          1
         ],
         [
           9,
           9,
-          0
+          4
         ],
         [
           10,
           9,
-          0
+          1
         ],
         [
           16,
           9,
-          0
+          1
         ],
         [
           17,
           9,
-          0
+          1
         ],
         [
           18,
           9,
-          0
+          1
         ],
         [
           19,
           9,
-          0
+          1
         ],
         [
           7,
           10,
-          0
+          1
         ],
         [
           8,
           10,
-          0
+          4
         ],
         [
           9,
           10,
-          0
+          4
         ],
         [
           10,
           10,
-          0
+          1
         ],
         [
           16,
           10,
-          0
+          1
         ],
         [
           17,
           10,
-          0
+          1
         ],
         [
           18,
           10,
-          0
+          1
         ],
         [
           19,
           10,
-          0
+          1
         ],
         [
           7,
           11,
-          0
+          1
         ],
         [
           8,
           11,
-          0
+          1
         ],
         [
           9,
           11,
-          0
+          4
         ],
         [
           10,
           11,
-          0
+          4
         ],
         [
           16,
           11,
-          0
+          4
         ],
         [
           17,
           11,
-          0
+          4
         ],
         [
           18,
           11,
-          0
+          4
         ],
         [
           19,
           11,
-          0
+          4
         ],
         [
           7,
           12,
-          0
+          1
         ],
         [
           8,
           12,
-          0
+          1
         ],
         [
           9,
           12,
-          0
+          4
         ],
         [
           10,
           12,
-          0
+          4
         ],
         [
           16,
           12,
-          0
+          4
         ],
         [
           17,
           12,
-          0
+          4
         ],
         [
           18,
           12,
-          0
+          4
         ],
         [
           19,
           12,
-          0
+          4
         ],
         [
           7,
           13,
-          0
+          1
         ],
         [
           8,
           13,
-          0
+          1
         ],
         [
           9,
           13,
-          0
+          1
         ],
         [
           10,
           13,
-          0
+          1
         ],
         [
           16,
           13,
-          0
+          1
         ],
         [
           17,
           13,
-          0
+          1
         ],
         [
           18,
           13,
-          0
+          1
         ],
         [
           19,
           13,
-          0
+          1
         ],
         [
           7,
           14,
-          0
+          1
         ],
         [
           8,
           14,
-          0
+          1
         ],
         [
           9,
           14,
-          0
+          1
         ],
         [
           10,
           14,
-          0
+          1
         ],
         [
           18,
           14,
-          0
+          1
         ],
         [
           7,
           15,
-          0
+          1
         ],
         [
           8,
           15,
-          0
+          1
         ],
         [
           9,
           15,
-          0
+          1
         ],
         [
           10,
           15,
-          0
+          1
         ],
         [
           18,
           15,
-          0
+          1
         ],
         [
           7,
           16,
-          0
+          1
         ],
         [
           8,
           16,
-          0
+          1
         ],
         [
           9,
           16,
-          0
+          1
         ],
         [
           10,
           16,
-          0
+          1
         ],
         [
           18,
           16,
-          0
+          1
         ],
         [
           17,
@@ -3958,14 +3958,14 @@
       "draft": false,
       "notes": [
         "Mép đông hàng 12 thiếu nước. Cát lặp, dốc cam, lấn tâm (7,1). Ao và nam đã rộng.",
-        "So khớp lưới · 13 ô đã chỉnh màu xanh, 17 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 4 ô chặn thêm, 7 ô bổ sung mặt đi, 6 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 12 nhóm · lệch nhiều nhất 0.0 ô",
-        "29 điểm · 0 lỗi đường đi · vào trận g_c1_elite",
+        "29 điểm · 0 lỗi đường đi · vào trận g_c1_elite · đã so 2 tổ hợp cổng",
         "9 cặp ảnh · diffCell nhỏ nhất 0.0670 · đã so trạng thái tải lại và classic",
-        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 26",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 32",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
         "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.03354",
         "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
@@ -3984,87 +3984,87 @@
         [
           16,
           1,
-          0
+          2
         ],
         [
           70,
           9,
-          0
+          4
         ],
         [
           71,
           9,
-          0
+          4
         ],
         [
           71,
           10,
-          0
+          4
         ],
         [
           0,
           14,
-          0
+          4
         ],
         [
           66,
           18,
-          0
+          1
         ],
         [
           67,
           18,
-          0
+          1
         ],
         [
           71,
           30,
-          0
+          4
         ],
         [
           71,
           31,
-          0
+          4
         ],
         [
           60,
           35,
-          0
+          4
         ],
         [
           65,
           35,
-          0
+          2
         ],
         [
           1,
           36,
-          0
+          2
         ],
         [
           5,
           36,
-          0
+          1
         ],
         [
           66,
           36,
-          0
+          2
         ],
         [
           68,
           36,
-          0
+          2
         ],
         [
           69,
           36,
-          0
+          2
         ],
         [
           70,
           36,
-          0
+          1
         ],
         [
           6,
@@ -4140,12 +4140,12 @@
       "draft": false,
       "notes": [
         "Đối chiếu cụm sàn gỗ lớn và khoảng đi quanh rạn.",
-        "So khớp lưới · 4 ô đã chỉnh màu xanh, 13 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 1 ô chặn thêm, 4 ô bổ sung mặt đi, 8 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "13 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "31 điểm · 0 lỗi đường đi · vào trận g_c2_elite",
+        "31 điểm · 0 lỗi đường đi · vào trận g_c2_elite · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0555 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 7",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -4166,67 +4166,67 @@
         [
           41,
           5,
-          0
+          4
         ],
         [
           41,
           6,
-          0
+          4
         ],
         [
           32,
           11,
-          0
+          4
         ],
         [
           16,
           15,
-          0
+          2
         ],
         [
           40,
           17,
-          0
+          1
         ],
         [
           0,
           20,
-          0
+          2
         ],
         [
           0,
           21,
-          0
+          2
         ],
         [
           51,
           24,
-          0
+          2
         ],
         [
           16,
           25,
-          0
+          2
         ],
         [
           38,
           26,
-          0
+          2
         ],
         [
           37,
           30,
-          0
+          2
         ],
         [
           36,
           39,
-          0
+          2
         ],
         [
           37,
           39,
-          0
+          4
         ],
         [
           41,
@@ -4258,12 +4258,12 @@
       "notes": [
         "Khu ẩn đã thông, hõm hầm lệch, giữ lượt cuối",
         "Soát chân sát mép nước ở giữa vịnh.",
-        "So khớp lưới · 6 ô đã chỉnh màu xanh, 9 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 2 ô chặn thêm, 6 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "13 vật · 10 nhóm · lệch nhiều nhất 0.0 ô",
-        "25 điểm · 0 lỗi đường đi · vào trận g_c3_boss",
+        "25 điểm · 0 lỗi đường đi · vào trận g_c3_boss · đã so 1 tổ hợp cổng",
         "9 cặp ảnh · diffCell nhỏ nhất 0.0639 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 12",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -4284,47 +4284,47 @@
         [
           36,
           0,
-          0
+          4
         ],
         [
           37,
           0,
-          0
+          4
         ],
         [
           0,
           10,
-          0
+          4
         ],
         [
           22,
           27,
-          0
+          2
         ],
         [
           23,
           32,
-          0
+          4
         ],
         [
           24,
           32,
-          0
+          1
         ],
         [
           22,
           33,
-          0
+          4
         ],
         [
           23,
           33,
-          0
+          4
         ],
         [
           24,
           33,
-          0
+          1
         ],
         [
           31,
@@ -4365,12 +4365,12 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 9 ô đã chỉnh màu xanh, 35 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 4 ô chặn thêm, 5 ô bổ sung mặt đi, 23 ô nền hoặc cầu hiện hữu, 3 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "16 vật · 14 nhóm · lệch nhiều nhất 0.0 ô",
-        "36 điểm · 0 lỗi đường đi · vào trận g_l1_a",
+        "36 điểm · 0 lỗi đường đi · vào trận g_l1_a · đã so 2 tổ hợp cổng",
         "11 cặp ảnh · diffCell nhỏ nhất 0.0565 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -4391,177 +4391,177 @@
         [
           42,
           0,
-          0
+          4
         ],
         [
           31,
           1,
-          0
+          2
         ],
         [
           32,
           1,
-          0
+          2
         ],
         [
           42,
           1,
-          0
+          4
         ],
         [
           54,
           1,
-          0
+          2
         ],
         [
           55,
           1,
-          0
+          2
         ],
         [
           20,
           2,
-          0
+          2
         ],
         [
           21,
           2,
-          0
+          2
         ],
         [
           29,
           2,
-          0
+          2
         ],
         [
           32,
           2,
-          0
+          2
         ],
         [
           55,
           2,
-          0
+          2
         ],
         [
           21,
           3,
-          0
+          3
         ],
         [
           55,
           3,
-          0
+          3
         ],
         [
           21,
           4,
-          0
+          2
         ],
         [
           59,
           10,
-          0
+          2
         ],
         [
           60,
           10,
-          0
+          3
         ],
         [
           61,
           10,
-          0
+          2
         ],
         [
           1,
           14,
-          0
+          2
         ],
         [
           62,
           14,
-          0
+          4
         ],
         [
           35,
           15,
-          0
+          1
         ],
         [
           25,
           27,
-          0
+          1
         ],
         [
           25,
           28,
-          0
+          2
         ],
         [
           26,
           28,
-          0
+          2
         ],
         [
           25,
           29,
-          0
+          2
         ],
         [
           26,
           29,
-          0
+          2
         ],
         [
           2,
           32,
-          0
+          2
         ],
         [
           3,
           32,
-          0
+          2
         ],
         [
           2,
           33,
-          0
+          4
         ],
         [
           3,
           33,
-          0
+          2
         ],
         [
           4,
           33,
-          0
+          2
         ],
         [
           18,
           33,
-          0
+          2
         ],
         [
           46,
           33,
-          0
+          2
         ],
         [
           17,
           34,
-          0
+          1
         ],
         [
           18,
           34,
-          0
+          1
         ],
         [
           14,
           35,
-          0
+          4
         ],
         [
           35,
@@ -4617,12 +4617,12 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 11 ô đã chỉnh màu xanh, 21 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 1 ô chặn thêm, 5 ô bổ sung mặt đi, 14 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
-        "32 điểm · 0 lỗi đường đi · vào trận g_l2_a",
+        "32 điểm · 0 lỗi đường đi · vào trận g_l2_a · đã so 2 tổ hợp cổng",
         "9 cặp ảnh · diffCell nhỏ nhất 0.0592 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -4643,107 +4643,107 @@
         [
           25,
           1,
-          0
+          2
         ],
         [
           26,
           1,
-          0
+          2
         ],
         [
           55,
           1,
-          0
+          4
         ],
         [
           56,
           1,
-          0
+          4
         ],
         [
           56,
           2,
-          0
+          2
         ],
         [
           29,
           31,
-          0
+          2
         ],
         [
           31,
           32,
-          0
+          2
         ],
         [
           32,
           32,
-          0
+          2
         ],
         [
           59,
           32,
-          0
+          2
         ],
         [
           28,
           33,
-          0
+          2
         ],
         [
           29,
           33,
-          0
+          2
         ],
         [
           30,
           33,
-          0
+          3
         ],
         [
           31,
           33,
-          0
+          2
         ],
         [
           35,
           33,
-          0
+          2
         ],
         [
           36,
           33,
-          0
+          2
         ],
         [
           28,
           34,
-          0
+          2
         ],
         [
           29,
           34,
-          0
+          2
         ],
         [
           30,
           34,
-          0
+          1
         ],
         [
           35,
           34,
-          0
+          4
         ],
         [
           36,
           34,
-          0
+          4
         ],
         [
           42,
           35,
-          0
+          4
         ],
         [
           14,
@@ -4809,12 +4809,12 @@
       "draft": false,
       "notes": [
         "Cửa phía đông hào lệch hàng, 3,30–3,53 ô.",
-        "So khớp lưới · 11 ô đã chỉnh màu xanh, 8 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 3 ô bổ sung mặt đi, 5 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "9 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
-        "20 điểm · 0 lỗi đường đi · vào trận g_l3_a",
+        "20 điểm · 0 lỗi đường đi · vào trận g_l3_a · đã so 1 tổ hợp cổng",
         "5 cặp ảnh · diffCell nhỏ nhất 0.0579 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -4835,42 +4835,42 @@
         [
           20,
           2,
-          0
+          2
         ],
         [
           21,
           4,
-          0
+          2
         ],
         [
           21,
           5,
-          0
+          4
         ],
         [
           30,
           9,
-          0
+          4
         ],
         [
           30,
           10,
-          0
+          4
         ],
         [
           32,
           10,
-          0
+          2
         ],
         [
           31,
           11,
-          0
+          2
         ],
         [
           32,
           11,
-          0
+          2
         ],
         [
           28,
@@ -4936,12 +4936,12 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 5 ô đã chỉnh màu xanh, 7 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 5 ô chặn thêm, 2 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "15 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "33 điểm · 0 lỗi đường đi · vào trận g_l4_a",
+        "33 điểm · 0 lỗi đường đi · vào trận g_l4_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0534 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -4962,37 +4962,37 @@
         [
           62,
           8,
-          0
+          4
         ],
         [
           62,
           9,
-          0
+          4
         ],
         [
           62,
           22,
-          0
+          1
         ],
         [
           62,
           23,
-          0
+          1
         ],
         [
           62,
           24,
-          0
+          1
         ],
         [
           62,
           25,
-          0
+          1
         ],
         [
           62,
           26,
-          0
+          1
         ],
         [
           60,
@@ -5028,12 +5028,12 @@
       "draft": false,
       "notes": [
         "Bậc sát chuẩn",
-        "So khớp lưới · 0 ô đã chỉnh màu xanh, 4 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 1 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "11 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "29 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_l5_a",
+        "29 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_l5_a · đã so 1 tổ hợp cổng",
         "7 cặp ảnh · diffCell nhỏ nhất 0.0577 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -5049,27 +5049,27 @@
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
       "dev": true,
-      "connected": false,
+      "connected": true,
       "cells": [
         [
           44,
           18,
-          0
+          2
         ],
         [
           43,
           19,
-          0
+          2
         ],
         [
           61,
           23,
-          0
+          2
         ],
         [
           22,
           29,
-          0
+          4
         ]
       ]
     },
@@ -5082,13 +5082,13 @@
         "Lô thử 0/3 < 2/3",
         "5 vị trí cần xem chân · g_c4_j, g_c4_elite, g_c4_b",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 49 ô đã chỉnh màu xanh, 197 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 54 ô chặn thêm, 48 ô bổ sung mặt đi, 90 ô nền hoặc cầu hiện hữu, 5 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "12 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "31 điểm · 0 lỗi đường đi · vào trận g_c4_a",
+        "31 điểm · 0 lỗi đường đi · vào trận g_c4_a · đã so 1 tổ hợp cổng",
         "7 cặp ảnh · diffCell nhỏ nhất 0.0540 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -5109,987 +5109,987 @@
         [
           48,
           3,
-          0
+          2
         ],
         [
           49,
           3,
-          0
+          4
         ],
         [
           68,
           3,
-          0
+          2
         ],
         [
           69,
           3,
-          0
+          2
         ],
         [
           43,
           4,
-          0
+          1
         ],
         [
           44,
           4,
-          0
+          1
         ],
         [
           46,
           4,
-          0
+          4
         ],
         [
           48,
           4,
-          0
+          4
         ],
         [
           49,
           4,
-          0
+          4
         ],
         [
           63,
           4,
-          0
+          2
         ],
         [
           64,
           4,
-          0
+          2
         ],
         [
           66,
           4,
-          0
+          1
         ],
         [
           67,
           4,
-          0
+          2
         ],
         [
           68,
           4,
-          0
+          2
         ],
         [
           69,
           4,
-          0
+          2
         ],
         [
           43,
           5,
-          0
+          1
         ],
         [
           44,
           5,
-          0
+          1
         ],
         [
           45,
           5,
-          0
+          2
         ],
         [
           46,
           5,
-          0
+          4
         ],
         [
           47,
           5,
-          0
+          4
         ],
         [
           63,
           5,
-          0
+          2
         ],
         [
           42,
           6,
-          0
+          1
         ],
         [
           43,
           6,
-          0
+          4
         ],
         [
           44,
           6,
-          0
+          4
         ],
         [
           45,
           6,
-          0
+          4
         ],
         [
           46,
           6,
-          0
+          2
         ],
         [
           48,
           6,
-          0
+          2
         ],
         [
           49,
           6,
-          0
+          2
         ],
         [
           42,
           7,
-          0
+          1
         ],
         [
           43,
           7,
-          0
+          3
         ],
         [
           44,
           7,
-          0
+          4
         ],
         [
           45,
           7,
-          0
+          1
         ],
         [
           46,
           7,
-          0
+          2
         ],
         [
           47,
           7,
-          0
+          2
         ],
         [
           48,
           7,
-          0
+          2
         ],
         [
           49,
           7,
-          0
+          3
         ],
         [
           23,
           8,
-          0
+          2
         ],
         [
           43,
           8,
-          0
+          1
         ],
         [
           44,
           8,
-          0
+          1
         ],
         [
           13,
           11,
-          0
+          2
         ],
         [
           14,
           11,
-          0
+          2
         ],
         [
           40,
           11,
-          0
+          4
         ],
         [
           43,
           11,
-          0
+          1
         ],
         [
           44,
           11,
-          0
+          1
         ],
         [
           38,
           12,
-          0
+          2
         ],
         [
           43,
           12,
-          0
+          1
         ],
         [
           44,
           12,
-          0
+          1
         ],
         [
           45,
           12,
-          0
+          2
         ],
         [
           46,
           12,
-          0
+          2
         ],
         [
           47,
           12,
-          0
+          2
         ],
         [
           68,
           12,
-          0
+          2
         ],
         [
           0,
           13,
-          0
+          2
         ],
         [
           1,
           13,
-          0
+          2
         ],
         [
           38,
           13,
-          0
+          4
         ],
         [
           43,
           13,
-          0
+          1
         ],
         [
           44,
           13,
-          0
+          1
         ],
         [
           45,
           13,
-          0
+          4
         ],
         [
           46,
           13,
-          0
+          4
         ],
         [
           47,
           13,
-          0
+          1
         ],
         [
           0,
           14,
-          0
+          2
         ],
         [
           1,
           14,
-          0
+          2
         ],
         [
           2,
           14,
-          0
+          2
         ],
         [
           3,
           14,
-          0
+          2
         ],
         [
           7,
           14,
-          0
+          2
         ],
         [
           8,
           14,
-          0
+          2
         ],
         [
           9,
           14,
-          0
+          2
         ],
         [
           10,
           14,
-          0
+          2
         ],
         [
           38,
           14,
-          0
+          4
         ],
         [
           39,
           14,
-          0
+          4
         ],
         [
           44,
           14,
-          0
+          4
         ],
         [
           45,
           14,
-          0
+          4
         ],
         [
           46,
           14,
-          0
+          1
         ],
         [
           0,
           15,
-          0
+          2
         ],
         [
           1,
           15,
-          0
+          2
         ],
         [
           2,
           15,
-          0
+          2
         ],
         [
           3,
           15,
-          0
+          2
         ],
         [
           7,
           15,
-          0
+          2
         ],
         [
           8,
           15,
-          0
+          3
         ],
         [
           9,
           15,
-          0
+          2
         ],
         [
           37,
           15,
-          0
+          4
         ],
         [
           38,
           15,
-          0
+          4
         ],
         [
           39,
           15,
-          0
+          4
         ],
         [
           42,
           15,
-          0
+          2
         ],
         [
           43,
           15,
-          0
+          2
         ],
         [
           44,
           15,
-          0
+          2
         ],
         [
           45,
           15,
-          0
+          4
         ],
         [
           48,
           15,
-          0
+          1
         ],
         [
           49,
           15,
-          0
+          1
         ],
         [
           0,
           16,
-          0
+          2
         ],
         [
           2,
           16,
-          0
+          2
         ],
         [
           9,
           16,
-          0
+          2
         ],
         [
           10,
           16,
-          0
+          2
         ],
         [
           11,
           16,
-          0
+          2
         ],
         [
           37,
           16,
-          0
+          4
         ],
         [
           38,
           16,
-          0
+          4
         ],
         [
           42,
           16,
-          0
+          2
         ],
         [
           43,
           16,
-          0
+          2
         ],
         [
           44,
           16,
-          0
+          2
         ],
         [
           45,
           16,
-          0
+          1
         ],
         [
           46,
           16,
-          0
+          1
         ],
         [
           47,
           16,
-          0
+          1
         ],
         [
           48,
           16,
-          0
+          1
         ],
         [
           49,
           16,
-          0
+          1
         ],
         [
           69,
           16,
-          0
+          4
         ],
         [
           38,
           17,
-          0
+          2
         ],
         [
           37,
           18,
-          0
+          2
         ],
         [
           22,
           19,
-          0
+          2
         ],
         [
           23,
           19,
-          0
+          2
         ],
         [
           25,
           19,
-          0
+          4
         ],
         [
           26,
           19,
-          0
+          4
         ],
         [
           28,
           19,
-          0
+          4
         ],
         [
           29,
           19,
-          0
+          4
         ],
         [
           33,
           19,
-          0
+          1
         ],
         [
           34,
           19,
-          0
+          1
         ],
         [
           36,
           19,
-          0
+          2
         ],
         [
           25,
           20,
-          0
+          4
         ],
         [
           26,
           20,
-          0
+          4
         ],
         [
           27,
           20,
-          0
+          4
         ],
         [
           28,
           20,
-          0
+          4
         ],
         [
           29,
           20,
-          0
+          4
         ],
         [
           34,
           20,
-          0
+          2
         ],
         [
           35,
           20,
-          0
+          2
         ],
         [
           26,
           21,
-          0
+          4
         ],
         [
           27,
           21,
-          0
+          4
         ],
         [
           29,
           21,
-          0
+          1
         ],
         [
           54,
           24,
-          0
+          2
         ],
         [
           55,
           24,
-          0
+          2
         ],
         [
           56,
           24,
-          0
+          2
         ],
         [
           57,
           24,
-          0
+          2
         ],
         [
           28,
           25,
-          0
+          1
         ],
         [
           57,
           25,
-          0
+          1
         ],
         [
           58,
           25,
-          0
+          2
         ],
         [
           28,
           26,
-          0
+          1
         ],
         [
           55,
           26,
-          0
+          1
         ],
         [
           56,
           26,
-          0
+          4
         ],
         [
           57,
           26,
-          0
+          4
         ],
         [
           58,
           26,
-          0
+          2
         ],
         [
           59,
           26,
-          0
+          2
         ],
         [
           60,
           26,
-          0
+          2
         ],
         [
           28,
           27,
-          0
+          2
         ],
         [
           30,
           27,
-          0
+          2
         ],
         [
           38,
           27,
-          0
+          2
         ],
         [
           39,
           27,
-          0
+          2
         ],
         [
           56,
           27,
-          0
+          2
         ],
         [
           57,
           27,
-          0
+          4
         ],
         [
           27,
           28,
-          0
+          2
         ],
         [
           28,
           28,
-          0
+          3
         ],
         [
           36,
           28,
-          0
+          2
         ],
         [
           37,
           28,
-          0
+          4
         ],
         [
           55,
           28,
-          0
+          1
         ],
         [
           56,
           28,
-          0
+          1
         ],
         [
           68,
           28,
-          0
+          1
         ],
         [
           69,
           28,
-          0
+          1
         ],
         [
           33,
           29,
-          0
+          1
         ],
         [
           34,
           29,
-          0
+          1
         ],
         [
           38,
           29,
-          0
+          1
         ],
         [
           55,
           29,
-          0
+          2
         ],
         [
           56,
           29,
-          0
+          2
         ],
         [
           67,
           29,
-          0
+          1
         ],
         [
           68,
           29,
-          0
+          1
         ],
         [
           69,
           29,
-          0
+          1
         ],
         [
           36,
           30,
-          0
+          1
         ],
         [
           37,
           30,
-          0
+          1
         ],
         [
           38,
           30,
-          0
+          1
         ],
         [
           39,
           30,
-          0
+          1
         ],
         [
           40,
           30,
-          0
+          1
         ],
         [
           54,
           30,
-          0
+          2
         ],
         [
           55,
           30,
-          0
+          2
         ],
         [
           36,
           31,
-          0
+          1
         ],
         [
           37,
           31,
-          0
+          1
         ],
         [
           39,
           31,
-          0
+          1
         ],
         [
           40,
           31,
-          0
+          1
         ],
         [
           55,
           31,
-          0
+          2
         ],
         [
           53,
           32,
-          0
+          2
         ],
         [
           54,
           32,
-          0
+          2
         ],
         [
           58,
           32,
-          0
+          2
         ],
         [
           53,
           33,
-          0
+          2
         ],
         [
           54,
           33,
-          0
+          2
         ],
         [
           58,
           33,
-          0
+          2
         ],
         [
           53,
           34,
-          0
+          2
         ],
         [
           54,
           34,
-          0
+          2
         ],
         [
           53,
           35,
-          0
+          2
         ],
         [
           54,
           35,
-          0
+          2
         ],
         [
           55,
           35,
-          0
+          1
         ],
         [
           56,
           35,
-          0
+          4
         ],
         [
           57,
           35,
-          0
+          4
         ],
         [
           53,
           36,
-          0
+          4
         ],
         [
           54,
           36,
-          0
+          3
         ],
         [
           55,
           36,
-          0
+          1
         ],
         [
           56,
           36,
-          0
+          4
         ],
         [
           57,
           36,
-          0
+          4
         ],
         [
           58,
           36,
-          0
+          2
         ],
         [
           59,
           36,
-          0
+          2
         ],
         [
           53,
           37,
-          0
+          4
         ],
         [
           54,
           37,
-          0
+          1
         ],
         [
           58,
           37,
-          0
+          4
         ],
         [
           59,
           37,
-          0
+          4
         ],
         [
           28,
@@ -6347,12 +6347,12 @@
         "Ranh cát và đá có thể lệch hơn 1 ô.",
         "2 vị trí cần xem chân · g_c5_l, g_c5_elite, g_c5_a",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 1 ô đã chỉnh màu xanh, 1 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 0 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "12 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "31 điểm · 0 lỗi đường đi · vào trận g_c5_a",
+        "31 điểm · 0 lỗi đường đi · vào trận g_c5_a · đã so 1 tổ hợp cổng",
         "7 cặp ảnh · diffCell nhỏ nhất 0.0571 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6373,7 +6373,7 @@
         [
           37,
           11,
-          0
+          2
         ],
         [
           38,
@@ -6389,12 +6389,12 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 2 ô đã chỉnh màu xanh, 20 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 7 ô chặn thêm, 0 ô bổ sung mặt đi, 13 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "12 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "31 điểm · 0 lỗi đường đi · vào trận g_r5_a",
+        "31 điểm · 0 lỗi đường đi · vào trận g_r5_a · đã so 1 tổ hợp cổng",
         "7 cặp ảnh · diffCell nhỏ nhất 0.0650 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6415,102 +6415,102 @@
         [
           55,
           0,
-          0
+          2
         ],
         [
           23,
           4,
-          0
+          2
         ],
         [
           41,
           4,
-          0
+          2
         ],
         [
           39,
           5,
-          0
+          2
         ],
         [
           40,
           5,
-          0
+          2
         ],
         [
           41,
           5,
-          0
+          2
         ],
         [
           42,
           5,
-          0
+          2
         ],
         [
           39,
           6,
-          0
+          2
         ],
         [
           8,
           10,
-          0
+          2
         ],
         [
           8,
           11,
-          0
+          2
         ],
         [
           17,
           11,
-          0
+          2
         ],
         [
           8,
           13,
-          0
+          2
         ],
         [
           22,
           25,
-          0
+          2
         ],
         [
           67,
           29,
-          0
+          1
         ],
         [
           41,
           34,
-          0
+          1
         ],
         [
           42,
           34,
-          0
+          1
         ],
         [
           43,
           34,
-          0
+          1
         ],
         [
           42,
           35,
-          0
+          1
         ],
         [
           43,
           35,
-          0
+          1
         ],
         [
           59,
           35,
-          0
+          1
         ],
         [
           23,
@@ -6531,12 +6531,12 @@
       "draft": false,
       "notes": [
         "Thung Lũng Không Ngủ |",
-        "So khớp lưới · 6 ô đã chỉnh màu xanh, 13 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 8 ô chặn thêm, 0 ô bổ sung mặt đi, 4 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 14 nhóm · lệch nhiều nhất 0.0 ô",
-        "32 điểm · 0 lỗi đường đi · vào trận g_v1_a",
+        "32 điểm · 0 lỗi đường đi · vào trận g_v1_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0557 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6557,67 +6557,67 @@
         [
           15,
           7,
-          0
+          2
         ],
         [
           17,
           8,
-          0
+          2
         ],
         [
           20,
           9,
-          0
+          1
         ],
         [
           19,
           10,
-          0
+          1
         ],
         [
           22,
           10,
-          0
+          1
         ],
         [
           23,
           10,
-          0
+          1
         ],
         [
           22,
           11,
-          0
+          1
         ],
         [
           23,
           11,
-          0
+          1
         ],
         [
           18,
           12,
-          0
+          1
         ],
         [
           52,
           12,
-          0
+          2
         ],
         [
           53,
           12,
-          0
+          3
         ],
         [
           18,
           14,
-          0
+          2
         ],
         [
           27,
           14,
-          0
+          1
         ],
         [
           19,
@@ -6658,12 +6658,12 @@
       "draft": false,
       "notes": [
         "Thung Lũng Không Ngủ |",
-        "So khớp lưới · 0 ô đã chỉnh màu xanh, 3 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 0 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
-        "34 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v2_a",
+        "34 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v2_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0549 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6684,17 +6684,17 @@
         [
           24,
           10,
-          0
+          2
         ],
         [
           30,
           18,
-          0
+          2
         ],
         [
           34,
           18,
-          0
+          2
         ]
       ]
     },
@@ -6705,12 +6705,12 @@
       "draft": false,
       "notes": [
         "Thung Lũng Không Ngủ |",
-        "So khớp lưới · 0 ô đã chỉnh màu xanh, 6 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 1 ô chặn thêm, 2 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "7 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
-        "18 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v3_a",
+        "18 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v3_a · đã so 1 tổ hợp cổng",
         "5 cặp ảnh · diffCell nhỏ nhất 0.0655 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6726,37 +6726,37 @@
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
       "dev": true,
-      "connected": false,
+      "connected": true,
       "cells": [
         [
           14,
           7,
-          0
+          2
         ],
         [
           31,
           11,
-          0
+          2
         ],
         [
           31,
           16,
-          0
+          2
         ],
         [
           13,
           19,
-          0
+          1
         ],
         [
           13,
           20,
-          0
+          4
         ],
         [
           13,
           21,
-          0
+          4
         ]
       ]
     },
@@ -6769,13 +6769,13 @@
         "Thung Lũng Không Ngủ |",
         "1 vị trí cần xem chân · g_v4_e, g_v4_c, g_v4_a",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 0 ô đã chỉnh màu xanh, 1 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 1 ô chặn thêm, 0 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "17 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "36 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v4_a",
+        "36 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v4_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0528 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6791,12 +6791,12 @@
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
       "dev": true,
-      "connected": false,
+      "connected": true,
       "cells": [
         [
           22,
           13,
-          0
+          1
         ]
       ]
     },
@@ -6849,12 +6849,12 @@
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
-        "So khớp lưới · 2 ô đã chỉnh màu xanh, 7 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 6 ô chặn thêm, 0 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
-        "34 điểm · 0 lỗi đường đi · vào trận g_s1_a",
+        "34 điểm · 0 lỗi đường đi · vào trận g_s1_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0566 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6875,37 +6875,37 @@
         [
           40,
           27,
-          0
+          1
         ],
         [
           40,
           28,
-          0
+          1
         ],
         [
           59,
           30,
-          0
+          1
         ],
         [
           58,
           31,
-          0
+          3
         ],
         [
           59,
           31,
-          0
+          1
         ],
         [
           57,
           32,
-          0
+          1
         ],
         [
           58,
           32,
-          0
+          1
         ],
         [
           55,
@@ -6929,13 +6929,13 @@
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
-        "So khớp lưới · 2 ô đã chỉnh màu xanh, 5 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 2 ô chặn thêm, 2 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 14 nhóm · lệch nhiều nhất 0.0 ô",
-        "33 điểm · 0 lỗi đường đi · vào trận g_s2_a",
+        "33 điểm · 0 lỗi đường đi · vào trận g_s2_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0621 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -6956,27 +6956,27 @@
         [
           21,
           4,
-          0
+          2
         ],
         [
           62,
           18,
-          0
+          4
         ],
         [
           62,
           19,
-          0
+          4
         ],
         [
           38,
           21,
-          0
+          1
         ],
         [
           37,
           22,
-          0
+          1
         ],
         [
           53,
@@ -6997,13 +6997,13 @@
       "draft": false,
       "notes": [
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
-        "So khớp lưới · 14 ô đã chỉnh màu xanh, 67 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 4 ô chặn thêm, 3 ô bổ sung mặt đi, 57 ô nền hoặc cầu hiện hữu, 3 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "7 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
-        "18 điểm · 0 lỗi đường đi · vào trận g_s3_a",
+        "18 điểm · 0 lỗi đường đi · vào trận g_s3_a · đã so 1 tổ hợp cổng",
         "5 cặp ảnh · diffCell nhỏ nhất 0.0727 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -7024,337 +7024,337 @@
         [
           19,
           1,
-          0
+          2
         ],
         [
           20,
           1,
-          0
+          2
         ],
         [
           4,
           2,
-          0
+          2
         ],
         [
           5,
           2,
-          0
+          2
         ],
         [
           6,
           2,
-          0
+          2
         ],
         [
           7,
           2,
-          0
+          2
         ],
         [
           8,
           2,
-          0
+          2
         ],
         [
           12,
           2,
-          0
+          2
         ],
         [
           13,
           2,
-          0
+          2
         ],
         [
           18,
           2,
-          0
+          2
         ],
         [
           19,
           2,
-          0
+          2
         ],
         [
           20,
           2,
-          0
+          2
         ],
         [
           2,
           3,
-          0
+          2
         ],
         [
           3,
           3,
-          0
+          3
         ],
         [
           4,
           3,
-          0
+          2
         ],
         [
           5,
           3,
-          0
+          2
         ],
         [
           6,
           3,
-          0
+          2
         ],
         [
           7,
           3,
-          0
+          2
         ],
         [
           8,
           3,
-          0
+          2
         ],
         [
           9,
           3,
-          0
+          2
         ],
         [
           10,
           3,
-          0
+          2
         ],
         [
           20,
           3,
-          0
+          2
         ],
         [
           4,
           4,
-          0
+          2
         ],
         [
           5,
           4,
-          0
+          2
         ],
         [
           6,
           4,
-          0
+          2
         ],
         [
           3,
           5,
-          0
+          2
         ],
         [
           4,
           5,
-          0
+          2
         ],
         [
           5,
           5,
-          0
+          2
         ],
         [
           18,
           7,
-          0
+          2
         ],
         [
           19,
           8,
-          0
+          2
         ],
         [
           18,
           9,
-          0
+          2
         ],
         [
           19,
           9,
-          0
+          2
         ],
         [
           16,
           10,
-          0
+          2
         ],
         [
           17,
           10,
-          0
+          2
         ],
         [
           18,
           10,
-          0
+          2
         ],
         [
           23,
           12,
-          0
+          2
         ],
         [
           23,
           13,
-          0
+          2
         ],
         [
           16,
           14,
-          0
+          2
         ],
         [
           15,
           15,
-          0
+          2
         ],
         [
           40,
           15,
-          0
+          2
         ],
         [
           41,
           15,
-          0
+          2
         ],
         [
           42,
           15,
-          0
+          2
         ],
         [
           13,
           16,
-          0
+          1
         ],
         [
           14,
           16,
-          0
+          1
         ],
         [
           42,
           16,
-          0
+          2
         ],
         [
           43,
           16,
-          0
+          2
         ],
         [
           11,
           17,
-          0
+          2
         ],
         [
           12,
           17,
-          0
+          1
         ],
         [
           2,
           18,
-          0
+          1
         ],
         [
           1,
           19,
-          0
+          2
         ],
         [
           2,
           19,
-          0
+          2
         ],
         [
           1,
           20,
-          0
+          2
         ],
         [
           2,
           20,
-          0
+          2
         ],
         [
           38,
           20,
-          0
+          3
         ],
         [
           39,
           20,
-          0
+          2
         ],
         [
           46,
           20,
-          0
+          4
         ],
         [
           47,
           20,
-          0
+          4
         ],
         [
           4,
           21,
-          0
+          3
         ],
         [
           4,
           22,
-          0
+          2
         ],
         [
           5,
           22,
-          0
+          2
         ],
         [
           7,
           22,
-          0
+          2
         ],
         [
           28,
           22,
-          0
+          2
         ],
         [
           29,
           22,
-          0
+          2
         ],
         [
           15,
           23,
-          0
+          2
         ],
         [
           16,
           23,
-          0
+          2
         ],
         [
           28,
           23,
-          0
+          2
         ],
         [
           29,
           23,
-          0
+          4
         ],
         [
           10,
@@ -7438,12 +7438,12 @@
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
-        "So khớp lưới · 0 ô đã chỉnh màu xanh, 3 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 3 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "15 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "34 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_s4_a",
+        "34 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_s4_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0611 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -7459,22 +7459,22 @@
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
       "dev": true,
-      "connected": false,
+      "connected": true,
       "cells": [
         [
           70,
           15,
-          0
+          4
         ],
         [
           51,
           27,
-          0
+          4
         ],
         [
           21,
           37,
-          0
+          4
         ]
       ]
     },
@@ -7485,12 +7485,12 @@
       "draft": false,
       "notes": [
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
-        "So khớp lưới · 4 ô đã chỉnh màu xanh, 30 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 3 ô chặn thêm, 4 ô bổ sung mặt đi, 23 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "11 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "29 điểm · 0 lỗi đường đi · vào trận g_s5_a",
+        "29 điểm · 0 lỗi đường đi · vào trận g_s5_a · đã so 1 tổ hợp cổng",
         "7 cặp ảnh · diffCell nhỏ nhất 0.0622 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -7511,152 +7511,152 @@
         [
           48,
           0,
-          0
+          2
         ],
         [
           43,
           1,
-          0
+          2
         ],
         [
           44,
           1,
-          0
+          2
         ],
         [
           45,
           1,
-          0
+          2
         ],
         [
           50,
           4,
-          0
+          2
         ],
         [
           51,
           4,
-          0
+          2
         ],
         [
           52,
           4,
-          0
+          2
         ],
         [
           50,
           5,
-          0
+          2
         ],
         [
           51,
           5,
-          0
+          2
         ],
         [
           52,
           5,
-          0
+          2
         ],
         [
           23,
           15,
-          0
+          2
         ],
         [
           27,
           17,
-          0
+          1
         ],
         [
           8,
           24,
-          0
+          4
         ],
         [
           9,
           24,
-          0
+          2
         ],
         [
           23,
           24,
-          0
+          2
         ],
         [
           64,
           24,
-          0
+          2
         ],
         [
           66,
           24,
-          0
+          2
         ],
         [
           67,
           24,
-          0
+          2
         ],
         [
           23,
           26,
-          0
+          2
         ],
         [
           49,
           26,
-          0
+          2
         ],
         [
           32,
           32,
-          0
+          2
         ],
         [
           40,
           32,
-          0
+          2
         ],
         [
           26,
           33,
-          0
+          2
         ],
         [
           32,
           37,
-          0
+          2
         ],
         [
           39,
           37,
-          0
+          2
         ],
         [
           40,
           37,
-          0
+          1
         ],
         [
           32,
           38,
-          0
+          4
         ],
         [
           33,
           38,
-          0
+          4
         ],
         [
           39,
           38,
-          0
+          4
         ],
         [
           40,
           38,
-          0
+          1
         ],
         [
           10,
@@ -7686,12 +7686,12 @@
       "zone": "Rùa",
       "draft": false,
       "notes": [
-        "So khớp lưới · 18 ô đã chỉnh màu xanh, 40 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 1 ô chặn thêm, 3 ô bổ sung mặt đi, 36 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "15 vật · 13 nhóm · lệch nhiều nhất 0.0 ô",
-        "32 điểm · 0 lỗi đường đi · vào trận g_t1_a",
+        "32 điểm · 0 lỗi đường đi · vào trận g_t1_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0568 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -7712,202 +7712,202 @@
         [
           25,
           9,
-          0
+          2
         ],
         [
           26,
           9,
-          0
+          2
         ],
         [
           27,
           9,
-          0
+          2
         ],
         [
           28,
           9,
-          0
+          2
         ],
         [
           29,
           9,
-          0
+          2
         ],
         [
           25,
           10,
-          0
+          2
         ],
         [
           30,
           11,
-          0
+          2
         ],
         [
           31,
           12,
-          0
+          2
         ],
         [
           59,
           12,
-          0
+          2
         ],
         [
           62,
           12,
-          0
+          2
         ],
         [
           63,
           12,
-          0
+          2
         ],
         [
           13,
           13,
-          0
+          2
         ],
         [
           51,
           14,
-          0
+          2
         ],
         [
           59,
           14,
-          0
+          2
         ],
         [
           39,
           15,
-          0
+          2
         ],
         [
           48,
           15,
-          0
+          2
         ],
         [
           49,
           15,
-          0
+          2
         ],
         [
           50,
           15,
-          0
+          2
         ],
         [
           59,
           15,
-          0
+          2
         ],
         [
           49,
           16,
-          0
+          2
         ],
         [
           59,
           16,
-          0
+          2
         ],
         [
           60,
           16,
-          0
+          2
         ],
         [
           38,
           18,
-          0
+          2
         ],
         [
           60,
           18,
-          0
+          2
         ],
         [
           0,
           19,
-          0
+          2
         ],
         [
           1,
           19,
-          0
+          2
         ],
         [
           30,
           19,
-          0
+          2
         ],
         [
           29,
           20,
-          0
+          2
         ],
         [
           30,
           20,
-          0
+          2
         ],
         [
           36,
           21,
-          0
+          2
         ],
         [
           36,
           22,
-          0
+          2
         ],
         [
           34,
           23,
-          0
+          2
         ],
         [
           48,
           23,
-          0
+          2
         ],
         [
           57,
           25,
-          0
+          2
         ],
         [
           56,
           26,
-          0
+          2
         ],
         [
           57,
           26,
-          0
+          2
         ],
         [
           15,
           33,
-          0
+          1
         ],
         [
           36,
           33,
-          0
+          4
         ],
         [
           16,
           34,
-          0
+          4
         ],
         [
           16,
           35,
-          0
+          4
         ],
         [
           40,
@@ -8007,12 +8007,12 @@
       "zone": "Rùa",
       "draft": false,
       "notes": [
-        "So khớp lưới · 0 ô đã chỉnh màu xanh, 2 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 1 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
-        "33 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_t2_a",
+        "33 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_t2_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0668 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -8028,17 +8028,17 @@
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
       "dev": true,
-      "connected": false,
+      "connected": true,
       "cells": [
         [
           0,
           12,
-          0
+          2
         ],
         [
           63,
           22,
-          0
+          4
         ]
       ]
     },
@@ -8048,13 +8048,13 @@
       "zone": "Rùa",
       "draft": false,
       "notes": [
-        "So khớp lưới · 27 ô đã chỉnh màu xanh, 73 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
-        "Có khung trên 25 ms. Xem N13 và N14."
+        "Có khung trên 25 ms. Xem N13 và N14.",
+        "So khớp lưới · 2 ô chặn thêm, 6 ô bổ sung mặt đi, 63 ô nền hoặc cầu hiện hữu, 2 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "8 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
-        "20 điểm · 0 lỗi đường đi · vào trận g_t3_a",
+        "20 điểm · 0 lỗi đường đi · vào trận g_t3_a · đã so 1 tổ hợp cổng",
         "6 cặp ảnh · diffCell nhỏ nhất 0.0708 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -8075,367 +8075,367 @@
         [
           43,
           1,
-          0
+          4
         ],
         [
           44,
           1,
-          0
+          4
         ],
         [
           29,
           2,
-          0
+          2
         ],
         [
           33,
           2,
-          0
+          2
         ],
         [
           41,
           2,
-          0
+          2
         ],
         [
           42,
           2,
-          0
+          2
         ],
         [
           43,
           2,
-          0
+          4
         ],
         [
           44,
           2,
-          0
+          4
         ],
         [
           17,
           3,
-          0
+          2
         ],
         [
           42,
           4,
-          0
+          2
         ],
         [
           13,
           5,
-          0
+          2
         ],
         [
           14,
           5,
-          0
+          2
         ],
         [
           16,
           5,
-          0
+          2
         ],
         [
           17,
           5,
-          0
+          2
         ],
         [
           36,
           5,
-          0
+          2
         ],
         [
           13,
           6,
-          0
+          2
         ],
         [
           14,
           6,
-          0
+          2
         ],
         [
           16,
           6,
-          0
+          2
         ],
         [
           17,
           6,
-          0
+          2
         ],
         [
           18,
           6,
-          0
+          2
         ],
         [
           13,
           7,
-          0
+          2
         ],
         [
           14,
           7,
-          0
+          2
         ],
         [
           16,
           7,
-          0
+          2
         ],
         [
           17,
           7,
-          0
+          2
         ],
         [
           18,
           7,
-          0
+          2
         ],
         [
           12,
           8,
-          0
+          2
         ],
         [
           13,
           8,
-          0
+          3
         ],
         [
           14,
           8,
-          0
+          2
         ],
         [
           16,
           8,
-          0
+          2
         ],
         [
           17,
           8,
-          0
+          2
         ],
         [
           12,
           9,
-          0
+          2
         ],
         [
           17,
           9,
-          0
+          2
         ],
         [
           46,
           9,
-          0
+          2
         ],
         [
           47,
           9,
-          0
+          2
         ],
         [
           13,
           10,
-          0
+          2
         ],
         [
           33,
           10,
-          0
+          2
         ],
         [
           46,
           10,
-          0
+          2
         ],
         [
           47,
           10,
-          0
+          2
         ],
         [
           34,
           11,
-          0
+          2
         ],
         [
           35,
           12,
-          0
+          2
         ],
         [
           35,
           13,
-          0
+          2
         ],
         [
           35,
           14,
-          0
+          2
         ],
         [
           34,
           15,
-          0
+          2
         ],
         [
           34,
           16,
-          0
+          2
         ],
         [
           35,
           16,
-          0
+          2
         ],
         [
           36,
           16,
-          0
+          2
         ],
         [
           0,
           18,
-          0
+          2
         ],
         [
           1,
           18,
-          0
+          2
         ],
         [
           30,
           20,
-          0
+          2
         ],
         [
           15,
           21,
-          0
+          2
         ],
         [
           16,
           21,
-          0
+          2
         ],
         [
           17,
           21,
-          0
+          2
         ],
         [
           28,
           21,
-          0
+          2
         ],
         [
           29,
           21,
-          0
+          2
         ],
         [
           30,
           21,
-          0
+          2
         ],
         [
           31,
           21,
-          0
+          2
         ],
         [
           18,
           22,
-          0
+          2
         ],
         [
           19,
           22,
-          0
+          3
         ],
         [
           20,
           22,
-          0
+          2
         ],
         [
           24,
           22,
-          0
+          2
         ],
         [
           25,
           22,
-          0
+          4
         ],
         [
           26,
           22,
-          0
+          1
         ],
         [
           27,
           22,
-          0
+          1
         ],
         [
           28,
           22,
-          0
+          2
         ],
         [
           29,
           22,
-          0
+          2
         ],
         [
           30,
           22,
-          0
+          2
         ],
         [
           19,
           23,
-          0
+          2
         ],
         [
           20,
           23,
-          0
+          4
         ],
         [
           23,
           23,
-          0
+          2
         ],
         [
           24,
           23,
-          0
+          2
         ],
         [
           25,
           23,
-          0
+          2
         ],
         [
           28,
           23,
-          0
+          2
         ],
         [
           29,
           23,
-          0
+          2
         ],
         [
           43,
@@ -8580,12 +8580,12 @@
       "zone": "Rùa",
       "draft": false,
       "notes": [
-        "So khớp lưới · 6 ô đã chỉnh màu xanh, 17 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+        "So khớp lưới · 0 ô chặn thêm, 2 ô bổ sung mặt đi, 14 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "15 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
-        "33 điểm · 0 lỗi đường đi · vào trận g_t4_a",
+        "33 điểm · 0 lỗi đường đi · vào trận g_t4_a · đã so 2 tổ hợp cổng",
         "10 cặp ảnh · diffCell nhỏ nhất 0.0583 · đã so trạng thái tải lại và classic",
         "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
         "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
@@ -8606,87 +8606,87 @@
         [
           16,
           0,
-          0
+          2
         ],
         [
           16,
           1,
-          0
+          2
         ],
         [
           15,
           7,
-          0
+          2
         ],
         [
           45,
           10,
-          0
+          2
         ],
         [
           21,
           16,
-          0
+          2
         ],
         [
           51,
           16,
-          0
+          3
         ],
         [
           55,
           20,
-          0
+          2
         ],
         [
           55,
           21,
-          0
+          2
         ],
         [
           52,
           23,
-          0
+          2
         ],
         [
           51,
           24,
-          0
+          2
         ],
         [
           52,
           24,
-          0
+          2
         ],
         [
           42,
           32,
-          0
+          2
         ],
         [
           42,
           33,
-          0
+          2
         ],
         [
           54,
           33,
-          0
+          2
         ],
         [
           41,
           34,
-          0
+          2
         ],
         [
           42,
           34,
-          0
+          4
         ],
         [
           32,
           38,
-          0
+          4
         ],
         [
           29,

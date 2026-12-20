@@ -1,0 +1,349 @@
+{
+  "id": "map_sleepless_hill",
+  "zoneId": "zone_sleepless",
+  "nameVi": "Đồi Đồng Hồ Cát",
+  "corruption": 75,
+  "tile": 40,
+  "cols": 48,
+  "rows": 27,
+  "terrain": [
+    "################################################",
+    "###########FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF######",
+    "#########FF,^^^^^^^^^^^^^^^^^^^^^^^^^^^^#FFF####",
+    "#########F^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^F####",
+    "########F,^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^FF###",
+    "########F^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^F###",
+    "########F^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^F###",
+    "########F^^^^^^FFFFFFFFFFFFFFFFFFFFFFF^^^^^^F###",
+    "########F^^^^^######F####^^^^^#FF^^^^F^^^^^^F###",
+    "########F^^^^#F#####F####^^^^^^#F^^^^FF^^^^^F###",
+    "##....##F^^^^#F#####F####^^^^^^^F^^^^sss^^^^F###",
+    "##.....#F^^^^#F#####F####^^^^^^^F^^^^sss^^^^F###",
+    "##......F^^^^#F#####F^^^^^^^,^^#F^^^^sss^^^^F###",
+    "#.......F^^^^#F#####F^^^^^,,,,,^F^^^^sss^^^^F###",
+    ",.......,^^^^#F#####F^^^^,,,,,,,F^^^^sssFFFFF###",
+    ",,,,,,,,sss^^#F#####F^^^^^,,,,,^,^^^^^FF########",
+    ",,,,,,,,sss^^#F#####F^^^^^^^,^^^,^^^^^FF########",
+    ",,,,,,,,sss^^#F#####FFF,sssssFFF,^^^^^FF########",
+    ",,,,,,,,sss^^#F#####^^^^sssss^^^^^^^^^FF########",
+    ",,,,,,,,sss^^#F#####^^^^sssss^^^^^^^^^FF########",
+    "#.......,^^^^^F#####^^^^^^^^^^^^^^^^^^FF########",
+    "##.....#F^^^^^F#####^^^^^^^^^^^^^^^^^^FF########",
+    "##.....#FFFFFFF#####^^^^^^^^^^^^^^^^^^FF########",
+    "~~~~~~~~~~~~~FFFFFFFFFFFFFFFFFFFFFFFFFFF~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+    "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+  ],
+  "spawn": {
+    "x": 2,
+    "y": 17
+  },
+  "spawns": [
+    {
+      "id": "spawn_from_sleepless_loom",
+      "nameVi": "Từ Bãi Khung Dệt",
+      "x": 1,
+      "y": 17,
+      "facing": "right"
+    }
+  ],
+  "portal": {
+    "x": 4,
+    "y": 11
+  },
+  "exits": [
+    {
+      "x": 0,
+      "y": 15,
+      "w": 1,
+      "h": 4,
+      "id": "exit_v3_w",
+      "to": "map_sleepless_loom",
+      "facing": "left",
+      "kind": "trail",
+      "arriveX": 62,
+      "arriveY": 26,
+      "arrive": "spawn_from_sleepless_hill"
+    }
+  ],
+  "props": [],
+  "groups": [
+    {
+      "id": "g_v3_a",
+      "x": 4,
+      "y": 10,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_insomnia_bat"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_insomnia_bat",
+            "enemy_yawn_toad"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_insomnia_bat",
+            "enemy_yawn_toad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_b",
+      "x": 5,
+      "y": 22,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_web_weaver"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_web_weaver",
+            "enemy_web_weaver"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_c",
+      "x": 11,
+      "y": 14,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_thistle_hedgehog"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_thistle_hedgehog",
+            "enemy_yawn_toad"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_thistle_hedgehog",
+            "enemy_yawn_toad"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_d",
+      "x": 13,
+      "y": 20,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_insomnia_bat"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_insomnia_bat",
+            "enemy_insomnia_bat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_e",
+      "x": 28,
+      "y": 21,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_web_weaver"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_web_weaver",
+            "enemy_thistle_hedgehog"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_web_weaver",
+            "enemy_thistle_hedgehog"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_f",
+      "x": 41,
+      "y": 12,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_yawn_toad"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_yawn_toad",
+            "enemy_insomnia_bat"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_yawn_toad",
+            "enemy_insomnia_bat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_g",
+      "x": 38,
+      "y": 14,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_thistle_hedgehog"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_thistle_hedgehog",
+            "enemy_thistle_hedgehog"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_h",
+      "x": 13,
+      "y": 6,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_web_weaver"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_web_weaver",
+            "enemy_insomnia_bat"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_web_weaver",
+            "enemy_insomnia_bat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_v3_boss",
+      "x": 30,
+      "y": 16,
+      "kind": "boss",
+      "pool": [
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_sleepless_moth",
+            "enemy_insomnia_bat",
+            "enemy_web_weaver"
+          ]
+        }
+      ],
+      "gift": {
+        "item_adv_exp_medium": 3,
+        "item_potion_battle": 2
+      },
+      "table": "boss_mountain"
+    }
+  ],
+  "chests": [
+    {
+      "id": "chest_v3_boss",
+      "x": 28,
+      "y": 14,
+      "table": "chest_gold_ruins",
+      "type": "gold"
+    },
+    {
+      "id": "chest_v3_a",
+      "x": 6,
+      "y": 20,
+      "table": "chest_wood_ruins",
+      "type": "wood"
+    },
+    {
+      "id": "chest_v3_hidden",
+      "x": 40,
+      "y": 13,
+      "table": "treasure_ruins",
+      "type": "hidden"
+    }
+  ],
+  "nodes": [],
+  "gates": [],
+  "covers": [
+    {
+      "id": "cover_v3_a",
+      "x": 1,
+      "y": 19,
+      "w": 5,
+      "h": 4,
+      "look": "canopy"
+    }
+  ],
+  "puzzles": [],
+  "springs": [
+    {
+      "id": "spring_v3",
+      "x": 6,
+      "y": 21
+    }
+  ],
+  "npcs": [],
+  "lore": [
+    {
+      "id": "lore_v3_glass",
+      "x": 10,
+      "y": 15,
+      "textVi": "Đồng hồ cát trên đỉnh đồi chưa bao giờ chảy hết. Bướm Đêm đậu lên đó mỗi chiều tà, và cát ngừng rơi cho đến khi nó bay đi."
+    }
+  ]
+}

@@ -2098,6 +2098,34 @@
       "h": 48,
       "layer": 2,
       "monster": "g_t4_mut"
+    },
+    {
+      "key": "ground11-0",
+      "x": 1700,
+      "y": 1380,
+      "w": 48,
+      "h": 51,
+      "ax": 24,
+      "ay": 26,
+      "layer": 1,
+      "file": "stone__dao_mai_rua__cau_mai_a_mat.png",
+      "group": "ground11-0",
+      "hiddenCover": false,
+      "onlyOpen": false
+    },
+    {
+      "key": "ground11-1",
+      "x": 1300,
+      "y": 1540,
+      "w": 48,
+      "h": 51,
+      "ax": 24,
+      "ay": 26,
+      "layer": 1,
+      "file": "stone__dao_mai_rua__cau_mai_a_mat.png",
+      "group": "ground11-1",
+      "hiddenCover": false,
+      "onlyOpen": false
     }
   ],
   "monsters": [
@@ -2399,7 +2427,9 @@
     "obj-map_turtle_fossil-off": "obj-map_turtle_fossil-off.webp",
     "obj-map_turtle_fossil-on": "obj-map_turtle_fossil-on.webp",
     "obj-exit_t4_n-locked": "obj-exit_t4_n-locked.webp",
-    "obj-exit_t4_n-open": "obj-exit_t4_n-open.webp"
+    "obj-exit_t4_n-open": "obj-exit_t4_n-open.webp",
+    "ground11-0": "walk11-stone__dao_mai_rua__cau_mai_a_mat.webp",
+    "ground11-1": "walk11-stone__dao_mai_rua__cau_mai_a_mat.webp"
   },
   "water": {
     "file": "agua",

@@ -1227,6 +1227,34 @@
       "h": 88,
       "layer": 2,
       "monster": "g_l3_boss"
+    },
+    {
+      "key": "ground11-0",
+      "x": 860,
+      "y": 220,
+      "w": 48,
+      "h": 51,
+      "ax": 24,
+      "ay": 26,
+      "layer": 1,
+      "file": "stone__thanh_den_tat__cau_cong_c_doc_mat.png",
+      "group": "ground11-0",
+      "hiddenCover": false,
+      "onlyOpen": false
+    },
+    {
+      "key": "ground11-1",
+      "x": 1220,
+      "y": 400,
+      "w": 48,
+      "h": 93,
+      "ax": 24,
+      "ay": 47,
+      "layer": 1,
+      "file": "stone__thanh_den_tat__cau_cong_c_doc_mat.png",
+      "group": "ground11-1",
+      "hiddenCover": false,
+      "onlyOpen": false
     }
   ],
   "monsters": [
@@ -1401,7 +1429,9 @@
     "obj-map_darklamp_citadel-off": "obj-map_darklamp_citadel-off.webp",
     "obj-map_darklamp_citadel-on": "obj-map_darklamp_citadel-on.webp",
     "obj-exit_l3_w-locked": "obj-exit_l3_w-locked.webp",
-    "obj-exit_l3_w-open": "obj-exit_l3_w-open.webp"
+    "obj-exit_l3_w-open": "obj-exit_l3_w-open.webp",
+    "ground11-0": "walk11-stone__thanh_den_tat__cau_cong_c_doc_mat.webp",
+    "ground11-1": "walk11-stone__thanh_den_tat__cau_cong_c_doc_mat.webp"
   },
   "water": {
     "file": "agua",

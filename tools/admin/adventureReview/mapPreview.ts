@@ -105,13 +105,16 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
       toggle('Điểm duyệt', false, on => dots.setVisible(on));
       if (cells.length) {
         const flagged = this.add.graphics().setDepth(2000002);
-        for (const [x, y, fixed] of cells) {
-          const color = fixed ? 0x29ecbf : 0xffa420;
+        for (const [x, y, status] of cells) {
+          const color = [0xffa420, 0x29ecbf, 0x60afff, 0xbd9bf8, 0xffdc58][status ?? 0] ?? 0xffa420;
           flagged.fillStyle(color, 0.28).lineStyle(2, color, 1);
           const left = x! * map.tile, top = y! * map.tile;
           flagged.fillRect(left, top, map.tile, map.tile).strokeRect(left, top, map.tile, map.tile);
         }
         toggle('So khớp lưới', false, on => flagged.setVisible(on));
+        const legend = document.createElement('small');
+        legend.textContent = 'Xanh ngọc · ô chặn thêm / Xanh lam · nền đi được / Tím · vật chặn / Vàng · mặt đi bổ sung';
+        layers.append(legend);
       }
       const group = (name: string, ids: string[]) => {
         const selected = this.children.list.filter((o): o is Phaser.GameObjects.Image =>
