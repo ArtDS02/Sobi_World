@@ -492,8 +492,9 @@
 - 20/12 11:16 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
 - 20/12 11:17 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
 - 20/12 11:20 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:24 · 23 map · ruins · Map Builder đã kiểm 3 map thêm, 0 khu mới, 4 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước 85f537be.
 ## SHA-256
-8296a2d28706d6c64b065b8b3a2e4df0cf9b6556d99af0d72b48887cc767d3d1  so-trang-thai.json
+a32ed76e90c8bcf131ebd1e4896450898db1df81e5eaf8ae30828ea0d774e24c  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

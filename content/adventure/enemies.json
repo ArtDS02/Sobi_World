@@ -899,6 +899,56 @@
       ],
       "iq": 0.88,
       "art": "enemy_chimera_wreckmaw"
+    },
+    {
+      "id": "enemy_chain_censer",
+      "nameVi": "Lư Xích",
+      "element": "METAL",
+      "stats": {
+        "hp": 524,
+        "mp": 60,
+        "atk": 64,
+        "def": 11,
+        "matk": 46,
+        "mdef": 10,
+        "spd": 18,
+        "acc": 100,
+        "eva": 14,
+        "crit": 10
+      },
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "exp": 14.8,
+      "coins": 10,
+      "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
+      "iq": 0.75,
+      "art": "enemy_chain_censer"
+    },
+    {
+      "id": "enemy_chimera_idol_warden",
+      "nameVi": "Tượng Ba Mặt",
+      "element": "METAL",
+      "tags": ["elite", "umbraflux"],
+      "stats": {
+        "hp": 1333,
+        "mp": 100,
+        "atk": 78,
+        "def": 29,
+        "matk": 54,
+        "mdef": 22,
+        "spd": 8,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell", "skill_e_shield_bash"],
+      "exp": 31.1,
+      "coins": 20,
+      "drops": [
+        { "itemId": "item_ancient_rune", "chance": 0.06, "min": 1, "max": 1 },
+        { "itemId": "item_ancient_cog", "chance": 0.08, "min": 1, "max": 1 }
+      ],
+      "iq": 0.87,
+      "art": "enemy_chimera_idol_warden"
     }
   ]
 }

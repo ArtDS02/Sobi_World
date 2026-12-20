@@ -29990,6 +29990,16 @@
       "id": "enemy_chimera_wreckmaw",
       "status": "production",
       "asset": "props/enemy_chimera_wreckmaw.png"
+    },
+    {
+      "id": "enemy_chain_censer",
+      "status": "production",
+      "asset": "props/enemy_chain_censer.png"
+    },
+    {
+      "id": "enemy_chimera_idol_warden",
+      "status": "production",
+      "asset": "props/enemy_chimera_idol_warden.png"
     }
   ],
   "buildings": [

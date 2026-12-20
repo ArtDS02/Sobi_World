@@ -34,7 +34,9 @@
     "enemies/enemy_mimic_ruins/nameVi": "Fake Chest",
     "enemies/enemy_mimic_coast/nameVi": "Fake Chest",
     "enemies/enemy_bell_angler/nameVi": "Bell Angler",
-    "enemies/enemy_chimera_wreckmaw/nameVi": "Wreckjaw Chimera"
+    "enemies/enemy_chimera_wreckmaw/nameVi": "Wreckjaw Chimera",
+    "enemies/enemy_chain_censer/nameVi": "Chain Censer",
+    "enemies/enemy_chimera_idol_warden/nameVi": "Idol Warden Chimera"
   },
   "adventure/skills.json": {
     "skills/skill_nh_bubble/nameVi": "Bubble Shot",
@@ -862,6 +864,7 @@
     "maps/map_coast_cove/spawns/spawn_from_coast_reef/nameVi": "From Coral Reef",
     "maps/map_coast_beach/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove",
     "maps/map_coast_reef/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove",
+    "maps/map_ruins_hall/spawns/spawn_from_ruins_workshop/nameVi": "From Statue Workshop",
     "maps/map_coast_reef/spawns/spawn_from_coast_sunken/nameVi": "From Sunken City",
     "maps/map_coast_cove/spawns/spawn_from_coast_whirl/nameVi": "From Whirlpool Cave",
     "maps/map_coast_sunken/nameVi": "Sunken City",
@@ -871,7 +874,11 @@
     "maps/map_coast_whirl/nameVi": "Whirlpool Cave",
     "maps/map_coast_whirl/lore/lore_c5_spiral/textVi": "The water never reaches the sea. Watch it turn long enough and it starts counting your breaths.",
     "maps/map_coast_whirl/lore/lore_c5_east/textVi": "An anchor chain left grooves in the eastern alcove. Something was tethered here to keep it from the current.",
-    "maps/map_coast_whirl/spawns/spawn_from_coast_cove/nameVi": "From Shipwreck Bay"
+    "maps/map_coast_whirl/spawns/spawn_from_coast_cove/nameVi": "From Shipwreck Bay",
+    "maps/map_ruins_workshop/nameVi": "Statue Workshop",
+    "maps/map_ruins_workshop/lore/lore_r5_mold/textVi": "The giant casting mould stands cold in the first yard. The master left halfway through a shift. The hammer is still on the bench.",
+    "maps/map_ruins_workshop/lore/lore_r5_last/textVi": "No one cleared the last yard. The unfinished statue awaits a face. Stay too long and you may feel it choosing yours.",
+    "maps/map_ruins_workshop/spawns/spawn_from_ruins_hall/nameVi": "From Rune Hall"
   },
   "adventure/props.json": {
     "props/prop_adv_forest_oak/nameVi": "Oak tree",
