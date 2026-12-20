@@ -32,7 +32,9 @@
     "enemies/enemy_mimic_forest/nameVi": "Fake Chest",
     "enemies/enemy_mimic_mountain/nameVi": "Fake Chest",
     "enemies/enemy_mimic_ruins/nameVi": "Fake Chest",
-    "enemies/enemy_mimic_coast/nameVi": "Fake Chest"
+    "enemies/enemy_mimic_coast/nameVi": "Fake Chest",
+    "enemies/enemy_bell_angler/nameVi": "Bell Angler",
+    "enemies/enemy_chimera_wreckmaw/nameVi": "Wreckjaw Chimera"
   },
   "adventure/skills.json": {
     "skills/skill_nh_bubble/nameVi": "Bubble Shot",
@@ -604,7 +606,9 @@
     "crops/crop_watermelon/nameVi": "Watermelon",
     "crops/crop_sunflower/nameVi": "Sunflower"
   },
-  "plaza/layout.json": { "placements/prop_order_board/label": "Order board" },
+  "plaza/layout.json": {
+    "placements/prop_order_board/label": "Order board"
+  },
   "shared/festivals.json": {
     "festivals/fest_harvest/nameVi": "Harvest Festival",
     "festivals/fest_harvest/descVi": "A bumper crop! Harvest plants and deliver orders to earn Festival Tokens.",
@@ -857,7 +861,17 @@
     "maps/map_coast_beach/spawns/spawn_from_coast_reef/nameVi": "From Coral Reef",
     "maps/map_coast_cove/spawns/spawn_from_coast_reef/nameVi": "From Coral Reef",
     "maps/map_coast_beach/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove",
-    "maps/map_coast_reef/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove"
+    "maps/map_coast_reef/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove",
+    "maps/map_coast_reef/spawns/spawn_from_coast_sunken/nameVi": "From Sunken City",
+    "maps/map_coast_cove/spawns/spawn_from_coast_whirl/nameVi": "From Whirlpool Cave",
+    "maps/map_coast_sunken/nameVi": "Sunken City",
+    "maps/map_coast_sunken/lore/lore_c4_wall/textVi": "Every courtyard once had a name. The tide took those names. Only the walls remember where one ended and the next began.",
+    "maps/map_coast_sunken/lore/lore_c4_gate/textVi": "The gate faces east, where the sea reclaimed its borrowed streets. The last watchman still stands there, his shell full of salt.",
+    "maps/map_coast_sunken/spawns/spawn_from_coast_reef/nameVi": "From Coral Reef",
+    "maps/map_coast_whirl/nameVi": "Whirlpool Cave",
+    "maps/map_coast_whirl/lore/lore_c5_spiral/textVi": "The water never reaches the sea. Watch it turn long enough and it starts counting your breaths.",
+    "maps/map_coast_whirl/lore/lore_c5_east/textVi": "An anchor chain left grooves in the eastern alcove. Something was tethered here to keep it from the current.",
+    "maps/map_coast_whirl/spawns/spawn_from_coast_cove/nameVi": "From Shipwreck Bay"
   },
   "adventure/props.json": {
     "props/prop_adv_forest_oak/nameVi": "Oak tree",

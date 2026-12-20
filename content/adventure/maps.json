@@ -5020,10 +5020,10 @@
         "~~~~~~~~~~~~~~~~~..=.#,...##....~~~#~~~~~~~....................#########",
         "~~~~~~~~~~~~~~~~.=...............~~~~~~~~~~~~.....==.,.=.......#########",
         "~~~~~~~~~~~#~~~~=..............==~~~~~####~~~~~~~~~=##===.......########",
-        "~~~~~~~~~~~~#~~~=..............=~~~~=######=~~~~~~==.==~=........#######",
-        "~~~~~~~~~~~~~~~==.===.......=====~~==######==~~~======~~~........#######",
-        "~~~~~~~~..~~~~==.==~.......,=~======########==~=====~~~~~~~#~....#######",
-        "~~~~........======~~.....,..~~~~==####=~#####=====~~~~~~~~~~~~~~~~~~~###",
+        "~~~~~~~~~~~~#~~~=..............=~~~~=######=~~~~~~==.==~=........######.",
+        "~~~~~~~~~~~~~~~==.===.......=====~~==######==~~~======~~~........######.",
+        "~~~~~~~~..~~~~==.==~.......,=~======########==~=====~~~~~~~#~...........",
+        "~~~~........======~~.....,..~~~~==####=~#####=====~~~~~~~~~~~~~~~~~~~##.",
         "~~..,..........=~~~~~......~~~~~~=######.######.=~~~~~~~~~~##~~~~~~~~~~~",
         "~..............=~~~~~~#~~~~~~~~~~=#############.=~~~~~~~######~~~~~~~~~~",
         "~.............,.~~~~~~~~~~~~~~~~#=###.....####,..~~~~~~~##~######~~~~~~~",
@@ -5075,6 +5075,19 @@
           "arriveY": 1,
           "kind": "shore",
           "facing": "down",
+          "arrive": "spawn_from_coast_reef"
+        },
+        {
+          "x": 71,
+          "y": 13,
+          "w": 1,
+          "h": 4,
+          "id": "exit_c2_sunken",
+          "to": "map_coast_sunken",
+          "facing": "right",
+          "kind": "shore",
+          "arriveX": 1,
+          "arriveY": 15,
           "arrive": "spawn_from_coast_reef"
         }
       ],
@@ -5314,7 +5327,8 @@
       },
       "spawns": [
         { "id": "spawn_from_coast_beach", "nameVi": "Từ Bãi Vỏ Sò", "x": 1, "y": 20, "facing": "right" },
-        { "id": "spawn_from_coast_cove", "nameVi": "Từ Vịnh Đắm Tàu", "x": 36, "y": 38, "facing": "up" }
+        { "id": "spawn_from_coast_cove", "nameVi": "Từ Vịnh Đắm Tàu", "x": 36, "y": 38, "facing": "up" },
+        { "id": "spawn_from_coast_sunken", "nameVi": "Từ Thành Chìm", "x": 70, "y": 15, "facing": "left" }
       ]
     },
     {
@@ -5357,7 +5371,7 @@
         "######.,#,......#####~~~~~~~~~~~~~~~.......,,..~~~~~~~~.......##",
         "##########......######~~~~~~~~~~~~~~~~~~~....~~~~~~~~~........##",
         "###########,..########~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~........###",
-        "#######################~~~~~~~~~~~~~~~~~~~~~~~~~~~~##.......####",
+        "############..#########~~~~~~~~~~~~~~~~~~~~~~~~~~~~##.......####",
         "######################...~~~~~~~~~~~~~~~~~~~~~~~~~####.....#####",
         "######################...#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#########",
         "######################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~####",
@@ -5390,6 +5404,19 @@
           "arriveY": 38,
           "kind": "shore",
           "facing": "up",
+          "arrive": "spawn_from_coast_cove"
+        },
+        {
+          "x": 12,
+          "y": 31,
+          "w": 2,
+          "h": 1,
+          "id": "exit_c3_whirl",
+          "to": "map_coast_whirl",
+          "facing": "right",
+          "kind": "tunnel",
+          "arriveX": 1,
+          "arriveY": 20,
           "arrive": "spawn_from_coast_cove"
         }
       ],
@@ -5569,7 +5596,544 @@
       },
       "spawns": [
         { "id": "spawn_from_coast_beach", "nameVi": "Từ Bãi Vỏ Sò", "x": 1, "y": 10, "facing": "right" },
-        { "id": "spawn_from_coast_reef", "nameVi": "Từ Rạn San Hô", "x": 36, "y": 1, "facing": "down" }
+        { "id": "spawn_from_coast_reef", "nameVi": "Từ Rạn San Hô", "x": 36, "y": 1, "facing": "down" },
+        { "id": "spawn_from_coast_whirl", "nameVi": "Từ Hang Xoáy Nước", "x": 13, "y": 30, "facing": "left" }
+      ]
+    },
+    {
+      "id": "map_coast_sunken",
+      "zoneId": "zone_coast",
+      "nameVi": "Thành Chìm",
+      "corruption": 55,
+      "tile": 40,
+      "cols": 72,
+      "rows": 40,
+      "terrain": [
+        "########################################################################",
+        "########################################################################",
+        "######FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#####FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#",
+        "######F~~~~~~~~FF.....#..FF~~~~~~~~F#####F######..FF~~~~~~~~FF######..F#",
+        "######F~~~~~~~~FF........FF~~~~~~~~F#####F#.......FF~~~~~~~~FF#.......F#",
+        "######F~~~~~~~~FF........##~~~~~~~~F#####F#......#FF~~~~~~~~FF#.......F#",
+        "######F~~~~~~~~FF........##~~~~~~~~F#####F........FF~~~~~~~~FF........F#",
+        "######F~~~~~~~~FF........FF~~~~~~~~F#####F........FF~~~~~~~~FF........F#",
+        "######F~~~~~~~~FF........FF~~~~~~~~F#####FF.....,FFF~~~~~~~~FF........F#",
+        "######FFFFFFFFFFF,....#FFFFFFFFFFFFF########....,##FFFFFFFFFFF,.....,FF#",
+        "######FFFFFFFFFFF,....#FFFFFFFFFFFFF,,,,,FF#....,,FFFFFFFFFFFF,.....,,F#",
+        "######F######..F,........FF~~~~~~~~F,,,,,F#.......FF~~~~~~~~FF........F#",
+        "######F#.......#.........FF~~~~~~~~F,,,,#F#.......FF~~~~~~~~FF........F#",
+        ",,,###F..................FF~~~~~~~~F#,,,#F#......###~~~~~~~~F,.......#F#",
+        ",,,,##F..................FF~~~~~~~~F~,,,~F#......###~~~~~~~..........#F#",
+        ",,,,##F..................FF~~~~~~~~F~,,,#F........FF~~~~~~~...........F#",
+        ",,,,##F........#.........FFFFFFFFFFF~,,,#F........FF~~~~~~~...........F#",
+        ",,,,,,,,.....FFFF,.....FFF##########~,,,,FF....#FFFFFFFFFF,........FFFF#",
+        ",,,,,,,,,,,,,,#,,,,,,,,,####~~~~~~~~,,,,,,,,,,,,,##,,,,,,,,,,,,,########",
+        "~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,########",
+        "~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,########",
+        "~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,########",
+        "~#,,,,,,,,,,,,,,,,,,,,,,,#~~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,########",
+        "~~~###F,.....,,,,,,,,,,,FFFF#....,,,,,,,,,,,,,,,,,,,,.....,,,,..FFFFFFF#",
+        "~~~###F.......#FF~~~~~~~~FF~.......,,,,,,,~~~~~~~~FF#......,..........F#",
+        "~~~###F.......#FF~~~~~~~~FF~.......,,,,,,,~~~~~~~~FF#.................F#",
+        "~~~###F.......###~~~~~~~~FF~.......F#,,,,F~~~~~~~~FF..................F#",
+        "~~~###F.......###~~~~~~~~FF#.......F,,,,#F~~~~~~~~FF.................#F#",
+        "~~~###F........FF~~~~~~~~FF........F,,,,#F~~~~~~~~FF..................F#",
+        "~~~###F####....FF~~~~~~~~FF.....#..F#,,,#F~~~~~~~~FF..............#...F#",
+        "~~~###FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,,,,,FFFFFFFFFFFF.....,,#FFFFFFFFFF#",
+        "~~~###FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF,,~,,FFFFFFFFFFFF#....FFFFFFFFFFFFF#",
+        "~~~###F~~~~~~~~FF~~~~~~~~FF~~~~~~~~F#####F~~~~~~~~FF#......#FF~~~~~~~~F#",
+        "~~~###F~~~~~~~~FF~~~~~~~~FF~~~~~~~~F#####F~~~~~~~~FF#......#FF~~~~~~~~F#",
+        "~~~###F~~~~~~~~FF~~~~~~~~FF~~~~~~~~F#####F~~~~~~~~FF.......#FF~~~~~~~~F#",
+        "~~~###F~~~~~~~~FF~~~~~~~~FF~~~~~~~~F#####F~~~~~~~~FF.......#FF~~~~~~~~F#",
+        "~~~###F~~~~~~~~FF~~~~~~~~FF~~~~~~~~F#####F~~~~~~~~FF........FF~~~~~~~~F#",
+        "~~~##~F~~~~~~~~FF~~~~~~~~FF~~~~~~~~F#####F~~~~~~~~FF...###..FF~~~~~~~~F#",
+        "~~~##~FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#####FFFFFFFFFFFFFFFFFFFFFFFFFFFFFF#",
+        "~~~##~~~~~~~~~~~~~~~~###################################################"
+      ],
+      "spawn": { "x": 2, "y": 20 },
+      "spawns": [
+        { "id": "spawn_from_coast_reef", "nameVi": "Từ Rạn San Hô", "x": 1, "y": 15, "facing": "right" }
+      ],
+      "portal": { "x": 7, "y": 19 },
+      "exits": [
+        {
+          "x": 0,
+          "y": 13,
+          "w": 1,
+          "h": 4,
+          "id": "exit_c4_w",
+          "to": "map_coast_reef",
+          "facing": "left",
+          "kind": "shore",
+          "arriveX": 70,
+          "arriveY": 15,
+          "arrive": "spawn_from_coast_sunken"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_c4_a",
+          "x": 21,
+          "y": 5,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_bell_angler"] },
+            { "weight": 2, "enemies": ["enemy_bell_angler", "enemy_bell_angler"] }
+          ]
+        },
+        {
+          "id": "g_c4_b",
+          "x": 46,
+          "y": 5,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_coral_eel"] },
+            { "weight": 2, "enemies": ["enemy_coral_eel", "enemy_bell_angler"] },
+            { "weight": 1, "enemies": ["enemy_coral_eel", "enemy_bell_angler"] }
+          ]
+        },
+        {
+          "id": "g_c4_c",
+          "x": 11,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_bell_angler"] },
+            { "weight": 2, "enemies": ["enemy_bell_angler", "enemy_coral_eel"] },
+            { "weight": 1, "enemies": ["enemy_bell_angler", "enemy_coral_eel"] }
+          ]
+        },
+        {
+          "id": "g_c4_d",
+          "x": 66,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_coral_eel"] },
+            { "weight": 2, "enemies": ["enemy_coral_eel", "enemy_coral_eel"] }
+          ]
+        },
+        {
+          "id": "g_c4_e",
+          "x": 11,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_bell_angler"] },
+            { "weight": 2, "enemies": ["enemy_bell_angler", "enemy_bell_angler"] }
+          ]
+        },
+        {
+          "id": "g_c4_f",
+          "x": 31,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_coral_eel"] },
+            { "weight": 2, "enemies": ["enemy_coral_eel", "enemy_bell_angler"] },
+            { "weight": 1, "enemies": ["enemy_coral_eel", "enemy_bell_angler"] }
+          ]
+        },
+        {
+          "id": "g_c4_g",
+          "x": 56,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_bell_angler"] },
+            { "weight": 2, "enemies": ["enemy_bell_angler", "enemy_coral_eel"] },
+            { "weight": 1, "enemies": ["enemy_bell_angler", "enemy_coral_eel"] }
+          ]
+        },
+        {
+          "id": "g_c4_h",
+          "x": 66,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_coral_eel"] },
+            { "weight": 2, "enemies": ["enemy_coral_eel", "enemy_coral_eel"] }
+          ]
+        },
+        {
+          "id": "g_c4_i",
+          "x": 14,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_bell_angler"] },
+            { "weight": 2, "enemies": ["enemy_bell_angler", "enemy_coral_eel"] },
+            { "weight": 1, "enemies": ["enemy_bell_angler", "enemy_coral_eel"] }
+          ]
+        },
+        {
+          "id": "g_c4_j",
+          "x": 26,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_coral_eel"] },
+            { "weight": 2, "enemies": ["enemy_coral_eel", "enemy_coral_eel"] }
+          ]
+        },
+        {
+          "id": "g_c4_k",
+          "x": 46,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_bell_angler"] },
+            { "weight": 2, "enemies": ["enemy_bell_angler", "enemy_bell_angler"] }
+          ]
+        },
+        {
+          "id": "g_c4_l",
+          "x": 57,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_coral_eel"] },
+            { "weight": 2, "enemies": ["enemy_coral_eel", "enemy_bell_angler"] },
+            { "weight": 1, "enemies": ["enemy_coral_eel", "enemy_bell_angler"] }
+          ]
+        },
+        {
+          "id": "g_c4_elite",
+          "x": 46,
+          "y": 13,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_shell_knight", "enemy_coral_eel"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        },
+        {
+          "id": "g_c4_boss",
+          "x": 56,
+          "y": 35,
+          "kind": "subboss",
+          "corruption": 4,
+          "pool": [{ "weight": 1, "enemies": ["enemy_shell_knight", "enemy_shell_knight"] }],
+          "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
+        },
+        {
+          "id": "g_c4_mimic",
+          "x": 66,
+          "y": 5,
+          "kind": "special",
+          "disguise": "chest",
+          "pool": [{ "weight": 1, "enemies": ["enemy_mimic_coast"] }]
+        },
+        {
+          "id": "g_c4_mut",
+          "x": 21,
+          "y": 13,
+          "kind": "mutant",
+          "element2": "LIGHTNING",
+          "pool": [{ "weight": 1, "enemies": ["enemy_coral_eel"] }]
+        }
+      ],
+      "chests": [
+        { "id": "chest_c4_a", "x": 8, "y": 15, "table": "chest_wood_coast", "type": "wood" },
+        { "id": "chest_c4_b", "x": 28, "y": 28, "table": "chest_wood_coast", "type": "wood" },
+        { "id": "chest_c4_c", "x": 49, "y": 7, "table": "treasure_coast", "type": "silver" },
+        { "id": "chest_c4_hidden", "x": 9, "y": 27, "table": "treasure_coast", "type": "hidden" },
+        { "id": "chest_c4_vault", "x": 54, "y": 36, "table": "chest_gold_coast", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_c4_a", "x": 33, "y": 28, "kind": "herb", "table": "herbs" },
+        { "id": "ore_c4_b", "x": 67, "y": 28, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [],
+      "covers": [
+        { "id": "cover_c4_a", "x": 7, "y": 24, "w": 6, "h": 4, "look": "roof" },
+        { "id": "cover_c4_b", "x": 17, "y": 3, "w": 6, "h": 3, "look": "roof" }
+      ],
+      "puzzles": [],
+      "springs": [{ "id": "spring_c4", "x": 18, "y": 15 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_c4_wall",
+          "x": 43,
+          "y": 7,
+          "textVi": "Mỗi sân của thành chìm từng có một cái tên, và triều lên thì cái tên ấy cũng chìm theo. Chỉ những bức tường còn nhớ ranh giới."
+        },
+        {
+          "id": "lore_c4_gate",
+          "x": 62,
+          "y": 24,
+          "textVi": "Cổng thành mở về phía đông, nơi biển lấy lại những con phố đã mượn. Người gác cổng cuối cùng vẫn đứng đó, vỏ ốc đầy muối."
+        }
+      ]
+    },
+    {
+      "id": "map_coast_whirl",
+      "zoneId": "zone_coast",
+      "nameVi": "Hang Xoáy Nước",
+      "corruption": 60,
+      "tile": 40,
+      "cols": 72,
+      "rows": 40,
+      "terrain": [
+        "########################################################################",
+        "########################################################################",
+        "########################################################################",
+        "########################################################################",
+        "#####################,,,,,,,#################,,,,,,,####################",
+        "##############..####,,,,,,,,,###############,,,,,,,,,###################",
+        "########.,,,,,,.####,,,,,,,,,,,,,,#####,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,##,,,,,,,,,,,,,,#####,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,,,,,,,,,,,,,,,###################",
+        "#########..,,,,,,,,,,,,,,,,,,,,,.........,,,,,,,,,,,,###################",
+        "##############,,,,,,,,,,,,,,,,#########..~~,,,,,,,,,####################",
+        "#################,,,,,,,,,,,,~~~~~~~~~~~~~~~,,,,,,,#####################",
+        "####################,,,,,,,,~~~~~~~~~~~~~~~~~,,,,,,####..########..#####",
+        "#####################,,,,,,,~~~~~~~~~~~~~~~~~,,,,,,,###............#####",
+        "#####################,,,,,,~~~~~~~~~#~~~~~~~~~,,,,,,###...........######",
+        "#####################,,,,,,~~~~~~~###..~~~~~~~,,,,,,###............#####",
+        ",,,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~~#.....#~~~~~~,,,,,,,,,,,,,........#####",
+        ",,,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~~#.....#~~~~~~,,,,,,,,,,,,,........#####",
+        ",,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~~##.....##~~~~~~,,,,,,,,,,,,.......######",
+        ",,,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~~.......~~~~~~,,,,,,,,,,,,,.......######",
+        ",,,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~~.......~~~~~~,,,,,,,,,,,,,.......######",
+        "#####################,,,,,,~~~~~~~.....~~~~~~~,,,,,,###...........######",
+        "#####################,,,,,,~~~~~~~=====~~~~~~~,,,,,,###...........######",
+        "#####################,,,,,,,~~~~~~=====~~~~~~,,,,,,,##.............#####",
+        "######################,,,,,,~~~~~~=====~~~~~~,,,,,,###..###..###...#####",
+        "####################,,,,,,,,,~~~~~=====~~~~~,,,,,,,#####################",
+        "#################,,,,,,,,,,,,,~~~~=====~~~~,,,,,,,,,####################",
+        "##############,,,,,,,,,,,,,,,,,,~~=====~~,,,,,,,,,,,,###################",
+        "#########..,,,,,,,,,,,,,,,,,,,,,,,.....,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###################",
+        "########.,,,,,,,,,##,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###################",
+        "########.,,,,,,..###,,,,,,,,,##,,,,,,,,,,,##,,,,,,,,,###################",
+        "#########.......#####,,,,,,,#################,,,,,,,####################",
+        "########################################################################",
+        "########################################################################",
+        "########################################################################"
+      ],
+      "spawn": { "x": 3, "y": 20 },
+      "spawns": [
+        { "id": "spawn_from_coast_cove", "nameVi": "Từ Vịnh Đắm Tàu", "x": 1, "y": 20, "facing": "right" }
+      ],
+      "portal": { "x": 6, "y": 19 },
+      "exits": [
+        {
+          "x": 0,
+          "y": 18,
+          "w": 1,
+          "h": 4,
+          "id": "exit_c5_w",
+          "to": "map_coast_cove",
+          "facing": "left",
+          "kind": "tunnel",
+          "arriveX": 13,
+          "arriveY": 30,
+          "arrive": "spawn_from_coast_whirl"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_c5_a",
+          "x": 48,
+          "y": 27,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_brine_wraith"] },
+            { "weight": 2, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] },
+            { "weight": 1, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] }
+          ]
+        },
+        {
+          "id": "g_c5_b",
+          "x": 43,
+          "y": 32,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_drift_jelly"] },
+            { "weight": 2, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] },
+            { "weight": 1, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] }
+          ]
+        },
+        {
+          "id": "g_c5_c",
+          "x": 29,
+          "y": 32,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_brine_wraith"] },
+            { "weight": 2, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] },
+            { "weight": 1, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] }
+          ]
+        },
+        {
+          "id": "g_c5_d",
+          "x": 24,
+          "y": 27,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_drift_jelly"] },
+            { "weight": 2, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] },
+            { "weight": 1, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] }
+          ]
+        },
+        {
+          "id": "g_c5_e",
+          "x": 24,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_brine_wraith"] },
+            { "weight": 2, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] },
+            { "weight": 1, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] }
+          ]
+        },
+        {
+          "id": "g_c5_f",
+          "x": 29,
+          "y": 8,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_drift_jelly"] },
+            { "weight": 2, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] },
+            { "weight": 1, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] }
+          ]
+        },
+        {
+          "id": "g_c5_g",
+          "x": 43,
+          "y": 8,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_brine_wraith"] },
+            { "weight": 2, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] },
+            { "weight": 1, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] }
+          ]
+        },
+        {
+          "id": "g_c5_h",
+          "x": 48,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_drift_jelly"] },
+            { "weight": 2, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] },
+            { "weight": 1, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] }
+          ]
+        },
+        {
+          "id": "g_c5_i",
+          "x": 12,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_drift_jelly"] },
+            { "weight": 2, "enemies": ["enemy_drift_jelly", "enemy_drift_jelly"] }
+          ]
+        },
+        {
+          "id": "g_c5_j",
+          "x": 10,
+          "y": 11,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_brine_wraith"] },
+            { "weight": 2, "enemies": ["enemy_brine_wraith", "enemy_brine_wraith"] }
+          ]
+        },
+        {
+          "id": "g_c5_k",
+          "x": 10,
+          "y": 30,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_drift_jelly"] },
+            { "weight": 2, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] },
+            { "weight": 1, "enemies": ["enemy_drift_jelly", "enemy_brine_wraith"] }
+          ]
+        },
+        {
+          "id": "g_c5_l",
+          "x": 62,
+          "y": 17,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_brine_wraith"] },
+            { "weight": 2, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] },
+            { "weight": 1, "enemies": ["enemy_brine_wraith", "enemy_drift_jelly"] }
+          ]
+        },
+        {
+          "id": "g_c5_elite",
+          "x": 61,
+          "y": 22,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_shell_knight", "enemy_brine_wraith"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        },
+        {
+          "id": "g_c5_boss",
+          "x": 36,
+          "y": 34,
+          "kind": "subboss",
+          "corruption": 4,
+          "pool": [{ "weight": 1, "enemies": ["enemy_shell_knight", "enemy_shell_knight"] }],
+          "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
+        },
+        {
+          "id": "g_c5_night",
+          "x": 13,
+          "y": 9,
+          "kind": "special",
+          "when": "night",
+          "pool": [{ "weight": 1, "enemies": ["enemy_chimera_wreckmaw"] }]
+        },
+        {
+          "id": "g_c5_mut",
+          "x": 12,
+          "y": 33,
+          "kind": "mutant",
+          "element2": "DARK",
+          "pool": [{ "weight": 1, "enemies": ["enemy_drift_jelly"] }]
+        }
+      ],
+      "chests": [
+        { "id": "chest_c5_a", "x": 36, "y": 20, "table": "treasure_coast", "type": "silver" },
+        { "id": "chest_c5_b", "x": 8, "y": 6, "table": "chest_wood_coast", "type": "wood" },
+        { "id": "chest_c5_c", "x": 8, "y": 34, "table": "chest_wood_coast", "type": "wood" },
+        { "id": "chest_c5_hidden", "x": 65, "y": 25, "table": "treasure_coast", "type": "hidden" },
+        { "id": "chest_c5_vault", "x": 39, "y": 35, "table": "chest_gold_coast", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_c5_a", "x": 14, "y": 18, "kind": "herb", "table": "herbs" },
+        { "id": "ore_c5_b", "x": 50, "y": 28, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [],
+      "covers": [
+        { "id": "cover_c5_a", "x": 11, "y": 5, "w": 5, "h": 3, "look": "rock" },
+        { "id": "cover_c5_b", "x": 11, "y": 32, "w": 5, "h": 3, "look": "rock" }
+      ],
+      "puzzles": [],
+      "springs": [{ "id": "spring_c5", "x": 59, "y": 25 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_c5_spiral",
+          "x": 9,
+          "y": 7,
+          "textVi": "Nước trong hang không chảy ra biển, nó chỉ xoay. Ai nhìn đủ lâu sẽ thấy cả vòng xoáy đang đếm nhịp thở của người đứng bờ."
+        },
+        {
+          "id": "lore_c5_east",
+          "x": 66,
+          "y": 18,
+          "textVi": "Hốc phía đông còn vết xích neo. Có thứ gì đó từng bị buộc ở đây để vòng xoáy không kéo nó đi."
+        }
       ]
     }
   ]

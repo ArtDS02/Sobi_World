@@ -159,7 +159,8 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "duong_dan": "#/adventure-review/maps/map_coast_whirl"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_mountain_mine": {
   "ten": "Mỏ Quặng Bỏ Hoang",
@@ -808,7 +809,8 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "duong_dan": "#/adventure-review/maps/map_coast_sunken"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_ruins_workshop": {
   "ten": "Xưởng Tượng",
@@ -4006,7 +4008,8 @@
    "gameplay": false,
    "he": "DARK",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/abyss_kraken": {
   "ten": "Bạch Tuộc Vực Thẳm",
@@ -6591,7 +6594,8 @@
    "gameplay": false,
    "he": "WATER",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/chimera_idol_warden": {
   "ten": "Tượng Ba Mặt",

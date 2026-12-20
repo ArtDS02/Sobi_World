@@ -79,9 +79,9 @@ export const buildingRowSchema = z.object({
 
 export const environmentRowSchema = z.object({
   ...base,
-  asset: assetPath,
+  asset: z.union([assetPath, z.string().regex(/^environment\/bg_battle_[a-z0-9_]+\.webp$/)]),
   tile: z.boolean().optional(),
-});
+}).refine((r) => !r.asset.endsWith('.webp') || r.asset.endsWith('/' + r.id + '.webp'));
 
 export const uiRowSchema = z.object({ ...base, asset: assetPath });
 

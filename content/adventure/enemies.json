@@ -849,6 +849,56 @@
       "iq": 0.85,
       "art": "enemy_mimic_coast",
       "tags": ["elite"]
+    },
+    {
+      "id": "enemy_bell_angler",
+      "nameVi": "Cá Chuông Chìm",
+      "element": "DARK",
+      "stats": {
+        "hp": 662,
+        "mp": 60,
+        "atk": 50,
+        "def": 13,
+        "matk": 72,
+        "mdef": 13,
+        "spd": 13,
+        "acc": 100,
+        "eva": 8,
+        "crit": 6
+      },
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "exp": 16.2,
+      "coins": 10,
+      "drops": [{ "itemId": "item_beast_fang", "chance": 0.2, "min": 1, "max": 1 }],
+      "iq": 0.75,
+      "art": "enemy_bell_angler"
+    },
+    {
+      "id": "enemy_chimera_wreckmaw",
+      "nameVi": "Hàm Tàu Đắm",
+      "element": "WATER",
+      "tags": ["elite", "umbraflux"],
+      "stats": {
+        "hp": 1404,
+        "mp": 100,
+        "atk": 81,
+        "def": 30,
+        "matk": 56,
+        "mdef": 23,
+        "spd": 8,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_bubble", "skill_e_tide_slap", "skill_e_whirlpool"],
+      "exp": 32.7,
+      "coins": 21,
+      "drops": [
+        { "itemId": "item_mountain_ore", "chance": 0.5, "min": 1, "max": 2 },
+        { "itemId": "item_ancient_cog", "chance": 0.3, "min": 1, "max": 1 }
+      ],
+      "iq": 0.88,
+      "art": "enemy_chimera_wreckmaw"
     }
   ]
 }

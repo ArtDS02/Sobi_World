@@ -29980,6 +29980,16 @@
       "id": "adv_spell_water",
       "status": "production",
       "asset": "props/combat/adventure/spells/adv_spell_water.png"
+    },
+    {
+      "id": "enemy_bell_angler",
+      "status": "production",
+      "asset": "props/enemy_bell_angler.png"
+    },
+    {
+      "id": "enemy_chimera_wreckmaw",
+      "status": "production",
+      "asset": "props/enemy_chimera_wreckmaw.png"
     }
   ],
   "buildings": [

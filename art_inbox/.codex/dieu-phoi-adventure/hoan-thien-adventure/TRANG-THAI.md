@@ -487,8 +487,13 @@
 - 20/12 02:29 · C · 81 loài, 91 hồ sơ, 962 hành động, 3848 WebP. Chín ký hiệu và đồng hồ vòng phép. Giữ 3 bộ đã căn đợt 06. Kiểm trận thật trong tran/live. Mốc trước 90a46ed8.
 - 20/12 02:42 · D · N12 đạt 107/107 sau khi chỉnh lớp tối ngoài đường 6 map. Báo vị trí lúc dừng m2d dev ngay. 41 map, 1347 ảnh điểm duyệt, 81 loài. Phiếu tại tools/admin/data/adventure-review, không kèm phiếu cá nhân trong Git. Đã kiểm lại 4122 vị trí giả lập. Mốc trước 59dfd341.
 - 20/12 02:55 · E · C 59dfd341, D be13fc4a. Đã kiểm build, assets:release, E2E 2/2, admin, 107 ảnh xám, 36 mẫu nước, save tạm. Chưa chứng nhận đủ N1–N16 cho 41 map. Có khung chậm trên 25 ms. Duyệt tại /admin.html#/adventure-review. Số đo trong dot-codex-20261220-09/kiem/ket-qua.json. Mốc trước be13fc4a.
+- 20/12 11:11 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:15 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:16 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:17 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
+- 20/12 11:20 · 23 map · coast · Map Builder đã kiểm 2 map thêm, 0 khu mới, 2 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước a1cfe15a.
 ## SHA-256
-0c7332a84d089e97faeba9ca8e9a266753ea4d537f67bdbfbd32f41bc19b96b7  so-trang-thai.json
+8296a2d28706d6c64b065b8b3a2e4df0cf9b6556d99af0d72b48887cc767d3d1  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

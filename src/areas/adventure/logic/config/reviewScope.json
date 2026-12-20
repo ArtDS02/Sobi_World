@@ -1,0 +1,88 @@
+{
+  "maps": [
+    "map_coast_sunken",
+    "map_coast_whirl"
+  ],
+  "zones": [],
+  "enemies": [
+    "enemy_bell_angler",
+    "enemy_chimera_wreckmaw"
+  ],
+  "events": [],
+  "connections": {
+    "map_coast_reef": {
+      "restore": [
+        [
+          71,
+          13,
+          "#"
+        ],
+        [
+          71,
+          14,
+          "#"
+        ],
+        [
+          65,
+          15,
+          "#"
+        ],
+        [
+          66,
+          15,
+          "#"
+        ],
+        [
+          67,
+          15,
+          "#"
+        ],
+        [
+          68,
+          15,
+          "#"
+        ],
+        [
+          69,
+          15,
+          "#"
+        ],
+        [
+          70,
+          15,
+          "#"
+        ],
+        [
+          71,
+          15,
+          "#"
+        ],
+        [
+          71,
+          16,
+          "#"
+        ]
+      ],
+      "spawns": [
+        "spawn_from_coast_sunken"
+      ]
+    },
+    "map_coast_cove": {
+      "restore": [
+        [
+          12,
+          31,
+          "#"
+        ],
+        [
+          13,
+          31,
+          "#"
+        ]
+      ],
+      "spawns": [
+        "spawn_from_coast_whirl"
+      ]
+    }
+  }
+}

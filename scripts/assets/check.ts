@@ -28,30 +28,11 @@ import { layoutFileSchema } from '../../content/schemas/farm/layout';
 import { plazaLayoutSchema } from '../../content/schemas/plaza/layout';
 import characterRaw from '../../content/shared/character.json';
 
+import { arenaIssue, battleFrameIssue } from './adventureWebp';
+
 const FEET_TOLERANCE = 0.02;
 const OPAQUE = 16; // alpha above this counts as painted
 const FILE_NAME = /^[a-z0-9_]+\.(png|ogg|mp3|json)$/;
-
-// Static Adventure battle frames use extended WebP with a separate, lossless alpha plane.
-function battleFrameIssue(data: Buffer): string | null {
-  const tag = (i: number) => data.toString('ascii', i, i + 4);
-  if (data.length < 58 || tag(0) !== 'RIFF' || data.readUInt32LE(4) + 8 !== data.length ||
-      tag(8) !== 'WEBP' || tag(12) !== 'VP8X' || data.readUInt32LE(16) !== 10)
-    return 'invalid extended WebP';
-  const side = data.readUIntLE(24, 3) + 1;
-  if ((side !== 512 && side !== 1024) || data.readUIntLE(27, 3) + 1 !== side)
-    return 'expected a 512 or 1024 square frame';
-  if (data[20] !== 0x10 || tag(30) !== 'ALPH' || data.readUInt32LE(34) < 2)
-    return 'expected a static WebP with alpha';
-  const alpha = data.readUInt32LE(34);
-  const pos = 38 + alpha + (alpha % 2);
-  if (pos + 18 > data.length || tag(pos) !== 'VP8 ') return 'missing VP8 colour data';
-  const size = data.readUInt32LE(pos + 4);
-  if (pos + 8 + size + (size % 2) !== data.length || data.readUIntBE(pos + 11, 3) !== 0x9d012a ||
-      data.readUInt16LE(pos + 14) !== side || data.readUInt16LE(pos + 16) !== side)
-    return 'invalid VP8 frame or dimensions';
-  return null;
-}
 
 type Row = AssetManifest[ManifestSection][number];
 
@@ -237,14 +218,16 @@ export function checkAssets(
         referenced.add(full);
         const name = path.split('/').pop()!;
         const battleFrame = section === 'props' && path.startsWith('props/combat/adventure/') && path.endsWith('.webp');
-        if (!FILE_NAME.test(name) && !(battleFrame && /^adv_enemy_[a-z0-9_]+_[1-4]\.webp$/.test(name)))
+        const arena = section === 'environment' && path.endsWith('.webp');
+        // The manifest schema restricts WebP to these rows and requires an exact id match.
+        if (!FILE_NAME.test(name) && !battleFrame && !arena)
           errors.push(`${row.id}: file name "${name}" is not lowercase snake_case`);
         if (!existsSync(full)) {
           errors.push(`${row.id}: missing file ${path}`);
           continue;
         }
-        if (battleFrame) {
-          const issue = battleFrameIssue(readFileSync(full));
+        if (battleFrame || arena) {
+          const issue = (arena ? arenaIssue : battleFrameIssue)(readFileSync(full));
           if (issue) errors.push(`${row.id}: ${path} ${issue}`);
           continue;
         }
