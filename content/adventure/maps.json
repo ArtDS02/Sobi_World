@@ -3697,10 +3697,10 @@
         "#,,,,^^,^^F^^^^FFF,^^^^,FFFF##....=~~==########..,,,,###################",
         "#.,,,^^,^^FFFFFFFFF^,FFFFFF##...##=~~==#######....,,####################",
         "#....,^FF#FFFFFFFFFFFFFFF####...###~~~########...,######################",
-        "#.,,.,F#FFFF#####F##FF#######.,####~~########,...,######################",
-        "#..##FF#FF#F################,.,###~~~#######,...,#######################",
-        "###############,...########..,,,#~~~~###,,,,,...,,######################",
-        "##############,,..,,,..,,,,..,,,=~~~==.,,,,,,...,,,,,.##################",
+        "..,,.,F#FFFF#####F##FF#######.,####~~########,...,######################",
+        "...##FF#FF#F################,.,###~~~#######,...,#######################",
+        "..#############,...########..,,,#~~~~###,,,,,...,,######################",
+        ".#############,,..,,,..,,,,..,,,=~~~==.,,,,,,...,,,,,.##################",
         "#############,,,..,,,,,,,,,.,,,==~~~=##,,,,,....,,,,,,,#####,,,,,,.#####",
         "#############,,,...,,,,,,,,,,,,.==~~=###.,.,....,,,,,,,####,,,,,,,,#####",
         "#############,,,,..,.,,,,,,,,,..#====##............,,,,,###...,,,,,#####",
@@ -3761,6 +3761,19 @@
           "arriveY": 34,
           "kind": "trail",
           "facing": "up",
+          "arrive": "spawn_from_mountain_pass"
+        },
+        {
+          "x": 0,
+          "y": 18,
+          "w": 1,
+          "h": 4,
+          "id": "exit_n4_west",
+          "to": "map_storm_landing",
+          "facing": "left",
+          "kind": "trail",
+          "arriveX": 62,
+          "arriveY": 20,
           "arrive": "spawn_from_mountain_pass"
         }
       ],
@@ -4023,7 +4036,8 @@
           "y": 30,
           "facing": "left"
         },
-        { "id": "spawn_from_ruins_gate", "nameVi": "Từ Cổng Tàn Tích", "x": 50, "y": 1, "facing": "down" }
+        { "id": "spawn_from_ruins_gate", "nameVi": "Từ Cổng Tàn Tích", "x": 50, "y": 1, "facing": "down" },
+        { "id": "spawn_from_storm_landing", "nameVi": "Từ Bến Gió Lên", "x": 1, "y": 20, "facing": "right" }
       ]
     },
     {
@@ -9013,6 +9027,1273 @@
           "x": 29,
           "y": 12,
           "textVi": "Cành rừng khép lại thành vòm, và vòm khép lại thành mê cung. Kẻ lạc đường ở đây không sợ bóng tối, chỉ sợ gặp lại chính mình ở ngã rẽ."
+        }
+      ]
+    },
+    {
+      "id": "map_storm_landing",
+      "zoneId": "zone_storm",
+      "nameVi": "Bến Gió Lên",
+      "corruption": 40,
+      "tile": 40,
+      "cols": 64,
+      "rows": 36,
+      "terrain": [
+        "################################################################",
+        "~###############################################################",
+        "~~~#############~###############################################",
+        "~~~########~~~~~~~~~~~##########################################",
+        "~~~#######~~~~~~~~~~~~~..#....###.......########################",
+        "~~~####....~~~~~~~~~~~........###............###################",
+        ",,,,,,#,,,,,,...~.............###...............################",
+        ",,,,,,,,,,,,,.................###................###############",
+        ",,,,,,,,,,,,,.................###................###############",
+        ",,,,,,,,,,,,,.................###.................#F############",
+        ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F############",
+        "~~~###,.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F......######",
+        "~~~#####,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F.......#####",
+        "########,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F.......#####",
+        "~~~#####,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,F.......#####",
+        "~~~###################~###################~~~~,,,,,,FFF....FFFF#",
+        "~~~#################~~~~~#################~~~~,,,,,..........###",
+        "~~~################~~~~~~~################~~~~,,,,,...........##",
+        "~~~###############~~~~~~~~~###############~~~~,,,,,,,,,,,,,,,,,,",
+        "~~~################~~~~~~~################~~~~,,,,,,,,,,,,,,,,,,",
+        "~~~#################~~~~~#######,,,,,,,,,======,,,,,,,,,,,,,,,,,",
+        "~~~###################~######...,,,,,,,,,======,,,,,,,,,,,,,,,,,",
+        "~~~#########################....,,,,,,,,,======,,,,,,,,,,,,,,,,,",
+        "~~~###~####################.....,,,,,,,,,======,,,,,,,,,,....###",
+        "~~~~~~~~~~~~~#############......,,,,,,,,,======,,,,,,,,,,.....##",
+        "~~~~F~~~~~~~~~~~##########......,,,,,...##~~~~#.....,,,,,.....##",
+        "~~~FFF~~~~~~~~~~~#########......,,,,,...##~~~~#.....,,,,,.....##",
+        "~~~~F~~~~F~~~~~~~~~#######......,,,,,....#~~~~#.....,,,,,.....##",
+        "~~~~~~~FFFFF~~~~~~~#######......,,,,,....#~~~~##....,,,,,....###",
+        "~~~~~~FFFFFFF~~~~~~~#######.....,,,,,...##~~~~#,....,,,,,....###",
+        "~~~~~~~FFFFF~~~~~~~~########....,,,,,,,,,======,,,,,,,,,,...####",
+        "~~~~~~~~~F~~~~~~~~~~~########...,,,,,,,,,======,,,,,,,,,,...####",
+        "~~~~~~~~~~~~~~F~~~~~###########,,,,,,,,,,======,,,,,,,,,,..#####",
+        "~~~~~~~~~~~~FFFFF~~~~~~~~~~~~~~~,,,,,,,,,======,,,,,,,,,,#~~~~##",
+        "~~~~~~~~~~~~~~F~~~~~~~~~~~~~~~~~,,,,,,,,,======,,,,,,,,,#~~~~~##",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~~~~~~~~~~~~~~#"
+      ],
+      "spawn": { "x": 60, "y": 20 },
+      "spawns": [
+        { "id": "spawn_from_storm_isles", "nameVi": "Từ Quần Đảo Neo Xích", "x": 34, "y": 34, "facing": "up" },
+        { "id": "spawn_from_storm_nest", "nameVi": "Từ Tổ Mây", "x": 1, "y": 8, "facing": "right" },
+        { "id": "spawn_from_mountain_pass", "nameVi": "Từ Đèo Gió", "x": 62, "y": 20, "facing": "left" }
+      ],
+      "portal": { "x": 57, "y": 17 },
+      "exits": [
+        {
+          "x": 63,
+          "y": 18,
+          "w": 1,
+          "h": 4,
+          "id": "exit_s1_e",
+          "to": "map_mountain_pass",
+          "facing": "right",
+          "kind": "trail",
+          "arriveX": 1,
+          "arriveY": 20,
+          "arrive": "spawn_from_storm_landing"
+        },
+        {
+          "x": 32,
+          "y": 35,
+          "w": 4,
+          "h": 1,
+          "id": "exit_s1_s",
+          "to": "map_storm_isles",
+          "lock": "guardian",
+          "facing": "down",
+          "kind": "trail",
+          "arriveX": 34,
+          "arriveY": 1,
+          "arrive": "spawn_from_storm_landing"
+        },
+        {
+          "x": 0,
+          "y": 6,
+          "w": 1,
+          "h": 4,
+          "id": "exit_s1_w",
+          "to": "map_storm_nest",
+          "facing": "left",
+          "kind": "trail",
+          "arriveX": 70,
+          "arriveY": 8,
+          "arrive": "spawn_from_storm_landing"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_s1_a",
+          "x": 8,
+          "y": 7,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_b",
+          "x": 14,
+          "y": 10,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_c",
+          "x": 22,
+          "y": 8,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s1_d",
+          "x": 24,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s1_e",
+          "x": 36,
+          "y": 7,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s1_f",
+          "x": 40,
+          "y": 12,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_g",
+          "x": 44,
+          "y": 8,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_h",
+          "x": 58,
+          "y": 24,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_i",
+          "x": 50,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s1_j",
+          "x": 57,
+          "y": 30,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s1_k",
+          "x": 52,
+          "y": 32,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s1_l",
+          "x": 28,
+          "y": 24,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_m",
+          "x": 38,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_n",
+          "x": 56,
+          "y": 17,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s1_elite",
+          "x": 34,
+          "y": 30,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_storm_yak", "enemy_spark_squirrel"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        }
+      ],
+      "chests": [
+        { "id": "chest_s1_a", "x": 5, "y": 10, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s1_b", "x": 28, "y": 23, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s1_c", "x": 58, "y": 31, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_s1_hidden", "x": 18, "y": 13, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_s1_pocket", "x": 57, "y": 11, "table": "chest_gold_mountain", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_s1_a", "x": 9, "y": 5, "kind": "herb", "table": "herbs" },
+        { "id": "ore_s1_b", "x": 60, "y": 28, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [{ "id": "gate_s1_cable", "x": 55, "y": 15, "w": 4, "h": 1, "element": "LIGHTNING" }],
+      "covers": [
+        { "id": "cover_s1_a", "x": 34, "y": 5, "w": 8, "h": 5, "look": "rock" },
+        { "id": "cover_s1_b", "x": 58, "y": 25, "w": 5, "h": 5, "look": "rock" }
+      ],
+      "puzzles": [],
+      "springs": [{ "id": "spring_s1", "x": 40, "y": 8 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_s1_bolt",
+          "x": 22,
+          "y": 9,
+          "textVi": "Cột đồng cao nhất bến vẫn hút những tia chớp đầu mùa. Dân bến gõ ba tiếng vào chân cột trước khi qua, để nó biết họ không phải mây."
+        }
+      ]
+    },
+    {
+      "id": "map_storm_isles",
+      "zoneId": "zone_storm",
+      "nameVi": "Quần Đảo Neo Xích",
+      "corruption": 45,
+      "tile": 40,
+      "cols": 64,
+      "rows": 36,
+      "terrain": [
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~~~~~~~~~~~~~~#",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~~~~~~~~~~~~~##",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~#~~~~~~~~~~~##",
+        "~~~~~~~~~~~~~~~#~~~~~~~~~~~~~~~.,,,,,.~~~~~~~~~.,#,,,.~~~~~~~~##",
+        "~~~~~~~~~~~~..,#,,,,..=====..,,,,,,,,...~~~~~~..,,,,,..~~~~~~~~~",
+        "~~~~~~~~~~~...,,,,,,..=====..,,,,,,,,...~~~~~~..,,,,,..~~~~~~~~~",
+        "~~~~~~~~~~~...,,,,,,..=====..,,,,,,,,...#~~~~#..,,,,,..#~~~~~~~~",
+        "~~~~~~~~~~#...,,,,,,..=====..,,,,,,,,...~~~~~~..,,,,,..~~~~~~~~~",
+        "~~~~~~~~~~~...,,,,,,..=====..,,,,,,,,...~~~~~~..,,,,,.#~~~~~~~~~",
+        "~~~~~~~~~~~.........~~~~~~~~~~~.,,,,,.~~~~~~~~~.=====.~~~~~~~~~~",
+        "~~~~~~~~~~~~#.....#~~~~~~~~~~~~~=====~~~~~~~~~~~=====~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~#~~~~~~~~~~~~.........~~~~~~~~~~~=====~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~..............~~~~~~~~~=====~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~..............~~~~~~~.......~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~.............~~~~~~~...,,,,,.~~~~~#~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~.......,,,,,.~~~~~~~..,,,,,.====,,,,,#~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~.....####,,,..~~~~~~..,,,,,.====,,,,,,~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~.....####,,,,,===....,,,,,,.====,,,,,,~",
+        "~~~~~~~~~~~#~~~~~~~~~~~~~.....####,,,,,===....,,,,,,.====,,,,,,~",
+        "~~~~~~~~....#..~~~~~~~~~......####,,,,,===....,,,,,,.====,,##,,~",
+        ",,,,,,,,,,,,,,,,,..======..,,,,,,,,,,,,===....,,,,,,,.~~~~~#~~~~",
+        ",,,,,,,,,,,,,,,,,..======..,,,,,,,,,,,,===....,,.....~~~~~~~~~~~",
+        ",,,,,,,,,,,,,,,,,..======..,,,,,,,,,,.~~~~~~~~~~=====~~~~~~~~~~~",
+        ",,,,,,,,,,,,,,,,,..======..,,,,,,,,,,~~~~~~~~~~~=====~~~~~~~~~~~",
+        ",,,,,,,,,,,,,,,,,..======..,,,,,,,,,~~~~~~~~~~~~=====~~~~~~~~~~~",
+        "~~~~~~...........~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~=====~~~~~~~~~~~",
+        "~~~~~~~.........~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,.~~~~~~~~~~",
+        "~~~~~~~~.......~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,,,,,..~~~~~~~~~",
+        "~~~~~~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...,,,,,...~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...,,,,,...~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#...,,,,,..##~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...,,,,,...~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~...,,,,,...~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..,,,,,..~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.,,,,,.~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~"
+      ],
+      "spawn": { "x": 34, "y": 4 },
+      "spawns": [
+        { "id": "spawn_from_storm_landing", "nameVi": "Từ Bến Gió Lên", "x": 34, "y": 1, "facing": "down" },
+        { "id": "spawn_from_storm_eyrie", "nameVi": "Từ Đài Chim Gió", "x": 1, "y": 22, "facing": "right" },
+        { "id": "spawn_from_storm_rods", "nameVi": "Từ Cột Thu Lôi", "x": 50, "y": 34, "facing": "up" }
+      ],
+      "portal": { "x": 37, "y": 5 },
+      "exits": [
+        {
+          "x": 32,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "id": "exit_s2_n",
+          "to": "map_storm_landing",
+          "facing": "up",
+          "kind": "trail",
+          "arriveX": 34,
+          "arriveY": 34,
+          "arrive": "spawn_from_storm_isles"
+        },
+        {
+          "x": 0,
+          "y": 20,
+          "w": 1,
+          "h": 4,
+          "id": "exit_s2_w",
+          "to": "map_storm_eyrie",
+          "lock": "guardian",
+          "facing": "left",
+          "kind": "trail",
+          "arriveX": 46,
+          "arriveY": 18,
+          "arrive": "spawn_from_storm_isles"
+        },
+        {
+          "x": 48,
+          "y": 35,
+          "w": 4,
+          "h": 1,
+          "id": "exit_s2_s",
+          "to": "map_storm_rods",
+          "facing": "down",
+          "kind": "trail",
+          "arriveX": 50,
+          "arriveY": 1,
+          "arrive": "spawn_from_storm_isles"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_s2_a",
+          "x": 31,
+          "y": 6,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_cloud_puffer"] }
+          ]
+        },
+        {
+          "id": "g_s2_b",
+          "x": 37,
+          "y": 8,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] },
+            { "weight": 1, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] }
+          ]
+        },
+        {
+          "id": "g_s2_c",
+          "x": 14,
+          "y": 7,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s2_d",
+          "x": 18,
+          "y": 8,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s2_e",
+          "x": 54,
+          "y": 5,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s2_f",
+          "x": 47,
+          "y": 16,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] },
+            { "weight": 1, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] }
+          ]
+        },
+        {
+          "id": "g_s2_g",
+          "x": 52,
+          "y": 18,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_cloud_puffer"] }
+          ]
+        },
+        {
+          "id": "g_s2_h",
+          "x": 27,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] },
+            { "weight": 1, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] }
+          ]
+        },
+        {
+          "id": "g_s2_i",
+          "x": 37,
+          "y": 19,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s2_j",
+          "x": 47,
+          "y": 28,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s2_k",
+          "x": 53,
+          "y": 31,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s2_l",
+          "x": 8,
+          "y": 25,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] },
+            { "weight": 1, "enemies": ["enemy_floating_mantis", "enemy_cloud_puffer"] }
+          ]
+        },
+        {
+          "id": "g_s2_m",
+          "x": 14,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_cloud_puffer"] }
+          ]
+        },
+        {
+          "id": "g_s2_elite",
+          "x": 10,
+          "y": 22,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_storm_yak", "enemy_cloud_puffer"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        }
+      ],
+      "chests": [
+        { "id": "chest_s2_a", "x": 14, "y": 5, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s2_b", "x": 50, "y": 4, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_s2_c", "x": 8, "y": 27, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s2_hidden", "x": 54, "y": 32, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_s2_pocket", "x": 60, "y": 17, "table": "chest_gold_mountain", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_s2_a", "x": 13, "y": 26, "kind": "herb", "table": "herbs" },
+        { "id": "ore_s2_b", "x": 54, "y": 28, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [{ "id": "gate_s2_chain", "x": 54, "y": 15, "w": 1, "h": 5, "element": "LIGHTNING" }],
+      "covers": [
+        { "id": "cover_s2_a", "x": 44, "y": 28, "w": 6, "h": 5, "look": "rock" },
+        { "id": "cover_s2_b", "x": 12, "y": 3, "w": 6, "h": 4, "look": "rock" }
+      ],
+      "puzzles": [],
+      "springs": [{ "id": "spring_s2", "x": 36, "y": 22 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_s2_chain",
+          "x": 30,
+          "y": 8,
+          "textVi": "Mỗi tảng núi trôi buộc vào nhau bằng một sợi xích đồng. Người gác xích đếm số mắt xích mỗi sáng; thiếu một mắt là một đảo đã đi xa."
+        }
+      ]
+    },
+    {
+      "id": "map_storm_eyrie",
+      "zoneId": "zone_storm",
+      "nameVi": "Đài Chim Gió",
+      "corruption": 55,
+      "tile": 40,
+      "cols": 48,
+      "rows": 27,
+      "terrain": [
+        "FFFFFFFFFFFFFFFFFFFFFFFFF~~~~~~~~~~~~~~~~~~~~~~~",
+        "FFF,,,#############,,FFFF~~~~~~~~~~~~~~~~~~~~~~~",
+        "FF,,,,sss,,,,,,,,,,,,,#FF~~~~~~~~~~~~~~~~~~~~~~~",
+        "FF,,,,sss,,,,,,,,,,,,,#FF~~~~~~~~~~~~~~~~~~~~~~~",
+        "F#,,,,sss,,,,,,,,,,,,,,#F~~~~~~~~~~~~~~~~~~~~~~~",
+        "F#,,,,sss,,,,,,,,,,,,,,,F~~~~~~~~~~~~~~~~~~~~~~~",
+        "F#,,,,,,#FFFFFFF#,,sssssF####################~~~",
+        "F#,,,,,#FFFF#FFFF#,sssssF####################~~~",
+        "F#,,,,#FF^^^^^^^FF#sssssF####################~~~",
+        "F#,,,#FF^^^^^^^^##s,,,,,F####################~~~",
+        "F#,,,#FF^^^^^^^^sss,,,,,F####################~~~",
+        "F#,,,#FF^^^^^^^^sss,,,,,F#########,.......###~~~",
+        "F,,,,#F#^^^^^^^^sss,,,,,F########...........#~~~",
+        "F,,,,#FF^^^^^^^^sss,,,,,F########...........#~~~",
+        "F,,,,#FF^^^^^^^^^FFF####F########..........##~~~",
+        "F,,,,#FF^^^^^^^^#FFF####F#######,..........##~~~",
+        "Fsssss#FF^^^^^^#FF#F####F###,,,,,,,,,,,,,,,,,,,,",
+        "Fsssss,#Fsss^FFFF##F####F##,,,,,,,,,,,,,,,,,,,,,",
+        "F#ssss,,,FFFFFFF###F####F,,,,,,,,,,,,,,,,,,,,,,,",
+        "F,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,",
+        "F,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,####,,,,######,,",
+        "FF,,,,,,,,,,,,,,,,,,,,,,,,,,,,,##############~~~",
+        "FF##,,,,,,,,,,,,,,,,,,,,,,,,,,###############~~~",
+        "FFFF###########,,###########,,###############~~~",
+        "FFFFFFFFFFFFFFFFFFFFFFFFF####################~~~",
+        "#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+      ],
+      "spawn": { "x": 45, "y": 18 },
+      "spawns": [
+        {
+          "id": "spawn_from_storm_isles",
+          "nameVi": "Từ Quần Đảo Neo Xích",
+          "x": 46,
+          "y": 18,
+          "facing": "left"
+        }
+      ],
+      "portal": { "x": 40, "y": 12 },
+      "exits": [
+        {
+          "x": 47,
+          "y": 16,
+          "w": 1,
+          "h": 4,
+          "id": "exit_s3_e",
+          "to": "map_storm_isles",
+          "facing": "right",
+          "kind": "trail",
+          "arriveX": 1,
+          "arriveY": 22,
+          "arrive": "spawn_from_storm_eyrie"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_s3_a",
+          "x": 34,
+          "y": 18,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s3_b",
+          "x": 37,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_floating_mantis"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s3_c",
+          "x": 20,
+          "y": 21,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_floating_mantis", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s3_d",
+          "x": 10,
+          "y": 21,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s3_e",
+          "x": 3,
+          "y": 11,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_floating_mantis"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s3_f",
+          "x": 12,
+          "y": 3,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_floating_mantis"] },
+            { "weight": 2, "enemies": ["enemy_floating_mantis", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_floating_mantis", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s3_g",
+          "x": 19,
+          "y": 3,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s3_h",
+          "x": 21,
+          "y": 11,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_floating_mantis"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_floating_mantis"] }
+          ]
+        },
+        {
+          "id": "g_s3_boss",
+          "x": 12,
+          "y": 13,
+          "kind": "boss",
+          "pool": [
+            { "weight": 1, "enemies": ["enemy_blind_stormbird", "enemy_spark_squirrel", "enemy_kite_ray"] }
+          ],
+          "gift": { "item_adv_exp_medium": 3, "item_potion_battle": 2 },
+          "table": "boss_mountain"
+        }
+      ],
+      "chests": [
+        { "id": "chest_s3_boss", "x": 12, "y": 16, "table": "chest_gold_mountain", "type": "gold" },
+        { "id": "chest_s3_a", "x": 38, "y": 20, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s3_hidden", "x": 4, "y": 21, "table": "treasure_mountain", "type": "hidden" }
+      ],
+      "nodes": [],
+      "gates": [],
+      "covers": [{ "id": "cover_s3_a", "x": 30, "y": 10, "w": 7, "h": 5, "look": "canopy" }],
+      "puzzles": [],
+      "springs": [{ "id": "spring_s3", "x": 15, "y": 22 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_s3_bird",
+          "x": 3,
+          "y": 3,
+          "textVi": "Chim Bão đã mù từ lâu, nhưng vẫn đậu ở đỉnh đài và nghe gió. Nó không hỏi ai đến, chỉ hỏi gió đổi chiều lúc nào."
+        }
+      ]
+    },
+    {
+      "id": "map_storm_nest",
+      "zoneId": "zone_storm",
+      "nameVi": "Tổ Mây",
+      "corruption": 50,
+      "tile": 40,
+      "cols": 72,
+      "rows": 40,
+      "terrain": [
+        "###########################################~~~#####################....#",
+        "~##########################################~~~#####################....~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~....~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#~~~~~~~~~~~~~~....~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#####..##..,,,,,,,,,,,==,,,,,",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#.......,,,,,,,,,,,,==,,,,,",
+        "~~~~~~~~~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~##~~~~~#......,,,,,,,,,,,,,==,,,,,",
+        "~~~~~~~~~~.......##~~~~~~~~~~~~~~~~~###~~~~~~~#....,,,,,,,,,,,,,,==,,,,,",
+        "~~~~~~~~.........####~~~~~~~~~~~~~~....#~~~~~#....,,,,,,,,,,,,,,,==,,,,,",
+        "~~~~~~~..........###~#~~~~~~~~~~~~#.....~~~~~....,,,,,,,,,.......~~....~",
+        "~~~~~~............~~~~~~~~~~~~~~~~........~.....,,,,,,,,,........~~...#~",
+        "~~~~~~............~~~~~~~~~~~~~~~.............,,,,,,,,,,.......#~~~...##",
+        "~~~~~##..........~~~~~~~~~~~~~~~~............,,,,,,,,,,.......~~~~~....~",
+        "~~~~~~........,,,,~~~~~~~~~................,,,,,,,,,~,.......#~~~~~#...~",
+        "~~~~~~........,,,,~~~~~~..............,,,,,,,,,,,,~~~~~......~~~~~~~##~~",
+        "~~~~~~~.......,,,,,,~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~.......~~~~~##~~~",
+        "~~~~~~~~......,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~~~......~~~~~~~~~~",
+        "~~~~~~~~~~#...,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,~~~~~~#......##~~~~~~~~",
+        "~~~~~~~~~~~~~~#~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.~~~~~#.....#~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,...~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~.,,,,,.......######.......,,,,,,,..~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~.,,,,,.......######....~...,,,,,,.#~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~#.,,,,,.......######FFF~~~~.,,,,,,.##~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~.,,,,,.....FF########~FF~~.,,,,,,.#~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~.,,,,,.......#######~~~~F~~.,,,,,..~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~.,,,,,..............#~~~F~..,,,,,..~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~#~,,,,,..............#~~~~F..,,,,,#~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~.......,,,,,,,..............###~F#..,,,,,~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~....,,,,,,,,,,,~~~.............###F##.,,,,#~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~..,,,,,,,,,,,,,,~~~~~~F#...#....#FF#####~###~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~#..,,,,,,,,,,,,,~~~~~~~##FFFF#FFFF####~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~###.,,,,,,,,,,,,,#~~~~~#######F#######~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~#..,,,,,,,,,,,,.#~~~~~#~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~..,,,,,,,.......##~##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~##.............####~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~....###..##..##~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~#########################~~~~~~~~~~~~~~~~~~~~~~~"
+      ],
+      "spawn": { "x": 68, "y": 9 },
+      "spawns": [
+        { "id": "spawn_from_storm_landing", "nameVi": "Từ Bến Gió Lên", "x": 70, "y": 8, "facing": "left" }
+      ],
+      "portal": { "x": 62, "y": 10 },
+      "exits": [
+        {
+          "x": 71,
+          "y": 6,
+          "w": 1,
+          "h": 4,
+          "id": "exit_s4_e",
+          "to": "map_storm_landing",
+          "facing": "right",
+          "kind": "trail",
+          "arriveX": 1,
+          "arriveY": 8,
+          "arrive": "spawn_from_storm_nest"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_s4_a",
+          "x": 8,
+          "y": 15,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_b",
+          "x": 14,
+          "y": 17,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s4_c",
+          "x": 33,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_d",
+          "x": 36,
+          "y": 16,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_e",
+          "x": 40,
+          "y": 12,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s4_f",
+          "x": 51,
+          "y": 15,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_g",
+          "x": 44,
+          "y": 22,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_h",
+          "x": 22,
+          "y": 29,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s4_i",
+          "x": 14,
+          "y": 35,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_j",
+          "x": 38,
+          "y": 16,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_k",
+          "x": 56,
+          "y": 12,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cloud_puffer"] },
+            { "weight": 2, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_cloud_puffer", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s4_l",
+          "x": 26,
+          "y": 22,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_spark_squirrel"] }
+          ]
+        },
+        {
+          "id": "g_s4_elite",
+          "x": 50,
+          "y": 12,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_storm_yak", "enemy_kite_ray"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        },
+        {
+          "id": "g_s4_boss",
+          "x": 47,
+          "y": 29,
+          "kind": "subboss",
+          "corruption": 4,
+          "pool": [{ "weight": 1, "enemies": ["enemy_storm_yak", "enemy_storm_yak"] }],
+          "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
+        },
+        {
+          "id": "g_s4_night",
+          "x": 14,
+          "y": 32,
+          "kind": "special",
+          "when": "rain",
+          "pool": [{ "weight": 1, "enemies": ["enemy_chimera_tempest"] }]
+        },
+        {
+          "id": "g_s4_mut",
+          "x": 24,
+          "y": 19,
+          "kind": "mutant",
+          "element2": "LIGHTNING",
+          "pool": [{ "weight": 1, "enemies": ["enemy_spark_squirrel"] }]
+        }
+      ],
+      "chests": [
+        { "id": "chest_s4_a", "x": 8, "y": 16, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s4_b", "x": 53, "y": 15, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_s4_hidden", "x": 10, "y": 35, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_s4_c", "x": 28, "y": 15, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s4_vault", "x": 34, "y": 30, "table": "chest_gold_mountain", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_s4_a", "x": 44, "y": 14, "kind": "herb", "table": "herbs" },
+        { "id": "ore_s4_b", "x": 16, "y": 35, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [{ "id": "gate_s4_storm", "x": 26, "y": 26, "w": 2, "h": 5, "element": "LIGHTNING" }],
+      "covers": [
+        { "id": "cover_s4_a", "x": 18, "y": 28, "w": 6, "h": 5, "look": "canopy" },
+        { "id": "cover_s4_b", "x": 44, "y": 8, "w": 6, "h": 4, "look": "canopy" }
+      ],
+      "puzzles": [
+        { "id": "puzzle_s4_a", "x": 16, "y": 14, "element": "LIGHTNING", "gate": "gate_s4_storm" },
+        { "id": "puzzle_s4_b", "x": 56, "y": 18, "element": "LIGHTNING", "gate": "gate_s4_storm" }
+      ],
+      "springs": [{ "id": "spring_s4", "x": 40, "y": 20 }],
+      "npcs": [{ "id": "npc_s4_herder", "x": 26, "y": 16, "event": "event_draft_s4" }],
+      "lore": [
+        {
+          "id": "lore_s4_nest",
+          "x": 31,
+          "y": 31,
+          "textVi": "Heo mây ngủ thành vòng quanh tổ, mỗi con ôm một chút gió ấm. Người chăn chỉ đếm chúng bằng tiếng ngáy."
+        }
+      ]
+    },
+    {
+      "id": "map_storm_rods",
+      "zoneId": "zone_storm",
+      "nameVi": "Cột Thu Lôi",
+      "corruption": 55,
+      "tile": 40,
+      "cols": 72,
+      "rows": 40,
+      "terrain": [
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,#,,####,,,#,,,,,,~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~,,,,,,,,,,,,,,,,,,#~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#,,,,,,,,,,,,,,,,,#~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#ssss,,,,,,,,,,,,,,~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#ssss,,,,,######,,,~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~FFFFFsssssFFFFF~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~FF#####,,,,,^####FF~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~FFF######^,,,,,^######FFF~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~F^^^^#####^,,,,,^^,###^^^#F~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~F^^^^^####^^,,,,,^^,,#,^^^^^F~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~FF^^^^^^....^^,,,,,^^,,..^^^^^#FF~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~F##^^^^^^^^^^^^,,,,,^^^^^^^^^^^###F~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~F##^^^^^^^^^^^^,,,,,^^^^^^^^^^^###F~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~F####^^^^^^^^^~~,,,,,~~^^^^^^^^^####F~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~F#####^^^^^^^~~~~,,,,,~~~~^^^^^^^#####F~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~F#####^^^^^^~~~,,,,,,,,,~~~^^^^^^#####F~~~~~~~~~~~~~~~~",
+        "~~~~~~~~#~~~~~~~F######^^^^^~~~,,,,,,,,,,,~~~^^^^^^#####F~~~~~~~#~~~~~~~",
+        "~~~~~....#..~~~~F#####^^^^^~~~,,,,,,,,,,,,,~~~^^^^^#####F~~~~##..#..~~~~",
+        "~~~~..,,,,,,,,sss,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,^^^^^,,sss,,,,,,,,..~~~",
+        "~~~~..,,,,,,,,sss,,,,,,,,,,,,,,,,,,###,,,,,,,,,,,,,,,,,,sss,,,,,,,,..~~~",
+        "~~~#..,,,,,,,,sss,,,,,,,,,,,,,,,,,,###,,,,,,,,,,,,,,,,,,sss,,,,,,,,..#~~",
+        "~~~~..,,,,,,,,sss,,,,,,,,,,,,,,,,,,###,,,,,,,,,,,,,,,,,,sss,,,,,,,,..~~~",
+        "~~~~..,,,,,,,,sss,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,sss,,,,,,,,.#~~~",
+        "~~~~~###...~~~~~F######^^^^~~~,,,,,,,,,,,,#~~,,,,,#######~~~~#...#..~~~~",
+        "~~~~~~~~#~~~~~~~F######^^^^^~~~#,,,,,,,,,#~~~^^^^^######F~~~~~~~#~~~~~~~",
+        "~~~~~~~~~~~~~~~~~F#####^^^^^^~~~#,,,,,,,#~~~^^^^^^#####F~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~F#####^^^^^^^~~~~,,,,,~~~~^^^^^^^#####F~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~F###^^^^^^^^^^~~,,,,,,~^^^^^^^^^####F~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~F##^^^^^^^^^^^^,,,,,,^^^^^^^^^^^##F~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~F##^^^^^^^^^^^^,,,,,,^^^^^^^^^^^##F~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~FF^^^^^^....^^^,,,,,^....^^^^^^FF~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~F^^^^^#..#^^^,,,,,^####^^^^^F~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~F##^^#####^^,,,,,#######^^F~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~FFF######^,,,,,,######FFF~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~FF####^,,,,,,####FF~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~FFF#.sssss,#FFF~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#..sssss..#~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~..#ssss..~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#####~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~"
+      ],
+      "spawn": { "x": 50, "y": 4 },
+      "spawns": [
+        {
+          "id": "spawn_from_storm_isles",
+          "nameVi": "Từ Quần Đảo Neo Xích",
+          "x": 50,
+          "y": 1,
+          "facing": "down"
+        }
+      ],
+      "portal": { "x": 43, "y": 2 },
+      "exits": [
+        {
+          "x": 48,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "id": "exit_s5_n",
+          "to": "map_storm_isles",
+          "facing": "up",
+          "kind": "trail",
+          "arriveX": 50,
+          "arriveY": 34,
+          "arrive": "spawn_from_storm_rods"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_s5_a",
+          "x": 26,
+          "y": 12,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_rod_crane"] },
+            { "weight": 2, "enemies": ["enemy_rod_crane", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_b",
+          "x": 46,
+          "y": 12,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s5_c",
+          "x": 45,
+          "y": 31,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_d",
+          "x": 26,
+          "y": 30,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_rod_crane"] },
+            { "weight": 2, "enemies": ["enemy_rod_crane", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_e",
+          "x": 26,
+          "y": 17,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s5_f",
+          "x": 46,
+          "y": 25,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_g",
+          "x": 18,
+          "y": 21,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_rod_crane"] },
+            { "weight": 2, "enemies": ["enemy_rod_crane", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_h",
+          "x": 56,
+          "y": 21,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s5_i",
+          "x": 8,
+          "y": 19,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_j",
+          "x": 62,
+          "y": 23,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_rod_crane"] },
+            { "weight": 2, "enemies": ["enemy_rod_crane", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_k",
+          "x": 34,
+          "y": 33,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_spark_squirrel"] },
+            { "weight": 2, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] },
+            { "weight": 1, "enemies": ["enemy_spark_squirrel", "enemy_kite_ray"] }
+          ]
+        },
+        {
+          "id": "g_s5_l",
+          "x": 49,
+          "y": 3,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_kite_ray"] },
+            { "weight": 2, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] },
+            { "weight": 1, "enemies": ["enemy_kite_ray", "enemy_rod_crane"] }
+          ]
+        },
+        {
+          "id": "g_s5_elite",
+          "x": 64,
+          "y": 19,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_storm_yak", "enemy_rod_crane"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        },
+        {
+          "id": "g_s5_boss",
+          "x": 36,
+          "y": 25,
+          "kind": "subboss",
+          "corruption": 4,
+          "pool": [{ "weight": 1, "enemies": ["enemy_rod_crane", "enemy_rod_crane"] }],
+          "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
+        },
+        {
+          "id": "g_s5_night",
+          "x": 36,
+          "y": 32,
+          "kind": "special",
+          "when": "rain",
+          "pool": [{ "weight": 1, "enemies": ["enemy_chimera_tempest"] }]
+        },
+        {
+          "id": "g_s5_mut",
+          "x": 8,
+          "y": 23,
+          "kind": "mutant",
+          "element2": "LIGHTNING",
+          "pool": [{ "weight": 1, "enemies": ["enemy_rod_crane"] }]
+        }
+      ],
+      "chests": [
+        { "id": "chest_s5_a", "x": 8, "y": 22, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s5_b", "x": 64, "y": 23, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_s5_hidden", "x": 38, "y": 37, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_s5_c", "x": 42, "y": 4, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_s5_boss", "x": 36, "y": 27, "table": "chest_gold_mountain", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_s5_a", "x": 6, "y": 20, "kind": "herb", "table": "herbs" },
+        { "id": "ore_s5_b", "x": 66, "y": 19, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [],
+      "covers": [{ "id": "cover_s5_a", "x": 58, "y": 23, "w": 5, "h": 3, "look": "rock" }],
+      "puzzles": [],
+      "springs": [{ "id": "spring_s5", "x": 30, "y": 19 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_s5_ring",
+          "x": 40,
+          "y": 21,
+          "textVi": "Tám cột đồng đứng thành vòng, mỗi cột nối một sợi dây xuống bệ giữa. Khi giông kéo đến, bệ sáng lên như một con mắt."
         }
       ]
     }

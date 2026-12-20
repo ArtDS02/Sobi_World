@@ -30090,6 +30090,51 @@
       "id": "enemy_yawn_toad",
       "status": "production",
       "asset": "props/enemy_yawn_toad.png"
+    },
+    {
+      "id": "enemy_blind_stormbird",
+      "status": "production",
+      "asset": "props/enemy_blind_stormbird.png"
+    },
+    {
+      "id": "enemy_blind_stormbird_p2",
+      "status": "production",
+      "asset": "props/enemy_blind_stormbird_p2.png"
+    },
+    {
+      "id": "enemy_chimera_tempest",
+      "status": "production",
+      "asset": "props/enemy_chimera_tempest.png"
+    },
+    {
+      "id": "enemy_cloud_puffer",
+      "status": "production",
+      "asset": "props/enemy_cloud_puffer.png"
+    },
+    {
+      "id": "enemy_floating_mantis",
+      "status": "production",
+      "asset": "props/enemy_floating_mantis.png"
+    },
+    {
+      "id": "enemy_kite_ray",
+      "status": "production",
+      "asset": "props/enemy_kite_ray.png"
+    },
+    {
+      "id": "enemy_rod_crane",
+      "status": "production",
+      "asset": "props/enemy_rod_crane.png"
+    },
+    {
+      "id": "enemy_spark_squirrel",
+      "status": "production",
+      "asset": "props/enemy_spark_squirrel.png"
+    },
+    {
+      "id": "enemy_storm_yak",
+      "status": "production",
+      "asset": "props/enemy_storm_yak.png"
     }
   ],
   "buildings": [
@@ -31275,6 +31320,16 @@
       "id": "bg_battle_sleepless_boss",
       "status": "production",
       "asset": "environment/bg_battle_sleepless_boss.webp"
+    },
+    {
+      "id": "bg_battle_storm",
+      "status": "production",
+      "asset": "environment/bg_battle_storm.webp"
+    },
+    {
+      "id": "bg_battle_storm_boss",
+      "status": "production",
+      "asset": "environment/bg_battle_storm_boss.webp"
     }
   ],
   "ui": [

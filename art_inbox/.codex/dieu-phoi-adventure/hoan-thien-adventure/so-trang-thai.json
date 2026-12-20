@@ -1109,7 +1109,8 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "duong_dan": "#/adventure-review/maps/map_storm_landing"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_storm_isles": {
   "ten": "Quần Đảo Neo Xích",
@@ -1153,7 +1154,8 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "duong_dan": "#/adventure-review/maps/map_storm_isles"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_storm_eyrie": {
   "ten": "Đài Chim Gió",
@@ -1195,7 +1197,8 @@
     "Soát mép đường với mây, đá đỡ và chân ở các đảo."
    ],
    "duong_dan": "#/adventure-review/maps/map_storm_eyrie"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_storm_nest": {
   "ten": "Tổ Mây",
@@ -1239,7 +1242,8 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "duong_dan": "#/adventure-review/maps/map_storm_nest"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_storm_rods": {
   "ten": "Cột Thu Lôi",
@@ -1281,7 +1285,8 @@
     "Soát mép đường với mây, đá đỡ và chân ở các đảo."
    ],
    "duong_dan": "#/adventure-review/maps/map_storm_rods"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_turtle_shore": {
   "ten": "Bờ Mai Nứt",
@@ -5056,7 +5061,8 @@
    "gameplay": false,
    "he": "LIGHTNING",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/cloud_puffer": {
   "ten": "Mây Phồng",
@@ -5122,7 +5128,8 @@
    "gameplay": false,
    "he": "WATER",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/kite_ray": {
   "ten": "Đuối Diều",
@@ -5188,7 +5195,8 @@
    "gameplay": false,
    "he": "LIGHTNING",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/rod_crane": {
   "ten": "Hạc Cột Thu Lôi",
@@ -5254,7 +5262,8 @@
    "gameplay": false,
    "he": "METAL",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/floating_mantis": {
   "ten": "Bọ Ngựa Đá Bay",
@@ -5320,7 +5329,8 @@
    "gameplay": false,
    "he": "EARTH",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/storm_yak": {
   "ten": "Bò Rừng Giông",
@@ -5386,7 +5396,8 @@
    "gameplay": false,
    "he": "LIGHTNING",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/blind_stormbird": {
   "ten": "Chim Bão Mù",
@@ -5457,7 +5468,8 @@
    "phan_hoi": [
     "Dáng map · Mây che trán, khe mắt hồng, lõi rõ, đầu cánh vàng dịu. Thân lượn thấp."
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/insomnia_bat": {
   "ten": "Dơi Thức Đêm",
@@ -6821,7 +6833,8 @@
    "gameplay": false,
    "he": "LIGHTNING",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/chimera_nightterror": {
   "ten": "Cơn Mộng Dữ",

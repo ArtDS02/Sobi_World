@@ -1361,6 +1361,208 @@
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
       "iq": 0.82,
       "art": "enemy_yawn_toad"
+    },
+    {
+      "id": "enemy_blind_stormbird",
+      "nameVi": "Chim Bão Mù",
+      "element": "LIGHTNING",
+      "tags": ["boss", "umbraflux"],
+      "stats": {
+        "hp": 4485,
+        "mp": 280,
+        "atk": 90,
+        "def": 23,
+        "matk": 98,
+        "mdef": 23,
+        "spd": 12,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge"],
+      "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
+      "statusImmune": ["doom"],
+      "phases": [
+        { "hpBelow": 0.5, "addSkills": ["skill_e_howl"], "statuses": [{ "status": "atkUp", "turns": 3 }] }
+      ],
+      "exp": 225,
+      "coins": 150,
+      "drops": [
+        { "itemId": "item_mountain_ore", "chance": 1, "min": 2, "max": 3 },
+        { "itemId": "item_ancient_cog", "chance": 0.5, "min": 1, "max": 1 }
+      ],
+      "boss": true,
+      "iq": 0.97,
+      "art": "enemy_blind_stormbird"
+    },
+    {
+      "id": "enemy_chimera_tempest",
+      "nameVi": "Quái Thú Giông",
+      "element": "LIGHTNING",
+      "tags": ["elite", "umbraflux"],
+      "stats": {
+        "hp": 1755,
+        "mp": 100,
+        "atk": 94,
+        "def": 35,
+        "matk": 65,
+        "mdef": 27,
+        "spd": 9,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge"],
+      "exp": 40.9,
+      "coins": 26,
+      "drops": [
+        { "itemId": "item_mountain_ore", "chance": 0.24, "min": 1, "max": 2 },
+        { "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }
+      ],
+      "iq": 0.92,
+      "art": "enemy_chimera_tempest"
+    },
+    {
+      "id": "enemy_cloud_puffer",
+      "nameVi": "Mây Phồng",
+      "element": "WATER",
+      "stats": {
+        "hp": 828,
+        "mp": 60,
+        "atk": 58,
+        "def": 15,
+        "matk": 84,
+        "mdef": 15,
+        "spd": 14,
+        "acc": 100,
+        "eva": 8,
+        "crit": 6
+      },
+      "skills": ["skill_e_bubble", "skill_e_tide_slap"],
+      "exp": 20.2,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_cloud_puffer"
+    },
+    {
+      "id": "enemy_floating_mantis",
+      "nameVi": "Bọ Ngựa Đá Bay",
+      "element": "EARTH",
+      "stats": {
+        "hp": 1070,
+        "mp": 60,
+        "atk": 72,
+        "def": 28,
+        "matk": 50,
+        "mdef": 21,
+        "spd": 7,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge"],
+      "exp": 20.2,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_floating_mantis"
+    },
+    {
+      "id": "enemy_kite_ray",
+      "nameVi": "Đuối Diều",
+      "element": "LIGHTNING",
+      "stats": {
+        "hp": 898,
+        "mp": 60,
+        "atk": 58,
+        "def": 16,
+        "matk": 81,
+        "mdef": 16,
+        "spd": 13,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_spark_peck", "skill_e_dive"],
+      "exp": 21,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_kite_ray"
+    },
+    {
+      "id": "enemy_rod_crane",
+      "nameVi": "Hạc Cột Thu Lôi",
+      "element": "METAL",
+      "stats": {
+        "hp": 898,
+        "mp": 60,
+        "atk": 58,
+        "def": 16,
+        "matk": 81,
+        "mdef": 16,
+        "spd": 13,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "exp": 21,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_rod_crane"
+    },
+    {
+      "id": "enemy_spark_squirrel",
+      "nameVi": "Sóc Tĩnh Điện",
+      "element": "LIGHTNING",
+      "stats": {
+        "hp": 741,
+        "mp": 60,
+        "atk": 54,
+        "def": 13,
+        "matk": 81,
+        "mdef": 17,
+        "spd": 12,
+        "acc": 100,
+        "eva": 10,
+        "crit": 5
+      },
+      "skills": ["skill_e_spark_peck", "skill_e_dive"],
+      "exp": 19.5,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_spark_squirrel"
+    },
+    {
+      "id": "enemy_storm_yak",
+      "nameVi": "Bò Rừng Giông",
+      "element": "LIGHTNING",
+      "tags": ["elite"],
+      "stats": {
+        "hp": 1415,
+        "mp": 100,
+        "atk": 81,
+        "def": 30,
+        "matk": 56,
+        "mdef": 23,
+        "spd": 8,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_spark_peck", "skill_e_dive", "skill_e_thunder_charge"],
+      "exp": 33,
+      "coins": 21,
+      "drops": [
+        { "itemId": "item_mountain_ore", "chance": 0.24, "min": 1, "max": 2 },
+        { "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }
+      ],
+      "iq": 0.88,
+      "art": "enemy_storm_yak"
     }
   ]
 }

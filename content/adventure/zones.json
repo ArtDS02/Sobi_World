@@ -70,6 +70,18 @@
       "maps": ["map_sleepless_gate", "map_sleepless_loom", "map_sleepless_hill"],
       "levels": [28, 38],
       "branches": ["map_sleepless_village", "map_sleepless_shade"]
+    },
+    {
+      "id": "zone_storm",
+      "nameVi": "Đỉnh Giông Trôi",
+      "descVi": "Qua những đảo neo bằng xích đồng, tìm tiếng gọi trong giông.",
+      "fromWorldLevel": 16,
+      "requiresCleared": "zone_mountain",
+      "backdrop": "bg_battle_storm",
+      "arena": { "normal": "bg_battle_storm", "boss": "bg_battle_storm_boss" },
+      "maps": ["map_storm_landing", "map_storm_isles", "map_storm_eyrie"],
+      "levels": [20, 30],
+      "branches": ["map_storm_nest", "map_storm_rods"]
     }
   ],
   "tables": {
@@ -450,6 +462,15 @@
       "id": "event_draft_v4",
       "nameVi": "Người vá giấc mơ",
       "textVi": "Thắt một nút thật lỏng thôi. Giấc mơ cần chỗ để thở.",
+      "healPct": 0.1,
+      "damagePct": 0,
+      "exp": 0,
+      "table": null
+    },
+    {
+      "id": "event_draft_s4",
+      "nameVi": "Người chăn heo mây",
+      "textVi": "Nghe tiếng ngáy ngắn nhất chứ? Con bé ấy luôn biết gió sắp trở chiều.",
       "healPct": 0.1,
       "damagePct": 0,
       "exp": 0,

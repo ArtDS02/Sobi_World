@@ -52,7 +52,15 @@
     "enemies/enemy_sleepless_moth/nameVi": "Sleepless Moth",
     "enemies/enemy_thistle_hedgehog/nameVi": "Briar Hedgehog",
     "enemies/enemy_web_weaver/nameVi": "Dreamweaver Spider",
-    "enemies/enemy_yawn_toad/nameVi": "Yawning Toad"
+    "enemies/enemy_yawn_toad/nameVi": "Yawning Toad",
+    "enemies/enemy_blind_stormbird/nameVi": "Blind Stormbird",
+    "enemies/enemy_chimera_tempest/nameVi": "Tempest Chimera",
+    "enemies/enemy_cloud_puffer/nameVi": "Cloud Puffer",
+    "enemies/enemy_floating_mantis/nameVi": "Floating Mantis",
+    "enemies/enemy_kite_ray/nameVi": "Kite Ray",
+    "enemies/enemy_rod_crane/nameVi": "Copper Crane",
+    "enemies/enemy_spark_squirrel/nameVi": "Spark Squirrel",
+    "enemies/enemy_storm_yak/nameVi": "Storm Yak"
   },
   "adventure/skills.json": {
     "skills/skill_nh_bubble/nameVi": "Bubble Shot",
@@ -356,7 +364,11 @@
     "zones/zone_sleepless/nameVi": "Sleepless Valley",
     "zones/zone_sleepless/descVi": "Mend the thread of night by the lake and bring sleep back.",
     "events/event_draft_v4/nameVi": "Dream Mender",
-    "events/event_draft_v4/textVi": "Tie a loose knot. Dreams need room to breathe."
+    "events/event_draft_v4/textVi": "Tie a loose knot. Dreams need room to breathe.",
+    "zones/zone_storm/nameVi": "Drifting Storm Peaks",
+    "zones/zone_storm/descVi": "Cross the chained isles to find the voice in the storm.",
+    "events/event_draft_s4/nameVi": "Cloud Herder",
+    "events/event_draft_s4/textVi": "Hear that little snore? She always knows when the wind will turn."
   },
   "aquarium/fish.json": {
     "fish/fish_goldfish/nameVi": "Goldfish",
@@ -892,6 +904,7 @@
     "maps/map_coast_reef/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove",
     "maps/map_ruins_hall/spawns/spawn_from_ruins_workshop/nameVi": "From Statue Workshop",
     "maps/map_ruins_sanctum/spawns/spawn_from_sleepless_gate/nameVi": "From Dreamvale Gate",
+    "maps/map_mountain_pass/spawns/spawn_from_storm_landing/nameVi": "From Windrise Landing",
     "maps/map_coast_reef/spawns/spawn_from_coast_sunken/nameVi": "From Sunken City",
     "maps/map_coast_cove/spawns/spawn_from_coast_whirl/nameVi": "From Whirlpool Cave",
     "maps/map_coast_sunken/nameVi": "Sunken City",
@@ -945,7 +958,26 @@
     "maps/map_sleepless_village/spawns/spawn_from_sleepless_gate/nameVi": "From Dreamvale Gate",
     "maps/map_sleepless_shade/nameVi": "Shade Forest",
     "maps/map_sleepless_shade/lore/lore_v5_shade/textVi": "Branches arch into a maze. The lost fear meeting themselves around the bend more than they fear the dark.",
-    "maps/map_sleepless_shade/spawns/spawn_from_sleepless_loom/nameVi": "From Weaving Field"
+    "maps/map_sleepless_shade/spawns/spawn_from_sleepless_loom/nameVi": "From Weaving Field",
+    "maps/map_storm_landing/nameVi": "Windrise Landing",
+    "maps/map_storm_landing/lore/lore_s1_bolt/textVi": "The tallest copper pole catches the first lightning of the season. The locals knock three times to tell it they are not clouds.",
+    "maps/map_storm_landing/spawns/spawn_from_storm_isles/nameVi": "From Chainbound Isles",
+    "maps/map_storm_landing/spawns/spawn_from_storm_nest/nameVi": "From Cloud Nest",
+    "maps/map_storm_landing/spawns/spawn_from_mountain_pass/nameVi": "From Wind Pass",
+    "maps/map_storm_isles/nameVi": "Chainbound Isles",
+    "maps/map_storm_isles/lore/lore_s2_chain/textVi": "Copper chains bind the floating peaks. The warden counts the links each morning. A missing link means an island has drifted away.",
+    "maps/map_storm_isles/spawns/spawn_from_storm_landing/nameVi": "From Windrise Landing",
+    "maps/map_storm_isles/spawns/spawn_from_storm_eyrie/nameVi": "From Windbird Eyrie",
+    "maps/map_storm_isles/spawns/spawn_from_storm_rods/nameVi": "From Lightning Rods",
+    "maps/map_storm_eyrie/nameVi": "Windbird Eyrie",
+    "maps/map_storm_eyrie/lore/lore_s3_bird/textVi": "The blind Stormbird still listens at the summit. Its only question is when the wind turned.",
+    "maps/map_storm_eyrie/spawns/spawn_from_storm_isles/nameVi": "From Chainbound Isles",
+    "maps/map_storm_nest/nameVi": "Cloud Nest",
+    "maps/map_storm_nest/lore/lore_s4_nest/textVi": "Cloud pigs sleep in a circle round the nest, each hugging a little warm air. The herder counts them by their snores.",
+    "maps/map_storm_nest/spawns/spawn_from_storm_landing/nameVi": "From Windrise Landing",
+    "maps/map_storm_rods/nameVi": "Lightning Rods",
+    "maps/map_storm_rods/lore/lore_s5_ring/textVi": "Eight copper rods form a ring, each wired to the centre. In a storm the platform lights up like an eye.",
+    "maps/map_storm_rods/spawns/spawn_from_storm_isles/nameVi": "From Chainbound Isles"
   },
   "adventure/props.json": {
     "props/prop_adv_forest_oak/nameVi": "Oak tree",
