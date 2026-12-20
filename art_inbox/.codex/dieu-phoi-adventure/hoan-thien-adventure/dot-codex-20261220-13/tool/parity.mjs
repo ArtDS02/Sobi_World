@@ -4,6 +4,7 @@ import {chromium} from 'playwright';
 import {writeFileSync,readFileSync} from 'node:fs';
 import {fileURLToPath} from 'node:url';
 const dir=fileURLToPath(new URL('../',import.meta.url));
+const resultsDir=process.env.M2D_FINAL==='1'?dir+'final/':dir;
 const ids=JSON.parse(readFileSync(dir+'../dot-codex-20261220-11/cross.json')).map(x=>x.id);
 const browser=await chromium.launch({channel:'msedge',headless:true,args:['--enable-gpu','--use-angle=d3d11','--force_high_performance_gpu','--disable-background-timer-throttling']});
 try{
@@ -51,7 +52,7 @@ try{
      return stats;
    },id);
    console.log(id,result.images,result.quads,result.mismatches);
-   results.push(result);writeFileSync(dir+'parity.json',JSON.stringify(results,null,1));
+   results.push(result);writeFileSync(resultsDir+'parity.json',JSON.stringify(results,null,1));
    if(!result.images||!result.quads||result.mismatches)throw Error(JSON.stringify(result));
  }
 }finally{await browser.close()}

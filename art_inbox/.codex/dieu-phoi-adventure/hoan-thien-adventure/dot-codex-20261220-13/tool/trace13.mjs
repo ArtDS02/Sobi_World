@@ -6,12 +6,13 @@ import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {readFileSync,writeFileSync} from 'node:fs';
 const dir=fileURLToPath(new URL('../',import.meta.url));
+const resultsDir=process.env.M2D_FINAL==='1'?dir+'final/':dir;
 if (process.env.M2D_TRACE!=='1') throw Error('set M2D_TRACE=1');
 const mode=process.argv[2];
 const electron=mode==='electron';
 const missed=new Map();
 for(let n=1;n<=5;n++){
-  const source=JSON.parse(readFileSync(dir+'frames-'+mode+'-high-'+n+'.json'));
+  const source=JSON.parse(readFileSync(resultsDir+'frames-'+mode+'-high-'+n+'.json'));
   if(source.rows.length!==41)throw Error('short run');
   for(const row of source.rows){
     row.rows[0].forEach((v,i)=>{
@@ -23,7 +24,7 @@ for(let n=1;n<=5;n++){
   }
 }
 const rows=[];
-const save=()=>writeFileSync(dir+'trace-'+mode+'.json',JSON.stringify(rows,null,1));
+const save=()=>writeFileSync(resultsDir+'trace-'+mode+'.json',JSON.stringify(rows,null,1));
 save();
 if(!missed.size)process.exit(0);
 const args=['--enable-gpu','--ignore-gpu-blocklist','--force-device-scale-factor=1','--use-angle=d3d11','--disable-background-timer-throttling','--disable-gpu-vsync','--disable-frame-rate-limit','--force_high_performance_gpu'];

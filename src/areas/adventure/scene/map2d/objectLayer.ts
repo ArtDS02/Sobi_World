@@ -4,6 +4,7 @@
 // group whose enemy is the species baked at its place wears the pack's toned picture, any other enemy its own map picture.
 // Tags, Zzz, corruption marks and the glint are the classic map's own (foeMarks.ts). Phaser only.
 import { packImage } from './packImage';
+import { trialMap } from '../../logic/config/reviewScope';
 import * as Phaser from 'phaser';
 import { AB, type AreaMap } from '../../logic/config/content';
 import { packFoeFor } from '../../logic/map2d/foes';
@@ -112,7 +113,7 @@ export class ObjectLayer {
       phase: [...g.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7) % 100,
       shadow,
       shadowFrom,
-      label: foeLabel(scene, g.kind, g.elements, g.count, title, g.corruption, g.asleep),
+      label: foeLabel(scene, g.kind, g.elements, g.count, title, g.corruption, g.asleep, trialMap() ? packKey : undefined),
       title,
       aura,
       zzz: g.asleep ? sleepMark(scene, t) : null,

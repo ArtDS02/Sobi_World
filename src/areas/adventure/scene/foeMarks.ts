@@ -55,11 +55,25 @@ export function placeMarks(marks: CorruptionMarks, at: { x: number; y: number },
 /** The exploration HUD's dark glass (token A of explore-hud-minimal, `--xhud-glass-strong` / `--xhud-rim` / `--xhud-ink` / `--xhud-gold`). */
 const GLASS = { fill: 0x1c1624, alpha: 0.78, rim: 0xffecc8, rimAlpha: 0.22, ink: '#fff3dc', gold: '#f2c14e' } as const;
 
+// The review pack owns the optional cached glass textures and removes them on leave.
+// Padding keeps the thin rim inside the texture. Text and badges stay at native resolution.
+function glass(scene: Phaser.Scene, x: number, y: number, w: number, h: number, r: number, keyOf?: (name: string) => string) {
+  const key = keyOf?.(`label-glass-${w}-${h}-${r}`);
+  if (!key || !scene.textures.exists(key)) {
+    const g = scene.make.graphics({}, false).fillStyle(GLASS.fill, GLASS.alpha).lineStyle(1, GLASS.rim, GLASS.rimAlpha);
+    if (!key) return scene.add.existing(g.fillRoundedRect(x, y, w, h, r).strokeRoundedRect(x, y, w, h, r));
+    g.fillRoundedRect(1, 1, w, h, r).strokeRoundedRect(1, 1, w, h, r);
+    g.setScale(2).generateTexture(key, 2 * (w + 2), 2 * (h + 2));
+    g.destroy();
+  }
+  return scene.add.image(x - 1, y - 1, key).setOrigin(0).setScale(0.5);
+}
+
 /**
  * The tag over a group seen up close, on the HUD's dark glass: its elements' badges, how many it is and its corruption pips; above it,
  * its variant or its class in gold (origin at the bottom centre). Hidden while the group is in reach: the bubble over it carries the tag.
  */
-export function foeLabel(scene: Phaser.Scene, kind: AdventureSceneState['groups'][number]['kind'], elements: readonly AdventureSceneState['groups'][number]['elements'][number][], count: number, ribbonText: string | null, corruption: number, asleep: boolean): Phaser.GameObjects.Container {
+export function foeLabel(scene: Phaser.Scene, kind: AdventureSceneState['groups'][number]['kind'], elements: readonly AdventureSceneState['groups'][number]['elements'][number][], count: number, ribbonText: string | null, corruption: number, asleep: boolean, keyOf?: (name: string) => string): Phaser.GameObjects.Container {
   const icon = 22;
   const parts: Phaser.GameObjects.GameObject[] = [];
   let x = 6;
@@ -78,7 +92,7 @@ export function foeLabel(scene: Phaser.Scene, kind: AdventureSceneState['groups'
   const text = scene.add.text(x + 2, -icon / 2 - 4, `×${count}`, { fontSize: '16px', fontStyle: 'bold', color: GLASS.ink }).setOrigin(0, 0.5);
   const pips = scene.add.text(x + 2 + text.width + 6, -icon / 2 - 4, '◆'.repeat(corruption) + '◇'.repeat(Math.max(0, 5 - corruption)), { fontSize: '13px', color: corruption >= 4 ? '#e08cff' : '#c9a2ff' }).setOrigin(0, 0.5);
   const w = x + 4 + text.width + 6 + pips.width + 6;
-  const bg = scene.add.graphics().fillStyle(GLASS.fill, GLASS.alpha).lineStyle(1, GLASS.rim, GLASS.rimAlpha).fillRoundedRect(0, -icon - 8, w, icon + 8, 10).strokeRoundedRect(0, -icon - 8, w, icon + 8, 10);
+  const bg = glass(scene, 0, -icon - 8, w, icon + 8, 10, keyOf);
   const box = scene.add.container(0, 0, [bg, ...parts, text, pips]).setDepth(99998).setVisible(false);
   for (const p of box.list as unknown as Phaser.GameObjects.Components.Transform[]) p.x -= w / 2;
   const words = ribbonText && asleep ? `${ribbonText} · ${vi.adventure.foes.asleep}` : (ribbonText ?? (asleep ? vi.adventure.foes.asleep : null));
@@ -86,7 +100,7 @@ export function foeLabel(scene: Phaser.Scene, kind: AdventureSceneState['groups'
     // The variant's or the class's name in gold on the same glass above the tag.
     const name = scene.add.text(0, -icon - 20, words, { fontSize: '15px', fontStyle: 'bold', color: GLASS.gold }).setOrigin(0.5, 0.5);
     const rw = name.width + 16;
-    const ribbon = scene.add.graphics().fillStyle(GLASS.fill, GLASS.alpha).lineStyle(1, GLASS.rim, GLASS.rimAlpha).fillRoundedRect(-rw / 2, -icon - 30, rw, 20, 9).strokeRoundedRect(-rw / 2, -icon - 30, rw, 20, 9);
+    const ribbon = glass(scene, -rw / 2, -icon - 30, rw, 20, 9, keyOf);
     box.add([ribbon, name]);
   }
   return box;

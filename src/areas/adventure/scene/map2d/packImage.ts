@@ -7,13 +7,21 @@ import { trialMap } from '../../logic/config/reviewScope';
 type Matrix = Phaser.GameObjects.Components.TransformMatrix;
 // Phaser's JS renderer uses the camera's computed matrix, omitted from its public typings.
 type Camera = Phaser.Cameras.Scene2D.Camera & { readonly matrix: Matrix };
+// In Phaser 3 the public transform getters box four numbers on each draw.
+// Read their backing values when available, retaining the public API fallback.
+type TransformValues = {
+  readonly _displayOriginX?: number;
+  readonly _displayOriginY?: number;
+  readonly _scaleX?: number;
+  readonly _scaleY?: number;
+};
 const sprite = new Phaser.GameObjects.Components.TransformMatrix();
 const screen = new Phaser.GameObjects.Components.TransformMatrix();
 const tint = Phaser.Renderer.WebGL.Utils.getTintAppendFloatAlpha;
 const corners = [0, 1, 2, 0, 2, 3];
 
 class PackImage extends Phaser.GameObjects.Image {
-  renderWebGL(renderer: Phaser.Renderer.WebGL.WebGLRenderer, src: PackImage, camera: Camera, parent?: Matrix) {
+  renderWebGL(renderer: Phaser.Renderer.WebGL.WebGLRenderer, src: PackImage & TransformValues, camera: Camera, parent?: Matrix) {
     camera.addToRenderList(src);
     const pipe = this.pipeline as Phaser.Renderer.WebGL.Pipelines.MultiPipeline;
     if (parent || src.flipX || src.flipY || src.isCropped || src.hasPostPipeline || !(pipe instanceof Phaser.Renderer.WebGL.Pipelines.MultiPipeline)) {
@@ -28,11 +36,11 @@ class PackImage extends Phaser.GameObjects.Image {
     if (pipe.shouldFlush(6)) pipe.flush();
     const f = src.frame;
     const unit = pipe.setGameObject(src, f);
-    const ax = f.x - src.displayOriginX;
-    const ay = f.y - src.displayOriginY;
+    const ax = f.x - (src._displayOriginX ?? src.displayOriginX);
+    const ay = f.y - (src._displayOriginY ?? src.displayOriginY);
     const x = camera.roundPixels ? Math.floor(src.x) : src.x;
     const y = camera.roundPixels ? Math.floor(src.y) : src.y;
-    sprite.applyITRS(x, y, src.rotation, src.scaleX, src.scaleY);
+    sprite.applyITRS(x, y, src.rotation, src._scaleX ?? src.scaleX, src._scaleY ?? src.scaleY);
     sprite.e -= camera.scrollX * src.scrollFactorX;
     sprite.f -= camera.scrollY * src.scrollFactorY;
     camera.matrix.multiply(sprite, screen);
