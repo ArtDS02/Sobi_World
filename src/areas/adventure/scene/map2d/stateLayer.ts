@@ -2,6 +2,7 @@
 // state each frame (a chest closed or open, a gate shut or gone, an exit locked or open, the portal off or on), from the pack's own
 // table and the game's lists, never from a piece's name. A locked exit tells why when the party is close, as the classic map does.
 // An object that is a scene piece (the landmark) is drawn by PackView and only listed. Phaser only.
+import { packImage } from './packImage';
 import type { AreaMap } from '../../logic/config/content';
 import { distanceToThing } from '../../logic/maps';
 import * as Phaser from 'phaser';
@@ -70,7 +71,7 @@ export class StateLayer {
     }
     for (const item of this.items.values()) {
       if (item.piece) continue;
-      item.img = scene.add.image(0, 0, textureKey([...item.states.values()][0]!.file)).setOrigin(0).setVisible(false);
+      item.img = packImage(scene, 0, 0, textureKey([...item.states.values()][0]!.file)).setOrigin(0).setVisible(false);
       if (item.kind === 'exit') item.words = scene.add.text(0, 0, '', { fontSize: '15px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#5b3a1cdd', padding: { x: 8, y: 4 } }).setOrigin(0.5, 1).setVisible(false);
     }
   }

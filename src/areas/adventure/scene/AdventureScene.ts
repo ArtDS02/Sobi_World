@@ -66,6 +66,7 @@ export class AdventureScene extends Phaser.Scene {
   private placeKey = '';
   private walk: { gates: string; ground: Walkable } | null = null;
   private focus: string | null = null;
+  private targets: ReturnType<typeof thingsOf> = [];
   private readonly markSender = new MarkSender();
   private saved = { x: 0, y: 0 };
   private sinceSave = 0;
@@ -162,6 +163,7 @@ export class AdventureScene extends Phaser.Scene {
   }
 
   private enterMap(s: AdventureSceneState, map: AreaMap) {
+    this.targets = thingsOf(map);
     this.mapRenderer.enter(map, s);
     this.map = map;
     this.builtCorruption = s.corruption;
@@ -246,7 +248,7 @@ export class AdventureScene extends Phaser.Scene {
   private updateFocus(s: AdventureSceneState, map: AreaMap) {
     const pos = this.walker.position;
     let best: { id: string; d: number } | null = null;
-    for (const t of thingsOf(map)) {
+    for (const t of this.targets) {
       if (t.kind === 'exit' || (t.kind === 'gate' && s.openedGates.includes(t.id))) continue;
       const d = distanceToThing(map, pos, t);
       if (d <= AB.explore.reach && (!best || d < best.d)) best = { id: t.id, d };

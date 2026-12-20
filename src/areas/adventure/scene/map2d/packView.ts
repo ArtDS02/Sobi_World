@@ -2,6 +2,7 @@
 // piece in its depth band, the breathing monsters (pictures only), corruption, the seal's shadow, light, vignette and
 // drifting motes. Per frame it fades what covers the leader, opens the hidden area and shows the seal broken or whole.
 // Same numbers as the trial page (tools/map2d). It owns every `m2d:` texture and removes them all on dispose.
+import { packImage } from './packImage';
 import * as Phaser from 'phaser';
 import type { Vec } from '../../../../systems/character';
 import { walkableOf } from '../../logic/map2d/grid';
@@ -41,20 +42,20 @@ export class PackView {
   constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack, monsters = true) {
     this.alphas = new AlphaMasks(scene.textures);
     const { width, height } = pack;
-    const full = (name: string, depth: number) => this.keep(scene.add.image(0, 0, textureKey(name)).setOrigin(0).setDisplaySize(width, height).setDepth(depth));
+    const full = (name: string, depth: number) => this.keep(packImage(scene, 0, 0, textureKey(name)).setOrigin(0).setDisplaySize(width, height).setDepth(depth));
     full('nen', -30);
     full('bong-phong-an', -29);
     full('tha-hoa', -28);
     for (const p of pack.pieces) {
       if (p.monster || p.variantOf) continue;
-      const img = this.keep(scene.add.image(p.x - p.ax, p.y - p.ay, textureKey(p.key)).setOrigin(0).setDisplaySize(p.w, p.h).setDepth(depthOf(p)));
+      const img = this.keep(packImage(scene, p.x - p.ax, p.y - p.ay, textureKey(p.key)).setOrigin(0).setDisplaySize(p.w, p.h).setDepth(depthOf(p)));
       if (p.onlyOpen) img.setAlpha(0);
       this.pieces.push({ p, img, alpha: (x, y) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h) });
     }
     for (const m of monsters ? pack.monsters : []) {
       const p = pack.pieces.find((x) => x.key === m.key)!;
-      this.keep(scene.add.image(m.sx, m.sy, textureKey(m.shadow)).setOrigin(0).setDepth(-25));
-      const img = this.keep(scene.add.image(p.x, p.y, textureKey(p.key)).setOrigin(p.ax / p.w, p.ay / p.h).setDepth(depthOf(p)));
+      this.keep(packImage(scene, m.sx, m.sy, textureKey(m.shadow)).setOrigin(0).setDepth(-25));
+      const img = this.keep(packImage(scene, p.x, p.y, textureKey(p.key)).setOrigin(p.ax / p.w, p.ay / p.h).setDepth(depthOf(p)));
       this.monsters.push({ img, sx: img.scaleX, sy: img.scaleY, phase: this.monsters.length * 1.9 });
     }
     this.air();
@@ -86,7 +87,7 @@ export class PackView {
     make(LEAF_KEY, 14, 8, (g) => g.fillStyle(0x8f8a56, 0.9).fillEllipse(7, 4, 13, 6));
     for (let i = 0; i < MOTES; i += 1) {
       const leaf = i >= SPORES;
-      const img = this.keep(this.scene.add.image(Math.random() * this.pack.width, Math.random() * this.pack.height, leaf ? LEAF_KEY : MOTE_KEY).setDepth(DEPTH.motes + i));
+      const img = this.keep(packImage(this.scene, Math.random() * this.pack.width, Math.random() * this.pack.height, leaf ? LEAF_KEY : MOTE_KEY).setDepth(DEPTH.motes + i));
       if (!leaf) img.setBlendMode(Phaser.BlendModes.ADD);
       this.motes.push({ img, leaf, speed: leaf ? 16 + Math.random() * 16 : 3 + Math.random() * 6, sway: Math.random() * 6.28 });
     }

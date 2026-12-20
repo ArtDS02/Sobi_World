@@ -34,6 +34,8 @@ export class Walker {
   private flips: boolean[] = [];
   private shadows: Phaser.GameObjects.Image[] = [];
   private trail: Vec[] = [];
+  // The six distances used by the followers only change when a new trail point arrives.
+  private readonly samples = new Map<number, Vec>();
   private readonly leader: Phaser.GameObjects.Image;
   private followers: Phaser.GameObjects.Image[] = [];
   /** How far the party has dissolved into a gate's light (0 = solid, 1 = gone). */
@@ -68,6 +70,7 @@ export class Walker {
   }
 
   place(p: ScenePos) {
+    this.samples.clear();
     this.pos = { ...p };
     // The followers start in a short line behind the leader (they fall in on its trail once it walks).
     this.trail = Array.from({ length: 120 }, (_, i) => ({ x: p.x - i * 1.5, y: p.y - i * 0.4 }));
@@ -134,6 +137,7 @@ export class Walker {
     const head = this.trail[0];
     if (covered > 0 && (!head || Math.hypot(this.pos.x - head.x, this.pos.y - head.y) >= 4)) {
       this.trail.unshift({ x: this.pos.x, y: this.pos.y });
+      this.samples.clear();
       if (this.trail.length > 200) this.trail.length = 200;
     }
     const frame = this.moving ? CYCLE[Math.floor(this.frames) % CYCLE.length]! : 'idle';
@@ -153,7 +157,8 @@ export class Walker {
     const py = keptFeet(snapToPixel(this.pos.y + 6, zoom), LEADER_HEIGHT, this.top);
     const lift = keptLift(body.lift, py, LEADER_HEIGHT, this.top);
     this.leader.setDisplaySize(LEADER_HEIGHT * ratio, LEADER_HEIGHT);
-    this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setAngle(body.rot).setPosition(px, py - lift).setDepth(this.pos.y);
+    this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setAngle(body.rot).setPosition(px, py - lift);
+    if (this.leader.depth !== this.pos.y) this.leader.setDepth(this.pos.y);
     this.contain(this.leader, walk);
     this.drawShadow(0, this.leader.x, this.leader.y + lift, LEADER_HEIGHT * ratio * 0.7, lift, this.pos.y);
     this.followers.forEach((img, i) => {
@@ -170,7 +175,9 @@ export class Walker {
       const fx = snapToPixel(x, zoom);
       const fy = snapToPixel(at.y + 4, zoom);
       img.setDisplaySize(img.displayWidth, FOLLOWER_HEIGHT);
-      img.setScale(img.scaleX, img.scaleY * fb.sy).setPosition(fx, fy - fb.lift).setDepth(at.y - 0.001 * (i + 1));
+      img.setScale(img.scaleX, img.scaleY * fb.sy).setPosition(fx, fy - fb.lift);
+      const depth = at.y - 0.001 * (i + 1);
+      if (img.depth !== depth) img.setDepth(depth);
       img.setFlipX(this.flips[i]!);
       this.contain(img, walk);
       if (this.top !== null) this.drawn[i] = { x: img.x, y: img.y + fb.lift - 4 };
@@ -183,11 +190,20 @@ export class Walker {
   private drawShadow(i: number, x: number, y: number, width: number, lift: number, depth: number) {
     const sh = this.shadow(i);
     const k = Math.max(0.6, 1 - lift / 24);
-    sh.setVisible(this.shown).setPosition(x, y - 2).setDisplaySize(width * k, width * k * 0.28).setAlpha(k).setDepth(depth - 0.5);
+    sh.setVisible(this.shown).setPosition(x, y - 2).setDisplaySize(width * k, width * k * 0.28).setAlpha(k);
+    if (sh.depth !== depth - 0.5) sh.setDepth(depth - 0.5);
   }
 
   /** The point `dist` px back along the trail. */
   private pointBehind(dist: number): Vec {
+    const cached = this.samples.get(dist);
+    if (cached) return cached;
+    const at = this.sampleTrail(dist);
+    this.samples.set(dist, at);
+    return at;
+  }
+
+  private sampleTrail(dist: number): Vec {
     let left = dist;
     for (let i = 1; i < this.trail.length; i += 1) {
       const a = this.trail[i - 1]!;

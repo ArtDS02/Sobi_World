@@ -1,6 +1,7 @@
 // The moving stream of a layered map pack as Phaser objects (design map-2d U5 §B8b): one quad per cell with water, cut from the
 // stream's picture, drawn by the water pipeline just above the baked ground. Used by the game's Map2dRenderer and the trial page.
 // Not WebGL, or no water in the pack: nothing is drawn and the baked ground stays as it is. It removes nothing but its own images.
+import { packImage } from './packImage';
 import * as Phaser from 'phaser';
 import { waterCells, type PackWater } from '../../logic/map2d/water';
 import { WATER_PIPELINE, waterPipeline, type WaterPipeline } from './waterPipeline';
@@ -26,7 +27,7 @@ export class WaterLayer {
     for (const c of waterCells(water)) {
       const frame = `cell${c.index}`;
       texture.add(frame, 0, c.fx, c.fy, c.w, c.h);
-      const img = scene.add.image(c.x, c.y, key, frame).setOrigin(0).setDepth(depth).setPipeline(WATER_PIPELINE).setTint(...c.tints);
+      const img = packImage(scene, c.x, c.y, key, frame).setOrigin(0).setDepth(depth).setPipeline(WATER_PIPELINE).setTint(...c.tints);
       this.images.push(img);
     }
   }

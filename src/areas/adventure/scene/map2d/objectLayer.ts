@@ -3,6 +3,7 @@
 // and the glint over a chest the party is near. The creatures baked into the pack are not drawn (PackView leaves them out): a
 // group whose enemy is the species baked at its place wears the pack's toned picture, any other enemy its own map picture.
 // Tags, Zzz, corruption marks and the glint are the classic map's own (foeMarks.ts). Phaser only.
+import { packImage } from './packImage';
 import * as Phaser from 'phaser';
 import { AB, type AreaMap } from '../../logic/config/content';
 import { packFoeFor } from '../../logic/map2d/foes';
@@ -85,13 +86,13 @@ export class ObjectLayer {
     let shadowFrom: FoeView['shadowFrom'] = null;
     if (baked) {
       const { piece, monster } = baked;
-      img = scene.add.image(0, 0, packKey(piece.key)).setOrigin(piece.ax / piece.w, piece.ay / piece.h).setDisplaySize(piece.w, piece.h);
+      img = packImage(scene, 0, 0, packKey(piece.key)).setOrigin(piece.ax / piece.w, piece.ay / piece.h).setDisplaySize(piece.w, piece.h);
       size = piece.h / t;
       ratio = piece.w / piece.h;
-      shadow = scene.add.image(monster.sx, monster.sy, packKey(monster.shadow)).setOrigin(0).setDepth(PACK_SHADOW_DEPTH);
+      shadow = packImage(scene, monster.sx, monster.sy, packKey(monster.shadow)).setOrigin(0).setDepth(PACK_SHADOW_DEPTH);
       shadowFrom = { x: piece.x, y: piece.y };
     } else {
-      img = scene.add.image(0, 0, g.disguised ? mimic : this.key(g.art)).setOrigin(0.5, 1);
+      img = packImage(scene, 0, 0, g.disguised ? mimic : this.key(g.art)).setOrigin(0.5, 1);
       size = g.disguised ? 1 : g.size;
       const frameH = g.disguised ? 1 : g.drawn.frameH;
       const shape = img.height > 0 ? img.width / img.height : 1;
@@ -100,7 +101,7 @@ export class ObjectLayer {
       shadow = scene.add.ellipse(0, 0, size * t * ratio * 0.7, size * t * 0.18, g.corruption >= 3 ? 0x3a0a4a : 0x000000, g.corruption >= 3 ? 0.4 : 0.22);
     }
     img.setTint(g.disguised ? 0xffffff : g.affix?.golden ? 0xffe27a : (CORRUPTION_TINT[g.corruption - 1] ?? 0xffffff));
-    const aura = g.corruption >= 3 && !g.disguised ? scene.add.image(0, 0, 'adv-fx-blob').setDisplaySize(size * t * ratio * 1.3, size * t * 0.75).setTint(0x4a0f6a).setAlpha(0) : null;
+    const aura = g.corruption >= 3 && !g.disguised ? packImage(scene, 0, 0, 'adv-fx-blob').setDisplaySize(size * t * ratio * 1.3, size * t * 0.75).setTint(0x4a0f6a).setAlpha(0) : null;
     const title = g.affix?.name ?? g.title;
     return {
       art: g.art,
@@ -133,7 +134,15 @@ export class ObjectLayer {
         this.drop(view);
         view = undefined;
       }
-      if (!view) this.foes.set(g.id, (view = this.build(g)));
+      if (!view) {
+        view = this.build(g);
+        this.foes.set(g.id, view);
+        // A group never moves. Reassigning a depth queues a sort of the entire scene.
+        view.img.setDepth(at.y);
+        view.aura?.setDepth(at.y - 2);
+        view.zzz?.setDepth(at.y + 1);
+        if (!view.shadowFrom) view.shadow.setDepth(at.y - 1);
+      }
       this.place(view, g, at, pos, time, still, g.id !== reach);
     }
   }
@@ -145,14 +154,14 @@ export class ObjectLayer {
     // Groups stand still and breathe: a slow squash and stretch on each one's own beat; a sleeping one slower, under its Zzz.
     const beat = still ? 0 : Math.sin(time / ((g.asleep ? 1500 : 760) + view.phase * 9) + view.phase);
     const { img } = view;
-    view.aura?.setPosition(at.x, at.y - img.displayHeight * 0.2).setDepth(at.y - 2).setAlpha(0.2 + 0.06 * g.corruption + (still ? 0 : 0.08 * Math.sin(time / 420 + view.phase)));
-    view.zzz?.setPosition(at.x + img.displayWidth * 0.45, at.y - img.displayHeight * 0.7 - (still ? 0 : 6 + 6 * Math.sin(time / 600 + view.phase))).setDepth(at.y + 1);
-    img.setPosition(at.x, at.y + 6).setDepth(at.y).setScale(view.sx * (1 - 0.018 * beat), view.sy * (1 + 0.035 * beat));
+    view.aura?.setPosition(at.x, at.y - img.displayHeight * 0.2).setAlpha(0.2 + 0.06 * g.corruption + (still ? 0 : 0.08 * Math.sin(time / 420 + view.phase)));
+    view.zzz?.setPosition(at.x + img.displayWidth * 0.45, at.y - img.displayHeight * 0.7 - (still ? 0 : 6 + 6 * Math.sin(time / 600 + view.phase)));
+    img.setPosition(at.x, at.y + 6).setScale(view.sx * (1 - 0.018 * beat), view.sy * (1 + 0.035 * beat));
     placeMarks(view.marks, at, img.displayWidth, still ? 0 : Math.sin(time / 420 + view.phase));
     if (view.shadowFrom && view.shadow instanceof Phaser.GameObjects.Image) {
       const m = this.pack.monsters.find((x) => x.id === g.id);
       if (m) view.shadow.setPosition(m.sx + at.x + 6 - view.shadowFrom.x, m.sy + at.y + 6 - view.shadowFrom.y);
-    } else view.shadow.setPosition(at.x, at.y + 4).setScale(1 - 0.06 * beat, 1).setDepth(at.y - 1);
+    } else view.shadow.setPosition(at.x, at.y + 4).setScale(1 - 0.06 * beat, 1);
     if (Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile && !g.disguised && tag) view.label.setPosition(at.x, at.y - img.displayHeight - 4).setVisible(true);
   }
 
