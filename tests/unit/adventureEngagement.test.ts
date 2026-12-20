@@ -114,6 +114,10 @@ describe('quick win (decision 039 §2)', () => {
     const run = adventureOf(withSeed(start(strong(adventureWorld(), 1)), plain)).run!;
     expect(quickWinnable(run.team, 30, 10, ['enemy_forest_wolf', 'enemy_forest_wolf', 'enemy_forest_wolf'], normal, null)).toBe(false);
     const strongTeam = adventureOf(start(strong(adventureWorld(), 30))).run!.team;
+    expect(quickWinnable(strongTeam, 29, 30, ['enemy_mossling'], normal, null)).toBe(false);
+    expect(quickWinnable(strongTeam, 30, 30, ['enemy_mossling'], normal, null)).toBe(true);
+    expect(quickWinnable(strongTeam, 30, Infinity, ['enemy_mossling'], normal, null)).toBe(false);
+    expect(quickWinnable(strongTeam, 30, 30, ['enemy_mossling'], normal, AFFIXES.affix_soaked!)).toBe(false);
     expect(quickWinnable(strongTeam, 10, 10, ['enemy_mossling'], normal, null)).toBe(false);
     expect(quickWinnable(strongTeam, 30, 10, ['enemy_mossling'], { kind: 'elite' }, null)).toBe(false);
     expect(quickWinnable(strongTeam, 30, 10, ['enemy_mossling'], normal, AFFIXES.affix_soaked!)).toBe(false);

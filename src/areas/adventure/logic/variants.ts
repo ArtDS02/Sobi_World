@@ -4,7 +4,7 @@
 import { hashSeed, mulberry32 } from '../../../core/rng';
 import { act, chooseAction, current, startBattle } from '../../../systems/combat';
 import type { BattleEvent, BattleState, CombatantInit, Stats } from '../../../systems/combat/types';
-import { AFFIXES, COMBAT_CONTEXT, ENEMIES, ENGAGEMENT, type Affix, type MapGroup } from './config/content';
+import { AFFIXES, COMBAT_CONTEXT, ENEMIES, ENGAGEMENT, LEVEL_RULES, type Affix, type MapGroup } from './config/content';
 import { playEnemies } from './encounter';
 import type { RunMember } from './state';
 
@@ -60,7 +60,9 @@ export const groupStrength = (ids: readonly string[]): number =>
  * (`zoneTop` = the top of its level range), and a team far stronger than the group as both stand now.
  */
 export function quickWinnable(team: readonly RunMember[], teamLevel: number, zoneTop: number, ids: readonly string[], g: Pick<MapGroup, 'kind'>, affix: Affix | null): boolean {
-  if (g.kind !== 'normal' || affix || teamLevel < zoneTop + ENGAGEMENT.quickWin.levelsAbove) return false;
+  // At the level cap the strength check still applies. Unknown zones stay locked.
+  const required = zoneTop === LEVEL_RULES.maxLevel ? zoneTop : zoneTop + ENGAGEMENT.quickWin.levelsAbove;
+  if (g.kind !== 'normal' || affix || teamLevel < required) return false;
   const foes = groupStrength(ids);
   return foes > 0 && teamStrength(team) >= ENGAGEMENT.quickWin.powerRatio * foes;
 }

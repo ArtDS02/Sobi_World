@@ -15,6 +15,39 @@ describe('Adventure review worlds', () => {
     expect(MAP_LIST.find(m => m.id === 'map_coast_reef')!.terrain[13]![71]).toBe('#');
   });
 
+  it('keeps balance changes in the review graph and preserves group identities and weights', async () => {
+    vi.resetModules();
+    const scope = await import('../../src/areas/adventure/logic/config/reviewScope');
+    const raw = (await import('../../content/adventure/maps.json')).default;
+    const original = await import('../../src/areas/adventure/logic/config/content');
+    expect(original.ENEMIES.enemy_ancient_guardian!.stats.hp).toBe(3204);
+    expect(original.MAPS.map_ruins_sanctum!.groups.find(g => g.kind === 'boss')!.pool[0]!.enemies).toContain('enemy_rune_wisp');
+    vi.resetModules();
+    const trial = await import('../../src/areas/adventure/logic/config/reviewScope');
+    trial.selectTrial('map_darklamp_clock');
+    expect(scope.trialMap()).toBeUndefined();
+    const { MAPS, ENEMIES, ZONE_LIST, LEVEL_RULES } = await import('../../src/areas/adventure/logic/config/content');
+    for (const z of ZONE_LIST) expect(z.levels[1]).toBeLessThanOrEqual(LEVEL_RULES.maxLevel);
+    expect(ENEMIES.enemy_ancient_guardian!.stats.hp).toBe(2400);
+    expect(ENEMIES.enemy_lamp_eater!.skills).not.toContain('skill_e_holy_ward');
+    expect(ENEMIES.enemy_glass_moth!.skills).toContain('skill_e_holy_ward');
+    for (const map of raw.maps) {
+      const groups = MAPS[map.id]!.groups;
+      expect(groups.map(g => g.id)).toEqual(map.groups.map(g => g.id));
+      for (const [i, g] of groups.entries()) {
+        expect(g.pool.map(p => p.weight)).toEqual(map.groups[i]!.pool.map(p => p.weight));
+        for (const [j, row] of g.pool.entries()) {
+          expect(row.enemies[0]).toBe(map.groups[i]!.pool[j]!.enemies[0]);
+          expect(row.enemies.every(id => !!ENEMIES[id])).toBe(true);
+        }
+      }
+    }
+    expect(MAPS.map_ruins_sanctum!.groups.find(g => g.kind === 'boss')!.pool[0]!.enemies).toContain('enemy_ember_idol');
+    const night = MAPS.map_darklamp_lighthouse!.groups.find(g => g.kind === 'subboss')!;
+    expect(night.pool[0]!.enemies).toEqual(['enemy_dark_lamp_knight', 'enemy_soot_cat']);
+    vi.resetModules();
+  });
+
   it('uses the skill element for new spells, including phase skills and support', async () => {
     vi.resetModules();
     const { selectTrial } = await import('../../src/areas/adventure/logic/config/reviewScope');

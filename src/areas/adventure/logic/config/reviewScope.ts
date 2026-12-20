@@ -6,6 +6,7 @@ import type { enemiesFileSchema } from '../../../../../content/schemas/adventure
 import type { engagementFileSchema } from '../../../../../content/schemas/adventure/engagement';
 import type { battleFxFileSchema } from '../../../../../content/schemas/adventure/battleFx';
 import data from './reviewScope.json';
+import { trialEnemy, trialGroup } from './reviewBalance';
 
 let trial: string | undefined;
 export function selectTrial(mapId: string) {
@@ -20,7 +21,7 @@ interface Door { restore: (number | string)[][]; spawns: string[] }
 const doors: Record<string, Door> = data.connections;
 
 export function mapsForGame(file: z.output<typeof mapsFileSchema>) {
-  if (trial) return file;
+  if (trial) return { ...file, maps: file.maps.map(m => ({ ...m, groups: m.groups.map(g => trialGroup(g, m.zoneId, m.id)) })) };
   const maps = file.maps.filter(m => !hidden.has(m.id)).map(m => {
     const patch = doors[m.id];
     if (!patch) return m;
@@ -35,7 +36,12 @@ export function mapsForGame(file: z.output<typeof mapsFileSchema>) {
 }
 
 export function zonesForGame(file: z.output<typeof zonesFileSchema>) {
-  if (trial) return file;
+  if (trial) {
+    const adjusted = file.zones.map(z => z.id === 'zone_darklamp' || z.id === 'zone_sleepless'
+      ? { ...z, levels: [28, 30] as [number, number] }
+      : z);
+    return { ...file, zones: adjusted };
+  }
   const released = file.zones.filter(z => !zones.has(z.id)).map(z => {
     if (!z.branches?.some(k => hidden.has(k))) return z;
     const branches = z.branches.filter(k => !hidden.has(k));
@@ -47,7 +53,7 @@ export function zonesForGame(file: z.output<typeof zonesFileSchema>) {
 }
 
 export function foesForGame(file: z.output<typeof enemiesFileSchema>) {
-  return trial ? file : { ...file, enemies: file.enemies.filter(e => !enemies.has(e.id)) };
+  return trial ? { ...file, enemies: file.enemies.map(trialEnemy) } : { ...file, enemies: file.enemies.filter(e => !enemies.has(e.id)) };
 }
 
 export function battleFxForGame(file: z.output<typeof battleFxFileSchema>) {

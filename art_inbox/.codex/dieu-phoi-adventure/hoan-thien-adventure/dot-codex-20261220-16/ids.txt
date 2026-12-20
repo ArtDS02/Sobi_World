@@ -1,0 +1,12 @@
+map_coast_beach
+map_coast_sunken
+map_forest_hollow
+map_mountain_pass
+map_sleepless_loom
+map_storm_eyrie
+map_darklamp_lighthouse
+map_sleepless_gate
+map_sleepless_hill
+map_storm_isles
+map_storm_rods
+map_turtle_shore
