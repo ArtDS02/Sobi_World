@@ -1,7 +1,7 @@
 // The Adventure's content files (content/adventure/*.json), validated once when first imported (ARCHITECTURE §8, core/content), and
 // the tables built from them: the combat context (skills, statuses, reactions, element chart, rules), classes and skill trees, the nine
 // Guardian lines, enemies, zones and their areas, props, equipment.
-import { mapsForGame, zonesForGame, foesForGame, engagementForGame } from './reviewScope';
+import { mapsForGame, zonesForGame, foesForGame, engagementForGame, battleFxForGame } from './reviewScope';
 import artExtentsRaw from '../../../../../content/adventure/art_extents.json';
 import areaRaw from '../../../../../content/adventure/area.json';
 import balanceRaw from '../../../../../content/adventure/balance.json';
@@ -62,7 +62,7 @@ export const ADVENTURE_CONTENT = {
   equipment: loadContent('adventure/equipment.json', equipmentFileSchema, equipmentRaw),
   engagement: engagementForGame(loadContent('adventure/engagement.json', engagementFileSchema, engagementRaw)),
   workshop: loadContent('adventure/workshop.json', workshopFileSchema, workshopRaw),
-  battleFx: loadContent('adventure/battle_fx.json', battleFxFileSchema, battleFxRaw),
+  battleFx: battleFxForGame(loadContent('adventure/battle_fx.json', battleFxFileSchema, battleFxRaw)),
 };
 
 /** How a battle looks and moves (decision 042): pacing, bodies, facing, particles, element looks, reactions, skills of their own. */

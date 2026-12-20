@@ -16,7 +16,13 @@ import { mountWorldLoading } from '../ui/components/worldLoading';
 import { vi } from '../i18n/vi';
 
 async function applyChosenLanguage(): Promise<void> {
-  const { language } = parseSettings(await readSettingsText());
+  const query = new URLSearchParams(location.search);
+  const review = import.meta.env.DEV && query.has('dev') && query.has('m2d') && query.has('adventureReview');
+  if (review) {
+    const { selectTrial } = await import('../areas/adventure/logic/config/reviewScope');
+    selectTrial(query.get('adventureReview') || 'map_forest_edge');
+  }
+  const language = review ? (query.get('lang') === 'en' ? 'en' : 'vi') : parseSettings(await readSettingsText()).language;
   applyLanguage(language);
   document.documentElement.lang = language;
   if (language === 'en') setContentLocalizer((file, raw) => localizeRaw(file, raw, contentTexts as ContentTexts));

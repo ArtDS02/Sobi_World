@@ -6,6 +6,8 @@
 // import sits behind import.meta.env.DEV.
 import type * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
+import { trialMap } from '../../logic/config/reviewScope';
+import scope from '../../logic/config/reviewScope.json';
 import { bindPack } from '../../logic/map2d/bind';
 import { DEFAULT_PACK_BASE, packBaseOf } from '../../logic/map2d/flag';
 import { packFiles, parsePack, type Pack } from '../../logic/map2d/pack';
@@ -37,13 +39,14 @@ export class Map2dGate {
     this.renderer = null;
     this.pictures = null;
     this.refused.clear();
-    void this.prepare(base);
+    const review = trialMap() && this.base === DEFAULT_PACK_BASE && Object.hasOwn(scope.connections, map.id);
+    void this.prepare(base, review ? 'scene-review.json' : 'scene.json');
   }
 
-  private async prepare(base: string) {
+  private async prepare(base: string, filename: string) {
     if (!import.meta.env.DEV) return;
     try {
-      const raw: unknown = JSON.parse(await (await fetch(`${base}/scene.json`)).text());
+      const raw: unknown = JSON.parse(await (await fetch(`${base}/${filename}`)).text());
       const result = parsePack(raw);
       if (!result.ok) throw new Error(result.reason);
       const Renderer = (await import('./map2dRenderer')).Map2dRenderer;

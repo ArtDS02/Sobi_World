@@ -24,6 +24,27 @@ async function pool<T>(items: readonly T[], atOnce: number, job: (item: T) => Pr
   await Promise.all(Array.from({ length: Math.min(atOnce, items.length) }, lane));
 }
 
+async function forestBundle(): Promise<Map<string, Blob> | null> {
+  try {
+    const response = await fetch('/__adventure/deep-webp');
+    if (!response.ok || !response.headers.get('content-type')?.startsWith('application/octet-stream')) return null;
+    const bytes = new Uint8Array(await response.arrayBuffer());
+    const end = bytes.indexOf(10);
+    if (end < 0) return null;
+    const index: [string, number][] = JSON.parse(new TextDecoder().decode(bytes.subarray(0, end)));
+    const files = new Map<string, Blob>();
+    let start = end + 1;
+    for (const [name, length] of index) {
+      if (!Number.isSafeInteger(length) || length <= 0 || start + length > bytes.length) return null;
+      files.set(name, new Blob([bytes.subarray(start, start + length)], { type: 'image/webp' }));
+      start += length;
+    }
+    return start === bytes.length ? files : null;
+  } catch {
+    return null;
+  }
+}
+
 export class PackPictures {
   private readonly bytes = new Map<string, Promise<Blob | null>>();
   private fetched: Promise<void> | null = null;
@@ -45,7 +66,13 @@ export class PackPictures {
       this.bytes.set(f.key, byUrl.get(f.url)!);
     }
     const urls = [...byUrl.keys()];
+    const batch = urls[0]?.includes('/dot-codex-20261220-09/map_forest_deep/web/') ? forestBundle() : null;
     this.fetched = pool(urls, FETCH_AT_ONCE, async (url) => {
+      const bundled = batch && (await batch)?.get(url.slice(url.lastIndexOf('/') + 1));
+      if (bundled) {
+        resolvers.get(url)!(bundled);
+        return;
+      }
       let blob: Blob | null = null;
       try {
         const res = await fetch(url);

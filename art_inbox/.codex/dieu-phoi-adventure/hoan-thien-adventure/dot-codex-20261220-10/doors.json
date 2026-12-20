@@ -1,0 +1,130 @@
+[
+  {
+    "map": "map_ruins_hall",
+    "exit": {
+      "x": 31,
+      "y": 35,
+      "w": 4,
+      "h": 1,
+      "id": "exit_r2_workshop",
+      "to": "map_ruins_workshop",
+      "facing": "down",
+      "kind": "stairs",
+      "arriveX": 33,
+      "arriveY": 1,
+      "arrive": "spawn_from_ruins_hall"
+    },
+    "source": "exit_r3_south",
+    "anchor": [
+      1320.0,
+      1414.5
+    ]
+  },
+  {
+    "map": "map_ruins_sanctum",
+    "exit": {
+      "x": 47,
+      "y": 12,
+      "w": 1,
+      "h": 4,
+      "id": "exit_r3_east",
+      "to": "map_sleepless_gate",
+      "facing": "right",
+      "kind": "trail",
+      "lock": "guardian",
+      "arriveX": 1,
+      "arriveY": 18,
+      "arrive": "spawn_from_ruins_sanctum"
+    },
+    "source": "exit_r1_side",
+    "anchor": [
+      1866.0,
+      560.0
+    ]
+  },
+  {
+    "map": "map_mountain_pass",
+    "exit": {
+      "x": 0,
+      "y": 18,
+      "w": 1,
+      "h": 4,
+      "id": "exit_n4_west",
+      "to": "map_storm_landing",
+      "facing": "left",
+      "kind": "trail",
+      "arriveX": 62,
+      "arriveY": 20,
+      "arrive": "spawn_from_mountain_pass"
+    },
+    "source": "exit_m1_back",
+    "anchor": [
+      61.5,
+      800.0
+    ]
+  },
+  {
+    "map": "map_coast_reef",
+    "exit": {
+      "x": 71,
+      "y": 13,
+      "w": 1,
+      "h": 4,
+      "id": "exit_c2_sunken",
+      "to": "map_coast_sunken",
+      "facing": "right",
+      "kind": "shore",
+      "arriveX": 1,
+      "arriveY": 15,
+      "arrive": "spawn_from_coast_reef"
+    },
+    "source": "exit_n7_dock",
+    "anchor": [
+      2826.0,
+      600.0
+    ]
+  },
+  {
+    "map": "map_coast_cove",
+    "exit": {
+      "x": 12,
+      "y": 31,
+      "w": 2,
+      "h": 1,
+      "id": "exit_c3_whirl",
+      "to": "map_coast_whirl",
+      "facing": "right",
+      "kind": "tunnel",
+      "arriveX": 1,
+      "arriveY": 20,
+      "arrive": "spawn_from_coast_cove"
+    },
+    "source": "exit_n8_south",
+    "anchor": [
+      520.0,
+      1416.0
+    ]
+  },
+  {
+    "map": "map_coast_cove",
+    "exit": {
+      "x": 63,
+      "y": 15,
+      "w": 1,
+      "h": 4,
+      "id": "exit_n9_east",
+      "to": "map_turtle_shore",
+      "facing": "right",
+      "kind": "trail",
+      "lock": "guardian",
+      "arriveX": 1,
+      "arriveY": 17,
+      "arrive": "spawn_from_coast_cove"
+    },
+    "source": "exit_n7_east",
+    "anchor": [
+      2506.0,
+      680.0
+    ]
+  }
+]

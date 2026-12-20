@@ -6,8 +6,8 @@ export interface Host {
   launch(scene: Phaser.Scene): void;
 }
 export const base = '/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/';
-export interface MapEntry { id: string; name: string; zone: string; draft: boolean; notes: string[]; checks: string[] }
-export interface Creature { id: string; name: string; zone: string; rank: string; element: Element; live: boolean; notes: string[] }
+export interface MapEntry { id: string; name: string; zone: string; draft: boolean; dev: boolean; connected: boolean; cells: number[][]; notes: string[]; checks: string[] }
+export interface Creature { id: string; name: string; zone: string; rank: string; element: Element; live: boolean; dev: boolean; notes: string[] }
 export type Arena = { name: string; path: string };
 export type Catalog = { maps: MapEntry[]; creatures: Creature[]; backgrounds: Arena[] };
 export async function json<T>(url: string): Promise<T> {

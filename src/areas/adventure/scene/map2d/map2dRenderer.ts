@@ -144,7 +144,7 @@ export class Map2dRenderer implements MapRenderer {
       this.view = new PackView(this.scene, this.pack, false);
       if (this.pack.water) this.water = new WaterLayer(this.scene, textureKey(this.pack.water.file), this.pack.water);
       this.objects = new ObjectLayer(this.scene, map, this.pack);
-      this.things = new StateLayer(this.scene, this.pack);
+      this.things = new StateLayer(this.scene, this.pack, map);
       this.edges = new EdgeFill(this.scene, this.pack);
       this.buildMs = Math.round(performance.now() - t2);
       this.loading = false;

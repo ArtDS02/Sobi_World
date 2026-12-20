@@ -38,7 +38,7 @@ export async function review(content: HTMLElement) {
   find('nav a:nth-child(' + (animal ? 2 : 1) + ')').classList.add('ar-active');
   try {
     await queue;
-    const [catalog, votes] = await Promise.all([json<Catalog>(base + 'catalog.json'), json<Votes>(url)]);
+    const [catalog, votes] = await Promise.all([json<Catalog>(base + '../dot-codex-20261220-10/catalog.json'), json<Votes>(url)]);
     if (signal.aborted || !content.isConnected) return;
     for (const [k, v] of unsaved) votes[k] = v;
     const maps = catalog.maps, creatures = catalog.creatures;
@@ -75,8 +75,8 @@ export async function review(content: HTMLElement) {
         const fix = keys.filter(k => votes[k]?.status === 'fix').length;
         const good = keys.filter(k => votes[k]?.status === 'ok').length;
         const note = entry.notes.length;
-        const tag = 'draft' in entry ? (entry.draft ? 'Bản dựng' : 'Trong game') :
-          elements[entry.element] + ' · ' + (entry.live ? 'Có gameplay' : entry.rank);
+        const tag = 'draft' in entry ? (entry.dev ? 'Trong game · dev' : 'Trong game') :
+          elements[entry.element] + ' · ' + (entry.dev ? 'Gameplay dev' : entry.live ? 'Có gameplay' : 'Chưa có gameplay');
         sub.textContent = tag + ' · ' + (fix ? fix + ' cần sửa' : good ? good + '/' + keys.length + ' đạt' : 'Chưa duyệt') + (note ? ' · ' + note + ' lưu ý' : '');
         if (fix) a.classList.add('ar-fix');
         if (entry.id === current.id) a.classList.add('ar-active');
@@ -143,7 +143,7 @@ export async function review(content: HTMLElement) {
     const text = (parent: string, value: string) => {
       const p = document.createElement('p'); p.textContent = value; find(parent).append(p);
     };
-    if (animal) text('.ar-notes', subject.rank + ' · ' + elements[subject.element] + ' · ' + (subject.live ? 'Có gameplay' : 'Chỉ xem hình'));
+    if (animal) text('.ar-notes', subject.rank + ' · ' + elements[subject.element] + ' · ' + (subject.dev ? 'Có gameplay · thử trong chế độ dev' : subject.live ? 'Có gameplay' : 'Chưa có gameplay'));
     for (const info of current.notes) text('.ar-notes', info);
     const stage = find('.ar-stage');
     const host: Host = { stage, controls: find('.ar-controls'), status: line, details: find('.ar-details'), signal,
@@ -155,7 +155,7 @@ export async function review(content: HTMLElement) {
     };
     if (animal) {
       creature(host, subject, catalog.backgrounds, phase + '/' + act, vote);
-      if (subject.live) {
+      if (subject.live && !subject.dev) {
         text('.ar-notes', 'Trận Electron · Nghỉ, dùng kỹ năng và bị đánh. Loài chỉ đánh vật lý không hiện vòng.');
         for (const [kind, label] of [['idle', 'Nghỉ'], ['cast', 'Kỹ năng'], ['hurt', 'Bị đánh']] as const) {
           const img = document.createElement('img'); img.alt = label; img.loading = 'lazy';
@@ -174,7 +174,14 @@ export async function review(content: HTMLElement) {
         img.src = dir + pic + '.webp'; img.loading = 'lazy';
         find('.ar-shots').append(img);
       }
-      await mapPreview(host, dir);
+      const play = document.createElement('a');
+      play.textContent = 'Chơi thử';
+      play.href = '/index.html?dev&m2d&adventureReview=' + encodeURIComponent(map.id);
+      play.target = '_blank';
+      play.rel = 'noopener';
+      play.title = 'Mở chuyến đi tạm trong game. Đóng thẻ để bỏ chuyến đi.';
+      find('.ar-controls').append(play);
+      await mapPreview(host, dir, map.connected, map.cells);
     }
   } catch (error) {
     if (!signal.aborted) find('.ar-line').textContent = 'Không mở được bản duyệt · ' + String(error);

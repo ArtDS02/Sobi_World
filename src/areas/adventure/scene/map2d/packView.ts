@@ -61,7 +61,6 @@ export class PackView {
     full('sang', DEPTH.light).setBlendMode(Phaser.BlendModes.SCREEN);
     full('toi-ria', DEPTH.vignette);
     this.mask = this.keep(scene.add.graphics().setDepth(MASK_DEPTH).setVisible(false));
-    this.drawMask();
     this.keep(scene.add.graphics().setDepth(SURROUND_DEPTH))
       .fillStyle(PACK_BACKGROUND, 1)
       .fillRect(-SURROUND, -SURROUND, SURROUND, height + 2 * SURROUND)
@@ -105,6 +104,7 @@ export class PackView {
 
   /** Dev: the red overlay of the blocked cells. */
   toggleMask() {
+    if (!this.mask.visible) this.drawMask();
     this.mask.setVisible(!this.mask.visible);
   }
 
@@ -113,7 +113,7 @@ export class PackView {
     this.broken = broken;
     for (const { p, img } of this.pieces)
       if (p.seal !== undefined && p.seal === this.pack.brokenSeal) img.setTexture(textureKey(broken ? `${p.key}-vo` : p.key)).setDisplaySize(p.w, p.h);
-    this.drawMask();
+    if (this.mask.visible) this.drawMask();
   }
 
   get revealed(): number {

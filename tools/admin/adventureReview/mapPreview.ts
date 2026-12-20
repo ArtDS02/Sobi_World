@@ -17,8 +17,8 @@ import { json, type Host } from './shared';
 
 interface Point { name: string; x: number; y: number; opened?: boolean; whole?: boolean }
 
-export async function mapPreview(host: Host, base: string) {
-  const [raw, map, points] = await Promise.all([json<unknown>(base + 'scene.json'), json<AreaMap>(base + 'map.json'), json<Point[]>(base + 'points.json')]);
+export async function mapPreview(host: Host, base: string, connected: boolean, cells: number[][]) {
+  const [raw, map, points] = await Promise.all([json<unknown>(base + (connected ? 'scene-review.json' : 'scene.json')), json<AreaMap>(base + (connected ? 'map-review.json' : 'map.json')), json<Point[]>(base + 'points.json')]);
   const result = parsePack(raw);
   if (!result.ok) throw new Error(result.reason);
   const pack = result.pack;
@@ -103,6 +103,16 @@ export async function mapPreview(host: Host, base: string) {
       }
       toggle('Va chạm', false, on => grid.setVisible(on));
       toggle('Điểm duyệt', false, on => dots.setVisible(on));
+      if (cells.length) {
+        const flagged = this.add.graphics().setDepth(2000002);
+        for (const [x, y, fixed] of cells) {
+          const color = fixed ? 0x29ecbf : 0xffa420;
+          flagged.fillStyle(color, 0.28).lineStyle(2, color, 1);
+          const left = x! * map.tile, top = y! * map.tile;
+          flagged.fillRect(left, top, map.tile, map.tile).strokeRect(left, top, map.tile, map.tile);
+        }
+        toggle('So khớp lưới', false, on => flagged.setVisible(on));
+      }
       const group = (name: string, ids: string[]) => {
         const selected = this.children.list.filter((o): o is Phaser.GameObjects.Image =>
           o instanceof Phaser.GameObjects.Image && ids.includes(o.texture.key));

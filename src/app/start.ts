@@ -1,4 +1,4 @@
-// Composition root, loaded by main.ts after language selection to validate the localized content.
+import { trialMap } from '../areas/adventure/logic/config/reviewScope';
 import '@fontsource/baloo-2/500.css';
 import '@fontsource/baloo-2/700.css';
 import type { Clock } from '../core/clock';
@@ -84,10 +84,10 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
   }
   const fxDev = import.meta.env.DEV && new URLSearchParams(location.search).has('dev') ? await import('./devFx') : null; const fxParams = fxDev?.readFxParams(location.search) ?? null; // dev-only hook, never saved (devFx.ts)
   const map2dDev = import.meta.env.DEV && new URLSearchParams(location.search).has('dev') && new URLSearchParams(location.search).has('map2d') ? await import('./devMap2d') : null; // layered 2D map pilot (F8), never saved
-  const platform = createPlatform(parseWorldSave);
+  const trial = import.meta.env.DEV && trialMap() ? await import('./devAdventureTrial') : null;
+  const platform = trial ? trial.trialPlatform(trialMap()!, clock.now()) : createPlatform(parseWorldSave);
   const realWorld = createGameStore({
-    clock,
-    storage: platform.storage,
+    clock, storage: platform.storage,
     instanceGuard: platform.instanceGuard,
     backups: platform.backups,
     reportError: platform.logError,
@@ -231,7 +231,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
         assets: assets.registry,
         host,
         portals,
-        ready: () => (plazaUp = true),
+        ready: () => { plazaUp = true; if (trial && farmView) void trial.enter(farmView.game(), flow); },
       });
       const garden = new GardenScene({
         read: () => overlays.gardenUi.sceneState(),

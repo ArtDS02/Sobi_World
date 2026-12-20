@@ -4,6 +4,7 @@ import type { mapsFileSchema } from '../../../../../content/schemas/adventure/ma
 import type { zonesFileSchema } from '../../../../../content/schemas/adventure/zones';
 import type { enemiesFileSchema } from '../../../../../content/schemas/adventure/enemies';
 import type { engagementFileSchema } from '../../../../../content/schemas/adventure/engagement';
+import type { battleFxFileSchema } from '../../../../../content/schemas/adventure/battleFx';
 import data from './reviewScope.json';
 
 let trial: string | undefined;
@@ -47,6 +48,12 @@ export function zonesForGame(file: z.output<typeof zonesFileSchema>) {
 
 export function foesForGame(file: z.output<typeof enemiesFileSchema>) {
   return trial ? file : { ...file, enemies: file.enemies.filter(e => !enemies.has(e.id)) };
+}
+
+export function battleFxForGame(file: z.output<typeof battleFxFileSchema>) {
+  if (trial) return file;
+  const creatures = Object.fromEntries(Object.entries(file.creatures).filter(([art]) => !enemies.has(art)));
+  return { ...file, creatures };
 }
 
 export function engagementForGame(file: z.output<typeof engagementFileSchema>) {

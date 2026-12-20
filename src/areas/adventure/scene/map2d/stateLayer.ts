@@ -2,6 +2,8 @@
 // state each frame (a chest closed or open, a gate shut or gone, an exit locked or open, the portal off or on), from the pack's own
 // table and the game's lists, never from a piece's name. A locked exit tells why when the party is close, as the classic map does.
 // An object that is a scene piece (the landmark) is drawn by PackView and only listed. Phaser only.
+import type { AreaMap } from '../../logic/config/content';
+import { distanceToThing } from '../../logic/maps';
 import * as Phaser from 'phaser';
 import { vi } from '../../../../i18n/vi';
 import { depthOf } from '../../logic/map2d/layers';
@@ -57,7 +59,7 @@ export class StateLayer {
   private readonly bell: Area = { left: 0, top: 0, right: 0, bottom: 0 };
   private readonly spot: Spot = { x: 0, y: 0 };
 
-  constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack) {
+  constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack, private readonly map: AreaMap) {
     const pieces = new Set(pack.pieces.map((p) => p.key));
     for (const o of pack.objects ?? []) {
       const key = objectKey(o.kind, o.id);
@@ -87,7 +89,9 @@ export class StateLayer {
       }
       img.setVisible(this.shown).setAlpha(objectSpent(item.kind, item.id, s) ? SPENT_ALPHA : 1);
       if (item.words) {
-        const near = state === 'locked' && Math.hypot(pos.x - o.chan[0], pos.y - o.chan[1]) < WORDS_NEAR;
+        // A tall door can have its art anchor several tiles from the actual entrance.
+        const exit = this.map.exits.find(e => e.id === item.id);
+        const near = state === 'locked' && !!exit && distanceToThing(this.map, pos, exit) < WORDS_NEAR;
         const text = lockWords(s.exits.find((e) => e.id === item.id)?.lock ?? null);
         if (item.words.text !== text) item.words.setText(text);
         if (near) this.placeWords(item.words, o, pos);
@@ -110,6 +114,17 @@ export class StateLayer {
     bell.right = view.right;
     bell.top = view.y + BELL.top * k;
     bell.bottom = view.y + BELL.bottom * k;
+    // The map buttons share the top right corner with the bell. Their actual size depends on
+    // the language and HUD scale. Read the layout only while a locked door is in reach.
+    const canvas = this.scene.game.canvas;
+    for (const element of canvas.ownerDocument.querySelectorAll('.adventure-explore__where, .notices__bell')) {
+      const hud = element.getBoundingClientRect();
+      if (!hud.width) continue;
+      const screen = canvas.getBoundingClientRect();
+      bell.left = Math.min(bell.left, view.right - (screen.right - hud.left) * k);
+      bell.top = view.y;
+      bell.bottom = Math.max(bell.bottom, view.y + (hud.bottom - screen.top) * k);
+    }
     spot.x = objectLeft(o, this.pack.width) + o.ax;
     spot.y = Math.min(o.chan[1] - o.h - 6, pos.y - HEAD_ABOVE);
     keepWords(spot, words.width, words.height, area, bell, WORDS_ROOM / Math.max(0.01, zoom));

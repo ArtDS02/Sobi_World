@@ -1,0 +1,9683 @@
+{
+  "maps": [
+    {
+      "id": "map_forest_edge",
+      "name": "Bìa Rừng",
+      "zone": "Rừng",
+      "draft": false,
+      "notes": [
+        "y26,27 lối ẩn 1,58 và 1,52 ô. U7-3 tây bắc 3,69, thêm lối giả",
+        "Hai mặt cầu sát nhau ở dòng suối phía đông điểm xuất phát.",
+        "So khớp lưới · 11 ô đã chỉnh màu xanh, 29 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 11 nhóm · lệch nhiều nhất 0.0 ô",
+        "27 điểm · 0 lỗi đường đi · vào trận g_f1_elite",
+        "8 cặp ảnh · diffCell nhỏ nhất 0.0537 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 22",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00977",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.039 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.933, Cầu chính 0.832 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 32 điểm × 5 vòng · khung chậm nhất từng vòng 11.5 / 8.5 / 6.3 / 3 / 18.8 ms · đầu map tối đa 1.9 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 4.3 / 2.3 / 9.8 / 1.5 / 2 ms",
+        "Chưa đạt · Electron · RTX 3050 · 32 điểm × 5 vòng · khung chậm nhất từng vòng 4.4 / 8 / 11.4 / 9.4 / 7.6 ms · đầu map tối đa 1.9 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2.5 / 1.8 / 1.9 / 1.7 / 1.3 ms",
+        "Dựng 426–719 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 161 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          35,
+          0,
+          0
+        ],
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          13,
+          7,
+          0
+        ],
+        [
+          18,
+          7,
+          0
+        ],
+        [
+          24,
+          7,
+          0
+        ],
+        [
+          13,
+          8,
+          0
+        ],
+        [
+          18,
+          8,
+          0
+        ],
+        [
+          19,
+          8,
+          0
+        ],
+        [
+          24,
+          13,
+          0
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          24,
+          15,
+          0
+        ],
+        [
+          51,
+          15,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          25,
+          16,
+          0
+        ],
+        [
+          26,
+          16,
+          0
+        ],
+        [
+          27,
+          16,
+          0
+        ],
+        [
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          25,
+          19,
+          0
+        ],
+        [
+          30,
+          20,
+          0
+        ],
+        [
+          27,
+          21,
+          0
+        ],
+        [
+          27,
+          22,
+          0
+        ],
+        [
+          35,
+          26,
+          0
+        ],
+        [
+          29,
+          27,
+          0
+        ],
+        [
+          20,
+          32,
+          0
+        ],
+        [
+          17,
+          33,
+          0
+        ],
+        [
+          36,
+          34,
+          0
+        ],
+        [
+          11,
+          8,
+          1
+        ],
+        [
+          12,
+          8,
+          1
+        ],
+        [
+          13,
+          9,
+          1
+        ],
+        [
+          12,
+          9,
+          1
+        ],
+        [
+          9,
+          30,
+          1
+        ],
+        [
+          3,
+          22,
+          1
+        ],
+        [
+          2,
+          13,
+          1
+        ],
+        [
+          1,
+          14,
+          1
+        ],
+        [
+          27,
+          13,
+          1
+        ],
+        [
+          1,
+          20,
+          1
+        ],
+        [
+          26,
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_forest_deep",
+      "name": "Rừng Sâu",
+      "zone": "Rừng",
+      "draft": false,
+      "notes": [
+        "Có khung trên 25 ms khi đo FPS. Mở số liệu N13–N14 bên dưới."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "13 vật · 12 nhóm · lệch nhiều nhất 0.3 ô",
+        "30 điểm · 0 lỗi đường đi · vào trận g_f2_elite",
+        "9 cặp ảnh · diffCell nhỏ nhất 0.1053 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 0",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01212",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.096 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "32 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.893, Xuất phát 0.889, Cầu chính 0.916 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 6.7 / 7.5 / 9.3 / 2.5 / 20.4 ms · đầu map tối đa 2.5 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 20.4 / 13 / 13.2 / 12.3 / 8 ms",
+        "Chưa đạt · Electron · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 7.3 / 8.9 / 6.2 / 7.2 / 18.3 ms · đầu map tối đa 2 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2.4 / 23.2 / 3.8 / 7.2 / 2.2 ms",
+        "Chưa đạt · Dựng 799–1783 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 396 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": false,
+      "cells": []
+    },
+    {
+      "id": "map_forest_heart",
+      "name": "Lõi Rừng",
+      "zone": "Rừng",
+      "draft": false,
+      "notes": [
+        "Cổ phụ sát 4 ô và mép đông lấn tâm hàng 25.",
+        "So khớp lưới · 0 ô đã chỉnh màu xanh, 9 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "13 vật · 11 nhóm · lệch nhiều nhất 0.0 ô",
+        "27 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_f3_boss",
+        "9 cặp ảnh · diffCell nhỏ nhất 0.0689 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 0",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01397",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Không có lớp nước",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.832, Xuất phát 0.812 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 32 điểm × 5 vòng · khung chậm nhất từng vòng 7 / 2.2 / 5.4 / 2.3 / 5 ms · đầu map tối đa 0.9 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 80.2 / 1.9 / 10.1 / 1.3 / 1.7 ms",
+        "Chưa đạt · Electron · RTX 3050 · 32 điểm × 5 vòng · khung chậm nhất từng vòng 3.1 / 6.2 / 2.2 / 4.9 / 16.7 ms · đầu map tối đa 6.8 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1 / 0.7 / 0.9 / 0.7 / 1 ms",
+        "Dựng 225–724 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 142 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": false,
+      "cells": [
+        [
+          15,
+          0,
+          0
+        ],
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          47,
+          14,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          34,
+          26,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "map_mountain_foot",
+      "name": "Chân Núi",
+      "zone": "Núi",
+      "draft": false,
+      "notes": [
+        "Cận dưới cửa nam 4,478 ô. Lệch màu mép bắc",
+        "7 vị trí cần xem chân · g_mountain_foot_20, g_mountain_foot_15, g_mountain_foot_21",
+        "Kiểm cổ hẹp dưới 4,5 ô · 4,478 ô phía nam",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "Xem đoạn sàn đá cạnh dòng dung nham và chỗ đặt cầu.",
+        "So khớp lưới · 4 ô đã chỉnh màu xanh, 26 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "16 vật · 22 nhóm · lệch nhiều nhất 0.0 ô",
+        "34 điểm · 0 lỗi đường đi · vào trận g_m1_elite",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0577 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 6",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01026",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.083 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.87, Xuất phát 0.837, Cầu chính 0.925 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 13.5 / 11.4 / 10.8 / 14.4 / 8.8 ms · đầu map tối đa 10.9 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 3.5 / 3.2 / 2.2 / 7.7 / 2.5 ms",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 12.2 / 10.7 / 12.8 / 15.2 / 11.1 ms · đầu map tối đa 1.6 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2.1 / 1.7 / 1.6 / 1.5 / 1.8 ms",
+        "Dựng 216–444 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 179 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          37,
+          0,
+          0
+        ],
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          7,
+          1,
+          0
+        ],
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          21,
+          4,
+          0
+        ],
+        [
+          21,
+          5,
+          0
+        ],
+        [
+          2,
+          8,
+          0
+        ],
+        [
+          39,
+          8,
+          0
+        ],
+        [
+          1,
+          9,
+          0
+        ],
+        [
+          2,
+          9,
+          0
+        ],
+        [
+          39,
+          9,
+          0
+        ],
+        [
+          1,
+          10,
+          0
+        ],
+        [
+          2,
+          10,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          0,
+          29,
+          0
+        ],
+        [
+          24,
+          32,
+          0
+        ],
+        [
+          25,
+          32,
+          0
+        ],
+        [
+          36,
+          35,
+          0
+        ],
+        [
+          37,
+          35,
+          0
+        ],
+        [
+          38,
+          35,
+          0
+        ],
+        [
+          39,
+          35,
+          0
+        ],
+        [
+          40,
+          35,
+          0
+        ],
+        [
+          41,
+          35,
+          0
+        ],
+        [
+          51,
+          35,
+          0
+        ],
+        [
+          52,
+          35,
+          0
+        ],
+        [
+          39,
+          16,
+          1
+        ],
+        [
+          35,
+          34,
+          1
+        ],
+        [
+          1,
+          8,
+          1
+        ],
+        [
+          5,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_mountain_mine",
+      "name": "Mỏ Quặng Bỏ Hoang",
+      "zone": "Núi",
+      "draft": false,
+      "notes": [
+        "Viền dung nham và mặt cầu dưới.",
+        "So khớp lưới · 2 ô đã chỉnh màu xanh, 3 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "15 vật · 12 nhóm · lệch nhiều nhất 0.0 ô",
+        "30 điểm · 0 lỗi đường đi · vào trận g_m2_elite",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0541 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 4",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00987",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.059 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.875, Xuất phát 0.888, Cầu chính 0.884 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 6.3 / 6.8 / 7.1 / 13.8 / 2.2 ms · đầu map tối đa 11.4 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 6.4 / 1.4 / 2 / 1.8 / 1.2 ms",
+        "Chưa đạt · Electron · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 18.9 / 11.6 / 6.1 / 11.4 / 12.6 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.2 / 1 / 1.2 / 1 / 1.2 ms",
+        "Dựng 167–337 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 201 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          40,
+          6,
+          0
+        ],
+        [
+          44,
+          6,
+          0
+        ],
+        [
+          38,
+          20,
+          0
+        ],
+        [
+          38,
+          19,
+          1
+        ],
+        [
+          40,
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_mountain_peak",
+      "name": "Đỉnh Dung Nham",
+      "zone": "Núi",
+      "draft": false,
+      "notes": [
+        "Cột 287",
+        "1 vị trí cần xem chân · g_m3_f, g_m3_boss, g_m3_a",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 2 ô đã chỉnh màu xanh, 16 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "12 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
+        "23 điểm · 0 lỗi đường đi · vào trận g_m3_boss",
+        "8 cặp ảnh · diffCell nhỏ nhất 0.0541 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 4",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01397",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.067 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.842, Xuất phát 0.773, Cầu chính 0.817 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 31 điểm × 5 vòng · khung chậm nhất từng vòng 2.2 / 18.9 / 2.1 / 5.7 / 1.7 ms · đầu map tối đa 16.4 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.6 / 0.8 / 1.3 / 1 / 1.2 ms",
+        "Chưa đạt · Electron · RTX 3050 · 31 điểm × 5 vòng · khung chậm nhất từng vòng 2.1 / 7.2 / 4.9 / 2.4 / 6.1 ms · đầu map tối đa 9.6 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 11.2 / 1.1 / 1 / 1.3 / 1.3 ms",
+        "Dựng 106–255 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 94 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          14,
+          11,
+          0
+        ],
+        [
+          21,
+          12,
+          0
+        ],
+        [
+          22,
+          12,
+          0
+        ],
+        [
+          20,
+          13,
+          0
+        ],
+        [
+          21,
+          13,
+          0
+        ],
+        [
+          22,
+          13,
+          0
+        ],
+        [
+          23,
+          13,
+          0
+        ],
+        [
+          24,
+          13,
+          0
+        ],
+        [
+          45,
+          13,
+          0
+        ],
+        [
+          46,
+          13,
+          0
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          21,
+          14,
+          0
+        ],
+        [
+          22,
+          14,
+          0
+        ],
+        [
+          46,
+          14,
+          0
+        ],
+        [
+          47,
+          14,
+          0
+        ],
+        [
+          13,
+          15,
+          0
+        ],
+        [
+          45,
+          14,
+          1
+        ],
+        [
+          36,
+          16,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_ruins_gate",
+      "name": "Cổng Tàn Tích",
+      "zone": "Tàn tích",
+      "draft": false,
+      "notes": [
+        "y24,5 lối tây 1,39 ô. U7-3 rộng 3,54, lệch 1,66",
+        "So khớp lưới · 6 ô đã chỉnh màu xanh, 17 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 11 nhóm · lệch nhiều nhất 0.0 ô",
+        "29 điểm · 0 lỗi đường đi · vào trận g_r1_elite",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0644 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 7",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01759",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Không có lớp nước",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.851, Xuất phát 0.887 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 9.7 / 5.2 / 5.5 / 8.3 / 7.7 ms · đầu map tối đa 11.3 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.2 / 1.7 / 2.6 / 1.2 / 1.8 ms",
+        "Chưa đạt · Electron · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 9.8 / 11.3 / 9.7 / 8.8 / 8.4 ms · đầu map tối đa 1.2 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1 / 0.9 / 10.7 / 0.9 / 1 ms",
+        "Dựng 166–374 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 180 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          32,
+          0,
+          0
+        ],
+        [
+          33,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          40,
+          1,
+          0
+        ],
+        [
+          41,
+          1,
+          0
+        ],
+        [
+          45,
+          1,
+          0
+        ],
+        [
+          47,
+          1,
+          0
+        ],
+        [
+          38,
+          2,
+          0
+        ],
+        [
+          42,
+          8,
+          0
+        ],
+        [
+          3,
+          30,
+          0
+        ],
+        [
+          59,
+          31,
+          0
+        ],
+        [
+          0,
+          32,
+          0
+        ],
+        [
+          0,
+          33,
+          0
+        ],
+        [
+          35,
+          33,
+          0
+        ],
+        [
+          26,
+          34,
+          0
+        ],
+        [
+          26,
+          35,
+          0
+        ],
+        [
+          27,
+          35,
+          0
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          1,
+          34,
+          1
+        ],
+        [
+          4,
+          11,
+          1
+        ],
+        [
+          42,
+          1,
+          1
+        ],
+        [
+          46,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_ruins_hall",
+      "name": "Hành Lang Rune",
+      "zone": "Tàn tích",
+      "draft": false,
+      "notes": [
+        "Hõm tối cửa bắc và màu ghép mép tây.",
+        "So khớp lưới · 1 ô đã chỉnh màu xanh, 2 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "16 vật · 12 nhóm · lệch nhiều nhất 0.0 ô",
+        "31 điểm · 0 lỗi đường đi · vào trận g_r2_elite",
+        "12 cặp ảnh · diffCell nhỏ nhất 0.0642 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 2",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.02246",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Không có lớp nước",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "5 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.839, Xuất phát 0.768 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 6.3 / 5.9 / 6.8 / 2.2 / 12.7 ms · đầu map tối đa 10.9 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2 / 2.3 / 2.4 / 2.7 / 2.5 ms",
+        "Chưa đạt · Electron · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 3.6 / 6.1 / 8.4 / 6.4 / 13.5 ms · đầu map tối đa 1.5 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.3 / 11.8 / 1.5 / 1.6 / 1.4 ms",
+        "Dựng 175–395 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 156 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          22,
+          28,
+          0
+        ],
+        [
+          22,
+          29,
+          0
+        ],
+        [
+          22,
+          27,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_ruins_sanctum",
+      "name": "Điện Phong Ấn",
+      "zone": "Tàn tích",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "So khớp lưới · 4 ô đã chỉnh màu xanh, 37 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "12 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
+        "23 điểm · 0 lỗi đường đi · vào trận g_r3_boss",
+        "8 cặp ảnh · diffCell nhỏ nhất 0.0648 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 8",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01136",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Không có lớp nước",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.742, Xuất phát 0.713 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 28 điểm × 5 vòng · khung chậm nhất từng vòng 4.8 / 1.9 / 4.8 / 1.9 / 17.7 ms · đầu map tối đa 0.9 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 28 điểm × 5 vòng · khung chậm nhất từng vòng 1.9 / 4.9 / 1.7 / 5.8 / 1.6 ms · đầu map tối đa 1.5 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 104–200 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 68 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          3,
+          2,
+          0
+        ],
+        [
+          8,
+          3,
+          0
+        ],
+        [
+          13,
+          4,
+          0
+        ],
+        [
+          9,
+          7,
+          0
+        ],
+        [
+          23,
+          8,
+          0
+        ],
+        [
+          24,
+          8,
+          0
+        ],
+        [
+          25,
+          8,
+          0
+        ],
+        [
+          26,
+          9,
+          0
+        ],
+        [
+          26,
+          10,
+          0
+        ],
+        [
+          5,
+          11,
+          0
+        ],
+        [
+          3,
+          12,
+          0
+        ],
+        [
+          5,
+          12,
+          0
+        ],
+        [
+          19,
+          13,
+          0
+        ],
+        [
+          29,
+          13,
+          0
+        ],
+        [
+          35,
+          13,
+          0
+        ],
+        [
+          40,
+          13,
+          0
+        ],
+        [
+          42,
+          13,
+          0
+        ],
+        [
+          35,
+          14,
+          0
+        ],
+        [
+          36,
+          14,
+          0
+        ],
+        [
+          21,
+          15,
+          0
+        ],
+        [
+          21,
+          16,
+          0
+        ],
+        [
+          11,
+          17,
+          0
+        ],
+        [
+          12,
+          17,
+          0
+        ],
+        [
+          13,
+          17,
+          0
+        ],
+        [
+          22,
+          17,
+          0
+        ],
+        [
+          24,
+          20,
+          0
+        ],
+        [
+          25,
+          20,
+          0
+        ],
+        [
+          4,
+          21,
+          0
+        ],
+        [
+          4,
+          22,
+          0
+        ],
+        [
+          5,
+          22,
+          0
+        ],
+        [
+          6,
+          22,
+          0
+        ],
+        [
+          8,
+          22,
+          0
+        ],
+        [
+          8,
+          23,
+          0
+        ],
+        [
+          22,
+          23,
+          0
+        ],
+        [
+          8,
+          24,
+          0
+        ],
+        [
+          24,
+          19,
+          1
+        ],
+        [
+          22,
+          16,
+          1
+        ],
+        [
+          23,
+          23,
+          1
+        ],
+        [
+          21,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_forest_hollow",
+      "name": "Thung Nấm",
+      "zone": "Rừng",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "4 vị trí cần xem chân · g_n1_f, g_n1_h, g_n1_j",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 32 ô đã chỉnh màu xanh, 118 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "15 vật · 17 nhóm · lệch nhiều nhất 0.0 ô",
+        "34 điểm · 0 lỗi đường đi · vào trận g_n1_boss",
+        "11 cặp ảnh · diffCell nhỏ nhất 0.0508 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 63",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00858",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.025 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.877, Cầu chính 0.725 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 11 / 11.7 / 6.1 / 7.6 / 6 ms · đầu map tối đa 12.3 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 7 / 7.7 / 3.4 / 19.3 / 6.4 ms · đầu map tối đa 9 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 314–746 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 221 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          32,
+          1,
+          0
+        ],
+        [
+          24,
+          5,
+          0
+        ],
+        [
+          36,
+          5,
+          0
+        ],
+        [
+          37,
+          5,
+          0
+        ],
+        [
+          38,
+          5,
+          0
+        ],
+        [
+          40,
+          5,
+          0
+        ],
+        [
+          41,
+          5,
+          0
+        ],
+        [
+          42,
+          5,
+          0
+        ],
+        [
+          24,
+          6,
+          0
+        ],
+        [
+          38,
+          6,
+          0
+        ],
+        [
+          39,
+          6,
+          0
+        ],
+        [
+          40,
+          6,
+          0
+        ],
+        [
+          41,
+          6,
+          0
+        ],
+        [
+          23,
+          7,
+          0
+        ],
+        [
+          33,
+          7,
+          0
+        ],
+        [
+          34,
+          7,
+          0
+        ],
+        [
+          36,
+          7,
+          0
+        ],
+        [
+          37,
+          7,
+          0
+        ],
+        [
+          38,
+          7,
+          0
+        ],
+        [
+          39,
+          7,
+          0
+        ],
+        [
+          56,
+          7,
+          0
+        ],
+        [
+          36,
+          8,
+          0
+        ],
+        [
+          35,
+          9,
+          0
+        ],
+        [
+          37,
+          9,
+          0
+        ],
+        [
+          38,
+          9,
+          0
+        ],
+        [
+          39,
+          9,
+          0
+        ],
+        [
+          55,
+          9,
+          0
+        ],
+        [
+          56,
+          9,
+          0
+        ],
+        [
+          57,
+          9,
+          0
+        ],
+        [
+          34,
+          10,
+          0
+        ],
+        [
+          37,
+          10,
+          0
+        ],
+        [
+          43,
+          10,
+          0
+        ],
+        [
+          44,
+          10,
+          0
+        ],
+        [
+          45,
+          10,
+          0
+        ],
+        [
+          33,
+          11,
+          0
+        ],
+        [
+          37,
+          11,
+          0
+        ],
+        [
+          46,
+          11,
+          0
+        ],
+        [
+          11,
+          12,
+          0
+        ],
+        [
+          12,
+          12,
+          0
+        ],
+        [
+          13,
+          12,
+          0
+        ],
+        [
+          14,
+          12,
+          0
+        ],
+        [
+          15,
+          12,
+          0
+        ],
+        [
+          33,
+          12,
+          0
+        ],
+        [
+          34,
+          12,
+          0
+        ],
+        [
+          15,
+          13,
+          0
+        ],
+        [
+          16,
+          13,
+          0
+        ],
+        [
+          17,
+          13,
+          0
+        ],
+        [
+          32,
+          13,
+          0
+        ],
+        [
+          61,
+          13,
+          0
+        ],
+        [
+          62,
+          13,
+          0
+        ],
+        [
+          63,
+          13,
+          0
+        ],
+        [
+          30,
+          14,
+          0
+        ],
+        [
+          60,
+          14,
+          0
+        ],
+        [
+          61,
+          14,
+          0
+        ],
+        [
+          28,
+          15,
+          0
+        ],
+        [
+          30,
+          15,
+          0
+        ],
+        [
+          31,
+          15,
+          0
+        ],
+        [
+          32,
+          15,
+          0
+        ],
+        [
+          57,
+          15,
+          0
+        ],
+        [
+          15,
+          16,
+          0
+        ],
+        [
+          16,
+          16,
+          0
+        ],
+        [
+          17,
+          16,
+          0
+        ],
+        [
+          29,
+          16,
+          0
+        ],
+        [
+          30,
+          16,
+          0
+        ],
+        [
+          55,
+          16,
+          0
+        ],
+        [
+          56,
+          16,
+          0
+        ],
+        [
+          16,
+          17,
+          0
+        ],
+        [
+          17,
+          17,
+          0
+        ],
+        [
+          22,
+          17,
+          0
+        ],
+        [
+          23,
+          17,
+          0
+        ],
+        [
+          28,
+          17,
+          0
+        ],
+        [
+          55,
+          17,
+          0
+        ],
+        [
+          25,
+          18,
+          0
+        ],
+        [
+          55,
+          20,
+          0
+        ],
+        [
+          20,
+          22,
+          0
+        ],
+        [
+          21,
+          22,
+          0
+        ],
+        [
+          51,
+          22,
+          0
+        ],
+        [
+          52,
+          22,
+          0
+        ],
+        [
+          22,
+          23,
+          0
+        ],
+        [
+          26,
+          23,
+          0
+        ],
+        [
+          53,
+          23,
+          0
+        ],
+        [
+          20,
+          24,
+          0
+        ],
+        [
+          48,
+          24,
+          0
+        ],
+        [
+          49,
+          24,
+          0
+        ],
+        [
+          50,
+          24,
+          0
+        ],
+        [
+          17,
+          25,
+          0
+        ],
+        [
+          19,
+          25,
+          0
+        ],
+        [
+          20,
+          25,
+          0
+        ],
+        [
+          25,
+          25,
+          0
+        ],
+        [
+          44,
+          26,
+          0
+        ],
+        [
+          18,
+          27,
+          0
+        ],
+        [
+          43,
+          27,
+          0
+        ],
+        [
+          44,
+          27,
+          0
+        ],
+        [
+          45,
+          27,
+          0
+        ],
+        [
+          46,
+          27,
+          0
+        ],
+        [
+          16,
+          28,
+          0
+        ],
+        [
+          18,
+          28,
+          0
+        ],
+        [
+          44,
+          28,
+          0
+        ],
+        [
+          46,
+          28,
+          0
+        ],
+        [
+          47,
+          28,
+          0
+        ],
+        [
+          56,
+          28,
+          0
+        ],
+        [
+          57,
+          28,
+          0
+        ],
+        [
+          18,
+          29,
+          0
+        ],
+        [
+          19,
+          29,
+          0
+        ],
+        [
+          44,
+          29,
+          0
+        ],
+        [
+          54,
+          29,
+          0
+        ],
+        [
+          55,
+          29,
+          0
+        ],
+        [
+          56,
+          29,
+          0
+        ],
+        [
+          57,
+          29,
+          0
+        ],
+        [
+          19,
+          30,
+          0
+        ],
+        [
+          20,
+          30,
+          0
+        ],
+        [
+          44,
+          30,
+          0
+        ],
+        [
+          56,
+          30,
+          0
+        ],
+        [
+          57,
+          30,
+          0
+        ],
+        [
+          44,
+          33,
+          0
+        ],
+        [
+          45,
+          33,
+          0
+        ],
+        [
+          44,
+          34,
+          0
+        ],
+        [
+          45,
+          34,
+          0
+        ],
+        [
+          58,
+          8,
+          1
+        ],
+        [
+          43,
+          34,
+          1
+        ],
+        [
+          62,
+          14,
+          1
+        ],
+        [
+          35,
+          7,
+          1
+        ],
+        [
+          17,
+          29,
+          1
+        ],
+        [
+          58,
+          9,
+          1
+        ],
+        [
+          31,
+          12,
+          1
+        ],
+        [
+          34,
+          8,
+          1
+        ],
+        [
+          55,
+          30,
+          1
+        ],
+        [
+          42,
+          34,
+          1
+        ],
+        [
+          57,
+          8,
+          1
+        ],
+        [
+          53,
+          22,
+          1
+        ],
+        [
+          17,
+          28,
+          1
+        ],
+        [
+          32,
+          12,
+          1
+        ],
+        [
+          35,
+          6,
+          1
+        ],
+        [
+          19,
+          28,
+          1
+        ],
+        [
+          45,
+          30,
+          1
+        ],
+        [
+          35,
+          8,
+          1
+        ],
+        [
+          31,
+          13,
+          1
+        ],
+        [
+          26,
+          22,
+          1
+        ],
+        [
+          53,
+          21,
+          1
+        ],
+        [
+          34,
+          9,
+          1
+        ],
+        [
+          54,
+          20,
+          1
+        ],
+        [
+          33,
+          8,
+          1
+        ],
+        [
+          32,
+          8,
+          1
+        ],
+        [
+          18,
+          26,
+          1
+        ],
+        [
+          39,
+          5,
+          1
+        ],
+        [
+          45,
+          29,
+          1
+        ],
+        [
+          43,
+          33,
+          1
+        ],
+        [
+          18,
+          25,
+          1
+        ],
+        [
+          44,
+          32,
+          1
+        ],
+        [
+          20,
+          23,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_forest_falls",
+      "name": "Thác Rêu",
+      "zone": "Rừng",
+      "draft": false,
+      "notes": [
+        "Suối nam lấn cột 41, chéo cổng 4,406 ô.",
+        "So khớp lưới · 4 ô đã chỉnh màu xanh, 30 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 17 nhóm · lệch nhiều nhất 0.0 ô",
+        "34 điểm · 0 lỗi đường đi · vào trận g_n2_boss",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0555 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 8",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01035",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.127 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.909, Xuất phát 0.899, Cầu chính 0.867 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 8 / 9.3 / 20.1 / 7.6 / 7.3 ms · đầu map tối đa 1.2 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 3 / 1.4 / 1.5 / 1.7 / 1 ms",
+        "Chưa đạt · Electron · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 18.3 / 7.3 / 7.5 / 7.4 / 8.4 ms · đầu map tối đa 1.2 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 29 / 6.3 / 2.5 / 1.3 / 1.4 ms",
+        "Dựng 406–1091 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 308 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          39,
+          2,
+          0
+        ],
+        [
+          63,
+          5,
+          0
+        ],
+        [
+          64,
+          5,
+          0
+        ],
+        [
+          10,
+          6,
+          0
+        ],
+        [
+          37,
+          7,
+          0
+        ],
+        [
+          38,
+          7,
+          0
+        ],
+        [
+          10,
+          8,
+          0
+        ],
+        [
+          48,
+          10,
+          0
+        ],
+        [
+          49,
+          10,
+          0
+        ],
+        [
+          48,
+          11,
+          0
+        ],
+        [
+          36,
+          12,
+          0
+        ],
+        [
+          39,
+          12,
+          0
+        ],
+        [
+          19,
+          13,
+          0
+        ],
+        [
+          39,
+          13,
+          0
+        ],
+        [
+          19,
+          14,
+          0
+        ],
+        [
+          39,
+          15,
+          0
+        ],
+        [
+          39,
+          16,
+          0
+        ],
+        [
+          36,
+          19,
+          0
+        ],
+        [
+          37,
+          19,
+          0
+        ],
+        [
+          38,
+          19,
+          0
+        ],
+        [
+          39,
+          25,
+          0
+        ],
+        [
+          40,
+          25,
+          0
+        ],
+        [
+          39,
+          26,
+          0
+        ],
+        [
+          40,
+          28,
+          0
+        ],
+        [
+          40,
+          29,
+          0
+        ],
+        [
+          48,
+          30,
+          0
+        ],
+        [
+          51,
+          35,
+          0
+        ],
+        [
+          52,
+          35,
+          0
+        ],
+        [
+          24,
+          39,
+          0
+        ],
+        [
+          25,
+          39,
+          0
+        ],
+        [
+          39,
+          28,
+          1
+        ],
+        [
+          40,
+          27,
+          1
+        ],
+        [
+          40,
+          26,
+          1
+        ],
+        [
+          39,
+          27,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_forest_marsh",
+      "name": "Đầm Sương",
+      "zone": "Rừng",
+      "draft": false,
+      "notes": [
+        "x42 nam hồ 3,48 ô. U7-3 còn 4,37",
+        "So khớp lưới · 5 ô đã chỉnh màu xanh, 6 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 19 nhóm · lệch nhiều nhất 0.0 ô",
+        "34 điểm · 0 lỗi đường đi · vào trận g_n3_elite",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0544 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 8",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00867",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.045 · cos 0.995 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.905, Cầu chính 0.949 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 8.8 / 20.3 / 7.2 / 7.3 / 11.4 ms · đầu map tối đa 1.4 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 3.1 / 2.9 / 2.6 / 4 / 2.4 ms",
+        "Chưa đạt · Electron · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 9 / 8.3 / 17.5 / 7.6 / 8.5 ms · đầu map tối đa 1.3 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.8 / 2 / 9.8 / 1.9 / 1.7 ms",
+        "Dựng 412–939 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 370 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          78,
+          1,
+          0
+        ],
+        [
+          53,
+          3,
+          0
+        ],
+        [
+          0,
+          28,
+          0
+        ],
+        [
+          52,
+          32,
+          0
+        ],
+        [
+          44,
+          37,
+          0
+        ],
+        [
+          41,
+          38,
+          0
+        ],
+        [
+          38,
+          38,
+          1
+        ],
+        [
+          34,
+          37,
+          1
+        ],
+        [
+          32,
+          36,
+          1
+        ],
+        [
+          42,
+          5,
+          1
+        ],
+        [
+          55,
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_mountain_pass",
+      "name": "Đèo Gió",
+      "zone": "Núi",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "2 vị trí cần xem chân · g_n4_h, g_n4_mimic, g_n4_g",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 61 ô đã chỉnh màu xanh, 144 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "17 vật · 17 nhóm · lệch nhiều nhất 0.0 ô",
+        "36 điểm · 0 lỗi đường đi · vào trận g_n4_boss",
+        "12 cặp ảnh · diffCell nhỏ nhất 0.0606 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 122",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01305",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.057 · cos 0.990 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.771, Xuất phát 0.688, Cầu chính 0.739 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 17.7 / 7.6 / 7.8 / 13.3 / 6.5 ms · đầu map tối đa 1.3 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 7.1 / 9.2 / 1.8 / 2.4 / 1.9 ms",
+        "Chưa đạt · Electron · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 8.6 / 7.2 / 9.1 / 11.5 / 3.8 ms · đầu map tối đa 14.2 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 13.9 / 1.3 / 1.5 / 1.8 / 31.9 ms",
+        "Dựng 203–506 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 410 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          50,
+          0,
+          0
+        ],
+        [
+          51,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          1,
+          0
+        ],
+        [
+          5,
+          1,
+          0
+        ],
+        [
+          6,
+          1,
+          0
+        ],
+        [
+          10,
+          1,
+          0
+        ],
+        [
+          11,
+          1,
+          0
+        ],
+        [
+          14,
+          1,
+          0
+        ],
+        [
+          15,
+          1,
+          0
+        ],
+        [
+          16,
+          1,
+          0
+        ],
+        [
+          17,
+          1,
+          0
+        ],
+        [
+          18,
+          1,
+          0
+        ],
+        [
+          50,
+          1,
+          0
+        ],
+        [
+          51,
+          1,
+          0
+        ],
+        [
+          52,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          2,
+          2,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          14,
+          2,
+          0
+        ],
+        [
+          17,
+          2,
+          0
+        ],
+        [
+          18,
+          2,
+          0
+        ],
+        [
+          50,
+          2,
+          0
+        ],
+        [
+          51,
+          2,
+          0
+        ],
+        [
+          52,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          14,
+          3,
+          0
+        ],
+        [
+          49,
+          3,
+          0
+        ],
+        [
+          50,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          16,
+          4,
+          0
+        ],
+        [
+          49,
+          4,
+          0
+        ],
+        [
+          50,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          15,
+          5,
+          0
+        ],
+        [
+          16,
+          5,
+          0
+        ],
+        [
+          50,
+          5,
+          0
+        ],
+        [
+          50,
+          6,
+          0
+        ],
+        [
+          51,
+          6,
+          0
+        ],
+        [
+          21,
+          7,
+          0
+        ],
+        [
+          48,
+          7,
+          0
+        ],
+        [
+          15,
+          8,
+          0
+        ],
+        [
+          16,
+          8,
+          0
+        ],
+        [
+          17,
+          8,
+          0
+        ],
+        [
+          18,
+          8,
+          0
+        ],
+        [
+          19,
+          8,
+          0
+        ],
+        [
+          20,
+          8,
+          0
+        ],
+        [
+          21,
+          8,
+          0
+        ],
+        [
+          22,
+          8,
+          0
+        ],
+        [
+          23,
+          8,
+          0
+        ],
+        [
+          44,
+          8,
+          0
+        ],
+        [
+          45,
+          8,
+          0
+        ],
+        [
+          12,
+          9,
+          0
+        ],
+        [
+          13,
+          9,
+          0
+        ],
+        [
+          14,
+          9,
+          0
+        ],
+        [
+          18,
+          9,
+          0
+        ],
+        [
+          19,
+          9,
+          0
+        ],
+        [
+          20,
+          9,
+          0
+        ],
+        [
+          21,
+          9,
+          0
+        ],
+        [
+          44,
+          9,
+          0
+        ],
+        [
+          1,
+          10,
+          0
+        ],
+        [
+          44,
+          10,
+          0
+        ],
+        [
+          1,
+          11,
+          0
+        ],
+        [
+          2,
+          11,
+          0
+        ],
+        [
+          1,
+          12,
+          0
+        ],
+        [
+          2,
+          12,
+          0
+        ],
+        [
+          31,
+          12,
+          0
+        ],
+        [
+          32,
+          12,
+          0
+        ],
+        [
+          64,
+          12,
+          0
+        ],
+        [
+          31,
+          13,
+          0
+        ],
+        [
+          32,
+          13,
+          0
+        ],
+        [
+          33,
+          13,
+          0
+        ],
+        [
+          1,
+          14,
+          0
+        ],
+        [
+          2,
+          14,
+          0
+        ],
+        [
+          1,
+          15,
+          0
+        ],
+        [
+          2,
+          15,
+          0
+        ],
+        [
+          9,
+          15,
+          0
+        ],
+        [
+          8,
+          16,
+          0
+        ],
+        [
+          9,
+          16,
+          0
+        ],
+        [
+          42,
+          20,
+          0
+        ],
+        [
+          49,
+          20,
+          0
+        ],
+        [
+          25,
+          21,
+          0
+        ],
+        [
+          31,
+          21,
+          0
+        ],
+        [
+          49,
+          21,
+          0
+        ],
+        [
+          52,
+          21,
+          0
+        ],
+        [
+          52,
+          22,
+          0
+        ],
+        [
+          53,
+          22,
+          0
+        ],
+        [
+          59,
+          24,
+          0
+        ],
+        [
+          60,
+          24,
+          0
+        ],
+        [
+          61,
+          24,
+          0
+        ],
+        [
+          62,
+          24,
+          0
+        ],
+        [
+          63,
+          24,
+          0
+        ],
+        [
+          64,
+          24,
+          0
+        ],
+        [
+          65,
+          24,
+          0
+        ],
+        [
+          66,
+          24,
+          0
+        ],
+        [
+          60,
+          25,
+          0
+        ],
+        [
+          25,
+          26,
+          0
+        ],
+        [
+          30,
+          27,
+          0
+        ],
+        [
+          31,
+          27,
+          0
+        ],
+        [
+          41,
+          27,
+          0
+        ],
+        [
+          42,
+          27,
+          0
+        ],
+        [
+          43,
+          28,
+          0
+        ],
+        [
+          44,
+          28,
+          0
+        ],
+        [
+          42,
+          29,
+          0
+        ],
+        [
+          43,
+          29,
+          0
+        ],
+        [
+          45,
+          29,
+          0
+        ],
+        [
+          20,
+          30,
+          0
+        ],
+        [
+          21,
+          30,
+          0
+        ],
+        [
+          27,
+          30,
+          0
+        ],
+        [
+          28,
+          30,
+          0
+        ],
+        [
+          46,
+          30,
+          0
+        ],
+        [
+          47,
+          30,
+          0
+        ],
+        [
+          19,
+          31,
+          0
+        ],
+        [
+          20,
+          31,
+          0
+        ],
+        [
+          21,
+          31,
+          0
+        ],
+        [
+          27,
+          31,
+          0
+        ],
+        [
+          28,
+          31,
+          0
+        ],
+        [
+          19,
+          32,
+          0
+        ],
+        [
+          20,
+          32,
+          0
+        ],
+        [
+          21,
+          32,
+          0
+        ],
+        [
+          57,
+          32,
+          0
+        ],
+        [
+          19,
+          33,
+          0
+        ],
+        [
+          20,
+          33,
+          0
+        ],
+        [
+          21,
+          33,
+          0
+        ],
+        [
+          25,
+          33,
+          0
+        ],
+        [
+          19,
+          34,
+          0
+        ],
+        [
+          20,
+          34,
+          0
+        ],
+        [
+          21,
+          34,
+          0
+        ],
+        [
+          19,
+          35,
+          0
+        ],
+        [
+          20,
+          35,
+          0
+        ],
+        [
+          21,
+          35,
+          0
+        ],
+        [
+          17,
+          36,
+          0
+        ],
+        [
+          18,
+          36,
+          0
+        ],
+        [
+          19,
+          36,
+          0
+        ],
+        [
+          20,
+          36,
+          0
+        ],
+        [
+          21,
+          36,
+          0
+        ],
+        [
+          19,
+          37,
+          0
+        ],
+        [
+          20,
+          37,
+          0
+        ],
+        [
+          21,
+          37,
+          0
+        ],
+        [
+          20,
+          38,
+          0
+        ],
+        [
+          20,
+          39,
+          0
+        ],
+        [
+          9,
+          1,
+          1
+        ],
+        [
+          49,
+          5,
+          1
+        ],
+        [
+          1,
+          7,
+          1
+        ],
+        [
+          1,
+          13,
+          1
+        ],
+        [
+          2,
+          13,
+          1
+        ],
+        [
+          30,
+          28,
+          1
+        ],
+        [
+          12,
+          1,
+          1
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          51,
+          4,
+          1
+        ],
+        [
+          40,
+          28,
+          1
+        ],
+        [
+          51,
+          3,
+          1
+        ],
+        [
+          50,
+          21,
+          1
+        ],
+        [
+          51,
+          21,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          23,
+          27,
+          1
+        ],
+        [
+          50,
+          30,
+          1
+        ],
+        [
+          51,
+          30,
+          1
+        ],
+        [
+          52,
+          30,
+          1
+        ],
+        [
+          26,
+          32,
+          1
+        ],
+        [
+          3,
+          1,
+          1
+        ],
+        [
+          4,
+          1,
+          1
+        ],
+        [
+          13,
+          1,
+          1
+        ],
+        [
+          12,
+          2,
+          1
+        ],
+        [
+          47,
+          14,
+          1
+        ],
+        [
+          41,
+          29,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          1,
+          6,
+          1
+        ],
+        [
+          40,
+          20,
+          1
+        ],
+        [
+          29,
+          28,
+          1
+        ],
+        [
+          49,
+          6,
+          1
+        ],
+        [
+          40,
+          27,
+          1
+        ],
+        [
+          9,
+          2,
+          1
+        ],
+        [
+          51,
+          5,
+          1
+        ],
+        [
+          22,
+          28,
+          1
+        ],
+        [
+          44,
+          29,
+          1
+        ],
+        [
+          8,
+          2,
+          1
+        ],
+        [
+          54,
+          22,
+          1
+        ],
+        [
+          15,
+          25,
+          1
+        ],
+        [
+          41,
+          28,
+          1
+        ],
+        [
+          42,
+          28,
+          1
+        ],
+        [
+          22,
+          29,
+          1
+        ],
+        [
+          28,
+          29,
+          1
+        ],
+        [
+          26,
+          31,
+          1
+        ],
+        [
+          13,
+          2,
+          1
+        ],
+        [
+          53,
+          30,
+          1
+        ],
+        [
+          1,
+          16,
+          1
+        ],
+        [
+          43,
+          27,
+          1
+        ],
+        [
+          21,
+          29,
+          1
+        ],
+        [
+          15,
+          2,
+          1
+        ],
+        [
+          24,
+          21,
+          1
+        ],
+        [
+          58,
+          25,
+          1
+        ],
+        [
+          1,
+          8,
+          1
+        ],
+        [
+          48,
+          13,
+          1
+        ],
+        [
+          22,
+          27,
+          1
+        ],
+        [
+          50,
+          22,
+          1
+        ],
+        [
+          29,
+          27,
+          1
+        ],
+        [
+          51,
+          22,
+          1
+        ],
+        [
+          41,
+          20,
+          1
+        ],
+        [
+          59,
+          25,
+          1
+        ],
+        [
+          23,
+          28,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_mountain_tunnels",
+      "name": "Đường Hầm Cổ",
+      "zone": "Núi",
+      "draft": false,
+      "notes": [],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "16 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "35 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_n5_elite",
+        "11 cặp ảnh · diffCell nhỏ nhất 0.0502 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 0",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00858",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.064 · cos 0.990 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.807 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 8.1 / 8.1 / 8.5 / 8.1 / 10.4 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.6 / 2.2 / 1.9 / 13.8 / 2.1 ms",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 17.3 / 8.4 / 7.4 / 12.2 / 9 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.4 / 1.4 / 9 / 1.9 / 1.4 ms",
+        "Dựng 194–458 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 354 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": false,
+      "cells": []
+    },
+    {
+      "id": "map_ruins_crypt",
+      "name": "Hầm Mộ Rune",
+      "zone": "Tàn tích",
+      "draft": false,
+      "notes": [
+        "Cổ bắc. Cận dưới ban đầu 4,493 ô, đo bổ sung được 4,405 ô. Chưa thể xác nhận 4,5 ô.",
+        "1 vị trí cần xem chân · g_n6_a, g_n6_boss, g_n6_elite",
+        "Kiểm cổ hẹp dưới 4,5 ô · 4,405 ô",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 20 ô đã chỉnh màu xanh, 103 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 18 nhóm · lệch nhiều nhất 0.0 ô",
+        "35 điểm · 0 lỗi đường đi · vào trận g_n6_elite",
+        "11 cặp ảnh · diffCell nhỏ nhất 0.0543 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 40",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01214",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Không có lớp nước",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.91, Xuất phát 0.871 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 8.4 / 18.2 / 7 / 8.4 / 12.3 ms · đầu map tối đa 1.2 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 19.3 / 7.7 / 6.4 / 7.5 / 11.7 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 187–564 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 218 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          8,
+          2,
+          0
+        ],
+        [
+          9,
+          2,
+          0
+        ],
+        [
+          19,
+          2,
+          0
+        ],
+        [
+          7,
+          3,
+          0
+        ],
+        [
+          9,
+          3,
+          0
+        ],
+        [
+          16,
+          3,
+          0
+        ],
+        [
+          18,
+          3,
+          0
+        ],
+        [
+          19,
+          3,
+          0
+        ],
+        [
+          7,
+          4,
+          0
+        ],
+        [
+          8,
+          4,
+          0
+        ],
+        [
+          9,
+          4,
+          0
+        ],
+        [
+          10,
+          4,
+          0
+        ],
+        [
+          16,
+          4,
+          0
+        ],
+        [
+          17,
+          4,
+          0
+        ],
+        [
+          18,
+          4,
+          0
+        ],
+        [
+          19,
+          4,
+          0
+        ],
+        [
+          7,
+          5,
+          0
+        ],
+        [
+          8,
+          5,
+          0
+        ],
+        [
+          9,
+          5,
+          0
+        ],
+        [
+          10,
+          5,
+          0
+        ],
+        [
+          16,
+          5,
+          0
+        ],
+        [
+          17,
+          5,
+          0
+        ],
+        [
+          18,
+          5,
+          0
+        ],
+        [
+          19,
+          5,
+          0
+        ],
+        [
+          7,
+          6,
+          0
+        ],
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          9,
+          6,
+          0
+        ],
+        [
+          10,
+          6,
+          0
+        ],
+        [
+          16,
+          6,
+          0
+        ],
+        [
+          17,
+          6,
+          0
+        ],
+        [
+          18,
+          6,
+          0
+        ],
+        [
+          19,
+          6,
+          0
+        ],
+        [
+          7,
+          7,
+          0
+        ],
+        [
+          8,
+          7,
+          0
+        ],
+        [
+          9,
+          7,
+          0
+        ],
+        [
+          10,
+          7,
+          0
+        ],
+        [
+          16,
+          7,
+          0
+        ],
+        [
+          17,
+          7,
+          0
+        ],
+        [
+          18,
+          7,
+          0
+        ],
+        [
+          19,
+          7,
+          0
+        ],
+        [
+          7,
+          8,
+          0
+        ],
+        [
+          8,
+          8,
+          0
+        ],
+        [
+          9,
+          8,
+          0
+        ],
+        [
+          10,
+          8,
+          0
+        ],
+        [
+          16,
+          8,
+          0
+        ],
+        [
+          17,
+          8,
+          0
+        ],
+        [
+          18,
+          8,
+          0
+        ],
+        [
+          19,
+          8,
+          0
+        ],
+        [
+          7,
+          9,
+          0
+        ],
+        [
+          9,
+          9,
+          0
+        ],
+        [
+          10,
+          9,
+          0
+        ],
+        [
+          16,
+          9,
+          0
+        ],
+        [
+          17,
+          9,
+          0
+        ],
+        [
+          18,
+          9,
+          0
+        ],
+        [
+          19,
+          9,
+          0
+        ],
+        [
+          7,
+          10,
+          0
+        ],
+        [
+          8,
+          10,
+          0
+        ],
+        [
+          9,
+          10,
+          0
+        ],
+        [
+          10,
+          10,
+          0
+        ],
+        [
+          16,
+          10,
+          0
+        ],
+        [
+          17,
+          10,
+          0
+        ],
+        [
+          18,
+          10,
+          0
+        ],
+        [
+          19,
+          10,
+          0
+        ],
+        [
+          7,
+          11,
+          0
+        ],
+        [
+          8,
+          11,
+          0
+        ],
+        [
+          9,
+          11,
+          0
+        ],
+        [
+          10,
+          11,
+          0
+        ],
+        [
+          16,
+          11,
+          0
+        ],
+        [
+          17,
+          11,
+          0
+        ],
+        [
+          18,
+          11,
+          0
+        ],
+        [
+          19,
+          11,
+          0
+        ],
+        [
+          7,
+          12,
+          0
+        ],
+        [
+          8,
+          12,
+          0
+        ],
+        [
+          9,
+          12,
+          0
+        ],
+        [
+          10,
+          12,
+          0
+        ],
+        [
+          16,
+          12,
+          0
+        ],
+        [
+          17,
+          12,
+          0
+        ],
+        [
+          18,
+          12,
+          0
+        ],
+        [
+          19,
+          12,
+          0
+        ],
+        [
+          7,
+          13,
+          0
+        ],
+        [
+          8,
+          13,
+          0
+        ],
+        [
+          9,
+          13,
+          0
+        ],
+        [
+          10,
+          13,
+          0
+        ],
+        [
+          16,
+          13,
+          0
+        ],
+        [
+          17,
+          13,
+          0
+        ],
+        [
+          18,
+          13,
+          0
+        ],
+        [
+          19,
+          13,
+          0
+        ],
+        [
+          7,
+          14,
+          0
+        ],
+        [
+          8,
+          14,
+          0
+        ],
+        [
+          9,
+          14,
+          0
+        ],
+        [
+          10,
+          14,
+          0
+        ],
+        [
+          18,
+          14,
+          0
+        ],
+        [
+          7,
+          15,
+          0
+        ],
+        [
+          8,
+          15,
+          0
+        ],
+        [
+          9,
+          15,
+          0
+        ],
+        [
+          10,
+          15,
+          0
+        ],
+        [
+          18,
+          15,
+          0
+        ],
+        [
+          7,
+          16,
+          0
+        ],
+        [
+          8,
+          16,
+          0
+        ],
+        [
+          9,
+          16,
+          0
+        ],
+        [
+          10,
+          16,
+          0
+        ],
+        [
+          18,
+          16,
+          0
+        ],
+        [
+          17,
+          15,
+          1
+        ],
+        [
+          8,
+          1,
+          1
+        ],
+        [
+          17,
+          1,
+          1
+        ],
+        [
+          18,
+          1,
+          1
+        ],
+        [
+          9,
+          1,
+          1
+        ],
+        [
+          16,
+          1,
+          1
+        ],
+        [
+          17,
+          2,
+          1
+        ],
+        [
+          19,
+          15,
+          1
+        ],
+        [
+          19,
+          1,
+          1
+        ],
+        [
+          7,
+          1,
+          1
+        ],
+        [
+          10,
+          1,
+          1
+        ],
+        [
+          17,
+          14,
+          1
+        ],
+        [
+          16,
+          15,
+          1
+        ],
+        [
+          19,
+          14,
+          1
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          16,
+          14,
+          1
+        ],
+        [
+          10,
+          3,
+          1
+        ],
+        [
+          16,
+          16,
+          1
+        ],
+        [
+          18,
+          2,
+          1
+        ],
+        [
+          16,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_coast_beach",
+      "name": "Bãi Vỏ Sò",
+      "zone": "Biển",
+      "draft": false,
+      "notes": [
+        "Mép đông hàng 12 thiếu nước. Cát lặp, dốc cam, lấn tâm (7,1). Ao và nam đã rộng.",
+        "So khớp lưới · 13 ô đã chỉnh màu xanh, 17 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 12 nhóm · lệch nhiều nhất 0.0 ô",
+        "29 điểm · 0 lỗi đường đi · vào trận g_c1_elite",
+        "9 cặp ảnh · diffCell nhỏ nhất 0.0670 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 26",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.03354",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.083 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.9, Xuất phát 0.945 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 33 điểm × 5 vòng · khung chậm nhất từng vòng 18.4 / 10.2 / 10.2 / 10 / 16.2 ms · đầu map tối đa 1.4 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 33 điểm × 5 vòng · khung chậm nhất từng vòng 12.3 / 11.6 / 18.1 / 11 / 10.4 ms · đầu map tối đa 1.2 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 192–555 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 270 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          16,
+          1,
+          0
+        ],
+        [
+          70,
+          9,
+          0
+        ],
+        [
+          71,
+          9,
+          0
+        ],
+        [
+          71,
+          10,
+          0
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          66,
+          18,
+          0
+        ],
+        [
+          67,
+          18,
+          0
+        ],
+        [
+          71,
+          30,
+          0
+        ],
+        [
+          71,
+          31,
+          0
+        ],
+        [
+          60,
+          35,
+          0
+        ],
+        [
+          65,
+          35,
+          0
+        ],
+        [
+          1,
+          36,
+          0
+        ],
+        [
+          5,
+          36,
+          0
+        ],
+        [
+          66,
+          36,
+          0
+        ],
+        [
+          68,
+          36,
+          0
+        ],
+        [
+          69,
+          36,
+          0
+        ],
+        [
+          70,
+          36,
+          0
+        ],
+        [
+          6,
+          35,
+          1
+        ],
+        [
+          63,
+          35,
+          1
+        ],
+        [
+          31,
+          33,
+          1
+        ],
+        [
+          64,
+          35,
+          1
+        ],
+        [
+          18,
+          35,
+          1
+        ],
+        [
+          62,
+          35,
+          1
+        ],
+        [
+          9,
+          35,
+          1
+        ],
+        [
+          26,
+          35,
+          1
+        ],
+        [
+          32,
+          33,
+          1
+        ],
+        [
+          30,
+          33,
+          1
+        ],
+        [
+          39,
+          33,
+          1
+        ],
+        [
+          16,
+          34,
+          1
+        ],
+        [
+          33,
+          33,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_coast_reef",
+      "name": "Rạn San Hô",
+      "zone": "Biển",
+      "draft": false,
+      "notes": [
+        "Đối chiếu cụm sàn gỗ lớn và khoảng đi quanh rạn.",
+        "So khớp lưới · 4 ô đã chỉnh màu xanh, 13 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "13 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "31 điểm · 0 lỗi đường đi · vào trận g_c2_elite",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0555 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 7",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.03177",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.059 · cos 0.987 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.725, Xuất phát 0.708, Cầu chính 0.687 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 33 điểm × 5 vòng · khung chậm nhất từng vòng 19 / 8.2 / 3.2 / 15.7 / 8.3 ms · đầu map tối đa 13.9 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 33 điểm × 5 vòng · khung chậm nhất từng vòng 13.8 / 12.6 / 8.5 / 8.5 / 9.7 ms · đầu map tối đa 2.6 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 201–386 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 448 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          41,
+          5,
+          0
+        ],
+        [
+          41,
+          6,
+          0
+        ],
+        [
+          32,
+          11,
+          0
+        ],
+        [
+          16,
+          15,
+          0
+        ],
+        [
+          40,
+          17,
+          0
+        ],
+        [
+          0,
+          20,
+          0
+        ],
+        [
+          0,
+          21,
+          0
+        ],
+        [
+          51,
+          24,
+          0
+        ],
+        [
+          16,
+          25,
+          0
+        ],
+        [
+          38,
+          26,
+          0
+        ],
+        [
+          37,
+          30,
+          0
+        ],
+        [
+          36,
+          39,
+          0
+        ],
+        [
+          37,
+          39,
+          0
+        ],
+        [
+          41,
+          7,
+          1
+        ],
+        [
+          15,
+          19,
+          1
+        ],
+        [
+          15,
+          20,
+          1
+        ],
+        [
+          51,
+          26,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_coast_cove",
+      "name": "Vịnh Đắm Tàu",
+      "zone": "Biển",
+      "draft": false,
+      "notes": [
+        "Khu ẩn đã thông, hõm hầm lệch, giữ lượt cuối",
+        "Soát chân sát mép nước ở giữa vịnh.",
+        "So khớp lưới · 6 ô đã chỉnh màu xanh, 9 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "13 vật · 10 nhóm · lệch nhiều nhất 0.0 ô",
+        "25 điểm · 0 lỗi đường đi · vào trận g_c3_boss",
+        "9 cặp ảnh · diffCell nhỏ nhất 0.0639 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm · 229 vị trí cũ, bản thường không dời, lưới thử dời 12",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.02286",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.062 · cos 0.995 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.886, Xuất phát 0.885 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 29 điểm × 5 vòng · khung chậm nhất từng vòng 7.8 / 2.6 / 2.3 / 6.9 / 13.4 ms · đầu map tối đa 16.8 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 29 điểm × 5 vòng · khung chậm nhất từng vòng 7.2 / 11.5 / 21.5 / 7.1 / 3.3 ms · đầu map tối đa 3.4 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 188–383 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 282 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": false,
+      "connected": true,
+      "cells": [
+        [
+          36,
+          0,
+          0
+        ],
+        [
+          37,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0
+        ],
+        [
+          22,
+          27,
+          0
+        ],
+        [
+          23,
+          32,
+          0
+        ],
+        [
+          24,
+          32,
+          0
+        ],
+        [
+          22,
+          33,
+          0
+        ],
+        [
+          23,
+          33,
+          0
+        ],
+        [
+          24,
+          33,
+          0
+        ],
+        [
+          31,
+          17,
+          1
+        ],
+        [
+          23,
+          26,
+          1
+        ],
+        [
+          23,
+          25,
+          1
+        ],
+        [
+          24,
+          23,
+          1
+        ],
+        [
+          23,
+          24,
+          1
+        ],
+        [
+          25,
+          20,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_darklamp_clock",
+      "name": "Phố Đồng Hồ Tắt",
+      "zone": "Đèn tối",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "So khớp lưới · 9 ô đã chỉnh màu xanh, 35 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "16 vật · 14 nhóm · lệch nhiều nhất 0.0 ô",
+        "36 điểm · 0 lỗi đường đi · vào trận g_l1_a",
+        "11 cặp ảnh · diffCell nhỏ nhất 0.0565 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01421",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.065 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.918, Xuất phát 0.903, Cầu chính 0.93 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 39 điểm × 5 vòng · khung chậm nhất từng vòng 10.6 / 5.9 / 12.3 / 5.9 / 5.6 ms · đầu map tối đa 1.5 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 11.1 / 1.8 / 2.4 / 2.6 / 1.8 ms",
+        "Chưa đạt · Electron · RTX 3050 · 39 điểm × 5 vòng · khung chậm nhất từng vòng 11.5 / 5.6 / 5.5 / 1.6 / 6.2 ms · đầu map tối đa 1.6 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 11.7 / 1.8 / 2.1 / 4.4 / 1.6 ms",
+        "Dựng 179–531 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 192 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          42,
+          0,
+          0
+        ],
+        [
+          31,
+          1,
+          0
+        ],
+        [
+          32,
+          1,
+          0
+        ],
+        [
+          42,
+          1,
+          0
+        ],
+        [
+          54,
+          1,
+          0
+        ],
+        [
+          55,
+          1,
+          0
+        ],
+        [
+          20,
+          2,
+          0
+        ],
+        [
+          21,
+          2,
+          0
+        ],
+        [
+          29,
+          2,
+          0
+        ],
+        [
+          32,
+          2,
+          0
+        ],
+        [
+          55,
+          2,
+          0
+        ],
+        [
+          21,
+          3,
+          0
+        ],
+        [
+          55,
+          3,
+          0
+        ],
+        [
+          21,
+          4,
+          0
+        ],
+        [
+          59,
+          10,
+          0
+        ],
+        [
+          60,
+          10,
+          0
+        ],
+        [
+          61,
+          10,
+          0
+        ],
+        [
+          1,
+          14,
+          0
+        ],
+        [
+          62,
+          14,
+          0
+        ],
+        [
+          35,
+          15,
+          0
+        ],
+        [
+          25,
+          27,
+          0
+        ],
+        [
+          25,
+          28,
+          0
+        ],
+        [
+          26,
+          28,
+          0
+        ],
+        [
+          25,
+          29,
+          0
+        ],
+        [
+          26,
+          29,
+          0
+        ],
+        [
+          2,
+          32,
+          0
+        ],
+        [
+          3,
+          32,
+          0
+        ],
+        [
+          2,
+          33,
+          0
+        ],
+        [
+          3,
+          33,
+          0
+        ],
+        [
+          4,
+          33,
+          0
+        ],
+        [
+          18,
+          33,
+          0
+        ],
+        [
+          46,
+          33,
+          0
+        ],
+        [
+          17,
+          34,
+          0
+        ],
+        [
+          18,
+          34,
+          0
+        ],
+        [
+          14,
+          35,
+          0
+        ],
+        [
+          35,
+          16,
+          1
+        ],
+        [
+          21,
+          32,
+          1
+        ],
+        [
+          24,
+          30,
+          1
+        ],
+        [
+          20,
+          32,
+          1
+        ],
+        [
+          19,
+          33,
+          1
+        ],
+        [
+          14,
+          18,
+          1
+        ],
+        [
+          36,
+          15,
+          1
+        ],
+        [
+          33,
+          17,
+          1
+        ],
+        [
+          22,
+          31,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_darklamp_fountain",
+      "name": "Quảng Trường Đài Cạn",
+      "zone": "Đèn tối",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "So khớp lưới · 11 ô đã chỉnh màu xanh, 21 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
+        "32 điểm · 0 lỗi đường đi · vào trận g_l2_a",
+        "9 cặp ảnh · diffCell nhỏ nhất 0.0592 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01890",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.040 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.93, Xuất phát 0.929, Cầu chính 0.9 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 6.6 / 5.6 / 4.4 / 8.4 / 6.5 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 5.1 / 1.5 / 1.2 / 1.4 / 1.1 ms",
+        "Chưa đạt · Electron · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 4.9 / 5.8 / 6.2 / 5.8 / 13.3 ms · đầu map tối đa 1.6 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1 / 1.7 / 1 / 1.1 / 3.9 ms",
+        "Dựng 164–390 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 183 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          25,
+          1,
+          0
+        ],
+        [
+          26,
+          1,
+          0
+        ],
+        [
+          55,
+          1,
+          0
+        ],
+        [
+          56,
+          1,
+          0
+        ],
+        [
+          56,
+          2,
+          0
+        ],
+        [
+          29,
+          31,
+          0
+        ],
+        [
+          31,
+          32,
+          0
+        ],
+        [
+          32,
+          32,
+          0
+        ],
+        [
+          59,
+          32,
+          0
+        ],
+        [
+          28,
+          33,
+          0
+        ],
+        [
+          29,
+          33,
+          0
+        ],
+        [
+          30,
+          33,
+          0
+        ],
+        [
+          31,
+          33,
+          0
+        ],
+        [
+          35,
+          33,
+          0
+        ],
+        [
+          36,
+          33,
+          0
+        ],
+        [
+          28,
+          34,
+          0
+        ],
+        [
+          29,
+          34,
+          0
+        ],
+        [
+          30,
+          34,
+          0
+        ],
+        [
+          35,
+          34,
+          0
+        ],
+        [
+          36,
+          34,
+          0
+        ],
+        [
+          42,
+          35,
+          0
+        ],
+        [
+          14,
+          2,
+          1
+        ],
+        [
+          33,
+          33,
+          1
+        ],
+        [
+          34,
+          33,
+          1
+        ],
+        [
+          32,
+          33,
+          1
+        ],
+        [
+          34,
+          32,
+          1
+        ],
+        [
+          35,
+          32,
+          1
+        ],
+        [
+          33,
+          32,
+          1
+        ],
+        [
+          14,
+          5,
+          1
+        ],
+        [
+          36,
+          32,
+          1
+        ],
+        [
+          34,
+          31,
+          1
+        ],
+        [
+          33,
+          31,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_darklamp_citadel",
+      "name": "Cổng Thành Lớn",
+      "zone": "Đèn tối",
+      "draft": false,
+      "notes": [
+        "Cửa phía đông hào lệch hàng, 3,30–3,53 ô.",
+        "So khớp lưới · 11 ô đã chỉnh màu xanh, 8 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "9 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
+        "20 điểm · 0 lỗi đường đi · vào trận g_l3_a",
+        "5 cặp ảnh · diffCell nhỏ nhất 0.0579 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.03280",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.049 · cos 1.000 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.92, Xuất phát 0.892, Cầu chính 0.89 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 25 điểm × 5 vòng · khung chậm nhất từng vòng 7 / 6.3 / 7.4 / 8.5 / 7 ms · đầu map tối đa 8.6 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 25 điểm × 5 vòng · khung chậm nhất từng vòng 1.8 / 2.1 / 4.8 / 5.5 / 7.7 ms · đầu map tối đa 6.5 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 102–199 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 97 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          20,
+          2,
+          0
+        ],
+        [
+          21,
+          4,
+          0
+        ],
+        [
+          21,
+          5,
+          0
+        ],
+        [
+          30,
+          9,
+          0
+        ],
+        [
+          30,
+          10,
+          0
+        ],
+        [
+          32,
+          10,
+          0
+        ],
+        [
+          31,
+          11,
+          0
+        ],
+        [
+          32,
+          11,
+          0
+        ],
+        [
+          28,
+          8,
+          1
+        ],
+        [
+          28,
+          9,
+          1
+        ],
+        [
+          29,
+          9,
+          1
+        ],
+        [
+          28,
+          10,
+          1
+        ],
+        [
+          29,
+          10,
+          1
+        ],
+        [
+          28,
+          11,
+          1
+        ],
+        [
+          32,
+          8,
+          1
+        ],
+        [
+          29,
+          11,
+          1
+        ],
+        [
+          32,
+          9,
+          1
+        ],
+        [
+          30,
+          11,
+          1
+        ],
+        [
+          9,
+          22,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_darklamp_library",
+      "name": "Thư Viện Chìm",
+      "zone": "Đèn tối",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "So khớp lưới · 5 ô đã chỉnh màu xanh, 7 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "15 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "33 điểm · 0 lỗi đường đi · vào trận g_l4_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0534 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.02501",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.042 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.965, Cầu chính 0.873 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 13.6 / 16.9 / 15.2 / 12.1 / 6.4 ms · đầu map tối đa 1.5 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 35 điểm × 5 vòng · khung chậm nhất từng vòng 16.4 / 10.8 / 6.5 / 13 / 13.4 ms · đầu map tối đa 1.5 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 190–371 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 248 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          62,
+          8,
+          0
+        ],
+        [
+          62,
+          9,
+          0
+        ],
+        [
+          62,
+          22,
+          0
+        ],
+        [
+          62,
+          23,
+          0
+        ],
+        [
+          62,
+          24,
+          0
+        ],
+        [
+          62,
+          25,
+          0
+        ],
+        [
+          62,
+          26,
+          0
+        ],
+        [
+          60,
+          21,
+          1
+        ],
+        [
+          60,
+          27,
+          1
+        ],
+        [
+          62,
+          11,
+          1
+        ],
+        [
+          62,
+          7,
+          1
+        ],
+        [
+          62,
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_darklamp_lighthouse",
+      "name": "Tháp Hải Đăng",
+      "zone": "Đèn tối",
+      "draft": false,
+      "notes": [
+        "Bậc sát chuẩn",
+        "So khớp lưới · 0 ô đã chỉnh màu xanh, 4 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "11 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "29 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_l5_a",
+        "7 cặp ảnh · diffCell nhỏ nhất 0.0577 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01481",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.046 · cos 0.985 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.973, Xuất phát 0.984 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 28 điểm × 5 vòng · khung chậm nhất từng vòng 12.1 / 7.3 / 4.6 / 8.9 / 14.2 ms · đầu map tối đa 1.4 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 28 điểm × 5 vòng · khung chậm nhất từng vòng 8.1 / 13.4 / 9.7 / 2.5 / 7.8 ms · đầu map tối đa 1.8 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 167–265 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 214 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": false,
+      "cells": [
+        [
+          44,
+          18,
+          0
+        ],
+        [
+          43,
+          19,
+          0
+        ],
+        [
+          61,
+          23,
+          0
+        ],
+        [
+          22,
+          29,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "map_coast_sunken",
+      "name": "Thành Chìm",
+      "zone": "Biển",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "5 vị trí cần xem chân · g_c4_j, g_c4_elite, g_c4_b",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 49 ô đã chỉnh màu xanh, 197 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "12 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "31 điểm · 0 lỗi đường đi · vào trận g_c4_a",
+        "7 cặp ảnh · diffCell nhỏ nhất 0.0540 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00915",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.096 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.74, Xuất phát 0.794 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 29 điểm × 5 vòng · khung chậm nhất từng vòng 19.8 / 9.2 / 7.6 / 7.5 / 8.6 ms · đầu map tối đa 53.9 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 29 điểm × 5 vòng · khung chậm nhất từng vòng 19.4 / 7 / 3.8 / 9 / 12.2 ms · đầu map tối đa 3.9 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 176–367 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 261 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          48,
+          3,
+          0
+        ],
+        [
+          49,
+          3,
+          0
+        ],
+        [
+          68,
+          3,
+          0
+        ],
+        [
+          69,
+          3,
+          0
+        ],
+        [
+          43,
+          4,
+          0
+        ],
+        [
+          44,
+          4,
+          0
+        ],
+        [
+          46,
+          4,
+          0
+        ],
+        [
+          48,
+          4,
+          0
+        ],
+        [
+          49,
+          4,
+          0
+        ],
+        [
+          63,
+          4,
+          0
+        ],
+        [
+          64,
+          4,
+          0
+        ],
+        [
+          66,
+          4,
+          0
+        ],
+        [
+          67,
+          4,
+          0
+        ],
+        [
+          68,
+          4,
+          0
+        ],
+        [
+          69,
+          4,
+          0
+        ],
+        [
+          43,
+          5,
+          0
+        ],
+        [
+          44,
+          5,
+          0
+        ],
+        [
+          45,
+          5,
+          0
+        ],
+        [
+          46,
+          5,
+          0
+        ],
+        [
+          47,
+          5,
+          0
+        ],
+        [
+          63,
+          5,
+          0
+        ],
+        [
+          42,
+          6,
+          0
+        ],
+        [
+          43,
+          6,
+          0
+        ],
+        [
+          44,
+          6,
+          0
+        ],
+        [
+          45,
+          6,
+          0
+        ],
+        [
+          46,
+          6,
+          0
+        ],
+        [
+          48,
+          6,
+          0
+        ],
+        [
+          49,
+          6,
+          0
+        ],
+        [
+          42,
+          7,
+          0
+        ],
+        [
+          43,
+          7,
+          0
+        ],
+        [
+          44,
+          7,
+          0
+        ],
+        [
+          45,
+          7,
+          0
+        ],
+        [
+          46,
+          7,
+          0
+        ],
+        [
+          47,
+          7,
+          0
+        ],
+        [
+          48,
+          7,
+          0
+        ],
+        [
+          49,
+          7,
+          0
+        ],
+        [
+          23,
+          8,
+          0
+        ],
+        [
+          43,
+          8,
+          0
+        ],
+        [
+          44,
+          8,
+          0
+        ],
+        [
+          13,
+          11,
+          0
+        ],
+        [
+          14,
+          11,
+          0
+        ],
+        [
+          40,
+          11,
+          0
+        ],
+        [
+          43,
+          11,
+          0
+        ],
+        [
+          44,
+          11,
+          0
+        ],
+        [
+          38,
+          12,
+          0
+        ],
+        [
+          43,
+          12,
+          0
+        ],
+        [
+          44,
+          12,
+          0
+        ],
+        [
+          45,
+          12,
+          0
+        ],
+        [
+          46,
+          12,
+          0
+        ],
+        [
+          47,
+          12,
+          0
+        ],
+        [
+          68,
+          12,
+          0
+        ],
+        [
+          0,
+          13,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          38,
+          13,
+          0
+        ],
+        [
+          43,
+          13,
+          0
+        ],
+        [
+          44,
+          13,
+          0
+        ],
+        [
+          45,
+          13,
+          0
+        ],
+        [
+          46,
+          13,
+          0
+        ],
+        [
+          47,
+          13,
+          0
+        ],
+        [
+          0,
+          14,
+          0
+        ],
+        [
+          1,
+          14,
+          0
+        ],
+        [
+          2,
+          14,
+          0
+        ],
+        [
+          3,
+          14,
+          0
+        ],
+        [
+          7,
+          14,
+          0
+        ],
+        [
+          8,
+          14,
+          0
+        ],
+        [
+          9,
+          14,
+          0
+        ],
+        [
+          10,
+          14,
+          0
+        ],
+        [
+          38,
+          14,
+          0
+        ],
+        [
+          39,
+          14,
+          0
+        ],
+        [
+          44,
+          14,
+          0
+        ],
+        [
+          45,
+          14,
+          0
+        ],
+        [
+          46,
+          14,
+          0
+        ],
+        [
+          0,
+          15,
+          0
+        ],
+        [
+          1,
+          15,
+          0
+        ],
+        [
+          2,
+          15,
+          0
+        ],
+        [
+          3,
+          15,
+          0
+        ],
+        [
+          7,
+          15,
+          0
+        ],
+        [
+          8,
+          15,
+          0
+        ],
+        [
+          9,
+          15,
+          0
+        ],
+        [
+          37,
+          15,
+          0
+        ],
+        [
+          38,
+          15,
+          0
+        ],
+        [
+          39,
+          15,
+          0
+        ],
+        [
+          42,
+          15,
+          0
+        ],
+        [
+          43,
+          15,
+          0
+        ],
+        [
+          44,
+          15,
+          0
+        ],
+        [
+          45,
+          15,
+          0
+        ],
+        [
+          48,
+          15,
+          0
+        ],
+        [
+          49,
+          15,
+          0
+        ],
+        [
+          0,
+          16,
+          0
+        ],
+        [
+          2,
+          16,
+          0
+        ],
+        [
+          9,
+          16,
+          0
+        ],
+        [
+          10,
+          16,
+          0
+        ],
+        [
+          11,
+          16,
+          0
+        ],
+        [
+          37,
+          16,
+          0
+        ],
+        [
+          38,
+          16,
+          0
+        ],
+        [
+          42,
+          16,
+          0
+        ],
+        [
+          43,
+          16,
+          0
+        ],
+        [
+          44,
+          16,
+          0
+        ],
+        [
+          45,
+          16,
+          0
+        ],
+        [
+          46,
+          16,
+          0
+        ],
+        [
+          47,
+          16,
+          0
+        ],
+        [
+          48,
+          16,
+          0
+        ],
+        [
+          49,
+          16,
+          0
+        ],
+        [
+          69,
+          16,
+          0
+        ],
+        [
+          38,
+          17,
+          0
+        ],
+        [
+          37,
+          18,
+          0
+        ],
+        [
+          22,
+          19,
+          0
+        ],
+        [
+          23,
+          19,
+          0
+        ],
+        [
+          25,
+          19,
+          0
+        ],
+        [
+          26,
+          19,
+          0
+        ],
+        [
+          28,
+          19,
+          0
+        ],
+        [
+          29,
+          19,
+          0
+        ],
+        [
+          33,
+          19,
+          0
+        ],
+        [
+          34,
+          19,
+          0
+        ],
+        [
+          36,
+          19,
+          0
+        ],
+        [
+          25,
+          20,
+          0
+        ],
+        [
+          26,
+          20,
+          0
+        ],
+        [
+          27,
+          20,
+          0
+        ],
+        [
+          28,
+          20,
+          0
+        ],
+        [
+          29,
+          20,
+          0
+        ],
+        [
+          34,
+          20,
+          0
+        ],
+        [
+          35,
+          20,
+          0
+        ],
+        [
+          26,
+          21,
+          0
+        ],
+        [
+          27,
+          21,
+          0
+        ],
+        [
+          29,
+          21,
+          0
+        ],
+        [
+          54,
+          24,
+          0
+        ],
+        [
+          55,
+          24,
+          0
+        ],
+        [
+          56,
+          24,
+          0
+        ],
+        [
+          57,
+          24,
+          0
+        ],
+        [
+          28,
+          25,
+          0
+        ],
+        [
+          57,
+          25,
+          0
+        ],
+        [
+          58,
+          25,
+          0
+        ],
+        [
+          28,
+          26,
+          0
+        ],
+        [
+          55,
+          26,
+          0
+        ],
+        [
+          56,
+          26,
+          0
+        ],
+        [
+          57,
+          26,
+          0
+        ],
+        [
+          58,
+          26,
+          0
+        ],
+        [
+          59,
+          26,
+          0
+        ],
+        [
+          60,
+          26,
+          0
+        ],
+        [
+          28,
+          27,
+          0
+        ],
+        [
+          30,
+          27,
+          0
+        ],
+        [
+          38,
+          27,
+          0
+        ],
+        [
+          39,
+          27,
+          0
+        ],
+        [
+          56,
+          27,
+          0
+        ],
+        [
+          57,
+          27,
+          0
+        ],
+        [
+          27,
+          28,
+          0
+        ],
+        [
+          28,
+          28,
+          0
+        ],
+        [
+          36,
+          28,
+          0
+        ],
+        [
+          37,
+          28,
+          0
+        ],
+        [
+          55,
+          28,
+          0
+        ],
+        [
+          56,
+          28,
+          0
+        ],
+        [
+          68,
+          28,
+          0
+        ],
+        [
+          69,
+          28,
+          0
+        ],
+        [
+          33,
+          29,
+          0
+        ],
+        [
+          34,
+          29,
+          0
+        ],
+        [
+          38,
+          29,
+          0
+        ],
+        [
+          55,
+          29,
+          0
+        ],
+        [
+          56,
+          29,
+          0
+        ],
+        [
+          67,
+          29,
+          0
+        ],
+        [
+          68,
+          29,
+          0
+        ],
+        [
+          69,
+          29,
+          0
+        ],
+        [
+          36,
+          30,
+          0
+        ],
+        [
+          37,
+          30,
+          0
+        ],
+        [
+          38,
+          30,
+          0
+        ],
+        [
+          39,
+          30,
+          0
+        ],
+        [
+          40,
+          30,
+          0
+        ],
+        [
+          54,
+          30,
+          0
+        ],
+        [
+          55,
+          30,
+          0
+        ],
+        [
+          36,
+          31,
+          0
+        ],
+        [
+          37,
+          31,
+          0
+        ],
+        [
+          39,
+          31,
+          0
+        ],
+        [
+          40,
+          31,
+          0
+        ],
+        [
+          55,
+          31,
+          0
+        ],
+        [
+          53,
+          32,
+          0
+        ],
+        [
+          54,
+          32,
+          0
+        ],
+        [
+          58,
+          32,
+          0
+        ],
+        [
+          53,
+          33,
+          0
+        ],
+        [
+          54,
+          33,
+          0
+        ],
+        [
+          58,
+          33,
+          0
+        ],
+        [
+          53,
+          34,
+          0
+        ],
+        [
+          54,
+          34,
+          0
+        ],
+        [
+          53,
+          35,
+          0
+        ],
+        [
+          54,
+          35,
+          0
+        ],
+        [
+          55,
+          35,
+          0
+        ],
+        [
+          56,
+          35,
+          0
+        ],
+        [
+          57,
+          35,
+          0
+        ],
+        [
+          53,
+          36,
+          0
+        ],
+        [
+          54,
+          36,
+          0
+        ],
+        [
+          55,
+          36,
+          0
+        ],
+        [
+          56,
+          36,
+          0
+        ],
+        [
+          57,
+          36,
+          0
+        ],
+        [
+          58,
+          36,
+          0
+        ],
+        [
+          59,
+          36,
+          0
+        ],
+        [
+          53,
+          37,
+          0
+        ],
+        [
+          54,
+          37,
+          0
+        ],
+        [
+          58,
+          37,
+          0
+        ],
+        [
+          59,
+          37,
+          0
+        ],
+        [
+          28,
+          22,
+          1
+        ],
+        [
+          21,
+          9,
+          1
+        ],
+        [
+          8,
+          12,
+          1
+        ],
+        [
+          48,
+          14,
+          1
+        ],
+        [
+          47,
+          15,
+          1
+        ],
+        [
+          47,
+          14,
+          1
+        ],
+        [
+          58,
+          35,
+          1
+        ],
+        [
+          30,
+          19,
+          1
+        ],
+        [
+          25,
+          21,
+          1
+        ],
+        [
+          39,
+          12,
+          1
+        ],
+        [
+          37,
+          13,
+          1
+        ],
+        [
+          27,
+          19,
+          1
+        ],
+        [
+          39,
+          29,
+          1
+        ],
+        [
+          2,
+          13,
+          1
+        ],
+        [
+          44,
+          9,
+          1
+        ],
+        [
+          37,
+          14,
+          1
+        ],
+        [
+          44,
+          10,
+          1
+        ],
+        [
+          39,
+          13,
+          1
+        ],
+        [
+          46,
+          17,
+          1
+        ],
+        [
+          37,
+          29,
+          1
+        ],
+        [
+          46,
+          15,
+          1
+        ],
+        [
+          65,
+          4,
+          1
+        ],
+        [
+          43,
+          14,
+          1
+        ],
+        [
+          58,
+          34,
+          1
+        ],
+        [
+          48,
+          5,
+          1
+        ],
+        [
+          22,
+          8,
+          1
+        ],
+        [
+          45,
+          4,
+          1
+        ],
+        [
+          31,
+          19,
+          1
+        ],
+        [
+          28,
+          21,
+          1
+        ],
+        [
+          53,
+          24,
+          1
+        ],
+        [
+          53,
+          25,
+          1
+        ],
+        [
+          48,
+          13,
+          1
+        ],
+        [
+          54,
+          26,
+          1
+        ],
+        [
+          21,
+          10,
+          1
+        ],
+        [
+          28,
+          24,
+          1
+        ],
+        [
+          69,
+          12,
+          1
+        ],
+        [
+          32,
+          19,
+          1
+        ],
+        [
+          54,
+          31,
+          1
+        ],
+        [
+          35,
+          19,
+          1
+        ],
+        [
+          36,
+          18,
+          1
+        ],
+        [
+          57,
+          34,
+          1
+        ],
+        [
+          21,
+          11,
+          1
+        ],
+        [
+          39,
+          16,
+          1
+        ],
+        [
+          47,
+          6,
+          1
+        ],
+        [
+          24,
+          19,
+          1
+        ],
+        [
+          55,
+          27,
+          1
+        ],
+        [
+          37,
+          17,
+          1
+        ],
+        [
+          54,
+          25,
+          1
+        ],
+        [
+          3,
+          16,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_coast_whirl",
+      "name": "Hang Xoáy Nước",
+      "zone": "Biển",
+      "draft": false,
+      "notes": [
+        "Ranh cát và đá có thể lệch hơn 1 ô.",
+        "2 vị trí cần xem chân · g_c5_l, g_c5_elite, g_c5_a",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 1 ô đã chỉnh màu xanh, 1 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "12 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "31 điểm · 0 lỗi đường đi · vào trận g_c5_a",
+        "7 cặp ảnh · diffCell nhỏ nhất 0.0571 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01199",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.042 · cos 0.993 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.98, Xuất phát 0.972, Cầu chính 0.977 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 30 điểm × 5 vòng · khung chậm nhất từng vòng 8.7 / 8.8 / 7 / 6.8 / 12.4 ms · đầu map tối đa 2 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 30 điểm × 5 vòng · khung chậm nhất từng vòng 8.2 / 7.1 / 12.1 / 6.6 / 7.1 ms · đầu map tối đa 1 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 179–476 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 166 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          37,
+          11,
+          0
+        ],
+        [
+          38,
+          11,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_ruins_workshop",
+      "name": "Xưởng Tượng",
+      "zone": "Tàn tích",
+      "draft": false,
+      "notes": [
+        "Lô thử 0/3 < 2/3",
+        "So khớp lưới · 2 ô đã chỉnh màu xanh, 20 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "12 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "31 điểm · 0 lỗi đường đi · vào trận g_r5_a",
+        "7 cặp ảnh · diffCell nhỏ nhất 0.0650 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01021",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.055 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.964, Xuất phát 0.987, Cầu chính 0.988 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 30 điểm × 5 vòng · khung chậm nhất từng vòng 15.9 / 11.7 / 11.1 / 10.9 / 13.3 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 30 điểm × 5 vòng · khung chậm nhất từng vòng 12.6 / 10.9 / 12.3 / 6.3 / 17.7 ms · đầu map tối đa 1.3 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 178–528 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 214 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          55,
+          0,
+          0
+        ],
+        [
+          23,
+          4,
+          0
+        ],
+        [
+          41,
+          4,
+          0
+        ],
+        [
+          39,
+          5,
+          0
+        ],
+        [
+          40,
+          5,
+          0
+        ],
+        [
+          41,
+          5,
+          0
+        ],
+        [
+          42,
+          5,
+          0
+        ],
+        [
+          39,
+          6,
+          0
+        ],
+        [
+          8,
+          10,
+          0
+        ],
+        [
+          8,
+          11,
+          0
+        ],
+        [
+          17,
+          11,
+          0
+        ],
+        [
+          8,
+          13,
+          0
+        ],
+        [
+          22,
+          25,
+          0
+        ],
+        [
+          67,
+          29,
+          0
+        ],
+        [
+          41,
+          34,
+          0
+        ],
+        [
+          42,
+          34,
+          0
+        ],
+        [
+          43,
+          34,
+          0
+        ],
+        [
+          42,
+          35,
+          0
+        ],
+        [
+          43,
+          35,
+          0
+        ],
+        [
+          59,
+          35,
+          0
+        ],
+        [
+          23,
+          25,
+          1
+        ],
+        [
+          42,
+          33,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_sleepless_gate",
+      "name": "Cửa Thung Mộng",
+      "zone": "Không ngủ",
+      "draft": false,
+      "notes": [
+        "Thung Lũng Không Ngủ |",
+        "So khớp lưới · 6 ô đã chỉnh màu xanh, 13 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 14 nhóm · lệch nhiều nhất 0.0 ô",
+        "32 điểm · 0 lỗi đường đi · vào trận g_v1_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0557 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00919",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.060 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.931, Xuất phát 0.909, Cầu chính 0.909 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 11.6 / 6.2 / 6.4 / 2.4 / 6.2 ms · đầu map tối đa 0.9 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2.6 / 2.2 / 2.8 / 2 / 2.7 ms",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 7.5 / 5.9 / 1.9 / 6.4 / 13.3 ms · đầu map tối đa 1.2 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 16.7 / 1.7 / 1.3 / 1.8 / 1.9 ms",
+        "Dựng 185–376 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 205 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          15,
+          7,
+          0
+        ],
+        [
+          17,
+          8,
+          0
+        ],
+        [
+          20,
+          9,
+          0
+        ],
+        [
+          19,
+          10,
+          0
+        ],
+        [
+          22,
+          10,
+          0
+        ],
+        [
+          23,
+          10,
+          0
+        ],
+        [
+          22,
+          11,
+          0
+        ],
+        [
+          23,
+          11,
+          0
+        ],
+        [
+          18,
+          12,
+          0
+        ],
+        [
+          52,
+          12,
+          0
+        ],
+        [
+          53,
+          12,
+          0
+        ],
+        [
+          18,
+          14,
+          0
+        ],
+        [
+          27,
+          14,
+          0
+        ],
+        [
+          19,
+          11,
+          1
+        ],
+        [
+          21,
+          10,
+          1
+        ],
+        [
+          20,
+          10,
+          1
+        ],
+        [
+          15,
+          20,
+          1
+        ],
+        [
+          24,
+          10,
+          1
+        ],
+        [
+          19,
+          13,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_sleepless_loom",
+      "name": "Bãi Khung Dệt",
+      "zone": "Không ngủ",
+      "draft": false,
+      "notes": [
+        "Thung Lũng Không Ngủ |",
+        "So khớp lưới · 0 ô đã chỉnh màu xanh, 3 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
+        "34 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v2_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0549 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.00929",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.061 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.944, Cầu chính 0.934 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 11.4 / 2.9 / 12.8 / 7.1 / 5.3 ms · đầu map tối đa 0.9 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.2 / 2.3 / 1.8 / 2 / 1.8 ms",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 6.3 / 6.6 / 6.6 / 12.1 / 6.5 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.5 / 11.3 / 1.2 / 1.5 / 2.1 ms",
+        "Dựng 165–362 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 242 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": false,
+      "cells": [
+        [
+          24,
+          10,
+          0
+        ],
+        [
+          30,
+          18,
+          0
+        ],
+        [
+          34,
+          18,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "map_sleepless_hill",
+      "name": "Đồi Đồng Hồ Cát",
+      "zone": "Không ngủ",
+      "draft": false,
+      "notes": [
+        "Thung Lũng Không Ngủ |",
+        "So khớp lưới · 0 ô đã chỉnh màu xanh, 6 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "7 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
+        "18 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v3_a",
+        "5 cặp ảnh · diffCell nhỏ nhất 0.0655 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01082",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.088 · cos 0.996 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây · cos bước nguyên 0,879, kiểm hướng ở dải hẹp",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.945, Xuất phát 0.921 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 24 điểm × 5 vòng · khung chậm nhất từng vòng 6.9 / 6.2 / 6.3 / 2.2 / 4.6 ms · đầu map tối đa 0.9 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 24 điểm × 5 vòng · khung chậm nhất từng vòng 11.7 / 1.7 / 7.6 / 6.3 / 4.9 ms · đầu map tối đa 1.8 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 97–255 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 108 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": false,
+      "cells": [
+        [
+          14,
+          7,
+          0
+        ],
+        [
+          31,
+          11,
+          0
+        ],
+        [
+          31,
+          16,
+          0
+        ],
+        [
+          13,
+          19,
+          0
+        ],
+        [
+          13,
+          20,
+          0
+        ],
+        [
+          13,
+          21,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "map_sleepless_village",
+      "name": "Làng Mộng",
+      "zone": "Không ngủ",
+      "draft": false,
+      "notes": [
+        "Thung Lũng Không Ngủ |",
+        "1 vị trí cần xem chân · g_v4_e, g_v4_c, g_v4_a",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 0 ô đã chỉnh màu xanh, 1 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "17 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "36 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_v4_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0528 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.02309",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.041 · cos 0.997 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "3 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.879, Cầu chính 0.887 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 39 điểm × 5 vòng · khung chậm nhất từng vòng 32.5 / 7.1 / 7.3 / 11.9 / 7.3 ms · đầu map tối đa 17.8 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 39 điểm × 5 vòng · khung chậm nhất từng vòng 8.7 / 7.6 / 11.8 / 13.9 / 3.5 ms · đầu map tối đa 12.7 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 166–289 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 200 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": false,
+      "cells": [
+        [
+          22,
+          13,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "map_sleepless_shade",
+      "name": "Rừng Bóng",
+      "zone": "Không ngủ",
+      "draft": false,
+      "notes": [
+        "Thung Lũng Không Ngủ |",
+        "1 vị trí cần xem chân · g_v5_night, g_v5_a, g_v5_b",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "So khớp lưới · 1 ô đã chỉnh màu xanh, 0 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "11 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "31 điểm · 0 lỗi đường đi · vào trận g_v5_a",
+        "7 cặp ảnh · diffCell nhỏ nhất 0.0589 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01023",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.058 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "3 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.955, Xuất phát 0.934, Cầu chính 0.953 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 31 điểm × 5 vòng · khung chậm nhất từng vòng 13.7 / 6.8 / 7 / 7 / 13.1 ms · đầu map tối đa 14 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 31 điểm × 5 vòng · khung chậm nhất từng vòng 9.3 / 13.5 / 7.2 / 9.1 / 7.5 ms · đầu map tối đa 1.3 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 187–450 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 259 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          39,
+          12,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_storm_landing",
+      "name": "Bến Gió Lên",
+      "zone": "Bão",
+      "draft": false,
+      "notes": [
+        "8 vị trí cần xem chân · g_s1_j, g_s1_m, g_s1_c",
+        "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
+        "So khớp lưới · 2 ô đã chỉnh màu xanh, 7 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
+        "34 điểm · 0 lỗi đường đi · vào trận g_s1_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0566 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.02604",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.057 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.73, Xuất phát 0.853, Cầu chính 0.849 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 6.9 / 16.3 / 6.5 / 6.6 / 7.5 ms · đầu map tối đa 1.3 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2.8 / 1.5 / 1.4 / 1.2 / 1.5 ms",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 15.2 / 4.7 / 6.4 / 2 / 5.2 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.2 / 1.1 / 1.8 / 1.1 / 1.1 ms",
+        "Dựng 171–289 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 199 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          40,
+          27,
+          0
+        ],
+        [
+          40,
+          28,
+          0
+        ],
+        [
+          59,
+          30,
+          0
+        ],
+        [
+          58,
+          31,
+          0
+        ],
+        [
+          59,
+          31,
+          0
+        ],
+        [
+          57,
+          32,
+          0
+        ],
+        [
+          58,
+          32,
+          0
+        ],
+        [
+          55,
+          34,
+          1
+        ],
+        [
+          56,
+          33,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_storm_isles",
+      "name": "Quần Đảo Neo Xích",
+      "zone": "Bão",
+      "draft": false,
+      "notes": [
+        "3 vị trí cần xem chân · g_s2_e, g_s2_m, g_s2_k",
+        "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
+        "So khớp lưới · 2 ô đã chỉnh màu xanh, 5 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 14 nhóm · lệch nhiều nhất 0.0 ô",
+        "33 điểm · 0 lỗi đường đi · vào trận g_s2_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0621 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01285",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.066 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.812, Xuất phát 0.838, Cầu chính 0.793 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 18.5 / 19 / 72.3 / 18 / 87.2 ms · đầu map tối đa 36.4 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2.3 / 2.2 / 4 / 1.9 / 19 ms",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 8.4 / 7.3 / 9.9 / 9.7 / 7.5 ms · đầu map tối đa 2.2 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.7 / 1.8 / 1.8 / 2 / 1.6 ms",
+        "Dựng 144–238 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 174 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          21,
+          4,
+          0
+        ],
+        [
+          62,
+          18,
+          0
+        ],
+        [
+          62,
+          19,
+          0
+        ],
+        [
+          38,
+          21,
+          0
+        ],
+        [
+          37,
+          22,
+          0
+        ],
+        [
+          53,
+          20,
+          1
+        ],
+        [
+          52,
+          21,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_storm_eyrie",
+      "name": "Đài Chim Gió",
+      "zone": "Bão",
+      "draft": false,
+      "notes": [
+        "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+        "So khớp lưới · 14 ô đã chỉnh màu xanh, 67 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "7 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
+        "18 điểm · 0 lỗi đường đi · vào trận g_s3_a",
+        "5 cặp ảnh · diffCell nhỏ nhất 0.0727 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.03013",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.072 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.781, Xuất phát 0.862 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 24 điểm × 5 vòng · khung chậm nhất từng vòng 87.4 / 1.6 / 6 / 2 / 7.3 ms · đầu map tối đa 78.4 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 24 điểm × 5 vòng · khung chậm nhất từng vòng 2.6 / 5.4 / 1.7 / 2 / 1.5 ms · đầu map tối đa 1.6 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 94–150 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 198 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          19,
+          1,
+          0
+        ],
+        [
+          20,
+          1,
+          0
+        ],
+        [
+          4,
+          2,
+          0
+        ],
+        [
+          5,
+          2,
+          0
+        ],
+        [
+          6,
+          2,
+          0
+        ],
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          8,
+          2,
+          0
+        ],
+        [
+          12,
+          2,
+          0
+        ],
+        [
+          13,
+          2,
+          0
+        ],
+        [
+          18,
+          2,
+          0
+        ],
+        [
+          19,
+          2,
+          0
+        ],
+        [
+          20,
+          2,
+          0
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          3,
+          0
+        ],
+        [
+          4,
+          3,
+          0
+        ],
+        [
+          5,
+          3,
+          0
+        ],
+        [
+          6,
+          3,
+          0
+        ],
+        [
+          7,
+          3,
+          0
+        ],
+        [
+          8,
+          3,
+          0
+        ],
+        [
+          9,
+          3,
+          0
+        ],
+        [
+          10,
+          3,
+          0
+        ],
+        [
+          20,
+          3,
+          0
+        ],
+        [
+          4,
+          4,
+          0
+        ],
+        [
+          5,
+          4,
+          0
+        ],
+        [
+          6,
+          4,
+          0
+        ],
+        [
+          3,
+          5,
+          0
+        ],
+        [
+          4,
+          5,
+          0
+        ],
+        [
+          5,
+          5,
+          0
+        ],
+        [
+          18,
+          7,
+          0
+        ],
+        [
+          19,
+          8,
+          0
+        ],
+        [
+          18,
+          9,
+          0
+        ],
+        [
+          19,
+          9,
+          0
+        ],
+        [
+          16,
+          10,
+          0
+        ],
+        [
+          17,
+          10,
+          0
+        ],
+        [
+          18,
+          10,
+          0
+        ],
+        [
+          23,
+          12,
+          0
+        ],
+        [
+          23,
+          13,
+          0
+        ],
+        [
+          16,
+          14,
+          0
+        ],
+        [
+          15,
+          15,
+          0
+        ],
+        [
+          40,
+          15,
+          0
+        ],
+        [
+          41,
+          15,
+          0
+        ],
+        [
+          42,
+          15,
+          0
+        ],
+        [
+          13,
+          16,
+          0
+        ],
+        [
+          14,
+          16,
+          0
+        ],
+        [
+          42,
+          16,
+          0
+        ],
+        [
+          43,
+          16,
+          0
+        ],
+        [
+          11,
+          17,
+          0
+        ],
+        [
+          12,
+          17,
+          0
+        ],
+        [
+          2,
+          18,
+          0
+        ],
+        [
+          1,
+          19,
+          0
+        ],
+        [
+          2,
+          19,
+          0
+        ],
+        [
+          1,
+          20,
+          0
+        ],
+        [
+          2,
+          20,
+          0
+        ],
+        [
+          38,
+          20,
+          0
+        ],
+        [
+          39,
+          20,
+          0
+        ],
+        [
+          46,
+          20,
+          0
+        ],
+        [
+          47,
+          20,
+          0
+        ],
+        [
+          4,
+          21,
+          0
+        ],
+        [
+          4,
+          22,
+          0
+        ],
+        [
+          5,
+          22,
+          0
+        ],
+        [
+          7,
+          22,
+          0
+        ],
+        [
+          28,
+          22,
+          0
+        ],
+        [
+          29,
+          22,
+          0
+        ],
+        [
+          15,
+          23,
+          0
+        ],
+        [
+          16,
+          23,
+          0
+        ],
+        [
+          28,
+          23,
+          0
+        ],
+        [
+          29,
+          23,
+          0
+        ],
+        [
+          10,
+          2,
+          1
+        ],
+        [
+          9,
+          2,
+          1
+        ],
+        [
+          21,
+          2,
+          1
+        ],
+        [
+          2,
+          7,
+          1
+        ],
+        [
+          2,
+          6,
+          1
+        ],
+        [
+          11,
+          2,
+          1
+        ],
+        [
+          2,
+          5,
+          1
+        ],
+        [
+          21,
+          3,
+          1
+        ],
+        [
+          30,
+          21,
+          1
+        ],
+        [
+          3,
+          6,
+          1
+        ],
+        [
+          27,
+          22,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          6,
+          22,
+          1
+        ],
+        [
+          29,
+          21,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_storm_nest",
+      "name": "Tổ Mây",
+      "zone": "Bão",
+      "draft": false,
+      "notes": [
+        "2 vị trí cần xem chân · g_s4_c, g_s4_a, g_s4_f",
+        "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+        "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
+        "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
+        "So khớp lưới · 0 ô đã chỉnh màu xanh, 3 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "15 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "34 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_s4_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0611 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01333",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.084 · cos 0.994 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.729, Xuất phát 0.77, Cầu chính 0.771 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 18 / 8.3 / 8.5 / 12.4 / 7.9 ms · đầu map tối đa 18.3 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 37 điểm × 5 vòng · khung chậm nhất từng vòng 17.3 / 8.1 / 3.6 / 13.6 / 7.8 ms · đầu map tối đa 14.3 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 158–247 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 225 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": false,
+      "cells": [
+        [
+          70,
+          15,
+          0
+        ],
+        [
+          51,
+          27,
+          0
+        ],
+        [
+          21,
+          37,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "map_storm_rods",
+      "name": "Cột Thu Lôi",
+      "zone": "Bão",
+      "draft": false,
+      "notes": [
+        "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
+        "So khớp lưới · 4 ô đã chỉnh màu xanh, 30 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "11 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "29 điểm · 0 lỗi đường đi · vào trận g_s5_a",
+        "7 cặp ảnh · diffCell nhỏ nhất 0.0622 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01436",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.067 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.714, Xuất phát 0.78 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 28 điểm × 5 vòng · khung chậm nhất từng vòng 7.9 / 7.8 / 2.9 / 3 / 8 ms · đầu map tối đa 19.1 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 28 điểm × 5 vòng · khung chậm nhất từng vòng 13.4 / 3.9 / 8.5 / 7.8 / 8.2 ms · đầu map tối đa 18 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 156–335 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 170 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          48,
+          0,
+          0
+        ],
+        [
+          43,
+          1,
+          0
+        ],
+        [
+          44,
+          1,
+          0
+        ],
+        [
+          45,
+          1,
+          0
+        ],
+        [
+          50,
+          4,
+          0
+        ],
+        [
+          51,
+          4,
+          0
+        ],
+        [
+          52,
+          4,
+          0
+        ],
+        [
+          50,
+          5,
+          0
+        ],
+        [
+          51,
+          5,
+          0
+        ],
+        [
+          52,
+          5,
+          0
+        ],
+        [
+          23,
+          15,
+          0
+        ],
+        [
+          27,
+          17,
+          0
+        ],
+        [
+          8,
+          24,
+          0
+        ],
+        [
+          9,
+          24,
+          0
+        ],
+        [
+          23,
+          24,
+          0
+        ],
+        [
+          64,
+          24,
+          0
+        ],
+        [
+          66,
+          24,
+          0
+        ],
+        [
+          67,
+          24,
+          0
+        ],
+        [
+          23,
+          26,
+          0
+        ],
+        [
+          49,
+          26,
+          0
+        ],
+        [
+          32,
+          32,
+          0
+        ],
+        [
+          40,
+          32,
+          0
+        ],
+        [
+          26,
+          33,
+          0
+        ],
+        [
+          32,
+          37,
+          0
+        ],
+        [
+          39,
+          37,
+          0
+        ],
+        [
+          40,
+          37,
+          0
+        ],
+        [
+          32,
+          38,
+          0
+        ],
+        [
+          33,
+          38,
+          0
+        ],
+        [
+          39,
+          38,
+          0
+        ],
+        [
+          40,
+          38,
+          0
+        ],
+        [
+          10,
+          24,
+          1
+        ],
+        [
+          35,
+          3,
+          1
+        ],
+        [
+          39,
+          36,
+          1
+        ],
+        [
+          39,
+          35,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_turtle_shore",
+      "name": "Bờ Mai Nứt",
+      "zone": "Rùa",
+      "draft": false,
+      "notes": [
+        "So khớp lưới · 18 ô đã chỉnh màu xanh, 40 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "15 vật · 13 nhóm · lệch nhiều nhất 0.0 ô",
+        "32 điểm · 0 lỗi đường đi · vào trận g_t1_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0568 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01747",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.058 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.83, Xuất phát 0.816, Cầu chính 0.835 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 6.6 / 6.2 / 6.6 / 7.2 / 6.7 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.9 / 2.1 / 1.1 / 1.1 / 1.3 ms",
+        "Chưa đạt · Electron · RTX 3050 · 36 điểm × 5 vòng · khung chậm nhất từng vòng 3 / 6.5 / 6.1 / 6.6 / 7.3 ms · đầu map tối đa 1.4 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.6 / 3.9 / 1.2 / 1.2 / 1.2 ms",
+        "Dựng 182–303 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 192 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          25,
+          9,
+          0
+        ],
+        [
+          26,
+          9,
+          0
+        ],
+        [
+          27,
+          9,
+          0
+        ],
+        [
+          28,
+          9,
+          0
+        ],
+        [
+          29,
+          9,
+          0
+        ],
+        [
+          25,
+          10,
+          0
+        ],
+        [
+          30,
+          11,
+          0
+        ],
+        [
+          31,
+          12,
+          0
+        ],
+        [
+          59,
+          12,
+          0
+        ],
+        [
+          62,
+          12,
+          0
+        ],
+        [
+          63,
+          12,
+          0
+        ],
+        [
+          13,
+          13,
+          0
+        ],
+        [
+          51,
+          14,
+          0
+        ],
+        [
+          59,
+          14,
+          0
+        ],
+        [
+          39,
+          15,
+          0
+        ],
+        [
+          48,
+          15,
+          0
+        ],
+        [
+          49,
+          15,
+          0
+        ],
+        [
+          50,
+          15,
+          0
+        ],
+        [
+          59,
+          15,
+          0
+        ],
+        [
+          49,
+          16,
+          0
+        ],
+        [
+          59,
+          16,
+          0
+        ],
+        [
+          60,
+          16,
+          0
+        ],
+        [
+          38,
+          18,
+          0
+        ],
+        [
+          60,
+          18,
+          0
+        ],
+        [
+          0,
+          19,
+          0
+        ],
+        [
+          1,
+          19,
+          0
+        ],
+        [
+          30,
+          19,
+          0
+        ],
+        [
+          29,
+          20,
+          0
+        ],
+        [
+          30,
+          20,
+          0
+        ],
+        [
+          36,
+          21,
+          0
+        ],
+        [
+          36,
+          22,
+          0
+        ],
+        [
+          34,
+          23,
+          0
+        ],
+        [
+          48,
+          23,
+          0
+        ],
+        [
+          57,
+          25,
+          0
+        ],
+        [
+          56,
+          26,
+          0
+        ],
+        [
+          57,
+          26,
+          0
+        ],
+        [
+          15,
+          33,
+          0
+        ],
+        [
+          36,
+          33,
+          0
+        ],
+        [
+          16,
+          34,
+          0
+        ],
+        [
+          16,
+          35,
+          0
+        ],
+        [
+          40,
+          14,
+          1
+        ],
+        [
+          38,
+          16,
+          1
+        ],
+        [
+          16,
+          20,
+          1
+        ],
+        [
+          40,
+          13,
+          1
+        ],
+        [
+          38,
+          17,
+          1
+        ],
+        [
+          30,
+          10,
+          1
+        ],
+        [
+          31,
+          11,
+          1
+        ],
+        [
+          60,
+          12,
+          1
+        ],
+        [
+          35,
+          22,
+          1
+        ],
+        [
+          60,
+          19,
+          1
+        ],
+        [
+          59,
+          13,
+          1
+        ],
+        [
+          15,
+          22,
+          1
+        ],
+        [
+          29,
+          10,
+          1
+        ],
+        [
+          37,
+          16,
+          1
+        ],
+        [
+          30,
+          23,
+          1
+        ],
+        [
+          32,
+          19,
+          1
+        ],
+        [
+          32,
+          11,
+          1
+        ],
+        [
+          15,
+          21,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_turtle_ridge",
+      "name": "Sống Lưng Rùa",
+      "zone": "Rùa",
+      "draft": false,
+      "notes": [
+        "So khớp lưới · 0 ô đã chỉnh màu xanh, 2 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "14 vật · 15 nhóm · lệch nhiều nhất 0.0 ô",
+        "33 điểm · 0 lỗi đường đi · 0 lỗi map · vào trận g_t2_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0668 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01448",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.076 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.927, Xuất phát 0.952 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 6.7 / 6.6 / 6.6 / 2.3 / 6.9 ms · đầu map tối đa 1.3 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 2.1 / 1.1 / 2 / 1.5 / 1.6 ms",
+        "Chưa đạt · Electron · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 6.9 / 3.2 / 5 / 12.9 / 7.1 ms · đầu map tối đa 1.3 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.9 / 1.4 / 1.2 / 1.2 / 4.3 ms",
+        "Dựng 174–341 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 232 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": false,
+      "cells": [
+        [
+          0,
+          12,
+          0
+        ],
+        [
+          63,
+          22,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "map_turtle_crown",
+      "name": "Ngọn Cây Mai",
+      "zone": "Rùa",
+      "draft": false,
+      "notes": [
+        "So khớp lưới · 27 ô đã chỉnh màu xanh, 73 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm.",
+        "Có khung trên 25 ms. Xem N13 và N14."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "8 vật · 9 nhóm · lệch nhiều nhất 0.0 ô",
+        "20 điểm · 0 lỗi đường đi · vào trận g_t3_a",
+        "6 cặp ảnh · diffCell nhỏ nhất 0.0708 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01258",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.088 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.838 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 26 điểm × 5 vòng · khung chậm nhất từng vòng 70.9 / 87.4 / 123.8 / 71.3 / 35 ms · đầu map tối đa 1 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1 / 1.2 / 8 / 1.5 / 1.5 ms",
+        "Chưa đạt · Electron · RTX 3050 · 26 điểm × 5 vòng · khung chậm nhất từng vòng 4.3 / 5.7 / 7.4 / 17.6 / 19.1 ms · đầu map tối đa 5.5 ms · chưa đủ cấu hình chuẩn · đo thêm lối ra 1.2 / 0.9 / 1.2 / 1.1 / 1.7 ms",
+        "Dựng 93–221 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 345 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          43,
+          1,
+          0
+        ],
+        [
+          44,
+          1,
+          0
+        ],
+        [
+          29,
+          2,
+          0
+        ],
+        [
+          33,
+          2,
+          0
+        ],
+        [
+          41,
+          2,
+          0
+        ],
+        [
+          42,
+          2,
+          0
+        ],
+        [
+          43,
+          2,
+          0
+        ],
+        [
+          44,
+          2,
+          0
+        ],
+        [
+          17,
+          3,
+          0
+        ],
+        [
+          42,
+          4,
+          0
+        ],
+        [
+          13,
+          5,
+          0
+        ],
+        [
+          14,
+          5,
+          0
+        ],
+        [
+          16,
+          5,
+          0
+        ],
+        [
+          17,
+          5,
+          0
+        ],
+        [
+          36,
+          5,
+          0
+        ],
+        [
+          13,
+          6,
+          0
+        ],
+        [
+          14,
+          6,
+          0
+        ],
+        [
+          16,
+          6,
+          0
+        ],
+        [
+          17,
+          6,
+          0
+        ],
+        [
+          18,
+          6,
+          0
+        ],
+        [
+          13,
+          7,
+          0
+        ],
+        [
+          14,
+          7,
+          0
+        ],
+        [
+          16,
+          7,
+          0
+        ],
+        [
+          17,
+          7,
+          0
+        ],
+        [
+          18,
+          7,
+          0
+        ],
+        [
+          12,
+          8,
+          0
+        ],
+        [
+          13,
+          8,
+          0
+        ],
+        [
+          14,
+          8,
+          0
+        ],
+        [
+          16,
+          8,
+          0
+        ],
+        [
+          17,
+          8,
+          0
+        ],
+        [
+          12,
+          9,
+          0
+        ],
+        [
+          17,
+          9,
+          0
+        ],
+        [
+          46,
+          9,
+          0
+        ],
+        [
+          47,
+          9,
+          0
+        ],
+        [
+          13,
+          10,
+          0
+        ],
+        [
+          33,
+          10,
+          0
+        ],
+        [
+          46,
+          10,
+          0
+        ],
+        [
+          47,
+          10,
+          0
+        ],
+        [
+          34,
+          11,
+          0
+        ],
+        [
+          35,
+          12,
+          0
+        ],
+        [
+          35,
+          13,
+          0
+        ],
+        [
+          35,
+          14,
+          0
+        ],
+        [
+          34,
+          15,
+          0
+        ],
+        [
+          34,
+          16,
+          0
+        ],
+        [
+          35,
+          16,
+          0
+        ],
+        [
+          36,
+          16,
+          0
+        ],
+        [
+          0,
+          18,
+          0
+        ],
+        [
+          1,
+          18,
+          0
+        ],
+        [
+          30,
+          20,
+          0
+        ],
+        [
+          15,
+          21,
+          0
+        ],
+        [
+          16,
+          21,
+          0
+        ],
+        [
+          17,
+          21,
+          0
+        ],
+        [
+          28,
+          21,
+          0
+        ],
+        [
+          29,
+          21,
+          0
+        ],
+        [
+          30,
+          21,
+          0
+        ],
+        [
+          31,
+          21,
+          0
+        ],
+        [
+          18,
+          22,
+          0
+        ],
+        [
+          19,
+          22,
+          0
+        ],
+        [
+          20,
+          22,
+          0
+        ],
+        [
+          24,
+          22,
+          0
+        ],
+        [
+          25,
+          22,
+          0
+        ],
+        [
+          26,
+          22,
+          0
+        ],
+        [
+          27,
+          22,
+          0
+        ],
+        [
+          28,
+          22,
+          0
+        ],
+        [
+          29,
+          22,
+          0
+        ],
+        [
+          30,
+          22,
+          0
+        ],
+        [
+          19,
+          23,
+          0
+        ],
+        [
+          20,
+          23,
+          0
+        ],
+        [
+          23,
+          23,
+          0
+        ],
+        [
+          24,
+          23,
+          0
+        ],
+        [
+          25,
+          23,
+          0
+        ],
+        [
+          28,
+          23,
+          0
+        ],
+        [
+          29,
+          23,
+          0
+        ],
+        [
+          43,
+          3,
+          1
+        ],
+        [
+          35,
+          7,
+          1
+        ],
+        [
+          35,
+          8,
+          1
+        ],
+        [
+          35,
+          9,
+          1
+        ],
+        [
+          35,
+          10,
+          1
+        ],
+        [
+          35,
+          15,
+          1
+        ],
+        [
+          31,
+          2,
+          1
+        ],
+        [
+          43,
+          4,
+          1
+        ],
+        [
+          30,
+          2,
+          1
+        ],
+        [
+          15,
+          5,
+          1
+        ],
+        [
+          16,
+          4,
+          1
+        ],
+        [
+          34,
+          9,
+          1
+        ],
+        [
+          35,
+          11,
+          1
+        ],
+        [
+          19,
+          7,
+          1
+        ],
+        [
+          35,
+          6,
+          1
+        ],
+        [
+          18,
+          8,
+          1
+        ],
+        [
+          34,
+          8,
+          1
+        ],
+        [
+          32,
+          2,
+          1
+        ],
+        [
+          29,
+          3,
+          1
+        ],
+        [
+          30,
+          3,
+          1
+        ],
+        [
+          15,
+          6,
+          1
+        ],
+        [
+          15,
+          7,
+          1
+        ],
+        [
+          15,
+          8,
+          1
+        ],
+        [
+          42,
+          3,
+          1
+        ],
+        [
+          43,
+          5,
+          1
+        ],
+        [
+          45,
+          9,
+          1
+        ],
+        [
+          34,
+          10,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_turtle_fossil",
+      "name": "Hốc Hóa Thạch",
+      "zone": "Rùa",
+      "draft": false,
+      "notes": [
+        "So khớp lưới · 6 ô đã chỉnh màu xanh, 17 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "15 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "33 điểm · 0 lỗi đường đi · vào trận g_t4_a",
+        "10 cặp ảnh · diffCell nhỏ nhất 0.0583 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01200",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.091 · cos 0.999 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.941, Xuất phát 0.954 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 10.2 / 7.4 / 6.6 / 9.5 / 6.8 ms · đầu map tối đa 10.8 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 34 điểm × 5 vòng · khung chậm nhất từng vòng 8.6 / 7.3 / 7 / 13.6 / 7.3 ms · đầu map tối đa 16.3 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 192–491 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 182 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          16,
+          0,
+          0
+        ],
+        [
+          16,
+          1,
+          0
+        ],
+        [
+          15,
+          7,
+          0
+        ],
+        [
+          45,
+          10,
+          0
+        ],
+        [
+          21,
+          16,
+          0
+        ],
+        [
+          51,
+          16,
+          0
+        ],
+        [
+          55,
+          20,
+          0
+        ],
+        [
+          55,
+          21,
+          0
+        ],
+        [
+          52,
+          23,
+          0
+        ],
+        [
+          51,
+          24,
+          0
+        ],
+        [
+          52,
+          24,
+          0
+        ],
+        [
+          42,
+          32,
+          0
+        ],
+        [
+          42,
+          33,
+          0
+        ],
+        [
+          54,
+          33,
+          0
+        ],
+        [
+          41,
+          34,
+          0
+        ],
+        [
+          42,
+          34,
+          0
+        ],
+        [
+          32,
+          38,
+          0
+        ],
+        [
+          29,
+          13,
+          1
+        ],
+        [
+          28,
+          14,
+          1
+        ],
+        [
+          29,
+          14,
+          1
+        ],
+        [
+          27,
+          15,
+          1
+        ],
+        [
+          20,
+          18,
+          1
+        ],
+        [
+          28,
+          15,
+          1
+        ]
+      ]
+    },
+    {
+      "id": "map_turtle_slide",
+      "name": "Vực Sạt Lở",
+      "zone": "Rùa",
+      "draft": false,
+      "notes": [
+        "So khớp lưới · 1 ô đã chỉnh màu xanh, 0 ô cần xem màu cam. Bật cùng lớp Va chạm để kiểm."
+      ],
+      "checks": [
+        "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
+        "12 vật · 16 nhóm · lệch nhiều nhất 0.0 ô",
+        "30 điểm · 0 lỗi đường đi · vào trận g_t5_a",
+        "7 cặp ảnh · diffCell nhỏ nhất 0.0635 · đã so trạng thái tải lại và classic",
+        "Electron · đúng vị trí sau 5 giây đi, chờ 3,5 giây và khi xử lý đóng cửa sổ · thư mục tạm",
+        "1600 × 900 · 8 điểm mép và góc có di chuyển · hở 0 px",
+        "3200 × 900 · lệch màu 0 · bước sáng lớn nhất 0.01296",
+        "Cả đội trong tranh · 9 vị trí × 2 cỡ màn · tràn 0 px",
+        "Mẫu 384 × 384 · đổi sau 250 ms 0.080 · cos 0.998 · ngoài mặt nạ 0 px · khớp chu kỳ 8 giây",
+        "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
+        "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
+        "Ảnh chụp xám · Toàn cảnh 0.963, Xuất phát 0.98, Cầu chính 0.965 · ngưỡng AUC 0,65",
+        "Chưa đạt · Edge · RTX 3050 · 29 điểm × 5 vòng · khung chậm nhất từng vòng 14 / 7.7 / 7 / 12.4 / 7 ms · đầu map tối đa 1.1 ms · chưa đủ cấu hình chuẩn",
+        "Chưa đạt · Electron · RTX 3050 · 29 điểm × 5 vòng · khung chậm nhất từng vòng 7.2 / 12.6 / 2.8 / 11 / 7.5 ms · đầu map tối đa 12.3 ms · chưa đủ cấu hình chuẩn",
+        "Dựng 172–413 ms · 6/6 lần ra còn 0 texture · quay lại tối đa 201 ms",
+        "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
+      ],
+      "dev": true,
+      "connected": true,
+      "cells": [
+        [
+          45,
+          21,
+          1
+        ]
+      ]
+    }
+  ],
+  "creatures": [
+    {
+      "id": "enemy_mossling",
+      "name": "Rêu Con",
+      "zone": "Rừng",
+      "element": "NATURE",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_thorn_sprout",
+      "name": "Mầm Gai",
+      "zone": "Rừng",
+      "element": "NATURE",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_gale_sparrow",
+      "name": "Chim Sẻ Sấm",
+      "zone": "Rừng",
+      "element": "LIGHTNING",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_ember_fox",
+      "name": "Cáo Lửa",
+      "zone": "Rừng",
+      "element": "FIRE",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_dew_frog",
+      "name": "Ếch Sương",
+      "zone": "Rừng",
+      "element": "WATER",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_forest_wolf",
+      "name": "Sói Đêm",
+      "zone": "Rừng",
+      "element": "DARK",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_bramble_boar",
+      "name": "Heo Rừng Gai",
+      "zone": "Rừng",
+      "element": "EARTH",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_wolf_alpha",
+      "name": "Sói Đầu Đàn",
+      "zone": "Rừng",
+      "element": "DARK",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_mushroom_lurker",
+      "name": "Nấm Rình Mồi",
+      "zone": "Rừng",
+      "element": "NATURE",
+      "rank": "thường",
+      "live": false,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_old_treant",
+      "name": "Cổ Thụ Giận Dữ",
+      "zone": "Rừng",
+      "element": "NATURE",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_rock_beetle",
+      "name": "Bọ Giáp Thép",
+      "zone": "Núi",
+      "element": "METAL",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_cliff_hawk",
+      "name": "Ưng Vách Đá",
+      "zone": "Núi",
+      "element": "LIGHTNING",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_lava_newt",
+      "name": "Kỳ Nhông Dung Nham",
+      "zone": "Núi",
+      "element": "FIRE",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_snow_goat",
+      "name": "Dê Tuyết",
+      "zone": "Núi",
+      "element": "WATER",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_ore_golem",
+      "name": "Người Đá Quặng",
+      "zone": "Núi",
+      "element": "EARTH",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_thunder_ram",
+      "name": "Cừu Sừng Sấm",
+      "zone": "Núi",
+      "element": "LIGHTNING",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_cinder_vulture",
+      "name": "Kền Kền Tro",
+      "zone": "Núi",
+      "element": "FIRE",
+      "rank": "thường",
+      "live": false,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_magma_drake",
+      "name": "Rồng Dung Nham",
+      "zone": "Núi",
+      "element": "FIRE",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_reef_crab",
+      "name": "Cua Rạn",
+      "zone": "Biển",
+      "element": "WATER",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_salt_gull",
+      "name": "Mòng Biển Muối",
+      "zone": "Biển",
+      "element": "LIGHTNING",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_coral_eel",
+      "name": "Lươn San Hô",
+      "zone": "Biển",
+      "element": "WATER",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_drift_jelly",
+      "name": "Sứa Trôi",
+      "zone": "Biển",
+      "element": "LIGHT",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_brine_wraith",
+      "name": "Hồn Nước Mặn",
+      "zone": "Biển",
+      "element": "DARK",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_shell_knight",
+      "name": "Hiệp Sĩ Vỏ Ốc",
+      "zone": "Biển",
+      "element": "METAL",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_bell_angler",
+      "name": "Cá Chuông Chìm",
+      "zone": "Biển",
+      "element": "DARK",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_abyss_kraken",
+      "name": "Bạch Tuộc Vực Thẳm",
+      "zone": "Biển",
+      "element": "WATER",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_stone_sentinel",
+      "name": "Lính Gác Đá",
+      "zone": "Tàn Tích",
+      "element": "EARTH",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_rune_wisp",
+      "name": "Hồn Rune",
+      "zone": "Tàn Tích",
+      "element": "LIGHT",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_tide_wraith",
+      "name": "Hồn Ma Thủy Triều",
+      "zone": "Tàn Tích",
+      "element": "DARK",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_ember_idol",
+      "name": "Tượng Lửa",
+      "zone": "Tàn Tích",
+      "element": "FIRE",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_shadow_priest",
+      "name": "Thầy Tế Bóng Tối",
+      "zone": "Tàn Tích",
+      "element": "DARK",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [
+        "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép, bị đánh và dùng tuyệt kỹ."
+      ],
+      "dev": false
+    },
+    {
+      "id": "enemy_chain_censer",
+      "name": "Lư Xích",
+      "zone": "Tàn Tích",
+      "element": "METAL",
+      "rank": "thường",
+      "live": true,
+      "notes": [
+        "Giữ bản đã căn lại ở đợt 06. Soát chân khi tung phép và vung xích."
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_ancient_guardian",
+      "name": "Hộ Pháp Cổ Đại",
+      "zone": "Tàn Tích",
+      "element": "METAL",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_pebble_mole",
+      "name": "Chuột Chũi Sỏi",
+      "zone": "Đảo Mai Rùa",
+      "element": "EARTH",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_shale_lizard",
+      "name": "Thằn Lằn Phiến",
+      "zone": "Đảo Mai Rùa",
+      "element": "EARTH",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_fossil_snail",
+      "name": "Ốc Hóa Thạch",
+      "zone": "Đảo Mai Rùa",
+      "element": "METAL",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_root_crawler",
+      "name": "Rễ Bò",
+      "zone": "Đảo Mai Rùa",
+      "element": "NATURE",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_cairn_spirit",
+      "name": "Hồn Đá Chồng",
+      "zone": "Đảo Mai Rùa",
+      "element": "LIGHT",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_cliff_rhino",
+      "name": "Tê Giác Vách Đá",
+      "zone": "Đảo Mai Rùa",
+      "element": "EARTH",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_rooted_colossus",
+      "name": "Cự Thạch Mọc Rễ",
+      "zone": "Đảo Mai Rùa",
+      "element": "EARTH",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [
+        "Dáng map · Bốn chân đá, lõi ngực và hai sừng rễ còn rõ ở 960."
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_spark_squirrel",
+      "name": "Sóc Tĩnh Điện",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "LIGHTNING",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_cloud_puffer",
+      "name": "Mây Phồng",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "WATER",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_kite_ray",
+      "name": "Đuối Diều",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "LIGHTNING",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_rod_crane",
+      "name": "Hạc Cột Thu Lôi",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "METAL",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_floating_mantis",
+      "name": "Bọ Ngựa Đá Bay",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "EARTH",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_storm_yak",
+      "name": "Bò Rừng Giông",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "LIGHTNING",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_blind_stormbird",
+      "name": "Chim Bão Mù",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "LIGHTNING",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [
+        "Dáng map · Mây che trán, khe mắt hồng, lõi rõ, đầu cánh vàng dịu. Thân lượn thấp."
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_insomnia_bat",
+      "name": "Dơi Thức Đêm",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "DARK",
+      "rank": "thường",
+      "live": true,
+      "notes": [
+        "Dáng map · C/thung_khong_ngu"
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_lantern_snail",
+      "name": "Ốc Đèn Mơ",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "LIGHT",
+      "rank": "thường",
+      "live": true,
+      "notes": [
+        "Dáng map · C/thung_khong_ngu"
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_web_weaver",
+      "name": "Nhện Dệt Mộng",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "DARK",
+      "rank": "thường",
+      "live": true,
+      "notes": [
+        "Dáng map · C/thung_khong_ngu"
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_yawn_toad",
+      "name": "Cóc Ngáp",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "WATER",
+      "rank": "thường",
+      "live": true,
+      "notes": [
+        "Dáng map · C/thung_khong_ngu"
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_thistle_hedgehog",
+      "name": "Nhím Mất Giấc",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "NATURE",
+      "rank": "thường",
+      "live": true,
+      "notes": [
+        "Dáng map · C/thung_khong_ngu"
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_nightmare_stag",
+      "name": "Hươu Ác Mộng",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "DARK",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [
+        "Dáng map · C/thung_khong_ngu"
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_sleepless_moth",
+      "name": "Bướm Đêm Mất Ngủ",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "DARK",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [
+        "Dáng map · Giữ khóa theo yêu cầu của chủ."
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_wick_mouse",
+      "name": "Chuột Bấc",
+      "zone": "Thành Đèn Tắt",
+      "element": "FIRE",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_glass_moth",
+      "name": "Ngài Kính",
+      "zone": "Thành Đèn Tắt",
+      "element": "LIGHT",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_lamp_post_stork",
+      "name": "Cò Cột Đèn",
+      "zone": "Thành Đèn Tắt",
+      "element": "LIGHT",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_soot_cat",
+      "name": "Mèo Muội",
+      "zone": "Thành Đèn Tắt",
+      "element": "DARK",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_bell_tortoise",
+      "name": "Rùa Chuông",
+      "zone": "Thành Đèn Tắt",
+      "element": "METAL",
+      "rank": "thường",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_dark_lamp_knight",
+      "name": "Kỵ Sĩ Đèn Tắt",
+      "zone": "Thành Đèn Tắt",
+      "element": "LIGHT",
+      "rank": "mạnh",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_lamp_eater",
+      "name": "Kẻ Nuốt Đèn",
+      "zone": "Thành Đèn Tắt",
+      "element": "LIGHT",
+      "rank": "trùm khu",
+      "live": true,
+      "notes": [
+        "Dáng map · Hai cột đèn gãy, mắt và lõi rõ. Chân sau xa bị bụng che, đèn trong họng mờ khi thu nhỏ."
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_chimera_thornfang",
+      "name": "Nanh Gai",
+      "zone": "Rừng",
+      "element": "NATURE",
+      "rank": "chimera",
+      "live": false,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_chimera_forgewing",
+      "name": "Cánh Lò",
+      "zone": "Núi",
+      "element": "FIRE",
+      "rank": "chimera",
+      "live": false,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_chimera_wreckmaw",
+      "name": "Hàm Tàu Đắm",
+      "zone": "Biển",
+      "element": "WATER",
+      "rank": "chimera",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_chimera_idol_warden",
+      "name": "Tượng Ba Mặt",
+      "zone": "Tàn Tích",
+      "element": "METAL",
+      "rank": "chimera",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_chimera_quakeback",
+      "name": "Lưng Địa Chấn",
+      "zone": "Đảo Mai Rùa",
+      "element": "EARTH",
+      "rank": "chimera",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_chimera_tempest",
+      "name": "Quái Thú Giông",
+      "zone": "Đỉnh Giông Trôi",
+      "element": "LIGHTNING",
+      "rank": "chimera",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_chimera_nightterror",
+      "name": "Cơn Mộng Dữ",
+      "zone": "Thung Lũng Không Ngủ",
+      "element": "DARK",
+      "rank": "chimera",
+      "live": true,
+      "notes": [
+        "Dáng map · C/thung_khong_ngu"
+      ],
+      "dev": true
+    },
+    {
+      "id": "enemy_chimera_blackout",
+      "name": "Bóng Tắt Đèn",
+      "zone": "Thành Đèn Tắt",
+      "element": "LIGHT",
+      "rank": "chimera",
+      "live": true,
+      "notes": [],
+      "dev": true
+    },
+    {
+      "id": "enemy_chimera_hollow_pack",
+      "name": "Bầy Hợp Thể",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "chimera",
+      "live": false,
+      "notes": [
+        "Dáng map · Lượt riêng 1/1 sau 3/3. Còn đủ bốn móng, hai đầu và mặt nạ. Mắt nhỏ trên nền tối. Đặt trên phần đất sáng."
+      ],
+      "dev": false
+    },
+    {
+      "id": "enemy_chimera_first_wound",
+      "name": "Vết Nứt Đầu Tiên",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "chimera",
+      "live": false,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_void_mite",
+      "name": "Ký Sinh Hư Không",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "thường",
+      "live": false,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_void_stalker",
+      "name": "Kẻ Rình Hư Không",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "mạnh",
+      "live": false,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_guard_hollow_armor",
+      "name": "Giáp Rỗng",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "cận vệ",
+      "live": false,
+      "notes": [
+        "Dáng map · Giáp hai chân tách, mắt nhỏ nhưng còn đọc ở 960. Đặt trên đất, tránh nền vực tối."
+      ],
+      "dev": false
+    },
+    {
+      "id": "enemy_guard_one_voice",
+      "name": "Đàn Một Giọng",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "cận vệ",
+      "live": false,
+      "notes": [
+        "Dáng map · Bầy tụ thành một đầu, mắt chính và khe rõ khi thu, rìa ảnh sạch."
+      ],
+      "dev": false
+    },
+    {
+      "id": "enemy_guard_crooked_mirror",
+      "name": "Gương Méo",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "cận vệ",
+      "live": false,
+      "notes": [
+        "Giữ bản đã căn lại ở đợt 06. Soát chân khi bị đánh.",
+        "Dáng map · Hai chân tách, mắt và vành gương rõ. Cần đặt toàn bộ trên đất để phân biệt đá đen."
+      ],
+      "dev": false
+    },
+    {
+      "id": "enemy_umbra_vessel",
+      "name": "Vỏ Chứa Của Umbra",
+      "zone": "Hồi cuối",
+      "element": "VOID",
+      "rank": "trùm cuối",
+      "live": false,
+      "notes": [
+        "Dáng map · Bốn móng tách, có mắt và kén rõ ở 960. Nền trống dễ lẫn đuôi trái, nên đặt trên đất."
+      ],
+      "dev": false
+    },
+    {
+      "id": "enemy_mimic_forest",
+      "name": "Rương Giả (Rừng)",
+      "zone": "Rừng",
+      "element": "EARTH",
+      "rank": "rương giả",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_mimic_mountain",
+      "name": "Rương Giả (Núi)",
+      "zone": "Núi",
+      "element": "EARTH",
+      "rank": "rương giả",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_mimic_ruins",
+      "name": "Rương Giả (Tàn Tích)",
+      "zone": "Tàn Tích",
+      "element": "EARTH",
+      "rank": "rương giả",
+      "live": true,
+      "notes": [],
+      "dev": false
+    },
+    {
+      "id": "enemy_mimic_coast",
+      "name": "Rương Giả (Biển)",
+      "zone": "Biển",
+      "element": "WATER",
+      "rank": "rương giả",
+      "live": true,
+      "notes": [],
+      "dev": false
+    }
+  ],
+  "backgrounds": [
+    {
+      "name": "Biển",
+      "path": "/assets/environment/bg_battle_coast.png"
+    },
+    {
+      "name": "Biển · Trùm",
+      "path": "/assets/environment/bg_battle_coast_boss.png"
+    },
+    {
+      "name": "Rừng",
+      "path": "/assets/environment/bg_battle_forest.png"
+    },
+    {
+      "name": "Rừng · Trùm",
+      "path": "/assets/environment/bg_battle_forest_boss.png"
+    },
+    {
+      "name": "Núi",
+      "path": "/assets/environment/bg_battle_mountain.png"
+    },
+    {
+      "name": "Núi · Trùm",
+      "path": "/assets/environment/bg_battle_mountain_boss.png"
+    },
+    {
+      "name": "Tàn tích",
+      "path": "/assets/environment/bg_battle_ruins.png"
+    },
+    {
+      "name": "Tàn tích · Trùm",
+      "path": "/assets/environment/bg_battle_ruins_boss.png"
+    },
+    {
+      "name": "Rùa · Thường",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_turtle_thuong.webp"
+    },
+    {
+      "name": "Rùa · Trùm",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_turtle_trum.webp"
+    },
+    {
+      "name": "Bão · Thường",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_storm_thuong.webp"
+    },
+    {
+      "name": "Bão · Trùm",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_storm_trum.webp"
+    },
+    {
+      "name": "Không ngủ · Thường",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_sleepless_thuong.webp"
+    },
+    {
+      "name": "Không ngủ · Trùm",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_sleepless_trum.webp"
+    },
+    {
+      "name": "Đèn tối · Thường",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_darklamp_thuong.webp"
+    },
+    {
+      "name": "Đèn tối · Trùm",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_darklamp_trum.webp"
+    },
+    {
+      "name": "Hư Không · Cận vệ",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_hollow_canve.webp"
+    },
+    {
+      "name": "Hư Không · Trùm cuối",
+      "path": "/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/tran/arenas/nen_hollow_trumcuoi.webp"
+    }
+  ]
+}

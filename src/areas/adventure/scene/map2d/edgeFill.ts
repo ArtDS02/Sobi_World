@@ -11,6 +11,9 @@ import { PACK_BACKGROUND } from './packView';
 
 /** Not a power of two: Phaser wraps a power-of-two texture (REPEAT), and the filter would blend the strong end into the clear one. */
 const STEPS = 72;
+// Wide screens also expose the high-contrast shore just inside the right edge.
+// Stretch the horizontal gradient, leaving the painting at its native scale.
+const SIDE_FADE = RAMP_PX * 1.5;
 const RAMP_V = textureKey('fx-fade-v');
 const RAMP_H = textureKey('fx-fade-h');
 
@@ -42,8 +45,8 @@ export class EdgeFill {
     };
     add(RAMP_V, 0, 0, w, RAMP_PX, false, false);
     add(RAMP_V, 0, h - RAMP_PX, w, RAMP_PX, false, true);
-    add(RAMP_H, 0, 0, RAMP_PX, h, false, false);
-    add(RAMP_H, w - RAMP_PX, 0, RAMP_PX, h, true, false);
+    add(RAMP_H, 0, 0, SIDE_FADE, h, false, false);
+    add(RAMP_H, w - SIDE_FADE, 0, SIDE_FADE, h, true, false);
   }
 
   /** Which sides show surround now: the ramps of the others are hidden, so a frame inside the picture sees none of them. */

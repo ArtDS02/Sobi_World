@@ -1,0 +1,574 @@
+{
+  "id": "map_darklamp_library",
+  "zoneId": "zone_darklamp",
+  "nameVi": "Thư Viện Chìm",
+  "corruption": 50,
+  "tile": 40,
+  "cols": 72,
+  "rows": 40,
+  "terrain": [
+    "########################################################################",
+    "###################################~~~~~~~~~~~~~~~#,,,,~~~~~~~~~~~~~~~##",
+    "###################################~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~~~##",
+    "##...............................##~~~~~~~~~~~~~~.,,,,,.~~~~~~~~~~######",
+    "##................................#~~~~~~~~~~~~~#.,,,,,..~~~~~~~~~######",
+    "##................................#~~~~~~~~~~~~##.,,,,,..#~~~~~~~~######",
+    "##...............................##~~~~~~~~~~~~~#.,,,,,..~~~~~~~~~######",
+    "##...............................##~~~~~~~~~~~~~~#,,,,,,======~,,,,,,~##",
+    "##...............................##~~~~~~~~~~~~~~~,,,,,,======,,,,,,,~##",
+    "##................................#~~~~~~~~~~~~~~~,,,,,,======,,,,,,,~##",
+    "##................................#~~~~~~~~~~~~~~~,,,,,,======~,,,,,,~##",
+    "##...............................##~~~~~~~~~~~~~~~,,,,,,======~,,,,,,~##",
+    "##................................#~~~~~~~~~~~~~~~=====~~~~~~~~~~~~~~~##",
+    "##.....######################.....#~~~~~~~~~~~~~~~=====~~~~~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~~~~~=====~~~~~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~~~~~=====~~~~~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~~~~~=====~~~~~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~~~##",
+    "~~................................#~~~~~~~~~~~~~~~,,,,,~~~~~~~~~#~~~~~##",
+    "~~.....######################.....#~~~~~~~~~~~~~~~,,,,,~~~~~~~.....~~~##",
+    "~~.....######################.....#~~~~~~~~~~~~~~~,,,,,~~~~~~.......~~##",
+    "#,.....######################.....#~~~~~~~~~~~~~~~,,,,,~~~~~~........~##",
+    ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,======,,,,,,,,,,,======,,,,,,,~##",
+    ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,======,,,,,,,,,,,======,,,,,,,~##",
+    ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,======,,,,,,,,,,,======,,,,,,,###",
+    ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,======,,,,,,,,,,,======,,,,,,,~##",
+    ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,======,,,,,,,,,,,======,,,,,,,~##",
+    "#,....#######################,....,~~~~~~~~~~~~~~~=====~~~~~~........~##",
+    "#,....########################....#~~~~~~~~~~~~~~~=====~~~~~~.......~~##",
+    "#,....#######################,...##~~~~~~~~~~~~~~~=====~~~~~~~#....~~~##",
+    "##...............................##~~~~~~~~~~~~~~.=====.~~~~~~~~#~~~~~##",
+    "##................................#~~~~~~~~~~~~...,,,,,...~~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~~...,,,,,...~~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~#...,,,,,...#~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~~...,,,,,...~~~~~~~~~~~~##",
+    "##................................#~~~~~~~~~~~~#..,,,,,...~~~~~~~~~~~~##",
+    "###################################~~~~~~~~~~~~~~#,,,,,.~~~~~~~~~~~~~~##",
+    "###################################~~~~~~~~~~~~~~~,,,,,~~~~~~~~~~~~~~~##",
+    "###################################~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##",
+    "########################################################################"
+  ],
+  "spawn": {
+    "x": 2,
+    "y": 24
+  },
+  "spawns": [
+    {
+      "id": "spawn_from_darklamp_clock",
+      "nameVi": "Từ Phố Đồng Hồ Tắt",
+      "x": 1,
+      "y": 24,
+      "facing": "right"
+    }
+  ],
+  "portal": {
+    "x": 7,
+    "y": 16
+  },
+  "exits": [
+    {
+      "x": 0,
+      "y": 22,
+      "w": 1,
+      "h": 4,
+      "id": "exit_l4_w",
+      "to": "map_darklamp_clock",
+      "facing": "left",
+      "kind": "trail",
+      "arriveX": 62,
+      "arriveY": 24,
+      "arrive": "spawn_from_darklamp_library"
+    }
+  ],
+  "props": [],
+  "groups": [
+    {
+      "id": "g_l4_a",
+      "x": 10,
+      "y": 4,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_bell_tortoise"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_bell_tortoise",
+            "enemy_bell_tortoise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_b",
+      "x": 24,
+      "y": 4,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_glass_moth"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_bell_tortoise"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_bell_tortoise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_c",
+      "x": 10,
+      "y": 9,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_soot_cat"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_soot_cat",
+            "enemy_glass_moth"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_soot_cat",
+            "enemy_glass_moth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_d",
+      "x": 24,
+      "y": 9,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_bell_tortoise"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_bell_tortoise",
+            "enemy_bell_tortoise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_e",
+      "x": 9,
+      "y": 15,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_glass_moth"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_soot_cat"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_soot_cat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_f",
+      "x": 23,
+      "y": 15,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_bell_tortoise"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_bell_tortoise",
+            "enemy_glass_moth"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_bell_tortoise",
+            "enemy_glass_moth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_g",
+      "x": 9,
+      "y": 18,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_soot_cat"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_soot_cat",
+            "enemy_soot_cat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_h",
+      "x": 23,
+      "y": 18,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_glass_moth"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_bell_tortoise"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_bell_tortoise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_i",
+      "x": 9,
+      "y": 30,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_bell_tortoise"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_bell_tortoise",
+            "enemy_soot_cat"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_bell_tortoise",
+            "enemy_soot_cat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_j",
+      "x": 23,
+      "y": 30,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_glass_moth"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_glass_moth"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_k",
+      "x": 10,
+      "y": 34,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_soot_cat"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_soot_cat",
+            "enemy_bell_tortoise"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_soot_cat",
+            "enemy_bell_tortoise"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_l",
+      "x": 24,
+      "y": 34,
+      "kind": "normal",
+      "pool": [
+        {
+          "weight": 3,
+          "enemies": [
+            "enemy_glass_moth"
+          ]
+        },
+        {
+          "weight": 2,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_soot_cat"
+          ]
+        },
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_glass_moth",
+            "enemy_soot_cat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_elite",
+      "x": 18,
+      "y": 24,
+      "kind": "elite",
+      "pool": [
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_dark_lamp_knight",
+            "enemy_bell_tortoise"
+          ]
+        }
+      ],
+      "gift": {
+        "item_adv_exp_small": 4,
+        "item_potion_mana": 2
+      }
+    },
+    {
+      "id": "g_l4_boss",
+      "x": 52,
+      "y": 33,
+      "kind": "subboss",
+      "corruption": 4,
+      "pool": [
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_bell_tortoise",
+            "enemy_bell_tortoise"
+          ]
+        }
+      ],
+      "gift": {
+        "item_adv_exp_small": 5,
+        "item_skill_scroll": 1
+      }
+    },
+    {
+      "id": "g_l4_night",
+      "x": 32,
+      "y": 31,
+      "kind": "special",
+      "when": "night",
+      "pool": [
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_chimera_blackout"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g_l4_mut",
+      "x": 32,
+      "y": 12,
+      "kind": "mutant",
+      "element2": "DARK",
+      "pool": [
+        {
+          "weight": 1,
+          "enemies": [
+            "enemy_soot_cat"
+          ]
+        }
+      ]
+    }
+  ],
+  "chests": [
+    {
+      "id": "chest_l4_a",
+      "x": 3,
+      "y": 34,
+      "table": "chest_wood_ruins",
+      "type": "wood"
+    },
+    {
+      "id": "chest_l4_b",
+      "x": 30,
+      "y": 29,
+      "table": "chest_wood_ruins",
+      "type": "wood"
+    },
+    {
+      "id": "chest_l4_c",
+      "x": 28,
+      "y": 9,
+      "table": "treasure_ruins",
+      "type": "silver"
+    },
+    {
+      "id": "chest_l4_hidden",
+      "x": 3,
+      "y": 14,
+      "table": "treasure_ruins",
+      "type": "hidden"
+    },
+    {
+      "id": "chest_l4_vault",
+      "x": 66,
+      "y": 22,
+      "table": "chest_gold_ruins",
+      "type": "gold"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "herb_l4_a",
+      "x": 28,
+      "y": 34,
+      "kind": "herb",
+      "table": "herbs"
+    },
+    {
+      "id": "ore_l4_b",
+      "x": 3,
+      "y": 19,
+      "kind": "ore",
+      "table": "ore_vein"
+    }
+  ],
+  "gates": [
+    {
+      "id": "gate_l4_read",
+      "x": 57,
+      "y": 22,
+      "w": 2,
+      "h": 5,
+      "element": "LIGHT"
+    }
+  ],
+  "covers": [
+    {
+      "id": "cover_l4_a",
+      "x": 22,
+      "y": 22,
+      "w": 6,
+      "h": 4,
+      "look": "roof"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "puzzle_l4_a",
+      "x": 52,
+      "y": 4,
+      "element": "LIGHT",
+      "gate": "gate_l4_read"
+    },
+    {
+      "id": "puzzle_l4_b",
+      "x": 48,
+      "y": 34,
+      "element": "LIGHT",
+      "gate": "gate_l4_read"
+    }
+  ],
+  "springs": [
+    {
+      "id": "spring_l4",
+      "x": 8,
+      "y": 24
+    }
+  ],
+  "npcs": [],
+  "lore": [
+    {
+      "id": "lore_l4_shelf",
+      "x": 14,
+      "y": 25,
+      "textVi": "Kệ sách phía tây vẫn xếp theo thứ tự mà người thủ thư cuối cùng để lại. Phía đông, nước dâng lên từng đêm, và những cuốn sách chưa đọc nằm dưới đáy như những ngọn đèn chìm."
+    },
+    {
+      "id": "lore_l4_room",
+      "x": 66,
+      "y": 27,
+      "textVi": "Phòng đọc cuối thư viện chỉ sáng khi có người mang ánh sáng vào. Trên bàn còn một trang mở dở, và dòng chữ cuối chưa ai dám đọc to."
+    }
+  ]
+}

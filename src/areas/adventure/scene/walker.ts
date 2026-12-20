@@ -42,6 +42,18 @@ export class Walker {
   private shown = true;
   /** No head is drawn past this line (a renderer whose camera stops at the map's edge sets it); null: no limit. */
   private top: number | null = null;
+  private readonly drawn: Vec[] = [];
+  private paintedWalk: Walkable | null = null;
+
+  /** Clip only the drawing to the painted bounds, never the collision feet or the saved trail. */
+  private contain(img: Phaser.GameObjects.Image, walk: Walkable) {
+    if (this.top === null) return;
+    const { width, height } = walk.bounds;
+    const margin = img.displayWidth * 0.5 + Math.abs(Math.sin(img.rotation)) * img.displayHeight + 2;
+    const down = Math.abs(Math.sin(img.rotation)) * img.displayWidth * 0.5 + 2;
+    img.x = Math.max(margin, Math.min(width - margin, img.x));
+    img.y = Math.max(img.displayHeight + down, Math.min(height - down, img.y));
+  }
 
   constructor(private readonly scene: Phaser.Scene) {
     this.leader = scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, 1);
@@ -98,6 +110,7 @@ export class Walker {
 
   /** One frame: walk along `dir` (keys) on `walk`, then draw. */
   update(dir: Vec, dtMs: number, walk: Walkable, leaderArt: string, bob: boolean) {
+    this.paintedWalk = this.top === null ? null : walk;
     this.clockMs += dtMs;
     // The asked direction becomes a velocity that eases in and out; the collision step gets that direction and a share of the speed.
     this.vel = approachVelocity(this.vel, unitOf(dir), dtMs);
@@ -141,7 +154,8 @@ export class Walker {
     const lift = keptLift(body.lift, py, LEADER_HEIGHT, this.top);
     this.leader.setDisplaySize(LEADER_HEIGHT * ratio, LEADER_HEIGHT);
     this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setAngle(body.rot).setPosition(px, py - lift).setDepth(this.pos.y);
-    this.drawShadow(0, px, py, LEADER_HEIGHT * ratio * 0.7, lift, this.pos.y);
+    this.contain(this.leader, walk);
+    this.drawShadow(0, this.leader.x, this.leader.y + lift, LEADER_HEIGHT * ratio * 0.7, lift, this.pos.y);
     this.followers.forEach((img, i) => {
       const at = this.pointBehind((i + 1) * GAP);
       const ahead = this.pointBehind(i * GAP + 14);
@@ -151,12 +165,16 @@ export class Walker {
       const mk = prev + (target - prev) * (1 - Math.exp(-dtMs / FOLLOWER_EASE_MS));
       this.moveK[i] = mk;
       const fb = bob ? followerBob(steps, i, mk, this.clockMs) : { lift: 0, sy: 1, rot: 0 };
-      const fx = snapToPixel(at.x, zoom);
+      // At a western entrance the initial trail can point out of the picture.
+      const x = this.top !== null && at.x < 0 ? 2 * this.pos.x - at.x : at.x;
+      const fx = snapToPixel(x, zoom);
       const fy = snapToPixel(at.y + 4, zoom);
       img.setDisplaySize(img.displayWidth, FOLLOWER_HEIGHT);
       img.setScale(img.scaleX, img.scaleY * fb.sy).setPosition(fx, fy - fb.lift).setDepth(at.y - 0.001 * (i + 1));
       img.setFlipX(this.flips[i]!);
-      this.drawShadow(i + 1, fx, fy, img.displayWidth * 0.8, fb.lift * 1.5, at.y - 0.001 * (i + 1));
+      this.contain(img, walk);
+      if (this.top !== null) this.drawn[i] = { x: img.x, y: img.y + fb.lift - 4 };
+      this.drawShadow(i + 1, img.x, img.y + fb.lift, img.displayWidth * 0.8, fb.lift * 1.5, at.y - 0.001 * (i + 1));
     });
     for (let i = this.followers.length + 1; i < this.shadows.length; i += 1) this.shadows[i]!.setVisible(false);
   }
@@ -189,6 +207,7 @@ export class Walker {
       // Solid again: the leader is whole, the followers' own alpha is set by setFollowers every frame.
       if (k <= 0) img.clearTint();
       else img.setScale(img.scaleX * (1 - 0.55 * k), img.scaleY * (1 + 0.5 * k)).setAlpha(1 - k).setTint(0xffffff, 0xffffff, 0xbfefff, 0xbfefff);
+      if (this.paintedWalk && k > 0) this.contain(img, this.paintedWalk);
     }
     if (k <= 0) this.leader.setAlpha(1);
   }
@@ -213,6 +232,7 @@ export class Walker {
 
   /** Where the followers stand now on the leader's trail (read-only; the same spots their sprites are drawn at), nearest first. */
   followerSpots(): readonly Vec[] {
+    if (this.top !== null && this.drawn.length >= this.followers.length) return this.drawn.slice(0, this.followers.length);
     return this.followers.map((_, i) => this.pointBehind((i + 1) * GAP));
   }
 }
