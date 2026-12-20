@@ -1327,7 +1327,8 @@
     "Ranh tranh và lưới · 130 ô cần soi, đầu tiên [[27, 8], [36, 8], [25, 9]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_turtle_shore"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_turtle_ridge": {
   "ten": "Sống Lưng Rùa",
@@ -1368,7 +1369,8 @@
     "Ranh tranh và lưới · 2 ô cần soi, đầu tiên [[0, 12], [63, 22]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_turtle_ridge"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_turtle_crown": {
   "ten": "Ngọn Cây Mai",
@@ -1409,7 +1411,8 @@
     "Ranh tranh và lưới · 123 ô cần soi, đầu tiên [[43, 1], [44, 1], [17, 2]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_turtle_crown"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_turtle_fossil": {
   "ten": "Hốc Hóa Thạch",
@@ -1450,7 +1453,8 @@
     "Ranh tranh và lưới · 42 ô cần soi, đầu tiên [[16, 0], [16, 1], [15, 7]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_turtle_fossil"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_turtle_slide": {
   "ten": "Vực Sạt Lở",
@@ -1491,7 +1495,8 @@
     "Ranh tranh và lưới · 1 ô cần soi, đầu tiên [[45, 21]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_turtle_slide"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_mountain_peak": {
   "ten": "Đỉnh Dung Nham",
@@ -4594,7 +4599,8 @@
    "gameplay": false,
    "he": "EARTH",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/shale_lizard": {
   "ten": "Thằn Lằn Phiến",
@@ -4660,7 +4666,8 @@
    "gameplay": false,
    "he": "EARTH",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/fossil_snail": {
   "ten": "Ốc Hóa Thạch",
@@ -4726,7 +4733,8 @@
    "gameplay": false,
    "he": "METAL",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/root_crawler": {
   "ten": "Rễ Bò",
@@ -4792,7 +4800,8 @@
    "gameplay": false,
    "he": "NATURE",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/cairn_spirit": {
   "ten": "Hồn Đá Chồng",
@@ -4858,7 +4867,8 @@
    "gameplay": false,
    "he": "LIGHT",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/cliff_rhino": {
   "ten": "Tê Giác Vách Đá",
@@ -4924,7 +4934,8 @@
    "gameplay": false,
    "he": "EARTH",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/rooted_colossus": {
   "ten": "Cự Thạch Mọc Rễ",
@@ -4995,7 +5006,8 @@
    "phan_hoi": [
     "Dáng map · Bốn chân đá, lõi ngực và hai sừng rễ còn rõ ở 960."
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/spark_squirrel": {
   "ten": "Sóc Tĩnh Điện",
@@ -6767,7 +6779,8 @@
    "gameplay": false,
    "he": "EARTH",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/chimera_tempest": {
   "ten": "Quái Thú Giông",

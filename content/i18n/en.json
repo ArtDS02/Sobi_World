@@ -60,7 +60,15 @@
     "enemies/enemy_kite_ray/nameVi": "Kite Ray",
     "enemies/enemy_rod_crane/nameVi": "Copper Crane",
     "enemies/enemy_spark_squirrel/nameVi": "Spark Squirrel",
-    "enemies/enemy_storm_yak/nameVi": "Storm Yak"
+    "enemies/enemy_storm_yak/nameVi": "Storm Yak",
+    "enemies/enemy_cairn_spirit/nameVi": "Cairn Spirit",
+    "enemies/enemy_chimera_quakeback/nameVi": "Quakeback Chimera",
+    "enemies/enemy_cliff_rhino/nameVi": "Cliff Rhino",
+    "enemies/enemy_fossil_snail/nameVi": "Fossil Snail",
+    "enemies/enemy_pebble_mole/nameVi": "Pebble Mole",
+    "enemies/enemy_root_crawler/nameVi": "Root Crawler",
+    "enemies/enemy_rooted_colossus/nameVi": "Rooted Colossus",
+    "enemies/enemy_shale_lizard/nameVi": "Shale Lizard"
   },
   "adventure/skills.json": {
     "skills/skill_nh_bubble/nameVi": "Bubble Shot",
@@ -368,7 +376,11 @@
     "zones/zone_storm/nameVi": "Drifting Storm Peaks",
     "zones/zone_storm/descVi": "Cross the chained isles to find the voice in the storm.",
     "events/event_draft_s4/nameVi": "Cloud Herder",
-    "events/event_draft_s4/textVi": "Hear that little snore? She always knows when the wind will turn."
+    "events/event_draft_s4/textVi": "Hear that little snore? She always knows when the wind will turn.",
+    "zones/zone_turtle/nameVi": "Turtleshell Island",
+    "zones/zone_turtle/descVi": "Follow the cracks in the guardian’s shell to the ancient tree.",
+    "events/event_draft_t1/nameVi": "Shell Guide",
+    "events/event_draft_t1/textVi": "Warm stone means roots below. Follow them uphill."
   },
   "aquarium/fish.json": {
     "fish/fish_goldfish/nameVi": "Goldfish",
@@ -907,6 +919,7 @@
     "maps/map_mountain_pass/spawns/spawn_from_storm_landing/nameVi": "From Windrise Landing",
     "maps/map_coast_reef/spawns/spawn_from_coast_sunken/nameVi": "From Sunken City",
     "maps/map_coast_cove/spawns/spawn_from_coast_whirl/nameVi": "From Whirlpool Cave",
+    "maps/map_coast_cove/spawns/spawn_from_turtle_shore/nameVi": "From Broken Shell Shore",
     "maps/map_coast_sunken/nameVi": "Sunken City",
     "maps/map_coast_sunken/lore/lore_c4_wall/textVi": "Every courtyard once had a name. The tide took those names. Only the walls remember where one ended and the next began.",
     "maps/map_coast_sunken/lore/lore_c4_gate/textVi": "The gate faces east, where the sea reclaimed its borrowed streets. The last watchman still stands there, his shell full of salt.",
@@ -977,7 +990,29 @@
     "maps/map_storm_nest/spawns/spawn_from_storm_landing/nameVi": "From Windrise Landing",
     "maps/map_storm_rods/nameVi": "Lightning Rods",
     "maps/map_storm_rods/lore/lore_s5_ring/textVi": "Eight copper rods form a ring, each wired to the centre. In a storm the platform lights up like an eye.",
-    "maps/map_storm_rods/spawns/spawn_from_storm_isles/nameVi": "From Chainbound Isles"
+    "maps/map_storm_rods/spawns/spawn_from_storm_isles/nameVi": "From Chainbound Isles",
+    "maps/map_turtle_shore/nameVi": "Broken Shell Shore",
+    "maps/map_turtle_shore/lore/lore_t1_crack/textVi": "The shell split into three plates. Turquoise shallows flow between them, where the turtle is said to breathe.",
+    "maps/map_turtle_shore/spawns/spawn_from_turtle_ridge/nameVi": "From Turtle Ridge",
+    "maps/map_turtle_shore/spawns/spawn_from_turtle_fossil/nameVi": "From Fossil Hollow",
+    "maps/map_turtle_shore/spawns/spawn_from_coast_cove/nameVi": "From Shipwreck Bay",
+    "maps/map_turtle_ridge/nameVi": "Turtle Ridge",
+    "maps/map_turtle_ridge/lore/lore_t2_head/textVi": "The stone turtle rests its head in the shallows, eyes closed. Passers-by whisper so it will not wake.",
+    "maps/map_turtle_ridge/spawns/spawn_from_turtle_shore/nameVi": "From Broken Shell Shore",
+    "maps/map_turtle_ridge/spawns/spawn_from_turtle_crown/nameVi": "From Shelltree Crown",
+    "maps/map_turtle_ridge/spawns/spawn_from_turtle_slide/nameVi": "From Landslide Chasm",
+    "maps/map_turtle_crown/nameVi": "Shelltree Crown",
+    "maps/map_turtle_crown/lore/lore_t3_tree/textVi": "The ancient tree grew here before there were names. Its roots have pierced the rock, and now the rock listens.",
+    "maps/map_turtle_crown/spawns/spawn_from_darklamp_clock/nameVi": "From Clock at Dusk",
+    "maps/map_turtle_crown/spawns/spawn_from_turtle_ridge/nameVi": "From Turtle Ridge",
+    "maps/map_turtle_fossil/nameVi": "Fossil Hollow",
+    "maps/map_turtle_fossil/lore/lore_t4_bones/textVi": "The stone scales have lain here so long that moss spells out a name. The elders say this was the first turtle.",
+    "maps/map_turtle_fossil/lore/lore_t4_vault/textVi": "The vault holds a ring of scales. A different season is carved into each.",
+    "maps/map_turtle_fossil/spawns/spawn_from_turtle_shore/nameVi": "From Broken Shell Shore",
+    "maps/map_turtle_slide/nameVi": "Landslide Chasm",
+    "maps/map_turtle_slide/lore/lore_t5_cliff/textVi": "The chasm opened overnight as the turtle rolled over. Four terraces in the west are all that remain of the slope.",
+    "maps/map_turtle_slide/lore/lore_t5_post/textVi": "The marker leans towards the sea as though the ground were still sliding that way.",
+    "maps/map_turtle_slide/spawns/spawn_from_turtle_ridge/nameVi": "From Turtle Ridge"
   },
   "adventure/props.json": {
     "props/prop_adv_forest_oak/nameVi": "Oak tree",

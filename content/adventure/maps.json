@@ -5400,14 +5400,14 @@
         "####.........#,,,..,..,,,,,,.,,,,,,,,,,#############........####",
         "##,...............,,,,,,,,,,,,,,,,#,,,,#############.........###",
         ",,.##..............,,...,#,,,..........,,############........###",
-        ",,,,,...........,.......,,...............#############.....#####",
-        "####,...,......,.,,......................~~~~#~#################",
-        "######,..........,,...................,.~~~~~~~~~~~#############",
-        "######,.........,.......................~~~~~~~~~~~~~###########",
-        "######.......,,,.................,......~~~~~~~~~~~~~~##########",
-        "######.......,,.............,..,,.......~~~~~~~~~~~~~~~~########",
-        "#######,,,,.,,.............,....~~~.....~~~~~~~~~~~~~~~~~#######",
-        "########,.,,,,...............~~~~~~~.....~~~~~~~~~~~~~~~########",
+        ",,,,,...........,.......,,......................######.....#####",
+        "####,...,......,.,,......................~~~~#~.....############",
+        "######,..........,,...................,.~~~~~~~~~~~...##########",
+        "######,.........,.......................~~~~~~~~~~~~~..#########",
+        "######.......,,,.................,......~~~~~~~~~~~~~~...######.",
+        "######.......,,.............,..,,.......~~~~~~~~~~~~~~~~..#####.",
+        "#######,,,,.,,.............,....~~~.....~~~~~~~~~~~~~~~~~.......",
+        "########,.,,,,...............~~~~~~~.....~~~~~~~~~~~~~~~#######.",
         "##########.,...........,....~~~~~~~~.......~~~~~~~~~~~~~~#######",
         "##########,,.,.........,..~~~~~~~~~~........~~~~~~~~~~~~~#######",
         "#########,,,..........,..~~~~~~~~~~~..........~~~~~~~~~~~~##~###",
@@ -5466,6 +5466,20 @@
           "kind": "tunnel",
           "arriveX": 1,
           "arriveY": 20,
+          "arrive": "spawn_from_coast_cove"
+        },
+        {
+          "x": 63,
+          "y": 15,
+          "w": 1,
+          "h": 4,
+          "id": "exit_n9_east",
+          "to": "map_turtle_shore",
+          "facing": "right",
+          "kind": "trail",
+          "lock": "guardian",
+          "arriveX": 1,
+          "arriveY": 17,
           "arrive": "spawn_from_coast_cove"
         }
       ],
@@ -5646,7 +5660,8 @@
       "spawns": [
         { "id": "spawn_from_coast_beach", "nameVi": "Từ Bãi Vỏ Sò", "x": 1, "y": 10, "facing": "right" },
         { "id": "spawn_from_coast_reef", "nameVi": "Từ Rạn San Hô", "x": 36, "y": 1, "facing": "down" },
-        { "id": "spawn_from_coast_whirl", "nameVi": "Từ Hang Xoáy Nước", "x": 13, "y": 30, "facing": "left" }
+        { "id": "spawn_from_coast_whirl", "nameVi": "Từ Hang Xoáy Nước", "x": 13, "y": 30, "facing": "left" },
+        { "id": "spawn_from_turtle_shore", "nameVi": "Từ Bờ Mai Nứt", "x": 62, "y": 17, "facing": "left" }
       ]
     },
     {
@@ -6562,6 +6577,19 @@
           "kind": "trail",
           "arriveX": 24,
           "arriveY": 1,
+          "arrive": "spawn_from_darklamp_clock"
+        },
+        {
+          "x": 0,
+          "y": 10,
+          "w": 1,
+          "h": 4,
+          "id": "exit_darklamp_clock_turtle_crown",
+          "to": "map_turtle_crown",
+          "facing": "left",
+          "kind": "trail",
+          "arriveX": 46,
+          "arriveY": 8,
           "arrive": "spawn_from_darklamp_clock"
         }
       ],
@@ -10294,6 +10322,1286 @@
           "x": 40,
           "y": 21,
           "textVi": "Tám cột đồng đứng thành vòng, mỗi cột nối một sợi dây xuống bệ giữa. Khi giông kéo đến, bệ sáng lên như một con mắt."
+        }
+      ]
+    },
+    {
+      "id": "map_turtle_shore",
+      "zoneId": "zone_turtle",
+      "nameVi": "Bờ Mai Nứt",
+      "corruption": 20,
+      "tile": 40,
+      "cols": 64,
+      "rows": 36,
+      "terrain": [
+        "~~~~~~~###~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~##~~~~~~~~~~~~~~~",
+        "~~~~~~~###~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~~~~~###~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+        "~~~#################~~~~~################~~~~~#~~~~~~~~~~~~~~~~~",
+        "####################~~~~~################~~~~####~~~~~~~~~~~~~~~",
+        "####################~~~~~#####F##########~~~~###########~#######",
+        "####################~~~~~#FFFF###########~~~~###################",
+        "###################~~~~~~FF....####F#####~~~~###################",
+        "########F#########~~~~~~F......####...,,=====,,,,,,,,,,,,,,,,,,,",
+        "#####FFF#FFF######~~~~~~F......####..,,,=====,,,,,,,,,,,,,,,,,,,",
+        "###F#........####~~~~~~F#,,,,,,####,,,,,=====,,,,,,,,,,,,,,,,,,,",
+        "###F..........###~~~~~###,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,,",
+        "##F#..........F##~~~~~###,,,,,,,,,,,,,,,=====,,#,,,,,,,,,,,,,#,,",
+        "###F..........###~~~~###,,,,,,,,,,,,,,,,,~~~~####...,,,,,...####",
+        "###FF......#FF###~~~~###,,,,,,,,,,,,,,,,,~~~~~###...,,,,,...####",
+        ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,,#~~~~~##....,,,,,...####",
+        ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,##~~~~~~#....,,,,,....###",
+        ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,###~~~~~##...,,,,,....###",
+        ",,,,,,,,,,,,,,,,=====,,,,,,,,,,,,,,,,,,###~~~~~##...,,,,,....###",
+        ",,#,,,,,,,,,,,,,=====,,,,,,,,,,#,,,,,,,####~~~~~#...,,,,,....###",
+        "####........,,,,,~~~~#,,,,,##..###,,,,,,###~~~~~....,,,,,...####",
+        "####........,,,,#~~~~~,,,,,#########,,,,###~~~~~....,,,,,,######",
+        "####........,,,,#~~~~~#,,,,,,.#####,,,,####~~~~~.........#FF####",
+        "####........,,,,#~~~~~~,,,,,,,,#,,,,,,,####~~~~~..........#F####",
+        "###.........,,,,##~~~~~,,,,,,,,,,,,,,,####~~~~~~F##.......##F###",
+        "###.........,,,,,#~~~~~~,,,,,,,,,,,,,,,###~~~~~##F#.......#F####",
+        "####........,,,,,##~~~~~,,,,,,,,,,,,,,,##~~~~~~##FF#####..FF####",
+        "#####.......,,,,###~~~~~####,,,,,,,,#####~~~~~#####FFF#FFF######",
+        "######......,,,,###~~~~~FFFFFF....sFFFFF#~~~~~########F#########",
+        "######......,,,,###~~~~~###..........####~~~~~##################",
+        "##########..,,,,##~~~~~~##...........####~~~~~##################",
+        "#####~######,,,,##~~~~~###...........####~~~~~##################",
+        "#~~~~~~~~~##,,,,~~~~~~~###...........#####~~~~~#################",
+        "~~~~~~~~~~~#,,,,~~~~~~#####....####..#####~~~~~#################",
+        "#~~~~~~~~~##,,,,,~~~~~####################~~~~~#################",
+        "#####~######,,,,,~~~~######################~~~~#################"
+      ],
+      "spawn": { "x": 2, "y": 17 },
+      "spawns": [
+        { "id": "spawn_from_turtle_ridge", "nameVi": "Từ Sống Lưng Rùa", "x": 62, "y": 10, "facing": "left" },
+        { "id": "spawn_from_turtle_fossil", "nameVi": "Từ Hốc Hóa Thạch", "x": 14, "y": 34, "facing": "up" },
+        { "id": "spawn_from_coast_cove", "nameVi": "Từ Vịnh Đắm Tàu", "x": 1, "y": 17, "facing": "right" }
+      ],
+      "portal": { "x": 5, "y": 21 },
+      "exits": [
+        {
+          "x": 0,
+          "y": 15,
+          "w": 1,
+          "h": 4,
+          "id": "exit_t1_w",
+          "to": "map_coast_cove",
+          "facing": "left",
+          "kind": "trail",
+          "arriveX": 62,
+          "arriveY": 17,
+          "arrive": "spawn_from_turtle_shore"
+        },
+        {
+          "x": 63,
+          "y": 8,
+          "w": 1,
+          "h": 4,
+          "id": "exit_t1_e",
+          "to": "map_turtle_ridge",
+          "lock": "guardian",
+          "facing": "right",
+          "kind": "trail",
+          "arriveX": 1,
+          "arriveY": 10,
+          "arrive": "spawn_from_turtle_shore"
+        },
+        {
+          "x": 12,
+          "y": 35,
+          "w": 4,
+          "h": 1,
+          "id": "exit_t1_s",
+          "to": "map_turtle_fossil",
+          "facing": "down",
+          "kind": "trail",
+          "arriveX": 14,
+          "arriveY": 1,
+          "arrive": "spawn_from_turtle_shore"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_t1_a",
+          "x": 8,
+          "y": 10,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_b",
+          "x": 12,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] }
+          ]
+        },
+        {
+          "id": "g_t1_c",
+          "x": 10,
+          "y": 24,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_d",
+          "x": 7,
+          "y": 28,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_e",
+          "x": 27,
+          "y": 9,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_f",
+          "x": 26,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] }
+          ]
+        },
+        {
+          "id": "g_t1_g",
+          "x": 31,
+          "y": 25,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_h",
+          "x": 36,
+          "y": 23,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_i",
+          "x": 49,
+          "y": 15,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] }
+          ]
+        },
+        {
+          "id": "g_t1_j",
+          "x": 56,
+          "y": 15,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_k",
+          "x": 48,
+          "y": 22,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t1_l",
+          "x": 51,
+          "y": 24,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_root_crawler"] }
+          ]
+        },
+        {
+          "id": "g_t1_elite",
+          "x": 56,
+          "y": 10,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_pebble_mole"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        }
+      ],
+      "chests": [
+        { "id": "chest_t1_a", "x": 5, "y": 12, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t1_b", "x": 25, "y": 21, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t1_c", "x": 58, "y": 14, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_t1_hidden", "x": 55, "y": 23, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_t1_pocket", "x": 31, "y": 31, "table": "treasure_mountain", "type": "silver" }
+      ],
+      "nodes": [
+        { "id": "herb_t1_a", "x": 9, "y": 11, "kind": "herb", "table": "herbs" },
+        { "id": "ore_t1_b", "x": 60, "y": 17, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [{ "id": "gate_t1_water", "x": 30, "y": 28, "w": 5, "h": 1, "element": "WATER" }],
+      "covers": [{ "id": "cover_t1_a", "x": 52, "y": 21, "w": 7, "h": 6, "look": "rock" }],
+      "puzzles": [],
+      "springs": [{ "id": "spring_t1", "x": 7, "y": 24 }],
+      "npcs": [{ "id": "npc_t1_guide", "x": 27, "y": 24, "event": "event_draft_t1" }],
+      "lore": [
+        {
+          "id": "lore_t1_crack",
+          "x": 29,
+          "y": 12,
+          "textVi": "Mai rùa nứt thành ba mảng, biển nông xanh ngọc chảy qua các khe. Người xưa gọi đây là nơi con rùa thở."
+        }
+      ]
+    },
+    {
+      "id": "map_turtle_ridge",
+      "zoneId": "zone_turtle",
+      "nameVi": "Sống Lưng Rùa",
+      "corruption": 25,
+      "tile": 40,
+      "cols": 64,
+      "rows": 36,
+      "terrain": [
+        "~###################################################~###########",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#",
+        "~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~#######~~~~#",
+        "~~~~~~~~~~~~~~~~~~~~~~~#~~~~~~~~~~~~~~~##~~~~~~~~~~~#######~~~~~",
+        "~~~~~~~~~~~~~~~~~~~~~#~~~~~~~~~~~~~~~~~~~#~~~~~~~~~~#######~~~~~",
+        "###########~############~~~~~~~~~~~~~~~#####~~~~~~~~#######~~~~~",
+        "###.....#####################,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###~~~",
+        "##.......####################,,,,,,,,,,,,,,,,,,,,,,,,,,,,,###~~~",
+        ",,,,,,,,.####################sss,,,,,,,,,,,,,,,,,,,,,,,,,,###~~~",
+        ",,,,,,,,..##################Fsss,,,,,,,,,,,,,,,,,,,,,,,,,####~~~",
+        ",,,,,,,,..###############FFF^sss^s....................#######~~~",
+        ",,,,,,,,..########F#####F^^^^^^^^^F#######,,,,,,,,s,,########~~~",
+        ",,,,,,,,.#####FFFF#FFFFF#^^^^^^^^^^F#####s,,,,ssss^ssFF####...#~",
+        "##.,,,,,..##FF###~####F##^^^^^^^^^^^FFFFFsssss^^^^^^sssF###....#",
+        "##.,,,,,..#F##~~~~~~~FFFF^^^,,,,,^^^^^^^^^^^^^^^^^sssss#F##....#",
+        "##.,,,,,sss^^^^^^~^^^^F^^,,,,,,,,,,^^^^^^^^^^^^~^^^^s^^^^F#....#",
+        "##.,,,,,sss,,,,,,,,,,,,,,,,,,,,,,,,,,,^^^^^^~~~~~~~^^^^^^F#....#",
+        "##.,,,,,sss,,,,,,,,,,,,,,,,,,,^,,,,,,,,,,,,,^^^~^^^^^^^^^^F....#",
+        "#..,,,,,sss,,,,,,,,,,,,,,,,^^^^^^,,,,,,,,,,,,,,,,,,,^^^^sss,,,,,",
+        "#..,,,,,sss^^^^^^^^^^^^^^^^^^^^^^^^^,,,,,,,,,,,,,,,,,,,,sss,,,,,",
+        "##.......##F^^^^^^^^^^^^^^^^^^^^^^^^^F^^^^,,,,,,,,,,,,,,sss,,,,,",
+        "##......####FF^^^^^^^^^FF^^^^^^^^^FFFFFF^^^^^^^^^^,,,,,,sss,,,,,",
+        "###.....######FFFF#FFFF##FFFF#FFFF#FFF^^^^^^^^ssFF#FFFF#sss,,,,,",
+        "#FF....sFFF#######F##########F#######F^^^^^sFF####F#######.....~",
+        "###..........#################........,,,,,....................~",
+        "##.............###############........,,,,,....................~",
+        "##.............###############........,,,,,....................~",
+        "##.............###############........,,,,,...................~~",
+        "##.............####################...,,,,,...............###~~~",
+        "##.............#######################,,,,,##################~~~",
+        "####.........#########################,,,,,##################~~~",
+        "######################################,,,,,#####################",
+        "######################################,,,,,#####################",
+        "######################################,,,,,#####################",
+        "######################################,,,,,#####################",
+        "######################################,,,,,#####################"
+      ],
+      "spawn": { "x": 2, "y": 10 },
+      "spawns": [
+        { "id": "spawn_from_turtle_shore", "nameVi": "Từ Bờ Mai Nứt", "x": 1, "y": 10, "facing": "right" },
+        { "id": "spawn_from_turtle_crown", "nameVi": "Từ Ngọn Cây Mai", "x": 62, "y": 20, "facing": "left" },
+        { "id": "spawn_from_turtle_slide", "nameVi": "Từ Vực Sạt Lở", "x": 40, "y": 34, "facing": "up" }
+      ],
+      "portal": { "x": 3, "y": 13 },
+      "exits": [
+        {
+          "x": 0,
+          "y": 8,
+          "w": 1,
+          "h": 4,
+          "id": "exit_t2_w",
+          "to": "map_turtle_shore",
+          "facing": "left",
+          "kind": "trail",
+          "arriveX": 62,
+          "arriveY": 10,
+          "arrive": "spawn_from_turtle_ridge"
+        },
+        {
+          "x": 63,
+          "y": 18,
+          "w": 1,
+          "h": 4,
+          "id": "exit_t2_e",
+          "to": "map_turtle_crown",
+          "lock": "guardian",
+          "facing": "right",
+          "kind": "trail",
+          "arriveX": 1,
+          "arriveY": 16,
+          "arrive": "spawn_from_turtle_ridge"
+        },
+        {
+          "x": 38,
+          "y": 35,
+          "w": 4,
+          "h": 1,
+          "id": "exit_t2_s",
+          "to": "map_turtle_slide",
+          "facing": "down",
+          "kind": "trail",
+          "arriveX": 32,
+          "arriveY": 1,
+          "arrive": "spawn_from_turtle_ridge"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_t2_a",
+          "x": 33,
+          "y": 8,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t2_b",
+          "x": 52,
+          "y": 7,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_c",
+          "x": 38,
+          "y": 7,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_d",
+          "x": 46,
+          "y": 9,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_e",
+          "x": 3,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t2_f",
+          "x": 16,
+          "y": 16,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t2_g",
+          "x": 18,
+          "y": 19,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t2_h",
+          "x": 28,
+          "y": 19,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_i",
+          "x": 40,
+          "y": 15,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_j",
+          "x": 52,
+          "y": 16,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_k",
+          "x": 42,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t2_l",
+          "x": 34,
+          "y": 26,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_m",
+          "x": 46,
+          "y": 25,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_n",
+          "x": 60,
+          "y": 16,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t2_elite",
+          "x": 54,
+          "y": 20,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_fossil_snail"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        }
+      ],
+      "chests": [
+        { "id": "chest_t2_a", "x": 2, "y": 7, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t2_b", "x": 36, "y": 27, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t2_c", "x": 61, "y": 15, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_t2_hidden", "x": 12, "y": 28, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_t2_plateau", "x": 33, "y": 15, "table": "treasure_mountain", "type": "silver" }
+      ],
+      "nodes": [
+        { "id": "herb_t2_a", "x": 6, "y": 7, "kind": "herb", "table": "herbs" },
+        { "id": "ore_t2_b", "x": 61, "y": 23, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [{ "id": "gate_t2_earth", "x": 3, "y": 23, "w": 5, "h": 1, "element": "EARTH" }],
+      "covers": [{ "id": "cover_t2_a", "x": 8, "y": 26, "w": 8, "h": 6, "look": "canopy" }],
+      "puzzles": [],
+      "springs": [{ "id": "spring_t2", "x": 6, "y": 21 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_t2_head",
+          "x": 47,
+          "y": 6,
+          "textVi": "Đầu con rùa đá gối lên biển nông, mắt nhắm. Ai đi qua cũng nói khẽ, sợ nó tỉnh."
+        }
+      ]
+    },
+    {
+      "id": "map_turtle_crown",
+      "zoneId": "zone_turtle",
+      "nameVi": "Ngọn Cây Mai",
+      "corruption": 35,
+      "tile": 40,
+      "cols": 48,
+      "rows": 27,
+      "terrain": [
+        "~~~~~~~~~~~~~~####################~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~##~#,,,######,,,#~~##~~~~~~~~,,~~~",
+        "~~~~~~~~~~~~~~~#~,,,,######,,,,,,,,,,,,,,,,,,~~~",
+        "~~~~~~~~~~~~~~###,,,,######,,,,,,,,,,,,,,,,,~~~~",
+        "~~~~~~~~~~~~####,,,,,######,,,,,,,,,,,,,,,,,~~~~",
+        "~~~~~~~~~~~~~,,,,,,,,######,,,,,,,,,,~#,,,,,~~~~",
+        "~~~~~~~~~~~~~,,,,,,,,######cccc.,,,,#~~~,,,,,,,,",
+        "~~~~~~~~~~~#~,,,,,,,####F##sssss,,,,#~~~,,,,,,,,",
+        "~~~~~~~~~###,,,,,,,#FFFF#,ssssss,,,,###~,,,,,,,,",
+        "##~#########,,,,,c#F^^^^^^^sssss,,,,####,,,,,,,,",
+        "############~,,,,cF^^^^^^^^^^^,c,,,,##########,,",
+        "#############,,,sss^^^^^^^^^^^ssscc.############",
+        "#############,,,sss^^^^^^^^^^^ssscc.############",
+        "############,,,,sss^^^^^^^^^^^ssscc.############",
+        ",,,,,,,,,,,,,,,,sss^^^^^^^^^^^sssccc#########~~~",
+        ",,,,,,,,,,,,,,,,sss^^^^^^^^^^^ssscc.#########~~~",
+        ",,,,,,,,,,,,,,,,,,s^^^^^^^^^^^scccc..########~~~",
+        ",,,,,,,,,,,,,,,,,ccs^^sssss^^sccccc..########~##",
+        ",,~~~~~~~~##,,,,,ccc,,ssssssscccccc.,##~~~~~~~~~",
+        "~~~~~~~~~~~##..cccccccsssssccccccc..#~~~~~~~~~~~",
+        "~~~~~~~~~~~~##..ccccccccccccccccc..#~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~##..ccccccccccccccc..#~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~#~~~ccccccccccccc.,#~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~#####.c~~ccc~#c.####~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~~##################~~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~####################~~~~~~~~~~~~~~",
+        "~~~~~~~~~~~~~~####################~~~~~~~~~~~~~~"
+      ],
+      "spawn": { "x": 2, "y": 16 },
+      "spawns": [
+        {
+          "id": "spawn_from_darklamp_clock",
+          "nameVi": "Từ Phố Đồng Hồ Tắt",
+          "x": 46,
+          "y": 8,
+          "facing": "left"
+        },
+        { "id": "spawn_from_turtle_ridge", "nameVi": "Từ Sống Lưng Rùa", "x": 1, "y": 16, "facing": "right" }
+      ],
+      "portal": { "x": 5, "y": 14 },
+      "exits": [
+        {
+          "x": 0,
+          "y": 14,
+          "w": 1,
+          "h": 4,
+          "id": "exit_t3_w",
+          "to": "map_turtle_ridge",
+          "facing": "left",
+          "kind": "trail",
+          "arriveX": 62,
+          "arriveY": 20,
+          "arrive": "spawn_from_turtle_crown"
+        },
+        {
+          "x": 47,
+          "y": 6,
+          "w": 1,
+          "h": 4,
+          "id": "exit_t3_e",
+          "to": "map_darklamp_clock",
+          "lock": "guardian",
+          "facing": "right",
+          "kind": "trail",
+          "arriveX": 1,
+          "arriveY": 12,
+          "arrive": "spawn_from_turtle_crown"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_t3_a",
+          "x": 29,
+          "y": 6,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t3_b",
+          "x": 32,
+          "y": 9,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t3_c",
+          "x": 34,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t3_d",
+          "x": 33,
+          "y": 17,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] }
+          ]
+        },
+        {
+          "id": "g_t3_e",
+          "x": 29,
+          "y": 21,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_shale_lizard"] },
+            { "weight": 2, "enemies": ["enemy_shale_lizard", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t3_f",
+          "x": 24,
+          "y": 23,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t3_g",
+          "x": 18,
+          "y": 21,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t3_h",
+          "x": 17,
+          "y": 10,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t3_boss",
+          "x": 24,
+          "y": 14,
+          "kind": "boss",
+          "pool": [
+            { "weight": 1, "enemies": ["enemy_rooted_colossus", "enemy_pebble_mole", "enemy_root_crawler"] }
+          ],
+          "gift": { "item_adv_exp_medium": 3, "item_potion_battle": 2 },
+          "table": "boss_mountain"
+        }
+      ],
+      "chests": [
+        { "id": "chest_t3_boss", "x": 24, "y": 18, "table": "chest_gold_mountain", "type": "gold" },
+        { "id": "chest_t3_hidden", "x": 31, "y": 20, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_t3_a", "x": 19, "y": 22, "table": "chest_wood_mountain", "type": "wood" }
+      ],
+      "nodes": [],
+      "gates": [],
+      "covers": [{ "id": "cover_t3_a", "x": 29, "y": 19, "w": 7, "h": 5, "look": "canopy" }],
+      "puzzles": [],
+      "springs": [{ "id": "spring_t3", "x": 14, "y": 19 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_t3_tree",
+          "x": 13,
+          "y": 8,
+          "textVi": "Cây cổ mọc trên mai rùa từ trước khi có tên gọi. Rễ nó đã xuyên qua đá, và đá giờ đang lắng nghe rễ."
+        }
+      ]
+    },
+    {
+      "id": "map_turtle_fossil",
+      "zoneId": "zone_turtle",
+      "nameVi": "Hốc Hóa Thạch",
+      "corruption": 45,
+      "tile": 40,
+      "cols": 72,
+      "rows": 40,
+      "terrain": [
+        "#####~######,,,,,~~~~######################~~~~#########################",
+        "#####~######,,,,,~~~~######################~~~~#########################",
+        "#####~######,,,,#~~~~######################~~~~#########################",
+        "############,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,##############",
+        "############,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#############",
+        "############,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#############",
+        "############,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,#############",
+        "##############,,###,,,,,,,,,,,,,,,,,,,sssss,,#,,###,,,,,,,,#############",
+        "#########################,,,,,#####FFFsssssFFF########,,,,,#############",
+        "#########################,,,,,###FFFFFsssssFFFFF######,,,,,#############",
+        "#########################,,,,,#FFFF##.sssss...FFFF####,,,,,#############",
+        "#########################,,,,,FFFF#...,,,,,....FFFF##.,,,,,#############",
+        "########################.,,,,#FF#.....,,,,,,,,,.#FFF#.,,,,,#############",
+        "#######################..,,,,,##......,,,,,,,,,..#FFF.,,,,,#############",
+        "#######################..,,,,,........,,,,,,,,,...#FF.,,,,,#############",
+        "######################...,,,,,........,,,,,,,,,...#FFF......############",
+        "#####################......,,.........,,,,,,,,,.....FF#......###########",
+        "#####################.....,,..............,,,,,.....#FF#.....###########",
+        "####################......,,..############,,,,,.....#FF#......##########",
+        "####################......,,..############,,,,,.....#FF#......##########",
+        "####################......,,..############,,,,,.....#FF.......##########",
+        "####################......,,..############,,,,,.....#FF.......##########",
+        "###################...................,,,,,,,,,.....##FF......##########",
+        "###################...................,,,,,,,,,......FF.......##########",
+        "###################...................,,,,,,,,,......FF.......##########",
+        "###################...................,,,,,..Fs...sFFFF.......##########",
+        "####################......#F..........,,,,,FF^^^^^^^^FF.......##########",
+        "####################......#F..........,,,,#F^^^^^^^^^FF......###########",
+        "####################......#FF.........,,,,#F^^^^^^^^^F#......###########",
+        "#####################......FFF........,,,,#F^^^^^^^^^F......############",
+        "######################.....#FF#.......,,,,#F^^^^^^^^^F.....#############",
+        "#######################.....FFF.......,,,,,F^^^^^^^^^F....,#############",
+        "#######################......FFF......,,,,,F^^^^^^^^^F....##############",
+        "#######################......#FFFF#...,,,,,F^^^^^^^^^F....##############",
+        "#######################.........#FF#..,,#,,FFFFFFFFFFF##################",
+        "########################........#FFFFFFF#FFFFFFF########################",
+        "########################........###FFFFFFFFFFF##########################",
+        "#########################........#######F###############################",
+        "##########################.......#######################################",
+        "########################################################################"
+      ],
+      "spawn": { "x": 14, "y": 2 },
+      "spawns": [
+        { "id": "spawn_from_turtle_shore", "nameVi": "Từ Bờ Mai Nứt", "x": 14, "y": 1, "facing": "down" }
+      ],
+      "portal": { "x": 18, "y": 4 },
+      "exits": [
+        {
+          "x": 12,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "id": "exit_t4_n",
+          "to": "map_turtle_shore",
+          "facing": "up",
+          "kind": "trail",
+          "arriveX": 14,
+          "arriveY": 34,
+          "arrive": "spawn_from_turtle_fossil"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_t4_a",
+          "x": 25,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t4_b",
+          "x": 20,
+          "y": 22,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t4_c",
+          "x": 21,
+          "y": 27,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t4_d",
+          "x": 26,
+          "y": 32,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] }
+          ]
+        },
+        {
+          "id": "g_t4_e",
+          "x": 55,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_shale_lizard"] },
+            { "weight": 2, "enemies": ["enemy_shale_lizard", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t4_f",
+          "x": 60,
+          "y": 22,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t4_g",
+          "x": 58,
+          "y": 28,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t4_h",
+          "x": 54,
+          "y": 33,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t4_i",
+          "x": 30,
+          "y": 5,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t4_j",
+          "x": 33,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] }
+          ]
+        },
+        {
+          "id": "g_t4_k",
+          "x": 48,
+          "y": 19,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_shale_lizard"] },
+            { "weight": 2, "enemies": ["enemy_shale_lizard", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t4_l",
+          "x": 33,
+          "y": 29,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t4_elite",
+          "x": 35,
+          "y": 27,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_pebble_mole"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        },
+        {
+          "id": "g_t4_boss",
+          "x": 40,
+          "y": 32,
+          "kind": "subboss",
+          "corruption": 4,
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_cliff_rhino"] }],
+          "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
+        },
+        {
+          "id": "g_t4_night",
+          "x": 30,
+          "y": 23,
+          "kind": "special",
+          "when": "night",
+          "pool": [{ "weight": 1, "enemies": ["enemy_chimera_quakeback"] }]
+        },
+        {
+          "id": "g_t4_mut",
+          "x": 45,
+          "y": 11,
+          "kind": "mutant",
+          "element2": "WATER",
+          "pool": [{ "weight": 1, "enemies": ["enemy_shale_lizard"] }]
+        }
+      ],
+      "chests": [
+        { "id": "chest_t4_a", "x": 22, "y": 16, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t4_b", "x": 58, "y": 18, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_t4_hidden", "x": 22, "y": 29, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_t4_c", "x": 40, "y": 4, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t4_vault", "x": 50, "y": 31, "table": "chest_gold_mountain", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_t4_a", "x": 27, "y": 6, "kind": "herb", "table": "herbs" },
+        { "id": "ore_t4_b", "x": 57, "y": 30, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [{ "id": "gate_t4_vault", "x": 46, "y": 25, "w": 5, "h": 1, "element": "EARTH" }],
+      "covers": [{ "id": "cover_t4_a", "x": 20, "y": 26, "w": 6, "h": 6, "look": "rock" }],
+      "puzzles": [
+        { "id": "puzzle_t4_a", "x": 30, "y": 15, "element": "EARTH", "gate": "gate_t4_vault" },
+        { "id": "puzzle_t4_b", "x": 51, "y": 16, "element": "EARTH", "gate": "gate_t4_vault" }
+      ],
+      "springs": [{ "id": "spring_t4", "x": 57, "y": 24 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_t4_bones",
+          "x": 36,
+          "y": 23,
+          "textVi": "Bộ xương đá vảy nằm đó lâu đến mức rêu mọc lên thành tên. Người xưa bảo đó là con rùa đầu tiên."
+        },
+        {
+          "id": "lore_t4_vault",
+          "x": 46,
+          "y": 28,
+          "textVi": "Trong hầm, những mảnh vảy xếp thành vòng. Mỗi mảnh khắc một mùa đã trôi qua."
+        }
+      ]
+    },
+    {
+      "id": "map_turtle_slide",
+      "zoneId": "zone_turtle",
+      "nameVi": "Vực Sạt Lở",
+      "corruption": 55,
+      "tile": 40,
+      "cols": 72,
+      "rows": 40,
+      "terrain": [
+        "##############################,,,,,#FFFFFFFFF###########################",
+        "###########F##################,,,,,#FFFFFFFFF###########################",
+        "######FFFFF#FFFFF############,,,,,,#FFFFFFFFF###########################",
+        "####F,^^^^^^^^^^^FFsssss,,,,,,,,,,,#FFFFFFFFF###########################",
+        "###F^^^^^^^^^^^^^^^sssss,,,,,,,,,,,#FFFFFFFFF##############,.......#####",
+        "##F#^^^^^^^^^^^^^^^sssss,,,,,,,,,,,#FFFFFFFFFF############...,,,,,.#####",
+        "#F##^^^^^^^^^^^^^^^sssss,,,,,,,,,,,#FFFFFFFFFF########......,,,,,,.#####",
+        "##F#^^^^^^^^^^^^^^^sssss,,,,,,,,,,,##FFFFFFFFF#######.......,,,,,,.#####",
+        "###F^^^^^^^^^^^sssssssss^FFFFF#######FFFFFFFFF######.......,,,,,,,.#####",
+        "####F,^^^^^^^^^sssss^^^^^^^^^^FF#####FFFFFFFFF#####.......,,,,,,,,,#####",
+        "######FFFFF#FFFsssss^^^^^^^^^^^^F####FFFFFFFFF##..........,,,,,,,.######",
+        "###########F###sssss^^^^^^^^^^^^#F###FFFFFFFFF,...........,,,,,,,.######",
+        "##############Fsssss^^^^^^^^^^^^##F###FFFFFFF............,,,,,,,..F#####",
+        "###############F^^^^^^^^^^^^^^^^#F####FFFFFF............,,,,,,,..F#F####",
+        "################F#ssss^^^^^^^^^^F#####FFFFFF............,,,,,,,.F###F###",
+        "##############F##sssss^^^^^^^^FF######FFFFFF........~~..,,,,,,,,#####F##",
+        "#########FFFFF#F,sssss,F#FFFFF########FFFFFF......~~~~~.,,,,,,..F###F###",
+        "#######F,^^^^^^^^sssss##F#############FFFFFF.....~~~~~~~,,,,,....F#F####",
+        "######F^^^^^^^^^^sssssF###############FFFFFF......~~~~~.,,,,,.....F#####",
+        "#####F#^^^^^^^^^^^^^^^#F##############FFFFFFF,,.....~.................##",
+        "####F##^^^^^^^^^^^^^^^^#F##############FFFFFF,,.......................##",
+        "#####F#^^^^^^^^^^^^^^^^,###############FFFFFF,,.......................##",
+        "######F^^^^^^^^^^^^sssss###########,.,,,,=====,,,,,,,,,...............##",
+        "#######F,^^^^^^^^^^sssss###F####,,,,,,,,,=====,,,,,,,,,,..............##",
+        "#########FFFFF#FFFFsssssFFF#FFF,,sss,,,,,=====,,,,,,,,,,,.............##",
+        "##############F####sssss^^^^^^^,,sss,,,,,=====,,,,,,,,,,,.............##",
+        "###################sssss^^^^^^^,,sss,,,,,=====,,,,,,,,,,,,,,,,,.......##",
+        "##################F^^^^^^^^^^^^,,sss,,,,,FFFFFFFFF,,,,,,,,,,,,,.......##",
+        "#################F#^^^^^^^^^^^^,,sss,F#FFFFFFFFFFFFF,,,,,,,,,,,......###",
+        "##################F^^^^^^^^^^^^^^^^^F##FFFFFFFFFFFFF,,,,,,,,,,,......###",
+        "###################F^^^^^^^^^^^^^^^F###FFFFFFFFFFFFFF,,,,,,,,,,.....####",
+        "####################FF^^^^^^^^^^^FF####FFFFFFFFFFFFFFFFFF...........####",
+        "######################FFFFF#FFFFF#######FFFFFFFFFFFFFFFFFF#####....#####",
+        "###########################F##############FFFFFFFFFFFFFFFFF#############",
+        "###########################################FFFFFFFFFFFFFFFF#############",
+        "############################################FFFFFFFFFFFFFFFF############",
+        "##############################################FFFFFFFFFFFFFF############",
+        "###############################################FFFFFFFFFFFFF############",
+        "###############################################FFFFFFFFFFFFF############",
+        "################################################FFFFFFFFFFFF############"
+      ],
+      "spawn": { "x": 32, "y": 2 },
+      "spawns": [
+        { "id": "spawn_from_turtle_ridge", "nameVi": "Từ Sống Lưng Rùa", "x": 32, "y": 1, "facing": "down" }
+      ],
+      "portal": { "x": 26, "y": 3 },
+      "exits": [
+        {
+          "x": 30,
+          "y": 0,
+          "w": 4,
+          "h": 1,
+          "id": "exit_t5_n",
+          "to": "map_turtle_ridge",
+          "facing": "up",
+          "kind": "trail",
+          "arriveX": 40,
+          "arriveY": 34,
+          "arrive": "spawn_from_turtle_slide"
+        }
+      ],
+      "props": [],
+      "groups": [
+        {
+          "id": "g_t5_a",
+          "x": 10,
+          "y": 4,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t5_b",
+          "x": 16,
+          "y": 5,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t5_c",
+          "x": 24,
+          "y": 11,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t5_d",
+          "x": 20,
+          "y": 13,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] }
+          ]
+        },
+        {
+          "id": "g_t5_e",
+          "x": 10,
+          "y": 21,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_shale_lizard"] },
+            { "weight": 2, "enemies": ["enemy_shale_lizard", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t5_f",
+          "x": 18,
+          "y": 20,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t5_g",
+          "x": 24,
+          "y": 30,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_pebble_mole"] },
+            { "weight": 2, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_pebble_mole", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t5_h",
+          "x": 21,
+          "y": 28,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_fossil_snail"] },
+            { "weight": 2, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] },
+            { "weight": 1, "enemies": ["enemy_fossil_snail", "enemy_cairn_spirit"] }
+          ]
+        },
+        {
+          "id": "g_t5_i",
+          "x": 30,
+          "y": 29,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t5_j",
+          "x": 55,
+          "y": 14,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_cairn_spirit"] },
+            { "weight": 2, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] },
+            { "weight": 1, "enemies": ["enemy_cairn_spirit", "enemy_pebble_mole"] }
+          ]
+        },
+        {
+          "id": "g_t5_k",
+          "x": 63,
+          "y": 22,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_shale_lizard"] },
+            { "weight": 2, "enemies": ["enemy_shale_lizard", "enemy_shale_lizard"] }
+          ]
+        },
+        {
+          "id": "g_t5_l",
+          "x": 50,
+          "y": 25,
+          "kind": "normal",
+          "pool": [
+            { "weight": 3, "enemies": ["enemy_root_crawler"] },
+            { "weight": 2, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] },
+            { "weight": 1, "enemies": ["enemy_root_crawler", "enemy_fossil_snail"] }
+          ]
+        },
+        {
+          "id": "g_t5_elite",
+          "x": 50,
+          "y": 21,
+          "kind": "elite",
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_root_crawler"] }],
+          "gift": { "item_adv_exp_small": 4, "item_potion_mana": 2 }
+        },
+        {
+          "id": "g_t5_boss",
+          "x": 62,
+          "y": 28,
+          "kind": "subboss",
+          "corruption": 4,
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_cliff_rhino"] }],
+          "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 }
+        },
+        {
+          "id": "g_t5_rain",
+          "x": 57,
+          "y": 10,
+          "kind": "special",
+          "when": "rain",
+          "pool": [{ "weight": 1, "enemies": ["enemy_chimera_quakeback"] }]
+        },
+        {
+          "id": "g_t5_mut",
+          "x": 26,
+          "y": 13,
+          "kind": "mutant",
+          "element2": "WATER",
+          "pool": [{ "weight": 1, "enemies": ["enemy_pebble_mole"] }]
+        }
+      ],
+      "chests": [
+        { "id": "chest_t5_a", "x": 8, "y": 3, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t5_b", "x": 63, "y": 5, "table": "chest_wood_mountain", "type": "wood" },
+        { "id": "chest_t5_c", "x": 27, "y": 11, "table": "treasure_mountain", "type": "silver" },
+        { "id": "chest_t5_hidden", "x": 8, "y": 20, "table": "treasure_mountain", "type": "hidden" },
+        { "id": "chest_t5_gold", "x": 64, "y": 29, "table": "chest_gold_mountain", "type": "gold" }
+      ],
+      "nodes": [
+        { "id": "herb_t5_a", "x": 22, "y": 12, "kind": "herb", "table": "herbs" },
+        { "id": "ore_t5_b", "x": 57, "y": 31, "kind": "ore", "table": "ore_vein" }
+      ],
+      "gates": [],
+      "covers": [{ "id": "cover_t5_a", "x": 6, "y": 18, "w": 6, "h": 4, "look": "rock" }],
+      "puzzles": [],
+      "springs": [{ "id": "spring_t5", "x": 14, "y": 22 }],
+      "npcs": [],
+      "lore": [
+        {
+          "id": "lore_t5_cliff",
+          "x": 30,
+          "y": 5,
+          "textVi": "Vực này mở ra trong một đêm, khi mai rùa trở mình. Bốn bậc thềm phía tây là phần còn lại của sườn cũ."
+        },
+        {
+          "id": "lore_t5_post",
+          "x": 58,
+          "y": 30,
+          "textVi": "Cột mốc nghiêng chỉ về phía biển, như thể mặt đất vẫn đang trượt dần về đó."
         }
       ]
     }

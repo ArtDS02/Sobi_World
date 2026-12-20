@@ -82,6 +82,18 @@
       "maps": ["map_storm_landing", "map_storm_isles", "map_storm_eyrie"],
       "levels": [20, 30],
       "branches": ["map_storm_nest", "map_storm_rods"]
+    },
+    {
+      "id": "zone_turtle",
+      "nameVi": "Đảo Mai Rùa",
+      "descVi": "Đi dọc vết nứt trên mai Quy Sơn đến gốc cổ thụ.",
+      "fromWorldLevel": 16,
+      "requiresCleared": "zone_coast",
+      "backdrop": "bg_battle_turtle",
+      "arena": { "normal": "bg_battle_turtle", "boss": "bg_battle_turtle_boss" },
+      "maps": ["map_turtle_shore", "map_turtle_ridge", "map_turtle_crown"],
+      "levels": [20, 30],
+      "branches": ["map_turtle_fossil", "map_turtle_slide"]
     }
   ],
   "tables": {
@@ -471,6 +483,15 @@
       "id": "event_draft_s4",
       "nameVi": "Người chăn heo mây",
       "textVi": "Nghe tiếng ngáy ngắn nhất chứ? Con bé ấy luôn biết gió sắp trở chiều.",
+      "healPct": 0.1,
+      "damagePct": 0,
+      "exp": 0,
+      "table": null
+    },
+    {
+      "id": "event_draft_t1",
+      "nameVi": "Người dò khe mai",
+      "textVi": "Chỗ nào đá ấm là chỗ có rễ cây. Cứ men theo đó mà lên.",
       "healPct": 0.1,
       "damagePct": 0,
       "exp": 0,

@@ -1563,6 +1563,212 @@
       ],
       "iq": 0.88,
       "art": "enemy_storm_yak"
+    },
+    {
+      "id": "enemy_cairn_spirit",
+      "nameVi": "Hồn Đá Chồng",
+      "element": "LIGHT",
+      "stats": {
+        "hp": 741,
+        "mp": 60,
+        "atk": 54,
+        "def": 13,
+        "matk": 81,
+        "mdef": 17,
+        "spd": 12,
+        "acc": 100,
+        "eva": 10,
+        "crit": 5
+      },
+      "skills": ["skill_e_rune_beam", "skill_e_holy_ward"],
+      "exp": 19.5,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_cairn_spirit"
+    },
+    {
+      "id": "enemy_chimera_quakeback",
+      "nameVi": "Lưng Địa Chấn",
+      "element": "EARTH",
+      "tags": ["elite", "umbraflux"],
+      "stats": {
+        "hp": 1755,
+        "mp": 100,
+        "atk": 94,
+        "def": 35,
+        "matk": 65,
+        "mdef": 27,
+        "spd": 9,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_boulder_toss"],
+      "exp": 40.9,
+      "coins": 26,
+      "drops": [
+        { "itemId": "item_mountain_ore", "chance": 0.24, "min": 1, "max": 2 },
+        { "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }
+      ],
+      "iq": 0.92,
+      "art": "enemy_chimera_quakeback"
+    },
+    {
+      "id": "enemy_cliff_rhino",
+      "nameVi": "Tê Giác Vách Đá",
+      "element": "EARTH",
+      "tags": ["elite"],
+      "stats": {
+        "hp": 1415,
+        "mp": 100,
+        "atk": 81,
+        "def": 30,
+        "matk": 56,
+        "mdef": 23,
+        "spd": 8,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_boulder_toss"],
+      "exp": 33,
+      "coins": 21,
+      "drops": [
+        { "itemId": "item_mountain_ore", "chance": 0.24, "min": 1, "max": 2 },
+        { "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }
+      ],
+      "iq": 0.88,
+      "art": "enemy_cliff_rhino"
+    },
+    {
+      "id": "enemy_fossil_snail",
+      "nameVi": "Ốc Hóa Thạch",
+      "element": "METAL",
+      "stats": {
+        "hp": 898,
+        "mp": 60,
+        "atk": 58,
+        "def": 16,
+        "matk": 81,
+        "mdef": 16,
+        "spd": 13,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_metal_claw", "skill_e_iron_shell"],
+      "exp": 21,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_fossil_snail"
+    },
+    {
+      "id": "enemy_pebble_mole",
+      "nameVi": "Chuột Chũi Sỏi",
+      "element": "EARTH",
+      "stats": {
+        "hp": 741,
+        "mp": 60,
+        "atk": 54,
+        "def": 13,
+        "matk": 81,
+        "mdef": 17,
+        "spd": 12,
+        "acc": 100,
+        "eva": 10,
+        "crit": 5
+      },
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge"],
+      "exp": 19.5,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_pebble_mole"
+    },
+    {
+      "id": "enemy_root_crawler",
+      "nameVi": "Rễ Bò",
+      "element": "NATURE",
+      "stats": {
+        "hp": 1070,
+        "mp": 60,
+        "atk": 72,
+        "def": 28,
+        "matk": 50,
+        "mdef": 21,
+        "spd": 7,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_vine_lash", "skill_e_poison_spore"],
+      "exp": 20.2,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_root_crawler"
+    },
+    {
+      "id": "enemy_rooted_colossus",
+      "nameVi": "Cự Thạch Mọc Rễ",
+      "element": "EARTH",
+      "tags": ["boss", "umbraflux"],
+      "stats": {
+        "hp": 4485,
+        "mp": 280,
+        "atk": 90,
+        "def": 23,
+        "matk": 98,
+        "mdef": 23,
+        "spd": 12,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge", "skill_e_boulder_toss"],
+      "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
+      "statusImmune": ["doom"],
+      "phases": [
+        {
+          "hpBelow": 0.5,
+          "addSkills": ["skill_e_seal_quake"],
+          "statuses": [{ "status": "atkUp", "turns": 3 }]
+        }
+      ],
+      "exp": 225,
+      "coins": 150,
+      "drops": [
+        { "itemId": "item_mountain_ore", "chance": 1, "min": 2, "max": 3 },
+        { "itemId": "item_ancient_cog", "chance": 0.5, "min": 1, "max": 1 }
+      ],
+      "boss": true,
+      "iq": 0.97,
+      "art": "enemy_rooted_colossus"
+    },
+    {
+      "id": "enemy_shale_lizard",
+      "nameVi": "Thằn Lằn Phiến",
+      "element": "EARTH",
+      "stats": {
+        "hp": 898,
+        "mp": 60,
+        "atk": 58,
+        "def": 16,
+        "matk": 81,
+        "mdef": 16,
+        "spd": 13,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_rock_slam", "skill_e_tusk_charge"],
+      "exp": 21,
+      "coins": 12,
+      "drops": [{ "itemId": "item_mountain_ore", "chance": 0.2, "min": 1, "max": 2 }],
+      "iq": 0.78,
+      "art": "enemy_shale_lizard"
     }
   ]
 }

@@ -17,12 +17,18 @@
     "map_storm_isles",
     "map_storm_eyrie",
     "map_storm_nest",
-    "map_storm_rods"
+    "map_storm_rods",
+    "map_turtle_shore",
+    "map_turtle_ridge",
+    "map_turtle_crown",
+    "map_turtle_fossil",
+    "map_turtle_slide"
   ],
   "zones": [
     "zone_darklamp",
     "zone_sleepless",
-    "zone_storm"
+    "zone_storm",
+    "zone_turtle"
   ],
   "enemies": [
     "enemy_bell_angler",
@@ -52,13 +58,22 @@
     "enemy_kite_ray",
     "enemy_rod_crane",
     "enemy_spark_squirrel",
-    "enemy_storm_yak"
+    "enemy_storm_yak",
+    "enemy_cairn_spirit",
+    "enemy_chimera_quakeback",
+    "enemy_cliff_rhino",
+    "enemy_fossil_snail",
+    "enemy_pebble_mole",
+    "enemy_root_crawler",
+    "enemy_rooted_colossus",
+    "enemy_shale_lizard"
   ],
   "events": [
     "event_draft_l1",
     "event_draft_l2",
     "event_draft_v4",
-    "event_draft_s4"
+    "event_draft_s4",
+    "event_draft_t1"
   ],
   "connections": {
     "map_ruins_hall": {
@@ -262,6 +277,166 @@
     "map_coast_cove": {
       "restore": [
         [
+          41,
+          11,
+          "#"
+        ],
+        [
+          42,
+          11,
+          "#"
+        ],
+        [
+          43,
+          11,
+          "#"
+        ],
+        [
+          44,
+          11,
+          "#"
+        ],
+        [
+          45,
+          11,
+          "#"
+        ],
+        [
+          46,
+          11,
+          "#"
+        ],
+        [
+          47,
+          11,
+          "#"
+        ],
+        [
+          47,
+          12,
+          "#"
+        ],
+        [
+          48,
+          12,
+          "#"
+        ],
+        [
+          49,
+          12,
+          "#"
+        ],
+        [
+          50,
+          12,
+          "#"
+        ],
+        [
+          51,
+          12,
+          "#"
+        ],
+        [
+          51,
+          13,
+          "#"
+        ],
+        [
+          52,
+          13,
+          "#"
+        ],
+        [
+          53,
+          13,
+          "#"
+        ],
+        [
+          53,
+          14,
+          "#"
+        ],
+        [
+          54,
+          14,
+          "#"
+        ],
+        [
+          54,
+          15,
+          "#"
+        ],
+        [
+          55,
+          15,
+          "#"
+        ],
+        [
+          56,
+          15,
+          "#"
+        ],
+        [
+          63,
+          15,
+          "#"
+        ],
+        [
+          56,
+          16,
+          "#"
+        ],
+        [
+          57,
+          16,
+          "#"
+        ],
+        [
+          63,
+          16,
+          "#"
+        ],
+        [
+          57,
+          17,
+          "#"
+        ],
+        [
+          58,
+          17,
+          "#"
+        ],
+        [
+          59,
+          17,
+          "#"
+        ],
+        [
+          60,
+          17,
+          "#"
+        ],
+        [
+          61,
+          17,
+          "#"
+        ],
+        [
+          62,
+          17,
+          "#"
+        ],
+        [
+          63,
+          17,
+          "#"
+        ],
+        [
+          63,
+          18,
+          "#"
+        ],
+        [
           12,
           31,
           "#"
@@ -273,7 +448,8 @@
         ]
       ],
       "spawns": [
-        "spawn_from_coast_whirl"
+        "spawn_from_coast_whirl",
+        "spawn_from_turtle_shore"
       ]
     }
   }
