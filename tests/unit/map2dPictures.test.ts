@@ -83,3 +83,17 @@ it('warms incrementally and clears previous pixels before reusing the canvas', (
   expect(masks.warm(keys, 0)).toBe(1);
   expect(createElement).toHaveBeenCalledTimes(2);
 });
+
+it('retains alpha in pixel order and leaves shared storage intact', () => {
+  const source = [9, 8, 7, 0, 6, 5, 4, 120, 3, 2, 1, 255, 0, 0, 0, 17];
+  const backing = new Uint8ClampedArray([88, ...source, 77]);
+  const reads = [new Uint8ClampedArray(source), backing.subarray(1, 17)];
+  const context = { clearRect() {}, drawImage() {}, getImageData: () => ({ data: reads.shift() }) };
+  vi.stubGlobal('document', { createElement: () => ({ width: 2, height: 2, getContext: () => context }) });
+  const textures = { exists: () => true, get: () => ({ getSourceImage: () => ({ width: 2, height: 2 }) }) };
+  const masks = new AlphaMasks(textures as unknown as ConstructorParameters<typeof AlphaMasks>[0]);
+  for (const id of ['private', 'shared']) {
+    expect([0, 1, 2, 3].map(i => masks.at(id, i % 2, Math.floor(i / 2)))).toEqual([0, 120, 255, 17]);
+  }
+  expect([...backing]).toEqual([88, ...source, 77]);
+});

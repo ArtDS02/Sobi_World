@@ -4,6 +4,21 @@
 // before the party first walks into a piece. Phaser and DOM only (the dev pilot and the trial page).
 import type * as Phaser from 'phaser';
 
+// Readback gives us private RGBA data. Compact alpha in place, then shrink
+// its backing store instead of leaving the four-channel copy for the next GC.
+// Keep the original copy path for older runtimes or views of a larger buffer.
+function takeAlpha(rgba: Uint8ClampedArray): Uint8Array {
+  const length = rgba.length / 4;
+  const buffer = rgba.buffer as ArrayBuffer & { transferToFixedLength?: (size: number) => ArrayBuffer };
+  if (buffer?.transferToFixedLength && rgba.byteOffset === 0 && buffer.byteLength === rgba.byteLength) {
+    for (let i = 0; i < length; i++) rgba[i] = rgba[i * 4 + 3]!;
+    return new Uint8Array(buffer.transferToFixedLength(length));
+  }
+  const a = new Uint8Array(length);
+  for (let i = 0; i < length; i++) a[i] = rgba[i * 4 + 3]!;
+  return a;
+}
+
 interface Mask {
   w: number;
   h: number;
@@ -61,10 +76,7 @@ export class AlphaMasks {
         ctx.clearRect(0, 0, image.width, image.height);
         ctx.drawImage(image, 0, 0);
         const rgba = ctx.getImageData(0, 0, image.width, image.height).data;
-        // Only the alpha is kept (a quarter of the memory).
-        const a = new Uint8Array(image.width * image.height);
-        for (let i = 0; i < a.length; i += 1) a[i] = rgba[i * 4 + 3]!;
-        made = { w: image.width, h: image.height, a };
+        made = { w: image.width, h: image.height, a: takeAlpha(rgba) };
       }
     }
     this.masks.set(key, made);
@@ -77,6 +89,7 @@ export class AlphaMasks {
     this.masks.clear();
     this.queue = undefined;
     this.cursor = 0;
+    if (this.scratch) this.scratch.width = this.scratch.height = 0;
     this.scratch = null;
   }
 }

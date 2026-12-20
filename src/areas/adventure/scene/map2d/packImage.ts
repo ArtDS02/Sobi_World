@@ -5,8 +5,8 @@ import * as Phaser from 'phaser';
 import { trialMap } from '../../logic/config/reviewScope';
 
 type Matrix = Phaser.GameObjects.Components.TransformMatrix;
-// Phaser's JS renderer uses the camera's computed matrix, omitted from its public typings.
-type Camera = Phaser.Cameras.Scene2D.Camera & { readonly matrix: Matrix };
+// Phaser's JS renderer uses the camera's matrix and rotation, omitted from its public typings.
+type Camera = Phaser.Cameras.Scene2D.Camera & { readonly matrix: Matrix; readonly rotation: number };
 // In Phaser 3 the public transform getters box four numbers on each draw.
 // Read their backing values when available, retaining the public API fallback.
 type TransformValues = {
@@ -21,6 +21,26 @@ const tint = Phaser.Renderer.WebGL.Utils.getTintAppendFloatAlpha;
 const corners = [0, 1, 2, 0, 2, 3];
 
 class PackImage extends Phaser.GameObjects.Image {
+  // The camera manager filters render flags but still queues off-screen images.
+  // Only cull untrimmed, axis-aligned quads in ordinary map coordinates. The
+  // padding covers worldView rounding and pixel snapping at the current zoom.
+  willRender(camera: Phaser.Cameras.Scene2D.Camera): boolean {
+    if (!super.willRender(camera)) return false;
+    if (this.parentContainer || this.rotation || this.hasPostPipeline || this.isCropped ||
+        this.flipX || this.flipY || this.frame.trimmed || this.scrollFactorX !== 1 || this.scrollFactorY !== 1 ||
+        (camera as Camera).rotation || camera.shakeEffect.isRunning || camera.originX !== 0.5 || camera.originY !== 0.5) return true;
+    const src = this as PackImage & TransformValues;
+    const sx = src._scaleX ?? src.scaleX;
+    const sy = src._scaleY ?? src.scaleY;
+    if (sx <= 0 || sy <= 0) return true;
+    const left = src.x - (src._displayOriginX ?? src.displayOriginX) * sx;
+    const top = src.y - (src._displayOriginY ?? src.displayOriginY) * sy;
+    const view = camera.worldView;
+    const margin = 2 + 2 / Math.min(camera.zoomX, camera.zoomY);
+    return left <= view.x + view.width + margin && left + src.width * sx >= view.x - margin &&
+      top <= view.y + view.height + margin && top + src.height * sy >= view.y - margin;
+  }
+
   renderWebGL(renderer: Phaser.Renderer.WebGL.WebGLRenderer, src: PackImage & TransformValues, camera: Camera, parent?: Matrix) {
     camera.addToRenderList(src);
     const pipe = this.pipeline as Phaser.Renderer.WebGL.Pipelines.MultiPipeline;
