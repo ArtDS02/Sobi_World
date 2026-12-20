@@ -38,7 +38,11 @@ export function trialGroup(group: Group, zoneId: string, mapId: string): Group {
     if (row.enemies.length !== 2 || row.enemies[0] !== row.enemies[1]) return row;
     return { ...row, enemies: [row.enemies[0]!, ally] };
   });
-  if (group.id === 'g_t5_boss') return { ...group, corruption: 3, pool };
+  // Use the regular subboss rank for endurance encounters instead of
+  // stacking extra corruption on top of the rank's 2.6x HP multiplier.
+  if (['g_l5_boss', 'g_v4_boss', 'g_v5_boss', 'g_t4_boss', 'g_t5_boss'].includes(group.id)) {
+    return { ...group, corruption: 3, pool };
+  }
   return { ...group, pool };
 }
 

@@ -516,6 +516,7 @@
 - 20/12 22:42 · DỪNG đợt 15 tại dot-codex-20261220-15 sau khi chấm RTX 3050. NGHIEM-THU.md và summary.json ghi 29/41 map đạt cả hai môi trường, 12 map có cờ gồm 6 cũ và 6 mới, 18/13.470 mẫu trượt và cả 18 đều đạt khi thử lại riêng. Giữ nguyên cờ. CAN-BANG.md ghi 327.310 trận ở 8 khu và Khe Nứt, lưu ý cấp trần 30, giới hạn thắng nhanh và các trận hết vòng tại Thành Đèn Tắt. Không chỉnh sức mạnh, kinh tế hoặc mở phát hành. Kiểm tiếp nhịp Electron dưới 80 FPS nếu có. Không push. Mốc trước a8b8ea8b.
 - 20/12 23:26 · Đợt 16 từ c9e47269. Thử cân bằng sau cờ dev, giới hạn cấp 30, tránh hồi máu kéo dài ở Thành Đèn Tắt và thay đội hộ tống. Hồ sơ dot-codex-20261220-16. Đang đo lại trước khi chốt. Không push. Mốc trước c9e47269.
 - 20/12 23:30 · Đợt 16 tối ưu vùng chạm và vẽ các lớp map. Kiểm 164 góc nhìn với bộ vẽ chuẩn Phaser, chênh kênh màu tối đa 1 như đối chứng. Sắp đo đủ 10 phiên trên RTX 3050. Không đổi chuẩn và cờ dev. Mốc trước cf9309d8.
+- 20/12 23:35 · Đợt 16 chỉnh tiếp bốn trùm phụ trên nhánh sau khi chấm 323.196 trận. Mô phỏng lại đủ 80 hạt giống mỗi nhóm và 9.600 trận đối chiếu. Mọi chỉnh dữ liệu giới hạn trong đồ thị duyệt. Không push. Mốc trước ce997427.
 ## SHA-256
 a02ed84c2d7679f1720f3032d95608d4eff418530dfa813a947e084f5f186c33  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json

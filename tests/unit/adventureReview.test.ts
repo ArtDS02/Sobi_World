@@ -44,6 +44,8 @@ describe('Adventure review worlds', () => {
     }
     expect(MAPS.map_ruins_sanctum!.groups.find(g => g.kind === 'boss')!.pool[0]!.enemies).toContain('enemy_ember_idol');
     const night = MAPS.map_darklamp_lighthouse!.groups.find(g => g.kind === 'subboss')!;
+    expect(night.corruption).toBe(3);
+    expect(MAPS.map_turtle_fossil!.groups.find(g => g.kind === 'subboss')!.corruption).toBe(3);
     expect(night.pool[0]!.enemies).toEqual(['enemy_dark_lamp_knight', 'enemy_soot_cat']);
     vi.resetModules();
   });
