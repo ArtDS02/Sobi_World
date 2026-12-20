@@ -68,6 +68,46 @@ Trước khi sửa diorama, sau khi dừng trace, chờ 1,2 giây, đứng 3 gi�
 | Vịnh Đắm Tàu | Chỗ rậm 4 | 37.8 | 37.6 | 35.6 |
 | Làng Mộng | Chỗ rậm 2 | 71.2 | 21.6 | 35.3 |
 
+## Điểm cần xem trước
+
+28 map có mẫu vượt 25 ms hoặc dưới 60 FPS. Xếp theo số mẫu không đạt trong cả hai môi trường. Mỗi dòng chỉ ra điểm có khung chậm nhất của map đó. Tọa độ là ô đứng đã đo, đếm từ 0 ở góc trái trên. Một lần đặt đội để đo có thể đưa đội tới gần lối ra hoặc vật tương tác. Cần thử lại bằng cách đi tới đó trong game.
+
+| Map | Mẫu không đạt | Điểm | Ô x, y | Phiên và thao tác | Khung (ms) |
+| --- | ---: | --- | --- | --- | ---: |
+| [Quần Đảo Neo Xích](http://localhost:5175/admin.html#/adventure-review/maps/map_storm_isles) | 15 | chest_s2_a · mở | 14, 4 | Edge 4 · đi | 123.2 |
+| [Đường Hầm Cổ](http://localhost:5175/admin.html#/adventure-review/maps/map_mountain_tunnels) | 8 | Dịch chuyển · đóng | 3, 21 | Electron 5 · đứng | 93.9 |
+| [Vịnh Đắm Tàu](http://localhost:5175/admin.html#/adventure-review/maps/map_coast_cove) | 7 | Chỗ rậm 4 | 41, 26 | Edge 3 · đứng | 106 |
+| [Đầm Sương](http://localhost:5175/admin.html#/adventure-review/maps/map_forest_marsh) | 7 | gate_n3_water · đóng | 41, 36 | Edge 4 · đi | 107.7 |
+| [Làng Mộng](http://localhost:5175/admin.html#/adventure-review/maps/map_sleepless_village) | 4 | Chỗ rậm 2 | 4, 22 | Edge 2 · đi | 192.4 |
+| [Ngọn Cây Mai](http://localhost:5175/admin.html#/adventure-review/maps/map_turtle_crown) | 4 | Cây cổ trên mai | 25, 8 | Edge 2 · đi | 174.3 |
+| [Hang Xoáy Nước](http://localhost:5175/admin.html#/adventure-review/maps/map_coast_whirl) | 4 | Xuất phát | 3, 20 | Electron 4 · đứng | 90.5 |
+| [Bãi Vỏ Sò](http://localhost:5175/admin.html#/adventure-review/maps/map_coast_beach) | 3 | chest_c1_dune · đóng | 34, 19 | Electron 3 · đi | 55.3 |
+| [Thư Viện Chìm](http://localhost:5175/admin.html#/adventure-review/maps/map_darklamp_library) | 3 | puzzle_l4_b · mở | 48, 35 | Edge 1 · đi | 36 |
+| [Đài Chim Gió](http://localhost:5175/admin.html#/adventure-review/maps/map_storm_eyrie) | 3 | Trước vật lớn | 21, 20 | Edge 3 · đứng | 87.6 |
+| [Chân Núi](http://localhost:5175/admin.html#/adventure-review/maps/map_mountain_foot) | 3 | chest_m1_camp · mở | 14, 31 | Edge 3 · đứng | 53.2 |
+| [Rạn San Hô](http://localhost:5175/admin.html#/adventure-review/maps/map_coast_reef) | 3 | Toàn cảnh | 36, 20 | Electron 5 · đứng | 92.7 |
+| [Mỏ Quặng Bỏ Hoang](http://localhost:5175/admin.html#/adventure-review/maps/map_mountain_mine) | 3 | gate_m2_water · đóng | 11, 21 | Electron 4 · đi | 38.5 |
+| [Điện Phong Ấn](http://localhost:5175/admin.html#/adventure-review/maps/map_ruins_sanctum) | 3 | Dịch chuyển · đóng | 1, 14 | Electron 5 · đi | 86.8 |
+| [Bãi Khung Dệt](http://localhost:5175/admin.html#/adventure-review/maps/map_sleepless_loom) | 2 | chest_v2_a · đóng | 8, 18 | Edge 1 · đi | 52.8 |
+| [Đèo Gió](http://localhost:5175/admin.html#/adventure-review/maps/map_mountain_pass) | 2 | Chỗ rậm 3 | 53, 22 | Edge 2 · đi | 46.1 |
+| [Hầm Mộ Rune](http://localhost:5175/admin.html#/adventure-review/maps/map_ruins_crypt) | 2 | Bức tường cổ | 33, 22 | Electron 1 · đi | 61.9 |
+| [Cổng Tàn Tích](http://localhost:5175/admin.html#/adventure-review/maps/map_ruins_gate) | 2 | chest_r1_crypt · đóng | 38, 2 | Edge 3 · đi | 54.2 |
+| [Tổ Mây](http://localhost:5175/admin.html#/adventure-review/maps/map_storm_nest) | 2 | Trước vật lớn | 6, 34 | Electron 5 · đứng | 30.2 |
+| [Rừng Sâu](http://localhost:5175/admin.html#/adventure-review/maps/map_forest_deep) | 1 | Toàn cảnh | 33, 17 | Edge 1 · đứng | 37.4 |
+| [Sống Lưng Rùa](http://localhost:5175/admin.html#/adventure-review/maps/map_turtle_ridge) | 1 | chest_t2_b · đóng | 36, 28 | Edge 1 · đứng | 28.8 |
+| [Thành Chìm](http://localhost:5175/admin.html#/adventure-review/maps/map_coast_sunken) | 1 | Dịch chuyển · mở | 7, 18 | Edge 2 · đứng | 68.8 |
+| [Thác Rêu](http://localhost:5175/admin.html#/adventure-review/maps/map_forest_falls) | 1 | exit_n2_south · đóng | 25, 38 | Edge 3 · đứng | 109 |
+| [Bờ Mai Nứt](http://localhost:5175/admin.html#/adventure-review/maps/map_turtle_shore) | 1 | chest_t1_b · đóng | 25, 22 | Edge 4 · đi | 52.8 |
+| [Xưởng Tượng](http://localhost:5175/admin.html#/adventure-review/maps/map_ruins_workshop) | 1 | chest_r5_b · đóng | 64, 4 | Electron 1 · đi | 26.8 |
+| [Cửa Thung Mộng](http://localhost:5175/admin.html#/adventure-review/maps/map_sleepless_gate) | 1 | exit_v1_e · đóng | 62, 7 | Electron 3 · đứng | 36.3 |
+| [Rừng Bóng](http://localhost:5175/admin.html#/adventure-review/maps/map_sleepless_shade) | 1 | Chỗ rậm 8 | 17, 35 | Electron 3 · đi | 31.2 |
+| [Thung Nấm](http://localhost:5175/admin.html#/adventure-review/maps/map_forest_hollow) | 1 | Toàn cảnh | 31, 17 | Electron 4 · đứng | 57.6 |
+
+## Kiểm tra kỹ thuật
+
+- Mốc lưới `125aef3f`, mốc hiệu năng `8f922afc`. Lần kiểm trước mốc hiệu năng có 239 tệp, 2.914 kiểm thử đạt. `npm run check` chạy trên bản sao từ danh sách Git và tệp dự kiến commit. Kiểm trực tiếp ở thư mục làm việc gặp bốn lỗi lint trong hook Modernize ngoài Git. Giữ nguyên hook và luật lint.
+- `npm run assets:release` và hai bài E2E Adventure đạt. Dữ liệu giả lập lưu tại thư mục tạm riêng. Không chạm save thật hay chỉnh phiếu duyệt.
+
 ## 41 map trong game
 
 Cột đạt kế thừa N1–N12 và N16 của [đợt trước](../dot-codex-20261220-10/NGHIEM-THU.md) với các kiểm tra bổ sung trên lưới mới. Tính N15 theo GPU rời hiện có như đợt trước. Không map nào đủ 16/16. Các cột thời gian dùng ms, lấy giá trị lớn nhất. Tổng ô gồm cả các ô giữ nguyên.

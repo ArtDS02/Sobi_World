@@ -502,6 +502,7 @@
 - 20/12 12:50 · Đã lọc hiệu ứng của bốn trùm khỏi chế độ thường sau khi kiểm battleFx. Đối chiếu N1–N16 và 4.122 vị trí trong dot-codex-20261220-10/NGHIEM-THU.md. Mốc trước 97e4dc10.
 - 20/12 13:19 · Lưới dev · xử lý 1.139 ô trên 37 map. Chặn thêm 312 ô, nối mặt đi 254 ô, giữ 542 ô nền/cầu và 31 ô bị vật chặn. Đã so 78 tổ hợp cổng, 4.122 vị trí mỗi chế độ. Xem dot-codex-20261220-11/cells.json. Tiếp theo N13–N15. Mốc trước 5c035987.
 - 20/12 14:04 · Đã đo N13–N15 · 5 phiên riêng mỗi môi trường, 1.347 điểm/phiên. RTX 3050 dựng tối đa 649 ms, 41/41 map trong 1.500 ms. 246/246 lần rời map còn 0 texture. N13–14 còn mẫu vượt 25 ms, thiếu RTX 2060 và GPU tích hợp. Đã xử lý 1.139 ô. Duyệt qua npm run admin, xem dot-codex-20261220-11/NGHIEM-THU.md. Giữ cờ dev, không push. Mốc trước 125aef3f.
+- 20/12 14:08 · Đã bổ sung 28 điểm ưu tiên kiểm N13–N14 và số liệu N15 trong dot-codex-20261220-11/NGHIEM-THU.md. Xem So khớp lưới và Chơi thử qua npm run admin. Đã kiểm assets:release và 2 E2E. Không push. Mốc trước 8f922afc.
 ## SHA-256
 4d288f078c9d3eaebbd026797aec8796a9ade2b5f175f3bb2edbb2143c576fbb  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json

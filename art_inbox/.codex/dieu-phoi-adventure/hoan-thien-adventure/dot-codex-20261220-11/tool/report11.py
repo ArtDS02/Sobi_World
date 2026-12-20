@@ -42,7 +42,7 @@ for mid,x in cycle.items():
 results = {mid:{} for mid in ids}
 runs, points = [], {mid: read(web / mid / "web/points.json") for mid in ids}
 assert sum(len(p) for p in points.values()) == 1347
-supplement, forestNotes = [], []
+supplement, forestNotes, stalls = [], [], []
 for mode, title in [("browser","Edge"),("electron","Electron")]:
     for i in range(1,6):
         name = f"points-{mode}-high-{i}.json"
@@ -78,6 +78,9 @@ for mode, title in [("browser","Edge"),("electron","Electron")]:
                 slow=sum(max(r[1],r[3])>25 for r in measurements),
                 below=sum(min(r[0],r[2])<60 for r in measurements))
             results[mid].setdefault(title,[]).append(stats)
+            for point, v in zip(row["tests"], measurements):
+                if max(v[1],v[3])>25 or min(v[0],v[2])<60:
+                    stalls.append((mid,title,i,point["name"],point["x"]//40,point["y"]//40,v))
         values = [r[title][-1] for r in results.values()]
         runs.append(f'| [{title} {i}]({name}) | {run["loop"]} | {min(v["fps"] for v in values)} | {max(v["worst"] for v in values)} | {sum(v["slow"] for v in values)} | {sum(v["below"] for v in values)} | {max(v["ms"] for v in values)} |')
 details, table, totals = [],[],Counter()
@@ -129,6 +132,13 @@ if gaps:
     z = max(gaps,key=lambda s:s["ms"])
     traceNote += f'Khoảng dài nhất {z["ms"]} ms tại {z["point"]}. Số busyMs trong trace cộng cả các sự kiện lồng nhau nên không dùng để quy thời gian cho riêng bộ vẽ. '
 traceNote += 'Xem [trace rút gọn](trace.json). Các khoảng ngoài cửa sổ đứng và đi được ghi riêng, gồm cả lúc đặt đội sang tọa độ khác. Thu trace làm tăng tải, tách riêng khỏi năm lượt chính. Không áp ngoại lệ Rừng Sâu cho khung chậm khác.'
+priority = []
+for mid,num in Counter(s[0] for s in stalls).most_common():
+    missed = [q for q in stalls if q[0]==mid]
+    _,mode,session,place,x,y,values = max(missed,key=lambda q:max(q[-1][1],q[-1][3]))
+    at = "đứng" if values[1]>=values[3] else "đi"
+    priority.append(f'| [{maps[mid]["name"]}](http://localhost:5175/admin.html#/adventure-review/maps/{mid}) | {num} | {place} | {x}, {y} | {mode} {session} · {at} | {max(values[1],values[3])} |')
+assert len(priority) == 41-totals["n13n14"]
 report = f"""# Adventure · Kiểm lưới và hiệu năng 41 map
 
 Từ `5c035987` trên `ui-popup-standard`. Mốc lưới `125aef3f`. Giữ cờ dev. Chạy `npm run admin`, mở [Duyệt Adventure](http://localhost:5175/admin.html#/adventure-review/maps), chọn **So khớp lưới** và **Chơi thử**. Bản thường giữ 18 map. Bản thử có 41 map. [Quyết định 101](../../../../../docs/decisions/101-adventure-thu-23-map.md) và [danh sách quái](../dot-codex-20261220-10/NGHIEM-THU.md#36-loài-mới-chờ-duyệt) không đổi.
@@ -175,6 +185,19 @@ Trước khi sửa diorama, sau khi dừng trace, chờ 1,2 giây, đứng 3 gi�
 | Map | Điểm | Đứng (ms) | Đi (ms) | Độ dời tối đa (px) |
 | --- | --- | ---: | ---: | ---: |
 {chr(10).join(f'| {maps[t["id"]]["name"]} | {t["test"]["name"]} | {t["follow"][0]["peak"]} | {t["follow"][1]["peak"]} | {t["follow"][1]["maxMove"]} |' for t in trace)}
+
+## Điểm cần xem trước
+
+{len(priority)} map có mẫu vượt 25 ms hoặc dưới 60 FPS. Xếp theo số mẫu không đạt trong cả hai môi trường. Mỗi dòng chỉ ra điểm có khung chậm nhất của map đó. Tọa độ là ô đứng đã đo, đếm từ 0 ở góc trái trên. Một lần đặt đội để đo có thể đưa đội tới gần lối ra hoặc vật tương tác. Cần thử lại bằng cách đi tới đó trong game.
+
+| Map | Mẫu không đạt | Điểm | Ô x, y | Phiên và thao tác | Khung (ms) |
+| --- | ---: | --- | --- | --- | ---: |
+{chr(10).join(priority)}
+
+## Kiểm tra kỹ thuật
+
+- Mốc lưới `125aef3f`, mốc hiệu năng `8f922afc`. Lần kiểm trước mốc hiệu năng có 239 tệp, 2.914 kiểm thử đạt. `npm run check` chạy trên bản sao từ danh sách Git và tệp dự kiến commit. Kiểm trực tiếp ở thư mục làm việc gặp bốn lỗi lint trong hook Modernize ngoài Git. Giữ nguyên hook và luật lint.
+- `npm run assets:release` và hai bài E2E Adventure đạt. Dữ liệu giả lập lưu tại thư mục tạm riêng. Không chạm save thật hay chỉnh phiếu duyệt.
 
 ## 41 map trong game
 
@@ -224,4 +247,3 @@ python -B "$j/tool/report11.py"
 """
 (here/"NGHIEM-THU.md").write_bytes(report.encode())
 save(catalog,data)
-
