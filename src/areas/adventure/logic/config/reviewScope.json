@@ -2,16 +2,34 @@
   "maps": [
     "map_coast_sunken",
     "map_coast_whirl",
-    "map_ruins_workshop"
+    "map_ruins_workshop",
+    "map_darklamp_clock",
+    "map_darklamp_fountain",
+    "map_darklamp_citadel",
+    "map_darklamp_library",
+    "map_darklamp_lighthouse"
   ],
-  "zones": [],
+  "zones": [
+    "zone_darklamp"
+  ],
   "enemies": [
     "enemy_bell_angler",
     "enemy_chimera_wreckmaw",
     "enemy_chain_censer",
-    "enemy_chimera_idol_warden"
+    "enemy_chimera_idol_warden",
+    "enemy_bell_tortoise",
+    "enemy_chimera_blackout",
+    "enemy_dark_lamp_knight",
+    "enemy_glass_moth",
+    "enemy_lamp_eater",
+    "enemy_lamp_post_stork",
+    "enemy_soot_cat",
+    "enemy_wick_mouse"
   ],
-  "events": [],
+  "events": [
+    "event_draft_l1",
+    "event_draft_l2"
+  ],
   "connections": {
     "map_ruins_hall": {
       "restore": [

@@ -30000,6 +30000,51 @@
       "id": "enemy_chimera_idol_warden",
       "status": "production",
       "asset": "props/enemy_chimera_idol_warden.png"
+    },
+    {
+      "id": "enemy_bell_tortoise",
+      "status": "production",
+      "asset": "props/enemy_bell_tortoise.png"
+    },
+    {
+      "id": "enemy_chimera_blackout",
+      "status": "production",
+      "asset": "props/enemy_chimera_blackout.png"
+    },
+    {
+      "id": "enemy_dark_lamp_knight",
+      "status": "production",
+      "asset": "props/enemy_dark_lamp_knight.png"
+    },
+    {
+      "id": "enemy_glass_moth",
+      "status": "production",
+      "asset": "props/enemy_glass_moth.png"
+    },
+    {
+      "id": "enemy_lamp_eater",
+      "status": "production",
+      "asset": "props/enemy_lamp_eater.png"
+    },
+    {
+      "id": "enemy_lamp_eater_p2",
+      "status": "production",
+      "asset": "props/enemy_lamp_eater_p2.png"
+    },
+    {
+      "id": "enemy_lamp_post_stork",
+      "status": "production",
+      "asset": "props/enemy_lamp_post_stork.png"
+    },
+    {
+      "id": "enemy_soot_cat",
+      "status": "production",
+      "asset": "props/enemy_soot_cat.png"
+    },
+    {
+      "id": "enemy_wick_mouse",
+      "status": "production",
+      "asset": "props/enemy_wick_mouse.png"
     }
   ],
   "buildings": [
@@ -31165,6 +31210,16 @@
       "status": "production",
       "asset": "environment/adv_tile_ruins_water.png",
       "tile": true
+    },
+    {
+      "id": "bg_battle_darklamp",
+      "status": "production",
+      "asset": "environment/bg_battle_darklamp.webp"
+    },
+    {
+      "id": "bg_battle_darklamp_boss",
+      "status": "production",
+      "asset": "environment/bg_battle_darklamp_boss.webp"
     }
   ],
   "ui": [

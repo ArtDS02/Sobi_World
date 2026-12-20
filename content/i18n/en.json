@@ -36,7 +36,15 @@
     "enemies/enemy_bell_angler/nameVi": "Bell Angler",
     "enemies/enemy_chimera_wreckmaw/nameVi": "Wreckjaw Chimera",
     "enemies/enemy_chain_censer/nameVi": "Chain Censer",
-    "enemies/enemy_chimera_idol_warden/nameVi": "Idol Warden Chimera"
+    "enemies/enemy_chimera_idol_warden/nameVi": "Idol Warden Chimera",
+    "enemies/enemy_bell_tortoise/nameVi": "Bell Tortoise",
+    "enemies/enemy_chimera_blackout/nameVi": "Blackout Chimera",
+    "enemies/enemy_dark_lamp_knight/nameVi": "Dusk Lantern Knight",
+    "enemies/enemy_glass_moth/nameVi": "Glass Moth",
+    "enemies/enemy_lamp_eater/nameVi": "Lamp Eater",
+    "enemies/enemy_lamp_post_stork/nameVi": "Lamppost Stork",
+    "enemies/enemy_soot_cat/nameVi": "Soot Cat",
+    "enemies/enemy_wick_mouse/nameVi": "Wick Mouse"
   },
   "adventure/skills.json": {
     "skills/skill_nh_bubble/nameVi": "Bubble Shot",
@@ -330,7 +338,13 @@
     "zones/zone_mountain/descVi": "Cliffs, an old mine and lava: plenty of materials for the workshop. The Magma Drake waits on the summit. For teams of level 7–16. Beat the Whispering Forest's boss first.",
     "zones/zone_ruins/descVi": "An old temple of rune wisps and stone sentinels where the seal grows weak: the only place Ancient Runes drop. For teams of level 12–22. Beat the Echo Mountain's boss first.",
     "zones/zone_coast/nameVi": "Salt Coast",
-    "zones/zone_coast/descVi": "Sand, coral reefs and a wreck cove, entered from the Misty Marsh. The Abyss Kraken waits in Wreck Cove. For teams of level 14–24."
+    "zones/zone_coast/descVi": "Sand, coral reefs and a wreck cove, entered from the Misty Marsh. The Abyss Kraken waits in Wreck Cove. For teams of level 14–24.",
+    "zones/zone_darklamp/nameVi": "City of Unlit Lamps",
+    "zones/zone_darklamp/descVi": "Follow the last light to the city gate.",
+    "events/event_draft_l1/nameVi": "Clock Winder",
+    "events/event_draft_l1/textVi": "The minute hand still trembles. Take the light while I wind the clock again.",
+    "events/event_draft_l2/nameVi": "Fountain Keeper",
+    "events/event_draft_l2/textVi": "Listen against the basin. Water still runs under the square."
   },
   "aquarium/fish.json": {
     "fish/fish_goldfish/nameVi": "Goldfish",
@@ -878,7 +892,27 @@
     "maps/map_ruins_workshop/nameVi": "Statue Workshop",
     "maps/map_ruins_workshop/lore/lore_r5_mold/textVi": "The giant casting mould stands cold in the first yard. The master left halfway through a shift. The hammer is still on the bench.",
     "maps/map_ruins_workshop/lore/lore_r5_last/textVi": "No one cleared the last yard. The unfinished statue awaits a face. Stay too long and you may feel it choosing yours.",
-    "maps/map_ruins_workshop/spawns/spawn_from_ruins_hall/nameVi": "From Rune Hall"
+    "maps/map_ruins_workshop/spawns/spawn_from_ruins_hall/nameVi": "From Rune Hall",
+    "maps/map_darklamp_clock/nameVi": "Clock at Dusk",
+    "maps/map_darklamp_clock/lore/lore_l1_clock/textVi": "At dusk the tower clock stopped, and the street fell still. They say the hour hand is waiting for someone to light the first lamp.",
+    "maps/map_darklamp_clock/spawns/spawn_from_darklamp_fountain/nameVi": "From Dry Fountain Square",
+    "maps/map_darklamp_clock/spawns/spawn_from_darklamp_library/nameVi": "From Sunken Library",
+    "maps/map_darklamp_clock/spawns/spawn_from_darklamp_lighthouse/nameVi": "From Lighthouse",
+    "maps/map_darklamp_clock/spawns/spawn_from_turtle_crown/nameVi": "From Shelltree Crown",
+    "maps/map_darklamp_fountain/nameVi": "Dry Fountain Square",
+    "maps/map_darklamp_fountain/lore/lore_l2_basin/textVi": "The fountain dried up when the lights went out. Children still toss coins into the empty basin, hoping enough wishes will bring the water back.",
+    "maps/map_darklamp_fountain/spawns/spawn_from_darklamp_clock/nameVi": "From Clock at Dusk",
+    "maps/map_darklamp_fountain/spawns/spawn_from_darklamp_citadel/nameVi": "From Great City Gate",
+    "maps/map_darklamp_citadel/nameVi": "Great City Gate",
+    "maps/map_darklamp_citadel/lore/lore_l3_gate/textVi": "Two towers face each other across a dry moat. The last guard put out his light and locked the only gate from within. No one knows if he ever left.",
+    "maps/map_darklamp_citadel/spawns/spawn_from_darklamp_fountain/nameVi": "From Dry Fountain Square",
+    "maps/map_darklamp_library/nameVi": "Sunken Library",
+    "maps/map_darklamp_library/lore/lore_l4_shelf/textVi": "In the west the books are just as the last librarian left them. In the east the water rises each night. Unread books lie like drowned lanterns on the bottom.",
+    "maps/map_darklamp_library/lore/lore_l4_room/textVi": "The reading room only lights up when a visitor brings a lamp. A book lies open on the desk. Nobody dares read its last line aloud.",
+    "maps/map_darklamp_library/spawns/spawn_from_darklamp_clock/nameVi": "From Clock at Dusk",
+    "maps/map_darklamp_lighthouse/nameVi": "Lighthouse",
+    "maps/map_darklamp_lighthouse/lore/lore_l5_beacon/textVi": "The last keeper climbed three stone terraces to light the headland. The flame went out, yet boats still steer for it every night.",
+    "maps/map_darklamp_lighthouse/spawns/spawn_from_darklamp_clock/nameVi": "From Clock at Dusk"
   },
   "adventure/props.json": {
     "props/prop_adv_forest_oak/nameVi": "Oak tree",

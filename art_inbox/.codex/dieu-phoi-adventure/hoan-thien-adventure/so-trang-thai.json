@@ -362,7 +362,8 @@
     "Ranh tranh và lưới · 19 ô cần soi, đầu tiên [[20, 2], [21, 4], [21, 5]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_darklamp_citadel"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_coast_cove": {
   "ten": "Vịnh Đắm Tàu",
@@ -684,7 +685,8 @@
     "Ranh tranh và lưới · 73 ô cần soi, đầu tiên [[42, 0], [31, 1], [32, 1]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_darklamp_clock"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_darklamp_fountain": {
   "ten": "Quảng Trường Đài Cạn",
@@ -725,7 +727,8 @@
     "Ranh tranh và lưới · 36 ô cần soi, đầu tiên [[25, 1], [26, 1], [55, 1]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_darklamp_fountain"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_darklamp_library": {
   "ten": "Thư Viện Chìm",
@@ -766,7 +769,8 @@
     "Ranh tranh và lưới · 18 ô cần soi, đầu tiên [[32, 3], [31, 4], [62, 7]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_darklamp_library"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_coast_sunken": {
   "ten": "Thành Chìm",
@@ -1580,7 +1584,8 @@
     "Ranh tranh và lưới · 9 ô cần soi, đầu tiên [[48, 17], [44, 18], [45, 18]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_darklamp_lighthouse"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_forest_edge": {
   "ten": "Bìa Rừng",
@@ -5991,7 +5996,8 @@
    "gameplay": false,
    "he": "FIRE",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/glass_moth": {
   "ten": "Ngài Kính",
@@ -6057,7 +6063,8 @@
    "gameplay": false,
    "he": "LIGHT",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/lamp_post_stork": {
   "ten": "Cò Cột Đèn",
@@ -6123,7 +6130,8 @@
    "gameplay": false,
    "he": "LIGHT",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/soot_cat": {
   "ten": "Mèo Muội",
@@ -6192,7 +6200,8 @@
    "gameplay": false,
    "he": "DARK",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/bell_tortoise": {
   "ten": "Rùa Chuông",
@@ -6258,7 +6267,8 @@
    "gameplay": false,
    "he": "METAL",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/dark_lamp_knight": {
   "ten": "Kỵ Sĩ Đèn Tắt",
@@ -6325,7 +6335,8 @@
    "gameplay": false,
    "he": "LIGHT",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/lamp_eater": {
   "ten": "Kẻ Nuốt Đèn",
@@ -6396,7 +6407,8 @@
    "phan_hoi": [
     "Dáng map · Hai cột đèn gãy, mắt và lõi rõ. Chân sau xa bị bụng che, đèn trong họng mờ khi thu nhỏ."
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/chimera_thornfang": {
   "ten": "Nanh Gai",
@@ -6931,7 +6943,8 @@
    "gameplay": false,
    "he": "LIGHT",
    "phan_hoi": []
-  }
+  },
+  "game_10": "dev"
  },
  "F/chimera_hollow_pack": {
   "ten": "Bầy Hợp Thể",

@@ -42,6 +42,10 @@ describe('assets:check (art standard §7.4)', () => {
     // The generator does not draw the season variants of props and buildings: copy just those files.
     const seasonal = (src: string) => !src.endsWith('.png') || /_(spring|summer|autumn|winter).png$/.test(src);
     for (const dir of ['props', 'buildings']) cpSync(join('public/assets', dir), join(root, dir), { recursive: true, filter: seasonal });
+    // Like the combat frames above, opaque WebP battle arenas have no generated PNG placeholder.
+    for (const { asset } of parsed.manifest.environment) {
+      if (asset.endsWith('.webp')) cpSync(join('public/assets', asset), join(root, asset));
+    }
     makePlaceholders(parsed.manifest, root);
     expect(checkAssets(root)).toEqual([]);
   });
