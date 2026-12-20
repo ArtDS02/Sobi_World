@@ -130,4 +130,3 @@ assert.equal(new Set(groups.map(g=>g.map)).size,41);
 const result={N,battles,coverage:seen.size,absent:Object.keys(ENEMIES).filter(id=>!seen.has(id)),rows,groups,rifts};
 writeFileSync(new URL('../balance-'+N+'.json',import.meta.url),JSON.stringify(result));
 console.log(N,battles,seen.size);
-

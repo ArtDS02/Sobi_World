@@ -513,8 +513,9 @@
 - 20/12 21:14 · Từ 553c2151, mã 7a93fc78 và 696cf465. Đạt 23/41 trên RTX 3050, N13 Edge 37/41, N14 Electron 25/41. 13/20 map hết cờ, 7 cũ và 11 mới còn 26 mẫu trượt. Đo lại trùng MajorGC tại Đường Hầm Cổ và Lõi Rừng. Trong phép đo riêng 20 map, đỉnh MajorGC khi chơi giảm trên cả hai môi trường, đỉnh khi vào map tăng lên 174,5 và 205,3 ms. 246 lần rời map đều còn 0 texture. Chưa chốt N13–N14. Xem dot-codex-20261220-14/NGHIEM-THU.md và summary.json. Giữ cờ dev, không push. Mốc trước 696cf465.
 - 20/12 21:34 · Đợt 15 từ 701bcfac, duyệt 41 map sau cờ dev. Đội thử lấy giữa dải cấp chơi được. SP mô phỏng theo chuỗi boss tiên quyết. Đang đo cân bằng và hiệu năng 18 map tại dot-codex-20261220-15. Không push. Mốc trước 701bcfac.
 - 20/12 21:40 · Đợt 15, giảm tạo lại HUD trong phiên duyệt, chỉ dựng nền cổ điển khi gói map chưa sẵn sàng sau 500 ms hoặc bị lỗi. Ghi thời gian khung theo vòng 900 mẫu. Đã kiểm 41 bản đồ nhỏ và đường dự phòng trước khi chấm N13–N14. Mốc trước ae567f56.
+- 20/12 22:42 · DỪNG đợt 15 tại dot-codex-20261220-15 sau khi chấm RTX 3050. NGHIEM-THU.md và summary.json ghi 29/41 map đạt cả hai môi trường, 12 map có cờ gồm 6 cũ và 6 mới, 18/13.470 mẫu trượt và cả 18 đều đạt khi thử lại riêng. Giữ nguyên cờ. CAN-BANG.md ghi 327.310 trận ở 8 khu và Khe Nứt, lưu ý cấp trần 30, giới hạn thắng nhanh và các trận hết vòng tại Thành Đèn Tắt. Không chỉnh sức mạnh, kinh tế hoặc mở phát hành. Kiểm tiếp nhịp Electron dưới 80 FPS nếu có. Không push. Mốc trước a8b8ea8b.
 ## SHA-256
-8587d92b4159fc84be9266e446b92e49068bd2472e6ad2d1999d862da730071c  so-trang-thai.json
+96ecc0df12c04c8e22c1c67cfa0de0f3fb5f410b81d073dc145ee310206dbf55  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json
