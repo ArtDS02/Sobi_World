@@ -495,8 +495,9 @@
 - 20/12 11:24 · 23 map · ruins · Map Builder đã kiểm 3 map thêm, 0 khu mới, 4 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước 85f537be.
 - 20/12 11:26 · 23 map · darklamp · Map Builder đã kiểm 8 map thêm, 1 khu mới, 12 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước e2e178b7.
 - 20/12 11:30 · 23 map · darklamp · Map Builder đã kiểm 8 map thêm, 1 khu mới, 12 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước e2e178b7.
+- 20/12 11:34 · 23 map · sleepless · Map Builder đã kiểm 13 map thêm, 2 khu mới, 20 loại quái mới. Bản thường giữ dữ liệu cũ. Mốc trước 161c0db8.
 ## SHA-256
-904fbe2bf47b1b89f48845fbeb21158a601565ee995086ad8dd40a795032e8c9  so-trang-thai.json
+b717bd963d5fa93cfc684bb9a52fd016dffe4d2803ee6b46af6c5e3d330e4abe  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

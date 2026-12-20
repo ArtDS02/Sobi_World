@@ -896,7 +896,8 @@
     "Ranh tranh và lưới · 33 ô cần soi, đầu tiên [[15, 7], [16, 7], [17, 7]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_sleepless_gate"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_sleepless_loom": {
   "ten": "Bãi Khung Dệt",
@@ -936,7 +937,8 @@
     "Ranh tranh và lưới · 53 ô cần soi, đầu tiên [[20, 9], [21, 9], [22, 9]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_sleepless_loom"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_sleepless_hill": {
   "ten": "Đồi Đồng Hồ Cát",
@@ -976,7 +978,8 @@
     "Ranh tranh và lưới · 6 ô cần soi, đầu tiên [[14, 7], [31, 11], [31, 16]]."
    ],
    "duong_dan": "#/adventure-review/maps/map_sleepless_hill"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_sleepless_village": {
   "ten": "Làng Mộng",
@@ -1018,7 +1021,8 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "duong_dan": "#/adventure-review/maps/map_sleepless_village"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_sleepless_shade": {
   "ten": "Rừng Bóng",
@@ -1060,7 +1064,8 @@
     "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game."
    ],
    "duong_dan": "#/adventure-review/maps/map_sleepless_shade"
-  }
+  },
+  "game_10": "dev"
  },
  "B/map_storm_landing": {
   "ten": "Bến Gió Lên",
@@ -5520,7 +5525,8 @@
    "phan_hoi": [
     "Dáng map · C/thung_khong_ngu"
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/lantern_snail": {
   "ten": "Ốc Đèn Mơ",
@@ -5588,7 +5594,8 @@
    "phan_hoi": [
     "Dáng map · C/thung_khong_ngu"
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/web_weaver": {
   "ten": "Nhện Dệt Mộng",
@@ -5656,7 +5663,8 @@
    "phan_hoi": [
     "Dáng map · C/thung_khong_ngu"
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/yawn_toad": {
   "ten": "Cóc Ngáp",
@@ -5724,7 +5732,8 @@
    "phan_hoi": [
     "Dáng map · C/thung_khong_ngu"
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/thistle_hedgehog": {
   "ten": "Nhím Mất Giấc",
@@ -5792,7 +5801,8 @@
    "phan_hoi": [
     "Dáng map · C/thung_khong_ngu"
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/nightmare_stag": {
   "ten": "Hươu Ác Mộng",
@@ -5860,7 +5870,8 @@
    "phan_hoi": [
     "Dáng map · C/thung_khong_ngu"
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/sleepless_moth": {
   "ten": "Bướm Đêm Mất Ngủ",
@@ -5930,7 +5941,8 @@
    "phan_hoi": [
     "Dáng map · Giữ khóa theo yêu cầu của chủ."
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/wick_mouse": {
   "ten": "Chuột Bấc",
@@ -6877,7 +6889,8 @@
    "phan_hoi": [
     "Dáng map · C/thung_khong_ngu"
    ]
-  }
+  },
+  "game_10": "dev"
  },
  "F/chimera_blackout": {
   "ten": "Bóng Tắt Đèn",

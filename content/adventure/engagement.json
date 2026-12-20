@@ -98,7 +98,8 @@
       "zone_mountain": 1.75,
       "zone_ruins": 1,
       "zone_coast": 1.1,
-      "zone_darklamp": 0.69
+      "zone_darklamp": 0.69,
+      "zone_sleepless": 0.69
     },
     "groupSize": [2, 3],
     "bigFrom": 8,

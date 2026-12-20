@@ -7,10 +7,16 @@
     "map_darklamp_fountain",
     "map_darklamp_citadel",
     "map_darklamp_library",
-    "map_darklamp_lighthouse"
+    "map_darklamp_lighthouse",
+    "map_sleepless_gate",
+    "map_sleepless_loom",
+    "map_sleepless_hill",
+    "map_sleepless_village",
+    "map_sleepless_shade"
   ],
   "zones": [
-    "zone_darklamp"
+    "zone_darklamp",
+    "zone_sleepless"
   ],
   "enemies": [
     "enemy_bell_angler",
@@ -24,11 +30,20 @@
     "enemy_lamp_eater",
     "enemy_lamp_post_stork",
     "enemy_soot_cat",
-    "enemy_wick_mouse"
+    "enemy_wick_mouse",
+    "enemy_chimera_nightterror",
+    "enemy_insomnia_bat",
+    "enemy_lantern_snail",
+    "enemy_nightmare_stag",
+    "enemy_sleepless_moth",
+    "enemy_thistle_hedgehog",
+    "enemy_web_weaver",
+    "enemy_yawn_toad"
   ],
   "events": [
     "event_draft_l1",
-    "event_draft_l2"
+    "event_draft_l2",
+    "event_draft_v4"
   ],
   "connections": {
     "map_ruins_hall": {
@@ -91,6 +106,53 @@
       ],
       "spawns": [
         "spawn_from_ruins_workshop"
+      ]
+    },
+    "map_ruins_sanctum": {
+      "restore": [
+        [
+          47,
+          12,
+          "#"
+        ],
+        [
+          47,
+          13,
+          "#"
+        ],
+        [
+          46,
+          14,
+          "#"
+        ],
+        [
+          47,
+          14,
+          "#"
+        ],
+        [
+          46,
+          15,
+          "#"
+        ],
+        [
+          47,
+          15,
+          "#"
+        ],
+        [
+          46,
+          16,
+          "#"
+        ],
+        [
+          46,
+          17,
+          "#"
+        ]
+      ],
+      "spawns": [
+        "spawn_from_sleepless_gate"
       ]
     },
     "map_coast_reef": {

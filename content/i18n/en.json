@@ -44,7 +44,15 @@
     "enemies/enemy_lamp_eater/nameVi": "Lamp Eater",
     "enemies/enemy_lamp_post_stork/nameVi": "Lamppost Stork",
     "enemies/enemy_soot_cat/nameVi": "Soot Cat",
-    "enemies/enemy_wick_mouse/nameVi": "Wick Mouse"
+    "enemies/enemy_wick_mouse/nameVi": "Wick Mouse",
+    "enemies/enemy_chimera_nightterror/nameVi": "Night Terror Chimera",
+    "enemies/enemy_insomnia_bat/nameVi": "Sleepless Bat",
+    "enemies/enemy_lantern_snail/nameVi": "Lantern Snail",
+    "enemies/enemy_nightmare_stag/nameVi": "Nightmare Stag",
+    "enemies/enemy_sleepless_moth/nameVi": "Sleepless Moth",
+    "enemies/enemy_thistle_hedgehog/nameVi": "Briar Hedgehog",
+    "enemies/enemy_web_weaver/nameVi": "Dreamweaver Spider",
+    "enemies/enemy_yawn_toad/nameVi": "Yawning Toad"
   },
   "adventure/skills.json": {
     "skills/skill_nh_bubble/nameVi": "Bubble Shot",
@@ -344,7 +352,11 @@
     "events/event_draft_l1/nameVi": "Clock Winder",
     "events/event_draft_l1/textVi": "The minute hand still trembles. Take the light while I wind the clock again.",
     "events/event_draft_l2/nameVi": "Fountain Keeper",
-    "events/event_draft_l2/textVi": "Listen against the basin. Water still runs under the square."
+    "events/event_draft_l2/textVi": "Listen against the basin. Water still runs under the square.",
+    "zones/zone_sleepless/nameVi": "Sleepless Valley",
+    "zones/zone_sleepless/descVi": "Mend the thread of night by the lake and bring sleep back.",
+    "events/event_draft_v4/nameVi": "Dream Mender",
+    "events/event_draft_v4/textVi": "Tie a loose knot. Dreams need room to breathe."
   },
   "aquarium/fish.json": {
     "fish/fish_goldfish/nameVi": "Goldfish",
@@ -879,6 +891,7 @@
     "maps/map_coast_beach/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove",
     "maps/map_coast_reef/spawns/spawn_from_coast_cove/nameVi": "From Wreck Cove",
     "maps/map_ruins_hall/spawns/spawn_from_ruins_workshop/nameVi": "From Statue Workshop",
+    "maps/map_ruins_sanctum/spawns/spawn_from_sleepless_gate/nameVi": "From Dreamvale Gate",
     "maps/map_coast_reef/spawns/spawn_from_coast_sunken/nameVi": "From Sunken City",
     "maps/map_coast_cove/spawns/spawn_from_coast_whirl/nameVi": "From Whirlpool Cave",
     "maps/map_coast_sunken/nameVi": "Sunken City",
@@ -912,7 +925,27 @@
     "maps/map_darklamp_library/spawns/spawn_from_darklamp_clock/nameVi": "From Clock at Dusk",
     "maps/map_darklamp_lighthouse/nameVi": "Lighthouse",
     "maps/map_darklamp_lighthouse/lore/lore_l5_beacon/textVi": "The last keeper climbed three stone terraces to light the headland. The flame went out, yet boats still steer for it every night.",
-    "maps/map_darklamp_lighthouse/spawns/spawn_from_darklamp_clock/nameVi": "From Clock at Dusk"
+    "maps/map_darklamp_lighthouse/spawns/spawn_from_darklamp_clock/nameVi": "From Clock at Dusk",
+    "maps/map_sleepless_gate/nameVi": "Dreamvale Gate",
+    "maps/map_sleepless_gate/lore/lore_v1_stump/textVi": "The hollow stump has slept longer than anyone in the valley. Put your ear to the bark to hear the slow breathing of an unfinished dream.",
+    "maps/map_sleepless_gate/spawns/spawn_from_sleepless_loom/nameVi": "From Weaving Field",
+    "maps/map_sleepless_gate/spawns/spawn_from_sleepless_village/nameVi": "From Dream Village",
+    "maps/map_sleepless_gate/spawns/spawn_from_ruins_sanctum/nameVi": "From Seal Sanctum",
+    "maps/map_sleepless_loom/nameVi": "Weaving Field",
+    "maps/map_sleepless_loom/lore/lore_v2_loom/textVi": "A thread snapped on the north bank the first sleepless night. The weaver left, but the thread is taut, waiting for someone to tie off a dream.",
+    "maps/map_sleepless_loom/spawns/spawn_from_sleepless_gate/nameVi": "From Dreamvale Gate",
+    "maps/map_sleepless_loom/spawns/spawn_from_sleepless_hill/nameVi": "From Hourglass Hill",
+    "maps/map_sleepless_loom/spawns/spawn_from_sleepless_shade/nameVi": "From Shade Forest",
+    "maps/map_sleepless_hill/nameVi": "Hourglass Hill",
+    "maps/map_sleepless_hill/lore/lore_v3_glass/textVi": "The hourglass has never run out. Every twilight a moth settles on it. The sand only falls again when she flies away.",
+    "maps/map_sleepless_hill/spawns/spawn_from_sleepless_loom/nameVi": "From Weaving Field",
+    "maps/map_sleepless_village/nameVi": "Dream Village",
+    "maps/map_sleepless_village/lore/lore_v4_a/textVi": "The villagers hang their huts in trees. Those who sleep on the ground dream the lake swallows them. The surface never ripples. Perhaps it holds its breath.",
+    "maps/map_sleepless_village/lore/lore_v4_b/textVi": "Each hut holds an unclaimed memory. When the sleeper wakes, it drifts into the lake like a leaf.",
+    "maps/map_sleepless_village/spawns/spawn_from_sleepless_gate/nameVi": "From Dreamvale Gate",
+    "maps/map_sleepless_shade/nameVi": "Shade Forest",
+    "maps/map_sleepless_shade/lore/lore_v5_shade/textVi": "Branches arch into a maze. The lost fear meeting themselves around the bend more than they fear the dark.",
+    "maps/map_sleepless_shade/spawns/spawn_from_sleepless_loom/nameVi": "From Weaving Field"
   },
   "adventure/props.json": {
     "props/prop_adv_forest_oak/nameVi": "Oak tree",

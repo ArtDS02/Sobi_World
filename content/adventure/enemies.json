@@ -1155,6 +1155,212 @@
       "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
       "iq": 0.82,
       "art": "enemy_wick_mouse"
+    },
+    {
+      "id": "enemy_chimera_nightterror",
+      "nameVi": "Cơn Mộng Dữ",
+      "element": "DARK",
+      "tags": ["elite", "umbraflux"],
+      "stats": {
+        "hp": 2246,
+        "mp": 100,
+        "atk": 112,
+        "def": 41,
+        "matk": 76,
+        "mdef": 32,
+        "spd": 9,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse"],
+      "exp": 52.4,
+      "coins": 34,
+      "drops": [
+        { "itemId": "item_ancient_rune", "chance": 0.06, "min": 1, "max": 1 },
+        { "itemId": "item_ancient_cog", "chance": 0.08, "min": 1, "max": 1 }
+      ],
+      "iq": 0.97,
+      "art": "enemy_chimera_nightterror"
+    },
+    {
+      "id": "enemy_insomnia_bat",
+      "nameVi": "Dơi Thức Đêm",
+      "element": "DARK",
+      "stats": {
+        "hp": 1059,
+        "mp": 60,
+        "atk": 69,
+        "def": 18,
+        "matk": 99,
+        "mdef": 18,
+        "spd": 15,
+        "acc": 100,
+        "eva": 8,
+        "crit": 6
+      },
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "exp": 25.9,
+      "coins": 16,
+      "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
+      "iq": 0.82,
+      "art": "enemy_insomnia_bat"
+    },
+    {
+      "id": "enemy_lantern_snail",
+      "nameVi": "Ốc Đèn Mơ",
+      "element": "LIGHT",
+      "stats": {
+        "hp": 1149,
+        "mp": 60,
+        "atk": 69,
+        "def": 19,
+        "matk": 96,
+        "mdef": 19,
+        "spd": 13,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_rune_beam", "skill_e_holy_ward"],
+      "exp": 26.9,
+      "coins": 16,
+      "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
+      "iq": 0.82,
+      "art": "enemy_lantern_snail"
+    },
+    {
+      "id": "enemy_nightmare_stag",
+      "nameVi": "Hươu Ác Mộng",
+      "element": "DARK",
+      "tags": ["elite"],
+      "stats": {
+        "hp": 1811,
+        "mp": 100,
+        "atk": 96,
+        "def": 36,
+        "matk": 66,
+        "mdef": 28,
+        "spd": 9,
+        "acc": 100,
+        "eva": 5,
+        "crit": 4
+      },
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse"],
+      "exp": 42.2,
+      "coins": 27,
+      "drops": [
+        { "itemId": "item_ancient_rune", "chance": 0.06, "min": 1, "max": 1 },
+        { "itemId": "item_ancient_cog", "chance": 0.08, "min": 1, "max": 1 }
+      ],
+      "iq": 0.92,
+      "art": "enemy_nightmare_stag"
+    },
+    {
+      "id": "enemy_sleepless_moth",
+      "nameVi": "Bướm Đêm Mất Ngủ",
+      "element": "DARK",
+      "tags": ["boss", "umbraflux"],
+      "stats": {
+        "hp": 5741,
+        "mp": 280,
+        "atk": 106,
+        "def": 28,
+        "matk": 116,
+        "mdef": 28,
+        "spd": 12,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite", "skill_e_curse"],
+      "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
+      "statusImmune": ["doom"],
+      "phases": [
+        {
+          "hpBelow": 0.5,
+          "addSkills": ["skill_e_doom_mark"],
+          "statuses": [{ "status": "atkUp", "turns": 3 }]
+        }
+      ],
+      "exp": 288,
+      "coins": 192,
+      "drops": [
+        { "itemId": "item_ancient_rune", "chance": 0.3, "min": 1, "max": 1 },
+        { "itemId": "item_ancient_cog", "chance": 0.5, "min": 1, "max": 1 }
+      ],
+      "boss": true,
+      "iq": 0.97,
+      "art": "enemy_sleepless_moth"
+    },
+    {
+      "id": "enemy_thistle_hedgehog",
+      "nameVi": "Nhím Mất Giấc",
+      "element": "NATURE",
+      "stats": {
+        "hp": 949,
+        "mp": 60,
+        "atk": 63,
+        "def": 15,
+        "matk": 96,
+        "mdef": 21,
+        "spd": 12,
+        "acc": 100,
+        "eva": 10,
+        "crit": 5
+      },
+      "skills": ["skill_e_vine_lash", "skill_e_poison_spore"],
+      "exp": 25,
+      "coins": 16,
+      "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
+      "iq": 0.82,
+      "art": "enemy_thistle_hedgehog"
+    },
+    {
+      "id": "enemy_web_weaver",
+      "nameVi": "Nhện Dệt Mộng",
+      "element": "DARK",
+      "stats": {
+        "hp": 1059,
+        "mp": 60,
+        "atk": 69,
+        "def": 18,
+        "matk": 99,
+        "mdef": 18,
+        "spd": 15,
+        "acc": 100,
+        "eva": 8,
+        "crit": 6
+      },
+      "skills": ["skill_e_wraith_touch", "skill_e_shadow_bite"],
+      "exp": 25.9,
+      "coins": 16,
+      "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
+      "iq": 0.82,
+      "art": "enemy_web_weaver"
+    },
+    {
+      "id": "enemy_yawn_toad",
+      "nameVi": "Cóc Ngáp",
+      "element": "WATER",
+      "stats": {
+        "hp": 1149,
+        "mp": 60,
+        "atk": 69,
+        "def": 19,
+        "matk": 96,
+        "mdef": 19,
+        "spd": 13,
+        "acc": 100,
+        "eva": 5,
+        "crit": 6
+      },
+      "skills": ["skill_e_bubble", "skill_e_tide_slap"],
+      "exp": 26.9,
+      "coins": 16,
+      "drops": [{ "itemId": "item_ancient_cog", "chance": 0.016, "min": 1, "max": 1 }],
+      "iq": 0.82,
+      "art": "enemy_yawn_toad"
     }
   ]
 }

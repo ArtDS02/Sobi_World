@@ -30045,6 +30045,51 @@
       "id": "enemy_wick_mouse",
       "status": "production",
       "asset": "props/enemy_wick_mouse.png"
+    },
+    {
+      "id": "enemy_chimera_nightterror",
+      "status": "production",
+      "asset": "props/enemy_chimera_nightterror.png"
+    },
+    {
+      "id": "enemy_insomnia_bat",
+      "status": "production",
+      "asset": "props/enemy_insomnia_bat.png"
+    },
+    {
+      "id": "enemy_lantern_snail",
+      "status": "production",
+      "asset": "props/enemy_lantern_snail.png"
+    },
+    {
+      "id": "enemy_nightmare_stag",
+      "status": "production",
+      "asset": "props/enemy_nightmare_stag.png"
+    },
+    {
+      "id": "enemy_sleepless_moth",
+      "status": "production",
+      "asset": "props/enemy_sleepless_moth.png"
+    },
+    {
+      "id": "enemy_sleepless_moth_p2",
+      "status": "production",
+      "asset": "props/enemy_sleepless_moth_p2.png"
+    },
+    {
+      "id": "enemy_thistle_hedgehog",
+      "status": "production",
+      "asset": "props/enemy_thistle_hedgehog.png"
+    },
+    {
+      "id": "enemy_web_weaver",
+      "status": "production",
+      "asset": "props/enemy_web_weaver.png"
+    },
+    {
+      "id": "enemy_yawn_toad",
+      "status": "production",
+      "asset": "props/enemy_yawn_toad.png"
     }
   ],
   "buildings": [
@@ -31220,6 +31265,16 @@
       "id": "bg_battle_darklamp_boss",
       "status": "production",
       "asset": "environment/bg_battle_darklamp_boss.webp"
+    },
+    {
+      "id": "bg_battle_sleepless",
+      "status": "production",
+      "asset": "environment/bg_battle_sleepless.webp"
+    },
+    {
+      "id": "bg_battle_sleepless_boss",
+      "status": "production",
+      "asset": "environment/bg_battle_sleepless_boss.webp"
     }
   ],
   "ui": [

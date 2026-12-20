@@ -58,6 +58,18 @@
       "maps": ["map_darklamp_clock", "map_darklamp_fountain", "map_darklamp_citadel"],
       "levels": [28, 38],
       "branches": ["map_darklamp_library", "map_darklamp_lighthouse"]
+    },
+    {
+      "id": "zone_sleepless",
+      "nameVi": "Thung Lũng Không Ngủ",
+      "descVi": "Nối lại sợi tơ đêm bên hồ để đưa giấc ngủ trở về.",
+      "fromWorldLevel": 20,
+      "requiresCleared": "zone_ruins",
+      "backdrop": "bg_battle_sleepless",
+      "arena": { "normal": "bg_battle_sleepless", "boss": "bg_battle_sleepless_boss" },
+      "maps": ["map_sleepless_gate", "map_sleepless_loom", "map_sleepless_hill"],
+      "levels": [28, 38],
+      "branches": ["map_sleepless_village", "map_sleepless_shade"]
     }
   ],
   "tables": {
@@ -429,6 +441,15 @@
       "id": "event_draft_l2",
       "nameVi": "Người giữ đài",
       "textVi": "Áp tai xuống lòng đài đi. Nước còn chảy dưới sân đấy.",
+      "healPct": 0.1,
+      "damagePct": 0,
+      "exp": 0,
+      "table": null
+    },
+    {
+      "id": "event_draft_v4",
+      "nameVi": "Người vá giấc mơ",
+      "textVi": "Thắt một nút thật lỏng thôi. Giấc mơ cần chỗ để thở.",
       "healPct": 0.1,
       "damagePct": 0,
       "exp": 0,
