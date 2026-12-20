@@ -175,6 +175,7 @@ export class Map2dRenderer implements MapRenderer {
     if (!map || !view || this.hidden) return;
     const t0 = performance.now();
     const reads0 = view.maskReads;
+    const ms0 = view.maskMs;
     const pos = walker.position;
     walker.keepBelow(0);
     if (this.whole) {
@@ -194,8 +195,7 @@ export class Map2dRenderer implements MapRenderer {
     this.things?.frame(s, pos);
     this.water?.frame(time, this.deps.reduceMotion());
     if (this.warmLeft !== 0) this.warmLeft = view.warmMasks(pos, WARM_MS);
-    const reads = view.maskReads;
-    this.profile.push({ t: time, workMs: performance.now() - t0, alphaMs: reads.ms - reads0.ms, reads: reads.reads - reads0.reads, warmLeft: this.warmLeft });
+    this.profile.push(time, performance.now() - t0, view.maskMs - ms0, view.maskReads - reads0, this.warmLeft);
   }
 
   chestHint(id: string, k: number) {

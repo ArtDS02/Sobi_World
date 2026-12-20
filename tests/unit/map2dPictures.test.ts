@@ -1,3 +1,4 @@
+import { FrameProfile } from '../../src/areas/adventure/scene/map2d/frameProfile';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { PackPictures } from '../../src/areas/adventure/scene/map2d/packPictures';
 import { AlphaMasks } from '../../src/areas/adventure/scene/map2d/alphaMasks';
@@ -96,4 +97,20 @@ it('retains alpha in pixel order and leaves shared storage intact', () => {
     expect([0, 1, 2, 3].map(i => masks.at(id, i % 2, Math.floor(i / 2)))).toEqual([0, 120, 255, 17]);
   }
   expect([...backing]).toEqual([88, ...source, 77]);
+});
+
+it('keeps the newest 900 frames in time order without mutating earlier snapshots', () => {
+  const profile = new FrameProfile();
+  for (let i = 0; i < 900; i++) profile.push(i, 1, 2, 3, 4);
+  const first = profile.since()[0]!;
+  profile.push(900, 2, 3, 4, 5);
+  expect(first.t).toBe(0);
+  expect(profile.since()).toHaveLength(900);
+  expect(profile.since()[0]!.t).toBe(1);
+  expect(profile.since(899).map(s => s.t)).toEqual([899, 900]);
+  expect(profile.since(900)[0]).toMatchObject({ workMs: 2, alphaMs: 3, reads: 4, warmLeft: 5 });
+  profile.clear();
+  expect(profile.since()).toEqual([]);
+  profile.push(1, 0, 0, 0, 0);
+  expect(profile.since()[0]!.dt).toBe(0);
 });

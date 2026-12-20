@@ -1,7 +1,5 @@
-// The Adventure's DOM layer (spec §17): the controller of the camp, the exploration HUD over the map, the battle (Auto, x2) and the
-// summary. It reads the world through the store and acts through the Adventure's actions; the map is the scene underneath, which reads
-// `sceneState()` and reports what the walker does (`scene`). The roster and the way to hand a creature over come from the app (the
-// Areas never reach each other). Mounted by the app into the shell's overlay.
+// Adventure overlay (§17). The controller reads the store and dispatches actions.
+// The scene handles walking. The app supplies the roster and creature transfers.
 import type { CreatureGift, GiftResult, RosterEntry } from '../../../core/area-registry/registry';
 import { AUDIO_KEYS } from '../../../core/config/assetIds';
 import type { WorldSave } from '../../../core/save/world';
@@ -28,7 +26,7 @@ import { renderCamp } from './campView';
 import { createExploreHudFx } from './exploreHudFx';
 import { createHudMenu } from './exploreHudMenu';
 import { exploreScreen } from './exploreHudVm';
-import { renderDone, renderExplore, renderRift } from './exploreView';
+import { drawExplore, renderDone, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
 import { ReviewMinimap } from './reviewMinimap';
 import { reviewSceneReader, sceneVm } from './sceneVm';
@@ -165,13 +163,15 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     drawn += 1;
     d.host.classList.toggle('is-camp', run === null);
     d.host.classList.toggle('is-done', run?.phase === 'done' || rift);
-    slideTurns(main, () => keepScroll(main, () => patch(main, run === null ? renderCamp(ctx) : report ? renderReport(ctx) : rift ? renderRift(ctx) : exploring ? renderExplore(ctx, !!mini) : run.phase === 'battle' ? renderBattle(ctx) : renderDone(ctx))), reduceNow());
+    slideTurns(main, () => keepScroll(main, () => {
+      if (exploring) drawExplore(main, ctx, mini);
+      else patch(main, run === null ? renderCamp(ctx) : report ? renderReport(ctx) : rift ? renderRift(ctx) : run.phase === 'battle' ? renderBattle(ctx) : renderDone(ctx));
+    }), reduceNow());
     if (exploring && run) mini?.sync(main, w, run);
     if (report) playBoard(main, d.sound, reduceNow());
     main.scrollTop = top;
     dialogs.follow(w);
   }
-
   const off = d.world.subscribe(render); const offDrag = typeof window !== 'undefined' ? dragScroll(d.host) : () => {};
   render();
 

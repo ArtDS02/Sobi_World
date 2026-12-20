@@ -174,9 +174,8 @@ export class PackView {
   }
 
   /** Dev: alpha masks copied so far and the ms spent copying them. */
-  get maskReads(): { reads: number; ms: number } {
-    return { reads: this.alphas.reads, ms: this.alphas.readMs };
-  }
+  get maskReads(): number { return this.alphas.reads; }
+  get maskMs(): number { return this.alphas.readMs; }
 
   /** The pieces that are see-through now (hidden-area pieces not counted). */
   faded(): Piece[] {

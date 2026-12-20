@@ -5,7 +5,7 @@
 import { t } from '../../../i18n/format';
 import { vi } from '../../../i18n/vi';
 import { art } from '../../../ui/components/icon';
-import { el } from '../../../ui/dom';
+import { el, patch } from '../../../ui/dom';
 import { closeRun, collectLoot } from '../logic/actions/camp';
 import { returnToCamp, seeTip } from '../logic/actions/explore';
 import { riftNext } from '../logic/actions/rift';
@@ -13,6 +13,7 @@ import { ENGAGEMENT } from '../logic/config/content';
 import { adventureOf } from '../logic/save/lens';
 import { lossAdvice } from './adviceVm';
 import { hudVm } from './campVm';
+import type { ReviewMinimap } from './reviewMinimap';
 import { partyCluster } from './exploreHud';
 import { whereCluster } from './exploreHudRight';
 import { resultVm } from './tripResultVm';
@@ -39,19 +40,34 @@ function minimap(ctx: ViewCtx, reuse: boolean): HTMLElement | null {
   return el('div', { class: 'adventure-mini', attrs: { style: `grid-template-columns:repeat(${m.cols},1fr);grid-template-rows:repeat(${m.rows},1fr);aspect-ratio:${m.cols}/${m.rows};--ar:${m.cols / m.rows}`, 'aria-label': vi.adventure.explore.map } }, ...cells);
 }
 
-export function renderExplore(ctx: ViewCtx, reuse = false): HTMLElement | null {
+export function drawExplore(host: HTMLElement, ctx: ViewCtx, review: ReviewMinimap | null) {
   const run = adventureOf(ctx.world).run!;
   const v = exploreVm(ctx.world, run, ctx.state.focus, ctx.state.foe);
-  if (!v) return null;
+  if (!v) return patch(host, null);
   const shown = ctx.hudShow(run.mapId, v.event?.key ?? null, v.team);
   const lore = shown.event ? v.event : null;
   ctx.hudPrompt(v.prompt ? { key: ctx.interactKey(), label: v.prompt.label, reason: v.prompt.reason } : null);
-  return el(
+  const reuse = !!review;
+  const hud = hudVm(ctx.world);
+  const hint = () => v.prompt
+        ? el('span', { class: `adventure-explore__prompt${v.prompt.reason ? ' is-off' : ''}` }, iconOf(ACTION_ART.interact, ''), el('kbd', { text: ctx.interactKey() }), el('b', { text: v.prompt.label }), v.prompt.reason ? el('small', { text: v.prompt.reason }) : null)
+        : shown.keys
+          ? el('small', { class: 'adventure-explore__keys', text: t(vi.adventure.explore.keys, { interact: ctx.interactKey() }) })
+          : null;
+  const hintKey = review ? JSON.stringify([v.prompt, shown.keys, ctx.interactKey()]) : '';
+  // In review mode a hint changes independently of the portraits and compass.
+  // Keep the shell's hint slot empty in patch's stored markup.
+  if (review && !review.changed(host, [hud, v.team, v.zoneName, v.explored, v.exploredPct, v.blessings, lore, v.tip,
+    shown.dodged, ctx.state.showMap, ctx.state.quick, ctx.state.hudMenu, ctx.controlKey('inventory'), ctx.controlKey('menu')])) {
+    review.hint(host, hintKey, hint);
+    return;
+  }
+  patch(host, el(
     'div',
     // Walking changes the hint and the area's share all the time: only those pieces are drawn again, not the team's pictures (dom.ts patch).
     { class: 'adventure-explore', data: { parts: '' } },
     // Top left: the party cluster (explore-hud-minimal B1); its portraits only change with health, mana, rage and level.
-    el('div', { class: `adventure-explore__top${shown.dodged.top ? ' is-dodged' : ''}`, data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.hud.team } }, ...partyCluster(hudVm(ctx.world), v.team)),
+    el('div', { class: `adventure-explore__top${shown.dodged.top ? ' is-dodged' : ''}`, data: { parts: '' }, attrs: { role: 'group', 'aria-label': vi.adventure.explore.hud.team } }, ...partyCluster(hud, v.team)),
     // Top right: the compass (explore-hud-minimal B2): the area and its share, the small map, three round buttons.
     whereCluster(
       {
@@ -92,13 +108,10 @@ export function renderExplore(ctx: ViewCtx, reuse = false): HTMLElement | null {
     el(
       'div',
       { class: 'adventure-explore__hint' },
-      v.prompt
-        ? el('span', { class: `adventure-explore__prompt${v.prompt.reason ? ' is-off' : ''}` }, iconOf(ACTION_ART.interact, ''), el('kbd', { text: ctx.interactKey() }), el('b', { text: v.prompt.label }), v.prompt.reason ? el('small', { text: v.prompt.reason }) : null)
-        : shown.keys
-          ? el('small', { class: 'adventure-explore__keys', text: t(vi.adventure.explore.keys, { interact: ctx.interactKey() }) })
-          : null,
+      review ? null : hint(),
     ),
-  );
+  ));
+  if (review) review.hint(host, hintKey, hint);
 }
 
 /** A team member's face and bars (the map's HUD and the Rift's card). */

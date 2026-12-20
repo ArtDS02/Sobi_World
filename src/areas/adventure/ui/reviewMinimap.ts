@@ -2,7 +2,8 @@
 // expanded copy can keep the same grid cells. Always sync after the outer DOM patch.
 import type { WorldSave } from '../../../core/save/world';
 import { vi } from '../../../i18n/vi';
-import { el } from '../../../ui/dom';
+import { el, patch } from '../../../ui/dom';
+import { adventureOf } from '../logic/save/lens';
 import type { Run } from '../logic/state';
 import { minimapVm } from './exploreVm';
 import { MINI_COLOUR } from './exploreView';
@@ -35,7 +36,39 @@ class Grid {
 export class ReviewMinimap {
   private readonly grids: Grid[] = [];
 
+  private shell = '';
+  private mounted: Element | null = null;
+  private hintKey = '';
+  private slot: HTMLElement | null = null;
+  private gridKey = '';
+
+  changed(host: HTMLElement, values: unknown[]) {
+    const next = JSON.stringify(values);
+    if (this.mounted && this.mounted === host.firstElementChild && next === this.shell) return false;
+    this.shell = next;
+    this.mounted = null;
+    return true;
+  }
+
+  hint(host: HTMLElement, key: string, build: () => HTMLElement | null) {
+    if (!this.mounted) {
+      this.mounted = host.firstElementChild;
+      this.slot = host.querySelector('.adventure-explore__hint');
+      this.hintKey = '';
+      this.gridKey = '';
+    }
+    if (this.slot && this.hintKey !== key) {
+      patch(this.slot, build());
+      this.hintKey = key;
+    }
+  }
+
   sync(host: HTMLElement, w: WorldSave, run: Run) {
+    const a = adventureOf(w);
+    // Fog uses fractional positions. Comparing just the player's tile misses changes.
+    const key = JSON.stringify([run.mapId, run.x, run.y, a.explored[run.mapId], a.openedGates, a.openedChests]);
+    if (key === this.gridKey) return;
+    this.gridKey = key;
     const m = minimapVm(w, run);
     if (!m) return;
     const signature = m.tiles.join('\n');

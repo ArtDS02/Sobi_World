@@ -26,6 +26,7 @@ export class RendererSwitch implements MapRenderer {
   private readonly classic: ClassicRenderer;
   private diorama: DioramaRenderer | null = null;
   private active: MapRenderer;
+  private waiting = false;
   private map: AreaMap | null = null;
   /** The layered 2D map (dev flag `?dev&m2d` only): wins over the diorama for the map its pack draws. */
   private readonly layered = import.meta.env.DEV ? new Map2dGate() : null;
@@ -76,7 +77,9 @@ export class RendererSwitch implements MapRenderer {
       this.active = next;
       next.snapCamera();
     }
-    next.enter(map, s);
+    this.waiting = next === this.classic && !!this.layered?.pendingReview;
+    if (this.waiting) this.classic.hide();
+    else next.enter(map, s);
   }
 
   enter(map: AreaMap, s: AdventureSceneState) {
@@ -92,7 +95,7 @@ export class RendererSwitch implements MapRenderer {
 
   frame(s: AdventureSceneState, walker: Walker, time: number, delta: number) {
     const map = this.map;
-    if (map && (this.want(map) !== this.active || (this.active === this.diorama && this.diorama?.failed()))) this.swapTo(map, s);
+    if (map && (this.want(map) !== this.active || (this.waiting && !this.layered?.pendingReview) || (this.active === this.diorama && this.diorama?.failed()))) this.swapTo(map, s);
     this.active.frame(s, walker, time, delta);
   }
 

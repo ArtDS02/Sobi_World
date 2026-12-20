@@ -27,6 +27,13 @@ export class Map2dGate {
   private readonly refused = new Map<string, boolean>();
 
   private requested = '';
+  private waitUntil = 0;
+
+  // Review only. Avoid baking the full classic ground just to discard it
+  // a frame later. A slow server still gets the usual playable fallback.
+  get pendingReview(): boolean {
+    return this.waitUntil > 0 && performance.now() < this.waitUntil;
+  }
 
   get enabled(): boolean {
     return this.base !== null;
@@ -44,6 +51,7 @@ export class Map2dGate {
     this.pictures = null;
     this.refused.clear();
     const review = trialMap() && this.base === DEFAULT_PACK_BASE && Object.hasOwn(scope.connections, map.id);
+    this.waitUntil = trialMap() && this.base === DEFAULT_PACK_BASE ? performance.now() + 500 : 0;
     void this.prepare(base, review ? 'scene-review.json' : 'scene.json');
   }
 
@@ -61,6 +69,8 @@ export class Map2dGate {
       this.pack = result.pack;
     } catch (e) {
       console.warn(`map2d: the pack at ${base} cannot be used: ${(e as Error).message}`);
+    } finally {
+      if (base === this.requested) this.waitUntil = 0;
     }
   }
 

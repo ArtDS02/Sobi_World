@@ -23,23 +23,39 @@ const KEEP = 900;
 export class FrameProfile {
   private samples: FrameSample[] = [];
   private last = 0;
+  private cursor = 0;
 
-  push(sample: Omit<FrameSample, 'heapMB' | 'dt'>) {
+  push(t: number, workMs: number, alphaMs: number, reads: number, warmLeft: number) {
     const now = performance.now();
     const dt = this.last > 0 ? now - this.last : 0;
     this.last = now;
     const memory = (performance as unknown as { memory?: { usedJSHeapSize: number } }).memory;
-    this.samples.push({ ...sample, dt, heapMB: memory ? Math.round(memory.usedJSHeapSize / 1e5) / 10 : 0 });
-    if (this.samples.length > KEEP) this.samples.splice(0, this.samples.length - KEEP);
+    const heapMB = memory ? Math.round(memory.usedJSHeapSize / 1e5) / 10 : 0;
+    const old = this.samples[this.cursor];
+    if (old) {
+      old.t = t;
+      old.dt = dt;
+      old.workMs = workMs;
+      old.alphaMs = alphaMs;
+      old.reads = reads;
+      old.warmLeft = warmLeft;
+      old.heapMB = heapMB;
+    } else this.samples.push({ t, dt, workMs, alphaMs, reads, warmLeft, heapMB });
+    this.cursor = (this.cursor + 1) % KEEP;
   }
 
-  /** The samples since the scene clock `since` (all kept ones by default). */
+  /** Copy on inspection only. A caller's snapshot survives ring wraparound. */
   since(since = -Infinity): FrameSample[] {
-    return this.samples.filter((s) => s.t >= since);
+    const out: FrameSample[] = [];
+    const start = this.samples.length === KEEP ? this.cursor : 0;
+    for (let i = 0; i < this.samples.length; i++) {
+      const sample = this.samples[(start + i) % KEEP]!;
+      if (sample.t >= since) out.push({ ...sample });
+    }
+    return out;
   }
 
   clear() {
-    this.samples = [];
-    this.last = 0;
+    this.samples.length = this.cursor = this.last = 0;
   }
 }
