@@ -517,8 +517,9 @@
 - 20/12 23:26 · Đợt 16 từ c9e47269. Thử cân bằng sau cờ dev, giới hạn cấp 30, tránh hồi máu kéo dài ở Thành Đèn Tắt và thay đội hộ tống. Hồ sơ dot-codex-20261220-16. Đang đo lại trước khi chốt. Không push. Mốc trước c9e47269.
 - 20/12 23:30 · Đợt 16 tối ưu vùng chạm và vẽ các lớp map. Kiểm 164 góc nhìn với bộ vẽ chuẩn Phaser, chênh kênh màu tối đa 1 như đối chứng. Sắp đo đủ 10 phiên trên RTX 3050. Không đổi chuẩn và cờ dev. Mốc trước cf9309d8.
 - 20/12 23:35 · Đợt 16 chỉnh tiếp bốn trùm phụ trên nhánh sau khi chấm 323.196 trận. Mô phỏng lại đủ 80 hạt giống mỗi nhóm và 9.600 trận đối chiếu. Mọi chỉnh dữ liệu giới hạn trong đồ thị duyệt. Không push. Mốc trước ce997427.
+- 21/12 00:37 · DỪNG đợt 16, hồ sơ dot-codex-20261220-16. Sau cf9309d8, ce997427 và 70cd940e giữ cờ dev. CAN-BANG.md ghi 333.436 trận, đội chuẩn thắng trọn Tàn Tích 43,8% và Thành Đèn Tắt 58,8% ở cấp giữa. Đội Chơi thử tại Điện Phong Ấn còn khó, 2/80. NGHIEM-THU.md và summary.json ghi 31/41 map đạt cả N13 và N14, 10/12 map cũ hết cờ, còn 2 cũ và 8 mới. 15/13.470 mẫu trượt nhưng thử riêng 15/15 và đổi map 328/328 đều đạt. Chưa xác định nguyên nhân, ưu tiên ghi đồng thời GPU và luồng chính trong phiên dài tại Bờ Mai Nứt, Xưởng Tượng. Đã qua 115 bài Adventure, assets:release và hai E2E. Không push. Mốc trước 70cd940e.
 ## SHA-256
-a02ed84c2d7679f1720f3032d95608d4eff418530dfa813a947e084f5f186c33  so-trang-thai.json
+01d70f4f2d83d111f546d84bb6291d2646f748c6b7a599cae5b7d18785bf1fa5  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json
