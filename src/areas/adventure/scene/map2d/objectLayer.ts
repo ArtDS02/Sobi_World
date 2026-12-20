@@ -19,6 +19,7 @@ import type { AdventureSceneState, SceneGroup } from '../sceneState';
 const PACK_SHADOW_DEPTH = -25;
 
 interface FoeView {
+  parts?: Phaser.GameObjects.GameObject[];
   /** The art id and look this picture was built for: another enemy (a new trip) or a mimic gone makes a new one. */
   art: string;
   disguised: boolean;
@@ -45,6 +46,7 @@ export interface ObjectsReport {
 
 export class ObjectLayer {
   private readonly foes = new Map<string, FoeView>();
+  private readonly spots = new Map<string, { x: number; y: number }>();
   private readonly sparkles = new Map<string, Phaser.GameObjects.Text>();
   private shown = true;
 
@@ -54,11 +56,12 @@ export class ObjectLayer {
     private readonly pack: Pack,
   ) {
     const t = map.tile;
+    for (const group of map.groups) this.spots.set(group.id, groupPosition(map, group));
     for (const th of thingsOf(map)) if (th.kind === 'chest') this.sparkles.set(th.id, chestSparkle(scene, (th.x + 0.5) * t, (th.y - 0.2) * t));
   }
 
   private all(f: FoeView): Phaser.GameObjects.GameObject[] {
-    return [f.img, f.shadow, f.label, ...(f.aura ? [f.aura] : []), ...(f.zzz ? [f.zzz] : []), ...(f.marks.veins ? [f.marks.veins] : []), ...f.marks.spikes];
+    return f.parts ??= [f.img, f.shadow, f.label, ...(f.aura ? [f.aura] : []), ...(f.zzz ? [f.zzz] : []), ...(f.marks.veins ? [f.marks.veins] : []), ...f.marks.spikes];
   }
 
   private drop(f: FoeView) {
@@ -123,15 +126,15 @@ export class ObjectLayer {
     // The foe in reach shows its tag in the bubble over it (exploreBubble.ts), not on the canvas.
     const reach = foeInReach(s, this.map, pos);
     for (const g of s.groups) {
-      const row = this.map.groups.find((x) => x.id === g.id);
-      if (!row) continue;
+      const at = this.spots.get(g.id);
+      if (!at) continue;
       let view = this.foes.get(g.id);
       if (view && (view.art !== g.art || view.disguised !== g.disguised)) {
         this.drop(view);
         view = undefined;
       }
       if (!view) this.foes.set(g.id, (view = this.build(g)));
-      this.place(view, g, groupPosition(this.map, row), pos, time, still, g.id !== reach);
+      this.place(view, g, at, pos, time, still, g.id !== reach);
     }
   }
 

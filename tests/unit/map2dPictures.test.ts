@@ -1,0 +1,85 @@
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { PackPictures } from '../../src/areas/adventure/scene/map2d/packPictures';
+import { AlphaMasks } from '../../src/areas/adventure/scene/map2d/alphaMasks';
+
+const dir = '/art_inbox/review/dot-codex-20261220-09/map_coast_reef/web/';
+const files = [
+  { key: 'rock', url: dir + 'a.webp' },
+  { key: 'rock2', url: dir + 'a.webp' },
+  { key: 'dock', url: dir + 'b.webp' },
+];
+const pack = (index: unknown, data: string) =>
+  new Response(JSON.stringify(index) + '\n' + data, { headers: { 'content-type': 'application/octet-stream' } });
+
+afterEach(() => vi.unstubAllGlobals());
+
+describe('review map pictures', () => {
+  it('slices the bundle by file name and reuses compressed bytes between visits', async () => {
+    const fetcher = vi.fn(async () => pack([['b.webp', 3], ['a.webp', 2]], 'abcde'));
+    vi.stubGlobal('fetch', fetcher);
+    vi.stubGlobal('createImageBitmap', async (blob: Blob) => ({ type: blob.type, bytes: await blob.text() }));
+    const pictures = new PackPictures(files);
+    await pictures.fetchAll();
+    const first = await pictures.decodeAll();
+    const again = await pictures.decodeAll();
+    expect(fetcher).toHaveBeenCalledExactlyOnceWith('/__adventure/pack/map_coast_reef');
+    expect(first.missing).toEqual([]);
+    expect(first.pictures.get('dock')).toEqual({ type: 'image/webp', bytes: 'abc' });
+    expect(first.pictures.get('rock2')).toEqual({ type: 'image/webp', bytes: 'de' });
+    expect(first.pictures.get('rock2')).not.toBe(first.pictures.get('rock'));
+    expect(first.pictures.get('rock')).not.toBe(again.pictures.get('rock'));
+  });
+
+  it.each([
+    { reason: 'duplicate', list: [['a.webp', 1], ['a.webp', 1]] },
+    { reason: 'truncated', list: [['a.webp', 3]] },
+    { reason: 'extra data', list: [['a.webp', 1]] },
+    { reason: 'invalid', list: [['a.webp', -2]] },
+  ])('falls back once per URL for a $reason bundle', async ({ list }) => {
+    const fetcher = vi.fn(async (url: string) => {
+      if (url.startsWith('/__adventure/')) return pack(list, 'xx');
+      if (url.endsWith('/b.webp')) return new Response(null, { status: 404 });
+      return new Response('single', { headers: { 'content-type': 'image/webp' } });
+    });
+    vi.stubGlobal('fetch', fetcher);
+    vi.stubGlobal('createImageBitmap', (b: Blob) => b.text());
+    const result = await new PackPictures(files).decodeAll();
+    expect(fetcher).toHaveBeenCalledTimes(3);
+    expect(result.pictures.get('rock')).toBe('single');
+    expect(result.missing).toEqual([dir + 'b.webp']);
+  });
+
+  it('uses individual requests when not all files belong to the same map', async () => {
+    const fetcher = vi.fn(async () => new Response(null, { status: 404 }));
+    vi.stubGlobal('fetch', fetcher);
+    const result = await new PackPictures([...files, { key: 'extra', url: '/other.webp' }]).decodeAll();
+    expect(fetcher).toHaveBeenCalledTimes(3);
+    expect(fetcher).toHaveBeenCalledWith('/other.webp');
+    expect(result.missing).toHaveLength(4);
+  });
+});
+
+it('warms incrementally and clears previous pixels before reusing the canvas', () => {
+  let alpha = 0;
+  const context = {
+    clearRect: () => { alpha = 0; },
+    drawImage: (image: { opaque: boolean }) => { if (image.opaque) alpha = 255; },
+    getImageData: () => ({ data: [0, 0, 0, alpha] }),
+  };
+  const createElement = vi.fn(() => ({ width: 1, height: 1, getContext: () => context }));
+  vi.stubGlobal('document', { createElement });
+  const textures = {
+    exists: () => true,
+    get: (name: string) => ({ getSourceImage: () => ({ width: 1, height: 1, opaque: name === 'a' }) }),
+  };
+  const masks = new AlphaMasks(textures as unknown as ConstructorParameters<typeof AlphaMasks>[0]);
+  const keys = ['a', 'b'];
+  expect(masks.warm(keys, 0)).toBe(1);
+  expect(masks.warm(keys, 0)).toBe(0);
+  expect(masks.at('a', 0, 0)).toBe(255);
+  expect(masks.at('b', 0, 0)).toBe(0);
+  expect(createElement).toHaveBeenCalledTimes(1);
+  masks.clear();
+  expect(masks.warm(keys, 0)).toBe(1);
+  expect(createElement).toHaveBeenCalledTimes(2);
+});

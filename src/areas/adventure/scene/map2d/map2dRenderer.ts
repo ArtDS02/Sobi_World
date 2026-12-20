@@ -130,6 +130,7 @@ export class Map2dRenderer implements MapRenderer {
         return;
       }
       if (missing.length > 0) {
+        for (const bitmap of pictures.values()) bitmap.close();
         console.warn(`map2d: ${missing.length} picture(s) of the pack did not load (first: ${missing[0]}); '${map.id}' is drawn the classic way`);
         this.failedIds.add(map.id);
         this.leave();
@@ -137,7 +138,10 @@ export class Map2dRenderer implements MapRenderer {
       }
       const t1 = performance.now();
       // `loading` stays true: adding a texture enters the scene again, which must keep this map as it is.
-      for (const [key, bitmap] of pictures) if (!this.scene.textures.exists(key)) this.scene.textures.addImage(key, bitmap as unknown as HTMLImageElement);
+      for (const [key, bitmap] of pictures) {
+        if (this.scene.textures.exists(key)) bitmap.close();
+        else this.scene.textures.addImage(key, bitmap as unknown as HTMLImageElement);
+      }
       const t2 = performance.now();
       this.loadMs = Math.round(t2 - t0);
       this.loadParts = { decodeMs: Math.round(t1 - t0), uploadMs: Math.round(t2 - t1), fetchMs: this.pictures.fetchMs };

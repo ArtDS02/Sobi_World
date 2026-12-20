@@ -58,7 +58,12 @@ export class RendererSwitch implements MapRenderer {
 
   /** The drawing `map` wants now. */
   private want(map: AreaMap): MapRenderer {
-    return this.layered?.wants(map) ? this.layered.draw(this.scene, this.walker, this.deps) : this.pick(this.wants(map));
+    // While a dev pack loads, keep the classic fallback. Starting a diorama here leaves
+    // its asynchronous normal-map generation running after the layered map takes over.
+    if (this.layered?.enabled) {
+      return this.layered.wants(map) ? this.layered.draw(this.scene, this.walker, this.deps) : this.classic;
+    }
+    return this.pick(this.wants(map));
   }
 
   /** Leaves the drawing in use and draws `map` with the one the settings call for. */

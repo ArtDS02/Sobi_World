@@ -1,6 +1,6 @@
-// A single dev request for the large Deep Forest pack. Only the fixed directory's WebP files are served.
+// One request per dev map. Serve only flat WebP files under the known review root.
 // Order and lengths travel with the bytes. Legacy preview servers can still use individual URLs.
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile, readdir, lstat } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { Plugin } from 'vite';
 
@@ -9,10 +9,14 @@ export function adventurePack(): Plugin {
     name: 'adventure-review-pictures',
     apply: 'serve',
     configureServer(server) {
-      const folder = join(server.config.root, 'art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/map_forest_deep/web');
+      const root = join(server.config.root, 'art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09');
       server.middlewares.use(async (req, res, next) => {
-        if (req.method !== 'GET' || req.url !== '/__adventure/deep-webp') return next();
+        const id = req.url === '/__adventure/deep-webp' ? 'map_forest_deep'
+          : /^\/__adventure\/pack\/(map_[a-z0-9_]+)$/.exec(req.url ?? '')?.[1];
+        if (req.method !== 'GET' || !id) return next();
         try {
+          const folder = join(root, id, 'web');
+          if (!(await lstat(join(root, id))).isDirectory() || !(await lstat(folder)).isDirectory()) return next();
           const names = (await readdir(folder, { withFileTypes: true }))
             .filter(f => f.isFile() && /^[a-zA-Z0-9_-]+\.webp$/.test(f.name))
             .map(f => f.name).sort();
@@ -23,7 +27,10 @@ export function adventurePack(): Plugin {
           const index = Buffer.from(JSON.stringify(names.map((name, i) => [name, data[i]!.length])) + '\n');
           res.setHeader('Content-Type', 'application/octet-stream');
           res.setHeader('Cache-Control', 'no-store');
-          res.end(Buffer.concat([index, ...data]));
+          res.setHeader('Content-Length', index.length + data.reduce((size, buf) => size + buf.length, 0));
+          res.write(index);
+          for (const file of data) res.write(file);
+          res.end();
         } catch {
           res.statusCode = 404;
           res.end();

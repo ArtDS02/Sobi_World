@@ -28,6 +28,10 @@ export class Map2dGate {
 
   private requested = '';
 
+  get enabled(): boolean {
+    return this.base !== null;
+  }
+
   private select(map: AreaMap) {
     if (!import.meta.env.DEV || !this.base) return;
     const base = this.base === DEFAULT_PACK_BASE

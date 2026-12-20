@@ -1,0 +1,5690 @@
+[
+ {
+  "id": "map_forest_deep",
+  "test": {
+   "x": 1340,
+   "y": 700,
+   "action": "moveRight",
+   "name": "Toàn cảnh",
+   "whole": true
+  },
+  "slow": [
+   {
+    "point": "outside a window (after gate_f2_boulder · mở (đi))",
+    "ms": 116.8,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 350.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 116.7ms",
+     "FireAnimationFrame 115.8ms",
+     "v8.callFunction 115.8ms",
+     "FunctionCall 115.3ms",
+     "UpdateLayoutTree 40.9ms",
+     "Layout 4.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 3ms",
+     "art@icon.ts:24 1.2ms",
+     "paletteVm@cloudVm.ts:44 0.7ms",
+     "icon@exploreHudRight.ts:18 0.6ms",
+     "round@exploreHudRight.ts:24 0.6ms",
+     "whereCluster@exploreHudRight.ts:69 0.6ms",
+     "levelRing@exploreHud.ts:30 0.6ms",
+     "reduceNow@adventureUi.ts:34 0.6ms",
+     "patch@dom.ts:18 0.5ms",
+     "render@dockToggle.ts:95 0.5ms"
+    ],
+    "leaf": [
+     "createElement@:1 1.9ms",
+     "append@:1 1.1ms",
+     "paletteVm@cloudVm.ts:44 0.7ms",
+     "setAttribute@:1 0.6ms",
+     "getParameter@:1 0.6ms",
+     "matchMedia@:1 0.6ms",
+     "patch@dom.ts:18 0.5ms",
+     "vertexAttribPointer@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 8.4ms",
+     "ThreadControllerImpl::RunTask 7.6ms",
+     "Edge_RunTask 6.8ms",
+     "Scheduler::RunTask 5.5ms",
+     "GpuChannel::ExecuteDeferredRequest 3.5ms",
+     "GPUTask 3.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f2_west · mở (đi))",
+    "ms": 110.4,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 330.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 110ms",
+     "v8.callFunction 109.3ms",
+     "FireAnimationFrame 109.3ms",
+     "FunctionCall 108.9ms",
+     "UpdateLayoutTree 41.2ms",
+     "Layout 2.5ms"
+    ],
+    "game": [
+     "patch@dom.ts:18 1.1ms",
+     "render@dockToggle.ts:95 0.6ms",
+     "formatInt@format.ts:29 0.5ms",
+     "hudVm@campVm.ts:14 0.5ms",
+     "renderHud@adventureHud.ts:12 0.5ms"
+    ],
+    "leaf": [
+     "patch@dom.ts:18 1.1ms",
+     "formatInt@format.ts:29 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 8.3ms",
+     "ThreadControllerImpl::RunTask 7.6ms",
+     "Edge_RunTask 6.9ms",
+     "Scheduler::RunTask 5.5ms",
+     "GpuChannel::ExecuteDeferredRequest 3.3ms",
+     "GPUTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f2_west · mở (đi))",
+    "ms": 94.7,
+    "atMs": 115.7,
+    "gcMs": 0,
+    "busyMs": 284.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 94.7ms",
+     "FireAnimationFrame 94.7ms",
+     "v8.callFunction 94.7ms",
+     "FunctionCall 94.6ms",
+     "UpdateLayoutTree 39.8ms",
+     "Layout 2.8ms"
+    ],
+    "game": [
+     "render@adventureUi.ts:108 68.8ms",
+     "(anon)@adventureUi.ts:32 68.8ms",
+     "(anon)@exploreHudFx.ts:27 68.8ms",
+     "(anon)@adventureUi.ts:136 49ms",
+     "keepScroll@viewKit.ts:84 49ms",
+     "slideTurns@viewKit.ts:112 49ms",
+     "(anon)@dom.ts:62 45ms",
+     "patchParts@dom.ts:55 45ms",
+     "patch@dom.ts:18 45ms",
+     "el@dom.ts:1 3.9ms",
+     "renderExplore@exploreView.ts:55 3.9ms",
+     "(anon)@exploreView.ts:39 2.9ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 35.4ms",
+     "render@adventureUi.ts:108 19.9ms",
+     "(anon)@dom.ts:62 9.6ms",
+     "setAttribute@:1 3.4ms",
+     "t@format.ts:5 0.6ms",
+     "el@dom.ts:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "Edge_RunTask 9.7ms",
+     "ThreadPool_RunTask 5.6ms",
+     "GpuPersistentCache::DiskCache::DoDelayedStoreToDisk 5.5ms",
+     "GpuPersistentCache::DiskCache::DoStoreToDisk 5.5ms",
+     "GpuPersistentCache::DiskCache::Cache::Insert 5.5ms",
+     "RunTask 4.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f2_east · mở (đi))",
+    "ms": 91.9,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 275.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 91.7ms",
+     "FireAnimationFrame 91.3ms",
+     "v8.callFunction 91.3ms",
+     "FunctionCall 91.1ms",
+     "UpdateLayoutTree 35.5ms",
+     "Layout 2.7ms"
+    ],
+    "game": [
+     "placeWords@stateLayer.ts:102 2.9ms",
+     "drawState@dockToggle.ts:73 0.6ms",
+     "frame@waterLayer.ts:48 0.5ms",
+     "daySegments@weather.ts:50 0.5ms",
+     "simulateGarden@simulate.ts:15 0.5ms",
+     "advanceGardenWorld@simulate.ts:76 0.5ms",
+     "runGarden@kit.ts:9 0.5ms",
+     "waterPlots@plants.ts:62 0.5ms",
+     "water@gardenUi.ts:61 0.5ms",
+     "el@dom.ts:1 0.5ms",
+     "(anon)@areaHud.ts:40 0.5ms",
+     "hudNav@areaHud.ts:36 0.5ms"
+    ],
+    "leaf": [
+     "getBoundingClientRect@:1 1.5ms",
+     "getScenes@phaser.js:141104 0.8ms",
+     "querySelectorAll@:1 0.7ms",
+     "placeWords@stateLayer.ts:102 0.6ms",
+     "setAttribute@:1 0.6ms",
+     "frame@waterLayer.ts:48 0.5ms",
+     "daySegments@weather.ts:50 0.5ms",
+     "TextWebGLRenderer@phaser.js:59796 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.5ms",
+     "ThreadControllerImpl::RunTask 5.9ms",
+     "Edge_RunTask 5.4ms",
+     "Scheduler::RunTask 4.3ms",
+     "GpuChannel::ExecuteDeferredRequest 3.1ms",
+     "GPUTask 3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f2_east · mở (đi))",
+    "ms": 92.2,
+    "atMs": 96,
+    "gcMs": 0,
+    "busyMs": 276.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 92.2ms",
+     "FireAnimationFrame 92.2ms",
+     "v8.callFunction 92.1ms",
+     "FunctionCall 91.9ms",
+     "UpdateLayoutTree 37ms",
+     "Layout 2.7ms"
+    ],
+    "game": [
+     "render@adventureUi.ts:108 66.1ms",
+     "(anon)@adventureUi.ts:32 66.1ms",
+     "(anon)@exploreHudFx.ts:27 66.1ms",
+     "(anon)@adventureUi.ts:136 49.4ms",
+     "keepScroll@viewKit.ts:84 49.4ms",
+     "slideTurns@viewKit.ts:112 49.4ms",
+     "patch@dom.ts:18 44.9ms",
+     "(anon)@dom.ts:62 44.4ms",
+     "patchParts@dom.ts:55 44.4ms",
+     "minimap@exploreView.ts:34 4.4ms",
+     "renderExplore@exploreView.ts:55 4.4ms",
+     "el@dom.ts:1 3.3ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 33.7ms",
+     "render@adventureUi.ts:108 16.7ms",
+     "(anon)@dom.ts:62 10.7ms",
+     "setAttribute@:1 2.3ms",
+     "(anon)@exploreVm.ts:203 1.1ms",
+     "append@:1 0.6ms",
+     "patch@dom.ts:18 0.5ms",
+     "el@dom.ts:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 7.1ms",
+     "ThreadControllerImpl::RunTask 7ms",
+     "Edge_RunTask 6.9ms",
+     "Scheduler::RunTask 5.4ms",
+     "GpuChannel::ExecuteDeferredRequest 4.1ms",
+     "GPUTask 4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f2_south · mở (đi))",
+    "ms": 105.5,
+    "atMs": -1.9,
+    "gcMs": 0,
+    "busyMs": 316.4,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 105.3ms",
+     "FireAnimationFrame 104.8ms",
+     "v8.callFunction 104.8ms",
+     "FunctionCall 104.6ms",
+     "UpdateLayoutTree 36.7ms",
+     "Layout 3.3ms"
+    ],
+    "game": [
+     "placeWords@stateLayer.ts:102 4.3ms",
+     "simulateGarden@simulate.ts:15 0.6ms",
+     "advanceGardenWorld@simulate.ts:76 0.6ms",
+     "runGarden@kit.ts:9 0.6ms",
+     "waterPlots@plants.ts:62 0.6ms",
+     "water@gardenUi.ts:61 0.6ms"
+    ],
+    "leaf": [
+     "getBoundingClientRect@:1 3.6ms",
+     "setAttribute@:1 1.1ms",
+     "querySelectorAll@:1 0.7ms",
+     "append@:1 0.6ms",
+     "simulateGarden@simulate.ts:15 0.6ms",
+     "multiply@phaser.js:33716 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.4ms",
+     "ThreadControllerImpl::RunTask 6.3ms",
+     "Edge_RunTask 6.2ms",
+     "Scheduler::RunTask 5ms",
+     "GpuChannel::ExecuteDeferredRequest 3.2ms",
+     "GPUTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after npc_f2_shrine (đi))",
+    "ms": 103.2,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 309.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 103.1ms",
+     "v8.callFunction 102.6ms",
+     "FireAnimationFrame 102.6ms",
+     "FunctionCall 102.4ms",
+     "UpdateLayoutTree 38.9ms",
+     "Layout 4.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.7ms",
+     "art@icon.ts:24 0.6ms",
+     "icon@exploreHudRight.ts:18 0.6ms",
+     "round@exploreHudRight.ts:24 0.6ms",
+     "(anon)@foeTouch.ts:8 0.6ms",
+     "isGoalsEvent@events.ts:27 0.6ms",
+     "goalsEventsToWorld@events.ts:156 0.6ms"
+    ],
+    "leaf": [
+     "append@:1 1.1ms",
+     "createElement@:1 1.1ms",
+     "batchLine@phaser.js:133437 0.6ms",
+     "setAttribute@:1 0.6ms",
+     "bindTexture@:1 0.6ms",
+     "get@phaser.js:153518 0.6ms",
+     "(anon)@foeTouch.ts:8 0.6ms",
+     "isGoalsEvent@events.ts:27 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.3ms",
+     "ThreadControllerImpl::RunTask 3.2ms",
+     "Edge_RunTask 3.2ms",
+     "Scheduler::RunTask 2.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Dịch chuyển · mở (đi))",
+    "ms": 125.9,
+    "atMs": 1.9,
+    "gcMs": 0,
+    "busyMs": 377.6,
+    "idleMs": 0,
+    "kinds": [
+     "v8.callFunction 125.9ms",
+     "ProxyMain::BeginMainFrame 125.9ms",
+     "FireAnimationFrame 125.9ms",
+     "FunctionCall 125.7ms",
+     "UpdateLayoutTree 46.2ms",
+     "Layout 4.8ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.6ms",
+     "art@icon.ts:24 2.6ms",
+     "icon@exploreHudRight.ts:18 1.3ms",
+     "round@exploreHudRight.ts:24 1.3ms",
+     "blockedTiles@maps.ts:65 1ms",
+     "(anon)@maps.ts:24 0.9ms",
+     "actionCard@areaHud.ts:82 0.6ms",
+     "whereCluster@exploreHudRight.ts:69 0.6ms",
+     "hudVm@campVm.ts:14 0.6ms",
+     "minimapVm@exploreVm.ts:180 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.8ms",
+     "blockedTiles@maps.ts:65 1ms",
+     "(anon)@maps.ts:24 0.9ms",
+     "el@dom.ts:1 0.7ms",
+     "hudVm@campVm.ts:14 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 11.8ms",
+     "ThreadControllerImpl::RunTask 10.7ms",
+     "Edge_RunTask 9.9ms",
+     "Scheduler::RunTask 8.1ms",
+     "GpuChannel::ExecuteDeferredRequest 5ms",
+     "GPUTask 4.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_f2_hidden · mở (đi))",
+    "ms": 110,
+    "atMs": -4.1,
+    "gcMs": 0,
+    "busyMs": 329.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 109.8ms",
+     "FireAnimationFrame 108.3ms",
+     "v8.callFunction 108.3ms",
+     "FunctionCall 108ms",
+     "UpdateLayoutTree 38.4ms",
+     "Layout 3ms"
+    ],
+    "game": [
+     "minimapVm@exploreVm.ts:180 1.4ms",
+     "tileSeen@fog.ts:50 0.8ms",
+     "el@dom.ts:1 0.6ms",
+     "art@icon.ts:24 0.6ms",
+     "(anon)@exploreVm.ts:185 0.6ms"
+    ],
+    "leaf": [
+     "tileSeen@fog.ts:50 0.8ms",
+     "setQuad@phaser.js:34106 0.7ms",
+     "createElement@:1 0.6ms",
+     "setAttribute@:1 0.6ms",
+     "(anon)@exploreVm.ts:185 0.6ms",
+     "unbind@phaser.js:127168 0.6ms",
+     "TextWebGLRenderer@phaser.js:59796 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 20.1ms",
+     "ThreadControllerImpl::RunTask 18.1ms",
+     "Edge_RunTask 16.1ms",
+     "Scheduler::RunTask 12.1ms",
+     "GpuChannel::ExecuteDeferredRequest 8.6ms",
+     "GPUTask 8.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_f2_vines · mở (đi))",
+    "ms": 99.6,
+    "atMs": -3.1,
+    "gcMs": 0,
+    "busyMs": 298.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 99.4ms",
+     "FireAnimationFrame 98.6ms",
+     "v8.callFunction 98.6ms",
+     "FunctionCall 98.4ms",
+     "UpdateLayoutTree 34.7ms",
+     "Layout 3.6ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.5ms",
+     "t@format.ts:5 0.6ms",
+     "daySegments@weather.ts:50 0.6ms",
+     "simulateGarden@simulate.ts:15 0.6ms",
+     "advanceGardenWorld@simulate.ts:76 0.6ms",
+     "runGarden@kit.ts:9 0.6ms",
+     "waterPlots@plants.ts:62 0.6ms",
+     "water@gardenUi.ts:61 0.6ms",
+     "(anon)@dom.ts:58 0.5ms",
+     "sameEnds@dom.ts:37 0.5ms"
+    ],
+    "leaf": [
+     "set2f@phaser.js:127768 1.1ms",
+     "append@:1 1ms",
+     "useProgram@:1 1ms",
+     "t@format.ts:5 0.6ms",
+     "daySegments@weather.ts:50 0.6ms",
+     "isEqualNode@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 10.3ms",
+     "ThreadControllerImpl::RunTask 9.2ms",
+     "Edge_RunTask 8.1ms",
+     "Scheduler::RunTask 6.1ms",
+     "GpuChannel::ExecuteDeferredRequest 4ms",
+     "GPUTask 3.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_f2_boulder · mở (đi))",
+    "ms": 97.7,
+    "atMs": -2,
+    "gcMs": 0,
+    "busyMs": 292.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 97.4ms",
+     "FireAnimationFrame 96.1ms",
+     "v8.callFunction 96.1ms",
+     "FunctionCall 95.8ms",
+     "UpdateLayoutTree 34.8ms",
+     "Layout 3.1ms"
+    ],
+    "game": [
+     "discovery@progress.ts:4 1ms",
+     "el@dom.ts:1 0.9ms",
+     "art@icon.ts:24 0.9ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.4ms",
+     "bindTexture@:1 1ms",
+     "discovery@progress.ts:4 1ms",
+     "isEqualNode@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 12.9ms",
+     "ThreadControllerImpl::RunTask 11.8ms",
+     "Edge_RunTask 10.6ms",
+     "Scheduler::RunTask 8.1ms",
+     "GpuChannel::ExecuteDeferredRequest 4.2ms",
+     "GPUTask 4.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Vòng đá rêu (đi))",
+    "ms": 90.4,
+    "atMs": -0.3,
+    "gcMs": 0,
+    "busyMs": 271,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 90.3ms",
+     "FireAnimationFrame 89.7ms",
+     "v8.callFunction 89.7ms",
+     "FunctionCall 89.2ms",
+     "UpdateLayoutTree 33.7ms",
+     "Layout 2.4ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.8ms",
+     "draw@sideMenu.ts:55 0.6ms",
+     "render@sideMenu.ts:96 0.6ms",
+     "renderMenu@gardenUi.ts:188 0.6ms",
+     "t@format.ts:5 0.6ms",
+     "art@icon.ts:24 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.2ms",
+     "querySelectorAll@:1 0.6ms",
+     "t@format.ts:5 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "addToRenderList@phaser.js:6550 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.3ms",
+     "ThreadControllerImpl::RunTask 8.3ms",
+     "Edge_RunTask 7.4ms",
+     "Scheduler::RunTask 5.7ms",
+     "GpuChannel::ExecuteDeferredRequest 3ms",
+     "GPUTask 2.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Cầu chính (đi))",
+    "ms": 90.9,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 272.4,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 90.8ms",
+     "FireAnimationFrame 90.3ms",
+     "v8.callFunction 90.3ms",
+     "FunctionCall 90.1ms",
+     "UpdateLayoutTree 34.5ms",
+     "Layout 2.7ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.2ms",
+     "art@icon.ts:24 1.2ms",
+     "(anon)@levels.ts:28 0.9ms",
+     "hudLevel@areaHud.ts:17 0.6ms",
+     "blockedTiles@maps.ts:65 0.5ms"
+    ],
+    "leaf": [
+     "(anon)@levels.ts:28 0.9ms",
+     "setAttribute@:1 0.6ms",
+     "get scrollTop@:1 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "blockedTiles@maps.ts:65 0.5ms",
+     "addToRenderList@phaser.js:6550 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.4ms",
+     "ThreadControllerImpl::RunTask 8.8ms",
+     "Edge_RunTask 8.1ms",
+     "Scheduler::RunTask 6.8ms",
+     "GpuChannel::ExecuteDeferredRequest 4.9ms",
+     "GPUTask 4.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 1 (đi))",
+    "ms": 86.7,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 260.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 86.6ms",
+     "v8.callFunction 86.2ms",
+     "FireAnimationFrame 86.2ms",
+     "FunctionCall 86ms",
+     "UpdateLayoutTree 33.1ms",
+     "Layout 2.7ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "art@icon.ts:24 1.1ms",
+     "actionCard@areaHud.ts:82 0.6ms",
+     "render@dockToggle.ts:95 0.5ms",
+     "patch@dom.ts:18 0.5ms",
+     "icon@exploreHudRight.ts:18 0.5ms",
+     "round@exploreHudRight.ts:24 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.1ms",
+     "emit@phaser.js:130 0.6ms",
+     "render@dockToggle.ts:95 0.5ms",
+     "patch@dom.ts:18 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.7ms",
+     "ThreadControllerImpl::RunTask 5.2ms",
+     "Edge_RunTask 4.8ms",
+     "Scheduler::RunTask 3.9ms",
+     "GpuChannel::ExecuteDeferredRequest 2.7ms",
+     "GPUTask 2.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 2 (đi))",
+    "ms": 91.5,
+    "atMs": 1.5,
+    "gcMs": 0,
+    "busyMs": 274.5,
+    "idleMs": 0,
+    "kinds": [
+     "v8.callFunction 91.5ms",
+     "ProxyMain::BeginMainFrame 91.5ms",
+     "FireAnimationFrame 91.5ms",
+     "FunctionCall 91.4ms",
+     "UpdateLayoutTree 36.2ms",
+     "Layout 2.6ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.7ms",
+     "art@icon.ts:24 1.6ms",
+     "ctxFor@adventureUi.ts:88 0.6ms",
+     "actionCard@areaHud.ts:82 0.5ms",
+     "patch@dom.ts:18 0.5ms",
+     "(anon)@areaHud.ts:40 0.5ms",
+     "hudNav@areaHud.ts:36 0.5ms"
+    ],
+    "leaf": [
+     "createElement@:1 1.2ms",
+     "setAttribute@:1 1.1ms",
+     "ctxFor@adventureUi.ts:88 0.6ms",
+     "patch@dom.ts:18 0.5ms",
+     "art@icon.ts:24 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.3ms",
+     "ThreadControllerImpl::RunTask 8.6ms",
+     "Edge_RunTask 7.8ms",
+     "Scheduler::RunTask 6ms",
+     "GpuChannel::ExecuteDeferredRequest 3.2ms",
+     "GPUTask 2.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 3 (đi))",
+    "ms": 94.6,
+    "atMs": -3.3,
+    "gcMs": 0,
+    "busyMs": 283.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 94.3ms",
+     "FireAnimationFrame 92.4ms",
+     "v8.callFunction 92.4ms",
+     "FunctionCall 92.1ms",
+     "UpdateLayoutTree 34ms",
+     "Layout 3.4ms"
+    ],
+    "game": [
+     "(anon)@gardenVm.ts:45 0.6ms",
+     "paletteVm@gardenVm.ts:43 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "hudPill@areaHud.ts:10 0.6ms",
+     "renderHud@cloudUi.ts:87 0.6ms",
+     "(anon)@format.ts:6 0.6ms",
+     "blockedTiles@maps.ts:65 0.5ms"
+    ],
+    "leaf": [
+     "(anon)@gardenVm.ts:45 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "(anon)@format.ts:6 0.6ms",
+     "blockedTiles@maps.ts:65 0.5ms",
+     "setScissor@phaser.js:129612 0.5ms",
+     "set@phaser.js:33024 0.5ms",
+     "get scrollTop@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.9ms",
+     "ThreadControllerImpl::RunTask 9.6ms",
+     "Edge_RunTask 9.3ms",
+     "Scheduler::RunTask 7.5ms",
+     "GpuChannel::ExecuteDeferredRequest 3.9ms",
+     "GPUTask 3.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 4 (đi))",
+    "ms": 88,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 263.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 87.9ms",
+     "v8.callFunction 87.6ms",
+     "FireAnimationFrame 87.6ms",
+     "FunctionCall 87.4ms",
+     "UpdateLayoutTree 32.9ms",
+     "Layout 2.6ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.8ms",
+     "art@icon.ts:24 1.8ms",
+     "(anon)@areaHud.ts:40 0.8ms",
+     "hudNav@areaHud.ts:36 0.8ms",
+     "blockedTiles@maps.ts:65 0.6ms"
+    ],
+    "leaf": [
+     "earcut@phaser.js:68610 1.5ms",
+     "setAttribute@:1 1.4ms",
+     "GraphicsWebGLRenderer@phaser.js:38591 1.2ms",
+     "isEarHashed@phaser.js:68697 0.6ms",
+     "batchLine@phaser.js:133437 0.6ms",
+     "blockedTiles@maps.ts:65 0.6ms",
+     "bindTexture@:1 0.5ms",
+     "bindBuffer@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3ms",
+     "ThreadControllerImpl::RunTask 2.9ms",
+     "Edge_RunTask 2.8ms",
+     "Scheduler::RunTask 2.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 5 (đi))",
+    "ms": 90.4,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 270.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 90.2ms",
+     "FireAnimationFrame 89.5ms",
+     "v8.callFunction 89.5ms",
+     "FunctionCall 89.1ms",
+     "UpdateLayoutTree 33.6ms",
+     "Layout 2.6ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "t@format.ts:5 0.8ms",
+     "zoneVm@gardenZoneVm.ts:16 0.8ms",
+     "settleZone@gardenUi.ts:71 0.8ms",
+     "art@icon.ts:24 0.7ms",
+     "simulateCloud@simulate.ts:8 0.6ms",
+     "advanceCloudWorld@simulate.ts:54 0.6ms",
+     "runCloud@kit.ts:9 0.6ms",
+     "waterPlots@plants.ts:65 0.6ms",
+     "water@cloudUi.ts:78 0.6ms",
+     "probe@cloudVm.ts:19 0.6ms",
+     "bulkVm@cloudVm.ts:64 0.6ms"
+    ],
+    "leaf": [
+     "GraphicsWebGLRenderer@phaser.js:38591 2.6ms",
+     "t@format.ts:5 0.8ms",
+     "setAttribute@:1 0.7ms",
+     "simulateCloud@simulate.ts:8 0.6ms",
+     "Node@phaser.js:68960 0.5ms",
+     "sortLinked@phaser.js:68820 0.5ms",
+     "area@phaser.js:68886 0.5ms",
+     "isEarHashed@phaser.js:68697 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.6ms",
+     "ThreadControllerImpl::RunTask 5.5ms",
+     "Edge_RunTask 5.4ms",
+     "Scheduler::RunTask 4.4ms",
+     "GpuChannel::ExecuteDeferredRequest 2.6ms",
+     "GPUTask 2.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 6 (đi))",
+    "ms": 99.1,
+    "atMs": 1.7,
+    "gcMs": 0,
+    "busyMs": 297.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 99.1ms",
+     "FireAnimationFrame 99.1ms",
+     "v8.callFunction 99.1ms",
+     "FunctionCall 98.8ms",
+     "UpdateLayoutTree 34.5ms",
+     "Layout 3.9ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.8ms",
+     "art@icon.ts:24 1.7ms",
+     "formatInt@format.ts:29 1.1ms",
+     "sideMenuItems@sideMenuVm.ts:52 0.6ms",
+     "hudVm@campVm.ts:14 0.6ms",
+     "actionCard@areaHud.ts:82 0.6ms",
+     "round@exploreHudRight.ts:24 0.5ms",
+     "(anon)@areaHud.ts:40 0.5ms",
+     "hudNav@areaHud.ts:36 0.5ms",
+     "gold@cloudVm.ts:26 0.5ms",
+     "(anon)@cloudVm.ts:45 0.5ms",
+     "paletteVm@cloudVm.ts:44 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 2.2ms",
+     "isEarHashed@phaser.js:68697 1.2ms",
+     "formatInt@format.ts:29 1.1ms",
+     "postRenderCamera@phaser.js:130275 0.9ms",
+     "append@:1 0.6ms",
+     "sideMenuItems@sideMenuVm.ts:52 0.6ms",
+     "applyITRS@phaser.js:34046 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.7ms",
+     "ThreadControllerImpl::RunTask 6.6ms",
+     "Edge_RunTask 6.5ms",
+     "Scheduler::RunTask 5.3ms",
+     "GpuChannel::ExecuteDeferredRequest 3.3ms",
+     "GPUTask 3.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 7 (đi))",
+    "ms": 91.1,
+    "atMs": -6.2,
+    "gcMs": 0,
+    "busyMs": 273,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 90.8ms",
+     "FireAnimationFrame 89.1ms",
+     "v8.callFunction 89ms",
+     "FunctionCall 88.7ms",
+     "UpdateLayoutTree 32.4ms",
+     "Layout 2.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.9ms",
+     "art@icon.ts:24 0.6ms",
+     "icon@exploreHudRight.ts:18 0.6ms",
+     "round@exploreHudRight.ts:24 0.6ms",
+     "follow@gardenDialogs.ts:298 0.5ms"
+    ],
+    "leaf": [
+     "el@dom.ts:1 1.3ms",
+     "setAttribute@:1 1.1ms",
+     "exists@phaser.js:154828 1ms",
+     "get scrollTop@:1 0.6ms",
+     "addToRenderList@phaser.js:6550 0.6ms",
+     "follow@gardenDialogs.ts:298 0.5ms",
+     "append@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 17.2ms",
+     "ThreadControllerImpl::RunTask 15.7ms",
+     "Edge_RunTask 14.3ms",
+     "Scheduler::RunTask 11.1ms",
+     "GpuChannel::ExecuteDeferredRequest 7.5ms",
+     "GPUTask 7.3ms"
+    ],
+    "gcKinds": []
+   }
+  ],
+  "follow": [
+   {
+    "walking": false,
+    "fps": 549,
+    "peak": 42.5,
+    "over25": 1,
+    "maxMove": 0
+   },
+   {
+    "walking": true,
+    "fps": 601,
+    "peak": 13.5,
+    "over25": 0,
+    "maxMove": 35.1
+   }
+  ]
+ },
+ {
+  "id": "map_forest_hollow",
+  "test": {
+   "x": 1260,
+   "y": 700,
+   "action": "moveRight",
+   "name": "Toàn cảnh",
+   "whole": true
+  },
+  "slow": [
+   {
+    "point": "outside a window (after exit_n1_east · mở (đi))",
+    "ms": 167.2,
+    "atMs": -1.9,
+    "gcMs": 0,
+    "busyMs": 501.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 167.1ms",
+     "v8.callFunction 165.9ms",
+     "FireAnimationFrame 165.9ms",
+     "FunctionCall 165.6ms",
+     "UpdateLayoutTree 60.4ms",
+     "Layout 5.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.9ms",
+     "art@icon.ts:24 1.3ms",
+     "url@registry.ts:46 0.7ms",
+     "(anon)@exploreHudFx.ts:25 0.6ms",
+     "place@exploreBubble.ts:68 0.6ms",
+     "prompt@exploreBubble.ts:82 0.6ms",
+     "prompt@exploreHudFx.ts:118 0.6ms",
+     "hudPrompt@adventureUi.ts:104 0.6ms",
+     "(anon)@dom.ts:58 0.6ms",
+     "sameEnds@dom.ts:37 0.6ms",
+     "icon@exploreHudRight.ts:18 0.5ms",
+     "round@exploreHudRight.ts:24 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.8ms",
+     "url@registry.ts:46 0.7ms",
+     "getBoundingClientRect@:1 0.6ms",
+     "isEqualNode@:1 0.6ms",
+     "GraphicsWebGLRenderer@phaser.js:38591 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "preRender@phaser.js:7996 0.6ms",
+     "bulkVm@cloudVm.ts:64 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.6ms",
+     "ThreadControllerImpl::RunTask 4.5ms",
+     "Edge_RunTask 4.4ms",
+     "Scheduler::RunTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Dịch chuyển · mở (đi))",
+    "ms": 150.3,
+    "atMs": 11.3,
+    "gcMs": 1.1,
+    "busyMs": 451,
+    "idleMs": 0,
+    "kinds": [
+     "v8.callFunction 150.4ms",
+     "ProxyMain::BeginMainFrame 150.3ms",
+     "FireAnimationFrame 150.3ms",
+     "FunctionCall 150.3ms",
+     "UpdateLayoutTree 53.9ms",
+     "Layout 4.9ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.3ms",
+     "art@icon.ts:24 1.5ms",
+     "bellIcon@guideLayer.ts:166 0.8ms",
+     "solid@maps.ts:63 0.7ms",
+     "seedCard@areaHud.ts:53 0.6ms",
+     "(anon)@areaHud.ts:124 0.6ms",
+     "iconOf@viewKit.ts:47 0.5ms",
+     "(anon)@aquariumVm.ts:50 0.5ms",
+     "bagFish@aquariumVm.ts:50 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.8ms",
+     "querySelectorAll@:1 1.7ms",
+     "el@dom.ts:1 1.3ms",
+     "solid@maps.ts:63 0.7ms",
+     "(anon)@aquariumVm.ts:50 0.5ms"
+    ],
+    "gpuProcess": [],
+    "gcKinds": [
+     "MinorGC 1.1ms",
+     "V8.GCScavenger 1ms",
+     "V8.GC_SCAVENGER 1ms",
+     "V8.GC_SCAVENGER_SCAVENGE 0.9ms",
+     "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE 0.4ms"
+    ]
+   },
+   {
+    "point": "outside a window (after chest_n1_terrace · mở (đi))",
+    "ms": 134,
+    "atMs": -2,
+    "gcMs": 0,
+    "busyMs": 401.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 133.8ms",
+     "FireAnimationFrame 132.6ms",
+     "v8.callFunction 132.6ms",
+     "FunctionCall 132.3ms",
+     "UpdateLayoutTree 48.8ms",
+     "Layout 2.7ms"
+    ],
+    "game": [
+     "(anon)@exploreVm.ts:203 0.8ms",
+     "el@dom.ts:1 0.6ms",
+     "miniButton@exploreHudRight.ts:59 0.6ms"
+    ],
+    "leaf": [
+     "(anon)@exploreVm.ts:203 0.8ms",
+     "append@:1 0.6ms",
+     "zOrder@phaser.js:68859 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6ms",
+     "ThreadControllerImpl::RunTask 5.8ms",
+     "Edge_RunTask 5.7ms",
+     "Scheduler::RunTask 4.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_n1_hidden · mở (đi))",
+    "ms": 143.6,
+    "atMs": -2.4,
+    "gcMs": 0,
+    "busyMs": 430.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 143.4ms",
+     "FireAnimationFrame 141.9ms",
+     "v8.callFunction 141.9ms",
+     "FunctionCall 141.6ms",
+     "UpdateLayoutTree 49.1ms",
+     "Layout 3.2ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "exploreVm@exploreVm.ts:108 1.1ms",
+     "renderHud@adventureHud.ts:12 0.5ms"
+    ],
+    "leaf": [
+     "exploreVm@exploreVm.ts:108 1.1ms",
+     "append@:1 0.5ms",
+     "el@dom.ts:1 0.5ms",
+     "createElement@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 7.8ms",
+     "ThreadControllerImpl::RunTask 7.7ms",
+     "Edge_RunTask 7.6ms",
+     "Scheduler::RunTask 5.9ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3ms",
+     "GpuChannel::ExecuteDeferredRequest 2.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_n1_nook · mở (đi))",
+    "ms": 150.2,
+    "atMs": -6.8,
+    "gcMs": 0,
+    "busyMs": 450.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 149.8ms",
+     "FireAnimationFrame 147.6ms",
+     "v8.callFunction 147.6ms",
+     "FunctionCall 147ms",
+     "UpdateLayoutTree 54.3ms",
+     "Layout 5.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "art@icon.ts:24 1.1ms",
+     "hpTone@exploreHudVm.ts:7 0.9ms",
+     "(anon)@exploreVm.ts:203 0.7ms",
+     "(anon)@encounter.ts:31 0.6ms",
+     "hudPill@areaHud.ts:10 0.6ms",
+     "iconOf@viewKit.ts:47 0.5ms",
+     "(anon)@sceneMarks.ts:52 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.1ms",
+     "hpTone@exploreHudVm.ts:7 0.9ms",
+     "(anon)@exploreVm.ts:203 0.7ms",
+     "(anon)@encounter.ts:31 0.6ms",
+     "(anon)@sceneMarks.ts:52 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 10.6ms",
+     "ThreadControllerImpl::RunTask 10.4ms",
+     "Edge_RunTask 10.1ms",
+     "Scheduler::RunTask 7.6ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.8ms",
+     "Graphics.Pipeline 3.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_n1_ridge · mở (đi))",
+    "ms": 138.2,
+    "atMs": -9.2,
+    "gcMs": 0,
+    "busyMs": 413.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 137.6ms",
+     "FireAnimationFrame 134.1ms",
+     "v8.callFunction 134ms",
+     "FunctionCall 133.4ms",
+     "UpdateLayoutTree 46ms",
+     "Layout 3.5ms"
+    ],
+    "game": [
+     "url@registry.ts:46 0.6ms",
+     "reportOnStop@rendererSwitch.ts:24 0.6ms",
+     "el@dom.ts:1 0.5ms",
+     "(anon)@areaHud.ts:40 0.5ms"
+    ],
+    "leaf": [
+     "append@:1 1ms",
+     "url@registry.ts:46 0.6ms",
+     "reportOnStop@rendererSwitch.ts:24 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 17.3ms",
+     "ThreadControllerImpl::RunTask 17.1ms",
+     "Edge_RunTask 16.7ms",
+     "Scheduler::RunTask 11ms",
+     "GpuChannel::ExecuteDeferredRequest 5.9ms",
+     "GPUTask 5.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_n1_glade · mở (đi))",
+    "ms": 128.9,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 386.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 128.8ms",
+     "FireAnimationFrame 127.8ms",
+     "v8.callFunction 127.8ms",
+     "FunctionCall 127.3ms",
+     "UpdateLayoutTree 46.6ms",
+     "Layout 3.8ms"
+    ],
+    "game": [
+     "patch@dom.ts:18 0.6ms",
+     "render@dockToggle.ts:95 0.6ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "simulateGarden@simulate.ts:15 0.5ms",
+     "advanceGardenWorld@simulate.ts:76 0.5ms",
+     "runGarden@kit.ts:9 0.5ms",
+     "waterPlots@plants.ts:62 0.5ms",
+     "water@gardenUi.ts:61 0.5ms",
+     "probe@gardenVm.ts:20 0.5ms",
+     "bulkVm@gardenVm.ts:65 0.5ms",
+     "el@dom.ts:1 0.5ms",
+     "draw@sideMenu.ts:55 0.5ms"
+    ],
+    "leaf": [
+     "patch@dom.ts:18 0.6ms",
+     "bindBuffer@:1 0.6ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "popScissor@phaser.js:129654 0.6ms",
+     "createElement@:1 0.5ms",
+     "simulateGarden@simulate.ts:15 0.5ms",
+     "setAttribute@:1 0.5ms",
+     "preBatch@phaser.js:125258 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3ms",
+     "ThreadControllerImpl::RunTask 3ms",
+     "Edge_RunTask 2.9ms",
+     "Scheduler::RunTask 2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after puzzle_n1_brazier_a · mở (đi))",
+    "ms": 119.2,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 357.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 119.1ms",
+     "FireAnimationFrame 118.2ms",
+     "v8.callFunction 118.2ms",
+     "FunctionCall 117.9ms",
+     "UpdateLayoutTree 40.8ms",
+     "Layout 2.6ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "patch@dom.ts:18 0.7ms",
+     "art@icon.ts:24 0.6ms",
+     "icon@exploreHudRight.ts:18 0.6ms",
+     "round@exploreHudRight.ts:24 0.6ms",
+     "(anon)@cloudTierVm.ts:13 0.6ms",
+     "unfertilizedIn@cloudTierVm.ts:13 0.6ms",
+     "formatInt@format.ts:29 0.6ms",
+     "hudVm@campVm.ts:14 0.6ms",
+     "renderHud@adventureHud.ts:12 0.6ms",
+     "buildingLevels@index.ts:34 0.6ms",
+     "(anon)@exploreVm.ts:64 0.6ms"
+    ],
+    "leaf": [
+     "patch@dom.ts:18 0.7ms",
+     "setAttribute@:1 0.6ms",
+     "(anon)@cloudTierVm.ts:13 0.6ms",
+     "formatInt@format.ts:29 0.6ms",
+     "buildingLevels@index.ts:34 0.6ms",
+     "(anon)@exploreVm.ts:64 0.6ms",
+     "bindBuffer@:1 0.5ms",
+     "(anon)@maps.ts:70 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.4ms",
+     "ThreadControllerImpl::RunTask 4.3ms",
+     "Edge_RunTask 4.2ms",
+     "Scheduler::RunTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after puzzle_n1_brazier_b · mở (đi))",
+    "ms": 117.6,
+    "atMs": 1.7,
+    "gcMs": 0,
+    "busyMs": 352.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 117.6ms",
+     "FireAnimationFrame 117.6ms",
+     "v8.callFunction 117.6ms",
+     "FunctionCall 117.2ms",
+     "UpdateLayoutTree 41.7ms",
+     "Layout 4.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.6ms",
+     "art@icon.ts:24 1.1ms",
+     "decode@fog.ts:8 0.6ms",
+     "revealWalk@fog.ts:40 0.6ms",
+     "url@registry.ts:46 0.6ms",
+     "memberDot@exploreHud.ts:11 0.6ms",
+     "(anon)@exploreHud.ts:48 0.6ms",
+     "partyCluster@exploreHud.ts:48 0.6ms",
+     "advanceCloudWorld@simulate.ts:54 0.6ms",
+     "runCloud@kit.ts:9 0.6ms",
+     "harvestFlowers@plants.ts:164 0.6ms",
+     "harvest@cloudUi.ts:79 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.1ms",
+     "decode@fog.ts:8 0.6ms",
+     "url@registry.ts:46 0.6ms",
+     "advanceCloudWorld@simulate.ts:54 0.6ms",
+     "append@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.9ms",
+     "ThreadControllerImpl::RunTask 2.8ms",
+     "Edge_RunTask 2.7ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Nấm khổng lồ (đi))",
+    "ms": 114.7,
+    "atMs": -4.6,
+    "gcMs": 0,
+    "busyMs": 343.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 114.4ms",
+     "FireAnimationFrame 112.6ms",
+     "v8.callFunction 112.6ms",
+     "FunctionCall 112.2ms",
+     "UpdateLayoutTree 39ms",
+     "Layout 3.5ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.7ms",
+     "art@icon.ts:24 1.2ms",
+     "hudLevel@areaHud.ts:17 0.6ms",
+     "hudPill@areaHud.ts:10 0.6ms",
+     "miniButton@exploreHudRight.ts:59 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.7ms",
+     "get scrollTop@:1 0.6ms",
+     "append@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 8.6ms",
+     "ThreadControllerImpl::RunTask 8.3ms",
+     "Edge_RunTask 8.2ms",
+     "Scheduler::RunTask 6ms",
+     "GpuChannel::ExecuteDeferredRequest 3.2ms",
+     "GPUTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Cầu chính (đi))",
+    "ms": 117.1,
+    "atMs": -7.4,
+    "gcMs": 0,
+    "busyMs": 350.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 116.6ms",
+     "FireAnimationFrame 114.1ms",
+     "v8.callFunction 114ms",
+     "FunctionCall 113.6ms",
+     "UpdateLayoutTree 40.6ms",
+     "Layout 4.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 0.6ms",
+     "art@icon.ts:24 0.6ms",
+     "icon@exploreHudRight.ts:18 0.6ms",
+     "round@exploreHudRight.ts:24 0.6ms"
+    ],
+    "leaf": [
+     "get scrollTop@:1 0.6ms",
+     "setAttribute@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 10.6ms",
+     "ThreadControllerImpl::RunTask 10.3ms",
+     "Edge_RunTask 10.1ms",
+     "Scheduler::RunTask 7.4ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.6ms",
+     "GpuChannel::ExecuteDeferredRequest 3.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 1 (đi))",
+    "ms": 120.3,
+    "atMs": -7,
+    "gcMs": 0,
+    "busyMs": 360.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 119.8ms",
+     "FireAnimationFrame 117.3ms",
+     "v8.callFunction 117.2ms",
+     "FunctionCall 116.9ms",
+     "UpdateLayoutTree 42.2ms",
+     "Layout 3.4ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.8ms",
+     "(anon)@aquariumVm.ts:50 0.6ms",
+     "bagFish@aquariumVm.ts:50 0.6ms",
+     "patch@dom.ts:18 0.6ms",
+     "mark@maps.ts:67 0.5ms"
+    ],
+    "leaf": [
+     "createElement@:1 1.2ms",
+     "(anon)@aquariumVm.ts:50 0.6ms",
+     "patch@dom.ts:18 0.6ms",
+     "append@:1 0.6ms",
+     "mark@maps.ts:67 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 12.1ms",
+     "ThreadControllerImpl::RunTask 11.8ms",
+     "Edge_RunTask 11.5ms",
+     "Scheduler::RunTask 9.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 5.7ms",
+     "Graphics.Pipeline 4.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 2 (đi))",
+    "ms": 135.2,
+    "atMs": -1.3,
+    "gcMs": 0,
+    "busyMs": 404.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 134.7ms",
+     "v8.callFunction 133.8ms",
+     "FireAnimationFrame 133.8ms",
+     "FunctionCall 133.5ms",
+     "UpdateLayoutTree 52.3ms",
+     "Layout 2.9ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.9ms",
+     "art@icon.ts:24 1.3ms",
+     "merchantVisits@visit.ts:4 1ms",
+     "advanceMerchant@merchant.ts:11 1ms",
+     "(anon)@areaHud.ts:40 0.6ms",
+     "hudNav@areaHud.ts:36 0.6ms",
+     "memberDot@exploreHud.ts:11 0.6ms",
+     "(anon)@exploreHud.ts:48 0.6ms",
+     "partyCluster@exploreHud.ts:48 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.2ms",
+     "merchantVisits@visit.ts:4 1ms",
+     "el@dom.ts:1 0.6ms",
+     "append@:1 0.6ms",
+     "batchSprite@phaser.js:133047 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 10.1ms",
+     "ThreadControllerImpl::RunTask 9.8ms",
+     "Edge_RunTask 9.4ms",
+     "Scheduler::RunTask 6.7ms",
+     "Graphics.Pipeline 4.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.7ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 3 (đi))",
+    "ms": 167.6,
+    "atMs": -8.8,
+    "gcMs": 0,
+    "busyMs": 502.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 167.1ms",
+     "FireAnimationFrame 164.4ms",
+     "v8.callFunction 164.3ms",
+     "FunctionCall 163.9ms",
+     "UpdateLayoutTree 58.2ms",
+     "Layout 6.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.5ms",
+     "art@icon.ts:24 0.9ms",
+     "(anon)@gardenVm.ts:68 0.9ms",
+     "bulkVm@gardenVm.ts:65 0.9ms",
+     "portalLit@trip.ts:322 0.6ms",
+     "formatInt@format.ts:29 0.5ms",
+     "gold@cloudVm.ts:26 0.5ms",
+     "patch@dom.ts:18 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.6ms",
+     "batchSprite@phaser.js:133047 0.9ms",
+     "(anon)@gardenVm.ts:68 0.9ms",
+     "el@dom.ts:1 0.6ms",
+     "portalLit@trip.ts:322 0.6ms",
+     "formatInt@format.ts:29 0.5ms",
+     "patch@dom.ts:18 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 15.8ms",
+     "ThreadControllerImpl::RunTask 15.4ms",
+     "Edge_RunTask 15.1ms",
+     "Scheduler::RunTask 10.6ms",
+     "GpuChannel::ExecuteDeferredRequest 5.2ms",
+     "GPUTask 5.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 4 (đi))",
+    "ms": 137.3,
+    "atMs": -2.9,
+    "gcMs": 0,
+    "busyMs": 411.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 137ms",
+     "FireAnimationFrame 135.7ms",
+     "v8.callFunction 135.6ms",
+     "FunctionCall 135.4ms",
+     "UpdateLayoutTree 53.2ms",
+     "Layout 3.3ms"
+    ],
+    "game": [
+     "render@adventureUi.ts:108 16.3ms",
+     "(anon)@adventureUi.ts:32 16.3ms",
+     "(anon)@adventureUi.ts:136 14.4ms",
+     "keepScroll@viewKit.ts:84 14.4ms",
+     "slideTurns@viewKit.ts:112 14.4ms",
+     "renderExplore@exploreView.ts:55 10.4ms",
+     "el@dom.ts:1 10.1ms",
+     "minimap@exploreView.ts:34 10ms",
+     "(anon)@exploreHudFx.ts:27 9ms",
+     "(anon)@exploreView.ts:39 8.4ms",
+     "(anon)@exploreHudFx.ts:101 7.3ms",
+     "patch@dom.ts:18 4ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 8.2ms",
+     "replaceWith@:1 2.2ms",
+     "patch@dom.ts:18 1.2ms",
+     "render@adventureUi.ts:108 1.1ms",
+     "append@:1 1ms",
+     "el@dom.ts:1 0.9ms",
+     "set scrollTop@:1 0.8ms",
+     "enable@:1 0.8ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.2ms",
+     "ThreadControllerImpl::RunTask 5ms",
+     "Edge_RunTask 4.9ms",
+     "Scheduler::RunTask 3.6ms",
+     "GpuChannel::ExecuteDeferredRequest 2.2ms",
+     "GPUTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 5 (đi))",
+    "ms": 130.5,
+    "atMs": -2.6,
+    "gcMs": 0,
+    "busyMs": 391.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 130.2ms",
+     "FireAnimationFrame 128.7ms",
+     "v8.callFunction 128.6ms",
+     "FunctionCall 128.3ms",
+     "UpdateLayoutTree 45.4ms",
+     "Layout 4.2ms"
+    ],
+    "game": [
+     "patch@dom.ts:18 0.6ms",
+     "reduceMotion@start.ts:274 0.5ms"
+    ],
+    "leaf": [
+     "isEqualNode@:1 0.8ms",
+     "patch@dom.ts:18 0.6ms",
+     "reduceMotion@start.ts:274 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.8ms",
+     "ThreadControllerImpl::RunTask 4.7ms",
+     "Edge_RunTask 4.6ms",
+     "Scheduler::RunTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 6 (đi))",
+    "ms": 121.7,
+    "atMs": -11.8,
+    "gcMs": 0,
+    "busyMs": 362,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 119.7ms",
+     "FireAnimationFrame 116.1ms",
+     "v8.callFunction 115.9ms",
+     "FunctionCall 115ms",
+     "UpdateLayoutTree 42.5ms",
+     "Layout 2.5ms"
+    ],
+    "game": [
+     "el@dom.ts:1 0.6ms",
+     "hudPills@areaHud.ts:34 0.6ms",
+     "empty@orders.ts:51 0.6ms",
+     "reduceNow@adventureUi.ts:34 0.6ms",
+     "formatInt@format.ts:29 0.5ms",
+     "gold@cloudVm.ts:26 0.5ms"
+    ],
+    "leaf": [
+     "preRender@phaser.js:7996 0.8ms",
+     "append@:1 0.6ms",
+     "empty@orders.ts:51 0.6ms",
+     "matchMedia@:1 0.6ms",
+     "getTintFromFloats@phaser.js:126082 0.5ms",
+     "formatInt@format.ts:29 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 18ms",
+     "ThreadControllerImpl::RunTask 17.7ms",
+     "Edge_RunTask 17.1ms",
+     "Scheduler::RunTask 13.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 6.3ms",
+     "GpuChannel::ExecuteDeferredRequest 5.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "Chỗ rậm 7 (đi)",
+    "ms": 33.2,
+    "atMs": -20.3,
+    "gcMs": 0,
+    "busyMs": 97.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 31.2ms",
+     "FireAnimationFrame 21.9ms",
+     "v8.callFunction 21.6ms",
+     "FunctionCall 20.3ms",
+     "Layerize 1.8ms",
+     "UpdateLayoutTree 1.8ms",
+     "Commit 1.6ms",
+     "PrePaint 1.3ms"
+    ],
+    "game": [],
+    "leaf": [],
+    "gpuProcess": [
+     "RunTask 42.1ms",
+     "ThreadControllerImpl::RunTask 41.3ms",
+     "Edge_RunTask 40.3ms",
+     "Scheduler::RunTask 29.3ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 14.2ms",
+     "Graphics.Pipeline 13.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 7 (đi))",
+    "ms": 118.3,
+    "atMs": -9,
+    "gcMs": 0,
+    "busyMs": 354,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 117.5ms",
+     "FireAnimationFrame 114ms",
+     "v8.callFunction 113.9ms",
+     "FunctionCall 113.2ms",
+     "UpdateLayoutTree 40.8ms",
+     "Layout 3.7ms"
+    ],
+    "game": [
+     "el@dom.ts:1 0.6ms",
+     "reduceNow@adventureUi.ts:34 0.6ms"
+    ],
+    "leaf": [
+     "set textContent@:1 0.6ms",
+     "useProgram@:1 0.6ms",
+     "matchMedia@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 14.8ms",
+     "ThreadControllerImpl::RunTask 14.4ms",
+     "Edge_RunTask 14.2ms",
+     "Scheduler::RunTask 10.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 6ms",
+     "GpuChannel::ExecuteDeferredRequest 4.2ms"
+    ],
+    "gcKinds": []
+   }
+  ],
+  "follow": [
+   {
+    "walking": false,
+    "fps": 704,
+    "peak": 15.3,
+    "over25": 0,
+    "maxMove": 0
+   },
+   {
+    "walking": true,
+    "fps": 735,
+    "peak": 19.4,
+    "over25": 0,
+    "maxMove": 35
+   }
+  ]
+ },
+ {
+  "id": "map_forest_heart",
+  "test": {
+   "x": 1020,
+   "y": 540,
+   "action": "moveRight",
+   "name": "Toàn cảnh",
+   "whole": true
+  },
+  "slow": [
+   {
+    "point": "outside a window (after before)",
+    "ms": 28.3,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 83.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 5.6ms",
+     "FireAnimationFrame 1.9ms",
+     "v8.callFunction 1.9ms",
+     "FunctionCall 1.8ms",
+     "PrePaint 1.5ms"
+    ],
+    "game": [],
+    "leaf": [
+     "(program)@:1 26.8ms",
+     "(anon)@phaser.js:8659 0.7ms",
+     "bindTexture@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.5ms",
+     "ThreadControllerImpl::RunTask 9.4ms",
+     "Edge_RunTask 9.3ms",
+     "Scheduler::RunTask 8.4ms",
+     "GpuChannel::ExecuteDeferredRequest 7ms",
+     "GPUTask 6.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after before)",
+    "ms": 99.9,
+    "atMs": 0,
+    "gcMs": 1.3,
+    "busyMs": 299.7,
+    "idleMs": 0,
+    "kinds": [
+     "v8.callFunction 99.9ms",
+     "ProxyMain::BeginMainFrame 99.9ms",
+     "FireAnimationFrame 99.9ms",
+     "FunctionCall 99.9ms",
+     "UpdateLayoutTree 28ms",
+     "Layout 3.8ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 97.8ms",
+     "render@adventureUi.ts:108 93.1ms",
+     "set@gameStore.ts:36 89.5ms",
+     "dispatch@gameStore.ts:247 89.5ms",
+     "dispatch@adventureUi.ts:74 89.5ms",
+     "move@adventureUi.ts:167 89.5ms",
+     "saveNow@AdventureScene.ts:283 89.5ms",
+     "(anon)@adventureUi.ts:136 60.9ms",
+     "keepScroll@viewKit.ts:84 60.9ms",
+     "slideTurns@viewKit.ts:112 60.9ms",
+     "patch@dom.ts:18 53.6ms",
+     "(anon)@dom.ts:62 52ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 43.9ms",
+     "set scrollTop@:1 28ms",
+     "(anon)@dom.ts:62 8.1ms",
+     "setAttribute@:1 3.8ms",
+     "render@adventureUi.ts:108 3.4ms",
+     "toggle@:1 2.9ms",
+     "(garbage collector)@:1 1.1ms",
+     "samePart@dom.ts:49 1ms"
+    ],
+    "gpuProcess": [],
+    "gcKinds": [
+     "MinorGC 1.3ms",
+     "V8.GCScavenger 1.2ms",
+     "V8.GC_SCAVENGER 1.2ms",
+     "V8.GC_SCAVENGER_SCAVENGE 1.2ms",
+     "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE 0.7ms"
+    ]
+   },
+   {
+    "point": "outside a window (after before)",
+    "ms": 200.5,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 600.4,
+    "idleMs": 0,
+    "kinds": [
+     "EventDispatch 185.7ms",
+     "v8.callFunction 185.5ms",
+     "RasterImplementation::ReadbackImagePixels 23.4ms",
+     "ImplementationBase::WaitForCmd 23.2ms",
+     "CommandBufferHelper::Finish 23.2ms",
+     "CommandBufferProxyImpl::WaitForGetOffset 23ms",
+     "ProxyMain::BeginMainFrame 2.6ms",
+     "Decode LazyPixelRef 2.2ms",
+     "Decode Image 1.8ms",
+     "Paint 1.6ms"
+    ],
+    "game": [
+     "puffyNormals@textures.ts:238 172.4ms",
+     "erode@spriteEdge.ts:56 1.3ms",
+     "canvas@textures.ts:124 1.2ms",
+     "bleed@spriteEdge.ts:22 1.1ms"
+    ],
+    "leaf": [
+     "puffyNormals@textures.ts:238 146.4ms",
+     "getImageData@:1 28.7ms",
+     "(program)@:1 20.9ms",
+     "erode@spriteEdge.ts:56 1.3ms",
+     "bleed@spriteEdge.ts:22 1.1ms",
+     "putImageData@:1 0.6ms",
+     "canvas@textures.ts:124 0.6ms",
+     "getContext@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 26.1ms",
+     "ThreadControllerImpl::RunTask 25.9ms",
+     "Edge_RunTask 25.7ms",
+     "Scheduler::RunTask 24.2ms",
+     "GpuChannel::ExecuteDeferredRequest 23.2ms",
+     "GPUTask 21.5ms"
+    ],
+    "gcKinds": [
+     "V8.GCIncrementalMarkingStart 138.9ms",
+     "V8.GC_HEAP_ENSURE_SWEEPING_COMPLETED 137.7ms",
+     "V8.GCIncrementalMarking 3.4ms",
+     "V8.GC_MC_INCREMENTAL 3.4ms",
+     "V8.GC_MC_INCREMENTAL_EMBEDDER_TRACING 3.2ms"
+    ]
+   },
+   {
+    "point": "Toàn cảnh (đứng)",
+    "ms": 80.6,
+    "atMs": -0.1,
+    "gcMs": 17.9,
+    "busyMs": 239.8,
+    "idleMs": 0,
+    "kinds": [
+     "v8.callFunction 77.7ms",
+     "EventDispatch 65.1ms",
+     "RasterImplementation::ReadbackImagePixels 21.3ms",
+     "ImplementationBase::WaitForCmd 21.1ms",
+     "CommandBufferHelper::Finish 21.1ms",
+     "CommandBufferProxyImpl::WaitForGetOffset 20.6ms",
+     "TimerFire 12.8ms",
+     "FunctionCall 12.7ms",
+     "Decode LazyPixelRef 2.2ms",
+     "Decode Image 1.8ms"
+    ],
+    "game": [
+     "puffyNormals@textures.ts:238 30.2ms",
+     "tick@gameStore.ts:108 12.5ms",
+     "(anon)@gameStore.ts:136 12.5ms",
+     "set@gameStore.ts:36 12.1ms",
+     "el@dom.ts:1 9.1ms",
+     "(anon)@adventureUi.ts:136 5.9ms",
+     "keepScroll@viewKit.ts:84 5.9ms",
+     "slideTurns@viewKit.ts:112 5.9ms",
+     "render@adventureUi.ts:108 5.9ms",
+     "renderExplore@exploreView.ts:55 5.1ms",
+     "minimap@exploreView.ts:34 4.6ms",
+     "art@icon.ts:24 4ms"
+    ],
+    "leaf": [
+     "getImageData@:1 27ms",
+     "(garbage collector)@:1 20.1ms",
+     "(program)@:1 10.6ms",
+     "setAttribute@:1 4.9ms",
+     "puffyNormals@textures.ts:238 4.6ms",
+     "drawImage@:1 3.3ms",
+     "el@dom.ts:1 2.5ms",
+     "bleed@spriteEdge.ts:22 1.9ms"
+    ],
+    "gpuProcess": [
+     "RunTask 24.4ms",
+     "ThreadControllerImpl::RunTask 23.8ms",
+     "Edge_RunTask 23.2ms",
+     "Scheduler::RunTask 20.4ms",
+     "GpuChannel::ExecuteDeferredRequest 18.2ms",
+     "GPUTask 15.5ms"
+    ],
+    "gcKinds": [
+     "V8.GCHandleGCRequest 18.7ms",
+     "MajorGC 17.9ms",
+     "V8.GCFinalizeMC 17.7ms",
+     "V8.GC_MARK_COMPACTOR 17.7ms",
+     "V8.GC_HEAP_EMBEDDER_TRACING_EPILOGUE 6.2ms"
+    ]
+   },
+   {
+    "point": "Toàn cảnh (đứng)",
+    "ms": 101.2,
+    "atMs": 80.5,
+    "gcMs": 0,
+    "busyMs": 300.9,
+    "idleMs": 0,
+    "kinds": [
+     "v8.callFunction 97.4ms",
+     "EventDispatch 96.5ms",
+     "RasterImplementation::ReadbackImagePixels 14.9ms",
+     "ImplementationBase::WaitForCmd 14.3ms",
+     "CommandBufferHelper::Finish 14.3ms",
+     "CommandBufferProxyImpl::WaitForGetOffset 14.2ms",
+     "ProxyMain::BeginMainFrame 2.8ms",
+     "FireAnimationFrame 1.1ms",
+     "FunctionCall 1.1ms"
+    ],
+    "game": [
+     "puffyNormals@textures.ts:238 45.9ms",
+     "bleed@spriteEdge.ts:22 13.5ms",
+     "erode@spriteEdge.ts:56 5.8ms",
+     "enter@dioramaView.ts:146 1.6ms",
+     "Bursts@bursts.ts:11 0.6ms",
+     "blobTexture@textures.ts:194 0.5ms",
+     "Life@life.ts:20 0.5ms"
+    ],
+    "leaf": [
+     "puffyNormals@textures.ts:238 28.5ms",
+     "(program)@:1 27.4ms",
+     "getImageData@:1 19.4ms",
+     "bleed@spriteEdge.ts:22 13.5ms",
+     "erode@spriteEdge.ts:56 5.8ms",
+     "drawImage@:1 1.7ms",
+     "getContext@:1 1.6ms",
+     "Object3D@three.js:4298 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 16.9ms",
+     "ThreadControllerImpl::RunTask 16.8ms",
+     "Edge_RunTask 16.6ms",
+     "Scheduler::RunTask 15.9ms",
+     "GpuChannel::ExecuteDeferredRequest 15.2ms",
+     "GPUTask 14.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Toàn cảnh (đi))",
+    "ms": 91.8,
+    "atMs": -3.1,
+    "gcMs": 0,
+    "busyMs": 275,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 91.6ms",
+     "FireAnimationFrame 90.2ms",
+     "v8.callFunction 90.2ms",
+     "FunctionCall 89.6ms",
+     "UpdateLayoutTree 31.4ms",
+     "Layout 2.2ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 86.2ms",
+     "render@adventureUi.ts:108 79.8ms",
+     "dispatch@gameStore.ts:247 78.5ms",
+     "dispatch@adventureUi.ts:74 78.5ms",
+     "move@adventureUi.ts:167 78.5ms",
+     "saveNow@AdventureScene.ts:283 78.5ms",
+     "set@gameStore.ts:36 78ms",
+     "(anon)@adventureUi.ts:136 46.2ms",
+     "keepScroll@viewKit.ts:84 46.2ms",
+     "slideTurns@viewKit.ts:112 46.2ms",
+     "patch@dom.ts:18 39.6ms",
+     "(anon)@dom.ts:62 38.1ms"
+    ],
+    "leaf": [
+     "set scrollTop@:1 28.7ms",
+     "replaceWith@:1 28.2ms",
+     "(anon)@dom.ts:62 9.8ms",
+     "render@adventureUi.ts:108 4.9ms",
+     "(program)@:1 3.5ms",
+     "setAttribute@:1 2.6ms",
+     "el@dom.ts:1 1.9ms",
+     "willRender@phaser.js:25317 1.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6ms",
+     "ThreadControllerImpl::RunTask 5.9ms",
+     "Edge_RunTask 5.6ms",
+     "Scheduler::RunTask 4.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Xuất phát (đi))",
+    "ms": 89.7,
+    "atMs": -2.7,
+    "gcMs": 1.2,
+    "busyMs": 268.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 89.2ms",
+     "FireAnimationFrame 87.9ms",
+     "v8.callFunction 87.9ms",
+     "FunctionCall 87.6ms",
+     "UpdateLayoutTree 29.7ms",
+     "Layout 3.9ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 85ms",
+     "render@adventureUi.ts:108 80.2ms",
+     "dispatch@gameStore.ts:247 77.8ms",
+     "dispatch@adventureUi.ts:74 77.8ms",
+     "move@adventureUi.ts:167 77.8ms",
+     "saveNow@AdventureScene.ts:283 77.8ms",
+     "set@gameStore.ts:36 76.6ms",
+     "(anon)@adventureUi.ts:136 47ms",
+     "keepScroll@viewKit.ts:84 47ms",
+     "slideTurns@viewKit.ts:112 47ms",
+     "patch@dom.ts:18 39.7ms",
+     "patchParts@dom.ts:55 39.2ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 33.7ms",
+     "set scrollTop@:1 28.5ms",
+     "setAttribute@:1 5.5ms",
+     "(anon)@dom.ts:62 5ms",
+     "render@adventureUi.ts:108 4.1ms",
+     "(program)@:1 3.4ms",
+     "(garbage collector)@:1 1.1ms",
+     "set textContent@:1 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.1ms",
+     "ThreadControllerImpl::RunTask 8.9ms",
+     "Edge_RunTask 8.6ms",
+     "Scheduler::RunTask 5.9ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 4ms",
+     "Graphics.Pipeline 3ms"
+    ],
+    "gcKinds": [
+     "MinorGC 1.2ms",
+     "V8.GCScavenger 1.1ms",
+     "V8.GC_SCAVENGER 0.9ms",
+     "V8.GC_SCAVENGER_SCAVENGE 0.9ms",
+     "V8.GC_SCAVENGER_SCAVENGE_PARALLEL_PHASE 0.4ms"
+    ]
+   },
+   {
+    "point": "outside a window (after Sau vật lớn (đi))",
+    "ms": 87.6,
+    "atMs": -7.5,
+    "gcMs": 0,
+    "busyMs": 262.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 86.9ms",
+     "FireAnimationFrame 84.1ms",
+     "v8.callFunction 84ms",
+     "FunctionCall 83.5ms",
+     "UpdateLayoutTree 30.4ms",
+     "Layout 1.8ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 79.6ms",
+     "set@gameStore.ts:36 78.8ms",
+     "dispatch@gameStore.ts:247 78.8ms",
+     "dispatch@adventureUi.ts:74 78.8ms",
+     "move@adventureUi.ts:167 78.8ms",
+     "saveNow@AdventureScene.ts:283 78.8ms",
+     "render@adventureUi.ts:108 73.7ms",
+     "(anon)@adventureUi.ts:136 42.3ms",
+     "keepScroll@viewKit.ts:84 42.3ms",
+     "slideTurns@viewKit.ts:112 42.3ms",
+     "patch@dom.ts:18 38.9ms",
+     "patchParts@dom.ts:55 37.8ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 30.7ms",
+     "set scrollTop@:1 29.2ms",
+     "(anon)@dom.ts:62 6.7ms",
+     "(program)@:1 5.7ms",
+     "setAttribute@:1 3.9ms",
+     "render@adventureUi.ts:108 2.2ms",
+     "el@dom.ts:1 1.2ms",
+     "patch@dom.ts:18 1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 10.5ms",
+     "ThreadControllerImpl::RunTask 10.2ms",
+     "Edge_RunTask 10ms",
+     "Scheduler::RunTask 7.3ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 4.6ms",
+     "Graphics.Pipeline 3.7ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Trước vật lớn (đi))",
+    "ms": 78.6,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 235.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 78.5ms",
+     "FireAnimationFrame 77.5ms",
+     "v8.callFunction 77.4ms",
+     "FunctionCall 77ms",
+     "UpdateLayoutTree 27.6ms",
+     "Layout 2.6ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 76.2ms",
+     "render@adventureUi.ts:108 71.8ms",
+     "dispatch@gameStore.ts:247 70.2ms",
+     "dispatch@adventureUi.ts:74 70.2ms",
+     "move@adventureUi.ts:167 70.2ms",
+     "set@gameStore.ts:36 69.5ms",
+     "(anon)@adventureUi.ts:136 41.2ms",
+     "keepScroll@viewKit.ts:84 41.2ms",
+     "slideTurns@viewKit.ts:112 41.2ms",
+     "patch@dom.ts:18 36.6ms",
+     "(anon)@dom.ts:62 36ms",
+     "patchParts@dom.ts:55 36ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 30.2ms",
+     "set scrollTop@:1 26.6ms",
+     "(anon)@dom.ts:62 5.8ms",
+     "setAttribute@:1 3.4ms",
+     "(program)@:1 2.6ms",
+     "render@adventureUi.ts:108 2.4ms",
+     "el@dom.ts:1 1.2ms",
+     "get scrollTop@:1 1.2ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.6ms",
+     "ThreadControllerImpl::RunTask 3.5ms",
+     "Edge_RunTask 3.4ms",
+     "Scheduler::RunTask 2.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after cover_f3_a (đi))",
+    "ms": 112,
+    "atMs": -30.2,
+    "gcMs": 0,
+    "busyMs": 333.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 109.9ms",
+     "FireAnimationFrame 100.8ms",
+     "v8.callFunction 100.4ms",
+     "FunctionCall 99.2ms",
+     "UpdateLayoutTree 32.4ms",
+     "Layerize 2.6ms",
+     "Layout 2.4ms",
+     "Commit 1.5ms",
+     "PrePaint 1.2ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 82.6ms",
+     "render@adventureUi.ts:108 77.1ms",
+     "set@gameStore.ts:36 71.4ms",
+     "dispatch@gameStore.ts:247 71.4ms",
+     "dispatch@adventureUi.ts:74 71.4ms",
+     "move@adventureUi.ts:167 71.4ms",
+     "saveNow@AdventureScene.ts:283 71.4ms",
+     "(anon)@adventureUi.ts:136 46.3ms",
+     "keepScroll@viewKit.ts:84 46.3ms",
+     "slideTurns@viewKit.ts:112 46.3ms",
+     "patch@dom.ts:18 37.6ms",
+     "(anon)@dom.ts:62 36.4ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 33.8ms",
+     "set scrollTop@:1 27.7ms",
+     "(program)@:1 20.2ms",
+     "setAttribute@:1 3.7ms",
+     "render@adventureUi.ts:108 2.8ms",
+     "(anon)@dom.ts:62 2.6ms",
+     "batchSprite@phaser.js:133047 1.8ms",
+     "getBoundingClientRect@:1 1.7ms"
+    ],
+    "gpuProcess": [
+     "RunTask 39.8ms",
+     "ThreadControllerImpl::RunTask 38.9ms",
+     "Edge_RunTask 38.1ms",
+     "Scheduler::RunTask 27.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 14.8ms",
+     "Graphics.Pipeline 13.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "gate_f3_shadow · mở (đứng)",
+    "ms": 55.3,
+    "atMs": -46,
+    "gcMs": 0,
+    "busyMs": 160.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 51.1ms",
+     "FireAnimationFrame 33.8ms",
+     "v8.callFunction 33.1ms",
+     "FunctionCall 30.7ms",
+     "Layerize 3.8ms",
+     "Commit 3.2ms",
+     "UpdateLayoutTree 3.2ms",
+     "PrePaint 2.5ms",
+     "LayerTreeHost::DoUpdateLayers 1.5ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 5.9ms",
+     "frame@map2dRenderer.ts:171 1.4ms",
+     "frame@rendererSwitch.ts:66 1.4ms",
+     "mapDrawing@foeSizes.ts:28 1.1ms",
+     "place@objectLayer.ts:118 1ms",
+     "frame@objectLayer.ts:102 1ms",
+     "update@walker.ts:126 1ms",
+     "baseArt@foeSizes.ts:26 0.9ms",
+     "sceneVm@sceneVm.ts:19 0.9ms",
+     "sceneState@adventureUi.ts:260 0.9ms",
+     "read@start.ts:271 0.9ms",
+     "pointBehind@walker.ts:228 0.8ms"
+    ],
+    "leaf": [
+     "(program)@:1 36.9ms",
+     "sortByDepth@phaser.js:24733 1.7ms",
+     "step@phaser.js:22908 1.3ms",
+     "bindTexture@:1 1.1ms",
+     "render@phaser.js:130338 1ms",
+     "batchSprite@phaser.js:133047 1ms",
+     "baseArt@foeSizes.ts:26 0.9ms",
+     "emit@phaser.js:130 0.8ms"
+    ],
+    "gpuProcess": [
+     "RunTask 70.4ms",
+     "ThreadControllerImpl::RunTask 67.7ms",
+     "Edge_RunTask 64.8ms",
+     "Scheduler::RunTask 46.4ms",
+     "Graphics.Pipeline 25.3ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 24ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after gate_f3_shadow · mở (đi))",
+    "ms": 79.4,
+    "atMs": -2.6,
+    "gcMs": 0,
+    "busyMs": 238,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 79.2ms",
+     "FireAnimationFrame 77.9ms",
+     "v8.callFunction 77.9ms",
+     "FunctionCall 77.6ms",
+     "UpdateLayoutTree 27.8ms",
+     "Layout 1.8ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 75.5ms",
+     "render@adventureUi.ts:108 71.8ms",
+     "set@gameStore.ts:36 71.7ms",
+     "dispatch@gameStore.ts:247 71.7ms",
+     "dispatch@adventureUi.ts:74 71.7ms",
+     "move@adventureUi.ts:167 71.7ms",
+     "saveNow@AdventureScene.ts:283 71.7ms",
+     "(anon)@adventureUi.ts:136 42.2ms",
+     "keepScroll@viewKit.ts:84 42.2ms",
+     "slideTurns@viewKit.ts:112 42.2ms",
+     "(anon)@dom.ts:62 36.8ms",
+     "patchParts@dom.ts:55 36.8ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 27ms",
+     "set scrollTop@:1 25.8ms",
+     "(anon)@dom.ts:62 9.7ms",
+     "setAttribute@:1 4.9ms",
+     "(program)@:1 3.6ms",
+     "render@adventureUi.ts:108 3.5ms",
+     "codexTexts@codexText.ts:7 1.3ms",
+     "append@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.1ms",
+     "ThreadControllerImpl::RunTask 4ms",
+     "Edge_RunTask 3.9ms",
+     "Scheduler::RunTask 2.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "exit_f3_west · mở (đi)",
+    "ms": 34.4,
+    "atMs": -12.5,
+    "gcMs": 0,
+    "busyMs": 100.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 32.1ms",
+     "FireAnimationFrame 21.4ms",
+     "v8.callFunction 20.9ms",
+     "FunctionCall 19.6ms",
+     "Layerize 2.1ms",
+     "UpdateLayoutTree 2ms",
+     "Commit 2ms",
+     "PrePaint 1.8ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 3.3ms",
+     "frame@rendererSwitch.ts:66 2.1ms",
+     "frame@map2dRenderer.ts:171 1.8ms",
+     "sceneState@adventureUi.ts:260 1.1ms",
+     "read@start.ts:271 1.1ms",
+     "sceneVm@sceneVm.ts:19 0.7ms",
+     "mapDrawing@foeSizes.ts:28 0.7ms",
+     "baseArt@foeSizes.ts:26 0.6ms",
+     "(anon)@sceneVm.ts:78 0.6ms",
+     "follow@map2dCamera.ts:30 0.6ms"
+    ],
+    "leaf": [
+     "(program)@:1 23.6ms",
+     "batchQuad@phaser.js:127465 1.1ms",
+     "batchSprite@phaser.js:133047 0.9ms",
+     "bindTexture@:1 0.7ms",
+     "step@phaser.js:12449 0.7ms",
+     "StableSort@phaser.js:174410 0.7ms",
+     "baseArt@foeSizes.ts:26 0.6ms",
+     "frame@map2dRenderer.ts:171 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 43ms",
+     "ThreadControllerImpl::RunTask 41.5ms",
+     "Edge_RunTask 40.1ms",
+     "Scheduler::RunTask 29.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 18ms",
+     "Graphics.Pipeline 16ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f3_west · mở (đi))",
+    "ms": 73.2,
+    "atMs": -1.3,
+    "gcMs": 0,
+    "busyMs": 219.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 73ms",
+     "FireAnimationFrame 72.3ms",
+     "v8.callFunction 72.3ms",
+     "FunctionCall 72.1ms",
+     "UpdateLayoutTree 27.2ms",
+     "Layout 1.7ms"
+    ],
+    "game": [
+     "set@gameStore.ts:36 70.8ms",
+     "dispatch@gameStore.ts:247 70.8ms",
+     "dispatch@adventureUi.ts:74 70.8ms",
+     "move@adventureUi.ts:167 70.8ms",
+     "saveNow@AdventureScene.ts:283 70.8ms",
+     "update@AdventureScene.ts:158 70.8ms",
+     "render@adventureUi.ts:108 67.8ms",
+     "slideTurns@viewKit.ts:112 39.4ms",
+     "(anon)@adventureUi.ts:136 39ms",
+     "keepScroll@viewKit.ts:84 39ms",
+     "patch@dom.ts:18 37.9ms",
+     "(anon)@dom.ts:62 36.8ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 28.1ms",
+     "set scrollTop@:1 21.2ms",
+     "(anon)@dom.ts:62 8.7ms",
+     "render@adventureUi.ts:108 7.2ms",
+     "setAttribute@:1 1.7ms",
+     "(program)@:1 1.6ms",
+     "patch@dom.ts:18 1.2ms",
+     "set textContent@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.4ms",
+     "ThreadControllerImpl::RunTask 3.3ms",
+     "Edge_RunTask 3.2ms",
+     "Scheduler::RunTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "exit_f3_north · mở (đứng)",
+    "ms": 32.2,
+    "atMs": -27.9,
+    "gcMs": 0,
+    "busyMs": 94.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 30.4ms",
+     "FireAnimationFrame 21.2ms",
+     "v8.callFunction 20.7ms",
+     "FunctionCall 18.5ms",
+     "Layerize 2.1ms",
+     "UpdateLayoutTree 1.7ms",
+     "Commit 1.6ms",
+     "PrePaint 1.3ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 3.9ms",
+     "update@walker.ts:126 1.3ms",
+     "sceneState@adventureUi.ts:260 1.3ms",
+     "read@start.ts:271 1.3ms",
+     "sceneVm@sceneVm.ts:19 1.2ms",
+     "loop@gamepadInput.ts:38 1ms",
+     "(anon)@sceneVm.ts:78 1ms",
+     "frame@map2dRenderer.ts:171 0.8ms",
+     "frame@rendererSwitch.ts:66 0.8ms",
+     "baseArt@foeSizes.ts:26 0.7ms",
+     "mapDrawing@foeSizes.ts:28 0.7ms",
+     "push@frameProfile.ts:5 0.6ms"
+    ],
+    "leaf": [
+     "(program)@:1 20.9ms",
+     "batchSprite@phaser.js:133047 1.8ms",
+     "emit@phaser.js:130 1.3ms",
+     "requestAnimationFrame@:1 1ms",
+     "update@walker.ts:126 1ms",
+     "sortByDepth@phaser.js:24733 0.8ms",
+     "baseArt@foeSizes.ts:26 0.7ms",
+     "get memory@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 38.9ms",
+     "ThreadControllerImpl::RunTask 37.9ms",
+     "Edge_RunTask 36.7ms",
+     "Scheduler::RunTask 27.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 14.7ms",
+     "Graphics.Pipeline 13.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f3_north · mở (đi))",
+    "ms": 78.8,
+    "atMs": -8.4,
+    "gcMs": 0,
+    "busyMs": 235.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 78.2ms",
+     "FireAnimationFrame 75.3ms",
+     "v8.callFunction 75.2ms",
+     "FunctionCall 74.1ms",
+     "UpdateLayoutTree 24.9ms",
+     "Layout 1.5ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 69.5ms",
+     "set@gameStore.ts:36 68.5ms",
+     "dispatch@gameStore.ts:247 68.5ms",
+     "dispatch@adventureUi.ts:74 68.5ms",
+     "move@adventureUi.ts:167 68.5ms",
+     "saveNow@AdventureScene.ts:283 68.5ms",
+     "render@adventureUi.ts:108 65.3ms",
+     "(anon)@adventureUi.ts:136 39.4ms",
+     "keepScroll@viewKit.ts:84 39.4ms",
+     "slideTurns@viewKit.ts:112 39.4ms",
+     "patch@dom.ts:18 37.4ms",
+     "(anon)@dom.ts:62 36.8ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 28.4ms",
+     "set scrollTop@:1 20.3ms",
+     "(anon)@dom.ts:62 8.5ms",
+     "(program)@:1 6.9ms",
+     "render@adventureUi.ts:108 5.6ms",
+     "setAttribute@:1 2ms",
+     "el@dom.ts:1 1.1ms",
+     "bufferSubData@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 12.3ms",
+     "ThreadControllerImpl::RunTask 11.9ms",
+     "Edge_RunTask 11.5ms",
+     "Scheduler::RunTask 8.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 4.9ms",
+     "Graphics.Pipeline 4.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_f3_next · mở (đi))",
+    "ms": 81,
+    "atMs": -6.9,
+    "gcMs": 0,
+    "busyMs": 242.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 80.4ms",
+     "FireAnimationFrame 78.6ms",
+     "v8.callFunction 78.5ms",
+     "FunctionCall 78ms",
+     "UpdateLayoutTree 24.7ms",
+     "Layout 2.5ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 73.5ms",
+     "render@adventureUi.ts:108 68.7ms",
+     "dispatch@gameStore.ts:247 65.4ms",
+     "dispatch@adventureUi.ts:74 65.4ms",
+     "move@adventureUi.ts:167 65.4ms",
+     "saveNow@AdventureScene.ts:283 65.4ms",
+     "set@gameStore.ts:36 64.8ms",
+     "(anon)@adventureUi.ts:136 41.9ms",
+     "keepScroll@viewKit.ts:84 41.9ms",
+     "slideTurns@viewKit.ts:112 41.9ms",
+     "(anon)@dom.ts:62 35.7ms",
+     "patchParts@dom.ts:55 35.7ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 31.2ms",
+     "set scrollTop@:1 24.5ms",
+     "(program)@:1 6.3ms",
+     "(anon)@dom.ts:62 3.9ms",
+     "render@adventureUi.ts:108 2.3ms",
+     "(anon)@exploreView.ts:39 1.7ms",
+     "el@dom.ts:1 1.7ms",
+     "setAttribute@:1 1.7ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.7ms",
+     "ThreadControllerImpl::RunTask 9.5ms",
+     "Edge_RunTask 9.2ms",
+     "Scheduler::RunTask 6.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.6ms",
+     "Graphics.Pipeline 3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "Dịch chuyển · đóng (đi)",
+    "ms": 27.5,
+    "atMs": -6.9,
+    "gcMs": 0,
+    "busyMs": 79.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 25.6ms",
+     "FireAnimationFrame 15.6ms",
+     "v8.callFunction 15.3ms",
+     "FunctionCall 14.3ms",
+     "PrePaint 2.1ms",
+     "UpdateLayoutTree 2ms",
+     "Layerize 1.9ms",
+     "Commit 1.7ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 1.6ms",
+     "frame@map2dRenderer.ts:171 1.1ms",
+     "frame@rendererSwitch.ts:66 1.1ms",
+     "frame@objectLayer.ts:102 0.7ms"
+    ],
+    "leaf": [
+     "(program)@:1 18ms",
+     "bindTexture@:1 1.2ms",
+     "drawArrays@:1 0.9ms",
+     "batchSprite@phaser.js:133047 0.6ms",
+     "get@phaser.js:31369 0.5ms",
+     "flush@phaser.js:127183 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 31.8ms",
+     "ThreadControllerImpl::RunTask 31.1ms",
+     "Edge_RunTask 30.4ms",
+     "Scheduler::RunTask 22.8ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 14ms",
+     "Graphics.Pipeline 10.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Dịch chuyển · mở (đi))",
+    "ms": 86,
+    "atMs": -15.4,
+    "gcMs": 0,
+    "busyMs": 256.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 84.8ms",
+     "FireAnimationFrame 79.9ms",
+     "v8.callFunction 79.7ms",
+     "FunctionCall 79ms",
+     "UpdateLayoutTree 25.4ms",
+     "Layout 3.1ms",
+     "Layerize 1ms",
+     "Commit 1ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 72.2ms",
+     "render@adventureUi.ts:108 65.4ms",
+     "dispatch@gameStore.ts:247 63.6ms",
+     "dispatch@adventureUi.ts:74 63.6ms",
+     "move@adventureUi.ts:167 63.6ms",
+     "saveNow@AdventureScene.ts:283 63.6ms",
+     "set@gameStore.ts:36 63ms",
+     "(anon)@adventureUi.ts:136 39.4ms",
+     "keepScroll@viewKit.ts:84 39.4ms",
+     "slideTurns@viewKit.ts:112 39.4ms",
+     "patch@dom.ts:18 32.7ms",
+     "(anon)@dom.ts:62 32.1ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 30.6ms",
+     "set scrollTop@:1 22.3ms",
+     "(program)@:1 11.4ms",
+     "render@adventureUi.ts:108 3.7ms",
+     "setAttribute@:1 3.3ms",
+     "getBoundingClientRect@:1 2.4ms",
+     "(anon)@dom.ts:62 1.5ms",
+     "append@:1 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 20.7ms",
+     "ThreadControllerImpl::RunTask 20.3ms",
+     "Edge_RunTask 19.7ms",
+     "Scheduler::RunTask 13.8ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 7.5ms",
+     "Graphics.Pipeline 7.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "chest_f3_hidden · đóng (đi)",
+    "ms": 37.1,
+    "atMs": -19.9,
+    "gcMs": 0,
+    "busyMs": 106.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 34.1ms",
+     "FireAnimationFrame 24.1ms",
+     "v8.callFunction 23.5ms",
+     "FunctionCall 22ms",
+     "UpdateLayoutTree 2.1ms",
+     "Commit 2ms",
+     "Layerize 2ms",
+     "PrePaint 1.7ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 5ms",
+     "frame@map2dRenderer.ts:171 2.7ms",
+     "frame@rendererSwitch.ts:66 2.7ms",
+     "sceneVm@sceneVm.ts:19 1.1ms",
+     "sceneState@adventureUi.ts:260 1.1ms",
+     "read@start.ts:271 1.1ms",
+     "(anon)@sceneVm.ts:78 1ms",
+     "(anon)@objectState.ts:6 1ms",
+     "objectState@objectState.ts:2 1ms",
+     "frame@stateLayer.ts:75 1ms",
+     "frame@objectLayer.ts:102 0.9ms",
+     "place@objectLayer.ts:118 0.7ms"
+    ],
+    "leaf": [
+     "(program)@:1 23.5ms",
+     "batchSprite@phaser.js:133047 2.9ms",
+     "(anon)@objectState.ts:6 1ms",
+     "createBatch@phaser.js:126781 0.7ms",
+     "get@phaser.js:31369 0.6ms",
+     "setUniform2@phaser.js:131212 0.6ms",
+     "batchQuad@phaser.js:127465 0.6ms",
+     "bufferSubData@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 44.3ms",
+     "ThreadControllerImpl::RunTask 43.1ms",
+     "Edge_RunTask 41.7ms",
+     "Scheduler::RunTask 31.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 16.9ms",
+     "Graphics.Pipeline 14.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_f3_hidden · mở (đi))",
+    "ms": 75,
+    "atMs": -6.5,
+    "gcMs": 0,
+    "busyMs": 224.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 74.5ms",
+     "FireAnimationFrame 72.7ms",
+     "v8.callFunction 72.6ms",
+     "FunctionCall 72.3ms",
+     "UpdateLayoutTree 24.5ms",
+     "Layout 2ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 67.4ms",
+     "render@adventureUi.ts:108 63.5ms",
+     "set@gameStore.ts:36 61.1ms",
+     "dispatch@gameStore.ts:247 61.1ms",
+     "dispatch@adventureUi.ts:74 61.1ms",
+     "move@adventureUi.ts:167 61.1ms",
+     "saveNow@AdventureScene.ts:283 61.1ms",
+     "(anon)@adventureUi.ts:136 38.9ms",
+     "keepScroll@viewKit.ts:84 38.9ms",
+     "slideTurns@viewKit.ts:112 38.9ms",
+     "patch@dom.ts:18 32.7ms",
+     "(anon)@dom.ts:62 32.2ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 29.5ms",
+     "set scrollTop@:1 21.7ms",
+     "(program)@:1 5.4ms",
+     "setAttribute@:1 2.9ms",
+     "(anon)@dom.ts:62 2.7ms",
+     "render@adventureUi.ts:108 2.4ms",
+     "t@format.ts:5 1.2ms",
+     "set textContent@:1 1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 10.3ms",
+     "ThreadControllerImpl::RunTask 9.8ms",
+     "Edge_RunTask 9.4ms",
+     "Scheduler::RunTask 6.6ms",
+     "Graphics.Pipeline 4.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "chest_f3_root · mở (đi)",
+    "ms": 32.8,
+    "atMs": -30.1,
+    "gcMs": 0,
+    "busyMs": 93.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 29.7ms",
+     "FireAnimationFrame 19.2ms",
+     "v8.callFunction 18.7ms",
+     "FunctionCall 17.5ms",
+     "Layerize 2.2ms",
+     "Commit 2.1ms",
+     "UpdateLayoutTree 1.9ms",
+     "PrePaint 1.6ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 2.1ms",
+     "frame@map2dRenderer.ts:171 0.8ms",
+     "frame@rendererSwitch.ts:66 0.8ms"
+    ],
+    "leaf": [
+     "(program)@:1 21.7ms",
+     "batchSprite@phaser.js:133047 2.7ms",
+     "bindTexture@:1 1ms",
+     "sortByDepth@phaser.js:24733 0.6ms",
+     "get@phaser.js:33039 0.5ms",
+     "render@phaser.js:130338 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 39.5ms",
+     "ThreadControllerImpl::RunTask 38.4ms",
+     "Edge_RunTask 37.2ms",
+     "Scheduler::RunTask 26.8ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 14.9ms",
+     "Graphics.Pipeline 14ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_f3_root · mở (đi))",
+    "ms": 84.2,
+    "atMs": -10.5,
+    "gcMs": 0,
+    "busyMs": 251.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 83.2ms",
+     "FireAnimationFrame 79.8ms",
+     "v8.callFunction 79.6ms",
+     "FunctionCall 79.1ms",
+     "UpdateLayoutTree 26ms",
+     "Layout 1.9ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 72.9ms",
+     "render@adventureUi.ts:108 69.2ms",
+     "dispatch@gameStore.ts:247 60.8ms",
+     "dispatch@adventureUi.ts:74 60.8ms",
+     "move@adventureUi.ts:167 60.8ms",
+     "saveNow@AdventureScene.ts:283 60.8ms",
+     "set@gameStore.ts:36 60.2ms",
+     "(anon)@adventureUi.ts:136 43.2ms",
+     "keepScroll@viewKit.ts:84 43.2ms",
+     "slideTurns@viewKit.ts:112 43.2ms",
+     "patch@dom.ts:18 35.8ms",
+     "(anon)@dom.ts:62 34.7ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 32.1ms",
+     "set scrollTop@:1 24.3ms",
+     "(program)@:1 8.1ms",
+     "setAttribute@:1 3.9ms",
+     "(anon)@dom.ts:62 2.6ms",
+     "render@adventureUi.ts:108 1.7ms",
+     "getBoundingClientRect@:1 1.6ms",
+     "(anon)@format.ts:6 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 15.8ms",
+     "ThreadControllerImpl::RunTask 15.4ms",
+     "Edge_RunTask 15ms",
+     "Scheduler::RunTask 10.3ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 5.4ms",
+     "Graphics.Pipeline 5.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "chest_forest_heart_3 · mở (đi)",
+    "ms": 39.9,
+    "atMs": -26.5,
+    "gcMs": 0,
+    "busyMs": 115.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 37ms",
+     "FireAnimationFrame 23.7ms",
+     "v8.callFunction 23.1ms",
+     "FunctionCall 21.2ms",
+     "Layerize 2.8ms",
+     "Commit 2.6ms",
+     "UpdateLayoutTree 2.3ms",
+     "PrePaint 1.7ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 3.2ms",
+     "foeInReach@foeTouch.ts:4 1.4ms",
+     "updateFoe@AdventureScene.ts:234 1.4ms",
+     "inTouch@touch.ts:32 0.8ms",
+     "onPreRender@waterPipeline.ts:127 0.7ms",
+     "groupReach@touch.ts:18 0.7ms",
+     "frame@map2dRenderer.ts:171 0.6ms",
+     "frame@rendererSwitch.ts:66 0.6ms",
+     "baseArt@foeSizes.ts:26 0.6ms",
+     "mapDrawing@foeSizes.ts:28 0.6ms"
+    ],
+    "leaf": [
+     "(program)@:1 27.2ms",
+     "batchSprite@phaser.js:133047 2ms",
+     "emit@phaser.js:130 1ms",
+     "vertexAttribPointer@:1 0.8ms",
+     "setUniform2@phaser.js:131212 0.7ms",
+     "drawArrays@:1 0.6ms",
+     "flush@phaser.js:127183 0.6ms",
+     "batchTexture@phaser.js:133161 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 55.9ms",
+     "ThreadControllerImpl::RunTask 53.1ms",
+     "Edge_RunTask 50.3ms",
+     "Scheduler::RunTask 35.9ms",
+     "Graphics.Pipeline 21.9ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 19.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_forest_heart_3 · mở (đi))",
+    "ms": 72.7,
+    "atMs": -6.7,
+    "gcMs": 0,
+    "busyMs": 217.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 72.1ms",
+     "v8.callFunction 69.5ms",
+     "FireAnimationFrame 69.5ms",
+     "FunctionCall 69ms",
+     "UpdateLayoutTree 22.4ms",
+     "Layout 1.7ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 64.8ms",
+     "set@gameStore.ts:36 60.9ms",
+     "dispatch@gameStore.ts:247 60.9ms",
+     "dispatch@adventureUi.ts:74 60.9ms",
+     "move@adventureUi.ts:167 60.9ms",
+     "saveNow@AdventureScene.ts:283 60.9ms",
+     "render@adventureUi.ts:108 59.5ms",
+     "(anon)@adventureUi.ts:136 36.4ms",
+     "keepScroll@viewKit.ts:84 36.4ms",
+     "slideTurns@viewKit.ts:112 36.4ms",
+     "patch@dom.ts:18 32.4ms",
+     "(anon)@dom.ts:62 31.3ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 23.9ms",
+     "set scrollTop@:1 22ms",
+     "(anon)@dom.ts:62 7.4ms",
+     "(program)@:1 5.4ms",
+     "setAttribute@:1 2.4ms",
+     "batchSprite@phaser.js:133047 1.5ms",
+     "el@dom.ts:1 1.2ms",
+     "patch@dom.ts:18 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.4ms",
+     "ThreadControllerImpl::RunTask 9.2ms",
+     "Edge_RunTask 8.9ms",
+     "Scheduler::RunTask 6.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.5ms",
+     "Graphics.Pipeline 3.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_forest_heart_4 · mở (đi))",
+    "ms": 74.2,
+    "atMs": -5.3,
+    "gcMs": 0,
+    "busyMs": 222.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 73.9ms",
+     "FireAnimationFrame 71.9ms",
+     "v8.callFunction 71.8ms",
+     "FunctionCall 71.5ms",
+     "UpdateLayoutTree 23.8ms",
+     "Layout 1.9ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 67.9ms",
+     "render@adventureUi.ts:108 64.4ms",
+     "set@gameStore.ts:36 61.2ms",
+     "dispatch@gameStore.ts:247 61.2ms",
+     "dispatch@adventureUi.ts:74 61.2ms",
+     "move@adventureUi.ts:167 61.2ms",
+     "saveNow@AdventureScene.ts:283 61.2ms",
+     "(anon)@adventureUi.ts:136 40.3ms",
+     "keepScroll@viewKit.ts:84 40.3ms",
+     "slideTurns@viewKit.ts:112 40.3ms",
+     "patch@dom.ts:18 33.4ms",
+     "(anon)@dom.ts:62 32.3ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 27.6ms",
+     "set scrollTop@:1 20.9ms",
+     "setAttribute@:1 4.7ms",
+     "(anon)@dom.ts:62 4.7ms",
+     "(program)@:1 4ms",
+     "render@adventureUi.ts:108 3.2ms",
+     "(anon)@maps.ts:70 1.2ms",
+     "getBoundingClientRect@:1 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 7.5ms",
+     "ThreadControllerImpl::RunTask 7.3ms",
+     "Edge_RunTask 7.1ms",
+     "Scheduler::RunTask 5.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.9ms",
+     "Graphics.Pipeline 2.7ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Cây khô khổng lồ (đi))",
+    "ms": 78.1,
+    "atMs": -11.8,
+    "gcMs": 0,
+    "busyMs": 232.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 76.6ms",
+     "FireAnimationFrame 73.1ms",
+     "v8.callFunction 73ms",
+     "FunctionCall 72.3ms",
+     "UpdateLayoutTree 22.6ms",
+     "Layout 1.7ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 66.2ms",
+     "dispatch@gameStore.ts:247 61.4ms",
+     "dispatch@adventureUi.ts:74 61.4ms",
+     "move@adventureUi.ts:167 61.4ms",
+     "saveNow@AdventureScene.ts:283 61.4ms",
+     "set@gameStore.ts:36 60.8ms",
+     "render@adventureUi.ts:108 60.8ms",
+     "(anon)@adventureUi.ts:136 36.9ms",
+     "keepScroll@viewKit.ts:84 36.9ms",
+     "slideTurns@viewKit.ts:112 36.9ms",
+     "patch@dom.ts:18 32.9ms",
+     "(anon)@dom.ts:62 32.4ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 27.5ms",
+     "set scrollTop@:1 21.5ms",
+     "(program)@:1 8.5ms",
+     "(anon)@dom.ts:62 4.9ms",
+     "setAttribute@:1 4ms",
+     "render@adventureUi.ts:108 2.4ms",
+     "batchSprite@phaser.js:133047 1.9ms",
+     "append@:1 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 16.1ms",
+     "ThreadControllerImpl::RunTask 15.8ms",
+     "Edge_RunTask 15.3ms",
+     "Scheduler::RunTask 10.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 5.7ms",
+     "Graphics.Pipeline 5.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "Chỗ rậm 1 (đi)",
+    "ms": 33.2,
+    "atMs": -20.3,
+    "gcMs": 0,
+    "busyMs": 95.4,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 30.5ms",
+     "FireAnimationFrame 19.2ms",
+     "v8.callFunction 18.8ms",
+     "FunctionCall 17.3ms",
+     "Layerize 3ms",
+     "UpdateLayoutTree 2ms",
+     "Commit 1.9ms",
+     "PrePaint 1.7ms",
+     "ScrollTree::SetScrollOffset 1.1ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 3.1ms",
+     "frame@map2dRenderer.ts:171 1.2ms",
+     "frame@rendererSwitch.ts:66 1.2ms",
+     "baseArt@foeSizes.ts:26 0.7ms",
+     "mapDrawing@foeSizes.ts:28 0.7ms",
+     "push@frameProfile.ts:5 0.6ms",
+     "sceneVm@sceneVm.ts:19 0.6ms",
+     "sceneState@adventureUi.ts:260 0.6ms",
+     "read@start.ts:271 0.6ms",
+     "(anon)@sceneVm.ts:78 0.6ms",
+     "updateFocus@AdventureScene.ts:240 0.5ms",
+     "foeInReach@foeTouch.ts:4 0.5ms"
+    ],
+    "leaf": [
+     "(program)@:1 23.4ms",
+     "batchSprite@phaser.js:133047 0.9ms",
+     "baseArt@foeSizes.ts:26 0.7ms",
+     "get memory@:1 0.6ms",
+     "requestAnimationFrame@:1 0.6ms",
+     "bufferSubData@:1 0.6ms",
+     "flush@phaser.js:127183 0.6ms",
+     "updateFocus@AdventureScene.ts:240 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 44.9ms",
+     "ThreadControllerImpl::RunTask 41.8ms",
+     "Edge_RunTask 39.5ms",
+     "Scheduler::RunTask 28.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 16.7ms",
+     "Graphics.Pipeline 15.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 1 (đi))",
+    "ms": 64.9,
+    "atMs": -2.7,
+    "gcMs": 0.8,
+    "busyMs": 194.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 63.8ms",
+     "FireAnimationFrame 62.4ms",
+     "v8.callFunction 62.4ms",
+     "FunctionCall 62ms",
+     "UpdateLayoutTree 21.8ms",
+     "Layout 1.7ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 60.4ms",
+     "dispatch@gameStore.ts:247 60.2ms",
+     "dispatch@adventureUi.ts:74 60.2ms",
+     "move@adventureUi.ts:167 60.2ms",
+     "saveNow@AdventureScene.ts:283 60.2ms",
+     "set@gameStore.ts:36 59.2ms",
+     "render@adventureUi.ts:108 56.5ms",
+     "(anon)@adventureUi.ts:136 33.3ms",
+     "keepScroll@viewKit.ts:84 33.3ms",
+     "slideTurns@viewKit.ts:112 33.3ms",
+     "(anon)@dom.ts:62 31ms",
+     "patchParts@dom.ts:55 31ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 27.1ms",
+     "set scrollTop@:1 22ms",
+     "(anon)@dom.ts:62 3.9ms",
+     "(program)@:1 2.9ms",
+     "setAttribute@:1 2.2ms",
+     "el@dom.ts:1 1.8ms",
+     "render@adventureUi.ts:108 1.2ms",
+     "(garbage collector)@:1 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.7ms",
+     "ThreadControllerImpl::RunTask 5.6ms",
+     "Edge_RunTask 5.4ms",
+     "Scheduler::RunTask 4.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.6ms",
+     "Graphics.Pipeline 2.5ms"
+    ],
+    "gcKinds": [
+     "MinorGC 0.8ms",
+     "V8.GCScavenger 0.7ms",
+     "V8.GC_SCAVENGER 0.7ms",
+     "V8.GC_SCAVENGER_SCAVENGE 0.7ms"
+    ]
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 2 (đi))",
+    "ms": 68.1,
+    "atMs": -5.9,
+    "gcMs": 0,
+    "busyMs": 202.4,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 67.2ms",
+     "FireAnimationFrame 65ms",
+     "v8.callFunction 64.9ms",
+     "FunctionCall 64.4ms",
+     "UpdateLayoutTree 23ms",
+     "Layout 1.5ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 60.5ms",
+     "dispatch@gameStore.ts:247 60.1ms",
+     "dispatch@adventureUi.ts:74 60.1ms",
+     "move@adventureUi.ts:167 60.1ms",
+     "saveNow@AdventureScene.ts:283 60.1ms",
+     "set@gameStore.ts:36 59.6ms",
+     "render@adventureUi.ts:108 56.3ms",
+     "(anon)@adventureUi.ts:136 32.1ms",
+     "keepScroll@viewKit.ts:84 32.1ms",
+     "slideTurns@viewKit.ts:112 32.1ms",
+     "(anon)@dom.ts:62 29.8ms",
+     "patchParts@dom.ts:55 29.8ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 27.6ms",
+     "set scrollTop@:1 22.5ms",
+     "(program)@:1 5.1ms",
+     "(anon)@dom.ts:62 2.3ms",
+     "setAttribute@:1 1.8ms",
+     "render@adventureUi.ts:108 1.6ms",
+     "t@format.ts:5 1ms",
+     "set@phaser.js:125229 0.7ms"
+    ],
+    "gpuProcess": [
+     "RunTask 8.9ms",
+     "ThreadControllerImpl::RunTask 8.7ms",
+     "Edge_RunTask 8.4ms",
+     "Scheduler::RunTask 6.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.7ms",
+     "Graphics.Pipeline 2.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "Chỗ rậm 3 (đi)",
+    "ms": 28,
+    "atMs": -16.2,
+    "gcMs": 0,
+    "busyMs": 81.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 26.3ms",
+     "FireAnimationFrame 18.1ms",
+     "v8.callFunction 17.7ms",
+     "FunctionCall 16.3ms",
+     "UpdateLayoutTree 1.8ms",
+     "Layerize 1.7ms",
+     "Commit 1.6ms",
+     "PrePaint 1.1ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 2.9ms",
+     "(anon)@sceneVm.ts:78 2ms",
+     "sceneVm@sceneVm.ts:19 2ms",
+     "sceneState@adventureUi.ts:260 2ms",
+     "read@start.ts:271 2ms",
+     "baseArt@foeSizes.ts:26 1.6ms",
+     "mapDrawing@foeSizes.ts:28 1.6ms",
+     "(anon)@foeSizes.ts:26 1ms",
+     "frame@map2dRenderer.ts:171 0.9ms",
+     "frame@rendererSwitch.ts:66 0.9ms"
+    ],
+    "leaf": [
+     "(program)@:1 19.6ms",
+     "batchSprite@phaser.js:133047 1.6ms",
+     "(anon)@foeSizes.ts:26 1ms",
+     "baseArt@foeSizes.ts:26 0.6ms",
+     "GetCalcMatrix@phaser.js:25915 0.6ms",
+     "StableSort@phaser.js:174410 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 34.6ms",
+     "ThreadControllerImpl::RunTask 33.9ms",
+     "Edge_RunTask 33.1ms",
+     "Scheduler::RunTask 23.1ms",
+     "Graphics.Pipeline 12.6ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 11.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 3 (đi))",
+    "ms": 66.6,
+    "atMs": -3.6,
+    "gcMs": 0,
+    "busyMs": 199.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 66.2ms",
+     "FireAnimationFrame 64.5ms",
+     "v8.callFunction 64.4ms",
+     "FunctionCall 64.1ms",
+     "UpdateLayoutTree 22.7ms",
+     "Layout 1.9ms"
+    ],
+    "game": [
+     "dispatch@gameStore.ts:247 61.1ms",
+     "dispatch@adventureUi.ts:74 61.1ms",
+     "move@adventureUi.ts:167 61.1ms",
+     "saveNow@AdventureScene.ts:283 61.1ms",
+     "update@AdventureScene.ts:158 61.1ms",
+     "set@gameStore.ts:36 60.8ms",
+     "render@adventureUi.ts:108 56.8ms",
+     "(anon)@adventureUi.ts:136 32.9ms",
+     "keepScroll@viewKit.ts:84 32.9ms",
+     "slideTurns@viewKit.ts:112 32.9ms",
+     "patch@dom.ts:18 31.2ms",
+     "(anon)@dom.ts:62 30.6ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 27.4ms",
+     "set scrollTop@:1 21ms",
+     "(program)@:1 3.7ms",
+     "setAttribute@:1 3.5ms",
+     "(anon)@dom.ts:62 3.2ms",
+     "render@adventureUi.ts:108 2.9ms",
+     "weatherOfDay@weather.ts:35 0.6ms",
+     "batchSprite@phaser.js:133047 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 7ms",
+     "ThreadControllerImpl::RunTask 6.7ms",
+     "Edge_RunTask 6.4ms",
+     "Scheduler::RunTask 4.9ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.2ms",
+     "Graphics.Pipeline 2.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 4 (đi))",
+    "ms": 60.1,
+    "atMs": -0.2,
+    "gcMs": 0,
+    "busyMs": 180,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 59.9ms",
+     "FireAnimationFrame 59.4ms",
+     "v8.callFunction 59.3ms",
+     "FunctionCall 59ms",
+     "UpdateLayoutTree 21.4ms",
+     "Layout 1.4ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 58.5ms",
+     "set@gameStore.ts:36 57.6ms",
+     "dispatch@gameStore.ts:247 57.6ms",
+     "dispatch@adventureUi.ts:74 57.6ms",
+     "move@adventureUi.ts:167 57.6ms",
+     "saveNow@AdventureScene.ts:283 57.6ms",
+     "render@adventureUi.ts:108 54.2ms",
+     "(anon)@adventureUi.ts:136 31.6ms",
+     "keepScroll@viewKit.ts:84 31.6ms",
+     "slideTurns@viewKit.ts:112 31.6ms",
+     "patch@dom.ts:18 29.6ms",
+     "(anon)@dom.ts:62 29ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 27.1ms",
+     "set scrollTop@:1 20.9ms",
+     "(anon)@dom.ts:62 1.9ms",
+     "render@adventureUi.ts:108 1.7ms",
+     "(program)@:1 1.1ms",
+     "append@:1 1.1ms",
+     "el@dom.ts:1 1.1ms",
+     "setAttribute@:1 1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.2ms",
+     "ThreadControllerImpl::RunTask 3.2ms",
+     "Edge_RunTask 3.1ms",
+     "Scheduler::RunTask 2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 5 (đi))",
+    "ms": 111,
+    "atMs": -42.2,
+    "gcMs": 0,
+    "busyMs": 327.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 106.9ms",
+     "FireAnimationFrame 93.6ms",
+     "v8.callFunction 93.3ms",
+     "FunctionCall 90.9ms",
+     "UpdateLayoutTree 25.6ms",
+     "Commit 3.2ms",
+     "Layerize 2.7ms",
+     "Layout 2.1ms",
+     "PrePaint 1.9ms",
+     "LayerTreeHost::DoUpdateLayers 1.4ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 72.2ms",
+     "render@adventureUi.ts:108 61.2ms",
+     "dispatch@gameStore.ts:247 59.3ms",
+     "dispatch@adventureUi.ts:74 59.3ms",
+     "move@adventureUi.ts:167 59.3ms",
+     "saveNow@AdventureScene.ts:283 59.3ms",
+     "set@gameStore.ts:36 58.8ms",
+     "(anon)@adventureUi.ts:136 37ms",
+     "keepScroll@viewKit.ts:84 37ms",
+     "slideTurns@viewKit.ts:112 37ms",
+     "patch@dom.ts:18 31.7ms",
+     "(anon)@dom.ts:62 31.1ms"
+    ],
+    "leaf": [
+     "(program)@:1 29.7ms",
+     "replaceWith@:1 25ms",
+     "set scrollTop@:1 24.2ms",
+     "(anon)@dom.ts:62 6.1ms",
+     "setAttribute@:1 3.8ms",
+     "batchSprite@phaser.js:133047 2.9ms",
+     "sortByDepth@phaser.js:24733 1.2ms",
+     "ImageWebGLRenderer@phaser.js:40237 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 53.5ms",
+     "ThreadControllerImpl::RunTask 52.2ms",
+     "Edge_RunTask 50.7ms",
+     "Scheduler::RunTask 36.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 20ms",
+     "Graphics.Pipeline 19.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 6 (đi))",
+    "ms": 67.3,
+    "atMs": -1.8,
+    "gcMs": 0,
+    "busyMs": 201.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 67.2ms",
+     "FireAnimationFrame 66.3ms",
+     "v8.callFunction 66.2ms",
+     "FunctionCall 66ms",
+     "UpdateLayoutTree 22.7ms",
+     "Layout 2.9ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 64.4ms",
+     "render@adventureUi.ts:108 61.3ms",
+     "dispatch@gameStore.ts:247 60.8ms",
+     "dispatch@adventureUi.ts:74 60.8ms",
+     "move@adventureUi.ts:167 60.8ms",
+     "saveNow@AdventureScene.ts:283 60.8ms",
+     "set@gameStore.ts:36 60.3ms",
+     "(anon)@adventureUi.ts:136 35.7ms",
+     "keepScroll@viewKit.ts:84 35.7ms",
+     "slideTurns@viewKit.ts:112 35.7ms",
+     "patch@dom.ts:18 31.3ms",
+     "(anon)@dom.ts:62 30.2ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 25.2ms",
+     "set scrollTop@:1 23.4ms",
+     "(anon)@dom.ts:62 5ms",
+     "setAttribute@:1 3.3ms",
+     "render@adventureUi.ts:108 2.2ms",
+     "(program)@:1 2.1ms",
+     "el@dom.ts:1 1.8ms",
+     "patch@dom.ts:18 1.1ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.6ms",
+     "ThreadControllerImpl::RunTask 5.5ms",
+     "Edge_RunTask 5.3ms",
+     "Scheduler::RunTask 3.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 7 (đi))",
+    "ms": 72.1,
+    "atMs": -9.4,
+    "gcMs": 0,
+    "busyMs": 215.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 71.2ms",
+     "FireAnimationFrame 68.7ms",
+     "v8.callFunction 68.6ms",
+     "FunctionCall 68.1ms",
+     "UpdateLayoutTree 23.6ms",
+     "Layout 2.7ms"
+    ],
+    "game": [
+     "update@AdventureScene.ts:158 61.2ms",
+     "dispatch@gameStore.ts:247 60.9ms",
+     "dispatch@adventureUi.ts:74 60.9ms",
+     "move@adventureUi.ts:167 60.9ms",
+     "saveNow@AdventureScene.ts:283 60.9ms",
+     "set@gameStore.ts:36 60.6ms",
+     "render@adventureUi.ts:108 58.3ms",
+     "(anon)@adventureUi.ts:136 32.5ms",
+     "keepScroll@viewKit.ts:84 32.5ms",
+     "slideTurns@viewKit.ts:112 32.5ms",
+     "patch@dom.ts:18 29.9ms",
+     "(anon)@dom.ts:62 29.2ms"
+    ],
+    "leaf": [
+     "replaceWith@:1 24.9ms",
+     "set scrollTop@:1 24.4ms",
+     "(program)@:1 6ms",
+     "(anon)@dom.ts:62 4.4ms",
+     "el@dom.ts:1 3.3ms",
+     "render@adventureUi.ts:108 1.5ms",
+     "samePart@dom.ts:49 0.6ms",
+     "bindTexture@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.7ms",
+     "ThreadControllerImpl::RunTask 9.5ms",
+     "Edge_RunTask 9.3ms",
+     "Scheduler::RunTask 6.6ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.3ms",
+     "Graphics.Pipeline 3.2ms"
+    ],
+    "gcKinds": []
+   }
+  ],
+  "follow": [
+   {
+    "walking": false,
+    "fps": 1125,
+    "peak": 6.5,
+    "over25": 0,
+    "maxMove": 0
+   },
+   {
+    "walking": true,
+    "fps": 1305,
+    "peak": 13.5,
+    "over25": 0,
+    "maxMove": 35
+   }
+  ]
+ },
+ {
+  "id": "map_storm_isles",
+  "test": {
+   "x": 2180,
+   "y": 1340,
+   "action": "moveLeft",
+   "name": "chest_s2_hidden · đóng",
+   "whole": false
+  },
+  "slow": [
+   {
+    "point": "outside a window (after exit_s2_s · mở (đi))",
+    "ms": 145.7,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 436.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 145.5ms",
+     "v8.callFunction 145.2ms",
+     "FireAnimationFrame 145.2ms",
+     "FunctionCall 145ms",
+     "UpdateLayoutTree 51.8ms",
+     "Layout 3.6ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "(anon)@walker.ts:117 0.7ms",
+     "art@icon.ts:24 0.6ms",
+     "hudPill@areaHud.ts:10 0.6ms",
+     "lockWords@stateLayer.ts:15 0.5ms",
+     "(anon)@dom.ts:58 0.5ms",
+     "sameEnds@dom.ts:37 0.5ms"
+    ],
+    "leaf": [
+     "exists@phaser.js:154828 1.2ms",
+     "querySelectorAll@:1 0.6ms",
+     "setAttribute@:1 0.6ms",
+     "lockWords@stateLayer.ts:15 0.5ms",
+     "isEqualNode@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 41.7ms",
+     "ThreadControllerImpl::RunTask 40ms",
+     "Edge_RunTask 38.2ms",
+     "Scheduler::RunTask 35.1ms",
+     "Graphics.Pipeline 31.3ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 30.8ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Dịch chuyển · mở (đi))",
+    "ms": 133.4,
+    "atMs": -2,
+    "gcMs": 0,
+    "busyMs": 400.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 133.3ms",
+     "FireAnimationFrame 132.6ms",
+     "v8.callFunction 132.6ms",
+     "FunctionCall 132.4ms",
+     "UpdateLayoutTree 45.8ms",
+     "Layout 3.9ms"
+    ],
+    "game": [
+     "(anon)@areaHud.ts:125 0.6ms",
+     "buildDock@areaHud.ts:113 0.6ms",
+     "areaDock@areaHud.ts:108 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "sceneryBlocks@scenery.ts:39 0.6ms"
+    ],
+    "leaf": [
+     "(anon)@areaHud.ts:125 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "sceneryBlocks@scenery.ts:39 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 12.4ms",
+     "ThreadControllerImpl::RunTask 11ms",
+     "Edge_RunTask 9.6ms",
+     "Scheduler::RunTask 7.6ms",
+     "Graphics.Pipeline 5.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 5.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_s2_a · mở (đi))",
+    "ms": 131.2,
+    "atMs": -3,
+    "gcMs": 0,
+    "busyMs": 393.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 131ms",
+     "FireAnimationFrame 130.1ms",
+     "v8.callFunction 130.1ms",
+     "FunctionCall 129.7ms",
+     "UpdateLayoutTree 43.4ms",
+     "Layout 3.7ms"
+    ],
+    "game": [
+     "decode@fog.ts:8 1.6ms",
+     "revealWalk@fog.ts:40 1.6ms",
+     "(anon)@foeTouch.ts:8 1.3ms"
+    ],
+    "leaf": [
+     "decode@fog.ts:8 1.6ms",
+     "(anon)@foeTouch.ts:8 1.3ms",
+     "querySelectorAll@:1 0.7ms",
+     "setQuad@phaser.js:34106 0.6ms",
+     "createElement@:1 0.5ms",
+     "removeNode@phaser.js:68954 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 21.8ms",
+     "ThreadControllerImpl::RunTask 19ms",
+     "Edge_RunTask 16.2ms",
+     "Scheduler::RunTask 12.2ms",
+     "Graphics.Pipeline 8.6ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 8.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_s2_b · mở (đi))",
+    "ms": 132.7,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 397.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 132.5ms",
+     "FireAnimationFrame 131.7ms",
+     "v8.callFunction 131.6ms",
+     "FunctionCall 131.2ms",
+     "UpdateLayoutTree 45.2ms",
+     "Layout 3.8ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.2ms",
+     "actionCard@areaHud.ts:82 0.7ms",
+     "(anon)@areaHud.ts:125 0.7ms",
+     "buildDock@areaHud.ts:113 0.7ms",
+     "areaDock@areaHud.ts:108 0.7ms",
+     "(anon)@exploreVm.ts:149 0.6ms",
+     "exploreVm@exploreVm.ts:108 0.6ms",
+     "scalesCap@simulate.ts:11 0.6ms",
+     "toWorldEvents@registry.ts:92 0.6ms",
+     "toWorldEvents@gameStore.ts:26 0.6ms",
+     "settle@gameStore.ts:103 0.6ms",
+     "(anon)@dom.ts:58 0.5ms"
+    ],
+    "leaf": [
+     "set textContent@:1 0.7ms",
+     "pushBatch@phaser.js:126833 0.6ms",
+     "(anon)@exploreVm.ts:149 0.6ms",
+     "scalesCap@simulate.ts:11 0.6ms",
+     "toWorldEvents@registry.ts:92 0.6ms",
+     "isEqualNode@:1 0.5ms",
+     "getParameter@:1 0.5ms",
+     "addEventListener@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 27.7ms",
+     "ThreadControllerImpl::RunTask 27.5ms",
+     "Edge_RunTask 27.4ms",
+     "Scheduler::RunTask 26.1ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 24.7ms",
+     "Graphics.Pipeline 24.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_s2_c · mở (đi))",
+    "ms": 130.1,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 390.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 130ms",
+     "FireAnimationFrame 129.1ms",
+     "v8.callFunction 129.1ms",
+     "FunctionCall 128.7ms",
+     "UpdateLayoutTree 45.5ms",
+     "Layout 2.8ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.5ms",
+     "(anon)@exploreVm.ts:185 0.7ms",
+     "t@format.ts:5 0.6ms",
+     "(anon)@exploreVm.ts:137 0.6ms",
+     "exploreVm@exploreVm.ts:108 0.6ms",
+     "hudNav@areaHud.ts:36 0.6ms",
+     "whereCluster@exploreHudRight.ts:69 0.6ms",
+     "hudVm@gardenVm.ts:29 0.6ms",
+     "url@registry.ts:46 0.5ms",
+     "(anon)@app.ts:31 0.5ms"
+    ],
+    "leaf": [
+     "(anon)@exploreVm.ts:185 0.7ms",
+     "t@format.ts:5 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "setAttribute@:1 0.6ms",
+     "drawArrays@:1 0.6ms",
+     "hudVm@gardenVm.ts:29 0.6ms",
+     "url@registry.ts:46 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 23.4ms",
+     "ThreadControllerImpl::RunTask 22.7ms",
+     "Edge_RunTask 21.9ms",
+     "Scheduler::RunTask 18.9ms",
+     "Graphics.Pipeline 16.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 15.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_s2_hidden · mở (đi))",
+    "ms": 133.7,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 400.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 133.6ms",
+     "v8.callFunction 133.2ms",
+     "FireAnimationFrame 133.2ms",
+     "FunctionCall 133ms",
+     "UpdateLayoutTree 47.6ms",
+     "Layout 3.9ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.8ms",
+     "drawState@dockToggle.ts:73 0.6ms",
+     "draw@sideMenu.ts:55 0.6ms",
+     "render@sideMenu.ts:96 0.6ms",
+     "samePart@dom.ts:49 0.5ms",
+     "interactKey@areaOverlays.ts:72 0.5ms",
+     "interactKey@adventureUi.ts:105 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.2ms",
+     "querySelectorAll@:1 0.8ms",
+     "toggle@:1 0.6ms",
+     "append@:1 0.6ms",
+     "getParameter@:1 0.5ms",
+     "samePart@dom.ts:49 0.5ms",
+     "interactKey@areaOverlays.ts:72 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.3ms",
+     "ThreadControllerImpl::RunTask 2.2ms",
+     "Edge_RunTask 2.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_s2_pocket · mở (đi))",
+    "ms": 144.7,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 433.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 144.6ms",
+     "v8.callFunction 144ms",
+     "FireAnimationFrame 143.9ms",
+     "FunctionCall 143.6ms",
+     "UpdateLayoutTree 56.5ms",
+     "Layout 4.5ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.4ms",
+     "toWorldEvents@gameStore.ts:26 0.8ms",
+     "settle@gameStore.ts:103 0.8ms",
+     "art@icon.ts:24 0.8ms",
+     "t@format.ts:5 0.6ms",
+     "levelRing@exploreHud.ts:30 0.6ms",
+     "drawState@dockToggle.ts:73 0.6ms",
+     "hudVm@campVm.ts:14 0.6ms",
+     "renderHud@adventureHud.ts:12 0.6ms",
+     "(anon)@areaHud.ts:40 0.5ms",
+     "hudNav@areaHud.ts:36 0.5ms"
+    ],
+    "leaf": [
+     "set@phaser.js:95896 1.3ms",
+     "toWorldEvents@gameStore.ts:26 0.8ms",
+     "setAttribute@:1 0.8ms",
+     "t@format.ts:5 0.6ms",
+     "emit@phaser.js:130 0.6ms",
+     "set textContent@:1 0.6ms",
+     "toggle@:1 0.6ms",
+     "hudVm@campVm.ts:14 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5ms",
+     "ThreadControllerImpl::RunTask 4.9ms",
+     "Edge_RunTask 4.8ms",
+     "Scheduler::RunTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Tảng núi trôi neo xích (đi))",
+    "ms": 151.7,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 454.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 151.5ms",
+     "FireAnimationFrame 150.9ms",
+     "v8.callFunction 150.9ms",
+     "FunctionCall 150.6ms",
+     "UpdateLayoutTree 55.3ms",
+     "Layout 3.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 0.7ms",
+     "get position@walker.ts:71 0.6ms",
+     "updateExit@AdventureScene.ts:261 0.6ms",
+     "isOpen@adventureDialogs.ts:249 0.6ms",
+     "look@exploreHudMotion.ts:18 0.6ms",
+     "team@exploreHudMotion.ts:57 0.6ms",
+     "show@exploreHudFx.ts:89 0.6ms",
+     "hudShow@adventureUi.ts:102 0.6ms",
+     "patch@dom.ts:18 0.5ms",
+     "draw@sideMenu.ts:55 0.5ms",
+     "render@sideMenu.ts:96 0.5ms"
+    ],
+    "leaf": [
+     "createBatch@phaser.js:126781 0.8ms",
+     "get position@walker.ts:71 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "append@:1 0.6ms",
+     "set textContent@:1 0.6ms",
+     "isOpen@adventureDialogs.ts:249 0.6ms",
+     "patch@dom.ts:18 0.5ms",
+     "useProgram@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.5ms",
+     "ThreadControllerImpl::RunTask 5.4ms",
+     "Edge_RunTask 5.2ms",
+     "Scheduler::RunTask 4.2ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Cầu chính (đi))",
+    "ms": 136.1,
+    "atMs": -3.3,
+    "gcMs": 0,
+    "busyMs": 408,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 135.9ms",
+     "v8.callFunction 134.8ms",
+     "FireAnimationFrame 134.8ms",
+     "FunctionCall 134.6ms",
+     "UpdateLayoutTree 48.4ms",
+     "Layout 2.7ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.6ms",
+     "art@icon.ts:24 1.9ms",
+     "actionCard@areaHud.ts:82 1.9ms",
+     "(anon)@areaHud.ts:125 1.9ms",
+     "buildDock@areaHud.ts:113 1.9ms",
+     "areaDock@areaHud.ts:108 1.9ms",
+     "draw@sideMenu.ts:55 0.7ms",
+     "render@sideMenu.ts:96 0.7ms",
+     "renderMenu@cloudUi.ts:185 0.7ms",
+     "settleZone@gardenUi.ts:71 0.6ms",
+     "url@registry.ts:46 0.5ms",
+     "(anon)@app.ts:31 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.9ms",
+     "append@:1 0.7ms",
+     "settleZone@gardenUi.ts:71 0.6ms",
+     "url@registry.ts:46 0.5ms",
+     "itemArtId@assetIds.ts:86 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 14.6ms",
+     "ThreadControllerImpl::RunTask 13.7ms",
+     "Edge_RunTask 12.7ms",
+     "Scheduler::RunTask 8.4ms",
+     "Graphics.Pipeline 7.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 1 (đi))",
+    "ms": 121.5,
+    "atMs": -1.4,
+    "gcMs": 0,
+    "busyMs": 364.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 121.4ms",
+     "FireAnimationFrame 121ms",
+     "v8.callFunction 121ms",
+     "FunctionCall 120.8ms",
+     "UpdateLayoutTree 42.8ms",
+     "Layout 4.5ms"
+    ],
+    "game": [
+     "settleZone@gardenUi.ts:71 0.6ms",
+     "(anon)@AdventureScene.ts:150 0.6ms",
+     "drawButton@dockToggle.ts:54 0.6ms",
+     "thingsOf@maps.ts:12 0.5ms",
+     "patch@dom.ts:18 0.5ms",
+     "render@dockToggle.ts:95 0.5ms",
+     "areaDock@areaHud.ts:108 0.5ms"
+    ],
+    "leaf": [
+     "setAttribPointers@phaser.js:131015 1ms",
+     "createElement@:1 0.9ms",
+     "settleZone@gardenUi.ts:71 0.6ms",
+     "(anon)@AdventureScene.ts:150 0.6ms",
+     "drawButton@dockToggle.ts:54 0.6ms",
+     "set@phaser.js:32318 0.5ms",
+     "thingsOf@maps.ts:12 0.5ms",
+     "patch@dom.ts:18 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.2ms",
+     "ThreadControllerImpl::RunTask 5.1ms",
+     "Edge_RunTask 4.9ms",
+     "Scheduler::RunTask 3.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.7ms",
+     "Graphics.Pipeline 2.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 2 (đi))",
+    "ms": 127.7,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 382.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 127.6ms",
+     "FireAnimationFrame 126.8ms",
+     "v8.callFunction 126.8ms",
+     "FunctionCall 126.5ms",
+     "UpdateLayoutTree 46.6ms",
+     "Layout 3.4ms"
+    ],
+    "game": [
+     "(anon)@levels.ts:28 0.9ms",
+     "el@dom.ts:1 0.6ms",
+     "patch@dom.ts:18 0.6ms",
+     "render@dockToggle.ts:95 0.6ms",
+     "areaDock@areaHud.ts:108 0.6ms",
+     "exploreVm@exploreVm.ts:108 0.6ms",
+     "(anon)@index.ts:39 0.5ms",
+     "codex@index.ts:36 0.5ms",
+     "(anon)@devFx.ts:28 0.5ms",
+     "tankCapacity@content.ts:38 0.5ms",
+     "formatInt@format.ts:29 0.5ms",
+     "gold@cloudVm.ts:26 0.5ms"
+    ],
+    "leaf": [
+     "set@phaser.js:34273 0.9ms",
+     "(anon)@levels.ts:28 0.9ms",
+     "useProgram@:1 0.6ms",
+     "el@dom.ts:1 0.6ms",
+     "patch@dom.ts:18 0.6ms",
+     "exploreVm@exploreVm.ts:108 0.6ms",
+     "(anon)@index.ts:39 0.5ms",
+     "(anon)@devFx.ts:28 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.4ms",
+     "ThreadControllerImpl::RunTask 6.1ms",
+     "Edge_RunTask 5.8ms",
+     "Scheduler::RunTask 3.7ms",
+     "Graphics.Pipeline 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 3 (đi))",
+    "ms": 121.9,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 365.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 121.8ms",
+     "v8.callFunction 121.3ms",
+     "FireAnimationFrame 121.3ms",
+     "FunctionCall 121.1ms",
+     "UpdateLayoutTree 46.3ms",
+     "Layout 2.8ms"
+    ],
+    "game": [
+     "(anon)@dom.ts:58 0.6ms",
+     "sameEnds@dom.ts:37 0.6ms",
+     "patch@dom.ts:18 0.6ms",
+     "(anon)@exploreVm.ts:185 0.5ms",
+     "decode@fog.ts:8 0.5ms",
+     "revealWalk@fog.ts:40 0.5ms"
+    ],
+    "leaf": [
+     "isEqualNode@:1 0.6ms",
+     "patch@dom.ts:18 0.6ms",
+     "drawArrays@:1 0.6ms",
+     "batchQuad@phaser.js:127465 0.6ms",
+     "(anon)@exploreVm.ts:185 0.5ms",
+     "onPostRender@phaser.js:127355 0.5ms",
+     "decode@fog.ts:8 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.3ms",
+     "ThreadControllerImpl::RunTask 2.2ms",
+     "Edge_RunTask 2.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 4 (đi))",
+    "ms": 123.9,
+    "atMs": 2.5,
+    "gcMs": 0,
+    "busyMs": 371.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 123.9ms",
+     "v8.callFunction 123.9ms",
+     "FireAnimationFrame 123.9ms",
+     "FunctionCall 122.5ms",
+     "UpdateLayoutTree 41.8ms",
+     "Layout 3.2ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.4ms",
+     "art@icon.ts:24 1.1ms",
+     "(anon)@devFx.ts:28 0.9ms",
+     "hudLevel@areaHud.ts:17 0.6ms",
+     "revealWalk@fog.ts:40 0.6ms",
+     "warp@map2dRenderer.ts:207 0.5ms",
+     "actionCard@areaHud.ts:82 0.5ms",
+     "(anon)@areaHud.ts:125 0.5ms",
+     "buildDock@areaHud.ts:113 0.5ms",
+     "areaDock@areaHud.ts:108 0.5ms"
+    ],
+    "leaf": [
+     "querySelectorAll@:1 1.4ms",
+     "setAttribute@:1 1.1ms",
+     "(anon)@devFx.ts:28 0.9ms",
+     "revealWalk@fog.ts:40 0.6ms",
+     "warp@map2dRenderer.ts:207 0.5ms",
+     "get@phaser.js:32296 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.5ms",
+     "ThreadControllerImpl::RunTask 5.4ms",
+     "Edge_RunTask 5.3ms",
+     "Scheduler::RunTask 4.1ms",
+     "GpuChannel::ExecuteDeferredRequest 2.4ms",
+     "GPUTask 2.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 5 (đi))",
+    "ms": 112.3,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 336.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 112.2ms",
+     "v8.callFunction 111.9ms",
+     "FireAnimationFrame 111.8ms",
+     "FunctionCall 111.5ms",
+     "UpdateLayoutTree 40.7ms",
+     "Layout 3.9ms"
+    ],
+    "game": [
+     "(anon)@sceneVm.ts:78 1ms",
+     "(anon)@foeSizes.ts:26 0.7ms",
+     "baseArt@foeSizes.ts:26 0.7ms",
+     "mapDrawing@foeSizes.ts:28 0.7ms",
+     "url@registry.ts:46 0.5ms",
+     "(anon)@app.ts:31 0.5ms"
+    ],
+    "leaf": [
+     "blendFunc@:1 1ms",
+     "(anon)@foeSizes.ts:26 0.7ms",
+     "addEventListener@:1 0.6ms",
+     "vertexAttribPointer@:1 0.6ms",
+     "useProgram@:1 0.5ms",
+     "url@registry.ts:46 0.5ms",
+     "isEarHashed@phaser.js:68697 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.2ms",
+     "ThreadControllerImpl::RunTask 2.1ms",
+     "Edge_RunTask 2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 6 (đi))",
+    "ms": 119.2,
+    "atMs": -4.7,
+    "gcMs": 0,
+    "busyMs": 357.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 118.9ms",
+     "FireAnimationFrame 117.6ms",
+     "v8.callFunction 117.6ms",
+     "FunctionCall 117.2ms",
+     "UpdateLayoutTree 43.2ms",
+     "Layout 3ms"
+    ],
+    "game": [
+     "(anon)@sceneVm.ts:78 1.5ms",
+     "fit@map2dCamera.ts:23 1ms",
+     "el@dom.ts:1 1ms",
+     "baseArt@foeSizes.ts:26 0.8ms",
+     "mapDrawing@foeSizes.ts:28 0.8ms",
+     "(anon)@dom.ts:58 0.5ms",
+     "sameEnds@dom.ts:37 0.5ms"
+    ],
+    "leaf": [
+     "fit@map2dCamera.ts:23 1ms",
+     "baseArt@foeSizes.ts:26 0.7ms",
+     "set@phaser.js:125229 0.6ms",
+     "batchQuad@phaser.js:127465 0.5ms",
+     "get@phaser.js:33021 0.5ms",
+     "isEqualNode@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 19.2ms",
+     "ThreadControllerImpl::RunTask 16.9ms",
+     "Edge_RunTask 14.6ms",
+     "Scheduler::RunTask 11.3ms",
+     "Graphics.Pipeline 9.4ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 9.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 7 (đi))",
+    "ms": 118.9,
+    "atMs": -1.4,
+    "gcMs": 0,
+    "busyMs": 356.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 118.9ms",
+     "FireAnimationFrame 118.3ms",
+     "v8.callFunction 118.3ms",
+     "FunctionCall 118.1ms",
+     "UpdateLayoutTree 45.4ms",
+     "Layout 2.9ms"
+    ],
+    "game": [
+     "(anon)@sceneVm.ts:78 1.2ms",
+     "baseArt@foeSizes.ts:26 0.9ms",
+     "mapDrawing@foeSizes.ts:28 0.9ms",
+     "owned@gardenUi.ts:143 0.6ms"
+    ],
+    "leaf": [
+     "baseArt@foeSizes.ts:26 0.9ms",
+     "owned@gardenUi.ts:143 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9.1ms",
+     "ThreadControllerImpl::RunTask 8.1ms",
+     "Edge_RunTask 7ms",
+     "Scheduler::RunTask 5.3ms",
+     "Graphics.Pipeline 4.4ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 4ms"
+    ],
+    "gcKinds": []
+   }
+  ],
+  "follow": [
+   {
+    "walking": false,
+    "fps": 384,
+    "peak": 54.5,
+    "over25": 6,
+    "maxMove": 0
+   },
+   {
+    "walking": true,
+    "fps": 329,
+    "peak": 46.3,
+    "over25": 3,
+    "maxMove": 35
+   }
+  ]
+ },
+ {
+  "id": "map_coast_cove",
+  "test": {
+   "x": 1660,
+   "y": 1060,
+   "action": "moveRight",
+   "name": "Chỗ rậm 4",
+   "whole": false
+  },
+  "slow": [
+   {
+    "point": "outside a window (after exit_n9_west · mở (đi))",
+    "ms": 123.8,
+    "atMs": -4,
+    "gcMs": 0,
+    "busyMs": 371,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 123.5ms",
+     "FireAnimationFrame 121.8ms",
+     "v8.callFunction 121.7ms",
+     "FunctionCall 121.4ms",
+     "UpdateLayoutTree 46.1ms",
+     "Layout 2.9ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "shadow@walker.ts:97 0.8ms",
+     "drawShadow@walker.ts:222 0.8ms",
+     "art@icon.ts:24 0.6ms",
+     "buildDock@areaHud.ts:113 0.6ms",
+     "unitOf@walkMotion.ts:41 0.5ms",
+     "update@walker.ts:126 0.5ms"
+    ],
+    "leaf": [
+     "exists@phaser.js:154828 0.8ms",
+     "setAttribute@:1 0.6ms",
+     "append@:1 0.6ms",
+     "unitOf@walkMotion.ts:41 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.2ms",
+     "ThreadControllerImpl::RunTask 6ms",
+     "Edge_RunTask 5.9ms",
+     "Scheduler::RunTask 4.3ms",
+     "GpuChannel::ExecuteDeferredRequest 2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after exit_n9_north · mở (đi))",
+    "ms": 125.1,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 375.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 125ms",
+     "FireAnimationFrame 124.4ms",
+     "v8.callFunction 124.4ms",
+     "FunctionCall 124.3ms",
+     "UpdateLayoutTree 44.7ms",
+     "Layout 3.2ms"
+    ],
+    "game": [
+     "(anon)@dom.ts:58 1.3ms",
+     "sameEnds@dom.ts:37 1.3ms",
+     "formatInt@format.ts:29 1.2ms",
+     "gold@vmKit.ts:15 1.2ms",
+     "el@dom.ts:1 1.1ms",
+     "art@icon.ts:24 1.1ms",
+     "paletteVm@cloudVm.ts:44 0.6ms",
+     "memberDot@exploreHud.ts:11 0.6ms",
+     "partyCluster@exploreHud.ts:48 0.6ms",
+     "cloneData@clone.ts:3 0.5ms",
+     "stepOf@trip.ts:17 0.5ms",
+     "hudPill@areaHud.ts:10 0.5ms"
+    ],
+    "leaf": [
+     "isEqualNode@:1 1.3ms",
+     "formatInt@format.ts:29 1.2ms",
+     "paletteVm@cloudVm.ts:44 0.6ms",
+     "toggle@:1 0.6ms",
+     "setAttribute@:1 0.6ms",
+     "cloneData@clone.ts:3 0.5ms",
+     "el@dom.ts:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.2ms",
+     "ThreadControllerImpl::RunTask 5.7ms",
+     "Edge_RunTask 5.1ms",
+     "Scheduler::RunTask 4ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.3ms",
+     "Graphics.Pipeline 2.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after npc_c3_shrine (đi))",
+    "ms": 155.2,
+    "atMs": -6.2,
+    "gcMs": 0,
+    "busyMs": 465.2,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 154.8ms",
+     "FireAnimationFrame 152.4ms",
+     "v8.callFunction 152.3ms",
+     "FunctionCall 152ms",
+     "UpdateLayoutTree 57.4ms",
+     "Layout 3.5ms"
+    ],
+    "game": [
+     "(anon)@exploreHudFx.ts:25 1.9ms",
+     "el@dom.ts:1 1.1ms",
+     "hiddenBodies@layers.ts:109 0.6ms",
+     "levelRing@exploreHud.ts:30 0.6ms",
+     "minimapVm@exploreVm.ts:180 0.5ms"
+    ],
+    "leaf": [
+     "getBoundingClientRect@:1 1.9ms",
+     "el@dom.ts:1 1.1ms",
+     "set@phaser.js:34273 0.8ms",
+     "hiddenBodies@layers.ts:109 0.6ms",
+     "get@phaser.js:33083 0.5ms",
+     "minimapVm@exploreVm.ts:180 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 9ms",
+     "ThreadControllerImpl::RunTask 8.8ms",
+     "Edge_RunTask 8.6ms",
+     "Scheduler::RunTask 6.3ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.5ms",
+     "Graphics.Pipeline 3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Dịch chuyển · mở (đi))",
+    "ms": 142.8,
+    "atMs": -10.3,
+    "gcMs": 0,
+    "busyMs": 427.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 142.2ms",
+     "FireAnimationFrame 139.1ms",
+     "v8.callFunction 139ms",
+     "FunctionCall 138.6ms",
+     "UpdateLayoutTree 47.8ms",
+     "Layout 4ms"
+    ],
+    "game": [
+     "art@icon.ts:24 1.1ms",
+     "hudPill@areaHud.ts:10 1.1ms",
+     "el@dom.ts:1 1.1ms",
+     "(anon)@exploreHudFx.ts:25 0.9ms",
+     "follow@map2dCamera.ts:30 0.7ms",
+     "minimapVm@exploreVm.ts:180 0.6ms",
+     "url@registry.ts:46 0.6ms",
+     "(anon)@app.ts:31 0.6ms",
+     "aquariumRoster@roster.ts:4 0.5ms",
+     "roster@registry.ts:100 0.5ms",
+     "roster@start.ts:146 0.5ms",
+     "ctxFor@adventureUi.ts:88 0.5ms"
+    ],
+    "leaf": [
+     "getBoundingClientRect@:1 0.9ms",
+     "centerOnX@phaser.js:6626 0.7ms",
+     "minimapVm@exploreVm.ts:180 0.6ms",
+     "url@registry.ts:46 0.6ms",
+     "append@:1 0.6ms",
+     "setAttribute@:1 0.5ms",
+     "aquariumRoster@roster.ts:4 0.5ms",
+     "createBatch@phaser.js:126781 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 13.8ms",
+     "ThreadControllerImpl::RunTask 12.6ms",
+     "Edge_RunTask 12.3ms",
+     "Scheduler::RunTask 8.8ms",
+     "GpuChannel::ExecuteDeferredRequest 4.3ms",
+     "GPUTask 4.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_c3_grotto · mở (đi))",
+    "ms": 135.6,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 406.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 135.4ms",
+     "FireAnimationFrame 134.9ms",
+     "v8.callFunction 134.8ms",
+     "FunctionCall 134.7ms",
+     "UpdateLayoutTree 45.7ms",
+     "Layout 4.5ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.7ms",
+     "cloneData@clone.ts:3 0.9ms",
+     "stepOf@trip.ts:17 0.9ms",
+     "formatInt@format.ts:29 0.8ms",
+     "gold@gardenVm.ts:27 0.8ms",
+     "hudVm@gardenVm.ts:29 0.8ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "blockedTiles@maps.ts:65 0.6ms",
+     "art@icon.ts:24 0.6ms",
+     "actionCard@areaHud.ts:82 0.5ms",
+     "buildDock@areaHud.ts:113 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.1ms",
+     "cloneData@clone.ts:3 0.9ms",
+     "formatInt@format.ts:29 0.8ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "append@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.3ms",
+     "ThreadControllerImpl::RunTask 3.2ms",
+     "Edge_RunTask 3.1ms",
+     "Scheduler::RunTask 2.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_c3_cliff · mở (đi))",
+    "ms": 125,
+    "atMs": -0.1,
+    "gcMs": 0,
+    "busyMs": 375,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 124.9ms",
+     "v8.callFunction 124.3ms",
+     "FireAnimationFrame 124.3ms",
+     "FunctionCall 124ms",
+     "UpdateLayoutTree 42.9ms",
+     "Layout 4.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 0.7ms",
+     "art@icon.ts:24 0.7ms",
+     "actionCard@areaHud.ts:82 0.7ms",
+     "buildDock@areaHud.ts:113 0.7ms",
+     "hudVm@campVm.ts:14 0.6ms",
+     "(anon)@dom.ts:58 0.6ms",
+     "sameEnds@dom.ts:37 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.6ms",
+     "createElement@:1 0.6ms",
+     "hudVm@campVm.ts:14 0.6ms",
+     "updateMotion@phaser.js:76193 0.6ms",
+     "bindBuffer@:1 0.6ms",
+     "isEqualNode@:1 0.6ms",
+     "batchQuad@phaser.js:127465 0.6ms",
+     "useProgram@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.5ms",
+     "ThreadControllerImpl::RunTask 3.3ms",
+     "Edge_RunTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "chest_c3_boss · đóng (đi)",
+    "ms": 31.9,
+    "atMs": 51.2,
+    "gcMs": 20,
+    "busyMs": 95.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 31.9ms",
+     "FireAnimationFrame 31.9ms",
+     "v8.callFunction 31.8ms",
+     "FunctionCall 31.8ms"
+    ],
+    "game": [
+     "one@maps.ts:13 0.6ms",
+     "thingsOf@maps.ts:12 0.6ms"
+    ],
+    "leaf": [
+     "vertexAttribPointer@:1 0.6ms",
+     "useProgram@:1 0.6ms",
+     "one@maps.ts:13 0.6ms",
+     "getParameter@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.1ms",
+     "ThreadControllerImpl::RunTask 5ms",
+     "Edge_RunTask 4.9ms",
+     "Scheduler::RunTask 4ms",
+     "GpuChannel::ExecuteDeferredRequest 2.5ms",
+     "GPUTask 2.5ms"
+    ],
+    "gcKinds": [
+     "V8.GCHandleGCRequest 23.2ms",
+     "MajorGC 20ms",
+     "V8.GCFinalizeMC 19.8ms",
+     "V8.GC_MARK_COMPACTOR 19.8ms",
+     "V8.GC_MC_CLEAR 5.3ms"
+    ]
+   },
+   {
+    "point": "chest_c3_boss · mở (đi)",
+    "ms": 28.3,
+    "atMs": 158.2,
+    "gcMs": 0,
+    "busyMs": 79,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 1.2ms"
+    ],
+    "game": [
+     "(anon)@exploreHudFx.ts:25 0.5ms"
+    ],
+    "leaf": [
+     "getBoundingClientRect@:1 0.5ms",
+     "batchFillRect@phaser.js:133266 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.3ms",
+     "ThreadControllerImpl::RunTask 2.3ms",
+     "Edge_RunTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_c3_boss · mở (đi))",
+    "ms": 118.8,
+    "atMs": 9.3,
+    "gcMs": 0,
+    "busyMs": 356.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 118.8ms",
+     "v8.callFunction 118.8ms",
+     "FireAnimationFrame 118.8ms",
+     "FunctionCall 118.7ms",
+     "UpdateLayoutTree 44.4ms",
+     "Layout 2.8ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.9ms",
+     "seedCard@areaHud.ts:53 1.8ms",
+     "(anon)@areaHud.ts:124 1.8ms",
+     "art@icon.ts:24 0.6ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "blockedTiles@maps.ts:65 0.6ms",
+     "minimapVm@exploreVm.ts:180 0.6ms",
+     "actionCard@areaHud.ts:82 0.6ms",
+     "(anon)@areaHud.ts:125 0.6ms",
+     "buildDock@areaHud.ts:113 0.6ms",
+     "interactLabel@areaOverlays.ts:29 0.6ms",
+     "interactKey@areaOverlays.ts:72 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.4ms",
+     "el@dom.ts:1 1.2ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "append@:1 0.6ms",
+     "interactLabel@areaOverlays.ts:29 0.6ms",
+     "count@progress.ts:10 0.5ms",
+     "createElement@:1 0.5ms",
+     "cloneData@clone.ts:3 0.5ms"
+    ],
+    "gpuProcess": [],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_c3_shore · mở (đi))",
+    "ms": 129.9,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 389.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 129.8ms",
+     "FireAnimationFrame 129.2ms",
+     "v8.callFunction 129.2ms",
+     "FunctionCall 129.1ms",
+     "UpdateLayoutTree 44.5ms",
+     "Layout 3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 5.1ms",
+     "seedCard@areaHud.ts:53 1.4ms",
+     "(anon)@areaHud.ts:124 1.4ms",
+     "art@icon.ts:24 1.3ms",
+     "memberDot@exploreHud.ts:11 1.3ms",
+     "(anon)@exploreHud.ts:48 1.3ms",
+     "partyCluster@exploreHud.ts:48 1.3ms",
+     "renderHud@adventureHud.ts:12 0.6ms",
+     "(anon)@exploreVm.ts:203 0.6ms",
+     "samePart@dom.ts:49 0.6ms",
+     "farmOf@lens.ts:26 0.5ms",
+     "buildingLevels@index.ts:37 0.5ms"
+    ],
+    "leaf": [
+     "el@dom.ts:1 2ms",
+     "append@:1 1.7ms",
+     "setAttribute@:1 1.3ms",
+     "clear@:1 0.6ms",
+     "createElement@:1 0.6ms",
+     "(anon)@exploreVm.ts:203 0.6ms",
+     "samePart@dom.ts:49 0.6ms",
+     "useProgram@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5ms",
+     "ThreadControllerImpl::RunTask 4.8ms",
+     "Edge_RunTask 4.8ms",
+     "Scheduler::RunTask 3.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Xác tàu đắm (đi))",
+    "ms": 130.2,
+    "atMs": -2.6,
+    "gcMs": 0,
+    "busyMs": 390.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 130ms",
+     "FireAnimationFrame 129.2ms",
+     "v8.callFunction 129.2ms",
+     "FunctionCall 128.7ms",
+     "UpdateLayoutTree 42ms",
+     "Layout 5.4ms"
+    ],
+    "game": [
+     "render@adventureUi.ts:108 7.3ms",
+     "foe@adventureUi.ts:171 7.3ms",
+     "(anon)@adventureUi.ts:136 5.7ms",
+     "keepScroll@viewKit.ts:84 5.7ms",
+     "slideTurns@viewKit.ts:112 5.7ms",
+     "el@dom.ts:1 4.7ms",
+     "renderExplore@exploreView.ts:55 4.5ms",
+     "minimap@exploreView.ts:34 4.1ms",
+     "(anon)@exploreView.ts:39 2.2ms",
+     "(anon)@exploreHudFx.ts:25 1.7ms",
+     "patch@dom.ts:18 1.2ms",
+     "seedCard@areaHud.ts:53 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 2.2ms",
+     "getBoundingClientRect@:1 1.7ms",
+     "set scrollTop@:1 1.7ms",
+     "append@:1 1.4ms",
+     "patch@dom.ts:18 1.2ms",
+     "isEarHashed@phaser.js:68697 1.1ms",
+     "el@dom.ts:1 0.6ms",
+     "interactLabel@areaOverlays.ts:29 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 16ms",
+     "ThreadControllerImpl::RunTask 14.4ms",
+     "Edge_RunTask 12.7ms",
+     "Scheduler::RunTask 10.5ms",
+     "Graphics.Pipeline 7.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 7.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "Chỗ rậm 1 (đi)",
+    "ms": 38.2,
+    "atMs": -28.3,
+    "gcMs": 0,
+    "busyMs": 111.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 31.4ms",
+     "FireAnimationFrame 21ms",
+     "v8.callFunction 20.5ms",
+     "FunctionCall 19.3ms",
+     "UpdateLayoutTree 2.2ms",
+     "Commit 1.7ms",
+     "Layerize 1.7ms",
+     "PrePaint 1.6ms"
+    ],
+    "game": [],
+    "leaf": [],
+    "gpuProcess": [
+     "RunTask 47.6ms",
+     "ThreadControllerImpl::RunTask 46.4ms",
+     "Edge_RunTask 43.1ms",
+     "Scheduler::RunTask 33.9ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 21ms",
+     "Graphics.Pipeline 13.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 1 (đi))",
+    "ms": 134.5,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 403.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 134.4ms",
+     "FireAnimationFrame 133.6ms",
+     "v8.callFunction 133.6ms",
+     "FunctionCall 133.4ms",
+     "UpdateLayoutTree 43.4ms",
+     "Layout 3.3ms"
+    ],
+    "game": [
+     "render@adventureUi.ts:108 8.4ms",
+     "foe@adventureUi.ts:171 8.4ms",
+     "(anon)@adventureUi.ts:136 5.5ms",
+     "keepScroll@viewKit.ts:84 5.5ms",
+     "slideTurns@viewKit.ts:112 5.5ms",
+     "el@dom.ts:1 4.5ms",
+     "renderExplore@exploreView.ts:55 4.3ms",
+     "minimap@exploreView.ts:34 3.9ms",
+     "(anon)@exploreView.ts:39 2.8ms",
+     "patch@dom.ts:18 1.2ms",
+     "hudVm@campVm.ts:14 0.7ms",
+     "renderHud@adventureHud.ts:12 0.7ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 2.2ms",
+     "set scrollTop@:1 2.2ms",
+     "bind@phaser.js:127010 1.2ms",
+     "append@:1 1.1ms",
+     "el@dom.ts:1 1.1ms",
+     "hudVm@campVm.ts:14 0.7ms",
+     "setUniform2@phaser.js:131212 0.6ms",
+     "episodeThreshold@risk.ts:13 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.7ms",
+     "ThreadControllerImpl::RunTask 3.5ms",
+     "Edge_RunTask 3.4ms",
+     "Scheduler::RunTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 2 (đi))",
+    "ms": 122.2,
+    "atMs": -3.2,
+    "gcMs": 0,
+    "busyMs": 366.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 121.8ms",
+     "FireAnimationFrame 120.6ms",
+     "v8.callFunction 120.5ms",
+     "FunctionCall 120.2ms",
+     "UpdateLayoutTree 42.7ms",
+     "Layout 4.2ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "art@icon.ts:24 1.1ms",
+     "t@format.ts:5 0.6ms",
+     "formatDuration@format.ts:43 0.6ms",
+     "(anon)@gardenVm.ts:45 0.6ms",
+     "paletteVm@gardenVm.ts:43 0.6ms",
+     "now@start.ts:143 0.6ms",
+     "(anon)@dom.ts:58 0.6ms",
+     "sameEnds@dom.ts:37 0.6ms",
+     "actionCard@areaHud.ts:82 0.5ms",
+     "(anon)@areaHud.ts:125 0.5ms",
+     "buildDock@areaHud.ts:113 0.5ms"
+    ],
+    "leaf": [
+     "get@phaser.js:33083 1.6ms",
+     "setAttribute@:1 1.1ms",
+     "t@format.ts:5 0.6ms",
+     "now@start.ts:143 0.6ms",
+     "isEqualNode@:1 0.6ms",
+     "addEventListener@:1 0.6ms",
+     "postRender@phaser.js:130380 0.6ms",
+     "updateMotion@phaser.js:76193 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 7.9ms",
+     "ThreadControllerImpl::RunTask 7.6ms",
+     "Edge_RunTask 7.4ms",
+     "Scheduler::RunTask 5.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.6ms",
+     "GpuChannel::ExecuteDeferredRequest 2.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 3 (đi))",
+    "ms": 116.1,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 348.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 116ms",
+     "v8.callFunction 115.7ms",
+     "FireAnimationFrame 115.6ms",
+     "FunctionCall 115.5ms",
+     "UpdateLayoutTree 40.7ms",
+     "Layout 4ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.2ms",
+     "art@icon.ts:24 1.4ms",
+     "formatInt@format.ts:29 1ms",
+     "gold@vmKit.ts:15 1ms",
+     "hudVm@aquariumVm.ts:24 1ms",
+     "memberDot@exploreHud.ts:11 1ms",
+     "(anon)@exploreHud.ts:48 1ms",
+     "(anon)@exploreHudFx.ts:25 0.8ms",
+     "tileSeen@fog.ts:50 0.6ms",
+     "minimapVm@exploreVm.ts:180 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.4ms",
+     "formatInt@format.ts:29 1ms",
+     "getBoundingClientRect@:1 0.8ms",
+     "el@dom.ts:1 0.8ms",
+     "createBatch@phaser.js:126781 0.7ms",
+     "blendEquation@:1 0.6ms",
+     "tileSeen@fog.ts:50 0.6ms",
+     "set@phaser.js:125229 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.2ms",
+     "ThreadControllerImpl::RunTask 2.1ms",
+     "Edge_RunTask 2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 4 (đi))",
+    "ms": 119.7,
+    "atMs": -3.7,
+    "gcMs": 0,
+    "busyMs": 358.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 119.5ms",
+     "FireAnimationFrame 118.4ms",
+     "v8.callFunction 118.4ms",
+     "FunctionCall 118.1ms",
+     "UpdateLayoutTree 44.3ms",
+     "Layout 2.9ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.4ms",
+     "seedCard@areaHud.ts:53 2.4ms",
+     "(anon)@areaHud.ts:124 2.4ms",
+     "art@icon.ts:24 1.3ms",
+     "buildingLevels@index.ts:71 0.5ms",
+     "(anon)@registry.ts:17 0.5ms",
+     "buildingsLv3Of@registry.ts:17 0.5ms",
+     "buildingsLv3@goals.ts:21 0.5ms",
+     "settleWorld@settle.ts:38 0.5ms",
+     "settle@api.ts:62 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.8ms",
+     "createElement@:1 1.2ms",
+     "createBatch@phaser.js:126781 0.6ms",
+     "removeNode@phaser.js:68954 0.5ms",
+     "buildingLevels@index.ts:71 0.5ms",
+     "multiply@phaser.js:33716 0.5ms",
+     "useProgram@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 10.1ms",
+     "ThreadControllerImpl::RunTask 9.6ms",
+     "Edge_RunTask 9ms",
+     "Scheduler::RunTask 7.3ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 5.3ms",
+     "Graphics.Pipeline 4.1ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 5 (đi))",
+    "ms": 117.4,
+    "atMs": -3.4,
+    "gcMs": 0,
+    "busyMs": 351.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 117.1ms",
+     "FireAnimationFrame 115.9ms",
+     "v8.callFunction 115.9ms",
+     "FunctionCall 115.6ms",
+     "UpdateLayoutTree 43.2ms",
+     "Layout 4.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 0.6ms",
+     "art@icon.ts:24 0.6ms",
+     "(anon)@areaHud.ts:40 0.6ms",
+     "patch@dom.ts:18 0.5ms",
+     "(anon)@exploreVm.ts:203 0.5ms",
+     "hashSeed@rng.ts:43 0.5ms",
+     "baseWeather@weather.ts:24 0.5ms",
+     "weatherOfDay@weather.ts:35 0.5ms",
+     "liveWeather@weather.ts:43 0.5ms",
+     "(anon)@simulate.ts:23 0.5ms",
+     "simulateGarden@simulate.ts:15 0.5ms",
+     "advanceGardenWorld@simulate.ts:76 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 0.6ms",
+     "addToRenderList@phaser.js:6550 0.6ms",
+     "pushBatch@phaser.js:126833 0.5ms",
+     "postBatch@phaser.js:125285 0.5ms",
+     "patch@dom.ts:18 0.5ms",
+     "(anon)@exploreVm.ts:203 0.5ms",
+     "hashSeed@rng.ts:43 0.5ms",
+     "set@phaser.js:29672 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.9ms",
+     "ThreadControllerImpl::RunTask 4.3ms",
+     "Edge_RunTask 4.2ms",
+     "Scheduler::RunTask 2.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 6 (đi))",
+    "ms": 119.5,
+    "atMs": -4.3,
+    "gcMs": 0,
+    "busyMs": 358,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 119.2ms",
+     "FireAnimationFrame 117.9ms",
+     "v8.callFunction 117.8ms",
+     "FunctionCall 117.6ms",
+     "UpdateLayoutTree 44.4ms",
+     "Layout 4.5ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "art@icon.ts:24 1.1ms",
+     "hudPill@areaHud.ts:10 0.6ms",
+     "seedCard@areaHud.ts:53 0.5ms",
+     "(anon)@areaHud.ts:124 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.1ms",
+     "set@phaser.js:34273 0.6ms",
+     "onRender@phaser.js:132544 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.9ms",
+     "ThreadControllerImpl::RunTask 5.8ms",
+     "Edge_RunTask 5.6ms",
+     "Scheduler::RunTask 3.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 7 (đi))",
+    "ms": 115.2,
+    "atMs": -1.8,
+    "gcMs": 0,
+    "busyMs": 345.3,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 115ms",
+     "FireAnimationFrame 114ms",
+     "v8.callFunction 114ms",
+     "FunctionCall 113.8ms",
+     "UpdateLayoutTree 43.3ms",
+     "Layout 2.6ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.5ms",
+     "(anon)@cloudVm.ts:45 0.7ms",
+     "paletteVm@cloudVm.ts:44 0.7ms",
+     "seedCard@areaHud.ts:53 0.6ms",
+     "(anon)@areaHud.ts:124 0.6ms",
+     "thingsOf@maps.ts:12 0.6ms",
+     "art@icon.ts:24 0.5ms",
+     "(anon)@areaHud.ts:40 0.5ms"
+    ],
+    "leaf": [
+     "append@:1 0.8ms",
+     "(anon)@cloudVm.ts:45 0.7ms",
+     "createElement@:1 0.6ms",
+     "postRenderWebGL@phaser.js:9253 0.6ms",
+     "postRenderCamera@phaser.js:130275 0.6ms",
+     "setAttribute@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.2ms",
+     "ThreadControllerImpl::RunTask 5ms",
+     "Edge_RunTask 4.9ms",
+     "Scheduler::RunTask 3.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.2ms"
+    ],
+    "gcKinds": []
+   }
+  ],
+  "follow": [
+   {
+    "walking": false,
+    "fps": 411,
+    "peak": 37.8,
+    "over25": 6,
+    "maxMove": 0
+   },
+   {
+    "walking": true,
+    "fps": 381,
+    "peak": 37.6,
+    "over25": 8,
+    "maxMove": 35.6
+   }
+  ]
+ },
+ {
+  "id": "map_sleepless_village",
+  "test": {
+   "x": 180,
+   "y": 900,
+   "action": "moveRight",
+   "name": "Chỗ rậm 2",
+   "whole": false
+  },
+  "slow": [
+   {
+    "point": "outside a window (after chest_v4_a · mở (đi))",
+    "ms": 151.5,
+    "atMs": -2,
+    "gcMs": 0,
+    "busyMs": 454.4,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 151.4ms",
+     "FireAnimationFrame 150.2ms",
+     "v8.callFunction 150.2ms",
+     "FunctionCall 150ms",
+     "UpdateLayoutTree 51.8ms",
+     "Layout 3.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1ms",
+     "art@icon.ts:24 1ms",
+     "(anon)@adventureUi.ts:32 0.6ms",
+     "look@exploreHudMotion.ts:18 0.6ms",
+     "team@exploreHudMotion.ts:57 0.6ms",
+     "show@exploreHudFx.ts:89 0.6ms",
+     "hudShow@adventureUi.ts:102 0.6ms",
+     "iconOf@viewKit.ts:47 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1ms",
+     "(anon)@adventureUi.ts:32 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.8ms",
+     "ThreadControllerImpl::RunTask 4.7ms",
+     "Edge_RunTask 4.6ms",
+     "Scheduler::RunTask 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_v4_b · mở (đi))",
+    "ms": 141.6,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 424.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 141.5ms",
+     "FireAnimationFrame 141.1ms",
+     "v8.callFunction 141.1ms",
+     "FunctionCall 141ms",
+     "UpdateLayoutTree 51.9ms",
+     "Layout 4.2ms"
+    ],
+    "game": [
+     "place@exploreBubble.ts:68 0.6ms",
+     "prompt@exploreBubble.ts:82 0.6ms",
+     "prompt@exploreHudFx.ts:118 0.6ms",
+     "hudPrompt@adventureUi.ts:104 0.6ms",
+     "url@registry.ts:41 0.6ms",
+     "url@registry.ts:46 0.6ms",
+     "(anon)@app.ts:31 0.6ms",
+     "art@icon.ts:24 0.6ms",
+     "(anon)@areaHud.ts:40 0.6ms",
+     "hudNav@areaHud.ts:36 0.6ms",
+     "(anon)@dom.ts:58 0.5ms",
+     "sameEnds@dom.ts:37 0.5ms"
+    ],
+    "leaf": [
+     "place@exploreBubble.ts:68 0.6ms",
+     "url@registry.ts:41 0.6ms",
+     "isEqualNode@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.6ms",
+     "ThreadControllerImpl::RunTask 2.4ms",
+     "Edge_RunTask 2.3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_v4_c · mở (đi))",
+    "ms": 152.9,
+    "atMs": 1.9,
+    "gcMs": 0,
+    "busyMs": 458.8,
+    "idleMs": 0,
+    "kinds": [
+     "v8.callFunction 152.9ms",
+     "ProxyMain::BeginMainFrame 152.9ms",
+     "FireAnimationFrame 152.9ms",
+     "FunctionCall 152.8ms",
+     "UpdateLayoutTree 55ms",
+     "Layout 5.3ms"
+    ],
+    "game": [
+     "groupKey@trip.ts:328 0.8ms",
+     "guardianBeaten@trip.ts:306 0.8ms",
+     "decode@fog.ts:8 0.6ms",
+     "revealWalk@fog.ts:40 0.6ms",
+     "(anon)@gardenUi.ts:125 0.6ms",
+     "el@dom.ts:1 0.5ms",
+     "art@icon.ts:24 0.5ms",
+     "iconOf@viewKit.ts:47 0.5ms"
+    ],
+    "leaf": [
+     "groupKey@trip.ts:328 0.8ms",
+     "decode@fog.ts:8 0.6ms",
+     "(anon)@gardenUi.ts:125 0.6ms",
+     "setAttribute@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.2ms",
+     "ThreadControllerImpl::RunTask 3ms",
+     "Edge_RunTask 2.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_v4_hidden · mở (đi))",
+    "ms": 160.7,
+    "atMs": -1.6,
+    "gcMs": 0,
+    "busyMs": 482.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 160.7ms",
+     "FireAnimationFrame 160.2ms",
+     "v8.callFunction 160.2ms",
+     "FunctionCall 159.9ms",
+     "UpdateLayoutTree 58.1ms",
+     "Layout 5.3ms"
+    ],
+    "game": [
+     "el@dom.ts:1 0.5ms",
+     "actionCard@areaHud.ts:82 0.5ms",
+     "(anon)@areaHud.ts:125 0.5ms",
+     "buildDock@areaHud.ts:113 0.5ms",
+     "areaDock@areaHud.ts:108 0.5ms",
+     "hudVm@campVm.ts:14 0.5ms",
+     "dims@fog.ts:4 0.5ms",
+     "tileSeen@fog.ts:50 0.5ms",
+     "scaleAt@sceneMarks.ts:15 0.5ms",
+     "marksOf@sceneMarks.ts:24 0.5ms"
+    ],
+    "leaf": [
+     "createElement@:1 0.6ms",
+     "el@dom.ts:1 0.5ms",
+     "hudVm@campVm.ts:14 0.5ms",
+     "dims@fog.ts:4 0.5ms",
+     "scaleAt@sceneMarks.ts:15 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 12.6ms",
+     "ThreadControllerImpl::RunTask 11.9ms",
+     "Edge_RunTask 11.3ms",
+     "Scheduler::RunTask 7.8ms",
+     "Graphics.Pipeline 6.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 5.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after chest_v4_vault · mở (đi))",
+    "ms": 152.9,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 458.6,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 152.8ms",
+     "FireAnimationFrame 152.2ms",
+     "v8.callFunction 152.2ms",
+     "FunctionCall 151.9ms",
+     "UpdateLayoutTree 56.2ms",
+     "Layout 5.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.2ms",
+     "roster@registry.ts:100 0.6ms",
+     "roster@start.ts:146 0.6ms",
+     "ctxFor@adventureUi.ts:88 0.6ms",
+     "(anon)@exploreVm.ts:185 0.5ms",
+     "decode@fog.ts:8 0.5ms",
+     "place@exploreBubble.ts:68 0.5ms",
+     "prompt@exploreBubble.ts:82 0.5ms",
+     "prompt@exploreHudFx.ts:118 0.5ms",
+     "hudPrompt@adventureUi.ts:104 0.5ms",
+     "art@icon.ts:24 0.5ms",
+     "actionCard@areaHud.ts:82 0.5ms"
+    ],
+    "leaf": [
+     "vertexAttribPointer@:1 2ms",
+     "append@:1 0.7ms",
+     "roster@registry.ts:100 0.6ms",
+     "querySelectorAll@:1 0.6ms",
+     "(anon)@exploreVm.ts:185 0.5ms",
+     "decode@fog.ts:8 0.5ms",
+     "place@exploreBubble.ts:68 0.5ms",
+     "setAttribute@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.8ms",
+     "ThreadControllerImpl::RunTask 3.2ms",
+     "Edge_RunTask 3.1ms",
+     "Scheduler::RunTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after puzzle_v4_a · mở (đi))",
+    "ms": 153.6,
+    "atMs": 1.7,
+    "gcMs": 0,
+    "busyMs": 460.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 153.6ms",
+     "FireAnimationFrame 153.6ms",
+     "v8.callFunction 153.6ms",
+     "FunctionCall 153.4ms",
+     "UpdateLayoutTree 57.7ms",
+     "Layout 5ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.2ms",
+     "art@icon.ts:24 1.2ms",
+     "iconOf@viewKit.ts:47 0.7ms",
+     "(anon)@maps.ts:70 0.6ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.8ms",
+     "(anon)@maps.ts:70 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.7ms",
+     "ThreadControllerImpl::RunTask 4.2ms",
+     "Edge_RunTask 4.1ms",
+     "Scheduler::RunTask 2.9ms",
+     "Graphics.Pipeline 2.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after puzzle_v4_b · mở (đi))",
+    "ms": 151.8,
+    "atMs": -0.2,
+    "gcMs": 0,
+    "busyMs": 454.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 151.4ms",
+     "FireAnimationFrame 150.8ms",
+     "v8.callFunction 150.8ms",
+     "FunctionCall 150.3ms",
+     "UpdateLayoutTree 54.2ms",
+     "Layout 4.8ms"
+    ],
+    "game": [
+     "thingsOf@maps.ts:12 1ms",
+     "t@format.ts:5 0.6ms",
+     "farmEventsToWorld@worldEvents.ts:113 0.6ms",
+     "(anon)@registry.ts:95 0.6ms",
+     "toWorldEvents@registry.ts:92 0.6ms",
+     "toWorldEvents@gameStore.ts:26 0.6ms",
+     "settle@gameStore.ts:103 0.6ms",
+     "advanceFish@fishLife.ts:35 0.6ms",
+     "(anon)@simulate.ts:58 0.6ms",
+     "advanceSpan@simulate.ts:53 0.6ms",
+     "(anon)@dom.ts:58 0.6ms",
+     "sameEnds@dom.ts:37 0.6ms"
+    ],
+    "leaf": [
+     "thingsOf@maps.ts:12 1ms",
+     "querySelectorAll@:1 0.7ms",
+     "t@format.ts:5 0.6ms",
+     "farmEventsToWorld@worldEvents.ts:113 0.6ms",
+     "advanceFish@fishLife.ts:35 0.6ms",
+     "isEqualNode@:1 0.6ms"
+    ],
+    "gpuProcess": [
+     "RunTask 7.5ms",
+     "ThreadControllerImpl::RunTask 7.2ms",
+     "Edge_RunTask 6.9ms",
+     "Scheduler::RunTask 5.5ms",
+     "GpuChannel::ExecuteDeferredRequest 3.1ms",
+     "GPUTask 2.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chòi ngủ treo (đi))",
+    "ms": 150.4,
+    "atMs": -1.9,
+    "gcMs": 0,
+    "busyMs": 450.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 150.1ms",
+     "FireAnimationFrame 149ms",
+     "v8.callFunction 149ms",
+     "FunctionCall 148.7ms",
+     "UpdateLayoutTree 53.8ms",
+     "Layout 4ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.1ms",
+     "(anon)@dom.ts:58 1ms",
+     "sameEnds@dom.ts:37 1ms",
+     "buildingsLv3Of@registry.ts:17 0.6ms",
+     "buildingsLv3@goals.ts:21 0.6ms",
+     "settleWorld@settle.ts:38 0.6ms",
+     "settle@api.ts:62 0.6ms",
+     "settle@gameStore.ts:103 0.6ms",
+     "t@format.ts:5 0.5ms",
+     "(anon)@cloudVm.ts:45 0.5ms",
+     "paletteVm@cloudVm.ts:44 0.5ms",
+     "waterPlots@plants.ts:62 0.5ms"
+    ],
+    "leaf": [
+     "isEqualNode@:1 1ms",
+     "el@dom.ts:1 0.6ms",
+     "buildingsLv3Of@registry.ts:17 0.6ms",
+     "t@format.ts:5 0.5ms",
+     "waterPlots@plants.ts:62 0.5ms",
+     "changeCurrency@ledger.ts:38 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.7ms",
+     "ThreadControllerImpl::RunTask 6.5ms",
+     "Edge_RunTask 6.4ms",
+     "Scheduler::RunTask 4.7ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 3.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Cầu chính (đi))",
+    "ms": 149.7,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 448.9,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 149.5ms",
+     "FireAnimationFrame 148.6ms",
+     "v8.callFunction 148.6ms",
+     "FunctionCall 148.4ms",
+     "UpdateLayoutTree 54ms",
+     "Layout 5.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.9ms",
+     "patch@dom.ts:18 0.8ms",
+     "art@icon.ts:24 0.6ms",
+     "actionCard@areaHud.ts:82 0.6ms",
+     "advanceBoard@orders.ts:45 0.6ms",
+     "settleWorld@settle.ts:38 0.6ms",
+     "settle@api.ts:62 0.6ms",
+     "settle@gameStore.ts:103 0.6ms",
+     "(anon)@maps.ts:70 0.5ms",
+     "blockedTiles@maps.ts:65 0.5ms"
+    ],
+    "leaf": [
+     "el@dom.ts:1 1.3ms",
+     "setAttribute@:1 1ms",
+     "patch@dom.ts:18 0.8ms",
+     "advanceBoard@orders.ts:45 0.6ms",
+     "set@phaser.js:34273 0.5ms",
+     "(anon)@maps.ts:70 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.3ms",
+     "ThreadControllerImpl::RunTask 5.1ms",
+     "Edge_RunTask 5ms",
+     "Scheduler::RunTask 3.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 1 (đi))",
+    "ms": 152.6,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 457.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 152.6ms",
+     "v8.callFunction 152.1ms",
+     "FireAnimationFrame 152.1ms",
+     "FunctionCall 151.9ms",
+     "UpdateLayoutTree 62.8ms",
+     "Layout 4.2ms"
+    ],
+    "game": [
+     "formatInt@format.ts:29 0.7ms",
+     "gold@cloudVm.ts:26 0.7ms",
+     "hudVm@cloudVm.ts:28 0.7ms",
+     "(anon)@exploreVm.ts:185 0.7ms",
+     "sideMenuItems@sideMenuVm.ts:52 0.6ms"
+    ],
+    "leaf": [
+     "set textContent@:1 1.1ms",
+     "formatInt@format.ts:29 0.7ms",
+     "(anon)@exploreVm.ts:185 0.7ms",
+     "sideMenuItems@sideMenuVm.ts:52 0.6ms",
+     "isEqualNode@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.6ms",
+     "ThreadControllerImpl::RunTask 2.3ms",
+     "Edge_RunTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 2 (đi))",
+    "ms": 260.2,
+    "atMs": -0.4,
+    "gcMs": 0,
+    "busyMs": 780.5,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 260.1ms",
+     "v8.callFunction 259.5ms",
+     "FireAnimationFrame 259.5ms",
+     "FunctionCall 258.8ms",
+     "UpdateLayoutTree 94.8ms",
+     "Layout 6.7ms"
+    ],
+    "game": [
+     "patch@dom.ts:18 1.1ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "(anon)@format.ts:6 0.6ms",
+     "t@format.ts:5 0.6ms",
+     "(anon)@gardenVm.ts:45 0.6ms",
+     "(anon)@maps.ts:13 0.5ms",
+     "el@dom.ts:1 0.5ms",
+     "bar@exploreHud.ts:6 0.5ms"
+    ],
+    "leaf": [
+     "set@phaser.js:125229 2.9ms",
+     "patch@dom.ts:18 1.1ms",
+     "setAttribute@:1 0.7ms",
+     "get scrollTop@:1 0.7ms",
+     "(anon)@maps.ts:70 0.6ms",
+     "(anon)@format.ts:6 0.6ms",
+     "(anon)@maps.ts:13 0.5ms",
+     "el@dom.ts:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 5.8ms",
+     "ThreadControllerImpl::RunTask 5ms",
+     "Edge_RunTask 4.8ms",
+     "Scheduler::RunTask 2.4ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 2 (đi))",
+    "ms": 27.4,
+    "atMs": 259.8,
+    "gcMs": 0,
+    "busyMs": 80.5,
+    "idleMs": 0,
+    "kinds": [
+     "TimerFire 16.2ms",
+     "v8.callFunction 16.1ms",
+     "FunctionCall 16ms",
+     "ProxyMain::BeginMainFrame 9.4ms",
+     "Paint 7.6ms",
+     "PrePaint 2ms",
+     "UpdateLayoutTree 1.8ms"
+    ],
+    "game": [
+     "(anon)@guideLayer.ts:65 0.7ms",
+     "bellView@guideLayer.ts:63 0.7ms"
+    ],
+    "leaf": [
+     "(anon)@guideLayer.ts:65 0.7ms"
+    ],
+    "gpuProcess": [
+     "RunTask 8.7ms",
+     "ThreadControllerImpl::RunTask 7.1ms",
+     "Edge_RunTask 7.1ms",
+     "Scheduler::RunTask 5.9ms",
+     "GpuChannel::ExecuteDeferredRequest 3.5ms",
+     "GPUTask 3.5ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 3 (đi))",
+    "ms": 155.7,
+    "atMs": 2,
+    "gcMs": 0,
+    "busyMs": 467.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 155.7ms",
+     "FireAnimationFrame 155.7ms",
+     "v8.callFunction 155.7ms",
+     "FunctionCall 155.5ms",
+     "UpdateLayoutTree 55.5ms",
+     "Layout 5.1ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.2ms",
+     "art@icon.ts:24 1.5ms",
+     "actionCard@areaHud.ts:82 1.5ms",
+     "(anon)@gardenZoneVm.ts:8 0.7ms",
+     "emptyIn@gardenZoneVm.ts:8 0.7ms",
+     "settle@gameStore.ts:103 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.5ms",
+     "(anon)@gardenZoneVm.ts:8 0.7ms",
+     "activeTexture@:1 0.6ms",
+     "emit@phaser.js:130 0.5ms",
+     "append@:1 0.5ms",
+     "settle@gameStore.ts:103 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 3.8ms",
+     "ThreadControllerImpl::RunTask 3.7ms",
+     "Edge_RunTask 3.7ms",
+     "Scheduler::RunTask 2.6ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 4 (đi))",
+    "ms": 143.9,
+    "atMs": 0,
+    "gcMs": 0,
+    "busyMs": 431.7,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 143.8ms",
+     "v8.callFunction 143.4ms",
+     "FireAnimationFrame 143.4ms",
+     "FunctionCall 143.2ms",
+     "UpdateLayoutTree 57.4ms",
+     "Layout 3.4ms"
+    ],
+    "game": [
+     "el@dom.ts:1 1.5ms",
+     "drawState@dockToggle.ts:73 0.5ms",
+     "hudLevel@areaHud.ts:17 0.5ms"
+    ],
+    "leaf": [
+     "setAttribute@:1 1.5ms",
+     "pointInTriangle@phaser.js:68880 0.8ms",
+     "append@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 2.4ms",
+     "ThreadControllerImpl::RunTask 2.2ms",
+     "Edge_RunTask 2.2ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 5 (đi))",
+    "ms": 217.1,
+    "atMs": -3.7,
+    "gcMs": 0,
+    "busyMs": 651,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 216.7ms",
+     "FireAnimationFrame 215.5ms",
+     "v8.callFunction 215.5ms",
+     "FunctionCall 215.1ms",
+     "UpdateLayoutTree 82.8ms",
+     "Layout 7.3ms"
+    ],
+    "game": [
+     "(anon)@cloudVm.ts:45 1.8ms",
+     "paletteVm@cloudVm.ts:44 1.8ms",
+     "el@dom.ts:1 0.6ms"
+    ],
+    "leaf": [
+     "(anon)@cloudVm.ts:45 1.8ms",
+     "createElement@:1 0.6ms",
+     "isEqualNode@:1 0.6ms",
+     "setAlpha@phaser.js:29498 0.5ms",
+     "toggle@:1 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.5ms",
+     "ThreadControllerImpl::RunTask 6.2ms",
+     "Edge_RunTask 6ms",
+     "Scheduler::RunTask 3.9ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 6 (đi))",
+    "ms": 166.8,
+    "atMs": -2.4,
+    "gcMs": 0,
+    "busyMs": 500.1,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 166.5ms",
+     "v8.callFunction 165.3ms",
+     "FireAnimationFrame 165.3ms",
+     "FunctionCall 165ms",
+     "UpdateLayoutTree 57ms",
+     "Layout 8.2ms"
+    ],
+    "game": [
+     "promptFor@exploreVm.ts:25 0.5ms"
+    ],
+    "leaf": [
+     "createElement@:1 0.7ms",
+     "toggle@:1 0.6ms",
+     "promptFor@exploreVm.ts:25 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 4.5ms",
+     "ThreadControllerImpl::RunTask 4.3ms",
+     "Edge_RunTask 4.2ms",
+     "Scheduler::RunTask 3ms"
+    ],
+    "gcKinds": []
+   },
+   {
+    "point": "outside a window (after Chỗ rậm 7 (đi))",
+    "ms": 153.7,
+    "atMs": -4.5,
+    "gcMs": 0,
+    "busyMs": 460.8,
+    "idleMs": 0,
+    "kinds": [
+     "ProxyMain::BeginMainFrame 153.4ms",
+     "FireAnimationFrame 152ms",
+     "v8.callFunction 151.9ms",
+     "FunctionCall 151.5ms",
+     "UpdateLayoutTree 52.6ms",
+     "Layout 3.2ms"
+    ],
+    "game": [
+     "el@dom.ts:1 2.4ms",
+     "levelRing@exploreHud.ts:30 0.6ms",
+     "actionCard@areaHud.ts:82 0.6ms",
+     "(anon)@areaHud.ts:125 0.6ms",
+     "buildDock@areaHud.ts:113 0.6ms",
+     "areaDock@areaHud.ts:108 0.6ms",
+     "(anon)@exploreVm.ts:185 0.5ms"
+    ],
+    "leaf": [
+     "append@:1 1.2ms",
+     "el@dom.ts:1 1.1ms",
+     "vertexAttribPointer@:1 0.9ms",
+     "addEventListener@:1 0.6ms",
+     "(anon)@exploreVm.ts:185 0.5ms"
+    ],
+    "gpuProcess": [
+     "RunTask 6.7ms",
+     "ThreadControllerImpl::RunTask 6.5ms",
+     "Edge_RunTask 6.3ms",
+     "Scheduler::RunTask 4.5ms",
+     "SkiaOutputSurfaceImplOnGpu::SwapBuffers 2.2ms"
+    ],
+    "gcKinds": []
+   }
+  ],
+  "follow": [
+   {
+    "walking": false,
+    "fps": 557,
+    "peak": 71.2,
+    "over25": 9,
+    "maxMove": 0
+   },
+   {
+    "walking": true,
+    "fps": 299,
+    "peak": 21.6,
+    "over25": 0,
+    "maxMove": 35.3
+   }
+  ]
+ }
+]

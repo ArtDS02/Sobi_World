@@ -6,8 +6,8 @@ import type { PackFile } from '../../logic/map2d/pack';
 
 /** Requests at once (measured on the dev server, 777 files: 6 at once 2.0 s, 16 1.3 s, 32 1.3 s, 64 1.2 s). */
 const FETCH_AT_ONCE = 32;
-/** Decodes at once (each runs off the main thread; 8 / 16 / 32 at once: 283 / 238 / 262 ms for all of them). */
-const DECODE_AT_ONCE = 16;
+/** Bound simultaneous bitmap jobs for the larger maps. */
+const DECODE_AT_ONCE = 32;
 
 export interface Decoded {
   pictures: Map<string, ImageBitmap>;
@@ -24,22 +24,25 @@ async function pool<T>(items: readonly T[], atOnce: number, job: (item: T) => Pr
   await Promise.all(Array.from({ length: Math.min(atOnce, items.length) }, lane));
 }
 
-async function forestBundle(): Promise<Map<string, Blob> | null> {
+async function mapBundle(id: string): Promise<Map<string, Blob> | null> {
   try {
-    const response = await fetch('/__adventure/deep-webp');
+    const response = await fetch('/__adventure/pack/' + id);
     if (!response.ok || !response.headers.get('content-type')?.startsWith('application/octet-stream')) return null;
-    const bytes = new Uint8Array(await response.arrayBuffer());
+    const bundle = await response.blob();
+    // Only read the index into JS. Keep the compressed pictures as slices of one backing blob.
+    const bytes = new Uint8Array(await bundle.slice(0, 65536).arrayBuffer());
     const end = bytes.indexOf(10);
     if (end < 0) return null;
     const index: [string, number][] = JSON.parse(new TextDecoder().decode(bytes.subarray(0, end)));
     const files = new Map<string, Blob>();
     let start = end + 1;
     for (const [name, length] of index) {
-      if (!Number.isSafeInteger(length) || length <= 0 || start + length > bytes.length) return null;
-      files.set(name, new Blob([bytes.subarray(start, start + length)], { type: 'image/webp' }));
+      if (typeof name !== 'string' || files.has(name) || !Number.isSafeInteger(length) ||
+          length <= 0 || start + length > bundle.size) return null;
+      files.set(name, bundle.slice(start, start + length, 'image/webp'));
       start += length;
     }
-    return start === bytes.length ? files : null;
+    return start === bundle.size ? files : null;
   } catch {
     return null;
   }
@@ -66,7 +69,9 @@ export class PackPictures {
       this.bytes.set(f.key, byUrl.get(f.url)!);
     }
     const urls = [...byUrl.keys()];
-    const batch = urls[0]?.includes('/dot-codex-20261220-09/map_forest_deep/web/') ? forestBundle() : null;
+    const folder = urls[0]?.slice(0, urls[0].lastIndexOf('/') + 1);
+    const id = folder && /\/dot-codex-20261220-09\/(map_[a-z0-9_]+)\/web\/$/.exec(folder)?.[1];
+    const batch = id && urls.every(url => url.slice(0, url.lastIndexOf('/') + 1) === folder) ? mapBundle(id) : null;
     this.fetched = pool(urls, FETCH_AT_ONCE, async (url) => {
       const bundled = batch && (await batch)?.get(url.slice(url.lastIndexOf('/') + 1));
       if (bundled) {

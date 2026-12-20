@@ -12,6 +12,9 @@ interface Mask {
 
 export class AlphaMasks {
   private masks = new Map<string, Mask | null>();
+  private scratch: HTMLCanvasElement | null = null;
+  private queue?: readonly string[];
+  private cursor = 0;
   /** Dev numbers: masks copied and the ms spent copying them (a script reads what a frame cost). */
   reads = 0;
   readMs = 0;
@@ -28,13 +31,19 @@ export class AlphaMasks {
   /** Copies the masks of `keys` not copied yet while `budgetMs` lasts (at least one); returns how many are still left. */
   warm(keys: readonly string[], budgetMs: number): number {
     const t0 = performance.now();
-    let left = 0;
-    for (const key of keys) {
-      if (this.masks.has(key)) continue;
-      if (performance.now() - t0 >= budgetMs) left += 1;
-      else this.mask(key);
+    if (this.queue !== keys) {
+      this.queue = keys;
+      this.cursor = 0;
     }
-    return left;
+    let copied = false;
+    while (this.cursor < keys.length) {
+      if (copied && performance.now() - t0 >= budgetMs) break;
+      const key = keys[this.cursor++]!;
+      if (this.masks.has(key)) continue;
+      this.mask(key);
+      copied = true;
+    }
+    return keys.length - this.cursor;
   }
 
   private mask(key: string): Mask | null {
@@ -44,11 +53,12 @@ export class AlphaMasks {
     let made: Mask | null = null;
     const image = this.textures.exists(key) ? (this.textures.get(key).getSourceImage() as CanvasImageSource & { width: number; height: number }) : null;
     if (image && image.width > 0 && image.height > 0) {
-      const canvas = document.createElement('canvas');
-      canvas.width = image.width;
-      canvas.height = image.height;
+      const canvas = this.scratch ??= document.createElement('canvas');
+      if (canvas.width < image.width) canvas.width = image.width;
+      if (canvas.height < image.height) canvas.height = image.height;
       const ctx = canvas.getContext('2d', { willReadFrequently: true });
       if (ctx) {
+        ctx.clearRect(0, 0, image.width, image.height);
         ctx.drawImage(image, 0, 0);
         const rgba = ctx.getImageData(0, 0, image.width, image.height).data;
         // Only the alpha is kept (a quarter of the memory).
@@ -65,5 +75,8 @@ export class AlphaMasks {
 
   clear() {
     this.masks.clear();
+    this.queue = undefined;
+    this.cursor = 0;
+    this.scratch = null;
   }
 }

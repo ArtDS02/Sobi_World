@@ -138,7 +138,10 @@ export class PackView {
       } else if (p.layer === 2 || p.layer === 3) {
         // What stands in front of anyone of the party, or hangs over them, turns see-through while it really hides them.
         const bits = hiddenBodies(p, bodies, alpha, img.alpha < HOLD_BELOW);
-        img.setAlpha(fadeStep(img.alpha, bits !== 0, dtMs, this.stack.add(bits)));
+        if (bits || img.alpha !== 1) {
+          const next = fadeStep(img.alpha, bits !== 0, dtMs, this.stack.add(bits));
+          img.setAlpha(!bits && next > 0.99999 ? 1 : next);
+        }
       }
     }
     for (const m of this.monsters) {
@@ -209,5 +212,10 @@ export class PackView {
 export const packTextures = (textures: Phaser.Textures.TextureManager): string[] => textures.getTextureKeys().filter((k) => k.startsWith(textureKey('')));
 
 export function removePackTextures(textures: Phaser.Textures.TextureManager) {
-  for (const key of packTextures(textures)) textures.remove(key);
+  for (const key of packTextures(textures)) {
+    // Phaser releases the GL texture but leaves the original decoded bitmap to GC.
+    const source = textures.get(key).getSourceImage();
+    textures.remove(key);
+    if (typeof ImageBitmap !== 'undefined' && source instanceof ImageBitmap) source.close();
+  }
 }
