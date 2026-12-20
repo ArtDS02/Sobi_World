@@ -15,3 +15,5 @@ GĐ3: Farm chơi bằng click (không có nhân vật; spec §4). Về Sảnh b�
 Màn hình tải chung do app vẽ. `scene/scenes/PreloadScene.ts` báo tiến độ tệp từ Phaser và `scene/farmView.ts` báo khi cảnh đích đã vẽ. Bản nền được tra qua id `bg_loading_world`.
 
 GĐ7: tính trạng / phả hệ / vận may của heo (`logic/heredity.ts`, `logic/breedingSim.ts`, `logic/codexText.ts`), UI `ui/heredityVm.ts` + `ui/heredityViews.ts` (chip tính trạng, Phả hệ, bảng Nhà lai giống). Luật ở `src/systems/breeding`.
+
+Khi mở từ phiên duyệt Adventure dev, BootScene hoãn tạo ảnh heo dự phòng đến lúc vào Farm. MainFarmScene bảo đảm đủ ảnh cho mọi giống trước khi vẽ. Bản chơi thường vẫn tạo ảnh dự phòng ngay khi khởi động.

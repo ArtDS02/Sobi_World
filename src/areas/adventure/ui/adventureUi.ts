@@ -30,6 +30,7 @@ import { createHudMenu } from './exploreHudMenu';
 import { exploreScreen } from './exploreHudVm';
 import { renderDone, renderExplore, renderRift } from './exploreView';
 import { playBoard, renderReport } from './reportView';
+import { ReviewMinimap } from './reviewMinimap';
 import { reviewSceneReader, sceneVm } from './sceneVm';
 import { trialMap } from '../logic/config/reviewScope';
 import { dragScroll, keepScroll, slideTurns, type UiState, type ViewCtx } from './viewKit';
@@ -115,7 +116,6 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     });
   };
   const dialogs = createAdventureDialogs({ host: dialogHost, world, now: d.now, dispatch: (run) => void dispatch(run), roster: d.roster, position: () => lastPos });
-
   const ctxFor = (w: WorldSave): ViewCtx => ({
     world: w,
     now: d.now(),
@@ -136,7 +136,7 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     interactKey: () => d.interactKey?.() ?? 'Space',
     dayOffsetMs: -new Date(d.now()).getTimezoneOffset() * 60_000,
   });
-
+  const mini = import.meta.env.DEV && trialMap() ? new ReviewMinimap() : null;
   function render() {
     const w = world();
     if (!w) {
@@ -165,7 +165,8 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     drawn += 1;
     d.host.classList.toggle('is-camp', run === null);
     d.host.classList.toggle('is-done', run?.phase === 'done' || rift);
-    slideTurns(main, () => keepScroll(main, () => patch(main, run === null ? renderCamp(ctx) : report ? renderReport(ctx) : rift ? renderRift(ctx) : exploring ? renderExplore(ctx) : run.phase === 'battle' ? renderBattle(ctx) : renderDone(ctx))), reduceNow());
+    slideTurns(main, () => keepScroll(main, () => patch(main, run === null ? renderCamp(ctx) : report ? renderReport(ctx) : rift ? renderRift(ctx) : exploring ? renderExplore(ctx, !!mini) : run.phase === 'battle' ? renderBattle(ctx) : renderDone(ctx))), reduceNow());
+    if (exploring && run) mini?.sync(main, w, run);
     if (report) playBoard(main, d.sound, reduceNow());
     main.scrollTop = top;
     dialogs.follow(w);
@@ -197,7 +198,6 @@ export function createAdventureUi(d: AdventureUiDeps): AdventureUi {
     const run = w ? adventureOf(w).run : null;
     return w && run?.phase === 'explore' && !run.rift ? w : null;
   };
-
   const readScene = import.meta.env.DEV && trialMap() ? reviewSceneReader() : sceneVm;
   const scene: SceneReport = {
     move(pos) {

@@ -15,6 +15,7 @@ import { MainFarmScene } from './scenes/MainFarmScene';
 import { PreloadScene } from './scenes/PreloadScene';
 
 export interface FarmDeps {
+  deferPigFallbacks?: boolean;
   store: FarmStore;
   assets: AssetRegistry;
   now: () => number;
@@ -81,7 +82,7 @@ export function createFarmView(host: HTMLElement, deps: FarmDeps, extraScenes: P
     phasePreview: null,
     seasonPreview: null,
   };
-  const scenes = [new BootScene(), new PreloadScene(deps, bridge), new MainFarmScene(deps, bridge), ...extraScenes];
+  const scenes = [new BootScene(deps.deferPigFallbacks), new PreloadScene(deps, bridge), new MainFarmScene(deps, bridge), ...extraScenes];
   const config = phaserConfig(host, FARM_LAYOUT, scenes);
   if (fps) config.fps = fps;
   const game = new Phaser.Game(config);

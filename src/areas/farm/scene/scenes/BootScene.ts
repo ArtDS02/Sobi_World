@@ -7,26 +7,35 @@ import { FARM_FALLBACK } from '../config/farmView';
 import { SCENE_KEYS } from '../config/phaser';
 import { FALLBACK_FX_KEY, FALLBACK_PROP_KEY, fallbackPigKey } from '../view/textureKeys';
 
+// An Adventure review starts without the 87 full-size farm canvases.
+// The first visit to the farm still has every fallback before any pig is drawn.
+export function ensurePigFallbacks(scene: Phaser.Scene) {
+  const g = scene.make.graphics({}, false);
+  const pig = FARM_FALLBACK.PIG;
+  // Rounded body in the breed colour, standing on the 82 % feet line (spec §11.4).
+  const w = pig.size * pig.bodyWidth;
+  const h = pig.size * pig.bodyHeight;
+  const top = pig.size * PIG_FEET_Y - h;
+  for (const breed of BREED_ID_VALUES) {
+    if (scene.textures.exists(fallbackPigKey(breed))) continue;
+    g.clear();
+    g.fillStyle(BREEDS[breed].color, 1);
+    g.lineStyle(pig.stroke, pig.outline, 1);
+    g.fillRoundedRect((pig.size - w) / 2, top, w, h, pig.radius);
+    g.strokeRoundedRect((pig.size - w) / 2, top, w, h, pig.radius);
+    g.generateTexture(fallbackPigKey(breed), pig.size, pig.size);
+  }
+  g.destroy();
+}
+
 export class BootScene extends Phaser.Scene {
-  constructor() {
+  constructor(private readonly deferPigFallbacks = false) {
     super(SCENE_KEYS.boot);
   }
 
   create() {
     const g = this.make.graphics({}, false);
-    const pig = FARM_FALLBACK.PIG;
-    // Rounded body in the breed colour, standing on the 82 % feet line (spec §11.4).
-    const w = pig.size * pig.bodyWidth;
-    const h = pig.size * pig.bodyHeight;
-    const top = pig.size * PIG_FEET_Y - h;
-    for (const breed of BREED_ID_VALUES) {
-      g.clear();
-      g.fillStyle(BREEDS[breed].color, 1);
-      g.lineStyle(pig.stroke, pig.outline, 1);
-      g.fillRoundedRect((pig.size - w) / 2, top, w, h, pig.radius);
-      g.strokeRoundedRect((pig.size - w) / 2, top, w, h, pig.radius);
-      g.generateTexture(fallbackPigKey(breed), pig.size, pig.size);
-    }
+    if (!this.deferPigFallbacks) ensurePigFallbacks(this);
 
     const prop = FARM_FALLBACK.PROP;
     g.clear();

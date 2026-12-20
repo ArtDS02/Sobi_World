@@ -2,6 +2,7 @@
 // the world, each Area's HUD showing only while the player is in it, plus what the app asks of them as a group — the
 // place the shell should show, the away-screen lines and the presentation of their events.
 import { keyLabel, type KeyBindings } from '../core/settings/keys';
+import { trialMap } from '../areas/adventure/logic/config/reviewScope';
 import { adventureArea } from '../areas/adventure';
 import { adventurePresentation } from '../areas/adventure/feedback';
 import { ADVENTURE_AREA_ID } from '../areas/adventure/logic/config/content';
@@ -63,7 +64,17 @@ export function createAreaOverlays(d: AreaOverlaysDeps) {
   const cloudHost = el('div', { class: 'cloud-host' });
   const adventureHost = el('div', { class: 'adventure-host' });
   const root = el('div', { class: 'area-overlays' }, gardenHost, aquariumHost, cloudHost, adventureHost);
-  const common = { world: d.world, now: d.now, leave: d.leave, openPanel: d.openPanel };
+  // Walking dispatches position updates. The three hidden HUDs rebuild their docks on
+  // every notification. setActive refreshes each one from the latest snapshot on return.
+  let reviewing = false;
+  const background: AreaOverlaysDeps['world'] = import.meta.env.DEV && trialMap() ? {
+    getSnapshot: d.world.getSnapshot,
+    dispatch: d.world.dispatch,
+    subscribe: (notify) => d.world.subscribe((snapshot) => {
+      if (!reviewing) notify(snapshot);
+    }),
+  } : d.world;
+  const common = { world: background, now: d.now, leave: d.leave, openPanel: d.openPanel };
   const dockKey = { ...(d.input ? { input: d.input } : {}), ...(d.modalOpen ? { modalOpen: d.modalOpen } : {}) };
   const gardenUi = createGardenUi({ ...common, ...dockKey, host: gardenHost, forgeSkin: GOALS.forgeSkin });
   const aquariumUi = createAquariumUi({
@@ -78,6 +89,7 @@ export function createAreaOverlays(d: AreaOverlaysDeps) {
   const cloudUi = createCloudUi({ ...common, ...dockKey, host: cloudHost, forgeSkin: GOALS.forgeSkin });
   const adventureUi = createAdventureUi({
     ...common,
+    world: d.world,
     host: adventureHost,
     roster: d.roster,
     give: d.give,
@@ -101,6 +113,7 @@ export function createAreaOverlays(d: AreaOverlaysDeps) {
     adventureUi,
     /** The player moved to `to`: the shell's place, and whose HUD shows. */
     enter(to: string): Place {
+      reviewing = to === ADVENTURE_AREA_ID;
       gardenUi.setActive(to === GARDEN_AREA_ID);
       aquariumUi.setActive(to === AQUARIUM_AREA_ID);
       cloudUi.setActive(to === CLOUD_AREA_ID);

@@ -508,8 +508,9 @@
 - 20/12 18:06 · Từ 80f43f3a, tối ưu bộ đệm đỉnh Phaser trong chế độ duyệt dev và giữ lại dữ liệu ít đổi. CDP ước tính giảm 56,7–63,5% byte cấp phát mỗi khung khi đứng trên 4 map mẫu. So 111.475 lượt vẽ trên 41 map không lệch dữ liệu đỉnh. Xem dot-codex-20261220-13, chờ kết quả N13–N14. Mốc trước 80f43f3a.
 - 20/12 19:22 · Sau edc0f8f9, tái sử dụng nền nhãn quái trong bộ ảnh map duyệt, giảm cấp phát khi đọc gốc và tỉ lệ ảnh. Đo khi đi ở cả 16 map cũ giảm 40,6–78,6% byte/khung so với 80f43f3a, trung vị 58,6%. Viền bo có khác biệt khử răng cưa nhỏ, chữ và biểu tượng giữ nguyên. Kiểm 111.475 lượt vẽ trên bản cuối không lệch đỉnh. Số liệu hai đợt ở dot-codex-20261220-13. Mốc trước edc0f8f9.
 - 20/12 19:28 · N13–N14 trên RTX 3050, bản cuối f6ee3b03, 5 phiên Edge + 5 Electron, 13.470 mẫu. Đạt 21/41, Edge 32, Electron 25. Hết 8/16 cờ cũ, còn 8 cũ và 12 mới, 32 mẫu trượt. Đo riêng lặp lại 4 điểm Electron đều trùng MajorGC. N15 kiểm thêm 246 lần thoát đều về 0 texture. Xem dot-codex-20261220-13/NGHIEM-THU.md, DO-LAN-DAU.md và summary.json. Chưa chốt N13–N14. Giữ cờ dev, không push. Mốc trước f6ee3b03.
+- 20/12 19:44 · Từ mốc 553c2151. Kiểm SHA đạt. Trong phiên duyệt dev, hoãn 87 MiB ảnh dự phòng Farm, dừng dựng lại HUD ẩn, dùng lại ô bản đồ nhỏ. Đã đối chiếu cả bản mở rộng trên 41 map và vào Farm hai lượt đủ 87 ảnh. Chờ đo N13–N14. Hồ sơ dot-codex-20261220-14. Mốc trước 553c2151.
 ## SHA-256
-32d2fc112fbfabee50de0ac7fe35f070ac6da935f9724cc37c1db7f2816adcba  so-trang-thai.json
+fb5fc89390734755323485d07b7cc74f2a8a9675d860f5613c8dd69511cb9fcb  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

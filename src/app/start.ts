@@ -250,7 +250,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
       farmView = createFarmView(
         stage,
         {
-          store,
+          store, deferPigFallbacks: !!trial,
           assets: assets.registry,
           now: () => clock.now(),
           onPick,

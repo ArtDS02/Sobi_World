@@ -2,6 +2,7 @@
 // a Map<pigId, PigSprite> reconciled with every store snapshot. Draws only; selection goes to DOM.
 // Feedback (§11.3) arrives through bridge.effects (SceneEffects), never from diffing snapshots.
 import * as Phaser from 'phaser';
+import { ensurePigFallbacks } from './BootScene';
 import { SEASON_UNSIGNED_IDS, TROUGH_PROP_ID, type AnchorName, type FxId } from '../../../../core/config/assetIds';
 import { FARM_LAYOUT } from '../config/layout';
 import { FARM_VIEW } from '../config/farmView';
@@ -71,6 +72,7 @@ export class MainFarmScene extends Phaser.Scene {
   }
 
   create() {
+    if (this.deps.deferPigFallbacks) ensurePigFallbacks(this);
     this.layout = visibleLayout(FARM_LAYOUT);
     this.art = new PigArt(this, this.deps.assets, () => this.bridge.refresh());
     this.pigEnv = {

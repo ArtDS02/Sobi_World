@@ -10,8 +10,6 @@ import { closeRun, collectLoot } from '../logic/actions/camp';
 import { returnToCamp, seeTip } from '../logic/actions/explore';
 import { riftNext } from '../logic/actions/rift';
 import { ENGAGEMENT } from '../logic/config/content';
-import { trialMap } from '../logic/config/reviewScope';
-import { minimapRects } from './minimapRects';
 import { adventureOf } from '../logic/save/lens';
 import { lossAdvice } from './adviceVm';
 import { hudVm } from './campVm';
@@ -23,18 +21,15 @@ import { riftVm } from './riftVm';
 import { actionButton, bar, iconOf, type ViewCtx } from './viewKit';
 import { ACTION_ART, pct } from './vmKit';
 
-const MINI_COLOUR: Record<string, string> = { f: '#4a4468', '.': '#cfe8b4', '#': '#5d7a4a', '~': '#7fc4e8', P: '#b98cf0', C: '#f2c14e', c: '#c9b37a', G: '#e0703a', '>': '#fff6d8' };
+export const MINI_COLOUR: Record<string, string> = { f: '#4a4468', '.': '#cfe8b4', '#': '#5d7a4a', '~': '#7fc4e8', P: '#b98cf0', C: '#f2c14e', c: '#c9b37a', G: '#e0703a', '>': '#fff6d8' };
 
-function minimap(ctx: ViewCtx): HTMLElement | null {
+function minimap(ctx: ViewCtx, reuse: boolean): HTMLElement | null {
+  if (reuse) return el('div', { class: 'adventure-mini' });
   const run = adventureOf(ctx.world).run;
   const m = run ? minimapVm(ctx.world, run) : null;
   if (!m) return null;
   const cells: HTMLElement[] = [];
-  if (import.meta.env.DEV && trialMap()) {
-    for (const { x, y, w, h, tile } of minimapRects(m.tiles)) {
-      cells.push(el('i', { attrs: { style: `grid-column:${x + 1}/span ${w};grid-row:${y + 1}/span ${h};background:${MINI_COLOUR[tile] ?? '#000'}` } }));
-    }
-  } else m.tiles.forEach((row, y) =>
+  m.tiles.forEach((row, y) =>
     [...row].forEach((c, x) => {
       if (c === '.') return;
       cells.push(el('i', { attrs: { style: `grid-column:${x + 1};grid-row:${y + 1};background:${MINI_COLOUR[c] ?? '#000'}` } }));
@@ -44,7 +39,7 @@ function minimap(ctx: ViewCtx): HTMLElement | null {
   return el('div', { class: 'adventure-mini', attrs: { style: `grid-template-columns:repeat(${m.cols},1fr);grid-template-rows:repeat(${m.rows},1fr);aspect-ratio:${m.cols}/${m.rows};--ar:${m.cols / m.rows}`, 'aria-label': vi.adventure.explore.map } }, ...cells);
 }
 
-export function renderExplore(ctx: ViewCtx): HTMLElement | null {
+export function renderExplore(ctx: ViewCtx, reuse = false): HTMLElement | null {
   const run = adventureOf(ctx.world).run!;
   const v = exploreVm(ctx.world, run, ctx.state.focus, ctx.state.foe);
   if (!v) return null;
@@ -64,7 +59,7 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
         exploredPct: v.exploredPct,
         explored: v.explored,
         blessings: v.blessings,
-        mini: minimap(ctx),
+        mini: minimap(ctx, reuse),
         quick: ctx.state.quick,
         quickHint: t(vi.adventure.engage.quickHint, { pct: pct(ENGAGEMENT.quickWin.share) }),
         menuOpen: ctx.state.hudMenu,
@@ -80,7 +75,7 @@ export function renderExplore(ctx: ViewCtx): HTMLElement | null {
         pick: (id) => ctx.hudMenu.pick(id),
       },
     ),
-    ctx.state.showMap ? el('div', { class: 'adventure-explore__map' }, el('b', { text: v.explored }), minimap(ctx)) : null,
+    ctx.state.showMap ? el('div', { class: 'adventure-explore__map' }, el('b', { text: v.explored }), minimap(ctx, reuse)) : null,
     lore ? el('div', { class: 'adventure-explore__event' }, el('b', { text: lore.title }), el('p', { text: lore.text })) : null,
     v.tip
       ? el(

@@ -45,3 +45,5 @@ Art bản đồ v2 (decision 045, GĐ14): `scene/mapKit.ts` (thuần) chọn ả
 Map Builder (decision 047): `maps.json` → `spawns[]` (điểm tới có tên), `exits[].arrive` / `oneWay`, `scenery[]` (asset trang trí đặt tay, thư viện `content/adventure/scenery.json`). `logic/scenery.ts` giải chỗ đứng / ô chặn / độ mờ (thuần); `maps.ts` `blockedTiles` tính chân asset là ô chặn, `mapProblems` báo asset lạ và vật nằm dưới chân asset; `scene/mapScenery.ts` vẽ (normal dưới đất, occluder sắp theo chân, foreground / cover phía trên, cover mờ khi đội tới gần). Admin: Quản lý map, Mạng map, Map Editor, Thư viện asset (`tools/admin/README.md`).
 
 **Battle arenas:** `zones.json` → `arena {normal, boss, maps?}` is the picture behind a battle and its reward board (`logic/arena.ts`); without it, and on the walk, the zone card, the summary, the zone `backdrop` is used.
+
+Trong phiên duyệt dev, reviewMinimap.ts dùng lại các ô của bản đồ nhỏ và bản mở rộng sau khi cập nhật giao diện. Mỗi khung bản đồ giữ riêng các ô và vị trí đội. Dữ liệu vẫn lấy từ minimapVm và minimapRects.
