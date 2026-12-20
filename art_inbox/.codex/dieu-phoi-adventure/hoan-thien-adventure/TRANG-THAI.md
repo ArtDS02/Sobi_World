@@ -511,8 +511,9 @@
 - 20/12 19:44 · Từ mốc 553c2151. Kiểm SHA đạt. Trong phiên duyệt dev, hoãn 87 MiB ảnh dự phòng Farm, dừng dựng lại HUD ẩn, dùng lại ô bản đồ nhỏ. Đã đối chiếu cả bản mở rộng trên 41 map và vào Farm hai lượt đủ 87 ảnh. Chờ đo N13–N14. Hồ sơ dot-codex-20261220-14. Mốc trước 553c2151.
 - 20/12 19:52 · Đã kiểm 164 góc nhìn, 38.330 lần loại ảnh đều ngoài khung, sai số màu tối đa 1 như khi vẽ đối chứng. Khớp 21.532.493 giá trị alpha trên 41 map. Chưa chốt N13–N14, số liệu tại dot-codex-20261220-14. Mốc trước 7a93fc78.
 - 20/12 21:14 · Từ 553c2151, mã 7a93fc78 và 696cf465. Đạt 23/41 trên RTX 3050, N13 Edge 37/41, N14 Electron 25/41. 13/20 map hết cờ, 7 cũ và 11 mới còn 26 mẫu trượt. Đo lại trùng MajorGC tại Đường Hầm Cổ và Lõi Rừng. Trong phép đo riêng 20 map, đỉnh MajorGC khi chơi giảm trên cả hai môi trường, đỉnh khi vào map tăng lên 174,5 và 205,3 ms. 246 lần rời map đều còn 0 texture. Chưa chốt N13–N14. Xem dot-codex-20261220-14/NGHIEM-THU.md và summary.json. Giữ cờ dev, không push. Mốc trước 696cf465.
+- 20/12 21:34 · Đợt 15 từ 701bcfac, duyệt 41 map sau cờ dev. Đội thử lấy giữa dải cấp chơi được. SP mô phỏng theo chuỗi boss tiên quyết. Đang đo cân bằng và hiệu năng 18 map tại dot-codex-20261220-15. Không push. Mốc trước 701bcfac.
 ## SHA-256
-7c2c902ec6b1fa87c73119cc2a5b01abfaae88e3e4a984952edfc6023c3ac876  so-trang-thai.json
+8587d92b4159fc84be9266e446b92e49068bd2472e6ad2d1999d862da730071c  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

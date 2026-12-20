@@ -53,6 +53,9 @@ describe('Adventure review worlds', () => {
     const { engage } = await import('../../src/areas/adventure/logic/actions/run');
     const { parseWorldSave } = await import('../../src/app/saveCodec');
     const { trialPlatform } = await import('../../src/app/devAdventureTrial');
+    const { trialProgress } = await import('../../src/areas/adventure/logic/trialProgress');
+    expect(trialProgress('zone_coast').cleared).toEqual({ zone_forest: 1, zone_mountain: 1 });
+    expect(trialProgress('zone_turtle').cleared).toEqual({ zone_forest: 1, zone_mountain: 1, zone_coast: 1 });
     const { phaseArt } = await import('../../src/areas/adventure/ui/motionProfiles');
     expect([MAP_LIST.length, ENEMY_LIST.length, ZONE_LIST.length]).toEqual([41, 69, 8]);
     expect(contentProblems()).toEqual([]);
@@ -66,6 +69,9 @@ describe('Adventure review worlds', () => {
       const result = parseWorldSave(JSON.stringify(restored.save));
       if (!result.ok || result.repairedAreas) throw new Error(map.id);
       const world = result.save;
+      if (map.zoneId === 'zone_sleepless' || map.zoneId === 'zone_darklamp') {
+        expect(Object.values(adventureOf(world).fighters).map(f => f.level)).toEqual([29, 29, 29]);
+      }
       expect(adventureOf(world).run?.mapId).toBe(map.id);
       const open = reachableTiles(map, map.spawn, new Set(map.gates.map(g => g.id)));
       const initial = reachableTiles(map, map.spawn);

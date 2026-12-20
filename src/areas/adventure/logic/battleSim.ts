@@ -13,6 +13,7 @@ import { allyInit, rarityMultiplier, uniqueSkills, withPrep } from './fighters';
 import { foeOrder, optionalFoe, withClass } from './foes';
 import type { Fighter, RunMember } from './state';
 import { classLoadout, nodeLevel, stepCost, whyNotStep } from './tree';
+import { trialProgress } from './trialProgress';
 
 export const GEAR_TIERS = ['none', 'common', 'uncommon', 'rare', 'epic'] as const;
 export type GearTier = (typeof GEAR_TIERS)[number];
@@ -128,7 +129,7 @@ function count(into: Record<string, number>, key: string) {
 export function simulateRuns(input: SimInput): SimResult {
   const zone = ZONES[input.zoneId];
   if (!zone) throw new Error(`unknown zone ${input.zoneId}`);
-  const zoneIndex = Object.keys(ZONES).indexOf(zone.id);
+  const priorBosses = Object.keys(trialProgress(zone.id).cleared).length;
   const gear = GEAR[input.gear];
   const reached = zone.maps.map(() => 0);
   let wins = 0;
@@ -140,7 +141,7 @@ export function simulateRuns(input: SimInput): SimResult {
   const reactions: Record<string, number> = {};
   for (let s = 0; s < input.samples; s += 1) {
     const rng = mulberry32(hashSeed('sim', input.seed, s));
-    const team = input.team.map((m, i) => simMember(m, i, input.level, gear, input.prep ?? [], AB.sp.bossFirstClear * zoneIndex));
+    const team = input.team.map((m, i) => simMember(m, i, input.level, gear, input.prep ?? [], AB.sp.bossFirstClear * priorBosses));
     let alive = true;
     for (let mi = 0; mi < zone.maps.length && alive; mi += 1) {
       reached[mi]! += 1;

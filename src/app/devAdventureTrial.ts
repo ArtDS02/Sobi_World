@@ -4,6 +4,7 @@ import { startRun } from '../areas/adventure/logic/actions/start';
 import { MAPS, ZONES } from '../areas/adventure/logic/config/content';
 import { newFighter } from '../areas/adventure/logic/fighters';
 import { adventureOf, withAdventure } from '../areas/adventure/logic/save/lens';
+import { trialProgress } from '../areas/adventure/logic/trialProgress';
 import type { RosterEntry } from '../core/area-registry/registry';
 import { mulberry32 } from '../core/rng';
 import type { Platform } from '../platform';
@@ -35,15 +36,9 @@ export function trialWorld(mapId: string, now: number) {
   }, ctx);
   const roster = [member('knight', 'ADVENTURE'), member('sunflower', 'MEADOW'), member('hedgehog', 'WILD')];
   const keys = roster.map(r => r.key);
-  const level = Math.round((zone.levels[0] + zone.levels[1]) / 2);
+  const { level, cleared } = trialProgress(zone.id);
   const loadout = { weapon: 'item_equip_iron_sword', armor: 'item_equip_bark_armor', charm: 'item_equip_wind_feather' };
   const fighters = Object.fromEntries(keys.map(key => [key, { ...newFighter(now), level, loadout }]));
-  const cleared: Record<string, number> = {};
-  let prior = zone.requiresCleared;
-  while (prior && !cleared[prior]) {
-    cleared[prior] = 1;
-    prior = ZONES[prior]!.requiresCleared;
-  }
   const ready = withAdventure(world, {
     ...adventureOf(world), fighters, cleared, activePortals: [mapId], starterClaimed: true,
   });
