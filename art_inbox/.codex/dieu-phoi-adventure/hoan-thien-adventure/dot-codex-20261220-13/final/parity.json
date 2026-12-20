@@ -1,0 +1,412 @@
+[
+ {
+  "id": "map_forest_edge",
+  "images": 342,
+  "quads": 1710,
+  "mismatches": 0,
+  "water": 610,
+  "tinted": 615,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_forest_deep",
+  "images": 958,
+  "quads": 4790,
+  "mismatches": 0,
+  "water": 590,
+  "tinted": 595,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_forest_heart",
+  "images": 169,
+  "quads": 845,
+  "mismatches": 0,
+  "water": 0,
+  "tinted": 60,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_mountain_foot",
+  "images": 667,
+  "quads": 3335,
+  "mismatches": 0,
+  "water": 2075,
+  "tinted": 2190,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_mountain_mine",
+  "images": 275,
+  "quads": 1375,
+  "mismatches": 0,
+  "water": 265,
+  "tinted": 330,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_mountain_peak",
+  "images": 232,
+  "quads": 1160,
+  "mismatches": 0,
+  "water": 260,
+  "tinted": 310,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_ruins_gate",
+  "images": 218,
+  "quads": 1090,
+  "mismatches": 0,
+  "water": 0,
+  "tinted": 60,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_ruins_hall",
+  "images": 214,
+  "quads": 1070,
+  "mismatches": 0,
+  "water": 0,
+  "tinted": 65,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_ruins_sanctum",
+  "images": 166,
+  "quads": 830,
+  "mismatches": 0,
+  "water": 0,
+  "tinted": 50,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_forest_hollow",
+  "images": 382,
+  "quads": 1895,
+  "mismatches": 0,
+  "water": 665,
+  "tinted": 690,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_forest_falls",
+  "images": 370,
+  "quads": 1835,
+  "mismatches": 0,
+  "water": 625,
+  "tinted": 650,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_forest_marsh",
+  "images": 556,
+  "quads": 2765,
+  "mismatches": 0,
+  "water": 1580,
+  "tinted": 1680,
+  "faded": 15,
+  "rotated": 110
+ },
+ {
+  "id": "map_mountain_pass",
+  "images": 444,
+  "quads": 2205,
+  "mismatches": 0,
+  "water": 940,
+  "tinted": 1030,
+  "faded": 15,
+  "rotated": 110
+ },
+ {
+  "id": "map_mountain_tunnels",
+  "images": 263,
+  "quads": 1300,
+  "mismatches": 0,
+  "water": 140,
+  "tinted": 225,
+  "faded": 20,
+  "rotated": 110
+ },
+ {
+  "id": "map_ruins_crypt",
+  "images": 245,
+  "quads": 1210,
+  "mismatches": 0,
+  "water": 0,
+  "tinted": 95,
+  "faded": 15,
+  "rotated": 110
+ },
+ {
+  "id": "map_coast_beach",
+  "images": 586,
+  "quads": 2930,
+  "mismatches": 0,
+  "water": 1790,
+  "tinted": 1855,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_coast_reef",
+  "images": 1124,
+  "quads": 5605,
+  "mismatches": 0,
+  "water": 4550,
+  "tinted": 4635,
+  "faded": 15,
+  "rotated": 110
+ },
+ {
+  "id": "map_coast_cove",
+  "images": 788,
+  "quads": 3940,
+  "mismatches": 0,
+  "water": 2830,
+  "tinted": 2885,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_coast_sunken",
+  "images": 658,
+  "quads": 3290,
+  "mismatches": 0,
+  "water": 2150,
+  "tinted": 2175,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_coast_whirl",
+  "images": 418,
+  "quads": 2075,
+  "mismatches": 0,
+  "water": 930,
+  "tinted": 955,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_ruins_workshop",
+  "images": 392,
+  "quads": 1945,
+  "mismatches": 0,
+  "water": 780,
+  "tinted": 805,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_darklamp_clock",
+  "images": 372,
+  "quads": 1860,
+  "mismatches": 0,
+  "water": 665,
+  "tinted": 670,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_darklamp_fountain",
+  "images": 323,
+  "quads": 1615,
+  "mismatches": 0,
+  "water": 445,
+  "tinted": 450,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_darklamp_citadel",
+  "images": 259,
+  "quads": 1295,
+  "mismatches": 0,
+  "water": 450,
+  "tinted": 460,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_darklamp_library",
+  "images": 933,
+  "quads": 4650,
+  "mismatches": 0,
+  "water": 3545,
+  "tinted": 3570,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_darklamp_lighthouse",
+  "images": 1028,
+  "quads": 5125,
+  "mismatches": 0,
+  "water": 4180,
+  "tinted": 4205,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_sleepless_gate",
+  "images": 462,
+  "quads": 2310,
+  "mismatches": 0,
+  "water": 1155,
+  "tinted": 1160,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_sleepless_loom",
+  "images": 424,
+  "quads": 2120,
+  "mismatches": 0,
+  "water": 1140,
+  "tinted": 1145,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_sleepless_hill",
+  "images": 302,
+  "quads": 1510,
+  "mismatches": 0,
+  "water": 705,
+  "tinted": 715,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_sleepless_village",
+  "images": 934,
+  "quads": 4655,
+  "mismatches": 0,
+  "water": 3645,
+  "tinted": 3675,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_sleepless_shade",
+  "images": 432,
+  "quads": 2145,
+  "mismatches": 0,
+  "water": 985,
+  "tinted": 1010,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_storm_landing",
+  "images": 634,
+  "quads": 3170,
+  "mismatches": 0,
+  "water": 2240,
+  "tinted": 2250,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_storm_isles",
+  "images": 1234,
+  "quads": 6170,
+  "mismatches": 0,
+  "water": 5445,
+  "tinted": 5450,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_storm_eyrie",
+  "images": 445,
+  "quads": 2225,
+  "mismatches": 0,
+  "water": 1530,
+  "tinted": 1540,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_storm_nest",
+  "images": 1403,
+  "quads": 7000,
+  "mismatches": 0,
+  "water": 6170,
+  "tinted": 6195,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_storm_rods",
+  "images": 1413,
+  "quads": 7050,
+  "mismatches": 0,
+  "water": 6170,
+  "tinted": 6195,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_turtle_shore",
+  "images": 621,
+  "quads": 3105,
+  "mismatches": 0,
+  "water": 2115,
+  "tinted": 2120,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_turtle_ridge",
+  "images": 503,
+  "quads": 2515,
+  "mismatches": 0,
+  "water": 1450,
+  "tinted": 1455,
+  "faded": 0,
+  "rotated": 110
+ },
+ {
+  "id": "map_turtle_crown",
+  "images": 595,
+  "quads": 2975,
+  "mismatches": 0,
+  "water": 2280,
+  "tinted": 2290,
+  "faded": 5,
+  "rotated": 110
+ },
+ {
+  "id": "map_turtle_fossil",
+  "images": 303,
+  "quads": 1500,
+  "mismatches": 0,
+  "water": 330,
+  "tinted": 355,
+  "faded": 10,
+  "rotated": 110
+ },
+ {
+  "id": "map_turtle_slide",
+  "images": 259,
+  "quads": 1280,
+  "mismatches": 0,
+  "water": 125,
+  "tinted": 150,
+  "faded": 10,
+  "rotated": 110
+ }
+]

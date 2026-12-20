@@ -23,8 +23,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.933, Cầu chính 0.832 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 32 điểm × 5 phiên · khung Phaser chậm nhất 12.8 / 8.7 / 12.5 / 10.3 / 13.1 ms · FPS thấp nhất 146 / 149 / 147 / 144 / 144 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 32 điểm × 5 phiên · khung Phaser chậm nhất 7.6 / 8.3 / 8 / 8.6 / 9.1 ms · FPS thấp nhất 153 / 146 / 147 / 142 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 32 điểm × 5 phiên · khung Phaser chậm nhất 9.2 / 9 / 17.6 / 10 / 16.4 ms · FPS thấp nhất 150 / 151 / 133 / 145 / 132 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 32 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 23 / 11.7 / 10.2 / 9 ms · FPS thấp nhất 147 / 63 / 140 / 144 / 150 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 130–211 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 244 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -238,7 +238,9 @@
       "name": "Rừng Sâu",
       "zone": "Rừng",
       "draft": false,
-      "notes": [],
+      "notes": [
+        "Đo khung Phaser · chest_f2_boulder · mở · ô (8, 28) · Edge · 45.9 ms · tối thiểu 100 FPS. Xem N13 và N14."
+      ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
         "13 vật · 12 nhóm · lệch nhiều nhất 0.3 ô",
@@ -252,8 +254,8 @@
         "32 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.893, Xuất phát 0.889, Cầu chính 0.916 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 9.1 / 9.1 / 10.9 / 8.7 / 9.3 ms · FPS thấp nhất 152 / 147 / 149 / 147 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 9.1 / 9.7 / 9 / 10.8 / 9 ms · FPS thấp nhất 150 / 147 / 142 / 144 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 9.5 / 10.2 / 11.2 / 13.3 / 45.9 ms · FPS thấp nhất 149 / 148 / 144 / 147 / 100 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 9.9 / 24.1 / 13.3 / 11 / 14.4 ms · FPS thấp nhất 147 / 62 / 137 / 144 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 319–492 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 346 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -268,8 +270,7 @@
       "draft": false,
       "notes": [
         "Cổ phụ sát 4 ô và mép đông lấn tâm hàng 25.",
-        "So khớp lưới · 0 ô chặn thêm, 5 ô bổ sung mặt đi, 4 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · Chỗ rậm 6 · ô (34, 24) · Electron · 39 ms. Xem N13 và N14."
+        "So khớp lưới · 0 ô chặn thêm, 5 ô bổ sung mặt đi, 4 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -284,8 +285,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.832, Xuất phát 0.812 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 32 điểm × 5 phiên · khung Phaser chậm nhất 8.5 / 8.4 / 8.8 / 8.5 / 9.7 ms · FPS thấp nhất 155 / 149 / 147 / 149 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 32 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 8.1 / 8.7 / 39 / 8.9 ms · FPS thấp nhất 150 / 149 / 147 / 108 / 147 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 32 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 8.8 / 10.3 / 9.5 / 9.3 ms · FPS thấp nhất 150 / 152 / 147 / 149 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 32 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 22.2 / 11.5 / 11.7 / 20.3 ms · FPS thấp nhất 147 / 62 / 138 / 143 / 64 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 93–131 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 73 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -350,8 +351,7 @@
         "Kiểm cổ hẹp dưới 4,5 ô · 4,478 ô phía nam",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "Xem đoạn sàn đá cạnh dòng dung nham và chỗ đặt cầu.",
-        "So khớp lưới · 3 ô chặn thêm, 11 ô bổ sung mặt đi, 12 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · cover_m1_a · ô (29, 33) · Electron · 45.7 ms. Xem N13 và N14."
+        "So khớp lưới · 3 ô chặn thêm, 11 ô bổ sung mặt đi, 12 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -366,8 +366,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.87, Xuất phát 0.837, Cầu chính 0.925 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 9 / 9.1 / 9.1 / 8.9 / 10.5 ms · FPS thấp nhất 152 / 147 / 148 / 145 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 9.4 / 9.1 / 45.7 / 21.1 / 9.1 ms · FPS thấp nhất 145 / 147 / 101 / 131 / 144 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 9 / 12.1 / 13.6 / 11.8 / 15.5 ms · FPS thấp nhất 149 / 147 / 146 / 146 / 135 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 9.1 / 20.7 / 10.2 / 11.8 / 21.6 ms · FPS thấp nhất 147 / 62 / 145 / 146 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 150–283 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 234 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -548,8 +548,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.875, Xuất phát 0.888, Cầu chính 0.884 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 7.7 / 10.2 / 8.3 / 8.2 / 8.2 ms · FPS thấp nhất 152 / 151 / 148 / 149 / 150 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 15.6 / 8.6 / 8.1 / 9.8 / 8.2 ms · FPS thấp nhất 139 / 147 / 145 / 145 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 8.6 / 9 / 14.7 / 22.2 ms · FPS thấp nhất 150 / 147 / 149 / 144 / 126 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 13 / 23.9 / 10.2 / 10.6 / 21.1 ms · FPS thấp nhất 143 / 62 / 147 / 139 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 139–371 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 144 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -593,7 +593,7 @@
         "1 vị trí cần xem chân · g_m3_f, g_m3_boss, g_m3_a",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "So khớp lưới · 2 ô chặn thêm, 12 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn.",
-        "Đo khung Phaser · chest_m3_boss · đóng · ô (42, 13) · Electron · 46.5 ms. Xem N13 và N14."
+        "Đo khung Phaser · chest_m3_hidden · mở · ô (7, 1) · Electron · 107.2 ms · tối thiểu 59 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -608,8 +608,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.842, Xuất phát 0.773, Cầu chính 0.817 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 31 điểm × 5 phiên · khung Phaser chậm nhất 8.5 / 8.4 / 8.1 / 9.1 / 8.5 ms · FPS thấp nhất 154 / 150 / 152 / 148 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 31 điểm × 5 phiên · khung Phaser chậm nhất 8.5 / 9.3 / 8.1 / 46.5 / 8 ms · FPS thấp nhất 148 / 146 / 146 / 100 / 147 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 31 điểm × 5 phiên · khung Phaser chậm nhất 8.5 / 8.4 / 10.1 / 9.4 / 14.5 ms · FPS thấp nhất 152 / 148 / 147 / 137 / 134 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 31 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 107.2 / 16.9 / 10.4 / 22.4 ms · FPS thấp nhất 149 / 59 / 136 / 143 / 62 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 95–192 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 114 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -715,8 +715,7 @@
       "draft": false,
       "notes": [
         "y24,5 lối tây 1,39 ô. U7-3 rộng 3,54, lệch 1,66",
-        "So khớp lưới · 2 ô chặn thêm, 4 ô bổ sung mặt đi, 10 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn.",
-        "Đo khung Phaser · Tượng cổ · ô (35, 9) · Edge · 80 ms. Xem N13 và N14."
+        "So khớp lưới · 2 ô chặn thêm, 4 ô bổ sung mặt đi, 10 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -731,8 +730,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.851, Xuất phát 0.887 · ngưỡng AUC 0,65",
-        "Chưa đạt · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 9.1 / 8.5 / 9.3 / 80 / 9.1 ms · FPS thấp nhất 152 / 151 / 149 / 78 / 152 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 36.1 / 9.8 / 51.6 / 8.5 / 9.9 ms · FPS thấp nhất 107 / 147 / 94 / 147 / 144 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 8.6 / 10.1 / 9.2 / 9.9 / 10.1 ms · FPS thấp nhất 150 / 145 / 147 / 144 / 143 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 9 / 21.9 / 10.1 / 9.9 / 21.4 ms · FPS thấp nhất 149 / 62 / 146 / 136 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 152–568 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 187 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -878,8 +877,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "5 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.839, Xuất phát 0.768 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.9 / 12 / 8.8 / 8 / 9.8 ms · FPS thấp nhất 153 / 145 / 150 / 149 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.7 / 9.7 / 9.5 / 8.8 / 9.3 ms · FPS thấp nhất 149 / 147 / 148 / 145 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 9.2 / 8.5 / 11 / 10.6 / 9.5 ms · FPS thấp nhất 149 / 150 / 147 / 140 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.3 / 21.7 / 16.7 / 11 / 22.5 ms · FPS thấp nhất 149 / 62 / 116 / 144 / 64 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 166–278 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 154 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -911,7 +910,7 @@
       "notes": [
         "Lô thử 0/3 < 2/3",
         "So khớp lưới · 0 ô chặn thêm, 0 ô bổ sung mặt đi, 35 ô nền hoặc cầu hiện hữu, 2 ô đã bị vật chặn.",
-        "Đo khung Phaser · Chỗ rậm 3 · ô (22, 8) · Electron · 36.7 ms. Xem N13 và N14."
+        "Đo khung Phaser · Chỗ rậm 2 · ô (36, 10) · Edge · 186.9 ms · tối thiểu 45 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -926,8 +925,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.742, Xuất phát 0.713 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 28 điểm × 5 phiên · khung Phaser chậm nhất 7.6 / 9.8 / 7.8 / 8.3 / 8.2 ms · FPS thấp nhất 154 / 148 / 151 / 149 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 28 điểm × 5 phiên · khung Phaser chậm nhất 36.7 / 8.8 / 8.1 / 8 / 7.9 ms · FPS thấp nhất 110 / 142 / 147 / 148 / 144 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 28 điểm × 5 phiên · khung Phaser chậm nhất 7.7 / 9.3 / 9.9 / 186.9 / 11.3 ms · FPS thấp nhất 149 / 151 / 146 / 45 / 145 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 28 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 27.4 / 9.2 / 9.6 / 21.7 ms · FPS thấp nhất 147 / 62 / 144 / 144 / 63 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 101–197 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 83 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -1151,7 +1150,7 @@
         "4 vị trí cần xem chân · g_n1_f, g_n1_h, g_n1_j",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "So khớp lưới · 63 ô chặn thêm, 51 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 4 ô đã bị vật chặn.",
-        "Đo khung Phaser · chest_n1_glade · đóng · ô (40, 5) · Electron · 31.4 ms. Xem N13 và N14."
+        "Đo khung Phaser · Chỗ rậm 4 · ô (53, 6) · Electron · 29.5 ms · tối thiểu 119 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -1166,8 +1165,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.877, Cầu chính 0.725 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 9.7 / 9.5 / 11.4 / 10.1 ms · FPS thấp nhất 151 / 149 / 150 / 145 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 31.4 / 8 / 9.1 / 9.4 / 8.9 ms · FPS thấp nhất 116 / 147 / 148 / 144 / 141 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 12.2 / 13.6 / 13.2 / 9.9 ms · FPS thấp nhất 149 / 149 / 138 / 135 / 142 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 29.5 / 22.1 / 9.4 / 9.9 / 21.6 ms · FPS thấp nhất 119 / 62 / 142 / 145 / 62 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 142–315 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 152 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -1934,7 +1933,7 @@
       "notes": [
         "Suối nam lấn cột 41, chéo cổng 4,406 ô.",
         "So khớp lưới · 10 ô chặn thêm, 11 ô bổ sung mặt đi, 9 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · Gốc cây cổ · ô (27, 34) · Edge · 60.1 ms. Xem N13 và N14."
+        "Đo khung Phaser · exit_n2_east · đóng · ô (70, 28) · Edge · 203.6 ms · tối thiểu 43 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -1949,8 +1948,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.909, Xuất phát 0.899, Cầu chính 0.867 · ngưỡng AUC 0,65",
-        "Chưa đạt · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 60.1 / 8 / 7.9 / 7.9 / 8 ms · FPS thấp nhất 87 / 149 / 148 / 149 / 148 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 8 / 8.3 / 8.2 / 7.9 / 7.9 ms · FPS thấp nhất 146 / 148 / 144 / 146 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 64.8 / 203.6 / 14.2 / 17.6 / 18.3 ms · FPS thấp nhất 84 / 43 / 138 / 130 / 112 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 47.4 / 22.3 / 9.3 / 10.3 / 20.2 ms · FPS thấp nhất 100 / 62 / 145 / 148 / 63 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 150–532 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 424 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -2136,7 +2135,8 @@
       "draft": false,
       "notes": [
         "x42 nam hồ 3,48 ô. U7-3 còn 4,37",
-        "So khớp lưới · 2 ô chặn thêm, 1 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
+        "So khớp lưới · 2 ô chặn thêm, 1 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
+        "Đo khung Phaser · cover_n3_a · ô (32, 13) · Electron · 91.2 ms · tối thiểu 69 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -2151,8 +2151,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.905, Cầu chính 0.949 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 8.7 / 8.1 / 8.2 / 10 ms · FPS thấp nhất 152 / 145 / 150 / 147 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 8.7 / 8.3 / 9 / 8 / 8.2 ms · FPS thấp nhất 146 / 148 / 145 / 147 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 8.7 / 11.5 / 11.2 / 13.2 / 10.3 ms · FPS thấp nhất 148 / 148 / 143 / 142 / 144 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 23.1 / 91.2 / 10.4 / 21.9 ms · FPS thấp nhất 147 / 62 / 69 / 146 / 62 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 201–359 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 183 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -2240,8 +2240,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.771, Xuất phát 0.688, Cầu chính 0.739 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.8 / 10.4 / 8.1 / 8.2 / 9.6 ms · FPS thấp nhất 153 / 147 / 148 / 150 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 8 / 8 / 8 / 8.3 ms · FPS thấp nhất 147 / 145 / 147 / 145 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 9.3 / 9.2 / 10.6 / 10.9 / 11.2 ms · FPS thấp nhất 150 / 148 / 147 / 143 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 9.2 / 22.7 / 9.3 / 9.5 / 21.6 ms · FPS thấp nhất 149 / 62 / 144 / 145 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 165–268 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 257 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -3281,7 +3281,7 @@
       "zone": "Núi",
       "draft": false,
       "notes": [
-        "Đo khung Phaser · puzzle_n5_gear · đóng · ô (50, 20) · Electron · 48.3 ms. Xem N13 và N14."
+        "Đo khung Phaser · exit_n5_east · đóng · ô (70, 25) · Electron · 77.4 ms · tối thiểu 77 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -3296,8 +3296,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.894, Xuất phát 0.807 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 9.1 / 8.6 / 9.6 / 8.6 / 8.3 ms · FPS thấp nhất 152 / 149 / 150 / 148 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 44.4 / 8.2 / 48.3 / 9.4 / 47.1 ms · FPS thấp nhất 105 / 146 / 98 / 147 / 98 · 3 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 8.5 / 14.4 / 13.5 / 9.8 / 9.6 ms · FPS thấp nhất 149 / 132 / 143 / 142 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 8.7 / 26.9 / 10.9 / 77.4 / 52.2 ms · FPS thấp nhất 146 / 62 / 146 / 77 / 63 · 3 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 176–649 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 201 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -3316,7 +3316,7 @@
         "Kiểm cổ hẹp dưới 4,5 ô · 4,405 ô",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "So khớp lưới · 78 ô chặn thêm, 25 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · exit_n6_north · đóng · ô (31, 1) · Edge · 119.3 ms. Xem N13 và N14."
+        "Đo khung Phaser · Dịch chuyển · mở · ô (2, 19) · Edge · 348.2 ms · tối thiểu 22 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -3331,8 +3331,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.91, Xuất phát 0.871 · ngưỡng AUC 0,65",
-        "Chưa đạt · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 8.8 / 11.6 / 10.2 / 9.4 / 119.3 ms · FPS thấp nhất 155 / 143 / 144 / 150 / 60 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 9.1 / 8 / 8.6 / 8.7 / 8.7 ms · FPS thấp nhất 147 / 150 / 145 / 146 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 9.8 / 348.2 / 10.7 / 17.3 / 9.7 ms · FPS thấp nhất 149 / 22 / 147 / 142 / 147 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 49.5 / 22.7 / 9.9 / 10 / 21.9 ms · FPS thấp nhất 92 / 63 / 145 / 145 / 63 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 150–222 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 208 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -3964,7 +3964,7 @@
       "notes": [
         "Mép đông hàng 12 thiếu nước. Cát lặp, dốc cam, lấn tâm (7,1). Ao và nam đã rộng.",
         "So khớp lưới · 4 ô chặn thêm, 7 ô bổ sung mặt đi, 6 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · exit_n7_dock · mở · ô (70, 31) · Electron · 42.2 ms. Xem N13 và N14."
+        "Đo khung Phaser · Chỗ rậm 3 · ô (41, 14) · Edge · 125.9 ms · tối thiểu 60 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -3979,8 +3979,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.9, Xuất phát 0.945 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 33 điểm × 5 phiên · khung Phaser chậm nhất 15.2 / 8.5 / 9.1 / 8.8 / 8.6 ms · FPS thấp nhất 143 / 150 / 147 / 148 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 33 điểm × 5 phiên · khung Phaser chậm nhất 9.6 / 7.9 / 42.2 / 10.1 / 40.2 ms · FPS thấp nhất 148 / 148 / 106 / 147 / 106 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 33 điểm × 5 phiên · khung Phaser chậm nhất 11.6 / 15.5 / 12.8 / 10.2 / 125.9 ms · FPS thấp nhất 144 / 142 / 145 / 141 / 60 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 33 điểm × 5 phiên · khung Phaser chậm nhất 8.3 / 29.3 / 10.6 / 15.1 / 22.3 ms · FPS thấp nhất 148 / 62 / 148 / 124 / 62 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 202–304 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 290 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -4146,8 +4146,7 @@
       "draft": false,
       "notes": [
         "Đối chiếu cụm sàn gỗ lớn và khoảng đi quanh rạn.",
-        "So khớp lưới · 1 ô chặn thêm, 4 ô bổ sung mặt đi, 8 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · exit_n8_south · đóng · ô (37, 38) · Electron · 45.3 ms. Xem N13 và N14."
+        "So khớp lưới · 1 ô chặn thêm, 4 ô bổ sung mặt đi, 8 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -4162,8 +4161,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.725, Xuất phát 0.708, Cầu chính 0.687 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 33 điểm × 5 phiên · khung Phaser chậm nhất 8.6 / 16.8 / 8.2 / 8.6 / 8.2 ms · FPS thấp nhất 149 / 132 / 150 / 149 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 33 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 45.3 / 8.1 / 8.6 / 8.1 ms · FPS thấp nhất 147 / 102 / 144 / 145 / 146 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 33 điểm × 5 phiên · khung Phaser chậm nhất 8.5 / 9.2 / 10.3 / 11.6 / 9.6 ms · FPS thấp nhất 148 / 149 / 148 / 143 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 33 điểm × 5 phiên · khung Phaser chậm nhất 9.8 / 22 / 14.9 / 11.9 / 21.3 ms · FPS thấp nhất 145 / 62 / 143 / 140 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 207–262 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 262 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -4266,7 +4265,7 @@
         "Khu ẩn đã thông, hõm hầm lệch, giữ lượt cuối",
         "Soát chân sát mép nước ở giữa vịnh.",
         "So khớp lưới · 2 ô chặn thêm, 6 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · Sau vật lớn · ô (56, 15) · Edge · 92.9 ms. Xem N13 và N14."
+        "Đo khung Phaser · cover_c3_a · ô (5, 4) · Electron · 66.9 ms · tối thiểu 77 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -4281,8 +4280,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.886, Xuất phát 0.885 · ngưỡng AUC 0,65",
-        "Chưa đạt · Edge · 29 điểm × 5 phiên · khung Phaser chậm nhất 92.9 / 75.1 / 8.6 / 9 / 9.3 ms · FPS thấp nhất 73 / 82 / 149 / 147 / 148 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 29 điểm × 5 phiên · khung Phaser chậm nhất 42.4 / 8.1 / 44.1 / 8.6 / 8.2 ms · FPS thấp nhất 102 / 148 / 102 / 141 / 144 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 29 điểm × 5 phiên · khung Phaser chậm nhất 7.8 / 9.4 / 9.7 / 11.6 / 13 ms · FPS thấp nhất 151 / 149 / 145 / 148 / 134 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 29 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 66.9 / 9.5 / 14 / 54.5 ms · FPS thấp nhất 148 / 62 / 147 / 139 / 63 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 147–337 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 225 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -4373,7 +4372,8 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 4 ô chặn thêm, 5 ô bổ sung mặt đi, 23 ô nền hoặc cầu hiện hữu, 3 ô đã bị vật chặn."
+        "So khớp lưới · 4 ô chặn thêm, 5 ô bổ sung mặt đi, 23 ô nền hoặc cầu hiện hữu, 3 ô đã bị vật chặn.",
+        "Đo khung Phaser · chest_l1_hidden · mở · ô (20, 31) · Electron · 26.3 ms · tối thiểu 64 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -4388,8 +4388,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "4 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.918, Xuất phát 0.903, Cầu chính 0.93 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 39 điểm × 5 phiên · khung Phaser chậm nhất 8 / 9.7 / 8.5 / 8.5 / 7.9 ms · FPS thấp nhất 151 / 147 / 149 / 148 / 149 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 39 điểm × 5 phiên · khung Phaser chậm nhất 13.4 / 8.1 / 8 / 8 / 8.3 ms · FPS thấp nhất 147 / 145 / 148 / 147 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 39 điểm × 5 phiên · khung Phaser chậm nhất 7.7 / 11.2 / 16.6 / 11.1 / 10 ms · FPS thấp nhất 150 / 146 / 133 / 142 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 39 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 26.3 / 8.9 / 10.1 / 21.9 ms · FPS thấp nhất 147 / 62 / 145 / 144 / 61 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 200–305 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 182 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -4625,8 +4625,7 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 1 ô chặn thêm, 5 ô bổ sung mặt đi, 14 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn.",
-        "Đo khung Phaser · Chỗ rậm 6 · ô (32, 15) · Edge · 71.9 ms. Xem N13 và N14."
+        "So khớp lưới · 1 ô chặn thêm, 5 ô bổ sung mặt đi, 14 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -4641,8 +4640,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.93, Xuất phát 0.929, Cầu chính 0.9 · ngưỡng AUC 0,65",
-        "Chưa đạt · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 13 / 17.3 / 71.9 / 9.3 / 8.5 ms · FPS thấp nhất 138 / 136 / 78 / 146 / 147 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 8.9 / 8.1 / 8.9 / 8.2 / 8 ms · FPS thấp nhất 146 / 144 / 144 / 148 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 9 / 9.3 / 9.6 / 15 / 10.8 ms · FPS thấp nhất 149 / 150 / 146 / 133 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 11.8 / 21.2 / 9.8 / 10.2 / 21.5 ms · FPS thấp nhất 138 / 62 / 147 / 144 / 64 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 182–243 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 229 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -4833,8 +4832,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.92, Xuất phát 0.892, Cầu chính 0.89 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 25 điểm × 5 phiên · khung Phaser chậm nhất 7.8 / 7.8 / 9.2 / 8.2 / 7.9 ms · FPS thấp nhất 153 / 150 / 149 / 147 / 150 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 25 điểm × 5 phiên · khung Phaser chậm nhất 8.9 / 8 / 8.1 / 8 / 8.1 ms · FPS thấp nhất 149 / 148 / 148 / 147 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 25 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 8.6 / 9.4 / 11.2 / 9.3 ms · FPS thấp nhất 149 / 151 / 141 / 138 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 25 điểm × 5 phiên · khung Phaser chậm nhất 8.3 / 21.3 / 8.9 / 10 / 20.5 ms · FPS thấp nhất 146 / 62 / 147 / 146 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 110–260 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 91 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -4945,7 +4944,8 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 5 ô chặn thêm, 2 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
+        "So khớp lưới · 5 ô chặn thêm, 2 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
+        "Đo khung Phaser · Chỗ rậm 1 · ô (67, 7) · Edge · 25.1 ms · tối thiểu 107 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -4960,8 +4960,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.965, Cầu chính 0.873 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 9.2 / 15.3 / 10.3 / 8.3 / 8.9 ms · FPS thấp nhất 152 / 142 / 144 / 148 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 12.1 / 8.8 / 9.8 / 9 ms · FPS thấp nhất 147 / 143 / 147 / 146 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 35 điểm × 5 phiên · khung Phaser chậm nhất 10.9 / 10.1 / 25.1 / 13.6 / 12.5 ms · FPS thấp nhất 139 / 149 / 107 / 134 / 147 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 35 điểm × 5 phiên · khung Phaser chậm nhất 9.2 / 23.6 / 10.9 / 11.1 / 22.5 ms · FPS thấp nhất 148 / 62 / 145 / 145 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 194–284 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 213 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -5037,7 +5037,8 @@
       "draft": false,
       "notes": [
         "Bậc sát chuẩn",
-        "So khớp lưới · 0 ô chặn thêm, 1 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
+        "So khớp lưới · 0 ô chặn thêm, 1 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
+        "Đo khung Phaser · Chỗ rậm 6 · ô (40, 11) · Edge · 57.9 ms · tối thiểu 85 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -5052,8 +5053,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.973, Xuất phát 0.984 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 28 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 8.3 / 10.1 / 7.9 / 8.1 ms · FPS thấp nhất 150 / 149 / 149 / 148 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 28 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 7.9 / 8.8 / 8 / 8.2 ms · FPS thấp nhất 146 / 147 / 146 / 147 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 28 điểm × 5 phiên · khung Phaser chậm nhất 9.2 / 9 / 25.5 / 12.7 / 57.9 ms · FPS thấp nhất 147 / 148 / 113 / 138 / 85 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 28 điểm × 5 phiên · khung Phaser chậm nhất 9.9 / 29.3 / 9.7 / 16.3 / 21.5 ms · FPS thấp nhất 147 / 62 / 143 / 126 / 63 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 193–271 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 227 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -5091,7 +5092,8 @@
         "Lô thử 0/3 < 2/3",
         "5 vị trí cần xem chân · g_c4_j, g_c4_elite, g_c4_b",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 54 ô chặn thêm, 48 ô bổ sung mặt đi, 90 ô nền hoặc cầu hiện hữu, 5 ô đã bị vật chặn."
+        "So khớp lưới · 54 ô chặn thêm, 48 ô bổ sung mặt đi, 90 ô nền hoặc cầu hiện hữu, 5 ô đã bị vật chặn.",
+        "Đo khung Phaser · Chỗ rậm 5 · ô (66, 24) · Electron · 35.1 ms · tối thiểu 67 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -5106,8 +5108,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.74, Xuất phát 0.794 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 29 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 8.1 / 8.2 / 8.5 / 8 ms · FPS thấp nhất 149 / 150 / 144 / 148 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 29 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 10.3 / 9.1 / 11.4 / 8.8 ms · FPS thấp nhất 148 / 145 / 146 / 146 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 29 điểm × 5 phiên · khung Phaser chậm nhất 9.6 / 9.8 / 11.5 / 11.8 / 9.9 ms · FPS thấp nhất 151 / 149 / 146 / 147 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 29 điểm × 5 phiên · khung Phaser chậm nhất 9.1 / 22.4 / 11.5 / 9.8 / 35.1 ms · FPS thấp nhất 147 / 62 / 143 / 143 / 63 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 213–324 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 307 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6370,8 +6372,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.98, Xuất phát 0.972, Cầu chính 0.977 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 30 điểm × 5 phiên · khung Phaser chậm nhất 11.5 / 8.4 / 8.2 / 8.2 / 7.9 ms · FPS thấp nhất 149 / 148 / 150 / 150 / 150 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 30 điểm × 5 phiên · khung Phaser chậm nhất 11.2 / 8.5 / 8.8 / 8.5 / 8.8 ms · FPS thấp nhất 146 / 145 / 148 / 147 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 30 điểm × 5 phiên · khung Phaser chậm nhất 8.5 / 10.6 / 17.8 / 12.7 / 18.1 ms · FPS thấp nhất 150 / 146 / 135 / 141 / 128 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 30 điểm × 5 phiên · khung Phaser chậm nhất 8 / 24.3 / 9.7 / 21.1 / 23.7 ms · FPS thấp nhất 149 / 62 / 146 / 139 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 180–433 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 185 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6397,8 +6399,7 @@
       "draft": false,
       "notes": [
         "Lô thử 0/3 < 2/3",
-        "So khớp lưới · 7 ô chặn thêm, 0 ô bổ sung mặt đi, 13 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · Chỗ rậm 7 · ô (66, 7) · Edge · 75.7 ms. Xem N13 và N14."
+        "So khớp lưới · 7 ô chặn thêm, 0 ô bổ sung mặt đi, 13 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -6413,8 +6414,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.964, Xuất phát 0.987, Cầu chính 0.988 · ngưỡng AUC 0,65",
-        "Chưa đạt · Edge · 30 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 75.7 / 8.3 / 8.4 / 8.3 ms · FPS thấp nhất 153 / 76 / 147 / 150 / 149 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 30 điểm × 5 phiên · khung Phaser chậm nhất 8 / 21.8 / 8.3 / 8.9 / 8.4 ms · FPS thấp nhất 149 / 123 / 147 / 147 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 30 điểm × 5 phiên · khung Phaser chậm nhất 7.8 / 14 / 10.2 / 11.3 / 11.2 ms · FPS thấp nhất 151 / 143 / 144 / 142 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 30 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 21.6 / 11.1 / 11.5 / 21.3 ms · FPS thấp nhất 150 / 63 / 140 / 144 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 189–294 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 210 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6540,7 +6541,8 @@
       "draft": false,
       "notes": [
         "Thung Lũng Không Ngủ |",
-        "So khớp lưới · 8 ô chặn thêm, 0 ô bổ sung mặt đi, 4 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
+        "So khớp lưới · 8 ô chặn thêm, 0 ô bổ sung mặt đi, 4 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn.",
+        "Đo khung Phaser · chest_v1_a · mở · ô (6, 24) · Electron · 28.2 ms · tối thiểu 63 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -6555,8 +6557,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.931, Xuất phát 0.909, Cầu chính 0.909 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 8.3 / 8.5 / 9.2 / 8.7 ms · FPS thấp nhất 153 / 148 / 146 / 149 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 9 / 8.8 / 8 / 8 / 9.2 ms · FPS thấp nhất 147 / 145 / 145 / 148 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 11.4 / 8.7 / 10.7 / 15.7 / 16.6 ms · FPS thấp nhất 146 / 149 / 147 / 137 / 138 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 8.9 / 28.2 / 9.7 / 23.6 / 21.4 ms · FPS thấp nhất 148 / 63 / 142 / 121 / 63 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 177–297 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 208 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6667,8 +6669,7 @@
       "draft": false,
       "notes": [
         "Thung Lũng Không Ngủ |",
-        "So khớp lưới · 0 ô chặn thêm, 0 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · Chỗ rậm 2 · ô (36, 13) · Edge · 39.8 ms. Xem N13 và N14."
+        "So khớp lưới · 0 ô chặn thêm, 0 ô bổ sung mặt đi, 3 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -6683,8 +6684,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.929, Xuất phát 0.944, Cầu chính 0.934 · ngưỡng AUC 0,65",
-        "Chưa đạt · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 7.5 / 39.8 / 7.8 / 7.9 / 9.3 ms · FPS thấp nhất 155 / 109 / 149 / 150 / 149 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 11.8 / 8.7 / 8.2 / 8.1 / 8 ms · FPS thấp nhất 142 / 146 / 145 / 146 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 8.3 / 9.2 / 11.3 / 10.8 ms · FPS thấp nhất 150 / 148 / 146 / 145 / 143 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 8 / 22.1 / 9.4 / 13.6 / 21.6 ms · FPS thấp nhất 148 / 62 / 144 / 132 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 168–237 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 271 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6730,8 +6731,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.945, Xuất phát 0.921 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 24 điểm × 5 phiên · khung Phaser chậm nhất 7.8 / 9.7 / 8.5 / 9.6 / 15.6 ms · FPS thấp nhất 155 / 145 / 149 / 150 / 135 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 24 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 7.9 / 8.5 / 10.3 / 14.6 ms · FPS thấp nhất 150 / 146 / 144 / 143 / 143 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 24 điểm × 5 phiên · khung Phaser chậm nhất 14.4 / 9.7 / 9.2 / 10.2 / 9.6 ms · FPS thấp nhất 139 / 149 / 144 / 148 / 144 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 24 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 23.3 / 9.5 / 15.4 / 21.3 ms · FPS thấp nhất 149 / 63 / 147 / 131 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 99–171 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 125 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6779,8 +6780,7 @@
         "Thung Lũng Không Ngủ |",
         "1 vị trí cần xem chân · g_v4_e, g_v4_c, g_v4_a",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
-        "So khớp lưới · 1 ô chặn thêm, 0 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
-        "Đo khung Phaser · puzzle_v4_b · mở · ô (53, 30) · Electron · 261.8 ms. Xem N13 và N14."
+        "So khớp lưới · 1 ô chặn thêm, 0 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -6795,8 +6795,8 @@
         "3 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.921, Xuất phát 0.879, Cầu chính 0.887 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 39 điểm × 5 phiên · khung Phaser chậm nhất 7.7 / 8.8 / 11.3 / 8.6 / 8.6 ms · FPS thấp nhất 151 / 148 / 145 / 148 / 149 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Chưa đạt · Electron · 39 điểm × 5 phiên · khung Phaser chậm nhất 261.8 / 8.5 / 11.9 / 10.2 / 8.3 ms · FPS thấp nhất 36 / 146 / 138 / 146 / 144 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 39 điểm × 5 phiên · khung Phaser chậm nhất 8.8 / 11.4 / 20 / 10.3 / 9.8 ms · FPS thấp nhất 149 / 147 / 129 / 147 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 39 điểm × 5 phiên · khung Phaser chậm nhất 20.7 / 21.1 / 10 / 16.6 / 22.4 ms · FPS thấp nhất 63 / 63 / 145 / 127 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 191–299 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 231 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6834,8 +6834,8 @@
         "3 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.955, Xuất phát 0.934, Cầu chính 0.953 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 31 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 8.6 / 8 / 8.1 / 8.8 ms · FPS thấp nhất 153 / 150 / 144 / 148 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 31 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 9.6 / 8.1 / 9.4 / 13.2 ms · FPS thấp nhất 149 / 146 / 149 / 146 / 143 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 31 điểm × 5 phiên · khung Phaser chậm nhất 8.6 / 10.9 / 12.8 / 10.8 / 11.1 ms · FPS thấp nhất 149 / 143 / 137 / 142 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 31 điểm × 5 phiên · khung Phaser chậm nhất 22 / 23.7 / 18 / 14.5 / 22.9 ms · FPS thấp nhất 62 / 63 / 132 / 122 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 202–349 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 276 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6874,8 +6874,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.73, Xuất phát 0.853, Cầu chính 0.849 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 8.3 / 8.1 / 9.3 / 9.1 ms · FPS thấp nhất 152 / 148 / 148 / 149 / 149 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 17 / 8.3 / 8 / 8.1 / 8.3 ms · FPS thấp nhất 136 / 145 / 145 / 146 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 16.2 / 16.7 / 10.6 / 11.9 / 9.5 ms · FPS thấp nhất 139 / 140 / 146 / 147 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 22.5 / 22.4 / 10.6 / 13.7 / 22.1 ms · FPS thấp nhất 61 / 62 / 146 / 141 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 167–229 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 216 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -6939,7 +6939,8 @@
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
-        "So khớp lưới · 2 ô chặn thêm, 2 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
+        "So khớp lưới · 2 ô chặn thêm, 2 ô bổ sung mặt đi, 1 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
+        "Đo khung Phaser · Dịch chuyển · đóng · ô (36, 5) · Edge · 65.4 ms · tối thiểu 80 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -6954,8 +6955,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.812, Xuất phát 0.838, Cầu chính 0.793 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 15.4 / 8.5 / 9.8 / 8.1 / 9.9 ms · FPS thấp nhất 138 / 150 / 149 / 146 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 13.3 / 10.8 / 8.1 / 8.4 / 8.5 ms · FPS thấp nhất 142 / 143 / 145 / 145 / 144 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 9.7 / 13.3 / 9.6 / 65.4 / 10.1 ms · FPS thấp nhất 149 / 142 / 148 / 80 / 147 · 2 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 22.4 / 23.2 / 9.7 / 10.5 / 21.6 ms · FPS thấp nhất 63 / 62 / 147 / 144 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 164–234 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 222 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -7021,8 +7022,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.781, Xuất phát 0.862 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 24 điểm × 5 phiên · khung Phaser chậm nhất 7.7 / 16.2 / 8.4 / 8 / 8.1 ms · FPS thấp nhất 149 / 130 / 149 / 149 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 24 điểm × 5 phiên · khung Phaser chậm nhất 7.8 / 8 / 7.9 / 8 / 8.1 ms · FPS thấp nhất 148 / 145 / 147 / 148 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 24 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 9.9 / 8.6 / 12 / 22 ms · FPS thấp nhất 150 / 147 / 149 / 131 / 121 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 24 điểm × 5 phiên · khung Phaser chậm nhất 22.9 / 22.5 / 9.5 / 10.5 / 19.9 ms · FPS thấp nhất 61 / 62 / 147 / 141 / 64 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 101–193 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 168 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -7446,7 +7447,8 @@
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
         "Kiểm chân và mép nước sau khi kê đá. Giữ tâm nhóm theo dữ liệu game.",
         "Lớp đá phủ khu ẩn còn lộ mép chữ nhật.",
-        "So khớp lưới · 0 ô chặn thêm, 3 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
+        "So khớp lưới · 0 ô chặn thêm, 3 ô bổ sung mặt đi, 0 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
+        "Đo khung Phaser · cover_s4_b · ô (46, 10) · Electron · 21.8 ms · tối thiểu 59 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -7461,8 +7463,8 @@
         "2 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.729, Xuất phát 0.77, Cầu chính 0.771 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 10 / 8.7 / 9 / 8.4 / 9 ms · FPS thấp nhất 150 / 149 / 148 / 148 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.7 / 9.1 / 17.7 / 8.3 / 14.5 ms · FPS thấp nhất 148 / 145 / 137 / 145 / 142 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 37 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 9.2 / 9.6 / 18.1 / 10.8 ms · FPS thấp nhất 149 / 144 / 147 / 127 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 37 điểm × 5 phiên · khung Phaser chậm nhất 22.2 / 22.1 / 16.3 / 10.5 / 22 ms · FPS thấp nhất 59 / 63 / 128 / 145 / 62 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 193–317 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 252 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -7493,7 +7495,8 @@
       "draft": false,
       "notes": [
         "Soát mép đường với mây, đá đỡ và chân ở các đảo.",
-        "So khớp lưới · 3 ô chặn thêm, 4 ô bổ sung mặt đi, 23 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
+        "So khớp lưới · 3 ô chặn thêm, 4 ô bổ sung mặt đi, 23 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
+        "Đo khung Phaser · Chỗ rậm 1 · ô (22, 13) · Edge · 27.8 ms · tối thiểu 107 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -7508,8 +7511,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.714, Xuất phát 0.78 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 28 điểm × 5 phiên · khung Phaser chậm nhất 11.8 / 8.2 / 8.5 / 7.9 / 8.1 ms · FPS thấp nhất 143 / 146 / 147 / 149 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 28 điểm × 5 phiên · khung Phaser chậm nhất 12.2 / 12.1 / 8.3 / 8.5 / 8.1 ms · FPS thấp nhất 145 / 142 / 144 / 147 / 144 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Edge · 28 điểm × 5 phiên · khung Phaser chậm nhất 17.1 / 11.5 / 10.1 / 27.8 / 17.2 ms · FPS thấp nhất 126 / 144 / 146 / 107 / 133 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 28 điểm × 5 phiên · khung Phaser chậm nhất 22 / 21.6 / 9.7 / 10.3 / 20.9 ms · FPS thấp nhất 63 / 62 / 147 / 142 / 63 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 190–290 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 246 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -7694,7 +7697,8 @@
       "zone": "Rùa",
       "draft": false,
       "notes": [
-        "So khớp lưới · 1 ô chặn thêm, 3 ô bổ sung mặt đi, 36 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn."
+        "So khớp lưới · 1 ô chặn thêm, 3 ô bổ sung mặt đi, 36 ô nền hoặc cầu hiện hữu, 0 ô đã bị vật chặn.",
+        "Đo khung Phaser · Sau vật lớn · ô (60, 8) · Electron · 56.1 ms · tối thiểu 65 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -7709,8 +7713,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.83, Xuất phát 0.816, Cầu chính 0.835 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 8 / 9 / 8.5 / 8.2 / 9.5 ms · FPS thấp nhất 152 / 150 / 148 / 149 / 150 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 8.1 / 8.1 / 8.1 / 8 ms · FPS thấp nhất 146 / 147 / 147 / 141 / 144 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 36 điểm × 5 phiên · khung Phaser chậm nhất 9 / 9.5 / 11 / 13.1 / 9.7 ms · FPS thấp nhất 148 / 148 / 144 / 129 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 36 điểm × 5 phiên · khung Phaser chậm nhất 56.1 / 21.4 / 9.4 / 15.1 / 21.4 ms · FPS thấp nhất 62 / 62 / 146 / 137 / 62 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 181–286 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 210 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -8030,8 +8034,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "3 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.927, Xuất phát 0.952 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 7.9 / 16.9 / 9.7 / 17.9 / 8.4 ms · FPS thấp nhất 154 / 122 / 148 / 125 / 149 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 8 / 8.2 / 7.9 / 15.3 / 7.7 ms · FPS thấp nhất 146 / 146 / 147 / 128 / 149 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 8.4 / 9.1 / 9.1 / 11.4 / 11 ms · FPS thấp nhất 148 / 149 / 149 / 141 / 145 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 21.1 / 20.5 / 18.1 / 10.3 / 23.2 ms · FPS thấp nhất 62 / 63 / 135 / 144 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 180–249 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 214 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -8071,8 +8075,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "2 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.845, Xuất phát 0.838 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 26 điểm × 5 phiên · khung Phaser chậm nhất 8 / 9.3 / 8.7 / 8.7 / 8.2 ms · FPS thấp nhất 150 / 150 / 148 / 148 / 147 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 26 điểm × 5 phiên · khung Phaser chậm nhất 8.2 / 7.9 / 11.6 / 9.5 / 7.9 ms · FPS thấp nhất 147 / 147 / 144 / 147 / 146 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 26 điểm × 5 phiên · khung Phaser chậm nhất 8.7 / 11.2 / 8.9 / 9.9 / 14.7 ms · FPS thấp nhất 149 / 149 / 146 / 146 / 136 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 26 điểm × 5 phiên · khung Phaser chậm nhất 18.6 / 22.2 / 11.3 / 9.2 / 21.2 ms · FPS thấp nhất 64 / 63 / 142 / 146 / 64 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 105–163 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 365 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -8587,7 +8591,8 @@
       "zone": "Rùa",
       "draft": false,
       "notes": [
-        "So khớp lưới · 0 ô chặn thêm, 2 ô bổ sung mặt đi, 14 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn."
+        "So khớp lưới · 0 ô chặn thêm, 2 ô bổ sung mặt đi, 14 ô nền hoặc cầu hiện hữu, 1 ô đã bị vật chặn.",
+        "Đo khung Phaser · cover_t4_a · ô (23, 29) · Electron · 28.6 ms · tối thiểu 64 FPS. Xem N13 và N14."
       ],
       "checks": [
         "npm run check trên bản sao tách tệp ngoài Git · guard đạt",
@@ -8602,8 +8607,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.941, Xuất phát 0.954 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 8.1 / 8 / 8.4 / 8.1 / 8 ms · FPS thấp nhất 152 / 148 / 149 / 149 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 13 / 7.8 / 7.9 / 8.1 / 8 ms · FPS thấp nhất 141 / 146 / 147 / 148 / 149 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 34 điểm × 5 phiên · khung Phaser chậm nhất 7.8 / 8.7 / 9.4 / 9.7 / 9.7 ms · FPS thấp nhất 149 / 148 / 146 / 145 / 142 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Chưa đạt · Electron · 34 điểm × 5 phiên · khung Phaser chậm nhất 20.7 / 28.6 / 9.9 / 19.6 / 22.1 ms · FPS thấp nhất 64 / 63 / 145 / 123 / 62 · 1 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 194–415 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 188 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],
@@ -8748,8 +8753,8 @@
         "1 lớp che · 36 bước mỗi chiều · 8 điểm rậm đo độ mờ trong game",
         "1 nhãn × 2 cỡ màn · không tràn hay đè nút",
         "Ảnh chụp xám · Toàn cảnh 0.963, Xuất phát 0.98, Cầu chính 0.965 · ngưỡng AUC 0,65",
-        "Đạt trên RTX 3050 · Edge · 29 điểm × 5 phiên · khung Phaser chậm nhất 15.2 / 8 / 19.4 / 7.9 / 8 ms · FPS thấp nhất 132 / 149 / 127 / 150 / 149 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
-        "Đạt trên RTX 3050 · Electron · 29 điểm × 5 phiên · khung Phaser chậm nhất 9.9 / 8 / 8 / 7.9 / 7.9 ms · FPS thấp nhất 147 / 147 / 146 / 146 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Edge · 29 điểm × 5 phiên · khung Phaser chậm nhất 8.3 / 11 / 9.5 / 19.2 / 9.1 ms · FPS thấp nhất 150 / 144 / 148 / 118 / 148 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
+        "Đạt trên RTX 3050 · Electron · 29 điểm × 5 phiên · khung Phaser chậm nhất 19 / 21.8 / 9.2 / 12.5 / 20.2 ms · FPS thấp nhất 64 / 64 / 143 / 146 / 62 · 0 mẫu không đạt · chưa đo RTX 2060 và GPU tích hợp",
         "Dựng 175–279 ms · RTX 3050 · 6/6 lần ra còn 0 texture · quay lại tối đa 288 ms · chưa đo GPU tích hợp",
         "Bản thường giữ 18 map, 4 khu và 33 quái · chế độ thử chỉ trên máy chủ dev"
       ],

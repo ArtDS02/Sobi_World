@@ -1,0 +1,4336 @@
+{
+  "checked": 41,
+  "prior": 16,
+  "passed": 21,
+  "resolved": [
+    "map_coast_reef",
+    "map_darklamp_fountain",
+    "map_forest_heart",
+    "map_mountain_foot",
+    "map_ruins_gate",
+    "map_ruins_workshop",
+    "map_sleepless_loom",
+    "map_sleepless_village"
+  ],
+  "remaining": [
+    "map_coast_beach",
+    "map_coast_cove",
+    "map_forest_falls",
+    "map_forest_hollow",
+    "map_mountain_peak",
+    "map_mountain_tunnels",
+    "map_ruins_crypt",
+    "map_ruins_sanctum"
+  ],
+  "new": [
+    "map_coast_sunken",
+    "map_darklamp_clock",
+    "map_darklamp_library",
+    "map_darklamp_lighthouse",
+    "map_forest_deep",
+    "map_forest_marsh",
+    "map_sleepless_gate",
+    "map_storm_isles",
+    "map_storm_nest",
+    "map_storm_rods",
+    "map_turtle_fossil",
+    "map_turtle_shore"
+  ],
+  "misses": [
+    {
+      "mode": "browser",
+      "id": "map_forest_falls",
+      "run": 1,
+      "point": "gate_n2_boulder · đóng",
+      "x": 9,
+      "y": 28,
+      "peak": 64.8,
+      "low": 84,
+      "walking": false,
+      "sample": 5,
+      "frame": [
+        84,
+        64.8,
+        154,
+        7.1,
+        8.976
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_forest_falls",
+      "run": 2,
+      "point": "exit_n2_east · đóng",
+      "x": 70,
+      "y": 28,
+      "peak": 203.6,
+      "low": 43,
+      "walking": false,
+      "sample": 11,
+      "frame": [
+        43,
+        203.6,
+        158,
+        7.4,
+        9.36
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_ruins_crypt",
+      "run": 2,
+      "point": "Dịch chuyển · mở",
+      "x": 2,
+      "y": 19,
+      "peak": 348.2,
+      "low": 22,
+      "walking": false,
+      "sample": 14,
+      "frame": [
+        22,
+        348.2,
+        155,
+        7.1,
+        13.753
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_darklamp_library",
+      "run": 3,
+      "point": "Chỗ rậm 1",
+      "x": 67,
+      "y": 7,
+      "peak": 25.1,
+      "low": 107,
+      "walking": false,
+      "sample": 27,
+      "frame": [
+        107,
+        25.1,
+        151,
+        8.7,
+        9.269
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_darklamp_lighthouse",
+      "run": 3,
+      "point": "Dịch chuyển · đóng",
+      "x": 19,
+      "y": 6,
+      "peak": 25.5,
+      "low": 113,
+      "walking": false,
+      "sample": 7,
+      "frame": [
+        113,
+        25.5,
+        153,
+        8.5,
+        11.016
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_ruins_sanctum",
+      "run": 4,
+      "point": "Chỗ rậm 2",
+      "x": 36,
+      "y": 10,
+      "peak": 186.9,
+      "low": 45,
+      "walking": true,
+      "sample": 21,
+      "frame": [
+        155,
+        7.7,
+        45,
+        186.9,
+        30.127
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_storm_isles",
+      "run": 4,
+      "point": "Dịch chuyển · đóng",
+      "x": 36,
+      "y": 5,
+      "peak": 65.4,
+      "low": 80,
+      "walking": true,
+      "sample": 14,
+      "frame": [
+        141,
+        10.2,
+        80,
+        65.4,
+        12.339
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_storm_isles",
+      "run": 4,
+      "point": "Dịch chuyển · mở",
+      "x": 36,
+      "y": 5,
+      "peak": 25.4,
+      "low": 96,
+      "walking": false,
+      "sample": 15,
+      "frame": [
+        96,
+        25.4,
+        118,
+        11.9,
+        14.557
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_storm_rods",
+      "run": 4,
+      "point": "Chỗ rậm 1",
+      "x": 22,
+      "y": 13,
+      "peak": 27.8,
+      "low": 107,
+      "walking": false,
+      "sample": 20,
+      "frame": [
+        107,
+        27.8,
+        140,
+        11.4,
+        14.542
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_forest_deep",
+      "run": 5,
+      "point": "chest_f2_boulder · mở",
+      "x": 8,
+      "y": 28,
+      "peak": 45.9,
+      "low": 100,
+      "walking": false,
+      "sample": 23,
+      "frame": [
+        100,
+        45.9,
+        152,
+        8.2,
+        13.255
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_coast_beach",
+      "run": 5,
+      "point": "Chỗ rậm 3",
+      "x": 41,
+      "y": 14,
+      "peak": 125.9,
+      "low": 60,
+      "walking": false,
+      "sample": 27,
+      "frame": [
+        60,
+        125.9,
+        156,
+        8.7,
+        9.112
+      ]
+    },
+    {
+      "mode": "browser",
+      "id": "map_darklamp_lighthouse",
+      "run": 5,
+      "point": "Chỗ rậm 6",
+      "x": 40,
+      "y": 11,
+      "peak": 57.9,
+      "low": 85,
+      "walking": false,
+      "sample": 25,
+      "frame": [
+        85,
+        57.9,
+        139,
+        11.2,
+        11.952
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_forest_hollow",
+      "run": 1,
+      "point": "Chỗ rậm 4",
+      "x": 53,
+      "y": 6,
+      "peak": 29.5,
+      "low": 119,
+      "walking": false,
+      "sample": 32,
+      "frame": [
+        119,
+        29.5,
+        155,
+        7,
+        8.723
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_forest_falls",
+      "run": 1,
+      "point": "Xuất phát",
+      "x": 2,
+      "y": 20,
+      "peak": 47.4,
+      "low": 100,
+      "walking": false,
+      "sample": 1,
+      "frame": [
+        100,
+        47.4,
+        156,
+        7.4,
+        12.883
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_ruins_crypt",
+      "run": 1,
+      "point": "exit_n6_north · đóng",
+      "x": 31,
+      "y": 1,
+      "peak": 49.5,
+      "low": 92,
+      "walking": false,
+      "sample": 9,
+      "frame": [
+        92,
+        49.5,
+        155,
+        7.6,
+        8.764
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_storm_nest",
+      "run": 1,
+      "point": "cover_s4_b",
+      "x": 46,
+      "y": 10,
+      "peak": 21.8,
+      "low": 59,
+      "walking": true,
+      "sample": 5,
+      "frame": [
+        59,
+        20.9,
+        62,
+        21.8,
+        36.682
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_turtle_shore",
+      "run": 1,
+      "point": "Sau vật lớn",
+      "x": 60,
+      "y": 8,
+      "peak": 56.1,
+      "low": 65,
+      "walking": false,
+      "sample": 2,
+      "frame": [
+        65,
+        56.1,
+        70,
+        18.8,
+        28.162
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_mountain_peak",
+      "run": 2,
+      "point": "chest_m3_hidden · mở",
+      "x": 7,
+      "y": 1,
+      "peak": 107.2,
+      "low": 59,
+      "walking": false,
+      "sample": 18,
+      "frame": [
+        59,
+        107.2,
+        98,
+        16.7,
+        20.142
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_mountain_peak",
+      "run": 2,
+      "point": "Chỗ rậm 6",
+      "x": 16,
+      "y": 5,
+      "peak": 25.2,
+      "low": 64,
+      "walking": false,
+      "sample": 28,
+      "frame": [
+        65,
+        25.2,
+        64,
+        16.3,
+        33.211
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_ruins_sanctum",
+      "run": 2,
+      "point": "chest_r3_boss · đóng",
+      "x": 34,
+      "y": 13,
+      "peak": 27.4,
+      "low": 64,
+      "walking": true,
+      "sample": 17,
+      "frame": [
+        64,
+        16.8,
+        64,
+        27.4,
+        33.863
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_mountain_tunnels",
+      "run": 2,
+      "point": "exit_n5_north · mở",
+      "x": 37,
+      "y": 1,
+      "peak": 26.9,
+      "low": 64,
+      "walking": true,
+      "sample": 12,
+      "frame": [
+        65,
+        16.7,
+        64,
+        26.9,
+        33.387
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_coast_beach",
+      "run": 2,
+      "point": "chest_c1_dune · đóng",
+      "x": 34,
+      "y": 19,
+      "peak": 29.3,
+      "low": 62,
+      "walking": false,
+      "sample": 20,
+      "frame": [
+        62,
+        29.3,
+        64,
+        19.7,
+        35.998
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_coast_cove",
+      "run": 2,
+      "point": "cover_c3_a",
+      "x": 5,
+      "y": 4,
+      "peak": 66.9,
+      "low": 77,
+      "walking": true,
+      "sample": 4,
+      "frame": [
+        140,
+        17.5,
+        77,
+        66.9,
+        21.698
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_darklamp_clock",
+      "run": 2,
+      "point": "chest_l1_hidden · mở",
+      "x": 20,
+      "y": 31,
+      "peak": 26.3,
+      "low": 64,
+      "walking": true,
+      "sample": 26,
+      "frame": [
+        64,
+        16.4,
+        69,
+        26.3,
+        32.774
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_darklamp_lighthouse",
+      "run": 2,
+      "point": "chest_l5_b · đóng",
+      "x": 33,
+      "y": 10,
+      "peak": 29.3,
+      "low": 65,
+      "walking": false,
+      "sample": 11,
+      "frame": [
+        94,
+        29.3,
+        65,
+        18.8,
+        26.598
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_sleepless_gate",
+      "run": 2,
+      "point": "chest_v1_a · mở",
+      "x": 6,
+      "y": 24,
+      "peak": 28.2,
+      "low": 63,
+      "walking": true,
+      "sample": 17,
+      "frame": [
+        63,
+        17.3,
+        73,
+        28.2,
+        27.786
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_turtle_fossil",
+      "run": 2,
+      "point": "cover_t4_a",
+      "x": 23,
+      "y": 29,
+      "peak": 28.6,
+      "low": 64,
+      "walking": true,
+      "sample": 4,
+      "frame": [
+        74,
+        19,
+        64,
+        28.6,
+        31.997
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_forest_marsh",
+      "run": 3,
+      "point": "cover_n3_a",
+      "x": 32,
+      "y": 13,
+      "peak": 91.2,
+      "low": 69,
+      "walking": false,
+      "sample": 4,
+      "frame": [
+        69,
+        91.2,
+        157,
+        8.1,
+        13.415
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_mountain_tunnels",
+      "run": 4,
+      "point": "exit_n5_east · đóng",
+      "x": 70,
+      "y": 25,
+      "peak": 77.4,
+      "low": 77,
+      "walking": false,
+      "sample": 13,
+      "frame": [
+        77,
+        77.4,
+        152,
+        8.2,
+        10.946
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_mountain_tunnels",
+      "run": 5,
+      "point": "gate_n5_earth · mở",
+      "x": 55,
+      "y": 25,
+      "peak": 52.2,
+      "low": 67,
+      "walking": true,
+      "sample": 6,
+      "frame": [
+        67,
+        16.1,
+        68,
+        52.2,
+        30.537
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_coast_cove",
+      "run": 5,
+      "point": "chest_c3_shore · đóng",
+      "x": 47,
+      "y": 23,
+      "peak": 54.5,
+      "low": 66,
+      "walking": false,
+      "sample": 18,
+      "frame": [
+        66,
+        54.5,
+        66,
+        16.1,
+        32.044
+      ]
+    },
+    {
+      "mode": "electron",
+      "id": "map_coast_sunken",
+      "run": 5,
+      "point": "Chỗ rậm 5",
+      "x": 66,
+      "y": 24,
+      "peak": 35.1,
+      "low": 67,
+      "walking": true,
+      "sample": 25,
+      "frame": [
+        67,
+        17.6,
+        70,
+        35.1,
+        31.505
+      ]
+    }
+  ],
+  "perMap": {
+    "map_forest_edge": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 150,
+          "ms": 115
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 151,
+          "ms": 156
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 17.6,
+          "low": 133,
+          "ms": 183
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10,
+          "low": 145,
+          "ms": 207
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.4,
+          "low": 132,
+          "ms": 285
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.9,
+          "low": 147,
+          "ms": 136
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23,
+          "low": 63,
+          "ms": 213
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.7,
+          "low": 140,
+          "ms": 226
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 144,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 150,
+          "ms": 186
+        }
+      ]
+    },
+    "map_forest_deep": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 149,
+          "ms": 290
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 148,
+          "ms": 224
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.2,
+          "low": 144,
+          "ms": 292
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.3,
+          "low": 147,
+          "ms": 322
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 45.9,
+          "low": 100,
+          "ms": 385
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 147,
+          "ms": 213
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 24.1,
+          "low": 62,
+          "ms": 377
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.3,
+          "low": 137,
+          "ms": 381
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11,
+          "low": 144,
+          "ms": 369
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.4,
+          "low": 148,
+          "ms": 388
+        }
+      ]
+    },
+    "map_forest_heart": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.2,
+          "low": 150,
+          "ms": 136
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.8,
+          "low": 152,
+          "ms": 161
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.3,
+          "low": 147,
+          "ms": 126
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 149,
+          "ms": 215
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.3,
+          "low": 146,
+          "ms": 126
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.1,
+          "low": 147,
+          "ms": 73
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.2,
+          "low": 62,
+          "ms": 122
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.5,
+          "low": 138,
+          "ms": 311
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.7,
+          "low": 143,
+          "ms": 116
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.3,
+          "low": 64,
+          "ms": 93
+        }
+      ]
+    },
+    "map_mountain_foot": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 149,
+          "ms": 110
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.1,
+          "low": 147,
+          "ms": 240
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.6,
+          "low": 146,
+          "ms": 361
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.8,
+          "low": 146,
+          "ms": 162
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 15.5,
+          "low": 135,
+          "ms": 170
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.1,
+          "low": 147,
+          "ms": 107
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.7,
+          "low": 62,
+          "ms": 170
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 145,
+          "ms": 172
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.8,
+          "low": 146,
+          "ms": 167
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.6,
+          "low": 63,
+          "ms": 144
+        }
+      ]
+    },
+    "map_mountain_mine": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.4,
+          "low": 150,
+          "ms": 266
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.6,
+          "low": 147,
+          "ms": 294
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 149,
+          "ms": 346
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.7,
+          "low": 144,
+          "ms": 395
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.2,
+          "low": 126,
+          "ms": 376
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13,
+          "low": 143,
+          "ms": 206
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.9,
+          "low": 62,
+          "ms": 328
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 147,
+          "ms": 170
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.6,
+          "low": 139,
+          "ms": 175
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.1,
+          "low": 63,
+          "ms": 129
+        }
+      ]
+    },
+    "map_mountain_peak": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.5,
+          "low": 152,
+          "ms": 157
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.4,
+          "low": 148,
+          "ms": 195
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 147,
+          "ms": 189
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.4,
+          "low": 137,
+          "ms": 272
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.5,
+          "low": 134,
+          "ms": 117
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.2,
+          "low": 149,
+          "ms": 76
+        },
+        {
+          "slow": 2,
+          "below": 1,
+          "failed": 2,
+          "peak": 107.2,
+          "low": 59,
+          "ms": 109
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.9,
+          "low": 136,
+          "ms": 87
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.4,
+          "low": 143,
+          "ms": 106
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.4,
+          "low": 62,
+          "ms": 104
+        }
+      ]
+    },
+    "map_ruins_gate": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.6,
+          "low": 150,
+          "ms": 403
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 145,
+          "ms": 502
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 147,
+          "ms": 354
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 144,
+          "ms": 362
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 143,
+          "ms": 347
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 149,
+          "ms": 199
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.9,
+          "low": 62,
+          "ms": 149
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 146,
+          "ms": 145
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 136,
+          "ms": 430
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.4,
+          "low": 62,
+          "ms": 336
+        }
+      ]
+    },
+    "map_ruins_hall": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 149,
+          "ms": 112
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.5,
+          "low": 150,
+          "ms": 141
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11,
+          "low": 147,
+          "ms": 150
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.6,
+          "low": 140,
+          "ms": 236
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 148,
+          "ms": 167
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.3,
+          "low": 149,
+          "ms": 113
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.7,
+          "low": 62,
+          "ms": 190
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.7,
+          "low": 116,
+          "ms": 181
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11,
+          "low": 144,
+          "ms": 278
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.5,
+          "low": 64,
+          "ms": 137
+        }
+      ]
+    },
+    "map_ruins_sanctum": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.7,
+          "low": 149,
+          "ms": 146
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.3,
+          "low": 151,
+          "ms": 180
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 146,
+          "ms": 193
+        },
+        {
+          "slow": 1,
+          "below": 1,
+          "failed": 1,
+          "peak": 186.9,
+          "low": 45,
+          "ms": 237
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.3,
+          "low": 145,
+          "ms": 214
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.9,
+          "low": 147,
+          "ms": 136
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 27.4,
+          "low": 62,
+          "ms": 104
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 144,
+          "ms": 220
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 144,
+          "ms": 118
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.7,
+          "low": 63,
+          "ms": 85
+        }
+      ]
+    },
+    "map_forest_hollow": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.2,
+          "low": 149,
+          "ms": 120
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.2,
+          "low": 149,
+          "ms": 139
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.6,
+          "low": 138,
+          "ms": 267
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.2,
+          "low": 135,
+          "ms": 209
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 142,
+          "ms": 178
+        }
+      ],
+      "electron": [
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 29.5,
+          "low": 119,
+          "ms": 108
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.1,
+          "low": 62,
+          "ms": 165
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.4,
+          "low": 142,
+          "ms": 164
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 145,
+          "ms": 270
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.6,
+          "low": 62,
+          "ms": 209
+        }
+      ]
+    },
+    "map_forest_falls": {
+      "browser": [
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 64.8,
+          "low": 84,
+          "ms": 306
+        },
+        {
+          "slow": 1,
+          "below": 1,
+          "failed": 1,
+          "peak": 203.6,
+          "low": 43,
+          "ms": 465
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.2,
+          "low": 138,
+          "ms": 922
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 17.6,
+          "low": 130,
+          "ms": 242
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 18.3,
+          "low": 112,
+          "ms": 439
+        }
+      ],
+      "electron": [
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 47.4,
+          "low": 100,
+          "ms": 134
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.3,
+          "low": 62,
+          "ms": 199
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.3,
+          "low": 145,
+          "ms": 231
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.3,
+          "low": 148,
+          "ms": 210
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.2,
+          "low": 63,
+          "ms": 168
+        }
+      ]
+    },
+    "map_forest_marsh": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.7,
+          "low": 148,
+          "ms": 169
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.5,
+          "low": 148,
+          "ms": 525
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.2,
+          "low": 143,
+          "ms": 283
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.2,
+          "low": 142,
+          "ms": 566
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.3,
+          "low": 144,
+          "ms": 483
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.2,
+          "low": 147,
+          "ms": 167
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.1,
+          "low": 62,
+          "ms": 298
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 91.2,
+          "low": 69,
+          "ms": 232
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.4,
+          "low": 146,
+          "ms": 376
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.9,
+          "low": 62,
+          "ms": 261
+        }
+      ]
+    },
+    "map_mountain_pass": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.3,
+          "low": 150,
+          "ms": 330
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 148,
+          "ms": 383
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.6,
+          "low": 147,
+          "ms": 350
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.9,
+          "low": 143,
+          "ms": 214
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.2,
+          "low": 145,
+          "ms": 230
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 149,
+          "ms": 127
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.7,
+          "low": 62,
+          "ms": 202
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.3,
+          "low": 144,
+          "ms": 173
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 145,
+          "ms": 243
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.6,
+          "low": 62,
+          "ms": 139
+        }
+      ]
+    },
+    "map_mountain_tunnels": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.5,
+          "low": 149,
+          "ms": 135
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.4,
+          "low": 132,
+          "ms": 292
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.5,
+          "low": 143,
+          "ms": 228
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.8,
+          "low": 142,
+          "ms": 179
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 147,
+          "ms": 208
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.7,
+          "low": 146,
+          "ms": 117
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 26.9,
+          "low": 62,
+          "ms": 303
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.9,
+          "low": 146,
+          "ms": 210
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 77.4,
+          "low": 77,
+          "ms": 223
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 52.2,
+          "low": 63,
+          "ms": 160
+        }
+      ]
+    },
+    "map_ruins_crypt": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.8,
+          "low": 149,
+          "ms": 112
+        },
+        {
+          "slow": 1,
+          "below": 1,
+          "failed": 1,
+          "peak": 348.2,
+          "low": 22,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.7,
+          "low": 147,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 17.3,
+          "low": 142,
+          "ms": 198
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 147,
+          "ms": 164
+        }
+      ],
+      "electron": [
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 49.5,
+          "low": 92,
+          "ms": 121
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.7,
+          "low": 63,
+          "ms": 217
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 145,
+          "ms": 167
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10,
+          "low": 145,
+          "ms": 190
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.9,
+          "low": 63,
+          "ms": 146
+        }
+      ]
+    },
+    "map_coast_beach": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.6,
+          "low": 144,
+          "ms": 295
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 15.5,
+          "low": 142,
+          "ms": 188
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.8,
+          "low": 145,
+          "ms": 480
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 141,
+          "ms": 437
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 125.9,
+          "low": 60,
+          "ms": 255
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.3,
+          "low": 148,
+          "ms": 135
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 29.3,
+          "low": 62,
+          "ms": 341
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.6,
+          "low": 148,
+          "ms": 214
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 15.1,
+          "low": 124,
+          "ms": 271
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.3,
+          "low": 62,
+          "ms": 185
+        }
+      ]
+    },
+    "map_coast_reef": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.5,
+          "low": 148,
+          "ms": 143
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 149,
+          "ms": 180
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.3,
+          "low": 148,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.6,
+          "low": 143,
+          "ms": 227
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 146,
+          "ms": 251
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.8,
+          "low": 145,
+          "ms": 140
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22,
+          "low": 62,
+          "ms": 358
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.9,
+          "low": 143,
+          "ms": 210
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.9,
+          "low": 140,
+          "ms": 255
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.3,
+          "low": 63,
+          "ms": 176
+        }
+      ]
+    },
+    "map_coast_cove": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.8,
+          "low": 151,
+          "ms": 276
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.4,
+          "low": 149,
+          "ms": 354
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 145,
+          "ms": 359
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.6,
+          "low": 148,
+          "ms": 380
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13,
+          "low": 134,
+          "ms": 354
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.1,
+          "low": 148,
+          "ms": 121
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 66.9,
+          "low": 62,
+          "ms": 422
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 147,
+          "ms": 174
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14,
+          "low": 139,
+          "ms": 253
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 54.5,
+          "low": 63,
+          "ms": 154
+        }
+      ]
+    },
+    "map_darklamp_clock": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.7,
+          "low": 150,
+          "ms": 124
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.2,
+          "low": 146,
+          "ms": 156
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.6,
+          "low": 133,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.1,
+          "low": 142,
+          "ms": 169
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10,
+          "low": 146,
+          "ms": 160
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.1,
+          "low": 147,
+          "ms": 127
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 26.3,
+          "low": 62,
+          "ms": 217
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.9,
+          "low": 145,
+          "ms": 171
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 144,
+          "ms": 189
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.9,
+          "low": 61,
+          "ms": 143
+        }
+      ]
+    },
+    "map_darklamp_fountain": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 149,
+          "ms": 124
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.3,
+          "low": 150,
+          "ms": 149
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 146,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 15,
+          "low": 133,
+          "ms": 215
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.8,
+          "low": 145,
+          "ms": 165
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.8,
+          "low": 138,
+          "ms": 113
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.2,
+          "low": 62,
+          "ms": 183
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.8,
+          "low": 147,
+          "ms": 172
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 144,
+          "ms": 175
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.5,
+          "low": 64,
+          "ms": 163
+        }
+      ]
+    },
+    "map_darklamp_citadel": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.2,
+          "low": 149,
+          "ms": 77
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.6,
+          "low": 151,
+          "ms": 95
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.4,
+          "low": 141,
+          "ms": 111
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.2,
+          "low": 138,
+          "ms": 166
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.3,
+          "low": 147,
+          "ms": 110
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.3,
+          "low": 146,
+          "ms": 83
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.3,
+          "low": 62,
+          "ms": 112
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.9,
+          "low": 147,
+          "ms": 115
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10,
+          "low": 146,
+          "ms": 112
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.5,
+          "low": 63,
+          "ms": 113
+        }
+      ]
+    },
+    "map_darklamp_library": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.9,
+          "low": 139,
+          "ms": 139
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 149,
+          "ms": 166
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 25.1,
+          "low": 107,
+          "ms": 231
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.6,
+          "low": 134,
+          "ms": 298
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.5,
+          "low": 147,
+          "ms": 227
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 148,
+          "ms": 132
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.6,
+          "low": 62,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.9,
+          "low": 145,
+          "ms": 211
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.1,
+          "low": 145,
+          "ms": 235
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.5,
+          "low": 62,
+          "ms": 179
+        }
+      ]
+    },
+    "map_darklamp_lighthouse": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 147,
+          "ms": 128
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 148,
+          "ms": 161
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 25.5,
+          "low": 113,
+          "ms": 328
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.7,
+          "low": 138,
+          "ms": 243
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 57.9,
+          "low": 85,
+          "ms": 187
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 147,
+          "ms": 135
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 29.3,
+          "low": 62,
+          "ms": 241
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 143,
+          "ms": 227
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.3,
+          "low": 126,
+          "ms": 222
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.5,
+          "low": 63,
+          "ms": 173
+        }
+      ]
+    },
+    "map_coast_sunken": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 151,
+          "ms": 134
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.8,
+          "low": 149,
+          "ms": 190
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.5,
+          "low": 146,
+          "ms": 194
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.8,
+          "low": 147,
+          "ms": 203
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 148,
+          "ms": 202
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.1,
+          "low": 147,
+          "ms": 150
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.4,
+          "low": 62,
+          "ms": 259
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.5,
+          "low": 143,
+          "ms": 199
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.8,
+          "low": 143,
+          "ms": 354
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 35.1,
+          "low": 63,
+          "ms": 182
+        }
+      ]
+    },
+    "map_coast_whirl": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.5,
+          "low": 150,
+          "ms": 121
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.6,
+          "low": 146,
+          "ms": 160
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 17.8,
+          "low": 135,
+          "ms": 163
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.7,
+          "low": 141,
+          "ms": 177
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 18.1,
+          "low": 128,
+          "ms": 169
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8,
+          "low": 149,
+          "ms": 118
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 24.3,
+          "low": 62,
+          "ms": 259
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 146,
+          "ms": 175
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.1,
+          "low": 139,
+          "ms": 207
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.7,
+          "low": 63,
+          "ms": 186
+        }
+      ]
+    },
+    "map_ruins_workshop": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.8,
+          "low": 151,
+          "ms": 132
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14,
+          "low": 143,
+          "ms": 159
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 144,
+          "ms": 223
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.3,
+          "low": 142,
+          "ms": 351
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.2,
+          "low": 145,
+          "ms": 209
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.4,
+          "low": 150,
+          "ms": 122
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.6,
+          "low": 63,
+          "ms": 212
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.1,
+          "low": 140,
+          "ms": 189
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.5,
+          "low": 144,
+          "ms": 220
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.3,
+          "low": 63,
+          "ms": 165
+        }
+      ]
+    },
+    "map_sleepless_gate": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.4,
+          "low": 146,
+          "ms": 113
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.7,
+          "low": 149,
+          "ms": 147
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.7,
+          "low": 147,
+          "ms": 256
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 15.7,
+          "low": 137,
+          "ms": 197
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.6,
+          "low": 138,
+          "ms": 181
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.9,
+          "low": 148,
+          "ms": 126
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 28.2,
+          "low": 63,
+          "ms": 246
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 142,
+          "ms": 185
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.6,
+          "low": 121,
+          "ms": 289
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.4,
+          "low": 63,
+          "ms": 147
+        }
+      ]
+    },
+    "map_sleepless_loom": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.9,
+          "low": 150,
+          "ms": 116
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.3,
+          "low": 148,
+          "ms": 161
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 146,
+          "ms": 187
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.3,
+          "low": 145,
+          "ms": 183
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.8,
+          "low": 143,
+          "ms": 188
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8,
+          "low": 148,
+          "ms": 118
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.1,
+          "low": 62,
+          "ms": 309
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.4,
+          "low": 144,
+          "ms": 211
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.6,
+          "low": 132,
+          "ms": 257
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.6,
+          "low": 62,
+          "ms": 147
+        }
+      ]
+    },
+    "map_sleepless_hill": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.4,
+          "low": 139,
+          "ms": 68
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 149,
+          "ms": 87
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 144,
+          "ms": 108
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.2,
+          "low": 148,
+          "ms": 103
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 144,
+          "ms": 94
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.4,
+          "low": 149,
+          "ms": 78
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.3,
+          "low": 63,
+          "ms": 87
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 147,
+          "ms": 95
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 15.4,
+          "low": 131,
+          "ms": 149
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.3,
+          "low": 63,
+          "ms": 66
+        }
+      ]
+    },
+    "map_sleepless_village": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.8,
+          "low": 149,
+          "ms": 125
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.4,
+          "low": 147,
+          "ms": 222
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20,
+          "low": 129,
+          "ms": 268
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.3,
+          "low": 147,
+          "ms": 210
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.8,
+          "low": 146,
+          "ms": 181
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.7,
+          "low": 63,
+          "ms": 136
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.1,
+          "low": 63,
+          "ms": 236
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10,
+          "low": 145,
+          "ms": 191
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.6,
+          "low": 127,
+          "ms": 296
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.4,
+          "low": 63,
+          "ms": 149
+        }
+      ]
+    },
+    "map_sleepless_shade": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.6,
+          "low": 149,
+          "ms": 137
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.9,
+          "low": 143,
+          "ms": 246
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.8,
+          "low": 137,
+          "ms": 292
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.8,
+          "low": 142,
+          "ms": 219
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.1,
+          "low": 145,
+          "ms": 207
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22,
+          "low": 62,
+          "ms": 201
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.7,
+          "low": 63,
+          "ms": 224
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 18,
+          "low": 132,
+          "ms": 235
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.5,
+          "low": 122,
+          "ms": 277
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.9,
+          "low": 62,
+          "ms": 173
+        }
+      ]
+    },
+    "map_storm_landing": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.2,
+          "low": 139,
+          "ms": 111
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.7,
+          "low": 140,
+          "ms": 295
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.6,
+          "low": 146,
+          "ms": 174
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.9,
+          "low": 147,
+          "ms": 175
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 146,
+          "ms": 172
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.5,
+          "low": 61,
+          "ms": 162
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.4,
+          "low": 62,
+          "ms": 200
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.6,
+          "low": 146,
+          "ms": 185
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.7,
+          "low": 141,
+          "ms": 212
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.1,
+          "low": 62,
+          "ms": 133
+        }
+      ]
+    },
+    "map_storm_isles": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 149,
+          "ms": 115
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.3,
+          "low": 142,
+          "ms": 174
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 148,
+          "ms": 178
+        },
+        {
+          "slow": 2,
+          "below": 0,
+          "failed": 2,
+          "peak": 65.4,
+          "low": 80,
+          "ms": 223
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 147,
+          "ms": 179
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.4,
+          "low": 63,
+          "ms": 128
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.2,
+          "low": 62,
+          "ms": 168
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 147,
+          "ms": 161
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.5,
+          "low": 144,
+          "ms": 201
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.6,
+          "low": 63,
+          "ms": 156
+        }
+      ]
+    },
+    "map_storm_eyrie": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.9,
+          "low": 150,
+          "ms": 78
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 147,
+          "ms": 105
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.6,
+          "low": 149,
+          "ms": 94
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12,
+          "low": 131,
+          "ms": 153
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22,
+          "low": 121,
+          "ms": 102
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.9,
+          "low": 61,
+          "ms": 69
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.5,
+          "low": 62,
+          "ms": 125
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 147,
+          "ms": 111
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.5,
+          "low": 141,
+          "ms": 123
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 19.9,
+          "low": 64,
+          "ms": 82
+        }
+      ]
+    },
+    "map_storm_nest": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.2,
+          "low": 149,
+          "ms": 122
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 144,
+          "ms": 224
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.6,
+          "low": 147,
+          "ms": 178
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 18.1,
+          "low": 127,
+          "ms": 300
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.8,
+          "low": 146,
+          "ms": 247
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 1,
+          "failed": 1,
+          "peak": 22.2,
+          "low": 59,
+          "ms": 208
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.1,
+          "low": 63,
+          "ms": 188
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 16.3,
+          "low": 128,
+          "ms": 185
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.5,
+          "low": 145,
+          "ms": 245
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22,
+          "low": 62,
+          "ms": 158
+        }
+      ]
+    },
+    "map_storm_rods": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 17.1,
+          "low": 126,
+          "ms": 128
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.5,
+          "low": 144,
+          "ms": 230
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.1,
+          "low": 146,
+          "ms": 204
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 27.8,
+          "low": 107,
+          "ms": 313
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 17.2,
+          "low": 133,
+          "ms": 178
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22,
+          "low": 63,
+          "ms": 152
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.6,
+          "low": 62,
+          "ms": 231
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 147,
+          "ms": 184
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.3,
+          "low": 142,
+          "ms": 198
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.9,
+          "low": 63,
+          "ms": 157
+        }
+      ]
+    },
+    "map_turtle_shore": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9,
+          "low": 148,
+          "ms": 127
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 148,
+          "ms": 180
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11,
+          "low": 144,
+          "ms": 168
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 13.1,
+          "low": 129,
+          "ms": 299
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 145,
+          "ms": 190
+        }
+      ],
+      "electron": [
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 56.1,
+          "low": 62,
+          "ms": 151
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.4,
+          "low": 62,
+          "ms": 212
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.4,
+          "low": 146,
+          "ms": 174
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 15.1,
+          "low": 137,
+          "ms": 204
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.4,
+          "low": 62,
+          "ms": 154
+        }
+      ]
+    },
+    "map_turtle_ridge": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.4,
+          "low": 148,
+          "ms": 131
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.1,
+          "low": 149,
+          "ms": 172
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.1,
+          "low": 149,
+          "ms": 172
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.4,
+          "low": 141,
+          "ms": 293
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11,
+          "low": 145,
+          "ms": 176
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.1,
+          "low": 62,
+          "ms": 136
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.5,
+          "low": 63,
+          "ms": 199
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 18.1,
+          "low": 135,
+          "ms": 191
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 10.3,
+          "low": 144,
+          "ms": 190
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 23.2,
+          "low": 62,
+          "ms": 161
+        }
+      ]
+    },
+    "map_turtle_crown": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.7,
+          "low": 149,
+          "ms": 73
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.2,
+          "low": 149,
+          "ms": 115
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.9,
+          "low": 146,
+          "ms": 128
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 146,
+          "ms": 109
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 14.7,
+          "low": 136,
+          "ms": 102
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 18.6,
+          "low": 64,
+          "ms": 113
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.2,
+          "low": 63,
+          "ms": 117
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11.3,
+          "low": 142,
+          "ms": 161
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 146,
+          "ms": 117
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.2,
+          "low": 64,
+          "ms": 93
+        }
+      ]
+    },
+    "map_turtle_fossil": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 7.8,
+          "low": 149,
+          "ms": 129
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.7,
+          "low": 148,
+          "ms": 185
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.4,
+          "low": 146,
+          "ms": 281
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 145,
+          "ms": 188
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.7,
+          "low": 142,
+          "ms": 261
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.7,
+          "low": 64,
+          "ms": 212
+        },
+        {
+          "slow": 1,
+          "below": 0,
+          "failed": 1,
+          "peak": 28.6,
+          "low": 63,
+          "ms": 215
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.9,
+          "low": 145,
+          "ms": 223
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 19.6,
+          "low": 123,
+          "ms": 204
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 22.1,
+          "low": 62,
+          "ms": 167
+        }
+      ]
+    },
+    "map_turtle_slide": {
+      "browser": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 8.3,
+          "low": 150,
+          "ms": 127
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 11,
+          "low": 144,
+          "ms": 191
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.5,
+          "low": 148,
+          "ms": 203
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 19.2,
+          "low": 118,
+          "ms": 176
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.1,
+          "low": 148,
+          "ms": 159
+        }
+      ],
+      "electron": [
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 19,
+          "low": 64,
+          "ms": 143
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 21.8,
+          "low": 64,
+          "ms": 224
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 9.2,
+          "low": 143,
+          "ms": 209
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 12.5,
+          "low": 146,
+          "ms": 199
+        },
+        {
+          "slow": 0,
+          "below": 0,
+          "failed": 0,
+          "peak": 20.2,
+          "low": 62,
+          "ms": 155
+        }
+      ]
+    }
+  },
+  "walkBytesPerFrame": {
+    "map_coast_beach": [
+      195798,
+      74133
+    ],
+    "map_coast_cove": [
+      246388,
+      79403
+    ],
+    "map_coast_reef": [
+      341651,
+      97601
+    ],
+    "map_forest_falls": [
+      136310,
+      63101
+    ],
+    "map_forest_hollow": [
+      313486,
+      66980
+    ],
+    "map_mountain_foot": [
+      206352,
+      69446
+    ],
+    "map_mountain_tunnels": [
+      111578,
+      58591
+    ],
+    "map_ruins_crypt": [
+      105385,
+      53908
+    ],
+    "map_ruins_gate": [
+      89096,
+      52608
+    ],
+    "map_ruins_sanctum": [
+      75310,
+      44728
+    ],
+    "map_ruins_workshop": [
+      141261,
+      61974
+    ],
+    "map_sleepless_loom": [
+      140884,
+      52127
+    ],
+    "map_sleepless_village": [
+      289369,
+      87354
+    ],
+    "map_darklamp_fountain": [
+      111124,
+      43352
+    ],
+    "map_forest_heart": [
+      82259,
+      45457
+    ],
+    "map_mountain_peak": [
+      101246,
+      53799
+    ]
+  },
+  "reloads": 246,
+  "peakReloadMs": 224,
+  "withGlass": 54,
+  "slowMaps": [
+    "map_coast_beach",
+    "map_coast_cove",
+    "map_coast_sunken",
+    "map_darklamp_clock",
+    "map_darklamp_library",
+    "map_darklamp_lighthouse",
+    "map_forest_deep",
+    "map_forest_falls",
+    "map_forest_hollow",
+    "map_forest_marsh",
+    "map_mountain_peak",
+    "map_mountain_tunnels",
+    "map_ruins_crypt",
+    "map_ruins_sanctum",
+    "map_sleepless_gate",
+    "map_storm_isles",
+    "map_storm_rods",
+    "map_turtle_fossil",
+    "map_turtle_shore"
+  ],
+  "fpsOnly": [
+    "map_storm_nest"
+  ],
+  "memory": {
+    "map_mountain_foot": [
+      222682,
+      122115,
+      91746,
+      73486
+    ],
+    "map_coast_cove": [
+      253516,
+      129285,
+      92513,
+      73508
+    ],
+    "map_forest_deep": [
+      293206,
+      173796,
+      126975,
+      101869
+    ],
+    "map_sleepless_village": [
+      299215,
+      152899,
+      109188,
+      91072
+    ]
+  },
+  "parity": {
+    "images": 22346,
+    "quads": 111475,
+    "mismatches": 0,
+    "water": 65550,
+    "tinted": 67015,
+    "faded": 285,
+    "rotated": 4510
+  },
+  "hosts": {
+    "browser": [
+      "map_coast_beach",
+      "map_darklamp_library",
+      "map_darklamp_lighthouse",
+      "map_forest_deep",
+      "map_forest_falls",
+      "map_ruins_crypt",
+      "map_ruins_sanctum",
+      "map_storm_isles",
+      "map_storm_rods"
+    ],
+    "electron": [
+      "map_coast_beach",
+      "map_coast_cove",
+      "map_coast_sunken",
+      "map_darklamp_clock",
+      "map_darklamp_lighthouse",
+      "map_forest_falls",
+      "map_forest_hollow",
+      "map_forest_marsh",
+      "map_mountain_peak",
+      "map_mountain_tunnels",
+      "map_ruins_crypt",
+      "map_ruins_sanctum",
+      "map_sleepless_gate",
+      "map_storm_nest",
+      "map_turtle_fossil",
+      "map_turtle_shore"
+    ]
+  }
+}

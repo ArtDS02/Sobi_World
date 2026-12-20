@@ -1,0 +1,141 @@
+{
+  "stats": {
+    "usedSize": 44004548,
+    "totalSize": 75743232,
+    "embedderHeapUsedSize": 22174072,
+    "backingStorageSize": 160599203
+  },
+  "after": {
+    "usedSize": 40920136,
+    "totalSize": 42450944,
+    "embedderHeapUsedSize": 21629440,
+    "backingStorageSize": 159192836
+  },
+  "top": [
+    {
+      "name": "system / JSArrayBufferData",
+      "n": 380,
+      "bytes": 105309239
+    },
+    {
+      "name": "system / ExternalStringData",
+      "n": 4717,
+      "bytes": 89402225
+    },
+    {
+      "name": "code",
+      "n": 181883,
+      "bytes": 14135916
+    },
+    {
+      "name": "array",
+      "n": 117625,
+      "bytes": 6167456
+    },
+    {
+      "name": "string",
+      "n": 173389,
+      "bytes": 5401136
+    },
+    {
+      "name": "blink::ImageResource",
+      "n": 1511,
+      "bytes": 4678056
+    },
+    {
+      "name": "blink::HeapHashTableBacking<blink::HashTable<std::pair<blink::String, blink::TextDirection>, blink::KeyValuePair<std::pair<blink::String, blink::TextDirection>, blink::FrameShapeCache::ShapeEntry>, blink::KeyValuePairExtractor, blink::HashMapValueTraits<blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HashTraits<blink::FrameShapeCache::ShapeEntry>>, blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HeapAllocator>>",
+      "n": 154,
+      "bytes": 3121872
+    },
+    {
+      "name": "Object",
+      "n": 107349,
+      "bytes": 3079024
+    },
+    {
+      "name": "XMLHttpRequest",
+      "n": 1457,
+      "bytes": 2377824
+    },
+    {
+      "name": "object shape",
+      "n": 46147,
+      "bytes": 2349004
+    },
+    {
+      "name": "Array",
+      "n": 109153,
+      "bytes": 1746448
+    },
+    {
+      "name": "closure",
+      "n": 49025,
+      "bytes": 1411808
+    },
+    {
+      "name": "blink::NetworkResourcesData::ResourceData",
+      "n": 4151,
+      "bytes": 1228696
+    },
+    {
+      "name": "blink::HeapHashTableBacking<blink::HashTable<std::pair<blink::String, blink::TextDirection>, blink::KeyValuePair<std::pair<blink::String, blink::TextDirection>, blink::FrameShapeCache::NodeEntry>, blink::KeyValuePairExtractor, blink::HashMapValueTraits<blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HashTraits<blink::FrameShapeCache::NodeEntry>>, blink::HashTraits<std::pair<blink::String, blink::TextDirection>>, blink::HeapAllocator>>",
+      "n": 154,
+      "bytes": 938192
+    },
+    {
+      "name": "concatenated string",
+      "n": 38545,
+      "bytes": 770900
+    },
+    {
+      "name": "number",
+      "n": 95397,
+      "bytes": 670164
+    },
+    {
+      "name": "system / PropertyArray",
+      "n": 16736,
+      "bytes": 601884
+    },
+    {
+      "name": "JSModuleScript",
+      "n": 1113,
+      "bytes": 507528
+    },
+    {
+      "name": "blink::ImmutableCSSPropertyValueSet",
+      "n": 2958,
+      "bytes": 495264
+    },
+    {
+      "name": "CanvasRenderingContext2D",
+      "n": 221,
+      "bytes": 418896
+    },
+    {
+      "name": "Frame",
+      "n": 2355,
+      "bytes": 263760
+    },
+    {
+      "name": "ModuleMap::Entry",
+      "n": 1113,
+      "bytes": 258216
+    },
+    {
+      "name": "blink::UniqueElementData",
+      "n": 2303,
+      "bytes": 257936
+    },
+    {
+      "name": "blink::XHRReplayData",
+      "n": 1457,
+      "bytes": 256432
+    },
+    {
+      "name": "blink::ImageResourceContent",
+      "n": 1511,
+      "bytes": 253848
+    }
+  ]
+}
