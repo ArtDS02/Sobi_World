@@ -522,8 +522,9 @@
 - 21/12 07:32 · Đợt 17 gom ô nước và dùng tác vụ hẹn giờ của trình duyệt sau cờ dev. Đã so 164 góc nhìn và ghi phiên dài GPU cùng luồng chính trên RTX 3050. Tiếp tục chấm độc lập N13–N15. Mốc trước 2453252f.
 - 21/12 20:58 · Đợt 17 tiếp sau 145d94a9. Giữ riêng số đo 6 lượt và một phần lượt 7 của bộ hẹn đầu, có mẫu dưới 60 FPS. Bù thời gian trễ khi hẹn khung, giữ nhịp mục tiêu và thời gian thực. Đo lại toàn bộ trước khi cập nhật cờ. Mốc trước 145d94a9.
 - 21/12 22:14 · DỪNG đợt 17, hồ sơ dot-codex-20261221-17/NGHIEM-THU.md và summary.json. Từ e38e78ea đã commit đội 2453252f, nước và hẹn khung 145d94a9, bù trễ 5ac5a635. Điện Phong Ấn thắng 73/80 khi thử riêng, trước đó 2/80. RTX 3050 đạt 38/41 N13–N14, 9/10 cờ cũ đã hết. Giữ Cổng Tàn Tích, Hầm Mộ Rune, Tổ Mây. 4/13.470 mẫu vượt 25 ms, đỉnh 60,4 ms, không mẫu nào dưới 60 FPS. Cả 4 điểm thử riêng đạt. Ghi riêng Đầm Sương 29 ms ở phiên bị ngắt. Sáu phiên GPU và luồng chính, một phiên V8 liên tục chưa tái hiện trễ ở giây 111 của Hầm Mộ Rune. 246 lần ra vào, 190 bài Adventure, assets:release và hai E2E đều qua. Giữ cờ dev, không push. Mốc trước 5ac5a635.
+- 21/12 22:27 · Đợt 18 từ 3e1a89d2. Giảm đọc thuộc tính Phaser và tính tương tác lặp, dùng chung chỉ mục ảnh, giải phóng vùng nhớ mặt nạ lúc rời map. Hồ sơ dot-codex-20261221-18. Đang kiểm V8 và 10 phiên RTX 3050, ưu tiên Hầm Mộ Rune. Giữ cờ dev, không push. Mốc trước 3e1a89d2.
 ## SHA-256
-a6f66beb70ed287dd0e49ef95dd0884e9f8764dfbeb47378e50f9cbde28b9076  so-trang-thai.json
+d5460bf2d41c95a84cf2c5bf7dcaf1483a479327fe9dcb580e65b2c823405dec  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json
 a00e0c556017874701c4e86f7160ff2abd9186083c46968b2732ad20a21b438c  dot-codex-20261219-08/danh-muc.json
 357153d3b79f27e4ce6033632dd7909eaa53e2c9a05d434cd1c522befd5d2df9  dot-codex-20261219-08/kiem/cong-kiem.json

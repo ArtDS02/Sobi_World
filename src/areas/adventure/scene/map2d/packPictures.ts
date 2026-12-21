@@ -49,7 +49,8 @@ async function mapBundle(id: string): Promise<Map<string, Blob> | null> {
 }
 
 export class PackPictures {
-  private readonly bytes = new Map<string, Promise<Blob | null>>();
+  private readonly bytes = new Map<string, Blob | Promise<Blob | null>>();
+  private prepared: Promise<void> | null = null;
   private fetched: Promise<void> | null = null;
   /** Dev numbers: when the fetch began and how long all of it took (ms, 0 until done). */
   startedAt = 0;
@@ -61,23 +62,30 @@ export class PackPictures {
   fetchAll(): Promise<void> {
     if (this.fetched) return this.fetched;
     this.startedAt = performance.now();
-    // Several pictures may share one file: it is fetched once.
-    const resolvers = new Map<string, (b: Blob | null) => void>();
-    const byUrl = new Map<string, Promise<Blob | null>>();
-    for (const f of this.files) {
-      if (!byUrl.has(f.url)) byUrl.set(f.url, new Promise((done) => resolvers.set(f.url, done)));
-      this.bytes.set(f.key, byUrl.get(f.url)!);
-    }
-    const urls = [...byUrl.keys()];
+    const urls = [...new Set(this.files.map(f => f.url))];
+    // All entries in a bundle arrive together. Only allocate individual
+    // promises for legacy servers and missing files fetched independently.
     const folder = urls[0]?.slice(0, urls[0].lastIndexOf('/') + 1);
     const id = folder && /\/dot-codex-20261220-09\/(map_[a-z0-9_]+)\/web\/$/.exec(folder)?.[1];
-    const batch = id && urls.every(url => url.slice(0, url.lastIndexOf('/') + 1) === folder) ? mapBundle(id) : null;
-    this.fetched = pool(urls, FETCH_AT_ONCE, async (url) => {
-      const bundled = batch && (await batch)?.get(url.slice(url.lastIndexOf('/') + 1));
-      if (bundled) {
-        resolvers.get(url)!(bundled);
-        return;
+    const bundle = id && urls.every(url => url.slice(0, url.lastIndexOf('/') + 1) === folder)
+      ? mapBundle(id) : Promise.resolve(null);
+    let fallback: Promise<void> | undefined;
+    this.prepared = bundle.then(files => {
+      const resolvers = new Map<string, (b: Blob | null) => void>();
+      for (const url of urls) {
+        const blob = files?.get(url.slice(url.lastIndexOf('/') + 1));
+        this.bytes.set(url, blob ?? new Promise<Blob | null>(done => resolvers.set(url, done)));
       }
+      if (resolvers.size) fallback = this.fetchMissing(resolvers);
+    });
+    this.fetched = this.prepared.then(() => fallback).then(() => {
+      this.fetchMs = Math.round(performance.now() - this.startedAt);
+    });
+    return this.fetched;
+  }
+
+  private fetchMissing(resolvers: Map<string, (b: Blob | null) => void>) {
+    return pool([...resolvers.keys()], FETCH_AT_ONCE, async (url) => {
       let blob: Blob | null = null;
       try {
         const res = await fetch(url);
@@ -86,19 +94,18 @@ export class PackPictures {
         blob = null;
       }
       resolvers.get(url)!(blob);
-    }).then(() => {
-      this.fetchMs = Math.round(performance.now() - this.startedAt);
     });
-    return this.fetched;
   }
 
   /** Decodes every picture (fetching what is not in yet, as it arrives). */
   async decodeAll(): Promise<Decoded> {
     void this.fetchAll();
+    await this.prepared;
     const pictures = new Map<string, ImageBitmap>();
     const missing: string[] = [];
     await pool(this.files, DECODE_AT_ONCE, async (f) => {
-      const blob = await this.bytes.get(f.key)!;
+      const source = this.bytes.get(f.url);
+      const blob = source instanceof Blob ? source : await source;
       try {
         if (!blob) throw new Error('not loaded');
         // Premultiplied like the textures Phaser makes from an <img> (WebGL ignores its unpack flags for a bitmap).

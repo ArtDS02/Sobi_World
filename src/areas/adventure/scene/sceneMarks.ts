@@ -64,7 +64,7 @@ export interface Size {
 }
 
 /** The marks for the state of this frame: `leaderAt` the feet, `focus` the foe group or thing the key would act on (null: none). */
-export function marksOf(canvasOf: CanvasOf, size: Size, map: AreaMap, s: AdventureSceneState, leaderAt: { x: number; y: number }, foe: string | null, focus: string | null): SceneMarks {
+export function marksOf(canvasOf: CanvasOf, size: Size, map: AreaMap, s: AdventureSceneState, leaderAt: { x: number; y: number }, foe: string | null, focus: string | null, targets?: ReturnType<typeof thingsOf>): SceneMarks {
   const k = scaleAt(canvasOf, leaderAt);
   const feet = canvasOf(leaderAt);
   const leader = { x: (feet.x - (LEADER_BOX.w * k) / 2) / size.w, y: (feet.y - LEADER_BOX.h * k) / size.h, w: (LEADER_BOX.w * k) / size.w, h: (LEADER_BOX.h * k) / size.h };
@@ -80,7 +80,7 @@ export function marksOf(canvasOf: CanvasOf, size: Size, map: AreaMap, s: Adventu
     // The bubble stands on the foe's head and carries its tag (the canvas tag is hidden while the foe is in reach).
     tag = !g || g.disguised ? null : { kind: g.kind, elements: g.elements, count: g.count, corruption: g.corruption, ribbon: g.affix?.name ?? g.title, asleep: g.asleep };
   } else if (focus) {
-    const th = thingsOf(map).find((x) => x.id === focus);
+    const th = (targets ?? thingsOf(map)).find((x) => x.id === focus);
     if (th) {
       base = { x: (th.x + th.w / 2) * map.tile, y: (th.y + th.h) * map.tile };
       tiles = th.kind === 'chest' ? 1.2 : th.h;
@@ -119,9 +119,13 @@ export class MarkSender {
   }
 
   /** One frame: the marks of this state, sent at once when what is in reach changed. */
-  frame(canvasOf: CanvasOf, size: Size, map: AreaMap, s: AdventureSceneState, leaderAt: { x: number; y: number }, foe: string | null, focus: string | null, now: number, out: (m: SceneMarks) => void) {
+  frame(canvasOf: CanvasOf, size: Size, map: AreaMap, s: AdventureSceneState, leaderAt: { x: number; y: number }, foe: string | null, focus: string | null, now: number, out: (m: SceneMarks) => void, targets?: ReturnType<typeof thingsOf>) {
     const key = `${foe ?? ''}|${focus ?? ''}`;
-    this.send(marksOf(canvasOf, size, map, s, leaderAt, foe, focus), size, now, key !== this.key, out);
+    // Skip projection when a normal update cannot be sent. A new focus
+    // or a pending forced update must still get this frame's coordinates.
+    const force = key !== this.key;
+    if (!force && !this.pending && this.last && now - this.at < 1000 / MARKS_PER_S) return;
+    this.send(marksOf(canvasOf, size, map, s, leaderAt, foe, focus, targets), size, now, force, out);
     this.key = key;
   }
 

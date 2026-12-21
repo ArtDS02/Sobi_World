@@ -86,6 +86,12 @@ export class AlphaMasks {
   }
 
   clear() {
+    // These buffers are private to this map. Release their pixel storage at
+    // leave, before the next pack is decoded, instead of waiting for V8.
+    for (const mask of this.masks.values()) {
+      const buffer = mask?.a.buffer as (ArrayBuffer & { transferToFixedLength?: (size: number) => ArrayBuffer }) | undefined;
+      buffer?.transferToFixedLength?.(0);
+    }
     this.masks.clear();
     this.queue = undefined;
     this.cursor = 0;

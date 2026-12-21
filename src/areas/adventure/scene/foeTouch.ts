@@ -34,6 +34,9 @@ export function foeInReach(s: AdventureSceneState, map: AreaMap, pos: Pick<Scene
       slot.art = g.art;
       slot.reach = groupReach(map, slot.row, g.art);
     }
+    // Sleeping only shrinks the ellipse. Discard distant groups before
+    // computing the normalized distance, keeping the exact test at its edge.
+    if (Math.abs(pos.x - slot.at.x) > slot.reach.x || Math.abs(pos.y - slot.at.y) > slot.reach.y) continue;
     if (!inReach(slot.at, slot.reach, pos, g.asleep)) continue;
     const d = Math.hypot(pos.x - slot.at.x, pos.y - slot.at.y);
     if (d < distance) {

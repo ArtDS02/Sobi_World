@@ -51,3 +51,5 @@ Trong phiên duyệt dev, reviewMinimap.ts dùng lại các ô của bản đồ
 Bộ vẽ map duyệt bỏ qua ảnh thẳng nằm hẳn ngoài camera, có chừa biên làm tròn. Khi camera rung, có phép xoay, cắt hoặc hiệu ứng, dùng cách kiểm tra của Phaser. Mặt nạ vật che nén kênh alpha tại chỗ khi trình duyệt hỗ trợ thu nhỏ bộ đệm.
 
 Trong Chơi thử với WebGL, WaterBatch dùng một đối tượng cho các ô cùng lớp nước. Mỗi ô giữ nguyên góc màu, vùng texture và độ tròn pixel. Phaser vẫn quản lý thứ tự lớp và gửi đỉnh lên GPU. Ngoài Chơi thử vẫn dựng ảnh riêng cho từng ô.
+
+Trong bản duyệt, ảnh cùng gói dùng chung một lần đọc chỉ mục. Tệp thiếu được tải riêng theo URL, các ảnh có sẵn được giải mã ngay. Khi rời map, bộ vẽ giải phóng bộ đệm alpha riêng nếu trình duyệt hỗ trợ. Nhãn tương tác dùng lại danh sách vật trên map, vẫn cập nhật ngay khi đổi mục tiêu.

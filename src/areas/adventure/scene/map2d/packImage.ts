@@ -6,7 +6,14 @@ import { trialMap } from '../../logic/config/reviewScope';
 
 type Matrix = Phaser.GameObjects.Components.TransformMatrix;
 // Phaser's JS renderer uses the camera's matrix and rotation, omitted from its public typings.
-type Camera = Phaser.Cameras.Scene2D.Camera & { readonly matrix: Matrix; readonly rotation: number };
+type Camera = Phaser.Cameras.Scene2D.Camera & {
+  readonly matrix: Matrix;
+  readonly rotation: number;
+  readonly _zoomX?: number;
+  readonly _zoomY?: number;
+  readonly _scrollX?: number;
+  readonly _scrollY?: number;
+};
 // In Phaser 3 the public transform getters box four numbers on each draw.
 // Read their backing values when available, retaining the public API fallback.
 type TransformValues = {
@@ -14,6 +21,10 @@ type TransformValues = {
   readonly _displayOriginY?: number;
   readonly _scaleX?: number;
   readonly _scaleY?: number;
+  readonly _alphaTL?: number;
+  readonly _alphaTR?: number;
+  readonly _alphaBL?: number;
+  readonly _alphaBR?: number;
 };
 const sprite = new Phaser.GameObjects.Components.TransformMatrix();
 const screen = new Phaser.GameObjects.Components.TransformMatrix();
@@ -38,7 +49,8 @@ class PackImage extends Phaser.GameObjects.Image {
     const left = src.x - (src._displayOriginX ?? src.displayOriginX) * sx;
     const top = src.y - (src._displayOriginY ?? src.displayOriginY) * sy;
     const view = camera.worldView;
-    const margin = 2 + 2 / Math.min(camera.zoomX, camera.zoomY);
+    const cam = camera as Camera;
+    const margin = 2 + 2 / Math.min(cam._zoomX ?? cam.zoomX, cam._zoomY ?? cam.zoomY);
     return left <= view.x + view.width + margin && left + src.width * sx >= view.x - margin &&
       top <= view.y + view.height + margin && top + src.height * sy >= view.y - margin;
   }
@@ -64,14 +76,16 @@ class PackImage extends Phaser.GameObjects.Image {
     const y = camera.roundPixels ? Math.floor(src.y) : src.y;
     const sx = src._scaleX ?? src.scaleX;
     const sy = src._scaleY ?? src.scaleY;
+    const scrollX = (camera._scrollX ?? camera.scrollX) * src.scrollFactorX;
+    const scrollY = (camera._scrollY ?? camera.scrollY) * src.scrollFactorY;
     const m = camera.matrix.matrix;
     const q = screen.quad;
     if (src.rotation === 0 && m[1] === 0 && m[2] === 0) {
       // Axis-aligned sprites share two screen coordinates per axis.
       // Match Phaser's Float32 writes at every matrix boundary, including
       // translation before scroll and the common pixel snap offset.
-      const tx = Math.fround(Math.fround(x) - camera.scrollX * src.scrollFactorX);
-      const ty = Math.fround(Math.fround(y) - camera.scrollY * src.scrollFactorY);
+      const tx = Math.fround(Math.fround(x) - scrollX);
+      const ty = Math.fround(Math.fround(y) - scrollY);
       const dx = Math.fround(tx * m[0]! + m[4]!);
       const dy = Math.fround(ty * m[3]! + m[5]!);
       const scaleX = Math.fround(Math.fround(sx) * m[0]!);
@@ -86,8 +100,8 @@ class PackImage extends Phaser.GameObjects.Image {
       q[3] = q[5] = (ay + f.cutHeight) * scaleY + dy + (y0 - top);
     } else {
       sprite.applyITRS(x, y, src.rotation, sx, sy);
-      sprite.e -= camera.scrollX * src.scrollFactorX;
-      sprite.f -= camera.scrollY * src.scrollFactorY;
+      sprite.e -= scrollX;
+      sprite.f -= scrollY;
       camera.matrix.multiply(sprite, screen);
       screen.setQuad(ax, ay, ax + f.cutWidth, ay + f.cutHeight, camera.renderRoundPixels);
     }
@@ -96,10 +110,10 @@ class PackImage extends Phaser.GameObjects.Image {
     const colors = pipe.vertexViewU32;
     // Phaser MultiPipeline layout: position, UV, texture unit, tint mode, packed color.
     let dst = pipe.vertexCount * 7;
-    const tl = tint(src.tintTopLeft, a * src.alphaTopLeft);
-    const tr = tint(src.tintTopRight, a * src.alphaTopRight);
-    const bl = tint(src.tintBottomLeft, a * src.alphaBottomLeft);
-    const br = tint(src.tintBottomRight, a * src.alphaBottomRight);
+    const tl = tint(src.tintTopLeft, a * (src._alphaTL ?? src.alphaTopLeft));
+    const tr = tint(src.tintTopRight, a * (src._alphaTR ?? src.alphaTopRight));
+    const bl = tint(src.tintBottomLeft, a * (src._alphaBL ?? src.alphaBottomLeft));
+    const br = tint(src.tintBottomRight, a * (src._alphaBR ?? src.alphaBottomRight));
     for (let i = 0; i < 6; i++) {
       const c = corners[i]!;
       buf[dst++] = q[c * 2]!;

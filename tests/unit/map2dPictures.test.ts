@@ -31,6 +31,29 @@ describe('review map pictures', () => {
     expect(first.pictures.get('rock')).not.toBe(again.pictures.get('rock'));
   });
 
+  it('decodes bundled pictures while the one missing URL is still loading', async () => {
+    let resolve!: (response: Response) => void;
+    const pending = new Promise<Response>(done => { resolve = done; });
+    const fetcher = vi.fn(async (url: string) =>
+      url.startsWith('/__adventure/') ? pack([['a.webp', 2]], 'ab') : pending);
+    vi.stubGlobal('fetch', fetcher);
+    const bitmap = vi.fn((b: Blob) => b.text());
+    vi.stubGlobal('createImageBitmap', bitmap);
+    const pictures = new PackPictures(files);
+    const first = pictures.decodeAll();
+    const second = pictures.decodeAll();
+    await vi.waitFor(() => expect(bitmap).toHaveBeenCalledTimes(4));
+    expect(fetcher).toHaveBeenCalledTimes(2);
+    expect(fetcher).toHaveBeenCalledWith(dir + 'b.webp');
+    resolve(new Response('cd', { headers: { 'content-type': 'image/webp' } }));
+    await pictures.fetchAll();
+    for (const result of await Promise.all([first, second])) {
+      expect(result.missing).toEqual([]);
+      expect(result.pictures.get('rock2')).toBe('ab');
+      expect(result.pictures.get('dock')).toBe('cd');
+    }
+  });
+
   it.each([
     { reason: 'duplicate', list: [['a.webp', 1], ['a.webp', 1]] },
     { reason: 'truncated', list: [['a.webp', 3]] },
@@ -96,6 +119,7 @@ it('retains alpha in pixel order and leaves shared storage intact', () => {
   for (const id of ['private', 'shared']) {
     expect([0, 1, 2, 3].map(i => masks.at(id, i % 2, Math.floor(i / 2)))).toEqual([0, 120, 255, 17]);
   }
+  masks.clear();
   expect([...backing]).toEqual([88, ...source, 77]);
 });
 

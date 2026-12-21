@@ -233,7 +233,7 @@ export class AdventureScene extends Phaser.Scene {
     this.updateFoe(s, map);
     this.updateFocus(s, map);
     // The DOM layer over the map learns where the leader and the thing in reach are (B4).
-    if (this.deps.report.marks && this.mapRenderer.ready()) this.markSender.frame((p) => this.mapRenderer.canvasOf(p), { w: this.scale.width, h: this.scale.height }, map, s, this.walker.position, this.foe, this.focus, time, this.deps.report.marks);
+    if (this.deps.report.marks && this.mapRenderer.ready()) this.markSender.frame((p) => this.mapRenderer.canvasOf(p), { w: this.scale.width, h: this.scale.height }, map, s, this.walker.position, this.foe, this.focus, time, this.deps.report.marks, this.targets);
     this.updateExit(s, map);
     this.saveNow(s, delta);
   }

@@ -26,6 +26,7 @@ export class Map2dGate {
   private renderer: Map2dRenderer | null = null;
   private readonly refused = new Map<string, boolean>();
 
+  private selectedId = '';
   private requested = '';
   private waitUntil = 0;
 
@@ -40,7 +41,8 @@ export class Map2dGate {
   }
 
   private select(map: AreaMap) {
-    if (!import.meta.env.DEV || !this.base) return;
+    if (!import.meta.env.DEV || !this.base || this.selectedId === map.id) return;
+    this.selectedId = map.id;
     const base = this.base === DEFAULT_PACK_BASE
       ? '/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/' + map.id + '/web'
       : this.base;

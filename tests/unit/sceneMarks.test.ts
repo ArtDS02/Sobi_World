@@ -127,6 +127,23 @@ describe('how often marks go out', () => {
     expect(times[times.length - 1]).toBe(last + 1000);
   });
 
+  it('skips projection between normal updates but sends new targets immediately', () => {
+    const sender = new MarkSender();
+    const project = vi.fn(flat);
+    const sent: SceneMarks[] = [];
+    const at = { x: 100, y: 50 };
+    const frame = (now: number, focus: string | null) =>
+      sender.frame(project, size, MAP, state, at, null, focus, now, m => sent.push(m));
+    frame(0, null);
+    project.mockClear();
+    frame(6, null);
+    expect(project).not.toHaveBeenCalled();
+    const chest = MAP.chests[0]!.id;
+    frame(12, chest);
+    expect(sent).toHaveLength(2);
+    expect(sent[1]).toEqual(marksOf(flat, size, MAP, state, at, null, chest));
+  });
+
   it('sends nothing when nothing moved', () => {
     const sent: SceneMarks[] = [];
     const s = new MarkSender();
