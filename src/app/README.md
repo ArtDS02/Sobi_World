@@ -15,4 +15,4 @@ Trong phiên duyệt Adventure dev, ba bảng điều khiển của các khu kh�
 
 Khi mở Chơi thử trong admin, Tàn Tích Cổ dùng Heo Valkyrie dẫn đội ở cấp 17, bảy khu khác giữ Hiệp Sĩ. Đội thử dùng dữ liệu trong bộ nhớ và không ghi vào hồ sơ người chơi.
 
-Đồng hồ của phiên duyệt dùng tác vụ hẹn giờ tương tác khi trình duyệt hỗ trợ scheduler.postTask. Khi không có API này, Phaser tiếp tục hẹn bằng setTimeout. Cả hai giữ mục tiêu 165 FPS. Khi ngủ hoặc dừng, phiên bỏ qua các tác vụ còn chờ.
+Đồng hồ của phiên duyệt dùng tác vụ hẹn giờ tương tác khi trình duyệt hỗ trợ scheduler.postTask. Khi không có API này, Phaser tiếp tục hẹn bằng setTimeout. Cả hai giữ mục tiêu 165 FPS. Khi ngủ hoặc dừng, phiên bỏ qua các tác vụ còn chờ. Khi tác vụ chạy muộn, đồng hồ rút ngắn thời gian hẹn khung kế tiếp, tối thiểu 1 ms. Mỗi lần gọi chỉ vẽ một khung theo thời gian thực.

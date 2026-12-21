@@ -16,11 +16,17 @@ export function scheduleReviewFrames(raf: Phaser.DOM.RequestAnimationFrame) {
     raf.delay = delay;
     raf.isRunning = true;
     const current = ++generation;
-    const options = { priority: 'user-blocking', delay } as const;
+    // Aim at the next deadline instead of adding a full interval to a late
+    // wake-up. Forget old debt after a stall. Never replay missed frames.
+    let deadline = performance.now() + delay;
+    const options: SchedulerPostTaskOptions = { priority: 'user-blocking', delay };
     const tick = () => {
       if (!raf.isRunning || current !== generation) return;
+      const now = performance.now();
+      deadline = Math.max(deadline + delay, now + 1);
+      options.delay = Math.min(delay, deadline - now);
       void scheduler.postTask(tick, options);
-      step(performance.now());
+      step(now);
     };
     void scheduler.postTask(tick, options);
   };
