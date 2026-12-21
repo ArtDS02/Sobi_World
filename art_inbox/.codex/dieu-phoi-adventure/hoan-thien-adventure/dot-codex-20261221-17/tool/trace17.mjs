@@ -10,10 +10,11 @@ const resultsDir=dir;
 if (process.env.M2D_TRACE!=='1') throw Error('set M2D_TRACE=1');
 const mode=process.argv[2];
 const electron=mode==='electron';
+const interrupted=process.argv[3]==='interrupted';
 const missed=new Map();
-for(let n=1;n<=5;n++){
-  const source=JSON.parse(readFileSync(resultsDir+'frames-'+mode+'-high-'+n+'.json'));
-  if(source.rows.length!==41)throw Error('short run');
+for(let n=interrupted?4:1;n<=(interrupted?4:5);n++){
+  const source=JSON.parse(readFileSync(interrupted?dir+'interrupted-edge-4.json':resultsDir+'frames-'+mode+'-high-'+n+'.json'));
+  if(source.rows.length!==(interrupted?25:41))throw Error('short run');
   for(const row of source.rows){
     row.rows[0].forEach((v,i)=>{
       if(Math.max(v[1],v[3])<=25 && Math.min(v[0],v[2])>=60)return;
@@ -24,7 +25,7 @@ for(let n=1;n<=5;n++){
   }
 }
 const rows=[];
-const save=()=>writeFileSync(resultsDir+'trace-'+mode+'.json',JSON.stringify(rows,null,1));
+const save=()=>writeFileSync(resultsDir+'trace-'+(interrupted?'interrupted':mode)+'.json',JSON.stringify(rows,null,1));
 save();
 if(!missed.size)process.exit(0);
 const args=['--enable-gpu','--ignore-gpu-blocklist','--force-device-scale-factor=1','--use-angle=d3d11','--disable-background-timer-throttling','--disable-gpu-vsync','--disable-frame-rate-limit','--force_high_performance_gpu'];

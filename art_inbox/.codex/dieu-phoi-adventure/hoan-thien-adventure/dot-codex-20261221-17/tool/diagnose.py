@@ -5,7 +5,7 @@ def read(p):return json.loads((root/p).read_text('utf8'))
 def analyze(host,stage):
     x=read(f'profile-{host}-high-{stage}.json')
     assert 'RTX 3050' in x['adapter'] and x['power']=='Online' and len(x['rows'])==41
-    if stage=='after':assert x['driver']['scheduler']
+    if stage!='before':assert x['driver']['scheduler']
     with (root/f'gpu-{host}-{stage}.csv').open() as f:
         stream=list(csv.reader(f))[1:]
     timeline=[]
@@ -40,6 +40,6 @@ def analyze(host,stage):
     util=[u[1] for u in in_game]
     return dict(frames=total,gpuSamples=len(util),median=statistics.median(util),p95=statistics.quantiles(util,n=100)[94],peak=max(util),memory=max(t[2] for t in in_game),over25=[q for q in stats if q['ms']>25],over19=len(stats))
 if __name__=='__main__':
-    data={f'{h}-{s}':analyze(h,s) for s in ('before','after') for h in ('browser','electron')}
+    data={f'{h}-{s}':analyze(h,s) for s in ('before','after','final') for h in ('browser','electron')}
     (root/'diagnostics.json').write_bytes((json.dumps(data,indent=2)+'\n').encode())
     for k,v in data.items(): print(k,len(v['over25']),v['median'],v['p95'],v['peak'],v['over25'][:2])
