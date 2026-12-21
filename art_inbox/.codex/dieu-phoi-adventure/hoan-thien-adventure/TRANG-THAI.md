@@ -519,6 +519,7 @@
 - 20/12 23:35 · Đợt 16 chỉnh tiếp bốn trùm phụ trên nhánh sau khi chấm 323.196 trận. Mô phỏng lại đủ 80 hạt giống mỗi nhóm và 9.600 trận đối chiếu. Mọi chỉnh dữ liệu giới hạn trong đồ thị duyệt. Không push. Mốc trước ce997427.
 - 21/12 00:37 · DỪNG đợt 16, hồ sơ dot-codex-20261220-16. Sau cf9309d8, ce997427 và 70cd940e giữ cờ dev. CAN-BANG.md ghi 333.436 trận, đội chuẩn thắng trọn Tàn Tích 43,8% và Thành Đèn Tắt 58,8% ở cấp giữa. Đội Chơi thử tại Điện Phong Ấn còn khó, 2/80. NGHIEM-THU.md và summary.json ghi 31/41 map đạt cả N13 và N14, 10/12 map cũ hết cờ, còn 2 cũ và 8 mới. 15/13.470 mẫu trượt nhưng thử riêng 15/15 và đổi map 328/328 đều đạt. Chưa xác định nguyên nhân, ưu tiên ghi đồng thời GPU và luồng chính trong phiên dài tại Bờ Mai Nứt, Xưởng Tượng. Đã qua 115 bài Adventure, assets:release và hai E2E. Không push. Mốc trước 70cd940e.
 - 21/12 07:16 · Đợt 17 từ e38e78ea. Mô phỏng 16 đội × 240 trận, đổi Hiệp Sĩ thành Valkyrie riêng cho Tàn Tích Cổ ở cấp 17, giữ trang bị. Đang đo cả GPU và luồng chính trên 41 map. Giữ cờ dev, không push. Mốc trước e38e78ea.
+- 21/12 07:32 · Đợt 17 gom ô nước và dùng tác vụ hẹn giờ của trình duyệt sau cờ dev. Đã so 164 góc nhìn và ghi phiên dài GPU cùng luồng chính trên RTX 3050. Tiếp tục chấm độc lập N13–N15. Mốc trước 2453252f.
 ## SHA-256
 54f3bafdf833b69e9c2affd46aea222cae0aa6e2f1d74b1e2a4c984470b8f462  so-trang-thai.json
 805c7ec193b1d01feb7f6e818de86eadf13a23dad066bab34ebde0ec1036e776  so-luot.json

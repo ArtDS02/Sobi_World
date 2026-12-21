@@ -8,6 +8,7 @@ import { trialProgress } from '../areas/adventure/logic/trialProgress';
 import type { RosterEntry } from '../core/area-registry/registry';
 import { mulberry32 } from '../core/rng';
 import type { Platform } from '../platform';
+import { scheduleReviewFrames } from './devReviewFrames';
 import { SAVE_CODEC } from './saveCodec';
 
 // Use Phaser's timer in the review shell. An uncapped browser can issue thousands
@@ -68,5 +69,6 @@ export function trialPlatform(mapId: string, now: number): Platform {
 export async function enter(game: import('phaser').Game, flow: import('./areaFlow').AreaFlow) {
   const { waterPipeline } = await import('../areas/adventure/scene/map2d/waterPipeline');
   waterPipeline(game);
+  scheduleReviewFrames(game.loop.raf);
   requestAnimationFrame(() => flow.go('sobi_adventure'));
 }

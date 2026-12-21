@@ -49,3 +49,5 @@ Map Builder (decision 047): `maps.json` → `spawns[]` (điểm tới có tên),
 Trong phiên duyệt dev, reviewMinimap.ts dùng lại các ô của bản đồ nhỏ và bản mở rộng sau khi cập nhật giao diện. Mỗi khung bản đồ giữ riêng các ô và vị trí đội. Dữ liệu vẫn lấy từ minimapVm và minimapRects.
 
 Bộ vẽ map duyệt bỏ qua ảnh thẳng nằm hẳn ngoài camera, có chừa biên làm tròn. Khi camera rung, có phép xoay, cắt hoặc hiệu ứng, dùng cách kiểm tra của Phaser. Mặt nạ vật che nén kênh alpha tại chỗ khi trình duyệt hỗ trợ thu nhỏ bộ đệm.
+
+Trong Chơi thử với WebGL, WaterBatch dùng một đối tượng cho các ô cùng lớp nước. Mỗi ô giữ nguyên góc màu, vùng texture và độ tròn pixel. Phaser vẫn quản lý thứ tự lớp và gửi đỉnh lên GPU. Ngoài Chơi thử vẫn dựng ảnh riêng cho từng ô.

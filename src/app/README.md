@@ -14,3 +14,5 @@ map-2d (U3b): `devMap2d.ts` là pilot map 2D nhiều lớp, chỉ nạp khi `imp
 Trong phiên duyệt Adventure dev, ba bảng điều khiển của các khu khác tạm ngừng nhận thông báo dựng lại khi đang ở Adventure. Khi chuyển khu, setActive đọc lại trạng thái hiện hành. Mô phỏng và thông báo của game vẫn chạy.
 
 Khi mở Chơi thử trong admin, Tàn Tích Cổ dùng Heo Valkyrie dẫn đội ở cấp 17, bảy khu khác giữ Hiệp Sĩ. Đội thử dùng dữ liệu trong bộ nhớ và không ghi vào hồ sơ người chơi.
+
+Đồng hồ của phiên duyệt dùng tác vụ hẹn giờ tương tác khi trình duyệt hỗ trợ scheduler.postTask. Khi không có API này, Phaser tiếp tục hẹn bằng setTimeout. Cả hai giữ mục tiêu 165 FPS. Khi ngủ hoặc dừng, phiên bỏ qua các tác vụ còn chờ.
