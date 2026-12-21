@@ -12,3 +12,5 @@ fx-polish (U0): `devFx.ts` + `devFxStats.ts` là hook chụp/đo chỉ nạp khi
 map-2d (U3b): `devMap2d.ts` là pilot map 2D nhiều lớp, chỉ nạp khi `import.meta.env.DEV` + `?dev&map2d` (bản build không có): F8 trong chuyến Adventure mở / đóng scene `map2d-pilot` trên `AdventureScene` đang ngủ (HUD đi đường ẩn khi mở, H bật lại); gói theo `?pack=` (mặc định `art_inbox/.codex/map-2d/game-thu`); `window.map2dPilot` cho script; không đụng store, save, cài đặt.
 
 Trong phiên duyệt Adventure dev, ba bảng điều khiển của các khu khác tạm ngừng nhận thông báo dựng lại khi đang ở Adventure. Khi chuyển khu, setActive đọc lại trạng thái hiện hành. Mô phỏng và thông báo của game vẫn chạy.
+
+Khi mở Chơi thử trong admin, Tàn Tích Cổ dùng Heo Valkyrie dẫn đội ở cấp 17, bảy khu khác giữ Hiệp Sĩ. Đội thử dùng dữ liệu trong bộ nhớ và không ghi vào hồ sơ người chơi.

@@ -34,7 +34,9 @@ export function trialWorld(mapId: string, now: number) {
     settings: { ...fresh.settings, tutorialDone: true },
     progression: { ...fresh.progression, areas: { ...fresh.progression.areas, sobi_farm: { xp: 1_000_000 } } },
   }, ctx);
-  const roster = [member('knight', 'ADVENTURE'), member('sunflower', 'MEADOW'), member('hedgehog', 'WILD')];
+  // A light striker counters the sanctuary boss without changing the zone or party level.
+  const lead = zone.id === 'zone_ruins' ? member('valkyrie', 'FANTASY') : member('knight', 'ADVENTURE');
+  const roster = [lead, member('sunflower', 'MEADOW'), member('hedgehog', 'WILD')];
   const keys = roster.map(r => r.key);
   const { level, cleared } = trialProgress(zone.id);
   const loadout = { weapon: 'item_equip_iron_sword', armor: 'item_equip_bark_armor', charm: 'item_equip_wind_feather' };

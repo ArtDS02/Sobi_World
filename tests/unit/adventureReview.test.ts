@@ -108,6 +108,11 @@ describe('Adventure review worlds', () => {
         expect(Object.values(adventureOf(world).fighters).map(f => f.level)).toEqual([29, 29, 29]);
       }
       expect(adventureOf(world).run?.mapId).toBe(map.id);
+      const ruins = map.zoneId === 'zone_ruins';
+      expect(adventureOf(world).run?.team.map(m => m.key)).toEqual([
+        ruins ? 'sobi_farm:valkyrie' : 'sobi_farm:knight', 'sobi_farm:sunflower', 'sobi_farm:hedgehog',
+      ]);
+      if (ruins) expect(Object.values(adventureOf(world).fighters).map(f => f.level)).toEqual([17, 17, 17]);
       const open = reachableTiles(map, map.spawn, new Set(map.gates.map(g => g.id)));
       const initial = reachableTiles(map, map.spawn);
       for (const g of map.groups) expect(open.has(g.y * map.cols + g.x), g.id).toBe(true);
