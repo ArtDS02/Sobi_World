@@ -4,7 +4,7 @@ import { lookOf } from '../../../src/areas/adventure/ui/motionProfiles';
 import { spellClock, spellGlyph } from '../../../src/areas/adventure/ui/spellClock';
 import { spellRing } from '../../../src/areas/adventure/scene/battle/spellRing';
 import frames from '../../../src/areas/adventure/ui/battleDrawings.json';
-import { button, select, type Arena, type Creature, type Host } from './shared';
+import { button, group, row, select, stepper, type Arena, type Creature, type Host } from './shared';
 
 const actions: Record<string, string> = {
   intro: 'Xuất hiện', transform: 'Biến hình', idle: 'Nghỉ', attack: 'Tấn công', guard: 'Phòng thủ',
@@ -37,6 +37,7 @@ export function creature(host: Host, item: Creature, backgrounds: Arena[], initi
     forced = -1;
     toggle.textContent = playing ? 'Tạm dừng' : 'Phát';
   });
+  toggle.className = 'ar-pause';
   const full = button('Cả bộ', () => { all = !all; full.ariaPressed = String(all); if (!playing) toggle.click(); });
   const repeat = button('Lặp', () => { loop = !loop; repeat.ariaPressed = String(loop); });
   full.ariaPressed = String(all); repeat.ariaPressed = String(loop);
@@ -52,7 +53,7 @@ export function creature(host: Host, item: Creature, backgrounds: Arena[], initi
     while (t < duration() && at(t) !== n) t++;
     t += 20;
   }));
-  controls.append(name, toggle, full, repeat, rate, bg, range, ...manual);
+  controls.append(group('Hành động', true, stepper(name), row(toggle, full, repeat), range, row(...manual)), group('Tốc độ và nền trận', true, row(rate, bg)));
   const glyph = spellGlyph(item.element);
   const look = lookOf(item.element);
   const path = (key: string) => '/assets/props/combat/adventure/' + item.id.slice(6) + '/' + key + '.webp';

@@ -14,7 +14,7 @@ import { PACK_BACKGROUND, PackView } from '../../../src/areas/adventure/scene/ma
 import { WaterLayer } from '../../../src/areas/adventure/scene/map2d/waterLayer';
 
 import type { FrameTool } from './frames';
-import { json, type Host } from './shared';
+import { chip, group, json, row, stepper, type Host } from './shared';
 
 interface Point { name: string; x: number; y: number; opened?: boolean; whole?: boolean }
 
@@ -45,11 +45,10 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
   gallery.append(photo, grayscale);
   const opened = document.createElement('input');
   opened.type = 'checkbox';
-  const lever = document.createElement('label');
-  lever.append(opened, ' Mở vật');
-  const layers = document.createElement('div');
-  layers.className = 'ar-layers';
-  controls.append(choice, lever, shot, layers);
+  const layers = document.createElement('div'), checks = document.createElement('div');
+  layers.className = checks.className = 'ar-chips';
+  controls.append(group('Vị trí xem', true, stepper(choice), row(chip('Mở rương, cổng', opened), shot)),
+    group('Kiểm tra lưới', false, checks), group('Bật / tắt lớp hình', false, layers));
   let pos = { x: 0, y: 0, moving: false, facing: 'right' as Facing };
   let vel = { x: 0, y: 0 };
   let walking = walkableOf(map);
@@ -94,16 +93,15 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
       const grid = this.add.graphics().setDepth(2000000);
       const dots = this.add.graphics().setDepth(2000001);
       for (const point of points) dots.fillStyle(0x4e2710).fillCircle(point.x, point.y, 11).fillStyle(0xffec8b).fillCircle(point.x, point.y, 7);
-      function toggle(label: string, on: boolean, set: (v: boolean) => void) {
-        const el = document.createElement('label'), box = document.createElement('input');
-        box.type = 'checkbox'; box.checked = on;
+      function toggle(label: string, on: boolean, set: (v: boolean) => void, panel = layers) {
+        const box = document.createElement('input');
+        box.checked = on;
         box.onchange = () => set(box.checked);
-        el.append(box, ' ' + label);
-        layers.append(el);
+        panel.append(chip(label, box));
         if (!on) set(false);
       }
-      toggle('Va chạm', false, on => grid.setVisible(on));
-      toggle('Điểm duyệt', false, on => dots.setVisible(on));
+      toggle('Va chạm', false, on => grid.setVisible(on), checks);
+      toggle('Điểm duyệt', false, on => dots.setVisible(on), checks);
       if (cells.length) {
         const flagged = this.add.graphics().setDepth(2000002);
         for (const [x, y, status] of cells) {
@@ -112,17 +110,22 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
           const left = x! * map.tile, top = y! * map.tile;
           flagged.fillRect(left, top, map.tile, map.tile).strokeRect(left, top, map.tile, map.tile);
         }
-        toggle('So khớp lưới', false, on => flagged.setVisible(on));
-        const legend = document.createElement('small');
-        legend.textContent = 'Xanh ngọc · ô chặn thêm / Xanh lam · nền đi được / Tím · vật chặn / Vàng · mặt đi bổ sung';
-        layers.append(legend);
+        toggle('So khớp lưới', false, on => flagged.setVisible(on), checks);
+        const legend = document.createElement('div');
+        legend.className = 'ar-legend';
+        for (const [color, text] of [['#29ecbf', 'Ô chặn thêm'], ['#60afff', 'Nền đi được'], ['#bd9bf8', 'Vật chặn'], ['#ffdc58', 'Mặt đi bổ sung']] as const) {
+          const item = document.createElement('span');
+          item.style.setProperty('--dot', color); item.textContent = text;
+          legend.append(item);
+        }
+        checks.append(legend);
       }
-      const group = (name: string, ids: string[]) => {
+      const images = (name: string, ids: string[]) => {
         const selected = this.children.list.filter((o): o is Phaser.GameObjects.Image =>
           o instanceof Phaser.GameObjects.Image && ids.includes(o.texture.key));
         if (selected.length) toggle(name, true, on => selected.forEach(img => img.setVisible(on)));
       };
-      const textures = (name: string, ids: string[]) => group(name, ids.map(textureKey));
+      const textures = (name: string, ids: string[]) => images(name, ids.map(textureKey));
       textures('Nền', ['nen']);
       textures('Bóng', ['bong-phong-an', ...pack.monsters.map(m => m.shadow)]);
       textures('Tha hóa', ['tha-hoa']);

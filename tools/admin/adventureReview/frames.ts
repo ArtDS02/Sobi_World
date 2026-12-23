@@ -23,6 +23,7 @@ export function frameTool(stage: HTMLElement, panel: HTMLElement, size: () => { 
       if (next.x === view.x && next.y === view.y && next.width === view.width && next.height === view.height) return;
       view = { x: next.x, y: next.y, width: next.width, height: next.height };
       for (const [f, box] of boxes) put(box, f);
+      placeCard();
     },
   };
   const put = (box: HTMLElement, f: Pick<Frame, 'x' | 'y' | 'w' | 'h'>) => {
@@ -31,40 +32,73 @@ export function frameTool(stage: HTMLElement, panel: HTMLElement, size: () => { 
   };
   const mode = (on: boolean) => {
     drawing = on;
+    if (on) openNote(null);
     layer.classList.toggle('ar-drawing', on);
     pen.ariaPressed = String(on);
-    pen.textContent = on ? 'Đang khoanh · bấm để thôi' : '▢ Khoanh khung';
-    hint.textContent = on ? 'Kéo chuột trên bản đồ để khoanh. Phím Esc để thôi.' : frames.length ? frames.length + ' khung trên map này' : 'Khoanh chỗ đẹp hoặc chưa đẹp, ghi chú riêng từng khung';
+    pen.textContent = on ? 'Đang khoanh… (Esc để thôi)' : '▢ Khoanh khung (F)';
+    hint.textContent = on ? 'Kéo chuột trên bản đồ để khoanh.' : frames.length ? 'Bấm số để mở ghi chú, bấm lại để thu gọn.' : 'Khoanh chỗ đẹp hoặc chưa đẹp rồi ghi chú riêng.';
   };
-  const light = (f: Frame, on: boolean) => boxes.get(f)?.classList.toggle('ar-lit', on);
-  const render = (focus?: Frame) => {
-    boxes.clear(); layer.replaceChildren(); list.replaceChildren();
-    frames.forEach((f, i) => {
-      const box = document.createElement('div'), tag = document.createElement('b');
-      tag.textContent = String(i + 1); box.append(tag);
-      boxes.set(f, box); put(box, f); layer.append(box);
-      const row = document.createElement('div'), no = document.createElement('b'), text = document.createElement('input');
-      no.textContent = String(i + 1);
-      text.type = 'text'; text.maxLength = MAX_FRAME_NOTE; text.value = f.note; text.placeholder = 'Ghi chú cho khung ' + (i + 1) + '…';
-      text.ariaLabel = 'Ghi chú khung ' + (i + 1);
-      text.oninput = () => { f.note = text.value; changed(); };
-      text.onkeydown = (e) => { if (e.key === 'Enter') text.blur(); };
-      const paint = () => {
-        box.className = 'ar-frame ar-frame-' + f.kind; row.className = 'ar-frame-row ar-frame-' + f.kind;
-        good.ariaPressed = String(f.kind === 'good'); bad.ariaPressed = String(f.kind === 'bad');
-      };
-      const kind = (k: Frame['kind']) => () => { f.kind = k; paint(); changed(); };
-      const good = button('Đẹp', kind('good')), bad = button('Chưa đẹp', kind('bad'));
-      const go = button('Tới chỗ này', () => tool.show?.(f.x + f.w / 2, f.y + f.h / 2, f.open));
-      const drop = button('Xóa', () => { frames.splice(frames.indexOf(f), 1); changed(); render(); mode(drawing); });
-      drop.ariaLabel = 'Xóa khung ' + (i + 1);
-      row.onpointerenter = () => light(f, true); row.onpointerleave = () => light(f, false);
-      row.append(no, good, bad, text, go, drop);
-      paint(); list.append(row);
-      if (f === focus) text.focus({ preventScroll: true });
+  /** The note of the open frame: a card beside it, folded back into its numbered bubble when done. */
+  let openFrame: Frame | null = null, card: HTMLElement | null = null;
+  const placeCard = () => {
+    if (!openFrame || !card) return;
+    const f = openFrame, w = layer.clientWidth, h = layer.clientHeight, sx = w / view.width, sy = h / view.height;
+    const left = (f.x - view.x) * sx, right = left + f.w * sx, top = (f.y - view.y) * sy, bottom = top + f.h * sy;
+    card.hidden = right < 0 || left > w || bottom < 0 || top > h;
+    const cw = card.offsetWidth, ch = card.offsetHeight, clamp = (v: number, max: number) => Math.max(6, Math.min(max - 6, v));
+    const x = right + 8 + cw < w ? right + 8 : left - 8 - cw > 0 ? left - 8 - cw : right - cw - 8;
+    card.style.left = clamp(x, w - cw) + 'px'; card.style.top = clamp(top, h - ch) + 'px';
+  };
+  const openNote = (f: Frame | null) => {
+    card?.remove();
+    card = null; openFrame = f;
+    for (const [other, box] of boxes) box.classList.toggle('ar-lit', other === f);
+    if (!f) return;
+    const n = frames.indexOf(f) + 1, text = document.createElement('textarea'), head = document.createElement('div'), foot = document.createElement('div');
+    card = document.createElement('div');
+    text.rows = 2; text.maxLength = MAX_FRAME_NOTE; text.value = f.note; text.placeholder = 'Ghi chú cho khung ' + n + '…';
+    text.ariaLabel = 'Ghi chú khung ' + n;
+    text.oninput = () => { f.note = text.value; label(f); changed(); placeCard(); };
+    const paint = () => {
+      card!.className = 'ar-card ar-frame-' + f.kind;
+      good.ariaPressed = String(f.kind === 'good'); bad.ariaPressed = String(f.kind === 'bad');
+    };
+    const kind = (k: Frame['kind']) => () => { f.kind = k; paint(); label(f); changed(); };
+    const good = button('Đẹp', kind('good')), bad = button('Chưa đẹp', kind('bad'));
+    const drop = button('Xóa', () => {
+      if (drop.dataset.sure === undefined) { drop.dataset.sure = ''; drop.textContent = 'Bấm lại để xóa'; return; }
+      frames.splice(frames.indexOf(f), 1); changed(); render(); mode(drawing);
     });
+    drop.className = 'ar-drop';
+    head.append(good, bad); foot.append(drop, button('Thu gọn', () => openNote(null)));
+    card.append(head, text, foot);
+    paint(); layer.append(card); placeCard();
+    text.focus({ preventScroll: true });
+  };
+  const bubbles = new Map<Frame, HTMLButtonElement[]>();
+  const label = (f: Frame) => {
+    boxes.get(f)!.className = 'ar-frame ar-frame-' + f.kind + (f === openFrame ? ' ar-lit' : '');
+    for (const b of bubbles.get(f)!) {
+      b.className = 'ar-bubble ar-frame-' + f.kind + (f.note.trim() ? ' ar-noted' : '');
+      b.title = f.note.trim() || 'Chưa có ghi chú';
+    }
+  };
+  const render = (focus?: Frame) => {
+    openNote(null);
+    boxes.clear(); bubbles.clear(); layer.replaceChildren(); list.replaceChildren();
+    frames.forEach((f, i) => {
+      const box = document.createElement('div'), n = String(i + 1);
+      const onMap = button(n, () => openNote(f === openFrame ? null : f));
+      const inList = button(n, () => { tool.show?.(f.x + f.w / 2, f.y + f.h / 2, f.open); openNote(f); });
+      onMap.ariaLabel = 'Ghi chú khung ' + n; inList.ariaLabel = 'Tới khung ' + n;
+      box.append(onMap); layer.append(box); list.append(inList);
+      boxes.set(f, box); bubbles.set(f, [onMap, inList]);
+      put(box, f); label(f);
+    });
+    if (focus) openNote(focus);
   };
   const pen = button('', () => mode(!drawing));
+  pen.classList.add('ar-pen');
   bar.append(pen, hint);
   panel.append(bar, list);
   stage.append(layer);
@@ -79,7 +113,7 @@ export function frameTool(stage: HTMLElement, panel: HTMLElement, size: () => { 
     ({ x: Math.round(Math.min(a.x, b.x)), y: Math.round(Math.min(a.y, b.y)), w: Math.round(Math.abs(a.x - b.x)), h: Math.round(Math.abs(a.y - b.y)) });
   const cancel = () => { start = null; ghost?.remove(); ghost = null; };
   layer.onpointerdown = (e) => {
-    if (!drawing || e.button !== 0) return;
+    if (!drawing || e.button !== 0 || e.target !== layer) return;
     if (frames.length >= MAX_FRAMES) { hint.textContent = 'Mỗi map tối đa ' + MAX_FRAMES + ' khung'; return; }
     e.preventDefault();
     layer.setPointerCapture(e.pointerId);
@@ -97,7 +131,16 @@ export function frameTool(stage: HTMLElement, panel: HTMLElement, size: () => { 
     const f: Frame = { ...area, kind: 'bad', note: '', open: tool.opened?.() ?? false };
     frames.push(f); mode(false); render(f); changed();
   };
-  window.addEventListener('keydown', (e) => { if (e.key === 'Escape' && drawing) { cancel(); mode(false); } }, { signal });
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') { if (drawing) { cancel(); mode(false); } else openNote(null); }
+    const typing = e.target instanceof HTMLTextAreaElement || (e.target instanceof HTMLInputElement && e.target.type !== 'checkbox');
+    if (e.code === 'KeyF' && !typing && !e.repeat && !e.ctrlKey && !e.altKey && !e.metaKey) mode(!drawing);
+  }, { signal });
+  // A click on the map itself folds the open note.
+  stage.addEventListener('pointerdown', (e) => { if (e.target instanceof HTMLCanvasElement) openNote(null); }, { signal });
+  const watch = new ResizeObserver(placeCard);
+  watch.observe(layer);
+  signal.addEventListener('abort', () => watch.disconnect());
   mode(false); render();
   return tool;
 }

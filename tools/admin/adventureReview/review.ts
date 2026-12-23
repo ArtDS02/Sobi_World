@@ -1,7 +1,7 @@
 import * as Phaser from 'phaser';
 import { mapPreview } from './mapPreview';
 import { actionList, creature } from './creature';
-import { base, button, elements, json, select, type Catalog, type Creature, type Host } from './shared';
+import { base, button, elements, group, json, row, select, type Catalog, type Creature, type Host, type MapEntry } from './shared';
 import type { Frame, Votes, Vote } from './votes';
 import { mapOrder, numberOf, regionNamed, regionOf, regions, spots } from './arcs';
 import { frameTool } from './frames';
@@ -42,17 +42,17 @@ export async function review(content: HTMLElement) {
   const [tab, rawId, phase, act] = location.hash.slice(hash.length).split('/');
   const animal = tab === 'species', world = tab === 'world';
   content.innerHTML = `<div class="ar">
-    <header><div><small>PHÒNG TRANH · SOBI WORLD</small><h1>Duyệt Adventure</h1></div>
-      <nav><a href="${hash}world">Bản đồ lớn</a><a href="${hash}maps">Bản đồ</a><a href="${hash}species">Sinh vật</a></nav>
+    <header><nav><a href="${hash}world">Bản đồ lớn</a><a href="${hash}maps">Bản đồ</a><a href="${hash}species">Sinh vật</a></nav>
       <button class="ar-export" disabled>Xuất phiếu ↓</button>
     </header>
     <div class="ar-split"><aside><section class="ar-filter"></section><b class="ar-count"></b><div class="ar-list"></div></aside>
-      <article><h2>Đang tải…</h2><div class="ar-stage"></div><div class="ar-line"></div><div class="ar-frames-panel"></div>
-        <div class="ar-controls"></div>
-        <div class="ar-feedback"><div><strong>Phiếu duyệt</strong><div class="ar-vote"></div><span class="ar-saved"></span></div>
-          <textarea maxlength="3000" rows="3" placeholder="Ghi chú chỗ cần chỉnh hoặc điểm nên giữ…" aria-label="Ghi chú"></textarea></div>
-        <div class="ar-details"><section class="ar-notes"></section><section class="ar-tests"></section><section class="ar-shots"></section></div>
-      </article></div></div>`;
+      <article><div class="ar-stage"></div><div class="ar-line"></div>
+        <div class="ar-details"></div>
+      </article>
+      <div class="ar-tools"><div class="ar-top"><h2>Đang tải…</h2></div>
+        <div class="ar-feedback"><div class="ar-feedback-head"><strong>Phiếu duyệt</strong><span class="ar-saved"></span></div><div class="ar-vote"></div>
+          <details class="ar-note"><summary></summary><textarea maxlength="3000" rows="3" placeholder="Ghi chú chung…" aria-label="Ghi chú chung"></textarea></details></div>
+        <div class="ar-frames-panel"></div><div class="ar-controls"></div></div></div></div>`;
   find('nav a:nth-child(' + (world ? 1 : animal ? 3 : 2) + ')').classList.add('ar-active');
   try {
     await queue;
@@ -82,24 +82,37 @@ export async function review(content: HTMLElement) {
     heading.textContent = current.name;
     if (!animal) heading.prepend(badge(current.id));
     heading.after(arcLine);
-    find('article').style.setProperty('--zone', place?.color ?? '#555');
+    find('.ar-tools').style.setProperty('--zone', place?.color ?? '#555');
+    const notes = document.createElement('section'), tests = document.createElement('section'), shots = document.createElement('section');
+    notes.className = 'ar-notes'; tests.className = 'ar-tests'; shots.className = 'ar-shots';
+    find('.ar-details').append(group('Ảnh đối chiếu', animal, shots), group('Lưu ý kỹ thuật' + (current.notes.length ? ' · ' + current.notes.length : ''), animal, notes, tests));
+    const rank = (entry: { id: string; zone: string }) => (regions.indexOf(regionFor(entry)!) + regions.length + 1) % (regions.length + 1);
+    const inOrder: (MapEntry | Creature)[] = [...(animal ? creatures : maps)].sort((a, b) => rank(a) - rank(b));
+    const beside = (by: number, sign: string, title: string) => {
+      const other = inOrder[(inOrder.indexOf(current) + by + inOrder.length) % inOrder.length]!, a = document.createElement('a');
+      a.className = 'ar-button'; a.href = hash + (animal ? 'species/' : 'maps/') + other.id;
+      a.textContent = by < 0 ? sign + ' ' + other.name : other.name + ' ' + sign; a.title = title + ': ' + other.name;
+      return a;
+    };
+    const beyond = row(beside(-1, '‹', 'Trước'), beside(1, '›', 'Sau'));
+    beyond.classList.add('ar-beside');
+    find('.ar-top').append(beyond);
     const listItems = () => {
       list.replaceChildren();
       const rows = animal ? creatures.filter(c =>
         (!filters.zone || c.zone === filters.zone) && (!filters.rank || c.rank === filters.rank) &&
         (!filters.element || elements[c.element] === filters.element) &&
         (!filters.live || c.live === (filters.live === 'Có gameplay'))) : maps;
-      const rank = (entry: { id: string; zone: string }) => (regions.indexOf(regionFor(entry)!) + regions.length + 1) % (regions.length + 1);
       const shown = [...rows].filter(m => (m.name + ' ' + m.id).toLowerCase().includes(filters.query.toLowerCase()) || (!animal && filters.query === String(numberOf(m.id))))
         .sort((a, b) => rank(a) - rank(b));
-      let group: string | undefined;
+      let last: string | undefined;
       find('.ar-count').textContent = shown.length + ' / ' + (animal ? creatures.length + ' loài' : maps.length + ' bản đồ');
       for (const entry of shown) {
         const region = regionFor(entry), name = region ? 'Arc ' + region.arc + ' · ' + region.name : 'Arc cuối · The Hollow';
         const color = region?.color ?? '#555';
-        if (name !== group) {
+        if (name !== last) {
           const head = document.createElement('h3');
-          head.textContent = group = name; head.style.setProperty('--zone', color);
+          head.textContent = last = name; head.style.setProperty('--zone', color);
           list.append(head);
         }
         const a = document.createElement('a');
@@ -142,9 +155,10 @@ export async function review(content: HTMLElement) {
     listItems();
     const active = list.querySelector<HTMLElement>('.ar-active');
     if (active) list.scrollTop = active.offsetTop - list.clientHeight / 3;
-    const note = find<HTMLTextAreaElement>('textarea'), saved = find('.ar-saved');
+    const note = find<HTMLTextAreaElement>('.ar-feedback textarea'), saved = find('.ar-saved'), bubble = find<HTMLDetailsElement>('.ar-note');
     let key = '', frames: Frame[] = [];
     const draw = () => {
+      find('.ar-note summary').textContent = '💬 ' + (note.value.trim() || 'Thêm ghi chú chung');
       const v = votes[key];
       ok.ariaPressed = String(v?.status === 'ok'); fix.ariaPressed = String(v?.status === 'fix');
       saved.textContent = unsaved.has(key) ? 'Chưa lưu' : v ? 'Đã lưu' : 'Chưa duyệt';
@@ -166,13 +180,13 @@ export async function review(content: HTMLElement) {
     find('.ar-vote').append(ok, fix);
     note.oninput = () => save(votes[key]?.status ?? '');
     ok.onclick = () => { save('ok'); listItems(); };
-    fix.onclick = () => { save('fix'); listItems(); };
+    fix.onclick = () => { save('fix'); listItems(); bubble.open = true; };
     const vote = (k: string) => {
       key = k; note.value = votes[k]?.note ?? ''; draw();
-      const paused = find<HTMLButtonElement>('.ar-controls button');
+      const paused = find<HTMLButtonElement>('.ar-pause');
       const actions = find<HTMLSelectElement>('.ar-act');
       if (animal && actions) {
-        find('.ar-feedback strong').textContent = actions.selectedOptions[0]!.text;
+        find('.ar-feedback strong').textContent = 'Phiếu · ' + actions.selectedOptions[0]!.text;
         history.replaceState(null, '', hash + 'species/' + subject.id + '/' + k);
         note.onfocus = () => { if (paused?.textContent === 'Tạm dừng') paused.click(); };
       }
@@ -215,12 +229,12 @@ export async function review(content: HTMLElement) {
         find('.ar-shots').append(img);
       }
       const play = document.createElement('a');
-      play.textContent = 'Chơi thử';
+      play.textContent = '▶ Chơi thử'; play.className = 'ar-button ar-play';
       play.href = '/index.html?dev&m2d&adventureReview=' + encodeURIComponent(map.id);
       play.target = '_blank';
       play.rel = 'noopener';
       play.title = 'Mở chuyến đi tạm trong game. Đóng thẻ để bỏ chuyến đi.';
-      find('.ar-controls').append(play);
+      beyond.after(play);
       await mapPreview(host, dir, map.connected, map.cells, tool);
     }
   } catch (error) {

@@ -30,3 +30,41 @@ export function select(label: string, items: string[], values = items) {
   items.forEach((v, i) => s.add(new Option(v, values[i])));
   return s;
 }
+/** Which groups of the toolbar are folded, kept while going from one map to the next. */
+const folded = new Map<string, boolean>();
+/** A titled group of the toolbar, that folds away. */
+export function group(title: string, open: boolean, ...items: HTMLElement[]) {
+  const box = document.createElement('details'), head = document.createElement('summary'), body = document.createElement('div');
+  box.className = 'ar-group'; body.className = 'ar-group-body';
+  head.textContent = title;
+  box.open = folded.get(title) ?? open;
+  box.ontoggle = () => folded.set(title, box.open);
+  body.append(...items);
+  box.append(head, body);
+  return box;
+}
+export function row(...items: HTMLElement[]) {
+  const e = document.createElement('div');
+  e.className = 'ar-row'; e.append(...items);
+  return e;
+}
+/** A list with a button on each side to go through it one by one. */
+export function stepper(list: HTMLSelectElement) {
+  const step = (by: number, label: string, title: string) => {
+    const b = button(label, () => {
+      list.selectedIndex = (list.selectedIndex + by + list.options.length) % list.options.length;
+      list.dispatchEvent(new Event('change'));
+    });
+    b.title = b.ariaLabel = title;
+    return b;
+  };
+  const e = row(step(-1, '‹', 'Mục trước'), list, step(1, '›', 'Mục sau'));
+  e.classList.add('ar-stepper');
+  return e;
+}
+export function chip(label: string, box: HTMLInputElement) {
+  const e = document.createElement('label');
+  e.className = 'ar-chip'; box.type = 'checkbox';
+  e.append(box, label);
+  return e;
+}

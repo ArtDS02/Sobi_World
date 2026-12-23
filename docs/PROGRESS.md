@@ -24,7 +24,7 @@
 - Lát lại cầu, sàn ở Rạn San Hô, Bìa Rừng, các map Núi và Thung Lũng Không Ngủ.
 - Thêm cây, đá, bụi cho 40 map: trung bình từ 98 lên 386 vật mỗi map. Không thêm ảnh vẽ mới.
 - Công cụ mới `scripts/art/map2d/enrich.py`, `repack.py`, thiết lập `styles/enrich.json`. Địa hình, đối tượng, content và save không đổi. Vẫn sau cờ dev.
-- Trang duyệt có thêm tab Bản đồ lớn (41 map đánh số 1–41, màu theo khu, chia arc 1–5) và công cụ khoanh khung ghi chú trên từng map. Phiếu và khung lưu ở `tools/admin/data/adventure-review/feedback.json`, tọa độ theo px của map (40 px mỗi ô).
+- Trang duyệt có thêm tab Bản đồ lớn (41 map đánh số 1–41, màu theo khu, chia arc 1–5) và khung ghi chú dạng bong bóng đóng/mở trên từng map, mọi nút nằm ở thanh công cụ dính bên phải. Phiếu và khung lưu ở `tools/admin/data/adventure-review/feedback.json`, tọa độ theo px của map (40 px mỗi ô).
 - Chờ chủ dự án duyệt một lượt ở trang admin, mục Adventure.
 
 ### 2026-12-20 — Hướng cutscene bằng tranh có chuyển động (decision 100)
