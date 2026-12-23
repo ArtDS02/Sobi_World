@@ -18,6 +18,14 @@
 
 ## Nhật ký
 
+### 2026-12-23 — Dọn hình 40 map 2D Adventure (chủ dự án giao Claude sửa)
+- Hết ô chữ nhật đen dưới trùm: map 2D tự tạo texture quầng tối. Có test `map2dBlob`.
+- Thay tấm đá chữ nhật che khu ẩn ở Neo Xích, Mai Rùa, Rạn San Hô bằng cụm đá, cây có sẵn. Thay gạch vuông bằng đất lấy từ chính tranh nền.
+- Lát lại cầu, sàn ở Rạn San Hô, Bìa Rừng, các map Núi và Thung Lũng Không Ngủ.
+- Thêm cây, đá, bụi cho 40 map: trung bình từ 98 lên 386 vật mỗi map. Không thêm ảnh vẽ mới.
+- Công cụ mới `scripts/art/map2d/enrich.py`, `repack.py`, thiết lập `styles/enrich.json`. Địa hình, đối tượng, content và save không đổi. Vẫn sau cờ dev.
+- Chờ chủ dự án duyệt một lượt ở trang admin, mục Adventure.
+
 ### 2026-12-20 — Hướng cutscene bằng tranh có chuyển động (decision 100)
 - Chủ dự án cân nhắc video Kling 4.5 (ước tính 400–1.000 USD, 165–275 MB) rồi chọn tranh. Ghi [decision 100](decisions/100-cutscene-tranh-chuyen-dong.md): kể toàn bộ truyện Sobi World và Adventure bằng khoảng 50 cutscene, 150 tranh nhiều lớp chuyển động bằng code (thị sai, hạt, ánh sáng, rig), WebP 90 1920×1080 trần 120 MB, không lộ truyện trước, bỏ qua và xem lại được, phần code làm sau.
 - Chỉ đổi tài liệu, chưa đổi code, content hay save. Chờ chủ dự án duyệt các mục §5.

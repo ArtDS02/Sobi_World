@@ -4,7 +4,7 @@ import { AB, type AreaMap } from '../../../src/areas/adventure/logic/config/cont
 import { approachVelocity, unitOf, keptFeet } from '../../../src/areas/adventure/logic/walkMotion';
 import { PARTY_TILES } from '../../../src/areas/adventure/logic/foeSizes';
 import { blockedTiles, reachableTiles, tileCenter, walkableOf } from '../../../src/areas/adventure/logic/maps';
-import { packFiles, parsePack, textureKey } from '../../../src/areas/adventure/logic/map2d/pack';
+import { packFiles, parsePack, pictureOf, textureKey } from '../../../src/areas/adventure/logic/map2d/pack';
 import { objectLeft } from '../../../src/areas/adventure/logic/map2d/objectState';
 import { depthOf } from '../../../src/areas/adventure/logic/map2d/layers';
 import { REQUIRED_STATES } from '../../../src/areas/adventure/logic/map2d/bind';
@@ -126,7 +126,7 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
       textures('Bóng', ['bong-phong-an', ...pack.monsters.map(m => m.shadow)]);
       textures('Tha hóa', ['tha-hoa']);
       for (const n of new Set(pack.pieces.map(p => p.layer))) {
-        textures('Lớp ' + n, pack.pieces.filter(p => p.layer === n && !p.monster).map(p => p.key));
+        textures('Lớp ' + n, pack.pieces.filter(p => p.layer === n && !p.monster).map(p => pictureOf(p)));
       }
       textures('Quái', pack.monsters.map(m => m.key));
       textures('Ánh sáng', ['sang', 'toi-ria']);

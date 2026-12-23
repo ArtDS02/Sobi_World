@@ -68,6 +68,18 @@ describe('parsePack', () => {
     expect(refused((p) => (p.pieces[1]!.variantOf = 'v999'))).toMatch(/variantOf 'v999'/);
   });
 
+  it('lets several pieces wear one picture, loaded once', () => {
+    const pack = good();
+    const bush = { x: 12, y: 12, ax: 4, ay: 8, w: 8, h: 8, layer: 2, pic: 'k000' };
+    pack.pieces.push({ ...bush, key: 'v002' }, { ...bush, key: 'v003', x: 22 });
+    expect(parsePack(pack)).toMatchObject({ ok: false, reason: "files: no entry for picture 'k000'" });
+    pack.files.k000 = 'k000.webp';
+    expect(parsePack(pack)).toEqual({ ok: true, pack });
+    expect(packFiles(pack, '/p').filter((f) => /k000|v002|v003/.test(f.url))).toEqual([{ key: 'm2d:k000', url: '/p/k000.webp' }]);
+    pack.pieces.at(-1)!.key = 'v002';
+    expect(parsePack(pack)).toMatchObject({ ok: false, reason: "piece key 'v002' is used twice" });
+  });
+
   it('refuses a creature whose picture is not a piece', () => {
     expect(refused((p) => (p.monsters[0]!.key = 'quai-none'))).toMatch(/quai-none/);
   });

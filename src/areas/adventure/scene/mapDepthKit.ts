@@ -97,6 +97,12 @@ export function ensureTextures(scene: Phaser.Scene) {
       tex.refresh();
     }
   }
+  ensureBlob(scene);
+}
+
+/** The soft round glow behind corrupted groups and gates. The layered 2D map calls this itself: it can open without the classic view ever
+ * drawing, and an image on a missing texture shows as a dark box. */
+export function ensureBlob(scene: Phaser.Scene) {
   if (!scene.textures.exists('adv-fx-blob')) {
     const tex = scene.textures.createCanvas('adv-fx-blob', 256, 256);
     const ctx = tex?.getContext();

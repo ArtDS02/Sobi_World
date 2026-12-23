@@ -173,6 +173,16 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Gói WebP không đọc trực tiếp được bằng pngjs. Khi đo mặt nạ alpha bằng bộ kiểm cũ, giải mã đúng WebP của gói ra PNG tạm, vẫn nạp WebP trong game.
 - Tắt cờ lúc chạy vẫn có thể để lại mã bộ vẽ trong bản phát hành. Chặn cả chỗ tạo bộ chọn và chỗ nạp động bằng `import.meta.env.DEV`, rồi kiểm nội dung JS đã build, kể cả các tệp nạp sau.
 
+### 2026-12-23 · Dọn hình 40 map sau khi Codex dựng
+- **Ô chữ nhật đen dưới trùm.** Quầng tối của nhóm tha hóa dùng texture do bộ vẽ cũ tạo; map 2D mở thẳng thì không ai tạo. Lớp nào dùng texture sinh bằng code phải tự gọi hàm tạo (`ensureBlob`). Có test `map2dBlob`.
+- **Tấm che khu ẩn là hình chữ nhật** ở Neo Xích, Mai Rùa, Rạn San Hô: thay bằng cụm đá và cây có sẵn, phủ kín khung, mép lởm chởm. Xem từng tấm che gốc trước khi thay: mái ngói sập ở Tàn Tích và tán lá ở các vùng khác vốn đã đạt.
+- **Không lát gạch vuông lên ô đi được mà tranh chưa vẽ đường.** Dùng `patches` trong hồ sơ cảnh: sao mảng đất cùng màu gần đó của chính tranh, góc bo tròn, mép có nhiễu. Chọn nguồn theo màu đường xung quanh, nếu không sẽ ra đốm sáng.
+- **Cầu, sàn không lấy theo khung bao của cả cụm ô.** Cụm ngoằn ngoèo cho ra sàn khổng lồ. Tách thành hình chữ nhật ít nhất 2 ô mỗi chiều, chỉ trên nước hoặc dung nham, ván lặp theo chiều dài thay vì kéo giãn. Phần rộng 1 ô để đất mọc vào.
+- **Thưa vật là lỗi, không phải phong cách.** Rừng Sâu có khoảng 200 vật mỗi triệu điểm ảnh, 40 map kia chỉ 10–39. `enrich.py` phủ ô chặn bằng cây, đá, bụi theo vùng (`styles/enrich.json`), chừa chỗ cho rương, quái, lối ra, vật mốc.
+- Mây ở Neo Xích không nằm trọn trong vùng nước đã khoanh, nên cây mọc giữa trời. Nhận mây theo sắc xanh rồi mới rải vật.
+- Nhiều bản của cùng một món dùng chung một ảnh (`pic`), để thêm vài trăm vật mà không tăng số ảnh theo số vật.
+- Quy trình: `enrich.py` (sửa hồ sơ cảnh) → `repack.py` (xuất, xem ảnh ghép) → `repack.py --built --apply` (đưa vào `web/`) → chụp lại. Muốn chạy lại từ đầu thì lấy hồ sơ gốc trong Git trước, vì tấm che cũ đã bị thay.
+
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
 - Nướng sẵn vào ảnh: tông, khối sáng tối (sau khi lật), lớp chỉnh chung, bóng cố định vào nền. Để riêng: tha hóa, bóng

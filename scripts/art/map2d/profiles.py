@@ -153,7 +153,8 @@ class Scene:
     @property
     @lru_cache(maxsize=None)
     def ground(self):
-        return Image.open(self.ground_path).convert("RGB").resize(self.size, R)
+        painting = Image.open(self.ground_path).convert("RGB").resize(self.size, R)
+        return dress.patched(painting, self.tile_px, self.data["patches"]) if self.data.get("patches") else painting
 
     @property
     @lru_cache(maxsize=None)

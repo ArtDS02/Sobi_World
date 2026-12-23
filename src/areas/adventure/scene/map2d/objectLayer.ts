@@ -13,6 +13,7 @@ import { groupPosition, thingsOf } from '../../logic/maps';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../../ui/world/keys';
 import { foeInReach } from '../foeTouch';
 import { chestSparkle, corruptionMarks, foeLabel, NO_MARKS, placeMarks, sleepMark, type CorruptionMarks } from '../foeMarks';
+import { ensureBlob } from '../mapDepthKit';
 import { MIMIC_ART } from '../mapKit';
 import { CORRUPTION_TINT } from '../mapView';
 import type { AdventureSceneState, SceneGroup } from '../sceneState';
@@ -58,6 +59,7 @@ export class ObjectLayer {
     private readonly map: AreaMap,
     private readonly pack: Pack,
   ) {
+    ensureBlob(scene);
     const t = map.tile;
     for (const group of map.groups) this.spots.set(group.id, groupPosition(map, group));
     for (const th of thingsOf(map)) if (th.kind === 'chest') this.sparkles.set(th.id, chestSparkle(scene, (th.x + 0.5) * t, (th.y - 0.2) * t));

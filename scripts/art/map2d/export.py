@@ -50,6 +50,8 @@ def export(scene, out):
     base = scene.ground.convert("RGB")
     water = None
     still = Image.new("L", size, 0)  # what the moving water must leave alone: decks with their water shadow
+    for patch in scene.data.get("patches", []):
+        still = ImageChops.lighter(still, dress.patch_mask(size, scene.tile_px, patch))
     for deck, (dx, dy), deck_spec in scene.decks():
         cast = deck_spec["water_shadow"]
         under = Image.new("L", size, 0)
@@ -105,8 +107,26 @@ def export(scene, out):
         pieces.append({"key": name, "x": chan[0] / 2, "y": chan[1] / 2, "ax": anchor[0] / 2, "ay": anchor[1] / 2,
                        "w": small.width, "h": small.height, **extra})
 
+    shared = {}
     for i, e in enumerate(entries):
         name = f"v{i:03d}"
+        # scattered growth ("them"): pieces of one picture, size and side share a texture; the grade is taken at the
+        # nearest of four steps of its ramp
+        if e.get("them") and not e.get("an_khi"):
+            step = min(3, int((e["chan"][0] / size[0] + e["chan"][1] / size[1]) * 2))
+            look = (e["file"], *e["co_px"], e["lat"], step)
+            if look not in shared:
+                pic = f"k{len(shared):03d}"
+                img = shade.shade(scene, scene.sprite(e), e, closed)
+                spot = (round(size[0] * (step + 0.5) / 4 - img.width / 2), round(size[1] * (step + 0.5) / 4 - img.height / 2))
+                small = lift_at(img, *spot).resize((max(1, round(img.width / 2)), max(1, round(img.height / 2))), R)
+                save(small, f"vat/{pic}.png")
+                shared[look] = (pic, small.size)
+            pic, (w, h) = shared[look]
+            pieces.append({"key": name, "pic": pic, "x": e["chan"][0] / 2, "y": e["chan"][1] / 2, "ax": e["neo_px"][0] / 2,
+                           "ay": e["neo_px"][1] / 2, "w": w, "h": h, "layer": e["lop"], "file": e["file"], "group": e.get("nhom"),
+                           "order": e.get("thu_tu", 0)})
+            continue
         img = shade.shade(scene, scene.sprite(e), e, closed)
         extra = {"layer": e["lop"], "file": e["file"], "group": e.get("nhom"), "order": e.get("thu_tu", 0),
                  "hiddenCover": bool(e.get("an_khi")), "onlyOpen": bool(e.get("chi_hien_khi"))}
@@ -152,7 +172,7 @@ def export(scene, out):
     for p in pieces:
         if p.get("layer") == 2 and "variantOf" not in p and not p.get("onlyOpen"):
             layer = Image.new("RGBA", preview.size)
-            layer.paste(Image.open(out / "vat" / f"{p['key']}.png"), (round(p["x"] - p["ax"]), round(p["y"] - p["ay"])))
+            layer.paste(Image.open(out / "vat" / f"{p.get('pic', p['key'])}.png"), (round(p["x"] - p["ax"]), round(p["y"] - p["ay"])))
             layer.putalpha(layer.getchannel("A").point(lambda v: v * 150 // 255))
             preview = Image.alpha_composite(preview, layer)
     save(preview.convert("RGB"), "di-duoc-xem.png")
@@ -162,7 +182,7 @@ def export(scene, out):
     files = {name: f"{name}.png" for name in frames}
     if stream:
         files[water_pack.FILE] = f"{water_pack.FILE}.png"
-    files.update({key: f"vat/{key}.png" for key in [p["key"] for p in pieces] + [m["shadow"] for m in monsters]})
+    files.update({key: f"vat/{key}.png" for key in [p.get("pic", p["key"]) for p in pieces] + [m["shadow"] for m in monsters]})
 
     pack = {"width": game[0], "height": game[1], "cell": cell, "walk": walk.grid(shut, cell), "walkOpen": walk.grid(opened, cell),
             "brokenSeal": walk_spec["seal"]["broken"] if walk_spec.get("seal") else None,

@@ -42,7 +42,7 @@ def compose(pack_dir, pack):
     # layer 1 lies flat, layer 2 sorts by foot (creatures with it), 3 and 4 hang over everything
     standing.sort(key=lambda p: (p["layer"], p["y"] + p.get("order", 0) * 0.01))
     for p in standing:
-        stamp(frame, picture(p["key"]), p["x"] - p["ax"], p["y"] - p["ay"])
+        stamp(frame, picture(p.get("pic", p["key"])), p["x"] - p["ax"], p["y"] - p["ay"])
     light = Image.new("RGB", frame.size, (0, 0, 0))
     light.paste(picture("sang").resize(frame.size, R).convert("RGB"))
     out = ImageChops.screen(frame.convert("RGB"), light).convert("RGBA")

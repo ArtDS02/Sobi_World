@@ -15,10 +15,13 @@ GROUPS = ("tree", "sapling", "crown", "seal", "wall", "rail", "arch", "mound", "
 
 
 def stamp_max(mask, piece, xy):
-    """Lighten-blend a small L mask into the full one, so overlapping shadows never double."""
-    layer = Image.new("L", mask.size, 0)
-    layer.paste(piece, (int(xy[0]), int(xy[1])))
-    return ImageChops.lighter(mask, layer)
+    """Lighten-blend a small L mask into the full one (changed in place and returned), so overlapping shadows never double."""
+    x, y = int(xy[0]), int(xy[1])
+    box = (max(0, x), max(0, y), min(mask.width, x + piece.width), min(mask.height, y + piece.height))
+    if box[0] < box[2] and box[1] < box[3]:  # only the piece's own area is blended: a full frame per piece is slow
+        part = piece.crop((box[0] - x, box[1] - y, box[2] - x, box[3] - y))
+        mask.paste(ImageChops.lighter(mask.crop(box), part), box)
+    return mask
 
 
 def ellipse_mask(mask, cx, cy, rx, ry, strength):

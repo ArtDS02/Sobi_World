@@ -3,9 +3,19 @@ Which recipe an asset gets, and the strengths of each recipe, come from the asse
 placed (after mirroring), or the sun flips with it. Pillow only.
 """
 
+from functools import lru_cache
+
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 import shadows
+
+
+@lru_cache(maxsize=None)
+def _row(width):
+    """One row of the ramp, `width` px long."""
+    row = Image.new("L", (width, 1))
+    row.putdata([int(255 * min(1.0, max(0.0, (x / max(1, width) - 0.34) / 0.56))) for x in range(width)])
+    return row
 
 
 def side_ramp(alpha):
@@ -13,15 +23,10 @@ def side_ramp(alpha):
     w, h = alpha.size
     solid = alpha.point(lambda v: 255 if v > 110 else 0)
     ramp = Image.new("L", (w, h), 0)
-    pen = ImageDraw.Draw(ramp)
     for y in range(h):
         box = solid.crop((0, y, w, y + 1)).getbbox()
-        if not box:
-            continue
-        x0, x1 = box[0], box[2]
-        for x in range(x0, x1):
-            t = (x - x0) / max(1, x1 - x0)
-            pen.point((x, y), fill=int(255 * min(1.0, max(0.0, (t - 0.34) / 0.56))))
+        if box:
+            ramp.paste(_row(box[2] - box[0]), (box[0], y))
     return ramp.filter(ImageFilter.GaussianBlur(7))
 
 

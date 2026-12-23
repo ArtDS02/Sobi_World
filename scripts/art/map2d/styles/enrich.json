@@ -1,0 +1,2003 @@
+{
+ "deck": {
+  "water_shadow": {
+   "offset": [
+    16,
+    30
+   ],
+   "strength": 165,
+   "blur": 14
+  }
+ },
+ "crowns": {
+  "bark__mau__cay_lon_a_than.png": {
+   "file": "foliage__mau__cay_lon_a_tan.png",
+   "scale": 1,
+   "dx": 0,
+   "up": 0.77
+  },
+  "bark__mau__cay_lon_b_than.png": {
+   "file": "foliage__mau__cay_lon_b_tan.png",
+   "scale": 1,
+   "dx": 0.05,
+   "up": 0.72
+  },
+  "bark__rung__cay_lon_c_than.png": {
+   "file": "foliage__rung__cay_lon_c_tan.png",
+   "scale": 1,
+   "dx": 0,
+   "up": 0.78
+  },
+  "bark__bien__co_than_a.png": {
+   "file": "foliage__bien__co_tan_a.png",
+   "scale": 0.95,
+   "dx": -0.36,
+   "up": 0.93
+  },
+  "bark__bien__co_than_b.png": {
+   "file": "foliage__bien__co_tan_b.png",
+   "scale": 0.95,
+   "dx": 0.33,
+   "up": 0.93
+  },
+  "bark__thung_khong_ngu__cay_mong_a_than.png": {
+   "file": "foliage__thung_khong_ngu__cay_mong_a_tan.png",
+   "scale": 1.45,
+   "dx": 0.02,
+   "up": 0.86
+  },
+  "bark__thung_khong_ngu__cay_mong_b_than.png": {
+   "file": "foliage__thung_khong_ngu__cay_mong_b_tan.png",
+   "scale": 1.1,
+   "dx": 0.12,
+   "up": 0.86
+  }
+ },
+ "zones": {
+  "forest": {
+   "per_tile": 0.21,
+   "deck": {
+    "ngang": "wood__mau__cau_mat.png",
+    "doc": "wood__bien__cau_van_doc.png"
+   },
+   "space": {
+    "big": 1.15,
+    "mid": 0.72,
+    "low": 0.62,
+    "water": 1.9
+   },
+   "canopy": {
+    "offset": [
+     70,
+     56
+    ],
+    "blur": 20,
+    "strength": 150,
+    "rgb": [
+     128,
+     118,
+     154
+    ]
+   },
+   "big": [
+    [
+     "bark__mau__cay_lon_a_than.png",
+     0.62,
+     2
+    ],
+    [
+     "bark__mau__cay_lon_b_than.png",
+     0.72,
+     3
+    ],
+    [
+     "bark__rung__cay_lon_c_than.png",
+     0.7,
+     3
+    ],
+    [
+     "sapling__mau__cay_nho_a.png",
+     0.85,
+     4
+    ],
+    [
+     "sapling__mau__cay_nho_b.png",
+     0.95,
+     4
+    ]
+   ],
+   "mid": [
+    [
+     "sapling__mau__cay_nho_a.png",
+     0.62,
+     3
+    ],
+    [
+     "sapling__mau__cay_nho_b.png",
+     0.68,
+     3
+    ],
+    [
+     "foliage__mau__bui_a.png",
+     1.05,
+     5
+    ],
+    [
+     "foliage__mau__bui_b.png",
+     1.05,
+     4
+    ],
+    [
+     "foliage__mau__bui_c.png",
+     1.05,
+     4
+    ],
+    [
+     "stone__mau__da_b.png",
+     0.95,
+     1
+    ],
+    [
+     "stone__mau__da_c.png",
+     0.85,
+     1
+    ],
+    [
+     "stone__rung__da_reu_uot_a.png",
+     0.8,
+     1
+    ]
+   ],
+   "low": [
+    [
+     "foliage__mau__bui_c.png",
+     0.9,
+     3
+    ],
+    [
+     "foliage__rung__co_dam_a.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__rung__co_dam_b.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__rung__co_dam_c.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__mau__bui_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__mau__da_a.png",
+     0.9,
+     1
+    ]
+   ],
+   "ground": [
+    [
+     "accent__mau__hoa_thap_a.png",
+     0.8,
+     2
+    ],
+    [
+     "accent__mau__hoa_thap_b.png",
+     0.85,
+     3
+    ],
+    [
+     "accent__mau__hoa_thap_c.png",
+     0.75,
+     1
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.8,
+     2
+    ],
+    [
+     "stone__mau__soi_b.png",
+     0.75,
+     2
+    ],
+    [
+     "stone__mau__da_a.png",
+     0.6,
+     1
+    ]
+   ],
+   "water": [
+    [
+     "foliage__mau__la_sen_a.png",
+     0.8,
+     2
+    ],
+    [
+     "foliage__mau__la_sen_b.png",
+     0.8,
+     2
+    ]
+   ]
+  },
+  "mountain": {
+   "per_tile": 0.17,
+   "deck": {
+    "ngang": "stone__nui__cau_da_mat.png",
+    "doc": "stone__nui__cau_da_mat.png"
+   },
+   "space": {
+    "big": 1.35,
+    "mid": 0.85,
+    "low": 0.65
+   },
+   "big": [
+    [
+     "stone__nui__cot_da_a.png",
+     0.62,
+     2
+    ],
+    [
+     "stone__nui__cot_da_b.png",
+     0.6,
+     2
+    ],
+    [
+     "sapling__nui__thong_kho_a.png",
+     0.85,
+     3
+    ],
+    [
+     "sapling__nui__thong_kho_b.png",
+     0.85,
+     3
+    ]
+   ],
+   "mid": [
+    [
+     "stone__nui__da_tang_a.png",
+     0.95,
+     4
+    ],
+    [
+     "stone__nui__da_tang_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__nui__da_tang_c.png",
+     0.95,
+     4
+    ],
+    [
+     "foliage__nui__bui_kho_a.png",
+     1.05,
+     3
+    ],
+    [
+     "foliage__nui__bui_kho_b.png",
+     1.05,
+     2
+    ],
+    [
+     "foliage__nui__bui_kho_c.png",
+     1.05,
+     3
+    ]
+   ],
+   "low": [
+    [
+     "foliage__nui__bui_kho_a.png",
+     0.85,
+     3
+    ],
+    [
+     "foliage__nui__bui_kho_c.png",
+     0.85,
+     3
+    ],
+    [
+     "stone__nui__soi_nui_a.png",
+     1,
+     2
+    ],
+    [
+     "stone__nui__da_tang_a.png",
+     0.5,
+     2
+    ]
+   ],
+   "ground": [
+    [
+     "stone__nui__soi_nui_a.png",
+     0.8,
+     3
+    ],
+    [
+     "stone__nui__soi_nui_b.png",
+     0.8,
+     3
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.7,
+     2
+    ],
+    [
+     "foliage__nui__bui_kho_b.png",
+     0.55,
+     1
+    ]
+   ]
+  },
+  "ruins": {
+   "per_tile": 0.17,
+   "deck": {
+    "ngang": "stone__nui__cau_da_mat.png",
+    "doc": "stone__nui__cau_da_mat.png"
+   },
+   "space": {
+    "big": 1.35,
+    "mid": 0.85,
+    "low": 0.65
+   },
+   "big": [
+    [
+     "stone__tan_tich__cot_dung_a.png",
+     0.62,
+     3
+    ],
+    [
+     "stone__tan_tich__cot_dung_b.png",
+     0.62,
+     3
+    ],
+    [
+     "stone__tan_tich__cot_gay_a.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__tan_tich__cot_gay_c.png",
+     0.9,
+     2
+    ],
+    [
+     "stone__tan_tich__tuong_doan_a.png",
+     0.62,
+     1
+    ],
+    [
+     "stone__tan_tich__tuong_doan_c.png",
+     0.62,
+     1
+    ],
+    [
+     "stone__tan_tich__tuong_dau_trai.png",
+     0.62,
+     1
+    ],
+    [
+     "stone__tan_tich__tuong_dau_phai.png",
+     0.62,
+     1
+    ]
+   ],
+   "mid": [
+    [
+     "stone__mau__da_c.png",
+     0.85,
+     3
+    ],
+    [
+     "stone__mau__da_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__tan_tich__cot_gay_b.png",
+     0.8,
+     2
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_a.png",
+     1,
+     3
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_b.png",
+     1,
+     3
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_c.png",
+     1,
+     3
+    ]
+   ],
+   "low": [
+    [
+     "foliage__tan_tich__bui_tan_tich_a.png",
+     0.8,
+     3
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_b.png",
+     0.8,
+     3
+    ],
+    [
+     "stone__mau__da_a.png",
+     0.9,
+     2
+    ]
+   ],
+   "special": [
+    [
+     "stone__tan_tich__tuong_nho_a.png",
+     0.9,
+     1
+    ],
+    [
+     "stone__tan_tich__tuong_nho_b.png",
+     0.85,
+     1
+    ],
+    [
+     "magic__tan_tich__den_rune_a.png",
+     0.85,
+     1
+    ],
+    [
+     "magic__tan_tich__den_rune_b.png",
+     0.85,
+     1
+    ]
+   ],
+   "ground": [
+    [
+     "stone__tan_tich__da_lat_vo_a.png",
+     0.55,
+     2
+    ],
+    [
+     "stone__tan_tich__da_lat_vo_c.png",
+     0.5,
+     2
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.75,
+     3
+    ],
+    [
+     "stone__mau__soi_b.png",
+     0.7,
+     2
+    ]
+   ]
+  },
+  "coast": {
+   "per_tile": 0.17,
+   "deck": {
+    "ngang": "wood__bien__cau_van_ngang.png",
+    "doc": "wood__bien__cau_van_doc.png"
+   },
+   "space": {
+    "big": 1.4,
+    "mid": 0.85,
+    "low": 0.65,
+    "water": 2.6
+   },
+   "big": [
+    [
+     "bark__bien__co_than_a.png",
+     0.72,
+     3
+    ],
+    [
+     "bark__bien__co_than_b.png",
+     0.72,
+     3
+    ]
+   ],
+   "mid": [
+    [
+     "stone__bien__da_bo_a.png",
+     0.85,
+     4
+    ],
+    [
+     "stone__bien__da_bo_b.png",
+     0.8,
+     2
+    ],
+    [
+     "stone__bien__da_bo_c.png",
+     0.85,
+     3
+    ],
+    [
+     "foliage__bien__bui_bien_a.png",
+     1.1,
+     4
+    ],
+    [
+     "foliage__bien__bui_bien_b.png",
+     1.1,
+     3
+    ],
+    [
+     "foliage__bien__bui_bien_c.png",
+     1.1,
+     3
+    ]
+   ],
+   "low": [
+    [
+     "foliage__bien__bui_bien_a.png",
+     0.85,
+     3
+    ],
+    [
+     "foliage__bien__bui_bien_c.png",
+     0.85,
+     3
+    ],
+    [
+     "stone__bien__da_ha_a.png",
+     0.7,
+     2
+    ],
+    [
+     "wood__bien__go_troi_a.png",
+     0.8,
+     1
+    ]
+   ],
+   "special": [
+    [
+     "wood__bien__thung_hang.png",
+     0.75,
+     2
+    ],
+    [
+     "wood__bien__neo.png",
+     0.85,
+     1
+    ],
+    [
+     "wood__bien__go_troi_b.png",
+     0.9,
+     2
+    ]
+   ],
+   "water": [
+    [
+     "stone__bien__da_ha_a.png",
+     0.8,
+     3
+    ],
+    [
+     "stone__bien__da_ha_b.png",
+     0.8,
+     3
+    ],
+    [
+     "accent__bien__san_ho_c.png",
+     0.7,
+     1
+    ]
+   ],
+   "ground": [
+    [
+     "accent__bien__vo_so_a.png",
+     0.55,
+     3
+    ],
+    [
+     "accent__bien__vo_so_b.png",
+     0.6,
+     3
+    ],
+    [
+     "accent__bien__rong_kho_a.png",
+     0.8,
+     3
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.65,
+     2
+    ],
+    [
+     "stone__bien__da_ha_b.png",
+     0.45,
+     1
+    ]
+   ]
+  },
+  "darklamp": {
+   "per_tile": 0.15,
+   "deck": {
+    "ngang": "stone__thanh_den_tat__cau_cong_a_mat.png",
+    "doc": "stone__thanh_den_tat__cau_cong_c_doc_mat.png"
+   },
+   "space": {
+    "big": 1.7,
+    "mid": 1.0,
+    "low": 0.8
+   },
+   "big": [
+    [
+     "magic__thanh_den_tat__den_duong_a_tat.png",
+     0.6,
+     3
+    ],
+    [
+     "magic__thanh_den_tat__den_duong_b_tat.png",
+     0.6,
+     3
+    ],
+    [
+     "stone__thanh_den_tat__tuong_nho_a.png",
+     0.7,
+     1
+    ],
+    [
+     "stone__thanh_den_tat__tuong_nho_b.png",
+     0.65,
+     1
+    ]
+   ],
+   "mid": [
+    [
+     "wood__thanh_den_tat__xe_day_hang_a.png",
+     0.55,
+     2
+    ],
+    [
+     "wood__thanh_den_tat__xe_day_hang_b.png",
+     0.55,
+     2
+    ],
+    [
+     "wood__thanh_den_tat__ke_hang_do_a.png",
+     0.6,
+     1
+    ],
+    [
+     "wood__thanh_den_tat__ke_hang_do_b.png",
+     0.6,
+     1
+    ],
+    [
+     "stone__thanh_den_tat__ghe_da_a.png",
+     0.6,
+     2
+    ],
+    [
+     "stone__thanh_den_tat__ghe_da_b.png",
+     0.6,
+     1
+    ],
+    [
+     "wood__bien__thung_hang.png",
+     0.6,
+     3
+    ],
+    [
+     "stone__mau__da_c.png",
+     0.7,
+     2
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_a.png",
+     1,
+     4
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_b.png",
+     1,
+     4
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_c.png",
+     1,
+     3
+    ],
+    [
+     "sapling__mau__cay_nho_a.png",
+     0.6,
+     3
+    ],
+    [
+     "sapling__mau__cay_nho_b.png",
+     0.62,
+     3
+    ]
+   ],
+   "low": [
+    [
+     "foliage__tan_tich__bui_tan_tich_a.png",
+     0.8,
+     3
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_b.png",
+     0.8,
+     3
+    ],
+    [
+     "wood__bien__thung_hang.png",
+     0.5,
+     2
+    ],
+    [
+     "stone__mau__da_a.png",
+     0.8,
+     1
+    ]
+   ],
+   "special": [
+    [
+     "stone__thanh_den_tat__gieng_a.png",
+     0.7,
+     1
+    ],
+    [
+     "stone__thanh_den_tat__gieng_b.png",
+     0.7,
+     1
+    ]
+   ],
+   "special_max": 2,
+   "ground": [
+    [
+     "stone__tan_tich__da_lat_vo_a.png",
+     0.42,
+     2
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.65,
+     3
+    ],
+    [
+     "stone__mau__soi_b.png",
+     0.6,
+     2
+    ]
+   ],
+   "houses": [
+    "stone__thanh_den_tat__nha_ngoi_a",
+    "stone__thanh_den_tat__nha_ngoi_b"
+   ]
+  },
+  "sleepless": {
+   "per_tile": 0.19,
+   "deck": {
+    "ngang": "wood__thung_khong_ngu__cau_mong_a_mat.png",
+    "doc": "wood__thung_khong_ngu__cau_mong_a_mat.png"
+   },
+   "space": {
+    "big": 1.2,
+    "mid": 0.78,
+    "low": 0.62
+   },
+   "canopy": {
+    "offset": [
+     70,
+     56
+    ],
+    "blur": 20,
+    "strength": 130,
+    "rgb": [
+     126,
+     112,
+     160
+    ]
+   },
+   "big": [
+    [
+     "bark__thung_khong_ngu__cay_mong_a_than.png",
+     0.42,
+     2
+    ],
+    [
+     "bark__thung_khong_ngu__cay_mong_b_than.png",
+     0.62,
+     2
+    ],
+    [
+     "sapling__thung_khong_ngu__cay_con_a.png",
+     0.85,
+     4
+    ],
+    [
+     "sapling__thung_khong_ngu__cay_con_b.png",
+     0.95,
+     4
+    ]
+   ],
+   "mid": [
+    [
+     "sapling__thung_khong_ngu__cay_con_a.png",
+     0.6,
+     3
+    ],
+    [
+     "sapling__thung_khong_ngu__cay_con_b.png",
+     0.7,
+     3
+    ],
+    [
+     "foliage__thung_khong_ngu__bui_cham_a.png",
+     1.15,
+     5
+    ],
+    [
+     "foliage__thung_khong_ngu__bui_cham_b.png",
+     1.1,
+     5
+    ],
+    [
+     "stone__thung_khong_ngu__da_reu_cham_a.png",
+     0.8,
+     2
+    ],
+    [
+     "stone__thung_khong_ngu__da_reu_cham_b.png",
+     0.7,
+     2
+    ],
+    [
+     "accent__thung_khong_ngu__nam_den_a.png",
+     0.8,
+     1
+    ]
+   ],
+   "low": [
+    [
+     "foliage__thung_khong_ngu__bui_cham_a.png",
+     0.85,
+     4
+    ],
+    [
+     "foliage__thung_khong_ngu__bui_cham_b.png",
+     0.8,
+     3
+    ],
+    [
+     "accent__thung_khong_ngu__nam_den_b.png",
+     0.8,
+     1
+    ],
+    [
+     "accent__thung_khong_ngu__nam_den_a.png",
+     0.6,
+     1
+    ]
+   ],
+   "special": [
+    [
+     "accent__thung_khong_ngu__to_bac_a.png",
+     0.8,
+     1
+    ],
+    [
+     "accent__thung_khong_ngu__nam_den_a.png",
+     1,
+     1
+    ]
+   ],
+   "ground": [
+    [
+     "stone__mau__soi_a.png",
+     0.7,
+     3
+    ],
+    [
+     "stone__mau__soi_b.png",
+     0.65,
+     2
+    ],
+    [
+     "foliage__thung_khong_ngu__bui_cham_a.png",
+     0.42,
+     2
+    ],
+    [
+     "accent__mau__hoa_thap_a.png",
+     0.6,
+     2
+    ]
+   ],
+   "relay": true
+  },
+  "storm": {
+   "per_tile": 0.16,
+   "deck": {
+    "ngang": "wood__dinh_giong__cau_day_a_mat.png",
+    "doc": "wood__dinh_giong__cau_day_b_mat.png"
+   },
+   "space": {
+    "big": 1.15,
+    "mid": 0.75,
+    "low": 0.58,
+    "water": 2.1,
+    "edge": 0.8,
+    "open": 1.5
+   },
+   "big": [
+    [
+     "sapling__dinh_giong__thong_gio_a.png",
+     0.58,
+     3
+    ],
+    [
+     "sapling__dinh_giong__thong_gio_b.png",
+     0.62,
+     3
+    ],
+    [
+     "stone__dinh_giong__granit_b.png",
+     0.8,
+     2
+    ],
+    [
+     "wood__dinh_giong__cot_co_bac_a.png",
+     0.75,
+     1
+    ]
+   ],
+   "mid": [
+    [
+     "stone__dinh_giong__granit_a.png",
+     0.75,
+     4
+    ],
+    [
+     "stone__dinh_giong__granit_b.png",
+     0.6,
+     2
+    ],
+    [
+     "foliage__dinh_giong__co_gio_a.png",
+     1.05,
+     4
+    ],
+    [
+     "foliage__dinh_giong__co_gio_b.png",
+     0.95,
+     4
+    ]
+   ],
+   "low": [
+    [
+     "foliage__dinh_giong__co_gio_a.png",
+     0.9,
+     4
+    ],
+    [
+     "foliage__dinh_giong__co_gio_b.png",
+     0.8,
+     4
+    ],
+    [
+     "stone__dinh_giong__granit_a.png",
+     0.42,
+     2
+    ]
+   ],
+   "water": [
+    [
+     "stone__dinh_giong__da_troi_a.png",
+     1,
+     3
+    ],
+    [
+     "stone__dinh_giong__da_troi_b.png",
+     1,
+     3
+    ]
+   ],
+   "ground": [
+    [
+     "foliage__dinh_giong__co_gio_a.png",
+     0.62,
+     4
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.75,
+     3
+    ],
+    [
+     "stone__mau__soi_b.png",
+     0.7,
+     2
+    ],
+    [
+     "stone__dinh_giong__granit_a.png",
+     0.3,
+     1
+    ]
+   ],
+   "cover": {
+    "rock": [
+     "stone__dinh_giong__granit_a.png",
+     "stone__dinh_giong__granit_a.png",
+     "stone__mau__da_c.png"
+    ],
+    "growth": [
+     "foliage__dinh_giong__co_gio_a.png",
+     "foliage__dinh_giong__co_gio_b.png"
+    ],
+    "wide": 3.6,
+    "step_x": 2.1,
+    "step_y": 1.05
+   },
+   "ground_more": 2.4
+  },
+  "turtle": {
+   "per_tile": 0.17,
+   "deck": {
+    "ngang": "stone__dao_mai_rua__cau_mai_a_mat.png",
+    "doc": "stone__dao_mai_rua__cau_mai_a_mat.png"
+   },
+   "space": {
+    "big": 1.35,
+    "mid": 0.82,
+    "low": 0.64,
+    "water": 2.8
+   },
+   "big": [
+    [
+     "sapling__dao_mai_rua__bach_lun_a.png",
+     0.58,
+     4
+    ],
+    [
+     "sapling__dao_mai_rua__bach_lun_b.png",
+     0.62,
+     4
+    ],
+    [
+     "stone__dao_mai_rua__cot_da_phien_a.png",
+     0.7,
+     2
+    ],
+    [
+     "stone__dao_mai_rua__cot_da_phien_b.png",
+     0.75,
+     2
+    ]
+   ],
+   "mid": [
+    [
+     "stone__dao_mai_rua__da_vay_mai_a.png",
+     0.75,
+     4
+    ],
+    [
+     "stone__dao_mai_rua__da_vay_mai_b.png",
+     0.7,
+     3
+    ],
+    [
+     "foliage__dao_mai_rua__co_da_a.png",
+     1.05,
+     4
+    ],
+    [
+     "foliage__dao_mai_rua__co_da_b.png",
+     1,
+     3
+    ],
+    [
+     "bark__dao_mai_rua__re_da_troi_a.png",
+     0.7,
+     1
+    ],
+    [
+     "bark__dao_mai_rua__re_da_troi_b.png",
+     0.7,
+     1
+    ]
+   ],
+   "low": [
+    [
+     "foliage__dao_mai_rua__co_da_a.png",
+     0.85,
+     4
+    ],
+    [
+     "foliage__dao_mai_rua__co_da_b.png",
+     0.8,
+     3
+    ],
+    [
+     "stone__dao_mai_rua__da_vay_mai_a.png",
+     0.42,
+     2
+    ]
+   ],
+   "water": [
+    [
+     "stone__dao_mai_rua__vay_hoa_thach_a.png",
+     0.6,
+     1
+    ],
+    [
+     "stone__bien__da_ha_a.png",
+     0.75,
+     2
+    ]
+   ],
+   "ground": [
+    [
+     "stone__dao_mai_rua__vay_hoa_thach_a.png",
+     0.42,
+     1
+    ],
+    [
+     "stone__dao_mai_rua__vay_hoa_thach_b.png",
+     0.4,
+     1
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.7,
+     3
+    ],
+    [
+     "stone__mau__soi_b.png",
+     0.65,
+     2
+    ],
+    [
+     "foliage__dao_mai_rua__co_da_a.png",
+     0.5,
+     2
+    ]
+   ],
+   "cover": {
+    "rock": [
+     "stone__dao_mai_rua__da_vay_mai_a.png",
+     "stone__mau__da_c.png"
+    ],
+    "growth": [
+     "foliage__dao_mai_rua__co_da_a.png",
+     "foliage__dao_mai_rua__co_da_b.png",
+     "sapling__dao_mai_rua__bach_lun_a.png"
+    ],
+    "wide": 3.0,
+    "step_x": 1.9,
+    "step_y": 0.95
+   }
+  }
+ },
+ "maps": {
+  "map_forest_hollow": {
+   "big": [
+    [
+     "bark__mau__cay_lon_b_than.png",
+     0.72,
+     3
+    ],
+    [
+     "bark__rung__cay_lon_c_than.png",
+     0.7,
+     3
+    ],
+    [
+     "sapling__mau__cay_nho_a.png",
+     0.85,
+     4
+    ],
+    [
+     "sapling__mau__cay_nho_b.png",
+     0.95,
+     4
+    ],
+    [
+     "sapling__rung__nam_cao_a.png",
+     0.95,
+     5
+    ],
+    [
+     "sapling__rung__nam_cao_b.png",
+     0.95,
+     5
+    ]
+   ],
+   "ground": [
+    [
+     "accent__mau__hoa_thap_a.png",
+     0.8,
+     2
+    ],
+    [
+     "accent__mau__hoa_thap_b.png",
+     0.85,
+     3
+    ],
+    [
+     "accent__mau__hoa_thap_c.png",
+     0.75,
+     1
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.8,
+     2
+    ],
+    [
+     "stone__mau__soi_b.png",
+     0.75,
+     2
+    ],
+    [
+     "stone__mau__da_a.png",
+     0.6,
+     1
+    ],
+    [
+     "accent__rung__nam_phat_sang_a.png",
+     0.6,
+     3
+    ],
+    [
+     "accent__rung__nam_phat_sang_c.png",
+     0.6,
+     3
+    ]
+   ],
+   "low": [
+    [
+     "foliage__mau__bui_c.png",
+     0.9,
+     3
+    ],
+    [
+     "foliage__rung__co_dam_a.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__rung__co_dam_b.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__rung__co_dam_c.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__mau__bui_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__mau__da_a.png",
+     0.9,
+     1
+    ],
+    [
+     "accent__rung__nam_phat_sang_b.png",
+     0.9,
+     4
+    ]
+   ]
+  },
+  "map_forest_marsh": {
+   "big": [
+    [
+     "bark__rung__cay_lon_c_than.png",
+     0.7,
+     3
+    ],
+    [
+     "sapling__mau__cay_nho_a.png",
+     0.85,
+     4
+    ],
+    [
+     "sapling__mau__cay_nho_b.png",
+     0.95,
+     4
+    ],
+    [
+     "bark__rung__cay_ngap_a.png",
+     0.75,
+     3
+    ],
+    [
+     "bark__rung__cay_ngap_b.png",
+     0.75,
+     3
+    ]
+   ],
+   "low": [
+    [
+     "foliage__mau__bui_c.png",
+     0.9,
+     3
+    ],
+    [
+     "foliage__rung__co_dam_a.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__rung__co_dam_b.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__rung__co_dam_c.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__mau__bui_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__mau__da_a.png",
+     0.9,
+     1
+    ],
+    [
+     "foliage__mau__lau_say_a.png",
+     0.95,
+     5
+    ],
+    [
+     "foliage__mau__lau_say_b.png",
+     0.95,
+     5
+    ]
+   ]
+  },
+  "map_forest_heart": {
+   "big": [
+    [
+     "bark__mau__cay_lon_a_than.png",
+     0.62,
+     2
+    ],
+    [
+     "bark__mau__cay_lon_b_than.png",
+     0.72,
+     3
+    ],
+    [
+     "bark__rung__cay_lon_c_than.png",
+     0.7,
+     3
+    ],
+    [
+     "sapling__mau__cay_nho_a.png",
+     0.85,
+     4
+    ],
+    [
+     "sapling__mau__cay_nho_b.png",
+     0.95,
+     4
+    ],
+    [
+     "bark__rung__cay_chet_a.png",
+     0.5,
+     2
+    ],
+    [
+     "bark__rung__cay_chet_b.png",
+     0.55,
+     2
+    ]
+   ]
+  },
+  "map_mountain_mine": {
+   "patch_tiles": [
+    [
+     40,
+     4
+    ],
+    [
+     40,
+     5
+    ],
+    [
+     38,
+     18
+    ],
+    [
+     38,
+     19
+    ]
+   ],
+   "big": [
+    [
+     "stone__nui__cot_da_a.png",
+     0.6,
+     3
+    ],
+    [
+     "stone__nui__cot_da_b.png",
+     0.58,
+     3
+    ],
+    [
+     "wood__nui__khung_chong_ham.png",
+     0.75,
+     2
+    ]
+   ],
+   "mid": [
+    [
+     "stone__nui__da_tang_a.png",
+     0.95,
+     4
+    ],
+    [
+     "stone__nui__da_tang_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__nui__da_tang_c.png",
+     0.95,
+     4
+    ],
+    [
+     "stone__mau__da_c.png",
+     0.85,
+     2
+    ],
+    [
+     "magic__nui__tinh_the_quang_a.png",
+     0.8,
+     2
+    ],
+    [
+     "magic__nui__tinh_the_quang_c.png",
+     0.8,
+     2
+    ],
+    [
+     "wood__nui__xe_gooong.png",
+     0.95,
+     1
+    ]
+   ],
+   "special": [
+    [
+     "wood__nui__xe_gooong.png",
+     1.1,
+     2
+    ],
+    [
+     "stone__nui__lo_ren_bo_hoang.png",
+     0.8,
+     1
+    ]
+   ]
+  },
+  "map_mountain_tunnels": {
+   "big": [
+    [
+     "stone__nui__cot_da_a.png",
+     0.58,
+     3
+    ],
+    [
+     "stone__nui__cot_da_b.png",
+     0.56,
+     3
+    ],
+    [
+     "wood__nui__khung_chong_ham.png",
+     0.75,
+     1
+    ]
+   ],
+   "mid": [
+    [
+     "stone__nui__da_tang_a.png",
+     0.95,
+     4
+    ],
+    [
+     "stone__nui__da_tang_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__nui__da_tang_c.png",
+     0.95,
+     4
+    ],
+    [
+     "stone__mau__da_c.png",
+     0.85,
+     2
+    ],
+    [
+     "magic__nui__tinh_the_quang_a.png",
+     0.8,
+     2
+    ],
+    [
+     "magic__nui__tinh_the_quang_b.png",
+     0.8,
+     2
+    ],
+    [
+     "magic__nui__tinh_the_quang_c.png",
+     0.8,
+     2
+    ]
+   ]
+  },
+  "map_mountain_peak": {
+   "big": [
+    [
+     "stone__nui__cot_da_a.png",
+     0.62,
+     3
+    ],
+    [
+     "stone__nui__cot_da_b.png",
+     0.6,
+     2
+    ],
+    [
+     "sapling__nui__thong_kho_a.png",
+     0.8,
+     3
+    ],
+    [
+     "sapling__nui__thong_kho_b.png",
+     0.8,
+     2
+    ]
+   ]
+  },
+  "map_ruins_workshop": {
+   "big": [
+    [
+     "stone__xuong_tuong__tuong_khoi_tho.png",
+     0.85,
+     3
+    ],
+    [
+     "stone__xuong_tuong__tuong_nua_deo.png",
+     0.85,
+     3
+    ],
+    [
+     "stone__xuong_tuong__tuong_gan_xong.png",
+     0.8,
+     1
+    ],
+    [
+     "wood__xuong_tuong__gian_giao_b.png",
+     0.75,
+     2
+    ]
+   ],
+   "mid": [
+    [
+     "stone__xuong_tuong__khoi_chong_a.png",
+     0.8,
+     4
+    ],
+    [
+     "stone__xuong_tuong__khoi_chong_b.png",
+     0.75,
+     4
+    ],
+    [
+     "stone__xuong_tuong__be_duc_bua_a.png",
+     0.8,
+     1
+    ],
+    [
+     "stone__xuong_tuong__be_duc_bua_b.png",
+     0.8,
+     1
+    ],
+    [
+     "stone__mau__da_c.png",
+     0.8,
+     2
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_a.png",
+     1,
+     3
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_c.png",
+     1,
+     3
+    ]
+   ],
+   "special": [
+    [
+     "wood__xuong_tuong__gian_giao_a.png",
+     0.8,
+     1
+    ]
+   ]
+  },
+  "map_ruins_crypt": {
+   "big": [
+    [
+     "stone__tan_tich__cot_dung_a.png",
+     0.62,
+     3
+    ],
+    [
+     "stone__tan_tich__cot_dung_b.png",
+     0.62,
+     3
+    ],
+    [
+     "stone__tan_tich__cot_gay_a.png",
+     0.85,
+     3
+    ],
+    [
+     "stone__tan_tich__cot_gay_c.png",
+     0.9,
+     3
+    ]
+   ],
+   "mid": [
+    [
+     "stone__nui__da_tang_a.png",
+     0.95,
+     4
+    ],
+    [
+     "stone__nui__da_tang_b.png",
+     0.9,
+     3
+    ],
+    [
+     "stone__nui__da_tang_c.png",
+     0.95,
+     4
+    ],
+    [
+     "stone__mau__da_c.png",
+     0.85,
+     2
+    ],
+    [
+     "stone__tan_tich__cot_gay_b.png",
+     0.8,
+     2
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_b.png",
+     0.9,
+     1
+    ]
+   ],
+   "special": [
+    [
+     "magic__tan_tich__den_rune_a.png",
+     0.85,
+     3
+    ],
+    [
+     "magic__tan_tich__den_rune_b.png",
+     0.85,
+     3
+    ]
+   ],
+   "special_max": 8
+  },
+  "map_coast_beach": {
+   "ground": [
+    [
+     "accent__bien__vo_so_a.png",
+     0.55,
+     3
+    ],
+    [
+     "accent__bien__vo_so_b.png",
+     0.6,
+     3
+    ],
+    [
+     "accent__bien__rong_kho_a.png",
+     0.8,
+     3
+    ],
+    [
+     "stone__mau__soi_a.png",
+     0.65,
+     2
+    ],
+    [
+     "stone__bien__da_ha_b.png",
+     0.45,
+     1
+    ],
+    [
+     "accent__bien__san_ho_c.png",
+     0.45,
+     1
+    ]
+   ]
+  },
+  "map_coast_reef": {
+   "mid": [
+    [
+     "stone__bien__da_bo_a.png",
+     0.85,
+     4
+    ],
+    [
+     "stone__bien__da_bo_b.png",
+     0.8,
+     2
+    ],
+    [
+     "stone__bien__da_bo_c.png",
+     0.85,
+     3
+    ],
+    [
+     "foliage__bien__bui_bien_a.png",
+     1.1,
+     4
+    ],
+    [
+     "foliage__bien__bui_bien_b.png",
+     1.1,
+     3
+    ],
+    [
+     "foliage__bien__bui_bien_c.png",
+     1.1,
+     3
+    ],
+    [
+     "accent__bien__san_ho_a.png",
+     0.9,
+     3
+    ],
+    [
+     "accent__bien__san_ho_b.png",
+     0.9,
+     3
+    ]
+   ],
+   "cover": {
+    "rock": [
+     "stone__bien__da_bo_a.png",
+     "stone__bien__da_bo_c.png",
+     "stone__mau__da_c.png"
+    ],
+    "growth": [
+     "foliage__bien__bui_bien_a.png",
+     "foliage__bien__bui_bien_b.png",
+     "foliage__bien__bui_bien_c.png"
+    ],
+    "wide": 4.3,
+    "step_x": 2.6,
+    "step_y": 1.3
+   }
+  },
+  "map_coast_sunken": {
+   "big": [
+    [
+     "stone__thanh_chim__cot_hau_a.png",
+     0.75,
+     4
+    ],
+    [
+     "stone__thanh_chim__cot_hau_b.png",
+     0.8,
+     4
+    ],
+    [
+     "stone__thanh_chim__vom_do_a.png",
+     0.75,
+     1
+    ],
+    [
+     "stone__thanh_chim__vom_do_b.png",
+     0.8,
+     1
+    ],
+    [
+     "bark__bien__co_than_a.png",
+     0.62,
+     1
+    ]
+   ],
+   "mid": [
+    [
+     "stone__thanh_chim__tuong_rong_a.png",
+     0.75,
+     2
+    ],
+    [
+     "stone__thanh_chim__tuong_rong_b.png",
+     0.75,
+     2
+    ],
+    [
+     "stone__mau__da_c.png",
+     0.85,
+     2
+    ],
+    [
+     "stone__mau__da_b.png",
+     0.9,
+     2
+    ],
+    [
+     "foliage__bien__bui_bien_a.png",
+     1.1,
+     4
+    ],
+    [
+     "foliage__bien__bui_bien_b.png",
+     1.1,
+     3
+    ],
+    [
+     "foliage__mau__bui_c.png",
+     1,
+     3
+    ]
+   ],
+   "special": [
+    [
+     "stone__thanh_chim__tuong_chim_a.png",
+     0.85,
+     1
+    ],
+    [
+     "stone__thanh_chim__tuong_chim_b.png",
+     0.8,
+     1
+    ]
+   ]
+  },
+  "map_coast_whirl": {
+   "big": [
+    [
+     "stone__hang_xoay_nuoc__mang_da_a.png",
+     0.85,
+     3
+    ],
+    [
+     "stone__hang_xoay_nuoc__mang_da_b.png",
+     0.85,
+     4
+    ]
+   ],
+   "mid": [
+    [
+     "stone__hang_xoay_nuoc__da_uot_a.png",
+     0.8,
+     4
+    ],
+    [
+     "stone__hang_xoay_nuoc__da_uot_b.png",
+     0.8,
+     3
+    ],
+    [
+     "accent__bien__san_ho_a.png",
+     0.7,
+     1
+    ],
+    [
+     "accent__bien__san_ho_b.png",
+     0.7,
+     1
+    ],
+    [
+     "accent__bien__san_ho_c.png",
+     0.8,
+     1
+    ]
+   ],
+   "low": [
+    [
+     "stone__hang_xoay_nuoc__da_uot_a.png",
+     0.5,
+     3
+    ],
+    [
+     "accent__bien__san_ho_c.png",
+     0.55,
+     1
+    ]
+   ],
+   "special": []
+  },
+  "map_darklamp_lighthouse": {
+   "houses": [],
+   "mid": [
+    [
+     "stone__mau__da_c.png",
+     0.85,
+     4
+    ],
+    [
+     "stone__mau__da_b.png",
+     0.9,
+     3
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_a.png",
+     1,
+     4
+    ],
+    [
+     "foliage__tan_tich__bui_tan_tich_b.png",
+     1,
+     4
+    ],
+    [
+     "wood__bien__thung_hang.png",
+     0.6,
+     2
+    ]
+   ]
+  },
+  "map_storm_rods": {
+   "big": [
+    [
+     "sapling__dinh_giong__thong_gio_a.png",
+     0.58,
+     3
+    ],
+    [
+     "sapling__dinh_giong__thong_gio_b.png",
+     0.62,
+     3
+    ],
+    [
+     "stone__dinh_giong__granit_b.png",
+     0.8,
+     2
+    ],
+    [
+     "wood__dinh_giong__cot_co_bac_a.png",
+     0.75,
+     1
+    ],
+    [
+     "stone__dinh_giong__cot_thu_loi_a.png",
+     0.7,
+     3
+    ],
+    [
+     "stone__dinh_giong__cot_thu_loi_b.png",
+     0.7,
+     3
+    ]
+   ]
+  }
+ }
+}

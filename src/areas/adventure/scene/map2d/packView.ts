@@ -7,7 +7,7 @@ import * as Phaser from 'phaser';
 import type { Vec } from '../../../../systems/character';
 import { walkableOf } from '../../logic/map2d/grid';
 import { CoverStack, DEPTH, depthOf, fadeStep, hiddenBodies, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../logic/map2d/layers';
-import { textureKey, type Pack, type Piece } from '../../logic/map2d/pack';
+import { pictureOf, textureKey, type Pack, type Piece } from '../../logic/map2d/pack';
 import { AlphaMasks } from './alphaMasks';
 
 /** Drifting spores, then falling leaves. */
@@ -48,7 +48,7 @@ export class PackView {
     full('tha-hoa', -28);
     for (const p of pack.pieces) {
       if (p.monster || p.variantOf) continue;
-      const img = this.keep(packImage(scene, p.x - p.ax, p.y - p.ay, textureKey(p.key)).setOrigin(0).setDisplaySize(p.w, p.h).setDepth(depthOf(p)));
+      const img = this.keep(packImage(scene, p.x - p.ax, p.y - p.ay, textureKey(pictureOf(p))).setOrigin(0).setDisplaySize(p.w, p.h).setDepth(depthOf(p)));
       if (p.onlyOpen) img.setAlpha(0);
       this.pieces.push({ p, img, alpha: (x, y) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h) });
     }
@@ -168,7 +168,7 @@ export class PackView {
     if (!this.warmOrder) {
       const covers = this.pieces.filter(({ p }) => (p.layer === 2 || p.layer === 3) && !p.hiddenCover && !p.onlyOpen);
       covers.sort((a, b) => Math.hypot(a.p.x - near.x, a.p.y - near.y) - Math.hypot(b.p.x - near.x, b.p.y - near.y));
-      this.warmOrder = covers.flatMap(({ p }) => (p.seal !== undefined && p.seal === this.pack.brokenSeal ? [textureKey(p.key), textureKey(`${p.key}-vo`)] : [textureKey(p.key)]));
+      this.warmOrder = covers.flatMap(({ p }) => (p.seal !== undefined && p.seal === this.pack.brokenSeal ? [textureKey(p.key), textureKey(`${p.key}-vo`)] : [textureKey(pictureOf(p))]));
     }
     return this.alphas.warm(this.warmOrder, budgetMs);
   }

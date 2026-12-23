@@ -123,20 +123,40 @@ def flow_field(raw, cols, rows, x0, y0, spec):
     return flow
 
 
+def spread(mask, width):
+    """The same picture as MaxFilter(width), by doubling shifts: the rank filter takes about a second on a full frame."""
+    r = width // 2
+    out = mask.crop((-r, -r, mask.width + r, mask.height + r))
+    for ax, ay in ((1, 0), (0, 1)):
+        have = 1
+        while have < width:
+            step = min(have, width - have)
+            dx, dy = ax * step, ay * step
+            out = ImageChops.lighter(out, out.crop((dx, dy, out.width + dx, out.height + dy)))
+            have += step
+    return out.crop((0, 0, mask.width, mask.height))
+
+
+def shrink(mask, width):
+    """The same picture as MinFilter(width)."""
+    return ImageChops.invert(spread(ImageChops.invert(mask), width))
+
+
 def water_mask_game(scene, game, still, fixed=None):
     """(mask L at game size, raw mask before the still parts are taken out). `still`: L mask at game size of what must not move
     (decks and their water shadow); `fixed`: the baked shadows, of which only the dark cores stay still (a bank's soft shadow on
     the water moves with it, or the lobe it falls on would stand still)."""
     spec = scene.data["walk"]
-    zone = terrain_grid.polygon_mask(game, spec["water"]).filter(ImageFilter.MaxFilter(GROW))
+    zone = terrain_grid.polygon_mask(game, spec["water"])
+    zone = spread(zone, GROW)
     painted = light.water_mask(scene.ground, scene.data["light"]["water_blue_over_red"]).resize(game, Image.Resampling.BOX)
-    closed = painted.point(lambda v: 255 if v > 100 else 0).filter(ImageFilter.MaxFilter(9)).filter(ImageFilter.MinFilter(9))
+    closed = shrink(spread(painted.point(lambda v: 255 if v > 100 else 0), 9), 9)
     raw = ImageChops.multiply(closed, zone)
     stay = still.point(lambda v: 255 if v > 14 else 0)
     if fixed is not None:
         stay = ImageChops.lighter(stay, fixed.point(lambda v: 255 if v > FIXED_MIN else 0))
-    kept = ImageChops.multiply(raw, ImageChops.invert(stay.filter(ImageFilter.MaxFilter(5))))
-    soft = kept.filter(ImageFilter.MinFilter(5)).filter(ImageFilter.GaussianBlur(2.5))
+    kept = ImageChops.multiply(raw, ImageChops.invert(spread(stay, 5)))
+    soft = shrink(kept, 5).filter(ImageFilter.GaussianBlur(2.5))
     return soft.point(lambda v: max(0, min(255, (v - 90) * 255 // 110))), raw
 
 

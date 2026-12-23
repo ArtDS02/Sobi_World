@@ -1,0 +1,134 @@
+"""Exports a dressed scene (enrich.py) and puts the new ground, water and pieces into its live web pack. The walk grids,
+creatures, state objects and light layers of the live pack stay as they are: only what stands around them is new.
+
+  py scripts/art/map2d/repack.py --packs <folder of the packs> --work <temporary folder> [--apply] <map> [<map> ...]
+
+Without --apply it stops after the export and writes <work>/<map>.jpg, the assembled map, for review.
+"""
+
+import argparse
+import contextlib
+import io
+import json
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageChops, ImageFilter
+
+import export
+import light
+import objects
+import profiles
+import review
+import terrain_grid
+
+MASKED = ("map_mountain", "map_storm", "map_sleepless", "map_turtle")  # lava, cloud, indigo: traced, not told by colour
+colour_mask = light.water_mask
+
+
+def load(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def build(name, packs, work):
+    scene_path = Path(__file__).resolve().parent / "scenes" / f"{name}.json"
+    objects.MAPS = "content/adventure/maps.json"
+    scene = profiles.Scene(scene_path)
+    light.water_mask = colour_mask
+    if name.startswith(MASKED):
+        mask = terrain_grid.polygon_mask(tuple(v // 2 for v in scene.size), scene.data["walk"]["water"])
+        cool = name.startswith(("map_turtle", "map_sleepless"))  # the traced shapes also hold red soil and grass there
+
+        def traced(ground, _):
+            full = mask.resize(ground.size, Image.Resampling.BILINEAR)
+            if cool:
+                red, green, blue = ground.filter(ImageFilter.GaussianBlur(5)).split()
+                if name.startswith("map_sleepless"):  # indigo water: the dark grass beside it is greener than blue
+                    full = ImageChops.multiply(full, ImageChops.subtract(blue, green, 1, -6).point(lambda v: 255 if v > 0 else 0))
+                full = ImageChops.multiply(full, ImageChops.subtract(blue, red, 1, 5).point(lambda v: 255 if v > 0 else 0))
+            return full.filter(ImageFilter.GaussianBlur(3))
+
+        light.water_mask = traced
+    out = work / name
+    with contextlib.redirect_stdout(io.StringIO()):
+        pack = export.export(scene, out)
+    (out / "pack.json").write_text(json.dumps(pack), encoding="utf-8")
+    return out, pack
+
+
+def frame(out, pack):
+    keys = {p["key"] for p in pack["pieces"]}
+    extra, seen = [], set()
+    for o in pack.get("objects", []):
+        if o["id"] in seen or o["file"] in keys:
+            continue
+        seen.add(o["id"])
+        extra.append({"key": o["file"], "layer": o["lop"], "x": o["chan"][0], "y": o["chan"][1], "ax": o["ax"], "ay": o["ay"]})
+    return review.compose(out, {**pack, "pieces": pack["pieces"] + extra})
+
+
+def merged(old, new):
+    """The live scene `old` with the pieces of the fresh export `new`."""
+    old_keys = {p["key"] for p in old["pieces"] if not p.get("monster")}
+    creatures = [p for p in old["pieces"] if p.get("monster")]
+    pieces = [p for p in new["pieces"] if not p.get("monster")]
+    fresh = {(o["kind"], o["id"], o["state"]): o["file"] for o in new["objects"]}
+    placed = []
+    for o in old["objects"]:
+        if o["file"] in old_keys:  # an object that is a piece of the scene: the export numbered it again
+            o = {**o, "file": fresh[o["kind"], o["id"], o["state"]]}
+        placed.append(o)
+    files = {k: v for k, v in old["files"].items() if k not in old_keys and not k.startswith(("ground11", "k0", "k1", "k2", "k3"))}
+    files.update({p.get("pic", p["key"]): f"{p.get('pic', p['key'])}.webp" for p in pieces})
+    pack = {**old, "pieces": pieces + creatures, "objects": placed, "files": files}
+    if new.get("water"):
+        pack["water"] = new["water"]
+        files[new["water"]["file"]] = f"{new['water']['file']}.webp"
+    elif old.get("water"):
+        files.pop(pack.pop("water")["file"], None)
+    return pack
+
+
+def apply(name, packs, out, new):
+    web = packs / name / "web"
+    names = [n for n in ("scene.json", "scene-review.json") if (web / n).exists()]
+    packs_out = {n: merged(load(web / n), new) for n in names}
+    before = {v for n in names for v in load(web / n)["files"].values()}
+    made = {p.get("pic", p["key"]) for p in new["pieces"] if not p.get("monster")}
+    for key in sorted(made):
+        Image.open(out / "vat" / f"{key}.png").save(web / f"{key}.webp", quality=88, method=4)
+    Image.open(out / "nen.png").save(web / "nen.webp", quality=90)
+    if new.get("water"):
+        key = new["water"]["file"]
+        Image.open(out / f"{key}.png").save(web / f"{key}.webp", quality=90)
+    for n, pack in packs_out.items():
+        (web / n).write_text(json.dumps(pack, separators=(",", ":")), encoding="utf-8", newline="\n")
+    after = {v for pack in packs_out.values() for v in pack["files"].values()}
+    for lost in sorted(before - after):  # pictures no scene of this pack names any more
+        (web / lost).unlink(missing_ok=True)
+    picture = frame(out, new)
+    picture.thumbnail((1280, 720))
+    picture.save(web / "overview.webp", quality=90)
+    picture.convert("L").save(web / "gray.webp", quality=90)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--packs", required=True, type=Path)
+    parser.add_argument("--work", required=True, type=Path)
+    parser.add_argument("--apply", action="store_true", help="publish into the web pack")
+    parser.add_argument("--built", action="store_true", help="take the export already in --work")
+    parser.add_argument("maps", nargs="+")
+    args = parser.parse_args()
+    for name in args.maps:
+        out, pack = (args.work / name, load(args.work / name / "pack.json")) if args.built else build(name, args.packs, args.work)
+        frame(out, pack).convert("RGB").save(args.work / f"{name}.jpg", quality=85)
+        if args.apply:
+            apply(name, args.packs, out, pack)
+        shared = {p["pic"] for p in pack["pieces"] if p.get("pic")}
+        print(f"{name}: {len(pack['pieces'])} pieces, {len(shared)} shared pictures", flush=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

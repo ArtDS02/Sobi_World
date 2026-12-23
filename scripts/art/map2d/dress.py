@@ -61,6 +61,44 @@ def piece(img, e):
     return under, [anchor[0] + pad, anchor[1] + pad]
 
 
+# --- ground grown over odd tiles ("patches" of a scene profile: {"cells": [[x, y], ...], "from": [dx, dy]}) ---
+
+def patch_mask(size, tile, patch, seed=0):
+    """L mask of a patch: its tiles with their corners melted and an edge that wanders like the painted one."""
+    rng = random.Random(f"{seed}{patch['cells'][0]}")
+    t = tile // 4
+    xs, ys = [c[0] for c in patch["cells"]], [c[1] for c in patch["cells"]]
+    left, top = min(xs) - 2, min(ys) - 2
+    w, h = (max(xs) + 3 - left) * t, (max(ys) + 3 - top) * t
+    body = Image.new("L", (w, h), 0)
+    pen = ImageDraw.Draw(body)
+    for x, y in patch["cells"]:
+        pen.rectangle([(x - left) * t - 4, (y - top) * t - 4, (x + 1 - left) * t + 3, (y + 1 - top) * t + 3], fill=255)
+    body = body.filter(ImageFilter.GaussianBlur(t * 0.42))
+    for cell, deep in ((t * 0.8, 0.34), (t * 0.3, 0.16)):  # broad lobes, then a ragged fringe
+        grid = (max(2, round(w / cell)), max(2, round(h / cell)))
+        noise = Image.frombytes("L", grid, bytes(rng.randrange(256) for _ in range(grid[0] * grid[1]))).resize((w, h), Image.Resampling.BICUBIC)
+        body = ImageChops.add(body, noise.point(lambda v: round(v * deep)), 1, -round(128 * deep))
+    edge = body.point(lambda v: max(0, min(255, (v - 84) * 6))).filter(ImageFilter.GaussianBlur(1.6))
+    mask = Image.new("L", size, 0)
+    mask.paste(edge.resize((w * 4, h * 4), Image.Resampling.BICUBIC), (left * tile, top * tile))
+    return mask
+
+
+def patched(ground, tile, patches):
+    """The painting with the listed tiles taken from another spot of the same painting."""
+    out = ground.copy()
+    for patch in patches:
+        dx, dy = (v * tile for v in patch["from"])
+        mask = patch_mask(ground.size, tile, patch)
+        box = mask.getbbox()
+        if not box:
+            continue
+        source = ground.crop((box[0] + dx, box[1] + dy, box[2] + dx, box[3] + dy))
+        out.paste(source, box, mask.crop(box))
+    return out
+
+
 # --- decks ---
 
 def deck_contact(base, deck, at, spec, shadow_rgb, water=None):
@@ -137,13 +175,13 @@ def ground_light(scene, entries, base):
         group = scene.shadow_of(e["file"])["group"]
         if not (group == "sapling" and e["lop"] == 2) and not (group == "crown" and e["lop"] == 3):
             continue
-        one = Image.new("L", size, 0)
         x = e["chan"][0] - e["neo_px"][0] + cast["offset"][0]
         y = e["chan"][1] - e["neo_px"][1] + cast["offset"][1]
-        one.paste(scene.sprite(e).getchannel("A"), (x, y))
+        one = scene.sprite(e).getchannel("A")
         box = (max(0, x), max(0, y), min(size[0], x + e["co_px"][0]), min(size[1], y + e["co_px"][1]))
         if box[0] < box[2] and box[1] < box[3]:
-            shade_mask.paste(ImageChops.lighter(shade_mask.crop(box), one.crop(box)), box)
+            part = one.crop((box[0] - x, box[1] - y, box[2] - x, box[3] - y))
+            shade_mask.paste(ImageChops.lighter(shade_mask.crop(box), part), box)
     shade_mask = shade_mask.filter(ImageFilter.GaussianBlur(cast["blur"]))
     # "sun" (optional): leaf-light patches at listed spots. A patch with no crown over it reads as a stain, so a profile
     # that wants light on open ground uses the scene grade (a broad ramp from the sun) instead

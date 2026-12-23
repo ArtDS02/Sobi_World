@@ -21,6 +21,8 @@ const size = z.number().int().positive();
 
 const pieceSchema = z.object({
   key: name,
+  /** The picture it wears when several pieces share one; its own key otherwise. */
+  pic: name.optional(),
   x: z.number(),
   y: z.number(),
   ax: z.number(),
@@ -92,13 +94,16 @@ export interface PackFile {
 /** The texture key of a pack picture; the prefix lets the view remove every one of them when it closes. */
 export const textureKey = (picture: string): string => KEY_PREFIX + picture;
 
+/** The picture of a piece: scattered growth shares one between many pieces. */
+export const pictureOf = (p: Piece): string => p.pic ?? p.key;
+
 /** The objects' own pictures: those that are not a piece of the scene. */
 function objectPictures(pack: Pack): string[] {
   const pieces = new Set(pack.pieces.map((p) => p.key));
   return (pack.objects ?? []).map((o) => o.file).filter((f) => !pieces.has(f));
 }
 
-const pictureNames = (pack: Pack): string[] => [...FRAME_PICTURES, ...(pack.water ? [pack.water.file] : []), ...pack.pieces.map((p) => p.key), ...pack.monsters.map((m) => m.shadow), ...objectPictures(pack)];
+const pictureNames = (pack: Pack): string[] => [...FRAME_PICTURES, ...(pack.water ? [pack.water.file] : []), ...pack.pieces.filter((p) => p.pic === undefined).map((p) => p.key), ...new Set(pack.pieces.flatMap((p) => p.pic ?? [])), ...pack.monsters.map((m) => m.shadow), ...objectPictures(pack)];
 
 const firstTwice = (list: readonly string[]): string | undefined => list.find((n, i) => list.indexOf(n) !== i);
 
@@ -135,6 +140,8 @@ function packProblem(pack: Pack): string | null {
   const unlisted = names.find((n) => !Object.hasOwn(pack.files, n));
   if (unlisted !== undefined) return `files: no entry for picture '${unlisted}'`;
   const keys = new Set(pack.pieces.map((p) => p.key));
+  const same = firstTwice(pack.pieces.map((p) => p.key));
+  if (same !== undefined) return `piece key '${same}' is used twice`;
   for (const p of pack.pieces) {
     if (p.variantOf !== undefined && !keys.has(p.variantOf)) return `piece '${p.key}': variantOf '${p.variantOf}' is not a piece`;
     if (p.seal !== undefined && p.seal === pack.brokenSeal && !pack.pieces.some((v) => v.key === `${p.key}-vo` && v.variantOf === p.key))
