@@ -183,6 +183,15 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Nhiều bản của cùng một món dùng chung một ảnh (`pic`), để thêm vài trăm vật mà không tăng số ảnh theo số vật.
 - Quy trình: `enrich.py` (sửa hồ sơ cảnh) → `repack.py` (xuất, xem ảnh ghép) → `repack.py --built --apply` (đưa vào `web/`) → chụp lại. Muốn chạy lại từ đầu thì lấy hồ sơ gốc trong Git trước, vì tấm che cũ đã bị thay.
 
+### 2026-12-23 · Chủ dự án khoanh 7 chỗ ở Bìa Rừng
+- **Dựng map mà không có hình hoàn thiện để theo.** Chỉ có nền và vài dòng mô tả, nên vật rải cho kín chứ không thành cảnh. Vẽ mẫu hoàn thiện, duyệt xong mới tách vật rời (decision 102).
+- **572 trong 578 nhóm quái nhỏ hơn chuẩn** (Thường 1,38 thay vì 2,2 ô; Trùm chỉ một phần ba). Nguyên nhân: hồ sơ cảnh ghi tay trường `tiles`. Lấy cỡ từ `balance.json` theo bậc nhóm.
+- **Vật chắn lối còn khe hở.** Vật rộng theo số ô của lối ra (2–3 ô) trong khi đường trong tranh rộng 5–8 ô. Đo bề ngang đường trên tranh rồi mới định cỡ vật.
+- **Tấm che khu ẩn trông giả**: một tán lá tròn khổng lồ đặt giữa bãi, bãi đất quanh nó vẫn lộ. Che bằng cây cùng loại với rừng kế bên, phủ hết bãi, mép lởm chởm.
+- **Tranh nền trông đi được ở 235 ô bị chặn** (Bìa Rừng). `mock_guide.py` đếm và tô các ô này; phải bằng 0 sau khi trang trí.
+- **Bãi rộng không có gì để tới.** Mỗi bãi có quái cần một thứ để nhìn hoặc để lấy; rương theo bậc quái canh (decision 092).
+- Trang duyệt tự viết luật quay mặt riêng nên nhân vật quay sai so với game. Dùng lại `pickFace`, `frameRate` của game, không chép luật.
+
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
 - Nướng sẵn vào ảnh: tông, khối sáng tối (sau khi lật), lớp chỉnh chung, bóng cố định vào nền. Để riêng: tha hóa, bóng

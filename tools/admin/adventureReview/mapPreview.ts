@@ -1,7 +1,7 @@
 import * as Phaser from 'phaser';
-import { stepCharacter, type Facing } from '../../../src/systems/character';
+import { stepCharacter } from '../../../src/systems/character';
 import { AB, type AreaMap } from '../../../src/areas/adventure/logic/config/content';
-import { approachVelocity, unitOf, keptFeet } from '../../../src/areas/adventure/logic/walkMotion';
+import { approachVelocity, frameRate, keptFeet, pickFace, unitOf, type FaceState } from '../../../src/areas/adventure/logic/walkMotion';
 import { PARTY_TILES } from '../../../src/areas/adventure/logic/foeSizes';
 import { blockedTiles, reachableTiles, tileCenter, walkableOf } from '../../../src/areas/adventure/logic/maps';
 import { packFiles, parsePack, pictureOf, textureKey } from '../../../src/areas/adventure/logic/map2d/pack';
@@ -49,14 +49,17 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
   layers.className = checks.className = 'ar-chips';
   controls.append(group('Vị trí xem', true, stepper(choice), row(chip('Mở rương, cổng', opened), shot)),
     group('Kiểm tra lưới', false, checks), group('Bật / tắt lớp hình', false, layers));
-  let pos = { x: 0, y: 0, moving: false, facing: 'right' as Facing };
+  let pos = { x: 0, y: 0, moving: false, facing: 'right' as FaceState['shown'] };
+  let face: FaceState = { shown: 'right', pending: null, pendingMs: 0 }, strides = 0;
   let vel = { x: 0, y: 0 };
   let walking = walkableOf(map);
   let whole = false;
   const keys = new Set<string>();
   window.addEventListener('keydown', (e) => {
-    if (e.target instanceof HTMLTextAreaElement || (e.target instanceof HTMLInputElement && e.target.type !== 'checkbox') || e.ctrlKey || e.altKey || e.metaKey) return;
-    if (/^Key[WASD]$/.test(e.code)) keys.add(e.code);
+    if (e.target instanceof HTMLTextAreaElement || e.target instanceof HTMLSelectElement || (e.target instanceof HTMLInputElement && e.target.type !== 'checkbox') || e.ctrlKey || e.altKey || e.metaKey) return;
+    if (!/^(Key[WASD]|Arrow(Up|Down|Left|Right))$/.test(e.code)) return;
+    keys.add(e.code);
+    if (e.code.startsWith('Arrow')) e.preventDefault(); // the page must not scroll under the walk
   }, { signal });
   window.addEventListener('keyup', (e) => keys.delete(e.code), { signal });
   window.addEventListener('blur', () => keys.clear(), { signal });
@@ -175,21 +178,26 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
       choice.selectedIndex = 1;
       choice.dispatchEvent(new Event('change'));
       stage.dataset.ready = map.id;
-      status.textContent = 'Đi bằng W A S D · ' + points.length + ' điểm';
+      status.textContent = 'Đi bằng W A S D hoặc phím mũi tên · ' + points.length + ' điểm';
       this.events.once('shutdown', () => { this.water?.dispose(); this.view.dispose(); });
     }
     update(time: number, dt: number) {
       if (!this.leader) return;
-      const axis = (key: string) => Number(keys.has('Key' + key));
-      const dir = { x: axis('D') - axis('A'), y: axis('S') - axis('W') };
+      const held = (key: string, arrow: string) => Number(keys.has('Key' + key) || keys.has('Arrow' + arrow));
+      const dir = { x: held('D', 'Right') - held('A', 'Left'), y: held('S', 'Down') - held('W', 'Up') };
       if (whole && (dir.x || dir.y)) { whole = false; this.camera.reset(); }
       const delta = Math.min(dt, 80);
       vel = approachVelocity(vel, unitOf(dir), delta);
       const speed = Math.min(1, Math.hypot(vel.x, vel.y));
       pos = speed ? stepCharacter(pos, vel, delta, AB.explore.speed * speed, walking) : { ...pos, moving: false };
       if (pos.moving) stage.dataset.walk = pos.x + ',' + pos.y;
-      const step = pos.moving ? (Math.floor(time / 170) % 2 ? 'walk1' : 'walk2') : 'idle';
-      this.leader.setTexture('so_' + pos.facing + '_' + step);
+      // The face and the steps follow the game's own rules (walker.ts): the face is that of the keys held, not of the easing speed.
+      if (!pos.moving && speed) vel = { x: 0, y: 0 };
+      face = pickFace(dir, face, delta);
+      strides = pos.moving ? strides + frameRate(AB.explore.speed * speed) * delta / 1000 : 0;
+      const step = pos.moving ? (['walk1', 'idle', 'walk2', 'idle'] as const)[Math.floor(strides) % 4]! : 'idle';
+      stage.dataset.face = face.shown;
+      this.leader.setTexture('so_' + face.shown + '_' + step);
       const h = Math.round(PARTY_TILES.leader * map.tile / .97);
       this.leader.setDisplaySize(h * this.leader.width / this.leader.height, h).setPosition(pos.x, keptFeet(pos.y + 6, h, 0)).setDepth(pos.y);
       this.view.frame(pos, [], Math.min(100, dt), time, coverUnder(map, pos) ?? false);

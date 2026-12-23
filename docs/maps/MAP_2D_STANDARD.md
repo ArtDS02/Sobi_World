@@ -1,5 +1,5 @@
 # CHUẨN MAP 2D NHIỀU LỚP — SOBI ADVENTURE
-## Phiên bản 1.2 — 2026-12-05 · changelog cuối file
+## Phiên bản 1.3 — 2026-12-23 · changelog cuối file
 
 **Áp dụng cho mọi map Adventure dựng bằng bộ vẽ 2D nhiều lớp, từ nay về sau.** Mẫu chuẩn là **Rừng Sâu**
 (`map_forest_deep`, commit `2f0eb155` → `9c20d412`). Chủ dự án nhận bố cục, phối cảnh, màu và nước (2026-12-01), rồi nhận
@@ -43,6 +43,11 @@ bản cuối U7 (2026-12-05). Map sau không được kém Rừng Sâu ở bất
     `docs/maps/atlas/world_atlas.json`; hai map kề nhau chung một cạnh, lối ra hai bên **trùng ô trên lưới chung**, sông,
     dung nham, vách chạy tiếp qua mép. Map mới được xếp vào đại bản đồ (`scripts/art/map2d/atlas.py`, kiểm
     `npx tsx scripts/maps/atlasCheck.ts`) **trước** khi làm sơ đồ. Map dưới đất là tầng riêng, không xếp chung lưới.
+
+13. **Cỡ quái theo bậc**, lấy từ `content/adventure/balance.json` (decision 090): Thường 2,2 · Tinh Anh 2,85 · Biến Dị 3,65 ·
+    Trùm Phụ 4,75 · Trùm và Kỳ Dị 7,5 ô. Không ghi số tay trong hồ sơ cảnh.
+14. **Nhìn sao đi vậy.** Vật chắn, cổng phủ hết bề ngang phần đường **trong tranh**, không chỉ số ô của lối ra. Ô game chặn thì
+    tranh hoặc vật phải cho thấy là chặn; khu che phủ hết bãi trống bên dưới và liền với rừng quanh nó.
 
 # 2. HÌNH ẢNH ĐẠT CHUẨN (mức Rừng Sâu)
 | Mục | Mức phải đạt | Cách làm (chi tiết) |
@@ -102,8 +107,15 @@ Chạy bằng `/agent-loop` (quy trình `docs/AGENT_LOOP.md`). Mỗi bước có
    tên map, vật mốc và điểm nhấn, danh sách ảnh cần (tranh nền, vật rời, quái, vật có trạng thái) kèm prompt theo
    LESSONS §1–§4. Chủ dự án cho Codex tạo ảnh phù hợp trước. Chỉ khi ảnh đã về (`art_inbox/.codex/…`) mới sang bước 1.
    Không tự vẽ, không dùng tạm ảnh map khác để bắt đầu dựng map mới.
-1. **Art** (theo LESSONS §1): sơ đồ khối chỉ có địa hình ⛳ → tranh nền liền (≤ 3 lượt vẽ) ⛳ → vật rời → đồng bộ tông →
-   xếp chỗ → tô khối, bóng → soát (LESSONS §5) ⛳. Khóa tông cảnh trước khi gửi prompt vẽ quái.
+1. **Art**, theo thứ tự (decision 102):
+   a. Sơ đồ khối chỉ có địa hình ⛳ → tranh nền liền (≤ 3 lượt vẽ) ⛳.
+   b. **Ảnh hướng dẫn**: `mock_guide.py <map> --plan <ke-hoach.json> --out <thư mục>`. Quái đúng cỡ `balance.json`, khối màu
+      cho vật chắn, cổng, cầu, khu che, rương; ô game chặn mà nền trông đi được được tô để họa sĩ lấp kín.
+   c. **Mẫu hoàn thiện**: họa sĩ vẽ tiếp lên tranh nền theo ảnh hướng dẫn và bảng trang trí từng khu ⛳. Chưa duyệt mẫu
+      thì không vẽ vật rời nào.
+   d. **Danh sách vật rời** tách từ mẫu: tên, cỡ theo ô, chỗ đặt, lớp, trạng thái, dùng chung được với map nào.
+   e. Vẽ vật rời (không cắt từ mẫu) → đồng bộ tông → xếp theo mẫu → tô khối, bóng.
+   f. **So với mẫu**: ảnh ghép và mẫu đặt cạnh nhau, cùng cỡ. Khác về bố cục, độ dày, màu hay cỡ thì sửa trước khi gửi ⛳.
 2. **Gói**: hồ sơ cảnh `scripts/art/map2d/scenes/<map>.json` (vùng đi vẽ theo tranh, nước và hướng chảy, cầu, cổng, khu
    ẩn) → `export.py` (walk check 0 hỏng) → `objects_report.py` (mọi đối tượng × trạng thái) → trang thử `tools/map2d/`.
 3. **Terrain**: `terrain.py` so tranh với maps.json, xuất ảnh đối chiếu ⛳ → `--write` → test tới được + save cũ.
@@ -148,3 +160,4 @@ Chi tiết và nguyên nhân: LESSONS §6. Trước khi gửi chủ dự án, tr
 - **1.0 — 2026-12-05**: bản đầu, rút từ Rừng Sâu 2D (U5a–U7) sau khi chủ dự án nhận bản cuối.
 - **1.1 — 2026-12-05**: §5 bước 0: báo chủ dự án để Codex tạo ảnh trước khi làm map mới.
 - **1.2 — 2026-12-05**: luật 12: mọi map mặt đất nối khớp trên đại bản đồ (`docs/maps/atlas/`).
+- **1.3 — 2026-12-23**: §5 bước 1: mẫu hoàn thiện được duyệt trước khi vẽ vật rời; luật 13 cỡ quái, luật 14 chắn kín lối (decision 102).

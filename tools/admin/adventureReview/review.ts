@@ -13,6 +13,7 @@ const hash = '#/adventure-review/';
 let stop: (() => void) | undefined;
 let queue = Promise.resolve();
 const unsaved = new Map<string, Vote>();
+window.addEventListener('beforeunload', (e) => { if (unsaved.size) e.preventDefault(); });
 /** Map px per tile, as in the packs. */
 const TILE = 40;
 const regionSize = (id: string) => spots.find(s => s.id === id);
@@ -171,10 +172,16 @@ export async function review(content: HTMLElement) {
         if (unsaved.get(k) !== value) return;
         const res = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ key: k, value }), keepalive: true });
+        // Read the answer to its end: an unread one keeps its share of the browser's 64 KB for keepalive requests, and after some
+        // fifty saves every later one fails.
+        await res.text();
         if (!res.ok) throw new Error('Lỗi ghi phiếu');
         if (unsaved.get(k) === value) unsaved.delete(k);
         if (!signal.aborted && k === key) draw();
-      }).catch(() => { if (k === key) saved.textContent = 'Chưa lưu · bấm lại hoặc xuất phiếu'; });
+      }).catch(() => {
+        if (k === key) saved.textContent = 'Chưa lưu · đang thử lại…';
+        setTimeout(() => { if (unsaved.get(k) === value && !signal.aborted) save(value.status); }, 3000);
+      });
     };
     const ok = button('Đạt', () => save('ok')), fix = button('Cần sửa', () => save('fix'));
     find('.ar-vote').append(ok, fix);

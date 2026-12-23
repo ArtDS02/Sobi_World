@@ -1,0 +1,15 @@
+{
+ "ground": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/B/map_forest_edge/chon/nen-4096.png",
+ "shapes": [
+  {"kind": "barrier", "name": "chắn lối đông (rễ gai, kín cả đường)", "x": 61.4, "y": 17.6, "w": 2.6, "h": 6.4},
+  {"kind": "barrier", "name": "chắn lối bắc (rễ gai, kín cả đường)", "x": 34.6, "y": 0, "w": 8, "h": 2.6},
+  {"kind": "gate", "name": "bụi gai chắn hốc (đốt bằng Lửa)", "x": 3.6, "y": 5.7, "w": 7, "h": 1.9},
+  {"kind": "bridge", "name": "cầu gỗ có lan can", "x": 23.6, "y": 14, "w": 7.2, "h": 5},
+  {"kind": "cover", "name": "tán rừng che khu ẩn", "x": 48.5, "y": 22.6, "w": 13.5, "h": 10, "form": "oval"},
+  {"kind": "landmark", "name": "sồi cổ thụ", "x": 42.5, "y": 0.2, "w": 8, "h": 7.2, "form": "oval"}
+ ],
+ "chests": [
+  {"id": "chest_f1_meadow", "x": 50, "y": 8, "type": "wood"},
+  {"id": "chest_f1_elite", "x": 57, "y": 22, "type": "silver"}
+ ]
+}

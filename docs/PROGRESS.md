@@ -25,7 +25,9 @@
 - Thêm cây, đá, bụi cho 40 map: trung bình từ 98 lên 386 vật mỗi map. Không thêm ảnh vẽ mới.
 - Công cụ mới `scripts/art/map2d/enrich.py`, `repack.py`, thiết lập `styles/enrich.json`. Địa hình, đối tượng, content và save không đổi. Vẫn sau cờ dev.
 - Trang duyệt có thêm tab Bản đồ lớn (41 map đánh số 1–41, màu theo khu, chia arc 1–5) và khung ghi chú dạng bong bóng đóng/mở trên từng map, mọi nút nằm ở thanh công cụ dính bên phải. Phiếu và khung lưu ở `tools/admin/data/adventure-review/feedback.json`, tọa độ theo px của map (40 px mỗi ô).
-- Chờ chủ dự án duyệt một lượt ở trang admin, mục Adventure.
+- Chủ dự án khoanh 7 chỗ hỏng ở Bìa Rừng. Đổi quy trình: duyệt mẫu hoàn thiện trước rồi mới tách vật rời (decision 102, chuẩn map 2D 1.3). Bộ hướng dẫn và prompt cho Codex ở `art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/mau-hoan-thien/map_forest_edge/`.
+- Trang duyệt: sửa lỗi mất phiếu sau khoảng 50 lần lưu, thêm phím mũi tên, nhân vật quay và bước theo luật của game.
+- **Chờ:** Codex vẽ 2 mẫu Bìa Rừng, chủ dự án chọn. Cỡ quái 41 map chưa sửa, sẽ sửa khi dựng lại từng map.
 
 ### 2026-12-20 — Hướng cutscene bằng tranh có chuyển động (decision 100)
 - Chủ dự án cân nhắc video Kling 4.5 (ước tính 400–1.000 USD, 165–275 MB) rồi chọn tranh. Ghi [decision 100](decisions/100-cutscene-tranh-chuyen-dong.md): kể toàn bộ truyện Sobi World và Adventure bằng khoảng 50 cutscene, 150 tranh nhiều lớp chuyển động bằng code (thị sai, hạt, ánh sáng, rig), WebP 90 1920×1080 trần 120 MB, không lộ truyện trước, bỏ qua và xem lại được, phần code làm sau.
