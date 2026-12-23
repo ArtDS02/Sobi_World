@@ -70,7 +70,7 @@
 .ar-spot-name .ar-no{flex:none;margin-right:3px;padding:0 3px}
 .ar-is-fix .ar-spot-name{background:#a1442d}
 .ar-joint{width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:#ffd84a;border:2px solid #222;pointer-events:none;z-index:3}
-.ar-under{color:#c9d3e6;font-size:13px;font-weight:600}
+.ar-under{transform:translateY(-115%);color:#c9d3e6;font-size:13px;font-weight:600}
 .ar-frames-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2}
 .ar-frames-layer.ar-drawing{pointer-events:auto;cursor:crosshair;touch-action:none;box-shadow:inset 0 0 0 3px #ffd84a}
 .ar-frame-good{--mark:#22a35a}.ar-frame-bad{--mark:#e0452b}.ar-frame-new{--mark:#ffd84a}
@@ -85,3 +85,7 @@
 .ar-frame-row input{flex:1;min-width:200px;border:1px solid var(--edge);border-radius:9px;padding:8px 10px;font:inherit;background:#fff;color:inherit}
 .ar .ar-frame-row button{padding:6px 10px}
 .ar .ar-frame-row button[aria-pressed=true]{background:var(--mark);border-color:var(--mark)}
+/* A small map shows its number only; zooming in brings the name back. */
+.ar-spot{container-type:inline-size}
+@container (max-width:104px){.ar-spot-text{display:none}.ar-spot-name{padding-right:2px}}
+@media (prefers-color-scheme:dark){.ar h1{color:#e9f1ec}.ar header small{color:#9cbcae}}

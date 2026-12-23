@@ -54,13 +54,13 @@ export function worldMap(root: HTMLElement, maps: MapEntry[], votes: Votes, hash
     const img = document.createElement('img');
     img.src = base + s.id + '/web/overview.webp'; img.alt = ''; img.loading = 'lazy'; img.draggable = false;
     const name = el('span', 'ar-spot-name');
-    name.append(badge(s.id), map.name + (status === 'ok' ? ' ✓' : status === 'fix' ? ' ✎' : '') + (votes[s.id]?.frames ? ' ▢' + votes[s.id]!.frames!.length : ''));
+    name.append(badge(s.id), el('span', 'ar-spot-text', map.name), (status === 'ok' ? ' ✓' : status === 'fix' ? ' ✎' : '') + (votes[s.id]?.frames ? ' ▢' + votes[s.id]!.frames!.length : ''));
     a.append(img, name);
     sheet.append(a);
   }
   for (const j of joints) { const dot = el('i', 'ar-joint'); place(dot, j.x, j.y); sheet.append(dot); }
   const low = spots.filter((s) => s.under), under = el('div', 'ar-under', 'Tầng dưới đất');
-  place(under, 0, Math.min(...low.map((s) => s.y)) - 9);
+  place(under, 0, Math.min(...low.map((s) => s.y)));
   sheet.append(under);
 
   let zoom = 1;
