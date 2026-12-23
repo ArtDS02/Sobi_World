@@ -13,11 +13,12 @@ import { Map2dCamera } from '../../../src/areas/adventure/scene/map2d/map2dCamer
 import { PACK_BACKGROUND, PackView } from '../../../src/areas/adventure/scene/map2d/packView';
 import { WaterLayer } from '../../../src/areas/adventure/scene/map2d/waterLayer';
 
+import type { FrameTool } from './frames';
 import { json, type Host } from './shared';
 
 interface Point { name: string; x: number; y: number; opened?: boolean; whole?: boolean }
 
-export async function mapPreview(host: Host, base: string, connected: boolean, cells: number[][]) {
+export async function mapPreview(host: Host, base: string, connected: boolean, cells: number[][], frames: FrameTool) {
   const [raw, map, points] = await Promise.all([json<unknown>(base + (connected ? 'scene-review.json' : 'scene.json')), json<AreaMap>(base + (connected ? 'map-review.json' : 'map.json')), json<Point[]>(base + 'points.json')]);
   const result = parsePack(raw);
   if (!result.ok) throw new Error(result.reason);
@@ -165,6 +166,9 @@ export async function mapPreview(host: Host, base: string, connected: boolean, c
         grayscale.src = photo.src = shot.href = base + 'captures/' + choice.value + '.webp';
       };
       opened.onchange = () => jump({ ...pos, name: 'Vị trí hiện tại' });
+      frames.show = (x, y, open) => { opened.checked = open; jump({ x, y, name: 'Khung' }); };
+      frames.opened = () => opened.checked;
+      this.events.on(Phaser.Scenes.Events.RENDER, () => frames.sync(this.cameras.main.worldView));
       choice.selectedIndex = 1;
       choice.dispatchEvent(new Event('change'));
       stage.dataset.ready = map.id;

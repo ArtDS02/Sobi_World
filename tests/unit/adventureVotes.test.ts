@@ -20,3 +20,16 @@ it('reloads map and phase-specific action reviews without dropping another tab�
   expect(adventureVotes(undefined, dir).body).toEqual(items);
   expect(JSON.parse(readFileSync(join(dir, 'feedback.json'), 'utf8'))).toEqual(items);
 });
+
+it('keeps framed notes of a map, and refuses broken ones', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'sobi-review-'));
+  const frame = { x: 40, y: 80, w: 300, h: 200, kind: 'bad', note: 'Cầu lệch bờ', open: false };
+  const value = { status: 'fix', note: '', frames: [frame, { ...frame, kind: 'good', note: '' }] };
+  expect(adventureVotes({ key: 'map_coast_reef', value }, dir).status).toBe(200);
+  expect(adventureVotes(undefined, dir).body).toEqual({ map_coast_reef: value });
+  for (const broken of [{ w: 0 }, { x: -1 }, { x: NaN }, { kind: 'meh' }, { note: 'a'.repeat(1001) }, { open: 1 }])
+    expect(parseVote({ key: 'map_coast_reef', value: { ...value, frames: [{ ...frame, ...broken }] } })).toBeNull();
+  expect(parseVote({ key: 'map_coast_reef', value: { ...value, frames: Array(61).fill(frame) } })).toBeNull();
+  expect(parseVote({ key: 'enemy_old_treant/cast', value })).toBeNull();
+  expect(parseVote({ key: 'map_coast_reef', value: { ...value, frames: [] } })?.value).toEqual({ status: 'fix', note: '' });
+});
