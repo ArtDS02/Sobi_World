@@ -192,6 +192,43 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - **Bãi rộng không có gì để tới.** Mỗi bãi có quái cần một thứ để nhìn hoặc để lấy; rương theo bậc quái canh (decision 092).
 - Trang duyệt tự viết luật quay mặt riêng nên nhân vật quay sai so với game. Dùng lại `pickFace`, `frameRate` của game, không chép luật.
 
+### 2026-12-23 · Ghép Bìa Rừng theo mẫu đã duyệt
+- Ghép đúng chỗ vẫn chưa giống mẫu: lá xám, đất trống, nước nhạt. Đồng bộ tông kéo lá về màu đất. Đo màu từng vùng (rừng, đường, nước, đất) so với mẫu rồi chỉnh `grade` và `retouch` trong `mocks/<map>.json`; tăng từng ít một, lần đầu quá tay làm đất đỏ, lá rực.
+- Tán cây lớn phải được chồng lên nhau. Giữ khoảng cách gốc lớn cho mọi bụi quanh cây làm rừng thưa.
+- Cỏ, hoa chỉ mọc ở đất ngoài mặt đường (`road_red`), không rải giữa lối đi.
+- Lớp vật chỉ nhận 1–4. Lớp 0 làm game bỏ cả gói và lặng lẽ vẽ bản cổ điển, dù walk check xanh. Sau khi xuất phải chạy `map2dMapLook.ts` và thấy `drawn_by_the_pack` PASS.
+- Vật ở mép map dùng `cut`; tự dời vào trong sẽ đè lên quái cạnh lối ra.
+
+### 2026-12-24 · Ghép 39 map theo mẫu
+- **Danh sách ngắn, máy điền phần chung.** `mocks/<map>.json` chỉ ghi khu (`region`) và vật riêng của map. `mock_region.py` lấy lối ra, chắn, cổng, câu đố, khu ẩn, cầu, độ phủ từ `mocks/regions.json` và `maps.json`. Sửa lỗi chung ở khu, không sửa từng map.
+- **Chạy lại phải ra cùng kết quả.** Cỡ vật mốc từng to dần vì đọc từ hồ sơ cảnh đã sửa. Số gốc giữ cố định ở `mocks/base.json`.
+- **Đo phần nhìn thấy của ảnh, không đo khung ảnh.** Mặt cầu có viền trong suốt nên để hở nước hai đầu.
+- **Túi đất không có đường vào** phải coi là ô chặn và trồng kín, nếu không người chơi thấy bãi trống tưởng đi được.
+- **Mặt không đi được không chỉ là nước.** Dung nham và mây cũng vậy: không trồng cây lên. Mây có vệt nắng vàng giống màu đất, nên chỉ tính là đất phần nối liền với đường đi.
+- **Mép đường quyết định map trông xong hay chưa.** Mẫu luôn có cỏ, đá, san hô dọc mép đất và mép nước. Rải một dải riêng ở mép (`reach` 0–0,5), chừa giữa đường.
+- **Đất cỏ và mặt đường cùng đi được.** Tách hai sắc bằng ngưỡng tự tính (`two_shades`) rồi mới rải cỏ lên phần cỏ (`on: "grass"`).
+- Cầu dọc cần ảnh ván xoay 90 độ. Dùng ván ngang cho cầu dọc nhìn sai hướng đi.
+- **Luật nhận màu chỉ bật ở khu cần.** Luật dung nham (đỏ gấp đôi xanh) áp cho mọi khu làm đất đỏ Đảo Mai Rùa và mái cam Thành Đèn Tắt trống trơn. Khai ở khu (`lava`, `clouds`).
+- **Vùng xa đường để thoáng.** Phủ dày cả vùng xa làm Đảo Mai Rùa thành bãi đá lặp. Dày ở mép, thưa dần ra xa.
+- **Map nối sang map ẩn có hai hồ sơ cảnh.** Ghi chung một nội dung làm bản phát hành lặng lẽ vẽ cổ điển. Chạy `map2dPackCheck.ts` hai lượt (có và không `--review`) sau mỗi lần đưa gói.
+
+### 2026-12-24 · Chủ dự án soát 39 map, 6 lỗi chung (cách sửa chờ duyệt)
+- **Bóng chân mỏng, lệch, một màu.** Bóng quái là một vệt dẹt dưới mép chân; cả 40 hồ sơ cảnh dùng chung `shadow_rgb` (30, 24, 40). Bóng phải ôm trọn các chân và lấy màu theo nền của từng map.
+- **Khối sáng tối giống nhau ở mọi map.** `shading` chỉ có một bộ màu trong `assets/adventure.json`, không theo khu, không theo nguồn sáng gần đó, không theo trước / sau.
+- **Chỉ nước và dung nham chuyển động.** Cổng dịch chuyển, cổng phép, bệ câu đố, suối hồi đều là ảnh tĩnh. Soát map phải đếm cả hiệu ứng, không chỉ đếm vật.
+- **Mọi quái quay phải** vì cả 69 ảnh gốc vẽ quay phải và hồ sơ cảnh không khai hướng. Ghép phải chọn hướng theo chỗ đứng, lật trước khi tô khối.
+- **Quái đứng không có mục đích.** Quái không chặn đường (decision 091): đo 41 map thì 7/181 rương và 0/96 lối ra không thể tới mà không đi qua vùng chạm của quái. Đặt quái phải đo lối vòng.
+- **Nhịp thở có mà không thấy:** cao thấp 3,5 %, một nhịp 4,8–10,4 giây. Chuyển động phải soát bằng mắt trong game ở cỡ thật.
+
+- **Cách đã sửa (decision 103):** đổ bóng **sau** `grade` để không ngả đỏ mận; hồ vẽ nhòe không dùng bóng mép; khu tối vẫn cần bóng
+  đậm; quầng sáng cùng sắc với vật, không phủ đĩa xám.
+- **Che nhau phải đo bằng hình thật trong game**, không bằng hộp ước lượng: đủ mọi loài trong pool, quái đêm, thân mờ, landmark, mép tán
+  vùng ẩn, cộng dồn nhiều vật che. Công cụ `scripts/maps/foeHidden.ts` (ngưỡng 20 %), chạy lại sau mỗi lần xuất gói.
+- **Ô đi được theo terrain chưa chắc là đất trong tranh.** Danh sách ô cấm đứng: `scripts/maps/placeFoesPainted.json`; tranh đổi thì
+  tạo lại bằng `standing.py`.
+- **Trùm không kéo ra góc để canh lối**: hình bị mép map cắt. Trùm ở chỗ xứng tầm, lối ra đã có khóa "hạ Trùm".
+- **Ngách sau cổng phải sâu ≥ 3 ô**: ngách 1 ô thì rương luôn đè lên cổng (Tim Rừng, Mỏ Núi).
+
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
 - Nướng sẵn vào ảnh: tông, khối sáng tối (sau khi lật), lớp chỉnh chung, bóng cố định vào nền. Để riêng: tha hóa, bóng
@@ -210,3 +247,8 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - Heo đội và Sobi còn lệch phong cách; art Rừng Sâu là tạm (`docs/ASSET_TODO.md`).
 - Độ nét: nguồn vẽ 1672 px phóng 3072; chưa quyết lượt vẽ nét.
 - Bản đề xuất `docs/ADVENTURE_STORY_MAP_PROPOSAL.md` §6.6–6.7 chưa cập nhật theo §1.
+
+### Vẽ mẫu cho cả bộ (2026-12-24, soát 30/39 mẫu)
+- Khối "lối mở" màu xanh nhạt bị họa sĩ vẽ thành mặt nước ở ba map (Thung Nấm, Rừng Bóng, Thư Viện Chìm). Lượt sau dùng màu không giống nước.
+- `mock_guide.py` chỉ tô ô `#`; hốc đi được nhưng tách rời đường chính không được tô nên mẫu để trống (Đường Hầm Cổ 143 ô). Lượt sau phải tô cả hốc này.
+- Một đối tượng chỉ gọi bằng **một** tên trong đề bài: Rạn San Hô ghi cả "hàu" lẫn "guồng nước" nên mẫu có cả hai.

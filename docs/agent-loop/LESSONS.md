@@ -222,3 +222,16 @@ mọi vòng 2 dùng opus đều đạt. Coder sonnet 165–270k / lượt, opus 
 - Cặp map có tranh khóa phải so với mép tranh. Ghi chênh lệch với terrain trong brief và chỉ dùng ngoại lệ đúng tọa độ. Kiểm dòng nước liền từ nguồn đến mép, xem ảnh kiểm sau lần sửa cuối.
 - Đếm id trực tiếp từ tập gộp trước khi giao. Phân biệt bản nháp, ảnh đã tự chấm và bản chủ dự án đã duyệt.
 - Khi làm mềm sơ đồ, ba ô cầu (39,6–8) của Chân Núi và (24,17) của Đỉnh Dung Nham bị đất lấp. Kiểm tâm ô trên cả hai bản xuất. Nếu thiếu cầu hoặc nước chạm mép, giảm bán kính làm mềm lớp nước và cầu, kiểm lại rồi mới giao.
+
+## 16. `map2d-song-dong` — bóng, ánh sáng, hiệu ứng, quái canh cho 41 map 2D (2026-12-24)
+
+1. **Số đo xanh nhưng mắt vẫn thấy lỗi** (U1 v4 → v8): phép đo che nhau dùng hộp ước lượng nên phải làm lại bốn lần. → Đo ngay từ đầu
+   bằng cỡ vẽ thật trong game và mọi thứ đứng trên tranh (`scripts/maps/foeHidden.ts`).
+2. **Luật mới đẻ lỗi mới**: "canh kín lối" kéo Trùm ra mép map và bị cắt hình (U1 v6). → Mỗi luật xếp chỗ phải đi kèm bộ kiểm khung hình,
+   nước, che nhau, chồng nhau; xuất đủ rồi nhìn trang tổng trước khi gọi reviewer.
+3. **Hai đơn vị phụ thuộc nhau** (vị trí quái và gói ảnh) chạy song song làm xuất lại nhiều lần. → Chốt vị trí trước, xuất sau; việc
+   không phụ thuộc (hiệu ứng) mới chạy song song.
+4. **Reviewer cần đủ bằng chứng**: thiếu video thì tiêu chí chuyển động không thể trọn điểm (U5). Kiểm thư mục có file trước khi giao.
+5. **Đo tốc độ phải chạy một mình**: cùng mã, lúc máy bận 102 fps và khung 90 ms, lúc rảnh ≥ 126 fps và 21 ms.
+6. **Test ở ngoài phạm vi** bắt được lỗi thật: `copyMap` của Map Builder không đổi `guard.of` sang rương bản sao. → Trường dữ liệu mới phải
+   tìm mọi nơi sao chép bản ghi đó.

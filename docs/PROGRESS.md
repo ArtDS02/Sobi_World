@@ -18,6 +18,13 @@
 
 ## Nhật ký
 
+### 2026-12-24 — 41 map 2D Adventure: bóng, ánh sáng, hiệu ứng, quái canh (decision 103, agent-loop `map2d-song-dong`)
+- ✅ Sáu điểm chủ dự án góp ý đã làm cho 41 map: bóng ôm chân theo màu nền; sáng tối theo khu và trước / sau; hiệu ứng cổng, suối, bệ, vòng phép, sương, mây; quái và rương quay theo vị trí; quái canh chặn kín lối (578 → 663 nhóm, nhóm mới 1 con tha hóa thấp nhất); nhún nhẹ, tắt khi giảm chuyển động.
+- ✅ Chấm trong game: hiệu ứng 9,0, hình 8,3. 41/41 map ≥ 142 fps, khung chậm nhất 21 ms (RTX 3050). typecheck, lint, guard, assets, 2.976 test xanh. Sửa Map Builder: sao chép map giữ quái canh trỏ đúng rương bản sao.
+- 🧪 Chưa đo GPU tích hợp và bản Electron. Vẫn sau cờ dev `m2d`.
+- ⚠️ Còn sót: rương đè cổng ở `map_forest_heart`, `map_mountain_mine` (ngách sâu 1 ô); vật che quái ở `map_mountain_tunnels`, `map_ruins_workshop`; 32 rương dời so với bản gốc. Đội đánh đúng số trận cũ ở Tàn Tích dễ hơn 12–18 điểm %. Bot kinh tế chưa đổi chính sách.
+- 👉 Chủ dự án duyệt một lần trên `art_inbox/agent-loop/map2d-song-dong/duyet/trang-duyet.html` (tạo lại: `duyet/tao.py`).
+
 ### 2026-12-23 — Dọn hình 40 map 2D Adventure (chủ dự án giao Claude sửa)
 - Hết ô chữ nhật đen dưới trùm: map 2D tự tạo texture quầng tối. Có test `map2dBlob`.
 - Thay tấm đá chữ nhật che khu ẩn ở Neo Xích, Mai Rùa, Rạn San Hô bằng cụm đá, cây có sẵn. Thay gạch vuông bằng đất lấy từ chính tranh nền.
@@ -27,7 +34,19 @@
 - Trang duyệt có thêm tab Bản đồ lớn (41 map đánh số 1–41, màu theo khu, chia arc 1–5) và khung ghi chú dạng bong bóng đóng/mở trên từng map, mọi nút nằm ở thanh công cụ dính bên phải. Phiếu và khung lưu ở `tools/admin/data/adventure-review/feedback.json`, tọa độ theo px của map (40 px mỗi ô).
 - Chủ dự án khoanh 7 chỗ hỏng ở Bìa Rừng. Đổi quy trình: duyệt mẫu hoàn thiện trước rồi mới tách vật rời (decision 102, chuẩn map 2D 1.3). Bộ hướng dẫn và prompt cho Codex ở `art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/mau-hoan-thien/map_forest_edge/`.
 - Trang duyệt: sửa lỗi mất phiếu sau khoảng 50 lần lưu, thêm phím mũi tên, nhân vật quay và bước theo luật của game.
-- **Chờ:** Codex vẽ 2 mẫu Bìa Rừng, chủ dự án chọn. Cỡ quái 41 map chưa sửa, sẽ sửa khi dựng lại từng map.
+- Chủ dự án duyệt **mẫu 2** Bìa Rừng, thêm hoa và nấm theo mẫu 1. Đã tách `danh-sach-vat.json` (28 ảnh mới, còn lại dùng kho có sẵn) và viết `PROMPT-VAT.md` (8 tờ) cùng thư mục. Kiểm trên `maps.json`: vật chắn phủ hết ô đi được ở hai lối, tán che kín khu ẩn, không sót đối tượng.
+- Lối bắc sang Thung Nấm không có khóa trong game nên luôn hiện trạng thái mở; chỉ lối đông khóa tới khi hạ Tinh Anh. Không tự đổi luật.
+- Đưa hai việc rương vào `maps.json` (dời `chest_f1_meadow` sang (50, 8), thêm `chest_f1_elite` ở (57, 22)). `mapIssues` = 0, 2.930 test qua. Gói 2D cũ của Bìa Rừng thiếu ảnh rương mới nên chế độ dev `m2d` tạm lùi về bản cổ điển cho tới khi dựng lại gói; hồ sơ cảnh đã khai sẵn.
+- Codex giao đủ 28 vật rời. Đã ghép lại Bìa Rừng theo mẫu 2: công cụ mới `scripts/art/map2d/follow_mock.py` đọc `mocks/map_forest_edge.json` (chỉ cần Pillow), quái đúng cỡ trong `balance.json`, hai vật chắn kín bề ngang lối, khu ẩn che kín. 28/28 điểm kiểm đường đi đạt. `light.py` có thêm `color`, `contrast` tùy chọn trong `grade`; `objects.py` có `cut` (vật ở mép giữ chỗ, cắt phần thừa) và bóng riêng cho từng trụ.
+- Bản xuất và ảnh so sánh ở `mau-hoan-thien/map_forest_edge/ghep/` (`so-voi-mau.png`). Chủ dự án **duyệt** 2026-12-23.
+- Đã đưa vào gói web (`repack.py --apply --whole`, gói cũ sao lưu ở `web-truoc-mau-2/` cùng thư mục mẫu). Chạy thử trong game thật bằng `scripts/maps/map2dMapLook.ts` (save tạm, Chrome, GPU rời): vẽ bằng gói mới, đủ vật có trạng thái, 9 điểm đều khoảng 140 fps, khung chậm nhất 28 ms, không lỗi trang. Ảnh ở `trong-game/`. Map tăng từ 466 lên 953 vật. Chưa chạy trong Electron.
+- Chủ dự án chọn làm mẫu cho **cả bộ** trước. Đã xuất ảnh hướng dẫn, đề bài cho 39 map (trừ Bìa Rừng đã duyệt và Rừng Sâu là map chuẩn), bảng vật có sẵn 8 khu và `PROMPT-TOAN-BO.md` trong `mau-hoan-thien/`. Công cụ mới `mock_brief.py`, ý tưởng từng map ở `mocks/ideas.json`. Chưa vẽ map nào.
+- 2026-12-24: đủ 39/39 mẫu. Đã đối chiếu 39 map (tám khu) với kho, ra `mau-hoan-thien/_vat/DANH-SACH.md` (đạt / chưa đạt / vẽ mới) và `PROMPT-VAT-TOAN-BO.md` (246 ảnh, 62 tờ, sổ `TIEN-DO-VAT.md`). Mọi chắn lối, cổng, khu ẩn, câu đố, cầu, người của 39 map đều có vật tương ứng. Chưa vẽ vật nào.
+- 2026-12-24: Codex giao đủ 246 ảnh vật. Đã **ghép cả 39 map theo mẫu** và đưa vào gói web (`repack.py --apply --whole`). Cỡ quái theo `balance.json`. Địa hình, content, save không đổi; vẫn sau cờ dev.
+  - Công cụ: `mock_region.py` (điền phần chung theo khu), `mocks/regions.json`, `mocks/base.json`, 39 danh sách `mocks/<map>.json`, `mock_sheet.py` (trang tổng), `scripts/maps/map2dPackCheck.ts` (đọc gói đúng như game), `map2dMapLook.ts --review` (chạy cả map ẩn, save trong bộ nhớ).
+  - Năm map nối sang map ẩn có hai hồ sơ: `scene.json` (bản phát hành) bỏ lối sang map ẩn, `scene-review.json` giữ. `repack.py` tự tách.
+  - Kiểm: 41/41 gói game nhận; 39/39 map vẽ bằng gói mới trong game, đủ vật, không lỗi trang. Bốn map nặng nhất 127–145 fps (Chrome, RTX 3050); có khung chậm lẻ 70–118 ms khi đi ở Thác Rêu và Hầm Mộ Rune. Chưa đo Electron, GPU tích hợp.
+- **Bước tiếp:** chủ dự án duyệt một lần ở `mau-hoan-thien/tong-duyet/index.html` hoặc tab Bản đồ lớn của trang duyệt.
 
 ### 2026-12-20 — Hướng cutscene bằng tranh có chuyển động (decision 100)
 - Chủ dự án cân nhắc video Kling 4.5 (ước tính 400–1.000 USD, 165–275 MB) rồi chọn tranh. Ghi [decision 100](decisions/100-cutscene-tranh-chuyen-dong.md): kể toàn bộ truyện Sobi World và Adventure bằng khoảng 50 cutscene, 150 tranh nhiều lớp chuyển động bằng code (thị sai, hạt, ánh sáng, rig), WebP 90 1920×1080 trần 120 MB, không lộ truyện trước, bỏ qua và xem lại được, phần code làm sau.

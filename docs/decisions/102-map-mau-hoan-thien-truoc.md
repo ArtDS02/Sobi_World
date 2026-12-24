@@ -15,8 +15,18 @@ khu ẩn trông giả, bãi trống. Chủ dự án khoanh 7 chỗ hỏng chỉ 
 
 Quy trình đầy đủ: `docs/maps/MAP_2D_STANDARD.md` §5.
 
-## Chờ chủ dự án duyệt cùng mẫu Bìa Rừng
-- Dời rương gỗ `chest_f1_meadow` từ (24, 7) sang đồi sồi (50, 8). Giữ id.
-- Thêm một rương bạc cho nhóm Tinh Anh ở (57, 22), theo decision 092 (Tinh Anh canh 1 rương bạc). Đây là id mới.
+## Làm mẫu cho cả bộ (chủ dự án, 2026-12-23)
+Bìa Rừng đã chạy trọn vòng và được duyệt. Áp cho 39 map còn lại, trừ Rừng Sâu là map chuẩn:
+1. Codex vẽ mẫu cho **cả 39 map**, mỗi map một bức, theo `PROMPT-TOAN-BO.md` và `de-bai.md` từng map (do `mock_brief.py` xuất). Duyệt một lần ở cuối.
+2. Khu nào đủ mẫu thì lọc ngay, không chờ cả 39 (chủ dự án, 2026-12-24). Từ mẫu, Claude liệt kê vật **đạt / chưa đạt** so với kho có sẵn, gộp vật dùng chung theo khu.
+3. Codex vẽ các vật chưa đạt.
+4. Claude ghép lần lượt các map đã đủ vật.
 
-Chưa đổi `maps.json` cho tới khi được duyệt.
+## Mẫu Bìa Rừng
+Ngày 2026-12-23 chủ dự án duyệt mẫu 2, thêm hoa và nấm theo mẫu 1.
+
+## Rương Bìa Rừng (chủ dự án duyệt 2026-12-23, đã đưa vào `maps.json`)
+- Dời rương gỗ `chest_f1_meadow` từ (24, 7) sang đồi sồi (50, 8). Giữ id.
+- Thêm một rương bạc cho nhóm Tinh Anh ở (57, 22), theo decision 092 (Tinh Anh canh 1 rương bạc). Id mới `chest_f1_elite`, bảng rơi `treasure_forest` như các rương bạc khác của Rừng.
+
+Save cũ: rương gỗ đã mở vẫn là đã mở; rương bạc mới hiện ra ở trạng thái chưa mở.

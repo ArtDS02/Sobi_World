@@ -111,10 +111,14 @@ Chạy bằng `/agent-loop` (quy trình `docs/AGENT_LOOP.md`). Mỗi bước có
    a. Sơ đồ khối chỉ có địa hình ⛳ → tranh nền liền (≤ 3 lượt vẽ) ⛳.
    b. **Ảnh hướng dẫn**: `mock_guide.py <map> --plan <ke-hoach.json> --out <thư mục>`. Quái đúng cỡ `balance.json`, khối màu
       cho vật chắn, cổng, cầu, khu che, rương; ô game chặn mà nền trông đi được được tô để họa sĩ lấp kín.
+      Làm nhiều map một lượt: bỏ `--plan` (tự dựng từ `maps.json`), viết ý tưởng vào `mocks/ideas.json`, rồi
+      `mock_brief.py --out <mau-hoan-thien>` xuất đề bài từng map và bảng vật có sẵn theo khu; duyệt cả bộ một lần ở cuối.
    c. **Mẫu hoàn thiện**: họa sĩ vẽ tiếp lên tranh nền theo ảnh hướng dẫn và bảng trang trí từng khu ⛳. Chưa duyệt mẫu
       thì không vẽ vật rời nào.
    d. **Danh sách vật rời** tách từ mẫu: tên, cỡ theo ô, chỗ đặt, lớp, trạng thái, dùng chung được với map nào.
    e. Vẽ vật rời (không cắt từ mẫu) → đồng bộ tông → xếp theo mẫu → tô khối, bóng.
+      Xếp bằng `mocks/<map>.json` (khu và vật riêng của map; phần chung của khu ở `mocks/regions.json`) →
+      `follow_mock.py <map>` → `repack.py` xem ảnh ghép → `repack.py --built --apply --whole` đưa vào gói web.
    f. **So với mẫu**: ảnh ghép và mẫu đặt cạnh nhau, cùng cỡ. Khác về bố cục, độ dày, màu hay cỡ thì sửa trước khi gửi ⛳.
 2. **Gói**: hồ sơ cảnh `scripts/art/map2d/scenes/<map>.json` (vùng đi vẽ theo tranh, nước và hướng chảy, cầu, cổng, khu
    ẩn) → `export.py` (walk check 0 hỏng) → `objects_report.py` (mọi đối tượng × trạng thái) → trang thử `tools/map2d/`.
@@ -140,6 +144,8 @@ Chạy bằng `/agent-loop` (quy trình `docs/AGENT_LOOP.md`). Mỗi bước có
 - Lệnh chính:
   `py scripts/art/map2d/export.py --scene scripts/art/map2d/scenes/<map>.json --out art_inbox/.codex/map-2d/<gói>`;
   dev server `UNIN_USER_DATA=<tạm> npx vite --port 5197 --strictPort`;
+  `ANIM_GPU=high npx tsx scripts/maps/map2dMapLook.ts --base "http://localhost:<cổng>/?dev&m2d" --userData <tạm> --out <thư mục> --maps <a,b>`
+  (thêm `--noFps` khi chạy nhiều lượt cùng lúc);
   `ANIM_GPU=high npx tsx scripts/maps/map2dDeep.ts --gpu --userData <tạm> --out <thư mục> [--steps a,b]`;
   Electron `ANIM_GPU=high npx tsx scripts/maps/map2dElectronDeep.ts --out <thư mục> --userData <tạm> --steps perf`.
   `map2dDeep.ts` hiện gắn với Rừng Sâu; map mới thì tách phần riêng của map (điểm duyệt, mặt nước, cổng) thành tham số.
