@@ -1,0 +1,347 @@
+{
+ "abyss_kraken": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/abyss_kraken_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "ancient_guardian": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/ancient_guardian_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "bell_angler": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/bell_angler_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "bell_tortoise": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/bell_tortoise_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "blind_stormbird": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/blind_stormbird_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "bramble_boar": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/bramble_boar_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "left"
+ },
+ "brine_wraith": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/brine_wraith_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "cairn_spirit": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/cairn_spirit_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "chain_censer": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chain_censer_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "chimera_blackout": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_blackout_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "chimera_idol_warden": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_idol_warden_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "chimera_nightterror": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_nightterror_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "chimera_quakeback": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_quakeback_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "chimera_tempest": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/chimera_tempest_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "chimera_wreckmaw": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/chimera_wreckmaw_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "cliff_hawk": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/cliff_hawk_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "cliff_rhino": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/cliff_rhino_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "cloud_puffer": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/cloud_puffer_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "coral_eel": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/coral_eel_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "dark_lamp_knight": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/dark_lamp_knight_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "dew_frog": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/dew_frog_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "drift_jelly": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/drift_jelly_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "ember_fox": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/ember_fox_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "ember_idol": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/ember_idol_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "floating_mantis": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/floating_mantis_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "forest_wolf": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/forest_wolf_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "fossil_snail": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/fossil_snail_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "gale_sparrow": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/gale_sparrow_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "glass_moth": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/glass_moth_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "insomnia_bat": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/insomnia_bat_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "kite_ray": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/kite_ray_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "lamp_eater": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/lamp_eater_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "lamp_post_stork": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/lamp_post_stork_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "lantern_snail": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/lantern_snail_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "lava_newt": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/lava_newt_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "magma_drake": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/magma_drake_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "mimic_coast": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/mimic_coast_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "mimic_forest": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_forest_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "mimic_mountain": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_mountain_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "mimic_ruins": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/mimic_ruins_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "mossling": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/mossling_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "nightmare_stag": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/nightmare_stag_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "old_treant": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/old_treant_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "ore_golem": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/ore_golem_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "pebble_mole": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/pebble_mole_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "reef_crab": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/reef_crab_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "rock_beetle": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/rock_beetle_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "rod_crane": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/rod_crane_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "root_crawler": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/root_crawler_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "rooted_colossus": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/rooted_colossus_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "rune_wisp": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/rune_wisp_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "salt_gull": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/salt_gull_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "shadow_priest": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/shadow_priest_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "shale_lizard": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/shale_lizard_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "shell_knight": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/shell_knight_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "sleepless_moth": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/sleepless_moth_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "snow_goat": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/snow_goat_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "soot_cat": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/soot_cat_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "spark_squirrel": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/spark_squirrel_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "stone_sentinel": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/stone_sentinel_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "storm_yak": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/storm_yak_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "thistle_hedgehog": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/thistle_hedgehog_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "thorn_sprout": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/thorn_sprout_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "thunder_ram": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/thunder_ram_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "tide_wraith": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/tide_wraith_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "web_weaver": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/web_weaver_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "wick_mouse": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/ket-qua/quai/wick_mouse_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "wolf_alpha": {
+  "picture": "art_inbox/.codex/tron-bo-adventure/tham-chieu/quai-map-mau/wolf_alpha_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ },
+ "yawn_toad": {
+  "picture": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/G/yawn_toad_map.png",
+  "record": "art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261219-08/xuat/kho/ho-so-quai.json",
+  "drawn": "right"
+ }
+}

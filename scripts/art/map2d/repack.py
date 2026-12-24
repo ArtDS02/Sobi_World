@@ -3,6 +3,7 @@ creatures, state objects and light layers of the live pack stay as they are: onl
 
   py scripts/art/map2d/repack.py --packs <folder of the packs> --work <temporary folder> [--apply] <map> [<map> ...]
 
+A map rebuilt from its mock (follow_mock.py) goes in with --apply --whole: objects, creatures and light change too.
 Without --apply it stops after the export and writes <work>/<map>.jpg, the assembled map, for review.
 """
 
@@ -15,6 +16,7 @@ from pathlib import Path
 
 from PIL import Image, ImageChops, ImageFilter
 
+import creature
 import export
 import light
 import objects
@@ -30,9 +32,27 @@ def load(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
+def deep_scene(packs, work):
+    """The Deep Forest has its own scene (scenes/forest_deep.json): its layout as approved, the sources the live pack was
+    built from (the copy kept beside that pack), the creatures of maps.json."""
+    scene = load(Path(__file__).resolve().parent / "scenes/forest_deep.json")
+    scene["sources"] = load(packs / "map_forest_deep/forest_deep.json")["sources"]
+    scene["monsters"] = creature.listed(objects.content_map("map_forest_deep"), scene["monsters"])
+    ids = {g["id"]: g for g in objects.content_map("map_forest_deep")["groups"]}
+    scene["walk"]["checks"] = [c for c in scene["walk"].get("checks", []) if c["label"] not in ids]
+    big = {g["id"] for g in ids.values() if g.get("kind") in ("boss", "subboss", "elite")}  # every group is stained here
+    scene["corruption"]["stains"] = [[m["feet"][0], m["feet"][1] - 8, *((230, 64) if m["id"] in big else (130, 36))] for m in scene["monsters"]]
+    work.mkdir(parents=True, exist_ok=True)
+    path = work / "forest_deep.scene.json"
+    path.write_text(json.dumps(scene), encoding="utf-8")
+    return path
+
+
 def build(name, packs, work):
     scene_path = Path(__file__).resolve().parent / "scenes" / f"{name}.json"
     objects.MAPS = "content/adventure/maps.json"
+    if name == "map_forest_deep":
+        scene_path = deep_scene(packs, work)
     scene = profiles.Scene(scene_path)
     light.water_mask = colour_mask
     if name.startswith(MASKED):
@@ -67,6 +87,31 @@ def frame(out, pack):
     return review.compose(out, {**pack, "pieces": pack["pieces"] + extra})
 
 
+def renewed(old, new):
+    """The live scene `old` with everything drawn taken from the fresh export `new`: a map rebuilt from its mock, whose
+    objects and creatures changed too. The walk grids stay."""
+    return {**new, "walk": old["walk"], "walkOpen": old["walkOpen"], "files": {k: Path(v).stem + ".webp" for k, v in new["files"].items()}}
+
+
+def released(name, pack):
+    """The scene of the released game: without the exits that lead to maps still under review (reviewScope.json)."""
+    hidden = set(load(profiles.ROOT / "src/areas/adventure/logic/config/reviewScope.json")["maps"])
+    if name in hidden:
+        return pack
+    gone = {e["id"] for e in objects.content_map(name)["exits"] if e["to"] in hidden}
+    kept = [o for o in pack["objects"] if not (o["kind"] == "exit" and o["id"] in gone)]
+    lost = {o["file"] for o in pack["objects"]} - {o["file"] for o in kept} - {p.get("pic", p["key"]) for p in pack["pieces"]} - {p["key"] for p in pack["pieces"]}
+    return {**pack, "objects": kept, "files": {k: v for k, v in pack["files"].items() if k not in lost}}
+
+
+def sync_chests(name, web):
+    """The review page keeps its own copy of the map: its chests follow maps.json."""
+    chests = objects.content_map(name)["chests"]
+    for n in ("map.json", "map-review.json"):
+        if (web / n).exists():
+            (web / n).write_text(json.dumps({**load(web / n), "chests": chests}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
+
+
 def merged(old, new):
     """The live scene `old` with the pieces of the fresh export `new`."""
     old_keys = {p["key"] for p in old["pieces"] if not p.get("monster")}
@@ -89,14 +134,20 @@ def merged(old, new):
     return pack
 
 
-def apply(name, packs, out, new):
+def apply(name, packs, out, new, whole=False):
     web = packs / name / "web"
     names = [n for n in ("scene.json", "scene-review.json") if (web / n).exists()]
-    packs_out = {n: merged(load(web / n), new) for n in names}
+    packs_out = {n: (renewed if whole else merged)(load(web / n), new) for n in names}
+    if whole and len(packs_out) == 2:
+        packs_out["scene.json"] = released(name, packs_out["scene.json"])
     before = {v for n in names for v in load(web / n)["files"].values()}
     made = {p.get("pic", p["key"]) for p in new["pieces"] if not p.get("monster")}
-    for key in sorted(made):
-        Image.open(out / "vat" / f"{key}.png").save(web / f"{key}.webp", quality=88, method=4)
+    sources = {key: out / "vat" / f"{key}.png" for key in made}
+    if whole:
+        sources = {Path(v).stem: out / v for k, v in new["files"].items() if k not in ("nen", (new.get("water") or {}).get("file"))}  # those two are saved below, once
+        sync_chests(name, web)
+    for key in sorted(sources):
+        Image.open(sources[key]).save(web / f"{key}.webp", quality=88, method=4)
     Image.open(out / "nen.png").save(web / "nen.webp", quality=90)
     if new.get("water"):
         key = new["water"]["file"]
@@ -117,6 +168,7 @@ def main():
     parser.add_argument("--packs", required=True, type=Path)
     parser.add_argument("--work", required=True, type=Path)
     parser.add_argument("--apply", action="store_true", help="publish into the web pack")
+    parser.add_argument("--whole", action="store_true", help="with --apply: objects, creatures and light too, not only ground and pieces")
     parser.add_argument("--built", action="store_true", help="take the export already in --work")
     parser.add_argument("maps", nargs="+")
     args = parser.parse_args()
@@ -124,7 +176,7 @@ def main():
         out, pack = (args.work / name, load(args.work / name / "pack.json")) if args.built else build(name, args.packs, args.work)
         frame(out, pack).convert("RGB").save(args.work / f"{name}.jpg", quality=85)
         if args.apply:
-            apply(name, args.packs, out, pack)
+            apply(name, args.packs, out, pack, args.whole)
         shared = {p["pic"] for p in pack["pieces"] if p.get("pic")}
         print(f"{name}: {len(pack['pieces'])} pieces, {len(shared)} shared pictures", flush=True)
     return 0

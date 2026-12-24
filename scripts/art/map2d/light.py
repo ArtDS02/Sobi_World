@@ -5,13 +5,18 @@ Pillow only.
 import random
 from functools import lru_cache
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
 
 from shadows import ellipse_mask
 
 
 def darken(img, mask, rgb):
     return Image.composite(Image.new("RGB", img.size, tuple(rgb)), img, mask)
+
+
+def shadowed(img, mask, tint):
+    """A shadow on `img`: what lies under it multiplied by the region's tint, so it keeps the ground's own colour."""
+    return Image.composite(ImageChops.multiply(img, Image.new("RGB", img.size, tuple(tint))), img, mask)
 
 
 def rgba_from_mask(mask, rgb):
@@ -97,7 +102,13 @@ def _graded(img, ramp, grade):
     warm = ImageChops.screen(img, Image.new("RGB", size, tuple(grade["sun"])))
     cool = ImageChops.multiply(img, Image.new("RGB", size, tuple(grade["shade"])))
     img = Image.composite(warm, img, ramp.point(lambda v: max(0, 128 - v) * 2))
-    return Image.composite(cool, img, ramp.point(lambda v: max(0, v - 128) * 2))
+    img = Image.composite(cool, img, ramp.point(lambda v: max(0, v - 128) * 2))
+    if "color" in grade:  # optional: richer colour, then more contrast around a fixed grey, the same for ground and pieces
+        img = ImageEnhance.Color(img).enhance(grade["color"])
+    if "contrast" in grade:
+        by, grey = grade["contrast"]
+        img = img.point([max(0, min(255, round(grey + (v - grey) * by))) for v in range(256)] * 3)
+    return img
 
 
 def screen_layer(size, spec):

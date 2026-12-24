@@ -99,6 +99,17 @@ Cảnh không có `objects` (góc thử) xuất ra như cũ.
 5. Chạy `place.py`, chép chỗ đứng đạt vào `monsters[].feet` (và `block`).
 6. Chạy `export.py`, rồi `review.py`; xem `di-duoc-xem.png`, ảnh toàn cảnh, ảnh soát bóng, rồi mở `/tools/map2d/trial.html?pack=<đường dẫn gói trong repo>`.
 
+## Ánh sáng theo khu và bóng quái (decision 103)
+
+- `lights.json` (đọc bởi `lights.py`): mọi con số ánh sáng theo khu, `maps` ghi đè từng map (hang / hầm dùng khu `cave`). Ý nghĩa từng trường ở `note` đầu file. Chỉ áp trong bộ nhớ khi xuất nên chạy lại ra cùng kết quả.
+- Thứ tự nền: tranh → cầu → `grade` → `relief.py` (bóng dưới vách, mép hứng sáng) → bóng của vật (nhân `shadow.tint`) → quầng đèn. Bóng nằm **sau** `grade`, nếu không độ tương phản đẩy kênh yếu về 0 và bóng thành đỏ mận. `tint`: G ≥ R − 0,05, B ≥ G − 0,05 (tính trên 255).
+- `shade.py` → `modelled`: nặn khối từng vật theo nắng trên-trái, tự tăng đến khi nửa sáng hơn nửa tối `halves`. `lights.rows`: ba hàng trước / giữa / sau theo phần bị vật đứng trước che, không theo tọa độ y.
+- `shadows.hug`: viền tiếp xúc ôm hết mép dưới của vật, kể cả mép chéo.
+- `creature.py`: danh sách quái theo `maps.json` (loài = con đầu dòng pool đầu), ảnh và **hướng vẽ gốc** (`drawn`) ở `mocks/creatures.json`; lật khi `drawn` khác `face`, trước khi tô khối. Loài bay, loài nằm bằng thân (`lying`) và chân đặt tay ở `assets/adventure.json` → `creatures`. Soát mắt: `python scripts/art/map2d/creature.py --sheet <thư mục>` (kèm `bang.md`).
+- Ảnh `bong-<quái>` là sắc bóng + alpha, game vẽ MULTIPLY; `scene.json` có thêm `shadowTint`, `glows` và `monsters[].flipped` (ảnh trong gói đã lật so với ảnh gốc của loài).
+- `follow_mock.py` tự dời vật mốc / vật đặt tay che quá 1/3 thân quái và không rải gì đè lên quái; quái đứng dưới tấm che khu ẩn thì chỉ báo ra (chỗ đứng ở `maps.json`).
+- Rừng Sâu xuất bằng `repack.py ... map_forest_deep` (lấy `scenes/forest_deep.json`, nguồn ảnh theo `map_forest_deep/forest_deep.json` cạnh gói sống).
+
 ## Rừng Sâu trọn map (`scenes/forest_deep.json`)
 
 Ảnh đối tượng (rương, cổng, lối ra, portal, suối, NPC, bia) cũng ở thư mục asset đó, chép lại bất cứ lúc nào bằng

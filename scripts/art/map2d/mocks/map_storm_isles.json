@@ -1,0 +1,14 @@
+{
+ "note": "Quần Đảo Xích",
+ "worn_bridges": {"ends": 34, "tips": 12},
+ "region": "dinh_giong",
+ "landmark": {
+  "scale": 1.2
+ },
+ "put": {
+  "dinh_giong/cot_co_bac_b": "2.8,20.4",
+  "dinh_giong/hoa_gio": "47,5.4 32.6,3 25.8,18.6 38.6,14 49,34.4 12,28.6 31,11.6 5,25.4",
+  "dinh_giong/granit_a": "29.4,13.6*1.2 34,24.4*1.1 30.2,24.4 12.8,19.6 48.6,21.4 51,21 52.6,15.4",
+  "dinh_giong/granit_b": "38,15.6 10.8,7.2 45.2,32.6"
+ }
+}

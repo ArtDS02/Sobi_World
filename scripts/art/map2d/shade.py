@@ -5,9 +5,13 @@ placed (after mirroring), or the sun flips with it. Pillow only.
 
 from functools import lru_cache
 
-from PIL import Image, ImageChops, ImageDraw, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageStat
 
+import lights
 import shadows
+
+KEPT = 0.46  # least share of its own brightness any spot of a piece keeps
+MODEL = {"beast": 0.0, "friend": 0.5, "marker": 0.8}  # share of the region's modelling; every other recipe takes it whole
 
 
 @lru_cache(maxsize=None)
@@ -71,6 +75,79 @@ def shade(scene, img, e, entries):
     return out
 
 
+def facing(alpha):
+    """L map of how each spot faces the sun: 255 full toward the top left, 128 neither, 0 away. The body is taken as
+    round (its own blurred outline is its height), over the slope of the whole picture from corner to corner."""
+    w, h = alpha.size
+    k = 4 if min(w, h) > 90 else 2
+    size = (max(4, w // k), max(4, h // k))
+    small = alpha.resize(size, Image.Resampling.BOX)
+    pad = max(6, round(min(size) * 0.3))
+    wide = Image.new("L", (size[0] + 2 * pad, size[1] + 2 * pad), 0)
+    wide.paste(small, (pad, pad))
+    out = None
+    for share, scale in ((0.13, 1.1), (0.05, 1.5)):
+        r = max(1.5, min(size) * share)
+        high = wide.filter(ImageFilter.GaussianBlur(r))
+        d = max(1, round(r * 0.8))
+        slope = ImageChops.subtract(ImageChops.offset(high, -d, -d), ImageChops.offset(high, d, d), scale, 128)
+        out = slope if out is None else Image.blend(out, slope, 0.42)
+    out = out.crop((pad, pad, pad + size[0], pad + size[1])).resize((w, h), Image.Resampling.BICUBIC)
+    box = alpha.point(lambda v: 255 if v > 110 else 0).getbbox() or (0, 0, w, h)
+    across = Image.linear_gradient("L").rotate(90).resize((box[2] - box[0], box[3] - box[1]))  # black on the left
+    down = Image.linear_gradient("L").resize(across.size)
+    ramp = Image.new("L", (w, h), 128)
+    ramp.paste(ImageChops.invert(Image.blend(across, down, 0.42)), box[:2])
+    return Image.blend(out, ramp, 0.46)
+
+
+def halves(img):
+    """Mean brightness of the half toward the sun and of the half away from it, seen part only."""
+    size = (max(2, img.width // 4), max(2, img.height // 4))
+    small = img.resize(size, Image.Resampling.BOX)
+    solid = small.getchannel("A").point(lambda v: 255 if v > 150 else 0)
+    box = solid.getbbox()
+    if not box:
+        return 1, 1
+    grey, solid = small.convert("RGB").convert("L").crop(box), solid.crop(box)
+    w, h = grey.size
+    half = Image.new("L", (w, h), 0)
+    ImageDraw.Draw(half).polygon([(0, 0), (w, 0), (0, h)], fill=255)
+    toward, away = ImageChops.multiply(solid, half), ImageChops.multiply(solid, ImageChops.invert(half))
+    if not toward.getbbox() or not away.getbbox():
+        return 1, 1
+    return ImageStat.Stat(grey, toward).mean[0], ImageStat.Stat(grey, away).mean[0]
+
+
+def contrast_of(img):
+    """How much brighter the sunny half is, as a share of the piece's mean."""
+    a, b = halves(img)
+    return (a - b) / max(1, (a + b) / 2)
+
+
+def modelled(img, cfg, share=1.0):
+    """The piece as a body in the region's light. The strength follows what the painting already shows: it grows until
+    the two halves differ by the region's "halves", so a piece painted flat, or lit from the wrong side, turns too."""
+    alpha = img.getchannel("A")
+    if not alpha.point(lambda v: 255 if v > 150 else 0).getbbox():
+        return img
+    face, rgb = facing(alpha), img.convert("RGB")
+    away = ImageChops.multiply(rgb, Image.new("RGB", rgb.size, tuple(cfg["shade_rgb"])))
+    sunny = lights.sunlit(rgb, cfg["warm"])
+    dark = face.point(lambda v: min(255, max(0, 124 - v) * 3))
+    lit = face.point(lambda v: min(255, max(0, v - 132) * 3))
+    out, k = img, cfg["model"] * share
+    for _ in range(5):
+        now = Image.composite(away, rgb, dark.point(lambda v, k=k: min(180, round(v * k * cfg["side"]))))
+        now = Image.composite(sunny, now, lit.point(lambda v, k=k: min(215, round(v * k * cfg["lit"]))))
+        out = ImageEnhance.Color(now).enhance(0.94).convert("RGBA")  # both curves enrich the colour: taken back
+        out.putalpha(alpha)
+        if contrast_of(out) >= cfg["halves"] * share or k > 2.2:
+            break
+        k *= 1.35
+    return out
+
+
 def _shade_one(scene, img, e, entries):
     recipe = scene.rule(e["file"]).get("shade")
     if recipe is None:
@@ -100,4 +177,9 @@ def _shade_one(scene, img, e, entries):
     rgb = Image.composite(ImageChops.screen(rgb, Image.new("RGB", rgb.size, tuple(table["sun_rgb"]))), rgb, scaled(lit, k["sun"]))
     out = rgb.convert("RGBA")
     out.putalpha(alpha)
-    return out
+    share = MODEL.get(recipe, 1.0)
+    out = modelled(out, scene.cfg, share) if share else out
+    # however many shades add up, the far side keeps this much of its own paint: grain stays readable
+    kept = ImageChops.lighter(out.convert("RGB"), img.convert("RGB").point(lambda v: round(v * KEPT)))
+    kept.putalpha(alpha)
+    return kept

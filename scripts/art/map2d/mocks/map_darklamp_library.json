@@ -1,0 +1,27 @@
+{
+ "note": "Thư Viện Chìm",
+ "region": "thanh_den_tat",
+ "landmark": {
+  "scale": 1.05
+ },
+ "cover": [
+  "thanh_den_tat/mai_bat_sach"
+ ],
+ "gate_front": {"gate_l4_read": ["thanh_den_tat/cong_sat_doc_khoa", "thanh_den_tat/cong_sat_doc_mo"]}, "gates": {
+  "gate_l4_read": [
+   "chung/cong_sang_doc_khoa",
+   "chung/cong_sang_doc_mo"
+  ]
+ },
+ "put": {
+  "thanh_den_tat/ke_sach_dai": "10.7,14.1*.92! 18,14.1*.92! 25.3,14.1*.92! 10.7,22*.92! 18,22*.92! 25.3,22*.92! 10,30*.95! 17.7,30*.95! 25.3,30*.95!",
+  "thanh_den_tat/thang_sach": "22.2,14.5! 21.8,30.4!",
+  "thanh_den_tat/ke_sach_ngan": "18,3.6*1.2 53.6,3*1.2 57.2,34*.7",
+  "thanh_den_tat/ban_doc": "53.6,8 53,37*1.1",
+  "thanh_den_tat/chong_sach": "14.8,3.6 31.8,5 22,21.8 69,23 62,28 2.6,33 16.6,36.4 66.8,11 34,27.6*.8 4,30 69,10.4",
+  "thanh_den_tat/qua_cau_sao": "30.4,22",
+  "thanh_den_tat/ke_chim": "44,8*.9! 38,11.6*.9! 41.6,16.4*.9! 38,18.8*.8! 41.6,31.4*.9! 37,34.6*.7! 41.4,37*.9! 65,36*1.1! 62,17! 39.8,5.4*.6!",
+  "thanh_den_tat/bui_hoa_tim": "5.6,4 12,2.4 32,2.4 33,6 2,10 3.6,36.6 7.8,36 18.8,36 24,36.6 32.4,36.4 1.4,28.6 34.4,30.6 38,26.6 67.8,19 50.8,17.4 56,20.8 47.4,31.8 57,31 69.6,28.4 46.6,26.4",
+  "thanh_den_tat/den_duong_b_tat": "49.8,6.4*.8"
+ }
+}

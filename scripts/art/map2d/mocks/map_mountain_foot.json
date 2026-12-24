@@ -1,0 +1,18 @@
+{
+ "note": "Chân Núi",
+ "region": "nui",
+ "npcs": [
+  "nui/tho_mo"
+ ],
+ "landmark": {
+  "scale": 1.25
+ },
+ "put": {
+  "nui/khung_chong_ham": "30,5*.9",
+  "nui/den_cot": "34,6 41,6~",
+  "nui/go_do": "13,20 50,14*.8",
+  "nui/xe_lat": "47,24*.8",
+  "nui/thong_kho_a": "8,14 44,6 58,24",
+  "nui/tinh_the_quang_a": "4,18 50,6 58,16"
+ }
+}

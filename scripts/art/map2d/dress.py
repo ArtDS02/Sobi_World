@@ -101,7 +101,7 @@ def patched(ground, tile, patches):
 
 # --- decks ---
 
-def deck_contact(base, deck, at, spec, shadow_rgb, water=None):
+def deck_contact(base, deck, at, spec, tint, water=None):
     """The ground around a deck's two ends and front edge: the deck's own outline shifted each listed way. A cast with
     "on": "land" stays off the water (`water` is the scene's water mask), so on the bank it is a tight contact shade
     while the water shadow of the deck does the work over the stream."""
@@ -113,12 +113,15 @@ def deck_contact(base, deck, at, spec, shadow_rgb, water=None):
         if cast.get("on") == "land" and water is not None:
             one = ImageChops.multiply(one, ImageChops.invert(water))
         mask = ImageChops.lighter(mask, one)
-    return light.darken(base, mask, shadow_rgb)
+    return light.shadowed(base, mask, tint)
 
 
 def blend_ends(deck, spec):
     """A deck whose two ends lie on the bank: the planks' straight cut fades out over a ragged band, so the earth of
     the painting shows over the last stretch of each end ("end_blend": {"width", "seed", "sides"})."""
+    if "top" in spec.get("sides", []):  # walked from top to bottom: the same, a quarter turned
+        turned = blend_ends(deck.transpose(Image.Transpose.ROTATE_90), {**spec, "sides": ["left", "right"]})
+        return turned.transpose(Image.Transpose.ROTATE_270)
     rng = random.Random(spec.get("seed", 1))
     w, h = deck.size
     width = spec["width"]
@@ -140,6 +143,33 @@ def blend_ends(deck, spec):
     mask = mask.filter(ImageFilter.GaussianBlur(1.5))
     out = deck.copy()
     out.putalpha(ImageChops.multiply(deck.getchannel("A"), mask))
+    return out
+
+
+def plank_tips(deck, spec):
+    """Boards of uneven length ("tips": {"deep": px, "seed", "across": "x" | "y"}): the seams are read from the picture
+    along `across`, the axis the boards lie side by side on, and each board loses a little of its own at both tips."""
+    if spec["across"] == "y":
+        turned = plank_tips(deck.transpose(Image.Transpose.ROTATE_90), {**spec, "across": "x"})
+        return turned.transpose(Image.Transpose.ROTATE_270)
+    rng = random.Random(spec.get("seed", 1))
+    w, h = deck.size
+    x0, y0, x1, y1 = deck.getchannel("A").point(lambda v: 255 if v > 128 else 0).getbbox()
+    middle = deck.convert("RGB").convert("L").crop((0, y0 + (y1 - y0) // 4, w, y1 - (y1 - y0) // 4))
+    row = list(middle.resize((w, 1), Image.Resampling.BOX).getdata())
+    seams = [x0]
+    for x in range(x0 + 12, x1 - 12):
+        near = row[x - 10:x + 11]
+        if row[x] == min(near) and row[x] < sum(near) / 21 - 5 and x - seams[-1] > 14:
+            seams.append(x)
+    mask = Image.new("L", (w, h), 0)
+    pen = ImageDraw.Draw(mask)
+    for a, b in zip(seams, [*seams[1:], x1]):
+        top, low = y0 + rng.randrange(spec["deep"] + 1), y1 - rng.randrange(spec["deep"] + 1)
+        tilt = rng.randrange(-2, 3)
+        pen.polygon([(a, top), (b, top + tilt), (b, low), (a, low + tilt)], fill=255)
+    out = deck.copy()
+    out.putalpha(ImageChops.multiply(deck.getchannel("A"), mask.filter(ImageFilter.GaussianBlur(0.8))))
     return out
 
 

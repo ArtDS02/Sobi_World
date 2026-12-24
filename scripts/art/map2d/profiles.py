@@ -13,6 +13,8 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 import dress
+import ground_mend
+import lights
 import tone
 
 HERE = Path(__file__).resolve().parent
@@ -62,6 +64,8 @@ class Scene:
             self.deck_specs = self.data.get("decks") or ([self.data["deck"]] if self.data.get("deck") else [])
             self._validate()
             self._complete()
+            lights.apply(self)  # the region's light, over the profiles held in memory only
+            self.data["patches"] = ground_mend.left_patches(self.map_id, self.data.get("patches", []))
         except KeyError as error:
             raise ProfileError(f"scene profile {path}: missing field {error}") from None
 
@@ -154,7 +158,14 @@ class Scene:
     @lru_cache(maxsize=None)
     def ground(self):
         painting = Image.open(self.ground_path).convert("RGB").resize(self.size, R)
-        return dress.patched(painting, self.tile_px, self.data["patches"]) if self.data.get("patches") else painting
+        if self.data.get("patches"):
+            painting = dress.patched(painting, self.tile_px, self.data["patches"])
+        if not self.map_id:
+            return painting
+        import objects  # objects.py imports this module
+
+        decks = [(*d["at"], *d["co_px"]) for d in self.deck_specs if "co_px" in d]
+        return ground_mend.mended(painting, self.tile_px, self.map_id, objects.content_map(self.map_id)["terrain"], decks)
 
     @property
     @lru_cache(maxsize=None)
@@ -183,6 +194,8 @@ class Scene:
             img = self.toned(spec["file"])
             if tuple(spec.get("co_px", img.size)) != img.size:
                 img = img.resize(tuple(spec["co_px"]), R)
+            if spec.get("tips"):
+                img = dress.plank_tips(img, spec["tips"])
             if spec.get("end_blend"):
                 img = dress.blend_ends(img, spec["end_blend"])
             yield img, tuple(spec["at"]), spec

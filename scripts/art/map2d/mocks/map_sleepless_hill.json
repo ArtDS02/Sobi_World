@@ -1,0 +1,16 @@
+{
+ "note": "Đồi Đồng Hồ Cát",
+ "region": "thung_khong_ngu",
+ "landmark": {
+  "scale": 1.15
+ },
+ "put": {
+  "thung_khong_ngu/cat_xoay_a": "28,17.6*1.5! 32,5.6*1.1!",
+  "thung_khong_ngu/cat_xoay_b": "38,8! 23.4,19.6! 11.6,3.4*.8!",
+  "thung_khong_ngu/re_bo_a": "42.4,22 20,8*.8 13,25.8 30,24.6 38,1.8*.8",
+  "thung_khong_ngu/re_bo_b": "18,12.4 3.4,9 35,2",
+  "thung_khong_ngu/hoa_dem_a": "17,6.4 24.6,10.6 8.2,14.8*.8 17.4,22.6 12.8,22.8 29.4,23.4 41,15.4 8,9.6 17.6,14.6 36.6,26",
+  "thung_khong_ngu/da_reu_cham_b": "9.6,24 7.4,23.4*.8 42,22.8 17.8,17.6*.9",
+  "thung_khong_ngu/nam_hong_a": "9,2 6.4,4.4 6.6,7.8 17,1.2 4.6,26.4*1.2 40.6,25.4*1.2 43.8,20.4 33,1.8 14.4,1"
+ }
+}

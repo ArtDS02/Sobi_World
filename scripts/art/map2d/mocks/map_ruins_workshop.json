@@ -1,0 +1,24 @@
+{
+ "note": "Xưởng Tượng Cổ",
+ "region": "xuong_tuong",
+ "landmark": {
+  "scale": 1.1
+ },
+ "put": {
+  "xuong_tuong/hoc_trung_bay": "11.5,18.9*1.3! 23.5,18.9*1.1! 32.6,18.9*1.1! 48.4,18.9*1.3!",
+  "xuong_tuong/tuong_khoi_tho": "23.5,18.3*.95!^",
+  "mau/da_b": "11.5,18.3*1.7!^",
+  "xuong_tuong/tuong_nua_deo": "32.6,18.3*.95!^",
+  "xuong_tuong/tuong_gan_xong": "48.4,18.3*1.1!^",
+  "xuong_tuong/khuon_duc": "16.6,8",
+  "xuong_tuong/toi_moc": "21.8,8.2",
+  "xuong_tuong/gian_giao_a": "42,6*.8 18,34*.8 22.4,25.4*.7",
+  "xuong_tuong/gian_giao_b": "8.8,18.8*.9 51.6,18.8*.8 67.6,35.6*1.3",
+  "xuong_tuong/be_duc_bua_a": "16,10.4*1.2 42.6,5",
+  "xuong_tuong/khoi_chong_a": "20,18.6*.7 48.6,26*1.3 19.8,24.8 49.6,34.6 60.8,6",
+  "xuong_tuong/khoi_chong_b": "45.6,3 27,24*.7",
+  "tan_tich/cot_gay_b": "54,36.6 21,26*.9",
+  "xuong_tuong/mai_vai_b": "65.4,4.6*.9",
+  "tan_tich/den_moc": "8.6,13.2 55.6,24 16.4,35"
+ }
+}

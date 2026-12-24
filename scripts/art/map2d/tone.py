@@ -13,7 +13,7 @@ import json
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter
+from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageStat
 
 STYLES = Path(__file__).resolve().parent / "styles"
 
@@ -109,6 +109,7 @@ def retouch(image, spec, raw=None):
                     softens the cut-out edge
       greens       {"hue": [from, to], "sat", "value"}: calms the green pixels only (hue on Pillow's 0-255 wheel)
       balance      [r, g, b]: colour gains, to move a picture toward the tone of what stands around it
+      contrast     k: the picture's own light and dark spread around its mean
       bodies       see rearrange(); `raw` (the picture before the harmony step) is where it reads the base colours"""
     alpha = image.getchannel("A")
     rgb = image.convert("RGB")
@@ -126,6 +127,10 @@ def retouch(image, spec, raw=None):
         pick = h.point(lambda x: 255 if low <= x <= high else 0).filter(ImageFilter.GaussianBlur(1))
         calm = Image.merge("HSV", (h, s.point(lambda x: int(x * greens["sat"])), v.point(lambda x: int(x * greens["value"])))).convert("RGB")
         rgb = Image.composite(calm, rgb, pick)
+    if "contrast" in spec:  # around the picture's own mean
+        solid = alpha.point(lambda v: 255 if v > 128 else 0)
+        mean = ImageStat.Stat(rgb.convert("L"), solid).mean[0]
+        rgb = rgb.point([max(0, min(255, round(mean + (v - mean) * spec["contrast"]))) for v in range(256)] * 3)
     if "balance" in spec:
         rgb = Image.merge("RGB", [band.point(lambda x, f=f: min(255, int(x * f + 0.5))) for band, f in zip(rgb.split(), spec["balance"])])
     result = rgb.convert("RGBA")

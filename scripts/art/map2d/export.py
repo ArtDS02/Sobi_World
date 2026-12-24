@@ -13,13 +13,16 @@ import sys
 import time
 from pathlib import Path
 
-from PIL import Image, ImageChops, ImageFilter
+from PIL import Image, ImageChops, ImageFilter, ImageOps
 
+import creature
 import dress
 import light
+import lights
 import objects
 import objects_report
 import profiles
+import relief
 import shade
 import shadows
 import walk
@@ -33,7 +36,7 @@ def export(scene, out):
     size = scene.size  # source px
     game = (size[0] // 2, size[1] // 2)
     spec = scene.data["light"]
-    shadow_rgb = spec["shadow_rgb"]
+    tint = scene.tint
     written = set()
 
     def save(img, name):
@@ -59,17 +62,27 @@ def export(scene, out):
         if water is None:
             water = light.water_mask(scene.ground, spec["water_blue_over_red"])
         shade_on_water = ImageChops.multiply(under.filter(ImageFilter.GaussianBlur(cast["blur"])), water)
-        base = light.darken(base.convert("RGB"), shade_on_water, shadow_rgb)
+        base = light.shadowed(base.convert("RGB"), shade_on_water, tint)
         still = ImageChops.lighter(still, shade_on_water)
         still.paste(255, (dx, dy), deck.getchannel("A").filter(ImageFilter.MaxFilter(9)))
         if deck_spec.get("end_shadow"):
-            base = dress.deck_contact(base, deck, (dx, dy), deck_spec["end_shadow"], shadow_rgb, water)
+            base = dress.deck_contact(base, deck, (dx, dy), deck_spec["end_shadow"], tint, water)
         base = base.convert("RGBA")
         base.alpha_composite(deck, (dx, dy))
     fixed, crown = shadows.shadows(scene, fixed_entries)
     base = dress.ground_light(scene, fixed_entries, base.convert("RGB"))
-    base = light.darken(base, fixed, shadow_rgb)
-    base = light.lift(light.dapple(base, crown, spec["dapple"]), spec["grade"])
+    # the grade first, the shadows on it: a shadow is then exactly the finished ground times the region's tint (the
+    # grade's contrast would push the weaker channels of a dark spot to nothing and turn it plum)
+    base = light.lift(base, spec["grade"])
+    terrain = objects.content_map(scene.map_id)["terrain"] if scene.map_id else None
+    if terrain:
+        base = relief.apply(scene, base, terrain, still)
+    base = light.dapple(light.shadowed(base, fixed, tint), crown, spec["dapple"])
+    # lamps, crystals, fire and lava colour the ground around them, after the grade so night stays lit
+    lava = lights.lava_mask(scene, terrain) if terrain else None
+    sources = lights.piece_sources(scene, closed) + (lights.lava_sources(lava) if lava is not None else [])
+    sources += objects.sources_of(scene) if scene.data.get("objects") else []
+    base = lights.on_ground(scene, base, sources, lava)
     ground = base.resize(game, R)
     save(ground, "nen.png")
     stream = water_pack.water_layer(scene, ground, still.resize(game, R), fixed.resize(game, R))
@@ -78,7 +91,10 @@ def export(scene, out):
 
     # --- switchable ground layers ---
     with_switchable, _ = shadows.shadows(scene, fixed_entries + switchable)
-    save(light.rgba_from_mask(ImageChops.subtract(with_switchable, fixed), shadow_rgb).resize(game, R), "bong-phong-an.png")
+    # drawn with a plain blend: its colour is the ground under it times the tint, which lands where a multiply would
+    seal_shade = ImageChops.multiply(base, Image.new("RGB", size, tint)).convert("RGBA")
+    seal_shade.putalpha(ImageChops.subtract(with_switchable, fixed))
+    save(seal_shade.resize(game, R), "bong-phong-an.png")
     corruption = scene.data["corruption"]
     stain = Image.new("L", size, 0)
     for cx, cy, rx, ry in corruption["stains"]:
@@ -99,9 +115,18 @@ def export(scene, out):
         graded.putalpha(img.getchannel("A"))
         return graded
 
-    def export_piece(name, img, anchor, chan, extra, graded=None):
+    row_of = lights.rows(scene, entries)
+    field = lights.lava_field(lava) if lava is not None else None
+
+    def finish(img, x, y, row=0):
+        """What depends on the spot besides the grade: its row in the depth of the scene and the light of a near source."""
+        return lights.lit(scene, lights.depth(scene, img, row), lights.reach(sources, x, y))
+
+    def export_piece(name, img, anchor, chan, extra, graded=None, row=0):
         if graded is None:
-            graded = lift_at(img, chan[0] - anchor[0], chan[1] - anchor[1])
+            graded = finish(lift_at(img, chan[0] - anchor[0], chan[1] - anchor[1]), *chan, row)
+            spot = {"chan": chan, "neo_px": anchor, "co_px": img.size}
+            graded = lights.lava_lit(scene, graded, lights.beside_lava(spot, field))
         small = graded.resize((max(1, round(graded.width / 2)), max(1, round(graded.height / 2))), R)
         save(small, f"vat/{name}.png")
         pieces.append({"key": name, "x": chan[0] / 2, "y": chan[1] / 2, "ax": anchor[0] / 2, "ay": anchor[1] / 2,
@@ -111,15 +136,19 @@ def export(scene, out):
     for i, e in enumerate(entries):
         name = f"v{i:03d}"
         # scattered growth ("them"): pieces of one picture, size and side share a texture; the grade is taken at the
-        # nearest of four steps of its ramp
-        if e.get("them") and not e.get("an_khi"):
-            step = min(3, int((e["chan"][0] / size[0] + e["chan"][1] / size[1]) * 2))
-            look = (e["file"], *e["co_px"], e["lat"], step)
+        # nearest of three steps of its ramp
+        front = lights.fronts(closed, e) if e["lop"] in (2, 3) and not e.get("chi_hien_khi") else []
+        row = row_of.get(id(e), 0)
+        if e.get("them") and not e.get("an_khi") and not front and not lights.beside_lava(e, field):
+            step = min(2, int((e["chan"][0] / size[0] + e["chan"][1] / size[1]) * 1.5))
+            near = lights.reach(sources, *e["chan"])
+            look = (e["file"], *e["co_px"], e["lat"], step, row, near)
             if look not in shared:
                 pic = f"k{len(shared):03d}"
                 img = shade.shade(scene, scene.sprite(e), e, closed)
-                spot = (round(size[0] * (step + 0.5) / 4 - img.width / 2), round(size[1] * (step + 0.5) / 4 - img.height / 2))
-                small = lift_at(img, *spot).resize((max(1, round(img.width / 2)), max(1, round(img.height / 2))), R)
+                spot = (round(size[0] * (step + 0.5) / 3 - img.width / 2), round(size[1] * (step + 0.5) / 3 - img.height / 2))
+                graded = lights.lit(scene, lights.depth(scene, lift_at(img, *spot), row), near)
+                small = graded.resize((max(1, round(img.width / 2)), max(1, round(img.height / 2))), R)
                 save(small, f"vat/{pic}.png")
                 shared[look] = (pic, small.size)
             pic, (w, h) = shared[look]
@@ -133,34 +162,36 @@ def export(scene, out):
         if e.get("ban_vo"):
             broken = dict(e, file=e["ban_vo"])
             export_piece(name + "-vo", shade.shade(scene, scene.sprite(broken), broken, closed), e["neo_px"], e["chan"],
-                         {"layer": e["lop"], "variantOf": name})
+                         {"layer": e["lop"], "variantOf": name}, row=row)
             extra["seal"] = int(e["id"].rsplit("-", 1)[1])
+        behind = (e, front) if front else None
+        if behind:  # the outline shading is laid on the piece as placed, before "bong_roi" pads it
+            img = lights.occlude(scene, img, *behind)
         img, anchor = dress.piece(img, e)
-        export_piece(name, img, anchor, e["chan"], extra)
+        export_piece(name, img, anchor, e["chan"], extra, row=row)
 
-    # --- monsters: sized by the area of their picture, each with its own shadow that leaves with it ---
+    # --- monsters: sized by the area of their picture, turned as maps.json says, each with its own shadow that leaves
+    # with it (RGB = the region's tint, drawn by the game with MULTIPLY) ---
     monsters = []
     creature_light = dress.CreatureLight(scene) if spec.get("creature") else None
+    faces = {g["id"]: g.get("face", "right") for g in objects.content_map(scene.map_id)["groups"]} if scene.map_id else {}
     for monster in scene.monsters:
-        mid, feet = monster["id"], monster["feet"]
-        asset = profiles.monster_asset(monster)
+        mid, feet, species = monster["id"], monster["feet"], monster.get("species", monster["id"])
         img, anchor = scene.monster_picture(monster)
+        mirrored = creature.turned(species, faces.get(mid, "right"))
+        if mirrored:  # turned first, lit and shadowed after, so the sun does not turn with it
+            img, anchor = ImageOps.mirror(img), (img.width - anchor[0], anchor[1])
+        anchor = creature.anchor_for(img, species, anchor)
         lit = creature_light.apply(img, anchor, monster) if creature_light else None
+        lit = lights.lit(scene, lit if lit is not None else lift_at(img, feet[0] - anchor[0], feet[1] - anchor[1]),
+                         lights.reach(sources, *feet))
         export_piece(f"quai-{mid}", img, anchor, feet, {"layer": 2, "monster": mid}, lit)
-        cast = scene.rule(asset)["monster_shadow"]
-        empty = Image.new("L", size, 0)
-        if cast["type"] == "ellipse":
-            mask = shadows.ellipse_mask(empty, feet[0] + cast["offset"][0], feet[1] + cast["offset"][1], img.width * cast["width"],
-                                        cast["ry"], cast["strength"]).filter(ImageFilter.GaussianBlur(cast["blur"]))
-        else:
-            low = img.getchannel("A").crop((0, int(img.height * cast["low"]), img.width, img.height)).getbbox() or (0, 0, img.width, 1)
-            left, right = feet[0] - anchor[0] + low[0], feet[0] - anchor[0] + low[2]
-            contact, soft = shadows.pool(empty, empty.copy(), left, right, feet[1] + cast["drop"], img.height, cast["strength"])
-            mask = ImageChops.lighter(contact.filter(ImageFilter.GaussianBlur(5)), soft.filter(ImageFilter.GaussianBlur(11)))
-        bbox = mask.getbbox()
-        shadow = light.rgba_from_mask(mask.crop(bbox), shadow_rgb)
+        look = scene.cfg["shadow"]
+        mask, left, top = creature.shadow(img, species, mirrored, look["strength"], look["soft"])
+        x, y = feet[0] - anchor[0] + left, feet[1] - anchor[1] + top
+        shadow = light.rgba_from_mask(mask, tint)
         save(shadow.resize((max(1, shadow.width // 2), max(1, shadow.height // 2)), R), f"vat/bong-{mid}.png")
-        monsters.append({"id": mid, "key": f"quai-{mid}", "shadow": f"bong-{mid}", "sx": bbox[0] / 2, "sy": bbox[1] / 2, "species": monster["species"]})
+        monsters.append({"id": mid, "key": f"quai-{mid}", "shadow": f"bong-{mid}", "sx": x / 2, "sy": y / 2, "species": monster["species"], "flipped": mirrored})
 
     # --- walk grid, with a picture of the blocked area for review ---
     walk_spec = scene.data["walk"]
@@ -187,13 +218,13 @@ def export(scene, out):
     pack = {"width": game[0], "height": game[1], "cell": cell, "walk": walk.grid(shut, cell), "walkOpen": walk.grid(opened, cell),
             "brokenSeal": walk_spec["seal"]["broken"] if walk_spec.get("seal") else None,
             "hiddenArea": walk_spec.get("hidden_area", []), "start": walk_spec["start"], "pieces": pieces, "monsters": monsters,
-            "files": files}
+            "files": files, "shadowTint": list(tint), "glows": lights.glows(sources)}
     if stream:
         pack["water"] = stream[1]
     # --- state objects: one picture per object and state, placed where the content map has them (objects.py) ---
     if scene.data.get("objects"):
         piece_names = {e["id"]: f"v{i:03d}" for i, e in enumerate(entries) if e.get("id")}
-        made, names = objects.export_objects(scene, lift_at, save, piece_names, pieces)
+        made, names = objects.export_objects(scene, lift_at, save, piece_names, pieces, finish, base)
         files.update({n: f"vat/{n}.png" for n in names})
         pack.update({"mapId": scene.data["objects"]["map"], "objects": made})
     (out / "scene.json").write_text(json.dumps(pack), encoding="utf-8")

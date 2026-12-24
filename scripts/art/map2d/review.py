@@ -37,7 +37,8 @@ def compose(pack_dir, pack):
     for name in ("bong-phong-an", "tha-hoa"):
         frame.alpha_composite(picture(name))
     for monster in pack["monsters"]:
-        stamp(frame, picture(monster["shadow"]), monster["sx"], monster["sy"])
+        # a pack that names its shadow tint means them to be multiplied, as the game draws them
+        (multiply if pack.get("shadowTint") else stamp)(frame, picture(monster["shadow"]), monster["sx"], monster["sy"])
     standing = [p for p in pack["pieces"] if "variantOf" not in p and not p.get("onlyOpen")]
     # layer 1 lies flat, layer 2 sorts by foot (creatures with it), 3 and 4 hang over everything
     standing.sort(key=lambda p: (p["layer"], p["y"] + p.get("order", 0) * 0.01))
@@ -56,6 +57,18 @@ def stamp(frame, img, x, y):
     box = (max(0, -x), max(0, -y), min(img.width, frame.width - x), min(img.height, frame.height - y))
     if box[0] < box[2] and box[1] < box[3]:
         frame.alpha_composite(img.crop(box), (x + box[0], y + box[1]))
+
+
+def multiply(frame, img, x, y):
+    """MULTIPLY blend of `img` onto `frame` at (x, y), by its alpha."""
+    x, y = round(x), round(y)
+    box = (max(0, -x), max(0, -y), min(img.width, frame.width - x), min(img.height, frame.height - y))
+    if box[0] >= box[2] or box[1] >= box[3]:
+        return
+    part = img.crop(box)
+    under = frame.crop((x + box[0], y + box[1], x + box[2], y + box[3])).convert("RGB")
+    dark = ImageChops.multiply(under, part.convert("RGB"))
+    frame.paste(Image.composite(dark, under, part.getchannel("A")), (x + box[0], y + box[1]))
 
 
 def unshaded(scene):

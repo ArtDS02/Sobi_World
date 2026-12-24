@@ -87,6 +87,38 @@ def halo(mask, part, x, y, grow, dx, dy, strength):
     return stamp_max(mask, wide, (x - pad + dx, y - pad + dy))
 
 
+def hug(alpha, share=0.4, grow=8, strength=230):
+    """(L mask, pad): shade that follows the lower outline of a shape, firm under its lowest edge and thinning out up both
+    sides, so a base whose front edge climbs to one side is held along its whole length. The mask is `pad` px larger
+    than `alpha` on every side."""
+    solid = alpha.point(lambda v: 255 if v > 110 else 0)
+    box = solid.getbbox()
+    reach = max(10, round((box[3] - box[1]) * share))
+    ramp = Image.new("L", alpha.size, 0)
+    ramp.paste(Image.linear_gradient("L").resize((alpha.width, reach)).point(lambda v: min(255, round(v * 1.7))), (0, box[3] - reach))
+    pad = grow * 3 + 4
+    wide = Image.new("L", (alpha.width + 2 * pad, alpha.height + 2 * pad), 0)
+    wide.paste(ImageChops.multiply(solid, ramp), (pad, pad))
+    wide = wide.filter(ImageFilter.GaussianBlur(grow)).point(lambda v: min(strength, round(v * 3.2 * strength / 255)))
+    return wide, pad
+
+
+def skirt(contact, scene, e, share, grow=9, strength=230):
+    """A rim of contact shade all round the foot of a piece (both sides and the front), before anything is cast."""
+    alpha = scene.sprite(e).getchannel("A")
+    grow = max(4, min(grow, alpha.width // 14))  # a tuft gets a thin line, a tower a broad one
+    mask, pad = hug(alpha, max(share, 0.34), grow, strength)
+    return stamp_max(contact, mask, (e["chan"][0] - e["neo_px"][0] - pad, e["chan"][1] - e["neo_px"][1] - pad + 3))
+
+
+def firm(e):
+    """How dark a foot's rim is: walls, rocks, posts and big things sit heavy, tufts and flowers light."""
+    if e["lop"] != 2:
+        return 0
+    big = e["co_px"][0] * e["co_px"][1] > 160 * 160
+    return 165 if e["file"].startswith(("foliage__", "accent__")) and not big else 200 if e.get("them") else 238
+
+
 def project(alpha, left, ground, strength, kx=0.40, ky=0.24):
     """A fence-like silhouette (flat foot on `ground`) laid on the ground away from the light: (piece, position)."""
     alpha = alpha.crop((0, 0, alpha.width, alpha.getbbox()[3]))
@@ -121,7 +153,8 @@ def arch_group(scene, parts):
 
 
 def shadows(scene, entries):
-    """The whole ground-shadow mask, and the tree-crown part of it (for the sun dapples)."""
+    """The whole ground-shadow mask, and the tree-crown part of it (for the sun dapples). The region's light (lights.py)
+    says how hard the shadows are: its "soft" widens every blur, its "strength" scales the mask."""
     def full():
         return Image.new("L", scene.size, 0)
 
@@ -150,7 +183,7 @@ def shadows(scene, entries):
             wide, tall, deep = recipe["pool"]
             soft = ellipse_mask(soft, px + part.width / 2 + 6, py + ph * 0.58, part.width * wide, ph * tall, deep)
             soft = halo(soft, part, px, py, 15, 6, 8, 158)
-            contact = halo(contact, part, px, py, 5, 3, 5, 138)
+            contact = halo(contact, part, px, py, 6, 1, 3, 150)
             if group == "sapling":  # a young tree's crown is part of the same picture
                 box = scene.sprite(e).getbbox()
                 span = box[2] - box[0]
@@ -161,6 +194,7 @@ def shadows(scene, entries):
         if group == "seal":  # the vines throw their own shape; the two posts get a firm foot
             piece, spot = project(scene.sprite(e).getchannel("A"), x - e["neo_px"][0], y - 1, 150)
             thrown = stamp_max(thrown, piece, spot)
+            contact = skirt(contact, scene, e, 0.08)
             for dx in (-recipe["posts"], recipe["posts"]):
                 soft = ellipse_mask(soft, x + dx + 8, y - 8, 54, 24, 125)
                 contact = ellipse_mask(contact, x + dx + 2, y - 7, 40, 14, 160)
@@ -191,9 +225,10 @@ def shadows(scene, entries):
                 piece, spot = project(source, x - e["neo_px"][0] + c.get("dx", 0), y - 2, c["strength"], c["kx"], c["ky"])
                 thrown = stamp_max(thrown, piece, spot)
             part, px, py, _ = lower_part(scene, e, 0.12)
-            contact = halo(contact, part, px, py, 5, 5, 7, 115)
+            contact = halo(contact, part, px, py, 7, 1, 3, 140)
             continue
         left, right, ground, height = footing(scene, e)
+        contact = skirt(contact, scene, e, 0.16, strength=firm(e))
         if group == "actor":
             contact, soft = pool(contact, soft, left, right, ground, height, 176)
             continue
@@ -208,6 +243,7 @@ def shadows(scene, entries):
         for e in parts:
             if e["lop"] == 2:
                 a, b, g, h = footing(scene, e)
+                contact = skirt(contact, scene, e, 0.1)
                 contact, soft = pool(contact, soft, a, b, g + 3, h, 165)
     # the rails lay their own shadow on the deck
     on_deck, rails = full(), full()
@@ -217,8 +253,14 @@ def shadows(scene, entries):
         if scene.shadow_of(e["file"])["group"] == "rail":
             piece, spot = project(scene.sprite(e).getchannel("A"), e["chan"][0] - e["neo_px"][0], e["chan"][1] - 4, 140, 0.45, 0.34)
             rails = stamp_max(rails, piece, spot)
-    out = ImageChops.lighter(soft.filter(ImageFilter.GaussianBlur(11)), crown.filter(ImageFilter.GaussianBlur(20)))
-    out = ImageChops.lighter(out, thrown.filter(ImageFilter.GaussianBlur(4)))
-    out = ImageChops.lighter(out, arch.filter(ImageFilter.GaussianBlur(13)))
-    out = ImageChops.lighter(out, ImageChops.multiply(rails.filter(ImageFilter.GaussianBlur(3)), on_deck))
-    return ImageChops.lighter(out, contact.filter(ImageFilter.GaussianBlur(5))), crown
+    look = scene.cfg["shadow"]
+
+    def blurred(mask, radius):
+        return mask.filter(ImageFilter.GaussianBlur(radius * look["soft"]))
+
+    out = ImageChops.lighter(blurred(soft, 11), crown.filter(ImageFilter.GaussianBlur(20)))
+    out = ImageChops.lighter(out, blurred(thrown, 4))
+    out = ImageChops.lighter(out, blurred(arch, 13))
+    out = ImageChops.lighter(out, ImageChops.multiply(blurred(rails, 3), on_deck))
+    out = ImageChops.lighter(out, blurred(contact, 3.5))
+    return out.point(lambda v: min(255, round(v * look["strength"]))), crown

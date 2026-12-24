@@ -1,0 +1,23 @@
+{
+ "note": "Cổng Tàn Tích",
+ "region": "tan_tich",
+ "landmark": {
+  "scale": 1.5
+ },
+ "npcs": [
+  "tan_tich/ban_tho_rune"
+ ],
+ "put": {
+  "tan_tich/vom_cuon": "5,5.4 21,4*0.9 5,24.6*0.9 55.4,4.2*0.9 41,30.2*0.7",
+  "tan_tich/be_thu_a": "26,13.6 28,18.8",
+  "tan_tich/be_thu_b": "22.8,23 11,13.4",
+  "tan_tich/be_trong": "20.2,9.4 54.8,13.6",
+  "tan_tich/cot_dung_a": "1.8,7*0.8 41.4,9*0.6 41.8,23.2*0.6 32.2,27*0.5",
+  "tan_tich/tuong_doan_a": "9.6,3 26,3 50.4,3.4 58,2.6 46.6,1.6*0.8",
+  "tan_tich/tuong_doan_c": "15,2.6 38.6,3.4*0.9",
+  "tan_tich/cot_gay_b": "53.4,21.6*1.9! 44.6,23.2 58.6,17.2",
+  "tan_tich/hoa_van_tron": "36.4,18*1.3!",
+  "tan_tich/den_moc": "25.6,26.6",
+  "mau/hoa_thap_c": "33.6,32.6 49.6,33.4 61,23.8 3.4,15.4"
+ }
+}
