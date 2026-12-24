@@ -1,14 +1,6 @@
 // The pictures of the creatures (decision 103): seen together they never lie over each other, and never hide what the party came for.
 import { expect, it, vi } from 'vitest';
 
-/** Pairs no chest or creature can mend: a niche one tile deep behind its gate, a portal beside a way out or a gate. */
-const FIXED = [
-  'map_forest_heart: chest_f3_root gate_f3_shadow',
-  'map_mountain_mine: chest_m2_flooded gate_m2_water',
-  'map_mountain_mine: chest_m2_niche gate_m2_lightning',
-  'map_ruins_sanctum: map_ruins_sanctum exit_r3_west',
-  'map_storm_landing: gate_s1_cable map_storm_landing',
-];
 /** Guards whose way is too narrow for all their feet: at most two tiles of the stance over the edge. */
 const NARROW = ['g_t1_h'];
 
@@ -21,7 +13,7 @@ it.each([['released', false, 18], ['review', true, 41]] as const)('%s world: no 
   const { MAP_LIST } = await import('../../src/areas/adventure/logic/config/content');
   const { crowding, offGround, outside, MOST_OUT } = await import('../../scripts/maps/foeBoxes');
   expect(MAP_LIST).toHaveLength(count);
-  expect(MAP_LIST.flatMap((m) => crowding(m).map((c) => `${m.id}: ${c.ids.join(' ')}`)).filter((c) => !FIXED.includes(c))).toEqual([]);
+  expect(MAP_LIST.flatMap((m) => crowding(m).map((c) => `${m.id}: ${c.ids.join(' ')}`))).toEqual([]);
   // Every creature is whole inside the frame of the map, whichever its pool draws.
   expect(MAP_LIST.flatMap((m) => m.groups.filter((g) => outside(m, g, g, g.face ?? 'right') > MOST_OUT).map((g) => `${m.id}: ${g.id}`))).toEqual([]);
   // Nobody stands on what the picture shows as water, a fall, a cliff or cloud, though it can be walked on.

@@ -22,7 +22,8 @@
 - ✅ Sáu điểm chủ dự án góp ý đã làm cho 41 map: bóng ôm chân theo màu nền; sáng tối theo khu và trước / sau; hiệu ứng cổng, suối, bệ, vòng phép, sương, mây; quái và rương quay theo vị trí; quái canh chặn kín lối (578 → 663 nhóm, nhóm mới 1 con tha hóa thấp nhất); nhún nhẹ, tắt khi giảm chuyển động.
 - ✅ Chấm trong game: hiệu ứng 9,0, hình 8,3. 41/41 map ≥ 142 fps, khung chậm nhất 21 ms (RTX 3050). typecheck, lint, guard, assets, 2.976 test xanh. Sửa Map Builder: sao chép map giữ quái canh trỏ đúng rương bản sao.
 - 🧪 Chưa đo GPU tích hợp và bản Electron. Vẫn sau cờ dev `m2d`.
-- ⚠️ Còn sót: rương đè cổng ở `map_forest_heart`, `map_mountain_mine` (ngách sâu 1 ô); vật che quái ở `map_mountain_tunnels`, `map_ruins_workshop`; 32 rương dời so với bản gốc. Đội đánh đúng số trận cũ ở Tàn Tích dễ hơn 12–18 điểm %. Bot kinh tế chưa đổi chính sách.
+- ✅ Chủ dự án cho nới địa hình (cùng ngày): ngách sau cổng ở `map_forest_heart`, `map_mountain_mine` sâu thêm 2 ô; `map_mountain_tunnels` thêm lối quanh Trùm Phụ; `map_ruins_workshop` thêm 1 ô; dời cổng dịch chuyển ở `map_storm_landing`, `map_ruins_sanctum`. Tổng 20 ô. Vật bị che nhiều nhất 17 %, test không còn ngoại lệ.
+- ⚠️ 36 rương dời so với bản gốc. Đội đánh đúng số trận cũ ở Tàn Tích dễ hơn 12–18 điểm %. Bot kinh tế chưa đổi chính sách. Bến Gió Lên có lần gặp một khung 63 ms, đo lại hai lần còn 14 và 28 ms.
 - 👉 Chủ dự án duyệt một lần trên `art_inbox/agent-loop/map2d-song-dong/duyet/trang-duyet.html` (tạo lại: `duyet/tao.py`).
 
 ### 2026-12-23 — Dọn hình 40 map 2D Adventure (chủ dự án giao Claude sửa)

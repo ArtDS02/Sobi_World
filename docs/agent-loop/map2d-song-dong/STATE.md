@@ -71,6 +71,8 @@ Ngưỡng: > 7,5, TC2 ≥ 1,5 (design.md)   Pilot: coast_beach, mountain_peak, s
 
 - 18:56 CHẤM CHỐT: hiệu ứng 9,0, hình 8,3; 37/41 map đạt (còn forest_heart, mountain_mine, mountain_tunnels, ruins_workshop). FPS 41/41 ≥ 142, khung 21 ms. Kiểm tra đủ xanh. Commit 61fcb2799, 4314bf7d2, ec723a236. Trang duyệt: art_inbox/agent-loop/map2d-song-dong/duyet/trang-duyet.html. Đang làm: — (VIỆC XONG, chờ chủ dự án duyệt)
 
+- 21:48 Chủ dự án cho nới địa hình: hết 6 chỗ che nhau (foeHidden cao nhất 17 %), bỏ danh sách ngoại lệ trong adventureCrowd. Kiểm tra đủ xanh. Đang làm: — (VIỆC XONG)
+
 Đỏ sẵn (baseline): rỗng (lượt trước: 2930 test xanh)
 Chờ chủ dự án: — (đi ngủ 13:09, cho tự quyết mọi thắc mắc)
 Danh sách báo cuối (chưa đạt / tự quyết): số trận bằng nhau thì dễ hơn ở Di Tích (+12–18 điểm %); thưởng đội yếu Biển L16 +20–33 %, nature Di Tích +11–13 %; bot kinh tế chưa đổi chính sách; 24 rương dời (xa nhất 11 bước, storm_isles s2_hidden); 4 lối có 3 con canh; 8 rương gốc nằm trên ô tranh vẽ nước/vách giữ nguyên
