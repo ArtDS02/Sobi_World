@@ -216,6 +216,8 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - **Bóng chân mỏng, lệch, một màu.** Bóng quái là một vệt dẹt dưới mép chân; cả 40 hồ sơ cảnh dùng chung `shadow_rgb` (30, 24, 40). Bóng phải ôm trọn các chân và lấy màu theo nền của từng map.
 - **Khối sáng tối giống nhau ở mọi map.** `shading` chỉ có một bộ màu trong `assets/adventure.json`, không theo khu, không theo nguồn sáng gần đó, không theo trước / sau.
 - **Chỉ nước và dung nham chuyển động.** Cổng dịch chuyển, cổng phép, bệ câu đố, suối hồi đều là ảnh tĩnh. Soát map phải đếm cả hiệu ứng, không chỉ đếm vật.
+- **Chấm vật rời theo ô dự kiến báo lỗi giả.** 126/246 ảnh bị ghi "chưa đạt" nhưng bộ ghép co giãn đều và chỉnh tông lại. Chấm bằng cỡ, nền và `retouch` của cảnh đang dùng.
+- **Cổng mở mà còn trụ giữa lối.** Mô tả cổng sét dài ghi "ba cọc giữ nguyên" nên trụ giữa đứng ngay trên ô đi. Lúc mở, trong lối không được còn gì; hai trạng thái phải cùng bề ngang phần thấy, vì bộ ghép co theo bề ngang đó.
 - **Mọi quái quay phải** vì cả 69 ảnh gốc vẽ quay phải và hồ sơ cảnh không khai hướng. Ghép phải chọn hướng theo chỗ đứng, lật trước khi tô khối.
 - **Quái đứng không có mục đích.** Quái không chặn đường (decision 091): đo 41 map thì 7/181 rương và 0/96 lối ra không thể tới mà không đi qua vùng chạm của quái. Đặt quái phải đo lối vòng.
 - **Nhịp thở có mà không thấy:** cao thấp 3,5 %, một nhịp 4,8–10,4 giây. Chuyển động phải soát bằng mắt trong game ở cỡ thật.

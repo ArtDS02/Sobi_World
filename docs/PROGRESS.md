@@ -18,6 +18,21 @@
 
 ## Nhật ký
 
+### 2026-12-24 — Soát 126 vật bản đồ 2D "chưa đạt", sửa bằng code
+- ✅ Đo lại đúng cỡ, nền và màu mà map đang dùng: phần lệch ô và lệch tông trong hồ sơ đã được bộ ghép xử lý, không ảnh nào phải vẽ lại để chơi được.
+- ✅ Sửa 5 ảnh trong `dot-codex-20261219-08/xuat/kho` (bản cũ ở `kho-truoc-sua-20261224`), đưa vào gói 6 map: cổng sét dài Tổ Mây còn hai trụ (mô tả cũ ghi ba, trụ giữa chắn lối lúc mở); chắn mai, chắn bến không nhảy trụ khi mở; miếu lá dịu hơn.
+- ✅ Sống Lưng Rùa: dời mỏ quặng `ore_t2_b` từ (61, 23) xuống (62, 25) để không che trụ lối ra; vẫn nằm sau hàng quái canh.
+- ✅ `atlasCheck.ts` báo giả 2 lỗi (Đường Hầm Cổ, Hầm Mộ Rune) vì đè bản nháp 13/12 lên map thật. Giờ kiểm thẳng 41 map trong `maps.json`: 0 lỗi; bản nháp chỉ kiểm khi thêm `--draft`.
+- ✅ Đã chụp trong game (chế độ duyệt, ép trạng thái hình): 6 map vẽ đúng, không lỗi trang. Ảnh: `art_inbox/agent-loop/map-2d/sua-vat-20261224/`.
+
+### 2026-12-24 — Dọn ASSET_TODO
+- ✅ Đối chiếu từng mục với manifest, content, code. Viết lại [ASSET_TODO](ASSET_TODO.md): bỏ mục đã xong, xếp theo ưu tiên, ghi lý do từng nhóm đã bỏ.
+- 👉 Chờ chủ dự án: 71 ảnh đang mượn hoặc dùng tạm, chọn cảnh E01–E08 hay cảnh ngắn của decision 104.
+
+### 2026-12-24 — Chốt cách hiển thị thanh tẩy (decision 104)
+- ✅ Kiểm ảnh 81 sinh vật: đủ khung trận và dáng map. 27 con khu cũ thiếu 3 dáng thanh tẩy (81 ảnh), chủ dự án chốt không vẽ, gác prompt.
+- 👉 Chưa làm code: hiệu ứng tan vệt tím khi quái gục, cảnh ngắn sau trận cho 8 trùm khu, khu sáng màu lại.
+
 ### 2026-12-24 — 41 map 2D Adventure: bóng, ánh sáng, hiệu ứng, quái canh (decision 103, agent-loop `map2d-song-dong`)
 - ✅ Sáu điểm chủ dự án góp ý đã làm cho 41 map: bóng ôm chân theo màu nền; sáng tối theo khu và trước / sau; hiệu ứng cổng, suối, bệ, vòng phép, sương, mây; quái và rương quay theo vị trí; quái canh chặn kín lối (578 → 663 nhóm, nhóm mới 1 con tha hóa thấp nhất); nhún nhẹ, tắt khi giảm chuyển động.
 - ✅ Chấm trong game: hiệu ứng 9,0, hình 8,3. 41/41 map ≥ 142 fps, khung chậm nhất 21 ms (RTX 3050). typecheck, lint, guard, assets, 2.976 test xanh. Sửa Map Builder: sao chép map giữ quái canh trỏ đúng rương bản sao.
