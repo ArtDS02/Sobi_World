@@ -1,10 +1,7 @@
 // The marks drawn over a group on the map (decision 045): the Zzz of a sleeping one and the corruption of a strong one, art from batch
-// adventure-15-coast-foes laid over the group's own picture; and the tag seen up close (class badge, elements, count, corruption).
+// adventure-15-coast-foes laid over the group's own picture; and its name seen up close.
 import * as Phaser from 'phaser';
-import { vi } from '../../../i18n/vi';
 import { textureKey } from '../../../ui/world/keys';
-import { elementArt, foeBadgeArt } from '../ui/vmKit';
-import type { AdventureSceneState } from './sceneState';
 
 /** The Zzz over a sleeping group: its art (`fx_sleep_zzz`) when the manifest has it, else drawn letters. */
 export function sleepMark(scene: Phaser.Scene, t: number): Phaser.GameObjects.Image | Phaser.GameObjects.Text {
@@ -53,8 +50,11 @@ export function placeMarks(marks: CorruptionMarks, at: { x: number; y: number },
   if (spikes[1] && spikes[1].depth !== at.y + 0.5) spikes[1].setDepth(at.y + 0.5);
 }
 
-/** The exploration HUD's dark glass (token A of explore-hud-minimal, `--xhud-glass-strong` / `--xhud-rim` / `--xhud-ink` / `--xhud-gold`). */
-const GLASS = { fill: 0x1c1624, alpha: 0.78, rim: 0xffecc8, rimAlpha: 0.22, ink: '#fff3dc', gold: '#f2c14e' } as const;
+/** The game's own face for words drawn on the map (Phaser's default is a typewriter's). */
+export const MAP_FONT = '"Baloo 2", system-ui, "Segoe UI", sans-serif';
+
+/** The exploration HUD's dark glass (token A of explore-hud-minimal, `--xhud-glass-strong` / `--xhud-rim` / `--xhud-ink`). */
+const GLASS = { fill: 0x1c1624, alpha: 0.78, rim: 0xffecc8, rimAlpha: 0.22, ink: '#fff3dc' } as const;
 
 // The review pack owns the optional cached glass textures and removes them on leave.
 // Padding keeps the thin rim inside the texture. Text and badges stay at native resolution.
@@ -70,39 +70,21 @@ function glass(scene: Phaser.Scene, x: number, y: number, w: number, h: number, 
   return scene.add.image(x - 1, y - 1, key).setOrigin(0).setScale(0.5);
 }
 
-/**
- * The tag over a group seen up close, on the HUD's dark glass: its elements' badges, how many it is and its corruption pips; above it,
- * its variant or its class in gold (origin at the bottom centre). Hidden while the group is in reach: the bubble over it carries the tag.
- */
-export function foeLabel(scene: Phaser.Scene, kind: AdventureSceneState['groups'][number]['kind'], elements: readonly AdventureSceneState['groups'][number]['elements'][number][], count: number, ribbonText: string | null, corruption: number, asleep: boolean, keyOf?: (name: string) => string): Phaser.GameObjects.Container {
-  const icon = 22;
-  const parts: Phaser.GameObjects.GameObject[] = [];
-  let x = 6;
-  // Its class's badge (batch adventure-14b I1) leads the tag.
-  const badge = textureKey(foeBadgeArt(kind));
-  if (scene.textures.exists(badge)) {
-    parts.push(scene.add.image(x + icon / 2 + 1, -icon / 2 - 4, badge).setDisplaySize(icon + 4, icon + 4));
-    x += icon + 6;
-  }
-  for (const e of elements) {
-    const k = textureKey(elementArt(e));
-    if (!scene.textures.exists(k)) continue;
-    parts.push(scene.add.image(x + icon / 2, -icon / 2 - 4, k).setDisplaySize(icon, icon));
-    x += icon + 2;
-  }
-  const text = scene.add.text(x + 2, -icon / 2 - 4, `×${count}`, { fontSize: '16px', fontStyle: 'bold', color: GLASS.ink }).setOrigin(0, 0.5);
-  const pips = scene.add.text(x + 2 + text.width + 6, -icon / 2 - 4, '◆'.repeat(corruption) + '◇'.repeat(Math.max(0, 5 - corruption)), { fontSize: '13px', color: corruption >= 4 ? '#e08cff' : '#c9a2ff' }).setOrigin(0, 0.5);
-  const w = x + 4 + text.width + 6 + pips.width + 6;
-  const bg = glass(scene, 0, -icon - 8, w, icon + 8, 10, keyOf);
-  const box = scene.add.container(0, 0, [bg, ...parts, text, pips]).setDepth(99998).setVisible(false);
-  for (const p of box.list as unknown as Phaser.GameObjects.Components.Transform[]) p.x -= w / 2;
-  const words = ribbonText && asleep ? `${ribbonText} · ${vi.adventure.foes.asleep}` : (ribbonText ?? (asleep ? vi.adventure.foes.asleep : null));
-  if (words) {
-    // The variant's or the class's name in gold on the same glass above the tag.
-    const name = scene.add.text(0, -icon - 20, words, { fontSize: '15px', fontStyle: 'bold', color: GLASS.gold }).setOrigin(0.5, 0.5);
-    const rw = name.width + 16;
-    const ribbon = glass(scene, -rw / 2, -icon - 30, rw, 20, 9, keyOf);
-    box.add([ribbon, name]);
-  }
-  return box;
+/** The name of a group seen up close, on the HUD's dark glass (origin at the bottom centre). Clear until the party comes near: `fadeLabel`. */
+export function foeLabel(scene: Phaser.Scene, name: string, keyOf?: (name: string) => string): Phaser.GameObjects.Container {
+  const text = scene.add.text(0, -15, name, { fontFamily: MAP_FONT, fontSize: '17px', fontStyle: 'bold', color: GLASS.ink }).setOrigin(0.5, 0.5);
+  const w = Math.ceil(text.width) + 22;
+  return scene.add.container(0, 0, [glass(scene, -w / 2, -28, w, 26, 12, keyOf), text]).setDepth(99998).setAlpha(0).setVisible(false);
+}
+
+/** Time constant (ms) of a name fading in and out. */
+const NAME_FADE_MS = 160;
+
+/** One frame of a name: it fades in while `on` and out after, and is not drawn once clear. */
+export function fadeLabel(label: { alpha: number; setAlpha(a: number): unknown; visible: boolean; setVisible(on: boolean): unknown }, on: boolean, dtMs: number, still: boolean) {
+  const to = on ? 1 : 0;
+  const k = still ? 1 : 1 - Math.exp(-Math.min(dtMs, 100) / NAME_FADE_MS);
+  const a = Math.abs(to - label.alpha) < 0.02 ? to : label.alpha + (to - label.alpha) * k;
+  if (a !== label.alpha) label.setAlpha(a);
+  if (label.visible !== a > 0) label.setVisible(a > 0);
 }

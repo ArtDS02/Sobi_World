@@ -15,7 +15,7 @@ import { textureKey as packKey, type Pack } from '../../logic/map2d/pack';
 import { groupPosition, thingsOf } from '../../logic/maps';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../../ui/world/keys';
 import { foeInReach } from '../foeTouch';
-import { chestSparkle, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from '../foeMarks';
+import { chestSparkle, fadeLabel, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from '../foeMarks';
 import { growthMarks, placeGrowth, pulseGrowth } from './foeGrowth';
 import { ensureBlob } from '../mapDepthKit';
 import { MIMIC_ART } from '../mapKit';
@@ -53,6 +53,7 @@ export class ObjectLayer {
   private readonly spots = new Map<string, { x: number; y: number }>();
   private readonly sparkles = new Map<string, Phaser.GameObjects.Text>();
   private shown = true;
+  private lastTime = 0;
 
   constructor(
     private readonly scene: Phaser.Scene,
@@ -114,7 +115,7 @@ export class ObjectLayer {
       sy: img.scaleY,
       breath: breathOf(g.id, g.kind, g.asleep, g.art),
       shadow,
-      label: foeLabel(scene, g.kind, g.elements, g.count, title, g.corruption, g.asleep, trialMap() ? packKey : undefined),
+      label: foeLabel(scene, g.name, trialMap() ? packKey : undefined),
       title,
       aura,
       zzz: g.asleep ? sleepMark(scene, t) : null,
@@ -127,7 +128,9 @@ export class ObjectLayer {
   /** The groups and glints for one frame of `s`; `pos` is the party's feet. */
   frame(s: AdventureSceneState, pos: { x: number; y: number }, time: number, still: boolean) {
     if (!this.shown) return;
-    // The foe in reach shows its tag in the bubble over it (exploreBubble.ts), not on the canvas.
+    const dt = Math.max(0, time - this.lastTime);
+    this.lastTime = time;
+    // The foe in reach is named in the bubble over it (exploreBubble.ts), not on the canvas.
     const reach = foeInReach(s, this.map, pos);
     for (const g of s.groups) {
       const at = this.spots.get(g.id);
@@ -147,11 +150,11 @@ export class ObjectLayer {
         view.shadow.img.setDepth(at.y - 1.6);
         placeGrowth(view.marks, at, view.img.displayWidth, view.img.displayHeight, view.face);
       }
-      this.place(view, g, at, pos, time, still, g.id !== reach);
+      this.place(view, g, at, pos, time, dt, still, g.id !== reach);
     }
   }
 
-  private place(view: FoeView, g: SceneGroup, at: { x: number; y: number }, pos: { x: number; y: number }, time: number, still: boolean, tag: boolean) {
+  private place(view: FoeView, g: SceneGroup, at: { x: number; y: number }, pos: { x: number; y: number }, time: number, dt: number, still: boolean, tag: boolean) {
     if (view.visible !== !g.defeated) {
       view.visible = !g.defeated;
       for (const o of this.all(view)) (o as Phaser.GameObjects.Image).setVisible(view.visible);
@@ -167,8 +170,8 @@ export class ObjectLayer {
     pulseGrowth(view.marks, still ? 0 : Math.sin(time / 420 + phase));
     placeShadow(view.shadow, at.x, at.y, body.shadow);
     const show = tag && !g.disguised && Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile;
-    if (view.label.visible !== show) view.label.setVisible(show);
-    if (show) view.label.setPosition(at.x, at.y - img.displayHeight - 4 - view.breath.hover);
+    fadeLabel(view.label, show, dt, still);
+    if (view.label.visible) view.label.setPosition(at.x, at.y - img.displayHeight - 4 - view.breath.hover);
   }
 
   /** The glint over chest `id` at strength `k` (0 = none). */

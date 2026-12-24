@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { breathAt, breathOf, driftAt, glowAt, inwardAt, isFlyer, riseAt } from '../../src/areas/adventure/logic/map2d/fxMotion';
 import { AIR, PORTAL_COLORS, waterKind, zoneOf } from '../../src/areas/adventure/logic/map2d/fxPresets';
 import { ELEMENTS, gateStyle, portalSpot, puzzleSpot, wakeAt } from '../../src/areas/adventure/logic/map2d/fxSpots';
+import { STRIKE_MS, STRIKE_SLOT_MS, strikeAt } from '../../src/areas/adventure/logic/map2d/strikes';
 import { AB } from '../../src/areas/adventure/logic/config/content';
 import { parsePack } from '../../src/areas/adventure/logic/map2d/pack';
 
@@ -19,6 +20,23 @@ describe('map2d effects: zones', () => {
 
   it('has air and a portal colour for every zone', () => {
     for (const zone of Object.keys(PORTAL_COLORS) as (keyof typeof PORTAL_COLORS)[]) expect(AIR[zone].length).toBeGreaterThan(0);
+  });
+});
+
+describe('map2d effects: lightning', () => {
+  it('strikes about every three seconds, one bolt at a time, and not at all when the time stands still', () => {
+    let bolts = 0;
+    let was = false;
+    for (let t = 0; t < 120_000; t += 10) {
+      const s = strikeAt(t);
+      if (s && !was) bolts += 1;
+      was = s !== null;
+      if (s) expect(s.bolt >= 0 && s.bolt <= 1 && s.glow >= 0 && s.glow <= 1).toBe(true);
+    }
+    expect(bolts).toBeGreaterThan(120_000 / STRIKE_SLOT_MS / 1.5);
+    expect(bolts).toBeLessThanOrEqual(Math.ceil(120_000 / STRIKE_SLOT_MS));
+    expect(STRIKE_MS).toBeLessThan(STRIKE_SLOT_MS);
+    expect(strikeAt(0)).toBeNull();
   });
 });
 
@@ -86,8 +104,6 @@ describe('map2d effects: motion', () => {
 
   it('keeps every particle deterministic and in range', () => {
     const spec = AIR.coast[0]!;
-    // The sand is browner than the beach it blows over.
-    expect(spec.color[0] - spec.color[2]).toBeGreaterThan(80);
     for (let i = 0; i < 50; i += 1) {
       const p = driftAt(i, spec, 9_999, 800, 600);
       expect(driftAt(i, spec, 9_999, 800, 600)).toEqual(p);

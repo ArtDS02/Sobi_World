@@ -11,9 +11,10 @@ export const STILL_BELOW = 0.04;
 export const FRAME_STRIDE_PX = 30;
 export const FPS_MIN = 5;
 export const FPS_MAX = 14;
-/** The body rises by this many px at the top of a step, squashes by this share when a foot lands. */
-export const BOB_PX = 5;
-export const SQUASH_SHARE = 0.04;
+/** The body rises by this many px at the top of a step, squashes by this share when a foot lands: just enough to feel the step (owner, 2026-12-24). */
+export const BOB_PX = 2;
+export const FOLLOWER_BOB_PX = 2.5;
+export const SQUASH_SHARE = 0.02;
 /** A diagonal must keep pointing at another face for this long before the face turns (ms). */
 export const FACING_HOLD_MS = 120;
 /** After stopping, the body settles for this long (ms). */
@@ -60,14 +61,12 @@ export interface BodyBob {
   lift: number;
   /** Vertical scale (squash when a foot lands). */
   sy: number;
-  /** Rotation in degrees (sway), alternating with each step. */
-  rot: number;
 }
 
-/** The leader's body for the step phase; walking up or down sways more (it has no side view of the legs). */
-export function leaderBob(steps: number, vertical: boolean): BodyBob {
+/** The leader's body for the step phase. It never tilts: a body rocking from side to side looks like a paper doll. */
+export function leaderBob(steps: number): BodyBob {
   const lift = stepLift(steps);
-  return { lift: lift * BOB_PX, sy: 1 - SQUASH_SHARE * (1 - lift), rot: Math.sin(steps * Math.PI) * (vertical ? 3 : 1.5) };
+  return { lift: lift * BOB_PX, sy: 1 - SQUASH_SHARE * (1 - lift) };
 }
 
 /** Where a picture `tall` px high stands so that its head stays below `top` (null: anywhere); it is moved down, never made smaller. */
@@ -105,7 +104,7 @@ export function pickFace(dir: Vec2, st: FaceState, dtMs: number): FaceState {
 export function followerBob(steps: number, index: number, moveK: number, clockMs: number): BodyBob {
   const lift = stepLift(steps - index * FOLLOWER_PHASE_LAG);
   const breath = Math.sin((clockMs / BREATH_PERIOD_MS) * Math.PI * 2 + index) * BREATH_SHARE * (1 - moveK);
-  return { lift: lift * 6 * moveK, sy: 1 - SQUASH_SHARE * (1 - lift) * moveK + breath, rot: 0 };
+  return { lift: lift * FOLLOWER_BOB_PX * moveK, sy: 1 - SQUASH_SHARE * (1 - lift) * moveK + breath };
 }
 
 /** Whether a follower faces left: by where it is heading (`ahead` is the trail point in front of it), keeping `prev` when it hardly moves. */

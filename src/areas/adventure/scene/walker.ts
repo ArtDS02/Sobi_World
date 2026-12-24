@@ -9,6 +9,7 @@ import {
   type BodyBob, type FaceState,
 } from '../logic/walkMotion';
 import type { Facing, ScenePos } from './sceneState';
+import { offEdge, standingShift, startTrail } from '../logic/partyTrail';
 import { PARTY_TILES } from '../logic/foeSizes';
 
 const CYCLE = ['walk1', 'idle', 'walk2', 'idle'] as const;
@@ -19,6 +20,11 @@ const GAP = 52;
 const TILE_PX = 40;
 const LEADER_HEIGHT = Math.round((PARTY_TILES.leader * TILE_PX) / 0.97);
 const FOLLOWER_HEIGHT = Math.round((PARTY_TILES.follower * TILE_PX) / 0.645);
+/** Share of a pig's picture above its hooves: the picture is empty below them (0.174 to 0.184 over all 263), so it must not stand on its lower edge. */
+const FOLLOWER_FOOT = 0.822;
+/** Px a companion keeps between the middle of its body and the edge of the way, and the time (ms) it takes to step aside. */
+const FOLLOWER_HALF = 26;
+const ASIDE_MS = 140;
 
 export class Walker {
   private pos: ScenePos = { x: 0, y: 0, facing: 'down' };
@@ -34,6 +40,10 @@ export class Walker {
   private flips: boolean[] = [];
   private shadows: Phaser.GameObjects.Image[] = [];
   private trail: Vec[] = [];
+  /** Just put down: the trail is laid over free ground in the next frame, which knows the ground. */
+  private fresh = true;
+  /** How far each companion has stepped off the edge of the way. */
+  private aside: number[] = [];
   // The six distances used by the followers only change when a new trail point arrives.
   private readonly samples = new Map<number, Vec>();
   private readonly leader: Phaser.GameObjects.Image;
@@ -51,10 +61,9 @@ export class Walker {
   private contain(img: Phaser.GameObjects.Image, walk: Walkable) {
     if (this.top === null) return;
     const { width, height } = walk.bounds;
-    const margin = img.displayWidth * 0.5 + Math.abs(Math.sin(img.rotation)) * img.displayHeight + 2;
-    const down = Math.abs(Math.sin(img.rotation)) * img.displayWidth * 0.5 + 2;
+    const margin = img.displayWidth * 0.5 + 2;
     img.x = Math.max(margin, Math.min(width - margin, img.x));
-    img.y = Math.max(img.displayHeight + down, Math.min(height - down, img.y));
+    img.y = Math.max(img.displayHeight * img.originY + 2, Math.min(height - 2, img.y));
   }
 
   constructor(private readonly scene: Phaser.Scene) {
@@ -72,8 +81,9 @@ export class Walker {
   place(p: ScenePos) {
     this.samples.clear();
     this.pos = { ...p };
-    // The followers start in a short line behind the leader (they fall in on its trail once it walks).
-    this.trail = Array.from({ length: 120 }, (_, i) => ({ x: p.x - i * 1.5, y: p.y - i * 0.4 }));
+    this.trail = [{ x: p.x, y: p.y }];
+    this.fresh = true;
+    this.aside = [];
     this.moving = false;
     this.vel = { x: 0, y: 0 };
     this.frames = 0;
@@ -101,7 +111,7 @@ export class Walker {
   /** The followers' pictures (one per team member). */
   setFollowers(arts: { art: string; down: boolean }[]) {
     while (this.followers.length > arts.length) this.followers.pop()!.destroy();
-    while (this.followers.length < arts.length) this.followers.push(this.scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, 1).setVisible(this.shown));
+    while (this.followers.length < arts.length) this.followers.push(this.scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, FOLLOWER_FOOT).setVisible(this.shown));
     arts.forEach((a, i) => {
       const img = this.followers[i]!;
       const k = this.scene.textures.exists(textureKey(a.art)) ? textureKey(a.art) : FALLBACK_PROP_KEY;
@@ -115,6 +125,11 @@ export class Walker {
   update(dir: Vec, dtMs: number, walk: Walkable, leaderArt: string, bob: boolean) {
     this.paintedWalk = this.top === null ? null : walk;
     this.clockMs += dtMs;
+    if (this.fresh) {
+      this.fresh = false;
+      this.trail = startTrail(this.pos, this.pos.facing, (this.followers.length + 0.5) * GAP, walk);
+      this.samples.clear();
+    }
     // The asked direction becomes a velocity that eases in and out; the collision step gets that direction and a share of the speed.
     this.vel = approachVelocity(this.vel, unitOf(dir), dtMs);
     const share = Math.min(1, Math.hypot(this.vel.x, this.vel.y));
@@ -146,18 +161,17 @@ export class Walker {
     const ratio = this.leader.height > 0 ? this.leader.width / this.leader.height : 0.66;
     // Two frames make a step (a foot lands on each walk frame); standing, the body settles for a moment.
     const steps = this.frames / 2;
-    const vertical = this.face.shown === 'up' || this.face.shown === 'down';
     const body: BodyBob = bob
       ? this.moving
-        ? leaderBob(steps, vertical)
-        : { lift: 0, sy: 1 - SQUASH_SHARE * 0.5 * (1 - this.settleMs / SETTLE_MS), rot: 0 }
-      : { lift: 0, sy: 1, rot: 0 };
+        ? leaderBob(steps)
+        : { lift: 0, sy: 1 - SQUASH_SHARE * 0.5 * (1 - this.settleMs / SETTLE_MS) }
+      : { lift: 0, sy: 1 };
     const zoom = this.scene.cameras.main.zoom;
     const px = snapToPixel(this.pos.x, zoom);
     const py = keptFeet(snapToPixel(this.pos.y + 6, zoom), LEADER_HEIGHT, this.top);
     const lift = keptLift(body.lift, py, LEADER_HEIGHT, this.top);
     this.leader.setDisplaySize(LEADER_HEIGHT * ratio, LEADER_HEIGHT);
-    this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setAngle(body.rot).setPosition(px, py - lift);
+    this.leader.setScale(this.leader.scaleX, this.leader.scaleY * body.sy).setPosition(px, py - lift);
     if (this.leader.depth !== this.pos.y) this.leader.setDepth(this.pos.y);
     this.contain(this.leader, walk);
     this.drawShadow(0, this.leader.x, this.leader.y + lift, LEADER_HEIGHT * ratio * 0.7, lift, this.pos.y);
@@ -169,10 +183,12 @@ export class Walker {
       const prev = this.moveK[i] ?? 0;
       const mk = prev + (target - prev) * (1 - Math.exp(-dtMs / FOLLOWER_EASE_MS));
       this.moveK[i] = mk;
-      const fb = bob ? followerBob(steps, i, mk, this.clockMs) : { lift: 0, sy: 1, rot: 0 };
-      // At a western entrance the initial trail can point out of the picture.
-      const x = this.top !== null && at.x < 0 ? 2 * this.pos.x - at.x : at.x;
-      const fx = snapToPixel(x, zoom);
+      const fb = bob ? followerBob(steps, i, mk, this.clockMs) : { lift: 0, sy: 1 };
+      const want = offEdge(at, FOLLOWER_HALF, walk);
+      const had = this.aside[i] ?? want;
+      const aside = standingShift(at, had + (want - had) * (1 - Math.exp(-dtMs / ASIDE_MS)), walk);
+      this.aside[i] = aside;
+      const fx = snapToPixel(at.x + aside, zoom);
       const fy = snapToPixel(at.y + 4, zoom);
       img.setDisplaySize(img.displayWidth, FOLLOWER_HEIGHT);
       img.setScale(img.scaleX, img.scaleY * fb.sy).setPosition(fx, fy - fb.lift);
@@ -181,7 +197,7 @@ export class Walker {
       img.setFlipX(this.flips[i]!);
       this.contain(img, walk);
       if (this.top !== null) this.drawn[i] = { x: img.x, y: img.y + fb.lift - 4 };
-      this.drawShadow(i + 1, img.x, img.y + fb.lift, img.displayWidth * 0.8, fb.lift * 1.5, at.y - 0.001 * (i + 1));
+      this.drawShadow(i + 1, img.x, img.y + fb.lift, img.displayWidth * 0.66, fb.lift, at.y - 0.001 * (i + 1));
     });
     for (let i = this.followers.length + 1; i < this.shadows.length; i += 1) this.shadows[i]!.setVisible(false);
   }

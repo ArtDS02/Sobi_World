@@ -1,4 +1,4 @@
-// The air of a layered 2D map (logic/map2d/fxPresets.ts): sparse things by zone (leaves, sand, fireflies, drifting mist on the
+// The air of a layered 2D map (logic/map2d/fxPresets.ts): sparse things by zone (leaves, fireflies, cloud shade, drifting mist on the
 // ground), the pack's named lights breathing, embers off the lava and violet motes round a corrupted group. Only what is in
 // the camera's view is shown.
 import * as Phaser from 'phaser';
@@ -13,26 +13,31 @@ import type { AdventureSceneState } from '../sceneState';
 import { FX_KEYS } from './fxTextures';
 import { MistFx } from './mistFx';
 import { inView, Sprites, tintOf } from './sprites';
+import { StormFx } from './stormFx';
 
-/** Dust thins to nothing this near the party (px), and is whole again at the second number. */
-const DUST_CLEAR = [70, 190] as const;
 /** Mist lies on the ground, over the water and under everything that stands. */
 const MIST_DEPTH = -15;
 const EMBERS = 46;
-const SHAPE_KEY = { dot: FX_KEYS.firefly, leaf: FX_KEYS.leaf, gust: FX_KEYS.gust, ash: FX_KEYS.ash, grain: FX_KEYS.grain, bubble: FX_KEYS.bubble } as const;
+const SHAPE_KEY = { dot: FX_KEYS.firefly, leaf: FX_KEYS.leaf, shade: FX_KEYS.soft, ash: FX_KEYS.ash, bubble: FX_KEYS.bubble } as const;
 
 /** Height of a shape for its width; a leaf and a flake turn over as they fall, so they thin and widen. */
 function tallOf(shape: ParticleShape, time: number, i: number): number {
-  if (shape === 'gust') return 0.28;
+  if (shape === 'shade') return 0.62;
   if (shape !== 'leaf' && shape !== 'ash') return 1;
   return 0.7 * (0.3 + 0.7 * Math.abs(Math.sin(time / (520 + 300 * rand(i, 9)) + i)));
 }
 
-/** A gust lies along its way, a leaf rocks round its own heading, the rest are round. */
+/** A leaf and a flake rock round their own heading, the rest are round. */
 function spin(spec: AirSpec, rock: number, time: number, i: number): number {
-  if (spec.shape === 'gust') return Math.atan2(spec.vy, spec.vx);
   if (spec.shape === 'leaf' || spec.shape === 'ash') return rock + rand(i, 10) * Math.PI * 2 + time / 2600;
   return 0;
+}
+
+/** A cloud's shade comes and goes at the map's edges instead of jumping to the other side. */
+function rimFade(spec: AirSpec, x: number, y: number, size: number, width: number, height: number): number {
+  if (spec.shape !== 'shade') return 1;
+  const rim = Math.min(x, width - x, y, height - y) / (size * 0.4);
+  return Math.min(1, Math.max(0, rim));
 }
 
 export class AirFx {
@@ -40,6 +45,7 @@ export class AirFx {
   private readonly lights: Phaser.GameObjects.Image[];
   private mist: MistFx | null = null;
   private embers: Sprites | null = null;
+  private storm: StormFx | null = null;
   private cells: WaterCell[] = [];
   private readonly corrupt: { id: string; x: number; y: number; reach: number; motes: Sprites }[] = [];
   private shown = true;
@@ -55,6 +61,7 @@ export class AirFx {
       sprites: new Sprites(scene, SHAPE_KEY[spec.shape as keyof typeof SHAPE_KEY], Math.round(spec.perMega * mega), DEPTH.motes + i, spec.glow, tintOf(spec.color)),
     }));
     this.lights = (pack.glows ?? []).map((g) => scene.add.image(g.x, g.y, FX_KEYS.soft).setBlendMode(Phaser.BlendModes.ADD).setTint(tintOf(g.rgb)).setDisplaySize(g.r * 2, g.r * 2).setDepth(DEPTH.motes - 1));
+    if (pack.water && zoneOf(map.id) === 'storm') this.storm = new StormFx(scene, waterCells(pack.water));
     if (pack.water && waterKind(map.id, pack.water.cells.length) === 'lava') {
       this.cells = waterCells(pack.water);
       this.embers = new Sprites(scene, FX_KEYS.dot, EMBERS, DEPTH.motes + 20, true, tintOf([255, 150, 55]));
@@ -66,11 +73,12 @@ export class AirFx {
     }
   }
 
-  /** `party`: the middle of the party on the ground; dust and mist part round it. */
+  /** `party`: the middle of the party on the ground; the mist parts round it. */
   frame(s: AdventureSceneState, time: number, party: { x: number; y: number }) {
     if (!this.shown) return;
     const view = this.scene.cameras.main.worldView;
     this.mist?.frame(view, party, time);
+    this.storm?.frame(view, party, time);
     const { width, height } = this.pack;
     for (const { spec, sprites, salt } of this.layers) {
       const [from, to] = spec.size;
@@ -81,8 +89,7 @@ export class AirFx {
           img.setVisible(false);
           return;
         }
-        const room = spec.shape === 'gust' ? Math.min(1, Math.max(0, (Math.hypot(p.x - party.x, p.y - party.y + 30) - DUST_CLEAR[0]) / (DUST_CLEAR[1] - DUST_CLEAR[0]))) : 1;
-        sprites.put(i, p.x, p.y, size, spec.alpha * p.light * room, spin(spec, p.rotation, time, salt + i), size * tallOf(spec.shape, time, salt + i));
+        sprites.put(i, p.x, p.y, size, spec.alpha * p.light * rimFade(spec, p.x, p.y, size, width, height), spin(spec, p.rotation, time, salt + i), size * tallOf(spec.shape, time, salt + i));
       });
     }
     (this.pack.glows ?? []).forEach((g, i) => {
@@ -127,6 +134,7 @@ export class AirFx {
     for (const l of this.layers) l.sprites.hide();
     for (const l of this.lights) l.setVisible(false);
     this.mist?.hide();
+    this.storm?.hide();
     this.embers?.hide();
     for (const c of this.corrupt) c.motes.hide();
   }
@@ -135,6 +143,7 @@ export class AirFx {
     for (const l of this.layers) l.sprites.destroy();
     for (const l of this.lights) l.destroy();
     this.mist?.destroy();
+    this.storm?.destroy();
     this.embers?.destroy();
     for (const c of this.corrupt) c.motes.destroy();
     this.layers.length = this.lights.length = this.corrupt.length = 0;

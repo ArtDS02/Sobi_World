@@ -2146,21 +2146,7 @@ $adv-pink: #ef5a78;
     kbd { padding: 0 6px; font: inherit; font-size: 12px; font-weight: 700; background: rgba(255, 243, 220, 0.14); border: 1px solid var(--xhud-rim); border-radius: 5px; }
     small { font-size: 12px; color: #ff8a8e; &:empty { display: none; } }
     &.is-off b { opacity: 0.7; }
-    &.is-on { visibility: visible; opacity: 1; transition: opacity 0.06s; }
-  }
-
-  // The tag of the foe in reach rides in the bubble (its canvas tag is hidden then): badge, elements, count, corruption, class in gold.
-  .adventure-ui__bubble-tag {
-    display: inline-flex;
-    gap: 3px;
-    align-items: center;
-    padding-left: 8px;
-    border-left: 1px solid var(--xhud-rim);
-    &:empty { display: none; }
-    .adv-icon { width: 18px; height: 18px; font-size: 10px; }
-    em { font-size: 13px; font-style: normal; font-weight: 700; }
-    .adventure-ui__corruption { font-size: 11px; color: #c9a2ff; &.is-c4, &.is-c5 { color: #e08cff; } }
-    i { font-size: 12px; font-style: normal; font-weight: 700; color: var(--xhud-gold); }
+    &.is-on { visibility: visible; opacity: 1; transition: opacity 0.22s ease-out; }
   }
 
   // B2: the compass at the top right — the area, the small map that is always there, a column of three round buttons, the Menu's list.

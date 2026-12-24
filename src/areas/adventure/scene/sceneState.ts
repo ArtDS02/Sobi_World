@@ -20,9 +20,11 @@ export interface SceneGroup {
   drawn: { w: number; frameH: number; foot: number };
   corruption: number;
   asleep: boolean;
-  /** A mimic: it looks like a closed treasure chest and shows no tag (decision 045). */
+  /** A mimic: it looks like a closed treasure chest and shows no name (decision 045). */
   disguised: boolean;
-  /** Its class's name on the ribbon over its tag (none for a normal group). */
+  /** The name of the creature that leads it: the tag over it. */
+  name: string;
+  /** Its class's name (none for a normal group). */
   title: string | null;
   art: string;
   elements: Element[];

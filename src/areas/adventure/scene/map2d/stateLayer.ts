@@ -9,6 +9,7 @@ import * as Phaser from 'phaser';
 import { vi } from '../../../../i18n/vi';
 import { depthOf, type Body } from '../../logic/map2d/layers';
 import { gateStyle } from '../../logic/map2d/fxSpots';
+import { MAP_FONT } from '../foeMarks';
 import { softPillar } from './fxBake';
 import { canOpen, ObjectOpening } from './objectOpening';
 import { objectKey } from '../../logic/map2d/bind';
@@ -82,7 +83,7 @@ export class StateLayer {
     for (const item of this.items.values()) {
       if (item.piece) continue;
       item.img = packImage(scene, 0, 0, textureKey([...item.states.values()][0]!.file)).setOrigin(0).setVisible(false);
-      if (item.kind === 'exit') item.words = scene.add.text(0, 0, '', { fontSize: '15px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#5b3a1cdd', padding: { x: 8, y: 4 } }).setOrigin(0.5, 1).setVisible(false);
+      if (item.kind === 'exit') item.words = scene.add.text(0, 0, '', { fontFamily: MAP_FONT, fontSize: '16px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#5b3a1cdd', padding: { x: 8, y: 4 } }).setOrigin(0.5, 1).setVisible(false);
     }
   }
 

@@ -1,11 +1,8 @@
 // The bubble over the thing in reach (explore-hud-minimal B4): the key and the words of what the interact key would do, standing on the
 // thing itself so the player does not read them at the edge of the screen. Drawn by hand into the HUD's passing layer (not through
 // `patch`); the scene says where the thing is (`SceneReport.marks`, shares of the canvas) and the UI says what it is (the prompt).
-import { tagKey, type FoeTag, type MarkRect, type SceneMarks } from '../scene/sceneMarks';
-import { vi } from '../../../i18n/vi';
+import type { MarkRect, SceneMarks } from '../scene/sceneMarks';
 import { el } from '../../../ui/dom';
-import { foeBadgeArt } from './vmKit';
-import { corruptionPips, elementIcon, iconOf } from './viewKit';
 
 /** What the bubble says: the key cap, the label and, when the key would do nothing, why. */
 export interface BubbleText {
@@ -46,18 +43,6 @@ export function bubbleSpot(at: { x: number; y: number }, frame: Frame, box: { w:
   return { x, y, anchorX: frame.left + ax, anchorY: frame.top + ay };
 }
 
-/** A foe's tag inside the bubble (the canvas tag is hidden while the foe is in reach): class badge, elements, count, corruption, ribbon. */
-function tagParts(t: FoeTag): HTMLElement[] {
-  const words = t.ribbon && t.asleep ? `${t.ribbon} · ${vi.adventure.foes.asleep}` : (t.ribbon ?? (t.asleep ? vi.adventure.foes.asleep : null));
-  return [
-    iconOf(foeBadgeArt(t.kind), t.ribbon ?? '', 'adv-icon--class'),
-    ...t.elements.map((e) => elementIcon(e)),
-    el('em', { text: `×${t.count}` }),
-    corruptionPips(t.corruption),
-    words ? el('i', { text: words }) : null,
-  ].filter((x): x is HTMLElement => x !== null);
-}
-
 export interface ExploreBubble {
   /** What the interact key would do now (null: nothing in reach). It shows at once and goes at once. */
   prompt(p: BubbleText | null): void;
@@ -72,14 +57,12 @@ export function createExploreBubble(layer: HTMLElement, frame: () => Frame): Exp
   const kbd = el('kbd');
   const label = el('b');
   const why = el('small');
-  const tagBox = el('span', { class: 'adventure-ui__bubble-tag' });
-  const node = el('div', { class: 'adventure-ui__bubble', attrs: { 'aria-hidden': 'true' } }, kbd, label, why, tagBox);
+  const node = el('div', { class: 'adventure-ui__bubble', attrs: { 'aria-hidden': 'true' } }, kbd, label, why);
   layer.append(node);
   let text: BubbleText | null = null;
   let at: SceneMarks['focus'] = null;
   let leader: MarkRect | null = null;
   let count = 0;
-  let tagShown = '';
 
   const place = () => {
     const on = !!text && !!at;
@@ -108,12 +91,6 @@ export function createExploreBubble(layer: HTMLElement, frame: () => Frame): Exp
       count += 1;
       at = m.focus;
       leader = m.leader;
-      // The tag is drawn again only when it changed (a new foe, a member fallen).
-      const key = tagKey(m.focus?.tag);
-      if (key !== tagShown) {
-        tagShown = key;
-        tagBox.replaceChildren(...(m.focus?.tag ? tagParts(m.focus.tag) : []));
-      }
       place();
     },
     marks: () => count,

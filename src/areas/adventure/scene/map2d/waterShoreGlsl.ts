@@ -58,7 +58,7 @@ export const SHORE_BLOCK = `  float turnS = uLoop * 6.28318;
     // Slow light and shade over the billows as they pass.
     rgb *= 1.0 + deep * 0.3 * (noise(p / 120.0 + vec2(sin(turnS), cos(turnS)) * 1.1) - 0.5);
     // One flash per square each loop, at its own moment and place: never more than a few a second on screen.
-    vec2 g = floor(p / 340.0);
+    vec2 g = floor(p / 270.0);
     float flash = 0.0;
     float bolt = 0.0;
     for (int i = -1; i <= 1; i++) {
@@ -67,7 +67,7 @@ export const SHORE_BLOCK = `  float turnS = uLoop * 6.28318;
         float t = fract(uLoop + hash(c + 3.3)) * 8.0;
         float beat = smoothstep(0.0, 0.07, t) * (1.0 - smoothstep(0.1, 0.24, t)) * 0.7 + smoothstep(0.26, 0.32, t) * exp(-max(0.0, t - 0.34) * 3.2);
         if (beat < 0.004 || t > 2.2) continue;
-        vec2 off = p - (c + vec2(hash(c), hash(c + 7.7))) * 340.0;
+        vec2 off = p - (c + vec2(hash(c), hash(c + 7.7))) * 270.0;
         float reach = max(0.0, 1.0 - length(off / vec2(1.45, 1.0)) / 180.0);
         flash += beat * reach * reach;
         // A thin forked thread in the heart of it, gone at once.

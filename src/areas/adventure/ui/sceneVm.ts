@@ -94,6 +94,7 @@ export function sceneVm(world: WorldSave | null, now: number, paused: boolean, z
         corruption: corruptionOf(groupNow(g, purified)),
         asleep: !!g.sleep,
         disguised: g.disguise === 'chest',
+        name: enemies[0]?.nameVi ?? '',
         title: g.kind === 'normal' ? null : foeClass(g.kind).nameVi,
         art: enemies[0]?.art ?? '',
         elements: [...new Set(enemies.flatMap((e) => [e.element, ...(grownElement(g, e.element) ? [grownElement(g, e.element)!] : [])]))],

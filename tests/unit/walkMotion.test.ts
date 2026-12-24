@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  FACING_HOLD_MS, FPS_MAX, FPS_MIN, approachVelocity, followerBob, followerFlip, frameRate, keptFeet, keptLift, leaderBob, pickFace, snapToPixel, stepLift, unitOf, type FaceState,
+  BOB_PX, FACING_HOLD_MS, FOLLOWER_BOB_PX, SQUASH_SHARE, FPS_MAX, FPS_MIN, approachVelocity, followerBob, followerFlip, frameRate, keptFeet, keptLift, leaderBob, pickFace, snapToPixel, stepLift, unitOf, type FaceState,
 } from '../../src/areas/adventure/logic/walkMotion';
 
 const run = (target: { x: number; y: number }, from = { x: 0, y: 0 }, ms = 0, dt = 16) => {
@@ -44,13 +44,15 @@ describe('step cycle (ANIM-091)', () => {
     expect(stepLift(0)).toBeCloseTo(0);
     expect(stepLift(1)).toBeCloseTo(0);
     expect(stepLift(0.5)).toBeCloseTo(1);
-    const top = leaderBob(0.5, false);
-    expect(top.lift).toBeCloseTo(5);
+    const top = leaderBob(0.5);
+    expect(top.lift).toBeCloseTo(BOB_PX);
     expect(top.sy).toBeCloseTo(1);
-    expect(leaderBob(1, false).sy).toBeCloseTo(0.96);
+    expect(leaderBob(1).sy).toBeCloseTo(1 - SQUASH_SHARE);
   });
-  it('walking up or down sways more than walking sideways', () => {
-    expect(Math.abs(leaderBob(0.5, true).rot)).toBeGreaterThan(Math.abs(leaderBob(0.5, false).rot));
+  it('is a small bob that never tilts the body', () => {
+    expect(BOB_PX).toBeLessThanOrEqual(3);
+    expect(FOLLOWER_BOB_PX).toBeLessThanOrEqual(3);
+    expect(Object.keys(leaderBob(0.3)).sort()).toEqual(['lift', 'sy']);
   });
 });
 
@@ -79,7 +81,7 @@ describe('facing (ANIM-092)', () => {
 
 describe('followers (ANIM-093)', () => {
   it('bob in step with the leader, a little behind each one before', () => {
-    expect(followerBob(0.5, 0, 1, 0).lift).toBeCloseTo(6);
+    expect(followerBob(0.5, 0, 1, 0).lift).toBeCloseTo(FOLLOWER_BOB_PX);
     expect(followerBob(0.5, 1, 1, 0).lift).not.toBeCloseTo(followerBob(0.5, 0, 1, 0).lift);
   });
   it('stop bobbing when the party stops and breathe instead', () => {

@@ -10,7 +10,6 @@ export const FX_KEYS = {
   leaf: textureKey('fx-leaf2'),
   grain: textureKey('fx-grain'),
   ash: textureKey('fx-ash'),
-  gust: textureKey('fx-gust'),
   firefly: textureKey('fx-firefly'),
   bubble: textureKey('fx-bubble'),
   ring: textureKey('fx-ring'),
@@ -119,27 +118,6 @@ function ring(c: CanvasRenderingContext2D, size: number) {
   c.globalCompositeOperation = 'source-over';
 }
 
-/** Sand on the wind: fine grains strung along a few bending threads, thick in the middle of each and gone at its ends. */
-function gust(c: CanvasRenderingContext2D, w: number, h: number) {
-  c.fillStyle = '#ffffff';
-  for (let line = 0; line < 5; line += 1) {
-    const from = rand(line, 20) * w * 0.35;
-    const long = w * (0.4 + 0.25 * rand(line, 21));
-    const y0 = h * (0.2 + 0.15 * line);
-    const bend = 3 + 6 * rand(line, 22);
-    for (let i = 0; i < 46; i += 1) {
-      const u = rand(i + line * 100, 23);
-      const y = y0 + Math.sin(u * 4 + line * 2) * bend + (rand(i + line * 100, 24) - 0.5) * 3.4;
-      const size = 1.5 + 5.5 * rand(i + line * 100, 25) ** 3;
-      c.globalAlpha = (0.4 + 0.6 * rand(i + line * 100, 26)) * Math.sin(Math.PI * u) ** 0.7;
-      c.beginPath();
-      c.ellipse(Math.min(w - 5, from + u * long), y, size / 2, 0.65 + 0.4 * rand(i + line * 100, 27), Math.cos(u * 4 + line * 2) * bend * 0.02, 0, Math.PI * 2);
-      c.fill();
-    }
-  }
-  c.globalAlpha = 1;
-}
-
 export function ensureFxTextures(scene: Phaser.Scene) {
   canvas(scene, FX_KEYS.dot, 32, 32, (c) => radial(c, 16, 16, 16, [[0, 1], [0.22, 0.95], [0.42, 0.35], [1, 0]]));
   canvas(scene, FX_KEYS.soft, 64, 64, (c) => radial(c, 32, 32, 32, [[0, 1], [0.35, 0.72], [0.7, 0.24], [1, 0]]));
@@ -161,7 +139,6 @@ export function ensureFxTextures(scene: Phaser.Scene) {
     c.closePath();
     c.fill();
   });
-  canvas(scene, FX_KEYS.gust, 220, 60, (c) => gust(c, 220, 60));
   canvas(scene, FX_KEYS.bubble, 20, 20, (c) => {
     radial(c, 10, 10, 10, [[0, 0.08], [0.6, 0.18], [0.8, 0.85], [1, 0]]);
     radial(c, 7, 7, 3, [[0, 1], [1, 0]]);

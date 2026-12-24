@@ -2,7 +2,7 @@
 // leader's frame (the HUD steps aside for it, B5). Pure: the renderers hand over their own point-to-canvas function, the clock is injected.
 import type { AreaMap } from '../logic/config/content';
 import { groupPosition, thingsOf } from '../logic/maps';
-import type { AdventureSceneState, SceneGroup } from './sceneState';
+import type { AdventureSceneState } from './sceneState';
 
 export type CanvasOf = (px: { x: number; y: number }) => { x: number; y: number };
 
@@ -14,24 +14,12 @@ export interface MarkRect {
   h: number;
 }
 
-/** A foe's tag as the bubble shows it while that foe is in reach (the canvas tag steps aside then, foeMarks.ts). */
-export interface FoeTag {
-  kind: SceneGroup['kind'];
-  elements: SceneGroup['elements'];
-  count: number;
-  corruption: number;
-  /** The variant's or the class's name (the canvas tag's ribbon), and whether it sleeps. */
-  ribbon: string | null;
-  asleep: boolean;
-}
-
 /**
- * What the DOM layer is told: the leader's frame, and the top-centre of what the interact key would act on (a foe wins over a thing);
- * for a foe, its tag (null: a mimic, which shows none).
+ * What the DOM layer is told: the leader's frame, and the top-centre of what the interact key would act on (a foe wins over a thing).
  */
 export interface SceneMarks {
   leader: MarkRect | null;
-  focus: { x: number; y: number; tag?: FoeTag | null } | null;
+  focus: { x: number; y: number } | null;
 }
 
 /** The camera as far as the point-to-canvas maths goes (a Phaser camera has all of these). */
@@ -71,14 +59,10 @@ export function marksOf(canvasOf: CanvasOf, size: Size, map: AreaMap, s: Adventu
   // The top-centre of the target: its feet point lifted by its drawn height (a group's size, a thing's tiles).
   let base: { x: number; y: number } | null = null;
   let tiles = 1;
-  let tag: FoeTag | null | undefined;
   const row = foe ? map.groups.find((g) => g.id === foe) : undefined;
   if (row) {
     base = groupPosition(map, row);
-    const g = s.groups.find((x) => x.id === row.id);
-    tiles = g?.size ?? 2;
-    // The bubble stands on the foe's head and carries its tag (the canvas tag is hidden while the foe is in reach).
-    tag = !g || g.disguised ? null : { kind: g.kind, elements: g.elements, count: g.count, corruption: g.corruption, ribbon: g.affix?.name ?? g.title, asleep: g.asleep };
+    tiles = s.groups.find((x) => x.id === row.id)?.size ?? 2;
   } else if (focus) {
     const th = (targets ?? thingsOf(map)).find((x) => x.id === focus);
     if (th) {
@@ -90,7 +74,7 @@ export function marksOf(canvasOf: CanvasOf, size: Size, map: AreaMap, s: Adventu
   const at = canvasOf(base);
   const kk = scaleAt(canvasOf, base);
   const y = (at.y - tiles * map.tile * kk) / size.h;
-  return { leader, focus: tag === undefined ? { x: at.x / size.w, y } : { x: at.x / size.w, y, tag } };
+  return { leader, focus: { x: at.x / size.w, y } };
 }
 
 /** At most this many marks in any second, forced ones included. */
@@ -146,13 +130,10 @@ export class MarkSender {
 }
 
 const away = (a: number, b: number, px: number) => Math.abs(a - b) * px > 1;
-/** What the bubble draws of a tag (it changes when a member falls or the group wakes). */
-export const tagKey = (t: FoeTag | null | undefined): string => (t ? `${t.kind}|${t.elements.join(',')}|${t.count}|${t.corruption}|${t.ribbon ?? ''}|${t.asleep}` : '');
 
 /** Whether `b` differs from `a` by more than a canvas pixel anywhere. */
 export function marksMoved(a: SceneMarks, b: SceneMarks, size: Size): boolean {
   if ((a.focus === null) !== (b.focus === null) || (a.leader === null) !== (b.leader === null)) return true;
-  if (tagKey(a.focus?.tag) !== tagKey(b.focus?.tag)) return true;
   if (a.focus && b.focus && (away(a.focus.x, b.focus.x, size.w) || away(a.focus.y, b.focus.y, size.h))) return true;
   if (a.leader && b.leader) return away(a.leader.x, b.leader.x, size.w) || away(a.leader.y, b.leader.y, size.h) || away(a.leader.w, b.leader.w, size.w) || away(a.leader.h, b.leader.h, size.h);
   return false;

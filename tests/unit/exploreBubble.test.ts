@@ -41,8 +41,7 @@ describe('the bubble', () => {
     b.mark({ leader: null, focus: { x: 0.5, y: 0.5 } });
     expect(on()).toBe(true);
     expect(node.find('kbd')).toBeNull(); // el() tags are not classes: the words are checked below
-    expect(node.children.map((c) => c.textContent)).toEqual(['Space', 'Mở rương', '', '']);
-    expect(node.find('adventure-ui__bubble-tag')!.children).toHaveLength(0); // a thing has no tag
+    expect(node.children.map((c) => c.textContent)).toEqual(['Space', 'Mở rương', '']);
     expect(node.dataset.x).toBe('900.0');
   });
 
@@ -65,23 +64,6 @@ describe('the bubble', () => {
     expect(on()).toBe(true);
     b.mark({ leader: null, focus: null });
     expect(on()).toBe(false);
-  });
-
-  it('carries the tag of a foe in reach (its canvas tag is hidden then), drawn again only when it changes', () => {
-    const { b, node } = setup();
-    b.prompt({ key: 'Space', label: 'Giao chiến: Rêu Con', reason: null });
-    const tag = { kind: 'normal' as const, elements: ['NATURE' as const], count: 1, corruption: 1, ribbon: null, asleep: false };
-    b.mark({ leader: null, focus: { x: 0.5, y: 0.5, tag } });
-    const box = node.find('adventure-ui__bubble-tag')!;
-    expect(box.children.map((c) => c.textContent)).toContain('×1');
-    expect(box.find('adventure-ui__corruption')!.textContent).toBe('◆◇◇◇◇');
-    const first = box.children[0];
-    b.mark({ leader: null, focus: { x: 0.52, y: 0.5, tag: { ...tag } } });
-    expect(box.children[0]).toBe(first);
-    b.mark({ leader: null, focus: { x: 0.52, y: 0.5, tag: { ...tag, count: 2, asleep: true } } });
-    expect(box.children.map((c) => c.textContent)).toEqual(expect.arrayContaining(['×2', 'Đang ngủ']));
-    b.mark({ leader: null, focus: { x: 0.52, y: 0.5, tag: null } });
-    expect(box.children).toHaveLength(0);
   });
 
   it('counts the marks it was given', () => {

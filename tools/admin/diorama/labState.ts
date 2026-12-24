@@ -20,6 +20,7 @@ export function labGroups(map: AreaMap): SceneGroup[] {
       corruption: 0,
       asleep: false,
       disguised: false,
+      name: ENEMIES[gr.pool[0]?.enemies[0] ?? '']?.nameVi ?? '',
       title: null,
       art,
       elements: [],

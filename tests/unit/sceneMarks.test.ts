@@ -56,15 +56,12 @@ describe('marksOf', () => {
     expect(m.focus!.y * 900).toBeLessThan((chest.y + 1) * MAP.tile * 2);
   });
 
-  it('a foe in reach wins over a thing, stands on its head (its tag rides in the bubble)', () => {
+  it('a foe in reach wins over a thing, stands on its head', () => {
     const g = MAP.groups[0]!;
     const chest = MAP.chests[0]!;
     const m = marksOf(flat, size, MAP, state, { x: 0, y: 0 }, g.id, chest.id);
     expect(m.focus!.x * 1600).toBeCloseTo((g.x + 0.5) * MAP.tile * 2, 3);
     expect(m.focus!.y * 900).toBeCloseTo(((g.y + 0.5) * MAP.tile - 2.5 * MAP.tile) * 2, 3);
-    expect(m.focus!.tag).toEqual({ kind: 'normal', elements: ['NATURE'], count: 3, corruption: 2, ribbon: null, asleep: false });
-    const mimic = { groups: state.groups.map((x) => ({ ...x, disguised: true })) } as unknown as AdventureSceneState;
-    expect(marksOf(flat, size, MAP, mimic, { x: 0, y: 0 }, g.id, null).focus!.tag).toBeNull();
   });
 });
 
@@ -75,8 +72,6 @@ describe('how often marks go out', () => {
     expect(marksMoved(a, { ...a, focus: { x: 0.5 + 0.5 / 1600, y: 0.5 } }, size)).toBe(false);
     expect(marksMoved(a, { ...a, focus: { x: 0.5 + 2 / 1600, y: 0.5 } }, size)).toBe(true);
     expect(marksMoved(a, { ...a, focus: null }, size)).toBe(true);
-    const tag = { kind: 'normal' as const, elements: [], count: 2, corruption: 1, ribbon: null, asleep: false };
-    expect(marksMoved({ ...a, focus: { x: 0.5, y: 0.5, tag } }, { ...a, focus: { x: 0.5, y: 0.5, tag: { ...tag, count: 1 } } }, size)).toBe(true);
   });
 
   it('sends at most 30 a second, and at once when forced', () => {

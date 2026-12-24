@@ -4,7 +4,7 @@
 import type * as Phaser from 'phaser';
 import { AB, type AreaMap } from '../../logic/config/content';
 import { groupPosition } from '../../logic/maps';
-import { foeLabel, sleepMark } from '../foeMarks';
+import { fadeLabel, foeLabel, sleepMark } from '../foeMarks';
 import { foeInReach } from '../foeTouch';
 import type { AdventureSceneState } from '../sceneState';
 
@@ -18,10 +18,11 @@ type ScreenOf = (px: { x: number; y: number }, lift: number) => { x: number; y: 
 
 export class FoeOverlay {
   private readonly marks = new Map<string, Marks>();
+  private lastTime = 0;
 
   constructor(scene: Phaser.Scene, map: AreaMap, s: AdventureSceneState) {
     for (const g of s.groups) {
-      const label = foeLabel(scene, g.kind, g.elements, g.count, g.affix?.name ?? g.title, g.corruption, g.asleep).setScrollFactor(0);
+      const label = foeLabel(scene, g.name).setScrollFactor(0);
       const zzz = g.asleep ? sleepMark(scene, map.tile).setScrollFactor(0).setDepth(99997).setVisible(false) : null;
       this.marks.set(g.id, { label, zzz, zzzScale: zzz?.scaleX ?? 1 });
     }
@@ -29,15 +30,17 @@ export class FoeOverlay {
 
   /** Places the tags for one frame; `k` is the size they keep (the fitted zoom), `party` the party's feet in game px. */
   update(s: AdventureSceneState, map: AreaMap, party: { x: number; y: number }, screenOf: ScreenOf, k: number, time: number, still: boolean) {
-    // The foe in reach shows its tag in the bubble over it (exploreBubble.ts), not here.
+    // The foe in reach is named in the bubble over it (exploreBubble.ts), not here.
     const reach = foeInReach(s, map, party);
+    const dt = Math.max(0, time - this.lastTime);
+    this.lastTime = time;
     for (const g of s.groups) {
       const m = this.marks.get(g.id);
       const row = map.groups.find((x) => x.id === g.id);
       if (!m || !row) continue;
       const at = groupPosition(map, row);
       const near = !g.defeated && Math.hypot(at.x - party.x, at.y - party.y) < AB.explore.foeInfo * map.tile;
-      m.label.setVisible(near && !g.disguised && g.id !== reach);
+      fadeLabel(m.label, near && !g.disguised && g.id !== reach, dt, still);
       if (m.label.visible) {
         const p = screenOf(at, g.size);
         m.label.setPosition(p.x, p.y - 4 * k).setScale(k);

@@ -12,7 +12,7 @@ import { vi } from '../../../i18n/vi';
 import { decalsOf, wallPropsOf } from './decals';
 import { drawCliffs } from './mapCliffs';
 import { dressCorruption } from './mapCorruption';
-import { chestSparkle, corruptionMarks, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from './foeMarks';
+import { chestSparkle, corruptionMarks, foeLabel, MAP_FONT, NO_MARKS, sleepMark, type CorruptionMarks } from './foeMarks';
 import { drawCover } from './mapCovers';
 import { edgeColour, layGround } from './mapGround';
 import { layScenery, type SceneryFades } from './mapScenery';
@@ -205,7 +205,7 @@ export function buildMap(scene: Phaser.Scene, map: AreaMap, s: AdventureSceneSta
     const zzz = g.asleep ? sleepMark(scene, t) : null;
     const marks = g.disguised ? NO_MARKS : corruptionMarks(scene, g.corruption, size * t, ratio);
     const phase = [...g.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7) % 100;
-    const label = foeLabel(scene, g.kind, g.elements, g.count, g.affix?.name ?? g.title, g.corruption, g.asleep);
+    const label = foeLabel(scene, g.name);
     groups.set(g.id, { img, sx: img.scaleX, sy: img.scaleY, phase, shadow, label, aura, zzz, marks });
     layer.add([shadow, ...(marks.veins ? [marks.veins] : []), ...(aura ? [aura] : []), ...marks.spikes, img, ...(zzz ? [zzz] : []), label]);
   }
@@ -216,7 +216,7 @@ export function buildMap(scene: Phaser.Scene, map: AreaMap, s: AdventureSceneSta
     const feet = (e.y + e.h) * t;
     const glow = scene.add.image(cx, feet - t * 1.4, 'adv-fx-blob').setDisplaySize(t * 3.4, t * 3.4).setTint(view?.forward ? 0x9ae6ff : 0xd8ffd0).setBlendMode(Phaser.BlendModes.ADD).setAlpha(0.6);
     const img = standOn(scene, gateKey(scene, !!view?.open, map, e.kind), map, e.x - 0.5, e.y, e.w + 1, e.h, 1.05);
-    const words = scene.add.text(0, -6, lockWords(view?.lock ?? null), { fontSize: '15px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#5b3a1cdd', padding: { x: 8, y: 4 } }).setOrigin(0.5, 1);
+    const words = scene.add.text(0, -6, lockWords(view?.lock ?? null), { fontFamily: MAP_FONT, fontSize: '16px', fontStyle: 'bold', color: '#fff6e0', backgroundColor: '#5b3a1cdd', padding: { x: 8, y: 4 } }).setOrigin(0.5, 1);
     const lockKey = textureKey('ui_icon_lock');
     const lockIcon = scene.textures.exists(lockKey) ? [scene.add.image(0, -words.height - 22, lockKey).setDisplaySize(34, 34)] : [];
     const lock = scene.add.container(cx, (e.y - 0.4) * t, [words, ...lockIcon]).setVisible(false);
