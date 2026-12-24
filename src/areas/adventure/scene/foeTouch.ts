@@ -1,8 +1,9 @@
 // The enemy group the party stands right against on an Adventure map (shared by every map renderer, so it lives with the scene's rules,
 // not the drawing): the interact key starts its battle (decision 091), walking into it alone does nothing. None during the trip's grace.
 import type { AreaMap } from '../logic/config/content';
+import { guardDistance } from '../logic/guards';
 import { groupPosition } from '../logic/maps';
-import { groupReach, inReach } from '../logic/touch';
+import { GUARD_TOUCH, groupReach, inReach } from '../logic/touch';
 import type { AdventureSceneState, ScenePos } from './sceneState';
 
 // Area definitions are immutable. Only the creature chosen for a slot can
@@ -36,8 +37,8 @@ export function foeInReach(s: AdventureSceneState, map: AreaMap, pos: Pick<Scene
     }
     // Sleeping only shrinks the ellipse. Discard distant groups before
     // computing the normalized distance, keeping the exact test at its edge.
-    if (Math.abs(pos.x - slot.at.x) > slot.reach.x || Math.abs(pos.y - slot.at.y) > slot.reach.y) continue;
-    if (!inReach(slot.at, slot.reach, pos, g.asleep)) continue;
+    const near = Math.abs(pos.x - slot.at.x) <= slot.reach.x && Math.abs(pos.y - slot.at.y) <= slot.reach.y;
+    if (!(near && inReach(slot.at, slot.reach, pos, g.asleep)) && !(slot.row.guard && guardDistance(map, slot.row, pos) < GUARD_TOUCH)) continue;
     const d = Math.hypot(pos.x - slot.at.x, pos.y - slot.at.y);
     if (d < distance) {
       best = g.id;

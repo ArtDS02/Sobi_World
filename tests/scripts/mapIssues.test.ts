@@ -42,6 +42,45 @@ describe('map checks as data', () => {
   });
 });
 
+describe('creatures on guard (decision 103)', () => {
+  const guarded = () => {
+    const m = structuredClone(MAP_LIST.find((x) => x.groups.some((g) => g.guard))!);
+    return { m, g: m.groups.find((x) => x.guard)! };
+  };
+  const found = (m: AreaMap) => mapIssues(m).map((i) => i.code);
+
+  it('tells a held tile nobody can walk, on its tile', () => {
+    const { m, g } = guarded();
+    const y = m.terrain.findIndex((row) => row.includes('#'));
+    const x = m.terrain[y]!.indexOf('#');
+    g.guard!.cells = [[x, y]];
+    expect(mapIssues(m)).toEqual([expect.objectContaining({ code: 'guardOffGround', subject: { kind: 'group', id: g.id }, x, y })]);
+  });
+
+  it('tells a guard of something that is not there, but not of an exit the released world leaves out', () => {
+    const { m, g } = guarded();
+    g.guard!.of = ['chest_gone'];
+    expect(found(m)).toEqual(['guardOfNothing']);
+    const hidden = structuredClone(MAP_LIST.find((x) => x.id === 'map_coast_cove')!);
+    expect(hidden.exits.some((e) => e.id === 'exit_n9_east')).toBe(false);
+    expect(hidden.groups.some((x) => x.guard?.of.includes('exit_n9_east'))).toBe(true);
+    expect(found(hidden)).toEqual([]);
+    m.groups.find((x) => x.guard)!.guard!.of = ['exit_n9_east'];
+    expect(found(m), 'the exit of another area').toEqual(['guardOfNothing']);
+  });
+
+  it('tells a guard that sleeps, hides or comes and goes; the editor says so in Vietnamese', () => {
+    for (const patch of [{ sleep: true }, { when: 'night' as const }, { disguise: true }]) {
+      const { m, g } = guarded();
+      Object.assign(g, patch);
+      expect(found(m)).toContain('guardAway');
+      const line = editor(m).find((i) => i.key.startsWith('guardAway'))!;
+      expect(line).toMatchObject({ level: 'error', ref: { kind: 'groups', id: g.id } });
+      expect(line.message).not.toContain(g.id);
+    }
+  });
+});
+
 describe('editor checks', () => {
   it('a fine area has no errors', () => {
     for (const m of MAP_LIST) expect(editor(structuredClone(m)).filter((i) => i.level === 'error')).toEqual([]);

@@ -1,8 +1,8 @@
-// Admin "Mô phỏng trận" (decision 037): a party of Guardian lines and classes at a level and a tier of gear walks a zone N times — every
-// group of its three areas, the springs, the guardians and the boss — through the game's own battle rules with the AI choosing. The
+// Admin "Mô phỏng trận" (decision 037): a party of Guardian lines and classes at a level and a tier of gear walks a zone N times — the
+// groups of its three areas while it is fit, the springs, the guardians and the boss — through the game's own battle rules with the AI choosing. The
 // page reads the win rate, how far the trips get, the battles' length, the skills used and the reactions. Nothing is saved; the numbers
 // are edited under "Nội dung game" (content/adventure/*.json) and tried here right after.
-import { simulateRuns, GEAR_TIERS, type GearTier, type SimResult } from '../../src/areas/adventure/logic/battleSim';
+import { FIT, simulateRuns, GEAR_TIERS, type GearTier, type SimResult } from '../../src/areas/adventure/logic/battleSim';
 import { CLASS_LIST, LINEAGE_LIST, MAPS, PREP_ITEMS, REACTIONS, SKILLS, ZONE_LIST, ZONES, type ClassId, type LineageId } from '../../src/areas/adventure/logic/config/content';
 import type { ItemId } from '../../src/core/config/ids';
 import { RARITY_VALUES } from '../../src/core/config/rarity';
@@ -62,7 +62,7 @@ function resultHtml(r: SimResult): string {
     <p>${Object.entries(r.reactions).map(([id, n]) => `${esc(REACTIONS[id]?.nameVi ?? id)}: ${n}`).join(' · ') || '—'}</p>`;
 }
 
-const run = () => resultHtml(simulateRuns({ zoneId: form.zoneId, level: form.level, team: form.team, gear: form.gear, prep: form.prep, samples: form.samples, seed: form.seed }));
+const run = () => resultHtml(simulateRuns({ zoneId: form.zoneId, level: form.level, team: form.team, gear: form.gear, prep: form.prep, samples: form.samples, seed: form.seed, fit: FIT }));
 
 export function renderAdventure(root: HTMLElement) {
   const options = <T extends string>(list: readonly { id: T; nameVi: string }[], cur: string, visual: (id: T) => Visual = () => ({})) => list.map((x) => optionHtml(x.id, x.nameVi, x.id === cur, visual(x.id))).join('');
@@ -84,7 +84,7 @@ export function renderAdventure(root: HTMLElement) {
         <label class="field"><span>Độ hiếm</span><select data-rarity="${i}" data-rich>${rarityOptions(m.rarity)}</select></label>
         <label class="field"><span>Tim (0–5)</span><input type="number" min="0" max="5" data-hearts="${i}" value="${m.hearts}" /></label></div>`)
     .join('')}</div>`;
-  root.innerHTML = `${pageIntro('Một đội đi trọn ba khu của một vùng nhiều lần bằng đúng luật đánh của game (đánh mọi nhóm, uống suối khi yếu, hạ kẻ canh khu rồi trùm); cùng seed cho cùng kết quả. Cây kỹ năng tự mở theo SP của cấp. Không lưu gì.')}
+  root.innerHTML = `${pageIntro(`Một đội đi trọn ba khu của một vùng nhiều lần bằng đúng luật đánh của game (đánh các nhóm khi đội còn từ ${FIT * 100}% máu, yếu hơn thì đi ngang qua, uống suối khi yếu, hạ kẻ canh khu rồi trùm); cùng seed cho cùng kết quả. Cây kỹ năng tự mở theo SP của cấp. Không lưu gì.`)}
     ${panel('Cấu hình chuyến đi', config, { icon: '⚙️', fold: true })}
     ${panel('Đội hình', team, { icon: '🛡️', fold: true })}
     ${panel('Kết quả mô phỏng', '<div data-result></div>', { icon: '📊', note: `${form.samples} chuyến · seed ${form.seed}` })}`;

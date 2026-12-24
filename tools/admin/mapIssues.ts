@@ -178,6 +178,12 @@ function issueMessage(map: AreaMap, i: MapIssue, name: string, other: string): s
       return `Lối đến từ ${other} đáp xuống ô bị chặn.`;
     case 'arrivalOnGroup':
       return `Lối đến từ ${other} đáp đúng ô của một nhóm quái.`;
+    case 'guardOffGround':
+      return `${name} đang canh một ô không đi được — đặt lại ô canh.`;
+    case 'guardOfNothing':
+      return `${name} đang canh một vật hoặc lối ra không còn trên map — chọn lại thứ được canh.`;
+    case 'guardAway':
+      return `${name} đang canh lối nên không được ngủ, đội lốt rương hay chỉ xuất hiện theo giờ / thời tiết.`;
   }
 }
 

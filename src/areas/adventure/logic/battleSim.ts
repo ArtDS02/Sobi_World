@@ -1,7 +1,8 @@
 // Simulation of whole trips on the game's own rules (the Admin "Mô phỏng trận", `npm run sim:adventure`, the balance bot): a party of
-// given lines and classes at a level and a tier of gear walks a zone N times — every group of its three areas in order, a spring when
-// it is hurt, the guardians, then the boss — with the AI choosing for both sides. Nothing is saved. Pure, seeded: the same input always
-// gives the same rates, so a balance edit shows its effect.
+// given lines and classes at a level and a tier of gear walks a zone N times — every group of its three areas in order, or past the
+// groups that hold no way while it is not fit (`fit`, decision 091), a spring when it is hurt, the guardians, then the boss — with the
+// AI choosing for both sides. Nothing is saved. Pure, seeded: the same input always gives the same rates, so a balance edit shows its
+// effect.
 import { hashSeed, mulberry32 } from '../../../core/rng';
 import { act, actionFor, startBattle } from '../../../systems/combat';
 import { deriveStats } from '../../../systems/combat/stats';
@@ -10,7 +11,7 @@ import { loadoutBonus, loadoutMods, type Loadout } from '../../../systems/equipm
 import { AB, CLASSES, COMBAT_CONTEXT, EQUIPMENT_DEFS, LINEAGES, MAPS, SKILLS, STAT_RULES, TREES, ZONES, type ClassId, type Identity, type LineageId } from './config/content';
 import { enemyInits, pickGroup } from './encounter';
 import { allyInit, rarityMultiplier, uniqueSkills, withPrep } from './fighters';
-import { foeOrder, optionalFoe, withClass } from './foes';
+import { foeOrder, isGuardian, optionalFoe, withClass } from './foes';
 import type { Fighter, RunMember } from './state';
 import { classLoadout, nodeLevel, stepCost, whyNotStep } from './tree';
 import { trialProgress } from './trialProgress';
@@ -25,6 +26,9 @@ export const GEAR: Record<GearTier, Loadout> = {
   rare: { weapon: 'item_equip_flame_blade', armor: 'item_equip_moss_plate', charm: 'item_equip_sun_amulet' },
   epic: { weapon: 'item_equip_rune_blade', armor: 'item_equip_golem_plate', charm: 'item_equip_rune_charm' },
 };
+
+/** A sensible party under this share of its health walks past a fight nobody makes it take. */
+export const FIT = 0.7;
 
 export interface SimMember {
   lineage: LineageId;
@@ -42,6 +46,8 @@ export interface SimInput {
   prep?: readonly string[];
   samples: number;
   seed: number;
+  /** Fight a group other than a guardian only with this share of its health left (FIT = a sensible player); absent = every group. */
+  fit?: number;
 }
 
 export interface SimResult {
@@ -159,6 +165,7 @@ export function simulateRuns(input: SimInput): SimResult {
             m.mp = Math.min(m.stats.mp, m.mp + Math.round(m.stats.mp * AB.explore.springPct));
           }
         }
+        if (input.fit !== undefined && !isGuardian(g) && team.reduce((n, m) => n + m.hp, 0) / team.reduce((n, m) => n + m.stats.hp, 0) < input.fit) continue;
         const ids = pickGroup(rng, g.pool);
         const start = startBattle(Math.floor(rng.next() * 2 ** 31), [...team.map((m) => allyInit(m)), ...withClass(enemyInits(ids), g)], COMBAT_CONTEXT);
         let end: BattleState = start.state;

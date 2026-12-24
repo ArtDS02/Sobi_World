@@ -33,7 +33,10 @@ describe('Deep Forest layout', () => {
 
   it('reaches everything on the open ground with every gate shut, except the two locked chests', () => {
     const shut = reachableTiles(m, m.spawn);
-    expect(m.groups).toHaveLength(12);
+    // Decision 103: five creatures more; those not on guard stand where the painting was approved with them.
+    expect(m.groups).toHaveLength(17);
+    const stood = 'g_f2_a@14,23 g_f2_b@19,13 g_f2_d@34,23 g_f2_f@49,10 g_f2_g@19,6 g_f2_h@57,20 g_f2_i@26,29 g_f2_sleep@44,25';
+    expect(m.groups.filter((g) => !g.guard && stood.includes(`${g.id}@`)).map((g) => `${g.id}@${g.x},${g.y}`).join(' ')).toBe(stood);
     expect(m.groups.filter((g) => !shut.has(index(g.x, g.y))).map((g) => g.id)).toEqual([]);
     const locked: string[] = Object.values(LOCKS);
     const open = thingsOf(m).filter((t) => t.kind !== 'gate' && !locked.includes(t.id));

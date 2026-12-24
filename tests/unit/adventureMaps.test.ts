@@ -11,7 +11,7 @@ import { T0, adventureWorld, ctxAt, keys, ok, squad, standBy, strong } from './a
 import { mapGraphProblems } from '../../src/areas/adventure/logic/mapGraph';
 import { settleWalker } from '../../src/areas/adventure/logic/simulate';
 import { blockedTiles, groupDistance, groupPosition, mapProblems, reachableTiles, thingsOf, tileCenter, walkableOf, WALK_TILES } from '../../src/areas/adventure/logic/maps';
-import { groupReach, inTouch } from '../../src/areas/adventure/logic/touch';
+import { groupReach, inReach, inTouch } from '../../src/areas/adventure/logic/touch';
 
 /** The things and other groups of an area that cannot be walked up to while going round the zone `inside` of group `g`. */
 function cutOff(map: AreaMap, g: { id: string }, inside: (p: { x: number; y: number }) => boolean): string[] {
@@ -92,12 +92,14 @@ describe('exploration areas (§3.10)', () => {
     for (const { map, g, art } of big) {
       const at = groupPosition(map, g);
       const reach = groupReach(map, g, art);
+      // The oval alone (a guard is also met along the tiles it holds, decision 103: adventureGuards.test.ts).
+      const oval = (p: { x: number; y: number }) => inReach(at, reach, p, false);
       expect(inTouch(map, g, art, { x: at.x + reach.x - 1, y: at.y }, false), g.id).toBe(true);
-      expect(inTouch(map, g, art, { x: at.x, y: at.y + reach.y + 1 }, false), g.id).toBe(false);
+      expect(oval({ x: at.x, y: at.y + reach.y + 1 }), g.id).toBe(false);
       // Every way of arriving stands outside it, and so does everything one walks up to that a plain touch left free.
       const arrivals = MAP_LIST.flatMap((m) => m.exits.filter((e) => e.to === map.id).map((e) => ({ x: e.arriveX, y: e.arriveY })));
-      for (const p of [map.spawn, ...(map.spawns ?? []), ...arrivals]) expect(inTouch(map, g, art, tileCenter(map, p.x, p.y), false), `${g.id} ${p.x},${p.y}`).toBe(false);
-      const free = cutOff(map, g, (p) => inTouch(map, g, art, p, false));
+      for (const p of [map.spawn, ...(map.spawns ?? []), ...arrivals]) expect(oval(tileCenter(map, p.x, p.y)), `${g.id} ${p.x},${p.y}`).toBe(false);
+      const free = cutOff(map, g, oval);
       const plain = cutOff(map, g, (p) => Math.hypot(p.x - at.x, p.y - at.y) < AB.explore.touch);
       expect(free.filter((id) => !plain.includes(id)), g.id).toEqual([]);
     }

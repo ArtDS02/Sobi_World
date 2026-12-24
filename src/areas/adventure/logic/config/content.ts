@@ -269,7 +269,8 @@ export function contentProblems(): string[] {
     // One guardian per area (decision 045): an elite or the boss, never both.
     if (m.groups.filter((g) => g.kind === 'elite' || g.kind === 'boss').length > 1) problems.push(`${m.id}: more than one guardian (elite / boss)`);
     for (const g of m.groups) {
-      if (g.when && g.kind !== 'special') problems.push(`${m.id} group ${g.id}: only a special group waits for rain or night`);
+      // A normal group may wait for night too (decision 103: the surplus of a crowded area).
+      if (g.when && g.kind !== 'special' && g.kind !== 'normal') problems.push(`${m.id} group ${g.id}: only a special or a normal group waits for rain or night`);
       if (g.element2 && g.kind !== 'mutant' && g.kind !== 'special') problems.push(`${m.id} group ${g.id}: only a mutant or a special group grows an element`);
     }
   }

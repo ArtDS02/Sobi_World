@@ -9,6 +9,7 @@ import { inputVector, type Walkable } from '../../../systems/character';
 import type { ControlInput } from '../../../ui/world/controlInput';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
 import { AB, MAPS, type AreaMap } from '../logic/config/content';
+import { guardCells } from '../logic/guards';
 import { distanceToThing, thingsOf, walkableOf } from '../logic/maps';
 import { BATTLE_SCENE_KEY } from './battle/BattleScene';
 
@@ -173,10 +174,10 @@ export class AdventureScene extends Phaser.Scene {
   }
 
   private ground(s: AdventureSceneState, map: AreaMap): Walkable {
-    // A teleport gate still locked behind its guardian blocks the way like a wall.
     const shut = map.exits.filter((e) => !s.exits.find((x) => x.id === e.id)?.open);
-    const gates = `${s.openedGates.join(',')}|${shut.map((e) => e.id).join(',')}`;
-    if (!this.walk || this.walk.gates !== gates) this.walk = { gates, ground: walkableOf(map, new Set(s.openedGates), shut) };
+    const guards = guardCells(map, s.groups, this.walker.position); // Blocks like a locked exit (decision 103).
+    const gates = `${s.openedGates.join(',')}|${shut.map((e) => e.id).join(',')}|${guards.map((c) => `${c.x}.${c.y}`).join(',')}`;
+    if (!this.walk || this.walk.gates !== gates) this.walk = { gates, ground: walkableOf(map, new Set(s.openedGates), [...shut, ...guards]) };
     return this.walk.ground;
   }
 
@@ -190,8 +191,7 @@ export class AdventureScene extends Phaser.Scene {
       const zoom = fitZoom(this.scale);
       const w = this.scale.width / zoom;
       const h = this.scale.height / zoom;
-      const view = { w, h, x: ADVENTURE_DESIGN.width / 2 - w / 2, y: ADVENTURE_DESIGN.height / 2 - h / 2 };
-      this.ambient.update(s?.mode === 'battle' ? styleOfBackdrop(s.backdrop) : null, delta, this.deps.reduceMotion(), view);
+      this.ambient.update(s?.mode === 'battle' ? styleOfBackdrop(s.backdrop) : null, delta, this.deps.reduceMotion(), { w, h, x: ADVENTURE_DESIGN.width / 2 - w / 2, y: ADVENTURE_DESIGN.height / 2 - h / 2 });
       return;
     }
     this.ambient.update(null, delta, true, { x: 0, y: 0, w: 0, h: 0 });

@@ -172,11 +172,16 @@ export function copyMap(src: AreaMap, a: { id: string; nameVi: string; zoneId?: 
     return id;
   };
   const gateIds = new Map<string, string>();
+  const chestIds = new Map<string, string>();
   map.id = a.id;
   map.nameVi = a.nameVi;
   map.zoneId = a.zoneId ?? src.zoneId;
   map.exits = [];
-  map.chests = map.chests.map((r) => ({ ...r, id: fresh('chest') }));
+  map.chests = map.chests.map((r) => {
+    const id = fresh('chest');
+    chestIds.set(r.id, id);
+    return { ...r, id };
+  });
   map.nodes = map.nodes.map((r) => ({ ...r, id: fresh(r.kind) }));
   map.gates = map.gates.map((r) => {
     const id = fresh('gate');
@@ -188,7 +193,11 @@ export function copyMap(src: AreaMap, a: { id: string; nameVi: string; zoneId?: 
   map.springs = map.springs.map((r) => ({ ...r, id: fresh('spring') }));
   map.npcs = map.npcs.map((r) => ({ ...r, id: fresh('npc') }));
   map.lore = map.lore.map((r) => ({ ...r, id: fresh('lore') }));
-  map.groups = map.groups.map((r) => ({ ...r, id: fresh('g') }));
+  // A guard keeps the copied chest; one that only kept a way out has nothing left to keep (the copy has no exits).
+  map.groups = map.groups.map(({ guard, ...r }) => {
+    const of = guard?.of.flatMap((id) => chestIds.get(id) ?? []) ?? [];
+    return { ...r, id: fresh('g'), ...(guard && of.length ? { guard: { ...guard, of } } : {}) };
+  });
   if (map.shrine) map.shrine = { ...map.shrine, id: fresh('shrine') };
   return map;
 }

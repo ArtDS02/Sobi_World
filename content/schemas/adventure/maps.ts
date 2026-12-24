@@ -70,6 +70,13 @@ export const groupSchema = z.strictObject({
   disguise: z.enum(['chest']).optional(),
   /** The widest a big group's touch may reach to each side, tiles: set where its full zone would cut off a thing or a way (decision 090). */
   reach: z.number().min(0.85).max(6).optional(),
+  /**
+   * It holds a way (decision 103): the party cannot cross `cells` ([x, y] tiles, across the whole way) until it is beaten. `of` = the
+   * chests or exits behind it. Never a group that shows only on some days, nor one that sleeps.
+   */
+  guard: z.strictObject({ cells: z.array(z.tuple([z.number().int().min(0), z.number().int().min(0)])).min(1), of: z.array(z.string()).min(1) }).optional(),
+  /** Which way its picture looks on the layered 2D map (decision 103); every picture is drawn looking right, the default. */
+  face: z.enum(['left', 'right']).optional(),
   /** The second element a mutant or a special grows (absent = the class table's pick for its first element). */
   element2: element.optional(),
   pool: z.array(z.strictObject({ weight: posInt, enemies: z.array(z.string().regex(/^enemy_[a-z0-9_]+$/)).min(1).max(4) })).min(1),
@@ -125,7 +132,7 @@ export const mapSchema = z.strictObject({
   props: z.array(z.strictObject({ prop: id('prop_adv'), ...cell })),
   groups: z.array(groupSchema),
   /** Treasure chests; `type` (decision 045): wood (common), silver (behind a guardian), gold (after a subboss), hidden (under a cover). */
-  chests: z.array(z.strictObject({ id: id('chest'), ...cell, table: z.string(), type: z.enum(CHEST_TYPES).optional() })),
+  chests: z.array(z.strictObject({ id: id('chest'), ...cell, table: z.string(), type: z.enum(CHEST_TYPES).optional(), face: z.enum(['left', 'right']).optional() })),
   nodes: z.array(z.strictObject({ id: z.string().regex(/^(herb|ore)_[a-z0-9_]+$/), ...cell, kind: z.enum(['herb', 'ore']), table: z.string() })),
   /** Element gates; `look: 'crack'` = a false wall (decision 045): it looks like the wall around it, with a crack, until opened. */
   gates: z.array(z.strictObject({ id: id('gate'), ...cell, w: posInt, h: posInt, element, look: z.enum(GATE_LOOKS).optional() })),

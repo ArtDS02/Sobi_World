@@ -48,6 +48,7 @@ describe('map builder model', () => {
     for (const id of M.thingIds([copy])) expect(taken.has(id)).toBe(false);
     for (const p of copy.puzzles) expect(copy.gates.some((g) => g.id === p.gate)).toBe(true);
     expect(mapProblems(copy)).toEqual([]);
+    for (const g of copy.groups) for (const id of g.guard?.of ?? []) expect(copy.chests.some((c) => c.id === id)).toBe(true);
     expect(src.id).not.toBe(copy.id); // the source is untouched
     expect(MAPS[src.id]!.exits.length).toBeGreaterThan(0);
   });

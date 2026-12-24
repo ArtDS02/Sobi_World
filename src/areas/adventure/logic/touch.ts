@@ -3,12 +3,15 @@
 import type { Vec } from '../../../systems/character';
 import { AB, type AreaMap, type MapGroup } from './config/content';
 import { mapDrawing } from './foeSizes';
+import { guardDistance } from './guards';
 import { groupPosition } from './maps';
 
 /** The deepest a big creature's touch goes up and down the map, in tiles: its picture stands upright, so it is wide but not deep. */
 const WIDE_DEPTH_TILES = 1.5;
 /** How far to each side a big creature is touched, as a share of its drawn width. */
 const WIDE_SHARE = 0.45;
+/** A guard is met from the edge of the tiles it holds, px. */
+export const GUARD_TOUCH = 26;
 /** The ranks big enough that the party would walk into the picture. */
 const BIG: readonly MapGroup['kind'][] = ['subboss', 'boss', 'special'];
 
@@ -26,7 +29,7 @@ export function groupReach(map: AreaMap, g: Pick<MapGroup, 'kind' | 'disguise' |
 
 /** Is `p` close enough to touch the group: inside the oval of its reach (smaller while it sleeps), widened by `slack` px. */
 export function inTouch(map: AreaMap, g: MapGroup, art: string, p: Vec, asleep: boolean, slack = 0): boolean {
-  return inReach(groupPosition(map, g), groupReach(map, g, art), p, asleep, slack);
+  return inReach(groupPosition(map, g), groupReach(map, g, art), p, asleep, slack) || guardDistance(map, g, p) < GUARD_TOUCH + slack;
 }
 
 /** Shared with the scene, which can keep the static centres and radii. */
