@@ -12713,7 +12713,7 @@
       ],
       "nodes": [
         { "id": "herb_t2_a", "x": 6, "y": 7, "kind": "herb", "table": "herbs" },
-        { "id": "ore_t2_b", "x": 61, "y": 23, "kind": "ore", "table": "ore_vein" }
+        { "id": "ore_t2_b", "x": 62, "y": 25, "kind": "ore", "table": "ore_vein" }
       ],
       "gates": [{ "id": "gate_t2_earth", "x": 3, "y": 23, "w": 5, "h": 1, "element": "EARTH" }],
       "covers": [{ "id": "cover_t2_a", "x": 8, "y": 26, "w": 8, "h": 6, "look": "canopy" }],
