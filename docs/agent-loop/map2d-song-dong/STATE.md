@@ -73,6 +73,8 @@ Ngưỡng: > 7,5, TC2 ≥ 1,5 (design.md)   Pilot: coast_beach, mountain_peak, s
 
 - 21:48 Chủ dự án cho nới địa hình: hết 6 chỗ che nhau (foeHidden cao nhất 17 %), bỏ danh sách ngoại lệ trong adventureCrowd. Kiểm tra đủ xanh. Đang làm: — (VIỆC XONG)
 
+- 00:41 (25/12) Góp ý mới của chủ dự án (decision 105): bố cục trước, cảnh rõ, bỏ vệt gió, thêm sét, chỉ hiện tên quái, đội thú trên mặt đất; soát 129 cổng / lối ra. Kiểm tra đủ xanh. Đang làm: — (VIỆC XONG, chờ duyệt)
+
 Đỏ sẵn (baseline): rỗng (lượt trước: 2930 test xanh)
 Chờ chủ dự án: — (đi ngủ 13:09, cho tự quyết mọi thắc mắc)
 Danh sách báo cuối (chưa đạt / tự quyết): số trận bằng nhau thì dễ hơn ở Di Tích (+12–18 điểm %); thưởng đội yếu Biển L16 +20–33 %, nature Di Tích +11–13 %; bot kinh tế chưa đổi chính sách; 24 rương dời (xa nhất 11 bước, storm_isles s2_hidden); 4 lối có 3 con canh; 8 rương gốc nằm trên ô tranh vẽ nước/vách giữ nguyên

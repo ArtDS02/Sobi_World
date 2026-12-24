@@ -18,6 +18,15 @@
 
 ## Nhật ký
 
+### 2026-12-25 — Map 2D: bố cục bản trước, cảnh vật rõ, đội thú đi trên mặt đất (decision 105)
+- ✅ 30 map ở Núi, Tàn Tích, Bờ Biển, Thành Đèn Tắt, Thung Lũng Không Ngủ, Đỉnh Giông Trời trở về bố cục trước decision 103; Rừng và Mai Rùa ghim bố cục đang có (`scripts/art/map2d/layouts/`). Cảnh vật cả 41 map bỏ sương phủ, đủ màu và tương phản.
+- ✅ Bỏ vệt gió, cát; thêm bóng mây trôi, sét phân nhánh ở Đỉnh Giông Trời. Quái chỉ hiện tên, hiện dần.
+- ✅ Nhân vật không nghiêng khi đi; đội thú chạm đất, nhún nhẹ, chỉ đứng trên ô đi được (`partyGround.ts`: 41/41 map).
+- ✅ Soát 33 cổng, 96 lối ra lúc khóa và mở (`gateLook.ts`): sửa quầng đèn bị cắt cạnh ở khu Núi, đá che cột đèn ở Đèo Núi.
+- ✅ Công cụ chép gói map không còn bỏ dở khi Git đang đọc file (`repack.py`).
+- ⚠️ Chưa đo trên card đồ họa tích hợp và bản cài Electron. Lối nam Rừng Sâu lúc mở có khúc gỗ rỗng trong lối, giữ nguyên vì map đã duyệt.
+- 👉 Chờ chủ dự án duyệt trang `art_inbox/agent-loop/map2d-song-dong/duyet/trang-duyet.html`.
+
 ### 2026-12-24 — Soát 126 vật bản đồ 2D "chưa đạt", sửa bằng code
 - ✅ Đo lại đúng cỡ, nền và màu mà map đang dùng: phần lệch ô và lệch tông trong hồ sơ đã được bộ ghép xử lý, không ảnh nào phải vẽ lại để chơi được.
 - ✅ Sửa 5 ảnh trong `dot-codex-20261219-08/xuat/kho` (bản cũ ở `kho-truoc-sua-20261224`), đưa vào gói 6 map: cổng sét dài Tổ Mây còn hai trụ (mô tả cũ ghi ba, trụ giữa chắn lối lúc mở); chắn mai, chắn bến không nhảy trụ khi mở; miếu lá dịu hơn.

@@ -231,6 +231,23 @@ ba), nếu không quái chìm. Mỗi vùng có bộ hiệu ứng riêng.
 - **Trùm không kéo ra góc để canh lối**: hình bị mép map cắt. Trùm ở chỗ xứng tầm, lối ra đã có khóa "hạ Trùm".
 - **Ngách sau cổng phải sâu ≥ 3 ô**: ngách 1 ô thì rương luôn đè lên cổng (Tim Rừng, Mỏ Núi).
 
+### 2026-12-24 · Chủ dự án soát lại 41 map sau vòng sửa (decision 105)
+- **Sửa sáng tối làm mờ cảnh vật.** Lớp sương xa, giảm tương phản và giảm màu cho hàng sau làm cây, đá, tường nhạt và xám. Map nhỏ, không
+  cần sương xa: hàng sau chỉ tối đi 7 %, mọi hàng giữ đủ màu và tương phản. Sửa xong phải so bản trước / sau cạnh nhau bằng mắt **và** bằng
+  số (`U8/so.py`: độ đậm màu, tương phản, chi tiết không được thấp hơn bản trước).
+- **Game nhích ảnh ở mép map vào 40 px** (`SIDE_ROOM` trong `objectState.ts`). Công cụ phải chừa chỗ ở vị trí game vẽ (`as_drawn` trong
+  `follow_mock.py`), không phải vị trí gốc: đá đã che cột đèn lối tây Đèo Núi. Quầng sáng chạm mép map phải mờ dần (`_off_sides` trong
+  `objects.py`), nếu không sẽ lộ một cạnh cắt thẳng.
+- **Soát cổng, lối ra ở cả hai trạng thái** bằng `scripts/maps/gateLook.ts`; soát đội thú đứng đúng ô đi được bằng `scripts/maps/partyGround.ts`.
+- **Bố cục đã được khen thì không rải lại.** Nới khoảng cách rải để "đỡ dày" làm Núi và Bờ Biển trống, đá rời rạc. Bố cục được giữ ở
+  `scripts/art/map2d/layouts/<map>.json` (`keep_layout.py`); bộ ghép đặt lại đúng chỗ cũ, chỉ bỏ món chạm quái, rương, cổng.
+- **Gió vẽ thành vệt cát nhìn giả.** Gió chỉ nên kể gián tiếp: bóng mây trôi, lá, đốm bụi sáng thưa. Không vẽ vệt gió, hạt cát bay.
+- **Khu Giông Tố phải có tia sét thật** đánh từ trời xuống mây, khoảng 3 giây một lần, tránh chỗ đội đứng; chớp trong mây thôi thì không ai thấy.
+- **Ảnh heo có 18 % khoảng trống dưới móng.** Neo ở mép dưới ảnh làm đội thú lơ lửng. Neo ở móng (`FOLLOWER_FOOT`), bóng nằm ngay dưới móng.
+- **Đội thú phải đứng trên đất đi được cả lúc vừa vào map.** Hàng ban đầu từng là một đường thẳng cố định nên thú đứng trên dung nham.
+  Giờ hàng được dò trên ô đi được (`logic/partyTrail.ts`), và thú né mép cầu, mép vực.
+- **Nhân vật không nghiêng qua lại khi đi.** Chỉ nhún 2–3 px. Thẻ trên đầu quái chỉ ghi tên, hiện dần.
+
 ## 6b. Dựng thử trong game
 - Trang thử `tools/map2d/` (`/tools/map2d/trial.html`, chỉ dev): thử gói map trước khi đụng map thật, content hay save.
 - Nướng sẵn vào ảnh: tông, khối sáng tối (sau khi lật), lớp chỉnh chung, bóng cố định vào nền. Để riêng: tha hóa, bóng
