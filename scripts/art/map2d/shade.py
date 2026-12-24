@@ -5,12 +5,12 @@ placed (after mirroring), or the sun flips with it. Pillow only.
 
 from functools import lru_cache
 
-from PIL import Image, ImageChops, ImageDraw, ImageEnhance, ImageFilter, ImageStat
+from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageStat
 
 import lights
 import shadows
 
-KEPT = 0.46  # least share of its own brightness any spot of a piece keeps
+KEPT = 0.62  # least share of its own brightness any spot of a piece keeps
 MODEL = {"beast": 0.0, "friend": 0.5, "marker": 0.8}  # share of the region's modelling; every other recipe takes it whole
 
 
@@ -140,7 +140,7 @@ def modelled(img, cfg, share=1.0):
     for _ in range(5):
         now = Image.composite(away, rgb, dark.point(lambda v, k=k: min(180, round(v * k * cfg["side"]))))
         now = Image.composite(sunny, now, lit.point(lambda v, k=k: min(215, round(v * k * cfg["lit"]))))
-        out = ImageEnhance.Color(now).enhance(0.94).convert("RGBA")  # both curves enrich the colour: taken back
+        out = now.convert("RGBA")
         out.putalpha(alpha)
         if contrast_of(out) >= cfg["halves"] * share or k > 2.2:
             break

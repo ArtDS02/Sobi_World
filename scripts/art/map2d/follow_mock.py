@@ -27,6 +27,7 @@ from PIL import Image
 
 import creature
 import light
+import lights
 import mock_guide
 import mock_region
 import objects
@@ -34,6 +35,7 @@ import profiles
 
 HERE = Path(__file__).resolve().parent
 T, Q = 80, 4  # source px per tile, samples per tile
+SIDE = 1.0  # tiles: SIDE_ROOM of the game
 COVER_SHADE = {"offset": [7, 10], "blur": 8, "strength": 95, "rgb": [22, 18, 34]}
 
 
@@ -141,9 +143,23 @@ class Follower:
         for oid, (x, y, w, h) in boxes.items():
             use = block["use"].get(oid)
             if isinstance(use, str):  # a dict is a piece of the scene: it guards its own place
-                shown += [self.box(self.piece(p["file"], x + w / 2 + p.get("dx", 0), y + h + p.get("dy", 0), p["tiles"], 2, ""))
-                          for parts in block["looks"][use]["states"].values() for p in parts]
+                for parts in block["looks"][use]["states"].values():
+                    shown += self.as_drawn([(p["file"], self.box(self.piece(p["file"], x + w / 2 + p.get("dx", 0), y + h + p.get("dy", 0), p["tiles"], 2, ""))) for p in parts])
         return shown
+
+    def as_drawn(self, parts):
+        """The boxes of an object's parts where the game draws them: a picture nearer than SIDE_ROOM to a side of the map is moved
+        in (objectLeft in objectState.ts), and a lamp's picture reaches as far as its pool of light."""
+        wide = self.map["cols"]
+        left = min(0 if lights.rule_of(f) else max(0, b[0]) for f, b in parts)
+        right = max(wide if lights.rule_of(f) else min(wide, b[2]) for f, b in parts)
+        if min(b[0] for _, b in parts) < SIDE:
+            by = max(0, SIDE - left)
+        elif max(b[2] for _, b in parts) > wide - SIDE:
+            by = min(0, wide - SIDE - right)
+        else:
+            by = 0
+        return [(b[0] + by, b[1], b[2] + by, b[3]) for _, b in parts]
 
     # --- nothing may hide a creature ---
 
@@ -322,6 +338,7 @@ class Follower:
             xs = range(max(0, int(b[0] * Q)), min(cols, math.ceil(b[2] * Q)))
             return sum((y, x) in where for y in ys for x in xs) / max(1, len(ys) * len(xs))
 
+        held = self.lay_kept(keep, taken)
         for step, rule in enumerate(self.mock["fill"]):
             on = rule.get("on", "blocked")
             ground = {"blocked": lambda p: p not in way and p not in water, "way": lambda p: p in way and p not in water and p not in road,
@@ -330,7 +347,7 @@ class Follower:
             lo, hi = rule["reach"]
             order = [p for p in spots if ground(p) and lo <= reach[p[0]][p[1]] <= hi]
             self.rng.shuffle(order)
-            made = 0
+            made = held.get(step, 0)
             for y, x in order:
                 if made >= rule.get("most", 10**6):
                     break
@@ -338,7 +355,7 @@ class Follower:
                 if any((fx - a) ** 2 + ((fy - b) * 1.35) ** 2 < max(min(gap, 1.2), rule["gap"]) ** 2 for a, b, gap in taken):
                     continue
                 file, wide, _, *crown = self.rng.choices(rule["pick"], [p[2] for p in rule["pick"]])[0]
-                k, flip, group = self.rng.choice(rule.get("vary", [0.86, 1, 1.12])), self.rng.random() < 0.5, f"moc{step}-{made}"
+                k, flip, group = self.rng.choice(rule.get("vary", [0.86, 1, 1.12])), self.rng.random() < 0.5, f"moc{step}-{'n' if held else ''}{made}"
                 layer = rule.get("layer", 2)
                 parts = [self.piece(file, fx, fy, wide * k, layer, group, flip, them=True)]
                 if crown:
@@ -355,6 +372,29 @@ class Follower:
                 self.pieces += parts
                 made += 1
             print(f"  fill {step}: {made}")
+
+    def lay_kept(self, keep, taken):
+        """The growth of an approved layout (layouts/<map>.json, keep_layout.py) laid down again as it was, but for what now
+        touches an object or a creature. Answers how many clumps of each fill rule are there; the rules then only fill holes."""
+        path = self.path.parent.parent / "layouts" / self.path.name
+        if not path.exists():
+            return {}
+        groups, held = {}, {}
+        for file, rows in profiles.read_json(path, "layout").items():
+            for x, y, w, h, ax, ay, layer, flip, name in rows:
+                groups.setdefault(name, []).append({"file": file, "chan": [x, y], "lop": layer, "co_px": [w, h], "neo_px": [ax, ay], "lat": bool(flip), "nhom": name, "them": True})
+        left = 0
+        for name, parts in groups.items():
+            shown = [self.box(p) for p in parts]
+            if any(min(b[2], r[2]) - max(b[0], r[0]) > 0.15 and min(b[3], r[3]) - max(b[1], r[1]) > 0.15 for b in shown for r in keep):
+                left += 1
+                continue
+            step = int(name[3:].split("-")[0])
+            held[step] = held.get(step, 0) + 1
+            taken.append((parts[0]["chan"][0] / T, parts[0]["chan"][1] / T, self.mock["fill"][step]["gap"]))
+            self.pieces += parts
+        print(f"  kept layout: {len(groups) - left} clumps, {left} in the way")
+        return held
 
     def follow_groups(self):
         """The creatures and their walk checks follow maps.json: groups that were added, moved or changed."""

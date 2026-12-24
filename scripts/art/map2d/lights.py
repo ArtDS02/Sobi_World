@@ -257,7 +257,7 @@ def glows(sources):
 
 # --- depth ---
 
-ROWS = ((0.0, 1.0), (0.4, 0.0), (1.0, 0.0))  # (far, near) of the three rows, front to back
+ROWS = ((0.0, 1.0), (0.3, 0.4), (1.0, 0.0))  # (far, near) of the three rows, front to back
 BUILT = ("lan_can", "__cau_", "__coc_", "rao_", "hang_rao")  # rails and posts frame a crossing: always in front
 
 
@@ -291,18 +291,9 @@ def rows(scene, entries):
     return out
 
 
-def opened(img, toe=80, power=0.7):
-    """The darkest tones lifted along a curve that keeps their order, so the shaded side of a dark piece still shows its grain."""
-    curve = [min(255, max(v, round(toe * (v / toe) ** power))) if v < toe else v for v in range(256)]
-    out = img.convert("RGB").point(curve * 3).convert("RGBA")
-    out.putalpha(img.getchannel("A"))
-    return out
-
-
 def depth(scene, img, row):
-    """Back rows paler and calmer, the front row firm: contrast is turned around the piece's own mean, so a dark piece
-    gets no greyer than its row asks for."""
-    img = opened(img)
+    """The front row firmer, the back row a shade darker; every row keeps its full colour and contrast. (A haze over the back
+    rows was tried: on a map this small it only made the scenery look washed out.) Contrast is turned round the piece's own mean."""
     spec = scene.cfg["depth"]
     far, near = ROWS[row][0] * spec["far"], ROWS[row][1] * spec["near"]
     if not far and not near:
@@ -312,16 +303,9 @@ def depth(scene, img, row):
     solid = alpha.point(lambda v: 255 if v > 110 else 0)
     if not solid.getbbox():
         return img
-    mean = ImageStat.Stat(rgb.convert("L"), solid).mean[0]
-    by = 1 - 0.17 * far + 0.09 * near
-    pivot = mean * (1 if far else 1.06)
-    rgb = rgb.point([max(0, min(255, round(pivot + (v - pivot) * by))) for v in range(256)] * 3)
-    rgb = ImageEnhance.Color(rgb).enhance(1 - 0.07 * far)
-    if far:  # the haze keeps half of the piece's own colour, or a wood turns into grey ghosts
-        own = ImageStat.Stat(rgb, solid).mean
-        haze = tuple(round((a * 1.25 + b) / 2) for a, b in zip(own, spec["haze"]))
-        rgb = Image.blend(rgb, Image.new("RGB", rgb.size, haze), spec["mist"] * far)
-    out = rgb.convert("RGBA")
+    pivot = ImageStat.Stat(rgb.convert("L"), solid).mean[0] * 1.02
+    by, dim = 1 + 0.08 * near, 1 - 0.07 * far
+    out = rgb.point([max(0, min(255, round((pivot + (v - pivot) * by) * dim))) for v in range(256)] * 3).convert("RGBA")
     out.putalpha(alpha)
     return out
 

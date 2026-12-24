@@ -38,6 +38,7 @@ STATES = {"chest": ["closed", "open"], "gate": ["closed", "open"], "exit": ["loc
           "shrine": ["default"], "prop": ["default"]}
 LISTS = (("chests", "chest"), ("nodes", "node"), ("gates", "gate"), ("puzzles", "puzzle"), ("springs", "spring"),
          ("npcs", "npc"), ("lore", "lore"))
+EDGE_PX = 64  # over how many px a pool of light ends at the side of the map
 
 
 def content_map(map_id):
@@ -275,13 +276,21 @@ def picture(scene, parts, strength, face=None, pooled=True):
     return canvas.crop(box), shade_mask.crop(box), glow and glow.crop(box), (-left - box[0], -top - box[1])
 
 
+def _off_sides(size, x, width):
+    """255 inside the frame, falling to 0 at its left and right edges: the game moves a picture in from there (SIDE_ROOM in
+    objectState.ts), and a pool of light cut off straight would show its cut."""
+    ramp = Image.new("L", (size[0], 1))
+    ramp.putdata([round(255 * max(0.0, min(1.0, min(x + i, width - 1 - x - i) / EDGE_PX))) for i in range(size[0])])
+    return ramp.resize(size)
+
+
 def on_ground(scene, img, mask, glow, ground, x, y):
     """The finished picture of an object whose top left corner is at (x, y): under it the finished ground itself, lit by
     its glow and times the region's tint where the shade lies, so it looks as if multiplied in."""
     under = ground.crop((x, y, x + img.width, y + img.height))
     out = Image.new("RGBA", img.size)
     if glow:
-        bright = glow.convert("L").point(lambda v: min(255, v * 5))
+        bright = ImageChops.multiply(glow.convert("L").point(lambda v: min(255, v * 5)), _off_sides(img.size, x, ground.width))
         lit = lights.lamplit(under, glow).convert("RGBA")
         lit.putalpha(bright)
         out = lit

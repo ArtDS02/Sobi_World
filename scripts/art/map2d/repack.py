@@ -12,6 +12,7 @@ import contextlib
 import io
 import json
 import sys
+import time
 from pathlib import Path
 
 from PIL import Image, ImageChops, ImageFilter
@@ -104,12 +105,35 @@ def released(name, pack):
     return {**pack, "objects": kept, "files": {k: v for k, v in pack["files"].items() if k not in lost}}
 
 
+def swap_in(path, write):
+    """`write(temp)` makes the new file beside `path`, then it takes its place. Windows refuses while another program (Git) reads the old
+    one, so it is tried again: a pack must never stay half copied."""
+    fresh = path.with_name(f"~{path.name}")
+    write(fresh)
+    for wait in (0.1, 0.3, 1, 2, 4, 8, 16, None):
+        try:
+            fresh.replace(path)
+            return
+        except OSError:
+            if wait is None:
+                raise
+            time.sleep(wait)
+
+
+def picture_in(img, path, **how):
+    swap_in(path, lambda p: img.save(p, "WEBP", **how))
+
+
+def text_in(text, path):
+    swap_in(path, lambda p: p.write_text(text, encoding="utf-8", newline="\n"))
+
+
 def sync_chests(name, web):
     """The review page keeps its own copy of the map: its chests follow maps.json."""
     chests = objects.content_map(name)["chests"]
     for n in ("map.json", "map-review.json"):
         if (web / n).exists():
-            (web / n).write_text(json.dumps({**load(web / n), "chests": chests}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
+            text_in(json.dumps({**load(web / n), "chests": chests}, ensure_ascii=False, separators=(",", ":")), web / n)
 
 
 def merged(old, new):
@@ -147,20 +171,20 @@ def apply(name, packs, out, new, whole=False):
         sources = {Path(v).stem: out / v for k, v in new["files"].items() if k not in ("nen", (new.get("water") or {}).get("file"))}  # those two are saved below, once
         sync_chests(name, web)
     for key in sorted(sources):
-        Image.open(sources[key]).save(web / f"{key}.webp", quality=88, method=4)
-    Image.open(out / "nen.png").save(web / "nen.webp", quality=90)
+        picture_in(Image.open(sources[key]), web / f"{key}.webp", quality=88, method=4)
+    picture_in(Image.open(out / "nen.png"), web / "nen.webp", quality=90)
     if new.get("water"):
         key = new["water"]["file"]
-        Image.open(out / f"{key}.png").save(web / f"{key}.webp", quality=90)
+        picture_in(Image.open(out / f"{key}.png"), web / f"{key}.webp", quality=90)
     for n, pack in packs_out.items():
-        (web / n).write_text(json.dumps(pack, separators=(",", ":")), encoding="utf-8", newline="\n")
+        text_in(json.dumps(pack, separators=(",", ":")), web / n)
     after = {v for pack in packs_out.values() for v in pack["files"].values()}
     for lost in sorted(before - after):  # pictures no scene of this pack names any more
         (web / lost).unlink(missing_ok=True)
     picture = frame(out, new)
     picture.thumbnail((1280, 720))
-    picture.save(web / "overview.webp", quality=90)
-    picture.convert("L").save(web / "gray.webp", quality=90)
+    picture_in(picture, web / "overview.webp", quality=90)
+    picture_in(picture.convert("L"), web / "gray.webp", quality=90)
 
 
 def main():
