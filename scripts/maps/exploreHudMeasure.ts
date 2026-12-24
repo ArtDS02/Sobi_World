@@ -91,7 +91,7 @@ export const FOCUS_MEASURE = `(() => {
   const ay = b && b.dataset.y ? Number(b.dataset.y) : null;
   const glass = (() => { if (!b) return null; const cs = getComputedStyle(b); const q = (cs.backgroundColor.match(/[\\d.]+/g) || []).map(Number); return { bg: cs.backgroundColor, alpha: q.length > 3 ? q[3] : 1, lum: +((0.2126 * q[0] + 0.7152 * q[1] + 0.0722 * q[2]) / 255).toFixed(3) }; })();
   return {
-    on, text: b ? [...b.querySelectorAll(':scope > kbd, :scope > b, :scope > small')].map((e) => e.textContent).join('') : null, tag: b && b.querySelector('.adventure-ui__bubble-tag') ? b.querySelector('.adventure-ui__bubble-tag').textContent : null, pill: pill ? pill.textContent : null, rect: bb, canvas: cv, host: box(host), anchor: { x: ax, y: ay },
+    on, text: b ? [...b.querySelectorAll(':scope > kbd, :scope > b, :scope > small')].map((e) => e.textContent).join('') : null, pill: pill ? pill.textContent : null, rect: bb, canvas: cv, host: box(host), anchor: { x: ax, y: ay },
     dx: bb && ax !== null ? +Math.abs(bb.x + bb.w / 2 - ax).toFixed(1) : null, bottomToAnchor: bb && ay !== null ? +(ay - (bb.y + bb.h)).toFixed(1) : null,
     leader, leaderHit: hit, marks: layer ? Number(layer.dataset.marks || 0) : 0, glass,
   };

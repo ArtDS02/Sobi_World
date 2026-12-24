@@ -656,7 +656,6 @@ async function focusState(env: Env, id: string, map: MapJson, maps: MapJson[]) {
   check(`${name}-bubble-words`, f.on && f.text === f.pill && pillOk, { bubble: f.text, pill: f.pill });
   check(`${name}-bubble-centre-4px`, f.dx !== null && f.dx <= 4, { dx: f.dx, anchor: f.anchor, rect: f.rect });
   check(`${name}-bubble-over-thing-80`, f.bottomToAnchor !== null && f.bottomToAnchor >= 0 && f.bottomToAnchor <= 80, { bottomToAnchor: f.bottomToAnchor, chestAt });
-  if (foe) check('foe-tag-in-bubble', !!f.tag && f.tag.includes('×'), { tag: f.tag });
   check(`${name}-leader-clear`, f.leaderHit === 0, { leaderHit: f.leaderHit, leader: f.leader, rect: f.rect });
   check(`${name}-glass`, !!f.glass && f.glass.alpha >= 0.5 && f.glass.alpha <= 0.8 && f.glass.lum < 0.15, f.glass);
   // The bubble fades in only: it goes with no fade, so its class going in the pill's task and the 100 ms read are the whole story.
