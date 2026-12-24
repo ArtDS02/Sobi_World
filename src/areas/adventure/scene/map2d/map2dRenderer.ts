@@ -8,6 +8,7 @@
 // gives all of them back on `leave`. `window.map2dGame` lets a script place the party and read what is drawn.
 import * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
+import { waterKind } from '../../logic/map2d/fxPresets';
 import { textureKey, type Pack } from '../../logic/map2d/pack';
 import { coverUnder } from '../coverUnder';
 import { fitZoom } from '../mapCamera';
@@ -15,18 +16,23 @@ import type { MapRenderer } from '../mapRenderer';
 import { cameraToCanvas } from '../sceneMarks';
 import type { AdventureSceneState } from '../sceneState';
 import type { Walker } from '../walker';
+import { AirFx } from './airFx';
 import { EdgeFill } from './edgeFill';
 import { FrameProfile, type FrameSample } from './frameProfile';
 import { Map2dCamera } from './map2dCamera';
 import type { Map2dState } from './map2dState';
+import { ensureFxTextures } from './fxTextures';
+import { ObjectFx } from './objectFx';
 import { ObjectLayer, type ObjectsReport } from './objectLayer';
 import type { PackPictures } from './packPictures';
 import { PACK_BACKGROUND, PackView, packTextures, removePackTextures } from './packView';
 import { StateLayer, type ThingReport } from './stateLayer';
-import { WaterLayer, type WaterMode } from './waterLayer';
+import { WATER_DEPTH, WaterLayer, type WaterMode } from './waterLayer';
 
 /** Ms per frame spent copying alpha masks ahead of the cover test (at least one mask per frame until all are in). */
 const WARM_MS = 3;
+
+const middleOf = (a: { x: number; y: number }, rest: readonly { x: number; y: number }[]) => rest.reduce((m, f) => ({ x: m.x + f.x / (rest.length + 1), y: m.y + f.y / (rest.length + 1) }), { x: a.x / (rest.length + 1), y: a.y / (rest.length + 1) });
 
 export interface Map2dDeps {
   reduceMotion(): boolean;
@@ -42,8 +48,12 @@ export class Map2dRenderer implements MapRenderer {
   private objects: ObjectLayer | null = null;
   private things: StateLayer | null = null;
   private water: WaterLayer | null = null;
+  private fx: ObjectFx | null = null;
+  private air: AirFx | null = null;
   /** Dev: the motes, the foes' breathing and the covers stand still (a script compares two pictures), at this clock. */
   private held: number | null = null;
+  /** Dev: state a script puts over the game's own, to look at a lit portal or an open gate. */
+  private forced: Partial<AdventureSceneState> | null = null;
   /** Dev: the covers' clock runs at this share of real time (a script catches a 500 ms fade in many pictures). */
   private pace = 1;
   private map: AreaMap | null = null;
@@ -80,13 +90,19 @@ export class Map2dRenderer implements MapRenderer {
       things: (): ThingReport[] => this.things?.report() ?? [],
       revealed: (): number => this.view?.revealed ?? 0,
       profile: (since?: number): FrameSample[] => this.profile.since(since),
-      pace: (k: number) => {
-        this.pace = k;
-      },
+      pace: (k: number) => void (this.pace = k),
       water: (mode: WaterMode) => this.water?.setMode(mode),
-      hold: (on: boolean) => {
-        this.held = on ? this.lastTime : null;
+      reenter: (): number => {
+        const map = this.map;
+        this.leave();
+        const left = packTextures(this.scene.textures).length;
+        if (map) this.enter(map);
+        return left;
       },
+      clearOver: (box: { x: number; y: number; w: number; h: number } | null) => void (this.view?.clearOver(box), this.things && (this.things.clearBox = box)),
+      force: (patch: Partial<AdventureSceneState> | null) => void (this.forced = patch),
+      hold: (on: boolean, at = this.lastTime) => void (this.held = on ? at : null),
+      show: (layer: 'foes' | 'air', on: boolean) => (layer === 'foes' ? this.objects : this.air)?.setVisible(on),
       overview: (on: boolean, zoom?: number) => {
         this.whole = on;
         this.wholeZoom = zoom ?? null;
@@ -145,10 +161,14 @@ export class Map2dRenderer implements MapRenderer {
       const t2 = performance.now();
       this.loadMs = Math.round(t2 - t0);
       this.loadParts = { decodeMs: Math.round(t1 - t0), uploadMs: Math.round(t2 - t1), fetchMs: this.pictures.fetchMs };
-      this.view = new PackView(this.scene, this.pack, false);
-      if (this.pack.water) this.water = new WaterLayer(this.scene, textureKey(this.pack.water.file), this.pack.water);
+      ensureFxTextures(this.scene);
+      this.view = new PackView(this.scene, this.pack, false, false);
+      const water = this.pack.water;
+      if (water) this.water = new WaterLayer(this.scene, textureKey(water.file), water, WATER_DEPTH, waterKind(map.id, water.cells.length));
       this.objects = new ObjectLayer(this.scene, map, this.pack);
       this.things = new StateLayer(this.scene, this.pack, map);
+      this.fx = new ObjectFx(this.scene, this.pack, map);
+      this.air = new AirFx(this.scene, this.pack, map);
       this.edges = new EdgeFill(this.scene, this.pack);
       this.buildMs = Math.round(performance.now() - t2);
       this.loading = false;
@@ -159,23 +179,18 @@ export class Map2dRenderer implements MapRenderer {
   }
 
   private setLayersVisible(on: boolean) {
-    this.view?.setVisible(on);
-    this.edges?.setVisible(on);
-    this.objects?.setVisible(on);
-    this.things?.setVisible(on);
-    this.water?.setVisible(on);
+    for (const layer of [this.view, this.edges, this.objects, this.things, this.water, this.fx, this.air]) layer?.setVisible(on);
   }
 
   ready(): boolean {
     return this.view !== null;
   }
 
-  frame(s: AdventureSceneState, walker: Walker, time: number, delta: number) {
+  frame(game: AdventureSceneState, walker: Walker, time: number, delta: number) {
+    const s = this.forced ? { ...game, ...this.forced } : game;
     const { map, view } = this;
     if (!map || !view || this.hidden) return;
-    const t0 = performance.now();
-    const reads0 = view.maskReads;
-    const ms0 = view.maskMs;
+    const [t0, reads0, ms0] = [performance.now(), view.maskReads, view.maskMs];
     const pos = walker.position;
     walker.keepBelow(0);
     if (this.whole) {
@@ -190,10 +205,14 @@ export class Map2dRenderer implements MapRenderer {
     this.edges?.frame(cam.width / cam.zoom, cam.height / cam.zoom, this.pack);
     this.lastTime = time;
     const at = this.held ?? time;
-    view.frame(pos, walker.followerSpots(), this.held === null ? Math.min(delta, 100) * this.pace : 0, at, coverUnder(map, pos) ?? false);
-    this.objects?.frame(s, pos, at, this.deps.reduceMotion());
-    this.things?.frame(s, pos);
-    this.water?.frame(time, this.deps.reduceMotion());
+    const dt = this.held === null ? Math.min(delta, 100) * this.pace : 0;
+    view.frame(pos, walker.followerSpots(), dt, at, coverUnder(map, pos) ?? false);
+    const still = this.deps.reduceMotion();
+    this.objects?.frame(s, pos, at, still);
+    this.things?.frame(s, pos, view.party, dt);
+    this.water?.frame(at, still);
+    this.fx?.frame(s, still ? 0 : at, pos, this.things);
+    this.air?.frame(s, still ? 0 : at, middleOf(pos, walker.followerSpots()));
     if (this.warmLeft !== 0) this.warmLeft = view.warmMasks(pos, WARM_MS);
     this.profile.push(time, performance.now() - t0, view.maskMs - ms0, view.maskReads - reads0, this.warmLeft);
   }
@@ -239,17 +258,10 @@ export class Map2dRenderer implements MapRenderer {
   leave() {
     this.generation += 1;
     this.loading = false;
-    this.view?.dispose();
-    this.edges?.dispose();
-    this.objects?.dispose();
-    this.things?.dispose();
-    this.things = null;
-    this.water?.dispose();
-    this.water = null;
+    for (const layer of [this.view, this.edges, this.objects, this.things, this.water, this.fx, this.air]) layer?.dispose();
+    this.view = this.edges = this.objects = this.things = this.water = this.fx = this.air = null;
     this.held = null;
-    this.view = null;
-    this.edges = null;
-    this.objects = null;
+    this.forced = null;
     this.map = null;
     this.whole = false;
     this.walker.keepBelow(null);
@@ -279,7 +291,7 @@ export class Map2dRenderer implements MapRenderer {
       faded: faded.map((p) => p.file ?? p.key),
       fadedKeys: faded.map((p) => p.key),
       view: { x: cam.worldView.x, y: cam.worldView.y, zoom: cam.zoom, left: canvas.left, top: canvas.top, width: canvas.width, height: canvas.height },
-      screenPerPx: cam.zoom * k,
+      screenPerPx: cam.zoom * k, arriving: cam.fadeEffect.isRunning || cam.flashEffect.isRunning,
       followers: this.walker.followerSpots().map((f) => ({ x: f.x, y: f.y })),
     };
   }

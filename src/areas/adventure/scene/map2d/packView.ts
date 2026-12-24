@@ -6,9 +6,11 @@ import { packImage } from './packImage';
 import * as Phaser from 'phaser';
 import type { Vec } from '../../../../systems/character';
 import { walkableOf } from '../../logic/map2d/grid';
-import { CoverStack, DEPTH, depthOf, fadeStep, hiddenBodies, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../logic/map2d/layers';
+import { type Body, CoverStack, DEPTH, depthOf, fadeStep, hiddenBodies, HOLD_BELOW, inPolygon, partyBodies, revealStep } from '../../logic/map2d/layers';
 import { pictureOf, textureKey, type Pack, type Piece } from '../../logic/map2d/pack';
 import { AlphaMasks } from './alphaMasks';
+import { ShaderWarm } from './shaderWarm';
+import { setCover, type Cover } from './coverPipeline';
 
 /** Drifting spores, then falling leaves. */
 const MOTES = 74;
@@ -26,7 +28,7 @@ const FADED_BELOW = 0.9;
 export class PackView {
   private objects: Phaser.GameObjects.GameObject[] = [];
   /** `alpha`: reads the piece's picture in the piece's own px (the picture itself may be stored at another size); made once, not per frame. */
-  private pieces: { p: Piece; img: Phaser.GameObjects.Image; alpha: (x: number, y: number) => number | null }[] = [];
+  private pieces: { p: Piece; img: Phaser.GameObjects.Image; alpha: (x: number, y: number) => number | null; cover: Cover }[] = [];
   private monsters: { img: Phaser.GameObjects.Image; sx: number; sy: number; phase: number }[] = [];
   private motes: { img: Phaser.GameObjects.Image; speed: number; sway: number; leaf: boolean }[] = [];
   private mask!: Phaser.GameObjects.Graphics;
@@ -36,10 +38,14 @@ export class PackView {
   private disposed = false;
   private readonly alphas: AlphaMasks;
   private readonly stack = new CoverStack();
+  /** The party's bodies now (one list, refilled each frame: the see-through pieces read it when they are drawn). */
+  private readonly bodies: Body[] = [];
   private warmOrder: string[] | null = null;
+  private readonly shaders: ShaderWarm;
 
   /** `monsters` false: the creatures baked into the pack are left out (the game draws its groups itself). */
-  constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack, monsters = true) {
+  /** `air` false: no motes and leaves of its own (the game has its zone's, airFx.ts). */
+  constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack, monsters = true, air = true) {
     this.alphas = new AlphaMasks(scene.textures);
     const { width, height } = pack;
     const full = (name: string, depth: number) => this.keep(packImage(scene, 0, 0, textureKey(name)).setOrigin(0).setDisplaySize(width, height).setDepth(depth));
@@ -50,7 +56,8 @@ export class PackView {
       if (p.monster || p.variantOf) continue;
       const img = this.keep(packImage(scene, p.x - p.ax, p.y - p.ay, textureKey(pictureOf(p))).setOrigin(0).setDisplaySize(p.w, p.h).setDepth(depthOf(p)));
       if (p.onlyOpen) img.setAlpha(0);
-      this.pieces.push({ p, img, alpha: (x, y) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h) });
+      const cover = { x: p.x - p.ax, y: p.y - p.ay, w: p.w, h: p.h, foot: p.layer === 3 ? Infinity : p.y, bodies: this.bodies };
+      this.pieces.push({ p, img, cover, alpha: (x, y) => this.alphas.at(img.texture.key, (x * img.width) / p.w, (y * img.height) / p.h) });
     }
     for (const m of monsters ? pack.monsters : []) {
       const p = pack.pieces.find((x) => x.key === m.key)!;
@@ -58,7 +65,8 @@ export class PackView {
       const img = this.keep(packImage(scene, p.x, p.y, textureKey(p.key)).setOrigin(p.ax / p.w, p.ay / p.h).setDepth(depthOf(p)));
       this.monsters.push({ img, sx: img.scaleX, sy: img.scaleY, phase: this.monsters.length * 1.9 });
     }
-    this.air();
+    this.shaders = new ShaderWarm(scene);
+    if (air) this.air();
     full('sang', DEPTH.light).setBlendMode(Phaser.BlendModes.SCREEN);
     full('toi-ria', DEPTH.vignette);
     this.mask = this.keep(scene.add.graphics().setDepth(MASK_DEPTH).setVisible(false));
@@ -117,17 +125,33 @@ export class PackView {
     if (this.mask.visible) this.drawMask();
   }
 
+  /** Dev: takes away the pieces that lie over `box` and stand in front of its foot or hang over it (null: all back), for a picture of the whole thing there. */
+  clearOver(box: { x: number; y: number; w: number; h: number } | null) {
+    for (const { p, img, cover } of this.pieces) {
+      const over = box && p.layer >= 2 && cover.x < box.x + box.w && cover.x + cover.w > box.x && cover.y < box.y + box.h && cover.y + cover.h > box.y && cover.foot > box.y + box.h * 0.5;
+      img.setVisible(!over);
+    }
+  }
+
+  /** Everyone of the party this frame. */
+  get party(): readonly Body[] {
+    return this.bodies;
+  }
+
   get revealed(): number {
     return this.shown;
   }
 
   /** `under`: the game's own answer to "is the party in the hidden area" (its cover); null = the pack's own polygon (trial page). */
   frame(leader: Vec, followers: readonly Vec[], dtMs: number, time: number, under: boolean | string | null = null) {
+    this.shaders.frame(leader.x, leader.y);
     this.shown = revealStep(this.shown, (typeof under === 'string' ? true : under) ?? inPolygon(leader.x, leader.y, this.pack.hiddenArea), dtMs);
-    const bodies = partyBodies(leader, followers);
+    const { bodies } = this;
+    bodies.length = 0;
+    bodies.push(...partyBodies(leader, followers));
     this.stack.next();
     for (let i = 0; i < this.pieces.length; i += 1) {
-      const { p, img, alpha } = this.pieces[i]!;
+      const { p, img, alpha, cover } = this.pieces[i]!;
       if (p.hiddenCover || p.onlyOpen) {
         // Several secret areas can coexist. The original single-area packs share one fade.
         let alpha = this.shown;
@@ -142,6 +166,7 @@ export class PackView {
         if (bits || img.alpha !== 1) {
           const next = fadeStep(img.alpha, bits !== 0, dtMs, this.stack.add(bits));
           img.setAlpha(!bits && next > 0.99999 ? 1 : next);
+          setCover(img, img.alpha === 1 ? null : cover);
         }
       }
     }
@@ -198,6 +223,7 @@ export class PackView {
   dispose() {
     if (this.disposed) return;
     this.disposed = true;
+    this.shaders.dispose();
     for (const o of this.objects) o.destroy();
     this.objects = [];
     this.pieces = [];

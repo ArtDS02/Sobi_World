@@ -40,6 +40,11 @@ const pieceSchema = z.object({
   monster: z.string().optional(),
 });
 
+const byte = z.number().min(0).max(255);
+const rgb = z.tuple([byte, byte, byte]);
+/** A source of light the pack names (game px), for the game to breathe on (design map2d-song-dong). */
+const glowSchema = z.object({ x: z.number(), y: z.number(), r: z.number().positive(), rgb, kind: z.enum(['lamp', 'crystal', 'fire', 'lava', 'portal']) });
+
 /** One picture of a content map's object in one of its states. Which objects and states must be there: bind.ts. */
 const objectSchema = z.object({
   kind: z.enum(OBJECT_KINDS),
@@ -72,6 +77,9 @@ const packSchema = z.object({
   /** The content map the pack draws, and the pictures of its objects. Absent in a pack that stands for no map. */
   mapId: z.string().min(1).optional(),
   objects: z.array(objectSchema).optional(),
+  /** Optional: the colour of the zone's shadows (drawn with multiply) and its sources of light. */
+  shadowTint: rgb.optional(),
+  glows: z.array(glowSchema).optional(),
   /** The stream's picture and flow field (water.ts); absent in a pack with no moving water. */
   water: waterSchema.optional(),
   /** The pack's own manifest: picture name to path under the pack's base. */
@@ -82,6 +90,7 @@ export type Pack = z.infer<typeof packSchema>;
 export type Piece = z.infer<typeof pieceSchema>;
 export type PackMonster = Pack['monsters'][number];
 export type PackObject = z.infer<typeof objectSchema>;
+export type PackGlow = z.infer<typeof glowSchema>;
 export type ObjectKind = PackObject['kind'];
 
 export type PackResult = { ok: true; pack: Pack } | { ok: false; reason: string };

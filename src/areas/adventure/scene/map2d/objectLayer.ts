@@ -2,24 +2,25 @@
 // the enemy the trip chose, gone once beaten, the Zzz of a sleeping one, the tag of a strong one, the size of its rank, a shadow)
 // and the glint over a chest the party is near. The creatures baked into the pack are not drawn (PackView leaves them out): a
 // group whose enemy is the species baked at its place wears the pack's toned picture, any other enemy its own map picture.
-// Tags, Zzz, corruption marks and the glint are the classic map's own (foeMarks.ts). Phaser only.
+// Tags, Zzz and the glint are the classic map's own (foeMarks.ts); the corruption marks are foeGrowth.ts. Phaser only.
+import { bakedShadow, placeShadow, softShadow, type FoeShadow } from './foeBody';
 import { packImage } from './packImage';
 import { trialMap } from '../../logic/config/reviewScope';
 import * as Phaser from 'phaser';
 import { AB, type AreaMap } from '../../logic/config/content';
+import { mustFlip, type Facing } from '../../logic/map2d/foeFacing';
 import { packFoeFor } from '../../logic/map2d/foes';
+import { breathAt, breathOf, type Breath } from '../../logic/map2d/fxMotion';
 import { textureKey as packKey, type Pack } from '../../logic/map2d/pack';
 import { groupPosition, thingsOf } from '../../logic/maps';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../../ui/world/keys';
 import { foeInReach } from '../foeTouch';
-import { chestSparkle, corruptionMarks, foeLabel, NO_MARKS, placeMarks, sleepMark, type CorruptionMarks } from '../foeMarks';
+import { chestSparkle, foeLabel, NO_MARKS, sleepMark, type CorruptionMarks } from '../foeMarks';
+import { growthMarks, placeGrowth, pulseGrowth } from './foeGrowth';
 import { ensureBlob } from '../mapDepthKit';
 import { MIMIC_ART } from '../mapKit';
 import { CORRUPTION_TINT } from '../mapView';
 import type { AdventureSceneState, SceneGroup } from '../sceneState';
-
-/** The shadow of a creature baked in the pack lies under the ground pictures, as in the pack's own view. */
-const PACK_SHADOW_DEPTH = -25;
 
 interface FoeView {
   visible?: boolean;
@@ -30,21 +31,20 @@ interface FoeView {
   img: Phaser.GameObjects.Image;
   sx: number;
   sy: number;
-  phase: number;
-  shadow: Phaser.GameObjects.Image | Phaser.GameObjects.Ellipse;
-  /** Offset of the baked shadow from the group's feet. */
-  shadowFrom: { x: number; y: number } | null;
+  breath: Breath;
+  shadow: FoeShadow;
   label: Phaser.GameObjects.Container;
   title: string | null;
   aura: Phaser.GameObjects.Image | null;
   zzz: Phaser.GameObjects.Image | Phaser.GameObjects.Text | null;
   marks: CorruptionMarks;
   packed: boolean;
+  face: Facing;
 }
 
 /** What a script reads of the drawn groups and glints (`window.map2dGame.objects()`). */
 export interface ObjectsReport {
-  foes: { id: string; x: number; y: number; visible: boolean; art: string; packed: boolean; zzz: boolean; label: boolean; title: string | null; depth: number }[];
+  foes: { id: string; x: number; y: number; visible: boolean; art: string; packed: boolean; zzz: boolean; label: boolean; title: string | null; depth: number; face: Facing; flipped: boolean; tall: number; rise: number; breathMs: number; asleep: boolean }[];
   hints: { id: string; x: number; y: number; alpha: number }[];
 }
 
@@ -66,7 +66,7 @@ export class ObjectLayer {
   }
 
   private all(f: FoeView): Phaser.GameObjects.GameObject[] {
-    return f.parts ??= [f.img, f.shadow, f.label, ...(f.aura ? [f.aura] : []), ...(f.zzz ? [f.zzz] : []), ...(f.marks.veins ? [f.marks.veins] : []), ...f.marks.spikes];
+    return f.parts ??= [f.img, f.shadow.img, f.label, ...(f.aura ? [f.aura] : []), ...(f.zzz ? [f.zzz] : []), ...(f.marks.veins ? [f.marks.veins] : []), ...f.marks.spikes];
   }
 
   private drop(f: FoeView) {
@@ -78,7 +78,7 @@ export class ObjectLayer {
     return this.scene.textures.exists(k) ? k : FALLBACK_PROP_KEY;
   }
 
-  private build(g: SceneGroup): FoeView {
+  private build(g: SceneGroup, at: { x: number; y: number }): FoeView {
     const { scene } = this;
     const t = this.map.tile;
     const baked = g.disguised ? null : packFoeFor(this.pack, g.id, g.art);
@@ -86,23 +86,22 @@ export class ObjectLayer {
     let img: Phaser.GameObjects.Image;
     let size: number;
     let ratio: number;
-    let shadow: FoeView['shadow'];
-    let shadowFrom: FoeView['shadowFrom'] = null;
+    let shadow: FoeShadow;
+    const face: Facing = (!g.disguised && this.map.groups.find((m) => m.id === g.id)?.face) || 'right';
     if (baked) {
       const { piece, monster } = baked;
       img = packImage(scene, 0, 0, packKey(piece.key)).setOrigin(piece.ax / piece.w, piece.ay / piece.h).setDisplaySize(piece.w, piece.h);
       size = piece.h / t;
       ratio = piece.w / piece.h;
-      shadow = packImage(scene, monster.sx, monster.sy, packKey(monster.shadow)).setOrigin(0).setDepth(PACK_SHADOW_DEPTH);
-      shadowFrom = { x: monster.sx + 6 - piece.x, y: monster.sy + 6 - piece.y };
+      shadow = bakedShadow(scene, packKey(monster.shadow), monster.sx, monster.sy, piece.x, piece.y);
     } else {
       img = packImage(scene, 0, 0, g.disguised ? mimic : this.key(g.art)).setOrigin(0.5, 1);
       size = g.disguised ? 1 : g.size;
       const frameH = g.disguised ? 1 : g.drawn.frameH;
       const shape = img.height > 0 ? img.width / img.height : 1;
       ratio = g.disguised ? shape : g.drawn.w / g.size;
-      img.setOrigin(0.5, g.disguised ? 1 : 1 - g.drawn.foot).setDisplaySize(frameH * t * shape, frameH * t);
-      shadow = scene.add.ellipse(0, 0, size * t * ratio * 0.7, size * t * 0.18, g.corruption >= 3 ? 0x3a0a4a : 0x000000, g.corruption >= 3 ? 0.4 : 0.22);
+      img.setOrigin(0.5, g.disguised ? 1 : 1 - g.drawn.foot).setDisplaySize(frameH * t * shape, frameH * t).setFlipX(!g.disguised && mustFlip(g.art, face));
+      shadow = softShadow(scene, this.pack, size * t * ratio * 0.72, g.corruption >= 3);
     }
     img.setTint(g.disguised ? 0xffffff : g.affix?.golden ? 0xffe27a : (CORRUPTION_TINT[g.corruption - 1] ?? 0xffffff));
     const aura = g.corruption >= 3 && !g.disguised ? packImage(scene, 0, 0, 'adv-fx-blob').setDisplaySize(size * t * ratio * 1.3, size * t * 0.75).setTint(0x4a0f6a).setAlpha(0) : null;
@@ -113,15 +112,15 @@ export class ObjectLayer {
       img,
       sx: img.scaleX,
       sy: img.scaleY,
-      phase: [...g.id].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 997, 7) % 100,
+      breath: breathOf(g.id, g.kind, g.asleep, g.art),
       shadow,
-      shadowFrom,
       label: foeLabel(scene, g.kind, g.elements, g.count, title, g.corruption, g.asleep, trialMap() ? packKey : undefined),
       title,
       aura,
       zzz: g.asleep ? sleepMark(scene, t) : null,
-      marks: g.disguised ? NO_MARKS : corruptionMarks(scene, g.corruption, size * t, ratio),
+      marks: g.disguised ? NO_MARKS : growthMarks(scene, g.corruption, at, size * t, ratio, this.pack.width),
       packed: baked !== null,
+      face,
     };
   }
 
@@ -139,13 +138,14 @@ export class ObjectLayer {
         view = undefined;
       }
       if (!view) {
-        view = this.build(g);
+        view = this.build(g, at);
         this.foes.set(g.id, view);
         // A group never moves. Reassigning a depth queues a sort of the entire scene.
         view.img.setDepth(at.y);
         view.aura?.setDepth(at.y - 2);
         view.zzz?.setDepth(at.y + 1);
-        if (!view.shadowFrom) view.shadow.setDepth(at.y - 1);
+        view.shadow.img.setDepth(at.y - 1.6);
+        placeGrowth(view.marks, at, view.img.displayWidth, view.img.displayHeight, view.face);
       }
       this.place(view, g, at, pos, time, still, g.id !== reach);
     }
@@ -157,19 +157,18 @@ export class ObjectLayer {
       for (const o of this.all(view)) (o as Phaser.GameObjects.Image).setVisible(view.visible);
     }
     if (g.defeated) return;
-    // Groups stand still and breathe: a slow squash and stretch on each one's own beat; a sleeping one slower, under its Zzz.
-    const beat = still ? 0 : Math.sin(time / ((g.asleep ? 1500 : 760) + view.phase * 9) + view.phase);
+    // Groups stand still and breathe on their own beat, a sleeping one slower under its Zzz; a flyer hovers and bobs.
+    const body = breathAt(view.breath, time, still);
+    const { phase } = view.breath;
     const { img } = view;
-    view.aura?.setPosition(at.x, at.y - img.displayHeight * 0.2).setAlpha(0.2 + 0.06 * g.corruption + (still ? 0 : 0.08 * Math.sin(time / 420 + view.phase)));
-    view.zzz?.setPosition(at.x + img.displayWidth * 0.45, at.y - img.displayHeight * 0.7 - (still ? 0 : 6 + 6 * Math.sin(time / 600 + view.phase)));
-    img.setPosition(at.x, at.y + 6).setScale(view.sx * (1 - 0.018 * beat), view.sy * (1 + 0.035 * beat));
-    placeMarks(view.marks, at, img.displayWidth, still ? 0 : Math.sin(time / 420 + view.phase));
-    if (view.shadowFrom && view.shadow instanceof Phaser.GameObjects.Image) {
-      view.shadow.setPosition(at.x + view.shadowFrom.x, at.y + view.shadowFrom.y);
-    } else view.shadow.setPosition(at.x, at.y + 4).setScale(1 - 0.06 * beat, 1);
+    view.aura?.setPosition(at.x, at.y - img.displayHeight * 0.2).setAlpha(0.2 + 0.06 * g.corruption + (still ? 0 : 0.08 * Math.sin(time / 420 + phase)));
+    view.zzz?.setPosition(at.x + img.displayWidth * 0.45, at.y - img.displayHeight * 0.7 - (still ? 0 : 6 + 6 * Math.sin(time / 600 + phase)));
+    img.setPosition(at.x, at.y + 6 - body.rise).setScale(view.sx * body.sx, view.sy * body.sy);
+    pulseGrowth(view.marks, still ? 0 : Math.sin(time / 420 + phase));
+    placeShadow(view.shadow, at.x, at.y, body.shadow);
     const show = tag && !g.disguised && Math.hypot(at.x - pos.x, at.y - pos.y) < AB.explore.foeInfo * this.map.tile;
     if (view.label.visible !== show) view.label.setVisible(show);
-    if (show) view.label.setPosition(at.x, at.y - img.displayHeight - 4);
+    if (show) view.label.setPosition(at.x, at.y - img.displayHeight - 4 - view.breath.hover);
   }
 
   /** The glint over chest `id` at strength `k` (0 = none). */
@@ -199,6 +198,12 @@ export class ObjectLayer {
         label: f.label.visible,
         title: f.title,
         depth: f.img.depth,
+        face: f.face,
+        flipped: f.img.flipX,
+        tall: f.img.displayHeight,
+        rise: f.shadow.img.y - f.shadow.dy + 6 - f.img.y,
+        breathMs: f.breath.period,
+        asleep: f.zzz !== null,
       })),
       hints: [...this.sparkles].map(([id, sp]) => ({ id, x: sp.x, y: sp.y, alpha: sp.alpha })),
     };

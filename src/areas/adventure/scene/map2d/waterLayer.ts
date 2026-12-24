@@ -4,7 +4,9 @@
 import { trialMap } from '../../logic/config/reviewScope';
 import { WaterBatch } from './waterBatch';
 import * as Phaser from 'phaser';
+import type { WaterKind } from '../../logic/map2d/fxPresets';
 import { waterCells, type PackWater } from '../../logic/map2d/water';
+import { WATER_KIND_CODE } from './waterShoreGlsl';
 import { WATER_PIPELINE, waterPipeline, type WaterPipeline } from './waterPipeline';
 
 /** Just above the baked ground (-30), below the seal's shadow and the corruption (-29, -28). */
@@ -21,10 +23,11 @@ export class WaterLayer {
   private shown = true;
 
   /** `key`: the texture of the stream's picture (already loaded). */
-  constructor(scene: Phaser.Scene, key: string, water: PackWater, depth = WATER_DEPTH) {
+  constructor(scene: Phaser.Scene, key: string, water: PackWater, depth = WATER_DEPTH, kind: WaterKind = 'stream') {
     this.pipeline = waterPipeline(scene.game);
     if (!this.pipeline) return;
     this.pipeline.size = { w: water.w, h: water.h };
+    this.pipeline.kind = WATER_KIND_CODE[kind];
     this.count = water.cells.length;
     if (import.meta.env.DEV && trialMap() && this.count) {
       this.images.push(scene.add.existing(new WaterBatch(scene, key, water, depth)));

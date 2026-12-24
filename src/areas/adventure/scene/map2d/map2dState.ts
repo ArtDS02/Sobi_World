@@ -21,6 +21,8 @@ export interface Map2dState {
   /** The camera: the world point at the stage's top left, the zoom and where the stage's canvas lies on the page. */
   view: { x: number; y: number; zoom: number; left: number; top: number; width: number; height: number };
   screenPerPx: number;
+  /** The white light of an arrival still lies over the picture. */
+  arriving: boolean;
   /** Where the followers stand (the points between their feet), leader first in `x` / `y`. */
   followers: { x: number; y: number }[];
 }

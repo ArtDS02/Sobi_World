@@ -9,6 +9,7 @@ import * as Phaser from 'phaser';
 import { DENSITY, EDGE, GLINT_MAX, GLINT_RGB, loopPhase, RIPPLE_PHASE_SCALE, RIPPLES, SLIDE, SPEED_MAX, STREAK_TAPS, type RippleLayer } from '../../logic/map2d/waterMotion';
 import { FALL_PACE } from '../../logic/map2d/waterFall';
 import { FALL_BLOCK, FALL_FUNCTIONS } from './waterFallGlsl';
+import { SHORE_BLOCK, SHORE_FUNCTIONS } from './waterShoreGlsl';
 
 export const WATER_PIPELINE = 'M2dWater';
 
@@ -41,6 +42,7 @@ precision mediump float;
 uniform sampler2D uMainSampler;
 uniform vec2 uSize;
 uniform float uLoop;
+uniform float uKind;
 varying vec2 outTexCoord;
 varying float outTintEffect;
 varying vec4 outTint;
@@ -70,6 +72,7 @@ vec4 slid(vec2 p, vec2 at) {
   return texture2D(uMainSampler, (at + wobble) / uSize);
 }
 ${FALL_FUNCTIONS}
+${SHORE_FUNCTIONS}
 
 void main() {
   vec4 here = texture2D(uMainSampler, outTexCoord);
@@ -80,15 +83,26 @@ void main() {
   float pace = len > 0.001 ? len * ${f(SPEED_MAX)} : 1.0;
   flow = len > 0.001 ? flow / len : vec2(0.0, 1.0);
   vec2 p = outTexCoord * uSize;
+  // Lava heaves: the painting itself shimmers slowly in the heat.
+  if (uKind > 2.5 && uKind < 3.5) p += (vec2(noise(p / 22.0 + vec2(sin(uLoop * 12.566), 0.0)), noise(p / 22.0 + vec2(0.0, cos(uLoop * 12.566)))) - 0.5) * 2.6;
   // Inside the mask only: everything fades out toward the soft edge.
   float inner = smoothstep(0.6, 0.95, here.a);
 
-  // The painting slides down the flow (waterMotion.slideAt).
-  float sa = fract(uLoop * ${f(SLIDE.cycles)} + noise(p / ${f(SLIDE.phaseScale)} + vec2(${f(SLIDE.phaseSeed)})));
+  float deep = uKind > 3.5 ? deepIn(p, 56.0) : uKind > 2.5 ? deepIn(p, 24.0) : 1.0;
+
+  // The painting slides down the flow (waterMotion.slideAt); clouds go the wind's one way, farther and slower.
+  float travel = ${f(SLIDE.travelPx)} * pace;
+  float cycles = ${f(SLIDE.cycles)};
+  if (uKind > 3.5) {
+    flow = vec2(0.94, -0.34);
+    travel = 104.0;
+    cycles = 2.0;
+  }
+  float sa = fract(uLoop * cycles + noise(p / ${f(SLIDE.phaseScale)} + vec2(${f(SLIDE.phaseSeed)})));
   float sb = fract(sa + 0.5);
   float sw = 1.0 - abs(2.0 * sa - 1.0);
-  vec4 ca = slid(p, p - flow * ${f(SLIDE.travelPx)} * pace * (sa - 0.5));
-  vec4 cb = slid(p, p - flow * ${f(SLIDE.travelPx)} * pace * (sb - 0.5));
+  vec4 ca = slid(p, p - flow * travel * (sa - 0.5));
+  vec4 cb = slid(p, p - flow * travel * (sb - 0.5));
   vec3 moved = ca.rgb * sw + cb.rgb * (1.0 - sw) + own * (1.0 - ca.a * sw - cb.a * (1.0 - sw));
   // Two copies averaged lose contrast mid-fade; keep the painting's own contrast round the local mean (variance-preserving blend).
   vec4 m4 = texture2D(uMainSampler, (p + vec2(${f(SLIDE.meanPx)}, ${f(SLIDE.meanPx)})) / uSize) + texture2D(uMainSampler, (p - vec2(${f(SLIDE.meanPx)}, ${f(SLIDE.meanPx)})) / uSize)
@@ -108,10 +122,16 @@ ${RIPPLES.map(layerGlsl).join('\n')}
 
   // A fall's own threads (below) take the place of the stream's glints there.
   glint *= 1.0 - smoothstep(${f(FALL_PACE.from)}, ${f(FALL_PACE.to)}, pace);
-  vec3 rgb = mix(own, moved, inner);
+  // White glints belong to water: lava's are embers' orange, the storm's clouds have none.
+  vec3 glintRgb = vec3(${GLINT_RGB.map(f).join(', ')});
+  if (uKind > 2.5 && uKind < 3.5) glintRgb = vec3(0.75, 0.33, 0.05);
+  if (uKind > 3.5) glint = shade = 0.0;
+  if (uKind > 2.5) glint *= deep;
+  vec3 rgb = mix(own, moved, inner * (uKind > 3.5 ? deep : 1.0));
   float light = 0.55 + dot(own, vec3(0.3, 0.59, 0.11));
-  rgb = rgb * (1.0 + shade * inner) + vec3(${GLINT_RGB.map(f).join(', ')}) * min(glint, ${f(GLINT_MAX)}) * light * inner;
+  rgb = rgb * (1.0 + shade * inner) + glintRgb * min(glint, ${f(GLINT_MAX)}) * light * inner;
 ${FALL_BLOCK}
+${SHORE_BLOCK}
   gl_FragColor = vec4(rgb * here.a, here.a);
 }
 `;
@@ -120,6 +140,8 @@ ${FALL_BLOCK}
 export class WaterPipeline extends Phaser.Renderer.WebGL.Pipelines.SinglePipeline {
   size = { w: 1, h: 1 };
   timeMs = 0;
+  /** WATER_KIND_CODE of the pack's water. */
+  kind = 0;
 
   constructor(game: Phaser.Game) {
     super({ game, fragShader: FRAG } as unknown as Phaser.Types.Renderer.WebGL.WebGLPipelineConfig);
@@ -128,6 +150,7 @@ export class WaterPipeline extends Phaser.Renderer.WebGL.Pipelines.SinglePipelin
   override onPreRender() {
     this.set2f('uSize', this.size.w, this.size.h);
     this.set1f('uLoop', loopPhase(this.timeMs));
+    this.set1f('uKind', this.kind);
   }
 }
 

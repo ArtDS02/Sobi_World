@@ -41,12 +41,13 @@ export function corruptionMarks(scene: Phaser.Scene, corruption: number, height:
   return { veins, spikes };
 }
 
-/** Moves a group's marks with it: the veins pulse with its dark glow, the spikes stand behind its back (it looks left), the second at its front foot. */
-export function placeMarks(marks: CorruptionMarks, at: { x: number; y: number }, width: number, pulse: number) {
+/** Moves a group's marks with it: the veins pulse with its dark glow, the spikes stand behind its back, the second at its front foot (`face`: the way it looks). */
+export function placeMarks(marks: CorruptionMarks, at: { x: number; y: number }, width: number, pulse: number, face: 'left' | 'right' = 'left') {
+  const back = face === 'left' ? 1 : -1;
   const { veins, spikes } = marks;
   veins?.setPosition(at.x, at.y + 4).setAlpha(0.7 + 0.15 * pulse);
-  spikes[0]?.setPosition(at.x + width * 0.36, at.y + 2);
-  spikes[1]?.setPosition(at.x - width * 0.32, at.y + 8);
+  spikes[0]?.setPosition(at.x + back * width * 0.36, at.y + 2);
+  spikes[1]?.setPosition(at.x - back * width * 0.32, at.y + 8);
   if (veins && veins.depth !== at.y - 1.5) veins.setDepth(at.y - 1.5);
   if (spikes[0] && spikes[0].depth !== at.y - 0.5) spikes[0].setDepth(at.y - 0.5);
   if (spikes[1] && spikes[1].depth !== at.y + 0.5) spikes[1].setDepth(at.y + 0.5);

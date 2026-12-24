@@ -1,4 +1,6 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { drawnFacing, mustFlip } from '../../src/areas/adventure/logic/map2d/foeFacing';
 import { packFoeFor, speciesArt } from '../../src/areas/adventure/logic/map2d/foes';
 import { parsePack, type Pack } from '../../src/areas/adventure/logic/map2d/pack';
 
@@ -39,5 +41,22 @@ describe('packFoeFor', () => {
   it('keeps the species through parsePack', () => {
     const r = parsePack(pack());
     expect(r.ok && r.pack.monsters[0]?.species).toBe('ember_fox');
+  });
+});
+
+describe('map2d foes: which way a picture looks', () => {
+  it('is declared for every species any group of any map can draw', () => {
+    // The file itself: the game's own list leaves out the zones still under review.
+    const { maps } = JSON.parse(readFileSync('content/adventure/maps.json', 'utf8')) as { maps: { groups: { pool: { enemies: string[] }[] }[] }[] };
+    const arts = new Set(maps.flatMap((m) => m.groups.flatMap((g) => g.pool.flatMap((p) => p.enemies))));
+    expect(arts.size).toBeGreaterThan(60);
+    expect([...arts].filter((a) => drawnFacing(a) === null)).toEqual([]);
+  });
+
+  it('mirrors a picture only when it was drawn looking the other way', () => {
+    expect(mustFlip('enemy_salt_gull', 'left')).toBe(false);
+    expect(mustFlip('enemy_salt_gull', 'right')).toBe(true);
+    expect(mustFlip('enemy_soot_cat', 'left')).toBe(true);
+    expect(mustFlip('enemy_soot_cat', 'right')).toBe(false);
   });
 });

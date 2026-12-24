@@ -7,7 +7,10 @@ import type { AreaMap } from '../../logic/config/content';
 import { distanceToThing } from '../../logic/maps';
 import * as Phaser from 'phaser';
 import { vi } from '../../../../i18n/vi';
-import { depthOf } from '../../logic/map2d/layers';
+import { depthOf, type Body } from '../../logic/map2d/layers';
+import { gateStyle } from '../../logic/map2d/fxSpots';
+import { softPillar } from './fxBake';
+import { canOpen, ObjectOpening } from './objectOpening';
 import { objectKey } from '../../logic/map2d/bind';
 import { BELL, keepWords, type Area, type Spot } from '../../logic/map2d/words';
 import { objectLeft, objectSpent, objectState } from '../../logic/map2d/objectState';
@@ -44,6 +47,9 @@ export interface ThingReport {
   y: number;
   w: number;
   h: number;
+  /** The picture's top left corner. */
+  left: number;
+  top: number;
   words: string | null;
   /** Where the words lie (game px), while they show. */
   wordsBox: Area | null;
@@ -54,13 +60,17 @@ const lockWords = (lock: 'guardian' | 'shortcut' | 'zone' | null): string =>
 
 export class StateLayer {
   private readonly items = new Map<string, Item>();
+  private readonly opening: ObjectOpening;
   private shown = true;
+  /** Dev: chests over this box are not drawn (a script's picture of the whole thing there). */
+  clearBox: { x: number; y: number; w: number; h: number } | null = null;
   /** Reused every frame for the words' place. */
   private readonly area: Area = { left: 0, top: 0, right: 0, bottom: 0 };
   private readonly bell: Area = { left: 0, top: 0, right: 0, bottom: 0 };
   private readonly spot: Spot = { x: 0, y: 0 };
 
   constructor(private readonly scene: Phaser.Scene, private readonly pack: Pack, private readonly map: AreaMap) {
+    this.opening = new ObjectOpening(scene.textures);
     const pieces = new Set(pack.pieces.map((p) => p.key));
     for (const o of pack.objects ?? []) {
       const key = objectKey(o.kind, o.id);
@@ -76,9 +86,22 @@ export class StateLayer {
     }
   }
 
-  /** Every object in the state of `s`; `pos` is the party's feet. */
-  frame(s: AdventureSceneState, pos: { x: number; y: number }) {
-    for (const item of this.items.values()) {
+  /** A shut pillar of light shows its softened picture (fxBake.ts), everything else its own. */
+  private pictureOf(o: PackObject): string {
+    const def = o.kind === 'gate' && o.state === 'closed' ? this.map.gates.find((g) => g.id === o.id) : undefined;
+    const style = def && gateStyle(def.id, def.element, def.look);
+    const open = this.items.get(objectKey(o.kind, o.id))?.states.get('open');
+    return style?.pillar && open ? softPillar(this.scene, o, open, style) : textureKey(o.file);
+  }
+
+  /** How solid an object is drawn now (1: whole, less: opened round someone behind it). */
+  see(key: string): number {
+    return this.opening.see(key);
+  }
+
+  /** Every object in the state of `s`; `pos` is the party's feet, `bodies` its members. */
+  frame(s: AdventureSceneState, pos: { x: number; y: number }, bodies: readonly Body[], dtMs: number) {
+    for (const [key, item] of this.items) {
       const { img } = item;
       if (!img) continue;
       const state = objectState(item.kind, item.id, s);
@@ -86,9 +109,13 @@ export class StateLayer {
       if (!o) continue;
       if (state !== item.state) {
         item.state = state;
-        img.setTexture(textureKey(o.file)).setPosition(objectLeft(o, this.pack.width), o.chan[1] - o.ay).setDisplaySize(o.w, o.h).setDepth(depthOf({ layer: o.lop, y: o.chan[1] }));
+        img.setTexture(this.pictureOf(o)).setPosition(objectLeft(o, this.pack.width), o.chan[1] - o.ay).setDisplaySize(o.w, o.h).setDepth(depthOf({ layer: o.lop, y: o.chan[1] }));
       }
-      img.setVisible(this.shown).setAlpha(objectSpent(item.kind, item.id, s) ? SPENT_ALPHA : 1);
+      const box = item.kind === 'chest' ? this.clearBox : null;
+      const over = box !== null && img.x < box.x + box.w && img.x + o.w > box.x && img.y < box.y + box.h && img.y + o.h > box.y;
+      const solid = objectSpent(item.kind, item.id, s) ? SPENT_ALPHA : 1;
+      img.setVisible(this.shown && !over).setAlpha(solid);
+      if (canOpen(item.kind)) this.opening.frame(key, img, o, bodies, dtMs, solid);
       if (item.words) {
         // A tall door can have its art anchor several tiles from the actual entrance.
         const exit = this.map.exits.find(e => e.id === item.id);
@@ -155,6 +182,8 @@ export class StateLayer {
         y: o ? o.chan[1] : 0,
         w: o?.w ?? 0,
         h: o?.h ?? 0,
+        left: o ? objectLeft(o, this.pack.width) : 0,
+        top: o ? o.chan[1] - o.ay : 0,
         words: i.words?.visible ? i.words.text : null,
         wordsBox: i.words?.visible ? { left: i.words.x - i.words.width / 2, top: i.words.y - i.words.height, right: i.words.x + i.words.width / 2, bottom: i.words.y } : null,
       };
@@ -167,5 +196,6 @@ export class StateLayer {
       item.words?.destroy();
     }
     this.items.clear();
+    this.opening.dispose();
   }
 }
