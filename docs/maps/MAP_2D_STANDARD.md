@@ -42,7 +42,7 @@ bản cuối U7 (2026-12-05). Map sau không được kém Rừng Sâu ở bất
 12. **Bản đồ lớn liền mạch** (chủ dự án yêu cầu 2026-12-05). Mọi map mặt đất có chỗ trên lưới chung
     `docs/maps/atlas/world_atlas.json`; hai map kề nhau chung một cạnh, lối ra hai bên **trùng ô trên lưới chung**, sông,
     dung nham, vách chạy tiếp qua mép. Map mới được xếp vào đại bản đồ (`scripts/art/map2d/atlas.py`, kiểm
-    `npx tsx scripts/maps/atlasCheck.ts`) **trước** khi làm sơ đồ. Map dưới đất là tầng riêng, không xếp chung lưới.
+    `npx tsx scripts/maps/atlasCheck.ts --draft`) **trước** khi làm sơ đồ. Map dưới đất là tầng riêng, không xếp chung lưới.
 
 13. **Cỡ quái theo bậc**, lấy từ `content/adventure/balance.json` (decision 090): Thường 2,2 · Tinh Anh 2,85 · Biến Dị 3,65 ·
     Trùm Phụ 4,75 · Trùm và Kỳ Dị 7,5 ô. Không ghi số tay trong hồ sơ cảnh.

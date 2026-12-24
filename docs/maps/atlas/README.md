@@ -23,13 +23,13 @@ Chủ dự án yêu cầu ngày 2026-12-05: ghép các map thành một tấm b�
 
 ```
 py scripts/art/map2d/atlas.py
-npx tsx scripts/maps/atlasCheck.ts
+npx tsx scripts/maps/atlasCheck.ts --draft
 py scripts/art/map2d/blockout.py --out <thư mục> --draft docs/maps/atlas/maps_draft.json --atlas docs/maps/atlas/world_atlas.json
 ```
 
 - `atlas.py`: vị trí map (`POS`) và chỗ đặt lối ra ép tay (`OVERRIDE`) nằm đầu file. Đóng miệng lối ra cũ, mở lối ra
   mới ở dải ô chung, đào đường nối (A*) vào vùng đi được, nối tiếp sông, dung nham qua mép.
-- `atlasCheck.ts`: chạy `mapIssues` của game trên bản nháp; chỉ báo lỗi **mới** so với map hiện tại. Kết quả hiện tại:
+- `atlasCheck.ts`: chạy `mapIssues` của game trên map thật (`maps.json`); thêm `--draft` thì chạy trên bản nháp (map đã vào game chỉ sửa ở `maps.json` nên bản nháp cũ hơn), chỉ báo lỗi **mới** so với map hiện tại. Kết quả hiện tại:
   không có lỗi mới.
 - `blockout.py --atlas`: sơ đồ từng map theo bản nháp và `atlas.png` (mọi map trên lưới chung, dấu vàng ở chỗ nối).
 
@@ -38,7 +38,7 @@ py scripts/art/map2d/blockout.py --out <thư mục> --draft docs/maps/atlas/maps
 Bố cục nháp của 23 map mới (4 khu mới + 3 map khu cũ). Không đổi `content/`. Chỉ áp vào game sau khi chủ dự án duyệt từng map.
 
 ```
-py scripts/art/map2d/atlas.py && py scripts/art/map2d/newmaps.py && py scripts/art/map2d/widen.py && npx tsx scripts/maps/atlasCheck.ts
+py scripts/art/map2d/atlas.py && py scripts/art/map2d/newmaps.py && py scripts/art/map2d/widen.py && npx tsx scripts/maps/atlasCheck.ts --draft
 py scripts/art/map2d/newmaps_metrics.py --report <thư mục>/metrics.json
 py scripts/art/map2d/blockout.py --out <thư mục> --draft docs/maps/atlas/maps_draft.json --new docs/maps/atlas/maps_new.json --atlas docs/maps/atlas/world_atlas.json --sheet
 ```
