@@ -10,4 +10,5 @@
    cảnh, Adventure nạp heo của đội, map nạp trước nền trận của khu và chỉ giữ một nền trận.
 4. **Nhạc và tiếng** tổng hợp bằng code (`scripts/art/music*.ts`): 10 bài, 9 tiếng, không vay mượn giai điệu. Nhạc lặp qua Web Audio nên không hở.
    Nhạc nông trại cũ (sinh bằng Mureka, chưa xác minh quyền thương mại) đã thay bằng bài tự soạn, cùng id `music_farm`.
-5. Thế giới mới vẫn tắt sẵn nhạc và tiếng như trước. Có đổi sang bật sẵn hay không: chờ chủ dự án.
+5. **Thế giới mới bật sẵn nhạc và tiếng** (chủ dự án chốt 2026-12-25). Save cũ giữ lựa chọn của người chơi.
+6. Bản đóng gói bỏ ảnh của những bộ quái chưa có trong `content/adventure/enemies.json` (nội dung chưa ra mắt); ảnh gốc vẫn ở `public/`.

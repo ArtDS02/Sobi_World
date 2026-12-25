@@ -11,8 +11,8 @@ export interface StageFilm {
   seq: number;
   /** Start of each shot. */
   starts: readonly number[];
-  /** Colour of the motes in the air, or `bubbles` under water. */
-  dust: string;
+  /** Colour of the motes in the air, or `bubbles` under water; one for each picture when they differ. */
+  dust: string | readonly string[];
   bloom: string;
   draw: (shot: number) => void;
 }
@@ -41,6 +41,7 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
   const other = surface();
   const boxes = new Map<string, [number, number, number, number]>();
   const hazes = new Map<string, HTMLCanvasElement>();
+  const masked = new Map<string, HTMLCanvasElement>();
   let ctx = stage;
   let still = false;
   /** Of the shot being drawn: seconds since its start, its progress 0..1 (eased), its number. */
@@ -120,8 +121,22 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
     dot(x, y, r * 0.28, '#fffdea', a, r * 1.35);
     dot(x, y, r, '#fffff2', a, r * 0.19);
   }
+  /** The picture washed over with one colour (`mask`), only where it is painted. */
+  function washed(name: string, mask: string): HTMLCanvasElement {
+    const key = name + mask;
+    const known = masked.get(key);
+    if (known) return known;
+    const im = get(name);
+    const { canvas, ctx: q } = surface(im.width, im.height);
+    q.drawImage(im, 0, 0);
+    q.globalCompositeOperation = 'source-atop';
+    q.fillStyle = mask;
+    q.fillRect(0, 0, canvas.width, canvas.height);
+    masked.set(key, canvas);
+    return canvas;
+  }
   /** A cut-out `w` wide (its painted part), its feet at x, y; `shade` is the strength of the shadow under it. */
-  function cutout(name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, shade = 0) {
+  function cutout(name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, shade = 0, mask = '') {
     if (a <= 0 || w <= 0) return;
     const im = get(name);
     const [cx, base, bw] = boxOf(name);
@@ -132,17 +147,18 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
       ctx.translate(x, y);
       ctx.rotate(angle);
       ctx.scale(flip ? -1 : 1, 1);
-      ctx.drawImage(im, -cx * width, -base * h, width, h);
+      ctx.drawImage(mask ? washed(name, mask) : im, -cx * width, -base * h, width, h);
     });
   }
-  const standing = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false) => cutout(name, x, y, w, angle, a, flip, 0.74);
+  const standing = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, mask = '') => cutout(name, x, y, w, angle, a, flip, 0.74, mask);
   /** A creature: it breathes and sways a little. */
-  const live = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false) =>
-    standing(name, x, y, w * (1 + 0.005 * wave(2.65, 0.7 * shot)), angle + 0.009 * wave(2.05, 1.3 * shot), a, flip);
-  const floating = (name: string, x: number, y: number, w: number) => cutout(name, x, y + wave(1.32, 0.7 * shot) * 6, w, 0.014 * wave(1.09, 0.9 * shot));
-  function run(name: string, x: number, y: number, w: number, from: number, to: number, travel: number) {
+  const live = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, mask = '') =>
+    standing(name, x, y, w * (1 + 0.005 * wave(2.65, 0.7 * shot)), angle + 0.009 * wave(2.05, 1.3 * shot), a, flip, mask);
+  const floating = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false) =>
+    cutout(name, x, y + wave(1.32, 0.7 * shot) * 6, w, angle + 0.014 * wave(1.09, 0.9 * shot), a, flip);
+  function run(name: string, x: number, y: number, w: number, from: number, to: number, travel: number, flip = false) {
     const v = ease(t, from, to);
-    live(name, x + travel * v, y - (still ? 0 : abs(sin(v * PI * 6)) * w * 0.085), w, still ? 0 : 0.055 * sin(v * PI * 6));
+    live(name, x + travel * v, y - (still ? 0 : abs(sin(v * PI * 6)) * w * 0.085), w, still ? 0 : 0.055 * sin(v * PI * 6), 1, flip);
   }
   function leaves(n: number) {
     if (still) return;
@@ -181,7 +197,7 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
       ctx.save();
       f.draw(n);
       ctx.restore();
-      dust(f.dust, f.seq);
+      dust(typeof f.dust === 'string' ? f.dust : f.dust[n]!, f.seq);
     };
     return (time, calm) => {
       still = calm;

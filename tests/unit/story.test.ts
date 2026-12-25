@@ -106,9 +106,11 @@ describe('what each film is made of', () => {
   });
 
   it('names only pictures its drawing code asks for', () => {
+    // Drawn by the shared actions (actKit): leaves, the corner branch, the black stone, a shard, the walkers' poses.
+    const SHARED = /^(leaf|branch|pebble|elem|(so|bi)_(idle|walk1|walk2))$/;
     for (const c of CUTSCENES) {
       const code = readFileSync(`src/ui/story/scene${c.id}.ts`, 'utf8');
-      for (const name of Object.keys(c.art)) expect(code.includes(`'${name}'`) || name === 'leaf', `${c.id}.${name}`).toBe(true);
+      for (const name of Object.keys(c.art)) expect(code.includes(`'${name}'`) || SHARED.test(name), `${c.id}.${name}`).toBe(true);
     }
   });
 

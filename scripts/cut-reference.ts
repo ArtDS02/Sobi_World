@@ -73,7 +73,6 @@ const recolour =
 export const CUTS: Cut[] = [
   { id: 'pig_classic', sheet: ENV, box: [20, 50, 360, 300] },
   { id: 'pig_watermelon', sheet: ENV, box: [395, 30, 370, 320] },
-  { id: 'pig_superhero', sheet: ENV, box: [770, 50, 370, 300] },
   { id: 'pig_thienlong', sheet: ENV, box: [1140, 30, 390, 320] },
   { id: 'pig_black', sheet: PIGS, box: cell(4, 0) },
   // farmer, chef, pirate, ninja: user art in asset/animals/sobi_farm/asset/ now (A7-1) — never cut them again.

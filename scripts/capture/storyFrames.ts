@@ -38,7 +38,7 @@ try {
       const { FILMS } = await import('/src/ui/story/films.ts');
       const raw = await (await fetch('/assets/manifest/assets.json')).json();
       const rows = Object.values(raw).filter(Array.isArray).flat();
-      const fileOf = (ref) => { const [id, key] = ref.split(':'); const r = rows.find((x) => x.id === id); return key === 'wake' ? r.wakeAsset : key === 'sleep' ? r.sleepAsset : r.asset; };
+      const fileOf = (ref) => { const [id, key] = ref.split(':'); const r = rows.find((x) => x.id === id); return key === 'wake' ? r.wakeAsset : key === 'sleep' ? r.sleepAsset : key ? r.states[key] : r.asset; };
       const art = {};
       for (const [name, ref] of Object.entries(${JSON.stringify(scene.art)})) { const im = new Image(); im.src = '/assets/' + fileOf(ref); await im.decode(); art[name] = im; }
       const ctx = document.querySelector('canvas').getContext('2d');

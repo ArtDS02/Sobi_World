@@ -37,7 +37,7 @@ describe('the first care of each place', () => {
 describe('first entry of a zone', () => {
   it.each([['D02', 'zone_mountain'], ['D03', 'zone_coast'], ['D04', 'zone_ruins']])('%s in %s', (id, zone) => {
     expect(due(inZone(zone))).toEqual([id]);
-    expect(due(progress({ trip: { zone, map: 'm', col: 0 }, cleared: [zone] }))).toEqual([]);
+    expect(due(progress({ trip: { zone, map: 'm', col: 0 }, cleared: [zone] }))).not.toContain(id);
   });
 
   it('D01 waits for the bridge of the Deep Forest, or for the Heart by another way', () => {
@@ -58,6 +58,24 @@ describe('first entry of a zone', () => {
       expect(rows.some((row) => row[wait.fromCol - 1] === '=')).toBe(true);
       expect(rows.some((row) => row[wait.fromCol] === '=')).toBe(false);
     }
+  });
+});
+
+describe('every zone has its films', () => {
+  const zones = ['zone_forest', 'zone_mountain', 'zone_coast', 'zone_ruins', 'zone_turtle', 'zone_storm', 'zone_sleepless', 'zone_darklamp'];
+  const ids = (prefix: string) => zones.map((zone, i) => [`${prefix}0${i + 1}`, zone] as const);
+
+  it('names all zones of the game', () => expect([...zones].sort()).toEqual(Object.keys(ZONES).sort()));
+
+  it.each(ids('D').slice(4))('%s on the first entry of %s', (id, zone) => {
+    expect(due(inZone(zone))).toEqual([id]);
+    expect(due(progress({ walkedZones: [zone] }))).toEqual([]);
+  });
+
+  it.each(ids('E'))('%s when the boss of %s falls, and as past for a save that already beat it', (id, zone) => {
+    expect(due(progress({ trip: { zone, map: 'm', col: 0 }, cleared: [zone] }))).toContain(id);
+    const facts = { ...none, cleared: [zone] };
+    expect(CUTSCENES.filter((c) => c.id[0] === 'E' && hasPassed(c, facts)).map((c) => c.id)).toEqual([id]);
   });
 });
 
@@ -112,7 +130,7 @@ describe('a save from before these films', () => {
     const w = veteran();
     const r = markPast(w, { scenes: CUTSCENES, facts: storyFacts(w) }, ctx);
     if (!r.ok) throw new Error(r.error);
-    expect(Object.keys(r.state.story.told).sort()).toEqual(['B02', 'B04', 'D01', 'D02']);
+    expect(Object.keys(r.state.story.told).sort()).toEqual(['B02', 'B04', 'D01', 'D02', 'E01']);
     expect(Object.values(r.state.story.told).every((t) => t.end === 'past')).toBe(true);
     expect(r.state.story.due).toEqual([]);
     expect({ ...r.state, story: w.story }).toEqual(w);

@@ -45,7 +45,7 @@
     {
       "id": "fish_clownfish",
       "nameVi": "Cá Hề",
-      "descVi": "Sọc cam trắng, núp trong bông hải quỳ.",
+      "descVi": "Sọc vàng trắng, núp trong bông hải quỳ.",
       "rarity": "UNCOMMON",
       "item": "item_fish_clownfish",
       "growHours": 10,
@@ -285,7 +285,7 @@
     {
       "id": "fish_blue_tang",
       "nameVi": "Cá Đuôi Gai Tím",
-      "descVi": "Xanh hoàng gia, đuôi vàng, hay quên đường về.",
+      "descVi": "Tím hoa cà, đuôi trắng muốt, thích ngủ trưa trong khe đá.",
       "rarity": "UNCOMMON",
       "item": "item_fish_blue_tang",
       "growHours": 13,

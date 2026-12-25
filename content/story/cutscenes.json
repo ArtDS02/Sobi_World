@@ -174,13 +174,145 @@
       "music": "story_music_d04",
       "shots": [0, 6],
       "art": {
-        "gate": "story_emptyguard", "hall": "bg_battle_ruins_boss", "statue": "adv_map_ruins_landmark_statue_broken", "shield": "ui_item_equip_stone_shield", "armor": "adv_enemy_guard_hollow_armor_idle_1", "pillar": "adv_map_ruins_prop_pillar", "leaf": "story_leaf"
+        "gate": "story_emptyguard", "hall": "bg_battle_ruins_boss", "keeper": "enemy_ancient_guardian", "armor": "adv_enemy_guard_hollow_armor_idle_1", "leaf": "story_leaf"
       },
       "band": [0.18, 11.75],
       "cues": [
         { "from": 0.45, "to": 5.58, "line": 0 },
         { "from": 6.45, "to": 11.58, "line": 1 }
       ]
+    },
+    {
+      "id": "D05",
+      "place": "sobi_adventure",
+      "when": {"kind": "enterZone", "zone": "zone_turtle"},
+      "seconds": 12,
+      "music": "story_music_d05",
+      "shots": [0, 6.51],
+      "art": {"isle": "story_isle", "reef": "story_isle_rising"},
+      "band": [0.18, 11.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}]
+    },
+    {
+      "id": "D06",
+      "place": "sobi_adventure",
+      "when": {"kind": "enterZone", "zone": "zone_storm"},
+      "seconds": 12,
+      "music": "story_music_d06",
+      "shots": [0, 6.51],
+      "art": {"chain": "story_chain", "so": "chr_so:right_idle", "bird": "enemy_blind_stormbird"},
+      "band": [0.18, 11.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}]
+    },
+    {
+      "id": "D07",
+      "place": "sobi_adventure",
+      "when": {"kind": "enterZone", "zone": "zone_sleepless"},
+      "seconds": 12,
+      "music": "story_music_d07",
+      "shots": [0, 6.51],
+      "art": {"arena": "bg_battle_sleepless_boss", "toad": "enemy_yawn_toad", "pig": "pig_classic", "hedgehog": "enemy_thistle_hedgehog", "timer": "story_timer", "moth": "enemy_sleepless_moth"},
+      "band": [0.18, 11.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}]
+    },
+    {
+      "id": "D08",
+      "place": "sobi_adventure",
+      "when": {"kind": "enterZone", "zone": "zone_darklamp"},
+      "seconds": 12,
+      "music": "story_music_d08",
+      "shots": [0, 6.51],
+      "art": {"clock": "story_clock", "lamp": "story_lamp", "leaf": "story_leaf"},
+      "band": [0.18, 11.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}]
+    },
+    {
+      "id": "E01",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_forest"},
+      "seconds": 18,
+      "music": "story_music_e01",
+      "shots": [0, 6.51, 12.51],
+      "art": {"bark": "story_bark", "woods": "bg_adventure_forest", "boss": "enemy_old_treant", "wolf": "enemy_forest_wolf", "mossling": "enemy_mossling", "hedgehog": "enemy_thistle_hedgehog", "branch": "story_branch", "oak": "story_stump", "pod": "adv_map_puzzle_pod_open", "elem": "ui_icon_elem_nature", "pebble": "story_black_stone", "leaf": "story_leaf"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "E02",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_mountain"},
+      "seconds": 18,
+      "music": "story_music_e02",
+      "shots": [0, 6.51, 12.51],
+      "art": {"arena": "bg_battle_mountain_boss", "boss": "enemy_magma_drake", "ember": "story_ember", "elem": "ui_icon_elem_fire", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "E03",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_coast"},
+      "seconds": 18,
+      "music": "story_music_e03",
+      "shots": [0, 6.51, 12.51],
+      "art": {"shore": "story_shore", "boss": "enemy_abyss_kraken", "bell": "story_bell", "fish": "fish_butterflyfish", "elem": "ui_icon_elem_water", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "E04",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_ruins"},
+      "seconds": 18,
+      "music": "story_music_e04",
+      "shots": [0, 6.51, 12.51],
+      "art": {"arena": "bg_battle_ruins_boss", "boss": "enemy_ancient_guardian", "rocks": "prop_adv_decal_rockchips", "ruins": "bg_adventure_ruins", "exit": "adv_map_ruins_exit_gate_open", "shield": "ui_item_equip_stone_shield", "gauntlet": "ui_item_equip_bronze_gauntlet", "elem": "ui_icon_elem_metal", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "E05",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_turtle"},
+      "seconds": 18,
+      "music": "story_music_e05",
+      "shots": [0, 6.51, 12.51],
+      "art": {"stone": "story_stone_beast", "isle": "story_isle", "boss": "enemy_rooted_colossus", "log": "prop_adv_forest_log", "elem": "ui_icon_elem_earth", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "E06",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_storm"},
+      "seconds": 18,
+      "music": "story_music_e06",
+      "shots": [0, 6.51, 12.51],
+      "art": {"arena": "bg_battle_storm_boss", "boss": "enemy_blind_stormbird", "chain": "story_chain", "sparrow": "enemy_gale_sparrow", "feather": "ui_item_equip_wind_feather", "elem": "ui_icon_elem_lightning", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "E07",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_sleepless"},
+      "seconds": 18,
+      "music": "story_music_e07",
+      "shots": [0, 6.51, 12.51],
+      "art": {"timer": "story_timer", "night": "story_night", "boss": "enemy_sleepless_moth", "veil": "ui_item_equip_moon_veil", "elem": "ui_icon_elem_dark", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "E08",
+      "place": "sobi_adventure",
+      "when": {"kind": "zoneCleared", "zone": "zone_darklamp"},
+      "seconds": 18,
+      "music": "story_music_e08",
+      "shots": [0, 6.51, 12.51],
+      "art": {"arena": "bg_battle_darklamp_boss", "boss": "enemy_lamp_eater", "clock": "story_clock", "lamp": "story_lamp", "lantern": "ui_item_equip_lantern_charm", "so_idle": "chr_so:right_idle", "so_walk1": "chr_so:right_walk1", "so_walk2": "chr_so:right_walk2", "bi_idle": "chr_bi:right_idle", "bi_walk1": "chr_bi:right_walk1", "bi_walk2": "chr_bi:right_walk2", "elem": "ui_icon_elem_light", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
     }
   ]
 }

@@ -1,4 +1,5 @@
 """Makes the player build light: every PNG of dist/ named by the manifest becomes WebP, and dist's manifest names the new files.
+Pictures of creatures that are not in the game yet are left out.
 
     python scripts/build/shrinkArt.py [dist folder]
 
@@ -73,10 +74,27 @@ def shrink(path: str) -> tuple[str, str, int, int, float]:
     return path, info['how'], len(data), size or len(data), info['db']
 
 
+def drop_unreleased(assets: pathlib.Path, text: str) -> str:
+    """Leaves out the battle pictures of creatures the game does not have yet: a player opening the folder would see what is to come."""
+    foes = json.loads((ROOT / 'content/adventure/enemies.json').read_text('utf8'))
+    foes = foes if isinstance(foes, list) else next(iter(foes.values()))
+    keep = {f['id'].removeprefix('enemy_') for f in foes} | {'spells'}
+    home = assets / 'props/combat/adventure'
+    hidden = [d for d in home.iterdir() if d.is_dir() and d.name.removesuffix('_p2') not in keep]
+    manifest = json.loads(text)
+    paths = tuple(f'props/combat/adventure/{d.name}/' for d in hidden)
+    manifest['props'] = [r for r in manifest['props'] if not r.get('asset', '').startswith(paths)] if paths else manifest['props']
+    for d in hidden:
+        shutil.rmtree(d)
+    print(f'shrinkArt: left out {len(hidden)} creatures not in the game yet')
+    return json.dumps(manifest, ensure_ascii=False, separators=(',', ':'))
+
+
 def main() -> None:
     assets = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'dist') / 'assets'
     manifest = assets / 'manifest/assets.json'
     text = manifest.read_text('utf8')
+    text = drop_unreleased(assets, text)
     names = sorted(set(re.findall(r'"([\w./-]+\.png)"', text)))
     clash = [n for n in names if (assets / n).with_suffix('.webp').exists()]
     if clash:

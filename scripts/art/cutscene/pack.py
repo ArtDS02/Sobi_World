@@ -42,12 +42,23 @@ PICTURES = {
     'story_hammer': ('_xuong/art/hammer.png', FULL),
     'story_shore': ('_xuong/art/shore.png', FULL),
     'story_emptyguard': ('_xuong/art/emptyguard.png', FULL),
+    'story_bark': ('_xuong/sua2/art/bark.png', FULL),
+    'story_ember': ('_xuong/sua2/art/ember.png', FULL),
+    'story_stone_beast': ('_xuong/sua2/art/stone.png', FULL),
+    'story_isle': ('_xuong/art/isle.png', FULL),
+    'story_isle_rising': ('_xuong/sua2/art/reef.png', FULL),
+    'story_chain': ('_xuong/art/chain.png', FULL),
+    'story_timer': ('_xuong/art/timer.png', FULL),
+    'story_night': ('_xuong/art/night.png', FULL),
+    'story_clock': ('_xuong/art/clock.png', FULL),
+    'story_lamp': ('_xuong/art/lamp.png', FULL),
 }
 MUSIC = {
     'story_music_a01': 'intro-world-demo/lumina.mp3',
     'story_music_b01': '_xuong/audio/B01.mp3',
     'story_music_c01': 'intro-adventure-demo/bon-not.mp3',
-    **{f'story_music_{f.lower()}': f'_xuong/audio/{f}.mp3' for f in ('B02', 'B03', 'B04', 'D01', 'D02', 'D03', 'D04')},
+    **{f'story_music_{f.lower()}': f'_xuong/audio/{f}.mp3' for f in (
+        'B02', 'B03', 'B04', *(f'D{n:02}' for n in range(1, 9)), *(f'E{n:02}' for n in range(1, 9)))},
 }
 
 

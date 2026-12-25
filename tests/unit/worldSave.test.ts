@@ -303,10 +303,10 @@ describe('B2: farm lens keeps references on a plain time step', () => {
   });
 });
 
-describe('step 1 of the admin plan: sound is off in NEW saves only', () => {
-  it('a new world and a new farm start silent', () => {
-    expect(SAVE_CODEC.newWorld(ctx()).settings).toMatchObject({ musicOn: false, sfxOn: false });
-    expect(newGame(ctx()).settings).toMatchObject({ musicOn: false, sfxOn: false });
+describe('sound is on in a new save (decision 109), an old one keeps its choice', () => {
+  it('a new world and a new farm start with music and sound', () => {
+    expect(SAVE_CODEC.newWorld(ctx()).settings).toMatchObject({ musicOn: true, sfxOn: true });
+    expect(newGame(ctx()).settings).toMatchObject({ musicOn: true, sfxOn: true });
   });
 
   it('an existing save keeps its own sound choice, on or off', () => {

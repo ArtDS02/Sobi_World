@@ -56,6 +56,15 @@ export function storyFacts(save: WorldSave): StoryFacts {
   };
 }
 
+/**
+ * A fight, its reward board or the trip's result is still on the screen. A film never covers one (a quick fight has a board without a
+ * battle stage, so the app's own "calm" cannot tell).
+ */
+export function boardUp(save: WorldSave): boolean {
+  const run = hasAdventure(save) ? adventureOf(save).run : null;
+  return !!run && (!!run.report || run.phase !== 'explore');
+}
+
 export function createStoryFlow(d: StoryFlowDeps) {
   let film: Film | null = null;
   let timer: number | undefined;
@@ -106,7 +115,9 @@ export function createStoryFlow(d: StoryFlowDeps) {
     timer = undefined;
     const scene = film ? null : waiting();
     if (!scene) return;
-    calmLooks = d.calm() ? calmLooks + 1 : 0;
+    const now = save();
+    const covered = scene.place === 'sobi_adventure' && !!now && boardUp(now);
+    calmLooks = !covered && d.calm() ? calmLooks + 1 : 0;
     if (calmLooks < CALM_LOOKS) return void (timer = window.setTimeout(look, LOOK_MS));
     calmLooks = 0;
     play(scene.id, (end) => void d.world.dispatch((w, c) => tellScene(w, { sceneId: scene.id, end }, c)));

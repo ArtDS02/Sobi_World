@@ -3,7 +3,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { adventureOf, withAdventure } from '../../src/areas/adventure/logic/save/lens';
 import { initialAdventure } from '../../src/areas/adventure/logic/state';
-import { createStoryFlow } from '../../src/app/storyFlow';
+import { boardUp, createStoryFlow } from '../../src/app/storyFlow';
 import { SAVE_CODEC } from '../../src/app/saveCodec';
 import type { EventBase } from '../../src/core/events';
 import { mulberry32 } from '../../src/core/rng';
@@ -74,5 +74,18 @@ describe('the films and the game', () => {
     g.flow.wake();
     await g.act((s) => s, 'GARDEN_WATERED');
     expect(g.state.save.story).toEqual({ due: [], told: { B02: { at: 9_000, end: 'past' } } });
+  });
+
+  it('waits while a fight, its reward board or the trip result is on the screen', () => {
+    const at = (run: object | null): WorldSave => {
+      const w = start();
+      return withAdventure(w, { ...adventureOf(w), run: run as never });
+    };
+    const run = { zoneId: 'zone_forest', mapId: 'map_forest_heart', x: 0, y: 0, rift: null, phase: 'explore', report: null };
+    expect(boardUp(at(null))).toBe(false);
+    expect(boardUp(at(run))).toBe(false);
+    expect(boardUp(at({ ...run, report: { battle: null } }))).toBe(true);
+    expect(boardUp(at({ ...run, phase: 'battle' }))).toBe(true);
+    expect(boardUp(at({ ...run, phase: 'done' }))).toBe(true);
   });
 });

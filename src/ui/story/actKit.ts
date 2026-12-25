@@ -1,11 +1,15 @@
 // The actions shared by the short films, on top of the stage (stageKit): paw prints, falling drops, swimming fish, sparks, the glowing
 // thread and the four notes, a creature striking. A film picks what it needs; names are the film's own picture names.
-import { abs, cap, cos, ease, lerp, PI, sin } from './painter';
+import { abs, cap, cos, ease, floor, lerp, PI, sin } from './painter';
 import type { Stage } from './stageKit';
 
 export const GOLD = '#ffda73';
 export const ICE = '#7deaff';
 export const PURPLE = '#bf7aff';
+export const MINT = '#9dff85';
+export const ORANGE = '#ff8346';
+/** The light of each element's shard, in the order the zones were freed in the story (E01 to E08). */
+const SHARD_LIGHT = [MINT, ORANGE, ICE, '#ffe3ac', '#efc282', '#a9c5ff', PURPLE, '#fff191'] as const;
 
 export function createActs(k: Stage) {
   /** Paw prints appearing one after another; `three` = three walkers who end up in one line. */
@@ -99,5 +103,53 @@ export function createActs(k: Stage) {
     k.live(name, x, y - 31 * b, w, -0.08 * b);
   }
 
-  return { steps, drop, swim, school, sparks, strand, notes, swing };
+  const darken = (a = 0.35) => k.tint('#150c31', a);
+  /** Branch of the big tree in the upper left corner, sliding in, with its leaves (pictures `branch`, `leaf`). */
+  function treeCorner() {
+    const p = k.progress();
+    k.cutout('branch', 192 - p * 186, 246, 729, 0.02 * k.wave(1));
+    k.leaves(5);
+  }
+  /** The black stone, humming (picture `pebble`). */
+  function pebble(x: number, y: number, w: number, a: number) {
+    k.standing('pebble', x, y, w, 0.025 * k.wave(3), a);
+    k.glow(x, y - w * 0.48, w, PURPLE, a * (0.6 + 0.2 * k.wave(4)));
+  }
+  /**
+   * The reward of a freed zone, `n` from 1 to 8: its shard rises over the painting `back` (picture `elem`), with the zone's own
+   * `item` under it, and the black stone answers.
+   */
+  function prize(n: number, back: string, item = '') {
+    const p = k.progress();
+    const c = SHARD_LIGHT[n - 1]!;
+    const x = 675 + 55 * p;
+    const y = 400 - 76 * k.e(0.6, 2.46) + 8 * k.wave(2);
+    const v = k.e(0.35, 1.76);
+    k.frame(back, 1.18, 777, 440, 0.1, -70);
+    darken(0.43);
+    if (item) k.cutout(item, x, 635, n === 3 ? 178 : 352, 0.09 * k.wave(1));
+    k.glow(x, y, 362, c, 0.71 * v);
+    const w = 160 * v;
+    k.glow(x, y, w * 1.27, c, v * 0.9);
+    k.cutout('elem', x, y + w * 0.49, w, 0, v);
+    k.star(x + w * 0.26, y - w * 0.34, 11, c, v * (0.6 + 0.39 * k.wave(3, x)));
+    sparks(x, y, c, v);
+    const h = k.e(1.2, 2.31);
+    pebble(1077, 524, 163, h);
+    k.glow(1077, 451, 234, PURPLE, h * (0.68 + 0.2 * k.wave(4)));
+    notes(946, 269, 2.2, 90, PURPLE, [0, 0.54, 0.87, n === 1 ? 1.57 : 1.14]);
+  }
+  /** One walker on the road: the pictures `<who>_idle`, `_walk1`, `_walk2`. */
+  function march(who: string, x: number, y: number, w: number, travel: number) {
+    const { s, still } = k.clock();
+    const pose = (['idle', 'walk1', 'idle', 'walk2'] as const)[still ? 0 : floor(s * 6) % 4]!;
+    k.standing(`${who}_${pose}`, x + travel * k.progress(), y, w);
+  }
+  /** A flock in a loose line flying at `speed` pixels a second. */
+  function swarm(name: string, n: number, x: number, y: number, w: number, speed: number, spread: number) {
+    const { t, s, still } = k.clock();
+    for (let j = 0; j < n; j++) k.floating(name, x + (still ? 1.75 : t) * speed - j * w * 0.86, y + spread * sin(j * 1.75 + s * 1.07), w * (1 - 0.08 * (j % 4)), 0.022 * k.wave(1.45, j));
+  }
+
+  return { steps, drop, swim, school, sparks, strand, notes, swing, darken, treeCorner, pebble, prize, march, swarm };
 }
