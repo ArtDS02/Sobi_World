@@ -7,6 +7,7 @@ import { _electron as electron, type ElectronApplication, type Page } from '@pla
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { passFilms } from '../lib/passFilms';
 
 const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -463,7 +464,7 @@ async function main() {
   console.log(`Capture -> ${DIR}\n  save copy: ${data}\n  dev url: ${URL}`);
   const app: ElectronApplication = await electron.launch({ args: [root], cwd: root, env: { ...(process.env as Record<string, string>), UNIN_DEV_URL: URL, UNIN_USER_DATA: data } });
   try {
-    const page = await app.firstWindow();
+    const page = await passFilms(await app.firstWindow());
     await page.setViewportSize({ width: W, height: H });
     for (const s of SCENES) {
       if (ONLY.length && !ONLY.some((o) => s.unit === o || s.id === o || s.id.startsWith(`${o}_`))) continue;

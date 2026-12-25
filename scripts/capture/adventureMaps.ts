@@ -21,6 +21,7 @@ import {
 } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { passFilms } from '../lib/passFilms';
 
 const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -160,7 +161,7 @@ async function main() {
     env: { ...(process.env as Record<string, string>), UNIN_DEV_URL: URL, UNIN_USER_DATA: data },
   });
   try {
-    const page = await app.firstWindow();
+    const page = await passFilms(await app.firstWindow());
     await page.setViewportSize({ width: 1600, height: 900 });
     await page.locator('.plazabar__dock').waitFor({ timeout: 40_000 });
     await pause(page, 1500);

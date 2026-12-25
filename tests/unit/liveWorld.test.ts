@@ -426,7 +426,7 @@ describe('save v11', () => {
     expect(r.ok).toBe(true);
     if (!r.ok) return;
     expect(r.fromVersion).toBe(10);
-    expect(r.save.schemaVersion).toBe(13); // v10 → v11 (living world) → v12 (weekly goals) → v13 (level rewards)
+    expect(r.save.schemaVersion).toBe(14); // v10 → v11 (living world) → v12 (weekly goals) → v13 (level rewards) → v14 (story films)
     expect(r.save.live).toEqual(initialLive());
     expect(r.save.wallet).toEqual(rich.wallet);
     expect(r.save.inventory).toEqual(rich.inventory);

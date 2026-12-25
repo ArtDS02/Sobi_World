@@ -1,0 +1,74 @@
+{
+  "scenes": [
+    {
+      "id": "A01",
+      "place": "plaza",
+      "when": { "kind": "newWorld" },
+      "seconds": 48,
+      "music": "story_music_a01",
+      "shots": [0, 8.83, 16.83, 24.83, 32.83, 40.83],
+      "art": {
+        "sky": "story_space", "lake": "story_lumina", "shoot": "story_shoot", "sprout": "story_sprout", "reef": "story_reef",
+        "village": "story_village", "farm": "story_farm_day", "branch": "story_branch", "leaf": "story_leaf", "cloud": "story_cloud",
+        "flowers": "prop_adv_decal_daisy", "pig": "pig_classic", "wake": "pig_classic:wake", "sleep": "pig_classic:sleep",
+        "fish": "fish_butterflyfish", "parrot": "fish_parrotfish", "turtle": "fish_sea_turtle", "butterfly": "prop_butterfly_blue"
+      },
+      "band": [0.68, 45.33],
+      "cues": [
+        { "from": 1.2, "to": 5.6, "line": 0 },
+        { "from": 5.75, "to": 10.9, "line": 1 },
+        { "from": 11.42, "to": 15.85, "line": 2 },
+        { "from": 16.1, "to": 19.25, "line": 3 },
+        { "from": 19.38, "to": 23.74, "line": 4 },
+        { "from": 24.18, "to": 28.12, "line": 5 },
+        { "from": 28.25, "to": 32.48, "line": 6 },
+        { "from": 32.62, "to": 36.62, "line": 7 },
+        { "from": 36.8, "to": 40.27, "line": 8 },
+        { "from": 40.6, "to": 45.06, "line": 9 }
+      ],
+      "titleAt": 44.84
+    },
+    {
+      "id": "B01",
+      "place": "sobi_farm",
+      "when": { "kind": "event", "types": ["PIG_FED", "TROUGH_FILLED"] },
+      "seconds": 12,
+      "music": "story_music_b01",
+      "shots": [0, 6.51],
+      "art": {
+        "farm": "story_farm_day", "branch": "story_branch", "leaf": "story_leaf", "friend": "story_dau",
+        "daisy": "prop_adv_decal_daisy", "pig": "pig_classic", "corn": "ui_icon_trough", "bowl": "prop_water_bowl", "butterfly": "prop_butterfly_blue"
+      },
+      "band": [0.18, 11.75],
+      "cues": [
+        { "from": 0.45, "to": 5.58, "line": 0, "who": "mo" },
+        { "from": 6.45, "to": 11.58, "line": 1, "who": "dau" }
+      ],
+      "variants": [{ "id": "late", "after": "C01", "lines": { "0": 2 } }]
+    },
+    {
+      "id": "C01",
+      "place": "sobi_adventure",
+      "when": { "kind": "arrive" },
+      "seconds": 41,
+      "music": "story_music_c01",
+      "shots": [0, 7.8, 16.62, 23.75, 30.8],
+      "art": {
+        "farm": "story_farm_edge", "stump": "story_stump", "violet": "story_stump_violet", "hand": "story_hand_stone", "woods": "story_deep_woods",
+        "branch": "story_branch", "leaf": "story_leaf", "friend": "story_dau", "rock": "story_black_stone"
+      },
+      "band": [0.5, 38],
+      "cues": [
+        { "from": 1.1, "to": 6.75, "line": 0 },
+        { "from": 7.8, "to": 11.95, "line": 1, "who": "dau" },
+        { "from": 16.55, "to": 19.65, "line": 2 },
+        { "from": 20, "to": 22.72, "line": 3 },
+        { "from": 23.3, "to": 27.22, "line": 4 },
+        { "from": 27.35, "to": 30.17, "line": 5 },
+        { "from": 30.72, "to": 34.68, "line": 6 },
+        { "from": 34.76, "to": 37.55, "line": 7 }
+      ],
+      "titleAt": 37.35
+    }
+  ]
+}

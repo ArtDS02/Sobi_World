@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "pigs": [
     {
       "id": "pig_classic",
@@ -34183,5 +34183,27 @@
       "credit": "Tự tạo bằng code (Claude, tổng hợp âm bằng Python/NumPy)",
       "license": "CC0"
     }
+  ],
+  "story": [
+    {"id": "story_space", "status": "production", "asset": "story/story_space.webp", "kind": "picture"},
+    {"id": "story_lumina", "status": "production", "asset": "story/story_lumina.webp", "kind": "picture"},
+    {"id": "story_shoot", "status": "production", "asset": "story/story_shoot.webp", "kind": "picture"},
+    {"id": "story_sprout", "status": "production", "asset": "story/story_sprout.webp", "kind": "picture"},
+    {"id": "story_reef", "status": "production", "asset": "story/story_reef.webp", "kind": "picture"},
+    {"id": "story_village", "status": "production", "asset": "story/story_village.webp", "kind": "picture"},
+    {"id": "story_farm_day", "status": "production", "asset": "story/story_farm_day.webp", "kind": "picture"},
+    {"id": "story_cloud", "status": "production", "asset": "story/story_cloud.webp", "kind": "picture"},
+    {"id": "story_farm_edge", "status": "production", "asset": "story/story_farm_edge.webp", "kind": "picture"},
+    {"id": "story_stump", "status": "production", "asset": "story/story_stump.webp", "kind": "picture"},
+    {"id": "story_stump_violet", "status": "production", "asset": "story/story_stump_violet.webp", "kind": "picture"},
+    {"id": "story_hand_stone", "status": "production", "asset": "story/story_hand_stone.webp", "kind": "picture"},
+    {"id": "story_deep_woods", "status": "production", "asset": "story/story_deep_woods.webp", "kind": "picture"},
+    {"id": "story_branch", "status": "production", "asset": "story/story_branch.webp", "kind": "picture"},
+    {"id": "story_leaf", "status": "production", "asset": "story/story_leaf.webp", "kind": "picture"},
+    {"id": "story_dau", "status": "production", "asset": "story/story_dau.webp", "kind": "picture"},
+    {"id": "story_black_stone", "status": "production", "asset": "story/story_black_stone.webp", "kind": "picture"},
+    {"id": "story_music_a01", "status": "production", "asset": "story/story_music_a01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_b01", "status": "production", "asset": "story/story_music_b01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"},
+    {"id": "story_music_c01", "status": "production", "asset": "story/story_music_c01.mp3", "kind": "music", "credit": "Sobi World — synthesised in code for the film", "license": "Original work, project-owned"}
   ]
 }

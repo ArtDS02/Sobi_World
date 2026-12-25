@@ -5,6 +5,7 @@ import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { clickPlaza, expectQuietLaunch } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const HOUR = 3_600_000;
@@ -32,7 +33,7 @@ test('the garden: it opens, sow, leave it for hours, come back and harvest', asy
   try {
     // A first launch writes a new world; then the farm is made Lv3 (its XP) and the bag stocked.
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('.world-prompt')).toHaveCount(0);
     await app.close();
@@ -45,7 +46,7 @@ test('the garden: it opens, sow, leave it for hours, come back and harvest', asy
 
     // The garden opens by itself; its door is open; sow everything with wheat; build the mill.
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await enterGarden(page);
     await page.locator('.garden-ui__seed', { hasText: 'Lúa mì' }).click();
     await page.getByRole('button', { name: /Gieo kín ô trống/ }).click();
@@ -70,7 +71,7 @@ test('the garden: it opens, sow, leave it for hours, come back and harvest', asy
     writeFileSync(file(dir), JSON.stringify(sown));
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expectQuietLaunch(page);
     await enterGarden(page);
 

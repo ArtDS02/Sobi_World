@@ -6,6 +6,7 @@ import { _electron as electron, type ElectronApplication, type Page } from '@pla
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, relative } from 'node:path';
+import { passFilms } from '../lib/passFilms';
 
 const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -117,7 +118,7 @@ async function frozen(page: Page, act: () => Promise<void>, folder: string, name
 }
 
 async function tour(app: ElectronApplication) {
-  const page = await app.firstWindow();
+  const page = await passFilms(await app.firstWindow());
   await page.setViewportSize(VIEW);
   await page.locator('.plazabar__dock').waitFor({ timeout: 40_000 });
   await pause(page, 1500);

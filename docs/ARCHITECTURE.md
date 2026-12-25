@@ -189,7 +189,7 @@ Area mới có thể thêm sự kiện riêng, phải ghi vào bảng này.
 - Vị trí: thư mục dữ liệu người dùng của hệ điều hành (ví dụ `%APPDATA%/SobiWorld/` trên Windows).
 - **Chuyển save Sobi Farm:** lần chạy đầu, nếu chưa có save Sobi World mà có `%APPDATA%/Un In Homemade/saves/save.json` thì sao chép sang (không xóa bản cũ) rồi migrate.
 - File: `save.json` (world state), `settings.json` (cài đặt, phím).
-- Có `schemaVersion` (hiện **v11**: GĐ12 thêm `live`). Khi tải save cũ, chạy chuỗi migration lần lượt.
+- Có `schemaVersion` (hiện **v14**: v11 thêm `live`, v12 mục tiêu tuần, v13 thưởng lên cấp, v14 `story` cho phim kể chuyện). Khi tải save cũ, chạy chuỗi migration lần lượt.
 - **Ghi an toàn:** ghi ra file tạm rồi đổi tên, để mất điện không làm hỏng save.
 - **Backup:** giữ 5 bản gần nhất, thêm 1 bản trước mỗi lần migration.
 - **Validation khi tải:** nếu save hỏng, tự thử bản backup gần nhất và báo cho người chơi.

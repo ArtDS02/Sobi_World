@@ -4,7 +4,7 @@ import { z } from 'zod';
 import { ANCHOR_NAMES } from '../config/assetIds';
 import { SEASON_IDS } from '../config/seasons';
 
-export const MANIFEST_VERSION = 3;
+export const MANIFEST_VERSION = 4;
 
 export const assetIdSchema = z
   .string()
@@ -93,6 +93,11 @@ export const audioRowSchema = z.object({
   volume: z.number().min(0).max(1).optional(),
 });
 
+/** The story films' own pictures (WebP, drawn to a canvas) and music (decision 108). Loaded when a film plays, never at start. */
+export const storyRowSchema = z
+  .object({ ...base, asset: z.string().regex(/^story\/story_[a-z0-9_]+\.(webp|mp3)$/), kind: z.enum(['picture', 'music']) })
+  .refine((r) => r.asset === `story/${r.id}.${r.kind === 'music' ? 'mp3' : 'webp'}`, { message: 'the file name must match the id and the kind' });
+
 export const manifestSchema = z.object({
   version: z.literal(MANIFEST_VERSION),
   pigs: z.array(pigRowSchema),
@@ -102,6 +107,7 @@ export const manifestSchema = z.object({
   environment: z.array(environmentRowSchema),
   ui: z.array(uiRowSchema),
   audio: z.array(audioRowSchema),
+  story: z.array(storyRowSchema),
 });
 
 export type AssetManifest = z.infer<typeof manifestSchema>;
@@ -119,6 +125,7 @@ export const MANIFEST_SECTIONS: ManifestSection[] = [
   'environment',
   'ui',
   'audio',
+  'story',
 ];
 
 export type ManifestParse = { ok: true; manifest: AssetManifest } | { ok: false; message: string };

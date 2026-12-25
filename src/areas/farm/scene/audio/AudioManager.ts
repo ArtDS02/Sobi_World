@@ -56,6 +56,7 @@ export function audioTracks(
 export class AudioManager implements AudioPort {
   private music: AudioClip | null = null;
   private musicPlaying = false;
+  private hushed = false;
   private unlocked: boolean;
   private readonly warned = new Set<string>();
 
@@ -82,9 +83,15 @@ export class AudioManager implements AudioPort {
     this.sync();
   }
 
+  /** A story film has its own music: the loop rests until it ends. */
+  hush(on: boolean): void {
+    this.hushed = on;
+    this.sync();
+  }
+
   /** Starts or stops the music loop to match settings.musicOn (call on every settings change). */
   sync(): void {
-    const want = this.unlocked && !!this.opts.settings()?.musicOn;
+    const want = this.unlocked && !this.hushed && !!this.opts.settings()?.musicOn;
     if (want === this.musicPlaying) return;
     const track = this.tracks.get(MUSIC);
     if (!track) {

@@ -4,6 +4,7 @@ import { _electron as electron, expect, test } from '@playwright/test';
 import { mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const launch = (userData: string) => {
@@ -18,7 +19,7 @@ test('the living world: weather over the plaza, the festival gift and shop, the 
   const dir = mkdtempSync(join(tmpdir(), 'unin-e2e-live-'));
   try {
     let app = await launch(dir);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await app.close();
     const seeded = read(dir);
@@ -28,7 +29,7 @@ test('the living world: weather over the plaza, the festival gift and shop, the 
     writeFileSync(file(dir), JSON.stringify(seeded));
 
     app = await launch(dir);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await expect(page.locator('.app.is-plaza')).toBeVisible({ timeout: 30_000 });
     await expect(page.locator('.sky[data-weather="rainy"]')).toBeAttached();
     await expect(page.locator('.sky__chip--weather')).toContainText('Mưa');

@@ -6,6 +6,7 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { enterFarm } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd();
 const FPS_FLOOR = 24;
@@ -32,7 +33,7 @@ test('frame rate: the plaza and the farm hold at least ' + FPS_FLOOR + ' fps', a
     const env = { ...process.env };
     delete env.UNIN_DEV_URL;
     const app = await electron.launch({ args: [root], cwd: root, env: { ...env, UNIN_USER_DATA: dir } as Record<string, string> });
-    const page = await app.firstWindow();
+    const page = await passFilms(await app.firstWindow());
     await expect(page.locator('.app.is-plaza')).toBeVisible({ timeout: 30_000 });
     await page.waitForTimeout(2000);
     const plaza = await fps(page, 4000);

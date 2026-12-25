@@ -6,6 +6,7 @@ import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { enterFarm, openDock } from './world';
+import { passFilms } from '../../scripts/lib/passFilms';
 
 const root = process.cwd(); // npm run test:e2e runs from the repo root
 const network: string[] = [];
@@ -37,7 +38,7 @@ test('first launch, buy, fill, relaunch, export — offline', async () => {
   try {
     // First launch: a new farm.
     let app = await launch(userData);
-    let page = await app.firstWindow();
+    let page = await passFilms(await app.firstWindow());
     await enterFarm(page); // the game opens in the plaza: walk to the barn
     await page.getByRole('button', { name: 'Bỏ qua' }).click(); // tutorial
 
@@ -59,7 +60,7 @@ test('first launch, buy, fill, relaunch, export — offline', async () => {
     await app.close();
     expect(readSave(userData).pigs).toHaveLength(1);
     app = await launch(userData);
-    page = await app.firstWindow();
+    page = await passFilms(await app.firstWindow());
     await enterFarm(page); // the game reopens in the plaza
     await expect(page.locator('.c-gauge')).toHaveAttribute('aria-label', /Máng ăn \d+\/30/);
     await expect(page.locator('.app__hint')).toHaveCount(0); // "no pig yet" hint is gone

@@ -18,6 +18,13 @@
 
 ## Nhật ký
 
+### 2026-12-25 — Phim kể chuyện đợt 1 (decision 108)
+- ✅ Trình phát phim trong game và ba phim đầu: A01 (thế giới mới, ở Sảnh), B01 (lần đầu cho heo ăn, ở Farm), C01 (lần đầu vào Adventure). Phụ đề Việt và Anh; tạm dừng, tranh sau, bật tắt tiếng, bỏ qua có tóm tắt.
+- ✅ Save v14 (`story`): phim chưa xem hết thì mở game lại chiếu lại; save cũ không bị chiếu dồn.
+- 🧪 Chrome ngầm, save tạm: cả ba phim tự chiếu đúng lúc và trả lại game; khung hình khớp video v2 (lệch 1,4–3,4/255); tranh lỗi thì hiện tóm tắt rồi vào chơi.
+- ⚠️ Chưa kiểm: Electron, máy yếu, e2e (cần mở cửa sổ game). Thế giới mới mặc định tắt nhạc nên phim mở đầu im lặng tới khi bấm "Bật tiếng".
+- ➡️ Đợt 2 và 3: `docs/CUTSCENE_PLAN.md` §5.
+
 ### 2026-12-25 — Map 2D nhiều lớp vào game thật (decision 106)
 - ✅ 18 map đã phát hành vẽ bằng tranh 2D nhiều lớp, là mặc định; Cài đặt → Kiểu bản đồ đổi về mô hình nổi (Rừng) hoặc 2D cổ điển. Gói ở `public/assets/maps2d/` (~57 MB), tạo bằng `scripts/maps/shipMap2d.ts`.
 - ✅ Hết khựng 2,3–5,8 giây khi vào map lần đầu: shader biên dịch trước ở nền từ Sảnh.

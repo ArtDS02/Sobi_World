@@ -7,6 +7,7 @@ import { _electron as electron, type ElectronApplication, type Page } from '@pla
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { passFilms } from '../lib/passFilms';
 
 const arg = (name: string, fallback: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -425,7 +426,7 @@ async function textures(page: Page) {
 }
 
 async function tour(app: ElectronApplication) {
-  const page = await app.firstWindow();
+  const page = await passFilms(await app.firstWindow());
   await page.setViewportSize(VIEW);
   for (const s of SCENES) {
     if (ONLY && s.unit !== ONLY && s.id !== ONLY) continue;

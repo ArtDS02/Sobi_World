@@ -2682,6 +2682,61 @@ export const vi = {
     },
   },
 
+  /** The story films (decision 108): `lines` by index, named by the cues of content/story/cutscenes.json. */
+  story: {
+    player: {
+      loading: "Đang mở tranh…",
+      pause: "Tạm dừng",
+      play: "Xem tiếp",
+      next: "Tranh sau",
+      mute: "Tắt tiếng",
+      unmute: "Bật tiếng",
+      skip: "Bỏ qua",
+      goOn: "Vào chơi",
+    },
+    who: { dau: "Đậu", mo: "Cô Cừu Mơ" },
+    scenes: {
+      A01: {
+        title: "Sobi World",
+        subtitle: "Tia sáng đầu tiên",
+        summary: "Lumina giúp sự sống lớn lên. Qua bao năm, một chú heo vừa tỉnh giấc ở nông trại.",
+        lines: [
+          "Giữa khoảng không vô tận, tia sáng đầu tiên lóe lên.",
+          "Một mảnh sáng rơi xuống thế giới còn chưa có tên.",
+          "Từ nơi ấy, một nguồn năng lượng lan sâu vào lòng đất.",
+          "Người ta gọi nó là Lumina.",
+          "Nhờ Lumina, mầm non bé xíu cũng đủ sức vươn lên.",
+          "Đại dương dần đầy ắp những đàn cá.",
+          "Từ sự sống dồi dào ấy, Sobi Essence ra đời.",
+          "Dòng năng lượng ấy chảy trong từng sinh vật.",
+          "Nhiều năm sau, ở một ngôi làng ven sông…",
+          "…một chú heo nhỏ vừa thức giấc trong nắng mai.",
+        ],
+      },
+      B01: {
+        title: "Sobi Farm",
+        subtitle: "Phần ăn thứ hai",
+        summary: "Đậu đã có một chỗ bên máng ăn. Chú heo nhận ra bạn từ tiếng chân.",
+        lines: ["Nó nhớ tiếng chân con rồi đấy.", "Mai tớ lại ngồi chỗ này nhé?", "Tôi nhớ lần đầu Đậu ghé ăn."],
+      },
+      C01: {
+        title: "Sobi Adventure",
+        subtitle: "Tiếng gọi từ Rừng Sâu",
+        summary: "Đậu bỗng biến mất. Mảnh đá đen ấm lên khi bốn nốt quen vang trong rừng.",
+        lines: [
+          "Sáng nào Đậu cũng đợi tôi ở bìa rừng.",
+          "Nếu lạc nhau, mình cứ ngân nga thế này nhé!",
+          "Chỉ một cơn gió… cả khu rừng bỗng tím ngắt.",
+          "“Đậu ơi… Cậu đâu rồi?”",
+          "Tôi nhặt được một mảnh đá đen ngay chỗ Đậu ngồi.",
+          "Nó ấm lên trong lòng bàn tay.",
+          "Rồi từ sâu trong rừng, tôi nghe thấy…",
+          "…bốn nốt nhạc của Đậu.",
+        ],
+      },
+    },
+  },
+
   time: {
     seconds: "{n} giây",
     minutes: "{n} phút",

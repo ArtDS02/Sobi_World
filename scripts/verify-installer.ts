@@ -8,6 +8,7 @@ import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { checkPackage, isTextPath } from './build/checks';
+import { passFilms } from './lib/passFilms';
 
 const UNPACKED = 'release/win-unpacked';
 const exe = join(UNPACKED, 'SobiWorld.exe');
@@ -47,7 +48,7 @@ try {
   app.context().on('request', (r) => {
     if (/^(https?|wss?):/.test(r.url())) network.push(r.url());
   });
-  const page = await app.firstWindow();
+  const page = await passFilms(await app.firstWindow());
   const title = await page.title();
   await page.waitForSelector('.plazabar, .topbar__nav', { timeout: 30_000 });
   // The game saves on its own after a moment; closing the window flushes it as well.
