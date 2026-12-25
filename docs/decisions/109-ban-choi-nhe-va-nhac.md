@@ -12,3 +12,9 @@
    Nhạc nông trại cũ (sinh bằng Mureka, chưa xác minh quyền thương mại) đã thay bằng bài tự soạn, cùng id `music_farm`.
 5. **Thế giới mới bật sẵn nhạc và tiếng** (chủ dự án chốt 2026-12-25). Save cũ giữ lựa chọn của người chơi.
 6. Bản đóng gói bỏ ảnh của những bộ quái chưa có trong `content/adventure/enemies.json` (nội dung chưa ra mắt); ảnh gốc vẫn ở `public/`.
+
+## Rà bản quyền phần mới (2026-12-25)
+- Mô tả Cá Đuôi Gai Tím còn giống một nhân vật phim: đã viết lại, cùng mô tả Cá Hề (ảnh đã đổi màu từ trước).
+- Rồng Dung Nham: rồng đỏ có cánh với ngọn lửa ở chóp đuôi quá gần một sinh vật của hãng khác. Ngọn lửa thành chùm lông gai tối màu ở mọi ảnh trận, chân dung, map Đỉnh Núi và tranh phim (`scripts/art/drakeTail.py`, chạy một lần; ảnh trước đó còn trong git).
+- Bỏ dòng cắt `pig_superhero` khỏi `scripts/cut-reference.ts`.
+- Còn mở: tên "Sobi World" cần chuyên gia tra nhãn hiệu ("Sobi" là tên thương mại của một hãng dược).

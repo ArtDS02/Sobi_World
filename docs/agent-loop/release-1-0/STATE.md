@@ -20,14 +20,14 @@ Chủ dự án duyệt kế hoạch 5 chặng ngày 2026-12-25 và cho chạy nh
 - Nhiều nhất hai trình duyệt ngầm cùng lúc trên máy; mỗi agent một. Không mở cửa sổ game.
 - Test đỏ ở file của người khác: ghi vào báo cáo, không sửa.
 
-## Đang làm (23:40)
+## Đang làm (00:01)
 | Việc | Ai | Báo cáo ở `art_inbox/agent-loop/release-1-0/` |
 |---|---|---|
-| F2 phim D05–D08, E01–E08, sửa D04 tranh 2 | coder | film2/report.md |
 | V1 vệt tím tan, khu sáng lại | coder | purify/report.md |
-| IP rà bản quyền phần mới từ 04/11 | general-purpose | ip/report.md |
+| F3 phim G01–G08, F01–F08, H01 | coder | film3/report.md |
+| P1 bảng "Phim kể chuyện" ở Sảnh | coder | replay/report.md |
 
-Kế tiếp: F3 (G01–G08, F01–F08, H01, sổ xem lại phim ở Sảnh) sau F2; đọc lại chữ Việt, Anh; rồi chặng 5.
+Kế tiếp: đọc lại chữ Việt, Anh của phim và bảng mới; rồi chặng 5 (báo chủ dự án trước khi mở cửa sổ game).
 
 ## Xong
 - Chặng 1: ảnh nén lúc đóng gói 976 → 497 MB, nạp ảnh khi cần, hai bước kiểm phát hành xanh (decision 109).
@@ -36,6 +36,9 @@ Kế tiếp: F3 (G01–G08, F01–F08, H01, sổ xem lại phim ở Sảnh) sau 
 
 - Chặng 3: bot qua 8 khu 18/18 lượt, mở khu sớm hơn (decision 110). Giấy phép thư viện, nhạc nông trại tự soạn.
 - Save đời cũ: test nạp file save thật v1, v7–v10, v12 đều xanh.
+
+- F2 phim D05–D08, E01–E08; nhạc và tiếng bật sẵn ở thế giới mới (chủ dự án chốt); bản đóng gói bỏ 12 bộ quái chưa ra mắt, còn 463 MB.
+- Rà bản quyền phần mới: đã sửa mô tả cá, đuôi Rồng Dung Nham, tên trong phim E01 (decision 109).
 
 ## Chờ chủ dự án
 - Thế giới mới bật sẵn âm thanh hay không (đang tắt sẵn, test `worldSave` giữ điều đó).

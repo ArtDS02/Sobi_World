@@ -43,7 +43,7 @@ PICTURES = {
     'story_shore': ('_xuong/art/shore.png', FULL),
     'story_emptyguard': ('_xuong/art/emptyguard.png', FULL),
     'story_bark': ('_xuong/sua2/art/bark.png', FULL),
-    'story_ember': ('_xuong/sua2/art/ember.png', FULL),
+    'story_ember': (ROOT / 'asset/story/ember.png', FULL),  # the dragon's tail without its flame (scripts/art/drakeTail.py)
     'story_stone_beast': ('_xuong/sua2/art/stone.png', FULL),
     'story_isle': ('_xuong/art/isle.png', FULL),
     'story_isle_rising': ('_xuong/sua2/art/reef.png', FULL),
