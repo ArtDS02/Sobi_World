@@ -1,11 +1,9 @@
 // The main road asks for the fights it always asked for (decisions 091, 103): the guardian where it locks the way on, the boss at the end
 // of a zone, and never another creature on guard; and a guarded way is no crowd.
-import { beforeAll, describe, expect, it, vi } from 'vitest';
+import { beforeAll, describe, expect, it } from 'vitest';
 import type { MapGroup } from '../../src/areas/adventure/logic/config/content';
 
-async function load(review: boolean) {
-  vi.resetModules();
-  if (review) (await import('../../src/areas/adventure/logic/config/reviewScope')).selectTrial('map_forest_edge');
+async function load() {
   const { MAPS, MAP_LIST, ZONE_LIST } = await import('../../src/areas/adventure/logic/config/content');
   const { mustFight } = await import('../../scripts/maps/roadFights');
   return { MAPS, MAP_LIST, ZONE_LIST, mustFight };
@@ -24,10 +22,10 @@ function ways(guards: readonly MapGroup[]): MapGroup[][] {
   return out;
 }
 
-describe.each([['released', false], ['review', true]] as const)('the main road, %s world', (_name, review) => {
+describe('the main road', () => {
   let w: Awaited<ReturnType<typeof load>>;
   beforeAll(async () => {
-    w = await load(review);
+    w = await load();
   }, 60_000);
 
   it('asks for no fight but the guardian that locks the way, or the boss', () => {
@@ -54,7 +52,7 @@ describe.each([['released', false], ['review', true]] as const)('the main road, 
 });
 
 it('sees a guard that bars the road', async () => {
-  const { MAPS, ZONE_LIST, mustFight } = await load(false);
+  const { MAPS, ZONE_LIST, mustFight } = await load();
   const zone = ZONE_LIST[0]!;
   const map = structuredClone(MAPS[zone.maps[0]!]!);
   const other = map.groups.find((g) => g.guard && g.kind === 'normal')!;

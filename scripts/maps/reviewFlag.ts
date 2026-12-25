@@ -1,5 +1,5 @@
-// Import this first: with `--review` on the command line the content is read as the review world sees it (decision 101), with
-// the maps still hidden from the released game. The content module fixes that choice when it is first loaded.
+// Import this first: `--review` on the command line opens each map as a trial (`adventureReview=<map>`), with a throw-away party and
+// no save. The content is the same either way since decision 107.
 import { selectTrial } from '../../src/areas/adventure/logic/config/reviewScope';
 
 export const REVIEW = process.argv.includes('--review');

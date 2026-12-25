@@ -104,7 +104,7 @@ function cutFor(ctx: Ctx, target: Target, limit: number, gap = 1, avoid: readonl
   const from = goals(v, thing, target.kind === 'exit');
   const start = from.filter((i) => v.free(i) && !taken.has(i));
   if (!start.length && !from.some((i) => taken.has(i))) return null;
-  // Apart from the other guards if it can; only on ground both worlds share where a released area's way is walled off.
+  // Apart from the other guards if it can.
   for (const [spaced, common] of [[true, false], [false, false], [true, true], [false, true]] as const) {
     const fixed = (i: number) => {
       const p = xy(v, i);

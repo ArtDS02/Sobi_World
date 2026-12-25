@@ -224,7 +224,7 @@ export function mapIssues(map: AreaMap, others: readonly AreaMap[] = Object.valu
   // Every thing usable once every gate is open (no dead corner, §3.5).
   for (const t of thingsOf(map)) if (!usableFrom(map, t, open)) say('unreachable', { kind: t.kind, id: t.id }, `${t.kind} ${t.id} cannot be reached`, tile(t));
   for (const g of map.groups) if (!walk(g) || !open.has(idx(map, g))) say('groupStuck', { kind: 'group', id: g.id }, `group ${g.id} stands where nobody can walk (${g.x},${g.y})`, tile(g));
-  out.push(...guardIssues(map, walk, new Set(thingsOf(map).map((t) => t.id)), others));
+  out.push(...guardIssues(map, walk, new Set(thingsOf(map).map((t) => t.id))));
   // A gate locked behind the guardian stands behind it: further from the way in than the guardian itself (exits may sit on any edge,
   // decision 043, so the distance is measured straight, not along x).
   const guardian = map.groups.find((g) => g.kind === 'elite' || g.kind === 'boss');

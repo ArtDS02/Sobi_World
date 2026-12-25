@@ -4,7 +4,6 @@
 // --from; with --only just those areas come from the copy, the others stay as they are in the content. --near = an earlier
 // placing: whoever holds no way stays as near to its place there as it can. --out writes somewhere else.
 import { readFileSync, writeFileSync } from 'node:fs';
-import { mapsForGame, selectTrial } from '../../src/areas/adventure/logic/config/reviewScope';
 import { hashSeed, mulberry32 } from '../../src/core/rng';
 import { contentJson } from '../content/format';
 import type { AreaMap, MapGroup } from '../../src/areas/adventure/logic/config/content';
@@ -18,7 +17,6 @@ const earlier = arg('--near') ? read(arg('--near')!) : undefined;
 const file = only ? read(FILE) : source;
 if (only) file.maps = file.maps.map((m) => (only.includes(m.id) ? source.maps.find((s) => s.id === m.id)! : m));
 
-selectTrial('map_forest_edge');
 const rules = await import('../../src/areas/adventure/logic/maps');
 const touch = await import('../../src/areas/adventure/logic/touch');
 const { AB } = await import('../../src/areas/adventure/logic/config/content');
@@ -66,11 +64,7 @@ for (const map of file.maps) {
     ctx.view = viewOf(rules, map, file.maps);
     tune(ctx, touch);
     faces(ctx);
-    // The released world knows only its own areas' arrivals.
-    selectTrial('');
-    const released = mapsForGame({ maps: file.maps }).maps;
-    selectTrial('map_forest_edge');
-    for (const m of ctx.view.modes) for (const i of rules.mapIssues(m, m === map ? file.maps : released)) notes.push(`${map.id}: ${i.text}`);
+    for (const m of ctx.view.modes) for (const i of rules.mapIssues(m, file.maps)) notes.push(`${map.id}: ${i.text}`);
     const guards = map.groups.filter((g) => g.guard).length;
     rows.push(`| ${map.id} | ${before} -> ${map.groups.filter(visible).length} (${targetCount(ctx)}) | ${guards} | ${map.groups.filter((g) => g.when === 'night' && g.kind === 'normal').length} |`);
   }

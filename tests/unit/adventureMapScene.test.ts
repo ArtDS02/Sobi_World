@@ -1,7 +1,7 @@
 // Painted areas (map v3, docs/maps/v3/M2_PLAN.md): an area with `scene` is drawn from one picture cut into chunks that cover it edge to
 // edge on whole tiles, each chunk a manifest row loaded only by the Adventure (never at boot); one without keeps its tiles. Walking stays
 // on `terrain`, and the saved trip of a reshaped area settles on walkable ground.
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { canStand } from '../../src/systems/character';
 import { startRun } from '../../src/areas/adventure/logic/actions/run';
@@ -18,8 +18,9 @@ const manifest = JSON.parse(readFileSync('public/assets/manifest/assets.json', '
 const painted = MAP_LIST.filter((m) => m.scene);
 
 describe('painted areas', () => {
-  it('covers every area of the world (forest, mountain, ruins, coast)', () => {
-    expect(painted.map((m) => m.id).sort()).toEqual(MAP_LIST.map((m) => m.id).sort());
+  it('covers the 18 areas of the first four regions; the others are only drawn by their layered pack (decision 107)', () => {
+    expect(painted).toHaveLength(18);
+    for (const m of MAP_LIST) expect(!!m.scene || existsSync(`public/assets/maps2d/${m.id}/scene.json`), m.id).toBe(true);
   });
 
   it('cuts the picture into chunks that cover the area edge to edge on whole tiles', () => {

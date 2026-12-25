@@ -38,9 +38,9 @@ function paint(c: CanvasRenderingContext2D, salt: number) {
     const to: Point = [Math.min(SIZE.w - 14, Math.max(14, from[0] + side * (50 + 46 * rand(salt + i, 6)))), Math.min(SIZE.h - 30, from[1] + 90 + 90 * rand(salt + i, 7))];
     return jagged(from, to, 18, salt + 10 + i);
   });
-  c.lineCap = c.lineJoin = 'round';
   // It thins toward its foot, so it is drawn piece by piece.
-  const line = (way: readonly Point[], width: number, color: string) => {
+  const line = (c: CanvasRenderingContext2D, way: readonly Point[], width: number, color: string) => {
+    c.lineCap = c.lineJoin = 'round';
     c.strokeStyle = color;
     for (let i = 1; i < way.length; i += 1) {
       c.lineWidth = width * (1 - 0.6 * (i / way.length));
@@ -50,14 +50,23 @@ function paint(c: CanvasRenderingContext2D, salt: number) {
       c.stroke();
     }
   };
-  c.filter = 'blur(9px)';
-  line(main, 15, 'rgb(105,115,255)');
-  c.filter = 'blur(3px)';
-  line(main, 7, 'rgb(165,175,255)');
-  for (const f of forks) line(f, 4, 'rgb(130,140,255)');
-  c.filter = 'none';
-  line(main, 3.4, 'rgb(250,250,255)');
-  for (const f of forks) line(f, 1.7, 'rgb(225,228,255)');
+  // Blurred once as a whole: a blur for every little piece stopped the game for up to 3 s when a storm map opened.
+  const soft = (blur: number, times: number, draw: (to: CanvasRenderingContext2D) => void) => {
+    const sharp = document.createElement('canvas');
+    sharp.width = SIZE.w;
+    sharp.height = SIZE.h;
+    draw(sharp.getContext('2d')!);
+    c.filter = `blur(${blur}px)`;
+    for (let i = 0; i < times; i += 1) c.drawImage(sharp, 0, 0);
+    c.filter = 'none';
+  };
+  soft(9, 2, (to) => line(to, main, 15, 'rgb(105,115,255)'));
+  soft(3, 1, (to) => {
+    line(to, main, 7, 'rgb(165,175,255)');
+    for (const f of forks) line(to, f, 4, 'rgb(130,140,255)');
+  });
+  line(c, main, 3.4, 'rgb(250,250,255)');
+  for (const f of forks) line(c, f, 1.7, 'rgb(225,228,255)');
 }
 
 export class StormFx {

@@ -7,7 +7,6 @@
 import type * as Phaser from 'phaser';
 import type { AreaMap } from '../../logic/config/content';
 import { trialMap } from '../../logic/config/reviewScope';
-import scope from '../../logic/config/reviewScope.json';
 import { bindPack } from '../../logic/map2d/bind';
 import { DEFAULT_PACK_BASE, packBaseOf } from '../../logic/map2d/flag';
 import { packFiles, parsePack, type Pack } from '../../logic/map2d/pack';
@@ -52,15 +51,16 @@ export class Map2dGate {
   private select(map: AreaMap) {
     if (this.selectedId === map.id) return;
     this.selectedId = map.id;
-    if (!import.meta.env.DEV || !this.base) return this.request(`assets/maps2d/${map.id}`, 'scene.json', WAIT_MS);
+    if (!import.meta.env.DEV || !this.base) return this.request(`assets/maps2d/${map.id}`, ['scene.json'], WAIT_MS);
     const base = this.base === DEFAULT_PACK_BASE
       ? '/art_inbox/.codex/dieu-phoi-adventure/hoan-thien-adventure/dot-codex-20261220-09/' + map.id + '/web'
       : this.base;
+    // The maps joined to one of the maps of decision 101 have their whole ground and exits in the first of the two files.
     const own = trialMap() && this.base === DEFAULT_PACK_BASE;
-    this.request(base, own && Object.hasOwn(scope.connections, map.id) ? 'scene-review.json' : 'scene.json', own ? 500 : 0);
+    this.request(base, ['scene-review.json', 'scene.json'], own ? 500 : 0);
   }
 
-  private request(base: string, filename: string, waitMs: number) {
+  private request(base: string, filenames: readonly string[], waitMs: number) {
     if (base === this.requested) return;
     this.requested = base;
     this.pack = null;
@@ -68,13 +68,22 @@ export class Map2dGate {
     this.pictures = null;
     this.refused.clear();
     this.waitUntil = waitMs ? performance.now() + waitMs : 0;
-    void this.prepare(base, filename);
+    void this.prepare(base, filenames);
   }
 
-  private async prepare(base: string, filename: string) {
+  /** The first of the files the pack has (the dev server answers a page for a missing one, which is no JSON). */
+  private async read(base: string, [first, ...rest]: readonly string[]): Promise<unknown> {
     try {
-      const raw: unknown = JSON.parse(await (await fetch(`${base}/${filename}`)).text());
-      const result = parsePack(raw);
+      return JSON.parse(await (await fetch(`${base}/${first}`)).text());
+    } catch (e) {
+      if (rest.length === 0) throw e;
+      return this.read(base, rest);
+    }
+  }
+
+  private async prepare(base: string, filenames: readonly string[]) {
+    try {
+      const result = parsePack(await this.read(base, filenames));
       if (!result.ok) throw new Error(result.reason);
       const Renderer = (await import('./map2dRenderer')).Map2dRenderer;
       if (base !== this.requested) return;

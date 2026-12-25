@@ -41,9 +41,10 @@ export class RendererSwitch implements MapRenderer {
     if (this.paints()) this.layered.warm(scene.game);
   }
 
-  /** Maps are drawn by the painted layered map (the setting, or the dev flag). */
-  private paints(): boolean {
-    return this.layered.flagged || this.deps.mapLook?.().view === 'painted';
+  /** `map` is drawn by the painted layered map: the setting or the dev flag says so, or it has no classic picture at all (the maps of
+   * decision 107 were only ever painted). */
+  private paints(map?: AreaMap): boolean {
+    return this.layered.flagged || this.deps.mapLook?.().view === 'painted' || (map !== undefined && !map.scene);
   }
 
   /** A close request can arrive before the normal rest debounce. Send the stopped position to the store on this frame. */
@@ -67,7 +68,7 @@ export class RendererSwitch implements MapRenderer {
   private want(map: AreaMap): MapRenderer {
     // While a pack loads, keep the classic fallback. Starting a diorama here leaves
     // its asynchronous normal-map generation running after the layered map takes over.
-    if (this.paints()) {
+    if (this.paints(map)) {
       return this.layered.wants(map) ? this.layered.draw(this.scene, this.walker, this.deps) : this.classic;
     }
     return this.pick(this.wants(map));

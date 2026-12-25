@@ -1,6 +1,4 @@
-// One area as placeFoes.ts reads it: the review world and, for a released area, the released one (decision 101: a few tiles and
-// exits differ), judged together so a guard holds in both. The ground rules are the game's own (logic/maps.ts).
-import { mapsForGame, selectTrial } from '../../src/areas/adventure/logic/config/reviewScope';
+// One area as placeFoes.ts reads it: the ways it can be walked, and where the party arrives. The ground rules are the game's own (logic/maps.ts).
 import type { AreaMap } from '../../src/areas/adventure/logic/config/content';
 import { MOST_OUT, offGround, outside, type Face, type Foe } from './foeBoxes';
 import { around, flood, xy } from './placeFoesGrid';
@@ -18,11 +16,11 @@ export interface View {
   modes: AreaMap[];
   cols: number;
   rows: number;
-  /** Walkable with every gate open, in either world. */
+  /** Walkable with every gate open. */
   free: (i: number) => boolean;
-  /** Walkable and reached from the spawn with every gate open, in every world. */
+  /** Walkable and reached from the spawn with every gate open. */
   ground: (i: number) => boolean;
-  /** Reached from the spawn with every gate shut, in every world. */
+  /** Reached from the spawn with every gate shut. */
   shut: (i: number) => boolean;
   /** Walkable, but the area's picture shows water, a fall, a cliff or cloud there: no creature or moved chest stands on it. */
   painted: (i: number) => boolean;
@@ -35,10 +33,7 @@ export const dist = (a: Spot, b: Spot) => Math.hypot(a.x - b.x, a.y - b.y);
 export const cheb = (p: Spot, r: Spot & { w?: number; h?: number }) => Math.max(r.x - p.x, 0, p.x - (r.x + (r.w ?? 1) - 1), r.y - p.y, p.y - (r.y + (r.h ?? 1) - 1));
 
 export function viewOf(rules: Rules, raw: AreaMap, all: readonly AreaMap[]): View {
-  selectTrial('');
-  const released = mapsForGame({ maps: all as AreaMap[] }).maps.find((m) => m.id === raw.id);
-  selectTrial('map_forest_edge');
-  const modes = released ? [raw, released] : [raw];
+  const modes = [raw];
   const gates = new Set(raw.gates.map((g) => g.id));
   const open = modes.map((m) => rules.blockedTiles(m, gates));
   const reach = modes.map((m) => rules.reachableTiles(m, m.spawn, gates));

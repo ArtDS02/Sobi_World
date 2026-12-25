@@ -23,8 +23,8 @@ const ok = (r: { ok: boolean; state?: WorldSave; error?: string }): WorldSave =>
 const entry = (id: string, speciesId: string, family: string): RosterEntry => ({
   key: `sobi_farm:${id}`, areaId: 'sobi_farm', id, kind: 'pig', name: id, speciesId, family, rarity: 'RARE', hearts: 3, sick: false, adult: true, purpose: 'ADVENTURE', artId: 'pig_knight',
 } as RosterEntry);
-/** The balanced team of decision 037: a Metal tanker, a Fire striker, a Light support. */
-const roster = [entry('tank', 'PIG_CHEF', 'JOB'), entry('dps', 'PIG_FOOD', 'FOOD'), entry('sup', 'PIG_FUNNY', 'FUNNY')];
+/** The balanced starter team: a Metal tanker, a Metal striker, a Nature support (only the animals of lineages.json can fight). */
+const roster = [entry('tank', 'PIG_HEDGEHOG', 'WILD'), entry('dps', 'PIG_KNIGHT', 'ADVENTURE'), entry('sup', 'PIG_SUNFLOWER', 'MEADOW')];
 const keys = roster.map((e) => e.key);
 const GEAR = {
   good: { weapon: 'item_equip_rune_blade', armor: 'item_equip_moss_plate', charm: 'item_equip_sun_amulet' },
@@ -55,10 +55,12 @@ function run(level: number, gear: keyof typeof GEAR, day: number, seed: number):
   return { floor: r.rift?.floor ?? 0, coins: w.wallet.coins - coins0, exp: r.expGained };
 }
 
+/** `-- <level> ...` runs only those levels. */
+const LEVELS = process.argv.length > 2 ? process.argv.slice(2).map(Number) : [16, 20, 25, 30];
 const median = (xs: number[]) => [...xs].sort((a, b) => a - b)[Math.floor(xs.length / 2)]!;
 console.log(`Rift: perFloor ${RIFT.perFloor}, nightmare ×${RIFT.nightmare}, rest ${RIFT.restPct}`);
 for (const gear of ['fair', 'good'] as const) {
-  for (const level of [16, 20, 25, 30]) {
+  for (const level of LEVELS) {
     const runs = Array.from({ length: 14 }, (_, i) => run(level, gear, i, 100 + i * 7));
     const floors = runs.map((x) => x.floor);
     console.log(`${gear} gear, level ${level}: median floor ${median(floors)}, best ${Math.max(...floors)}, coins ~${median(runs.map((x) => x.coins))}, exp ~${median(runs.map((x) => Math.round(x.exp)))}`);

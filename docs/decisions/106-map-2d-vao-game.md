@@ -9,6 +9,7 @@ Ngày: 2026-12-25. Chủ dự án: "Đưa vào game".
 3. Gói nằm ở `public/assets/maps2d/<id>/` (`scene.json` + `pictures.bin`), tổng khoảng 57 MB, tạo bằng
    `npx tsx scripts/maps/shipMap2d.ts` từ bản duyệt trong `art_inbox`. Không sửa tay. Gói hỏng hoặc thiếu ảnh thì map đó vẽ kiểu cổ điển.
 4. 23 map còn lại (4 khu mới và 3 nhánh phụ) **vẫn ẩn** theo decision 101: mở chúng cần duyệt riêng, kiểm cân bằng và tương thích save.
+   **Đã mở ở decision 107**: nay cả 41 map vẽ bằng tranh, tổng 108 MB.
 
 ## Khựng khi vào map
 Lần đầu dựng map, trình điều khiển đồ họa biên dịch shader làm đứng game 2,3–5,8 giây. `shaderPrecompile.ts` biên dịch trước ở nền từ

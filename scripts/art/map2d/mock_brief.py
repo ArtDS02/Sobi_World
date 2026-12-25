@@ -21,8 +21,8 @@ PUZZLE = {"FIRE": "lò lửa đang tắt", "WATER": "guồng nước đứng yê
           "LIGHT": "phiến sáng đang tối", "DARK": "phiến đá đang tối", "EARTH": "bệ đá đang tắt"}
 NODE = {"herb": "khóm thảo dược", "ore": "mạch quặng nhỏ"}
 PERSON = {"event_miner": "thợ mỏ", "event_rune_altar": "bàn thờ rune", "event_ancient_cache": "hầm báu nhỏ, nắp đá hé", "event_shrine": "miếu nhỏ của dân chài",
-          "event_draft_l1": "thợ lên dây đồng hồ", "event_draft_l2": "người giữ đài phun", "event_draft_v4": "người vá giấc mơ",
-          "event_draft_s4": "người chăn heo mây", "event_draft_t1": "người dò khe mai"}
+          "event_clock_winder": "thợ lên dây đồng hồ", "event_fountain_keeper": "người giữ đài phun", "event_dream_mender": "người vá giấc mơ",
+          "event_cloud_herder": "người chăn heo mây", "event_shell_guide": "người dò khe mai"}
 RANK = {"normal": "thường", "elite": "tinh anh", "mutant": "đột biến", "subboss": "trùm phụ", "boss": "trùm", "special": "đặc biệt"}
 
 

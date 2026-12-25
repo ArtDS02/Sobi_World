@@ -38,7 +38,7 @@ function inDeepWoods(): WorldSave {
 describe('an area published by the Map Builder', () => {
   it('is loaded by the game as one of its own areas, in its zone, and passes every check', () => {
     expect(MAPS[CAVE]).toBeDefined();
-    expect(MAP_LIST).toHaveLength(19);
+    expect(MAP_LIST).toHaveLength(42);
     expect(zoneAreas(ZONES.zone_forest!)).toContain(CAVE);
     for (const m of MAP_LIST) expect(mapProblems(m), m.id).toEqual([]);
     expect(mapGraphProblems(MAP_LIST, ZONE_LIST)).toEqual([]);

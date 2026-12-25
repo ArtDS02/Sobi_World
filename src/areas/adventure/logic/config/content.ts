@@ -1,7 +1,6 @@
 // The Adventure's content files (content/adventure/*.json), validated once when first imported (ARCHITECTURE §8, core/content), and
 // the tables built from them: the combat context (skills, statuses, reactions, element chart, rules), classes and skill trees, the nine
 // Guardian lines, enemies, zones and their areas, props, equipment.
-import { mapsForGame, zonesForGame, foesForGame, engagementForGame, battleFxForGame } from './reviewScope';
 import artExtentsRaw from '../../../../../content/adventure/art_extents.json';
 import areaRaw from '../../../../../content/adventure/area.json';
 import balanceRaw from '../../../../../content/adventure/balance.json';
@@ -54,15 +53,15 @@ export const ADVENTURE_CONTENT = {
   reactions: loadContent('adventure/reactions.json', reactionsFileSchema, reactionsRaw),
   classes: loadContent('adventure/classes.json', classesFileSchema, classesRaw),
   lineages: loadContent('adventure/lineages.json', lineagesFileSchema, lineagesRaw),
-  enemies: foesForGame(loadContent('adventure/enemies.json', enemiesFileSchema, enemiesRaw)),
-  zones: zonesForGame(loadContent('adventure/zones.json', zonesFileSchema, zonesRaw)),
-  maps: mapsForGame(loadContent('adventure/maps.json', mapsFileSchema, mapsRaw)),
+  enemies: loadContent('adventure/enemies.json', enemiesFileSchema, enemiesRaw),
+  zones: loadContent('adventure/zones.json', zonesFileSchema, zonesRaw),
+  maps: loadContent('adventure/maps.json', mapsFileSchema, mapsRaw),
   props: loadContent('adventure/props.json', propsFileSchema, propsRaw),
   scenery: loadContent('adventure/scenery.json', sceneryFileSchema, sceneryRaw),
   equipment: loadContent('adventure/equipment.json', equipmentFileSchema, equipmentRaw),
-  engagement: engagementForGame(loadContent('adventure/engagement.json', engagementFileSchema, engagementRaw)),
+  engagement: loadContent('adventure/engagement.json', engagementFileSchema, engagementRaw),
   workshop: loadContent('adventure/workshop.json', workshopFileSchema, workshopRaw),
-  battleFx: battleFxForGame(loadContent('adventure/battle_fx.json', battleFxFileSchema, battleFxRaw)),
+  battleFx: loadContent('adventure/battle_fx.json', battleFxFileSchema, battleFxRaw),
 };
 
 /** How a battle looks and moves (decision 042): pacing, bodies, facing, particles, element looks, reactions, skills of their own. */

@@ -34,6 +34,12 @@ Chrome ngầm báo `Target crashed` / `Page crashed`, trang mất. Thấy 5 lầ
    `ERR_CACHE_WRITE_FAILURE` ở `map_mountain_pass` (Chrome không ghi được bộ đệm).
 3. Hai lần sập ở các bước trên xảy ra sau khi có `shaderPrecompile.ts`; ba lần đầu xảy ra trước đó, nên file này không phải nguyên nhân chung.
 
+4. **Manh mối mới (2026-12-25, khoảng 22:15), nghiêng về nghi vấn 2.** Khi mở 23 map mới: chạy **hai lượt cùng lúc** lúc máy còn khoảng
+   3,5 GB bộ nhớ (có game khác, thêm một phiên Claude cũng mở Chrome ngầm) thì 8/8 map sập, ở mọi bước (chờ Sảnh, dựng map, chụp ảnh).
+   Ngay sau đó, vẫn mức bộ nhớ ấy nhưng chạy **một lượt**, giới hạn 150 giây: chính các map vừa sập đều đạt. Không phải do nội dung map.
+   Nhiều lần sập xảy ra trước khi hết giờ rất lâu, nên nghi vấn 1 không giải thích được các lần này.
+   Sau khi chủ dự án tắt game khác, hai lượt cùng lúc lại chạy hết (5 map, 6 lượt vào trận trùm và trại), không sập lần nào.
+
 ## Hướng thử tiếp
 1. Chạy `_tmpExitCrash.ts` **không có `timeout`**, ghi giờ lúc trang sập: vẫn sập thì loại nghi vấn 1; hết 30 giây chờ mà chỉ báo quá giờ thì
    nghi vấn 1 gần như chắc.

@@ -413,11 +413,11 @@
       "nameVi": "Lính Gác Đá",
       "element": "EARTH",
       "stats": {
-        "hp": 789,
+        "hp": 665,
         "mp": 60,
-        "atk": 60,
+        "atk": 50,
         "def": 24,
-        "matk": 42,
+        "matk": 35,
         "mdef": 18,
         "spd": 8,
         "acc": 100,
@@ -483,11 +483,11 @@
       "nameVi": "Tượng Lửa",
       "element": "FIRE",
       "stats": {
-        "hp": 666,
+        "hp": 560,
         "mp": 60,
-        "atk": 69,
+        "atk": 58,
         "def": 16,
-        "matk": 63,
+        "matk": 53,
         "mdef": 14,
         "spd": 10,
         "acc": 100,
@@ -507,11 +507,11 @@
       "element": "DARK",
       "tags": ["elite", "umbraflux"],
       "stats": {
-        "hp": 883,
+        "hp": 750,
         "mp": 150,
-        "atk": 51,
+        "atk": 43,
         "def": 16,
-        "matk": 75,
+        "matk": 63,
         "mdef": 14,
         "spd": 11,
         "acc": 100,
@@ -535,11 +535,11 @@
       "element": "METAL",
       "tags": ["boss", "umbraflux"],
       "stats": {
-        "hp": 3204,
+        "hp": 2400,
         "mp": 300,
-        "atk": 78,
+        "atk": 60,
         "def": 22,
-        "matk": 60,
+        "matk": 46,
         "mdef": 20,
         "spd": 10,
         "acc": 100,
@@ -990,7 +990,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_glare"],
+      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare"],
       "exp": 52.4,
       "coins": 34,
       "drops": [
@@ -1017,7 +1017,7 @@
         "eva": 5,
         "crit": 4
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_glare"],
+      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare"],
       "exp": 42.2,
       "coins": 27,
       "drops": [
@@ -1067,7 +1067,7 @@
         "eva": 5,
         "crit": 6
       },
-      "skills": ["skill_e_rune_beam", "skill_e_holy_ward", "skill_e_glare"],
+      "skills": ["skill_e_rune_beam", "skill_e_iron_shell", "skill_e_glare"],
       "statusResist": { "stun": 0.5, "freeze": 0.5, "disable": 0.5 },
       "statusImmune": ["doom"],
       "phases": [

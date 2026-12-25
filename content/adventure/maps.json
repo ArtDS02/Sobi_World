@@ -103,7 +103,7 @@
             { "weight": 2, "enemies": ["enemy_dew_frog"] },
             { "weight": 1, "enemies": ["enemy_mossling", "enemy_mossling"] }
           ],
-          "guard": { "cells": [[9, 9], [10, 9], [11, 8]], "of": ["chest_f1_pocket"] }
+          "guard": { "cells": [[9, 9], [10, 9]], "of": ["chest_f1_pocket"] }
         },
         {
           "id": "g_f1_b",
@@ -2216,7 +2216,7 @@
           "pool": [
             { "weight": 3, "enemies": ["enemy_stone_sentinel", "enemy_rune_wisp"] },
             { "weight": 2, "enemies": ["enemy_tide_wraith", "enemy_ember_idol"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ]
         },
         {
@@ -2262,7 +2262,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ]
         },
         {
@@ -2296,7 +2296,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ]
         },
         {
@@ -2647,7 +2647,7 @@
           "kind": "normal",
           "corruption": 2,
           "pool": [
-            { "weight": 2, "enemies": ["enemy_stone_sentinel", "enemy_ember_idol", "enemy_rune_wisp"] },
+            { "weight": 2, "enemies": ["enemy_stone_sentinel", "enemy_ember_idol"] },
             { "weight": 1, "enemies": ["enemy_ember_idol", "enemy_stone_sentinel"] }
           ]
         },
@@ -2658,8 +2658,8 @@
           "kind": "normal",
           "corruption": 2,
           "pool": [
-            { "weight": 2, "enemies": ["enemy_tide_wraith", "enemy_tide_wraith", "enemy_stone_sentinel"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp", "enemy_ember_idol"] }
+            { "weight": 2, "enemies": ["enemy_tide_wraith", "enemy_tide_wraith"] },
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ],
           "guard": { "cells": [[58, 19], [58, 20]], "of": ["exit_r2_east"] },
           "face": "left"
@@ -2684,7 +2684,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ]
         },
         {
@@ -2744,7 +2744,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ]
         },
         {
@@ -2962,7 +2962,7 @@
           "y": 10,
           "kind": "boss",
           "corruption": 5,
-          "pool": [{ "weight": 1, "enemies": ["enemy_ancient_guardian", "enemy_rune_wisp"] }],
+          "pool": [{ "weight": 1, "enemies": ["enemy_ancient_guardian", "enemy_ember_idol"] }],
           "table": "boss_ruins",
           "gift": { "item_adv_exp_large": 4, "item_adv_core_ruins": 2, "item_potion_rage": 2 },
           "face": "left"
@@ -2974,8 +2974,8 @@
           "kind": "normal",
           "corruption": 2,
           "pool": [
-            { "weight": 2, "enemies": ["enemy_stone_sentinel", "enemy_rune_wisp", "enemy_ember_idol"] },
-            { "weight": 2, "enemies": ["enemy_tide_wraith", "enemy_tide_wraith", "enemy_stone_sentinel"] }
+            { "weight": 2, "enemies": ["enemy_stone_sentinel", "enemy_rune_wisp"] },
+            { "weight": 2, "enemies": ["enemy_tide_wraith"] }
           ]
         },
         {
@@ -2995,9 +2995,7 @@
           "y": 13,
           "kind": "normal",
           "corruption": 2,
-          "pool": [
-            { "weight": 1, "enemies": ["enemy_stone_sentinel", "enemy_ember_idol", "enemy_rune_wisp"] }
-          ]
+          "pool": [{ "weight": 1, "enemies": ["enemy_stone_sentinel", "enemy_ember_idol"] }]
         },
         {
           "id": "g_r3_d",
@@ -3007,7 +3005,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_ember_idol"] },
-            { "weight": 1, "enemies": ["enemy_ember_idol", "enemy_ember_idol"] }
+            { "weight": 1, "enemies": ["enemy_ember_idol"] }
           ],
           "guard": { "cells": [[28, 12], [29, 11], [30, 11]], "of": ["chest_r3_boss"] },
           "face": "left"
@@ -3020,7 +3018,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_shadow_priest"] },
-            { "weight": 1, "enemies": ["enemy_shadow_priest", "enemy_shadow_priest"] }
+            { "weight": 1, "enemies": ["enemy_shadow_priest"] }
           ],
           "guard": { "cells": [[31, 11], [32, 12], [32, 13]], "of": ["chest_r3_boss"] }
         },
@@ -3033,7 +3031,7 @@
           "sleep": true,
           "pool": [
             { "weight": 3, "enemies": ["enemy_stone_sentinel"] },
-            { "weight": 1, "enemies": ["enemy_stone_sentinel", "enemy_stone_sentinel"] }
+            { "weight": 1, "enemies": ["enemy_stone_sentinel"] }
           ]
         },
         {
@@ -3044,7 +3042,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp"] }
           ]
         },
         {
@@ -3055,7 +3053,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_tide_wraith"] },
-            { "weight": 1, "enemies": ["enemy_tide_wraith", "enemy_tide_wraith"] }
+            { "weight": 1, "enemies": ["enemy_tide_wraith"] }
           ],
           "face": "left"
         },
@@ -4084,7 +4082,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_tide_wraith"] },
-            { "weight": 1, "enemies": ["enemy_tide_wraith", "enemy_tide_wraith"] }
+            { "weight": 1, "enemies": ["enemy_tide_wraith", "enemy_mossling"] }
           ]
         },
         {
@@ -4153,7 +4151,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_tide_wraith"] },
-            { "weight": 1, "enemies": ["enemy_tide_wraith", "enemy_tide_wraith"] }
+            { "weight": 1, "enemies": ["enemy_tide_wraith", "enemy_dew_frog"] }
           ]
         },
         {
@@ -4176,7 +4174,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_tide_wraith"] },
-            { "weight": 1, "enemies": ["enemy_tide_wraith", "enemy_tide_wraith"] }
+            { "weight": 1, "enemies": ["enemy_tide_wraith", "enemy_thorn_sprout"] }
           ],
           "face": "left"
         },
@@ -5279,7 +5277,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ]
         },
         {
@@ -5324,7 +5322,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ],
           "face": "left"
         },
@@ -5391,7 +5389,7 @@
           "corruption": 2,
           "pool": [
             { "weight": 3, "enemies": ["enemy_rune_wisp"] },
-            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_rune_wisp"] }
+            { "weight": 1, "enemies": ["enemy_rune_wisp", "enemy_ember_idol"] }
           ]
         },
         {
@@ -7166,7 +7164,7 @@
           "y": 33,
           "kind": "subboss",
           "corruption": 4,
-          "pool": [{ "weight": 1, "enemies": ["enemy_shell_knight", "enemy_shell_knight"] }],
+          "pool": [{ "weight": 1, "enemies": ["enemy_shell_knight", "enemy_drift_jelly"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 },
           "guard": {
             "cells": [[37, 34], [37, 35], [38, 33], [39, 33], [40, 33], [41, 34]],
@@ -7945,7 +7943,7 @@
       ],
       "puzzles": [],
       "springs": [{ "id": "spring_l1", "x": 26, "y": 15 }],
-      "npcs": [{ "id": "npc_l1_a", "x": 26, "y": 9, "event": "event_draft_l1" }],
+      "npcs": [{ "id": "npc_l1_a", "x": 26, "y": 9, "event": "event_clock_winder" }],
       "lore": [
         {
           "id": "lore_l1_clock",
@@ -8266,7 +8264,7 @@
       "covers": [{ "id": "cover_l2_a", "x": 8, "y": 16, "w": 6, "h": 4, "look": "roof" }],
       "puzzles": [],
       "springs": [{ "id": "spring_l2", "x": 27, "y": 15 }],
-      "npcs": [{ "id": "npc_l2_a", "x": 38, "y": 22, "event": "event_draft_l2" }],
+      "npcs": [{ "id": "npc_l2_a", "x": 38, "y": 22, "event": "event_fountain_keeper" }],
       "lore": [
         {
           "id": "lore_l2_basin",
@@ -9079,8 +9077,8 @@
           "x": 57,
           "y": 20,
           "kind": "subboss",
-          "corruption": 4,
-          "pool": [{ "weight": 1, "enemies": ["enemy_dark_lamp_knight", "enemy_dark_lamp_knight"] }],
+          "corruption": 3,
+          "pool": [{ "weight": 1, "enemies": ["enemy_dark_lamp_knight", "enemy_soot_cat"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 },
           "guard": {
             "cells": [[56, 22], [57, 21], [58, 20], [59, 19]],
@@ -10251,8 +10249,8 @@
           "x": 49,
           "y": 25,
           "kind": "subboss",
-          "corruption": 4,
-          "pool": [{ "weight": 1, "enemies": ["enemy_nightmare_stag", "enemy_nightmare_stag"] }],
+          "corruption": 3,
+          "pool": [{ "weight": 1, "enemies": ["enemy_nightmare_stag", "enemy_web_weaver"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 },
           "guard": { "cells": [[49, 23], [49, 24], [49, 25], [49, 26], [49, 27]], "of": ["chest_v4_b"] },
           "face": "left"
@@ -10344,8 +10342,8 @@
       ],
       "springs": [{ "id": "spring_v4", "x": 30, "y": 9 }],
       "npcs": [
-        { "id": "npc_v4_a", "x": 24, "y": 9, "event": "event_draft_v4" },
-        { "id": "npc_v4_b", "x": 50, "y": 9, "event": "event_draft_v4" }
+        { "id": "npc_v4_a", "x": 24, "y": 9, "event": "event_dream_mender" },
+        { "id": "npc_v4_b", "x": 50, "y": 9, "event": "event_dream_mender" }
       ],
       "lore": [
         {
@@ -10584,8 +10582,8 @@
           "x": 55,
           "y": 33,
           "kind": "subboss",
-          "corruption": 4,
-          "pool": [{ "weight": 1, "enemies": ["enemy_nightmare_stag", "enemy_nightmare_stag"] }],
+          "corruption": 3,
+          "pool": [{ "weight": 1, "enemies": ["enemy_nightmare_stag", "enemy_web_weaver"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 },
           "guard": { "cells": [[54, 35], [55, 34], [56, 33], [57, 32]], "of": ["chest_v5_boss"] },
           "face": "left"
@@ -11720,7 +11718,7 @@
           "y": 28,
           "kind": "subboss",
           "corruption": 4,
-          "pool": [{ "weight": 1, "enemies": ["enemy_storm_yak", "enemy_storm_yak"] }],
+          "pool": [{ "weight": 1, "enemies": ["enemy_storm_yak", "enemy_spark_squirrel"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 },
           "guard": { "cells": [[30, 27], [30, 28], [30, 29], [29, 30]], "of": ["chest_s4_vault"] },
           "face": "left"
@@ -11779,7 +11777,7 @@
         { "id": "puzzle_s4_b", "x": 56, "y": 18, "element": "LIGHTNING", "gate": "gate_s4_storm" }
       ],
       "springs": [{ "id": "spring_s4", "x": 40, "y": 20 }],
-      "npcs": [{ "id": "npc_s4_herder", "x": 26, "y": 16, "event": "event_draft_s4" }],
+      "npcs": [{ "id": "npc_s4_herder", "x": 26, "y": 16, "event": "event_cloud_herder" }],
       "lore": [
         {
           "id": "lore_s4_nest",
@@ -12387,7 +12385,7 @@
       "covers": [{ "id": "cover_t1_a", "x": 52, "y": 21, "w": 7, "h": 6, "look": "rock" }],
       "puzzles": [],
       "springs": [{ "id": "spring_t1", "x": 7, "y": 24 }],
-      "npcs": [{ "id": "npc_t1_guide", "x": 27, "y": 24, "event": "event_draft_t1" }],
+      "npcs": [{ "id": "npc_t1_guide", "x": 27, "y": 24, "event": "event_shell_guide" }],
       "lore": [
         {
           "id": "lore_t1_crack",
@@ -13196,8 +13194,8 @@
           "x": 46,
           "y": 23,
           "kind": "subboss",
-          "corruption": 4,
-          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_cliff_rhino"] }],
+          "corruption": 3,
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_pebble_mole"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 },
           "guard": { "cells": [[44, 24], [45, 23], [46, 23], [47, 23], [48, 23]], "of": ["chest_t4_vault"] },
           "face": "left"
@@ -13511,8 +13509,8 @@
           "x": 62,
           "y": 29,
           "kind": "subboss",
-          "corruption": 4,
-          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_cliff_rhino"] }],
+          "corruption": 3,
+          "pool": [{ "weight": 1, "enemies": ["enemy_cliff_rhino", "enemy_shale_lizard"] }],
           "gift": { "item_adv_exp_small": 5, "item_skill_scroll": 1 },
           "guard": { "cells": [[62, 28], [62, 29], [62, 30], [63, 27], [63, 31]], "of": ["chest_t5_gold"] },
           "face": "left"

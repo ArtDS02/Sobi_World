@@ -15,7 +15,7 @@ export function zoneCard(z: ZoneCardVm, ctx: ViewCtx): HTMLElement {
     'button',
     {
       class: `adventure-ui__zone${chosen ? ' is-selected' : ''}${z.locked ? ' is-off' : ''}`,
-      attrs: { type: 'button', 'aria-pressed': String(chosen), ...(z.locked ? { title: z.locked } : {}) },
+      attrs: { type: 'button', 'aria-pressed': String(chosen), title: z.locked ? `${z.locked}\n${z.desc}` : z.desc },
       on: {
         click: () => {
           ctx.state.zoneId = z.id;
@@ -30,7 +30,7 @@ export function zoneCard(z: ZoneCardVm, ctx: ViewCtx): HTMLElement {
       { class: 'adventure-ui__zone-text' },
       el('b', { text: z.name }),
       el('small', { class: 'adventure-ui__zone-desc', text: z.desc }),
-      z.cleared ? el('small', { class: 'adventure-ui__zone-meta', text: z.cleared }) : null,
+      el('small', { class: 'adventure-ui__zone-meta', text: [z.levels, z.cleared].filter(Boolean).join(' · ') }),
       z.locked ? el('span', { class: 'adventure-ui__zone-lock', text: z.locked }) : null,
     ),
     el(

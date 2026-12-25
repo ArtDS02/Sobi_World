@@ -2,6 +2,9 @@
 
 Ngày 20/12/2026. Chủ dự án giao tích hợp sau cờ dev, chờ duyệt trước khi phát hành.
 
+**Cập nhật 25/12/2026:** đã mở trong game thật bằng decision 107. `reviewScope.json` và `reviewBalance.ts` đã bỏ; cờ `adventureReview=<map>` nay chỉ
+còn dùng để vào thẳng một bản đồ khi thử.
+
 ## Phạm vi
 
 Mốc đối chiếu là `a1cfe15a`. Bờ Biển có thêm hai nhánh, Tàn Tích có thêm một nhánh.

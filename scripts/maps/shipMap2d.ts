@@ -1,4 +1,4 @@
-// `npx tsx scripts/maps/shipMap2d.ts`: puts the finished layered 2D maps into the game. For every map the released world has, it
+// `npx tsx scripts/maps/shipMap2d.ts`: puts the finished layered 2D maps into the game. For every map of the game it
 // reads the reviewed web pack under art_inbox/ and writes public/assets/maps2d/<map id>/scene.json (the checked scene, minified) and
 // pictures.bin (every picture the scene names, one after the other; the first line is the index [[file, bytes], …], as
 // scene/map2d/packPictures.ts reads it). Run it again after `scripts/art/map2d/repack.py` changed a pack.
@@ -17,7 +17,9 @@ const write = (file: string, data: string | Buffer) => {
 let total = 0;
 for (const map of Object.values(MAPS)) {
   const folder = join(FROM, map.id, 'web');
-  const raw: unknown = JSON.parse(readFileSync(join(folder, 'scene.json'), 'utf8'));
+  // The maps joined to one of the maps of decision 101 have their whole ground and exits in the second file.
+  const scene = ['scene-review.json', 'scene.json'].map((n) => join(folder, n)).find(existsSync)!;
+  const raw: unknown = JSON.parse(readFileSync(scene, 'utf8'));
   const parsed = parsePack(raw);
   if (!parsed.ok) throw new Error(`${map.id}: ${parsed.reason}`);
   const bound = bindPack(parsed.pack, map);

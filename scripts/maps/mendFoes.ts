@@ -3,7 +3,6 @@
 // the outlines of foePictures.py, the standing scenery of the packs included (foeScenery.json); each species a pool may draw counts. A
 // creature on guard keeps its tiles and steps about on them. The same input gives the same file. Check the result with foeHidden.ts.
 import { readFileSync, writeFileSync } from 'node:fs';
-import { selectTrial } from '../../src/areas/adventure/logic/config/reviewScope';
 import { contentJson } from '../content/format';
 import type { AreaMap, MapGroup } from '../../src/areas/adventure/logic/config/content';
 import type { Pic } from './foeBoxes';
@@ -17,7 +16,6 @@ const moving = arg('--move')!.split(',');
 const FINE = 0.05;
 const STEP = 0.004;
 
-selectTrial('map_forest_edge');
 const rules = await import('../../src/areas/adventure/logic/maps');
 const touch = await import('../../src/areas/adventure/logic/touch');
 const { AB } = await import('../../src/areas/adventure/logic/config/content');
