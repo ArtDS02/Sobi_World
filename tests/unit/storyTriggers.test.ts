@@ -9,12 +9,12 @@ import { SAVE_CODEC } from '../../src/app/saveCodec';
 import { mulberry32 } from '../../src/core/rng';
 import type { WorldSave } from '../../src/core/save/world';
 import { CUTSCENES, type Cutscene } from '../../src/core/story/content';
-import { hasPassed, makeDue, markPast, newlyDue, type StoryFacts, type StoryTrigger } from '../../src/core/story/rules';
+import { hasPassed, makeDue, markPast, newlyDue, nextFilm, type StoryFacts, type StoryTrigger } from '../../src/core/story/rules';
 import { emptyStory } from '../../src/core/story/state';
 
 const ctx = { now: 9_000, rng: mulberry32(1), dayOffsetMs: 0 };
 const fresh = (): WorldSave => SAVE_CODEC.newWorld(ctx, { reduceMotion: false });
-const none: StoryFacts = { trip: null, cleared: [], walkedZones: [], walkedMaps: [], cared: [] };
+const none: StoryFacts = { trip: null, cleared: [], walkedZones: [], walkedMaps: [], loreFound: [], cared: [] };
 const progress = (facts: Partial<StoryFacts>): StoryTrigger => ({ kind: 'progress', facts: { ...none, ...facts } });
 const due = (trigger: StoryTrigger, scenes: readonly Cutscene[] = CUTSCENES) => newlyDue(emptyStory(), scenes, trigger);
 const inZone = (zone: string, map = `map_${zone}`, col = 0) => progress({ trip: { zone, map, col } });
@@ -79,6 +79,63 @@ describe('every zone has its films', () => {
   });
 });
 
+describe('memories: a stone read and its zone freed', () => {
+  const films = CUTSCENES.filter((c) => c.when.kind === 'lore');
+
+  it('eight films, each on real stones of one side area of its zone', () => {
+    expect(films.map((c) => c.id)).toEqual(['F01', 'F02', 'F03', 'F04', 'F05', 'F06', 'F07', 'F08']);
+    for (const c of films) {
+      if (c.when.kind !== 'lore') continue;
+      const { zone, loreIds } = c.when;
+      const map = Object.values(MAPS).find((m) => m.lore.some((l) => l.id === loreIds[0]))!;
+      expect([map.zoneId, (ZONES[zone]!.branches ?? []).includes(map.id)], c.id).toEqual([zone, true]);
+      for (const id of loreIds) expect(map.lore.some((l) => l.id === id), id).toBe(true);
+    }
+  });
+
+  it.each(CUTSCENES.flatMap((c) => (c.when.kind === 'lore' ? [[c.id, c.when.zone, c.when.loreIds] as const] : [])))('%s needs both, in any order', (id, zone, stones) => {
+    const trip = { zone, map: 'm', col: 0 };
+    for (const stone of stones) {
+      expect(due(progress({ trip, loreFound: [stone] }))).not.toContain(id);
+      expect(due(progress({ trip, cleared: [zone] }))).not.toContain(id);
+      expect(due(progress({ trip, cleared: [zone], loreFound: [stone] }))).toContain(id);
+      expect(hasPassed(CUTSCENES.find((c) => c.id === id)!, { ...none, cleared: [zone], loreFound: [stone] })).toBe(true);
+    }
+  });
+});
+
+describe('the camp', () => {
+  const all = Object.keys(ZONES);
+  const told = (...ids: string[]) => ({ due: [], told: Object.fromEntries(ids.map((id) => [id, { at: 1, end: 'seen' as const }])) });
+
+  it.each(['G01', 'G02', 'G03', 'G04', 'G05', 'G06', 'G07', 'G08'].map((id, i) => [id, i + 1] as const))('%s after %i zones, once home', (id, n) => {
+    const order = ['zone_forest', 'zone_mountain', 'zone_ruins', 'zone_darklamp', 'zone_coast', 'zone_storm', 'zone_turtle', 'zone_sleepless'];
+    const cleared = order.slice(0, n);
+    const earlier = ['G01', 'G02', 'G03', 'G04', 'G05', 'G06', 'G07'].slice(0, n - 1);
+    const camp = (facts: Partial<StoryFacts>) => newlyDue(told(...earlier), CUTSCENES.filter((c) => c.id[0] === 'G'), progress(facts));
+    expect(camp({ cleared })).toEqual([id]);
+    expect(camp({ cleared, trip: { zone: cleared[n - 1]!, map: 'm', col: 0 } })).toEqual([]);
+  });
+
+  it('H01 needs the valley and the city, and lets the camp film of the same return go first', () => {
+    expect(due(progress({ cleared: all.filter((z) => z !== 'zone_darklamp') }))).not.toContain('H01');
+    expect(due(progress({ cleared: all.filter((z) => z !== 'zone_sleepless') }))).not.toContain('H01');
+    const w = { ...fresh(), story: told('G01', 'G02', 'G03', 'G04', 'G05', 'G06', 'G07', ...CUTSCENES.filter((c) => c.id[0] === 'E').map((c) => c.id)) };
+    const r = makeDue(w, { scenes: CUTSCENES, trigger: progress({ cleared: all }) }, ctx);
+    if (!r.ok) throw new Error(r.error);
+    expect(r.state.story.due).toEqual(['G08', 'H01']);
+    expect(nextFilm(r.state.story, CUTSCENES, 'sobi_adventure', true)?.id).toBe('G08');
+    expect(nextFilm(r.state.story, CUTSCENES, 'sobi_adventure', false)).toBeNull();
+  });
+
+  it('a save that has done it all has nothing left to play, at home or out on a trip', () => {
+    const facts: StoryFacts = { ...none, cleared: all, walkedZones: all, walkedMaps: Object.keys(MAPS), loreFound: Object.values(MAPS).flatMap((m) => m.lore.map((l) => l.id)), cared: ['sobi_garden', 'sobi_aquarium', 'sobi_cloud'] };
+    const left = (f: StoryFacts) => CUTSCENES.filter((c) => !hasPassed(c, f)).map((c) => c.id);
+    expect(left(facts)).toEqual(['A01', 'B01', 'C01']); // settled by the save migration
+    expect(left({ ...facts, trip: { zone: 'zone_forest', map: 'm', col: 0 } })).toEqual(['A01', 'B01', 'C01', 'G08']);
+  });
+});
+
 describe('later films', () => {
   const films = [
     later('E05', { kind: 'zoneCleared', zone: 'zone_turtle' }),
@@ -110,7 +167,9 @@ describe('later films', () => {
     const facts = { ...none, cleared: ['zone_turtle', 'zone_forest'], walkedZones: ['zone_darklamp'] };
     expect(films.map((f) => hasPassed(f, facts))).toEqual([true, true, true, true]);
     expect(films.map((f) => hasPassed(f, none))).toEqual([false, false, false, false]);
-    expect(hasPassed(films[1]!, { ...facts, trip: { zone: 'zone_storm', map: 'm', col: 0 } })).toBe(false);
+    // Out on a trip: the zone under way may have been freed just now, its camp film still waits for the return.
+    const out = { zone: 'zone_forest', map: 'm', col: 0 };
+    expect([films[1]!, films[2]!].map((f) => hasPassed(f, { ...facts, trip: out }))).toEqual([true, false]);
   });
 });
 
@@ -130,7 +189,7 @@ describe('a save from before these films', () => {
     const w = veteran();
     const r = markPast(w, { scenes: CUTSCENES, facts: storyFacts(w) }, ctx);
     if (!r.ok) throw new Error(r.error);
-    expect(Object.keys(r.state.story.told).sort()).toEqual(['B02', 'B04', 'D01', 'D02', 'E01']);
+    expect(Object.keys(r.state.story.told).sort()).toEqual(['B02', 'B04', 'D01', 'D02', 'E01', 'G01']);
     expect(Object.values(r.state.story.told).every((t) => t.end === 'past')).toBe(true);
     expect(r.state.story.due).toEqual([]);
     expect({ ...r.state, story: w.story }).toEqual(w);

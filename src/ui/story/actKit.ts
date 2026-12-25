@@ -8,8 +8,9 @@ export const ICE = '#7deaff';
 export const PURPLE = '#bf7aff';
 export const MINT = '#9dff85';
 export const ORANGE = '#ff8346';
+export const ROSE = '#ff927d';
 /** The light of each element's shard, in the order the zones were freed in the story (E01 to E08). */
-const SHARD_LIGHT = [MINT, ORANGE, ICE, '#ffe3ac', '#efc282', '#a9c5ff', PURPLE, '#fff191'] as const;
+export const SHARD_LIGHT = [MINT, ORANGE, ICE, '#ffe3ac', '#efc282', '#a9c5ff', PURPLE, '#fff191'] as const;
 
 export function createActs(k: Stage) {
   /** Paw prints appearing one after another; `three` = three walkers who end up in one line. */
@@ -150,6 +151,68 @@ export function createActs(k: Stage) {
     const { t, s, still } = k.clock();
     for (let j = 0; j < n; j++) k.floating(name, x + (still ? 1.75 : t) * speed - j * w * 0.86, y + spread * sin(j * 1.75 + s * 1.07), w * (1 - 0.08 * (j % 4)), 0.022 * k.wave(1.45, j));
   }
+  /** `n` creatures of `names` in a loose row facing left, starting from the name number `from`. */
+  function crowd(names: readonly string[], x: number, y: number, n: number, span: number, mask: string, from = 0) {
+    for (let j = 0; j < n; j++) k.live(names[(from + j) % names.length]!, x + j * span, y + (j % 2) * 68 + 18 * k.wave(2, j), span * 0.93, 0.024 * k.wave(3, j), 1, true, mask);
+  }
+  /** Three little ones side by side. */
+  function huddle(name: string, x: number, y: number, w: number) {
+    for (let j = 0; j < 3; j++) k.live(name, x + j * w * 0.77, y + (j % 2) * 20, w - j * 6, 0, 1, true);
+  }
+  /** A butterfly beating its wings. */
+  const flight = (name: string, x: number, y: number, w: number) => k.floating(name, x, y, w * (0.74 + 0.26 * k.wave(15)), k.wave(2) * 0.14);
+  /** A grain of corn catching the light. */
+  function seed(x: number, y: number, r: number, a = 1) {
+    k.dot(x, y, r * 1.1, '#8f4b25', a, r * 0.77);
+    k.dot(x, y - r * 0.1, r, '#ffbf3c', a, r * 0.65);
+    k.dot(x - r * 0.27, y - r * 0.33, r * 0.53, '#fff6a6', a, r * 0.2);
+    k.glow(x, y, r * 3, GOLD, a * 0.42);
+  }
+  function rain() {
+    const { s, still } = k.clock();
+    if (still) return;
+    k.draw(1, (ctx) => {
+      ctx.strokeStyle = '#cff6ff82';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      for (let j = 0; j < 66; j++) {
+        const x = (j * 176.76 - s * 119 + 4000) % 1810;
+        const y = ((s * 691 + j * 73.6) % 1050) - 41;
+        ctx.moveTo(x, y);
+        ctx.lineTo(x - 6, y + 31);
+      }
+      ctx.stroke();
+    });
+  }
+  /** A picture lying on the ground, seen from the camera's low angle. */
+  const lying = (name: string, x: number, y: number, w: number, squash = 0.36) =>
+    k.draw(1, (ctx) => {
+      ctx.translate(x, y);
+      ctx.scale(1, squash);
+      k.cutout(name, 0, 0, w);
+    });
+  /** Shard `n` (1 to 8) as a round token, `w` wide around x, y (pictures `gem1` to `gem8`). */
+  function gem(n: number, x: number, y: number, w: number, a = 1) {
+    const c = SHARD_LIGHT[n - 1]!;
+    k.glow(x, y, w * 1.27, c, a * 0.9);
+    k.cutout(`gem${n}`, x, y + w * 0.49, w, 0, a);
+    k.star(x + w * 0.26, y - w * 0.34, 11, c, a * (0.6 + 0.39 * k.wave(3, x)));
+  }
+  /** The ring of eight sockets on the great gate, turned by `turn`; the first `filled` hold their shard, one after another from `from`. */
+  function seal(filled: number, turn = 0, from = -10) {
+    const [x, y] = [800, 410];
+    k.ring(x, y, 221, GOLD, 0.4, 1, 4);
+    k.ring(x, y, 206, ICE, 0.27, 1, 2);
+    for (let j = 0; j < 8; j++) {
+      const a = (j * PI) / 4 + turn - PI / 2;
+      const [v, w] = [x + 215 * cos(a), y + 215 * sin(a)];
+      k.dot(v, w, 52, '#130e24', 0.87);
+      k.ring(v, w, 53, '#ffd486', 0.95, 1, 4);
+      if (j < filled) gem(j + 1, v, w, 86, k.e(from + 0.4 * j, from + 0.4 * j + 0.42));
+    }
+    k.dot(x, y, 83, '#0b1234', 0.74);
+    k.ring(x, y, 82, GOLD, 0.81, 1, 4);
+  }
 
-  return { steps, drop, swim, school, sparks, strand, notes, swing, darken, treeCorner, pebble, prize, march, swarm };
+  return { steps, drop, swim, school, sparks, strand, notes, swing, darken, treeCorner, pebble, prize, march, swarm, crowd, huddle, flight, seed, rain, lying, gem, seal };
 }

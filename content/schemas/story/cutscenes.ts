@@ -8,7 +8,7 @@ const lineNo = z.number().int().min(0);
 
 export const STORY_PLACES = ['plaza', 'sobi_farm', 'sobi_garden', 'sobi_aquarium', 'sobi_cloud', 'sobi_adventure'] as const;
 /** Who says a line (vi.story.who). */
-export const STORY_SPEAKERS = ['dau', 'mo', 'vit', 'ga', 'cu'] as const;
+export const STORY_SPEAKERS = ['dau', 'mo', 'vit', 'ga', 'cu', 'knight'] as const;
 
 const sceneSchema = z.strictObject({
   id: z.string().regex(/^[A-I]\d\d$/),
@@ -18,7 +18,7 @@ const sceneSchema = z.strictObject({
    * What makes it due: a new game, arriving at its place, one of the game's own events, or how far the Adventure has got:
    * `enterZone` = a trip stands in the zone and its boss is not beaten yet (`waitFor`: not before the party is east of column `fromCol`
    * of `map`, or stands on one of the `orOn` maps); `zoneCleared` = the zone's boss is beaten; `campAfter` = back at the camp with that
-   * many zones freed.
+   * many zones freed, the `zones` among them when named; `lore` = one of the stones `loreIds` read and the zone's boss beaten, in any order.
    */
   when: z.discriminatedUnion('kind', [
     z.strictObject({ kind: z.literal('newWorld') }),
@@ -30,7 +30,8 @@ const sceneSchema = z.strictObject({
       waitFor: z.strictObject({ map: z.string().min(1), fromCol: z.number().int().min(0), orOn: z.array(z.string().min(1)).min(1) }).optional(),
     }),
     z.strictObject({ kind: z.literal('zoneCleared'), zone: z.string().min(1) }),
-    z.strictObject({ kind: z.literal('campAfter'), cleared: z.number().int().min(1) }),
+    z.strictObject({ kind: z.literal('campAfter'), cleared: z.number().int().min(1), zones: z.array(z.string().min(1)).min(1).optional() }),
+    z.strictObject({ kind: z.literal('lore'), zone: z.string().min(1), loreIds: z.array(z.string().min(1)).min(1) }),
   ]),
   seconds: z.number().positive(),
   music: z.string().min(1),

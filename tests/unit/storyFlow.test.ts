@@ -76,6 +76,15 @@ describe('the films and the game', () => {
     expect(g.state.save.story).toEqual({ due: [], told: { B02: { at: 9_000, end: 'past' } } });
   });
 
+  it('a stone read before the boss waits for the boss', async () => {
+    const g = game({ ...start(), story: { due: [], told: { D01: { at: 1, end: 'seen' }, E01: { at: 1, end: 'seen' } } } }, 'sobi_adventure');
+    g.flow.wake();
+    await g.act((w) => withAdventure(trip('map_forest_hollow', 0)(w), { ...adventureOf(trip('map_forest_hollow', 0)(w)), loreFound: ['lore_n1'] }), 'ADVENTURE_LORE_FOUND');
+    expect(g.state.save.story.due).toEqual([]);
+    await g.act((w) => withAdventure(w, { ...adventureOf(w), cleared: { zone_forest: 1 } }), 'ADVENTURE_ZONE_CLEARED');
+    expect(g.state.save.story.due).toEqual(['F01']);
+  });
+
   it('waits while a fight, its reward board or the trip result is on the screen', () => {
     const at = (run: object | null): WorldSave => {
       const w = start();

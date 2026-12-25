@@ -52,7 +52,7 @@
       "when": { "kind": "event", "types": ["GARDEN_WATERED", "GARDEN_HARVESTED"] },
       "seconds": 12,
       "music": "story_music_b02",
-      "shots": [0, 6],
+      "shots": [0, 6.51],
       "art": {
         "bud": "story_shoot", "seed": "story_sprout", "leaf": "story_leaf"
       },
@@ -68,7 +68,7 @@
       "when": { "kind": "event", "types": ["AQUARIUM_RELEASED", "AQUARIUM_FISH_FED"] },
       "seconds": 13,
       "music": "story_music_b03",
-      "shots": [0, 6],
+      "shots": [0, 6.51],
       "art": {
         "sea": "story_reef", "bell": "story_bell", "turtle": "fish_sea_turtle", "butterfly": "fish_butterflyfish", "parrot": "fish_parrotfish", "tang": "fish_blue_tang"
       },
@@ -76,7 +76,8 @@
       "cues": [
         { "from": 0.45, "to": 5.58, "line": 0 },
         { "from": 6.45, "to": 12.58, "line": 1, "who": "ga" }
-      ]
+      ],
+      "variants": [{ "id": "late", "after": "G04", "lines": { "1": 2 }, "who": "ga" }]
     },
     {
       "id": "B04",
@@ -84,7 +85,7 @@
       "when": { "kind": "event", "types": ["CLOUD_WATER_COLLECTED", "CLOUD_WATERED"] },
       "seconds": 13,
       "music": "story_music_b04",
-      "shots": [0, 6],
+      "shots": [0, 6.51],
       "art": {
         "sky": "story_sky", "leaf": "story_leaf"
       },
@@ -92,7 +93,8 @@
       "cues": [
         { "from": 0.45, "to": 5.58, "line": 0, "who": "cu" },
         { "from": 6.45, "to": 12.58, "line": 1 }
-      ]
+      ],
+      "variants": [{ "id": "late", "after": "G04", "lines": { "0": 2 }, "who": "cu" }]
     },
     {
       "id": "C01",
@@ -124,7 +126,7 @@
       "when": { "kind": "enterZone", "zone": "zone_forest", "waitFor": { "map": "map_forest_deep", "fromCol": 29, "orOn": ["map_forest_heart"] } },
       "seconds": 12,
       "music": "story_music_d01",
-      "shots": [0, 6],
+      "shots": [0, 6.51],
       "art": {
         "bridge": "story_bridge", "creep": "story_creep", "leaf": "story_leaf"
       },
@@ -140,7 +142,7 @@
       "when": { "kind": "enterZone", "zone": "zone_mountain" },
       "seconds": 12,
       "music": "story_music_d02",
-      "shots": [0, 6],
+      "shots": [0, 6.51],
       "art": {
         "hammer": "story_hammer", "peak": "bg_battle_mountain_boss", "drake": "enemy_magma_drake"
       },
@@ -156,7 +158,7 @@
       "when": { "kind": "enterZone", "zone": "zone_coast" },
       "seconds": 12,
       "music": "story_music_d03",
-      "shots": [0, 6],
+      "shots": [0, 6.51],
       "art": {
         "shore": "story_shore", "kraken": "enemy_abyss_kraken"
       },
@@ -172,7 +174,7 @@
       "when": { "kind": "enterZone", "zone": "zone_ruins" },
       "seconds": 12,
       "music": "story_music_d04",
-      "shots": [0, 6],
+      "shots": [0, 6.51],
       "art": {
         "gate": "story_emptyguard", "hall": "bg_battle_ruins_boss", "keeper": "enemy_ancient_guardian", "armor": "adv_enemy_guard_hollow_armor_idle_1", "leaf": "story_leaf"
       },
@@ -313,6 +315,193 @@
       "art": {"arena": "bg_battle_darklamp_boss", "boss": "enemy_lamp_eater", "clock": "story_clock", "lamp": "story_lamp", "lantern": "ui_item_equip_lantern_charm", "so_idle": "chr_so:right_idle", "so_walk1": "chr_so:right_walk1", "so_walk2": "chr_so:right_walk2", "bi_idle": "chr_bi:right_idle", "bi_walk1": "chr_bi:right_walk1", "bi_walk2": "chr_bi:right_walk2", "elem": "ui_icon_elem_light", "pebble": "story_black_stone"},
       "band": [0.18, 17.75],
       "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "F01",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_forest", "loreIds": ["lore_n1"]},
+      "seconds": 18,
+      "music": "story_music_f01",
+      "shots": [0, 6.51, 12.51],
+      "art": {"stump": "story_stump", "burnt": "bg_battle_forest_boss", "forest": "bg_adventure_forest", "sow": "guardian_bloom_sow", "pig": "pig_classic", "oak": "prop_adv_forest_oak", "branch": "story_branch", "leaf": "story_leaf"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "F02",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_mountain", "loreIds": ["lore_n5"]},
+      "seconds": 18,
+      "music": "story_music_f02",
+      "shots": [0, 6.51, 12.51],
+      "art": {"forge": "story_forge", "crab": "guardian_forge_crab", "fish": "fish_butterflyfish"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "F03",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_coast", "loreIds": ["lore_c4_wall", "lore_c4_gate"]},
+      "seconds": 18,
+      "music": "story_music_f03",
+      "shots": [0, 6.51, 12.51],
+      "art": {"tide": "story_tide", "harbor": "story_harbor", "stairs": "story_stairs", "bell": "story_bell"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "F04",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_ruins", "loreIds": ["lore_n6"]},
+      "seconds": 18,
+      "music": "story_music_f04",
+      "shots": [0, 6.51, 12.51],
+      "art": {"bridge": "story_bridge", "gate": "story_gate", "ruins": "bg_adventure_ruins", "boar": "guardian_metal_boar", "shield": "ui_item_equip_stone_shield", "pig": "pig_classic", "stone": "adv_lore_stone", "so_idle": "chr_so:right_idle", "so_walk1": "chr_so:right_walk1", "so_walk2": "chr_so:right_walk2"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "F05",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_turtle", "loreIds": ["lore_t4_bones", "lore_t4_vault"]},
+      "seconds": 18,
+      "music": "story_music_f05",
+      "shots": [0, 6.51, 12.51],
+      "art": {"isle": "story_isle", "dusk": "bg_battle_turtle", "turtle": "guardian_turtle", "ring": "adv_portal:off"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "F06",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_storm", "loreIds": ["lore_s4_nest"]},
+      "seconds": 18,
+      "music": "story_music_f06",
+      "shots": [0, 6.51, 12.51],
+      "art": {"chain": "story_chain", "thunder": "guardian_thunder_pig", "pig": "pig_classic", "sleep": "pig_classic:sleep", "leaf": "story_leaf"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "F07",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_sleepless", "loreIds": ["lore_v4_a", "lore_v4_b"]},
+      "seconds": 19,
+      "music": "story_music_f07",
+      "shots": [0, 6.51, 12.51],
+      "art": {"night": "story_night", "valley": "bg_battle_sleepless_boss", "octopus": "guardian_octopus"},
+      "band": [0.18, 18.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 18.58, "line": 2}]
+    },
+    {
+      "id": "F08",
+      "place": "sobi_adventure",
+      "when": {"kind": "lore", "zone": "zone_darklamp", "loreIds": ["lore_l4_shelf", "lore_l4_room"]},
+      "seconds": 19,
+      "music": "story_music_f08",
+      "shots": [0, 6.51, 12.51],
+      "art": {"clock": "story_clock", "lamp": "story_lamp", "light": "guardian_light_pig", "butterfly": "prop_butterfly_blue", "lantern": "ui_item_equip_lantern_charm", "stone": "adv_lore_stone", "so_idle": "chr_so:right_idle", "so_walk1": "chr_so:right_walk1", "so_walk2": "chr_so:right_walk2"},
+      "band": [0.18, 18.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 18.58, "line": 2}]
+    },
+    {
+      "id": "G01",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 1},
+      "seconds": 18,
+      "music": "story_music_g01",
+      "shots": [0, 6.51, 12.51],
+      "art": {"chart": "story_chart", "gate": "story_gate", "hand": "story_hand_stone", "pebble": "story_black_stone", "gem1": "ui_icon_elem_nature"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1, "who": "knight"}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "G02",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 2},
+      "seconds": 24,
+      "music": "story_music_g02",
+      "shots": [0, 6.51, 12.51, 18.51],
+      "art": {"space": "story_space", "hollow": "story_hollow", "seed": "story_sprout", "woods": "bg_battle_forest", "first": "bg_first_guardians", "thunder": "guardian_thunder_pig", "hedgehog": "enemy_thistle_hedgehog", "frog": "enemy_dew_frog", "wolf": "enemy_forest_wolf", "toad": "enemy_yawn_toad", "mossling": "enemy_mossling", "pebble": "story_black_stone", "leaf": "story_leaf"},
+      "band": [0.18, 23.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}, {"from": 18.45, "to": 23.58, "line": 3}]
+    },
+    {
+      "id": "G03",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 3},
+      "seconds": 18,
+      "music": "story_music_g03",
+      "shots": [0, 6.51, 12.51],
+      "art": {"burn": "story_burn", "bridge": "story_bridge", "wolf": "enemy_forest_wolf", "pig": "pig_classic", "so": "chr_so:left_idle", "bi": "chr_bi:left_idle", "shield": "ui_item_equip_stone_shield", "leaf": "story_leaf"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "G04",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 4},
+      "seconds": 24,
+      "music": "story_music_g04",
+      "shots": [0, 6.51, 12.51, 18.51],
+      "art": {"stairs": "story_stairs", "break": "story_break", "bell": "story_bell", "so_idle": "chr_so:right_idle", "so_walk1": "chr_so:right_walk1", "so_walk2": "chr_so:right_walk2", "bi_idle": "chr_bi:right_idle", "bi_walk1": "chr_bi:right_walk1", "bi_walk2": "chr_bi:right_walk2", "butterfly": "prop_butterfly_blue", "leaf": "story_leaf"},
+      "band": [0.18, 23.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}, {"from": 18.45, "to": 23.58, "line": 3}]
+    },
+    {
+      "id": "G05",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 5},
+      "seconds": 18,
+      "music": "story_music_g05",
+      "shots": [0, 6.51, 12.51],
+      "art": {"hollow": "story_hollow", "gate": "story_gate", "sword": "ui_item_equip_iron_sword", "bloom": "guardian_bloom_sow", "boar": "guardian_metal_boar", "thunder": "guardian_thunder_pig", "light": "guardian_light_pig", "whale": "guardian_whale", "turtle": "guardian_turtle", "so": "chr_so:up_idle", "bi": "chr_bi:up_idle", "gem1": "ui_icon_elem_nature", "gem2": "ui_icon_elem_fire", "gem3": "ui_icon_elem_water", "gem4": "ui_icon_elem_metal", "gem5": "ui_icon_elem_earth", "gem6": "ui_icon_elem_lightning", "gem7": "ui_icon_elem_dark", "gem8": "ui_icon_elem_light"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2, "who": "knight"}]
+    },
+    {
+      "id": "G06",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 6},
+      "seconds": 24,
+      "music": "story_music_g06",
+      "shots": [0, 6.51, 12.51, 18.51],
+      "art": {"table": "story_table", "lake": "story_lumina", "town": "story_village", "bridge": "story_bridge", "parcel": "story_parcel", "bloom": "guardian_bloom_sow", "crab": "guardian_forge_crab", "whale": "guardian_whale", "boar": "guardian_metal_boar", "turtle": "guardian_turtle", "oak": "prop_adv_forest_oak", "boulder": "prop_adv_forest_boulder", "bi": "chr_bi:right_idle", "branch": "story_branch", "leaf": "story_leaf"},
+      "band": [0.18, 23.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}, {"from": 18.45, "to": 23.58, "line": 3}]
+    },
+    {
+      "id": "G07",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 7},
+      "seconds": 18,
+      "music": "story_music_g07",
+      "shots": [0, 6.51, 12.51],
+      "art": {"first": "bg_first_guardians", "core": "story_core", "arena1": "bg_battle_forest_boss", "arena2": "bg_battle_coast_boss", "arena3": "bg_battle_sleepless_boss", "treant": "enemy_old_treant", "kraken": "enemy_abyss_kraken", "moth": "enemy_sleepless_moth", "hedgehog": "enemy_thistle_hedgehog", "frog": "enemy_dew_frog", "wolf": "enemy_forest_wolf", "toad": "enemy_yawn_toad", "mossling": "enemy_mossling", "pebble": "story_black_stone"},
+      "band": [0.18, 17.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}]
+    },
+    {
+      "id": "G08",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 8},
+      "seconds": 24,
+      "music": "story_music_g08",
+      "shots": [0, 6.51, 12.51, 18.51],
+      "art": {"chart": "story_chart", "gate": "story_gate", "wood": "story_deep_woods", "hand": "story_hand_stone", "pebble": "story_black_stone", "gem1": "ui_icon_elem_nature", "gem2": "ui_icon_elem_fire", "gem3": "ui_icon_elem_water", "gem4": "ui_icon_elem_metal", "gem5": "ui_icon_elem_earth", "gem6": "ui_icon_elem_lightning", "gem7": "ui_icon_elem_dark", "gem8": "ui_icon_elem_light"},
+      "band": [0.18, 23.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 11.58, "line": 1}, {"from": 12.45, "to": 17.58, "line": 2}, {"from": 18.45, "to": 23.58, "line": 3}]
+    },
+    {
+      "id": "H01",
+      "place": "sobi_adventure",
+      "when": {"kind": "campAfter", "cleared": 2, "zones": ["zone_sleepless", "zone_darklamp"]},
+      "seconds": 20,
+      "music": "story_music_h01",
+      "shots": [0, 6.51, 13.51],
+      "art": {"lamp": "story_lamp", "night": "story_night", "valley": "bg_battle_sleepless_boss", "pig": "pig_classic", "sleep": "pig_classic:sleep"},
+      "band": [0.18, 19.75],
+      "cues": [{"from": 0.45, "to": 5.58, "line": 0}, {"from": 6.45, "to": 12.58, "line": 1}, {"from": 13.45, "to": 19.58, "line": 2}]
     }
   ]
 }

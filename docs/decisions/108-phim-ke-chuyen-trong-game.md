@@ -26,4 +26,11 @@ Tranh, nhạc vào `pack.py` → dòng trong `cutscenes.json` → lời ở `vi.
 
 ## Chưa kiểm
 FPS và âm thanh trong Electron, máy yếu, `npm run test:e2e` (mở cửa sổ game). Nguồn gốc cutscene ở `art_inbox/.codex/cutscene/` không
-nằm trong git ; bản sao 25/12/2026 ở `D:\Sobi_World_Backup\cutscene-2026-12-25`.
+nằm trong git; bản sao 25/12/2026 ở `D:\Sobi_World_Backup\cutscene-2026-12-25`.
+
+## Cập nhật 2026-12-26: đủ 39 phim
+- Thêm D05–D08, E01–E08 (sau khi đóng bảng thưởng của trùm), G01–G08 (về Trại sau 1–8 khu), F01–F08 (đã soi bia ở map nhánh **và** khu đó đã hạ trùm, thứ tự nào cũng được), H01 (đã hạ trùm Thung và Thành). Không thêm bia hay tương tác mới: dùng bia sẵn có.
+- Mỗi lần ở Trại chiếu nhiều nhất một phim. Save cũ đã qua mốc nào thì phim đó ghi "đã qua", không chiếu dồn. Không đổi phiên bản save.
+- Xem lại: Menu → "Phim kể chuyện" (`src/ui/story/library*.ts`). Phim chưa tới chỉ hiện "???". Xem lại không ghi save.
+- Vật dán đè hoặc lơ lửng trong tranh nguồn đã sửa ở nhiều phim, nên khác video gốc có chủ ý. `story_clock` che một hình chạm giống nhân vật của hãng khác.
+- 11 cảnh kết vẫn để ngoài bản 1.0.

@@ -210,7 +210,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     },
     displayChoice,
     leave: () => void flow.go(PLAZA_ID),
-    goPlace: (place) => void flow.go(place),
+    goPlace: (place) => void flow.go(place), replayFilm: (id, onEnd) => story.replay(id, onEnd),
     plaza: { doors: () => (plazaUp ? plazaDoors(portals()) : []), denied: () => director?.denied() },
     overlay: overlays.root, sky: sky.root,
     overlayModal: overlays.isModalOpen,

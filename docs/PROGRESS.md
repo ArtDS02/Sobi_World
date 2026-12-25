@@ -18,6 +18,12 @@
 
 ## Nhật ký
 
+### 2026-12-26 — Phát hành 1.0: đủ 39 phim, khu sống lại (decision 104, 108, 109)
+- ✅ 39 phim có phụ đề Việt, Anh; bảng "Phim kể chuyện" trong Menu. Quái gục thì vệt tím tan; hạ trùm thì khu sáng lên 10–18 %, FPS không đổi.
+- ✅ Thế giới mới bật sẵn nhạc và tiếng. Rà bản quyền phần mới đã sửa xong. Bản đóng gói bỏ quái chưa ra mắt.
+- 🧪 `npm run check` xanh (3.155 test). Trong game thật (Chrome ngầm): C01, D05, E01, F01, G01, G05, H01 và save cũ; phim còn lại so khung và test luật.
+- ⚠️ Chưa ai nghe nhạc. Chưa thử máy yếu. Tên "Sobi World" chưa tra nhãn hiệu.
+
 ### 2026-12-25 — Phát hành 1.0: cân bằng theo bot, giấy phép (decision 110)
 - ✅ Bot chơi từ save mới qua đủ 8 khu (`npm run sim:full`, 3 kiểu người chơi). Mở Adventure và 4 khu cuối sớm hơn vì trước đó phải đứng chờ cấp: chơi 1 giờ mỗi ngày thì xong 8 khu sau 32–35 ngày, trước là 55–59.
 - ✅ Nhạc nông trại chưa rõ quyền đã thay bằng bài tự soạn. Bản cài kèm file giấy phép thư viện (`scripts/build/licences.ts`).

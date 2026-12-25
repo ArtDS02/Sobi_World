@@ -78,6 +78,8 @@ export interface AppOptions {
   areaLines?: (events: GameEvent[]) => SummaryLine[];
   /** Goes to another place (the away screen's button to the Garden). */
   goPlace?: (placeId: string) => void;
+  /** Plays a story film the player already knows once more; `onEnd` when the game is back. */
+  replayFilm?: (id: string, onEnd: () => void) => void;
   /** The plaza HUD's dock: its Areas in order, and the feedback when a closed one is asked for. */
   plaza?: { doors: () => readonly PlazaDoor[]; denied: () => void };
   /** A layer over the world that the app owns (the Garden's and the Aquarium's HUDs); the shell only places it. */

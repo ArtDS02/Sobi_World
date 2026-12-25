@@ -88,7 +88,7 @@ describe('group 08: the creature cards', () => {
 });
 
 describe('group 14: the menu', () => {
-  it('keeps its twelve entries', () => {
-    expect(fake(renderMenuScreen(() => {})).all('menu-screen__item')).toHaveLength(12);
+  it('keeps its thirteen entries', () => {
+    expect(fake(renderMenuScreen(() => {})).all('menu-screen__item')).toHaveLength(13);
   });
 });

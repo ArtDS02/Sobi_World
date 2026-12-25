@@ -1,0 +1,107 @@
+// The list of story films (decision 108). Owns `.films*` and the frame of its window.
+@use '../core' as *;
+
+.c-window[data-panel='films'] {
+  .c-window__panel {
+    @include cozy-frame;
+
+    max-width: min(#{$pu-size-l}, calc(100vw - 2.5rem)); // the corner close button stays on screen
+  }
+
+  .c-window__head { @include cozy-plaque('.c-window__badge'); }
+
+  .c-window__close {
+    top: calc(-#{$pu-plaque-lift} - 0.5rem);
+    right: -0.8rem;
+    z-index: 3;
+    background: $pu-close;
+  }
+
+  .c-window__body {
+    @include pu-scrollbar;
+
+    margin-bottom: $sp-3; // the cards scroll above the stitched line, never under it
+    padding: $sp-3 1.25rem $sp-1;
+  }
+}
+
+.films {
+  display: grid;
+  gap: $sp-4;
+  color: $pu-ink;
+
+  &__intro {
+    margin: 0;
+    font-weight: $fw-bold;
+    text-align: center;
+  }
+
+  &__group { display: grid; gap: $sp-2; }
+
+  &__heading { margin: 0; font-size: 1.2rem; font-weight: 800; }
+  &__hint { margin: 0; font-size: 0.875rem; color: $pu-ink-soft; }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr));
+    gap: $sp-3;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+  }
+
+  &__card {
+    @include pu-card;
+
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: $sp-1;
+    min-width: 0;
+    padding: $sp-2;
+
+    &--hidden {
+      display: grid;
+      place-items: center;
+      min-height: 4rem;
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: $pu-ink-soft;
+      background: $pu-off;
+      border-style: dashed;
+      box-shadow: none;
+    }
+  }
+
+  &__picture {
+    display: block;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: $pu-line;
+    border-radius: $radius-md;
+
+    canvas { display: block; width: 100%; height: 100%; }
+  }
+
+  &__end {
+    @include pu-chip;
+
+    position: absolute;
+    top: $sp-3;
+    left: $sp-3;
+  }
+
+  &__name { margin: 0; font-size: 1rem; font-weight: $fw-bold; line-height: 1.25; overflow-wrap: anywhere; }
+  &__summary { margin: 0; font-size: 0.875rem; line-height: 1.35; }
+
+  &__play {
+    @include pu-btn-small;
+
+    width: 100%;
+    min-height: $sp-touch-min;
+    margin-top: auto; // two cards in a row line up
+    font-weight: 800;
+
+    &:focus-visible { outline: $focus-ring solid $pu-chestnut; outline-offset: 2px; }
+  }
+}

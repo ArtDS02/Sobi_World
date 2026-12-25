@@ -22,6 +22,8 @@ export interface FilmDeps {
   still: () => boolean;
   /** Whether the player's settings let it sound; the film's own button changes it for this film only. */
   sound: boolean;
+  /** The button that gives the game back after the summary, when it does not lead into the game. */
+  goOn?: string;
   onError: (error: unknown) => void;
   onEnd: (end: 'seen' | 'skipped') => void;
 }
@@ -141,7 +143,7 @@ export function playFilm(d: FilmDeps): Film {
     if (over) return;
     over = true;
     go();
-    const done = button(T.goOn, () => finish('skipped'));
+    const done = button(d.goOn ?? T.goOn, () => finish('skipped'));
     root.classList.add('is-over');
     root.classList.remove('is-idle');
     bar.remove();
