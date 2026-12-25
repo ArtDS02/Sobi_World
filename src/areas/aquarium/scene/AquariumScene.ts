@@ -12,7 +12,7 @@ import type { EffectsMode } from '../../../systems/animation/rankAtmosphere';
 import type { SkyScope } from '../../../ui/live/skyLook';
 import { fitCamera } from '../../../ui/world/fitCamera';
 import { fxScale } from '../../../ui/world/fxLevel';
-import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys'; import { artKey } from '../../../ui/world/lateArt';
 import { FISH } from '../logic/config/content';
 import type { SceneState } from '../logic/derived';
 import { AquariumAmbience } from './aquariumAmbience';
@@ -84,7 +84,7 @@ export class AquariumScene extends Phaser.Scene {
     const g = this.add.graphics().setDepth(v.depth.sky);
     g.fillStyle(v.sky, 1).fillRect(-bleed, -bleed, width + bleed * 2, bleed + height * 0.35);
     g.fillStyle(v.sea, 1).fillRect(-bleed, height * 0.35, width + bleed * 2, height + bleed);
-    this.backdrop = this.add.image(width / 2, height / 2, KEY(this.place.art, this.textures)).setDepth(v.depth.ground);
+    this.backdrop = this.add.image(width / 2, height / 2, artKey(this, this.place.art)).setDepth(v.depth.ground);
     fitCamera(this, AQUARIUM_DESIGN, (view) => {
       this.view = view;
       this.coverView();
@@ -186,7 +186,7 @@ export class AquariumScene extends Phaser.Scene {
     this.level = level;
     this.place = aquariumPlace(level);
     const p = this.place;
-    this.backdrop.setTexture(KEY(p.art, this.textures));
+    this.backdrop.setTexture(artKey(this, p.art));
     this.coverView();
     this.props.layout(p, vi.aquarium.scene.places[Math.min(level, vi.aquarium.scene.places.length) - 1] ?? '');
     this.murk.setPosition(p.murk.left, p.murk.top).setSize(p.murk.right - p.murk.left, p.murk.bottom - p.murk.top);

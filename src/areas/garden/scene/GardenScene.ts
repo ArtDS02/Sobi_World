@@ -7,7 +7,7 @@ import type { WorldRect } from '../../../systems/layout/camera';
 import { vi } from '../../../i18n/vi';
 import { itemArtId } from '../../../core/config/assetIds';
 import { fitCamera } from '../../../ui/world/fitCamera';
-import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys'; import { artKey, isLateArt } from '../../../ui/world/lateArt';
 import { GARDEN_BACKDROP_ART, SPRINKLER_ART } from '../logic/art';
 import { CROPS, GB, PLOTS_PER_ZONE, type BuildingId } from '../logic/config/content';
 import type { SceneState, WorkshopView } from '../logic/derived';
@@ -87,8 +87,8 @@ export class GardenScene extends Phaser.Scene {
     const offZone = onViewedZone((zone, from) => this.changeZone(zone, from));
     const onTexture = (key: string) => {
       for (const [img, id] of this.fixedArt) if (textureKey(id) === key) img.setTexture(key);
-      if (key === textureKey(GARDEN_BACKDROP_ART)) this.coverView(this.viewNow());
       this.sync(true);
+      if (isLateArt(key)) this.coverView(this.viewNow());
     };
     this.textures.on(Phaser.Textures.Events.ADD, onTexture);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => {
@@ -119,7 +119,7 @@ export class GardenScene extends Phaser.Scene {
 
   /** An image of fixed art (see fixedArt). */
   private fixed(x: number, y: number, id: string): Img {
-    const img = this.add.image(x, y, KEY(id, this.textures));
+    const img = this.add.image(x, y, artKey(this, id));
     this.fixedArt.push([img, id]);
     return img;
   }

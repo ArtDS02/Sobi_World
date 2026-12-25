@@ -9,11 +9,12 @@ export const MANIFEST_VERSION = 4;
 export const assetIdSchema = z
   .string()
   .regex(/^[a-z][a-z0-9_]*$/, 'id must be lowercase snake_case');
-/** Relative to public/assets/, forward slashes, no `..`; `*.anchors.json` per art standard §7.2. */
+/** Relative to public/assets/, forward slashes, no `..`; `*.anchors.json` per art standard §7.2. The player build turns every PNG into
+ * WebP (scripts/build/shrinkArt.py); which pictures may be WebP in the repository is the asset check's business. */
 const assetPath = z
   .string()
   .regex(
-    /^[a-z0-9_]+(\/[a-z0-9_]+)*(\.anchors(?=\.json$))?\.(png|ogg|mp3|json)$/,
+    /^[a-z0-9_]+(\/[a-z0-9_]+)*(\.anchors(?=\.json$))?\.(png|webp|ogg|mp3|json)$/,
     'path must be relative snake_case',
   );
 /** Seasonal files of a building / prop (DECISIONS SE-1); a missing season uses the default file. */
@@ -53,20 +54,17 @@ export const fxRowSchema = z.object({
   particle: z.boolean().optional(),
 });
 
-// Adventure battle frames are the only props delivered as WebP. Other paths keep the standard extensions.
-const battleFramePath = z.string().regex(/^props\/combat\/adventure\/[a-z0-9_]+\/adv_enemy_[a-z0-9_]+_[1-4]\.webp$/);
-
 export const propRowSchema = z
   .object({
     ...base,
-    asset: z.union([assetPath, battleFramePath]).optional(),
+    asset: assetPath.optional(),
     states: z.record(assetIdSchema, assetPath).optional(),
     seasons: seasonFiles,
   })
   .refine((r) => (r.asset === undefined) !== (r.states === undefined), {
     message: 'a prop has either `asset` or `states`',
   })
-  .refine((r) => !r.asset?.endsWith('.webp') || r.asset.endsWith(`/${r.id}.webp`), {
+  .refine((r) => !r.asset?.startsWith('props/combat/adventure/') || r.asset.replace(/\.\w+$/, '').endsWith(`/${r.id}`), {
     message: 'the battle frame filename must match its id',
   });
 
@@ -79,9 +77,9 @@ export const buildingRowSchema = z.object({
 
 export const environmentRowSchema = z.object({
   ...base,
-  asset: z.union([assetPath, z.string().regex(/^environment\/bg_battle_[a-z0-9_]+\.webp$/)]),
+  asset: assetPath,
   tile: z.boolean().optional(),
-}).refine((r) => !r.asset.endsWith('.webp') || r.asset.endsWith('/' + r.id + '.webp'));
+});
 
 export const uiRowSchema = z.object({ ...base, asset: assetPath });
 

@@ -57,9 +57,7 @@ Game đã có hình hoặc hiệu ứng thay thế chấp nhận được.
 
 ## Âm thanh
 
-- Nhạc nền: manifest chỉ có `music_farm`. Thiếu nhạc riêng cho Sảnh, Garden, Aquarium, Cloud, Adventure và trận.
-- Tiếng riêng: gieo hạt, máy xay, câu cá, chích thuốc, mưa / gió, báo lễ hội và Thương nhân tới (đang dùng chung bộ có sẵn).
-- Âm lượng bộ `adv_*` chưa chuẩn hóa: chỉnh `volume` trong manifest nếu to nhỏ lệch.
+Đủ (decision 109): nhạc riêng cho Sảnh, từng khu, trại, đi map, trận và trùm; tiếng gieo, xay, câu cá, chích thuốc, mưa, gió, lễ hội, Thương nhân. Độ to đã cân. Chưa ai nghe thử.
 
 ## Đã bỏ khỏi danh sách
 

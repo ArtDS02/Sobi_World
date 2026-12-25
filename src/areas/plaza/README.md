@@ -8,3 +8,4 @@
 - Trạm (`station`, ví dụ Bảng đơn hàng `prop_order_board`, GĐ6): vật có gợi ý và cú bấm như cổng, nhưng mở một bảng thay vì đổi Area.
 - `logic/art.ts` — art Sảnh của batch `world-01-scene` (decision 024) và id icon khu vực (`ui_area_<khu>`).
 - Ảnh nền vẽ sẵn (`backdrop` trong layout) chỉ hiện khi art thật đã về; mỗi vật có thể có `fallback` (art cũ dùng tạm).
+- **Phim kể chuyện** (decision 108): Menu của Sảnh → bảng `films` (`src/ui/story/library*.ts`). Phim đã kể thì xem lại được, phim chưa kể chỉ hiện "???". Xem lại không ghi gì vào save. Phim mới tự vào nhóm theo chữ đầu của id.

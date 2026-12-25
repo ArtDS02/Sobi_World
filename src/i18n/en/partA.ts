@@ -34,6 +34,7 @@ export const partA = {
     weather: "Weather",
     festival: "Events",
     merchant: "Merchant",
+    films: "Story Films",
   },
 
   tech: {

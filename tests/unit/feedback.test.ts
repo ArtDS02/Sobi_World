@@ -270,7 +270,7 @@ describe('FeedbackDirector', () => {
       settings: { ...base.settings, reduceMotion: true },
     });
     store.emit([SAMPLES.PIG_TREATED], 'action');
-    expect(log).toEqual(['sound:ui_click', 'toast:Ủn Hồng đã khỏi bệnh.']);
+    expect(log).toEqual(['sound:sfx_inject', 'toast:Ủn Hồng đã khỏi bệnh.']);
   });
 
   it("an Area's one-shot picture plays before its sound and toast, told whether motion is reduced (decision 045)", () => {

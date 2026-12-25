@@ -3,6 +3,7 @@
 // peak-normalised so manifest `volume` alone balances them.
 import { Mp3Encoder } from '@breezystack/lamejs';
 import { rng } from './kit';
+import { loopMp3 } from './musicMp3';
 
 const SR = 44100;
 type Buf = Float32Array;
@@ -406,12 +407,127 @@ const ADVENTURE_SOUNDS: Record<string, () => Buf> = {
 };
 Object.assign(SOUNDS, ADVENTURE_SOUNDS);
 
-export const SFX_IDS = Object.keys(SOUNDS);
+// ---- Work, fishing, medicine and the world's news (release 1.0), and the two weather loops.
+
+/** A soft knock of wood or earth. */
+const knock = (b: Buf, at: number, freq: number, gain: number) =>
+  tone(b, { at, dur: 0.1, freq: (t) => freq * (1 - 0.35 * t), gain, decay: 0.025, attack: 0.002 });
+
+const WORK_SOUNDS: Record<string, () => Buf> = {
+  sfx_sow: () => {
+    const b = buf(0.62);
+    [0, 0.17, 0.34].forEach((at, i) => {
+      mixInto(b, lowpass(noise(b, at, 0.1, 0.028, 1, 200 + i), 1100), 1);
+      knock(b, at, 150 - i * 12, 0.4);
+      for (let k = 0; k < 3; k++) tone(b, { at: at + 0.04 + k * 0.022, dur: 0.03, freq: 2100 + i * 230 + k * 310, gain: 0.07, decay: 0.008 });
+    });
+    return b;
+  },
+  sfx_mill: () => {
+    const b = buf(1.25);
+    const grind = lowpass(noise(b, 0, 1.2, 2, 1, 210), 750);
+    for (let i = 0; i < grind.length; i++) grind[i]! *= (0.45 + 0.55 * Math.sin((Math.PI * 4 * i) / SR) ** 2) * Math.max(0, Math.min(1, (1.2 - i / SR) / 0.25));
+    mixInto(b, grind, 0.9);
+    [0, 0.25, 0.5, 0.75, 1].forEach((at, i) => knock(b, at, i % 2 ? 190 : 240, 0.45));
+    return b;
+  },
+  sfx_cast: () => {
+    const b = buf(1.05);
+    sweep(b, 0, 0.42, 500, 3600, 1.1, 220);
+    tone(b, { at: 0.62, dur: 0.12, freq: (t) => 320 + 520 * t, gain: 0.5, decay: 0.04, attack: 0.002 });
+    mixInto(b, lowpass(noise(b, 0.62, 0.25, 0.06, 1, 221), 2400), 0.45);
+    return b;
+  },
+  sfx_reel: () => {
+    const b = buf(1.15);
+    for (let i = 0, at = 0; i < 13; i++, at += 0.075 - i * 0.003) {
+      mixInto(b, bandpass(noise(b, at, 0.02, 0.004, 1, 230 + i), 3000 + (i % 3) * 300, 3), 0.9);
+      tone(b, { at, dur: 0.03, freq: 760 + i * 18, type: 'tri', gain: 0.2, decay: 0.008, attack: 0.001 });
+    }
+    mixInto(b, lowpass(noise(b, 0.75, 0.3, 0.08, 1, 250), 3200), 0.8);
+    tone(b, { at: 0.75, dur: 0.1, freq: (t) => 400 + 600 * t, gain: 0.35, decay: 0.035 });
+    return b;
+  },
+  sfx_inject: () => {
+    const b = buf(0.75);
+    tone(b, { at: 0, dur: 0.3, freq: (t) => 520 + 420 * t, type: 'tri', gain: 0.22, attack: 0.04 });
+    mixInto(b, bandpass(noise(b, 0, 0.28, 0.2, 1, 260), 2600, 2), 0.3);
+    tone(b, { at: 0.3, dur: 0.08, freq: (t) => 900 - 500 * t, gain: 0.45, decay: 0.022, attack: 0.001 });
+    bell(b, 0.38, C6, 0.09, 0.22);
+    bell(b, 0.46, E6, 0.09, 0.18);
+    return b;
+  },
+  sfx_festival: () => {
+    const b = buf(1.9);
+    [G4, C5, E5, G5, E5, G5].forEach((f, i) => {
+      const at = [0, 0.14, 0.28, 0.42, 0.66, 0.8][i]!;
+      bell(b, at, f * 2, 0.12, 0.3);
+      tone(b, { at, dur: i === 5 ? 0.9 : 0.13, freq: f, type: 'tri', gain: 0.3, decay: i === 5 ? 0.4 : 0.1 });
+    });
+    for (const at of [0, 0.42, 0.8]) knock(b, at, 130, 0.6);
+    for (let i = 0; i < 8; i++) mixInto(b, bandpass(noise(b, 0.8 + i * 0.07, 0.05, 0.015, 1, 270 + i), 7000, 2), 0.2);
+    return lowpass(b, 7000);
+  },
+  sfx_merchant: () => {
+    // A string of little hand bells shaken twice.
+    const b = buf(1.4);
+    [0, 0.09, 0.18, 0.45, 0.54, 0.63].forEach((at, i) => {
+      bell(b, at, [E6, G6, D6][i % 3]!, 0.09, 0.28);
+      tone(b, { at, dur: 0.3, freq: [E6, G6, D6][i % 3]! * 1.52, gain: 0.06, decay: 0.07, attack: 0.001 });
+    });
+    bell(b, 0.8, C6, 0.25, 0.3);
+    return b;
+  },
+};
+Object.assign(SOUNDS, WORK_SOUNDS);
+
+/** A loop made circular: the same noise twice through the filters, the second pass kept (no seam at the repeat). */
+function loop(seconds: number, seed: number, filter: (twice: Buf) => Buf): Buf {
+  const n = Math.round(seconds * SR);
+  const r = rng(seed);
+  const twice = new Float32Array(n * 2);
+  for (let i = 0; i < n; i++) twice[i] = twice[i + n] = r() * 2 - 1;
+  return filter(twice).slice(n);
+}
+
+const LOOP_SOUNDS: Record<string, () => Buf> = {
+  amb_rain: () => {
+    const b = loop(8, 300, (x) => lowpass(bandpass(x, 2200, 0.45), 6000));
+    const r = rng(301);
+    for (let i = 0; i < 260; i++) {
+      const at = Math.floor(r() * b.length);
+      const freq = 1400 + r() * 2600;
+      const gain = 0.02 + r() * r() * 0.12;
+      for (let k = 0; k < 0.02 * SR; k++) b[(at + k) % b.length]! += Math.sin((2 * Math.PI * freq * k) / SR) * gain * Math.exp(-k / (0.004 * SR)) * Math.min(1, k / 40);
+    }
+    return b;
+  },
+  amb_wind: () => {
+    // Two gusts whose periods divide the loop, so the swell repeats with it.
+    const swell = (i: number) => 0.5 + 0.3 * Math.sin((2 * Math.PI * 2 * i) / (12 * SR)) + 0.2 * Math.sin((2 * Math.PI * 5 * i) / (12 * SR) + 1);
+    return loop(12, 310, (x) => {
+      const n = x.length / 2;
+      const air = lowpass(lowpass(x, (t) => 220 + 650 * swell(t * x.length)), 1400);
+      for (let i = 0; i < air.length; i++) air[i]! *= 0.35 + 0.65 * swell(i % n);
+      return air;
+    });
+  },
+};
+
+export const SFX_IDS = [...Object.keys(SOUNDS), ...Object.keys(LOOP_SOUNDS)];
+/** The work and world sounds and the weather loops (`npx tsx scripts/art/musicSfx.ts` writes them). */
+export const WORK_SFX_IDS = [...Object.keys(WORK_SOUNDS), ...Object.keys(LOOP_SOUNDS)];
 /** The Adventure's sounds only (`npx tsx scripts/art/adventureSfx.ts` writes them without regenerating the rest). */
 export const ADVENTURE_SFX_IDS = Object.keys(ADVENTURE_SOUNDS);
 
 /** Peak-normalise (-3 dBFS), fade the tail, encode mono MP3 (128 kbps). */
 export function sfxMp3(id: string): Buffer {
+  const looped = LOOP_SOUNDS[id];
+  if (looped) {
+    const x = looped();
+    const top = x.reduce((p, v) => Math.max(p, Math.abs(v)), 0);
+    return loopMp3([x.map((v) => (v * 0.7) / (top || 1))]);
+  }
   const b = SOUNDS[id]!();
   let peak = 0;
   for (const v of b) peak = Math.max(peak, Math.abs(v));

@@ -1,7 +1,7 @@
 # TEST MÁY SẠCH — Tự thử bản cài Sobi World
 
 Mục tiêu: cài và chơi được trên một máy **không có công cụ lập trình** (không Node, Git, VS Code…) và **không có internet**.
-Cần: máy Windows 10/11 64-bit, file `release\SobiWorld-Setup-<version>.exe` (~145 MB, chép bằng USB hoặc ổ mạng).
+Cần: máy Windows 10/11 64-bit, file `release\SobiWorld-Setup-<version>.exe` (~550 MB, chép bằng USB hoặc ổ mạng).
 
 ## Chuẩn bị
 1. Chép file cài sang máy thử.

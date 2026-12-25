@@ -1,5 +1,7 @@
 # 104 — Hiển thị thanh tẩy: quái thường chỉ có hiệu ứng, cảnh ngắn cho 8 trùm khu
 
+> 2026-12-25: mục 2 (cảnh ngắn cho 8 trùm khu) thay bằng phim E01–E08, xem decision 108 và kế hoạch phát hành 1.0.
+
 2026-12-24. Chủ dự án chốt. Chưa làm code. Cơ chế thanh tẩy vùng (decision 045) giữ nguyên.
 
 1. **Quái thường, quái mạnh:** không hiển thị dạng thanh tẩy. Khi gục: vệt tím tan ra, ánh sáng nhẹ, mờ dần. Làm bằng code qua FeedbackDirector, không cần ảnh mới.

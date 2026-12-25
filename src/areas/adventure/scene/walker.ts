@@ -3,6 +3,7 @@
 import * as Phaser from 'phaser';
 import { stepCharacter, type Vec, type Walkable } from '../../../systems/character';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import { artKey } from '../../../ui/world/lateArt';
 import { AB } from '../logic/config/content';
 import {
   SETTLE_MS, FOLLOWER_EASE_MS, SQUASH_SHARE, approachVelocity, followerBob, followerFlip, frameRate, keptFeet, keptLift, leaderBob, pickFace, snapToPixel, unitOf,
@@ -114,10 +115,10 @@ export class Walker {
     while (this.followers.length < arts.length) this.followers.push(this.scene.add.image(0, 0, FALLBACK_PROP_KEY).setOrigin(0.5, FOLLOWER_FOOT).setVisible(this.shown));
     arts.forEach((a, i) => {
       const img = this.followers[i]!;
-      const k = this.scene.textures.exists(textureKey(a.art)) ? textureKey(a.art) : FALLBACK_PROP_KEY;
+      const k = artKey(this.scene, a.art); // not seen until its picture is in
       if (img.texture.key !== k) img.setTexture(k);
       const ratio = img.height > 0 ? img.width / img.height : 1;
-      img.setDisplaySize(FOLLOWER_HEIGHT * ratio, FOLLOWER_HEIGHT).setAlpha(a.down ? 0.45 : 1);
+      img.setDisplaySize(FOLLOWER_HEIGHT * ratio, FOLLOWER_HEIGHT).setAlpha(k === FALLBACK_PROP_KEY ? 0 : a.down ? 0.45 : 1);
     });
   }
 

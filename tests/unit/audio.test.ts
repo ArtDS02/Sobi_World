@@ -21,7 +21,7 @@ if (!parsed.ok) throw new Error(parsed.message);
 const reg = createAssetRegistry(parsed.manifest);
 
 describe('audio keys (spec §12)', () => {
-  it('exactly the 12 canonical keys, then the Adventure sounds, word for word', () => {
+  it('exactly the 12 canonical keys, then the Adventure sounds, then release 1.0, word for word', () => {
     expect([...AUDIO_KEYS]).toEqual([
       'music_farm',
       'ui_click',
@@ -82,13 +82,31 @@ describe('audio keys (spec §12)', () => {
       'adv_wave',
       'adv_whale_song',
       'adv_whoosh',
+      'music_plaza',
+      'music_garden',
+      'music_aquarium',
+      'music_cloud',
+      'music_adventure_camp',
+      'music_explore',
+      'music_explore_dark',
+      'music_battle',
+      'music_boss',
+      'sfx_sow',
+      'sfx_mill',
+      'sfx_cast',
+      'sfx_reel',
+      'sfx_inject',
+      'sfx_festival',
+      'sfx_merchant',
+      'amb_rain',
+      'amb_wind',
     ]);
   });
 
   it('every key resolves through manifest.audio with its volume and loop', () => {
     const tracks = audioTracks(reg);
     expect([...tracks.keys()].sort()).toEqual([...AUDIO_KEYS].sort());
-    expect(tracks.get('music_farm')).toMatchObject({ loop: true, volume: 0.35, kind: 'music' });
+    expect(tracks.get('music_farm')).toMatchObject({ loop: true, volume: 0.37, kind: 'music' });
     expect(tracks.get('ui_click')?.url).toMatch(/^assets\/audio\//);
   });
 
@@ -97,7 +115,7 @@ describe('audio keys (spec §12)', () => {
       [{ type: 'PIG_FED', pigId: 'p' }, 'feed_munch'],
       [{ type: 'TROUGH_FILLED', units: 1, fromInventory: 0, gold: -25 }, 'feed_munch'],
       [{ type: 'PIG_CLEANED', pigIds: ['p'] }, 'water_splash'],
-      [{ type: 'PIG_TREATED', pigId: 'p' }, 'ui_click'],
+      [{ type: 'PIG_TREATED', pigId: 'p' }, 'sfx_inject'],
       [{ type: 'PIG_SOLD', pigId: 'p', gold: 900 }, 'coin_collect'],
       [{ type: 'BREEDING_STARTED', motherId: 'm', fatherId: 'f', endsAt: 1 }, 'breed_chime'],
       [
@@ -212,6 +230,85 @@ describe('AudioManager', () => {
     const { audio, log } = rig({ unlocked: true });
     audio.sync();
     expect(log).toEqual(['play:m']);
+  });
+});
+
+/** Clips that keep their volume, and a timer stepped by hand. */
+function fadeRig() {
+  const clips = new Map<string, AudioClip & { playing: boolean; plays: number }>();
+  const settings = { musicOn: true, sfxOn: true };
+  let tick: (() => void) | null = null;
+  const track = (url: AudioKey, kind: 'music' | 'sfx'): [AudioKey, AudioTrack] => [url, { url, volume: 0.5, loop: true, kind }];
+  const audio = new AudioManager(new Map([track('music_farm', 'music'), track('music_plaza', 'music'), track('amb_rain', 'sfx')]), {
+    createClip: (url) => {
+      const clip = { loop: false, volume: 1, playing: false, plays: 0, play: () => void ((clip.playing = true), clip.plays++), pause: () => void (clip.playing = false) };
+      clips.set(url, clip);
+      return clip;
+    },
+    settings: () => settings,
+    unlocked: true,
+    every: (fn) => ((tick = fn), () => (tick = null)),
+  });
+  const run = (ms: number) => {
+    for (let t = 0; t < ms; t += 50) (tick as (() => void) | null)?.();
+  };
+  return { audio, clips, settings, run, ticking: () => tick !== null };
+}
+
+describe('AudioManager: the loops of a place', () => {
+  it('a change of place cross-fades over a second; the same track is not started again', () => {
+    const r = fadeRig();
+    r.audio.scene('music_plaza', null);
+    r.run(2000);
+    r.audio.scene('music_farm', null);
+    r.run(500);
+    expect(r.clips.get('music_farm')!.volume).toBeCloseTo(0.25);
+    expect(r.clips.get('music_plaza')!.volume).toBeCloseTo(0.25);
+    r.run(600);
+    expect(r.clips.get('music_plaza')!.playing).toBe(false);
+    expect(r.clips.get('music_farm')!.volume).toBeCloseTo(0.5);
+    expect(r.ticking()).toBe(false);
+    r.audio.scene('music_farm', null);
+    r.audio.sync();
+    expect(r.clips.get('music_farm')!.plays).toBe(1);
+  });
+
+  it('going back in the middle of a fade turns the fading track round without restarting it', () => {
+    const r = fadeRig();
+    r.audio.scene('music_plaza', null);
+    r.run(2000);
+    r.audio.scene('music_farm', null);
+    r.run(300);
+    r.audio.scene('music_plaza', null);
+    r.run(1100);
+    expect(r.clips.get('music_plaza')!.plays).toBe(1);
+    expect(r.clips.get('music_plaza')!.volume).toBeCloseTo(0.5);
+    expect(r.clips.get('music_farm')!.playing).toBe(false);
+  });
+
+  it('the weather loop follows sfxOn, the music follows musicOn, a film hushes both', () => {
+    const r = fadeRig();
+    r.audio.scene('music_plaza', 'amb_rain');
+    r.run(1100);
+    r.settings.musicOn = false;
+    r.audio.sync();
+    expect(r.clips.get('music_plaza')!.playing).toBe(false);
+    expect(r.clips.get('amb_rain')!.playing).toBe(true);
+    r.settings.sfxOn = false;
+    r.audio.sync();
+    expect(r.clips.get('amb_rain')!.playing).toBe(false);
+    r.settings.musicOn = r.settings.sfxOn = true;
+    r.audio.hush(true);
+    expect([...r.clips.values()].some((c) => c.playing)).toBe(false);
+    r.audio.hush(false);
+    expect([...r.clips.values()].every((c) => c.playing)).toBe(true);
+  });
+
+  it('a loop is never played as an effect, and a missing track is silence', () => {
+    const r = fadeRig();
+    expect(r.audio.play('amb_rain')).toBe(false);
+    expect(() => r.audio.scene('music_boss', null)).not.toThrow();
+    expect([...r.clips.values()].some((c) => c.playing)).toBe(false);
   });
 });
 

@@ -1,7 +1,7 @@
-// The common stage of the short films (B01 to I08; so far B01): one full painting under a slow camera, cut-out characters standing on
+// The common stage of the short films (B01 to I08): one full painting under a slow camera, cut-out characters standing on
 // it, dust, crossfades and dark corners. A film gives its pictures and a `draw` for each shot; every measure is in film pixels and in
 // seconds since the start of the shot.
-import { abs, cap, ease, FILM_H as H, FILM_W as W, floor, lerp, max, min, PI, sin, surface, TAU, type Paint, type PainterInput } from './painter';
+import { abs, cap, ease, FILM_H as H, FILM_W as W, floor, lerp, max, min, PI, sin, surface, TAU, type Ctx, type Paint, type PainterInput } from './painter';
 
 const HAZE = 256;
 const PROBE = 128;
@@ -11,7 +11,8 @@ export interface StageFilm {
   seq: number;
   /** Start of each shot. */
   starts: readonly number[];
-  dust: string;
+  /** Colour of the motes in the air, or `bubbles` under water; one for each picture when they differ. */
+  dust: string | readonly string[];
   bloom: string;
   draw: (shot: number) => void;
 }
@@ -34,10 +35,13 @@ function paintedBox(img: HTMLImageElement): [number, number, number, number] {
   return [(l + r + 1) / (2 * PROBE), (bottom + 1) / PROBE, (r - l + 1) / PROBE, (bottom - top + 1) / PROBE];
 }
 
+export type Stage = ReturnType<typeof createStage>;
+
 export function createStage({ ctx: stage, art, seconds }: PainterInput) {
   const other = surface();
   const boxes = new Map<string, [number, number, number, number]>();
   const hazes = new Map<string, HTMLCanvasElement>();
+  const masked = new Map<string, HTMLCanvasElement>();
   let ctx = stage;
   let still = false;
   /** Of the shot being drawn: seconds since its start, its progress 0..1 (eased), its number. */
@@ -46,6 +50,8 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
   let shot = 0;
   /** The film's own clock, for breathing and drifting; it rests when the player asked for less motion. */
   let s = 0;
+  /** Length of the shot being drawn. */
+  let d = 0;
 
   const get = (name: string): HTMLImageElement => art[name]!;
   const boxOf = (name: string) => boxes.get(name) ?? boxes.set(name, paintedBox(get(name))).get(name)!;
@@ -100,14 +106,37 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
       ctx.globalCompositeOperation = 'screen';
       ctx.drawImage(haze(c), x - r, y - r, r * 2, r * 2);
     });
+  /** An ellipse outline; `squash` = height over width. */
+  const ring = (x: number, y: number, r: number, c: string, a = 1, squash = 0.46, width = 3) =>
+    layer(r > 0 ? a : 0, () => {
+      ctx.beginPath();
+      ctx.ellipse(x, y, r, r * squash, 0, 0, TAU);
+      ctx.strokeStyle = c;
+      ctx.lineWidth = width;
+      ctx.stroke();
+    });
   function star(x: number, y: number, r: number, c: string, a = 1) {
     if (a <= 0) return;
     glow(x, y, r * 5, c, a);
     dot(x, y, r * 0.28, '#fffdea', a, r * 1.35);
     dot(x, y, r, '#fffff2', a, r * 0.19);
   }
+  /** The picture washed over with one colour (`mask`), only where it is painted. */
+  function washed(name: string, mask: string): HTMLCanvasElement {
+    const key = name + mask;
+    const known = masked.get(key);
+    if (known) return known;
+    const im = get(name);
+    const { canvas, ctx: q } = surface(im.width, im.height);
+    q.drawImage(im, 0, 0);
+    q.globalCompositeOperation = 'source-atop';
+    q.fillStyle = mask;
+    q.fillRect(0, 0, canvas.width, canvas.height);
+    masked.set(key, canvas);
+    return canvas;
+  }
   /** A cut-out `w` wide (its painted part), its feet at x, y; `shade` is the strength of the shadow under it. */
-  function cutout(name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, shade = 0) {
+  function cutout(name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, shade = 0, mask = '') {
     if (a <= 0 || w <= 0) return;
     const im = get(name);
     const [cx, base, bw] = boxOf(name);
@@ -118,17 +147,18 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
       ctx.translate(x, y);
       ctx.rotate(angle);
       ctx.scale(flip ? -1 : 1, 1);
-      ctx.drawImage(im, -cx * width, -base * h, width, h);
+      ctx.drawImage(mask ? washed(name, mask) : im, -cx * width, -base * h, width, h);
     });
   }
-  const standing = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false) => cutout(name, x, y, w, angle, a, flip, 0.74);
+  const standing = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, mask = '') => cutout(name, x, y, w, angle, a, flip, 0.74, mask);
   /** A creature: it breathes and sways a little. */
-  const live = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false) =>
-    standing(name, x, y, w * (1 + 0.005 * wave(2.65, 0.7 * shot)), angle + 0.009 * wave(2.05, 1.3 * shot), a, flip);
-  const floating = (name: string, x: number, y: number, w: number) => cutout(name, x, y + wave(1.32, 0.7 * shot) * 6, w, 0.014 * wave(1.09, 0.9 * shot));
-  function run(name: string, x: number, y: number, w: number, from: number, to: number, travel: number) {
+  const live = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false, mask = '') =>
+    standing(name, x, y, w * (1 + 0.005 * wave(2.65, 0.7 * shot)), angle + 0.009 * wave(2.05, 1.3 * shot), a, flip, mask);
+  const floating = (name: string, x: number, y: number, w: number, angle = 0, a = 1, flip = false) =>
+    cutout(name, x, y + wave(1.32, 0.7 * shot) * 6, w, angle + 0.014 * wave(1.09, 0.9 * shot), a, flip);
+  function run(name: string, x: number, y: number, w: number, from: number, to: number, travel: number, flip = false) {
     const v = ease(t, from, to);
-    live(name, x + travel * v, y - (still ? 0 : abs(sin(v * PI * 6)) * w * 0.085), w, still ? 0 : 0.055 * sin(v * PI * 6));
+    live(name, x + travel * v, y - (still ? 0 : abs(sin(v * PI * 6)) * w * 0.085), w, still ? 0 : 0.055 * sin(v * PI * 6), 1, flip);
   }
   function leaves(n: number) {
     if (still) return;
@@ -140,6 +170,13 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
       const x = ((j * 419 + s * (12 + (j % 17)) + 97 * (seq + shot)) % 1740) - 70;
       const y = 965 - ((j * 47 + 32 * shot + s * (19 + (j % 19))) % 1050);
       const a = 0.38 + 0.31 * wave(2, j * 7);
+      if (c === 'bubbles') {
+        if (j % 2) continue;
+        const r = 2 + (j % 8);
+        ring(x, y, r, '#daffff', a * 0.34, 1, 1);
+        dot(x - r * 0.38, y - r * 0.48, 1.2, '#ffffff', a * 0.76);
+        continue;
+      }
       dot(x, y, 1 + (j % 4), c, a);
       if (j % 3 === 0) glow(x, y, 20, c, a);
     }
@@ -153,13 +190,14 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
       const start = f.starts[n]!;
       const length = (f.starts[n + 1] ?? seconds) - start;
       shot = n;
+      d = length;
       t = time - start;
       s = still ? 1.2 : time;
       p = still ? 0.5 : ease(t, -0.55, length + 0.55);
       ctx.save();
       f.draw(n);
       ctx.restore();
-      dust(f.dust, f.seq);
+      dust(typeof f.dust === 'string' ? f.dust : f.dust[n]!, f.seq);
     };
     return (time, calm) => {
       still = calm;
@@ -183,7 +221,11 @@ export function createStage({ ctx: stage, art, seconds }: PainterInput) {
   }
 
   return {
-    film, layer, tint, back, frame, dot, glow, star, cutout, standing, live, floating, run, leaves, wave,
+    film, layer, tint, back, frame, dot, ring, glow, star, cutout, standing, live, floating, run, leaves, wave,
+    /** A layer drawn by hand, inside the shot's camera. */
+    draw: (alpha: number, fn: (ctx: Ctx) => void) => layer(alpha, () => fn(ctx)),
+    /** The clocks of the shot: seconds since its start, the film's own clock, its length, and "less motion". */
+    clock: () => ({ t, s, d, still }),
     /** Eased 0..1 between two seconds of the shot. */
     e: (a: number, b: number) => ease(t, a, b),
     shift: (a: number, b: number, from: number, to: number) => lerp(from, to, ease(t, a, b)),

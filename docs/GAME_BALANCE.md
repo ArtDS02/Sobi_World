@@ -190,7 +190,7 @@ Giá mua ở chợ: Thức ăn heo 6, Thức ăn cao cấp 15, Phân bón 12.
 | Sobi Garden | Farm Lv3 |
 | Sobi Aquarium | Farm Lv6, Garden Lv4 |
 | Sobi Cloud | Garden Lv6, Aquarium Lv3, World Development ≥ 15 |
-| Sobi Adventure | Farm Lv8, World Development ≥ 20 (nhận 1 heo phiêu lưu khởi đầu qua nhiệm vụ mở khóa) |
+| Sobi Adventure | Cấp Thế giới 6, World Development ≥ 12 (decision 110) (nhận 1 heo phiêu lưu khởi đầu qua nhiệm vụ mở khóa) |
 
 ---
 

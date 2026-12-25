@@ -5,6 +5,7 @@ import { renderMarketScreen } from '../../../ui/goals/marketScreen';
 import { renderCodexPanel, renderGoalsPanel, renderOrdersPanel, type OrdersTab, type WorldPanelDeps } from '../../../ui/goals/panels';
 import { renderTechPanel } from '../../../ui/goals/techPanel';
 import { renderFestivalPanel, renderMerchantPanel, renderWeatherPanel } from '../../../ui/live/livePanels';
+import { renderFilmList } from '../../../ui/story/libraryPanel';
 import { localOffsetMs } from '../../../ui/localDay';
 import type { PanelId } from '../../../ui/components/popup';
 import type { FarmGame } from '../logic/types';
@@ -87,5 +88,7 @@ export function renderPanel(c: PanelCtx, save: FarmGame, panel: PanelId): HTMLEl
       return world ? renderFestivalPanel(world) : null;
     case 'merchant':
       return world ? renderMerchantPanel(world) : null;
+    case 'films':
+      return world ? renderFilmList({ story: world.world.story, url: (ref) => c.assets?.url(...(ref.split(':') as [string, string?])) ?? null, replay: (id, onEnd) => c.opts.replayFilm?.(id, onEnd) }) : null;
   }
 }

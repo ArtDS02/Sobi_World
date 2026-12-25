@@ -3,7 +3,7 @@
   "name": { "vi": "Sobi Adventure" },
   "movement": "character",
   "portalInPlaza": "portal_gate",
-  "unlock": { "worldLevel": 8, "worldDevelopment": 16 },
+  "unlock": { "worldLevel": 6, "worldDevelopment": 12 },
   "buildings": ["hub"],
   "produces": [
     "item_forest_herb",

@@ -52,6 +52,13 @@ describe('which film is due', () => {
     expect(tellScene(r.state, { sceneId: 'C01', end: 'seen' }, ctx).ok).toBe(false);
   });
 
+  it('B03 and B04 speak of the other half of the spiral once the torn stair (G04) is known', () => {
+    const known = { due: [], told: { G04: { at: 1, end: 'seen' as const } } };
+    expect([variantNow(known, scene('B03')), variantNow(known, scene('B04'))]).toEqual(['late', 'late']);
+    expect(captionAt(scene('B03'), vi.story.scenes.B03, 'late', 9)).toMatchObject({ text: vi.story.scenes.B03.lines[2], who: 'ga' });
+    expect(captionAt(scene('B04'), vi.story.scenes.B04, 'late', 3)).toMatchObject({ text: vi.story.scenes.B04.lines[2], who: 'cu' });
+  });
+
   it('gives nothing: money, items and progress stay as they were', () => {
     const w = fresh();
     const r = tellScene(w, { sceneId: 'A01', end: 'seen' }, ctx);
@@ -106,9 +113,11 @@ describe('what each film is made of', () => {
   });
 
   it('names only pictures its drawing code asks for', () => {
+    // Drawn by the shared actions (actKit): leaves, the corner branch, the black stone, the shards, the walkers' poses.
+    const SHARED = /^(leaf|branch|pebble|elem|gem[1-8]|(so|bi)_(idle|walk1|walk2))$/;
     for (const c of CUTSCENES) {
       const code = readFileSync(`src/ui/story/scene${c.id}.ts`, 'utf8');
-      for (const name of Object.keys(c.art)) expect(code.includes(`'${name}'`) || name === 'leaf', `${c.id}.${name}`).toBe(true);
+      for (const name of Object.keys(c.art)) expect(code.includes(`'${name}'`) || SHARED.test(name), `${c.id}.${name}`).toBe(true);
     }
   });
 

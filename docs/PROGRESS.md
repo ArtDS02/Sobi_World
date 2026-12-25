@@ -18,6 +18,31 @@
 
 ## Nhật ký
 
+### 2026-12-26 — Đóng bản Sobi World 1.0.0 (tag `sobi-world-v1.0.0`)
+- ✅ Bản cài `release/SobiWorld-Setup-1.0.0.exe` (553 MB, cài xong 828 MB). Giới thiệu: `docs/RELEASE_NOTES_1.0.0.md`.
+- 🧪 Trên bản đóng gói: mở, lưu, không gọi mạng; e2e 14/14 (2 bài cũ sửa vì còn chờ save v11); cài và gỡ thử sạch, không đụng save. Chạy 9 phút, vào ra các khu 90 lần: không sập, 144 hình/giây (RTX 3050). Bộ nhớ khoảng 1,4 GB ở Sảnh lúc mở, 2,0–2,25 GB sau khi vào mọi khu; phần trang tăng chậm khoảng 1 MB mỗi lần đổi khu.
+- ⚠️ Bản cài chưa ký số. Chưa thử máy khác, máy yếu. Chưa ai nghe nhạc. Tên "Sobi World" chưa tra nhãn hiệu.
+- 👉 Chủ dự án: cài thử theo `docs/TEST_MAY_SACH.md`. Không tự đăng bán ở đâu.
+
+### 2026-12-26 — Phát hành 1.0: đủ 39 phim, khu sống lại (decision 104, 108, 109)
+- ✅ 39 phim có phụ đề Việt, Anh; bảng "Phim kể chuyện" trong Menu. Quái gục thì vệt tím tan; hạ trùm thì khu sáng lên 10–18 %, FPS không đổi.
+- ✅ Thế giới mới bật sẵn nhạc và tiếng. Rà bản quyền phần mới đã sửa xong. Bản đóng gói bỏ quái chưa ra mắt.
+- 🧪 `npm run check` xanh (3.155 test). Trong game thật (Chrome ngầm): C01, D05, E01, F01, G01, G05, H01 và save cũ; phim còn lại so khung và test luật.
+- ⚠️ Chưa ai nghe nhạc. Chưa thử máy yếu. Tên "Sobi World" chưa tra nhãn hiệu.
+
+### 2026-12-25 — Phát hành 1.0: cân bằng theo bot, giấy phép (decision 110)
+- ✅ Bot chơi từ save mới qua đủ 8 khu (`npm run sim:full`, 3 kiểu người chơi). Mở Adventure và 4 khu cuối sớm hơn vì trước đó phải đứng chờ cấp: chơi 1 giờ mỗi ngày thì xong 8 khu sau 32–35 ngày, trước là 55–59.
+- ✅ Nhạc nông trại chưa rõ quyền đã thay bằng bài tự soạn. Bản cài kèm file giấy phép thư viện (`scripts/build/licences.ts`).
+- ⚠️ Bot đánh tự động, chưa có người thật chơi thử. Chưa ai nghe nhạc.
+
+### 2026-12-25 — Phát hành 1.0: làm nhẹ, nhạc, phim đợt 2 (decision 109)
+- ✅ Bản game 976 → 497 MB: ảnh nén lúc đóng gói, ảnh gốc giữ nguyên. `assets:release` và `verify:build` xanh.
+- ✅ Không nạp hết ảnh từ đầu: bộ nhớ đồ họa ở Sảnh 1.773 → khoảng 930–1.100 MB.
+- ✅ 10 bài nhạc, 9 tiếng mới; 7 phim B02–B04, D01–D04 cùng luật chiếu theo khu, theo trùm.
+- 🧪 Chrome ngầm: đủ 5 khu, đi map, vào trận; bản đóng gói mở được. Phim chiếu trong game, khớp video gốc.
+- ⚠️ Chưa ai nghe nhạc. Chưa kiểm Electron. Tranh 2 của phim D04 hỏng từ nguồn, sửa ở đợt sau.
+- 👉 `docs/agent-loop/release-1-0/STATE.md`.
+
 ### 2026-12-25 — Phim kể chuyện đợt 1 (decision 108)
 - ✅ Trình phát phim trong game và ba phim đầu: A01 (thế giới mới, ở Sảnh), B01 (lần đầu cho heo ăn, ở Farm), C01 (lần đầu vào Adventure). Phụ đề Việt và Anh; tạm dừng, tranh sau, bật tắt tiếng, bỏ qua có tóm tắt.
 - ✅ Save v14 (`story`): phim chưa xem hết thì mở game lại chiếu lại; save cũ không bị chiếu dồn.

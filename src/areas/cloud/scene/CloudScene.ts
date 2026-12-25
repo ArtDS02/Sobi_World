@@ -8,6 +8,7 @@
 import * as Phaser from 'phaser';
 import { fitCamera } from '../../../ui/world/fitCamera';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import { artKey, isLateArt } from '../../../ui/world/lateArt';
 import type { WorldRect } from '../../../systems/layout/camera';
 import { CLOUD_BACKDROP_ART, CLOUD_PLOT_ART, FLOWER_STAGES, flowerArtId } from '../logic/art';
 import { FLOWERS, PLOTS_PER_TIER, TIER_COUNT } from '../logic/config/content';
@@ -121,6 +122,7 @@ export class CloudScene extends Phaser.Scene {
     const onTexture = (key: string) => {
       for (const [img, id] of this.fixedArt) if (textureKey(id) === key) img.setTexture(key);
       this.sync(true);
+      if (isLateArt(key)) this.coverView(this.view);
     };
     this.textures.on(Phaser.Textures.Events.ADD, onTexture);
     this.events.once(Phaser.Scenes.Events.SHUTDOWN, () => this.textures.off(Phaser.Textures.Events.ADD, onTexture));
@@ -148,7 +150,7 @@ export class CloudScene extends Phaser.Scene {
 
   /** An image of fixed art (see fixedArt). */
   private fixed(x: number, y: number, id: string): Phaser.GameObjects.Image {
-    const img = this.add.image(x, y, KEY(id, this.textures));
+    const img = this.add.image(x, y, artKey(this, id));
     this.fixedArt.push([img, id]);
     return img;
   }

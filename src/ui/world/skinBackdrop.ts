@@ -6,6 +6,7 @@ import type * as Phaser from 'phaser';
 import { skinTheme } from '../../core/config/plotSkins';
 import { effectsWith, type EffectsMode } from '../../systems/animation/rankAtmosphere';
 import { textureKey } from './keys';
+import { wantArt } from './lateArt';
 
 /** Which tier / zone the backdrop is painted for, and the settings that allow a soft change. */
 export interface BackdropFade {
@@ -21,6 +22,7 @@ const PAINTED = new WeakMap<Phaser.GameObjects.Image, number>();
 
 export function paintBackdrop(img: Phaser.GameObjects.Image, base: string, skinArt: string | null, skin: string | null | undefined, plainTint: number, fade: BackdropFade | null = null) {
   const before = { key: img.texture.key, tint: img.tintTopLeft, tinted: img.isTinted, width: img.displayWidth, height: img.displayHeight };
+  if (skinArt) wantArt(img.scene, skinArt); // its arrival paints again
   if (skinArt && img.scene.textures.exists(textureKey(skinArt))) img.setTexture(textureKey(skinArt)).clearTint();
   else {
     if (img.scene.textures.exists(textureKey(base))) img.setTexture(textureKey(base));

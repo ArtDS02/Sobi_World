@@ -23,6 +23,7 @@ export const PANELS = [
   'weather',
   'festival',
   'merchant',
+  'films',
 ] as const;
 export type PanelId = (typeof PANELS)[number];
 
@@ -44,6 +45,7 @@ const PANEL_ICON: Record<PanelId, UiIcon | null> = {
   weather: 'xp',
   festival: 'gold',
   merchant: 'orders',
+  films: 'collection',
 };
 
 export interface PopupShell {

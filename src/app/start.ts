@@ -8,6 +8,7 @@ import { PLAZA_LAYOUT } from '../areas/plaza/logic/config/content';
 import { plazaDoors, portalViews, stationViews, type PortalView } from '../areas/plaza/logic/portals';
 import { PlazaScene, PLAZA_SCENE_KEY } from '../areas/plaza/scene/PlazaScene';
 import { AudioManager, audioTracks, type AudioClip } from '../areas/farm/scene/audio/AudioManager';
+import { createLoopClip } from '../areas/farm/scene/audio/loopClip';
 import { createFarmView, type FarmView } from '../areas/farm/scene/farmView';
 import { noEffects } from '../areas/farm/scene/feedback/effects';
 import { createFeedbackDirector, type FeedbackDirector } from '../areas/farm/scene/feedback/FeedbackDirector';
@@ -38,6 +39,7 @@ import { bindGardenStage } from '../areas/garden/stage';
 import { createAreaOverlays } from './areaOverlays';
 import { createWorldSky } from './worldSky';
 import { createStoryFlow, filmsWanted } from './storyFlow';
+import { createSoundscape } from './soundscape';
 import { vi } from '../i18n/vi';
 import { t } from '../i18n/format';
 import { goalsPresentation } from '../ui/goals/feedback';
@@ -152,19 +154,25 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
       place = overlays.enter(to);
       app?.setPlace(place);
       sky.show();
-      loadingFlow.travel(farmView, place, AREAS.get(to)?.manifest.name.vi ?? ''); story.arrived(to);
+      loadingFlow.travel(farmView, place, AREAS.get(to)?.manifest.name.vi ?? ''); story.arrived(to); soundscape();
     },
   });
   // §12: the desktop shell allows autoplay; the browser build waits for the first gesture.
+  let waves: AudioContext | null = null; // made at the first loop: the music and weather loops repeat without a gap (loopClip.ts)
   const audio = new AudioManager(audioTracks(assets.registry), {
-    createClip: (url): AudioClip => new Audio(url),
+    createClip: (url, loop): AudioClip => (loop && typeof AudioContext === 'function' ? createLoopClip(url, { context: () => (waves ??= new AudioContext()) }) : new Audio(url)),
     settings: () => store.getSnapshot().save?.settings ?? null,
     unlocked: platform.kind === 'desktop',
+    every: (fn, ms) => {
+      const id = window.setInterval(fn, ms);
+      return () => window.clearInterval(id);
+    },
     ...(import.meta.env.DEV ? { warn: (m: string) => console.warn(m) } : {}),
   });
+  const soundscape = createSoundscape({ audio, world: () => world.getSnapshot().save, place: () => flow.current(), now: () => clock.now() });
   store.subscribe(() => {
     sky.show();
-    audio.sync();
+    soundscape(); audio.sync();
     showDevFps?.(); story.wake();
   });
   const story = createStoryFlow({
@@ -174,7 +182,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     enabled: !trial && filmsWanted(location.search, navigator.webdriver),
   });
   if (platform.kind !== 'desktop') {
-    const unlock = () => audio.unlock();
+    const unlock = () => (audio.unlock(), soundscape());
     document.addEventListener('pointerdown', unlock, { once: true, capture: true });
     document.addEventListener('keydown', unlock, { once: true, capture: true });
   }
@@ -202,7 +210,7 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
     },
     displayChoice,
     leave: () => void flow.go(PLAZA_ID),
-    goPlace: (place) => void flow.go(place),
+    goPlace: (place) => void flow.go(place), replayFilm: (id, onEnd) => story.replay(id, onEnd),
     plaza: { doors: () => (plazaUp ? plazaDoors(portals()) : []), denied: () => director?.denied() },
     overlay: overlays.root, sky: sky.root,
     overlayModal: overlays.isModalOpen,
@@ -280,9 +288,11 @@ export async function start(root: HTMLElement, loading: WorldLoading) {
       return goalsPresentation(event, origin, nameOf) ?? overlays.presentation(event, origin);
     },
   });
-  // §12: ui_click for every DOM button, through one delegated listener.
+  // §12: ui_click for every DOM button, through one delegated listener. The rod's throw button casts the line instead.
   root.addEventListener('click', (e) => {
-    if (e.target instanceof Element && e.target.closest('button:not(:disabled)')) director?.uiClick();
+    const button = e.target instanceof Element ? e.target.closest('button:not(:disabled)') : null;
+    if (button?.classList.contains('aquarium-rod__go') && button.textContent === vi.aquarium.fishing.throw) audio.play('sfx_cast');
+    else if (button) director?.uiClick();
   });
   if (fxDev && fxParams && farmView) fxDev.attach(farmView, fxParams, () => store.getSnapshot().save?.pigs.map((p) => p.id) ?? [], (vfx, still) => vfxScenes.forEach((s) => s.playVfx(vfx, still)));
   launched = (await store.init(), true);

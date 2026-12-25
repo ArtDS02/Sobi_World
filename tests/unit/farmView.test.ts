@@ -11,6 +11,7 @@ import { pigScale, pigSpot, pigView } from '../../src/areas/farm/scene/view/pigV
 import { groundLineY, placementDepth, placementView } from '../../src/areas/farm/scene/view/sceneLayout';
 import {
   farmLoadList,
+  lateArtUrls,
   fallbackPigKey,
   artLoadList,
   textureKey,
@@ -158,6 +159,9 @@ describe('preload list (spec §11)', () => {
     const keys = list.images.map((i) => i.key);
     for (const k of ['env_sky', 'env_ground_grass', 'prop_pig_house', 'fx_sick', 'ui_icon_gold'])
       expect(keys).toContain(k);
+    // The areas' paintings wait until they are drawn (lateArt.ts), and their places are known.
+    expect(keys.filter((k) => /^bg_(battle|adventure|cloud|garden|aquarium)/.test(k))).toEqual([]);
+    expect(lateArtUrls(reg).get('bg_garden')).toMatch(/environment\/bg_garden\.png$/);
     // fx_zzz has 3 frames in the manifest: loaded as a sprite sheet, animated (§11.4, Q5).
     expect(keys).not.toContain('fx_zzz');
     // Seasonal FX strips (fx_env_*, MU-2) are sheets too: one frame per variant.

@@ -8,6 +8,8 @@ import type { AreaVfx } from '../../../core/events';
 import { inputVector, type Walkable } from '../../../systems/character';
 import type { ControlInput } from '../../../ui/world/controlInput';
 import { FALLBACK_PROP_KEY, textureKey } from '../../../ui/world/keys';
+import { isLateArt } from '../../../ui/world/lateArt';
+import { showArt, warmArena } from './arenaArt';
 import { AB, MAPS, type AreaMap } from '../logic/config/content';
 import { guardCells } from '../logic/guards';
 import { distanceToThing, thingsOf, walkableOf } from '../logic/maps';
@@ -44,11 +46,6 @@ export interface AdventureSceneDeps {
   mapLook?(): MapLook;
   /** Pictures by id and state for the diorama (absent: the classic 2D drawing always). */
   art?: ArtFn;
-}
-
-/** The one place that picks how the map is drawn: the diorama of a Forest area when the settings say so, else the classic 2D drawing. */
-function createRenderer(scene: Phaser.Scene, walker: Walker, deps: AdventureSceneDeps): RendererSwitch {
-  return new RendererSwitch(scene, walker, deps);
 }
 
 const MOVE_EVERY_MS = 3000;
@@ -92,8 +89,9 @@ export class AdventureScene extends Phaser.Scene {
     this.backdrop = this.add.image(ADVENTURE_DESIGN.width / 2, ADVENTURE_DESIGN.height / 2, FALLBACK_PROP_KEY).setDepth(-1000);
     this.walker = new Walker(this);
     this.ambient = new BattleAmbient(this, () => this.deps.mapLook?.().effects ?? 'full');
-    this.mapRenderer = createRenderer(this, this.walker, this.deps);
-    const onTexture = () => (this.texturesChanged = true);
+    // The one place that picks how the map is drawn: the diorama of a Forest area when the settings say so, else the classic 2D drawing.
+    this.mapRenderer = new RendererSwitch(this, this.walker, this.deps);
+    const onTexture = (key: string) => (this.texturesChanged ||= !isLateArt(key) || key === textureKey(this.backdropId));
     this.textures.on(Phaser.Textures.Events.ADD, onTexture);
     const use = () => this.useFocus();
     this.offs.push(this.deps.input.onPress('interact', use));
@@ -153,8 +151,7 @@ export class AdventureScene extends Phaser.Scene {
     const zoom = fitZoom(this.scale);
     cam.setZoom(zoom).centerOn(ADVENTURE_DESIGN.width / 2, ADVENTURE_DESIGN.height / 2);
     this.backdropId = s?.backdrop ?? '';
-    const k = s ? textureKey(s.backdrop) : '';
-    this.backdrop.setVisible(true).setTexture(this.textures.exists(k) ? k : FALLBACK_PROP_KEY);
+    showArt(this, this.backdrop, this.backdropId);
     // The camera's worldView is only refreshed on its next render (it may still be the map's), so size from the zoom itself.
     const viewW = this.scale.width / zoom;
     const viewH = this.scale.height / zoom;
@@ -171,6 +168,7 @@ export class AdventureScene extends Phaser.Scene {
     this.markSender.reset();
     this.walk = null;
     this.backdrop.setVisible(false);
+    warmArena(this, map);
   }
 
   private ground(s: AdventureSceneState, map: AreaMap): Walkable {

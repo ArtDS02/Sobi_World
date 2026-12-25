@@ -36,6 +36,8 @@ export class PackView {
   private shown = 0;
   private readonly fades = new Map<string, number>();
   private disposed = false;
+  /** The baked violet stain of the area (`tha-hoa`): it goes once the zone is cleansed (purifyLayer.ts). */
+  readonly stain: Phaser.GameObjects.Image;
   private readonly alphas: AlphaMasks;
   private readonly stack = new CoverStack();
   /** The party's bodies now (one list, refilled each frame: the see-through pieces read it when they are drawn). */
@@ -51,7 +53,7 @@ export class PackView {
     const full = (name: string, depth: number) => this.keep(packImage(scene, 0, 0, textureKey(name)).setOrigin(0).setDisplaySize(width, height).setDepth(depth));
     full('nen', -30);
     full('bong-phong-an', -29);
-    full('tha-hoa', -28);
+    this.stain = full('tha-hoa', -28);
     for (const p of pack.pieces) {
       if (p.monster || p.variantOf) continue;
       const img = this.keep(packImage(scene, p.x - p.ax, p.y - p.ay, textureKey(pictureOf(p))).setOrigin(0).setDisplaySize(p.w, p.h).setDepth(depthOf(p)));

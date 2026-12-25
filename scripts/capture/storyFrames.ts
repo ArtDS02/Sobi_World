@@ -1,5 +1,5 @@
 // Compares the films' frames drawn by the game's code with the approved v2 videos (decision 108). Headless; no window opens.
-//   npx tsx scripts/capture/storyFrames.ts <out dir> [B01 ...]
+//   npx tsx scripts/capture/storyFrames.ts <out dir> [B01 ...]        (STORY_PORT picks the server's port)
 // Writes <scene>.png (left: video, right: game) and prints the mean difference of each moment (0..255).
 import { execFileSync } from 'node:child_process';
 import { mkdirSync, readdirSync, writeFileSync } from 'node:fs';
@@ -19,7 +19,7 @@ const videoOf = (id: string): string => {
   return join(VIDEOS, file);
 };
 
-const server = await createServer({ cacheDir: 'node_modules/.vite-story', server: { port: 0, host: '127.0.0.1', hmr: false }, logLevel: 'error' });
+const server = await createServer({ cacheDir: 'node_modules/.vite-story', server: { port: Number(process.env.STORY_PORT ?? 0), strictPort: true, host: '127.0.0.1', hmr: false, watch: null }, logLevel: 'error' });
 await server.listen();
 const base = server.resolvedUrls!.local[0]!;
 const browser = await chromium.launch({ channel: process.env.ANIM_BROWSER ?? 'chrome', headless: true });
@@ -38,7 +38,7 @@ try {
       const { FILMS } = await import('/src/ui/story/films.ts');
       const raw = await (await fetch('/assets/manifest/assets.json')).json();
       const rows = Object.values(raw).filter(Array.isArray).flat();
-      const fileOf = (ref) => { const [id, key] = ref.split(':'); const r = rows.find((x) => x.id === id); return key === 'wake' ? r.wakeAsset : key === 'sleep' ? r.sleepAsset : r.asset; };
+      const fileOf = (ref) => { const [id, key] = ref.split(':'); const r = rows.find((x) => x.id === id); return key === 'wake' ? r.wakeAsset : key === 'sleep' ? r.sleepAsset : key ? r.states[key] : r.asset; };
       const art = {};
       for (const [name, ref] of Object.entries(${JSON.stringify(scene.art)})) { const im = new Image(); im.src = '/assets/' + fileOf(ref); await im.decode(); art[name] = im; }
       const ctx = document.querySelector('canvas').getContext('2d');

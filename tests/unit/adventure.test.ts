@@ -146,7 +146,7 @@ describe('the camp', () => {
 
 describe('the save (v2)', () => {
   it('opens at world level 8 and development 16; the slice survives the codec', () => {
-    expect(adventureArea.manifest.unlock).toMatchObject({ worldLevel: 8, worldDevelopment: 16 });
+    expect(adventureArea.manifest.unlock).toMatchObject({ worldLevel: 6, worldDevelopment: 12 });
     const w = adventureWorld();
     const back = parseWorldSave(JSON.stringify(w));
     expect(back.ok && back.save).toEqual(w);

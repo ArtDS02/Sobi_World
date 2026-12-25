@@ -20,12 +20,13 @@ import { AirFx } from './airFx';
 import { EdgeFill } from './edgeFill';
 import { FrameProfile, type FrameSample } from './frameProfile';
 import { Map2dCamera } from './map2dCamera';
-import type { Map2dState } from './map2dState';
+import { middleOf, type Map2dDeps, type Map2dState } from './map2dState';
 import { ensureFxTextures } from './fxTextures';
 import { ObjectFx } from './objectFx';
 import { ObjectLayer, type ObjectsReport } from './objectLayer';
 import type { PackPictures } from './packPictures';
 import { PACK_BACKGROUND, PackView, packTextures, removePackTextures } from './packView';
+import { PurifyLayer } from './purifyLayer';
 import { precompileShaders } from './shaderPrecompile';
 import { StateLayer, type ThingReport } from './stateLayer';
 import { WATER_DEPTH, WaterLayer, type WaterMode } from './waterLayer';
@@ -33,13 +34,7 @@ import { WATER_DEPTH, WaterLayer, type WaterMode } from './waterLayer';
 /** Ms per frame spent copying alpha masks ahead of the cover test (at least one mask per frame until all are in). */
 const WARM_MS = 3;
 
-const middleOf = (a: { x: number; y: number }, rest: readonly { x: number; y: number }[]) => rest.reduce((m, f) => ({ x: m.x + f.x / (rest.length + 1), y: m.y + f.y / (rest.length + 1) }), { x: a.x / (rest.length + 1), y: a.y / (rest.length + 1) });
-
-export interface Map2dDeps {
-  reduceMotion(): boolean;
-}
-
-export type { Map2dState } from './map2dState';
+export type { Map2dDeps, Map2dState } from './map2dState';
 
 export class Map2dRenderer implements MapRenderer {
   /** Maps whose pictures did not load: the switch does not ask for them again. */
@@ -51,6 +46,7 @@ export class Map2dRenderer implements MapRenderer {
   private water: WaterLayer | null = null;
   private fx: ObjectFx | null = null;
   private air: AirFx | null = null;
+  private purify: PurifyLayer | null = null;
   /** Dev: the motes, the foes' breathing and the covers stand still (a script compares two pictures), at this clock. */
   private held: number | null = null;
   /** Dev: state a script puts over the game's own, to look at a lit portal or an open gate. */
@@ -171,6 +167,7 @@ export class Map2dRenderer implements MapRenderer {
       this.fx = new ObjectFx(this.scene, this.pack, map);
       this.air = new AirFx(this.scene, this.pack, map);
       this.edges = new EdgeFill(this.scene, this.pack);
+      this.purify = new PurifyLayer(this.scene, this.pack, map, this.view.stain);
       this.buildMs = Math.round(performance.now() - t2);
       this.loading = false;
       this.warmLeft = -1;
@@ -180,7 +177,7 @@ export class Map2dRenderer implements MapRenderer {
   }
 
   private setLayersVisible(on: boolean) {
-    for (const layer of [this.view, this.edges, this.objects, this.things, this.water, this.fx, this.air]) layer?.setVisible(on);
+    for (const layer of [this.view, this.edges, this.objects, this.things, this.water, this.fx, this.air, this.purify]) layer?.setVisible(on);
   }
 
   ready(): boolean {
@@ -214,6 +211,7 @@ export class Map2dRenderer implements MapRenderer {
     this.water?.frame(at, still);
     this.fx?.frame(s, still ? 0 : at, pos, this.things);
     this.air?.frame(s, still ? 0 : at, middleOf(pos, walker.followerSpots()));
+    this.purify?.frame(s.corruption, dt, still, s.paused || cam.fadeEffect.isRunning);
     if (this.warmLeft !== 0) this.warmLeft = view.warmMasks(pos, WARM_MS);
     this.profile.push(time, performance.now() - t0, view.maskMs - ms0, view.maskReads - reads0, this.warmLeft);
   }
@@ -259,8 +257,8 @@ export class Map2dRenderer implements MapRenderer {
   leave() {
     this.generation += 1;
     this.loading = false;
-    for (const layer of [this.view, this.edges, this.objects, this.things, this.water, this.fx, this.air]) layer?.dispose();
-    this.view = this.edges = this.objects = this.things = this.water = this.fx = this.air = null;
+    for (const layer of [this.view, this.edges, this.objects, this.things, this.water, this.fx, this.air, this.purify]) layer?.dispose();
+    this.view = this.edges = this.objects = this.things = this.water = this.fx = this.air = this.purify = null;
     this.held = null;
     this.forced = null;
     this.map = null;

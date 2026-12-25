@@ -23,7 +23,7 @@ test('the living world: weather over the plaza, the festival gift and shop, the 
     await expect(page.locator('.plazabar')).toBeVisible({ timeout: 30_000 });
     await app.close();
     const seeded = read(dir);
-    expect(seeded.schemaVersion).toBe(11);
+    expect(seeded.schemaVersion).toBe(14);
     seeded.live.dev = { weather: 'rainy', festival: 'fest_harvest', merchant: true };
     seeded.settings.tutorialDone = true;
     writeFileSync(file(dir), JSON.stringify(seeded));
