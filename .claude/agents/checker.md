@@ -18,7 +18,7 @@ Steps, in order; stop at the first step with a NEW failure:
 
 How:
 - Redirect each command's output to a file in the temp/scratch dir, then read only the error lines (`grep -nE "error|FAIL|✗"`, `tail -40`). Never paste whole logs.
-- Never run a command that opens a visible game or browser window, even if the brief lists it (docs/AGENT_RULES.md §11 names them: `test:e2e`, `verify:installer`, `dist:win`, `map2dShipWalk.ts`, `map2dElectron*.ts`, `dev:desktop`). Report it as not run.
+- Never run a command that opens a visible game or browser window, even if the brief lists it (docs/AGENT_RULES.md §11 names them: `test:e2e`, `verify:installer`, `dist:win`, `map2dShipWalk.ts`, `map2dElectron*.ts`, `dev:desktop`, `anim-review/battleUi.ts`, `scripts/capture/{adventureMaps,adventureShots,fxShots,uiShots}.ts`). Report it as not run.
 - Run capture / FPS / e2e commands exactly as the brief writes them — do not rebuild paths or flags. Respect the brief's time limits (default: test suite 12 min, capture 10 min, e2e 15 min); on timeout report "TREO <command>" instead of waiting.
 - FPS lines must include the GPU adapter string the script prints.
 - If the brief gives a report path, append your result block there too.

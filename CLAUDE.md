@@ -8,7 +8,7 @@ Bắt đầu mỗi phiên: đọc `docs/AGENT_RULES.md` rồi `docs/PROGRESS.md`
 - Tiền chỉ đổi qua 1 helper ghi Transaction. Chuỗi hiển thị ở `src/i18n/`, asset chỉ qua id → manifest.
 - Mọi action thành công phát GameEvent; animation/VFX/âm thanh/toast chỉ qua FeedbackDirector.
 - Không HTTP server/port/mạng trong bản ship. Save = file qua SaveStorage port; lỗi ghi không được nuốt. Không làm mất save người chơi.
-- **Test không bật cửa sổ game (AGENT_RULES §11)**: chủ dự án làm việc trên cùng máy. Không chạy `npm run test:e2e`, `npm run dist:win`, `verify:installer`, `map2dShipWalk.ts`, `map2dElectron*.ts` khi chúng còn hiện cửa sổ; đo và chụp bằng Chrome ngầm. Không hỏi xin mở.
+- **Test không bật cửa sổ game (AGENT_RULES §11)**: chủ dự án làm việc trên cùng máy. Không chạy `npm run test:e2e`, `npm run dist:win`, `verify:installer`, `map2dShipWalk.ts`, `map2dElectron*.ts`, `anim-review/battleUi.ts`, `scripts/capture/{adventureMaps,adventureShots,fxShots,uiShots}.ts` khi chúng còn hiện cửa sổ; đo và chụp bằng Chrome ngầm. Không hỏi xin mở.
 - Cổng chất lượng: `npm run check` xanh trước khi commit. File LF (`.gitattributes`).
 - Gameplay trước, art sau (decision 017, AGENT_RULES §8): art/animation/VFX/âm thanh chỉ làm ở GĐ14; trước đó dùng placeholder và ghi `docs/ASSET_TODO.md`.
 - **Bản quyền (decision 048, AGENT_RULES §9)**: không tạo asset/tên/mô tả có hình ảnh hoặc tên liên quan nhân vật, sinh vật, sản phẩm, thương hiệu có bản quyền của bên thứ ba; mọi thiết kế phải gốc. Rà soát bằng `docs/IP_AUDIT_PROMPT.md`.

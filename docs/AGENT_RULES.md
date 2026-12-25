@@ -76,7 +76,8 @@ Cuối mỗi bước lớn và cuối giai đoạn, báo theo mẫu:
 Chủ dự án làm việc riêng trên cùng máy; cửa sổ game bật lên tắt xuống làm gián đoạn. Áp dụng cho mọi agent, mọi máy.
 - **Cấm** mở cửa sổ game, Electron hay trình duyệt nhìn thấy được để test, đo, chụp. Không hỏi xin mở: tìm cách khác.
 - **Đang bật cửa sổ thật, không chạy** cho tới khi có chế độ test ẩn: `npm run test:e2e`, `npm run verify:installer`, `npm run dist:win`
-  (bước cuối là `verify:installer`), `scripts/maps/map2dShipWalk.ts`, `scripts/maps/map2dElectron*.ts`, `npm run dev:desktop`.
+  (bước cuối là `verify:installer`), `scripts/maps/map2dShipWalk.ts`, `scripts/maps/map2dElectron*.ts`, `npm run dev:desktop`,
+  `scripts/anim-review/battleUi.ts`, `scripts/capture/{adventureMaps,adventureShots,fxShots,uiShots}.ts`.
 - **Dùng thay:** Chrome chạy ngầm (`openBrowser` trong `scripts/anim-review/lib/session.ts`) với máy chủ dev riêng trên thư mục tạm.
 - **Dựng bản cài:** `npm run build`, rồi `npx electron-builder --win nsis`, rồi `npm run verify:build`.
 - Phần không kiểm ngầm được (N5 đóng cửa sổ, N14 FPS Electron…): báo rõ là **chưa kiểm** để chủ dự án tự thử, không ghi là đạt.
